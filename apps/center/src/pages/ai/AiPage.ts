@@ -193,7 +193,7 @@ export default (w: Window) => {
           .header-title { font-size:20px; font-weight:700; flex:1; }
           .header-hits { height:20px; border-radius:4px; opacity:0.9; margin-left:auto; }
           @media(max-width:600px){ .header{padding:12px 14px} .header-title{font-size:17px} }
-          .content { padding:16px; display:flex; flex-direction:column; gap:12px; }
+          .content { padding:16px; display:flex; flex-direction:column; gap:12px; max-width:1200px; margin:0 auto; width:100%; }
           @media(max-width:600px){ .content{padding:10px;gap:10px} }
           .card { background:#fff; border-radius:14px; box-shadow:0 4px 14px rgba(0,0,0,0.07); overflow:hidden; }
           .card-header { background:linear-gradient(135deg,#4c1d95,#a78bfa); color:#fff; padding:10px 14px; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
