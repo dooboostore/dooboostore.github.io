@@ -455,8 +455,128 @@ export default (w: Window) => {
           </div>
           <div class="qkv-hint">Query를 바꾸면 점수·가중치·출력이 모두 바뀝니다. 가중치 합이 항상 1인지 확인하세요.</div>
         </div>
+        <div class="qkv-section">
+          <div class="qkv-label">⑤ 벡터 공간에서 보기 — Q와 K의 각도가 작을수록 내적(점수)이 큽니다</div>
+          <canvas id="qkv-canvas" width="320" height="320"></canvas>
+          <div class="qkv-legend">
+            <span class="qkv-leg qkv-leg-q">Q (Query)</span>
+            <span class="qkv-leg qkv-leg-k">K (Key)</span>
+            <span class="qkv-leg qkv-leg-v">V (Value)</span>
+          </div>
+        </div>
       `;
+      requestAnimationFrame(() => this.drawVectorSpace());
     }
+    private drawVectorSpace() {
+      const canvas = this.shadowRoot?.querySelector('#qkv-canvas') as HTMLCanvasElement;
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      const W = canvas.width, H = canvas.height;
+      const cx = W / 2, cy = H / 2;
+      const scale = 60;
+      ctx.clearRect(0, 0, W, H);
+
+      // Background
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillRect(0, 0, W, H);
+
+      // Grid
+      ctx.strokeStyle = '#e2e8f0';
+      ctx.lineWidth = 1;
+      for (let i = -2; i <= 2; i++) {
+        ctx.beginPath();
+        ctx.moveTo(cx + i * scale, 0); ctx.lineTo(cx + i * scale, H);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(0, cy + i * scale); ctx.lineTo(W, cy + i * scale);
+        ctx.stroke();
+      }
+
+      // Axes
+      ctx.strokeStyle = '#94a3b8';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(0, cy); ctx.lineTo(W, cy);
+      ctx.moveTo(cx, 0); ctx.lineTo(cx, H);
+      ctx.stroke();
+
+      // Axis labels
+      ctx.fillStyle = '#64748b';
+      ctx.font = '11px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('x', W - 12, cy - 6);
+      ctx.fillText('y', cx + 6, 12);
+
+      const qIdx = this.selectedQuery;
+      const q = this.qkvQ[qIdx];
+      const k = this.qkvK[qIdx];  // show the matching K
+      const v = this.qkvV[qIdx];
+
+      // Draw all K vectors (light)
+      this.qkvK.forEach((kv, i) => {
+        if (i === qIdx) return;
+        this.drawArrow(ctx, cx, cy, kv[0]*scale, -kv[1]*scale, '#93c5fd', 1.5, 0.5);
+        ctx.fillStyle = '#93c5fd';
+        ctx.font = '10px sans-serif';
+        ctx.textAlign = 'left';
+        ctx.fillText('K' + (i+1), cx + kv[0]*scale + 4, cy - kv[1]*scale - 4);
+      });
+
+      // Draw selected K vector
+      this.drawArrow(ctx, cx, cy, k[0]*scale, -k[1]*scale, '#3b82c4', 3, 1);
+      ctx.fillStyle = '#3b82c4';
+      ctx.font = 'bold 12px sans-serif';
+      ctx.textAlign = 'left';
+      ctx.fillText('K (Key)', cx + k[0]*scale + 4, cy - k[1]*scale - 6);
+
+      // Draw Q vector
+      this.drawArrow(ctx, cx, cy, q[0]*scale, -q[1]*scale, '#e65100', 3, 1);
+      ctx.fillStyle = '#e65100';
+      ctx.font = 'bold 12px sans-serif';
+      ctx.textAlign = 'left';
+      ctx.fillText('Q (Query)', cx + q[0]*scale + 4, cy - q[1]*scale + 14);
+
+      // Draw V vector (dashed, scaled down)
+      const vScale = 0.4;
+      this.drawArrow(ctx, cx, cy, v[0]*scale*vScale, -v[1]*scale*vScale, '#16a34a', 2, 0.7, true);
+      ctx.fillStyle = '#16a34a';
+      ctx.font = 'bold 11px sans-serif';
+      ctx.textAlign = 'left';
+      ctx.fillText('V (Value)', cx + v[0]*scale*vScale + 4, cy - v[1]*scale*vScale - 4);
+
+      // Dot product annotation
+      const dot = q[0]*k[0] + q[1]*k[1];
+      ctx.fillStyle = '#1e293b';
+      ctx.font = 'bold 12px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('Q·K = ' + dot.toFixed(2), cx, H - 8);
+    }
+
+    private drawArrow(ctx: CanvasRenderingContext2D, x0: number, y0: number, dx: number, dy: number, color: string, width: number, alpha: number, dashed: boolean = false) {
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.strokeStyle = color;
+      ctx.fillStyle = color;
+      ctx.lineWidth = width;
+      if (dashed) ctx.setLineDash([4, 3]);
+      ctx.beginPath();
+      ctx.moveTo(x0, y0);
+      ctx.lineTo(x0 + dx, y0 + dy);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      // Arrowhead
+      const angle = Math.atan2(dy, dx);
+      const headLen = 8;
+      ctx.beginPath();
+      ctx.moveTo(x0 + dx, y0 + dy);
+      ctx.lineTo(x0 + dx - headLen * Math.cos(angle - Math.PI / 6), y0 + dy - headLen * Math.sin(angle - Math.PI / 6));
+      ctx.lineTo(x0 + dx - headLen * Math.cos(angle + Math.PI / 6), y0 + dy - headLen * Math.sin(angle + Math.PI / 6));
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
     private get fixedPattern(): Pattern | null {
       const p = (this.getAttribute?.('pattern') ?? '') as string;
       return (Object.keys(PATTERNS) as Pattern[]).includes(p as Pattern) ? (p as Pattern) : null;
@@ -470,6 +590,7 @@ export default (w: Window) => {
       const el = this.shadowRoot?.querySelector('#rs-pat') as HTMLElement;
       if (el) markdownParse(el, PATTERNS[this.pattern].md);
       this.renderInteractive();
+      requestAnimationFrame(() => this.drawVectorSpace());
     }
 
     @addEventListener('.rs-pat', 'click', { delegate: true })
@@ -558,6 +679,12 @@ export default (w: Window) => {
           .qkv-vweight { font-family:monospace; color:#16a34a; font-weight:700; }
           .qkv-result { margin-top:8px; font-size:14px; font-weight:800; color:#1e293b; background:#dcfce7; border-radius:6px; padding:6px 12px; text-align:center; }
           .qkv-hint { font-size:11px; color:#64748b; font-style:italic; margin-top:8px; }
+          #qkv-canvas { display:block; margin:8px auto; border-radius:8px; border:1px solid #e2e8f0; background:#f8fafc; }
+          .qkv-legend { display:flex; gap:12px; justify-content:center; margin-top:6px; font-size:11.5px; font-weight:700; }
+          .qkv-leg { padding:2px 10px; border-radius:10px; }
+          .qkv-leg-q { background:#fff3e0; color:#e65100; border:1px solid #fdba74; }
+          .qkv-leg-k { background:#eff6ff; color:#1e40af; border:1px solid #93c5fd; }
+          .qkv-leg-v { background:#f0fdf4; color:#16a34a; border:1px solid #86efac; }
         </style>
         ${nav}
         <div class="rs-patdetail" id="rs-pat"></div>
