@@ -113,6 +113,21 @@ W는 학습으로 정한 가중치 행렬입니다. 처음에는 랜덤이고, �
 | Key | K = XWk | 비교할 위치의 특징 | 점수 계산 |
 | Value | V = XWv | 출력에 전달할 내용 | 가중합 |
 
+### Softmax란? (③ 단계)
+
+점수(내적)는 어떤 범위든 될 수 있습니다 (음수, 100, 0.001 등). Softmax는 이 점수들을 **0~1 사이의 비율**로 바꾸면서 **합이 1**이 되게 만듭니다.
+
+**공식:** softmax(x_i) = e^(x_i) / Σ e^(x_j)
+
+**왜 필요한가?**
+- 점수가 큰 위치에 **더 큰 비중**을 줍니다 (경쟁 구조).
+- 모든 비중의 **합이 1**이 되어 "100%를 나눠 갖는" 형태가 됩니다.
+- 미분이 가능해 학습(역전파)에서 쓸 수 있습니다.
+
+**예시:** 점수 [0.707, 0] → e^0.707≈2.028, e^0≈1 → [2.028/(2.028+1), 1/(2.028+1)] = [0.670, 0.330]. 합 = 1.0 ✓
+
+**비유:** 시험 점수 [90, 60, 30]을 "각 학생이 전체에서 차지하는 비율"로 바꾸는 것. 90점 학생이 가장 큰 몫을 가져갑니다.
+
 ### 아래에서 직접 해보세요
 
 Query 토큰을 클릭하면 점수·가중치·출력이 어떻게 계산되는지 단계별로 보입니다. 가중치 합이 항상 1인지 확인하세요.
@@ -437,6 +452,7 @@ export default (w: Window) => {
           </div>
           <div class="qkv-section" style="${this.qkvStep < 2 ? 'opacity:0.3;pointer-events:none' : ''}">
             <div class="qkv-label">③ Softmax → 가중치 (합 = 1)</div>
+            <div class="qkv-explain">점수를 e^x로 바꾸고 합으로 나눠 0~1 비율로 만듭니다. 큰 점수 → 큰 비중.</div>
             <div class="qkv-weights">
               ${this.qkvTokens.map((t, i) => `
                 <div class="qkv-w-row">
@@ -607,6 +623,7 @@ export default (w: Window) => {
           .qkv-vweight { font-family:monospace; color:#16a34a; font-weight:700; }
           .qkv-result { margin-top:8px; font-size:14px; font-weight:800; color:#1e293b; background:#dcfce7; border-radius:6px; padding:6px 12px; text-align:center; }
           .qkv-hint { font-size:11px; color:#64748b; font-style:italic; margin-top:8px; }
+          .qkv-explain { font-size:11.5px; color:#475569; background:#f0fdf4; border:1px solid #bbf7d0; border-radius:6px; padding:4px 10px; margin-bottom:6px; }
           .qkv-stepper { display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:12px; }
           .qkv-stepbtn { padding:6px 14px; border-radius:14px; border:1.5px solid #3b82c4; background:#eff6ff; color:#1e3a8a; font-size:12px; font-weight:800; cursor:pointer; }
           .qkv-stepbtn:hover { background:#dbeafe; }
