@@ -22,6 +22,59 @@ const PATTERNS: Record<Pattern, { label: string; md: string }> = {
 
 > 오른쪽의 두 행은 설명용 임베딩입니다. 여러 차원이 함께 토큰의 특징을 표현합니다.
 
+### 예시: "빨간 컵을 집어" 한 문장이 처리되는 과정
+
+<div class="tok-demo">
+  <div class="tok-step">
+    <div class="tok-label">① 원문</div>
+    <div class="tok-box tok-text">빨간 컵을 집어</div>
+  </div>
+  <div class="tok-arrow">↓ 토크나이저</div>
+  <div class="tok-step">
+    <div class="tok-label">② 토큰 (부분 단어·기호)</div>
+    <div class="tok-row">
+      <span class="tok-chip">빨간</span>
+      <span class="tok-chip">컵</span>
+      <span class="tok-chip">을</span>
+      <span class="tok-chip">집</span>
+      <span class="tok-chip">어</span>
+    </div>
+  </div>
+  <div class="tok-arrow">↓ 어휘 사전 (vocab)</div>
+  <div class="tok-step">
+    <div class="tok-label">③ 토큰 ID</div>
+    <div class="tok-row">
+      <span class="tok-id">빨간 → 482</span>
+      <span class="tok-id">컵 → 12</span>
+      <span class="tok-id">을 → 7</span>
+      <span class="tok-id">집 → 903</span>
+      <span class="tok-id">어 → 3</span>
+    </div>
+  </div>
+  <div class="tok-arrow">↓ 임베딩 행렬 E (ID번 행을 꺼냄)</div>
+  <div class="tok-step">
+    <div class="tok-label">④ 임베딩 벡터 (예: 4차원)</div>
+    <div class="tok-row tok-emb">
+      <span class="tok-vec">빨간: [0.3, −0.2, 0.7, 0.1]</span>
+      <span class="tok-vec">컵: [0.2, −0.1, 0.5, 0.8]</span>
+      <span class="tok-vec">을: [−0.1, 0.4, 0.2, −0.3]</span>
+      <span class="tok-vec">집: [0.6, 0.1, −0.4, 0.2]</span>
+      <span class="tok-vec">어: [−0.2, 0.3, 0.1, −0.5]</span>
+    </div>
+  </div>
+  <div class="tok-arrow">↓ 위치 정보(Positional Encoding) 추가</div>
+  <div class="tok-step">
+    <div class="tok-label">⑤ 최종 입력 X (임베딩 + 위치)</div>
+    <div class="tok-row tok-emb">
+      <span class="tok-vec">빨간: [0.3+0.0, −0.2+0.1, 0.7+0.0, 0.1+0.0]</span>
+      <span class="tok-vec">컵: [0.2+0.1, −0.1+0.0, 0.5+0.1, 0.8+0.0]</span>
+      <span class="tok-note">…같은 토큰이라도 위치가 다르면 다른 벡터가 됩니다</span>
+    </div>
+  </div>
+</div>
+
+> **핵심:** "빨간"과 "컵"은 각각 다른 임베딩에서 출발하지만, 위치 정보가 더해지면 "빨간 컵"과 "컵 빨간"은 서로 다른 입력이 됩니다. 모델은 이 차이를 학습합니다.
+
 ${F}mermaid
 flowchart LR
     TEXT["문장"] --> TOK["토크나이저<br/>부분 단어·기호"]
@@ -350,6 +403,16 @@ export default (w: Window) => {
           .md code { background:#f1f5f9; border-radius:4px; padding:1px 5px; font-size:12px; }
           .md pre { background:#0f172a; color:#e2e8f0; border-radius:8px; padding:10px 12px; overflow-x:auto; font-size:12px; line-height:1.55; }
           .md pre code { background:none; padding:0; color:inherit; }
+          .tok-demo { margin:12px 0; display:flex; flex-direction:column; gap:4px; }
+          .tok-step { background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:8px 12px; }
+          .tok-label { font-size:11.5px; font-weight:800; color:#14532d; margin-bottom:4px; }
+          .tok-box { font-size:15px; font-weight:700; color:#1e293b; text-align:center; padding:4px; }
+          .tok-row { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+          .tok-chip { background:#dcfce7; color:#166534; border:1px solid #86efac; border-radius:6px; padding:3px 10px; font-size:13px; font-weight:700; }
+          .tok-id { background:#dbeafe; color:#1e40af; border:1px solid #93c5fd; border-radius:6px; padding:3px 10px; font-size:12px; font-family:monospace; font-weight:700; }
+          .tok-vec { background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:6px; padding:3px 10px; font-size:11.5px; font-family:monospace; }
+          .tok-note { font-size:11px; color:#64748b; font-style:italic; margin-top:4px; width:100%; }
+          .tok-arrow { text-align:center; font-size:12px; color:#64748b; padding:2px 0; }
         </style>
         ${nav}
         <div class="rs-patdetail" id="rs-pat"></div>
