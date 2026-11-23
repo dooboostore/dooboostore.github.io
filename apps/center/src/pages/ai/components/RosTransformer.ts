@@ -85,14 +85,27 @@ flowchart LR
 ${F}` },
 
   qkv: { label: 'Q·K·V', md: `<div class="rs-def">
-<div><b>정의</b> 같은 입력 X에서 세 가지 투영(Wq·Wk·Wv)으로 Query·Key·Value를 만드는 과정.</div>
-<div><b>언제</b> Attention 계산의 준비 단계. 각각 찾는 것·비교할 것·전달할 것.</div>
-<div><b>예시</b> Q = XWq (찾는 단서), K = XWk (비교할 특징), V = XWv (전달할 내용).</div>
+<div><b>정의</b> 같은 입력 X에서 가중치 행렬 Wq·Wk·Wv를 곱해(=투영) 세 벡터를 만드는 과정. 투영 = 원래 벡터를 다른 각도에서 바라본 것.</div>
+<div><b>언제</b> Attention 계산의 준비 단계. 각각 "찾는 것·비교할 것·전달할 것"을 담당.</div>
+<div><b>예시</b> X의 한 행 [2,1]에 Wq=[3,−1]을 곱하면 Q=5. 이 5가 "찾는 단서"가 됩니다.</div>
 </div>
 
-**왜 Wq를 곱할까?** '컵'을 나타내는 것과 '컵을 설명해 줄 말을 찾는' 것은 다릅니다. Wq는 컵의 숫자에서 두 번째 일에 쓸 단서를 뽑아냅니다. 처음부터 어떤 조합이 도움이 될지는 모릅니다 — 훈련 예제를 풀면서 예측 오차가 줄어드는 쪽으로 Wq를 조금씩 고칩니다.
+### "투영(projection)"이란?
 
-**세 가지 역할**
+벡터 [2, 1]이 있을 때, 가중치 [3, −1]을 곱해 2×3 + 1×(−1) = 5를 만듭니다. 원래 2차원 벡터가 숫자 하나(1차원)로 "투영"된 것입니다. 마치 3D 물체를 2D 사진으로 찍는 것처럼, 고차원 정보를 필요한 방향으로 압축합니다.
+
+Wq, Wk, Wv는 각각 다른 가중치 행렬입니다. 같은 입력 X라도 Wq를 곱하면 "찾는 단서(Q)", Wk를 곱하면 "비교할 특징(K)", Wv를 곱하면 "전달할 내용(V)"이 됩니다. **같은 정보를 세 가지 관점에서 바라보는 것**입니다.
+
+**비유:** "빨간 컵을 집어"에서
+- **Q (Query):** "컵"이라는 단어가 "나를 설명해 줄 말을 찾고 싶어"라고 물어보는 것
+- **K (Key):** 각 단어가 "나는 이런 특징을 가진 단어야"라고 명함을 내미는 것
+- **V (Value):** 각 단어가 "내가 전달할 내용은 이거야"라고 정보를 내놓는 것
+
+"컵"의 Q가 "빨간"의 K와 잘 맞으면(내적이 크면), "빨간"의 V가 컵을 표현하는 데 더 많이 쓰입니다.
+
+W는 학습으로 정한 가중치 행렬입니다. 처음에는 랜덤이고, 훈련하면서 "어떤 투영이 도움이 되는지" 스스로 배웁니다.
+
+### 세 가지 역할 요약
 
 | 투영 | 계산 | 역할 | 쓰이는 단계 |
 | --- | --- | --- | --- |
@@ -100,9 +113,9 @@ ${F}` },
 | Key | K = XWk | 비교할 위치의 특징 | 점수 계산 |
 | Value | V = XWv | 출력에 전달할 내용 | 가중합 |
 
-W는 학습으로 정한 가중치 행렬입니다. q·k·v는 각각 질의·키·값을 만드는 변환을 구분합니다.
+### 아래에서 직접 해보세요
 
-**예시:** 컵의 한 줄이 [2, 1]이면, 가중치 [3, −1]은 2×3 + 1×(−1) = 5를 만듭니다. 5는 비교에 쓸 숫자 하나입니다.
+Query 토큰을 클릭하면 점수·가중치·출력이 어떻게 계산되는지 단계별로 보입니다. 가중치 합이 항상 1인지 확인하세요.
 
 ${F}mermaid
 flowchart LR
@@ -326,6 +339,23 @@ ${F}` },
 
 const MD = `
 ## Transformer와 Attention — LLM · VLM · VLA의 기초
+
+### 이 페이지를 처음 보는 분을 위해
+
+Transformer는 **문장을 숫자로 바꾸고, 숫자들 사이의 관계를 계산하는 모델**입니다. 핵심은 **Attention(주의)**: "이 단어를 이해하려면 문장의 어느 부분을 봐야 하는가?"를 수치로 계산합니다.
+
+**전체 흐름 (한 문장이 처리되는 순서):**
+1. **토큰화** — 문장을 조각으로 나눔 ("빨간 컵을 집어" → [빨간, 컵, 을, 집, 어])
+2. **임베딩** — 각 조각을 숫자 벡터로 변환
+3. **위치 정보 추가** — 순서를 구별할 수 있게 함
+4. **Q·K·V 투영** — 같은 입력을 세 가지 관점(찾는 것·비교할 것·전달할 것)으로 변환
+5. **Attention 계산** — Q와 K로 점수 → softmax로 비율 → V의 가중합으로 출력
+6. **Causal Mask** — 미래 토큰을 가려 다음 토큰 예측과 동일 조건에서 학습
+7. **Multi-Head + 블록** — 여러 관계를 동시에 학습, FFN으로 특징 가공, 잔차+정규화
+8. **KV Cache** — 생성 시 이전 계산을 재사용해 속도 향상
+
+각 탭을 눌러 개념별로 학습하세요. Q·K·V 탭에는 직접 조작해 볼 수 있는 인터랙티브 데모가 있습니다.
+
 - **토큰화 → 임베딩 → 위치 정보**로 입력을 만든다.
 - **Q·K·V** 세 투영으로 토큰 사이 관계를 수치로 계산한다.
 - **Attention = softmax(QKᵀ/√d_k) V** — 점수·비율·가중합.
@@ -342,7 +372,91 @@ export default (w: Window) => {
   @elementDefine(tagName, { window: w })
   class RosTransformer extends w.HTMLElement {
     private pattern: Pattern = 'token';
+    private selectedQuery: number = 0;  // index of selected query token
 
+    // Interactive QKV demo data
+    private readonly qkvTokens = ['빨간', '컵', '을'];
+    private readonly qkvK = [[1, 0], [0, 1], [1, 1]];  // Key vectors
+    private readonly qkvV = [[1, 0], [0, 2], [3, 3]];  // Value vectors
+    private readonly qkvQ = [[1, 0], [0, 1], [1, 1]];  // Query vectors (same as K for self-attention)
+
+    private computeAttention(qIdx: number) {
+      const q = this.qkvQ[qIdx];
+      const dk = 2;
+      const scores = this.qkvK.map(k => (q[0]*k[0] + q[1]*k[1]) / Math.sqrt(dk));
+      const maxScore = Math.max(...scores);
+      const exps = scores.map(s => Math.exp(s - maxScore));
+      const sumExp = exps.reduce((a, b) => a + b, 0);
+      const weights = exps.map(e => e / sumExp);
+      const output = [0, 0];
+      weights.forEach((w, i) => {
+        output[0] += w * this.qkvV[i][0];
+        output[1] += w * this.qkvV[i][1];
+      });
+      return { scores, weights, output };
+    }
+
+    private renderInteractive() {
+      const el = this.shadowRoot?.querySelector('#rs-interactive') as HTMLElement;
+      if (!el) return;
+      if (this.pattern !== 'qkv') { el.innerHTML = ''; return; }
+
+      const { scores, weights, output } = this.computeAttention(this.selectedQuery);
+      const maxW = Math.max(...weights);
+
+      el.innerHTML = `
+        <div class="qkv-demo">
+          <div class="qkv-title">🎯 인터랙티브: Query를 선택하면 Attention이 어떻게 계산되는지 봅니다</div>
+          <div class="qkv-section">
+            <div class="qkv-label">① Query 선택 (클릭)</div>
+            <div class="qkv-tokens">
+              ${this.qkvTokens.map((t, i) => `
+                <button class="qkv-tok ${i === this.selectedQuery ? 'selected' : ''}" data-q="${i}">
+                  ${t}<br/><span class="qkv-vec">Q=[${this.qkvQ[i].join(',')}]</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+          <div class="qkv-section">
+            <div class="qkv-label">② 점수 계산: Q · K / √d_k (d_k=2)</div>
+            <div class="qkv-scores">
+              ${this.qkvTokens.map((t, i) => `
+                <div class="qkv-score-row">
+                  <span class="qkv-klabel">${t} K=[${this.qkvK[i].join(',')}]</span>
+                  <span class="qkv-score">${scores[i].toFixed(3)}</span>
+                  <div class="qkv-bar-bg"><div class="qkv-bar" style="width:${Math.max(0, (scores[i]+1)/3*100)}%"></div></div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+          <div class="qkv-section">
+            <div class="qkv-label">③ Softmax → 가중치 (합 = 1)</div>
+            <div class="qkv-weights">
+              ${this.qkvTokens.map((t, i) => `
+                <div class="qkv-w-row">
+                  <span class="qkv-wlabel">${t}</span>
+                  <div class="qkv-wbar-bg"><div class="qkv-wbar" style="width:${(weights[i]*100).toFixed(1)}%"></div></div>
+                  <span class="qkv-wval">${(weights[i]*100).toFixed(1)}%</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+          <div class="qkv-section">
+            <div class="qkv-label">④ 출력 = 가중치 × V (가중합)</div>
+            <div class="qkv-output">
+              ${this.qkvTokens.map((t, i) => `
+                <div class="qkv-v-row">
+                  <span class="qkv-vlabel">${t} V=[${this.qkvV[i].join(',')}]</span>
+                  <span class="qkv-vweight">× ${(weights[i]*100).toFixed(1)}%</span>
+                </div>
+              `).join('')}
+              <div class="qkv-result">출력 = [${output[0].toFixed(3)}, ${output[1].toFixed(3)}]</div>
+            </div>
+          </div>
+          <div class="qkv-hint">Query를 바꾸면 점수·가중치·출력이 모두 바뀝니다. 가중치 합이 항상 1인지 확인하세요.</div>
+        </div>
+      `;
+    }
     private get fixedPattern(): Pattern | null {
       const p = (this.getAttribute?.('pattern') ?? '') as string;
       return (Object.keys(PATTERNS) as Pattern[]).includes(p as Pattern) ? (p as Pattern) : null;
@@ -355,6 +469,7 @@ export default (w: Window) => {
         (el as HTMLElement).classList.toggle('active', (el as HTMLElement).dataset.pat === this.pattern));
       const el = this.shadowRoot?.querySelector('#rs-pat') as HTMLElement;
       if (el) markdownParse(el, PATTERNS[this.pattern].md);
+      this.renderInteractive();
     }
 
     @addEventListener('.rs-pat', 'click', { delegate: true })
@@ -365,10 +480,19 @@ export default (w: Window) => {
       this.refresh();
     }
 
+    @addEventListener('.qkv-tok', 'click', { delegate: true })
+    onQkvTok(e: Event) {
+      const btn = (e.target as HTMLElement).closest('.qkv-tok') as HTMLElement;
+      if (!btn) return;
+      this.selectedQuery = Number(btn.dataset.q);
+      this.renderInteractive();
+    }
+
     @onConnectedAfter
     onReady() {
       this.refresh();
       markdownParse(this.shadowRoot?.querySelector('#rs-md') as HTMLElement, MD);
+      this.renderInteractive();
     }
 
     @onConnectedBodyShadow
@@ -413,9 +537,31 @@ export default (w: Window) => {
           .tok-vec { background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:6px; padding:3px 10px; font-size:11.5px; font-family:monospace; }
           .tok-note { font-size:11px; color:#64748b; font-style:italic; margin-top:4px; width:100%; }
           .tok-arrow { text-align:center; font-size:12px; color:#64748b; padding:2px 0; }
+          .qkv-demo { margin:12px 0; background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:12px 14px; }
+          .qkv-title { font-size:13px; font-weight:800; color:#1e293b; margin-bottom:10px; }
+          .qkv-section { margin-bottom:12px; }
+          .qkv-label { font-size:11.5px; font-weight:800; color:#14532d; margin-bottom:4px; }
+          .qkv-tokens { display:flex; gap:8px; flex-wrap:wrap; }
+          .qkv-tok { background:#fff; border:2px solid #e2e8f0; border-radius:8px; padding:6px 12px; cursor:pointer; font-size:13px; font-weight:700; color:#334155; transition:all .15s; text-align:center; line-height:1.4; }
+          .qkv-tok:hover { border-color:#3b82c4; background:#eff6ff; }
+          .qkv-tok.selected { border-color:#22314e; background:#22314e; color:#fff; }
+          .qkv-vec { font-size:10px; font-family:monospace; opacity:0.8; }
+          .qkv-scores, .qkv-weights, .qkv-output { display:flex; flex-direction:column; gap:4px; }
+          .qkv-score-row, .qkv-w-row, .qkv-v-row { display:flex; align-items:center; gap:8px; font-size:12px; }
+          .qkv-klabel, .qkv-wlabel, .qkv-vlabel { min-width:140px; font-family:monospace; font-size:11.5px; }
+          .qkv-score { font-family:monospace; font-weight:700; min-width:50px; text-align:right; }
+          .qkv-bar-bg, .qkv-wbar-bg { flex:1; height:14px; background:#e2e8f0; border-radius:7px; overflow:hidden; }
+          .qkv-bar { height:100%; background:#3b82c4; border-radius:7px; transition:width .2s; }
+          .qkv-wbar { height:100%; background:#16a34a; border-radius:7px; transition:width .2s; }
+          .qkv-wval { font-family:monospace; font-weight:700; min-width:50px; text-align:right; }
+          .qkv-v-row { color:#475569; }
+          .qkv-vweight { font-family:monospace; color:#16a34a; font-weight:700; }
+          .qkv-result { margin-top:8px; font-size:14px; font-weight:800; color:#1e293b; background:#dcfce7; border-radius:6px; padding:6px 12px; text-align:center; }
+          .qkv-hint { font-size:11px; color:#64748b; font-style:italic; margin-top:8px; }
         </style>
         ${nav}
         <div class="rs-patdetail" id="rs-pat"></div>
+        <div id="rs-interactive"></div>
         <div class="md" id="rs-md"></div>
       `;
     }
