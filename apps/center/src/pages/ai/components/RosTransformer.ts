@@ -373,6 +373,7 @@ export default (w: Window) => {
   class RosTransformer extends w.HTMLElement {
     private pattern: Pattern = 'token';
     private selectedQuery: number = 0;  // index of selected query token
+    private qkvStep: number = 0;  // current step in calculation (0-4)
 
     // Interactive QKV demo data
     private readonly qkvTokens = ['빨간', '컵', '을'];
@@ -406,7 +407,12 @@ export default (w: Window) => {
 
       el.innerHTML = `
         <div class="qkv-demo">
-          <div class="qkv-title">🎯 인터랙티브: Query를 선택하면 Attention이 어떻게 계산되는지 봅니다</div>
+          <div class="qkv-title">🎯 인터랙티브: 계산 과정을 단계별로 따라갑니다</div>
+          <div class="qkv-stepper">
+            <button class="qkv-stepbtn" data-step="prev">◀ 이전</button>
+            <span class="qkv-stepinfo">단계 ${this.qkvStep + 1} / 5</span>
+            <button class="qkv-stepbtn" data-step="next">다음 ▶</button>
+          </div>
           <div class="qkv-section">
             <div class="qkv-label">① Query 선택 (클릭)</div>
             <div class="qkv-tokens">
@@ -417,7 +423,7 @@ export default (w: Window) => {
               `).join('')}
             </div>
           </div>
-          <div class="qkv-section">
+          <div class="qkv-section" style="${this.qkvStep < 1 ? 'opacity:0.3;pointer-events:none' : ''}">
             <div class="qkv-label">② 점수 계산: Q · K / √d_k (d_k=2)</div>
             <div class="qkv-scores">
               ${this.qkvTokens.map((t, i) => `
@@ -429,7 +435,7 @@ export default (w: Window) => {
               `).join('')}
             </div>
           </div>
-          <div class="qkv-section">
+          <div class="qkv-section" style="${this.qkvStep < 2 ? 'opacity:0.3;pointer-events:none' : ''}">
             <div class="qkv-label">③ Softmax → 가중치 (합 = 1)</div>
             <div class="qkv-weights">
               ${this.qkvTokens.map((t, i) => `
@@ -441,7 +447,7 @@ export default (w: Window) => {
               `).join('')}
             </div>
           </div>
-          <div class="qkv-section">
+          <div class="qkv-section" style="${this.qkvStep < 3 ? 'opacity:0.3;pointer-events:none' : ''}">
             <div class="qkv-label">④ 출력 = 가중치 × V (가중합)</div>
             <div class="qkv-output">
               ${this.qkvTokens.map((t, i) => `
@@ -455,7 +461,7 @@ export default (w: Window) => {
           </div>
           <div class="qkv-hint">Query를 바꾸면 점수·가중치·출력이 모두 바뀝니다. 가중치 합이 항상 1인지 확인하세요.</div>
         </div>
-        <div class="qkv-section">
+        <div class="qkv-section" style="${this.qkvStep < 4 ? 'opacity:0.3;pointer-events:none' : ''}">
           <div class="qkv-label">⑤ 벡터 공간에서 보기 — Q와 K의 각도가 작을수록 내적(점수)이 큽니다</div>
           <cartesian-chart id="qkv-chart" x-min="-2.5" x-max="2.5" y-min="-2.5" y-max="2.5" center-x="0" center-y="0" x-label="x" y-label="y" style="height:320px">
           </cartesian-chart>
@@ -519,6 +525,15 @@ export default (w: Window) => {
       const btn = (e.target as HTMLElement).closest('.qkv-tok') as HTMLElement;
       if (!btn) return;
       this.selectedQuery = Number(btn.dataset.q);
+      this.renderInteractive();
+    }
+
+    @addEventListener('.qkv-stepbtn', 'click', { delegate: true })
+    onStepBtn(e: Event) {
+      const btn = (e.target as HTMLElement).closest('.qkv-stepbtn') as HTMLElement;
+      if (!btn) return;
+      if (btn.dataset.step === 'next') this.qkvStep = Math.min(4, this.qkvStep + 1);
+      else this.qkvStep = Math.max(0, this.qkvStep - 1);
       this.renderInteractive();
     }
 
@@ -592,6 +607,10 @@ export default (w: Window) => {
           .qkv-vweight { font-family:monospace; color:#16a34a; font-weight:700; }
           .qkv-result { margin-top:8px; font-size:14px; font-weight:800; color:#1e293b; background:#dcfce7; border-radius:6px; padding:6px 12px; text-align:center; }
           .qkv-hint { font-size:11px; color:#64748b; font-style:italic; margin-top:8px; }
+          .qkv-stepper { display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:12px; }
+          .qkv-stepbtn { padding:6px 14px; border-radius:14px; border:1.5px solid #3b82c4; background:#eff6ff; color:#1e3a8a; font-size:12px; font-weight:800; cursor:pointer; }
+          .qkv-stepbtn:hover { background:#dbeafe; }
+          .qkv-stepinfo { font-size:12px; font-weight:700; color:#22314e; min-width:80px; text-align:center; }
           #qkv-canvas { display:block; margin:8px auto; border-radius:8px; border:1px solid #e2e8f0; background:#f8fafc; }
           .qkv-legend { display:flex; gap:12px; justify-content:center; margin-top:6px; font-size:11.5px; font-weight:700; }
           .qkv-leg { padding:2px 10px; border-radius:10px; }
