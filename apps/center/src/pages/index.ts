@@ -55,6 +55,7 @@ import RosNodeOps from './ros2/components/RosNodeOps';
 import RosRobotTf from './ros2/components/RosRobotTf';
 // import RosBoot from './ros2/components/RosBoot'; // TODO: RosBoot.ts 미커밋(회사 PC에서 찾기) — 복구되면 주석 해제
 import RosSim from './ai/components/RosSim';
+import RosTransformer from './ai/components/RosTransformer';
 import AiPage from './ai/AiPage';
 import EnglishListPage from './english/EnglishListPage';
 import EnglishPlayerPage from './english/EnglishPlayerPage';
@@ -222,6 +223,7 @@ export const pageFactories = [
   RosRobotTf,
   // RosBoot,
   RosSim,
+  RosTransformer,
   AiPage,
   EnglishListPage,
   EnglishPlayerPage,

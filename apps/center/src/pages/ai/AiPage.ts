@@ -20,6 +20,7 @@ type AiConcept =
   | 'mlp' | 'deep' | 'trainnn'
   | 'cnn' | 'cnnviz'
   | 'rnn' | 'imdb' | 'lstm'
+  | 'transformer' | 'qkv' | 'attention' | 'causal' | 'multihead' | 'kvcache' | 'rt1' | 'transformerpractice'
   | 'supervised' | 'unsupervised' | 'reinforcement' | 'selfsupervised' | 'imitation' | 'transfer';
 
 const CONCEPTS: { id: AiConcept; label: string; el: string; pattern?: string; group?: string }[] = [
@@ -51,6 +52,14 @@ const CONCEPTS: { id: AiConcept; label: string; el: string; pattern?: string; gr
   { id: 'rnn', label: '순환 신경망', el: 'center-ml-rnn', group: '9장 RNN' },
   { id: 'imdb', label: 'IMDB 분류', el: 'center-ml-imdb', group: '9장 RNN' },
   { id: 'lstm', label: 'LSTM·GRU', el: 'center-ml-lstm', group: '9장 RNN' },
+  { id: 'transformer', label: '토큰·임베딩', el: 'center-ai-transformer', pattern: 'token', group: 'Transformer·Attention' },
+  { id: 'qkv', label: 'Q·K·V', el: 'center-ai-transformer', pattern: 'qkv', group: 'Transformer·Attention' },
+  { id: 'attention', label: 'Attention 계산', el: 'center-ai-transformer', pattern: 'attention', group: 'Transformer·Attention' },
+  { id: 'causal', label: 'Causal Mask', el: 'center-ai-transformer', pattern: 'causal', group: 'Transformer·Attention' },
+  { id: 'multihead', label: 'Multi-Head+블록', el: 'center-ai-transformer', pattern: 'multihead', group: 'Transformer·Attention' },
+  { id: 'kvcache', label: 'KV Cache', el: 'center-ai-transformer', pattern: 'kvcache', group: 'Transformer·Attention' },
+  { id: 'rt1', label: '로봇 정책 (RT-1)', el: 'center-ai-transformer', pattern: 'robot', group: 'Transformer·Attention' },
+  { id: 'transformerpractice', label: '실습', el: 'center-ai-transformer', pattern: 'practice', group: 'Transformer·Attention' },
   { id: 'supervised', label: '지도 학습', el: 'center-ml-supervised', group: '학습 종류' },
   { id: 'unsupervised', label: '비지도 학습', el: 'center-ml-unsupervised', group: '학습 종류' },
   { id: 'reinforcement', label: '강화 학습', el: 'center-ml-reinforcement', group: '학습 종류' },
