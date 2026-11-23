@@ -214,6 +214,10 @@ T는 토큰 수, d_k는 Key의 차원, d_v는 Value의 차원입니다.
 
 **손계산 예제:** q = [1, 0], k₁ = [1, 0], k₂ = [0, 1]. 두 내적은 1과 0. 각각 √2로 나누면 0.707과 0. softmax([0.707, 0]) ≈ [0.670, 0.330]. v₁ = [2, 0], v₂ = [0, 4]이므로 출력 = 0.670×[2,0] + 0.330×[0,4] ≈ [1.340, 1.321].
 
+### 인터랙티브 데모
+
+아래에서 3개 토큰 "빨간", "컵", "을"의 전체 Attention 계산을 한눈에 볼 수 있습니다. 점수 행렬 → Softmax 가중치 → 출력 → 벡터 공간 순서로 확인하세요.
+
 ${F}mermaid
 flowchart LR
     Q["Q"] --> SCORE["QKᵀ / √d_k<br/>점수 행렬 T×T"]
@@ -437,6 +441,11 @@ export default (w: Window) => {
     private readonly qkvTokens = ['빨간', '컵', '을'];
     private readonly qkvK = [[1, 0], [0, 1], [1, 1]];  // Key vectors
     private readonly qkvV = [[1, 0], [0, 2], [3, 3]];  // Value vectors
+    // Attention interactive demo data
+    private readonly attTokens = ['빨간', '컵', '을'];
+    private readonly attQ = [[1, 0], [0, 1], [1, 1]];
+    private readonly attK = [[1, 0], [0, 1], [1, 1]];
+    private readonly attV = [[1, 0], [0, 2], [3, 3]];
     private readonly qkvQ = [[1, 0], [0, 1], [1, 1]];  // Query vectors (same as K for self-attention)
 
     private computeAttention(qIdx: number) {
@@ -458,7 +467,7 @@ export default (w: Window) => {
     private renderInteractive() {
       const el = this.shadowRoot?.querySelector('#rs-interactive') as HTMLElement;
       if (!el) return;
-      if (this.pattern !== 'qkv') { el.innerHTML = ''; return; }
+      if (this.pattern !== 'qkv' && this.pattern !== 'attention') { el.innerHTML = ''; return; }
 
       const { scores, weights, output } = this.computeAttention(this.selectedQuery);
       const step = this.qkvStep;
@@ -568,6 +577,117 @@ export default (w: Window) => {
         </div>
       `;
       if (step === 4) requestAnimationFrame(() => this.drawVectorSpace());
+      if (this.pattern === 'attention') {
+        this.renderAttentionInteractive(el);
+      }
+    }
+
+    private renderAttentionInteractive(el: HTMLElement) {
+      const dk = 2;
+      // Compute score matrix (T x T)
+      const scores: number[][] = [];
+      for (let i = 0; i < this.attTokens.length; i++) {
+        const row: number[] = [];
+        for (let j = 0; j < this.attTokens.length; j++) {
+          const dot = this.attQ[i][0]*this.attK[j][0] + this.attQ[i][1]*this.attK[j][1];
+          row.push(dot / Math.sqrt(dk));
+        }
+        scores.push(row);
+      }
+      // Softmax per row
+      const weights: number[][] = scores.map(row => {
+        const max = Math.max(...row);
+        const exps = row.map(s => Math.exp(s - max));
+        const sum = exps.reduce((a, b) => a + b, 0);
+        return exps.map(e => e / sum);
+      });
+      // Output: weights x V
+      const outputs: number[][] = weights.map(w => {
+        const out = [0, 0];
+        w.forEach((wi, j) => {
+          out[0] += wi * this.attV[j][0];
+          out[1] += wi * this.attV[j][1];
+        });
+        return out;
+      });
+
+      const fmt = (n: number) => n.toFixed(3);
+
+      el.innerHTML = `
+        <div class="att-demo">
+          <div class="att-title">🎯 인터랙티브: Attention 전체 계산을 한눈에 봅니다</div>
+          <div class="att-explain">3개 토큰 "빨간", "컵", "을"의 Attention을 계산합니다. Q·Kᵀ로 점수 행렬 → softmax로 가중치 → V 가중합으로 출력.</div>
+
+          <div class="att-section">
+            <div class="att-label">① 점수 행렬: QKᵀ / √d_k (T×T = 3×3)</div>
+            <div class="att-matrix">
+              <table class="att-table">
+                <thead><tr><th></th>${this.attTokens.map(t => `<th>${t}</th>`).join('')}</tr></thead>
+                <tbody>
+                  ${this.attTokens.map((t, i) => `
+                    <tr><th>${t}</th>${scores[i].map(s => `<td>${fmt(s)}</td>`).join('')}</tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+            <div class="att-explain">행 = Query 토큰, 열 = Key 토큰. 값이 클수록 관련성이 높습니다.</div>
+          </div>
+
+          <div class="att-section">
+            <div class="att-label">② Softmax → 가중치 행렬 (행별 합 = 1)</div>
+            <div class="att-matrix">
+              <table class="att-table">
+                <thead><tr><th></th>${this.attTokens.map(t => `<th>${t}</th>`).join('')}</tr></thead>
+                <tbody>
+                  ${this.attTokens.map((t, i) => `
+                    <tr><th>${t}</th>${weights[i].map(w => `<td>${(w*100).toFixed(1)}%</td>`).join('')}</tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+            <div class="att-explain">각 행의 합이 100%입니다. 큰 점수 → 큰 비중.</div>
+          </div>
+
+          <div class="att-section">
+            <div class="att-label">③ 출력 = 가중치 × V (가중합)</div>
+            <div class="att-output">
+              ${this.attTokens.map((t, i) => `
+                <div class="att-out-row">
+                  <span class="att-out-tok">${t}:</span>
+                  <span class="att-out-calc">${weights[i].map((w, j) => `${(w*100).toFixed(0)}%×[${this.attV[j].join(',')}]`).join(' + ')}</span>
+                  <span class="att-out-res">= [${outputs[i].map(o => o.toFixed(2)).join(', ')}]</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="att-section">
+            <div class="att-label">④ 벡터 공간</div>
+            <cartesian-chart id="att-chart" x-min="-2.5" x-max="2.5" y-min="-2.5" y-max="2.5" center-x="0" center-y="0" x-label="x" y-label="y" style="height:300px">
+            </cartesian-chart>
+            <div class="att-legend">
+              <span class="qkv-leg qkv-leg-q">Q</span>
+              <span class="qkv-leg qkv-leg-k">K</span>
+              <span class="qkv-leg qkv-leg-v">V</span>
+            </div>
+          </div>
+
+          <div class="qkv-hint">점수 행렬의 각 행이 softmax를 거쳐 가중치가 되고, 가중치 × V로 최종 출력이 만들어집니다.</div>
+        </div>
+      `;
+
+      // Draw vectors on chart (Q1, K1, K2, K3, V1)
+      requestAnimationFrame(() => {
+        const chart = el.querySelector('#att-chart') as HTMLElement;
+        if (!chart) return;
+        const vecs = [
+          `<vector id="att-q0" x1="0" y1="0" x2="${this.attQ[0][0]}" y2="${this.attQ[0][1]}" color="#e65100" label="Q1"></vector>`,
+          `<vector id="att-k0" x1="0" y1="0" x2="${this.attK[0][0]}" y2="${this.attK[0][1]}" color="#3b82c4" label="K1"></vector>`,
+          `<vector id="att-k1" x1="0" y1="0" x2="${this.attK[1][0]}" y2="${this.attK[1][1]}" color="#93c5fd" label="K2"></vector>`,
+          `<vector id="att-k2" x1="0" y1="0" x2="${this.attK[2][0]}" y2="${this.attK[2][1]}" color="#93c5fd" label="K3"></vector>`,
+        ];
+        chart.innerHTML = vecs.join('\n');
+      });
     }
 
     private drawVectorSpace() {
@@ -705,6 +825,22 @@ export default (w: Window) => {
           .qkv-hint { font-size:11px; color:#64748b; font-style:italic; margin-top:8px; }
           .qkv-explain { font-size:11.5px; color:#475569; background:#f0fdf4; border:1px solid #bbf7d0; border-radius:6px; padding:4px 10px; margin-bottom:6px; }
           .qkv-note { font-size:11px; color:#92400e; background:#fffbeb; border:1px solid #fde68a; border-radius:6px; padding:6px 10px; margin-top:6px; }
+          .att-demo { margin:12px 0; background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:12px 14px; }
+          .att-title { font-size:13px; font-weight:800; color:#1e293b; margin-bottom:10px; }
+          .att-explain { font-size:11.5px; color:#475569; background:#f0fdf4; border:1px solid #bbf7d0; border-radius:6px; padding:4px 10px; margin-bottom:8px; }
+          .att-section { margin-bottom:12px; }
+          .att-label { font-size:11.5px; font-weight:800; color:#14532d; margin-bottom:4px; }
+          .att-matrix { overflow-x:auto; margin-bottom:4px; }
+          .att-table { border-collapse:collapse; font-size:12px; margin:0 auto; }
+          .att-table th, .att-table td { border:1px solid #e2e8f0; padding:4px 10px; text-align:center; }
+          .att-table th { background:#f0fdf4; color:#14532d; font-weight:700; }
+          .att-table td { font-family:monospace; }
+          .att-output { display:flex; flex-direction:column; gap:6px; }
+          .att-out-row { display:flex; flex-wrap:wrap; gap:6px; align-items:center; font-size:12px; background:#fff; border:1px solid #e2e8f0; border-radius:6px; padding:6px 10px; }
+          .att-out-tok { font-weight:800; color:#1e293b; min-width:40px; }
+          .att-out-calc { color:#64748b; font-family:monospace; font-size:11px; }
+          .att-out-res { font-weight:800; color:#16a34a; font-family:monospace; }
+          .att-legend { display:flex; gap:12px; justify-content:center; margin-top:6px; font-size:11.5px; font-weight:700; }
           .qkv-stepper { display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:12px; }
           .qkv-stepbtn { padding:6px 14px; border-radius:14px; border:1.5px solid #3b82c4; background:#eff6ff; color:#1e3a8a; font-size:12px; font-weight:800; cursor:pointer; }
           .qkv-stepbtn:hover { background:#dbeafe; }
