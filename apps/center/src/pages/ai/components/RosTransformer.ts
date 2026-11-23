@@ -388,6 +388,53 @@ ${F}` },
 
 모든 조건에서 가중치 합이 1인지 확인하세요.
 
+**Python 코드 (직접 실행해 보세요):**
+
+${F}python
+import numpy as np
+
+def softmax(x):
+    e = np.exp(x - np.max(x))  # 수치 안정성
+    return e / e.sum()
+
+# 기본 예제
+q = np.array([1.0, 0.0])
+k1 = np.array([1.0, 0.0])
+k2 = np.array([0.0, 1.0])
+v1 = np.array([2.0, 0.0])
+v2 = np.array([0.0, 4.0])
+dk = 2
+
+# 1) 기본 Query
+scores = np.array([q @ k1, q @ k2]) / np.sqrt(dk)
+w = softmax(scores)
+out = w[0]*v1 + w[1]*v2
+print("기본 Query q=[1,0]:")
+print(f"  점수: {scores.round(3)}")
+print(f"  가중치: {w.round(3)} (합={w.sum():.3f})")
+print(f"  출력: {out.round(3)}")
+
+# 2) Query 교체
+q2 = np.array([0.0, 1.0])
+scores2 = np.array([q2 @ k1, q2 @ k2]) / np.sqrt(dk)
+w2 = softmax(scores2)
+print("\nQuery 교체 q=[0,1]:")
+print(f"  가중치: {w2.round(3)} (둘째 ≈ 0.670)")
+
+# 3) 둘째 Key 차단 (mask)
+scores3 = np.array([q @ k1, -1e9]) / np.sqrt(dk)  # -inf → softmax 0
+w3 = softmax(scores3)
+out3 = w3[0]*v1 + w3[1]*v2
+print("\n둘째 Key 차단:")
+print(f"  가중치: {w3.round(3)}")
+print(f"  출력: {out3.round(3)}  (첫째 V만 남음)")
+${F}
+
+**풀이:**
+- 기본 Query: q=[1,0]은 k1=[1,0]과 같은 방향이라 점수 0.707, k2=[0,1]과 직각이라 점수 0. 가중치 [0.67, 0.33].
+- Query 교체: q=[0,1]은 k2=[0,1]과 같은 방향이라 둘째 Value의 가중치가 0.67로 높아집니다.
+- Key 차단: 둘째 Key를 -∞로 만들면 softmax에서 0이 되어 첫째 Value만 남습니다. 출력 = [2, 0].
+
 **실습 ② 세 토큰의 causal Attention**
 
 입력: Q = K = [[1,0],[0,1],[1,1]], V = [[1,0],[0,2],[3,3]], d_k = 2.
@@ -400,12 +447,98 @@ ${F}` },
 
 첫 토큰은 자기 자신만 참고하므로 출력이 [1, 0]입니다. 마스크를 풀고 첫 출력에 미래 Value가 섞이는지 비교하세요.
 
+**Python 코드:**
+
+${F}python
+import numpy as np
+
+def softmax(x):
+    e = np.exp(x - np.max(x, axis=-1, keepdims=True))
+    return e / e.sum(axis=-1, keepdims=True)
+
+Q = K = np.array([[1.0, 0.0], [0.0, 1.0], [1.0, 1.0]])
+V = np.array([[1.0, 0.0], [0.0, 2.0], [3.0, 3.0]])
+dk = 2
+
+# 점수 행렬 (causal mask 적용)
+scores = Q @ K.T / np.sqrt(dk)
+mask = np.triu(np.ones((3, 3)), k=1) * -1e9  # 상삼각 = -inf
+scores_masked = scores + mask
+
+# Softmax
+weights = softmax(scores_masked)
+
+# 출력
+output = weights @ V
+
+print("점수 행렬 (mask 전):")
+print(scores.round(3))
+print("\n점수 행렬 (mask 후):")
+print(scores_masked.round(3))
+print("\n가중치 (softmax):")
+print(weights.round(3))
+print("\n출력:")
+print(output.round(3))
+print("\n첫 토큰 출력:", output[0].round(3), "(자기 자신만 → [1, 0])")
+print("가중치 합:", weights.sum(axis=1).round(3))
+${F}
+
+**풀이:**
+- 첫째 Query: Key 1만 허용 → 가중치 [1, 0, 0] → 출력 = V₁ = [1, 0].
+- 둘째 Query: Key 1, 2 허용 → 가중치 [0.5, 0.5, 0] → 출력 = 0.5×[1,0] + 0.5×[0,2] = [0.5, 1.0].
+- 셋째 Query: 모든 Key 허용 → 가중치 [0.33, 0.33, 0.33] → 출력 = 평균.
+- 마스크를 풀면(상삼각 = 0) 첫 토큰 출력에 미래 Value가 섞입니다 → causal mask의 필요성 확인.
+
 **미니 퀴즈**
 - q=[1,0], 내적 점수=[1,0], d_k=2. 가중치 ≈ [0.670, 0.330], V=[2,0]과 [0,4].
 - 가중치의 합이 1인 이유를 softmax 식으로 설명하세요.
 - 둘째 위치를 가리기 전후의 출력 좌표를 비교하세요.
 
-> 정답과 풀이는 발표자 노트에서 확인하세요. 질문할 때는 사용한 입력값과 막힌 계산 단계를 함께 제시하세요.
+> 정답과 풀이는 아래에서 확인하세요.
+
+**미니 퀴즈 풀이:**
+
+**Q1. 가중치의 합이 1인 이유?**
+Softmax 공식: softmax(x_i) = e^(x_i) / Σ e^(x_j). 분모가 모든 e^(x_j)의 합이므로, 모든 softmax(x_i)를 더하면 Σ e^(x_i) / Σ e^(x_j) = 1. 따라서 합 = 1.
+
+**Q2. 둘째 위치를 가리기 전후의 출력 좌표 비교:**
+- 가리기 전 (가중치 [0.67, 0.33]): 출력 = 0.67×[2,0] + 0.33×[0,4] = [1.34, 1.32]
+- 가리기 후 (가중치 [1.0, 0.0]): 출력 = 1.0×[2,0] + 0×[0,4] = [2.0, 0.0]
+- 차이: 두 번째 좌표가 1.32 → 0.0으로 떨어짐. 둘째 Value의 y성분(4)이 사라졌기 때문.
+
+**Q3. 점수 조정 — 무엇으로 나눌까?**
+√d_k (Key 차원의 제곱근). 내적 값이 커지면 softmax가 포화(한 위치에 집중)되어 기울기가 작아집니다. √d_k로 나눠 스케일을 조정합니다.
+
+**Q4. 인과 마스크 — 어디를 가릴까?**
+미래 위치(현재 토큰 이후)를 가립니다. "컵을"까지 읽었을 때 "집어"를 참고하면 정답을 미리 보는 셈이므로, 미래 위치의 점수를 -∞로 만들어 softmax에서 0이 되게 합니다.
+
+**Q5. 입력의 출처 — Q·K·V가 같은 입력이면?**
+Self-Attention입니다. Q, K, V 모두 같은 입력 X에서 나옵니다. 문장 내 토큰 사이의 관계를 학습합니다. Cross-Attention에서는 Q는 디코더, K·V는 인코더에서 나옵니다.
+
+**Python으로 확인:**
+
+${F}python
+import numpy as np
+
+def softmax(x):
+    e = np.exp(x - np.max(x))
+    return e / e.sum()
+
+# 미니 퀴즈 풀이
+q = np.array([1.0, 0.0])
+scores = np.array([1.0, 0.0])  # 내적 점수
+dk = 2
+scores_scaled = scores / np.sqrt(dk)
+w = softmax(scores_scaled)
+v1, v2 = np.array([2.0, 0.0]), np.array([0.0, 4.0])
+
+print("Q1. 가중치:", w.round(3), "합:", round(w.sum(), 3))
+print("Q2. 출력 (가리기 전):", (w[0]*v1 + w[1]*v2).round(3))
+print("   출력 (가리기 후):", (1.0*v1 + 0*v2).round(3))
+print("Q3. 나누는 값: sqrt(d_k) =", np.sqrt(dk))
+print("Q4. 마스크: 미래 위치 점수 = -inf → softmax = 0")
+print("Q5. 같은 입력 → Self-Attention")
+${F}
 
 ${F}mermaid
 flowchart LR
