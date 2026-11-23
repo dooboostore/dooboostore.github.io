@@ -461,67 +461,86 @@ export default (w: Window) => {
       if (this.pattern !== 'qkv') { el.innerHTML = ''; return; }
 
       const { scores, weights, output } = this.computeAttention(this.selectedQuery);
-      const maxW = Math.max(...weights);
+      const step = this.qkvStep;
+      const stepNames = ['Query 선택', '점수 계산', 'Softmax', '출력', '벡터 공간'];
+      const stepDesc = [
+        'Query 토큰을 선택합니다. 이 토큰의 관점에서 다른 토큰들과의 관계를 계산합니다.',
+        '선택한 Q와 각 K의 내적을 구해 점수를 계산합니다. Q·K가 클수록 관련성이 높습니다.',
+        '점수를 Softmax로 0~1 비율로 변환합니다. 합이 1이 되도록 나눠줍니다.',
+        '가중치 × V를 더해 최종 출력을 만듭니다. 관련성 높은 토큰의 정보가 더 많이 반영됩니다.',
+        'Q와 K의 각도가 작을수록 내적(점수)이 큽니다. 벡터 공간에서 확인하세요.',
+      ];
 
-      el.innerHTML = `
-        <div class="qkv-demo">
-          <div class="qkv-title">🎯 인터랙티브: 계산 과정을 단계별로 따라갑니다</div>
-          <div class="qkv-stepper">
-            <button class="qkv-stepbtn" data-step="prev">◀ 이전</button>
-            <span class="qkv-stepinfo">단계 ${this.qkvStep + 1} / 5</span>
-            <button class="qkv-stepbtn" data-step="next">다음 ▶</button>
+      const selectedTok = this.qkvTokens[this.selectedQuery];
+
+      const step0 = `
+        <div class="qkv-section">
+          <div class="qkv-label">① Query 선택 — 어떤 토큰의 관점에서 볼까요?</div>
+          <div class="qkv-tokens">
+            ${this.qkvTokens.map((t, i) => `
+              <button class="qkv-tok ${i === this.selectedQuery ? 'selected' : ''}" data-q="${i}">
+                ${t}<br/><span class="qkv-vec">Q=[${this.qkvQ[i].join(',')}]</span>
+              </button>
+            `).join('')}
           </div>
-          <div class="qkv-section">
-            <div class="qkv-label">① Query 선택 (클릭)</div>
-            <div class="qkv-tokens">
-              ${this.qkvTokens.map((t, i) => `
-                <button class="qkv-tok ${i === this.selectedQuery ? 'selected' : ''}" data-q="${i}">
-                  ${t}<br/><span class="qkv-vec">Q=[${this.qkvQ[i].join(',')}]</span>
-                </button>
-              `).join('')}
-            </div>
-          </div>
-          <div class="qkv-section" style="${this.qkvStep < 1 ? 'opacity:0.3;pointer-events:none' : ''}">
-            <div class="qkv-label">② 점수 계산: Q · K / √d_k (d_k=2)</div>
-            <div class="qkv-scores">
-              ${this.qkvTokens.map((t, i) => `
-                <div class="qkv-score-row">
-                  <span class="qkv-klabel">${t} K=[${this.qkvK[i].join(',')}]</span>
-                  <span class="qkv-score">${scores[i].toFixed(3)}</span>
-                  <div class="qkv-bar-bg"><div class="qkv-bar" style="width:${Math.max(0, (scores[i]+1)/3*100)}%"></div></div>
-                </div>
-              `).join('')}
-            </div>
-          </div>
-          <div class="qkv-section" style="${this.qkvStep < 2 ? 'opacity:0.3;pointer-events:none' : ''}">
-            <div class="qkv-label">③ Softmax → 가중치 (합 = 1)</div>
-            <div class="qkv-explain">점수를 e^x로 바꾸고 합으로 나눠 0~1 비율로 만듭니다. 큰 점수 → 큰 비중.</div>
-            <div class="qkv-weights">
-              ${this.qkvTokens.map((t, i) => `
-                <div class="qkv-w-row">
-                  <span class="qkv-wlabel">${t}</span>
-                  <div class="qkv-wbar-bg"><div class="qkv-wbar" style="width:${(weights[i]*100).toFixed(1)}%"></div></div>
-                  <span class="qkv-wval">${(weights[i]*100).toFixed(1)}%</span>
-                </div>
-              `).join('')}
-            </div>
-          </div>
-          <div class="qkv-section" style="${this.qkvStep < 3 ? 'opacity:0.3;pointer-events:none' : ''}">
-            <div class="qkv-label">④ 출력 = 가중치 × V (가중합)</div>
-            <div class="qkv-output">
-              ${this.qkvTokens.map((t, i) => `
-                <div class="qkv-v-row">
-                  <span class="qkv-vlabel">${t} V=[${this.qkvV[i].join(',')}]</span>
-                  <span class="qkv-vweight">× ${(weights[i]*100).toFixed(1)}%</span>
-                </div>
-              `).join('')}
-              <div class="qkv-result">출력 = [${output[0].toFixed(3)}, ${output[1].toFixed(3)}]</div>
-            </div>
-          </div>
-          <div class="qkv-hint">Query를 바꾸면 점수·가중치·출력이 모두 바뀝니다. 가중치 합이 항상 1인지 확인하세요.</div>
+          <div class="qkv-explain">"${selectedTok}"을 선택하면, ${selectedTok}의 관점에서 "빨간", "컵", "을" 각각이 얼마나 관련 있는지 계산합니다.</div>
         </div>
-        <div class="qkv-section" style="${this.qkvStep < 4 ? 'opacity:0.3;pointer-events:none' : ''}">
-          <div class="qkv-label">⑤ 벡터 공간에서 보기 — Q와 K의 각도가 작을수록 내적(점수)이 큽니다</div>
+      `;
+
+      const step1 = `
+        <div class="qkv-section">
+          <div class="qkv-label">② 점수 계산: Q · K / √2 (d_k=2)</div>
+          <div class="qkv-explain">Q=[${this.qkvQ[this.selectedQuery].join(',')}]와 각 K의 내적을 구합니다. 내적이 클수록 관련성이 높습니다.</div>
+          <div class="qkv-scores">
+            ${this.qkvTokens.map((t, i) => `
+              <div class="qkv-score-row">
+                <span class="qkv-klabel">${t} K=[${this.qkvK[i].join(',')}]</span>
+                <span class="qkv-score">${scores[i].toFixed(3)}</span>
+                <div class="qkv-bar-bg"><div class="qkv-bar" style="width:${Math.max(0, (scores[i]+1)/3*100)}%"></div></div>
+              </div>
+            `).join('')}
+          </div>
+          <div class="qkv-result">점수 = [${scores.map(s => s.toFixed(3)).join(', ')}]</div>
+        </div>
+      `;
+
+      const step2 = `
+        <div class="qkv-section">
+          <div class="qkv-label">③ Softmax → 가중치 (합 = 1)</div>
+          <div class="qkv-explain">점수를 e^x로 바꾸고 합으로 나눠 0~1 비율로 만듭니다. 큰 점수 → 큰 비중.</div>
+          <div class="qkv-weights">
+            ${this.qkvTokens.map((t, i) => `
+              <div class="qkv-w-row">
+                <span class="qkv-wlabel">${t}</span>
+                <div class="qkv-wbar-bg"><div class="qkv-wbar" style="width:${(weights[i]*100).toFixed(1)}%"></div></div>
+                <span class="qkv-wval">${(weights[i]*100).toFixed(1)}%</span>
+              </div>
+            `).join('')}
+          </div>
+          <div class="qkv-result">가중치 = [${weights.map(w => (w*100).toFixed(1) + '%').join(', ')}] (합 = 100%)</div>
+        </div>
+      `;
+
+      const step3 = `
+        <div class="qkv-section">
+          <div class="qkv-label">④ 출력 = 가중치 × V (가중합)</div>
+          <div class="qkv-explain">각 V에 가중치를 곱하고 더합니다. 관련성 높은 토큰의 정보가 더 많이 반영됩니다.</div>
+          <div class="qkv-output">
+            ${this.qkvTokens.map((t, i) => `
+              <div class="qkv-v-row">
+                <span class="qkv-vlabel">${t} V=[${this.qkvV[i].join(',')}]</span>
+                <span class="qkv-vweight">× ${(weights[i]*100).toFixed(1)}%</span>
+                <span class="qkv-vweight">= [${(weights[i]*this.qkvV[i][0]).toFixed(2)}, ${(weights[i]*this.qkvV[i][1]).toFixed(2)}]</span>
+              </div>
+            `).join('')}
+            <div class="qkv-result">출력 = [${output[0].toFixed(3)}, ${output[1].toFixed(3)}]</div>
+          </div>
+        </div>
+      `;
+
+      const step4 = `
+        <div class="qkv-section">
+          <div class="qkv-label">⑤ 벡터 공간 — Q와 K의 각도가 작을수록 내적(점수)이 큽니다</div>
           <cartesian-chart id="qkv-chart" x-min="-2.5" x-max="2.5" y-min="-2.5" y-max="2.5" center-x="0" center-y="0" x-label="x" y-label="y" style="height:320px">
           </cartesian-chart>
           <div class="qkv-legend">
@@ -531,8 +550,25 @@ export default (w: Window) => {
           </div>
         </div>
       `;
-      requestAnimationFrame(() => this.drawVectorSpace());
+
+      const steps = [step0, step1, step2, step3, step4];
+
+      el.innerHTML = `
+        <div class="qkv-demo">
+          <div class="qkv-title">🎯 "${selectedTok}" 토큰의 Attention 계산을 단계별로 따라갑니다</div>
+          <div class="qkv-stepper">
+            <button class="qkv-stepbtn" data-step="prev">◀ 이전</button>
+            <span class="qkv-stepinfo">단계 ${step + 1} / 5 — ${stepNames[step]}</span>
+            <button class="qkv-stepbtn" data-step="next">다음 ▶</button>
+          </div>
+          <div class="qkv-stepdesc">${stepDesc[step]}</div>
+          ${steps[step]}
+          <div class="qkv-hint">Query를 바꾸려면 1단계로 돌아가 다른 토큰을 선택하세요.</div>
+        </div>
+      `;
+      if (step === 4) requestAnimationFrame(() => this.drawVectorSpace());
     }
+
     private drawVectorSpace() {
       const chart = this.shadowRoot?.querySelector('#qkv-chart') as HTMLElement;
       if (!chart) return;
