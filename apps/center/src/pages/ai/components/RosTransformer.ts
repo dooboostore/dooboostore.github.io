@@ -457,7 +457,8 @@ export default (w: Window) => {
         </div>
         <div class="qkv-section">
           <div class="qkv-label">⑤ 벡터 공간에서 보기 — Q와 K의 각도가 작을수록 내적(점수)이 큽니다</div>
-          <canvas id="qkv-canvas" width="320" height="320"></canvas>
+          <cartesian-chart id="qkv-chart" x-min="-2.5" x-max="2.5" y-min="-2.5" y-max="2.5" center-x="0" center-y="0" x-label="x" y-label="y" style="height:320px">
+          </cartesian-chart>
           <div class="qkv-legend">
             <span class="qkv-leg qkv-leg-q">Q (Query)</span>
             <span class="qkv-leg qkv-leg-k">K (Key)</span>
@@ -468,113 +469,25 @@ export default (w: Window) => {
       requestAnimationFrame(() => this.drawVectorSpace());
     }
     private drawVectorSpace() {
-      const canvas = this.shadowRoot?.querySelector('#qkv-canvas') as HTMLCanvasElement;
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      if (!ctx) return;
-      const W = canvas.width, H = canvas.height;
-      const cx = W / 2, cy = H / 2;
-      const scale = 60;
-      ctx.clearRect(0, 0, W, H);
-
-      // Background
-      ctx.fillStyle = '#f8fafc';
-      ctx.fillRect(0, 0, W, H);
-
-      // Grid
-      ctx.strokeStyle = '#e2e8f0';
-      ctx.lineWidth = 1;
-      for (let i = -2; i <= 2; i++) {
-        ctx.beginPath();
-        ctx.moveTo(cx + i * scale, 0); ctx.lineTo(cx + i * scale, H);
-        ctx.stroke();
-        ctx.beginPath();
-        ctx.moveTo(0, cy + i * scale); ctx.lineTo(W, cy + i * scale);
-        ctx.stroke();
-      }
-
-      // Axes
-      ctx.strokeStyle = '#94a3b8';
-      ctx.lineWidth = 1.5;
-      ctx.beginPath();
-      ctx.moveTo(0, cy); ctx.lineTo(W, cy);
-      ctx.moveTo(cx, 0); ctx.lineTo(cx, H);
-      ctx.stroke();
-
-      // Axis labels
-      ctx.fillStyle = '#64748b';
-      ctx.font = '11px sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText('x', W - 12, cy - 6);
-      ctx.fillText('y', cx + 6, 12);
-
+      const chart = this.shadowRoot?.querySelector('#qkv-chart') as HTMLElement;
+      if (!chart) return;
       const qIdx = this.selectedQuery;
       const q = this.qkvQ[qIdx];
-      const k = this.qkvK[qIdx];  // show the matching K
+      const k = this.qkvK[qIdx];
       const v = this.qkvV[qIdx];
+      const vScale = 0.4;
 
-      // Draw all K vectors (light)
+      const vecs = [
+        `<vector id="qkv-q" x1="0" y1="0" x2="${q[0]}" y2="${q[1]}" color="#e65100" label="Q(${q[0]},${q[1]})"></vector>`,
+        `<vector id="qkv-k" x1="0" y1="0" x2="${k[0]}" y2="${k[1]}" color="#3b82c4" label="K(${k[0]},${k[1]})"></vector>`,
+        `<vector id="qkv-v" x1="0" y1="0" x2="${(v[0]*vScale).toFixed(2)}" y2="${(v[1]*vScale).toFixed(2)}" color="#16a34a" dash="6,4" label="V(${v[0]},${v[1]})"></vector>`,
+      ];
+      // Add other K vectors as light gray
       this.qkvK.forEach((kv, i) => {
         if (i === qIdx) return;
-        this.drawArrow(ctx, cx, cy, kv[0]*scale, -kv[1]*scale, '#93c5fd', 1.5, 0.5);
-        ctx.fillStyle = '#93c5fd';
-        ctx.font = '10px sans-serif';
-        ctx.textAlign = 'left';
-        ctx.fillText('K' + (i+1), cx + kv[0]*scale + 4, cy - kv[1]*scale - 4);
+        vecs.push(`<vector id="qkv-k${i}" x1="0" y1="0" x2="${kv[0]}" y2="${kv[1]}" color="#cbd5e1" label="K${i+1}"></vector>`);
       });
-
-      // Draw selected K vector
-      this.drawArrow(ctx, cx, cy, k[0]*scale, -k[1]*scale, '#3b82c4', 3, 1);
-      ctx.fillStyle = '#3b82c4';
-      ctx.font = 'bold 12px sans-serif';
-      ctx.textAlign = 'left';
-      ctx.fillText('K (Key)', cx + k[0]*scale + 4, cy - k[1]*scale - 6);
-
-      // Draw Q vector
-      this.drawArrow(ctx, cx, cy, q[0]*scale, -q[1]*scale, '#e65100', 3, 1);
-      ctx.fillStyle = '#e65100';
-      ctx.font = 'bold 12px sans-serif';
-      ctx.textAlign = 'left';
-      ctx.fillText('Q (Query)', cx + q[0]*scale + 4, cy - q[1]*scale + 14);
-
-      // Draw V vector (dashed, scaled down)
-      const vScale = 0.4;
-      this.drawArrow(ctx, cx, cy, v[0]*scale*vScale, -v[1]*scale*vScale, '#16a34a', 2, 0.7, true);
-      ctx.fillStyle = '#16a34a';
-      ctx.font = 'bold 11px sans-serif';
-      ctx.textAlign = 'left';
-      ctx.fillText('V (Value)', cx + v[0]*scale*vScale + 4, cy - v[1]*scale*vScale - 4);
-
-      // Dot product annotation
-      const dot = q[0]*k[0] + q[1]*k[1];
-      ctx.fillStyle = '#1e293b';
-      ctx.font = 'bold 12px sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText('Q·K = ' + dot.toFixed(2), cx, H - 8);
-    }
-
-    private drawArrow(ctx: CanvasRenderingContext2D, x0: number, y0: number, dx: number, dy: number, color: string, width: number, alpha: number, dashed: boolean = false) {
-      ctx.save();
-      ctx.globalAlpha = alpha;
-      ctx.strokeStyle = color;
-      ctx.fillStyle = color;
-      ctx.lineWidth = width;
-      if (dashed) ctx.setLineDash([4, 3]);
-      ctx.beginPath();
-      ctx.moveTo(x0, y0);
-      ctx.lineTo(x0 + dx, y0 + dy);
-      ctx.stroke();
-      ctx.setLineDash([]);
-      // Arrowhead
-      const angle = Math.atan2(dy, dx);
-      const headLen = 8;
-      ctx.beginPath();
-      ctx.moveTo(x0 + dx, y0 + dy);
-      ctx.lineTo(x0 + dx - headLen * Math.cos(angle - Math.PI / 6), y0 + dy - headLen * Math.sin(angle - Math.PI / 6));
-      ctx.lineTo(x0 + dx - headLen * Math.cos(angle + Math.PI / 6), y0 + dy - headLen * Math.sin(angle + Math.PI / 6));
-      ctx.closePath();
-      ctx.fill();
-      ctx.restore();
+      chart.innerHTML = vecs.join('\n');
     }
 
     private get fixedPattern(): Pattern | null {
