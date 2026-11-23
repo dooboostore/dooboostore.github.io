@@ -564,6 +564,7 @@ export default (w: Window) => {
           <div class="qkv-stepdesc">${stepDesc[step]}</div>
           ${steps[step]}
           <div class="qkv-hint">Query를 바꾸려면 1단계로 돌아가 다른 토큰을 선택하세요.</div>
+          <div class="qkv-note">※ 이 벡터값은 교육용으로 단순화한 것입니다. 실제 모델에서는 Wq·Wk·Wv가 학습을 통해 "빨간"과 "컵"이 관련 있다는 것을 스스로 배워서, Q(컵)와 K(빨간)의 내적이 크게 나옵니다. 여기서는 수학적 계산 과정을 보여주기 위해 고정된 숫자를 사용합니다.</div>
         </div>
       `;
       if (step === 4) requestAnimationFrame(() => this.drawVectorSpace());
@@ -703,6 +704,7 @@ export default (w: Window) => {
           .qkv-result { margin-top:8px; font-size:14px; font-weight:800; color:#1e293b; background:#dcfce7; border-radius:6px; padding:6px 12px; text-align:center; }
           .qkv-hint { font-size:11px; color:#64748b; font-style:italic; margin-top:8px; }
           .qkv-explain { font-size:11.5px; color:#475569; background:#f0fdf4; border:1px solid #bbf7d0; border-radius:6px; padding:4px 10px; margin-bottom:6px; }
+          .qkv-note { font-size:11px; color:#92400e; background:#fffbeb; border:1px solid #fde68a; border-radius:6px; padding:6px 10px; margin-top:6px; }
           .qkv-stepper { display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:12px; }
           .qkv-stepbtn { padding:6px 14px; border-radius:14px; border:1.5px solid #3b82c4; background:#eff6ff; color:#1e3a8a; font-size:12px; font-weight:800; cursor:pointer; }
           .qkv-stepbtn:hover { background:#dbeafe; }
