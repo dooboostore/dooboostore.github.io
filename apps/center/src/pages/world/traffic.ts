@@ -102,6 +102,7 @@ export class Traffic {
     this.sea.replaceChildren();
     this.air.replaceChildren();
     this.wx.replaceChildren();
+    this.wxSpace.replaceChildren(); // 실시간 ISS 도 — 안 비우면 다른 세계로 가도 움직임 목록에서만 빠진 채 화면에 붙어 남는다
     this.sky.replaceChildren();
     this.space.replaceChildren();
     this.vehicles = [];
