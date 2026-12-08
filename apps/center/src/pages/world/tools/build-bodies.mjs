@@ -6,7 +6,7 @@
 // 그리는 순서 = 배열 순서 (뒤가 위)
 import { writeFileSync } from 'node:fs';
 
-const R = { moon: 1737.4, mars: 3389.5, mercury: 2439.7, pluto: 1188.3 };
+const R = { moon: 1737.4, mars: 3389.5, mercury: 2439.7, pluto: 1188.3, arrakis: 6100 }; // 아라키스: 원작 설정상 지구와 비슷한 크기
 const deg = (body, diameterKm) => +((diameterKm / 2 / R[body]) * (180 / Math.PI)).toFixed(2);
 const N = (ko, en, zh) => ({ ko, en, zh });
 const c = (body, name, kind, lon, lat, dKm, extra) => ({ name, kind, circle: [lon, lat, Math.max(0.5, deg(body, dKm))], ...extra });
@@ -245,6 +245,59 @@ const jupiter = [
   ...[-120, 0, 90].map((lon) => oval('white-oval', lon, 41, 3.4, 2.4, { drift: 0.5 })),
 ];
 
+// ───────── 폴리페무스 (아바타): 판도라가 도는 푸른 가스 행성 — 목성처럼 띠가 서로 반대로 흐르고, 경계마다 소용돌이 ─────────
+// 영화 하늘에 비치는 모습(푸르고 흰 띠·소용돌이)을 바탕으로 이 세계 그림체로 그렸다. 띠 이름은 일반 이름 (영화 설정 이름이 아님)
+const polyBands = [
+  // [종류, 위도 중심, 폭, 흐름 °/초(동 +)]
+  ['polar', 66, 26, 0],
+  ['zone', 52, 6, 0.35],
+  ['belt', 42, 5, -0.55],
+  ['zone', 32, 7, 0.65],
+  ['belt-strong', 20, 9, -0.85],
+  ['zone-eq', 4, 10, 1.1],
+  ['belt-strong', -11, 9, -0.9],
+  ['zone', -24, 7, 0.65],
+  ['belt', -35, 5, -0.55],
+  ['zone', -46, 6, 0.35],
+  ['polar', -66, 26, 0],
+];
+const PB = {
+  'zone-eq': [N('적도 밝은 띠', 'Bright equatorial zone', '赤道亮带'), N('폴리페무스 허리를 두른 가장 밝은 띠예요. 높이 솟은 흰 구름이 동쪽으로 가장 빨리 흘러가서, 옆 벨트와 맞닿은 곳마다 물결과 소용돌이가 생겨요.', 'The brightest band around Polyphemus\'s waist. Its high white clouds race eastward fastest, raising waves and eddies wherever it brushes the belts beside it.', '环绕波吕斐摩斯腰间最明亮的带。高耸的白云向东流得最快，与两侧暗带相接处处处翻起波浪和旋涡。')],
+  20: [N('북쪽 푸른 벨트', 'Northern blue belt', '北部蓝带'), N('적도 띠 북쪽의 짙은 푸른 띠예요. 적도 띠와 반대 방향(서쪽)으로 흘러서 두 띠 사이가 늘 굽이쳐요.', 'A deep blue belt just north of the equatorial zone. It flows the other way (west), so the seam between them is always rippling.', '赤道带北边的深蓝色带。它朝相反方向（向西）流动，所以两带之间总是波涛起伏。')],
+  [-11]: [N('남쪽 푸른 벨트', 'Southern blue belt', '南部蓝带'), N('적도 남쪽의 짙은 띠예요. 큰 푸른 소용돌이가 바로 이 띠 아래쪽에 붙어 굴러가요.', 'The dark belt south of the equator — the Great Blue Storm rolls along its lower edge.', '赤道南边的暗带，大蓝色风暴就贴着它的下缘滚动。')],
+  66: [N('북극 안개 모자', 'North polar haze', '北极雾帽'), N('극지방은 띠가 흐려지고 푸르스름한 안개가 모자처럼 덮여 있어요. 그 가장자리에 오로라 고리가 빛나요.', 'Near the poles the bands fade under a bluish haze cap, ringed by a glowing aurora.', '极区的条带变得模糊，蓝色雾气像帽子一样笼罩，边缘环绕着发光的极光环。')],
+};
+const polyphemus = [
+  ...polyBands.map(([kind, lat, w]) => {
+    const nd = PB[kind === 'zone-eq' ? 'zone-eq' : lat];
+    return band(kind, lat, w, nd ? { name: nd[0], desc: nd[1] } : {});
+  }),
+  // 띠 경계 물결 — 위·아래 가장자리가 서로 반대로 흐른다 (목성과 같은 방식)
+  ...polyBands.filter(([k]) => k !== 'polar').flatMap(([kind, lat, w, d], i) => [
+    band('edge', lat + w / 2, 1.3, { wave: 1.1, waves: 8 + i, phase: i * 29, drift: d }),
+    band('edge-dark', lat - w / 2, 1.1, { wave: 0.9, waves: 10 + i, phase: i * 47, drift: -d }),
+  ]),
+  // 적도 띠로 늘어진 청록 꽃줄
+  ...Array.from({ length: 10 }, (_, i) => L('', 'festoon', [[-180 + i * 36, 9], [-180 + i * 36 + 5, 4.5], [-180 + i * 36 + 12, 0]], 1.3, { drift: 1.1 })),
+  // 큰 푸른 소용돌이: 연한 테 → 푸른 몸 → 짙은 눈, 둘레를 감는 흰 소용돌이 선
+  oval('storm-halo', 36, -18, 19, 12, { drift: -0.3 }),
+  oval('storm', 36, -18, 14, 8.5, { drift: -0.3, name: N('큰 푸른 소용돌이', 'Great blue storm', '大蓝色风暴'), desc: N('폴리페무스의 띠 사이에서 천천히 구르는 커다란 소용돌이 폭풍이에요. 판도라 밤하늘에 이 행성이 떠오르면 소용돌이 눈이 커다란 눈동자처럼 보인대요. (영화 속 모습을 바탕으로 상상해 그렸어요.)', 'A huge storm rolling slowly between Polyphemus\'s bands. When the planet rises over Pandora\'s night sky, its eye looks like a giant pupil. (Imagined from how it appears in the films.)', '在波吕斐摩斯的条带之间缓缓翻滚的巨大旋涡风暴。当这颗行星升上潘多拉的夜空，风暴之眼就像一只巨大的瞳孔。（根据电影中的样子想象绘制。）') }),
+  oval('storm-core', 36, -18, 6, 4, { drift: -0.3 }),
+  L('', 'swirl', [[28, -15], [33, -14.2], [40, -14.8], [43, -17]], 0.55, { drift: -0.3 }),
+  L('', 'swirl', [[44, -21], [39, -21.8], [32, -21.2], [29.5, -19]], 0.55, { drift: -0.3 }),
+  // 흰 폭풍 고리 (남 -30° 줄) · 북쪽 작은 흰 소용돌이들
+  oval('white-storm', -70, -29, 6, 3.8, { drift: 0.65, name: N('흰 폭풍', 'White storms', '白色风暴'), desc: N('띠 사이에 진주알처럼 줄지어 떠 있는 흰 소용돌이들이에요. 서로 부딪히면 합쳐져 더 큰 폭풍이 되기도 해요.', 'White eddies strung like pearls between the bands. When two bump together they can merge into a bigger storm.', '像珍珠一样排列在条带之间的白色旋涡。两个相撞时会合并成更大的风暴。') }),
+  ...[-140, -10, 80, 150].map((lon) => oval('white-storm', lon, -29, 3.2, 2.2, { drift: 0.65 })),
+  ...[-100, 10, 120].map((lon) => oval('white-storm', lon, 37, 3.4, 2.3, { drift: -0.55 })),
+  oval('teal-storm', -150, 47, 7, 3.6, { drift: 0.35, name: N('청록 소용돌이', 'Teal eddy', '青绿旋涡'), desc: N('북쪽 높은 위도에서 도는 청록빛 소용돌이예요. 햇빛 각도에 따라 초록에서 파랑으로 빛깔이 바뀌어 보여요.', 'A teal eddy spinning at high northern latitudes — its colour seems to shift from green to blue with the angle of the light.', '在北方高纬度旋转的青绿色旋涡，随着光照角度，颜色似乎在绿与蓝之间变换。') }),
+  // 극지 오로라 고리
+  L(N('오로라 고리', 'Aurora rings', '极光环'), 'aurora', ringAround(0, 90, 17), 2.6, { desc: N('두 극을 감싼 초록·보라 오로라 고리예요. 별빛 바람이 큰 자기장에 붙잡혀 빛나는 거예요. 판도라에서도 가끔 하늘 끝에 비친대요.', 'Green-and-violet aurora rings around both poles, made where the star wind is caught by the giant planet\'s magnetic field.', '环绕两极的绿紫色极光环，是恒星风被巨大磁场捕获时发出的光。') }),
+  L('', 'aurora-soft', ringAround(0, 90, 20), 1.6),
+  L('', 'aurora', ringAround(0, -90, 17), 2.6),
+  L('', 'aurora-soft', ringAround(0, -90, 20), 1.6),
+];
+// 폴리페무스는 DESC 표가 아니라 위에서 바로 desc 를 단다
+
 // ───────── 토성: 연한 띠 · 북극 육각형 · 고리(카시니 간극) ─────────
 const saturn = [
   band('belt', 28, 10, { wave: 0.6, waves: 7 }),
@@ -310,7 +363,68 @@ const pluto = [
 ];
 
 
+// ───────── 듄: 칼라단 — 아트레이데스 가문의 고향 바다 행성. 넓은 바다 · 초록 절벽 섬 · 늘 흐르는 비구름과 폭풍 ─────────
+// (가상 행성: 섬 위치는 장면(칼라단 성 30°E 20°N · 칼라 시 해안 33°E 18°N)이 섬 위에 오도록 정했다)
+const caladan = [
+  ...(() => { const r = rng(7); return Array.from({ length: 26 }, () => C('', 'isle-s', r() * 360 - 180, (Math.asin(r() * 1.7 - 0.85) * 180) / Math.PI, 1.2 + r() * 2.2)); })(),
+  C(N('칼라단 본섬', 'Caladan Mainland', '卡拉丹主岛'), 'isle', 31, 19, 9, { desc: N('아트레이데스 가문이 스무 대 넘게 다스려 온 초록 절벽 섬이에요. 바다에서 불어오는 비바람 덕분에 언덕마다 풀과 숲이 짙어요.', 'The green-cliffed island the House Atreides ruled for over twenty generations. Rain blowing in from the sea keeps every hill thick with grass and forest.', '厄崔迪家族统治了二十多代的绿色悬崖岛屿。从海上吹来的风雨让每座山丘都长满了青草和森林。') }),
+  C('', 'isle', 26, 24, 5), C('', 'isle', 37, 15, 4.4),
+  C('', 'isle-top', 30, 21, 5.4), C('', 'isle-top', 26.4, 25, 2.6),
+  C(N('푼디 쌀 논', 'Pundi Rice Paddies', '彭迪稻田'), 'paddy', 35, 16.4, 2.6, { desc: N('칼라단 사람들이 물 위에 가꾸는 푼디 쌀 논이에요. 바다 행성 칼라단의 대표 수출품이랍니다.', 'Pundi rice paddies the people of Caladan grow over the water — the ocean world\'s best-known export.', '卡拉丹人在水面上种植的彭迪稻田，是这颗海洋星球最有名的出口品。') }),
+  C(N('칼라단 성', 'Castle Caladan', '卡拉丹城堡'), 'castle', 30, 20, 0.9, { desc: N('바다를 내려다보는 절벽 위에 선 아트레이데스 가문의 성이에요. 폴은 이곳에서 자라며 검술과 베네 게세리트의 가르침을 배웠어요.', 'The Atreides castle on a cliff above the sea. Paul grew up here, learning swordplay and the ways of the Bene Gesserit.', '矗立在俯瞰大海的悬崖上的厄崔迪家族城堡。保罗在这里长大，学习剑术和贝尼·杰瑟里特的教导。') }),
+  C(N('칼라 시', 'Cala City', '卡拉城'), 'town', 33, 18, 0.8, { desc: N('칼라단 성 아래 바닷가의 어촌 도시예요. 어부들이 아침마다 배를 몰고 나가고, 비 오는 골목엔 돌집이 옹기종기 모여 있어요.', 'A fishing town on the shore below Castle Caladan. Fishermen sail out every morning, and stone cottages huddle along its rainy lanes.', '卡拉丹城堡下方海边的渔港小城。渔夫每天清晨出海，下雨的小巷里石头房子挤挤挨挨。') }),
+  // 비구름 띠 — 바다 행성의 비바람이 동쪽으로 천천히 흐른다
+  band('cloud', 38, 2.6, { wave: 3, waves: 5, drift: 0.9 }),
+  band('cloud', 8, 2.2, { wave: 2.4, waves: 7, phase: 40, drift: 0.7 }),
+  band('cloud', -26, 3, { wave: 3.4, waves: 4, phase: 90, drift: 1.1 }),
+  band('cloud', -55, 2.4, { wave: 2, waves: 6, drift: 0.8 }),
+  oval('storm', 70, 30, 12, 7, { drift: 1, name: N('칼라단의 폭풍', 'Caladan Storm', '卡拉丹风暴'), desc: N('칼라단 바다에는 커다란 폭풍이 자주 지나가요. 레토 공작은 폭풍 치는 바다를 바라보며 아라키스로 떠날 결심을 했지요.', 'Great storms often sweep across Caladan\'s seas. Duke Leto watched the stormy ocean as he resolved to leave for Arrakis.', '卡拉丹的海上常有大风暴经过。雷托公爵望着风暴中的大海，下定了前往厄拉科斯的决心。') }),
+  oval('storm-eye', 70, 30, 4, 3, { drift: 1 }),
+  oval('storm', -100, -20, 9, 5, { drift: 1.2 }),
+  C('', 'polar', 0, 90, 14), C('', 'polar', 0, -90, 16),
+];
+
+// ───────── 듄: 지에디 프라임 — 하코넨 가문의 고향. 검은 태양 아래 흑백 공업 행성 ─────────
+const giedi = [
+  // 공업 지대 격자 — 경위선을 따라 끊어진 짧은 도로·배관
+  ...(() => { const r = rng(13); const out = []; for (let i = 0; i < 70; i++) { const lon = r() * 360 - 180, lat = r() * 120 - 60, len = 4 + r() * 10; out.push(r() < 0.5 ? L('', 'grid', [[lon, lat], [lon + len, lat]], 0.5) : L('', 'grid', [[lon, lat], [lon, lat + len * 0.6]], 0.5)); } return out; })(),
+  ...(() => { const r = rng(17); return Array.from({ length: 30 }, () => C('', 'pit', r() * 360 - 180, r() * 110 - 55, 0.8 + r() * 2.2)); })(),
+  C(N('검은 기름 바다', 'Black Oil Sea', '黑油海'), 'oil', -60, 15, 14, { desc: N('공장들이 흘려보낸 기름으로 검게 반짝이는 바다예요. 지에디 프라임에는 맑은 물이 거의 남아 있지 않대요.', 'A sea gleaming black with oil poured out by the factories. Hardly any clear water is left on Giedi Prime.', '被工厂排出的油污染得黑亮的海。据说吉迪主星上几乎已经没有清澈的水了。') }),
+  C('', 'oil', -30, -20, 8), C('', 'oil', 120, 35, 10),
+  C(N('하코 시 (하코넨 수도)', 'Harko City (Harkonnen capital)', '哈克城（哈克南首都）'), 'city', 0, 10, 4, { desc: N('하코넨 남작이 다스리는 지에디 프라임의 수도예요. 거대한 검은 탑과 공장이 끝없이 늘어서 있고, 검은 태양 아래 모든 것이 흑백으로 보여요.', 'Giedi Prime\'s capital, ruled by Baron Harkonnen. Huge black towers and factories stretch endlessly, and under the black sun everything looks black and white.', '哈克南男爵统治的吉迪主星首都。巨大的黑塔和工厂无边无际，在黑色太阳下一切看起来都是黑白的。') }),
+  C('', 'city-core', 0, 10, 1.6),
+  C(N('광산 지대', 'Mining Belt', '矿区带'), 'mine', 70, -15, 9, { desc: N('행성 땅을 깊게 파 들어간 광산 지대예요. 하코넨 가문은 이렇게 캔 자원과 아라키스의 스파이스로 부를 쌓았어요.', 'A belt of mines dug deep into the planet. House Harkonnen built its wealth on what it dug here and on the spice of Arrakis.', '深深挖进星球地表的矿区带。哈克南家族靠在这里开采的资源和厄拉科斯的香料积累了财富。') }),
+  // 매연 띠 — 아주 천천히 흐른다
+  band('smog', 30, 3, { wave: 2, waves: 5, drift: 0.4 }),
+  band('smog', -10, 2.6, { wave: 2.6, waves: 6, phase: 30, drift: 0.3 }),
+  band('smog', -45, 3.4, { wave: 2, waves: 4, phase: 70, drift: 0.5 }),
+];
+
 // 이름 있는 지형의 도감 설명 (위에서 desc 를 따로 안 준 것) — 한국어 이름으로 찾는다. 빠지면 생성이 멈춘다
+// 아라키스 (『듄』): 원작 지도의 위치 관계를 대략 따른 상상 지리 — 북쪽 극지 근처에 방어벽 산맥과 사람 사는 곳, 남쪽은 끝없는 사막
+const D = (ko, en, zh) => ({ desc: N(ko, en, zh) });
+const shieldWall = [];
+for (let lon = -40; lon <= 70; lon += 5) shieldWall.push([lon, 60 + 5 * Math.sin(((lon + 40) * Math.PI) / 110) - 3 * Math.cos(lon / 9)]);
+const arrakis = [
+  // 사구 물결: 위도 띠마다 물결치는 가는 선, 아주 천천히 동쪽으로 흐른다 (바람에 모래가 옮겨 가는 느낌)
+  ...[-62, -50, -38, -26, -14, -2, 10, 22, 34, 46].map((lat, i) => band(i % 2 ? 'dune-dark' : 'dune-light', lat, 1.1, { wave: 2.4, waves: 9 + (i % 3), phase: i * 17, drift: 0.012 * (i % 2 ? 1 : 0.7) })),
+  C(N('탄제루프트 (공포의 땅)', 'Tanzerouft (Land of Terror)', '坦泽鲁夫特（恐怖之地）'), 'erg', -20, -28, 24, D('남반구를 덮은 끝없는 모래바다예요. 큰 모래벌레가 다니는 곳이라 프레멘도 함부로 건너지 않아요.', 'An endless sea of sand covering the southern hemisphere. Great sandworms roam here, so even the Fremen rarely cross it.', '覆盖南半球的无边沙海。巨大的沙虫在此出没，连弗雷曼人也很少横穿。')),
+  C(N('대평원 (그레이트 플랫)', 'The Great Flat', '大平原'), 'flat', 8, 34, 15, D('방어벽 남쪽으로 펼쳐진 넓고 평평한 사막이에요. 스파이스 채취기가 가장 많이 일하는 곳이랍니다.', 'A broad, flat desert stretching south of the Shield Wall, where most spice harvesters work.', '屏障墙以南展开的广阔平坦沙漠，大多数香料采集车都在这里作业。')),
+  C(N('장례 평원', 'Funeral Plain', '葬礼平原'), 'flat', -22, 50, 6, D('아라킨 서쪽의 메마른 평원이에요. 바람이 쉬지 않고 모래를 쓸고 지나가요.', 'A parched plain west of Arrakeen, swept endlessly by sand-laden wind.', '厄拉奇恩以西的干旱平原，风沙终日不停地吹过。')),
+  C(N('투오노 분지', 'Tuono Basin', '图奥诺盆地'), 'basin', 46, 44, 5, D('방어벽 동쪽 바깥의 낮은 분지예요. 작은 마을들이 모래 가장자리에 붙어 살아요.', 'A low basin beyond the eastern Shield Wall, with small villages clinging to the edge of the sand.', '屏障墙东侧外的低洼盆地，小村落依偎在沙地边缘。')),
+  C(N('석고 분지', 'Plaster Basin', '石膏盆地'), 'basin', -36, 36, 4, D('하얀 석고가 깔린 옛 바다 바닥이에요. 오래전 아라키스에도 물이 있었다는 흔적이래요.', 'An old sea floor paved with white gypsum — a sign that Arrakis once had water long ago.', '铺满白色石膏的古海床，据说是厄拉科斯很久以前有水的痕迹。')),
+  C(N('임페리얼 분지', 'Imperial Basin', '帝国盆地'), 'basin', 8, 61, 4.2, D('방어벽 산맥이 둘러싼 분지로, 수도 아라킨이 이 안에 있어요. 산이 폭풍과 모래벌레를 막아 줘요.', 'A basin ringed by the Shield Wall, holding the capital Arrakeen. The mountains keep out storms and sandworms.', '被屏障墙环绕的盆地，首都厄拉奇恩就在其中。群山挡住了风暴和沙虫。')),
+  ...[[-4, 30, 3], [18, 26, 2.4], [-14, 18, 2.8], [30, 34, 2], [2, 12, 3.2]].map(([lo, la, r], i) => C(i ? '' : N('스파이스 지대', 'Spice Fields', '香料田'), 'spice', lo, la, r, i ? {} : D('모래 위로 주황빛 스파이스가 피어나는 곳이에요. 계피 냄새가 바람에 실려 와요.', 'Where orange spice blooms over the sand, its cinnamon scent carried on the wind.', '橙色香料在沙面上绽放的地方，肉桂香随风飘来。'))),
+  L(N('방어벽 산맥 (실드 월)', 'The Shield Wall', '屏障墙'), 'shield', shieldWall, 2.2, D('북쪽 사람 사는 땅을 감싸는 거대한 바위 산맥이에요. 코리올리 폭풍과 모래벌레가 넘어오지 못하게 막아 줘요.', 'A vast rocky range sheltering the inhabited north, holding back Coriolis storms and sandworms.', '环绕北方人居之地的巨大岩石山脉，挡住科里奥利风暴和沙虫。')),
+  L(N('동쪽 가짜 벽', 'False Wall East', '东假墙'), 'shield', [[38, 52], [44, 48], [48, 42], [50, 36]], 1.4, D('방어벽에서 남쪽으로 뻗은 바위 능선이에요. 프레멘 은신처가 숨어 있어요.', 'A rocky ridge running south from the Shield Wall, hiding Fremen sietches.', '从屏障墙向南延伸的岩石山脊，藏着弗雷曼人的营地。')),
+  L(N('서쪽 가짜 벽', 'False Wall West', '西假墙'), 'shield', [[-30, 54], [-36, 48], [-38, 42]], 1.4, D('장례 평원 서쪽을 막아선 바위 능선이에요. 오래된 바람에 깎여 둥글둥글해요.', 'A rocky ridge walling off the west of the Funeral Plain, rounded by ancient winds.', '挡在葬礼平原西侧的岩石山脊，被古老的风磨得圆圆的。')),
+  L(N('하바냐 능선', 'Habbanya Ridge', '哈巴尼亚山脊'), 'shield', [[-52, 24], [-46, 20], [-40, 18]], 1.2, D('깊은 사막 한가운데 솟은 바위 능선이에요. 남쪽 프레멘 시에치들의 길잡이가 돼요.', 'A rocky ridge rising in the deep desert, a landmark for the southern Fremen sietches.', '在深沙漠中隆起的岩石山脊，是南方弗雷曼营地的路标。')),
+  C(N('북극 얼음 (폴라 싱크)', 'Polar Sink', '极地冰盖'), 'ice', 0, 90, 5, D('북극에 남은 작은 얼음이에요. 아라키스에서 몇 안 되는 물이라 아주 귀하게 여겨요.', 'A small patch of ice at the north pole — one of the few sources of water on Arrakis, and very precious.', '北极残存的一小片冰，是厄拉科斯为数不多的水源之一，十分珍贵。')),
+  C('', 'ice', 0, -90, 3),
+  C(N('아라킨', 'Arrakeen', '厄拉奇恩'), 'city', 10, 59, 1.1, D('방어벽 아래 임페리얼 분지에 자리 잡은 아라키스의 수도예요. 아트레이데스 가문이 이곳 저택으로 이사 와요.', 'The capital of Arrakis, nestled in the Imperial Basin beneath the Shield Wall. House Atreides moves into the residence here.', '坐落在屏障墙下帝国盆地中的厄拉科斯首都。厄崔迪家族搬进了这里的府邸。')),
+  C(N('카르타그', 'Carthag', '卡塔格'), 'city', 34, 64, 0.9, D('아라킨 북동쪽의 옛 수도로, 하코넨이 다스리던 도시예요. 지금은 조용한 바위 도시랍니다.', 'The old capital northeast of Arrakeen, once ruled by the Harkonnens — now a quiet city of rock.', '厄拉奇恩东北方的旧都，曾由哈克南统治，如今是一座宁静的岩石之城。')),
+  C(N('시에치 타브르', 'Sietch Tabr', '塔布尔营地'), 'sietch', 26, 48, 0.8, D('스틸가가 이끄는 프레멘의 은신처예요. 바위 속 깊은 곳에 물을 모아 두는 저장고가 있어요.', 'The Fremen refuge led by Stilgar, with a hidden water store deep within the rock.', '斯第尔格带领的弗雷曼营地，岩石深处藏着储水库。')),
+];
 const DESC = {
   '맑음의 바다': N('비의 바다 옆 둥근 용암 평원이에요. 아폴로 17호가 그 동쪽 가장자리 골짜기에 내렸어요.', 'A round lava plain beside Mare Imbrium. Apollo 17 landed in a valley on its eastern edge.', '雨海旁边的圆形熔岩平原，阿波罗17号降落在它东缘的山谷里。'),
   '위난의 바다': N('달 오른쪽 끝에 외따로 떨어진 둥근 바다예요. 사방이 산으로 둘러싸여 있어요.', 'A lonely round mare on the Moon\'s eastern edge, ringed all around by mountains.', '位于月球东缘、孤零零的圆形月海，四周环绕着山脉。'),
@@ -363,7 +477,8 @@ const DESC = {
   '로웰 지역 (북극)': N('명왕성 북극의 밝은 지역이에요. 명왕성을 찾게 한 천문학자 퍼시벌 로웰 이름을 땄어요.', 'Pluto\'s bright north polar region, named after Percival Lowell, whose search led to Pluto\'s discovery.', '冥王星北极的明亮区域，以促成冥王星发现的天文学家洛厄尔命名。'),
 };
 const nameKo = (n) => (typeof n === 'string' ? n : n?.ko);
-for (const [body, features] of [['moon', moon], ['mars', mars], ['mercury', mercury], ['venus', venus], ['jupiter', jupiter], ['saturn', saturn], ['uranus', uranus], ['neptune', neptune], ['pluto', pluto]]) {
+const only = process.argv.slice(2); // 인자로 세계 id 를 주면 그 세계만 다시 쓴다 (예: node build-bodies.mjs polyphemus)
+for (const [body, features] of [['moon', moon], ['mars', mars], ['mercury', mercury], ['venus', venus], ['jupiter', jupiter], ['saturn', saturn], ['uranus', uranus], ['neptune', neptune], ['pluto', pluto], ['caladan', caladan], ['giedi-prime', giedi], ['arrakis', arrakis], ['polyphemus', polyphemus]].filter(([b]) => !only.length || only.includes(b))) {
   for (const f of features) if (f.name && !f.desc && DESC[nameKo(f.name)]) f.desc = DESC[nameKo(f.name)];
   const miss = features.filter((f) => f.name && !f.desc).map((f) => nameKo(f.name));
   if (miss.length) throw new Error(`${body}: 도감 설명이 없는 지형 ${miss.join(', ')}`);

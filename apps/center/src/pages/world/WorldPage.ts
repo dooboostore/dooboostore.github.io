@@ -17,7 +17,12 @@ type LonLat = { lon: number; lat: number };
 type View = LonLat & { k: number };
 type Bounds = [[number, number], [number, number]]; // [[서경, 남위], [동경, 북위]]
 type Sector = { id: string; name: Text; geo: LonLat; zoom: [number, number]; local?: boolean; bounds?: Bounds; focus?: Bounds; country?: string; outline?: LL[]; metro?: string }; // outline: 미리 줄여 둔 경계 실루엣 (tools/build-outlines.py). metro: 실시간 지하철 노선도 파일 (sector 폴더 기준, metro.ts)
-type WorldMeta = { id: string; name: Text; icon: string; sectors: Sector[] };
+// system: 이 세계가 속한 묶음 (worlds.json 의 systems — 태양계 solar, 듄 dune …). desc: 묶음 시트의 한 줄 설명
+// around: 이 세계가 도는 세계 (달 → 지구) — 묶음 카드에서 그 옆에 작게. source: 영화(film)·원작 소설(book)에 나오는 세계 (이야기 묶음)
+type WorldMeta = { id: string; name: Text; icon: string; system: string; desc?: Text; around?: string; source?: 'film' | 'book'; sectors: Sector[] };
+// 묶음(세계 모음): 이름·아이콘·소개 + guide(작품 안내: 제목 있는 칸마다 항목들) + notice(출처·비공식 안내 한 줄)
+// people: 인물 목록 (책별) — 인물 자체(이름·설명)는 entities.json, 여기는 순서와 사는 세계만
+type SystemMeta = { name: Text; icon: string; desc?: Text; notice?: Text; guide?: { title: Text; items: { icon: string; name: Text; desc: Text }[] }[]; people?: { book: Text; list: { use: string; world?: string }[] }[] };
 type Style = { fill?: string; stroke?: string; opacity?: number };
 type WorldJson = {
   radiusKm: number;
@@ -40,7 +45,9 @@ type Country = { type: 'Feature'; properties: { iso: string; name: Text }; geome
 type FeatureJson = { name?: Text; kind: string; circle?: [number, number, number]; line?: LL[]; width?: number; desc?: Text; drift?: number }; // desc: 누르면 도감. drift: 자전과 따로 경도 방향으로 흐르는 빠르기 °/초 (목성 띠·금성 구름)
 type Feat = { f: FeatureJson; geo: any; el: SVGPathElement };
 // 도감 항목: entities.json 의 개체 항목, sector.json 의 info[지명]
-type DexEntry = { name?: Text; title?: Text; emoji?: string; kind?: string; desc?: Text; metro?: boolean }; // metro: 누르면 그 지역 실시간 지하철로 들어가는 입구
+// 도감 카드 그림 창 바탕 (분류별 파스텔)
+const ART_BG: Record<string, string> = { 랜드마크: '#fbe3c0', 건물: '#f4dccb', 자연: '#d6efc7', 동물: '#fde2cf', 사람: '#fadbe1', 탈것: '#d7e7f7', 구조물: '#e8e1f3', 하늘: '#dbe4fb', 바다: '#cfeef2', 지명: '#efe6d2', 지역: '#efe6d2', 세계: '#e3dcf7', 지형: '#e9e3d6', 흑점: '#fcd9b8' };
+type DexEntry = { no?: number; name?: Text; title?: Text; emoji?: string; kind?: string; desc?: Text; metro?: boolean; world?: string; enter?: string }; // enter: 안으로 들어가는 장면 폴더 (datas/world 기준, sector 와 같은 형식) // metro: 누르면 그 지역 실시간 지하철로 들어가는 입구. world: 그 세계로 가는 칩 (촬영지 → 아라키스)
 // 누른 것: 장면 개체(use)·지명(label) 또는 지구본 교통(use + place = 항로 이름). geo = 지금 위치
 type Dex = { use?: string; label?: import('./scene').Label; sectorId?: string; place?: Text; moving: boolean; geo?: () => LL | undefined };
 type Mounted = { scene: Scene; wrap: SVGGElement; clip: SVGClipPathElement; line: SVGPathElement; at: number };
@@ -146,6 +153,7 @@ export default (win: Window) => {
     private lastPointerType = 'mouse';
 
     private worlds: WorldMeta[] = [];
+    private systems: Record<string, SystemMeta> = {};
     private worldId = 'earth';
     private world?: WorldJson;
     private loadToken = 0;
@@ -230,9 +238,16 @@ export default (win: Window) => {
     @query('#info') private infoEl!: HTMLElement;
     @query('#info-title') private infoTitleEl!: HTMLElement;
     @query('#info-kind') private infoKindEl!: HTMLElement;
+    @query('#info-art') private infoArtEl!: HTMLElement;
     @query('#info-desc') private infoDescEl!: HTMLElement;
     @query('#btn-follow') private btnFollowEl!: HTMLElement;
     @query('#btn-metro-go') private btnMetroGoEl!: HTMLElement;
+    @query('#btn-world-go') private btnWorldGoEl!: HTMLElement;
+    @query('#btn-enter') private btnEnterEl!: HTMLElement;
+    @query('#inside') private insideEl!: HTMLElement;
+    @query('#inside-title') private insideTitleEl!: HTMLElement;
+    @query('#inside-body') private insideBodyEl!: HTMLElement;
+    @query('#inside-svg') private insideSvgEl!: SVGSVGElement;
     @query('#btn-metro') private btnMetroEl!: HTMLElement;
     @query('#metro') private metroEl!: HTMLElement;
     @query('#metro-title') private metroTitleEl!: HTMLElement;
@@ -262,6 +277,9 @@ export default (win: Window) => {
     @query('#weather') private weatherEl!: HTMLElement;
     @query('#world-list') private worldListEl!: HTMLElement;
     @query('#worlds') private worldsEl!: HTMLElement;
+    @query('#system') private systemEl!: HTMLElement;
+    @query('#system-title') private systemTitleEl!: HTMLElement;
+    @query('#system-body') private systemBodyEl!: HTMLElement;
     @query('#search') private searchEl!: HTMLElement;
     @query('#search-input') private searchInputEl!: HTMLInputElement;
     @query('#search-list') private searchListEl!: HTMLElement;
@@ -322,8 +340,9 @@ export default (win: Window) => {
       const view = lat != null && lon != null ? { lat: clamp(lat, -85, 85), lon: wrap(lon), k: clamp(z ?? 1, K_MIN, K_MAX) } : undefined;
 
       try {
-        const index: { worlds: WorldMeta[] } = await (await w.fetch(DATA + 'worlds.json')).json();
+        const index: { systems: Record<string, SystemMeta>; worlds: WorldMeta[] } = await (await w.fetch(DATA + 'worlds.json')).json();
         this.worlds = index.worlds;
+        this.systems = index.systems;
         this.renderWorldMenu();
         this.applyLang();
         const id = this.worlds.some((it) => it.id === q.get('w')) ? q.get('w')! : 'earth';
@@ -331,6 +350,8 @@ export default (win: Window) => {
         if (view) this.lastInteract = now() + 25000; // 공유 링크로 들어왔으면 한동안 자전하지 않고 그 자리를 보여준다
         const ms = this.sectors.find((s) => s.id === q.get('metro') && s.metro);
         if (ms) this.openMetro(ms, q.get('line') ?? undefined); // 지하철 화면을 공유받은 링크
+        const inq = q.get('in');
+        if (inq) this.openInsideLink(inq.split('|').filter(Boolean)); // 실내를 공유받은 링크
       } catch (e) {
         console.error('[world] 데이터 로드 실패', e);
         this.setPlace(t('loadFail'));
@@ -563,8 +584,201 @@ export default (win: Window) => {
       this.updatePlace(); // 장소 이름 · 하늘과 날씨 시트(applyTime)
     }
 
-    private renderWorldMenu() {
-      this.worldListEl.innerHTML = this.worlds.map((it) => `<button class="chip${it.id === this.worldId ? ' on' : ''}" data-world="${it.id}">${it.icon} ${esc(tr(it.name))}</button>`).join('');
+    // 세계 메뉴: 묶음마다 카드 한 장. 지금 묶음은 세계들을 실제 순서대로 궤도처럼 펼치고, 다른 묶음은 대표 행성 + 요약 카드로 접는다 (누르면 그 묶음 시트)
+    // 행성 그림은 각 세계 world.json(surface·glow·land·rings·띠 style)으로 그린다
+    private worldJsons = new Map<string, WorldJson>();
+    private svgSeq = 0;
+    private async loadWorldJsons(ids: string[]) {
+      await Promise.all(
+        ids.filter((id) => !this.worldJsons.has(id)).map(async (id) => {
+          try {
+            this.worldJsons.set(id, await (await w.fetch(`${DATA}worlds/${id}/world.json`)).json());
+          } catch {
+            /* 그림 없이 */
+          }
+        }),
+      );
+    }
+    // 크기: 반지름을 로그로 눌러 대충 느껴지게 (명왕성 18 ~ 목성 42px)
+    private ballPx = (id: string) => clamp(Math.round(16 + 14 * Math.log10((this.worldJsons.get(id)?.radiusKm ?? 6000) / 1000)), 18, 46);
+    // 행성 썸네일: 그 세계의 진짜 지형(features.json · 지구는 국경)을 작은 정사영 지구본에 그린다 — 띠·사구·크레이터·바다/땅이 그대로 보인다
+    private worldFeats = new Map<string, { feats: FeatureJson[]; land?: Country[] }>();
+    private thumbInner = new Map<string, string>();
+    private async loadWorldFeats(ids: string[]) {
+      await Promise.all(
+        ids.filter((id) => !this.worldFeats.has(id)).map(async (id) => {
+          const wj = this.worldJsons.get(id);
+          const get = async (f?: string) => (f ? (await (await w.fetch(`${DATA}worlds/${id}/${f}`)).json()).features : []);
+          try {
+            this.worldFeats.set(id, { feats: await get(wj?.features), land: wj?.countries ? await get(wj.countries) : undefined });
+          } catch {
+            this.worldFeats.set(id, { feats: [] });
+          }
+        }),
+      );
+    }
+    private planetInner(id: string) {
+      const hit = this.thumbInner.get(id);
+      if (hit != null) return hit;
+      const wj = this.worldJsons.get(id);
+      const fd = this.worldFeats.get(id);
+      if (!wj || !fd) return '';
+      // 북반구 쪽에서 비스듬히 본다 (극관·띠·방어벽 산맥이 보이게). 반지름 1, 가운데 0,0
+      const proj = geoOrthographic().scale(1).translate([0, 0]).rotate([-15, -22]).clipAngle(90).precision(1);
+      const path = geoPath(proj);
+      const rad = Math.PI / 180;
+      let o = '';
+      if (fd.land?.length) o += `<path d="${path({ type: 'FeatureCollection', features: fd.land } as any) ?? ''}" fill="${wj.land?.[0] ?? '#cde8a8'}" stroke="${wj.border ?? '#9ab87a'}" stroke-width="0.02"/>`;
+      // 작은 크레이터가 수백 개면 무거워서, 반지름 1.2° 넘는 원과 모든 선(띠·산맥·협곡)만
+      for (const f of fd.feats) {
+        const st = wj.styles?.[f.kind];
+        if (!st) continue;
+        if (f.circle && f.circle[2] < 1.2) continue;
+        const d = path((f.circle ? geoCircle().center([f.circle[0], f.circle[1]]).radius(f.circle[2]).precision(4)() : { type: 'LineString', coordinates: f.line }) as any);
+        if (!d) continue;
+        const op = st.opacity != null ? ` opacity="${st.opacity}"` : '';
+        o += f.line
+          ? `<path d="${d}" fill="none" stroke="${st.stroke ?? '#000'}" stroke-width="${Math.max(0.025, (f.width ?? 1) * rad).toFixed(3)}" stroke-linecap="round" stroke-linejoin="round"${op}/>`
+          : `<path d="${d}" fill="${st.fill ?? 'none'}"${st.stroke ? ` stroke="${st.stroke}" stroke-width="0.015"` : ''}${op}/>`;
+      }
+      this.thumbInner.set(id, o);
+      return o;
+    }
+    private planetSvg(id: string, px: number) {
+      const wj = this.worldJsons.get(id);
+      const [a, b] = wj?.surface ?? ['#ddd', '#999'];
+      const n = ++this.svgSeq; // 숨은 시트에 같은 id 가 먼저 있으면 그쪽 그라디언트를 참조해 하얗게 나온다 → 그릴 때마다 새 id
+      const g = `pg-${id}-${n}`;
+      const cl = `pc-${id}-${n}`;
+      const sh = `ps-${id}-${n}`;
+      // 고리: 극이 적도에 누우면(천왕성) 세로, 아니면 가로로 납작한 타원 — 뒤쪽 반은 행성 뒤, 앞쪽 반은 앞. 고리 띠마다 색·투명도 그대로
+      const rg = wj?.rings;
+      let back = '';
+      let front = '';
+      if (rg?.bands?.length) {
+        const out = Math.max(...rg.bands.map((x) => x[1]));
+        const k = Math.min(1, 1.75 / out); // 썸네일에선 고리를 줄여 옆 행성을 밀어내지 않게
+        const tilt = Math.abs(rg.pole?.[1] ?? 90) < 30;
+        const arc = (r: number, top: boolean) => {
+          const [rx, ry] = tilt ? [r * k * 0.3, r * k] : [r * k, r * k * 0.3];
+          return tilt ? `M0 ${-ry} A${rx} ${ry} 0 0 ${top ? 0 : 1} 0 ${ry}` : `M${-rx} 0 A${rx} ${ry} 0 0 ${top ? 1 : 0} ${rx} 0`;
+        };
+        for (const [r0, r1, col, op] of rg.bands) {
+          const sw = Math.max(0.03, (r1 - r0) * k * (tilt ? 1 : 0.6));
+          back += `<path d="${arc((r0 + r1) / 2, true)}" fill="none" stroke="${col}" stroke-width="${sw.toFixed(3)}" opacity="${(op * 0.9).toFixed(2)}"/>`;
+          front += `<path d="${arc((r0 + r1) / 2, false)}" fill="none" stroke="${col}" stroke-width="${sw.toFixed(3)}" opacity="${op}"/>`;
+        }
+      }
+      const span = rg?.bands?.length ? Math.min(Math.max(...rg.bands.map((x) => x[1])), 1.75) * 1.05 : 1.25;
+      return `<svg width="${Math.round(px * span)}" height="${Math.round(px * span)}" viewBox="${-span} ${-span} ${span * 2} ${span * 2}" aria-hidden="true"><defs>` +
+        `<radialGradient id="${g}" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></radialGradient>` +
+        `<radialGradient id="${sh}" cx="0.3" cy="0.28" r="0.95"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#1a1020" stop-opacity="0.35"/></radialGradient>` +
+        `<clipPath id="${cl}"><circle r="1"/></clipPath></defs>` +
+        `<circle r="1.18" fill="${wj?.glow ?? a}" opacity="0.28"/>${back}<circle r="1" fill="url(#${g})"/>` +
+        `<g clip-path="url(#${cl})">${this.planetInner(id)}</g>` +
+        `<circle r="1" fill="url(#${sh})"/><circle r="1" fill="none" stroke="#5b4636" stroke-opacity="0.3" stroke-width="0.05"/><ellipse cx="-0.38" cy="-0.42" rx="0.3" ry="0.17" fill="#fff" opacity="0.32"/>${front}</svg>`;
+    }
+    private srcBadge = (it: WorldMeta) => (it.source ? `<span class="orb-badge ${it.source}">${esc(t(it.source === 'book' ? 'srcBook' : 'srcFilm'))}</span>` : '');
+    // 펼친 묶음 카드: 머리(이름·한 줄 설명) + 궤도 줄. 맨 앞 세계가 다른 것보다 훨씬 크면(태양) 왼쪽에 반쯤 걸친 큰 별로
+    private systemCard(sysId: string) {
+      const sys = this.systems[sysId];
+      const ws = this.worlds.filter((it) => it.system === sysId);
+      const r = (id: string) => this.worldJsons.get(id)?.radiusKm ?? 0;
+      const star = ws.length > 1 && r(ws[0].id) > 5 * Math.max(...ws.slice(1).map((it) => r(it.id))) ? ws[0] : undefined;
+      const H = Math.max(...ws.filter((it) => it !== star && !it.around).map((it) => this.ballPx(it.id)), 30);
+      const orb = (it: WorldMeta) => {
+        const px = it.around ? 14 : this.ballPx(it.id);
+        return `<button class="orb${it.around ? ' sat' : ''}${it.id === this.worldId ? ' on' : ''}" data-world="${it.id}" title="${esc(tr(it.name))}"><span class="orb-ball" style="height:${H + 8}px">${this.planetSvg(it.id, px)}</span><span class="orb-name">${esc(tr(it.name))}</span>${this.srcBadge(it)}</button>`;
+      };
+      return `<div class="sys-card"><div class="sys-head"><span class="sys-name">${sys.icon} ${esc(tr(sys.name))}</span>${sys.desc ? `<span class="sys-line">${esc(tr(sys.desc))}</span>` : ''}</div>` +
+        `<div class="sys-orbit" style="--orbit-y:${(H + 8) / 2 + 6}px">` +
+        (star ? `<button class="orb star${star.id === this.worldId ? ' on' : ''}" data-world="${star.id}" title="${esc(tr(star.name))}"><span class="orb-ball" style="height:${H + 8}px">${this.planetSvg(star.id, 92)}</span><span class="orb-name">${esc(tr(star.name))}</span></button>` : '') +
+        ws.filter((it) => it !== star).map(orb).join('') + `</div></div>`;
+    }
+    // 접은 묶음 카드: 대표(첫) 세계 + "듄 · 세계 N개 · 영화/원작" + 한 줄 설명
+    private systemMini(sysId: string) {
+      const sys = this.systems[sysId];
+      const ws = this.worlds.filter((it) => it.system === sysId);
+      const srcs = [...new Set(ws.map((it) => it.source).filter(Boolean))].map((x) => t(x === 'book' ? 'srcBook' : 'srcFilm')).join('·');
+      return `<button class="sys-card sys-mini" data-system="${sysId}">${ws[0] ? this.planetSvg(ws[0].id, 44) : ''}<span class="sys-mini-txt"><span class="sys-name">${sys.icon} ${esc(tr(sys.name))}</span><span class="sys-meta">${esc(t('worldsN', ws.length))}${srcs ? ` · ${esc(srcs)}` : ''}</span>${sys.desc ? `<span class="sys-line">${esc(tr(sys.desc))}</span>` : ''}</span><span class="sys-go">›</span></button>`;
+    }
+    private async renderWorldMenu() {
+      await this.loadWorldJsons(this.worlds.map((it) => it.id));
+      await this.loadWorldFeats(this.worlds.map((it) => it.id));
+      const cur = this.worlds.find((it) => it.id === this.worldId)?.system;
+      this.worldListEl.innerHTML =
+        (cur ? this.systemCard(cur) : '') +
+        (cur && this.systems[cur]?.guide ? `<button class="chip sys-guide" data-system="${cur}">📖 ${esc(t('systemGuide'))}</button>` : '') +
+        Object.keys(this.systems).filter((id) => id !== cur).map((id) => this.systemMini(id)).join('');
+    }
+
+    // 묶음 시트: 같은 궤도 카드 → 작품 안내(칸마다 항목) → 인물(책별, 초상 + 한 줄 + 사는 세계) → 출처 한 줄
+    private async openSystem(id: string) {
+      const sys = this.systems[id];
+      if (!sys) return;
+      await this.loadWorldJsons(this.worlds.map((it) => it.id));
+      await this.loadWorldFeats(this.worlds.map((it) => it.id));
+      this.loadDex();
+      const dex = await this.dex;
+      const img = (use: string) => `${DATA}entities/${use}${use.endsWith('.svg') ? '' : '/front.svg'}`;
+      const wname = (wid?: string) => {
+        const m = this.worlds.find((it) => it.id === wid);
+        return m ? `${m.icon} ${tr(m.name)}` : '';
+      };
+      this.systemTitleEl.textContent = `${sys.icon} ${tr(sys.name)}`;
+      this.systemBodyEl.innerHTML =
+        this.systemCard(id) +
+        // 세계마다 한 줄 설명 (영화/원작 배지)
+        this.worlds.filter((it) => it.system === id && it.desc).map((it) => `<button class="st sys-world${it.id === this.worldId ? ' on' : ''}" data-world="${it.id}">${this.planetSvg(it.id, 30)}<span class="sys-txt"><b>${it.icon} ${esc(tr(it.name))} ${this.srcBadge(it)}</b><small>${esc(tr(it.desc!))}</small></span></button>`).join('') +
+        (sys.guide ?? []).map((g) => `<h4 class="sys-h">${esc(tr(g.title))}</h4>` + g.items.map((x) => `<div class="sys-item"><span class="sys-ic">${x.icon}</span><span><b>${esc(tr(x.name))}</b><small>${esc(tr(x.desc))}</small></span></div>`).join('')).join('') +
+        (sys.people ?? []).filter((b) => b.list.length).map((b) => `<h4 class="sys-h">👤 ${esc(tr(b.book))}</h4><div class="sys-people">` + b.list.map((p) => {
+          const e = dex.get(p.use);
+          return `<button class="sys-person" data-person="${esc(p.use)}"><img src="${img(p.use)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span><b>${esc(tr(e?.name ?? p.use))}</b><small>${esc(wname(p.world))}</small></span></button>`;
+        }).join('') + `</div>`).join('') +
+        (sys.notice ? `<p class="sys-notice">${esc(tr(sys.notice))}</p>` : '');
+      this.slideSheet(this.systemEl, 'in-right');
+    }
+
+    // 같은 자리 시트를 바꿔 끼우며 미끄러지게 (앞으로 = 오른쪽에서 들어옴, 뒤로 = 왼쪽에서)
+    private slideSheet(el: HTMLElement, dir: 'in-right' | 'in-left') {
+      this.onSheetClose();
+      el.classList.remove('in-right', 'in-left');
+      void el.offsetWidth; // 애니메이션 다시 시작
+      el.classList.add('show', dir);
+    }
+
+    // 묶음 시트 → 대메뉴(모든 세계)
+    @event('#system-back', 'click')
+    onSystemBack() {
+      this.renderWorldMenu();
+      this.slideSheet(this.worldsEl, 'in-left');
+    }
+
+    // ESC: 묶음 시트면 대메뉴로, 아니면 열린 시트를 닫는다
+    @event('$document', 'keydown')
+    onEsc(e: KeyboardEvent) {
+      if (e.key !== 'Escape') return;
+      if (this.insideEl.classList.contains('show')) return this.exitInside();
+      if (this.systemEl.classList.contains('show')) return this.onSystemBack();
+      this.onSheetClose();
+    }
+
+    // 묶음 시트의 인물 → 그 인물 도감 (entities.json 항목 그대로)
+    @eventDelegate('#system [data-person]', 'click')
+    onPickPerson(e: MouseEvent) {
+      const use = (e.target as Element).closest<HTMLElement>('[data-person]')?.dataset.person;
+      if (use) this.showInfo({ use, moving: false });
+    }
+
+    @eventDelegate('#world-list [data-system]', 'click')
+    onPickSystem(e: MouseEvent) {
+      const id = (e.target as Element).closest<HTMLElement>('[data-system]')?.dataset.system;
+      if (id) this.openSystem(id);
+    }
+
+    @eventDelegate('#system [data-world]', 'click')
+    onPickSystemWorld(e: MouseEvent) {
+      return this.onPickWorld(e);
     }
 
     // ---------------- 프레임 ----------------
@@ -792,7 +1006,7 @@ export default (win: Window) => {
           pend.boundary = b;
           this.dirty = true;
         }).catch(() => undefined);
-        p = mountScene(w, this.registry!, dir, slug, wrapEl, s.bounds).then((scene) => {
+        p = this.enterNames().then((en) => mountScene(w, this.registry!, dir, slug, wrapEl, s.bounds, en)).then((scene) => {
           if (this.scenes.get(s.id) !== p) {
             scene.stop(); // 로딩 중에 멀어짐
             wrapEl.remove();
@@ -1357,22 +1571,67 @@ export default (win: Window) => {
       return { use: picked.use, label: picked.label, sectorId: id, place: sector?.name, moving: picked.moving, geo };
     }
 
+    private loadDex() {
+      return (this.dex ??= w.fetch(DATA + 'entities.json').then((r) => r.json()).then((j: { entities: ({ id: string } & DexEntry)[] }) => new Map(j.entities.filter((it) => it.desc).map((it, i) => [it.id, { ...it, no: i + 1 }] as const))));
+    }
+    // 들어갈 수 있는 엔티티 id → 이름 (장면의 '점 + 이름' 표시용)
+    private enterMap?: Promise<Map<string, Text>>;
+    private enterNames() {
+      return (this.enterMap ??= this.loadDex().then((m) => new Map([...m].filter(([, e]) => e.enter).map(([id, e]) => [id, e.name ?? e.title ?? id] as const))));
+    }
+
+    // 도감 그림: svg 하나짜리는 그 파일, 조립형(entity.json)은 front(없으면 첫) view 의 svg
+    private dexImages = new Map<string, Promise<string | undefined>>();
+    private dexImage(id: string) {
+      let p = this.dexImages.get(id);
+      if (!p) {
+        const base = DATA + 'entities/' + id;
+        p = id.endsWith('.svg')
+          ? Promise.resolve(base)
+          : w.fetch(base + '/entity.json').then((r) => (r.ok ? r.json() : undefined)).then((j?: { svg?: string; views?: Record<string, { svg?: string }> }) => {
+              const v = j?.views ? (j.views.front?.svg ?? Object.values(j.views).find((it) => it.svg)?.svg) : j?.svg;
+              return v ? `${base}/${v}` : undefined;
+            }).catch(() => undefined);
+        this.dexImages.set(id, p);
+      }
+      return p;
+    }
+
     private async showInfo(d: Dex) {
       this.infoPick = d;
       let e: DexEntry | undefined;
       if (d.use) {
-        this.dex ??= w.fetch(DATA + 'entities.json').then((r) => r.json()).then((j: { entities: ({ id: string } & DexEntry)[] }) => new Map(j.entities.map((it) => [it.id, it] as const)));
-        e = (await this.dex).get(d.use);
+        e = (await this.loadDex()).get(d.use);
       } else if (d.label) {
         e = { ...d.label.info, title: d.label.info?.title ?? d.label.text }; // 지명 도감은 라벨에 함께 들어 있다
       }
       if (this.infoPick !== d) return; // 그 사이 다른 걸 눌렀다
       const title = tr(e?.title ?? e?.name) || d.use || '';
-      this.infoTitleEl.textContent = `${e?.emoji ?? (d.label ? '📍' : '🔎')} ${title}`;
+      this.infoTitleEl.textContent = d.use ? title : `${e?.emoji ?? (d.label ? '📍' : '🔎')} ${title}`;
+      // 도감 카드 그림 창: 개체면 실제 그림(움직임 그대로), 지명·지형이면 큰 이모지. 바탕색은 분류별
+      const art = this.infoArtEl;
+      art.style.setProperty('--art', ART_BG[e?.kind ?? (d.label ? '지명' : '')] ?? '#f3ead8');
+      art.innerHTML = `${e?.no ? `<span class="art-no">No. ${String(e.no).padStart(3, '0')}</span>` : ''}<span class="art-ground"></span>`;
+      const img = d.use ? await this.dexImage(d.use) : undefined;
+      if (this.infoPick !== d) return;
+      if (img) {
+        const el = w.document.createElement('img');
+        el.src = img;
+        el.alt = title;
+        art.appendChild(el);
+      } else art.insertAdjacentHTML('beforeend', `<span class="art-emoji">${e?.emoji ?? (d.label ? '📍' : '🔎')}</span>`);
       this.infoKindEl.textContent = [e?.kind ? tKind(e.kind) : d.label ? t('placeName') : '', tr(d.place)].filter(Boolean).join(' · ');
       this.infoDescEl.textContent = tr(e?.desc) || t('noStory');
       this.btnFollowEl.style.display = d.moving ? '' : 'none';
       this.btnMetroGoEl.style.display = e?.metro && this.sectors.find((s) => s.id === d.sectorId)?.metro ? '' : 'none';
+      const goW = e?.world ? this.worlds.find((it) => it.id === e.world) : undefined;
+      this.btnWorldGoEl.style.display = goW && goW.id !== this.worldId ? '' : 'none';
+      if (goW) {
+        this.btnWorldGoEl.textContent = `${goW.icon} ${t('goWorld', tr(goW.name))}`;
+        this.btnWorldGoEl.dataset.world = goW.id;
+      }
+      this.btnEnterEl.style.display = e?.enter ? '' : 'none';
+      this.enterPick = e?.enter ? { path: e.enter, name: e.name ?? e.title ?? title } : undefined;
       this.btnFollowEl.textContent = this.follow?.dex === d ? t('unfollow') : t('follow');
       this.onSheetClose();
       this.infoEl.classList.add('show');
@@ -1385,6 +1644,11 @@ export default (win: Window) => {
     private metroTimer = 0;
     private metroToken = 0;
     private tapAt?: LL;
+
+    @event('#btn-world-go', 'click')
+    onWorldGo(e: MouseEvent) {
+      return this.onPickWorld(e);
+    }
 
     @event('#btn-metro-go', 'click')
     onMetroGo() {
@@ -1557,6 +1821,211 @@ export default (win: Window) => {
       w.history.replaceState(w.history.state, '', `${w.location.pathname}?${q.toString()}`);
     }
 
+    // ---------------- 🚪 들어가기: entities.json 의 enter = 안쪽 장면 폴더 (datas/world 기준, sector 와 같은 형식: sector.json + ground) ----------------
+    // 어떤 엔티티든 enter 한 줄이면 도감에 '들어가기'. 실내는 지하철 화면처럼 전체 화면 위에 기존 mountScene 으로 그린다.
+    // 실내 안에서 또 enter 가 있는 것을 누르면 한 겹 더 (나가기는 한 겹씩). 주소 in=<경로|경로…>
+    private enterPick?: { path: string; name: Text };
+    private inside: { path: string; name: Text; scene?: Scene }[] = [];
+    private insideZ = 1;
+    private insidePointers = new Map<number, { x: number; y: number }>();
+    private insideDown?: LL;
+
+    // 🎲·▶️ 후보에 넣을 실내: enter 가 있는 엔티티 + 그 엔티티가 지구본 교통으로 도는 세계 (world.json traffic)
+    private interiorsP?: Promise<{ key: string; path: string; name: Text; world?: string }[]>;
+    private interiors() {
+      return (this.interiorsP ??= (async () => {
+        const ent = [...(await this.loadDex())].filter(([, e]) => e.enter);
+        if (!ent.length) return [];
+        await this.loadWorldJsons(this.worlds.map((it) => it.id));
+        const host = (id: string) => this.worlds.find((wm) => ((this.worldJsons.get(wm.id) as { traffic?: { use: string }[] } | undefined)?.traffic ?? []).some((r) => r.use === id))?.id;
+        // 같은 실내를 가리키는 엔티티가 여럿이면(블립-A · 에어록) 하늘을 도는 쪽 하나만
+        const out = new Map<string, { key: string; path: string; name: Text; world?: string }>();
+        for (const [id, e] of ent) {
+          const it = { key: 'in:' + e.enter!, path: e.enter!, name: e.name ?? e.title ?? id, world: host(id) };
+          if (!out.get(it.path)?.world) out.set(it.path, it);
+        }
+        return [...out.values()];
+      })());
+    }
+
+    // 실내로: 그 세계로 넘어간 뒤 원이 퍼지며 들어간다
+    private async goInterior(it: { path: string; name: Text; world?: string }) {
+      if (it.world && it.world !== this.worldId) await this.loadWorld(it.world);
+      this.inside.forEach((x) => x.scene?.stop());
+      this.inside = [{ path: it.path, name: it.name }];
+      w.setTimeout(() => this.showInside(), 900);
+    }
+
+    private closeInsideAll() {
+      if (!this.inside.length) return;
+      this.inside.forEach((x) => x.scene?.stop());
+      this.inside = [];
+      this.insideEl.classList.remove('show');
+      this.insideSvgEl.replaceChildren();
+      this.writeInsideUrl();
+    }
+
+    @event('#btn-enter', 'click')
+    onEnter() {
+      if (!this.enterPick) return;
+      this.onSheetClose();
+      this.inside[this.inside.length - 1]?.scene?.stop(); // 바깥 겹은 멈춰 둔다 (나올 때 다시 붙인다)
+      this.inside.push({ ...this.enterPick });
+      this.showInside(this.tapAt);
+    }
+
+    private async openInsideLink(paths: string[]) {
+      const all = [...(await this.loadDex()).values()];
+      this.inside = paths.map((path) => {
+        const e = all.find((it) => it.enter === path);
+        return { path, name: e?.name ?? e?.title ?? path };
+      });
+      this.showInside();
+    }
+
+    private showInside(from?: LL) {
+      const r = this.wrapEl.getBoundingClientRect();
+      const [fx, fy] = from ?? [r.width / 2, r.height / 2];
+      this.insideEl.style.setProperty('--mx', `${fx - r.left}px`);
+      this.insideEl.style.setProperty('--my', `${fy - r.top}px`);
+      this.insideEl.classList.add('show');
+      this.mountInside();
+      this.writeInsideUrl();
+    }
+
+    private async mountInside() {
+      const top = this.inside[this.inside.length - 1];
+      if (!top) return;
+      this.insideTitleEl.textContent = `🚪 ${tr(top.name)}`;
+      const svg = this.insideSvgEl;
+      svg.replaceChildren();
+      const ns = (tag: string) => w.document.createElementNS(SVGNS, tag);
+      const clip = ns('clipPath');
+      clip.id = 'inside-clip';
+      const clipPath = ns('path');
+      clip.appendChild(clipPath);
+      const defs = ns('defs');
+      defs.appendChild(clip);
+      const g = ns('g') as SVGGElement;
+      svg.append(defs, g);
+      svg.style.setProperty('--night', this.scenesEl.style.getPropertyValue('--night') || '0'); // 밖과 같은 시간대 불빛
+      // 세계 지역 장면(worlds/<세계>/<지역>)이면 그 bounds 로 경계 안 판정·잘라내기, 실내(interiors/…)는 장면 전체
+      const [, wid, ...rest] = top.path.split('/');
+      const bounds = top.path.startsWith('worlds/') ? this.worlds.find((it) => it.id === wid)?.sectors.find((it) => it.id === rest.join('/'))?.bounds : undefined;
+      const scene = await mountScene(w, this.registry!, `${DATA}${top.path}/`, 'in-' + top.path.replace(/[^a-z0-9]/gi, '-'), g, bounds, await this.enterNames());
+      if (this.inside[this.inside.length - 1] !== top) return scene.stop(); // 그 사이 나갔다
+      top.scene = scene;
+      const [sw, sh] = scene.size;
+      svg.setAttribute('viewBox', `0 0 ${sw} ${sh}`);
+      const geo = scene.boundary?.geometry ?? scene.boundary;
+      if (geo && bounds) {
+        const [[w0, s0], [e0, n0]] = bounds;
+        const polys: number[][][][] = geo.type === 'Polygon' ? [geo.coordinates] : geo.type === 'MultiPolygon' ? geo.coordinates : [];
+        clipPath.setAttribute('d', polys.flat().map((ring) => 'M' + ring.map(([lo, la]) => `${(((lo - w0) / (e0 - w0)) * sw).toFixed(1)} ${(((n0 - la) / (n0 - s0)) * sh).toFixed(1)}`).join('L') + 'Z').join(''));
+        g.setAttribute('clip-path', 'url(#inside-clip)');
+      }
+      // 세로 화면(모바일)은 높이를 채워 시작 — 폭에 맞추면 위아래가 텅 빈다. 옆으로는 끌어서 본다
+      const bw = this.insideBodyEl.clientWidth, bh = this.insideBodyEl.clientHeight;
+      this.insideZ = clamp(bh / sh / Math.min(bw / sw, bh / sh), 1, 3);
+      this.sizeInside();
+      this.insideBodyEl.scrollLeft = (this.insideBodyEl.scrollWidth - this.insideBodyEl.clientWidth) / 2;
+      this.insideBodyEl.scrollTop = (this.insideBodyEl.scrollHeight - this.insideBodyEl.clientHeight) / 2;
+    }
+
+    // 화면에 맞춘 크기 × 줌 (장면 좌표는 viewBox 가 맡는다)
+    private sizeInside() {
+      const s = this.inside[this.inside.length - 1]?.scene;
+      if (!s) return;
+      const [sw, sh] = s.size;
+      const fit = Math.min((this.insideBodyEl.clientWidth - 8) / sw, (this.insideBodyEl.clientHeight - 8) / sh);
+      this.insideSvgEl.setAttribute('width', String(Math.round(sw * fit * this.insideZ)));
+      this.insideSvgEl.setAttribute('height', String(Math.round(sh * fit * this.insideZ)));
+    }
+
+    @event('#btn-inside-exit', 'click')
+    exitInside() {
+      this.inside.pop()?.scene?.stop();
+      if (this.inside.length) this.mountInside();
+      else {
+        this.insideEl.classList.remove('show');
+        this.insideSvgEl.replaceChildren();
+      }
+      this.writeInsideUrl();
+    }
+
+    private writeInsideUrl() {
+      const q = new URLSearchParams(w.location.search);
+      if (this.inside.length) q.set('in', this.inside.map((it) => it.path).join('|'));
+      else q.delete('in');
+      w.history.replaceState(w.history.state, '', `${w.location.pathname}?${q.toString()}`);
+    }
+
+    // 줌·끌기: 지하철 화면과 같은 방식 (휠·핀치·＋/－, 마우스 끌기)
+    private insideZoomAt(cx: number, cy: number, f: number) {
+      const z = clamp(this.insideZ * f, 1, 6);
+      if (z === this.insideZ) return;
+      const before = this.insideSvgEl.getBoundingClientRect();
+      const ux = (cx - before.left) / before.width, uy = (cy - before.top) / before.height;
+      this.insideZ = z;
+      this.sizeInside();
+      const after = this.insideSvgEl.getBoundingClientRect();
+      this.insideBodyEl.scrollLeft += after.left + ux * after.width - cx;
+      this.insideBodyEl.scrollTop += after.top + uy * after.height - cy;
+    }
+
+    @event('#inside-body', 'wheel', { passive: false })
+    onInsideWheel(e: WheelEvent) {
+      e.preventDefault();
+      this.insideZoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0018)));
+    }
+
+    @eventDelegate('.i-zoom', 'click')
+    onInsideZoomBtn(e: MouseEvent) {
+      const r = this.insideBodyEl.getBoundingClientRect();
+      this.insideZoomAt(r.left + r.width / 2, r.top + r.height / 2, (e.target as Element).closest<HTMLElement>('.i-zoom')?.dataset.z === 'in' ? 1.5 : 1 / 1.5);
+    }
+
+    @event('#inside-body', 'pointerdown')
+    onInsideDown(e: PointerEvent) {
+      this.insidePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      this.insideDown = [e.clientX, e.clientY];
+    }
+
+    @event('#inside-body', 'pointermove')
+    onInsideMove(e: PointerEvent) {
+      const prev = this.insidePointers.get(e.pointerId);
+      if (!prev) return;
+      if (this.insidePointers.size === 2) {
+        const [a, b] = [...this.insidePointers.values()];
+        const before = Math.hypot(a.x - b.x, a.y - b.y);
+        this.insidePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        const [c, d] = [...this.insidePointers.values()];
+        if (before > 0) this.insideZoomAt((c.x + d.x) / 2, (c.y + d.y) / 2, Math.hypot(c.x - d.x, c.y - d.y) / before);
+        return;
+      }
+      if (e.pointerType === 'mouse' && e.buttons) {
+        this.insideBodyEl.scrollLeft -= e.clientX - prev.x;
+        this.insideBodyEl.scrollTop -= e.clientY - prev.y;
+      }
+      this.insidePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    }
+
+    @event('#inside-body', ['pointerup', 'pointercancel', 'pointerleave'])
+    onInsideUp(e: PointerEvent) {
+      this.insidePointers.delete(e.pointerId);
+    }
+
+    // 실내 개체·지명을 누르면 기존 도감 (끌기 끝의 클릭은 무시)
+    @eventDelegate('#inside-svg', 'click')
+    onInsidePick(e: MouseEvent) {
+      if (this.insideDown && Math.hypot(e.clientX - this.insideDown[0], e.clientY - this.insideDown[1]) > 6) return;
+      const top = this.inside[this.inside.length - 1];
+      const picked = top?.scene?.pick(e.target as Element);
+      if (!picked) return;
+      this.tapAt = [e.clientX, e.clientY];
+      this.showInfo({ use: picked.use, label: picked.label, place: top.name, moving: false });
+    }
+
     @event('#btn-follow', 'click')
     onFollow() {
       const d = this.infoPick;
@@ -1697,7 +2166,7 @@ export default (win: Window) => {
     }
 
     @event('#btn-random', 'click')
-    onRandom() {
+    async onRandom() {
       // 현재 세계 안에서: 만들어진 마을(가중치 높게) · 준비 중 마커 · 나라(지구) / 이름 있는 지형(달·화성)
       type Dest = { key: string; name: string; go: () => void };
       const dests: Dest[] = [];
@@ -1715,6 +2184,8 @@ export default (win: Window) => {
       this.feats
         .filter(({ f }) => f.name && f.circle)
         .forEach(({ f }) => dests.push({ key: ko(f.name), name: tr(f.name), go: () => (this.target = { lon: f.circle![0], lat: f.circle![1], k: clamp(40 / f.circle![2], 2, 20) }) }));
+      // 이 세계 하늘을 도는 것 중 들어갈 수 있는 것 (실내)
+      for (const it of await this.interiors()) if (it.world === this.worldId) dests.push(...Array(3).fill({ key: it.key, name: `🚪 ${tr(it.name)}`, go: () => this.goInterior(it) }));
       const d = this.pickNew(dests, (it) => it.key);
       if (!d) return;
       d.go();
@@ -1740,13 +2211,20 @@ export default (win: Window) => {
     @setInterval(1000)
     onTourTick() {
       if (!this.touring || now() - this.lastInteract < TOUR_STAY_MS) return;
-      const r = this.pickRegion();
-      if (!r) return;
       this.touch();
-      this.toast(`▶️ ${r.wm.icon} ${t('goingTo', tr(r.s.name))}`);
-      this.goRegion(r.wm.id, r.s.id, true);
+      this.closeInsideAll();
+      void this.interiors().then((ins) => {
+        const i = ins.length && Math.random() < 1 / 6 ? this.pickNew(ins, (it) => it.key) : undefined;
+        if (i) {
+          this.toast(`▶️ 🚪 ${t('goingTo', tr(i.name))}`);
+          return void this.goInterior(i);
+        }
+        const r = this.pickRegion();
+        if (!r) return;
+        this.toast(`▶️ ${r.wm.icon} ${t('goingTo', tr(r.s.name))}`);
+        this.goRegion(r.wm.id, r.s.id, true);
+      });
     }
-
     @event('#btn-share', 'click')
     async onShare() {
       this.writeUrl();
@@ -2120,6 +2598,14 @@ export default (win: Window) => {
       this.writeUrl();
     }
 
+    // 홈 옆 '작은 ○○' 를 누르면 지금 세계의 도감 (묶음 이름이 분류 옆에)
+    @event('.title', 'click')
+    onTitle() {
+      const m = this.meta;
+      if (!m) return;
+      this.showInfo({ label: { text: m.name, at: [0, 0], info: { emoji: m.icon, kind: '세계', title: m.name, desc: m.desc } }, place: this.systems[m.system]?.name, moving: false });
+    }
+
     @event('#btn-soon', 'click')
     onSoon() {
       // 준비 중인 곳에 왔다면: 만들어진 지역(모든 세계) 중 하나로 무작위로 데려간다
@@ -2166,6 +2652,10 @@ export default (win: Window) => {
           .marker { cursor: pointer; }
           .marker circle { fill: #ff8f70; stroke: #fff; stroke-width: 1.5; }
           .marker text { font-size: 13px; font-weight: 700; text-anchor: middle; fill: #34465a; paint-order: stroke; stroke: rgba(255,255,255,0.92); stroke-width: 3.5px; stroke-linejoin: round; }
+          /* 들어갈 수 있는 개체(entities.json enter): 지역 마커와 같은 모양 — 발밑 주황 점 + 머리 위 이름. 누르면 도감 → 들어가기 */
+          .enter-tag { cursor: pointer; }
+          .enter-tag circle { fill: #ff8f70; stroke: #fff; stroke-width: 1.5; }
+          .enter-tag text { font-weight: 700; fill: #34465a; stroke: rgba(255,255,255,0.92); stroke-width: 3.5px; }
           .marker.top text { font-size: 15px; }
           .marker.nolabel text { display: none; }
           .marker .soon-tag { font-size: 10px; font-weight: 700; fill: #9a7b3c; }
@@ -2248,7 +2738,7 @@ export default (win: Window) => {
           .bar { position: absolute; top: calc(14px + env(safe-area-inset-top, 0px)); left: 16px; right: 16px; display: flex; justify-content: space-between; align-items: center; pointer-events: none; gap: 8px; }
           .bar > * { pointer-events: auto; }
           .btns { display: flex; gap: 8px; align-items: center; }
-          .title { font-weight: 800; font-size: 15px; padding: 8px 14px; white-space: nowrap; }
+          .title { font-weight: 800; font-size: 15px; padding: 8px 14px; white-space: nowrap; cursor: pointer; }
           .hud { position: absolute; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 6px; pointer-events: none; max-width: calc(100vw - 32px); }
           /* 언어: 지금 장소 위 작은 알약 세 개 */
           /* 언어: 접힌 동그란 버튼에 지금 언어, 누르면 위로 펼쳐지는 작은 메뉴 */
@@ -2299,6 +2789,14 @@ export default (win: Window) => {
           .sheet > * { flex: none; }
           .sheet > .sheet-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; margin: 0 -4px; padding: 2px 4px 4px; }
           .info-kind { font-size: 12px; font-weight: 800; color: #9a7b5c; margin: 2px 0 6px; }
+          /* 도감 카드 그림 창: 분류별 파스텔 바탕 + 점무늬 + 흰 테, 실제 그림이 가운데 */
+          .info-art { position: relative; height: 178px; margin: 2px 0 12px; border-radius: 18px; display: flex; align-items: center; justify-content: center; overflow: hidden;
+            background: radial-gradient(circle at 50% 38%, #ffffffb0, transparent 62%), radial-gradient(#ffffff90 1.3px, transparent 1.5px) 0 0 / 14px 14px, var(--art, #f3ead8);
+            border: 3px solid #fffaf0; box-shadow: 0 0 0 1.5px #e3d3b8, inset 0 -6px 0 #0000000d; }
+          .info-art img { position: relative; max-width: 74%; max-height: 138px; object-fit: contain; filter: drop-shadow(0 3px 0 #0000001a); }
+          .info-art .art-ground { position: absolute; bottom: 16px; left: 50%; width: 46%; height: 14px; transform: translateX(-50%); border-radius: 50%; background: #3b5a2e22; }
+          .info-art .art-emoji { position: relative; font-size: 76px; line-height: 1; filter: drop-shadow(0 3px 0 #0000001a); }
+          .info-art .art-no { position: absolute; top: 9px; left: 11px; font-size: 11px; font-weight: 800; color: #8a6b4c; background: #fffaf0d8; border-radius: 10px; padding: 2px 9px; letter-spacing: 0.5px; }
           .info-desc { margin: 0 0 12px; font-size: 14px; line-height: 1.65; color: #5b4636; word-break: keep-all; }
           .sheet-head { display: flex; align-items: center; justify-content: space-between; font-weight: 800; font-size: 14px; gap: 8px; }
           .sheet-close { width: 32px; height: 32px; font-size: 14px; border-radius: 10px; box-shadow: 0 2px 0 #dcc29b; flex: none; }
@@ -2312,6 +2810,50 @@ export default (win: Window) => {
           .st { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; height: auto; min-height: 44px; padding: 9px 12px; text-align: left; flex: none; }
           .st-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
           .st-km { font-size: 12px; color: #9a7b5c; flex: none; }
+          /* 세계 메뉴: 묶음 카드 */
+          #worlds, #system { width: min(560px, calc(100vw - 32px)); }
+          .sheet.in-right { animation: sheetInR 0.28s cubic-bezier(0.2, 0.8, 0.3, 1); }
+          .sheet.in-left { animation: sheetInL 0.28s cubic-bezier(0.2, 0.8, 0.3, 1); }
+          @keyframes sheetInR { from { transform: translateX(28px); opacity: 0; } to { transform: none; opacity: 1; } }
+          @keyframes sheetInL { from { transform: translateX(-28px); opacity: 0; } to { transform: none; opacity: 1; } }
+          .sheet-back { width: auto; height: 30px; padding: 0 10px; margin-right: 8px; font-size: 13px; font-weight: 800; border-radius: 10px; flex: none; }
+          .sys-card { box-sizing: border-box; display: block; width: 100%; margin: 0 0 10px; padding: 10px 12px 8px; border-radius: 16px; background: #fffaf0; border: 2px solid #ecd9b8; box-shadow: 0 2px 0 #dcc29b; text-align: left; height: auto; color: inherit; }
+          .sys-head { display: flex; flex-direction: column; gap: 2px; margin-bottom: 2px; }
+          .sys-name { font-size: 14px; font-weight: 800; white-space: nowrap; }
+          .sys-line, .sys-meta { font-size: 12px; font-weight: 600; color: #9a7b5c; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+          .sys-meta { color: #b07a3c; }
+          .sys-orbit { position: relative; display: flex; align-items: flex-start; gap: 2px; overflow-x: auto; overscroll-behavior-x: contain; padding: 6px 2px 4px; scrollbar-width: thin; }
+          .sys-orbit::before { content: ''; position: absolute; left: 0; right: 0; top: var(--orbit-y); border-top: 1.5px dashed #e3cfaa; pointer-events: none; }
+          .orb { position: relative; flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; width: auto; height: auto; min-width: 44px; padding: 0 3px 4px; background: none; border: 0; box-shadow: none; border-radius: 12px; }
+          .orb:hover { background: rgba(236, 217, 184, 0.35); }
+          .orb-ball { display: flex; align-items: center; justify-content: center; }
+          .orb.on .orb-ball svg { border-radius: 50%; box-shadow: 0 0 0 3px #fffaf0, 0 0 0 5px #f0b45a; }
+          .orb-name { font-size: 11px; font-weight: 800; color: #7a5a3f; white-space: nowrap; }
+          .orb.sat { min-width: 26px; margin-left: -10px; }
+          .orb.sat .orb-ball { align-items: flex-start; }
+          .orb.star { min-width: 58px; margin-left: -12px; overflow: hidden; }
+          .orb.star .orb-ball { justify-content: flex-end; width: 58px; overflow: hidden; }
+          .orb.star .orb-ball svg { flex: none; }
+          .orb-badge { font-size: 10px; font-weight: 800; padding: 0 6px; border-radius: 8px; background: #f6e4c3; color: #9a6a32; }
+          .orb-badge.book { background: #e7def5; color: #6d5a96; }
+          .sys-guide { margin: 0 0 10px; }
+          .sys-world { justify-content: flex-start; margin-bottom: 6px; }
+          .sys-world > svg { flex: none; }
+          .sys-txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+          .sys-txt small { font-size: 12px; font-weight: 600; color: #9a7b5c; line-height: 1.45; white-space: normal; }
+          .sys-mini { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+          .sys-mini > svg { flex: none; }
+          .sys-mini-txt { display: flex; flex-direction: column; gap: 1px; min-width: 0; flex: 1 1 auto; }
+          .sys-go { flex: none; font-size: 22px; color: #c9a57a; }
+          .sys-h { margin: 14px 4px 6px; font-size: 13px; color: #7a5a3f; }
+          .sys-item { display: flex; gap: 10px; align-items: flex-start; padding: 6px 4px; font-size: 13px; }
+          .sys-item > span:last-child, .sys-person > span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+          .sys-item small, .sys-person small { font-size: 12px; font-weight: 600; color: #9a7b5c; line-height: 1.45; white-space: normal; }
+          .sys-ic { flex: none; width: 24px; text-align: center; font-size: 18px; }
+          .sys-people { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+          .sys-person { display: flex; align-items: center; gap: 8px; width: auto; height: auto; padding: 6px 8px; text-align: left; border-radius: 12px; }
+          .sys-person img { flex: none; width: 30px; height: 40px; object-fit: contain; }
+          .sys-notice { margin: 14px 4px 4px; font-size: 11px; line-height: 1.5; color: #a88b6c; }
           .st-empty { font-size: 13px; font-weight: 700; color: #8a6d52; padding: 8px 2px; }
           .search-row { display: flex; gap: 8px; }
           #search-input { flex: 1; min-width: 0; height: 40px; padding: 0 12px; border-radius: 12px; border: 2px solid #ead7b8; background: #fffdf6; color: #6b4f3a;
@@ -2324,6 +2866,13 @@ export default (win: Window) => {
           #metro { position: absolute; inset: 0; z-index: 15; display: flex; flex-direction: column; gap: 8px; padding: calc(14px + env(safe-area-inset-top, 0px)) 16px calc(14px + env(safe-area-inset-bottom, 0px));
             border-radius: 0; border: 0; background: radial-gradient(circle at 50% 30%, #fffaf0 0%, #fbefd9 100%);
             clip-path: circle(0 at var(--mx, 50%) var(--my, 50%)); visibility: hidden; transition: clip-path .7s cubic-bezier(.4,0,.2,1), visibility 0s .7s; }
+          #inside { position: absolute; inset: 0; z-index: 15; display: flex; flex-direction: column; gap: 8px; padding: calc(14px + env(safe-area-inset-top, 0px)) 16px calc(14px + env(safe-area-inset-bottom, 0px));
+            border-radius: 0; border: 0; background: radial-gradient(circle at 50% 30%, #fffaf0 0%, #fbefd9 100%);
+            clip-path: circle(0 at var(--mx, 50%) var(--my, 50%)); visibility: hidden; transition: clip-path .7s cubic-bezier(.4,0,.2,1), visibility 0s .7s; }
+          #inside.show { clip-path: circle(150% at var(--mx, 50%) var(--my, 50%)); visibility: visible; transition: clip-path .7s cubic-bezier(.4,0,.2,1); }
+          #inside-title { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+          #inside-svg { margin: auto; display: block; }
+          #info { z-index: 16; } /* 실내·지하철 화면 위에서도 도감이 보이게 */
           #metro.show { clip-path: circle(150% at var(--mx, 50%) var(--my, 50%)); visibility: visible; transition: clip-path .7s cubic-bezier(.4,0,.2,1); }
           .m-head { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; color: #5b4636; }
           .m-status { flex: 1; min-width: 0; font-size: 12px; font-weight: 700; color: #9a7b5c; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -2334,7 +2883,7 @@ export default (win: Window) => {
           .m-body { flex: 1; min-height: 0; overflow: auto; border-radius: 18px; background: #fffdf6 radial-gradient(#efe2c8 1px, transparent 1.2px) 0 0 / 18px 18px; border: 2px solid #ead7b8;
             -webkit-overflow-scrolling: touch; overscroll-behavior: contain; display: grid; touch-action: pan-x pan-y; cursor: grab; }
           .m-body:active { cursor: grabbing; }
-          .m-zoom { width: 32px; height: 32px; font-size: 16px; font-weight: 900; border-radius: 10px; box-shadow: 0 2px 0 #dcc29b; flex: none; }
+          .m-zoom, .i-zoom { width: 32px; height: 32px; font-size: 16px; font-weight: 900; border-radius: 10px; box-shadow: 0 2px 0 #dcc29b; flex: none; }
           #metro-svg { margin: auto; display: block; font-family: inherit; }
           #metro-svg .m-case { fill: none; stroke: #5b4636; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; opacity: 0.85; }
           #metro-svg .m-line { fill: none; stroke: var(--line); stroke-width: 7.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -2472,9 +3021,10 @@ export default (win: Window) => {
           <div id="info" class="sheet panel">
             <div class="sheet-head"><span id="info-title"></span><button class="sheet-close" data-t-title="close">✕</button></div>
             <div class="sheet-body">
+              <div id="info-art" class="info-art"></div>
               <div id="info-kind" class="info-kind"></div>
               <p id="info-desc" class="info-desc"></p>
-              <div class="chips"><button id="btn-follow" class="chip" data-t="follow"></button><button id="btn-metro-go" class="chip" data-t="metroGo" style="display:none"></button></div>
+              <div class="chips"><button id="btn-follow" class="chip" data-t="follow"></button><button id="btn-metro-go" class="chip" data-t="metroGo" style="display:none"></button><button id="btn-world-go" class="chip" style="display:none"></button><button id="btn-enter" class="chip" data-t="insideGo" style="display:none"></button></div>
             </div>
           </div>
           <div id="env" class="sheet panel">
@@ -2494,7 +3044,11 @@ export default (win: Window) => {
           </div>
           <div id="worlds" class="sheet panel">
             <div class="sheet-head"><span data-t="whereTo"></span><button class="sheet-close" data-t-title="close">✕</button></div>
-            <div class="sheet-body"><div id="world-list" class="chips"></div></div>
+            <div class="sheet-body"><div id="world-list"></div></div>
+          </div>
+          <div id="system" class="sheet panel">
+            <div class="sheet-head"><button id="system-back" class="sheet-back" data-t="allWorlds"></button><span id="system-title"></span><button class="sheet-close" data-t-title="close">✕</button></div>
+            <div id="system-body" class="sheet-body"></div>
           </div>
           <div id="stations" class="sheet panel">
             <div class="sheet-head"><span id="stations-title" data-t="stationsTitle"></span><button class="sheet-close" data-t-title="close">✕</button></div>
@@ -2515,6 +3069,10 @@ export default (win: Window) => {
             <div id="metro-body" class="m-body"><svg id="metro-svg" xmlns="${SVGNS}"></svg></div>
             <div id="metro-info" class="m-info"></div>
             <div class="m-src" data-t="metroSource"></div>
+          </div>
+          <div id="inside" class="panel">
+            <div class="m-head"><button id="btn-inside-exit" class="chip" data-t="insideExit"></button><span id="inside-title"></span><button class="i-zoom" data-z="out" aria-label="-">－</button><button class="i-zoom" data-z="in" aria-label="+">＋</button></div>
+            <div id="inside-body" class="m-body"><svg id="inside-svg" xmlns="${SVGNS}"></svg></div>
           </div>
           <div class="fabs">
             <button id="btn-metro" class="fab" data-t-title="metro" style="display:none">🚇</button>

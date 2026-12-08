@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes s1lq7yp3_0{0%{transform:translate(6px, 12.2px) rotate(0deg) translate(-6px, -12.2px)}25%{transform:translate(6px, 12.2px) rotate(7deg) translate(-6px, -12.2px)}50%{transform:translate(6px, 12.2px) rotate(0deg) translate(-6px, -12.2px)}75%{transform:translate(6px, 12.2px) rotate(-4.2deg) translate(-6px, -12.2px)}100%{transform:translate(6px, 12.2px) rotate(0deg) translate(-6px, -12.2px)}}
+    @keyframes s1lq7yp3_1{0%{ry:0.74px}93%{ry:0.74px}96.5%{ry:0.09px}100%{ry:0.74px}}
+    @keyframes s1lq7yp3_2{0%{ry:0.74px}93%{ry:0.74px}96.5%{ry:0.09px}100%{ry:0.74px}}
+    @keyframes s1lq7yp3_3{0%{opacity:1}93%{opacity:1}96.5%{opacity:0}100%{opacity:1}}
+    @keyframes s1lq7yp3_4{0%{opacity:1}93%{opacity:1}96.5%{opacity:0}100%{opacity:1}}
+    .s1lq7yp3e5{transform-box:view-box;transform-origin:0 0;animation:s1lq7yp3_0 2.6s linear 0s infinite}
+    .s1lq7yp3e6{animation:s1lq7yp3_1 5.2s linear 0.3s infinite}
+    .s1lq7yp3e7{animation:s1lq7yp3_2 5.2s linear 0.3s infinite}
+    .s1lq7yp3e8{animation:s1lq7yp3_3 5.2s linear 0.3s infinite}
+    .s1lq7yp3e9{animation:s1lq7yp3_4 5.2s linear 0.3s infinite}
+  </style>
+  <!-- 리에트 카인즈: 황제의 행성 생태학자. 바람에 해진 연모래색 긴 생태학자 망토(주머니 여럿), 머리에 감은 천, 목에 건 기록판. 손에는 언젠가 초록 아라키스를 꿈꾸며 키우는 작은 새싹 화분 -->
+  <ellipse cx="6" cy="17.4" rx="4.4" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 긴 망토: 아래가 갈라지고 해진 끝 -->
+    <path d="M3 10.4 C2 12.8 1.6 15 1.6 16.8 L2.6 16.4 L3.4 17 L4.4 16.5 L6 17.1 L7.6 16.5 L8.6 17 L9.4 16.4 L10.4 16.8 C10.4 15 10 12.8 9 10.4 Q6 9.6 3 10.4 Z" fill="#d9c09a"/>
+    <path d="M6 10.2 L6 17" fill="none" stroke="#b59c76" stroke-width="0.35"/>
+    <!-- 주머니 셋 -->
+    <rect x="3" y="13.4" width="1.8" height="1.5" rx="0.4" fill="#c9ad82"/><rect x="7.2" y="13.4" width="1.8" height="1.5" rx="0.4" fill="#c9ad82"/><rect x="3.4" y="11.4" width="1.4" height="1.2" rx="0.3" fill="#c9ad82"/>
+    <!-- 팔: 화분을 두 손으로 -->
+    <ellipse cx="3.4" cy="12" rx="0.85" ry="1.5" fill="#d9c09a" transform="rotate(-30 3.4 12)"/>
+    <ellipse cx="8.6" cy="12" rx="0.85" ry="1.5" fill="#d9c09a" transform="rotate(30 8.6 12)"/>
+    <!-- 새싹 화분 -->
+    <path d="M4.9 12.2 L7.1 12.2 L6.8 13.8 Q6 14.1 5.2 13.8 Z" fill="#b86a42"/>
+    <circle cx="4.6" cy="12.7" r="0.5" fill="#b98762"/><circle cx="7.4" cy="12.7" r="0.5" fill="#b98762"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round" class="s1lq7yp3e5"><path d="M6 12.2 Q6 10.9 6.2 10.6" fill="none" stroke="#5f8f4a" stroke-width="0.35"/><path d="M6.1 11.2 Q5 10.6 4.9 11.4 Q5.6 11.8 6.1 11.2 Z" fill="#7cb366"/><path d="M6.2 10.8 Q7.4 10 7.5 10.9 Q6.8 11.4 6.2 10.8 Z" fill="#8cc574"/></g>
+  <!-- 기록판 (목끈에 매달림) -->
+  <path d="M4.4 10.2 L5.4 11.2 M7.6 10.2 L6.6 11.2" stroke="#6d4f36" stroke-width="0.25"/>
+  <rect x="8.6" y="14.6" width="1.6" height="2" rx="0.3" fill="#ece3cf" stroke="#5b4636" stroke-width="0.28"/><path d="M8.9 15.2 h1 M8.9 15.7 h1 M8.9 16.2 h0.7" stroke="#9a8a70" stroke-width="0.2"/>
+  <!-- 얼굴 -->
+  <circle cx="6" cy="6" r="4.7" fill="#b98762" stroke="#5b4636" stroke-width="0.4"/>
+  <!-- 머리에 감은 천 (매듭이 오른쪽으로 늘어짐) -->
+  <path d="M1.2 6.8 A4.9 4.9 0 0 1 10.8 6.8 C10.2 4.4 8.4 3.6 6 3.7 C3.6 3.6 1.8 4.4 1.2 6.8 Z" fill="#e6d4b0" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M2 5 Q6 3.4 10 5 M1.6 6 Q6 4.6 10.4 6" stroke="#c9b48c" stroke-width="0.3" fill="none"/>
+  <path d="M10.2 5.4 Q11.6 6.4 11.2 8.6 L10.6 8.4 Q10.8 6.8 9.9 6 Z" fill="#e6d4b0" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M2.6 6.6 Q2.4 7.8 2.7 8.4 M9.4 6.6 Q9.6 7.8 9.3 8.4" stroke="#3a2b25" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- 차분한 푸른 눈 · 짧은 턱수염 -->
+  <ellipse cx="4.2" cy="7" rx="0.56" ry="0.74" fill="#2c68d0" class="s1lq7yp3e6"/><ellipse cx="7.8" cy="7" rx="0.56" ry="0.74" fill="#2c68d0" class="s1lq7yp3e7"/>
+  <circle cx="4.36" cy="6.75" r="0.18" fill="#fff" class="s1lq7yp3e8"/><circle cx="7.96" cy="6.75" r="0.18" fill="#fff" class="s1lq7yp3e9"/>
+  <path d="M3.5 6 Q4.2 5.8 4.9 6 M7.1 6 Q7.8 5.8 8.5 6" stroke="#3a2b25" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <path d="M4 9.2 Q6 11 8 9.2 Q7.2 9.6 6 9.6 Q4.8 9.6 4 9.2 Z" fill="#5a463c" stroke="#5b4636" stroke-width="0.25"/>
+  <path d="M5.4 8.7 Q6 9 6.6 8.7" stroke="#8a4a40" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+  <ellipse cx="3.1" cy="8.2" rx="0.7" ry="0.4" fill="#ff9e9e" opacity="0.4"/><ellipse cx="8.9" cy="8.2" rx="0.7" ry="0.4" fill="#ff9e9e" opacity="0.4"/>
+  <path d="M6.3 8 Q7.6 8.4 7.6 9.6" stroke="#6b7078" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+  <ellipse cx="4.3" cy="3.6" rx="1.4" ry="0.45" fill="#fff" opacity="0.3" transform="rotate(-18 4.3 3.6)"/>
+  <path d="M2.4 16 C2.6 14 2.9 12.4 3.4 11.2" stroke="#fff" stroke-opacity="0.35" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+</svg>

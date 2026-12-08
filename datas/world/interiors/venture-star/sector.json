@@ -1,0 +1,19 @@
+{
+  "local": {"size": [960, 600], "ground": "ground.svg"},
+  "placements": [
+    {"use": "avatar/venture-star/cryo-pod.svg", "at": [[160, 316], [265, 316], [370, 316], [475, 316], [580, 316], [685, 316], [790, 316]], "scale": 2.3, "vars": {"--pod": ["#7fb6d8", "#9fd3b8", "#c3a6f2"]}},
+    {"use": "avatar/venture-star/cryo-pod.svg", "at": [[160, 448], [265, 448], [475, 448], [580, 448], [685, 448], [790, 448]], "scale": 2.3, "vars": {"--pod": ["#7fb6d8", "#9fd3b8", "#c3a6f2"]}},
+    {"use": "avatar/venture-star/waking-sleeper.svg", "at": [370, 432], "scale": 2.4, "z": 14},
+    {"use": "avatar/venture-star/crew-medic.svg", "at": [420, 372], "scale": 2.3, "z": 8},
+    {"use": "avatar/venture-star/crew-tech.svg", "count": 1, "area": [180, 340, 560, 30], "scale": 2.3, "z": 10, "behavior": {"type": "wander", "speed": 5, "pause": [3, 9]}},
+    {"use": "avatar/venture-star/crew-tech.svg", "count": 1, "area": [200, 495, 560, 25], "scale": 2.1, "z": 6, "flip": true, "behavior": {"type": "wander", "speed": 6, "pause": [2, 7]}},
+    {"use": "avatar/venture-star/floating-things.svg", "at": [[300, 360], [640, 352], [560, 500]], "scale": 2.0, "z": 30}
+  ],
+  "labels": [
+    {"text": {"ko": "관측 창", "en": "Observation window", "zh": "观测窗"}, "at": [480, 58], "size": 13, "info": {"emoji": "🪟", "kind": "지명", "title": {"ko": "관측 창", "en": "Observation window", "zh": "观测窗"}, "desc": {"ko": "거의 6년을 날아온 끝에 창밖으로 거대한 폴리페무스와 그 곁의 작은 판도라가 보여요. 깨어난 사람들이 제일 먼저 모여드는 곳이에요.", "en": "After nearly six years of travel, the giant Polyphemus and little Pandora beside it fill the window — the first place newly woken travellers gather.", "zh": "飞行了将近六年后，窗外出现了巨大的波吕斐摩斯和它身旁小小的潘多拉。刚醒来的人们最先聚到这里。"}}},
+    {"text": {"ko": "냉동 수면실", "en": "Cryo bay", "zh": "冷冻休眠舱"}, "at": [480, 240], "size": 12, "info": {"emoji": "🧊", "kind": "지명", "title": {"ko": "냉동 수면실", "en": "Cryo bay", "zh": "冷冻休眠舱"}, "desc": {"ko": "승객들이 긴 여행 동안 잠들어 있는 캡슐 선반이에요. 도착하면 승무원이 한 칸씩 열어 깨워 주고, 무중력이라 깨어난 사람은 둥실 떠오르며 기지개를 켜요.", "en": "Shelves of capsules where passengers sleep through the long voyage. On arrival the crew open them one by one, and the waking sleepers float up and stretch in zero gravity.", "zh": "乘客在漫长旅途中沉睡的休眠舱架。抵达后乘务员一格格打开唤醒他们，醒来的人在失重中轻飘飘地浮起、伸个懒腰。"}}},
+    {"text": {"ko": "무중력 복도", "en": "Zero-g corridor", "zh": "失重走廊"}, "at": [480, 548], "size": 11, "info": {"emoji": "🫧", "kind": "지명", "title": {"ko": "무중력 복도", "en": "Zero-g corridor", "zh": "失重走廊"}, "desc": {"ko": "바닥이 따로 없는 통로라 노란 손잡이 레일을 잡고 밀면서 다녀요. 흐르는 안내등이 갈 방향을 알려 줘요.", "en": "There is no real floor here — you pull yourself along the yellow handrails while the flowing guide lights show the way.", "zh": "这里没有真正的地板，大家抓着黄色扶手推着前进，流动的引导灯指示方向。"}}},
+    {"text": {"ko": "조종 구역", "en": "Control station", "zh": "控制区"}, "at": [82, 290], "size": 10, "info": {"emoji": "🖥️", "kind": "지명", "title": {"ko": "조종 구역", "en": "Control station", "zh": "控制区"}, "desc": {"ko": "캡슐마다 심장 박동과 체온을 지켜보는 화면이에요. 초록 선이 고르게 뛰면 모두 편히 잠들어 있다는 뜻이에요.", "en": "Screens that watch each sleeper's heartbeat and temperature — when the green lines tick evenly, everyone is sleeping soundly.", "zh": "监测每个休眠舱心跳和体温的屏幕。绿线平稳跳动，说明大家都睡得安稳。"}}},
+    {"text": {"ko": "발키리 도킹 해치", "en": "Valkyrie docking hatch", "zh": "女武神停靠舱门"}, "at": [881, 290], "size": 10, "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "발키리 도킹 해치", "en": "Valkyrie docking hatch", "zh": "女武神停靠舱门"}, "desc": {"ko": "판도라로 내려가는 발키리 셔틀이 붙는 문이에요. 불이 초록으로 바뀌면 셔틀에 탈 시간이에요.", "en": "The hatch where the Valkyrie shuttle docks for the trip down to Pandora. When the light turns green, it's time to board.", "zh": "前往潘多拉的女武神穿梭机停靠的舱门。灯变绿时，就该登机了。"}}}
+  ]
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 22"><style>
+    @keyframes s1uh5a1j_0{0%{transform:skewX(0deg)}25%{transform:skewX(-8deg)}50%{transform:skewX(0deg)}75%{transform:skewX(6deg)}100%{transform:skewX(0deg)}}
+    @keyframes s1uh5a1j_1{0%{transform:skewX(0deg)}25%{transform:skewX(7deg)}50%{transform:skewX(0deg)}75%{transform:skewX(-6deg)}100%{transform:skewX(0deg)}}
+    @keyframes s1uh5a1j_2{0%{transform:skewX(0deg)}25%{transform:skewX(-6deg)}50%{transform:skewX(0deg)}75%{transform:skewX(7deg)}100%{transform:skewX(0deg)}}
+    @keyframes s1uh5a1j_3{0%{cy:12px}50%{cy:4px}100%{cy:12px}}
+    @keyframes s1uh5a1j_4{0%{opacity:0}50%{opacity:0.9}100%{opacity:0}}
+    @keyframes s1uh5a1j_5{0%{cy:13px}50%{cy:3px}100%{cy:13px}}
+    @keyframes s1uh5a1j_6{0%{opacity:0}50%{opacity:0.9}100%{opacity:0}}
+    @keyframes s1uh5a1j_7{0%{cy:14px}50%{cy:5px}100%{cy:14px}}
+    @keyframes s1uh5a1j_8{0%{opacity:0}50%{opacity:0.9}100%{opacity:0}}
+    @keyframes s1uh5a1j_9{0%{cy:15px}50%{cy:6px}100%{cy:15px}}
+    @keyframes s1uh5a1j_10{0%{opacity:0}50%{opacity:0.9}100%{opacity:0}}
+    @keyframes s1uh5a1j_11{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes s1uh5a1j_12{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+    .s1uh5a1je13{transform-box:view-box;transform-origin:0 0;animation:s1uh5a1j_0 6s linear 0s infinite}
+    .s1uh5a1je14{transform-box:view-box;transform-origin:0 0;animation:s1uh5a1j_1 7s linear 0s infinite}
+    .s1uh5a1je15{transform-box:view-box;transform-origin:0 0;animation:s1uh5a1j_2 5.4s linear 0s infinite}
+    .s1uh5a1je16{animation:s1uh5a1j_3 4s linear 0s infinite,s1uh5a1j_4 4s linear 0s infinite}
+    .s1uh5a1je17{animation:s1uh5a1j_5 5s linear 0s infinite,s1uh5a1j_6 5s linear 0s infinite}
+    .s1uh5a1je18{animation:s1uh5a1j_7 4.6s linear 0s infinite,s1uh5a1j_8 4.6s linear 0s infinite}
+    .s1uh5a1je19{animation:s1uh5a1j_9 3.8s linear 0s infinite,s1uh5a1j_10 3.8s linear 0s infinite}
+    .s1uh5a1je20{animation:s1uh5a1j_11 2.4s linear 0s infinite}
+    .s1uh5a1je21{animation:s1uh5a1j_12 3s linear 0s infinite}
+  </style>
+  <!-- 스파이스 안개: 모래 속 스파이스가 피어나 옅은 주황 가루가 소용돌이 결을 그리며 하늘하늘 올라간다. 바닥엔 주황으로 물든 모래 무늬, 공중엔 반짝이는 가루 알갱이 -->
+  <ellipse cx="18" cy="19" rx="16" ry="2.6" fill="#ea8a3e" opacity="0.35"/>
+  <path d="M5 19 q3 -1.4 6 0 q3 1.4 6 0 q3 -1.4 6 0 q3 1.4 6 0" stroke="#d96a2a" stroke-width="0.6" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <!-- 피어오르는 결: 투명도는 바깥 그룹에, 흔들림은 안쪽에 -->
+  <g opacity="0.22" fill="none" stroke-linecap="round">
+    <g class="s1uh5a1je13">
+      <path d="M10 18 C8 14 12 12 10 8 C8.6 5.6 10.4 3.6 12 2.6" stroke="#f0a058" stroke-width="3.4"/></g>
+    <g class="s1uh5a1je14">
+      <path d="M19 18 C21 14.6 17 12 19.4 8.6 C21 6.4 19 4 20.4 1.6" stroke="#f4b06a" stroke-width="3.8"/></g>
+    <g class="s1uh5a1je15">
+      <path d="M27 18 C25.4 15 28.6 13 27 10 C26 8 27.6 6.4 28.6 5" stroke="#f0a058" stroke-width="3"/></g>
+  </g>
+  <g opacity="0.45" fill="none" stroke="#ffe0a8" stroke-width="0.6" stroke-linecap="round">
+    <path d="M10.6 16 C9.6 13 12 11.4 10.8 9"/><path d="M19.4 16 C20.4 13.6 18.2 11.4 19.6 9"/>
+  </g>
+  <!-- 반짝이는 가루 (위로 떠오르며 깜빡) -->
+  <g fill="#ffd08a">
+    <circle cx="8" cy="12" r="0.5" class="s1uh5a1je16"/>
+    <circle cx="15" cy="13" r="0.45" class="s1uh5a1je17"/>
+    <circle cx="23" cy="14" r="0.5" class="s1uh5a1je18"/>
+    <circle cx="30" cy="15" r="0.4" class="s1uh5a1je19"/>
+  </g>
+  <g fill="#fff6dc"><path d="M13 5 l0.4 1 l1 0.4 l-1 0.4 l-0.4 1 l-0.4 -1 l-1 -0.4 l1 -0.4 Z" class="s1uh5a1je20"/><path d="M25 3 l0.35 0.9 l0.9 0.35 l-0.9 0.35 l-0.35 0.9 l-0.35 -0.9 l-0.9 -0.35 l0.9 -0.35 Z" class="s1uh5a1je21"/></g>
+</svg>

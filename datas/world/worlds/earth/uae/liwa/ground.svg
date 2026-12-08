@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 507">
+  <!-- 리와 오아시스 지면 — tools/build-city.py 로 생성한 기본 틀 + 아래 '도시 장식' 손그림.
+       로컬 좌표 = bounds [[53.7,22.86],[54.4,23.2]] 등장방형. 물: OSM 수면 + Natural Earth 10m 바다. 도로: OSM (primary|secondary) -->
+  <defs>
+    <pattern id="grass" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="6" fill="#f4e8c8" opacity="0.45"/>
+      <path d="M3 8 l1.2 -2.4 l1.2 2.4 M11 17 l1 -2 l1 2 M17 5 l0.9 -1.8 l0.9 1.8" stroke="#c9ad7a" stroke-width="0.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="8" cy="13" r="0.7" fill="#fff8d6"/>
+      <circle cx="19.5" cy="11" r="0.6" fill="#e8c99a"/>
+    </pattern>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="547" fill="#ecdcb4"/>
+  <rect x="-20" y="-20" width="1000" height="547" fill="url(#grass)"/>
+
+  <!-- 물 (강·호수·바다): 공원 녹지 → 외곽선 → 모래 → 물(+물거품 테두리) → 잔물결 -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="" fill="#b9de98" stroke="#b9de98" stroke-width="14" fill-rule="evenodd"/>
+    <path d="" fill="#f3e4bf" stroke="#5b4636" stroke-width="7.2" fill-rule="evenodd"/>
+    <path d="" fill="#f3e4bf" stroke="#f3e4bf" stroke-width="5.6" fill-rule="evenodd"/>
+    <path d="" fill="#7cc6ea" stroke="#ffffff" stroke-width="1.6" fill-rule="evenodd" data-zone="water"/>
+    <path d="" fill="url(#ripple)" fill-rule="evenodd"/>
+  </g>
+
+  <!-- 큰 도로 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="" stroke="#5b4636" stroke-width="5.6"/>
+    <path d="" stroke="#ece6da" stroke-width="4.2" data-zone="road"/>
+    <path d="" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- ==== 도시 장식 (손으로: 산·공원·광장·지명 라벨 등, 그림체 가이드 §8.6) ==== -->
+  <!-- 황금빛 거대 사구 (룹알할리 가장자리) -->
+  <rect x="-20" y="-20" width="1000" height="547" fill="#f3c98a" opacity="0.5"/>
+  <path d="M-20 175.8 L4 166.6 L28 162.9 L52 167.1 L76 176.6 L100 185.3 L124 187.9 L148 182.8 L172 173.1 L196 164.9 L220 163.3 L244 169.4 L268 179.3 L292 186.8 L316 187.2 L340 180.3 L364 170.4 L388 163.7 L412 164.3 L436 172.0 L460 181.8 L484 187.7 L508 186.0 L532 177.7 L556 168.0 L580 163.0 L604 165.9 L628 174.7 L652 184.1 L676 188.1 L700 184.2 L724 174.9 L748 166.0 L772 163.0 L796 167.9 L820 177.5 L844 185.9 L868 187.8 L892 182.0 L916 172.2 L940 164.4 L964 163.6 L988 170.2" stroke="#d79a4e" stroke-width="4" fill="none" opacity="0.35" stroke-linecap="round"/>
+  <path d="M-20 172.8 L4 163.6 L28 159.9 L52 164.1 L76 173.6 L100 182.3 L124 184.9 L148 179.8 L172 170.1 L196 161.9 L220 160.3 L244 166.4 L268 176.3 L292 183.8 L316 184.2 L340 177.3 L364 167.4 L388 160.7 L412 161.3 L436 169.0 L460 178.8 L484 184.7 L508 183.0 L532 174.7 L556 165.0 L580 160.0 L604 162.9 L628 171.7 L652 181.1 L676 185.1 L700 181.2 L724 171.9 L748 163.0 L772 160.0 L796 164.9 L820 174.5 L844 182.9 L868 184.8 L892 179.0 L916 169.2 L940 161.4 L964 160.6 L988 167.2" stroke="#fde6bf" stroke-width="2" fill="none" opacity="0.8" stroke-linecap="round"/>
+  <path d="M-20 225.3 L4 218.5 L28 216.4 L52 220.2 L76 227.8 L100 234.6 L124 236.6 L148 232.7 L172 225.1 L196 218.4 L220 216.4 L244 220.4 L268 228.0 L292 234.7 L316 236.6 L340 232.5 L364 224.9 L388 218.2 L412 216.4 L436 220.5 L460 228.2 L484 234.8 L508 236.6 L532 232.4 L556 224.7 L580 218.1 L604 216.4 L628 220.7 L652 228.4 L676 235.0 L700 236.5 L724 232.2 L748 224.5 L772 218.0 L796 216.5 L820 220.9 L844 228.6 L868 235.1 L892 236.5 L916 232.0 L940 224.3 L964 217.9 L988 216.5" stroke="#d79a4e" stroke-width="4" fill="none" opacity="0.35" stroke-linecap="round"/>
+  <path d="M-20 222.3 L4 215.5 L28 213.4 L52 217.2 L76 224.8 L100 231.6 L124 233.6 L148 229.7 L172 222.1 L196 215.4 L220 213.4 L244 217.4 L268 225.0 L292 231.7 L316 233.6 L340 229.5 L364 221.9 L388 215.2 L412 213.4 L436 217.5 L460 225.2 L484 231.8 L508 233.6 L532 229.4 L556 221.7 L580 215.1 L604 213.4 L628 217.7 L652 225.4 L676 232.0 L700 233.5 L724 229.2 L748 221.5 L772 215.0 L796 213.5 L820 217.9 L844 225.6 L868 232.1 L892 233.5 L916 229.0 L940 221.3 L964 214.9 L988 213.5" stroke="#fde6bf" stroke-width="2" fill="none" opacity="0.8" stroke-linecap="round"/>
+  <path d="M-20 283.3 L4 292.1 L28 290.4 L52 279.4 L76 267.1 L100 262.3 L124 268.4 L148 281.1 L172 291.2 L196 291.5 L220 281.7 L244 268.9 L268 262.3 L292 266.6 L316 278.7 L340 290.0 L364 292.3 L388 283.9 L412 271.0 L436 262.7 L460 265.1 L484 276.4 L508 288.5 L532 292.7 L556 286.0 L580 273.2 L604 263.5 L628 263.9 L652 274.1 L676 286.7 L700 292.8 L724 287.8 L748 275.5 L772 264.6 L796 263.0 L820 271.8 L844 284.7 L868 292.5 L892 289.4 L916 277.8 L940 266.0 L964 262.4 L988 269.7" stroke="#d79a4e" stroke-width="4" fill="none" opacity="0.35" stroke-linecap="round"/>
+  <path d="M-20 280.3 L4 289.1 L28 287.4 L52 276.4 L76 264.1 L100 259.3 L124 265.4 L148 278.1 L172 288.2 L196 288.5 L220 278.7 L244 265.9 L268 259.3 L292 263.6 L316 275.7 L340 287.0 L364 289.3 L388 280.9 L412 268.0 L436 259.7 L460 262.1 L484 273.4 L508 285.5 L532 289.7 L556 283.0 L580 270.2 L604 260.5 L628 260.9 L652 271.1 L676 283.7 L700 289.8 L724 284.8 L748 272.5 L772 261.6 L796 260.0 L820 268.8 L844 281.7 L868 289.5 L892 286.4 L916 274.8 L940 263.0 L964 259.4 L988 266.7" stroke="#fde6bf" stroke-width="2" fill="none" opacity="0.8" stroke-linecap="round"/>
+  <path d="M-20 337.4 L4 328.4 L28 319.5 L52 315.6 L76 318.8 L100 327.5 L124 336.7 L148 341.3 L172 338.9 L196 330.6 L220 321.2 L244 315.8 L268 317.5 L292 325.3 L316 334.8 L340 340.9 L364 340.0 L388 332.8 L412 323.1 L436 316.5 L460 316.5 L484 323.2 L508 332.8 L532 340.1 L556 340.9 L580 334.8 L604 325.2 L628 317.5 L652 315.9 L676 321.2 L700 330.7 L724 338.9 L748 341.3 L772 336.6 L796 327.4 L820 318.8 L844 315.6 L868 319.5 L892 328.5 L916 337.4 L940 341.4 L964 338.2 L988 329.6" stroke="#d79a4e" stroke-width="4" fill="none" opacity="0.35" stroke-linecap="round"/>
+  <path d="M-20 334.4 L4 325.4 L28 316.5 L52 312.6 L76 315.8 L100 324.5 L124 333.7 L148 338.3 L172 335.9 L196 327.6 L220 318.2 L244 312.8 L268 314.5 L292 322.3 L316 331.8 L340 337.9 L364 337.0 L388 329.8 L412 320.1 L436 313.5 L460 313.5 L484 320.2 L508 329.8 L532 337.1 L556 337.9 L580 331.8 L604 322.2 L628 314.5 L652 312.9 L676 318.2 L700 327.7 L724 335.9 L748 338.3 L772 333.6 L796 324.4 L820 315.8 L844 312.6 L868 316.5 L892 325.5 L916 334.4 L940 338.4 L964 335.2 L988 326.6" stroke="#fde6bf" stroke-width="2" fill="none" opacity="0.8" stroke-linecap="round"/>
+  <path d="M-20 390.5 L4 383.6 L28 374.4 L52 368.1 L76 368.2 L100 374.7 L124 383.9 L148 390.6 L172 391.0 L196 384.9 L220 375.7 L244 368.7 L268 367.8 L292 373.5 L316 382.6 L340 390.0 L364 391.4 L388 386.1 L412 377.1 L436 369.4 L460 367.5 L484 372.3 L508 381.2 L532 389.2 L556 391.6 L580 387.3 L604 378.5 L628 370.3 L652 367.3 L676 371.2 L700 379.8 L724 388.2 L748 391.7 L772 388.3 L796 379.9 L820 371.3 L844 367.3 L868 370.2 L892 378.4 L916 387.2 L940 391.6 L964 389.2 L988 381.3" stroke="#d79a4e" stroke-width="4" fill="none" opacity="0.35" stroke-linecap="round"/>
+  <path d="M-20 387.5 L4 380.6 L28 371.4 L52 365.1 L76 365.2 L100 371.7 L124 380.9 L148 387.6 L172 388.0 L196 381.9 L220 372.7 L244 365.7 L268 364.8 L292 370.5 L316 379.6 L340 387.0 L364 388.4 L388 383.1 L412 374.1 L436 366.4 L460 364.5 L484 369.3 L508 378.2 L532 386.2 L556 388.6 L580 384.3 L604 375.5 L628 367.3 L652 364.3 L676 368.2 L700 376.8 L724 385.2 L748 388.7 L772 385.3 L796 376.9 L820 368.3 L844 364.3 L868 367.2 L892 375.4 L916 384.2 L940 388.6 L964 386.2 L988 378.3" stroke="#fde6bf" stroke-width="2" fill="none" opacity="0.8" stroke-linecap="round"/>
+  <path d="M-20 441.1 L4 442.5 L28 432.1 L52 420.1 L76 418.4 L100 428.7 L124 440.8 L148 442.7 L172 432.5 L196 420.4 L220 418.2 L244 428.3 L268 440.5 L292 442.8 L316 433.0 L340 420.7 L364 418.1 L388 427.8 L412 440.2 L436 443.0 L460 433.4 L484 421.0 L508 417.9 L532 427.4 L556 439.9 L580 443.1 L604 433.9 L628 421.3 L652 417.8 L676 426.9 L700 439.5 L724 443.2 L748 434.3 L772 421.6 L796 417.7 L820 426.5 L844 439.2 L868 443.3 L892 434.8 L916 422.0 L940 417.6 L964 426.0 L988 438.9" stroke="#d79a4e" stroke-width="4" fill="none" opacity="0.35" stroke-linecap="round"/>
+  <path d="M-20 438.1 L4 439.5 L28 429.1 L52 417.1 L76 415.4 L100 425.7 L124 437.8 L148 439.7 L172 429.5 L196 417.4 L220 415.2 L244 425.3 L268 437.5 L292 439.8 L316 430.0 L340 417.7 L364 415.1 L388 424.8 L412 437.2 L436 440.0 L460 430.4 L484 418.0 L508 414.9 L532 424.4 L556 436.9 L580 440.1 L604 430.9 L628 418.3 L652 414.8 L676 423.9 L700 436.5 L724 440.2 L748 431.3 L772 418.6 L796 414.7 L820 423.5 L844 436.2 L868 440.3 L892 431.8 L916 419.0 L940 414.6 L964 423.0 L988 435.9" stroke="#fde6bf" stroke-width="2" fill="none" opacity="0.8" stroke-linecap="round"/>
+  <path d="M-20 476.5 L4 486.9 L28 493.2 L52 490.8 L76 481.4 L100 472.1 L124 469.8 L148 476.2 L172 486.6 L196 493.1 L220 491.0 L244 481.8 L268 472.3 L292 469.8 L316 476.0 L340 486.3 L364 493.1 L388 491.2 L412 482.1 L436 472.5 L460 469.7 L484 475.7 L508 486.0 L532 493.0 L556 491.3 L580 482.4 L604 472.7 L628 469.7 L652 475.4 L676 485.7 L700 492.9 L724 491.5 L748 482.7 L772 473.0 L796 469.6 L820 475.2 L844 485.4 L868 492.8 L892 491.7 L916 483.0 L940 473.2 L964 469.6 L988 474.9" stroke="#d79a4e" stroke-width="4" fill="none" opacity="0.35" stroke-linecap="round"/>
+  <path d="M-20 473.5 L4 483.9 L28 490.2 L52 487.8 L76 478.4 L100 469.1 L124 466.8 L148 473.2 L172 483.6 L196 490.1 L220 488.0 L244 478.8 L268 469.3 L292 466.8 L316 473.0 L340 483.3 L364 490.1 L388 488.2 L412 479.1 L436 469.5 L460 466.7 L484 472.7 L508 483.0 L532 490.0 L556 488.3 L580 479.4 L604 469.7 L628 466.7 L652 472.4 L676 482.7 L700 489.9 L724 488.5 L748 479.7 L772 470.0 L796 466.6 L820 472.2 L844 482.4 L868 489.8 L892 488.7 L916 480.0 L940 470.2 L964 466.6 L988 471.9" stroke="#fde6bf" stroke-width="2" fill="none" opacity="0.8" stroke-linecap="round"/>
+  <!-- 오아시스 농장 띠 (북쪽 초승달) -->
+  <path d="M-20 40 C200 70 500 60 980 30 L980 140 C600 160 300 170 -20 150 Z" fill="#cfe0a2" stroke="#9ab36a" stroke-width="2" opacity="0.9"/>
+  <rect x="40" y="70" width="46" height="30" rx="6" fill="#b5d488" stroke="#8aa85e" stroke-width="1"/>
+  <rect x="120" y="80" width="46" height="30" rx="6" fill="#b5d488" stroke="#8aa85e" stroke-width="1"/>
+  <rect x="260" y="86" width="46" height="30" rx="6" fill="#b5d488" stroke="#8aa85e" stroke-width="1"/>
+  <rect x="360" y="90" width="46" height="30" rx="6" fill="#b5d488" stroke="#8aa85e" stroke-width="1"/>
+  <rect x="470" y="84" width="46" height="30" rx="6" fill="#b5d488" stroke="#8aa85e" stroke-width="1"/>
+  <rect x="580" y="76" width="46" height="30" rx="6" fill="#b5d488" stroke="#8aa85e" stroke-width="1"/>
+  <rect x="700" y="66" width="46" height="30" rx="6" fill="#b5d488" stroke="#8aa85e" stroke-width="1"/>
+  <rect x="820" y="56" width="46" height="30" rx="6" fill="#b5d488" stroke="#8aa85e" stroke-width="1"/>
+  <!-- 모리브 사구 (높이 300m 의 거대 사구) -->
+  <path d="M200 420 C230 300 280 250 320 250 C360 250 410 300 450 420 Q325 436 200 420 Z" fill="#ecb874" stroke="#5b4636" stroke-width="1.4"/>
+  <path d="M230 380 C260 290 300 262 322 262" stroke="#fde6bf" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- 사구 사이 길 -->
+  <path d="M106 0 C110 60 110 160 180 250 M300 432 C450 440 650 440 872 447" stroke="#f6e2c0" stroke-width="9" fill="none" stroke-linecap="round" data-zone="road"/>
+
+</svg>

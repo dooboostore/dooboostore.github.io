@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 34">
+  <!-- 와디럼 바위 다리: 붉은 사암이 바람에 깎여 생긴 아치. 가로 지층 줄과 결, 위는 햇빛에 밝고 아치 안쪽은 그늘, 다리 위를 오르는 작은 돌계단, 발치에 쌓인 붉은 모래와 돌멩이 -->
+  <ellipse cx="24" cy="33" rx="23" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 아치 몸 -->
+    <path d="M2 32.6 C1 23 3 14 8.6 9 C15 3.6 33 3.6 39.4 9 C45 14 47 23 46 32.6 L33 32.6 C33 23.6 29 18.6 24 18.6 C19 18.6 15 23.6 15 32.6 Z" fill="#c47452"/>
+    <!-- 오른쪽 덩어리 그늘 면 -->
+    <path d="M39.4 9 C45 14 47 23 46 32.6 L38 32.6 C39 24 40 16 39.4 9 Z" fill="#a85c40"/>
+  </g>
+  <!-- 아치 안쪽 그늘 -->
+  <path d="M15.6 32.6 C15.6 24 19.4 19.4 24 19.4 C28.6 19.4 32.4 24 32.4 32.6 Z" fill="#7a3a28" opacity="0.35"/>
+  <!-- 지층 줄 -->
+  <g stroke="#a85c40" stroke-width="0.6" fill="none" stroke-linecap="round" opacity="0.75">
+    <path d="M4.4 16 Q12 14.6 18 15.6"/><path d="M3.2 21 Q9 19.8 15.6 21"/><path d="M2.6 26 Q8 25 15.2 26.4"/><path d="M30 15.6 Q36 14.4 43 16"/><path d="M32.6 21 Q39 19.8 45 21.4"/><path d="M33 26.4 Q39.4 25.2 45.6 26.6"/>
+    <path d="M10 9.6 Q24 6 38 9.6"/>
+  </g>
+  <!-- 바람 결 (오목한 홈) -->
+  <g fill="#b0603f" opacity="0.7"><ellipse cx="9" cy="23" rx="1.4" ry="0.8"/><ellipse cx="40" cy="19" rx="1.2" ry="0.7"/><ellipse cx="36" cy="28" rx="1.6" ry="0.8"/></g>
+  <!-- 햇빛 받는 윗면 -->
+  <path d="M9 9 C15 4.6 33 4.6 39 9" stroke="#e8a080" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <path d="M5 14 C6 11.6 7.6 10.2 9.2 9.2" stroke="#e8a080" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <!-- 오르는 돌계단 (왼쪽 비탈) -->
+  <g fill="#d88a66" stroke="#5b4636" stroke-width="0.3"><rect x="5" y="27" width="3" height="1.2" rx="0.5"/><rect x="5.6" y="24.6" width="3" height="1.2" rx="0.5"/><rect x="6.4" y="22.2" width="3" height="1.2" rx="0.5"/><rect x="7.4" y="19.8" width="3" height="1.2" rx="0.5"/></g>
+  <!-- 발치 모래와 돌 -->
+  <path d="M0.6 33 Q8 30 16 32 L32 32 Q40 30 47.4 33 Z" fill="#e8b88a"/>
+  <g fill="#c47452" stroke="#5b4636" stroke-width="0.3"><ellipse cx="18" cy="31.8" rx="1.2" ry="0.6"/><ellipse cx="29" cy="32" rx="0.9" ry="0.5"/><ellipse cx="43" cy="32.2" rx="0.8" ry="0.45"/></g>
+</svg>

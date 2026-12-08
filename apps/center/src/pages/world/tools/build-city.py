@@ -95,6 +95,9 @@ CITIES = {
     # 멕시코시티: 역사지구(쿠아우테모크) + 차풀테펙(미겔 이달고). 소치밀코는 남쪽 20 km 라 따로
     'mexico/mexico-city': {'name': '멕시코시티', 'queries': ['Cuauhtémoc, Ciudad de México', 'Miguel Hidalgo, Ciudad de México'], 'roads': 'motorway|trunk|primary', 'min_water_km2': 0.003, 'smallest': True},
     'south-africa/cape-town': {'name': '케이프타운', 'queries': ['City of Cape Town, Western Cape, South Africa'], 'roads': 'motorway|trunk', 'min_water_km2': 0.01},
+    # 듄 촬영지 (사막 내륙이라 --no-osm --bbox): 와디럼 = 아라키스 바위 사막, 리와 = 깊은 사막 사구
+    'jordan/wadi-rum': {'name': '와디럼', 'queries': ['Wadi Rum Protected Area'], 'roads': 'primary|secondary', 'min_water_km2': 1, 'palette': 'desert'},
+    'uae/liwa': {'name': '리와 오아시스', 'queries': ['Liwa, Al Dhafra'], 'roads': 'primary|secondary', 'min_water_km2': 1, 'palette': 'desert'},
     'india/agra': {'name': '아그라', 'queries': ['Agra, India'], 'roads': 'motorway|trunk|primary', 'min_water_km2': 0.01, 'clip': (77.98, 27.14, 78.08, 27.22), 'palette': 'desert'},  # 시 전체는 넓어 타지마할·아그라 요새·야무나강 둘레만
 }
 
@@ -113,6 +116,7 @@ FIT = {
     'usa/grand-canyon': ('rect',), 'antarctica/king-george': ('rect',), 'canada/vancouver': ('rect',), 'peru/machu-picchu': ('rect',),
     'kenya/masai-mara': ('rect',), 'cambodia/angkor': ('rect',), 'new-zealand/queenstown': ('rect',), 'south-africa/cape-town': ('rect',), 'usa/yellowstone': ('rect',),
     'egypt/cairo': ('old',), 'india/agra': ('old',), 'saudi/riyadh': ('old',), 'arctic/ny-alesund': ('old',), 'usa/honolulu': ('old',),
+    'jordan/wadi-rum': ('rect',), 'uae/liwa': ('rect',),
     'iceland/reykjavik': ('coast', ['Reykjavik, Iceland'], 1.0, ['Seltjarnarnes, Iceland', 'Kópavogur, Iceland', 'Mosfellsbær, Iceland', 'Garðabær, Iceland']),
 }
 

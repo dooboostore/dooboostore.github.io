@@ -1,0 +1,19 @@
+{
+  "local": {"size": [960, 507], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "uae/landmark/qasr-al-sarab.svg", "at": [872, 447], "scale": 1.5},
+    {"use": "saudi/nature/date-palm.svg", "count": 36, "area": [0, 40, 960, 110], "scale": 1.0, "spacing": 22},
+    {"use": "jordan/structure/bedouin-tent.svg", "at": [[420, 300], [640, 380]], "scale": 1.3},
+    {"use": "egypt/animal/camel", "count": 6, "area": [480, 240, 320, 160], "scale": 1.0, "spacing": 30},
+    {"use": "saudi/vehicle/suv.svg", "count": 2, "scale": 1.0, "spacing": 60, "behavior": {"type": "route", "path": "M300 432 C450 440 650 440 872 447", "dur": 70}},
+    {"use": "saudi/people/thobe", "count": 5, "area": [60, 90, 700, 60], "scale": 0.9, "spacing": 12},
+    {"use": "saudi/people/abaya", "count": 3, "area": [60, 90, 700, 60], "scale": 0.9, "spacing": 12},
+    {"use": "usa/people/tourist", "count": 5, "area": [300, 260, 500, 180], "scale": 0.9, "spacing": 12}
+  ],
+  "labels": [
+    {"text": {"ko": "리와 오아시스", "en": "Liwa Oasis", "zh": "利瓦绿洲"}, "at": [480, 112], "size": 13, "info": {"emoji": "🌴", "kind": "지명", "title": {"ko": "리와 오아시스", "en": "Liwa Oasis", "zh": "利瓦绿洲"}, "desc": {"ko": "아부다비 남쪽, 세계에서 가장 큰 모래사막 룹알할리의 가장자리에 있는 오아시스예요. 대추야자 농장이 초승달처럼 이어져요.", "en": "An oasis on the edge of the Rub' al Khali, the world's largest sand desert, south of Abu Dhabi. Date-palm farms stretch in a crescent.", "zh": "位于阿布扎比南部、世界最大沙漠鲁卜哈利沙漠边缘的绿洲，椰枣农场像新月一样绵延。"}}},
+    {"text": {"ko": "모리브 사구", "en": "Moreeb Dune", "zh": "莫里布沙丘"}, "at": [322, 232], "size": 11, "info": {"emoji": "🏜️", "kind": "지명", "title": {"ko": "모리브 사구", "en": "Moreeb Dune", "zh": "莫里布沙丘"}, "desc": {"ko": "높이가 300m에 이르는 거대한 사구예요. 이 근처 사막에서 영화 『듄』(2021)과 『듄: 파트 2』(2024)의 아라키스 장면을 찍었어요. 끝없이 이어지는 사구가 아라키스의 깊은 사막처럼 보여요.", "en": "A giant dune up to 300 m tall. Scenes of Arrakis for the films Dune (2021) and Dune: Part Two (2024) were shot in the desert around here. The endless dunes look just like the deep desert of Arrakis.", "zh": "高达300米的巨大沙丘。电影《沙丘》（2021）和《沙丘2》（2024）中厄拉科斯的场景就在这一带沙漠拍摄。连绵不绝的沙丘就像厄拉科斯的深沙漠。"}, "world": "arrakis"}},
+    {"text": {"ko": "카스르 알 사랍", "en": "Qasr Al Sarab", "zh": "沙漠蜃景宫"}, "at": [872, 400], "size": 10, "info": {"emoji": "🏰", "kind": "지명", "title": {"ko": "카스르 알 사랍", "en": "Qasr Al Sarab", "zh": "沙漠蜃景宫"}, "desc": {"ko": "사구 한가운데 요새처럼 지은 사막 리조트예요. 영화 촬영 때 배우와 제작진이 이 근처에 머물렀대요.", "en": "A desert resort built like a fortress among the dunes. Cast and crew stayed near here during filming.", "zh": "建在沙丘中间、宛如要塞的沙漠度假村。据说拍摄期间演员和剧组就住在附近。"}, "world": "arrakis"}},
+    {"text": {"ko": "메자이라", "en": "Mezaira'a", "zh": "梅扎伊拉"}, "at": [106, 82], "size": 9, "info": {"emoji": "🏘️", "kind": "지명", "title": {"ko": "메자이라", "en": "Mezaira'a", "zh": "梅扎伊拉"}, "desc": {"ko": "리와 오아시스의 중심 마을이에요. 해마다 대추야자 축제가 열려요.", "en": "The main town of the Liwa Oasis, which holds a date festival every year.", "zh": "利瓦绿洲的中心城镇，每年都会举办椰枣节。"}}}
+  ]
+}

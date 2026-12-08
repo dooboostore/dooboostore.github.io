@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 22"><style>
+    @keyframes s18s1loh_0{0%{transform:translate(0px, -0.4px)}50%{transform:translate(0px, 0.5px)}100%{transform:translate(0px, -0.4px)}}
+    @keyframes s18s1loh_1{0%{transform:translate(14.6px, 13.2px) rotate(0deg) translate(-14.6px, -13.2px)}15%{transform:translate(14.6px, 13.2px) rotate(-14deg) translate(-14.6px, -13.2px)}30%{transform:translate(14.6px, 13.2px) rotate(0deg) translate(-14.6px, -13.2px)}100%{transform:translate(14.6px, 13.2px) rotate(0deg) translate(-14.6px, -13.2px)}}
+    @keyframes s18s1loh_2{0%{ry:0.66px}88%{ry:0.66px}92%{ry:0.08px}100%{ry:0.66px}}
+    @keyframes s18s1loh_3{0%{ry:0.64px}88%{ry:0.64px}92%{ry:0.08px}100%{ry:0.64px}}
+    .s18s1lohe4{transform-box:view-box;transform-origin:0 0;animation:s18s1loh_0 5.2s linear 0s infinite}
+    .s18s1lohe5{transform-box:view-box;transform-origin:0 0;animation:s18s1loh_1 1.8s linear 0s infinite}
+    .s18s1lohe6{animation:s18s1loh_2 5.1s linear 0s infinite}
+    .s18s1lohe7{animation:s18s1loh_3 5.1s linear 0s infinite}
+  </style>
+  <!-- 무중력 의료 승무원: 짧은 검은 머리에 까슬한 턱수염, 회색 작업복 위 하얀 의료 조끼(빨간 십자 대신 하트 패치), 목에 건 청진기,
+       한 손으로 벽 손잡이를 잡고 다른 손으로 기록판에 펜을 톡톡. 둥실 오르내리며 가끔 눈을 깜빡인다 (오른쪽을 향함) -->
+  <g class="s18s1lohe4">
+    
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 다리 -->
+      <path d="M6.2 16.2 L5.8 18.8 Q5.6 19.8 6.6 19.8 L7.2 19.8" fill="#7d8790"/>
+      <path d="M9.4 16.2 L10 18.6 Q10.2 19.6 9.2 19.6 L8.6 19.6" fill="#7d8790"/>
+      <ellipse cx="6.8" cy="20" rx="1.15" ry="0.55" fill="#3d4a55"/>
+      <ellipse cx="9" cy="19.8" rx="1.15" ry="0.55" fill="#3d4a55"/>
+      <!-- 작업복 + 하얀 조끼 -->
+      <path d="M4.2 10.8 C3.8 12.8 4 14.8 4.6 16.6 Q8 17.4 11.4 16.6 C12 14.8 12.2 12.8 11.8 10.8 Q8 9.8 4.2 10.8 Z" fill="#8d979f"/>
+      <path d="M4.6 11 C4.4 12.8 4.6 14.6 5.2 16.2 L7.4 16.4 L7.4 10.4 Q5.8 10.4 4.6 11 Z" fill="#f6f4ef" stroke-width="0.32"/>
+      <path d="M11.4 11 C11.6 12.8 11.4 14.6 10.8 16.2 L8.6 16.4 L8.6 10.4 Q10.2 10.4 11.4 11 Z" fill="#f6f4ef" stroke-width="0.32"/>
+      <!-- 청진기 -->
+      <path d="M6.2 10.6 Q6 13 7.6 13.6 Q9.4 13 9.8 10.6" fill="none" stroke="#4f5a64" stroke-width="0.32"/>
+      <circle cx="7.6" cy="13.8" r="0.5" fill="#c9d2d9" stroke-width="0.25"/>
+      <!-- 하트 패치 -->
+      <path d="M10 12.2 q0.3 -0.5 0.6 0 q0.3 -0.5 0.6 0 q0 0.5 -0.6 0.9 q-0.6 -0.4 -0.6 -0.9 Z" fill="#ef7a7a" stroke-width="0.2"/>
+      <!-- 왼팔: 벽 손잡이를 잡음 (위로 뻗음) -->
+      <path d="M4.4 11.2 C3.2 10.2 2.6 8.8 2.6 7.6" fill="none" stroke-width="1.6"/>
+      <path d="M4.4 11.2 C3.2 10.2 2.6 8.8 2.6 7.6" fill="none" stroke="#8d979f" stroke-width="0.9"/>
+      <rect x="0.6" y="6.4" width="4" height="0.9" rx="0.45" fill="#c9d2d9" stroke-width="0.3"/>
+      <circle cx="2.6" cy="7.2" r="0.65" fill="#e8c09c"/>
+      <!-- 오른팔 + 기록판 -->
+      <path d="M11.6 11.4 C12.8 12 13.2 13 13 14" fill="none" stroke-width="1.6"/>
+      <path d="M11.6 11.4 C12.8 12 13.2 13 13 14" fill="none" stroke="#8d979f" stroke-width="0.9"/>
+      <rect x="11.6" y="12.6" width="3" height="3.8" rx="0.4" fill="#e9d9b8" stroke-width="0.32"/>
+      <rect x="12.4" y="12.3" width="1.4" height="0.7" rx="0.3" fill="#8d979f" stroke-width="0.25"/>
+      <circle cx="13" cy="14.2" r="0.62" fill="#e8c09c"/>
+      <!-- 머리 -->
+      <circle cx="8" cy="6" r="4.5" fill="#e8c09c"/>
+      <path d="M3.4 6.6 A4.8 4.8 0 1 1 12.6 6.6 C12.2 4.6 10.6 3.4 8 3.6 C5.6 3.4 3.8 4.4 3.4 6.6 Z" fill="#2b2421"/>
+    </g>
+    <!-- 기록판 줄 -->
+    <path d="M12.2 13.8 h1.8 M12.2 14.6 h1.4 M12.2 15.4 h1.8" stroke="#9a8462" stroke-width="0.2" stroke-linecap="round"/>
+    <!-- 펜 톡톡 -->
+    <path d="M14.6 13.2 L13.6 15" stroke="#4f7fa8" stroke-width="0.35" stroke-linecap="round" class="s18s1lohe5">
+      
+    </path>
+    <!-- 턱수염 그림자 -->
+    <path d="M5.4 8.4 Q8 10.6 10.6 8.4 Q10 10 8 10.3 Q6 10 5.4 8.4 Z" fill="#2b2421" opacity="0.18"/>
+    <!-- 눈·볼·입 -->
+    <ellipse cx="9.3" cy="6.9" rx="0.5" ry="0.66" fill="#3d2b22" class="s18s1lohe6">
+      
+    </ellipse>
+    <ellipse cx="6.5" cy="6.9" rx="0.48" ry="0.64" fill="#3d2b22" class="s18s1lohe7">
+      
+    </ellipse>
+    <circle cx="9.45" cy="6.7" r="0.18" fill="#fff"/><circle cx="6.65" cy="6.7" r="0.17" fill="#fff"/>
+    <path d="M5.8 5.4 q0.7 -0.4 1.4 0 M8.8 5.4 q0.7 -0.4 1.4 0" stroke="#2b2421" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+    <ellipse cx="10.5" cy="8.1" rx="0.7" ry="0.4" fill="#ff9e9e" opacity="0.5"/>
+    <path d="M7.3 8.7 Q8 9.2 8.7 8.7" stroke="#8a3a34" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="6.4" cy="3.3" rx="1.4" ry="0.42" fill="#fff" opacity="0.3"/>
+    <path d="M5.2 12 C5 13.4 5.2 14.8 5.6 15.8" stroke="#fff" stroke-opacity="0.6" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

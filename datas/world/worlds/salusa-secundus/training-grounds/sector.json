@@ -1,0 +1,27 @@
+{
+  "local": {"size": [960, 654], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/structure/barracks.svg", "at": [[260, 200], [370, 200], [480, 200], [590, 200], [700, 200]], "scale": 1.9},
+    {"use": "dune/structure/banner.svg", "at": [[225, 405], [735, 405], [420, 262], [540, 262]], "scale": 1.4, "vars": {"--banner": "#b8323a"}},
+    {"use": "dune/nature/salusa-rock.svg", "at": [[110, 250], [860, 260], [130, 470], [850, 470]], "scale": 2.6},
+    {"use": "dune/nature/salusa-rock.svg", "count": 3, "area": [60, 40, 140, 560], "scale": 1.1, "spacing": 60},
+    {"use": "dune/nature/thornbush.svg", "count": 7, "area": [60, 40, 140, 560], "scale": 1.2, "spacing": 26},
+    {"use": "dune/nature/salusa-rock.svg", "count": 3, "area": [780, 40, 140, 560], "scale": 1.1, "spacing": 60},
+    {"use": "dune/nature/thornbush.svg", "count": 7, "area": [780, 40, 140, 560], "scale": 1.2, "spacing": 26},
+    {"use": "dune/nature/salusa-rock.svg", "count": 3, "area": [200, 40, 560, 60], "scale": 1.1, "spacing": 60},
+    {"use": "dune/nature/thornbush.svg", "count": 7, "area": [200, 40, 560, 60], "scale": 1.2, "spacing": 26},
+    {"use": "dune/nature/salusa-rock.svg", "count": 3, "area": [200, 580, 560, 40], "scale": 1.1, "spacing": 60},
+    {"use": "dune/nature/thornbush.svg", "count": 7, "area": [200, 580, 560, 40], "scale": 1.2, "spacing": 26},
+    {"use": "mars/nature/dust-devil", "count": 2, "area": [80, 520, 800, 90], "scale": 1.4, "spacing": 200},
+    {"use": "dune/people/sardaukar.svg", "at": [[400, 395], [440, 395], [480, 395], [520, 395], [560, 395], [400, 430], [440, 430], [480, 430], [520, 430], [560, 430]], "scale": 1.0},
+    {"use": "dune/people/bashar.svg", "at": [480, 352], "scale": 1.1},
+    {"use": "dune/people/sardaukar.svg", "count": 7, "scale": 1.0, "behavior": {"type": "route", "path": "M480 286 C626 286 742 342 742 410 C742 478 626 534 480 534 C334 534 218 478 218 410 C218 342 334 286 480 286 Z", "dur": 95}},
+    {"use": "dune/people/sardaukar.svg", "at": [[455, 245], [505, 245]], "scale": 1.0}
+  ],
+  "labels": [
+    {"text": {"ko": "사다우카 훈련장", "en": "Sardaukar Training Grounds", "zh": "萨多卡训练场"}, "at": [480, 590], "size": 11, "info": {"emoji": "⚔️", "kind": "지명", "title": {"ko": "사다우카 훈련장", "en": "Sardaukar Training Grounds", "zh": "萨多卡训练场"}, "desc": {"ko": "황제의 정예병 사다우카가 길러지는 곳이에요. 감옥 행성의 혹독한 바람과 굶주림을 견딘 이들만 황제의 근위대가 될 수 있어요.", "en": "Where the Emperor's elite Sardaukar are forged. Only those who survive the prison planet's cruel winds and hunger can join the Emperor's guard.", "zh": "培养皇帝精锐萨多卡的地方。只有熬过监狱星球严酷风沙与饥饿的人，才能成为皇帝的近卫军。"}}},
+    {"text": {"ko": "막사", "en": "Barracks", "zh": "营房"}, "at": [480, 110], "size": 8.5, "info": {"emoji": "🏚️", "kind": "지명", "title": {"ko": "막사", "en": "Barracks", "zh": "营房"}, "desc": {"ko": "모래바람을 견디도록 낮고 둥글게 지은 돌 막사예요. 병사들은 여기서 잠깐 쉬고 다시 혹독한 훈련장으로 나가요.", "en": "Low, rounded stone barracks built to withstand the sandstorms. Soldiers rest here briefly before heading back to their harsh drills.", "zh": "为抵御风沙而建得低矮圆润的石头营房。士兵们在这里稍作休息，又回到严酷的训练场。"}}},
+    {"text": {"ko": "연병장", "en": "Drill Field", "zh": "操练场"}, "at": [480, 470], "size": 8, "info": {"emoji": "🎖️", "kind": "지명", "title": {"ko": "연병장", "en": "Drill Field", "zh": "操练场"}, "desc": {"ko": "바샤르(지휘관)의 구령에 맞춰 사다우카가 줄지어 훈련하는 마당이에요. 영화에서는 빗속에서 의식을 치르는 모습으로도 나와요.", "en": "The yard where Sardaukar drill in ranks to their Bashar's commands. In the film they also appear performing a ritual in the rain.", "zh": "萨多卡按霸撒（指挥官）的口令列队操练的场地。电影里也出现了他们在雨中举行仪式的场景。"}}},
+    {"text": {"ko": "바람의 황무지", "en": "Windswept Wastes", "zh": "风之荒原"}, "at": [190, 540], "size": 8, "info": {"emoji": "🌪️", "kind": "지명", "title": {"ko": "바람의 황무지", "en": "Windswept Wastes", "zh": "风之荒原"}, "desc": {"ko": "옛 전쟁의 원자탄으로 황폐해진 붉은 땅이에요. 거센 바람과 먼지 회오리가 쉬지 않고 불어와요.", "en": "Red land laid waste by the atomics of an ancient war, where fierce winds and dust devils never stop blowing.", "zh": "被古代战争原子弹摧毁的红色土地，狂风和尘卷风从不停歇。"}}}
+  ]
+}

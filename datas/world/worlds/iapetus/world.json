@@ -1,0 +1,106 @@
+{
+  "radiusKm": 734.5,
+  "surface": [
+    "#f2efe8",
+    "#bdb6aa"
+  ],
+  "glow": "#efe9dc",
+  "styles": {
+    "dark": {
+      "fill": "#3d342c",
+      "opacity": 0.9
+    },
+    "ridge": {
+      "stroke": "#8a8074",
+      "opacity": 0.7
+    },
+    "eye": {
+      "fill": "#ffffff",
+      "stroke": "#d8d2c6",
+      "opacity": 0.9
+    },
+    "monolith-dot": {
+      "fill": "#14161c"
+    },
+    "crater": {
+      "fill": "#d8d2c6",
+      "stroke": "#a8a094",
+      "opacity": 0.6
+    }
+  },
+  "spin": 1.0,
+  "features": "features.json",
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "odyssey/vehicle/discovery.svg",
+      "kind": "space",
+      "orbitR": 1.5,
+      "name": {
+        "ko": "디스커버리호 (소설 2001)",
+        "en": "Discovery (novel 2001)",
+        "zh": "发现号（小说2001）"
+      },
+      "dur": 180,
+      "count": 1,
+      "size": 40,
+      "path": [
+        [
+          -180,
+          6.0
+        ],
+        [
+          -150,
+          1.0
+        ],
+        [
+          -120,
+          -2.7
+        ],
+        [
+          -90,
+          -4.0
+        ],
+        [
+          -60,
+          -2.7
+        ],
+        [
+          -30,
+          1.0
+        ],
+        [
+          0,
+          6.0
+        ],
+        [
+          30,
+          11.0
+        ],
+        [
+          60,
+          14.7
+        ],
+        [
+          90,
+          16.0
+        ],
+        [
+          120,
+          14.7
+        ],
+        [
+          150,
+          11.0
+        ],
+        [
+          180,
+          6.0
+        ]
+      ],
+      "z": 6000000
+    }
+  ]
+}

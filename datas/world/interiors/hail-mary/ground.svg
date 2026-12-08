@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <!-- 헤일메리호 내부 단면 (에이드리언 궤도): 왼쪽부터 조종실·실험실·기숙사, 둥근 해치로 잇고 아래 가운데 에어록. 창밖엔 별과 타우 세티 빛 -->
+  <defs><pattern id="deck" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#e6e9ec"/><path d="M0 0 H28 V28" fill="none" stroke="#d2d7dc" stroke-width="1.2"/><circle cx="4" cy="4" r="1" fill="#c2c8ce"/></pattern><radialGradient id="tau" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></radialGradient></defs>
+  <rect x="-20" y="-20" width="1000" height="640" fill="#1f2740"/>
+  <circle cx="-10" cy="-20" r="0.8" fill="#fff" opacity="0.35"/><circle cx="127" cy="69" r="1.3" fill="#fff" opacity="0.5"/><circle cx="264" cy="158" r="1.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="401" cy="247" r="0.8" fill="#fff" opacity="0.7999999999999999"/><circle cx="538" cy="336" r="1.3" fill="#fff" opacity="0.35"/><circle cx="675" cy="425" r="1.8" fill="#fff" opacity="0.5"/><circle cx="812" cy="514" r="0.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="949" cy="603" r="1.3" fill="#fff" opacity="0.7999999999999999"/><circle cx="106" cy="52" r="1.8" fill="#fff" opacity="0.35"/><circle cx="243" cy="141" r="0.8" fill="#fff" opacity="0.5"/><circle cx="380" cy="230" r="1.3" fill="#fff" opacity="0.6499999999999999"/><circle cx="517" cy="319" r="1.8" fill="#fff" opacity="0.7999999999999999"/><circle cx="654" cy="408" r="0.8" fill="#fff" opacity="0.35"/><circle cx="791" cy="497" r="1.3" fill="#fff" opacity="0.5"/><circle cx="928" cy="586" r="1.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="85" cy="35" r="0.8" fill="#fff" opacity="0.7999999999999999"/><circle cx="222" cy="124" r="1.3" fill="#fff" opacity="0.35"/><circle cx="359" cy="213" r="1.8" fill="#fff" opacity="0.5"/><circle cx="496" cy="302" r="0.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="633" cy="391" r="1.3" fill="#fff" opacity="0.7999999999999999"/><circle cx="770" cy="480" r="1.8" fill="#fff" opacity="0.35"/><circle cx="907" cy="569" r="0.8" fill="#fff" opacity="0.5"/><circle cx="64" cy="18" r="1.3" fill="#fff" opacity="0.6499999999999999"/><circle cx="201" cy="107" r="1.8" fill="#fff" opacity="0.7999999999999999"/><circle cx="338" cy="196" r="0.8" fill="#fff" opacity="0.35"/><circle cx="475" cy="285" r="1.3" fill="#fff" opacity="0.5"/><circle cx="612" cy="374" r="1.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="749" cy="463" r="0.8" fill="#fff" opacity="0.7999999999999999"/><circle cx="886" cy="552" r="1.3" fill="#fff" opacity="0.35"/><circle cx="43" cy="1" r="1.8" fill="#fff" opacity="0.5"/><circle cx="180" cy="90" r="0.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="317" cy="179" r="1.3" fill="#fff" opacity="0.7999999999999999"/><circle cx="454" cy="268" r="1.8" fill="#fff" opacity="0.35"/><circle cx="591" cy="357" r="0.8" fill="#fff" opacity="0.5"/><circle cx="728" cy="446" r="1.3" fill="#fff" opacity="0.6499999999999999"/><circle cx="865" cy="535" r="1.8" fill="#fff" opacity="0.7999999999999999"/><circle cx="22" cy="-16" r="0.8" fill="#fff" opacity="0.35"/><circle cx="159" cy="73" r="1.3" fill="#fff" opacity="0.5"/><circle cx="296" cy="162" r="1.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="433" cy="251" r="0.8" fill="#fff" opacity="0.7999999999999999"/><circle cx="570" cy="340" r="1.3" fill="#fff" opacity="0.35"/><circle cx="707" cy="429" r="1.8" fill="#fff" opacity="0.5"/><circle cx="844" cy="518" r="0.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="1" cy="607" r="1.3" fill="#fff" opacity="0.7999999999999999"/><circle cx="138" cy="56" r="1.8" fill="#fff" opacity="0.35"/><circle cx="275" cy="145" r="0.8" fill="#fff" opacity="0.5"/><circle cx="412" cy="234" r="1.3" fill="#fff" opacity="0.6499999999999999"/><circle cx="549" cy="323" r="1.8" fill="#fff" opacity="0.7999999999999999"/><circle cx="686" cy="412" r="0.8" fill="#fff" opacity="0.35"/><circle cx="823" cy="501" r="1.3" fill="#fff" opacity="0.5"/><circle cx="960" cy="590" r="1.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="117" cy="39" r="0.8" fill="#fff" opacity="0.7999999999999999"/><circle cx="254" cy="128" r="1.3" fill="#fff" opacity="0.35"/><circle cx="391" cy="217" r="1.8" fill="#fff" opacity="0.5"/><circle cx="528" cy="306" r="0.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="665" cy="395" r="1.3" fill="#fff" opacity="0.7999999999999999"/><circle cx="802" cy="484" r="1.8" fill="#fff" opacity="0.35"/><circle cx="939" cy="573" r="0.8" fill="#fff" opacity="0.5"/><circle cx="96" cy="22" r="1.3" fill="#fff" opacity="0.6499999999999999"/><circle cx="233" cy="111" r="1.8" fill="#fff" opacity="0.7999999999999999"/><circle cx="370" cy="200" r="0.8" fill="#fff" opacity="0.35"/><circle cx="507" cy="289" r="1.3" fill="#fff" opacity="0.5"/><circle cx="644" cy="378" r="1.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="781" cy="467" r="0.8" fill="#fff" opacity="0.7999999999999999"/><circle cx="918" cy="556" r="1.3" fill="#fff" opacity="0.35"/><circle cx="75" cy="5" r="1.8" fill="#fff" opacity="0.5"/><circle cx="212" cy="94" r="0.8" fill="#fff" opacity="0.6499999999999999"/><circle cx="349" cy="183" r="1.3" fill="#fff" opacity="0.7999999999999999"/><circle cx="486" cy="272" r="1.8" fill="#fff" opacity="0.35"/><circle cx="623" cy="361" r="0.8" fill="#fff" opacity="0.5"/>
+  <circle cx="900" cy="70" r="70" fill="url(#tau)" opacity="0.6"/>
+  <!-- 선체 -->
+  <rect x="60" y="110" width="840" height="380" rx="150" fill="#c9ced3" stroke="#5b4636" stroke-width="6"/>
+  <rect x="80" y="128" width="800" height="344" rx="132" fill="#b8bec3"/>
+  <!-- 선체 띠 = 단면 기계실: 케이블 트레이·배관과 밸브·환기구·보급 캐비닛·조명 띠 (방이 위에 덮여 띠에 보이는 것만 남는다) -->
+  <g stroke="#5b4636" stroke-width="2" stroke-linejoin="round">
+    <rect x="200" y="134" width="560" height="11" rx="4" fill="#9aa1a8"/>
+    <rect x="200" y="455" width="560" height="11" rx="4" fill="#9aa1a8"/>
+  </g>
+  <g stroke="#7b828a" stroke-width="2"><path d="M212 135 l8 9 M232 135 l8 9 M252 135 l8 9 M272 135 l8 9 M292 135 l8 9 M312 135 l8 9 M332 135 l8 9 M352 135 l8 9 M372 135 l8 9 M392 135 l8 9 M412 135 l8 9 M432 135 l8 9 M452 135 l8 9 M472 135 l8 9 M492 135 l8 9 M512 135 l8 9 M532 135 l8 9 M552 135 l8 9 M572 135 l8 9 M592 135 l8 9 M612 135 l8 9 M632 135 l8 9 M652 135 l8 9 M672 135 l8 9 M692 135 l8 9 M712 135 l8 9 M732 135 l8 9"/></g>
+  <g fill="none" stroke-linecap="round"><path d="M200 151 H760" stroke="#5b4636" stroke-width="6"/><path d="M200 151 H760" stroke="#e05a4f" stroke-width="3"/><path d="M200 449 H760" stroke="#5b4636" stroke-width="6"/><path d="M200 449 H760" stroke="#5b8fd0" stroke-width="3"/></g>
+  <g stroke="#5b4636" stroke-width="2" fill="#f2c14e"><circle cx="300" cy="151" r="5"/><circle cx="660" cy="151" r="5"/><circle cx="420" cy="449" r="5"/><circle cx="740" cy="449" r="5"/></g>
+  <g fill="#fff4c4"><circle cx="240" cy="461" r="2.5"/><circle cx="280" cy="461" r="2.5"/><circle cx="320" cy="461" r="2.5"/><circle cx="640" cy="461" r="2.5"/><circle cx="680" cy="461" r="2.5"/><circle cx="720" cy="461" r="2.5"/>
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/></g>
+  <!-- 네 모서리: 보급 캐비닛·환기구 -->
+  <g stroke="#5b4636" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="98" y="196" width="34" height="46" rx="8" fill="#d9dcd6"/><rect x="98" y="358" width="34" height="46" rx="8" fill="#d9dcd6"/>
+    <rect x="828" y="196" width="34" height="46" rx="8" fill="#d9dcd6"/><rect x="828" y="358" width="34" height="46" rx="8" fill="#d9dcd6"/>
+  </g>
+  <g stroke="#8a8f98" stroke-width="2" stroke-linecap="round"><path d="M104 206 H126 M104 214 H126 M104 222 H126 M104 230 H126 M834 206 H856 M834 214 H856 M834 222 H856 M834 230 H856"/></g>
+  <g fill="#f2c14e" stroke="#5b4636" stroke-width="1.5"><rect x="104" y="368" width="22" height="10" rx="3"/><rect x="834" y="368" width="22" height="10" rx="3"/></g>
+  <g fill="#e05a4f"><circle cx="115" cy="392" r="3"/><circle cx="845" cy="392" r="3"/></g>
+  <!-- 방 셋 -->
+  <g stroke="#5b4636" stroke-width="4" stroke-linejoin="round">
+    <rect x="110" y="160" width="240" height="280" rx="80" fill="url(#deck)"/>
+    <rect x="370" y="160" width="230" height="280" rx="36" fill="url(#deck)"/>
+    <rect x="620" y="160" width="240" height="280" rx="80" fill="url(#deck)"/>
+    <rect x="420" y="430" width="130" height="70" rx="30" fill="#d9dcd6"/>
+  </g>
+  <!-- 둥근 해치 (방 사이 통로) -->
+  <g fill="#eef1f3" stroke="#5b4636" stroke-width="3"><rect x="336" y="270" width="48" height="60" rx="24"/><rect x="586" y="270" width="48" height="60" rx="24"/><rect x="460" y="420" width="50" height="34" rx="16"/></g>
+  <!-- 조종실 창: 바깥 별과 타우 세티 -->
+  <g stroke="#5b4636" stroke-width="3"><rect x="130" y="182" width="70" height="44" rx="20" fill="#2a3450"/><rect x="214" y="176" width="80" height="50" rx="22" fill="#2a3450"/></g>
+  <circle cx="254" cy="198" r="9" fill="#ffe08a" opacity="0.9"/><g fill="#fff"><circle cx="150" cy="196" r="1.4"/><circle cx="178" cy="210" r="1.2"/><circle cx="236" cy="212" r="1"/></g>
+  <!-- 기숙사 둥근 창 -->
+  <g fill="#2a3450" stroke="#5b4636" stroke-width="3"><circle cx="740" cy="190" r="16"/><circle cx="800" cy="190" r="16"/></g>
+  <!-- 선체 바깥: 안테나 접시·방열판·도킹한 비틀즈 -->
+  <g stroke="#5b4636" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M300 110 L300 74" fill="none"/><path d="M276 74 Q300 46 324 74 Z" fill="#eef1f3"/><circle cx="300" cy="66" r="4" fill="#f2c14e"/>
+    <g fill="#c9d6e2"><rect x="560" y="70" width="90" height="36" rx="10"/><rect x="680" y="70" width="90" height="36" rx="10"/></g>
+    <path d="M650 88 H680" fill="none"/>
+    <g fill="#eef1f3"><rect x="260" y="488" width="44" height="26" rx="12"/><rect x="650" y="488" width="44" height="26" rx="12"/></g>
+  </g>
+  <g stroke="#5b4636" stroke-width="1.2" opacity="0.5"><path d="M570 79 H640 M570 88 H640 M570 97 H640 M690 79 H760 M690 88 H760 M690 97 H760"/></g>
+  <g fill="#e05a4f"><rect x="260" y="497" width="44" height="7"/></g><g fill="#5b8fd0"><rect x="650" y="497" width="44" height="7"/></g>
+  <!-- 벽을 따라 도는 배관 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M150 432 H310 M410 432 H560 M660 432 H820" stroke="#8a8f98" stroke-width="7"/><path d="M150 432 H310 M410 432 H560 M660 432 H820" stroke="#c9ced3" stroke-width="3"/>
+    <path d="M410 168 H560" stroke="#e8b45a" stroke-width="6"/><path d="M410 168 H560" stroke="#f4cf86" stroke-width="2"/>
+  </g>
+  <!-- 조종실: 사물함·손잡이 -->
+  <g stroke="#5b4636" stroke-width="2.5" stroke-linejoin="round"><rect x="126" y="356" width="44" height="66" rx="8" fill="#c9ced3"/><rect x="290" y="356" width="44" height="66" rx="8" fill="#c9ced3"/></g>
+  <g stroke="#5b4636" stroke-width="1.5"><path d="M148 360 V418 M312 360 V418"/></g><g fill="#5b4636"><circle cx="143" cy="389" r="2"/><circle cx="153" cy="389" r="2"/><circle cx="307" cy="389" r="2"/><circle cx="317" cy="389" r="2"/></g>
+  <!-- 실험실: 화이트보드 (그레이스의 낙서 — 아스트로파지 그림과 에리디언 화음 메모) -->
+  <rect x="394" y="182" width="74" height="46" rx="8" fill="#fffaf0" stroke="#5b4636" stroke-width="2.5"/>
+  <g fill="none" stroke="#e05a4f" stroke-width="1.6" stroke-linecap="round"><circle cx="410" cy="200" r="6"/><path d="M420 200 L432 194 M420 204 L432 210"/></g>
+  <g fill="#5b4636"><circle cx="442" cy="214" r="2.4"/><circle cx="454" cy="210" r="2.4"/></g><path d="M444.4 214 V200 L456.4 197 V210" fill="none" stroke="#5b4636" stroke-width="1.4"/>
+  <path d="M402 220 H426" stroke="#46719f" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- 기숙사: 식량 배급기와 우주 식량 봉지 -->
+  <rect x="824" y="340" width="26" height="66" rx="8" fill="#dfe4e8" stroke="#5b4636" stroke-width="2.5"/>
+  <rect x="829" y="350" width="16" height="12" rx="3" fill="#2a3440"/><rect x="829" y="378" width="16" height="14" rx="3" fill="#f2c14e" stroke="#5b4636" stroke-width="1.5"/>
+  <circle cx="837" cy="356" r="2.4" fill="#7fe08a" style="opacity: calc(0.6 + var(--night, 0) * 0.4)"/>
+  <!-- 조종실: 깜빡이는 버튼 줄·벽 체크리스트·벽 손잡이·접이식 보조 좌석 -->
+  <rect x="180" y="316" width="100" height="20" rx="6" fill="#2a3440" stroke="#5b4636" stroke-width="2.5"/>
+  <g><circle cx="194" cy="326" r="3.5" fill="#7fe08a"/><circle cx="210" cy="326" r="3.5" fill="#f2c14e"><animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/></circle><circle cx="226" cy="326" r="3.5" fill="#e05a4f"/><circle cx="242" cy="326" r="3.5" fill="#8fd3ff"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite"/></circle><circle cx="258" cy="326" r="3.5" fill="#7fe08a"/><rect x="266" y="321" width="8" height="10" rx="2" fill="#f2c14e"/></g>
+  <rect x="300" y="236" width="38" height="50" rx="6" fill="#fffaf0" stroke="#5b4636" stroke-width="2.5"/><rect x="312" y="231" width="14" height="8" rx="3" fill="#8a8f98" stroke="#5b4636" stroke-width="1.5"/>
+  <g stroke="#7fc8a9" stroke-width="2" fill="none" stroke-linecap="round"><path d="M306 250 l3 3 l5 -6 M306 262 l3 3 l5 -6"/></g><g stroke="#b9a88a" stroke-width="2" stroke-linecap="round"><path d="M318 250 H332 M318 262 H330 M318 274 H332"/></g><rect x="305" y="270" width="8" height="8" rx="2" fill="none" stroke="#b9a88a" stroke-width="1.5"/>
+  <g fill="none" stroke="#8a8f98" stroke-width="5" stroke-linecap="round"><path d="M124 252 V336"/></g><g fill="none" stroke="#c9ced3" stroke-width="2" stroke-linecap="round"><path d="M124 252 V336"/></g>
+  <path d="M196 384 Q230 372 264 384 L260 396 Q230 388 200 396 Z" fill="#46719f" stroke="#5b4636" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- 실험실: 아스트로파지 배양기(은은한 빛)·시료 냉장고·병 선반·화이트보드 계산 -->
+  <rect x="540" y="296" width="48" height="44" rx="8" fill="#dfe4e8" stroke="#5b4636" stroke-width="2.5"/><rect x="547" y="303" width="34" height="24" rx="5" fill="#3a2a2a"/>
+  <rect x="547" y="303" width="34" height="24" rx="5" fill="#ff7a5a"><animate attributeName="opacity" values="0.15;0.5;0.15" dur="2.6s" repeatCount="indefinite"/></rect>
+  <g fill="#2a1e1e"><circle cx="556" cy="313" r="2"/><circle cx="566" cy="318" r="1.6"/><circle cx="572" cy="309" r="1.8"/></g><circle cx="580" cy="333" r="2.5" fill="#7fe08a"/>
+  <rect x="378" y="300" width="30" height="52" rx="7" fill="#eef1f3" stroke="#5b4636" stroke-width="2.5"/><path d="M378 322 H408" stroke="#5b4636" stroke-width="2"/><g fill="#8a8f98"><rect x="402" y="308" width="3" height="10" rx="1.5"/><rect x="402" y="328" width="3" height="14" rx="1.5"/></g>
+  <rect x="488" y="190" width="98" height="8" rx="3" fill="#c9a98a" stroke="#5b4636" stroke-width="2"/>
+  <g stroke="#5b4636" stroke-width="1.5"><rect x="494" y="176" width="9" height="14" rx="3" fill="#eaf6ff"/><rect x="508" y="172" width="9" height="18" rx="3" fill="#eaf6ff"/><rect x="522" y="178" width="9" height="12" rx="3" fill="#eaf6ff"/><rect x="540" y="174" width="12" height="16" rx="4" fill="#f2c14e"/><rect x="558" y="176" width="9" height="14" rx="3" fill="#eaf6ff"/><rect x="572" y="172" width="9" height="18" rx="3" fill="#eaf6ff"/></g>
+  <g><rect x="495" y="183" width="7" height="6" rx="2" fill="#7fc8a9"/><rect x="509" y="180" width="7" height="9" rx="2" fill="#3a2a2a"/><rect x="523" y="184" width="7" height="5" rx="2" fill="#e05a4f"/><rect x="559" y="182" width="7" height="7" rx="2" fill="#8fb4ff"/><rect x="573" y="180" width="7" height="9" rx="2" fill="#3a2a2a"/></g>
+  <g stroke="#46719f" stroke-width="1.4" fill="none" stroke-linecap="round"><path d="M430 190 H446 M430 198 H452 M434 206 H448"/><path d="M440 212 Q446 206 452 212"/></g>
+  <!-- 기숙사: 침대 옆 개인 사물함·벽 사진 액자·침대 보조 로봇 팔 -->
+  <g stroke="#5b4636" stroke-width="2.5" stroke-linejoin="round"><rect x="640" y="226" width="30" height="40" rx="6" fill="#c9d6e2"/><rect x="640" y="306" width="30" height="40" rx="6" fill="#c9d6e2"/><rect x="640" y="386" width="30" height="40" rx="6" fill="#c9d6e2"/></g>
+  <g fill="#5b4636"><circle cx="664" cy="246" r="2"/><circle cx="664" cy="326" r="2"/><circle cx="664" cy="406" r="2"/></g>
+  <g fill="#f2c14e"><rect x="645" y="232" width="10" height="5" rx="2"/></g><g fill="#e05a4f"><rect x="645" y="312" width="10" height="5" rx="2"/></g><g fill="#7fc8a9"><rect x="645" y="392" width="10" height="5" rx="2"/></g>
+  <g stroke="#8a6a50" stroke-width="3" stroke-linejoin="round"><rect x="660" y="176" width="34" height="26" rx="3" fill="#bfe8ff"/><rect x="836" y="236" width="22" height="30" rx="3" fill="#bfe8ff"/></g>
+  <path d="M661 196 L672 186 L680 192 L692 182 L693 201 L661 201 Z" fill="#7fc87a"/><circle cx="684" cy="183" r="3" fill="#ffe08a"/>
+  <path d="M837 258 Q847 246 857 258 Z" fill="#7fc87a"/><circle cx="847" cy="244" r="3" fill="#f4d6bd"/><path d="M842 252 Q847 248 852 252" fill="none" stroke="#8a6a50" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M812 168 L812 196 L790 214 L770 222" stroke="#5b4636" stroke-width="9"/><path d="M812 168 L812 196 L790 214 L770 222" stroke="#e6e9ec" stroke-width="5"/>
+  </g>
+  <rect x="800" y="160" width="24" height="12" rx="4" fill="#8a8f98" stroke="#5b4636" stroke-width="2"/>
+  <g fill="#f2c14e" stroke="#5b4636" stroke-width="2"><circle cx="812" cy="196" r="5"/><circle cx="790" cy="214" r="4.5"/></g>
+  <g fill="none" stroke="#5b4636" stroke-width="3" stroke-linecap="round"><path d="M770 222 L762 216 M770 222 L762 228"/></g>
+  <circle cx="818" cy="170" r="2.5" fill="#7fe08a"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+  <!-- 방마다 천장 조명 -->
+  <g fill="#fff4c4" opacity="0.5"><ellipse cx="230" cy="176" rx="30" ry="6"/><ellipse cx="485" cy="250" rx="34" ry="6"/><ellipse cx="740" cy="176" rx="30" ry="6"/></g>
+  <!-- 바닥 손잡이 고리 -->
+  <g fill="none" stroke="#8a8f98" stroke-width="2.5"><circle cx="190" cy="250" r="5"/><circle cx="660" cy="300" r="5"/><circle cx="820" cy="260" r="5"/></g>
+  <!-- 밤엔 실내등이 따뜻하게 -->
+  <g fill="#ffe9a8" style="opacity: calc(var(--night, 0) * 0.25)"><rect x="110" y="160" width="240" height="280" rx="80"/><rect x="370" y="160" width="230" height="280" rx="36"/><rect x="620" y="160" width="240" height="280" rx="80"/></g>
+</svg>

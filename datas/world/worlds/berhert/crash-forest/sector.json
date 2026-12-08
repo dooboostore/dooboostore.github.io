@@ -1,0 +1,22 @@
+{
+  "local": {"size": [960, 1109], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gotg/vehicle/milano.svg", "at": [615, 610], "scale": 2.6},
+    {"use": "gotg/structure/crash-smoke.svg", "at": [[600, 590], [640, 620]], "scale": 2.2},
+    {"use": "gotg/vehicle/ravager-ship.svg", "at": [[780, 520], [830, 600]], "scale": 2.2},
+    {"use": "nature/pine.svg", "avoid": ["water", "road"], "count": 90, "area": [40, 60, 880, 820], "scale": 1.8, "spacing": 34},
+    {"use": "nature/round-tree.svg", "avoid": ["water", "road"], "count": 40, "area": [40, 60, 880, 820], "scale": 1.5, "spacing": 34},
+    {"use": "nature/flowers.svg", "avoid": ["water", "road"], "count": 24, "area": [40, 60, 880, 820], "scale": 0.8, "spacing": 20},
+    {"use": "gotg/people/baby-groot.svg", "at": [660, 660], "scale": 0.9},
+    {"use": "gotg/people/rocket.svg", "count": 1, "area": [580, 640, 100, 60], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "gotg/people/yondu.svg", "count": 1, "area": [700, 560, 120, 80], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/kraglin.svg", "count": 1, "area": [740, 600, 120, 80], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/nebula.svg", "count": 1, "area": [520, 680, 120, 70], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 8, "area": [100, 120, 760, 720], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#a6dcff"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "밀라노 불시착 자리", "en": "Milano Crash Site", "zh": "米兰号迫降处"}, "at": [615, 540], "size": 13, "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "밀라노 불시착 자리", "en": "Milano Crash Site", "zh": "米兰号迫降处"}, "desc": {"ko": "소버린 함대에 쫓기던 밀라노호가 숲을 긁으며 미끄러져 멈춘 곳이에요. 나무 사이로 길게 패인 흙 자국이 아직 남아 있어요.", "en": "Where the Milano, chased by the Sovereign fleet, skidded through the forest and stopped. A long gouge in the earth still runs between the trees.", "zh": "被君主族舰队追击的米兰号刮过森林、滑行停下的地方。树林间仍留着一道长长的泥土划痕。"}}},
+    {"text": {"ko": "버헛 호수", "en": "Berhert Lake", "zh": "伯赫特湖"}, "at": [190, 330], "size": 11, "color": "#3f6fb8", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "버헛 호수", "en": "Berhert Lake", "zh": "伯赫特湖"}, "desc": {"ko": "숲 서쪽의 맑은 호수예요. 조용한 숲 행성 버헛은 쫓기던 가디언즈가 숨어 쉬기 좋은 곳이었어요.", "en": "A clear lake west of the forest. Quiet, wooded Berhert was a good place for the hunted Guardians to hide and rest.", "zh": "森林西边的清澈湖泊。安静的森林星球伯赫特正适合被追捕的护卫队藏身休息。"}}},
+    {"text": {"ko": "긁힌 자국", "en": "The Skid Mark", "zh": "划痕"}, "at": [470, 330], "size": 10, "info": {"emoji": "🪵", "kind": "지명", "title": {"ko": "긁힌 자국", "en": "The Skid Mark", "zh": "划痕"}, "desc": {"ko": "밀라노호가 내려앉으며 숲 바닥에 낸 긴 자국이에요. 쓰러진 나무들이 그때의 충격을 말해 줘요.", "en": "The long mark the Milano gouged into the forest floor as it came down. The fallen trees tell of the impact.", "zh": "米兰号降落时在林地上留下的长痕。倒下的树木诉说着当时的冲击。"}}}
+  ]
+}

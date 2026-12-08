@@ -1,0 +1,387 @@
+{
+  "radiusKm": 6100,
+  "surface": [
+    "#f6d697",
+    "#c98a45"
+  ],
+  "glow": "#ffd9a0",
+  "features": "features.json",
+  "styles": {
+    "dune-light": {
+      "stroke": "#fff1d4",
+      "opacity": 0.5
+    },
+    "dune-dark": {
+      "stroke": "#c58b4c",
+      "opacity": 0.32
+    },
+    "erg": {
+      "fill": "#e2a55c",
+      "opacity": 0.35
+    },
+    "flat": {
+      "fill": "#f8dfb0",
+      "opacity": 0.55
+    },
+    "basin": {
+      "fill": "#f0cf9b",
+      "opacity": 0.65
+    },
+    "spice": {
+      "fill": "#ea7d33",
+      "opacity": 0.42
+    },
+    "shield": {
+      "stroke": "#a8754a",
+      "opacity": 0.9
+    },
+    "ice": {
+      "fill": "#fbf8f2",
+      "stroke": "#e6d9c4"
+    },
+    "city": {
+      "fill": "#8a5e3c",
+      "stroke": "#5b4636"
+    },
+    "sietch": {
+      "fill": "#7a5236",
+      "stroke": "#5b4636",
+      "opacity": 0.9
+    }
+  },
+  "spin": 1.2,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "dune/space/first-moon.svg",
+      "kind": "space",
+      "orbitR": 1.55,
+      "upright": true,
+      "z": 6000000,
+      "name": {
+        "ko": "첫째 달",
+        "en": "First Moon",
+        "zh": "第一颗月亮"
+      },
+      "dur": 240,
+      "count": 1,
+      "size": 30,
+      "path": [
+        [
+          -180,
+          -0.0
+        ],
+        [
+          -150,
+          -6.0
+        ],
+        [
+          -120,
+          -10.4
+        ],
+        [
+          -90,
+          -12.0
+        ],
+        [
+          -60,
+          -10.4
+        ],
+        [
+          -30,
+          -6.0
+        ],
+        [
+          0,
+          0.0
+        ],
+        [
+          30,
+          6.0
+        ],
+        [
+          60,
+          10.4
+        ],
+        [
+          90,
+          12.0
+        ],
+        [
+          120,
+          10.4
+        ],
+        [
+          150,
+          6.0
+        ],
+        [
+          180,
+          0.0
+        ]
+      ]
+    },
+    {
+      "use": "dune/space/second-moon.svg",
+      "kind": "space",
+      "orbitR": 1.95,
+      "upright": true,
+      "z": 6000000,
+      "name": {
+        "ko": "둘째 달 (무앗딥 무늬)",
+        "en": "Second Moon (the Muad'Dib)",
+        "zh": "第二颗月亮（穆阿迪布图案）"
+      },
+      "dur": 420,
+      "count": 1,
+      "size": 24,
+      "path": [
+        [
+          -180,
+          18.0
+        ],
+        [
+          -150,
+          15.6
+        ],
+        [
+          -120,
+          9.0
+        ],
+        [
+          -90,
+          -0.0
+        ],
+        [
+          -60,
+          -9.0
+        ],
+        [
+          -30,
+          -15.6
+        ],
+        [
+          0,
+          -18.0
+        ],
+        [
+          30,
+          -15.6
+        ],
+        [
+          60,
+          -9.0
+        ],
+        [
+          90,
+          -0.0
+        ],
+        [
+          120,
+          9.0
+        ],
+        [
+          150,
+          15.6
+        ],
+        [
+          180,
+          18.0
+        ]
+      ]
+    },
+    {
+      "use": "dune/globe/coriolis-storm.svg",
+      "kind": "air",
+      "z": 300,
+      "name": {
+        "ko": "코리올리 폭풍",
+        "en": "Coriolis Storm",
+        "zh": "科里奥利风暴"
+      },
+      "dur": 520,
+      "count": 1,
+      "size": 90,
+      "path": [
+        [
+          -120,
+          -20
+        ],
+        [
+          -80,
+          -12
+        ],
+        [
+          -40,
+          -4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          40,
+          10
+        ],
+        [
+          80,
+          14
+        ]
+      ]
+    },
+    {
+      "use": "dune/globe/coriolis-storm.svg",
+      "kind": "air",
+      "z": 300,
+      "name": {
+        "ko": "코리올리 폭풍",
+        "en": "Coriolis Storm",
+        "zh": "科里奥利风暴"
+      },
+      "dur": 640,
+      "count": 1,
+      "size": 70,
+      "pingpong": true,
+      "path": [
+        [
+          60,
+          -40
+        ],
+        [
+          100,
+          -34
+        ],
+        [
+          140,
+          -28
+        ],
+        [
+          170,
+          -30
+        ]
+      ]
+    },
+    {
+      "use": "dune/vehicle/ornithopter-top.svg",
+      "kind": "air",
+      "z": 8,
+      "name": {
+        "ko": "오니솝터 (아라킨 ↔ 카르타그)",
+        "en": "Ornithopter (Arrakeen ↔ Carthag)",
+        "zh": "扑翼机（厄拉奇恩 ↔ 卡塔格）"
+      },
+      "dur": 90,
+      "count": 2,
+      "pingpong": true,
+      "size": 22,
+      "path": [
+        [
+          10,
+          59
+        ],
+        [
+          22,
+          62
+        ],
+        [
+          34,
+          64
+        ]
+      ]
+    },
+    {
+      "use": "dune/vehicle/ornithopter-top.svg",
+      "kind": "air",
+      "z": 8,
+      "name": {
+        "ko": "오니솝터 (스파이스 지대 순찰)",
+        "en": "Ornithopter (spice field patrol)",
+        "zh": "扑翼机（香料田巡逻）"
+      },
+      "dur": 160,
+      "count": 1,
+      "pingpong": true,
+      "size": 22,
+      "path": [
+        [
+          10,
+          59
+        ],
+        [
+          8,
+          46
+        ],
+        [
+          -4,
+          30
+        ],
+        [
+          2,
+          12
+        ]
+      ]
+    },
+    {
+      "use": "dune/vehicle/heighliner.svg",
+      "kind": "space",
+      "z": 9000,
+      "name": {
+        "ko": "길드 하이라이너 (행성 사이를 접어 건너는 우주선)",
+        "en": "Guild Heighliner (folds space between worlds)",
+        "zh": "宇航公会巨型运输舰（折叠空间穿梭星球）"
+      },
+      "dur": 75,
+      "period": 300,
+      "count": 1,
+      "size": 60,
+      "path": [
+        [
+          -150,
+          10
+        ],
+        [
+          -120,
+          12
+        ],
+        [
+          -90,
+          14
+        ],
+        [
+          -60,
+          16
+        ],
+        [
+          -30,
+          18
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          30,
+          22
+        ],
+        [
+          60,
+          24
+        ],
+        [
+          90,
+          26
+        ],
+        [
+          120,
+          28
+        ],
+        [
+          150,
+          30
+        ]
+      ]
+    }
+  ]
+}

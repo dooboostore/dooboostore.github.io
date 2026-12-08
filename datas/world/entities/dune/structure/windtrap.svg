@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 36"><style>
+    @keyframes svisl56_0{0%{cy:24.6px}60%{cy:29.6px}100%{cy:29.6px}}
+    @keyframes svisl56_1{0%{opacity:1}60%{opacity:1}70%{opacity:0}}
+    @keyframes svisl56_2{0%{transform:translate(13.6px, 6.4px) rotate(0deg) translate(-13.6px, -6.4px)}100%{transform:translate(13.6px, 6.4px) rotate(360deg) translate(-13.6px, -6.4px)}}
+    @keyframes svisl56_3{0%{opacity:0.8}50%{opacity:0.2}100%{opacity:0.8}}
+    @keyframes svisl56_4{0%{opacity:0}50%{opacity:0.8}100%{opacity:0}}
+    @keyframes svisl56_5{0%{opacity:0.8}50%{opacity:0}100%{opacity:0.8}}
+    .svisl56e6{animation:svisl56_0 2.4s linear 0s infinite,svisl56_1 2.4s linear 0s infinite}
+    .svisl56e7{transform-box:view-box;transform-origin:0 0;animation:svisl56_2 3s linear 0s infinite,svisl56_3 3s linear 0s infinite}
+    .svisl56e8{animation:svisl56_4 2.4s linear 0s infinite}
+    .svisl56e9{animation:svisl56_5 2.8s linear 0s infinite}
+  </style>
+  <!-- 바람덫: 사막 바람 속 물기를 모으는 탑. 층층이 난 바람 구멍, 꼭대기에서 바람이 소용돌이치며 빨려 들고, 아래 항아리로 물방울이 똑똑 -->
+  <ellipse cx="8" cy="35" rx="7" ry="1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 34 L5 6 Q8 3.4 11 6 L12 34 Z" fill="#d6b582"/>
+    <path d="M4.6 4.6 Q8 1.6 11.4 4.6 L11 6.4 Q8 5 5 6.4 Z" fill="#c09a68"/>
+    <g fill="#8a6446"><rect x="5.6" y="9" width="4.8" height="1.4" rx="0.7"/><rect x="5.4" y="13" width="5.2" height="1.4" rx="0.7"/><rect x="5.3" y="17" width="5.4" height="1.4" rx="0.7"/><rect x="5.1" y="21" width="5.8" height="1.4" rx="0.7"/></g>
+    <path d="M4.4 26 Q8 26.8 11.6 26" fill="none" stroke="#b0905e" stroke-width="0.35"/>
+    <ellipse cx="8" cy="31.6" rx="3" ry="2.2" fill="#b98a5a"/>
+    <ellipse cx="8" cy="30" rx="2.2" ry="0.7" fill="#7cc6ea"/>
+  </g>
+  <circle cx="8" cy="25" r="0.55" fill="#7cc6ea" class="svisl56e6">
+    
+    
+  </circle>
+  <g fill="none" stroke="#fff" stroke-width="0.5" stroke-linecap="round">
+    <path d="M12.4 6 q2 -1.4 2.4 0.4 q0.2 1.6 -1.4 1.2" class="svisl56e7"/>
+    <path d="M1.4 9 q1.6 -1 2.2 0.2" class="svisl56e8"/>
+    <path d="M12 12 q1.4 -0.8 2 0.2" class="svisl56e9"/>
+  </g>
+  <path d="M5.4 30 L5.9 8" stroke="#fff" stroke-opacity="0.3" stroke-width="0.6" stroke-linecap="round"/>
+</svg>

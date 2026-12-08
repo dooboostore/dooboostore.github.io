@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 969], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gotg/landmark/ego-palace.svg", "at": [480, 380], "scale": 2.4},
+    {"use": "gotg/nature/ego-flower.svg", "avoid": ["water", "road"], "count": 56, "area": [60, 80, 840, 820], "scale": 1.5, "spacing": 36, "vars": {"--petal": ["#ff8fc0", "#c9a6f2", "#8fd0ff", "#ffd27a", "#9fe8c8"]}},
+    {"use": "gotg/nature/particle-sparkle.svg", "layer": "water", "at": [[220, 650], [180, 620], [260, 630], [720, 610], [680, 590], [770, 625], [340, 238], [310, 225]], "scale": 3.4},
+    {"use": "gotg/vehicle/milano.svg", "at": [780, 400], "scale": 2.4},
+    {"use": "gotg/people/ego.svg", "at": [430, 440], "scale": 0.8},
+    {"use": "gotg/people/baby-groot.svg", "at": [742, 424], "scale": 0.9},
+    {"use": "gotg/people/yondu.svg", "count": 1, "area": [600, 420, 200, 140], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/star-lord.svg", "count": 1, "area": [380, 450, 200, 120], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/mantis.svg", "count": 1, "area": [380, 450, 200, 120], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/drax.svg", "count": 1, "area": [400, 460, 200, 120], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/gamora.svg", "count": 1, "area": [380, 450, 200, 120], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/nebula.svg", "count": 1, "area": [540, 460, 160, 120], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 14, "area": [80, 100, 800, 760], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#ffc4e0", "#a6dcff"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "이고의 궁전", "en": "Ego's Palace", "zh": "伊戈的宫殿"}, "at": [480, 250], "size": 13, "info": {"emoji": "🫧", "kind": "지명", "title": {"ko": "이고의 궁전", "en": "Ego's Palace", "zh": "伊戈的宫殿"}, "desc": {"ko": "살아 있는 행성 이고의 한가운데 선 진주빛 궁전이에요. 이고는 이곳에서 피터에게 자신이 아버지라는 것과, 빛을 다루는 힘을 보여 줬어요.", "en": "The pearly palace at the heart of the living planet Ego. Here Ego revealed to Peter that he was his father, and showed him the power to shape light.", "zh": "活星球伊戈中心的珍珠色宫殿。伊戈在这里向彼得揭示自己是他的父亲，还展示了操控光的力量。"}}},
+    {"text": {"ko": "반짝이 연못", "en": "The Shimmering Ponds", "zh": "闪光池塘"}, "at": [220, 568], "size": 11, "color": "#6a4a9a", "info": {"emoji": "✨", "kind": "지명", "title": {"ko": "반짝이 연못", "en": "The Shimmering Ponds", "zh": "闪光池塘"}, "desc": {"ko": "물 위로 금빛 입자가 둥실둥실 떠오르는 이고의 연못이에요. 행성의 모든 것이 이고라서, 연못도 이고가 숨 쉬듯 반짝여요.", "en": "Ego's ponds, where golden particles drift up from the water. Since everything on this world is Ego, even the ponds shimmer as if he were breathing.", "zh": "金色粒子从水面轻轻飘起的伊戈池塘。这颗星球上的一切都是伊戈，连池塘也像在呼吸般闪闪发光。"}}},
+    {"text": {"ko": "꽃의 들판", "en": "Fields of Flowers", "zh": "花之原野"}, "at": [760, 830], "size": 11, "info": {"emoji": "🌸", "kind": "지명", "title": {"ko": "꽃의 들판", "en": "Fields of Flowers", "zh": "花之原野"}, "desc": {"ko": "사람 키만 한 꽃들이 끝없이 피어 있는 들판이에요. 맨티스와 드랙스가 이 꽃길을 걸으며 처음으로 친구가 됐어요.", "en": "Fields of flowers as tall as people, blooming without end. Mantis and Drax became friends walking these flowery paths.", "zh": "开满和人一样高的花朵、望不到尽头的原野。螳螂女和德拉克斯在这条花路上散步，第一次成了朋友。"}}}
+  ]
+}

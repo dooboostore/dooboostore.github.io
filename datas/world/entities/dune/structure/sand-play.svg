@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 20" data-foot="0.5 0.9"><style>
+    @keyframes s39unkk_0_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+    @keyframes s39unkk_0_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes s39unkk_1{0%{transform:translate(0px, 0px)}50%{transform:translate(2.4px, 3.6px)}100%{transform:translate(2.6px, 7px)}}
+    @keyframes s39unkk_2{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes s39unkk_3{0%{transform:translate(0px, 0px)}50%{transform:translate(-2px, 3.2px)}100%{transform:translate(-2.6px, 6.6px)}}
+    @keyframes s39unkk_4{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes s39unkk_5{0%{transform:translate(0px, 6px)}25%{transform:translate(0px, 6px)}45%{transform:translate(0px, 0px)}55%{transform:translate(0px, 0.6px)}65%{transform:translate(0px, 0px)}100%{transform:translate(0px, 6px)}}
+    .s39unkk_0_0{animation:s39unkk_0_0 1.6s linear 0s infinite}
+    .s39unkk_0_1{animation:s39unkk_0_1 1.6s linear 0s infinite}
+    .s39unkke6{transform-box:view-box;transform-origin:0 0;animation:s39unkk_1 2.2s linear 0s infinite,s39unkk_2 2.2s linear 0s infinite}
+    .s39unkke7{transform-box:view-box;transform-origin:0 0;animation:s39unkk_3 2.6s linear 0.9s infinite,s39unkk_4 2.6s linear 0.9s infinite}
+    .s39unkke8{transform-box:view-box;transform-origin:0 0;animation:s39unkk_5 5s linear 0s infinite}
+  </style>
+  <!-- 아이들 모래 놀이터: 아이들이 젖은 모래로 쌓은 작은 시에치(문 · 창 · 계단)와 막대 바람덫(천 깃발이 살랑),
+       옆 모래 둔덕에선 천으로 기운 장난감 모래벌레가 쑥 올라왔다 쏙 들어간다. 모래 위엔 손가락으로 그린 동그라미와 구불구불 벌레 그림,
+       갈대 바구니와 나무 삽, 방금 토닥인 꼭대기에서 모래알이 또르르 흘러내린다 -->
+  <defs><clipPath id="hump"><rect x="18" y="0" width="12" height="15.4"/></clipPath></defs>
+  <ellipse cx="16" cy="19" rx="15" ry="0.9" fill="#3b5a2e" opacity="0.15"/>
+  <!-- 고른 모래 바닥 + 손가락 그림 -->
+  <path d="M1 18.6 Q2 14.6 8 14.2 Q16 13.6 24 14 Q30 14.4 31 18.6 Z" fill="#f4d9a8"/>
+  <g fill="none" stroke="#d9ad74" stroke-width="0.35" stroke-linecap="round">
+    <ellipse cx="10" cy="17.2" rx="4" ry="1"/><ellipse cx="10" cy="17.2" rx="2.4" ry="0.55"/>
+    <path d="M17 17.8 q1 -0.8 2 0 q1 0.8 2 0 q1 -0.8 2 0 l0.6 -0.4"/>
+  </g>
+  <g fill="#d9ad74"><circle cx="22.9" cy="17.2" r="0.2"/></g>
+  <!-- 작은 모래 시에치 (3톤 + 문 · 창 · 계단) -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <path d="M3 16.4 Q2.6 10.4 7.6 9 Q9.6 8.4 11.6 9 Q15.4 10.4 15 16.4 Z" fill="#e2b87e"/>
+    <path d="M12 9.4 Q15.4 10.8 15 16.4 L12.4 16.4 Q13.4 12.6 12 9.4 Z" fill="#c99a62" stroke="none"/>
+    <path d="M15.6 16.4 Q15.4 13.4 17.4 13 Q19.2 13.4 19 16.4 Z" fill="#d9ad74"/>
+  </g>
+  <path d="M4.4 13 Q5.4 10.6 8 9.6" stroke="#fde6bf" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <g stroke="#c99a62" stroke-width="0.25" fill="none"><path d="M3.4 13.6 Q9 12.6 14.6 13.4"/><path d="M5 11 Q9 10 13.2 10.8"/></g>
+  <g fill="#7a5236" stroke="#5b4636" stroke-width="0.25">
+    <path d="M8 16.4 L8 14.8 Q9 13.6 10 14.8 L10 16.4 Z"/>
+    <path d="M5.2 12.6 Q5.6 12 6 12.6 L6 13.2 L5.2 13.2 Z"/><path d="M11.6 11.6 Q12 11 12.4 11.6 L12.4 12.2 L11.6 12.2 Z"/>
+    <path d="M16.8 16.4 L16.8 15.4 Q17.3 14.8 17.8 15.4 L17.8 16.4 Z"/>
+  </g>
+  <path d="M10.4 16.4 h1 v-0.5 h0.9 v-0.5 h0.9" stroke="#c99a62" stroke-width="0.3" fill="none"/>
+  <!-- 막대 바람덫 + 천 깃발 -->
+  <path d="M14.4 16.4 L14.6 6.4" stroke="#8a6446" stroke-width="0.5" stroke-linecap="round"/>
+  <g class="s39unkk_0_0"><path d="M14.6 6.6 L16.6 7.2 L14.6 7.9 Z" fill="#c4453a" stroke="#5b4636" stroke-width="0.2" stroke-linejoin="round">
+    
+  </path></g><g class="s39unkk_0_1"><path d="M14.6 6.6 Q15.8 6.6 16.8 7.5 L14.6 7.9 Z" fill="#c4453a" stroke="#5b4636" stroke-width="0.2" stroke-linejoin="round">
+    
+  </path></g>
+  <!-- 꼭대기에서 흘러내리는 모래알 -->
+  <g fill="#e2b87e">
+    <circle cx="9.2" cy="9" r="0.25" class="s39unkke6"/>
+    <circle cx="8" cy="9.2" r="0.2" class="s39unkke7"/>
+  </g>
+  <!-- 장난감 모래벌레: 둔덕에서 올라왔다 들어갔다 -->
+  <g clip-path="url(#hump)">
+    <g class="s39unkke8">
+      
+      <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+        <path d="M21.4 16 Q21 10.6 24 9.6 Q27 10.6 26.6 16 Z" fill="#c4a07a"/>
+        <path d="M25.2 10.6 Q26.8 12 26.6 16 L25.4 16 Q25.6 12.6 25.2 10.6 Z" fill="#a8845e" stroke="none"/>
+        <!-- 기운 천 조각 -->
+        <path d="M22.2 13.4 h1.6 v1.4 h-1.6 Z" fill="#4f7a8a" stroke-width="0.2"/>
+        <path d="M22.4 13.6 l1.2 1 M23.6 13.6 l-1.2 1" stroke="#e8dcc0" stroke-width="0.15"/>
+        <path d="M22.2 9.8 Q23 8 24 8.4 Q25 8 25.8 9.8 Q24.9 9.4 24 9.6 Q23.1 9.4 22.2 9.8 Z" fill="#e8c09a"/>
+        <ellipse cx="24" cy="9.7" rx="1.3" ry="0.5" fill="#8a4a3e"/>
+      </g>
+      <g stroke="#a8845e" stroke-width="0.25" fill="none"><path d="M21.6 12 Q24 11.4 26.4 12"/><path d="M21.4 14.4 Q24 13.8 26.6 14.4"/></g>
+      <g fill="#fff"><circle cx="23.2" cy="9.6" r="0.15"/><circle cx="24" cy="9.45" r="0.15"/><circle cx="24.8" cy="9.6" r="0.15"/></g>
+      <path d="M22.2 15 Q22 12 23 10.6" stroke="#fff" stroke-opacity="0.35" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- 모래 둔덕 (벌레 앞) -->
+  <path d="M19.2 16.6 Q20 14.6 24 15 Q28 14.6 28.8 16.6 Z" fill="#efcf9a" stroke="#c99a62" stroke-width="0.3"/>
+  <path d="M20.4 15.8 Q22 15.2 23.6 15.6" stroke="#fde6bf" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  <!-- 갈대 바구니 + 나무 삽 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <path d="M26.6 18.4 L26.2 16.2 L30 16.2 L29.6 18.4 Z" fill="#c9a06a"/>
+    <path d="M26.6 16.4 Q28.1 15.2 29.6 16.4 Z" fill="#f1d3a0"/>
+  </g>
+  <path d="M26.4 17 H29.8 M26.5 17.7 H29.7" stroke="#9a6e48" stroke-width="0.2"/>
+  <path d="M27 16.6 V18.2 M28 16.6 V18.3 M29 16.6 V18.2" stroke="#9a6e48" stroke-width="0.15"/>
+  <path d="M29.4 14.4 L30.6 16.4" stroke="#8a6446" stroke-width="0.4" stroke-linecap="round"/>
+  <ellipse cx="29.2" cy="14.1" rx="0.5" ry="0.32" fill="#9a6e48" stroke="#5b4636" stroke-width="0.2" transform="rotate(-30 29.2 14.1)"/>
+  <!-- 작은 발자국 -->
+  <g fill="#d9ad74" opacity="0.8"><ellipse cx="2.4" cy="18.2" rx="0.5" ry="0.28"/><ellipse cx="3.6" cy="17.6" rx="0.5" ry="0.28"/><ellipse cx="19.4" cy="18.4" rx="0.5" ry="0.28"/></g>
+</svg>

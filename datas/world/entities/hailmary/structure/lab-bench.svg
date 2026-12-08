@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20">
+  <!-- 헤일메리호 실험대: 둥근 모서리 흰 작업대 위 현미경, 시험관 꽂이, 작은 화면. 밤엔 화면 불빛 -->
+  <ellipse cx="15" cy="19.2" rx="13.6" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="3" y="12" width="1.6" height="7" rx="0.6" fill="#b8bec3"/><rect x="25.4" y="12" width="1.6" height="7" rx="0.6" fill="#b8bec3"/>
+    <rect x="1.4" y="10.4" width="27.2" height="2.6" rx="1.2" fill="#eef1f3"/>
+    <path d="M6 10.4 L6 6.6 L8.6 4.6 L9.6 5.6 L7.6 7.4 L7.6 10.4 Z" fill="#dfe4e8"/><ellipse cx="6.8" cy="10" rx="2" ry="0.6" fill="#8a8f98"/>
+    <rect x="11.4" y="7.4" width="6" height="3" rx="0.6" fill="#c9a98a"/>
+    <g fill="#eaf6ff"><rect x="12" y="4.6" width="1" height="4" rx="0.5"/><rect x="13.8" y="4.2" width="1" height="4.4" rx="0.5"/><rect x="15.6" y="4.8" width="1" height="3.8" rx="0.5"/></g>
+    <rect x="20" y="4" width="6.6" height="5" rx="1" fill="#46719f"/><rect x="22.6" y="9" width="1.4" height="1.4" rx="0.3" fill="#8a8f98"/>
+  </g>
+  <g fill="#7fc8a9"><rect x="12.2" y="6.6" width="0.6" height="1.8" rx="0.3"/><rect x="14" y="6.2" width="0.6" height="2.2" rx="0.3" fill="#e05a4f"/><rect x="15.8" y="6.8" width="0.6" height="1.6" rx="0.3" fill="#f2c14e"/></g>
+  <rect x="20.8" y="4.8" width="5" height="3.4" rx="0.6" fill="#bfe8ff" style="opacity: calc(0.45 + var(--night, 0) * 0.55)"/>
+  <path d="M21.4 6.8 L22.6 5.8 L23.8 6.6 L25.2 5.4" fill="none" stroke="#46719f" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M2 10.8 H28" stroke="#fff" stroke-opacity="0.5" stroke-width="0.5" stroke-linecap="round"/>
+</svg>

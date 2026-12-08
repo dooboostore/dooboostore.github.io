@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -24 20 48" data-foot="0.5 0.5"><style>
+    @keyframes s14s8s2p_0{0%{opacity:0.25}50%{opacity:0.7}100%{opacity:0.25}}
+    .s14s8s2pe1{animation:s14s8s2p_0 1.6s linear 0s infinite}
+  </style>
+  <!-- 헤일메리호 (위에서 본 모습, 앞이 위쪽): 둥근 앞머리 승무원 칸(창 셋·지구 국기 띠), 회전 중력용으로 반으로 갈라지는 이음새, 줄무늬 아스트로파지 연료 탱크 둘레, 양옆에 도킹한 비틀즈 탐사선, 방열판 두 장, 꼬리에 붉게 빛나는 스핀 드라이브 노즐 넷 -->
+  <g fill="#ff7a5a" opacity="0.45"><path d="M-5 19 Q-3.6 24 -2.2 19 Z M-1.6 19 Q0 24.6 1.6 19 Z M2.2 19 Q3.6 24 5 19 Z" class="s14s8s2pe1"/></g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-9.4" y="2" width="4.2" height="9" rx="1.2" fill="#c9d6e2"/><rect x="5.2" y="2" width="4.2" height="9" rx="1.2" fill="#c9d6e2"/>
+    <rect x="-2.2" y="-6" width="4.4" height="20" rx="1.8" fill="#b8bec3"/>
+    <rect x="-4.2" y="0" width="8.4" height="11" rx="3" fill="#dfe4e8"/>
+    <path d="M-4.6 -12 C-4.6 -21 4.6 -21 4.6 -12 L4.6 -5 C4.6 -3.4 -4.6 -3.4 -4.6 -5 Z" fill="#eef1f3"/>
+    <rect x="-6.4" y="12.6" width="12.8" height="5.6" rx="2.4" fill="#8a8f98"/>
+    <g fill="#6c717a"><rect x="-5.4" y="17.6" width="2.4" height="2" rx="0.8"/><rect x="-2.2" y="17.6" width="2.4" height="2" rx="0.8"/><rect x="1" y="17.6" width="2.4" height="2" rx="0.8"/><rect x="3.6" y="17.6" width="1.8" height="2" rx="0.8"/></g>
+    <g fill="#f6f4ee"><path d="M-6.6 3.6 C-6.6 1.6 -5 1.6 -5 3.6 L-5 6.4 Q-5.8 7.2 -6.6 6.4 Z"/><path d="M5 3.6 C5 1.6 6.6 1.6 6.6 3.6 L6.6 6.4 Q5.8 7.2 5 6.4 Z"/></g>
+  </g>
+  <g fill="none" stroke="#5b4636" stroke-width="0.25" opacity="0.5"><path d="M-9 4 H-5.6 M-9 6 H-5.6 M-9 8 H-5.6 M5.6 4 H9 M5.6 6 H9 M5.6 8 H9"/></g>
+  <g fill="#e05a4f"><rect x="-6.6" y="4.6" width="1.6" height="0.7"/></g><g fill="#5b8fd0"><rect x="5" y="4.6" width="1.6" height="0.7"/></g>
+  <g stroke="#f2c14e" stroke-width="0.7"><path d="M-4.2 3 H4.2 M-4.2 6 H4.2 M-4.2 9 H4.2"/></g>
+  <path d="M0 -4 L0 18" stroke="#5b4636" stroke-width="0.35" stroke-dasharray="1.2 1"/>
+  <g fill="#46719f" stroke="#5b4636" stroke-width="0.3"><rect x="-3" y="-17.4" width="2" height="1.6" rx="0.6"/><rect x="-0.9" y="-18" width="1.8" height="1.8" rx="0.6"/><rect x="1" y="-17.4" width="2" height="1.6" rx="0.6"/></g>
+  <g fill="#bfe8ff" style="opacity: calc(0.35 + var(--night, 0) * 0.65)"><rect x="-2.6" y="-17" width="1.2" height="0.8" rx="0.3"/><rect x="-0.5" y="-17.6" width="1" height="1" rx="0.3"/><rect x="1.4" y="-17" width="1.2" height="0.8" rx="0.3"/></g>
+  <rect x="-4.4" y="-9" width="8.8" height="1" fill="#e05a4f"/><rect x="-4.4" y="-8" width="8.8" height="0.6" fill="#ffffff"/>
+  <path d="M-3.4 -15 Q0 -19 3.4 -15" stroke="#fff" stroke-opacity="0.65" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+  <g fill="#ff9a6a" style="opacity: calc(0.5 + var(--night, 0) * 0.5)"><circle cx="-4.2" cy="19.2" r="0.7"/><circle cx="-1" cy="19.2" r="0.7"/><circle cx="2.2" cy="19.2" r="0.7"/><circle cx="4.5" cy="19.2" r="0.6"/></g>
+</svg>

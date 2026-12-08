@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 샤도우트 마페스: 아라킨 저택의 늙은 프레멘 가정부. 살짝 굽은 등, 회색 머리를 천으로 묶고 이마에 주름, 수수한 황토색 옷과 앞치마, 두 팔로 천에 싼 선물(크리스나이프)을 안고 있다 -->
+  <ellipse cx="6" cy="17.4" rx="4" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 굽은 등 (몸이 살짝 앞으로) -->
+    <path d="M3.4 11.2 C2.4 13 2 15.2 2 17 Q6 17.9 10 17 C10 15.2 9.4 13 8.2 11 Q5.8 10.2 3.4 11.2 Z" fill="#a8875e"/>
+    <path d="M4.2 12.4 Q6 12 7.8 12.4 L8.2 16.8 Q6 17.2 3.8 16.8 Z" fill="#d9c7a4"/>
+    <path d="M4.4 14 h3.2 M4.3 15.4 h3.4" stroke="#bfae8a" stroke-width="0.25" fill="none"/>
+    <!-- 안은 꾸러미 -->
+    <ellipse cx="6" cy="12.6" rx="2.2" ry="1.1" fill="#c9644a"/>
+    <path d="M4.2 12.4 Q6 13.4 7.8 12.4" stroke="#e8c66a" stroke-width="0.3" fill="none"/>
+    <ellipse cx="3.6" cy="12.4" rx="0.9" ry="1.3" fill="#a8875e" transform="rotate(40 3.6 12.4)"/>
+    <ellipse cx="8.4" cy="12.4" rx="0.9" ry="1.3" fill="#a8875e" transform="rotate(-40 8.4 12.4)"/>
+    <circle cx="4.6" cy="13" r="0.5" fill="#c08d66"/><circle cx="7.4" cy="13" r="0.5" fill="#c08d66"/>
+  </g>
+  <!-- 얼굴 (조금 낮게, 앞으로 숙임) -->
+  <circle cx="6.2" cy="6.5" r="4.6" fill="#c08d66" stroke="#5b4636" stroke-width="0.4"/>
+  <!-- 회색 머리 + 묶은 천 -->
+  <path d="M1.4 7.4 A4.8 4.8 0 1 1 11 7.4 C10.6 5.4 8.8 4.6 6.2 4.8 C3.6 4.6 1.8 5.4 1.4 7.4 Z" fill="#b5afa6" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M2 4.6 Q6.2 2.6 10.4 4.6 L10.6 5.6 Q6.2 3.8 1.8 5.6 Z" fill="#7a6a52" stroke="#5b4636" stroke-width="0.3"/>
+  <ellipse cx="10.8" cy="4.4" rx="0.9" ry="0.6" fill="#7a6a52" stroke="#5b4636" stroke-width="0.3"/>
+  <!-- 주름 · 가늘게 웃는 푸른 눈 -->
+  <path d="M3.8 7.4 Q4.4 6.9 5 7.4 M7.4 7.4 Q8 6.9 8.6 7.4" stroke="#2c68d0" stroke-width="0.55" fill="none" stroke-linecap="round"/>
+  <path d="M3.4 6.3 Q4.4 6 5.2 6.3 M7.2 6.3 Q8 6 9 6.3 M5.2 5.6 Q6.2 5.4 7.2 5.6 M3 7.8 l-0.5 0.3 M9.4 7.8 l0.5 0.3" stroke="#8a6448" stroke-width="0.22" fill="none" stroke-linecap="round"/>
+  <ellipse cx="3.3" cy="8.8" rx="0.7" ry="0.4" fill="#ff9e9e" opacity="0.4"/><ellipse cx="9.1" cy="8.8" rx="0.7" ry="0.4" fill="#ff9e9e" opacity="0.4"/>
+  <path d="M5.4 9.3 Q6.2 9.8 7 9.3" stroke="#8a4a40" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <path d="M5.6 10.1 Q6.2 10.3 6.8 10.1" stroke="#8a6448" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+  <ellipse cx="4.6" cy="3.8" rx="1.3" ry="0.4" fill="#fff" opacity="0.25" transform="rotate(-18 4.6 3.8)"/>
+</svg>

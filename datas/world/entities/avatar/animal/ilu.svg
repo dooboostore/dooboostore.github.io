@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 50 28" data-foot="0.5 0.78"><style>
+    @keyframes s1n1s95z_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.6px)}100%{transform:translate(0px, 0px)}}
+    @keyframes s1n1s95z_1{0%{transform:translate(26px, 19px) rotate(-12deg) translate(-26px, -19px)}50%{transform:translate(26px, 19px) rotate(12deg) translate(-26px, -19px)}100%{transform:translate(26px, 19px) rotate(-12deg) translate(-26px, -19px)}}
+    @keyframes s1n1s95z_2{0%{transform:translate(33px, 18px) rotate(-4deg) translate(-33px, -18px)}50%{transform:translate(33px, 18px) rotate(5deg) translate(-33px, -18px)}100%{transform:translate(33px, 18px) rotate(-4deg) translate(-33px, -18px)}}
+    @keyframes s1n1s95z_3{0%{transform:translate(40px, 2px) rotate(-6deg) translate(-40px, -2px)}50%{transform:translate(40px, 2px) rotate(6deg) translate(-40px, -2px)}100%{transform:translate(40px, 2px) rotate(-6deg) translate(-40px, -2px)}}
+    @keyframes s1n1s95z_4{0%{opacity:0}90%{opacity:0}93%{opacity:1}96%{opacity:0}100%{opacity:0}}
+    .s1n1s95ze5{transform-box:view-box;transform-origin:0 0;animation:s1n1s95z_0 2.4s linear 0s infinite}
+    .s1n1s95ze6{transform-box:view-box;transform-origin:0 0;animation:s1n1s95z_1 1.8s linear 0s infinite}
+    .s1n1s95ze7{transform-box:view-box;transform-origin:0 0;animation:s1n1s95z_2 4.4s linear 0s infinite}
+    .s1n1s95ze8{transform-box:view-box;transform-origin:0 0;animation:s1n1s95z_3 2.6s linear 0s infinite}
+    .s1n1s95ze9{animation:s1n1s95z_4 5s linear 0s infinite}
+  </style>
+  <!-- 일루 (오른쪽으로 헤엄): 길고 가는 목을 물 위로 우아하게 세운 바다 짐승. 보랏빛 등·밝은 목 아래, 몸 따라 휘는 짙은 띠와 점, 머리 옆 부채꼴 볏, 노 같은 앞지느러미(물속에 비쳐 보임), 다정한 눈.
+       움직임: 긴 목 흔들 · 앞지느러미 젓기 · 몸 출렁 · 볏 살랑 · 눈 깜빡 -->
+  <ellipse cx="24" cy="20.4" rx="22" ry="2.6" fill="#e8fbff" fill-opacity="0.75"/>
+  <g class="s1n1s95ze5">
+    <!-- 물속 지느러미 (젓기) -->
+    <g opacity="0.65" class="s1n1s95ze6">
+      <path d="M26 19 C24 22.6 20.6 24.4 16.6 24.4 C19.4 22.6 21.4 20.6 22.4 18.4 Z" fill="#6474b6" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/></g>
+    <path d="M5 19.6 Q14 11 28 13 Q34 14 36 19.6 Z" fill="#8a9ad8" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round"/>
+    <path d="M5 19.6 L0.6 16.4 L2 20.2 Z" fill="#8a9ad8" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/>
+    <path d="M10 16 Q18 12.4 28 14" stroke="#b2beee" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+    <g stroke="#6474b6" stroke-width="0.45" fill="none" stroke-linecap="round"><path d="M12 14.6 C11.6 16.4 11.8 18 12.6 19.4 M17 13.2 C16.6 15.4 16.8 17.4 17.6 19.4 M22 12.8 C21.8 15.2 22 17.4 22.8 19.4 M27 13.4 C27 15.6 27.2 17.6 28 19.4"/></g>
+    <g fill="#6474b6" fill-opacity="0.8" stroke-opacity="0.8"><circle cx="14.6" cy="16.6" r="0.5"/><circle cx="19.6" cy="15.6" r="0.5"/><circle cx="24.6" cy="15.6" r="0.5"/></g>
+    <g fill="#bff8ff" style="fill-opacity: calc(0.35 + var(--night, 0) * 0.65); stroke-opacity: calc(0.35 + var(--night, 0) * 0.65)"><circle cx="13" cy="14.4" r="0.32"/><circle cx="18" cy="13.4" r="0.32"/><circle cx="23" cy="13.2" r="0.32"/></g>
+    <!-- 긴 목 + 머리 (흔들) -->
+    <g class="s1n1s95ze7">
+      <path d="M31 17.6 C32 11 34.4 5.4 38.6 2.4 C41.4 0.6 44.4 1.6 44 4 C43.6 5.6 42 6.2 40.6 6.8 C37.6 8.6 36 12.6 35.4 19 Z" fill="#8a9ad8" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round"/>
+      <path d="M34.6 17.4 C35 12.4 36.6 8.4 39.6 6.2" stroke="#dfe4fa" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <path d="M32.6 15 C33.4 10.6 35.2 6.8 38 4.2" stroke="#b2beee" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+      <g stroke="#6474b6" stroke-width="0.4" fill="none" stroke-linecap="round"><path d="M32.4 13.4 L34.6 14 M33.4 10.4 L35.6 11.2 M34.8 7.6 L36.8 8.6"/></g>
+      <g class="s1n1s95ze8">
+        <path d="M39.4 2.2 C38.6 0 39 -2.4 40.6 -3.4 C41 -1.8 41.6 -0.6 42.4 0.4 C41.6 0.6 40.6 1.2 39.4 2.2 Z" fill="#c9a6f0" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+        <path d="M40 0.8 L40.4 -2 M40.8 0.6 L41.6 -0.8" stroke="#8a6ac8" stroke-width="0.3"/></g>
+      <ellipse cx="41.4" cy="3.4" rx="0.7" ry="0.6" fill="#2a2421"/><circle cx="41.6" cy="3.2" r="0.22" fill="#fff"/>
+      <ellipse cx="41.4" cy="3.4" rx="0.8" ry="0.7" fill="#8a9ad8" opacity="0" class="s1n1s95ze9"/>
+      <path d="M42.4 5 Q43.4 5.2 43.8 4.4" stroke="#5b4636" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+      <circle cx="43.6" cy="3.4" r="0.18" fill="#3a3a6a"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 810], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/giedi/arena.svg", "at": [480, 360], "scale": 2.6},
+    {"use": "dune/giedi/tower.svg", "count": 14, "area": [60, 60, 330, 240], "scale": 1.6, "spacing": 50, "vars": {"--wall": ["#4e4e54", "#58585e", "#44444a"]}},
+    {"use": "dune/giedi/tower.svg", "count": 12, "area": [580, 140, 340, 200], "scale": 1.6, "spacing": 50, "vars": {"--wall": ["#4e4e54", "#58585e", "#44444a"]}},
+    {"use": "dune/giedi/factory.svg", "count": 6, "area": [60, 430, 340, 140], "scale": 1.6, "spacing": 80},
+    {"use": "dune/giedi/factory.svg", "count": 5, "area": [580, 430, 340, 140], "scale": 1.6, "spacing": 80},
+    {"use": "dune/giedi/baron.svg", "at": [480, 232], "scale": 1.4},
+    {"use": "dune/giedi/feyd.svg", "at": [480, 396], "scale": 1.1},
+    {"use": "dune/giedi/rabban.svg", "at": [540, 250], "scale": 1.2, "behavior": {"type": "wander", "speed": 2.5, "pause": [3, 9]}},
+    {"use": "dune/giedi/piter.svg", "at": [432, 238], "scale": 1},
+    {"use": "dune/giedi/soldier.svg", "count": 14, "area": [330, 420, 300, 140], "scale": 1, "spacing": 12, "behavior": {"type": "wander", "speed": 3, "pause": [2, 8]}},
+    {"use": "dune/giedi/soldier.svg", "count": 8, "area": [380, 60, 200, 140], "scale": 1, "spacing": 12, "behavior": {"type": "wander", "speed": 3, "pause": [2, 8]}},
+    {"use": "globe/cloud.svg", "count": 3, "z": 80, "scale": 3.2, "behavior": {"type": "route", "path": "M-80 140 C300 100 600 200 1040 120", "dur": 200}}
+  ],
+  "labels": [
+    {"text": {"ko": "하코 시", "en": "Harko City", "zh": "哈克城"}, "at": [480, 470], "size": 11, "info": {"emoji": "🏭", "kind": "지명", "title": {"ko": "하코 시", "en": "Harko City", "zh": "哈克城"}, "desc": {"ko": "하코넨 가문이 다스리는 지에디 프라임의 수도예요. 검은 태양 빛 아래라 도시 전체가 흑백 사진처럼 보여요.", "en": "Giedi Prime's capital, ruled by House Harkonnen. Under the black sun the whole city looks like a black-and-white photograph.", "zh": "哈克南家族统治的吉迪主星首都。在黑色太阳的光线下，整座城市看起来像一张黑白照片。"}}},
+    {"text": {"ko": "하코넨 경기장", "en": "Harkonnen Arena", "zh": "哈克南竞技场"}, "at": [480, 268], "size": 9, "info": {"emoji": "🏟️", "kind": "지명", "title": {"ko": "하코넨 경기장", "en": "Harkonnen Arena", "zh": "哈克南竞技场"}, "desc": {"ko": "영화 2편에서 페이드 라우타의 생일 경기가 열린 원형 경기장이에요. 지금은 관중석만 조용히 비어 있어요.", "en": "The arena where Feyd-Rautha's birthday contest took place in Part Two. For now, only the quiet empty stands remain.", "zh": "电影第二部中菲德-罗萨生日比赛举行的圆形竞技场。现在只有安静空荡的看台。"}}},
+    {"text": {"ko": "기름 운하", "en": "Oil Canal", "zh": "油运河"}, "at": [200, 680], "size": 9, "info": {"emoji": "🛢️", "kind": "지명", "title": {"ko": "기름 운하", "en": "Oil Canal", "zh": "油运河"}, "desc": {"ko": "공장에서 흘러나온 기름이 검게 흐르는 운하예요. 지에디 프라임의 물은 대부분 이렇게 검게 물들었대요.", "en": "A canal running black with oil from the factories; most of Giedi Prime's water has turned this dark.", "zh": "流淌着工厂黑油的运河。据说吉迪主星的水大多被染成了这样的黑色。"}}},
+    {"text": {"ko": "검은 태양", "en": "Black Sun", "zh": "黑色太阳"}, "at": [830, 200], "size": 9, "info": {"emoji": "⚫", "kind": "지명", "title": {"ko": "검은 태양", "en": "Black Sun", "zh": "黑色太阳"}, "desc": {"ko": "지에디 프라임의 태양은 빛 대부분을 눈에 안 보이는 적외선으로 내보내요. 그래서 하늘의 해는 검고, 낮의 세상은 흑백으로 보여요.", "en": "Giedi Prime's sun gives off most of its light as invisible infrared, so the sun looks black and the daytime world appears in black and white.", "zh": "吉迪主星的太阳大部分光以看不见的红外线发出，所以天上的太阳是黑的，白天的世界看起来是黑白的。"}}}
+  ]
+}

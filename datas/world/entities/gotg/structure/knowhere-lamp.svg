@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 16"><style>
+    @keyframes s1k67dis_0{0%{opacity:0.22}25%{opacity:0.48}50%{opacity:0.28}75%{opacity:0.42}100%{opacity:0.22}}
+    .s1k67dise1{animation:s1k67dis_0 2.2s linear 0s infinite}
+  </style>
+  <!-- 노웨어 등불 기둥: 볼트 박힌 금속 받침, 마디 진 기둥, 작은 지붕 갓 아래 주황 등불이 일렁인다. 갓 끝에 고리 -->
+  <ellipse cx="4" cy="15.5" rx="2.8" ry="0.45" fill="#3b5a2e" opacity="0.2"/>
+  <circle cx="4" cy="4.6" r="3.4" fill="#ffcf7a" opacity="0.3" class="s1k67dise1"/>
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2.2 15.4 L2.6 13.8 L5.4 13.8 L5.8 15.4 Z" fill="#6a5a6e"/>
+    <rect x="3.5" y="6.4" width="1" height="7.6" rx="0.4" fill="#7a6a7e"/>
+    <rect x="3.2" y="9.4" width="1.6" height="0.7" rx="0.3" fill="#8a7a8e"/>
+    <rect x="2.5" y="3.4" width="3" height="3.4" rx="1" fill="#ffb07a"/>
+    <path d="M2.6 4.6 L5.4 4.6 M4 3.4 L4 6.8" stroke="#d98a4a" stroke-width="0.25"/>
+    <path d="M1.8 3.6 Q4 1.6 6.2 3.6 Z" fill="#5a4a5e"/>
+    <circle cx="4" cy="1.8" r="0.4" fill="none"/>
+  </g>
+  <g fill="#c9b8a8"><circle cx="2.9" cy="14.8" r="0.18"/><circle cx="5.1" cy="14.8" r="0.18"/></g>
+  <rect x="2.9" y="3.8" width="0.6" height="2.4" rx="0.3" fill="#fff" opacity="0.35"/>
+  <circle cx="4" cy="5.1" r="0.9" fill="#fff4c8" style="opacity: calc(0.5 + var(--night, 0) * 0.5)"/>
+</svg>

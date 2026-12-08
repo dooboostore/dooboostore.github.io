@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48">
+  <!-- 소버린 황금 궁전: 세 단으로 올라가는 금빛 궁전, 가운데 큰 둥근 돔과 첨탑, 양옆 작은 돔 둘, 흰 기둥 회랑, 계단, 금빛 테와 둥근 창. 밤엔 창마다 불빛 -->
+  <ellipse cx="32" cy="46.8" rx="30" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2 46.4 L4 38 L60 38 L62 46.4 Z" fill="#f2d98a"/>
+    <path d="M24 46.4 L26 40 L38 40 L40 46.4 Z" fill="#fbecc0"/>
+    <path d="M26 42 L38 42 M25.4 44 L38.6 44" fill="none" stroke="#c99a2e" stroke-width="0.4"/>
+    <rect x="6" y="26" width="52" height="12" rx="1.6" fill="#f6e2a0"/>
+    <g fill="#fffaf0"><rect x="9" y="28" width="2.2" height="9.4" rx="1"/><rect x="15" y="28" width="2.2" height="9.4" rx="1"/><rect x="21" y="28" width="2.2" height="9.4" rx="1"/><rect x="40.8" y="28" width="2.2" height="9.4" rx="1"/><rect x="46.8" y="28" width="2.2" height="9.4" rx="1"/><rect x="52.8" y="28" width="2.2" height="9.4" rx="1"/></g>
+    <path d="M28 38 L28 32 Q32 28 36 32 L36 38 Z" fill="#c99a2e"/>
+    <path d="M4.6 26.4 L59.4 26.4" stroke-width="1.2" stroke="#d9a12a"/>
+    <path d="M10 26 Q10 18 16 18 Q22 18 22 26 Z" fill="#ffe08a"/><path d="M42 26 Q42 18 48 18 Q54 18 54 26 Z" fill="#ffe08a"/>
+    <path d="M16 18 L16 14.4 M48 18 L48 14.4" fill="none"/>
+    <rect x="22" y="16" width="20" height="10" rx="1.4" fill="#f6e2a0"/>
+    <path d="M20 16.4 Q32 -6 44 16.4 Z" fill="#ffd25a"/>
+    <path d="M23 13 Q32 10.4 41 13" fill="none" stroke="#c99a2e" stroke-width="0.5"/>
+    <path d="M32 4 L32 0.6" fill="none"/>
+    <circle cx="26.6" cy="21" r="1.4" fill="#bfe9ff"/><circle cx="32" cy="21" r="1.4" fill="#bfe9ff"/><circle cx="37.4" cy="21" r="1.4" fill="#bfe9ff"/>
+  </g>
+  <circle cx="32" cy="0.8" r="1" fill="#fff3c0" stroke="#5b4636" stroke-width="0.4"/><circle cx="16" cy="14.2" r="0.7" fill="#fff3c0" stroke="#5b4636" stroke-width="0.35"/><circle cx="48" cy="14.2" r="0.7" fill="#fff3c0" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M25 8 Q28 3.6 32 2.8" stroke="#fff" stroke-width="1" opacity="0.5" fill="none" stroke-linecap="round"/>
+  <path d="M12 21 Q13.6 19 16 18.6 M44 21 Q45.6 19 48 18.6" stroke="#fff" stroke-width="0.7" opacity="0.5" fill="none" stroke-linecap="round"/>
+  <path d="M6.6 36.4 L57.4 36.4" stroke="#000" stroke-opacity="0.08" stroke-width="2.4"/>
+  <g fill="#d9a12a" opacity="0.6"><circle cx="12.6" cy="32" r="0.5"/><circle cx="18.6" cy="32" r="0.5"/><circle cx="44.4" cy="32" r="0.5"/><circle cx="50.4" cy="32" r="0.5"/></g>
+  <g fill="#ffe9a3" style="opacity: var(--night, 0)"><circle cx="26.6" cy="21" r="1.1"/><circle cx="32" cy="21" r="1.1"/><circle cx="37.4" cy="21" r="1.1"/><path d="M28.6 37.6 L28.6 32.4 Q32 29 35.4 32.4 L35.4 37.6 Z"/></g>
+</svg>

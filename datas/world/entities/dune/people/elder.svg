@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 마을 노인: 굽은 허리로 굽은 나무 지팡이를 짚은 할아버지. 길고 흰 수염, 하얀 눈썹, 이마의 주름, 줄무늬 긴 겉옷과 어깨에 두른 모직 숄, 머리에 감은 흰 천 -->
+  <ellipse cx="6" cy="17.4" rx="4.2" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 지팡이 -->
+  <path d="M9.6 17.2 L10.2 10 Q10.6 8.8 11.6 9.4" stroke="#8a6446" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.2 11 C2.4 13 2 15.2 2 17 Q6 17.8 10 17 C10 15.2 9.6 13 8.6 11 Q5.8 10.2 3.2 11 Z" fill="#d6c4a4"/>
+    <path d="M4 11.4 L3.6 17.2 M5.4 11 L5.2 17.4 M6.8 11 L7 17.4 M8.2 11.4 L8.6 17.2" stroke="#b8a582" stroke-width="0.3" fill="none"/>
+    <!-- 숄 -->
+    <path d="M2.6 10.6 Q6 12.6 9.4 10.6 L9.2 12.2 Q6 13.8 2.8 12.2 Z" fill="#8a5a3a"/>
+    <path d="M3.2 11.6 l0.4 0.4 M4.6 12.2 l0.4 0.3 M6.6 12.4 l0.3 0.3 M8.2 11.8 l0.4 0.3" stroke="#c9a77a" stroke-width="0.3"/>
+    <ellipse cx="3" cy="12.8" rx="0.8" ry="1.4" fill="#d6c4a4" transform="rotate(14 3 12.8)"/>
+    <ellipse cx="9.2" cy="12.4" rx="0.8" ry="1.4" fill="#d6c4a4" transform="rotate(-30 9.2 12.4)"/>
+    <circle cx="2.6" cy="14.1" r="0.5" fill="#bf8f68"/><circle cx="10" cy="13" r="0.5" fill="#bf8f68"/>
+  </g>
+  <circle cx="5.8" cy="6.6" r="4.5" fill="#bf8f68" stroke="#5b4636" stroke-width="0.4"/>
+  <!-- 흰 머리천 -->
+  <path d="M1.2 7 C1 3.6 3.2 1.8 5.8 1.8 C8.4 1.8 10.6 3.6 10.4 7 Q9.6 5 5.8 5 Q2 5 1.2 7 Z" fill="#f6efe2" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M1.8 5.4 Q5.8 3 9.8 5.4" stroke="#e2d6bc" stroke-width="0.3" fill="none"/>
+  <!-- 긴 흰 수염 -->
+  <path d="M2.4 8.2 Q2 13.4 5.8 13.6 Q9.6 13.4 9.2 8.2 Q8.4 9.6 7.2 9.6 Q6.6 9.2 5.8 9.3 Q5 9.2 4.4 9.6 Q3.2 9.6 2.4 8.2 Z" fill="#f6f2ea" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M4.4 10.6 Q4.6 12 5 12.6 M5.8 10.6 V12.8 M7.2 10.6 Q7 12 6.6 12.6" stroke="#ddd4c4" stroke-width="0.25" fill="none" stroke-linecap="round"/>
+  <!-- 흰 눈썹 · 웃는 눈 · 주름 -->
+  <path d="M3.2 6.4 Q4 5.8 4.8 6.3 M6.8 6.3 Q7.6 5.8 8.4 6.4" stroke="#f6f2ea" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <path d="M3.5 7.4 Q4.1 7 4.7 7.4 M6.9 7.4 Q7.5 7 8.1 7.4" stroke="#3d2b22" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  <path d="M4.6 5.6 Q5.8 5.4 7 5.6 M2.8 8 l-0.4 0.2 M8.8 8 l0.4 0.2" stroke="#8a6448" stroke-width="0.22" fill="none" stroke-linecap="round"/>
+  <path d="M5.2 9.6 Q5.8 10 6.4 9.6" stroke="#8a4a40" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+  <ellipse cx="2.8" cy="8.6" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.4"/><ellipse cx="8.8" cy="8.6" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.4"/>
+  <ellipse cx="4" cy="2.8" rx="1.2" ry="0.4" fill="#fff" opacity="0.4" transform="rotate(-20 4 2.8)"/>
+</svg>

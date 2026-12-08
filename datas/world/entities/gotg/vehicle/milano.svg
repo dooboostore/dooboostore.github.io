@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -14 24 28" data-foot="0.5 0.5"><style>
+    @keyframes snv3snv_0{0%{ry:1.68px}50%{ry:2.88px}100%{ry:1.68px}}
+    @keyframes snv3snv_1{0%{ry:1.68px}50%{ry:2.88px}100%{ry:1.68px}}
+    .snv3snve2{animation:snv3snv_0 0.5s linear 0s infinite}
+    .snv3snve3{animation:snv3snv_1 0.5s linear 0s infinite}
+  </style>
+  <!-- 밀라노호 (위에서 본 모습, 앞이 위쪽): 파란 몸체에 주황 줄무늬, 뒤로 젖힌 날개, 둥근 조종석 유리, 꼬리 엔진 불꽃 -->
+  <ellipse cx="-3.2" cy="11.6" rx="1.2" ry="2.16" fill="#8fe0ff" opacity="0.8" class="snv3snve2"/><ellipse cx="3.2" cy="11.6" rx="1.2" ry="2.16" fill="#8fe0ff" opacity="0.8" class="snv3snve3"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-2.6 2 L-11 8.6 Q-11.4 10.2 -9.6 10 L-3 7.6 Z M2.6 2 L11 8.6 Q11.4 10.2 9.6 10 L3 7.6 Z" fill="#3f7fbf"/>
+    <path d="M-7.4 7.4 L-10.2 9.4 M7.4 7.4 L10.2 9.4" fill="none" stroke="#e8893a" stroke-width="0.9"/>
+    <path d="M0 -12.6 C2.6 -10.4 4 -5 4 1 L4.4 9 Q4.4 11 2 11 L-2 11 Q-4.4 11 -4.4 9 L-4 1 C-4 -5 -2.6 -10.4 0 -12.6 Z" fill="#4f8fd0"/>
+    <path d="M-3.2 -2 L-3.2 9 M3.2 -2 L3.2 9" fill="none" stroke="#e8893a" stroke-width="0.8"/>
+    <ellipse cx="0" cy="-6.4" rx="2" ry="3.2" fill="#bfe9ff"/>
+    <rect x="-4.6" y="9.4" width="2.8" height="2.2" rx="0.8" fill="#5a5f6a"/><rect x="1.8" y="9.4" width="2.8" height="2.2" rx="0.8" fill="#5a5f6a"/>
+  </g>
+  <path d="M-0.8 -8.4 Q-0.4 -9.6 0.6 -9.4" stroke="#fff" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  <path d="M-1.6 -12 Q0 -11.6 1.2 -11" stroke="#fff" stroke-width="0.4" fill="none" opacity="0.5"/>
+  <rect x="-0.9" y="2" width="1.8" height="3.4" rx="0.6" fill="#ffd77a" style="opacity: var(--night, 0)"/>
+</svg>

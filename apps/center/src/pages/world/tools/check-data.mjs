@@ -116,6 +116,20 @@ for (const world of json(join(ROOT, 'worlds.json')).worlds) {
   }
 }
 
+// 들어가기(enter): 엔티티의 안쪽 장면 폴더 (datas/world 기준, sector 와 같은 형식: sector.json + ground)
+for (const e of json(join(ROOT, 'entities.json')).entities.filter((it) => it.enter != null)) {
+  const d = join(ROOT, e.enter);
+  const f = join(d, 'sector.json');
+  if (!existsSync(f)) {
+    err(`${e.id}: enter 장면에 sector.json 없음: ${f}`);
+    continue;
+  }
+  const sec = json(f);
+  viewBoxOk(join(d, sec.local.ground));
+  if (sec.local.boundary && !existsSync(join(d, sec.local.boundary))) err(`boundary 없음: ${join(d, sec.local.boundary)}`);
+  sec.placements.forEach((p) => ref(`enter ${e.enter}`, p.use));
+}
+
 indexed.forEach((id) => used.has(id) || console.warn(`(경고) 아무 데서도 안 쓰는 entity: ${id}`));
 if (errors.length) {
   errors.forEach((e) => console.error('✗ ' + e));

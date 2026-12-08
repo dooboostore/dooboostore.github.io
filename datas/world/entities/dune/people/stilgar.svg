@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13 18"><style>
+    @keyframes s1ejibf1_0{0%{transform:translate(11.2px, 17px) rotate(0deg) translate(-11.2px, -17px)}25%{transform:translate(11.2px, 17px) rotate(1.6deg) translate(-11.2px, -17px)}50%{transform:translate(11.2px, 17px) rotate(0deg) translate(-11.2px, -17px)}75%{transform:translate(11.2px, 17px) rotate(-1deg) translate(-11.2px, -17px)}100%{transform:translate(11.2px, 17px) rotate(0deg) translate(-11.2px, -17px)}}
+    @keyframes s1ejibf1_1{0%{ry:0.75px}93%{ry:0.75px}96.5%{ry:0.09px}100%{ry:0.75px}}
+    @keyframes s1ejibf1_2{0%{ry:0.75px}93%{ry:0.75px}96.5%{ry:0.09px}100%{ry:0.75px}}
+    @keyframes s1ejibf1_3{0%{ry:0.38px}93%{ry:0.38px}96.5%{ry:0.05px}100%{ry:0.38px}}
+    @keyframes s1ejibf1_4{0%{ry:0.38px}93%{ry:0.38px}96.5%{ry:0.05px}100%{ry:0.38px}}
+    @keyframes s1ejibf1_5{0%{opacity:1}93%{opacity:1}96.5%{opacity:0}100%{opacity:1}}
+    @keyframes s1ejibf1_6{0%{opacity:1}93%{opacity:1}96.5%{opacity:0}100%{opacity:1}}
+    .s1ejibf1e7{transform-box:view-box;transform-origin:0 0;animation:s1ejibf1_0 4s linear 0s infinite}
+    .s1ejibf1e8{animation:s1ejibf1_1 5.2s linear 1.4s infinite}
+    .s1ejibf1e9{animation:s1ejibf1_2 5.2s linear 1.4s infinite}
+    .s1ejibf1e10{animation:s1ejibf1_3 5.2s linear 1.4s infinite}
+    .s1ejibf1e11{animation:s1ejibf1_4 5.2s linear 1.4s infinite}
+    .s1ejibf1e12{animation:s1ejibf1_5 5.2s linear 1.4s infinite}
+    .s1ejibf1e13{animation:s1ejibf1_6 5.2s linear 1.4s infinite}
+  </style>
+  <!-- 스틸가: 시에치 타브르의 나이브. 어깨가 넓고 듬직한 몸, 짙은 갈색 나이브 망토(두건은 뒤로 젖힘)와 붉은 띠, 검고 숱 많은 수염. 손에 모래벌레를 타는 갈고리 장대(메이커 훅) -->
+  <ellipse cx="6.5" cy="17.4" rx="4.8" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 메이커 훅 (오른쪽 뒤로 길게) -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round" class="s1ejibf1e7">
+    <path d="M11.2 17 L11.6 1.6" fill="none" stroke-width="0.7"/>
+    <path d="M11.6 1.6 Q12.8 1.2 12.6 2.6 Q12.4 3.4 11.8 3.2" fill="none" stroke="#9a9ea5" stroke-width="0.6"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 넓은 나이브 망토 -->
+    <path d="M2.8 10.2 C1.4 12.4 0.8 15 0.9 16.9 Q6.5 18.2 12.1 16.9 C12.2 15 11.6 12.4 10.2 10.2 Q6.5 9.2 2.8 10.2 Z" fill="#6e4f38"/>
+    <path d="M5 10.4 L5.4 17.2 M8 10.4 L7.6 17.2" fill="none" stroke="#5a3f2c" stroke-width="0.35"/>
+    <!-- 안쪽 스틸슈트 -->
+    <path d="M5 10.4 Q6.5 10 8 10.4 L7.6 17.1 Q6.5 17.4 5.4 17.1 Z" fill="#7c858e"/>
+    <!-- 붉은 띠 · 크리스나이프 칼집 -->
+    <path d="M2.4 13.2 Q6.5 14.2 10.6 13.2 L10.4 14.2 Q6.5 15.2 2.6 14.2 Z" fill="#a8473a"/>
+    <rect x="7.9" y="13.6" width="0.9" height="2.2" rx="0.4" fill="#e9e2d0"/>
+    <!-- 팔: 굵고 듬직 -->
+    <ellipse cx="2.6" cy="12.6" rx="1.1" ry="1.9" fill="#6e4f38" transform="rotate(12 2.6 12.6)"/>
+    <ellipse cx="10.4" cy="12.2" rx="1.1" ry="1.9" fill="#6e4f38" transform="rotate(-20 10.4 12.2)"/>
+    <circle cx="2.2" cy="14.4" r="0.62" fill="#c99a72"/><circle cx="11.1" cy="13.6" r="0.62" fill="#c99a72"/>
+    <!-- 뒤로 젖힌 두건 (목 뒤 둥근 깃) -->
+    <path d="M2.4 9.4 Q6.5 12 10.6 9.4 Q10.4 11 6.5 11.4 Q2.6 11 2.4 9.4 Z" fill="#7d5c42"/>
+  </g>
+  <!-- 얼굴 · 머리 -->
+  <circle cx="6.5" cy="6" r="4.7" fill="#c99a72" stroke="#5b4636" stroke-width="0.4"/>
+  <path d="M1.65 7 A4.95 4.95 0 1 1 11.35 7 C10.9 5.2 9.6 4.4 8 4.6 Q6.5 3.8 5 4.6 C3.4 4.4 2.1 5.2 1.65 7 Z" fill="#2a2421" stroke="#5b4636" stroke-width="0.35"/>
+  <!-- 수염: 귀밑부터 턱까지 덥수룩 -->
+  <path d="M2 7.2 Q2.2 11.6 6.5 12 Q10.8 11.6 11 7.2 Q10.2 9.2 8.4 9.4 Q7.6 8.8 6.5 9 Q5.4 8.8 4.6 9.4 Q2.8 9.2 2 7.2 Z" fill="#2a2421" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M5.6 9.6 Q6.5 10 7.4 9.6" stroke="#5a3a30" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <path d="M4.6 10.6 l0.2 0.6 M6.5 10.9 v0.6 M8.4 10.6 l-0.2 0.6" stroke="#4a3d38" stroke-width="0.25" stroke-linecap="round"/>
+  <!-- 짙은 눈썹 · 푸른 눈 -->
+  <path d="M3.8 5.9 L5.3 6.2 M9.2 5.9 L7.7 6.2" stroke="#2a2421" stroke-width="0.5" stroke-linecap="round"/>
+  <ellipse cx="4.7" cy="7" rx="0.58" ry="0.75" fill="#2c68d0" class="s1ejibf1e8"/><ellipse cx="8.3" cy="7" rx="0.58" ry="0.75" fill="#2c68d0" class="s1ejibf1e9"/>
+  <ellipse cx="4.7" cy="7.1" rx="0.28" ry="0.38" fill="#123c8f" class="s1ejibf1e10"/><ellipse cx="8.3" cy="7.1" rx="0.28" ry="0.38" fill="#123c8f" class="s1ejibf1e11"/>
+  <circle cx="4.85" cy="6.75" r="0.18" fill="#fff" class="s1ejibf1e12"/><circle cx="8.45" cy="6.75" r="0.18" fill="#fff" class="s1ejibf1e13"/>
+  <ellipse cx="3.4" cy="8.2" rx="0.6" ry="0.35" fill="#ff9e9e" opacity="0.4"/><ellipse cx="9.6" cy="8.2" rx="0.6" ry="0.35" fill="#ff9e9e" opacity="0.4"/>
+  <path d="M6.9 8 Q8.2 8.2 8.6 9.4" stroke="#6b7078" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+  <ellipse cx="4.8" cy="3.4" rx="1.4" ry="0.5" fill="#fff" opacity="0.2" transform="rotate(-20 4.8 3.4)"/>
+  <path d="M1.6 16.2 C1.8 14 2.2 12.4 2.8 11.2" stroke="#fff" stroke-opacity="0.25" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+</svg>

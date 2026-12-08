@@ -1,0 +1,118 @@
+{
+  "radiusKm": 1560.8,
+  "surface": [
+    "#f6f1e6",
+    "#cdbfa6"
+  ],
+  "glow": "#f4ecdc",
+  "styles": {
+    "plain": {
+      "fill": "#e7dcc6",
+      "opacity": 0.45
+    },
+    "ice-blue": {
+      "fill": "#d8e8ee",
+      "opacity": 0.55
+    },
+    "linea-band": {
+      "stroke": "#e8b88a",
+      "opacity": 0.35
+    },
+    "linea": {
+      "stroke": "#a8683e",
+      "opacity": 0.6
+    },
+    "lenticula": {
+      "fill": "#b98258",
+      "opacity": 0.55
+    },
+    "chaos": {
+      "fill": "#c9a27a",
+      "stroke": "#a87a52",
+      "opacity": 0.75
+    },
+    "crater": {
+      "fill": "#fbf8f0",
+      "stroke": "#cdbfa6"
+    },
+    "ocean-hint": {
+      "fill": "#9fd0e8",
+      "opacity": 0.12
+    }
+  },
+  "spin": 1.2,
+  "features": "features.json",
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "odyssey/vehicle/leonov.svg",
+      "kind": "space",
+      "orbitR": 1.5,
+      "name": {
+        "ko": "레오노프호 (2010)",
+        "en": "Leonov (2010)",
+        "zh": "列昂诺夫号（2010）"
+      },
+      "dur": 200,
+      "count": 1,
+      "size": 30,
+      "path": [
+        [
+          -180,
+          10.0
+        ],
+        [
+          -150,
+          4.0
+        ],
+        [
+          -120,
+          -0.4
+        ],
+        [
+          -90,
+          -2.0
+        ],
+        [
+          -60,
+          -0.4
+        ],
+        [
+          -30,
+          4.0
+        ],
+        [
+          0,
+          10.0
+        ],
+        [
+          30,
+          16.0
+        ],
+        [
+          60,
+          20.4
+        ],
+        [
+          90,
+          22.0
+        ],
+        [
+          120,
+          20.4
+        ],
+        [
+          150,
+          16.0
+        ],
+        [
+          180,
+          10.0
+        ]
+      ],
+      "z": 6000000
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 24"><style>
+    @keyframes s1kxfrfc_0{0%{opacity:0.35}50%{opacity:0.7}100%{opacity:0.35}}
+    @keyframes s1kxfrfc_1{0%{opacity:1}50%{opacity:0.25}100%{opacity:1}}
+    .s1kxfrfce2{animation:s1kxfrfc_0 3.6s linear 0s infinite}
+    .s1kxfrfce3{animation:s1kxfrfc_1 1.6s linear 0s infinite}
+  </style>
+  <!-- 헤일메리호 에어록 해치: 둥근 두꺼운 문에 바퀴 손잡이, 동그란 관측창 너머로 블립-A 쪽 접속 터널의 초록빛, 노랑·검정 경고 띠와 압력 표시등(초록 깜빡). 이 문 너머가 로키를 만나는 터널 -->
+  <ellipse cx="13" cy="23.2" rx="11" ry="0.9" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="1.4" y="2.4" width="23.2" height="20.4" rx="4" fill="#c9d2d8"/>
+    <rect x="2.6" y="3.6" width="20.8" height="18" rx="3.2" fill="#e3e9ec"/>
+    <circle cx="13" cy="12.6" r="8" fill="#b8c3ca"/>
+    <circle cx="13" cy="12.6" r="6.6" fill="#dfe6ea"/>
+    <circle cx="13" cy="9.6" r="2.4" fill="#2f4a3e"/>
+    <circle cx="13" cy="15" r="2.6" fill="none" stroke-width="0.7"/>
+    <path d="M13 12.4 V17.6 M10.4 15 H15.6" stroke-width="0.7"/>
+    <circle cx="13" cy="15" r="0.7" fill="#9aa7af"/>
+    <rect x="20.2" y="5" width="2.4" height="3.2" rx="0.8" fill="#5b6770"/>
+  </g>
+  <!-- 관측창 너머 터널의 초록빛 (로키 쪽 공기는 암모니아) -->
+  <circle cx="13" cy="9.6" r="2" fill="#7fd3a2" opacity="0.55" class="s1kxfrfce2"/>
+  <ellipse cx="12.3" cy="8.9" rx="0.7" ry="0.45" fill="#fff" opacity="0.6"/>
+  <!-- 경고 띠 -->
+  <g>
+    <clipPath id="band"><rect x="2.6" y="19.4" width="20.8" height="2.2" rx="1"/></clipPath>
+    <rect x="2.6" y="19.4" width="20.8" height="2.2" rx="1" fill="#f2c94c"/>
+    <g clip-path="url(#band)" fill="#3d3a36"><path d="M3 21.8 L5 19.2 L6.4 19.2 L4.4 21.8 Z M6.8 21.8 L8.8 19.2 L10.2 19.2 L8.2 21.8 Z M10.6 21.8 L12.6 19.2 L14 19.2 L12 21.8 Z M14.4 21.8 L16.4 19.2 L17.8 19.2 L15.8 21.8 Z M18.2 21.8 L20.2 19.2 L21.6 19.2 L19.6 21.8 Z"/></g>
+  </g>
+  <circle cx="21.4" cy="6" r="0.6" fill="#6ee08a" class="s1kxfrfce3"/>
+  <circle cx="21.4" cy="7.4" r="0.5" fill="#ef6a5e" opacity="0.35"/>
+  <g fill="#9aa7af"><circle cx="4.4" cy="5.4" r="0.45"/><circle cx="4.4" cy="17.6" r="0.45"/><circle cx="21.6" cy="17.6" r="0.45"/></g>
+  <path d="M5 5 C6.6 4 8.6 3.8 10 3.8" stroke="#fff" stroke-opacity="0.6" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <path d="M7.6 18.8 C10 20 16 20 18.4 18.8" stroke="#000" stroke-opacity="0.1" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 32">
+  <!-- 컬렉터의 박물관: 둥근 돔 건물, 앞 진열창마다 유리 상자 속 작은 수집품(알·화분·수정·작은 생물), 밤엔 진열창 불빛 -->
+  <ellipse cx="22" cy="31" rx="20" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="3" y="14" width="38" height="16.6" rx="2.6" fill="#6a5a6e"/>
+    <path d="M6 14.4 Q22 -4 38 14.4 Z" fill="#8a7a90"/>
+    <path d="M6 14.4 Q22 12.4 38 14.4" fill="none" stroke="#d9b45a" stroke-width="1.2"/>
+    <rect x="6" y="17.4" width="7.6" height="9" rx="1" fill="#dff1ff" fill-opacity="0.75"/>
+    <rect x="15.6" y="17.4" width="7.6" height="9" rx="1" fill="#dff1ff" fill-opacity="0.75"/>
+    <rect x="30.4" y="17.4" width="7.6" height="9" rx="1" fill="#dff1ff" fill-opacity="0.75"/>
+    <rect x="24.6" y="19" width="4.4" height="11.6" rx="2" fill="#3b3542"/>
+  </g>
+  <ellipse cx="9.8" cy="23" rx="1.6" ry="2" fill="#f4e6c8" stroke="#5b4636" stroke-width="0.3"/>
+  <g stroke="#5b4636" stroke-width="0.3"><rect x="18" y="23.4" width="2.8" height="2" rx="0.5" fill="#c9774a"/><circle cx="19.4" cy="21.8" r="1.6" fill="#6fc28a"/></g>
+  <path d="M34.2 25.6 L33 21 L34.2 18.6 L35.4 21 Z" fill="#c9a6f2" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M10 6 Q14 3 19 2.6" stroke="#fff" stroke-width="0.9" fill="none" opacity="0.45" stroke-linecap="round"/>
+  <rect x="17" y="10.4" width="10" height="2.6" rx="1" fill="#d9b45a" stroke="#5b4636" stroke-width="0.4"/>
+  <g fill="#ffe9a3" style="opacity: calc(0.25 + var(--night, 0) * 0.6)"><rect x="6.4" y="17.8" width="6.8" height="8.2" rx="0.8"/><rect x="16" y="17.8" width="6.8" height="8.2" rx="0.8"/><rect x="30.8" y="17.8" width="6.8" height="8.2" rx="0.8"/></g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -3.4 12 25.4"><style>
+    @keyframes s1hqp4g8_0{0%{rx:2px}50%{rx:5.4px}100%{rx:2px}}
+    @keyframes s1hqp4g8_1{0%{opacity:0.9}50%{opacity:0}100%{opacity:0.9}}
+    @keyframes s1hqp4g8_2{0%{transform:translate(0px, 0px)}55%{transform:translate(0px, -3px)}100%{transform:translate(0px, 0px)}}
+    .s1hqp4g8e3{animation:s1hqp4g8_0 1s linear 0s infinite,s1hqp4g8_1 1s linear 0s infinite}
+    .s1hqp4g8e4{transform-box:view-box;transform-origin:0 0;animation:s1hqp4g8_2 1s linear 0s infinite}
+  </style>
+  <!-- 썸퍼: 모래에 박은 금속 말뚝 위에서 스프링 달린 망치가 쿵쿵 내려친다. 감긴 태엽 손잡이, 말뚝의 눈금 띠, 쿵 할 때마다 모래가 동그랗게 떨린다 -->
+  <ellipse cx="6" cy="20.6" rx="5" ry="0.9" fill="none" stroke="#c99a62" stroke-width="0.4" class="s1hqp4g8e3"/>
+  <ellipse cx="6" cy="20.4" rx="3" ry="0.8" fill="#f1d3a0" stroke="#c99a62" stroke-width="0.3"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 말뚝 -->
+    <path d="M5 20.6 L5.2 9 L6.8 9 L7 20.6 Q6 21.2 5 20.6 Z" fill="#8a8f96"/>
+    <rect x="4.9" y="14" width="2.2" height="0.8" rx="0.3" fill="#b0473b"/><rect x="4.9" y="17" width="2.2" height="0.8" rx="0.3" fill="#b0473b"/>
+    <!-- 태엽 손잡이 -->
+    <rect x="7" y="11" width="2.4" height="0.8" rx="0.4" fill="#6e6a66"/><circle cx="9.6" cy="11.4" r="0.8" fill="#c9a24a"/>
+    <!-- 스프링 + 망치 (오르내림) -->
+    <g class="s1hqp4g8e4">
+      <path d="M6 9 Q4.6 8.4 6 7.8 Q7.4 7.2 6 6.6 Q4.6 6 6 5.4" fill="none" stroke="#c9ccd2" stroke-width="0.5"/>
+      <rect x="3" y="2.2" width="6" height="3.4" rx="1.2" fill="#b0473b"/>
+      <rect x="3.6" y="2.8" width="4.8" height="0.7" rx="0.35" fill="#d86a5a" stroke="none"/>
+      <rect x="5.4" y="0.8" width="1.2" height="1.6" rx="0.4" fill="#6e6a66"/>
+    </g>
+  </g>
+  <path d="M5.5 10 L5.6 19.6" stroke="#fff" stroke-opacity="0.4" stroke-width="0.35" stroke-linecap="round"/>
+</svg>

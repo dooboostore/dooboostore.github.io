@@ -1,0 +1,21 @@
+{
+  "local": {"size": [960, 975], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gotg/landmark/sovereign-palace.svg", "at": [480, 300], "scale": 3.2},
+    {"use": "gotg/structure/golden-cocoon.svg", "at": [[330, 420], [630, 420]], "scale": 1.8},
+    {"use": "nature/round-tree.svg", "at": [[110, 480], [190, 480], [270, 480], [690, 480], [770, 480], [850, 480], [400, 870], [560, 870]], "scale": 1.1, "vars": {"--leaf": ["#d9b45a"]}},
+    {"use": "gotg/people/ayesha.svg", "at": [480, 380], "scale": 0.85},
+    {"use": "nature/flowers.svg", "avoid": ["water", "road"], "count": 30, "area": [80, 600, 800, 40], "scale": 0.8, "spacing": 14, "vars": {"--petal": ["#ffd27a", "#fff3c0"]}},
+    {"use": "nature/flowers.svg", "avoid": ["water", "road"], "count": 20, "area": [120, 380, 720, 60], "scale": 0.8, "spacing": 14},
+    {"use": "gotg/people/sovereign-attendant.svg", "count": 8, "area": [380, 420, 200, 200], "scale": 0.75, "spacing": 12, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/sovereign-attendant.svg", "count": 6, "area": [140, 520, 680, 80], "scale": 0.75, "spacing": 16, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/adam-warlock.svg", "at": [600, 450], "scale": 0.8},
+    {"use": "gotg/vehicle/sovereign-pod.svg", "count": 6, "scale": 1.6, "z": 60, "behavior": {"type": "route", "rotate": "auto", "path": "M-60 200 C300 120 660 260 1020 160", "dur": 24}},
+    {"use": "gotg/vehicle/sovereign-pod.svg", "count": 5, "scale": 1.6, "z": 70, "behavior": {"type": "route", "rotate": "auto", "path": "M1020 900 C700 820 300 940 -60 860", "dur": 28}}
+  ],
+  "labels": [
+    {"text": {"ko": "소버린 황금 궁전", "en": "Golden Palace of the Sovereign", "zh": "君主族黄金宫殿"}, "at": [480, 130], "size": 14, "info": {"emoji": "👑", "kind": "지명", "title": {"ko": "소버린 황금 궁전", "en": "Golden Palace of the Sovereign", "zh": "君主族黄金宫殿"}, "desc": {"ko": "대사제 아이샤가 다스리는 소버린의 궁전이에요. Vol.2에서 가디언즈가 귀한 배터리를 지켜 주는 일을 맡으러 처음 찾아온 곳이에요.", "en": "The Sovereign palace ruled by High Priestess Ayesha. In Vol. 2, the Guardians first came here on a job to guard some precious batteries.", "zh": "大祭司阿耶莎统治的君主族宫殿。第二部中护卫队第一次来这里，接下了守护珍贵电池的工作。"}}},
+    {"text": {"ko": "탄생의 고치", "en": "The Birthing Pods", "zh": "诞生之茧"}, "at": [480, 470], "size": 11, "info": {"emoji": "🥚", "kind": "지명", "title": {"ko": "탄생의 고치", "en": "The Birthing Pods", "zh": "诞生之茧"}, "desc": {"ko": "궁전 앞에 놓인 금빛 고치들이에요. 소버린 사람들은 아기를 낳는 대신 이 고치 속에서 '완벽하게' 설계해 키워 낸대요.", "en": "Golden pods in front of the palace. Instead of being born, the Sovereign are designed \"perfectly\" and grown inside pods like these.", "zh": "宫殿前的金色茧。君主族不是自然出生，而是在这些茧里被“完美”设计培育出来的。"}}},
+    {"text": {"ko": "반사 연못", "en": "Reflecting Pools", "zh": "倒影池"}, "at": [250, 720], "size": 11, "color": "#3f6fb8", "info": {"emoji": "💧", "kind": "지명", "title": {"ko": "반사 연못", "en": "Reflecting Pools", "zh": "倒影池"}, "desc": {"ko": "궁전을 거울처럼 비추는 네모반듯한 연못 둘이에요. 왼쪽과 오른쪽이 한 치도 어긋나지 않게 똑같이 만들었어요.", "en": "Two perfectly square pools that mirror the palace — made exactly alike, left and right, without a hair's difference.", "zh": "两座方方正正、像镜子一样倒映宫殿的水池，左右做得分毫不差。"}}}
+  ]
+}

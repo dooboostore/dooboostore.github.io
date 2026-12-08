@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 22"><style>
+    @keyframes s1khs6dt_0{0%{opacity:1}50%{opacity:0.4}100%{opacity:1}}
+    @keyframes s1khs6dt_1_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+    @keyframes s1khs6dt_1_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    .s1khs6dt_1_0{animation:s1khs6dt_1_0 2.6s linear 0s infinite}
+    .s1khs6dt_1_1{animation:s1khs6dt_1_1 2.6s linear 0s infinite}
+    .s1khs6dte2{animation:s1khs6dt_0 1.3s linear 0s infinite}
+  </style>
+  <!-- 베두인 천막 (베이트 알샤르): 검은 염소털 천을 가로 띠로 이어 낮고 길게 쳤다(직물 결 줄무늬). 앞을 걷어 올린 그늘 아래 붉은·노란 무늬 카펫과 쿠션, 숯불 위 놋쇠 커피 주전자(달라)와 작은 잔, 밧줄과 말뚝, 천 끝이 바람에 살랑. 밤엔 안쪽 등불 -->
+  <ellipse cx="19" cy="21" rx="18" ry="1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 밧줄과 말뚝 -->
+    <path d="M3 8 L0.4 20 M35 8 L37.6 20" fill="none" stroke="#a8875e" stroke-width="0.35"/>
+    <path d="M0 20 h1 M37 20 h1" stroke-width="0.6"/>
+    <!-- 뒷벽 -->
+    <path d="M3 20.6 L4 9 L34 9 L35 20.6 Z" fill="#2e2826"/>
+    <!-- 지붕 천 -->
+    <path d="M2 9 Q8 5.4 13 6.4 Q19 4.6 25 6.4 Q30 5.4 36 9 L34.4 11 Q19 8.6 3.6 11 Z" fill="#3e3633"/>
+    <!-- 앞 그늘 (걷어 올린 천을 기둥 둘이 받침) -->
+    <path d="M9 11.6 L9 20.6 M29 11.6 L29 20.6" fill="none" stroke="#8a6446" stroke-width="0.6"/>
+    <path d="M6 10.6 L32 10.6 L30 12.4 L8 12.4 Z" fill="#544a45"/>
+    <!-- 카펫 -->
+    <rect x="9.4" y="16.8" width="19.2" height="3.8" rx="0.8" fill="#b0473b"/>
+    <rect x="10.2" y="17.4" width="17.6" height="2.6" rx="0.5" fill="none" stroke="#e8c66a" stroke-width="0.35"/>
+    <!-- 쿠션 셋 -->
+    <rect x="10.4" y="14.6" width="3.4" height="2.4" rx="1" fill="#4f7a8a"/><rect x="17.4" y="14.6" width="3.4" height="2.4" rx="1" fill="#e8c34a"/><rect x="24.4" y="14.6" width="3.4" height="2.4" rx="1" fill="#4f7a8a"/>
+    <!-- 숯불과 커피 주전자 -->
+    <ellipse cx="32" cy="19.8" rx="1.8" ry="0.6" fill="#6e6a66"/>
+    <path d="M31 19.6 Q31 17.4 32 17.2 L32.4 16.2 L33 16.6 L32.8 17.4 Q33.4 17.8 33.2 19.6 Z M33.2 18.2 L34.4 17.2" fill="#e0b45a"/>
+  </g>
+  <!-- 염소털 직물 결 -->
+  <g stroke="#544a45" stroke-width="0.35" fill="none" opacity="0.8"><path d="M5 13 H33 M4.6 15.4 H8.4 M29.6 15.4 H33.4 M4.4 18 H8.4 M29.6 18 H33.6"/><path d="M8 7.4 Q19 6 30 7.4"/></g>
+  <!-- 카펫 무늬 -->
+  <g fill="#e8c66a"><path d="M14 18.6 l0.8 -0.9 l0.8 0.9 l-0.8 0.9 Z"/><path d="M19 18.6 l0.8 -0.9 l0.8 0.9 l-0.8 0.9 Z"/><path d="M24 18.6 l0.8 -0.9 l0.8 0.9 l-0.8 0.9 Z"/></g>
+  <!-- 숯불 -->
+  <circle cx="31.6" cy="19.6" r="0.35" fill="#ff8a4a" class="s1khs6dte2"/>
+  <!-- 펄럭이는 천 끝 -->
+  <path d="M36 9 Q38 10.4 37.6 12" stroke="#3e3633" stroke-width="0.9" fill="none" stroke-linecap="round" class="s1khs6dt_1_0">
+    
+  </path><path d="M36 9 Q37.2 10.8 38.2 11.6" stroke="#3e3633" stroke-width="0.9" fill="none" stroke-linecap="round" class="s1khs6dt_1_1">
+    
+  </path>
+  <path d="M5 9.4 Q13 7.4 19 7.4" stroke="#fff" stroke-opacity="0.16" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="19" cy="15.4" rx="6" ry="2" fill="#ffd77a" style="opacity: calc(var(--night, 0) * 0.6)"/>
+</svg>

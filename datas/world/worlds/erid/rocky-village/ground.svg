@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640">
+  <!-- 에리드 로키의 마을: 어둡지만 따뜻한 갈색 바위 땅, 짙은 암모니아 안개가 천천히 흐르고, 열기 구멍이 주황빛을 내요. 길은 소리가 잘 울리는 홈 길 -->
+  <defs><pattern id="rock" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="#6b4a36"/><circle cx="8" cy="9" r="3" fill="#7a5640" opacity="0.6"/><circle cx="22" cy="21" r="2.2" fill="#5a3c2c" opacity="0.5"/></pattern></defs>
+  <rect x="-20" y="-20" width="1000" height="680" fill="#5a3c2c"/>
+  <rect x="-20" y="-20" width="1000" height="680" fill="url(#rock)"/>
+  <!-- 홈 길 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M80 520 C260 470 360 380 480 330 C600 280 720 230 880 160 M480 330 C470 420 420 500 380 600" stroke="#4a3022" stroke-width="30"/><path d="M80 520 C260 470 360 380 480 330 C600 280 720 230 880 160 M480 330 C470 420 420 500 380 600" stroke="#8a6448" stroke-width="20"/><path d="M80 520 C260 470 360 380 480 330 C600 280 720 230 880 160 M480 330 C470 420 420 500 380 600" stroke="#a07a5a" stroke-width="3" stroke-dasharray="2 10"/></g>
+  <!-- 바위 언덕 -->
+  <g fill="#7a5640" stroke="#4a3022" stroke-width="3"><path d="M40 170 C60 110 160 100 200 150 C230 190 120 210 40 170 Z"/><path d="M760 520 C790 460 900 470 920 530 C900 580 780 580 760 520 Z"/></g>
+  <g fill="none" stroke-linecap="round"><path d="M70 150 Q110 118 160 124" stroke="#a07a5a" stroke-width="5" opacity="0.7"/><path d="M790 506 Q830 482 880 490" stroke="#a07a5a" stroke-width="5" opacity="0.7"/><path d="M60 172 Q130 192 196 160" stroke="#3a2418" stroke-width="5" opacity="0.4"/><path d="M770 530 Q840 560 912 534" stroke="#3a2418" stroke-width="5" opacity="0.4"/></g>
+  <g fill="#8a6448" stroke="#4a3022" stroke-width="2"><ellipse cx="230" cy="150" rx="16" ry="9"/><ellipse cx="256" cy="160" rx="10" ry="6"/><ellipse cx="730" cy="560" rx="14" ry="8"/><ellipse cx="610" cy="140" rx="12" ry="7"/><ellipse cx="160" cy="580" rx="14" ry="8"/></g>
+  <!-- 땅속 열기가 비치는 갈라진 금 -->
+  <g fill="none" stroke="#ff8a3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"><path d="M140 300 L170 320 L160 350 L190 372 M760 360 L790 380 L784 410 L820 428 M300 560 L330 540 L360 552 M600 600 L630 580 L660 590 M560 160 L590 150 L604 176"/><animate attributeName="opacity" values="0.35;0.7;0.35" dur="5s" repeatCount="indefinite"/></g>
+  <!-- 소리 풍경(에리디언은 소리로 본다): 둥근 판이 매달린 기둥들 -->
+  <g stroke="#4a3022" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 360 V320 M860 300 V260 M480 92 V52 M230 110 V70 M880 560 V520 M700 590 V550 M60 420 V380" fill="none"/>
+    <g fill="#e8b45a"><circle cx="120" cy="318" r="6"/><circle cx="860" cy="258" r="6"/><circle cx="480" cy="50" r="6"/><circle cx="230" cy="68" r="6"/><circle cx="880" cy="518" r="6"/><circle cx="700" cy="548" r="6"/><circle cx="60" cy="378" r="6"/></g>
+    <g fill="#c98a4a"><circle cx="120" cy="332" r="4"/><circle cx="860" cy="272" r="4"/><circle cx="480" cy="64" r="4"/><circle cx="230" cy="82" r="4"/><circle cx="880" cy="532" r="4"/><circle cx="700" cy="562" r="4"/><circle cx="60" cy="392" r="4"/></g>
+  </g>
+  <!-- 바위 정원·돌 의자 -->
+  <g fill="#8a6448" stroke="#4a3022" stroke-width="2"><ellipse cx="400" cy="300" rx="18" ry="8"/><ellipse cx="560" cy="300" rx="18" ry="8"/><ellipse cx="410" cy="370" rx="16" ry="7"/><ellipse cx="550" cy="372" rx="16" ry="7"/>
+    <ellipse cx="840" cy="440" rx="14" ry="8"/><ellipse cx="858" cy="452" rx="9" ry="5"/><ellipse cx="90" cy="250" rx="14" ry="8"/><ellipse cx="104" cy="262" rx="9" ry="5"/><ellipse cx="560" cy="600" rx="14" ry="8"/><ellipse cx="260" cy="470" rx="12" ry="7"/></g>
+  <g fill="#a07a5a"><circle cx="396" cy="297" r="3"/><circle cx="556" cy="297" r="3"/><circle cx="836" cy="436" r="3"/><circle cx="86" cy="246" r="3"/></g>
+  <!-- 제노나이트 조각상: 마을 사람들이 빚은 둥근 공예 -->
+  <g stroke="#4a3022" stroke-width="2.5" stroke-linejoin="round"><path d="M770 600 Q770 570 786 560 Q802 570 802 600 Z" fill="#e8b45a" fill-opacity="0.85"/><path d="M150 560 L156 530 L174 522 L180 560 Z" fill="#e8b45a" fill-opacity="0.85"/><path d="M640 100 Q636 80 652 74 Q668 80 664 100 Z" fill="#d8a24a"/></g>
+  <g fill="#fff4c4" opacity="0.5"><circle cx="782" cy="572" r="3"/><circle cx="162" cy="536" r="3"/><circle cx="648" cy="84" r="2.5"/></g>
+  <!-- 마을 광장 -->
+  <ellipse cx="480" cy="330" rx="120" ry="64" fill="#8a6448" stroke="#4a3022" stroke-width="4"/>
+  <ellipse cx="480" cy="330" rx="60" ry="30" fill="#ff8a3a" opacity="0.35"><animate attributeName="opacity" values="0.25;0.45;0.25" dur="4s" repeatCount="indefinite"/></ellipse>
+  <!-- 암모니아 안개 띠 -->
+  <g fill="#f3dcc0">
+    <ellipse cx="300" cy="200" rx="260" ry="26" opacity="0.18"><animate attributeName="cx" values="260;360;260" dur="18s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="640" cy="460" rx="300" ry="30" opacity="0.16"><animate attributeName="cx" values="680;580;680" dur="22s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="500" cy="590" rx="380" ry="34" opacity="0.14"><animate attributeName="cx" values="460;540;460" dur="20s" repeatCount="indefinite"/></ellipse>
+  </g>
+</svg>

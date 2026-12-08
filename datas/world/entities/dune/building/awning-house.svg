@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 28"><style>
+    @keyframes s122ibij_0{0%{transform:translate(4.4px, 4.6px) rotate(-5deg) translate(-4.4px, -4.6px)}50%{transform:translate(4.4px, 4.6px) rotate(5deg) translate(-4.4px, -4.6px)}100%{transform:translate(4.4px, 4.6px) rotate(-5deg) translate(-4.4px, -4.6px)}}
+    @keyframes s122ibij_1{0%{transform:translate(8.6px, 5.2px) rotate(5deg) translate(-8.6px, -5.2px)}50%{transform:translate(8.6px, 5.2px) rotate(-5deg) translate(-8.6px, -5.2px)}100%{transform:translate(8.6px, 5.2px) rotate(5deg) translate(-8.6px, -5.2px)}}
+    @keyframes s122ibij_2{0%{transform:translate(12.5px, 5.2px) rotate(-4deg) translate(-12.5px, -5.2px)}50%{transform:translate(12.5px, 5.2px) rotate(4deg) translate(-12.5px, -5.2px)}100%{transform:translate(12.5px, 5.2px) rotate(-4deg) translate(-12.5px, -5.2px)}}
+    .s122ibije3{transform-box:view-box;transform-origin:0 0;animation:s122ibij_0 2.6s linear 0s infinite}
+    .s122ibije4{transform-box:view-box;transform-origin:0 0;animation:s122ibij_1 2.2s linear 0s infinite}
+    .s122ibije5{transform-box:view-box;transform-origin:0 0;animation:s122ibij_2 2.9s linear 0s infinite}
+  </style>
+  <!-- 차양 집: 문 앞에 줄무늬 천 차양을 길게 내고 그 아래 나무 벤치와 물주전자. 지붕과 옆집 사이 빨랫줄에 알록달록 옷이 흔들리고, 문 옆 화분에 작은 대추야자, 창가 꽃 상자. 밤엔 차양 아래 등불 -->
+  <ellipse cx="16" cy="27" rx="15" ry="1" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 빨랫줄 -->
+  <path d="M1 4 Q9 6 17 4" stroke="#8a6446" stroke-width="0.3" fill="none"/>
+  <g stroke="#5b4636" stroke-width="0.25">
+    <path d="M3.4 4.6 h2 v3 l-1 -0.6 l-1 0.6 Z" fill="#c4453a" class="s122ibije3"/>
+    <path d="M7.4 5.2 h2.4 v2.2 h-2.4 Z" fill="#4f7a8a" class="s122ibije4"/>
+    <path d="M11.6 5.2 h1.8 v2.6 h-1.8 Z" fill="#e8c34a" class="s122ibije5"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="2" y="8" width="20" height="18.6" rx="2.2" fill="var(--wall, #e6caa0)"/>
+    <rect x="1.4" y="6.8" width="21.2" height="2.2" rx="1" fill="#d6b582"/>
+    <!-- 문 -->
+    <path d="M9 26.6 L9 19.4 Q12 16.6 15 19.4 L15 26.6 Z" fill="#8a5a3a"/>
+    <!-- 창 + 꽃 상자 -->
+    <rect x="3.6" y="11" width="4" height="3.6" rx="1.2" fill="#8a6446"/><rect x="16.4" y="11" width="4" height="3.6" rx="1.2" fill="#8a6446"/>
+    <rect x="3.2" y="14.6" width="4.8" height="1.4" rx="0.5" fill="#b86a42"/><rect x="16" y="14.6" width="4.8" height="1.4" rx="0.5" fill="#b86a42"/>
+    <!-- 줄무늬 차양 (기둥 둘) -->
+    <path d="M6 26.6 V17.6 M30 26.6 V17.6" stroke="#8a6446" stroke-width="0.6" fill="none"/>
+    <path d="M6 16 L30 16 L31 18 L5 18 Z" fill="#efe0bc"/>
+    <path d="M9 16 L8.6 18 M13 16 L12.8 18 M17 16 V18 M21 16 L21.2 18 M25 16 L25.4 18 M29 16 L29.4 18" stroke="#c9644a" stroke-width="1.3" fill="none"/>
+    <!-- 벤치 · 물주전자 -->
+    <rect x="17" y="23" width="9" height="1.2" rx="0.5" fill="#9a6e48"/><path d="M18 24.2 V26.6 M25 24.2 V26.6" stroke="#7a5236" stroke-width="0.5"/>
+    <path d="M22 23 Q21.6 21 22.8 20.8 L23.2 20 L23.8 20.4 L23.6 21 Q24.4 21.4 24 23 Z" fill="#c9a24a"/>
+    <!-- 화분 대추야자 -->
+    <path d="M26.6 26.6 L27 24.4 L29.6 24.4 L30 26.6 Z" fill="#b86a42"/>
+    <path d="M28.3 24.4 L28.3 21" stroke="#8a6446" stroke-width="0.4" fill="none"/>
+    <path d="M28.3 21 Q25.6 20 24.8 21.4 Q26.6 21.2 28.3 21.6 Q27 19 28.6 18.4 Q29 20 28.6 21.2 Q30.6 19.8 31.6 21 Q30 21.2 28.6 21.8 Z" fill="#7cb366"/>
+  </g>
+  <g fill="#e46a8a"><circle cx="4.2" cy="14.3" r="0.55"/><circle cx="5.6" cy="14.1" r="0.55"/><circle cx="7" cy="14.3" r="0.55"/><circle cx="17" cy="14.3" r="0.55"/><circle cx="18.4" cy="14.1" r="0.55"/><circle cx="19.8" cy="14.3" r="0.55"/></g>
+  <rect x="2.8" y="8.6" width="18.4" height="1.2" rx="0.6" fill="#fff" opacity="0.25"/>
+  <rect x="2" y="24" width="20" height="2.6" rx="1.3" fill="#000" opacity="0.08"/>
+  <circle cx="18" cy="18.8" r="0.8" fill="#ffd77a" style="opacity: calc(0.3 + var(--night, 0) * 0.7)"/>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="4" y="11.4" width="3.2" height="2.8" rx="1"/><rect x="16.8" y="11.4" width="3.2" height="2.8" rx="1"/></g>
+</svg>

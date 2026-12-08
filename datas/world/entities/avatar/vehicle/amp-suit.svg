@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 42"><style>
+    @keyframes s13y754x_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.4px)}100%{transform:translate(0px, 0px)}}
+    @keyframes s13y754x_1{0%{transform:translate(18.6px, 11px) rotate(0deg) translate(-18.6px, -11px)}40%{transform:translate(18.6px, 11px) rotate(0deg) translate(-18.6px, -11px)}50%{transform:translate(18.6px, 11px) rotate(8deg) translate(-18.6px, -11px)}80%{transform:translate(18.6px, 11px) rotate(8deg) translate(-18.6px, -11px)}100%{transform:translate(18.6px, 11px) rotate(0deg) translate(-18.6px, -11px)}}
+    @keyframes s13y754x_2{0%{opacity:1}50%{opacity:0.2}100%{opacity:1}}
+    @keyframes s13y754x_3{0%{transform:translate(27.4px, 20px) rotate(0deg) translate(-27.4px, -20px)}50%{transform:translate(27.4px, 20px) rotate(-22deg) translate(-27.4px, -20px)}100%{transform:translate(27.4px, 20px) rotate(0deg) translate(-27.4px, -20px)}}
+    .s13y754xe4{transform-box:view-box;transform-origin:0 0;animation:s13y754x_0 3.2s linear 0s infinite}
+    .s13y754xe5{transform-box:view-box;transform-origin:0 0;animation:s13y754x_1 7s linear 0s infinite}
+    .s13y754xe6{animation:s13y754x_2 1.6s linear 0s infinite}
+    .s13y754xe7{transform-box:view-box;transform-origin:0 0;animation:s13y754x_3 5s linear 0s infinite}
+  </style>
+  <!-- 앰프 슈트 (오른쪽을 향함): 사람이 안에 타는 커다란 두 발 로봇. 둥근 유리 조종석 안에 헬멧·마스크를 쓴 조종사, 어깨 장갑의 노랑·검정 경고 띠와 번호, 팔꿈치 유압 피스톤, 세 갈래 집게손, 무릎 관절과 다리 장갑, 넓적한 발, 등 뒤 동력 팩과 안테나.
+       움직임: 서서 숨 고르듯 들썩 · 팔 피스톤이 천천히 접혔다 펴짐 · 조종사 고개 돌림 · 안테나 불빛 깜빡 -->
+  <ellipse cx="16" cy="40.6" rx="12" ry="1.3" fill="#3b5a2e" fill-opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 먼 쪽 다리 -->
+    <path d="M17 26 L19.6 32.6 L18.6 38.6 L22.6 38.6 L23.4 32.4 L20.6 25.6 Z" fill="#6a7462"/>
+    <path d="M17.4 38.4 L24.4 38.4 L25 40.4 L16.8 40.4 Z" fill="#4a5244"/>
+  </g>
+  <g class="s13y754xe4">
+    <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 등 동력 팩 · 안테나 -->
+      <rect x="4.6" y="11" width="5" height="11" rx="1.6" fill="#5a6454"/>
+      <path d="M6 11 L5 4.6" stroke="#4a4a4a" stroke-width="0.5"/>
+      <rect x="5.2" y="13" width="3.6" height="1.2" rx="0.4" fill="#3a4236"/><rect x="5.2" y="15.6" width="3.6" height="1.2" rx="0.4" fill="#3a4236"/>
+      <!-- 몸통 -->
+      <path d="M8.6 12 C8.6 9.6 10.6 8.4 13 8.4 L21.4 8.4 C24 8.4 25.6 10 25.6 12.6 L25 22.6 C24.8 25 23 26.4 20.6 26.4 L12.6 26.4 C10.2 26.4 8.8 25 8.8 22.6 Z" fill="#8c9682"/>
+      <path d="M10 22.4 L24.2 22.4 L23.8 24.8 C23.4 25.8 22.4 26.2 21 26.2 L12.8 26.2 C11.4 26.2 10.4 25.6 10.2 24.6 Z" fill="#6f7866"/>
+      <!-- 유리 조종석 + 조종사 -->
+      <path d="M13 9.6 C13 6.6 15.4 4.6 18.4 4.6 C21.6 4.6 24 6.8 24 10.2 L24 17.6 C24 19 23 19.8 21.6 19.8 L15.2 19.8 C13.8 19.8 13 19 13 17.6 Z" fill="#bfe3f2" fill-opacity="0.75"/>
+    </g>
+    <g class="s13y754xe5">
+      <circle cx="18.6" cy="10.6" r="2.6" fill="#e8e2d0" stroke="#5b4636" stroke-width="0.4"/>
+      <path d="M17.6 10.4 Q19.6 9.6 21.2 10.6 L21 12 Q19.4 12.6 17.8 11.8 Z" fill="#3d4a5a" stroke="#5b4636" stroke-width="0.3"/>
+      <path d="M18.4 12.6 L19.4 14 L20.6 13.2" fill="none" stroke="#6a6a6a" stroke-width="0.5"/>
+    </g>
+    <path d="M15.2 14.6 Q18.6 13.4 22 14.6 L22 18.6 L15.2 18.6 Z" fill="#6a7a8a" fill-opacity="0.8"/>
+    <path d="M14.4 7.6 Q16.6 5.6 19.6 5.4" stroke="#fff" stroke-opacity="0.7" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+    <path d="M13 9.6 C13 6.6 15.4 4.6 18.4 4.6 C21.6 4.6 24 6.8 24 10.2 L24 17.6 C24 19 23 19.8 21.6 19.8 L15.2 19.8 C13.8 19.8 13 19 13 17.6 Z" fill="none" stroke="#5b4636" stroke-width="0.55"/>
+    <!-- 패널선·리벳·번호 -->
+    <g stroke="#5f6858" stroke-width="0.3" fill="none"><path d="M9.4 21 L24.8 21 M11 9.6 L11 20.4"/></g>
+    <g fill="#5f6858"><circle cx="10" cy="10" r="0.3"/><circle cx="10" cy="20" r="0.3"/><circle cx="24.4" cy="20.6" r="0.3"/></g>
+    <text x="10.2" y="25.4" font-size="2.2" font-family="sans-serif" font-weight="bold" fill="#e8e2d0">07</text>
+    <circle cx="5" cy="4.4" r="0.6" fill="#ff6a5a" class="s13y754xe6"/>
+    <!-- 어깨 장갑 + 경고 띠 -->
+    <path d="M21.4 9.4 C23.6 8.4 26.6 8.8 27.8 10.8 C28.4 12.2 27.8 13.8 26.4 14.4 L22.6 14.4 Z" fill="#9aa48e" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/>
+    <g><path d="M22.6 12.6 L27.8 12.6 L27.6 13.8 L22.8 13.8 Z" fill="#f2c84b"/><path d="M23.4 12.6 L22.8 13.8 M24.8 12.6 L24.2 13.8 M26.2 12.6 L25.6 13.8 M27.6 12.6 L27 13.8" stroke="#2a2a2a" stroke-width="0.5"/></g>
+    <!-- 팔: 위팔 · 팔꿈치 · 피스톤 · 아래팔 · 집게 (천천히 접힘) -->
+    <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M24.6 13.6 L26.4 20 L28.6 19.6 L27.2 13 Z" fill="#7c8672"/>
+      <circle cx="27.4" cy="20" r="1.4" fill="#5a6454"/>
+      <g class="s13y754xe7">
+        <path d="M26.6 20.4 L27.4 26.8 L29.8 26.6 L28.8 20 Z" fill="#8c9682"/>
+        <path d="M28 20.8 L28.8 25.4" stroke="#c9c9c9" stroke-width="0.6"/><rect x="28.2" y="22.2" width="1.2" height="2.2" rx="0.4" fill="#4a4a4a" stroke-width="0.3"/>
+        <path d="M26.8 26.6 L25.8 29.4 M28.2 27 L28 30 M29.6 26.6 L30.8 29.2" stroke="#4a4a4a" stroke-width="0.8"/>
+      </g>
+    </g>
+  </g>
+  <!-- 가까운 다리: 허벅지 장갑 · 무릎 관절 · 피스톤 · 정강이 장갑 · 넓적한 발 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M11 25.6 L9.6 31 L13.6 31.6 L15.6 26 Z" fill="#8c9682"/>
+    <circle cx="11.8" cy="31.4" r="1.6" fill="#5a6454"/>
+    <path d="M10.4 31.6 L9.6 38.6 L14.6 38.6 L13.6 31.6 Z" fill="#9aa48e"/>
+    <path d="M12.6 26.6 L12 33.4" stroke="#c9c9c9" stroke-width="0.6"/>
+    <path d="M7.6 38.4 L15.6 38.4 L16.4 40.4 L7 40.4 Z" fill="#6a7462"/>
+    <path d="M10.2 34 L14 34 M10.1 36 L14.2 36" stroke="#6f7866" stroke-width="0.35"/>
+  </g>
+  <path d="M10.6 27 L12 26.4 M9.8 32.4 L10.6 37.6" stroke="#fff" stroke-opacity="0.35" stroke-width="0.5" stroke-linecap="round"/>
+</svg>

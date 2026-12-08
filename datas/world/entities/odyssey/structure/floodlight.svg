@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 22">
+  <!-- 발굴지 조명탑: 등 네 개가 달린 조명판, 삼각 받침, 바닥으로 내려간 전선. 밤엔 구덩이로 빛줄기가 내려온다 -->
+  <ellipse cx="5" cy="21.4" rx="3.8" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <path d="M1.6 7 L-2.6 19 L12.6 19 L8.4 7 Z" fill="#fff6d0" style="opacity: calc(var(--night, 0) * 0.22)"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5 21 L5 7.6" stroke-width="0.9"/>
+    <path d="M2 21 L5 15.6 L8 21 M3 19.2 H7" fill="none"/>
+    <rect x="1" y="2" width="8" height="5.6" rx="1.2" fill="#c9ccd2"/>
+    <g fill="#fffbe6"><rect x="1.8" y="2.8" width="2.8" height="1.8" rx="0.6"/><rect x="5.4" y="2.8" width="2.8" height="1.8" rx="0.6"/><rect x="1.8" y="5" width="2.8" height="1.8" rx="0.6"/><rect x="5.4" y="5" width="2.8" height="1.8" rx="0.6"/></g>
+  </g>
+  <g fill="#fff6d0" style="opacity: calc(0.35 + var(--night, 0) * 0.65)"><rect x="2.1" y="3.1" width="2.2" height="1.2" rx="0.4"/><rect x="5.7" y="3.1" width="2.2" height="1.2" rx="0.4"/><rect x="2.1" y="5.3" width="2.2" height="1.2" rx="0.4"/><rect x="5.7" y="5.3" width="2.2" height="1.2" rx="0.4"/></g>
+  <path d="M5 12 C6.6 13.4 7.6 16 9.4 21" stroke="#2a2d33" stroke-width="0.35" fill="none"/>
+  <path d="M1.6 2.6 Q3 1.6 5 1.6" stroke="#fff" stroke-width="0.4" opacity="0.7" fill="none" stroke-linecap="round"/>
+</svg>

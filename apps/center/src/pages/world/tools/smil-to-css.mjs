@@ -4,6 +4,7 @@
 //   - animateTransform translate/scale/rotate(중심 포함)/skewX/skewY → transform 키프레임 (transform-box: view-box · origin 0 0 = SVG transform 과 같은 좌표)
 //   - animate opacity/fill/stroke-dashoffset/r/cx/cy/rx/ry → 같은 이름 CSS 속성
 //   - animate d (모양 바꾸기) → CSS d 는 Safari 가 안 되므로 값마다 path 를 겹쳐 두고 opacity 로 번갈아 보이게 (계단식)
+//     그 opacity 는 복사본을 감싼 g 에 건다 — 복사본에 직접 걸면 원래 opacity="0.3" 같은 반투명이 1 로 덮여 진해진다
 //   - animateMotion → 경로를 길이 기준 24 점으로 잘라 translate 키프레임 (rotate="auto" 면 방향도)
 //   - calcMode=spline + keySplines → 구간별 cubic-bezier, discrete → steps(1, end), begin → animation-delay
 // 경로 길이 계산(animateMotion)에 브라우저가 필요해서 WebKit(playwright) 안에서 돌린다.
@@ -139,9 +140,12 @@ for (const f of files) {
           const frames = [];
           vals.forEach((vv, i) => frames.push([ts[i], `opacity:${vv === v ? 1 : 0}`]));
           kfs(nm, frames, Array(frames.length - 1).fill('linear'));
-          copy.setAttribute('class', `${copy.getAttribute('class') ?? ''} ${nm}`.trim());
+          // 키프레임 opacity 는 바깥 g 에 건다: 복사본 자신의 opacity(속성·style, 밤 calc 포함)를 덮지 않고 곱해지게
+          const wrap = doc.createElementNS(NS, 'g');
+          wrap.setAttribute('class', nm);
+          wrap.appendChild(copy);
           rules.push(`.${nm}{animation:${nm} ${dur}s linear ${begin}s infinite}`);
-          target.parentNode.insertBefore(copy, target);
+          target.parentNode.insertBefore(wrap, target);
         });
         target.remove();
       } else if (tag === 'animate') {

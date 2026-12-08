@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 840], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/caladan/cottage.svg", "count": 16, "area": [150, 230, 420, 260], "scale": 1.25, "spacing": 48, "vars": {"--roof": ["#456560", "#4f6b66", "#5a4f60", "#6a5a46"]}},
+    {"use": "dune/caladan/cottage.svg", "count": 6, "area": [40, 420, 300, 110], "scale": 1.15, "spacing": 50, "vars": {"--roof": ["#456560", "#4f6b66"]}},
+    {"use": "dune/caladan/hawk-banner.svg", "at": [[330, 372], [430, 372], [404, 470]], "scale": 1},
+    {"use": "korea/structure/lighthouse.svg", "at": [560, 520], "scale": 1.4},
+    {"use": "canada/nature/douglas-fir.svg", "count": 14, "area": [40, 60, 300, 150], "scale": 0.6, "spacing": 26},
+    {"use": "nature/round-tree.svg", "count": 8, "area": [560, 90, 320, 120], "scale": 0.9, "spacing": 26},
+    {"use": "nature/flowers.svg", "count": 10, "area": [200, 300, 360, 200], "scale": 0.7, "spacing": 14},
+    {"use": "dune/caladan/bull.svg", "count": 4, "area": [600, 440, 260, 80], "scale": 0.75, "spacing": 24, "behavior": {"type": "wander", "speed": 1.4, "pause": [5, 16]}},
+    {"use": "people/walker", "count": 18, "area": [160, 300, 440, 280], "scale": 0.85, "spacing": 10, "vars": {"--shirt": ["#2f7a4f", "#e8e2d6", "#6a8fb8", "#c98a52"], "--pants": ["#2f3a34", "#3a3f48", "#5a4a3a"], "--hair": ["#2a2421", "#4a3329", "#8a6a4a", "#c9a060"]}, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9], "avoid": ["water"], "allow": ["bridge"]}},
+    {"use": "dune/caladan/fishing-boat.svg", "count": 4, "scale": 1.2, "layer": "water", "behavior": {"type": "route", "path": "M20 760 C200 700 420 780 620 740 C780 710 880 760 940 745", "dur": 150}},
+    {"use": "dune/caladan/fishing-boat.svg", "at": [[380, 680], [460, 700]], "scale": 1.2, "layer": "water"},
+    {"use": "dune/caladan/rain-cloud.svg", "count": 3, "z": 70, "scale": 2.2, "behavior": {"type": "route", "path": "M-80 300 C260 240 600 340 1040 260", "dur": 170}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M1020 520 C700 460 400 560 -60 480", "dur": 75}}
+  ],
+  "labels": [
+    {"text": {"ko": "칼라 시", "en": "Cala City", "zh": "卡拉城"}, "at": [380, 440], "size": 11, "info": {"emoji": "🏘️", "kind": "지명", "title": {"ko": "칼라 시", "en": "Cala City", "zh": "卡拉城"}, "desc": {"ko": "칼라단 성 아래 바닷가의 어촌 도시예요. 비 오는 골목마다 돌집과 꽃 화분이 있고, 사람들은 공작 가문을 무척 아꼈대요.", "en": "A fishing town on the shore below Castle Caladan. Every rainy lane has stone cottages and flower boxes, and its people dearly loved their Duke.", "zh": "卡拉丹城堡下方海边的渔港小城。下雨的小巷里都是石头房子和花盆，人们非常爱戴他们的公爵。"}}},
+    {"text": {"ko": "칼라 항구", "en": "Cala Harbour", "zh": "卡拉港"}, "at": [440, 760], "size": 9, "info": {"emoji": "⚓", "kind": "지명", "title": {"ko": "칼라 항구", "en": "Cala Harbour", "zh": "卡拉港"}, "desc": {"ko": "어부들이 새벽마다 배를 몰고 나가는 항구예요. 등대 불빛이 비바람 치는 밤바다를 비춰요.", "en": "The harbour where fishermen sail out at dawn; the lighthouse guides them through stormy nights.", "zh": "渔夫每天黎明出海的港口，灯塔照亮风雨交加的夜海。"}}},
+    {"text": {"ko": "푼디 쌀 논", "en": "Pundi Rice Paddies", "zh": "彭迪稻田"}, "at": [745, 410], "size": 9, "info": {"emoji": "🌾", "kind": "지명", "title": {"ko": "푼디 쌀 논", "en": "Pundi Rice Paddies", "zh": "彭迪稻田"}, "desc": {"ko": "물을 가득 댄 논에서 칼라단의 특산물 푼디 쌀이 자라요. 아라키스로 떠난 뒤에도 아트레이데스 사람들은 이 쌀 맛을 그리워했대요.", "en": "Flooded paddies where Caladan's famous pundi rice grows. Even on Arrakis, the Atreides folk missed its taste.", "zh": "灌满水的稻田里种着卡拉丹特产彭迪米。到了厄拉科斯后，厄崔迪的人们仍怀念它的味道。"}}}
+  ]
+}

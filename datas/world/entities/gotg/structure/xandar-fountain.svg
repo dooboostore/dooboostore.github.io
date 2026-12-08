@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 16"><style>
+    @keyframes s1iukd23_0{0%{opacity:1}50%{opacity:0.5}100%{opacity:1}}
+    @keyframes s1iukd23_1{0%{opacity:0.5}50%{opacity:1}100%{opacity:0.5}}
+    @keyframes s1iukd23_2{0%{cy:2.6px}50%{cy:0.8px}100%{cy:2.6px}}
+    .s1iukd23e3{animation:s1iukd23_0 1.4s linear 0s infinite}
+    .s1iukd23e4{animation:s1iukd23_1 1.4s linear 0s infinite}
+    .s1iukd23e5{animation:s1iukd23_2 1s linear 0s infinite}
+  </style>
+  <!-- 잔다르 광장 분수: 둥근 흰 수반, 가운데 금빛 기둥에서 물줄기가 솟았다 떨어진다 -->
+  <ellipse cx="13" cy="15.2" rx="12" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <ellipse cx="13" cy="12" rx="11.6" ry="3.2" fill="#f6f7f9"/>
+    <ellipse cx="13" cy="11.4" rx="10" ry="2.4" fill="#7cc6ea"/>
+    <rect x="11.8" y="5" width="2.4" height="6.6" rx="1" fill="#f0c24a"/>
+  </g>
+  <g fill="none" stroke="#dff4ff" stroke-width="0.6" stroke-linecap="round">
+    <path d="M13 5 Q9 0.6 6.4 10.6" class="s1iukd23e3"/>
+    <path d="M13 5 Q17 0.6 19.6 10.6" class="s1iukd23e4"/>
+    <path d="M13 5 L13 1.6"/>
+  </g>
+  <circle cx="13" cy="1.6" r="0.7" fill="#dff4ff" class="s1iukd23e5"/>
+  <path d="M5 11.2 Q8 12.4 11 11.6 M15 11.6 Q18 12.4 21 11.2" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="0.4" stroke-linecap="round"/>
+</svg>

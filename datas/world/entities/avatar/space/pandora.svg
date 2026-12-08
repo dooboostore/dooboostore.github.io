@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 24 24" data-foot="0.5 0.5">
+  <!-- 판도라: 폴리페무스를 도는 푸른 바다와 초록 정글의 위성 -->
+  <defs><radialGradient id="g" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#8fd6ee"/><stop offset="1" stop-color="#2a6fa8"/></radialGradient><clipPath id="c"><circle r="10"/></clipPath></defs>
+  <circle r="11.4" fill="#bfe8f6" opacity="0.3"/>
+  <circle r="10" fill="url(#g)"/>
+  <g clip-path="url(#c)"><ellipse cx="-3" cy="-2" rx="5" ry="3.6" fill="#4f9a6a"/><ellipse cx="4.4" cy="4" rx="3.6" ry="4.4" fill="#3f8a78"/><ellipse cx="-5" cy="6" rx="2" ry="1.4" fill="#5f5660"/></g>
+  <g fill="#fff" opacity="0.5"><ellipse cx="2" cy="-6" rx="3" ry="0.8"/><ellipse cx="-4" cy="3" rx="2.4" ry="0.6"/></g>
+  <circle r="10" fill="none" stroke="#5b4636" stroke-opacity="0.25" stroke-width="0.4"/>
+  <ellipse cx="-3.6" cy="-4" rx="3.4" ry="2" fill="#fff" opacity="0.3"/>
+</svg>

@@ -1,0 +1,215 @@
+{
+  "radiusKm": 5724,
+  "surface": [
+    "#7ad6ee",
+    "#236aa8"
+  ],
+  "glow": "#bfeefa",
+  "land": [
+    "#5aa874",
+    "#4f9a6a"
+  ],
+  "features": "features.json",
+  "styles": {
+    "shore": {
+      "fill": "#f3e4bf",
+      "opacity": 1
+    },
+    "land": {
+      "fill": "#5fae78",
+      "opacity": 1
+    },
+    "ashland": {
+      "fill": "#7a7076",
+      "opacity": 0.9
+    },
+    "jungle": {
+      "fill": "#3f8f64",
+      "opacity": 0.7
+    },
+    "reef": {
+      "fill": "#a8f0e8",
+      "opacity": 0.55
+    },
+    "lava": {
+      "stroke": "#f08a3a",
+      "opacity": 0.9
+    },
+    "glow": {
+      "fill": "#8ff5ff",
+      "opacity": 0.7
+    },
+    "cloud": {
+      "stroke": "#ffffff",
+      "opacity": 0.18
+    },
+    "forest-name": {
+      "fill": "#1f6a4a",
+      "opacity": 0.35
+    },
+    "float-name": {
+      "fill": "#cfd8c8",
+      "opacity": 0.55
+    },
+    "soul": {
+      "fill": "#e7b0f0",
+      "opacity": 0.9
+    },
+    "base": {
+      "fill": "#9aa0a6",
+      "opacity": 0.9
+    },
+    "reef-name": {
+      "fill": "#bff8f0",
+      "opacity": 0.45
+    },
+    "ash-name": {
+      "fill": "#6a6268",
+      "opacity": 0.6
+    }
+  },
+  "spin": 2,
+  "graticule": false,
+  "radio": false,
+  "traffic": [
+    {
+      "use": "avatar/space/polyphemus.svg",
+      "kind": "space",
+      "orbitR": 3.3,
+      "upright": true,
+      "name": {
+        "ko": "폴리페무스 (판도라가 도는 가스 행성)",
+        "en": "Polyphemus (the gas giant Pandora orbits)",
+        "zh": "波吕斐摩斯（潘多拉环绕的气态巨行星）"
+      },
+      "dur": 1500,
+      "count": 1,
+      "size": 150,
+      "z": 6000000,
+      "path": [
+        [
+          -180,
+          8
+        ],
+        [
+          -150,
+          8
+        ],
+        [
+          -120,
+          8
+        ],
+        [
+          -90,
+          8
+        ],
+        [
+          -60,
+          8
+        ],
+        [
+          -30,
+          8
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          30,
+          8
+        ],
+        [
+          60,
+          8
+        ],
+        [
+          90,
+          8
+        ],
+        [
+          120,
+          8
+        ],
+        [
+          150,
+          8
+        ],
+        [
+          180,
+          8
+        ]
+      ]
+    },
+    {
+      "use": "avatar/vehicle/windtrader.svg",
+      "kind": "air",
+      "z": 300,
+      "upright": true,
+      "name": {
+        "ko": "바람 상인 틀랄림의 비행 배",
+        "en": "The Tlalim wind traders' sky ship",
+        "zh": "风之商人特拉利姆的飞行船"
+      },
+      "dur": 600,
+      "count": 2,
+      "pingpong": true,
+      "size": 30,
+      "path": [
+        [
+          70,
+          40
+        ],
+        [
+          86,
+          36
+        ],
+        [
+          100,
+          30
+        ],
+        [
+          110,
+          26
+        ]
+      ]
+    },
+    {
+      "use": "globe/cloud.svg",
+      "kind": "air",
+      "z": 600,
+      "upright": true,
+      "opacity": 0.5,
+      "name": {
+        "ko": "구름",
+        "en": "Clouds",
+        "zh": "云"
+      },
+      "dur": 900,
+      "count": 4,
+      "size": 48,
+      "path": [
+        [
+          -180,
+          22
+        ],
+        [
+          -90,
+          26
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          180,
+          22
+        ]
+      ]
+    }
+  ]
+}

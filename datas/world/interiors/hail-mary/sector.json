@@ -1,0 +1,17 @@
+{
+  "local": {"size": [960, 600], "ground": "ground.svg"},
+  "placements": [
+    {"use": "interiors/hail-mary/airlock.svg", "at": [485, 506], "scale": 2.6},
+    {"use": "hailmary/structure/control-console.svg", "at": [230, 300], "scale": 4.2},
+    {"use": "hailmary/structure/lab-bench.svg", "at": [[440, 280], [530, 400]], "scale": 3.4},
+    {"use": "hailmary/structure/astrophage-jar.svg", "at": [[400, 400], [565, 262]], "scale": 2.6},
+    {"use": "hailmary/structure/centrifuge.svg", "at": [470, 410], "scale": 2.6},
+    {"use": "hailmary/structure/cryo-bed.svg", "at": [[740, 262], [740, 342], [740, 422]], "scale": 3.4},
+    {"use": "hailmary/people/grace.svg", "count": 1, "area": [140, 250, 700, 170], "scale": 2.4, "behavior": {"type": "wander", "speed": 9, "pause": [2, 6]}}
+  ],
+  "labels": [
+    {"text": {"ko": "조종실", "en": "Control Room", "zh": "驾驶舱"}, "at": [230, 150], "size": 12, "info": {"emoji": "🛰️", "kind": "지명", "title": {"ko": "조종실", "en": "Control Room", "zh": "驾驶舱"}, "desc": {"ko": "헤일메리호를 모는 곳이에요. 창밖으로 타우 세티의 빛이 보이고, 계기판에는 별지도와 아스트로파지 연료 눈금이 떠 있어요.", "en": "Where the Hail Mary is flown. Tau Ceti glows outside the window, and the panels show star maps and the Astrophage fuel gauge.", "zh": "驾驶“万福玛丽号”的地方。窗外能看到鲸鱼座τ的光芒，仪表上显示着星图和噬星体燃料刻度。"}}},
+    {"text": {"ko": "실험실", "en": "Laboratory", "zh": "实验室"}, "at": [485, 150], "size": 12, "info": {"emoji": "🔬", "kind": "지명", "title": {"ko": "실험실", "en": "Laboratory", "zh": "实验室"}, "desc": {"ko": "그레이스가 아스트로파지를 살펴보는 작은 과학실이에요. 현미경과 원심분리기, 시료병들이 가지런히 놓여 있어요.", "en": "The little science lab where Grace studies Astrophage, with a microscope, a centrifuge and neat rows of sample jars.", "zh": "格雷斯研究噬星体的小实验室。显微镜、离心机和一排排样本瓶摆放得整整齐齐。"}}},
+    {"text": {"ko": "기숙사", "en": "Dormitory", "zh": "宿舍"}, "at": [740, 150], "size": 12, "info": {"emoji": "🛏️", "kind": "지명", "title": {"ko": "기숙사", "en": "Dormitory", "zh": "宿舍"}, "desc": {"ko": "긴 여행 동안 승무원들이 잠들어 지내던 냉동 수면 침대가 셋 놓여 있어요. 지금은 조용하고 포근한 방이에요.", "en": "Three cryo-sleep beds where the crew slept through the long voyage. Today it is a quiet, cozy room.", "zh": "三张冷冻睡眠床，船员们在漫长的旅途中就睡在这里。如今这是个安静温馨的房间。"}}}
+  ]
+}

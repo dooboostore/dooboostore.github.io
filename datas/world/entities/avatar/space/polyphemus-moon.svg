@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11 -11 22 22" data-foot="0.5 0.5"><style>
+    @keyframes sbwjq67_0{0%{opacity:0.12}50%{opacity:0.24}100%{opacity:0.12}}
+    .sbwjq67e1{animation:sbwjq67_0 7s linear 0s infinite}
+  </style>
+  <!-- 폴리페무스의 다른 위성: 판도라 말고도 여러 위성이 돈다 (영화 하늘에도 몇 개가 함께 떠 보인다). 바탕색 vars moon / moon2 로 바꿔 쓴다.
+       얼음 금·크레이터·빛 받은 쪽과 그늘 쪽 2톤, 가장자리 옅은 빛무리 -->
+  <defs>
+    <radialGradient id="g" cx="0.36" cy="0.32" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c"><circle cx="0" cy="0" r="8.6"/></clipPath>
+  </defs>
+  <circle cx="0" cy="0" r="10.4" fill="var(--moon, #c9d4dd)" opacity="0.18" class="sbwjq67e1">
+    
+  </circle>
+  <circle cx="0" cy="0" r="8.6" fill="var(--moon, #c9d4dd)" stroke="#5b4636" stroke-width="0.5"/>
+  <g clip-path="url(#c)">
+    <!-- 짙은 무늬 땅 -->
+    <path d="M-9 -2 Q-4 -5 -1 -2 Q2 1 6 -1 Q9 -2 10 2 L10 10 L-10 10 Z" fill="var(--moon2, #9fb0be)" opacity="0.55"/>
+    <!-- 크레이터 (그늘 원 + 밝은 안쪽) -->
+    <g fill="#000" opacity="0.13"><circle cx="-3.6" cy="-3.4" r="1.6"/><circle cx="3.4" cy="3.6" r="2.1"/><circle cx="-1.6" cy="4.4" r="0.9"/><circle cx="4.6" cy="-3.8" r="0.8"/></g>
+    <g fill="#fff" opacity="0.35"><circle cx="-3.9" cy="-3.7" r="1.1"/><circle cx="3" cy="3.2" r="1.5"/><circle cx="-1.8" cy="4.2" r="0.55"/></g>
+    <!-- 얼음 금 -->
+    <path d="M-7 1 Q-4 0 -2 1.4 T3 0.6 M-5 6 Q-2 5 0 6.4" stroke="#ffffff" stroke-width="0.35" fill="none" opacity="0.5" stroke-linecap="round"/>
+    <!-- 밤쪽 그늘 (오른쪽 아래) -->
+    <circle cx="4.2" cy="3.6" r="10" fill="#1d2a44" opacity="0.32"/>
+  </g>
+  <circle cx="0" cy="0" r="8.6" fill="url(#g)"/>
+</svg>

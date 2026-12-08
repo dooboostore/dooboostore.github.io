@@ -1,0 +1,173 @@
+{
+  "radiusKm": 4400,
+  "surface": [
+    "#b6e0a6",
+    "#3f7a4a"
+  ],
+  "glow": "#d2f0c4",
+  "features": "features.json",
+  "styles": {
+    "forest": {
+      "fill": "#4f8a4a",
+      "opacity": 0.85
+    },
+    "forest-light": {
+      "fill": "#7cbf6a",
+      "opacity": 0.8
+    },
+    "lake": {
+      "fill": "#7cc6ea",
+      "stroke": "#ffffff",
+      "opacity": 0.95
+    },
+    "crash": {
+      "fill": "#8a6a50",
+      "stroke": "#e8893a",
+      "opacity": 0.95
+    },
+    "cloud": {
+      "stroke": "#ffffff",
+      "opacity": 0.5
+    }
+  },
+  "spin": 1.6,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "gotg/vehicle/milano.svg",
+      "kind": "space",
+      "z": 528,
+      "name": {
+        "ko": "밀라노호 (가디언즈의 우주선)",
+        "en": "The Milano (the Guardians' ship)",
+        "zh": "米兰号（护卫队的飞船）"
+      },
+      "dur": 85,
+      "count": 1,
+      "size": 30,
+      "path": [
+        [
+          -20.0,
+          0.0
+        ],
+        [
+          10.0,
+          13.0
+        ],
+        [
+          40.0,
+          22.5
+        ],
+        [
+          70.0,
+          26.0
+        ],
+        [
+          100.0,
+          22.5
+        ],
+        [
+          130.0,
+          13.0
+        ],
+        [
+          160.0,
+          0.0
+        ],
+        [
+          -170.0,
+          -13.0
+        ],
+        [
+          -140.0,
+          -22.5
+        ],
+        [
+          -110.0,
+          -26.0
+        ],
+        [
+          -80.0,
+          -22.5
+        ],
+        [
+          -50.0,
+          -13.0
+        ],
+        [
+          -20.0,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "use": "gotg/vehicle/ravager-ship.svg",
+      "kind": "space",
+      "z": 528,
+      "name": {
+        "ko": "라바저 M-쉽",
+        "en": "Ravager M-Ship",
+        "zh": "掠夺者M型飞船"
+      },
+      "dur": 70,
+      "count": 2,
+      "size": 22,
+      "path": [
+        [
+          70.0,
+          -0.0
+        ],
+        [
+          100.0,
+          -15.0
+        ],
+        [
+          130.0,
+          -26.0
+        ],
+        [
+          160.0,
+          -30.0
+        ],
+        [
+          -170.0,
+          -26.0
+        ],
+        [
+          -140.0,
+          -15.0
+        ],
+        [
+          -110.0,
+          -0.0
+        ],
+        [
+          -80.0,
+          15.0
+        ],
+        [
+          -50.0,
+          26.0
+        ],
+        [
+          -20.0,
+          30.0
+        ],
+        [
+          10.0,
+          26.0
+        ],
+        [
+          40.0,
+          15.0
+        ],
+        [
+          70.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "alien/landmark/pyramid.svg", "at": [480, 450], "scale": 2.6},
+    {"use": "alien/landmark/derelict.svg", "at": [760, 560], "scale": 1.7},
+    {"use": "alien/structure/star-map.svg", "at": [660, 700], "scale": 2.4},
+    {"use": "alien/structure/jockey-chair.svg", "at": [740, 710], "scale": 1.8},
+    {"use": "alien/structure/warning-light.svg", "at": [[200, 600], [262, 600], [200, 680], [262, 680]], "scale": 1.4},
+    {"use": "alien/structure/wy-crate.svg", "at": [[300, 650], [318, 662]], "scale": 1.4},
+    {"use": "alien/vehicle/power-loader.svg", "count": 1, "scale": 1.6, "behavior": {"type": "route", "path": "M250 700 C300 640 360 580 420 520", "dur": 30}},
+    {"use": "alien/people/shaw.svg", "count": 1, "area": [400, 470, 160, 70], "scale": 1.6},
+    {"use": "alien/people/david.svg", "count": 1, "area": [600, 680, 180, 60], "scale": 1.6}
+  ],
+  "labels": [
+    {"text": {"ko": "엔지니어 신전", "en": "Engineer Temple", "zh": "工程师神殿"}, "at": [480, 300], "size": 15, "color": "#3f464c", "info": {"emoji": "🗿", "kind": "지명", "title": {"ko": "엔지니어 신전", "en": "Engineer Temple", "zh": "工程师神殿"}, "desc": {"ko": "거대한 돔 모양의 신전이에요. 쇼 박사는 별지도를 따라 인류를 만든 존재를 찾으러 이곳에 왔어요.", "en": "A vast domed temple. Dr Shaw followed a star map here searching for the beings who made humankind.", "zh": "巨大的穹顶神殿。肖博士循着星图来到这里，寻找创造人类的存在。"}}},
+    {"text": {"ko": "저거노트", "en": "Juggernaut", "zh": "巨舰"}, "at": [760, 452], "size": 13, "color": "#3f464c", "info": {"emoji": "🛸", "kind": "지명", "title": {"ko": "저거노트", "en": "Juggernaut", "zh": "巨舰"}, "desc": {"ko": "신전 곁에 숨어 있던 말굽 모양의 엔지니어 우주선이에요. 안에는 망원경 모양의 큰 조종석이 있어요.", "en": "The horseshoe-shaped Engineer ship hidden beside the temple, with a great telescope-like pilot's chair inside.", "zh": "藏在神殿旁的马蹄形工程师飞船，里面有像望远镜的大驾驶座。"}}},
+    {"text": {"ko": "별지도 조종실", "en": "Star Map Chamber", "zh": "星图控制室"}, "at": [690, 780], "size": 13, "color": "#3f464c", "info": {"emoji": "🌌", "kind": "지명", "title": {"ko": "별지도 조종실", "en": "Star Map Chamber", "zh": "星图控制室"}, "desc": {"ko": "데이비드가 손을 대자 푸른 빛의 별지도가 방 가득 떠올라요. 수많은 별 가운데 지구도 반짝여요.", "en": "When David touches the controls, a glowing blue star map fills the room — and Earth twinkles among the stars.", "zh": "戴维一触碰，蓝色星图便浮现满室，众多星辰中地球也在闪烁。"}}},
+    {"text": {"ko": "프로메테우스 착륙지", "en": "Prometheus Landing Site", "zh": "普罗米修斯号着陆点"}, "at": [230, 560], "size": 13, "color": "#3f464c", "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "프로메테우스 착륙지", "en": "Prometheus Landing Site", "zh": "普罗米修斯号着陆点"}, "desc": {"ko": "프로메테우스호가 내려앉았던 자리예요. 노란 경고등이 착륙 원을 따라 깜빡여요.", "en": "Where the Prometheus touched down, its landing circle outlined by blinking yellow lights.", "zh": "普罗米修斯号降落的位置，黄色警示灯沿着降落圈闪烁。"}}}
+  ]
+}

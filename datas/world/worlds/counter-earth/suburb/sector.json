@@ -1,0 +1,26 @@
+{
+  "local": {"size": [960, 1109], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gotg/building/counter-earth-house.svg", "avoid": ["water", "road"], "count": 9, "area": [30, 40, 900, 230], "scale": 2.4, "spacing": 70, "vars": {"--wall": ["#f2e6d0", "#cfe2f0", "#f6d6c0", "#e0ecd0", "#f4eeb8"], "--roof": ["#8a5a4a", "#5a6a8a", "#6a7a5a", "#a8786a"]}},
+    {"use": "gotg/building/counter-earth-house.svg", "avoid": ["water", "road"], "count": 9, "area": [30, 690, 900, 220], "scale": 2.4, "spacing": 70, "vars": {"--wall": ["#f2e6d0", "#cfe2f0", "#f6d6c0", "#e0ecd0", "#f4eeb8"], "--roof": ["#8a5a4a", "#5a6a8a", "#6a7a5a", "#a8786a"]}},
+    {"use": "gotg/building/counter-earth-house.svg", "avoid": ["water", "road"], "count": 3, "area": [30, 340, 240, 260], "scale": 2.4, "spacing": 70, "vars": {"--wall": ["#f2e6d0", "#cfe2f0", "#f6d6c0", "#e0ecd0", "#f4eeb8"], "--roof": ["#8a5a4a", "#5a6a8a", "#6a7a5a", "#a8786a"]}},
+    {"use": "gotg/building/counter-earth-house.svg", "avoid": ["water", "road"], "count": 3, "area": [700, 340, 220, 260], "scale": 2.4, "spacing": 70, "vars": {"--wall": ["#f2e6d0", "#cfe2f0", "#f6d6c0", "#e0ecd0", "#f4eeb8"], "--roof": ["#8a5a4a", "#5a6a8a", "#6a7a5a", "#a8786a"]}},
+    {"use": "nature/round-tree.svg", "avoid": ["water", "road"], "count": 22, "area": [30, 40, 900, 880], "scale": 1.1, "spacing": 40},
+    {"use": "usa/vehicle/car.svg", "count": 3, "scale": 1.4, "behavior": {"type": "route", "rotate": "auto", "path": "M-40 292 L1000 292", "dur": 26}},
+    {"use": "usa/vehicle/car.svg", "count": 2, "scale": 1.4, "behavior": {"type": "route", "rotate": "auto", "path": "M1000 648 L-40 648", "dur": 30}},
+    {"use": "usa/vehicle/car.svg", "count": 2, "scale": 1.4, "behavior": {"type": "route", "rotate": "auto", "path": "M668 -40 L668 1000", "dur": 30}},
+    {"use": "gotg/people/counter-earther.svg", "count": 10, "area": [360, 360, 240, 230], "scale": 0.75, "spacing": 12, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--fur": ["#c9a27a", "#9a7a5e", "#e6d6c0", "#7a6a62", "#d9a85a"], "--shirt": ["#e9785a", "#3f7fbf", "#f3d38a", "#a8d5b0", "#c9a6f2"]}},
+    {"use": "gotg/people/counter-earther.svg", "count": 10, "area": [40, 330, 880, 280], "scale": 0.75, "spacing": 14, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--fur": ["#c9a27a", "#9a7a5e", "#e6d6c0", "#7a6a62", "#d9a85a"], "--shirt": ["#e9785a", "#3f7fbf", "#f3d38a", "#a8d5b0", "#c9a6f2"]}},
+    {"use": "gotg/people/star-lord.svg", "count": 1, "area": [400, 560, 160, 50], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/drax.svg", "count": 1, "area": [400, 560, 160, 50], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/mantis.svg", "count": 1, "area": [400, 560, 160, 50], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/nebula.svg", "count": 1, "area": [400, 560, 160, 50], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/vehicle/bowie.svg", "at": [820, 820], "scale": 2.6},
+    {"use": "animal/butterfly", "count": 8, "area": [360, 360, 240, 220], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#a6dcff"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "카운터-어스 교외 마을", "en": "Counter-Earth Suburb", "zh": "反地球郊区"}, "at": [480, 330], "size": 14, "info": {"emoji": "🏡", "kind": "지명", "title": {"ko": "카운터-어스 교외 마을", "en": "Counter-Earth Suburb", "zh": "反地球郊区"}, "desc": {"ko": "지구를 본떠 만든 카운터-어스의 동네예요. 바둑판 거리, 잔디 마당, 1980년대 자동차까지 꼭 닮았는데, 사는 사람들은 동물에서 진화한 주민들이에요.", "en": "A neighbourhood on Counter-Earth, modelled on Earth — grid streets, lawns, even 1980s cars — except the residents were evolved from animals.", "zh": "仿照地球建造的反地球街区。棋盘式街道、草坪院子、连1980年代的汽车都一模一样，住的却是由动物进化而来的居民。"}}},
+    {"text": {"ko": "마을 공원", "en": "Town Park", "zh": "小镇公园"}, "at": [480, 560], "size": 11, "info": {"emoji": "🌳", "kind": "지명", "title": {"ko": "마을 공원", "en": "Town Park", "zh": "小镇公园"}, "desc": {"ko": "네 거리 사이 가운데에 있는 작은 공원과 연못이에요. Vol.3에서 가디언즈가 이 마을에 내려 주민들을 만났어요.", "en": "A little park and pond in the middle of the four streets. In Vol. 3 the Guardians landed in this town and met its residents.", "zh": "四条街中间的小公园和池塘。第三部中护卫队降落在这个小镇，遇见了这里的居民。"}}},
+    {"text": {"ko": "보위호 착륙장", "en": "Bowie Landing Spot", "zh": "鲍伊号降落点"}, "at": [820, 740], "size": 11, "info": {"emoji": "🛸", "kind": "지명", "title": {"ko": "보위호 착륙장", "en": "Bowie Landing Spot", "zh": "鲍伊号降落点"}, "desc": {"ko": "가디언즈가 보위호를 세워 둔 마을 끝 공터예요. 낯선 우주선에 주민들이 신기한 듯 모여들었어요.", "en": "An empty lot at the edge of town where the Guardians parked the Bowie. Curious residents gathered to look at the strange ship.", "zh": "护卫队停放鲍伊号的小镇边空地。居民们好奇地围过来看这艘陌生的飞船。"}}}
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 14"><style>
+    @keyframes s15edzpt_0{0%{opacity:0.4}50%{opacity:0.9}100%{opacity:0.4}}
+    .s15edzpte1{animation:s15edzpt_0 0.6s linear 0s infinite}
+  </style>
+  <!-- 노웨어 채굴 포드 (오른쪽을 향함): 둥근 노란 포드에 집게 팔 둘, 둥근 창 너머 조종사, 아래로 분사 불빛 -->
+  <ellipse cx="9" cy="13.4" rx="5" ry="0.6" fill="#3b5a2e" opacity="0.18"/>
+  <ellipse cx="8.4" cy="11.4" rx="1.6" ry="0.9" fill="#ffb07a" opacity="0.7" class="s15edzpte1"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M13.6 7.4 L16.4 8.6 L17.2 10.6 M13.6 8.6 L15.6 10.4 L15.2 12" fill="none" stroke="#8f99a3" stroke-width="0.7"/>
+    <circle cx="8.4" cy="6.6" r="4.8" fill="#f0c24a"/>
+    <path d="M3.8 7.6 Q8.4 9.6 13 7.6" fill="none" stroke="#c99a2e" stroke-width="0.6"/>
+    <circle cx="10" cy="5.6" r="2.4" fill="#bfe9ff"/>
+    <rect x="5.4" y="10.4" width="6" height="1.2" rx="0.5" fill="#8f99a3"/>
+  </g>
+  <circle cx="10.6" cy="6" r="1" fill="#f4d6bd" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M9 4.6 Q9.6 4 10.4 4" stroke="#fff" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <circle cx="5" cy="4.4" r="0.6" fill="#ffd77a" style="opacity: calc(0.4 + var(--night, 0) * 0.6)"/>
+</svg>

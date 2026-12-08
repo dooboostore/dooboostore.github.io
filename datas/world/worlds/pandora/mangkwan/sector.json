@@ -1,0 +1,22 @@
+{
+  "local": {"size": [960, 720], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "avatar/landmark/ash-volcano.svg", "at": [720, 250], "scale": 2.4},
+    {"use": "avatar/landmark/ash-volcano.svg", "at": [820, 190], "scale": 1.3},
+    {"use": "avatar/structure/ash-tent.svg", "at": [[200, 470], [250, 440], [310, 430], [380, 440], [440, 470], [230, 540], [300, 580], [380, 570], [460, 540]], "scale": 1.5},
+    {"use": "avatar/structure/ash-tent.svg", "at": [330, 500], "scale": 2.2},
+    {"use": "avatar/nature/ash-tree.svg", "count": 18, "area": [20, 300, 520, 400], "scale": 1.4, "spacing": 36},
+    {"use": "avatar/nature/ash-tree.svg", "count": 8, "area": [20, 20, 400, 120], "scale": 1.3, "spacing": 36},
+    {"use": "avatar/people/mangkwan", "count": 10, "area": [200, 460, 260, 120], "scale": 0.85, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [3, 10]}},
+    {"use": "avatar/people/varang", "at": [330, 528], "scale": 0.95},
+    {"use": "avatar/people/miles-quaritch", "count": 1, "area": [480, 560, 60, 40], "scale": 0.9, "behavior": {"type": "wander", "speed": 2, "pause": [3, 10]}},
+    {"use": "avatar/people/tlalim", "count": 4, "area": [190, 250, 120, 50], "scale": 0.85, "spacing": 14, "behavior": {"type": "wander", "speed": 2.5, "pause": [3, 10]}},
+    {"use": "avatar/vehicle/windtrader.svg", "at": [260, 240], "scale": 1.8, "z": 50},
+    {"use": "avatar/vehicle/windtrader.svg", "count": 2, "z": 180, "scale": 1.5, "behavior": {"type": "route", "path": "M-80 120 C240 60 560 140 1040 60", "dur": 140}}
+  ],
+  "labels": [
+    {"text": {"ko": "망콴 마을 (재의 부족)", "en": "Mangkwan camp (the Ash People)", "zh": "曼宽营地（灰烬部落）"}, "at": [330, 400], "size": 13, "info": {"emoji": "🔥", "kind": "지명", "title": {"ko": "망콴 마을 (재의 부족)", "en": "Mangkwan camp (the Ash People)", "zh": "曼宽营地（灰烬部落）"}, "desc": {"ko": "화산 곁에 사는 재의 부족 망콴의 마을이에요. 화산이 앗아간 것들을 견디며 살아온 거칠고 강한 부족이에요.", "en": "The camp of the Mangkwan, the Ash People who live beside the volcanoes — a hard, strong clan who have endured what the fire took from them.", "zh": "住在火山旁的灰烬部落曼宽的营地。这是一个经受火山夺走一切、依然坚韧顽强的部落。"}}},
+    {"text": {"ko": "불의 산", "en": "Fire mountain", "zh": "火之山"}, "at": [720, 120], "size": 11, "info": {"emoji": "🌋", "kind": "지명", "title": {"ko": "불의 산", "en": "Fire mountain", "zh": "火之山"}, "desc": {"ko": "잿빛 연기를 피워 올리는 화산이에요. 용암 줄기가 밤이면 주황빛으로 땅을 밝혀요.", "en": "A volcano breathing grey smoke. At night its lava streams light the land in orange.", "zh": "冒着灰色烟雾的火山。入夜后，熔岩流把大地照成橙色。"}}},
+    {"text": {"ko": "바람 상인의 거래터", "en": "Wind traders' landing", "zh": "风之商人的交易场"}, "at": [260, 150], "size": 11, "info": {"emoji": "🪁", "kind": "지명", "title": {"ko": "바람 상인의 거래터", "en": "Wind traders' landing", "zh": "风之商人的交易场"}, "desc": {"ko": "하늘을 떠다니는 바람 상인 틀랄림이 내려와 물건을 사고파는 곳이에요. 해파리 같은 거대한 공기주머니 생물이 배를 끌어요.", "en": "Where the Tlalim wind traders drift down from the sky to trade. Giant jellyfish-like air-bladder creatures carry their ships.", "zh": "飘浮于天空的风之商人特拉利姆降落交易的地方。像水母一样的巨大气囊生物拖着他们的船。"}}}
+  ]
+}

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -20 28 40" data-foot="0.5 0.5"><style>
+    @keyframes s3sjl00_0{0%{ry:1.8px}25%{ry:2.6px}50%{ry:2px}75%{ry:2.4px}100%{ry:1.8px}}
+    @keyframes s3sjl00_1{0%{ry:2.2px}25%{ry:3px}50%{ry:2.4px}75%{ry:2.8px}100%{ry:2.2px}}
+    @keyframes s3sjl00_2{0%{ry:2px}25%{ry:2.6px}50%{ry:1.8px}75%{ry:2.4px}100%{ry:2px}}
+    @keyframes s3sjl00_3{0%{opacity:1}50%{opacity:0.15}100%{opacity:1}}
+    @keyframes s3sjl00_4{0%{opacity:0.15}50%{opacity:1}100%{opacity:0.15}}
+    .s3sjl00e5{animation:s3sjl00_0 0.9s linear 0s infinite}
+    .s3sjl00e6{animation:s3sjl00_1 0.8s linear 0s infinite}
+    .s3sjl00e7{animation:s3sjl00_2 1s linear 0s infinite}
+    .s3sjl00e8{animation:s3sjl00_3 1.4s linear 0s infinite}
+    .s3sjl00e9{animation:s3sjl00_4 1.4s linear 0s infinite}
+  </style>
+  <!-- 발키리 셔틀 (위에서 본 모습, 앞이 위쪽): 궤도의 벤처 스타호와 판도라 땅 사이를 오가는 우주왕복선.
+       둥근 기수와 조종석 창, 넓은 삼각 날개(판넬 이음·플랩), 꼬리 날개 둘, 뒤 엔진 셋에서 푸른 불꽃. 이 세계 그림체로 새로 디자인 -->
+  <defs>
+    <linearGradient id="hull" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9d2d9"/><stop offset="0.45" stop-color="#eef2f5"/><stop offset="1" stop-color="#aeb9c2"/>
+    </linearGradient>
+  </defs>
+  <!-- 엔진 불꽃 -->
+  <g fill="#9fd8ff">
+    <ellipse cx="-2.6" cy="17.6" rx="0.9" ry="2.2" class="s3sjl00e5"/>
+    <ellipse cx="0" cy="18.2" rx="1.1" ry="2.6" class="s3sjl00e6"/>
+    <ellipse cx="2.6" cy="17.6" rx="0.9" ry="2.2" class="s3sjl00e7"/>
+  </g>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.45">
+    <!-- 삼각 날개 -->
+    <path d="M-2.6 -2 L-12.6 11 Q-13.2 12.6 -11.6 12.8 L-3.4 12.6 Z" fill="url(#hull)"/>
+    <path d="M2.6 -2 L12.6 11 Q13.2 12.6 11.6 12.8 L3.4 12.6 Z" fill="url(#hull)"/>
+    <!-- 날개 판넬 이음 · 플랩 -->
+    <g fill="none" stroke="#8c99a3" stroke-width="0.2">
+      <path d="M-4 3 L-8.6 9.4 M-3.6 7 L-10.4 11.4 M4 3 L8.6 9.4 M3.6 7 L10.4 11.4"/>
+    </g>
+    <path d="M-11.4 12.8 L-6 12.7 L-6.2 14 L-10.8 14 Z" fill="#9aa6af" stroke-width="0.3"/>
+    <path d="M11.4 12.8 L6 12.7 L6.2 14 L10.8 14 Z" fill="#9aa6af" stroke-width="0.3"/>
+    <!-- 동체 -->
+    <path d="M0 -18.4 Q3.4 -17 3.6 -11 L3.8 13.8 Q3.8 15.6 2 15.6 L-2 15.6 Q-3.8 15.6 -3.8 13.8 L-3.6 -11 Q-3.4 -17 0 -18.4 Z" fill="url(#hull)"/>
+    <!-- 꼬리 날개 -->
+    <path d="M-3 9.8 L-6.6 15.4 Q-6.8 16.4 -5.8 16.2 L-2.8 14.6 Z" fill="#b9c4cc" stroke-width="0.35"/>
+    <path d="M3 9.8 L6.6 15.4 Q6.8 16.4 5.8 16.2 L2.8 14.6 Z" fill="#b9c4cc" stroke-width="0.35"/>
+    <!-- 조종석 창 -->
+    <path d="M-2 -14.6 Q0 -16 2 -14.6 L1.8 -12.2 Q0 -12.8 -1.8 -12.2 Z" fill="#4f7fa8"/>
+    <!-- 화물칸 문 이음 -->
+    <path d="M0 -10 L0 12" stroke="#8c99a3" stroke-width="0.25" fill="none"/>
+    <path d="M-2.6 -6 L2.6 -6 M-2.6 2 L2.6 2" stroke="#8c99a3" stroke-width="0.2" fill="none"/>
+    <!-- 노즐 -->
+    <g fill="#6f7a84" stroke-width="0.3"><circle cx="-2.6" cy="15.6" r="0.9"/><circle cx="0" cy="16" r="1.05"/><circle cx="2.6" cy="15.6" r="0.9"/></g>
+  </g>
+  <!-- 2톤 명암 -->
+  <path d="M-1 -16 Q-2.6 -12 -2.6 -6 L-2.6 12 L-1.6 12 L-1.6 -6 Q-1.6 -12 -1 -16 Z" fill="#ffffff" opacity="0.55"/>
+  <path d="M2.2 -10 L2.4 13 L3.2 13 L3 -10 Z" fill="#000" opacity="0.08"/>
+  <!-- 창 반짝 -->
+  <path d="M-1.2 -14.4 Q-0.4 -14.9 0.4 -14.7" stroke="#ffffff" stroke-width="0.35" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <!-- 항법등 -->
+  <circle cx="-12.4" cy="12.2" r="0.55" fill="#ff5a5a" class="s3sjl00e8"/>
+  <circle cx="12.4" cy="12.2" r="0.55" fill="#5aff8a" class="s3sjl00e9"/>
+</svg>

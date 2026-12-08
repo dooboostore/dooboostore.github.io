@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 30" data-foot="0.5 1"><style>
+    @keyframes s1jqlrf7_0{0%{opacity:0.5}50%{opacity:0.9}100%{opacity:0.5}}
+    @keyframes s1jqlrf7_1{0%{cy:26px}50%{cy:20px}100%{cy:26px}}
+    @keyframes s1jqlrf7_2{0%{opacity:0.9}50%{opacity:0.4}100%{opacity:0.9}}
+    @keyframes s1jqlrf7_3{0%{cx:8.6px}50%{cx:10.4px}100%{cx:8.6px}}
+    @keyframes s1jqlrf7_4{0%{cx:7.6px}50%{cx:5.8px}100%{cx:7.6px}}
+    @keyframes s1jqlrf7_5{0%{opacity:0.35}50%{opacity:0.1}100%{opacity:0.35}}
+    .s1jqlrf7e6{animation:s1jqlrf7_0 0.8s linear 0s infinite}
+    .s1jqlrf7e7{animation:s1jqlrf7_1 4s linear 0s infinite,s1jqlrf7_2 4s linear 0s infinite}
+    .s1jqlrf7e8{animation:s1jqlrf7_3 4s linear 0s infinite}
+    .s1jqlrf7e9{animation:s1jqlrf7_4 5s linear 0s infinite}
+    .s1jqlrf7e10{animation:s1jqlrf7_5 5s linear 0s infinite}
+  </style>
+  <!-- 불시착 연기: 바닥의 작은 불씨에서 회색 연기 덩어리가 피어올라 흔들리며 옅어진다 -->
+  <g>
+    <ellipse cx="8" cy="28.6" rx="2" ry="0.8" fill="#ffb07a" opacity="0.8" class="s1jqlrf7e6"/>
+    <ellipse cx="8" cy="28.4" rx="1" ry="0.5" fill="#fff3a0"/>
+  </g>
+  <g fill="#b8b4ae" stroke="#5b4636" stroke-width="0.3" stroke-opacity="0.5">
+    <circle cx="8" cy="24" r="2.6" class="s1jqlrf7e7"/>
+    <circle cx="9.4" cy="17" r="3.2" opacity="0.7" class="s1jqlrf7e8"/>
+    <circle cx="7" cy="10" r="3.8" opacity="0.5" class="s1jqlrf7e9"/>
+    <circle cx="9" cy="3.6" r="3.4" opacity="0.28" class="s1jqlrf7e10"/>
+  </g>
+  <g fill="#fff" opacity="0.3"><circle cx="7.4" cy="16" r="1"/><circle cx="5.8" cy="9" r="1.2"/></g>
+</svg>

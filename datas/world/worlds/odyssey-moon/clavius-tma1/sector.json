@@ -1,0 +1,21 @@
+{
+  "local": {"size": [960, 820], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "odyssey/structure/clavius-dome.svg", "at": [[230, 300], [330, 290], [280, 380], [380, 360]], "scale": 2.6},
+    {"use": "odyssey/structure/monolith.svg", "at": [720, 470], "scale": 2.8},
+    {"use": "odyssey/structure/floodlight.svg", "at": [[642, 360], [800, 360], [642, 560], [800, 560]], "scale": 2.2},
+    {"use": "odyssey/vehicle/moonbus.svg", "count": 1, "scale": 1.9, "behavior": {"type": "route", "path": "M380 380 C470 360 540 390 620 430", "dur": 24}},
+    {"use": "odyssey/vehicle/moonbus.svg", "at": [190, 470], "scale": 1.9},
+    {"use": "odyssey/people/floyd.svg", "count": 1, "area": [680, 400, 90, 100], "scale": 1.7},
+    {"use": "odyssey/people/scientist.svg", "count": 4, "area": [640, 380, 160, 160], "scale": 1.6, "spacing": 18},
+    {"use": "odyssey/people/scientist.svg", "count": 3, "area": [200, 260, 200, 160], "scale": 1.6, "spacing": 20}
+  ],
+  "labels": [
+    {"text": {"ko": "클라비우스 기지", "en": "Clavius Base", "zh": "克拉维斯基地"}, "at": [300, 250], "size": 15, "color": "#3f464c", "info": {"emoji": "🏠", "kind": "지명", "title": {"ko": "클라비우스 기지", "en": "Clavius Base", "zh": "克拉维斯基地"}, "desc": {"ko": "클라비우스 크레이터 안에 묻힌 달 기지예요. 하얀 돔 아래 과학자들이 살고, 지구에서 온 셔틀이 착륙장에 내려요.", "en": "The lunar base buried inside Clavius crater. Scientists live beneath its white domes, and shuttles from Earth set down on its landing pad.", "zh": "埋在克拉维斯环形山里的月球基地。科学家们住在白色穹顶下，来自地球的航天飞机降落在停机坪上。"}}},
+    {"text": {"ko": "TMA-1 발굴지", "en": "TMA-1 Excavation", "zh": "TMA-1发掘现场"}, "at": [720, 288], "size": 15, "color": "#3f464c", "info": {"emoji": "⬛", "kind": "지명", "title": {"ko": "TMA-1 발굴지", "en": "TMA-1 Excavation", "zh": "TMA-1发掘现场"}, "desc": {"ko": "티코 크레이터 아래 묻혀 있던 검은 판을 파낸 계단식 구덩이예요. 판 위로 햇빛이 처음 닿는 순간, 높고 날카로운 신호가 목성 쪽으로 날아가요.", "en": "The terraced pit where the black slab buried beneath Tycho was dug out. The moment sunlight first touches it, a piercing signal shoots off toward Jupiter.", "zh": "从第谷环形山下挖出黑色石板的阶梯状坑。阳光第一次照到石板的瞬间，一道尖锐的信号射向了木星。"}}},
+    {"text": {"ko": "착륙장", "en": "Landing Pad", "zh": "停机坪"}, "at": [190, 528], "size": 13, "color": "#3f464c", "info": {"emoji": "🛬", "kind": "지명", "title": {"ko": "착륙장", "en": "Landing Pad", "zh": "停机坪"}, "desc": {"ko": "지구 궤도의 우주정거장 V 에서 온 달 셔틀 아리에스 1B 와 달 버스가 내려앉는 곳이에요.", "en": "Where the lunar shuttle Aries 1B from Space Station V and the moonbus set down.", "zh": "来自五号空间站的登月飞船白羊座1B号和月球巴士降落的地方。"}}},
+    {"text": {"ko": "관측소", "en": "Observatory", "zh": "天文台"}, "at": [800, 160], "size": 13, "color": "#3f464c", "info": {"emoji": "🔭", "kind": "지명", "title": {"ko": "관측소", "en": "Observatory", "zh": "天文台"}, "desc": {"ko": "공기가 없는 달에서는 별이 깜빡이지 않아 망원경이 아주 또렷하게 보여요. 기지 사람들이 지구를 관찰하는 곳이에요.", "en": "With no air on the Moon, stars don't twinkle, so the telescope sees perfectly clearly. Base staff watch the Earth from here.", "zh": "月球没有空气，星星不会闪烁，望远镜看得格外清晰。基地的人们在这里观察地球。"}}},
+    {"text": {"ko": "아리에스 1B 착륙장", "en": "Aries 1B Pad", "zh": "白羊座1B号停机坪"}, "at": [160, 660], "size": 13, "color": "#3f464c", "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "아리에스 1B 착륙장", "en": "Aries 1B Pad", "zh": "白羊座1B号停机坪"}, "desc": {"ko": "우주정거장 V 에서 플로이드 박사를 태우고 온 공 모양 달 착륙선 아리에스 1B 가 내려앉은 곳이에요.", "en": "Where the ball-shaped lunar lander Aries 1B set down, carrying Dr Floyd from Space Station V.", "zh": "载着弗洛伊德博士从五号空间站飞来的球形登月舱白羊座1B号降落的地方。"}}},
+    {"text": {"ko": "달 버스 길", "en": "Moonbus Route", "zh": "月球巴士航线"}, "at": [500, 344], "size": 13, "color": "#3f464c", "info": {"emoji": "🚌", "kind": "지명", "title": {"ko": "달 버스 길", "en": "Moonbus Route", "zh": "月球巴士航线"}, "desc": {"ko": "기지에서 발굴지까지 달 버스가 낮게 떠서 오가는 길이에요. 안에서는 과학자들이 샌드위치를 나눠 먹으며 가요.", "en": "The low route the moonbus hops along between base and dig site. Inside, the scientists share sandwiches on the way.", "zh": "月球巴士低空往返于基地和发掘点之间的路线。车里的科学家们一路分享三明治。"}}}
+  ]
+}

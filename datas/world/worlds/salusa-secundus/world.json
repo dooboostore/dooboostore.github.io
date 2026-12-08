@@ -1,0 +1,104 @@
+{
+ "radiusKm": 5800,
+ "surface": [
+  "#d58a68",
+  "#7a3628"
+ ],
+ "glow": "#e8a07a",
+ "features": "features.json",
+ "styles": {
+  "scar": {
+   "fill": "#6b2e22",
+   "opacity": 0.45
+  },
+  "scar-in": {
+   "fill": "#8e4836",
+   "opacity": 0.5
+  },
+  "plateau": {
+   "fill": "#e0a080",
+   "opacity": 0.55
+  },
+  "storm": {
+   "stroke": "#e9d2c4",
+   "opacity": 0.45
+  },
+  "ruin": {
+   "fill": "#c9b8a6",
+   "opacity": 0.8
+  },
+  "camp": {
+   "fill": "#f2d6b0",
+   "opacity": 0.95
+  },
+  "polar": {
+   "fill": "#efe2dc",
+   "opacity": 0.6
+  }
+ },
+ "spin": 1.5,
+ "radio": false,
+ "graticule": false,
+ "traffic": [
+  {
+   "use": "dune/vehicle/heighliner.svg",
+   "kind": "space",
+   "z": 9000,
+   "name": {
+    "ko": "길드 하이라이너 (행성 사이를 접어 건너는 우주선)",
+    "en": "Guild Heighliner (folds space between worlds)",
+    "zh": "宇航公会巨型运输舰（折叠空间穿梭星球）"
+   },
+   "dur": 80,
+   "period": 330,
+   "count": 1,
+   "size": 62,
+   "path": [
+    [
+     -150,
+     -20.0
+    ],
+    [
+     -120,
+     -17.0
+    ],
+    [
+     -90,
+     -14.0
+    ],
+    [
+     -60,
+     -11.0
+    ],
+    [
+     -30,
+     -8.0
+    ],
+    [
+     0,
+     -5.0
+    ],
+    [
+     30,
+     -2.0
+    ],
+    [
+     60,
+     1.0
+    ],
+    [
+     90,
+     4.0
+    ],
+    [
+     120,
+     7.0
+    ],
+    [
+     150,
+     10.0
+    ]
+   ]
+  }
+ ]
+}

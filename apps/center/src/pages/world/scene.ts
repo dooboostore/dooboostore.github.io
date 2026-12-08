@@ -53,7 +53,8 @@ const pick = <T>(v: T | T[]) => (Array.isArray(v) ? v[Math.floor(Math.random() *
 
 // parent 에 먼저 붙인다: 지형 비트맵을 구울 때 getCTM·계산된 스타일(fill/stroke-width)은 문서에 붙은 요소에서만 정확하다
 // bounds: 색인의 경위도 사각형 — 경계(경위도)를 로컬 좌표로 펴서 '경계 안' 판정에 쓴다
-export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPrefix: string, parent: SVGGElement, bounds?: [XY, XY]): Promise<Scene> {
+// enter: 들어갈 수 있는 엔티티 id → 이름 (entities.json 의 enter). 그런 개체엔 지역 마커처럼 '점 + 이름' 표시가 붙는다
+export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPrefix: string, parent: SVGGElement, bounds?: [XY, XY], enter?: Map<string, Text>): Promise<Scene> {
   const doc = w.document;
   const g = (cls?: string) => {
     const el = doc.createElementNS(SVGNS, 'g');
@@ -92,7 +93,11 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
     labelL.appendChild(t);
     return { t, lb };
   });
-  const relabel = () => labelEls.forEach(({ t, lb }) => (t.textContent = tr(lb.text)));
+  let tags: { el: SVGGElement; it: Item; t: SVGTextElement }[] = []; // 들어갈 수 있는 개체 표시 (개체를 놓은 뒤 채운다)
+  const relabel = () => {
+    labelEls.forEach(({ t, lb }) => (t.textContent = tr(lb.text)));
+    tags.forEach(({ it, t }) => (t.textContent = tr(enter!.get(it.use)!)));
+  };
   relabel();
 
   // ---- 지형 구역 → 비트맵으로 한 번 굽는다 (R=물, G=도로, B=다리)
@@ -361,6 +366,28 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
 
   // 200ms 마다: ① 화면 밖이거나 너무 작게 보이는 것은 숨김 (컬링·LOD) ② 보이는 것만 깊이 정렬 (발 y 가 큰 = 화면 아래가 앞)
   // ponytail: 개체 수백 개 선형 검사 — 수천 개가 되면 격자 인덱스로
+  // 들어갈 수 있는 개체: 발밑에 주황 점, 머리 위에 이름 (지구본 지역 마커와 같은 모양). 움직이는 것은 200ms 마다 위치만 따라간다
+  tags = items
+    .filter((it) => enter?.has(it.use))
+    .map((it) => {
+      const el = g('enter-tag');
+      const dot = doc.createElementNS(SVGNS, 'circle');
+      dot.setAttribute('r', '3');
+      const t = doc.createElementNS(SVGNS, 'text');
+      t.setAttribute('y', String(-it.h - it.z - 4));
+      t.setAttribute('font-size', '11');
+      t.textContent = tr(enter!.get(it.use)!);
+      el.append(dot, t);
+      labelL.appendChild(el);
+      return { el, it, t };
+    });
+  const placeTags = () =>
+    tags.forEach(({ el, it }) => {
+      const [x, y] = it.pos();
+      el.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+      el.style.display = it.shown ? '' : 'none';
+    });
+
   let view: [number, number, number, number] | undefined;
   let px = 1;
   const update = () => {
@@ -378,6 +405,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
         it.el.style.display = show ? '' : 'none';
       }
     }
+    placeTags();
     const vis = items.filter((it) => it.inWorld && it.shown).map((it) => ({ el: it.el, y: it.pos()[1] }));
     vis.sort((a, b) => a.y - b.y);
     let prev: Element | null = null;
@@ -445,6 +473,9 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
     const inst = target.closest('.inst');
     const it = inst && items.find((x) => x.el === inst);
     if (it) return { use: it.use, pos: it.pos, moving: it.moving };
+    const tag = target.closest('.enter-tag');
+    const ti = tag && tags.find((x) => x.el === tag);
+    if (ti) return { use: ti.it.use, pos: ti.it.pos, moving: ti.it.moving };
     const text = target.closest('text.label');
     const hit = text && labelEls.find((it) => it.t === text);
     if (hit) return { label: hit.lb, pos: () => hit.lb.at, moving: false };

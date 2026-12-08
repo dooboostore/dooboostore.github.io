@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 80"><style>
+    @keyframes s99vl3g_0{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-21}}
+    @keyframes s99vl3g_1{0%{opacity:0.6}50%{opacity:1}100%{opacity:0.6}}
+    @keyframes s99vl3g_2{0%{transform:translate(0px, 0px)}100%{transform:translate(-6px, -20px)}}
+    @keyframes s99vl3g_3{0%{opacity:0}50%{opacity:0.95}100%{opacity:0}}
+    @keyframes s99vl3g_4{0%{transform:translate(0px, 0px)}100%{transform:translate(4px, -20px)}}
+    @keyframes s99vl3g_5{0%{opacity:0}50%{opacity:0.95}100%{opacity:0}}
+    @keyframes s99vl3g_6{0%{transform:translate(0px, 0px)}100%{transform:translate(-2px, -20px)}}
+    @keyframes s99vl3g_7{0%{opacity:0}50%{opacity:0.95}100%{opacity:0}}
+    @keyframes s99vl3g_8{0%{cy:22px}50%{cy:10px}100%{cy:26px}}
+    @keyframes s99vl3g_9{0%{opacity:1}50%{opacity:1}100%{opacity:0}}
+    @keyframes s99vl3g_10{0%{cy:22px}50%{cy:8px}100%{cy:26px}}
+    @keyframes s99vl3g_11{0%{opacity:1}50%{opacity:1}100%{opacity:0}}
+    @keyframes s99vl3g_12{0%{cy:22px}50%{cy:12px}100%{cy:26px}}
+    @keyframes s99vl3g_13{0%{opacity:1}50%{opacity:1}100%{opacity:0}}
+    @keyframes s99vl3g_14{0%{cy:22px}50%{cy:13px}100%{cy:26px}}
+    @keyframes s99vl3g_15{0%{opacity:1}50%{opacity:1}100%{opacity:0}}
+    .s99vl3ge16{animation:s99vl3g_0 3s linear 0s infinite}
+    .s99vl3ge17{animation:s99vl3g_1 2.4s linear 0s infinite}
+    .s99vl3ge18{transform-box:view-box;transform-origin:0 0;animation:s99vl3g_2 9s linear 0s infinite,s99vl3g_3 9s linear 0s infinite}
+    .s99vl3ge19{transform-box:view-box;transform-origin:0 0;animation:s99vl3g_4 9s linear 3s infinite,s99vl3g_5 9s linear 3s infinite}
+    .s99vl3ge20{transform-box:view-box;transform-origin:0 0;animation:s99vl3g_6 9s linear 6s infinite,s99vl3g_7 9s linear 6s infinite}
+    .s99vl3ge21{animation:s99vl3g_8 1.8s linear 0s infinite,s99vl3g_9 1.8s linear 0s infinite}
+    .s99vl3ge22{animation:s99vl3g_10 2.2s linear 0.6s infinite,s99vl3g_11 2.2s linear 0.6s infinite}
+    .s99vl3ge23{animation:s99vl3g_12 1.6s linear 1.2s infinite,s99vl3g_13 1.6s linear 1.2s infinite}
+    .s99vl3ge24{animation:s99vl3g_14 2s linear 0.3s infinite,s99vl3g_15 2s linear 0.3s infinite}
+  </style>
+  <!-- 불의 산: 재의 부족 땅의 화산. 잿빛 층이 겹겹인 원뿔(밝은 왼쪽·어두운 오른쪽), 골을 따라 흘러내리는 용암 줄기 셋(밤엔 주황으로 빛남), 굳은 용암 바위, 분화구의 붉은 빛, 뭉게뭉게 피어올라 흩어지는 연기, 튀어 오르는 불티.
+       움직임: 연기 세 덩이 피어오름 · 용암 흐름 · 분화구 빛 맥박 · 불티 튐 -->
+  <ellipse cx="55" cy="77" rx="52" ry="3" fill="#3b5a2e" fill-opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.8" stroke-linejoin="round">
+    <path d="M2 78 C14 66 30 46 42 22 L68 22 C80 46 96 66 108 78 Z" fill="#7a6a64"/>
+    <path d="M56 22 L68 22 C80 46 96 66 108 78 L66 78 C64 60 60 40 56 22 Z" fill="#5a4c48" stroke="none"/>
+    <path d="M40 24 C46 20 64 20 70 24 C64 27 46 27 40 24 Z" fill="#3a2a26"/>
+  </g>
+  <path d="M42 26 C34 44 22 60 10 72" stroke="#9a8a80" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-opacity="0.8"/>
+  <g fill="none" stroke="#5a4c48" stroke-width="0.6" stroke-linecap="round">
+    <path d="M14 66 Q30 62 44 66 M24 54 Q36 50 48 53 M32 42 Q42 38 50 41 M62 44 Q72 42 80 46 M66 56 Q80 54 92 60 M70 68 Q86 66 100 72"/>
+  </g>
+  <g fill="#4a3c38" stroke="#5b4636" stroke-width="0.4"><path d="M20 74 L24 70 L28 74 Z"/><path d="M84 72 L88 68 L92 72 Z"/><path d="M50 74 L53 71 L56 74 Z"/></g>
+  <!-- 용암 줄기 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M48 26 C46 36 40 46 36 56 C34 62 30 68 28 76" stroke="#c2402a" stroke-width="2.4"/>
+    <path d="M58 26 C60 38 64 50 66 60 C67 66 70 72 72 77" stroke="#c2402a" stroke-width="2"/>
+    <path d="M53 27 C53 40 52 54 52 66" stroke="#c2402a" stroke-width="1.4"/>
+    <g stroke="#ffb24a" stroke-width="1" stroke-dasharray="3 4" class="s99vl3ge16">
+      <path d="M48 26 C46 36 40 46 36 56 C34 62 30 68 28 76"/><path d="M58 26 C60 38 64 50 66 60 C67 66 70 72 72 77"/><path d="M53 27 C53 40 52 54 52 66"/></g>
+    <g stroke="#ffd06a" stroke-width="2.6" style="fill-opacity: var(--night, 0); stroke-opacity: var(--night, 0)"><path d="M48 26 C46 36 40 46 36 56 C34 62 30 68 28 76"/><path d="M58 26 C60 38 64 50 66 60 C67 66 70 72 72 77"/><path d="M53 27 C53 40 52 54 52 66"/></g>
+  </g>
+  <!-- 분화구 빛 -->
+  <ellipse cx="55" cy="23" rx="12" ry="2.6" fill="#ff6a2a" class="s99vl3ge17"/>
+  <ellipse cx="55" cy="20" rx="18" ry="6" fill="#ff8a3a" style="opacity: var(--night, 0)" opacity="0.5"/>
+  <!-- 연기 -->
+  <g fill="#9a908c" stroke="#5b4636" stroke-width="0.4">
+    <g opacity="0" class="s99vl3ge18"><path d="M57.88 16.89 Q58.46 19.68 54.73 20.01 Q52.20 22.08 49.53 20.10 Q45.78 19.91 46.18 17.11 Q44.05 14.79 47.22 13.28 Q48.30 10.58 51.85 11.50 Q55.34 10.46 56.60 13.11 Q59.86 14.50 57.88 16.89 Z"/><path d="M53.20 14.50 Q53.35 15.67 51.85 16.16 Q50.50 16.84 49.15 16.16 Q47.65 15.67 47.80 14.50 Q47.65 13.33 49.15 12.84 Q50.50 12.16 51.85 12.84 Q53.35 13.33 53.20 14.50 Z" fill="#bab0aa" stroke="none"/></g><g opacity="0" class="s99vl3ge19"><path d="M64.86 17.04 Q65.54 20.29 61.19 20.67 Q58.23 23.10 55.12 20.78 Q50.75 20.56 51.22 17.29 Q48.72 14.59 52.42 12.83 Q53.69 9.68 57.83 10.75 Q61.90 9.53 63.36 12.63 Q67.17 14.25 64.86 17.04 Z"/><path d="M59.40 14.25 Q59.58 15.62 57.83 16.19 Q56.25 16.98 54.67 16.19 Q52.92 15.62 53.10 14.25 Q52.92 12.88 54.67 12.31 Q56.25 11.52 57.83 12.31 Q59.58 12.88 59.40 14.25 Z" fill="#bab0aa" stroke="none"/></g><g opacity="0" class="s99vl3ge20"><path d="M59.29 16.80 Q59.82 19.31 56.46 19.60 Q54.18 21.47 51.78 19.69 Q48.40 19.52 48.77 17.00 Q46.84 14.91 49.70 13.55 Q50.67 11.13 53.87 11.95 Q57.01 11.01 58.14 13.40 Q61.08 14.65 59.29 16.80 Z"/><path d="M55.08 14.65 Q55.22 15.70 53.87 16.15 Q52.65 16.76 51.44 16.15 Q50.08 15.70 50.22 14.65 Q50.08 13.60 51.43 13.15 Q52.65 12.54 53.87 13.15 Q55.22 13.60 55.08 14.65 Z" fill="#bab0aa" stroke="none"/></g>
+  </g>
+  <!-- 불티 -->
+  <g fill="#ffb24a"><circle cx="50" cy="22" r="0.6" class="s99vl3ge21"/><circle cx="58" cy="22" r="0.6" class="s99vl3ge22"/><circle cx="54" cy="22" r="0.6" class="s99vl3ge23"/><circle cx="61" cy="22" r="0.6" class="s99vl3ge24"/></g>
+</svg>

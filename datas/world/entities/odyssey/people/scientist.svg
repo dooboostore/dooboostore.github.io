@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 20"><style>
+    @keyframes spttedl_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.35px)}100%{transform:translate(0px, 0px)}}
+    @keyframes spttedl_1{0%{opacity:1}50%{opacity:0.2}100%{opacity:1}}
+    .spttedle2{transform-box:view-box;transform-origin:0 0;animation:spttedl_0 1s linear 0s infinite}
+    .spttedle3{animation:spttedl_1 1.4s linear 0s infinite}
+  </style>
+  <!-- 달 기지 과학자 (앞모습): 클라비우스 기지 사람. 은백색 우주복, 커다란 투명 거품 헬멧, 가슴에 TMA-1 기념사진을 찍을 카메라, 깜빡이는 주황 표시등 -->
+  <ellipse cx="7" cy="19.5" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g class="spttedle2">
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="4" y="15.6" width="2.6" height="3.4" rx="1" fill="#e4e2db"/><rect x="7.4" y="15.6" width="2.6" height="3.4" rx="1" fill="#e4e2db"/>
+    <path d="M3.6 18.4 Q5.3 19.8 6.8 18.6 L6.8 19.4 L3.6 19.4 Z" fill="#9aa0aa"/><path d="M7.2 18.6 Q8.7 19.8 10.4 18.4 L10.4 19.4 L7.2 19.4 Z" fill="#9aa0aa"/>
+    <path d="M3 16.2 C2.4 12.6 4 10.8 7 10.8 C10 10.8 11.6 12.6 11 16.2 C9.4 17 4.6 17 3 16.2 Z" fill="#eceae4"/>
+    <path d="M3.2 11.8 C1.8 12.6 1.6 14.2 2 15.4" fill="none" stroke="#eceae4" stroke-width="2"/><path d="M3.2 11.8 C1.8 12.6 1.6 14.2 2 15.4" fill="none"/>
+    <path d="M10.8 11.8 C12.2 12.6 12.4 14.2 12 15.4" fill="none" stroke="#eceae4" stroke-width="2"/><path d="M10.8 11.8 C12.2 12.6 12.4 14.2 12 15.4" fill="none"/>
+    <circle cx="2" cy="15.8" r="0.95" fill="#9aa0aa"/><circle cx="12" cy="15.8" r="0.95" fill="#9aa0aa"/>
+    <rect x="5.2" y="12.2" width="3.6" height="2.6" rx="0.5" fill="#3a3d44"/><circle cx="7" cy="13.5" r="0.9" fill="#1d1f24"/>
+    <rect x="3" y="10.6" width="8" height="0.9" rx="0.45" fill="#c9ccd2"/>
+    <circle cx="7" cy="6.2" r="4.4" fill="#eac3a2"/>
+    <path d="M2.7 6.6 A4.4 4.4 0 0 1 11.3 6.6 C10.4 5 9 4.4 7 4.4 C5 4.4 3.6 5 2.7 6.6 Z" fill="#3d302a"/>
+  </g>
+  <circle cx="7" cy="13.5" r="0.45" fill="#7fb0c8"/><circle cx="7.2" cy="13.3" r="0.15" fill="#fff"/>
+  <circle cx="9.8" cy="12.6" r="0.3" fill="#e0703a" class="spttedle3"/>
+  <g fill="#3d2b22"><ellipse cx="5.5" cy="7.1" rx="0.42" ry="0.57"/><ellipse cx="8.5" cy="7.1" rx="0.42" ry="0.57"/></g><g fill="#fff"><circle cx="5.66" cy="6.85" r="0.16"/><circle cx="8.66" cy="6.85" r="0.16"/></g><g fill="#ff9e9e" opacity="0.55"><ellipse cx="4.4" cy="8.4" rx="0.8" ry="0.45"/><ellipse cx="9.6" cy="8.4" rx="0.8" ry="0.45"/></g>
+  <path d="M6.4 8.9 Q7 9.4 7.6 8.9" stroke="#c0504a" stroke-width="0.33" fill="none" stroke-linecap="round"/>
+  <circle cx="7" cy="6.2" r="5.6" fill="#cfeaf4" fill-opacity="0.22" stroke="#9fc4d8" stroke-width="0.45"/>
+  <path d="M3 3.8 Q4.6 1.6 7.2 1.2" stroke="#fff" stroke-width="0.6" opacity="0.85" fill="none" stroke-linecap="round"/>
+  <path d="M3.4 16 Q7 16.8 10.6 16" stroke="#000" stroke-opacity="0.12" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

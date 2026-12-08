@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 30"><style>
+    @keyframes s28m2le_0{0%{rx:1.2px}50%{rx:2.6px}100%{rx:1.2px}}
+    @keyframes s28m2le_1{0%{opacity:1}50%{opacity:0.2}100%{opacity:1}}
+    .s28m2lee2{animation:s28m2le_0 0.6s linear 0s infinite}
+    .s28m2lee3{animation:s28m2le_1 1.4s linear 0s infinite}
+  </style>
+  <!-- 캐리올 (오른쪽을 향함): 하베스터를 통째로 들어 옮기는 커다란 운반 비행선. 몸통 위로 펼친 넓은 날개(마디 골격과 막), 둥근 조종실 창, 배 아래로 접힌 네 개의 집게, 꼬리의 푸른 추진 불꽃, 깜빡이는 표지등 -->
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 넓은 날개 (몸통 위, 겹치지 않게 뒤로 젖힘) -->
+    <path d="M14 8.6 Q26 0.6 50 2.4 Q56 2.8 54 5 Q40 4.6 22 10 Z" fill="#e6dfd2"/>
+    <path d="M20 8 L46 3 M26 6.6 L48 4.2 M32 5.4 L50 4.6" fill="none" stroke="#bcb3a6" stroke-width="0.4"/>
+    <!-- 몸통 -->
+    <path d="M6 15 Q6 10 13 10 L48 10 Q57 10 59 15 Q57 20 48 20 L13 20 Q6 20 6 15 Z" fill="#cfc6b8"/>
+    <path d="M16 10.4 V19.6 M24 10.2 V19.8 M32 10.2 V19.8 M40 10.2 V19.8" fill="none" stroke="#aaa196" stroke-width="0.45"/>
+    <g fill="#8d8882" stroke="none"><circle cx="18" cy="12" r="0.35"/><circle cx="26" cy="12" r="0.35"/><circle cx="34" cy="12" r="0.35"/><circle cx="18" cy="18" r="0.35"/><circle cx="26" cy="18" r="0.35"/><circle cx="34" cy="18" r="0.35"/></g>
+    <!-- 조종실 -->
+    <path d="M49 10.8 Q56 11 57.6 15 L49 15 Z" fill="#9fd0e6"/>
+    <path d="M52 11.2 V15 M55 12.2 V15" stroke="#5b4636" stroke-width="0.3" fill="none"/>
+    <!-- 추진기 -->
+    <rect x="1.6" y="12.6" width="6.6" height="4.8" rx="2.4" fill="#8d8882"/>
+    <rect x="3" y="13.6" width="3.6" height="2.8" rx="1.4" fill="#6e6a66"/>
+    <!-- 접힌 집게 넷 -->
+    <g fill="none" stroke-width="0.85"><path d="M16 20 L14 25 L16.4 27.4"/><path d="M25 20 L24 25 L26.4 27.4"/><path d="M36 20 L37 25 L34.6 27.4"/><path d="M45 20 L47 25 L44.6 27.4"/></g>
+    <rect x="12" y="19.4" width="38" height="1.6" rx="0.8" fill="#a7a098"/>
+  </g>
+  <ellipse cx="0.8" cy="15" rx="1.8" ry="1.3" fill="#9fd6ff" opacity="0.85" class="s28m2lee2"/>
+  <circle cx="58.6" cy="13.2" r="0.8" fill="#ff6a5a" class="s28m2lee3"/>
+  <path d="M12 11.4 Q30 10.6 47 11" stroke="#fff" stroke-opacity="0.4" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+  <path d="M18 7.6 Q30 3.4 46 3.4" stroke="#fff" stroke-opacity="0.55" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <rect x="8" y="17.4" width="46" height="2.4" rx="1.2" fill="#000" opacity="0.08"/>
+</svg>

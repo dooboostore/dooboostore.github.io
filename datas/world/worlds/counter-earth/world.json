@@ -1,0 +1,105 @@
+{
+  "radiusKm": 6371,
+  "surface": [
+    "#a6d8f0",
+    "#3f7fc0"
+  ],
+  "glow": "#cdeefc",
+  "features": "features.json",
+  "styles": {
+    "land": {
+      "fill": "#b3de92",
+      "opacity": 0.95
+    },
+    "land-in": {
+      "fill": "#9fcf80",
+      "opacity": 0.8
+    },
+    "city": {
+      "fill": "#f2e6d6",
+      "stroke": "#c98a5a",
+      "opacity": 0.95
+    },
+    "polar": {
+      "fill": "#f4fbff",
+      "opacity": 0.9
+    },
+    "cloud": {
+      "stroke": "#ffffff",
+      "opacity": 0.55
+    }
+  },
+  "spin": 1.6,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "gotg/vehicle/bowie.svg",
+      "kind": "space",
+      "z": 765,
+      "name": {
+        "ko": "보위호 (Vol.3 가디언즈의 우주선)",
+        "en": "The Bowie (the Guardians' ship in Vol. 3)",
+        "zh": "鲍伊号（第三部护卫队的飞船）"
+      },
+      "dur": 100,
+      "count": 1,
+      "size": 32,
+      "path": [
+        [
+          40.0,
+          0.0
+        ],
+        [
+          70.0,
+          13.0
+        ],
+        [
+          100.0,
+          22.5
+        ],
+        [
+          130.0,
+          26.0
+        ],
+        [
+          160.0,
+          22.5
+        ],
+        [
+          -170.0,
+          13.0
+        ],
+        [
+          -140.0,
+          0.0
+        ],
+        [
+          -110.0,
+          -13.0
+        ],
+        [
+          -80.0,
+          -22.5
+        ],
+        [
+          -50.0,
+          -26.0
+        ],
+        [
+          -20.0,
+          -22.5
+        ],
+        [
+          10.0,
+          -13.0
+        ],
+        [
+          40.0,
+          -0.0
+        ]
+      ]
+    }
+  ]
+}

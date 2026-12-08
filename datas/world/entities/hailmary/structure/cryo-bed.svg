@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 12">
+  <!-- 기숙사 냉동 수면 침대: 둥근 침대 위로 반투명 덮개, 옆에 작은 생체 신호 화면. 밤엔 화면이 은은히 -->
+  <ellipse cx="13" cy="11.4" rx="12" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="1.4" y="6" width="23.2" height="5" rx="2.4" fill="#dfe4e8"/>
+    <rect x="2.6" y="4.4" width="20.8" height="3.4" rx="1.7" fill="#f6f4ee"/>
+    <path d="M3 4.6 C3 1.2 23 1.2 23 4.6 Z" fill="#bfe8ff" fill-opacity="0.55"/>
+    <rect x="3.4" y="4.2" width="4.4" height="2.4" rx="1.2" fill="#ffffff"/>
+  </g>
+  <rect x="17.6" y="7.6" width="5" height="2" rx="0.5" fill="#2a3440"/>
+  <path d="M18 8.6 L19 8.6 L19.4 7.9 L19.9 9.3 L20.4 8.6 L22.2 8.6" fill="none" stroke="#7fe08a" stroke-width="0.35" stroke-linecap="round" style="opacity: calc(0.6 + var(--night, 0) * 0.4)"/>
+  <path d="M5 2.6 Q13 1.4 21 2.6" stroke="#fff" stroke-opacity="0.6" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+</svg>

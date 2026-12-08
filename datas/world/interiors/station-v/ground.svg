@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600"><style>
+    @keyframes s9xynfp_0{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    @keyframes s9xynfp_1{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    @keyframes s9xynfp_2{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    @keyframes s9xynfp_3{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    @keyframes s9xynfp_4{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    @keyframes s9xynfp_5{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    @keyframes s9xynfp_6{0%{transform:translate(0px, 0px)}50%{transform:translate(16px, 0px)}100%{transform:translate(0px, 0px)}}
+    .s9xynfpe7{animation:s9xynfp_0 3.2s linear 0s infinite}
+    .s9xynfpe8{animation:s9xynfp_1 4.1s linear 1s infinite}
+    .s9xynfpe9{animation:s9xynfp_2 3.6s linear 0.5s infinite}
+    .s9xynfpe10{animation:s9xynfp_3 4.4s linear 2s infinite}
+    .s9xynfpe11{animation:s9xynfp_4 3.9s linear 1.4s infinite}
+    .s9xynfpe12{animation:s9xynfp_5 3.1s linear 0.8s infinite}
+    .s9xynfpe13{transform-box:view-box;transform-origin:0 0;animation:s9xynfp_6 40s linear 0s infinite}
+  </style>
+  <!-- 우주정거장 V 내부: 천천히 도는 바퀴의 테두리 복도를 위에서 본 단면. 위쪽(바깥 벽)은 창 너머 우주와 지구, 아래쪽(안쪽 벽)은 허브로 가는 엘리베이터와 문들.
+       바닥은 바퀴를 따라 휘어 있어서 양 끝이 위로 올라간다 (회전이 만든 '아래'가 바깥 쪽이라). 라운지·영상 전화 부스·안내 데스크 -->
+  <defs>
+    <radialGradient id="space" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#2b3566"/><stop offset="1" stop-color="#141a33"/></radialGradient>
+    <radialGradient id="earth" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#7fc3ec"/><stop offset="0.7" stop-color="#3f86c6"/><stop offset="1" stop-color="#2b5f9c"/></radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f1e6"/><stop offset="1" stop-color="#ece3d2"/></linearGradient>
+    <clipPath id="earthclip"><circle cx="520" cy="96" r="150"/></clipPath>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="640" fill="url(#space)"/>
+  <g><circle cx="311" cy="39" r="0.8" fill="#fffbe8" opacity="0.44"/><circle cx="514" cy="95" r="0.8" fill="#fffbe8" opacity="0.85"/><circle cx="206" cy="22" r="1.6" fill="#fffbe8" opacity="0.43"/><circle cx="87" cy="110" r="0.8" fill="#fffbe8" opacity="0.87"/><circle cx="605" cy="152" r="0.8" fill="#fffbe8" opacity="0.69"/><circle cx="381" cy="254" r="0.8" fill="#fffbe8" opacity="0.68"/><circle cx="128" cy="109" r="0.8" fill="#fffbe8" opacity="0.69"/><circle cx="538" cy="177" r="0.8" fill="#fffbe8" opacity="0.69"/><circle cx="613" cy="97" r="0.8" fill="#fffbe8" opacity="0.68"/><circle cx="594" cy="129" r="1.6" fill="#fffbe8" opacity="0.79"/><circle cx="447" cy="240" r="1.3" fill="#fffbe8" opacity="0.55"/><circle cx="763" cy="182" r="1" fill="#fffbe8" opacity="0.44"/><circle cx="288" cy="129" r="1.3" fill="#fffbe8" opacity="0.76"/><circle cx="276" cy="255" r="0.8" fill="#fffbe8" opacity="0.66"/><circle cx="158" cy="89" r="1.6" fill="#fffbe8" opacity="0.61"/><circle cx="924" cy="20" r="1.3" fill="#fffbe8" opacity="0.57"/><circle cx="336" cy="129" r="1.6" fill="#fffbe8" opacity="0.43"/><circle cx="90" cy="70" r="0.8" fill="#fffbe8" opacity="0.43"/><circle cx="673" cy="168" r="1.6" fill="#fffbe8" opacity="0.54"/><circle cx="370" cy="174" r="0.8" fill="#fffbe8" opacity="0.87"/><circle cx="341" cy="159" r="1.6" fill="#fffbe8" opacity="0.43"/><circle cx="738" cy="34" r="1" fill="#fffbe8" opacity="0.60"/><circle cx="880" cy="129" r="1" fill="#fffbe8" opacity="0.62"/><circle cx="527" cy="230" r="1.6" fill="#fffbe8" opacity="0.83"/><circle cx="267" cy="108" r="1.3" fill="#fffbe8" opacity="0.74"/><circle cx="365" cy="60" r="0.8" fill="#fffbe8" opacity="0.49"/><circle cx="223" cy="61" r="1.6" fill="#fffbe8" opacity="0.82"/><circle cx="175" cy="73" r="1" fill="#fffbe8" opacity="0.61"/><circle cx="354" cy="147" r="1" fill="#fffbe8" opacity="0.75"/><circle cx="495" cy="161" r="0.8" fill="#fffbe8" opacity="0.63"/><circle cx="836" cy="247" r="1.6" fill="#fffbe8" opacity="0.60"/><circle cx="378" cy="125" r="1.6" fill="#fffbe8" opacity="0.43"/><circle cx="65" cy="54" r="1" fill="#fffbe8" opacity="0.45"/><circle cx="577" cy="27" r="1" fill="#fffbe8" opacity="0.67"/><circle cx="911" cy="160" r="0.8" fill="#fffbe8" opacity="0.84"/><circle cx="590" cy="39" r="1.3" fill="#fffbe8" opacity="0.88"/><circle cx="578" cy="123" r="0.8" fill="#fffbe8" opacity="0.82"/><circle cx="953" cy="121" r="1.6" fill="#fffbe8" opacity="0.56"/><circle cx="138" cy="195" r="1.3" fill="#fffbe8" opacity="0.64"/><circle cx="664" cy="134" r="1" fill="#fffbe8" opacity="0.88"/><circle cx="507" cy="38" r="0.8" fill="#fffbe8" opacity="0.78"/><circle cx="286" cy="167" r="0.8" fill="#fffbe8" opacity="0.75"/><circle cx="251" cy="95" r="1" fill="#fffbe8" opacity="0.58"/><circle cx="214" cy="141" r="1.3" fill="#fffbe8" opacity="0.72"/><circle cx="589" cy="205" r="1" fill="#fffbe8" opacity="0.80"/><circle cx="786" cy="192" r="1" fill="#fffbe8" opacity="0.50"/><circle cx="473" cy="190" r="0.8" fill="#fffbe8" opacity="0.80"/><circle cx="453" cy="50" r="1.3" fill="#fffbe8" opacity="0.62"/><circle cx="900" cy="257" r="1.3" fill="#fffbe8" opacity="0.44"/><circle cx="98" cy="122" r="1.3" fill="#fffbe8" opacity="0.50"/><circle cx="599" cy="234" r="0.8" fill="#fffbe8" opacity="0.64"/><circle cx="627" cy="208" r="0.8" fill="#fffbe8" opacity="0.82"/><circle cx="115" cy="101" r="1" fill="#fffbe8" opacity="0.64"/><circle cx="171" cy="205" r="1.3" fill="#fffbe8" opacity="0.44"/><circle cx="908" cy="188" r="1.6" fill="#fffbe8" opacity="0.60"/><circle cx="909" cy="188" r="1" fill="#fffbe8" opacity="0.90"/><circle cx="26" cy="154" r="1.6" fill="#fffbe8" opacity="0.80"/><circle cx="140" cy="215" r="1.6" fill="#fffbe8" opacity="0.73"/><circle cx="336" cy="143" r="1" fill="#fffbe8" opacity="0.41"/><circle cx="767" cy="189" r="0.8" fill="#fffbe8" opacity="0.66"/><circle cx="896" cy="113" r="1" fill="#fffbe8" opacity="0.81"/><circle cx="203" cy="65" r="1.3" fill="#fffbe8" opacity="0.65"/><circle cx="733" cy="85" r="1.6" fill="#fffbe8" opacity="0.82"/><circle cx="58" cy="192" r="1.6" fill="#fffbe8" opacity="0.73"/><circle cx="782" cy="134" r="1" fill="#fffbe8" opacity="0.67"/><circle cx="503" cy="5" r="1.6" fill="#fffbe8" opacity="0.79"/><circle cx="584" cy="202" r="1" fill="#fffbe8" opacity="0.49"/><circle cx="455" cy="189" r="0.8" fill="#fffbe8" opacity="0.56"/><circle cx="498" cy="144" r="0.8" fill="#fffbe8" opacity="0.84"/><circle cx="55" cy="50" r="0.8" fill="#fffbe8" opacity="0.79"/></g>
+  <g><circle cx="120" cy="60" r="1.8" fill="#fff6c8" class="s9xynfpe7"/><circle cx="300" cy="30" r="1.8" fill="#fff6c8" class="s9xynfpe8"/><circle cx="690" cy="50" r="1.8" fill="#fff6c8" class="s9xynfpe9"/><circle cx="860" cy="110" r="1.8" fill="#fff6c8" class="s9xynfpe10"/><circle cx="40" cy="170" r="1.8" fill="#fff6c8" class="s9xynfpe11"/><circle cx="930" cy="200" r="1.8" fill="#fff6c8" class="s9xynfpe12"/></g>
+  <!-- 창 밖의 지구: 낮쪽 바다·구름·대륙, 아래로 밤쪽 그늘 -->
+  <circle cx="520" cy="96" r="150" fill="url(#earth)" stroke="#9fd6ff" stroke-width="5" stroke-opacity="0.35"/>
+  <g clip-path="url(#earthclip)">
+    <path d="M430 40 C470 20 520 34 540 60 C560 90 520 110 490 100 C460 92 440 70 430 40 Z M590 120 C620 110 650 130 640 160 C625 185 590 180 580 160 C572 142 576 126 590 120 Z" fill="#8cc78a" stroke="#5b4636" stroke-width="1.2" opacity="0.9"/>
+    <g fill="#ffffff" opacity="0.85" class="s9xynfpe13">
+      <ellipse cx="470" cy="70" rx="44" ry="9"/><ellipse cx="575" cy="40" rx="36" ry="7"/><ellipse cx="620" cy="95" rx="40" ry="8"/><ellipse cx="455" cy="130" rx="30" ry="6"/>
+      
+    </g>
+    <path d="M370 96 A150 150 0 0 0 670 96 Q520 200 370 96 Z" fill="#0f1835" opacity="0.32"/>
+  </g>
+  <!-- 바퀴 선체 띠 (복도 바깥 껍데기) -->
+  <path d="M-40 250.4 A1540 1540 0 0 1 1000 250.4 L1000 719.3 A1110 1110 0 0 0 -40 719.3 Z" fill="#c9d2d8" stroke="#5b4636" stroke-width="2"/>
+  <!-- 바닥 -->
+  <path d="M-40 301.5 A1492 1492 0 0 1 1000 301.5 L1000 672.0 A1152 1152 0 0 0 -40 672.0 Z" fill="url(#floor)"/>
+  <g stroke="#d8ccb6" stroke-width="1" fill="none" opacity="0.7">
+    <path d="M-40 574.3 A1240 1240 0 0 1 1000 574.3"/><path d="M-40 400.2 A1400 1400 0 0 1 1000 400.2"/>
+    <path d="M45.5 624.5 L-75.2 325.9"/><path d="M102.3 603.2 L-2.5 298.7"/><path d="M160.3 584.9 L71.5 275.4"/><path d="M219.1 569.7 L146.6 256.0"/><path d="M278.6 557.6 L222.7 240.5"/><path d="M338.6 548.6 L299.4 229.0"/><path d="M399.1 542.8 L376.6 221.6"/><path d="M459.8 540.2 L454.1 218.2"/><path d="M520.5 540.7 L531.7 218.9"/><path d="M581.1 544.4 L609.2 223.6"/><path d="M641.4 551.3 L686.3 232.4"/><path d="M701.3 561.3 L762.8 245.2"/><path d="M760.6 574.5 L838.5 262.0"/><path d="M819.2 590.7 L913.3 282.8"/><path d="M876.7 610.0 L986.9 307.4"/>
+  </g>
+  <g fill="#fffdf4" opacity="0.55"><ellipse cx="72.1" cy="444.6" rx="46" ry="22" transform="rotate(-18 72.1 444.6)"/><ellipse cx="205.6" cy="408.8" rx="46" ry="22" transform="rotate(-12 205.6 408.8)"/><ellipse cx="342.0" cy="387.2" rx="46" ry="22" transform="rotate(-6 342.0 387.2)"/><ellipse cx="480.0" cy="380.0" rx="46" ry="22" transform="rotate(0 480.0 380.0)"/><ellipse cx="618.0" cy="387.2" rx="46" ry="22" transform="rotate(6 618.0 387.2)"/><ellipse cx="754.4" cy="408.8" rx="46" ry="22" transform="rotate(12 754.4 408.8)"/><ellipse cx="887.9" cy="444.6" rx="46" ry="22" transform="rotate(18 887.9 444.6)"/></g>
+  <!-- 가운데 카펫 길 -->
+  <path d="M-40 484.6 A1322 1322 0 0 1 1000 484.6" stroke="#c9604f" stroke-width="44" fill="none" opacity="0.85"/>
+  <path d="M-40 484.6 A1322 1322 0 0 1 1000 484.6" stroke="#e48b6e" stroke-width="34" fill="none" opacity="0.9"/>
+  <path d="M-40 484.6 A1322 1322 0 0 1 1000 484.6" stroke="#f6c79a" stroke-width="2" fill="none" stroke-dasharray="10 8" opacity="0.8"/>
+  <!-- 라운지 둥근 러그 두 개 -->
+  <g stroke="#5b4636" stroke-width="1.2">
+    <ellipse cx="300" cy="372" rx="92" ry="48" fill="#f3d9c4"/><ellipse cx="300" cy="372" rx="78" ry="38" fill="none" stroke="#e7b99b" stroke-dasharray="5 5"/>
+    <ellipse cx="560" cy="350" rx="92" ry="48" fill="#f3d9c4"/><ellipse cx="560" cy="350" rx="78" ry="38" fill="none" stroke="#e7b99b" stroke-dasharray="5 5"/>
+  </g>
+  <!-- 안내 데스크 앞 바닥 무늬 -->
+  <ellipse cx="148" cy="420" rx="70" ry="30" fill="#e6eef2" stroke="#5b4636" stroke-width="1.1"/>
+  <!-- 바깥 벽: 점선 틈이 창 (창살 굵은 테) -->
+  <path d="M-40 286.6 A1506 1506 0 0 1 1000 286.6" stroke="#5b4636" stroke-width="30" fill="none"/>
+  <path d="M-40 286.6 A1506 1506 0 0 1 1000 286.6" stroke="#dfe6ea" stroke-width="27" fill="none" stroke-dasharray="26 58" stroke-dashoffset="8"/>
+  <path d="M-40 286.6 A1506 1506 0 0 1 1000 286.6" stroke="#a9b6be" stroke-width="2" fill="none" stroke-dasharray="26 58" stroke-dashoffset="8" transform="translate(0 9)"/>
+  <!-- 안쪽 벽 -->
+  <path d="M-40 687.8 A1138 1138 0 0 1 1000 687.8" stroke="#5b4636" stroke-width="26" fill="none"/>
+  <path d="M-40 687.8 A1138 1138 0 0 1 1000 687.8" stroke="#e3e9ec" stroke-width="23" fill="none"/>
+  <path d="M-40 678.8 A1146 1146 0 0 1 1000 678.8" stroke="#ffd77a" stroke-width="3" fill="none" stroke-dasharray="3 14" opacity="0.8"/>
+  <g transform="translate(480.0 550.0) rotate(0)"><rect x="-27.0" y="-4" width="54" height="16" rx="4" fill="#cfd8de" stroke="#5b4636" stroke-width="1.2"/><rect x="-24.0" y="-1" width="23.0" height="11" rx="2" fill="#e8eef1"/><rect x="1" y="-1" width="23.0" height="11" rx="2" fill="#e8eef1"/><path d="M0 -1 V10" stroke="#9aa7af" stroke-width="1"/><circle cx="0" cy="-8" r="3.2" fill="#ffd77a" stroke="#5b4636" stroke-width="0.8"/></g><g transform="translate(182.4 589.2) rotate(-15)"><rect x="-17.0" y="-4" width="34" height="14" rx="5" fill="#d9e1e6" stroke="#5b4636" stroke-width="1.1"/><rect x="-14.0" y="-1" width="28" height="9" rx="3" fill="#eef3f5"/><circle cx="11.0" cy="4" r="1.2" fill="#9aa7af"/></g><g transform="translate(777.6 589.2) rotate(15)"><rect x="-17.0" y="-4" width="34" height="14" rx="5" fill="#d9e1e6" stroke="#5b4636" stroke-width="1.1"/><rect x="-14.0" y="-1" width="28" height="9" rx="3" fill="#eef3f5"/><circle cx="11.0" cy="4" r="1.2" fill="#9aa7af"/></g><g transform="translate(12.3 649.4) rotate(-24)"><rect x="-17.0" y="-4" width="34" height="14" rx="5" fill="#d9e1e6" stroke="#5b4636" stroke-width="1.1"/><rect x="-14.0" y="-1" width="28" height="9" rx="3" fill="#eef3f5"/><circle cx="11.0" cy="4" r="1.2" fill="#9aa7af"/></g><g transform="translate(947.7 649.4) rotate(24)"><rect x="-17.0" y="-4" width="34" height="14" rx="5" fill="#d9e1e6" stroke="#5b4636" stroke-width="1.1"/><rect x="-14.0" y="-1" width="28" height="9" rx="3" fill="#eef3f5"/><circle cx="11.0" cy="4" r="1.2" fill="#9aa7af"/></g>
+  <!-- 바닥 안내 화살표 (엘리베이터 쪽) -->
+  <g fill="#c9604f" opacity="0.55"><path d="M472 528 l8 8 l8 -8 Z"/><path d="M472 512 l8 8 l8 -8 Z"/></g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 30"><style>
+    @keyframes s1axgnwz_0{0%{transform:translate(7px, 29px) rotate(-2deg) translate(-7px, -29px)}50%{transform:translate(7px, 29px) rotate(2deg) translate(-7px, -29px)}100%{transform:translate(7px, 29px) rotate(-2deg) translate(-7px, -29px)}}
+    @keyframes s1axgnwz_1{0%{transform:scale(1, 1)}40%{transform:scale(1, 1)}55%{transform:scale(0.34, 1)}80%{transform:scale(0.34, 1)}100%{transform:scale(1, 1)}}
+    .s1axgnwze2{transform-box:view-box;transform-origin:0 0;animation:s1axgnwz_0 5s linear 0s infinite}
+    .s1axgnwze3{transform-box:view-box;transform-origin:0 0;animation:s1axgnwz_1 12s linear 0s infinite}
+  </style>
+  <!-- 헬리코라디안: 사람 키만 한 나선 잎 식물. 가로 마디 결이 촘촘한 노란 줄기 끝에서, 주황·붉은 넓은 잎 띠가 나선 계단처럼 감겨 올라 위로 벌어진 원뿔을 이룸(앞면은 밝고 결이 세로로, 뒷면은 그늘). 천천히 펼쳐졌다가 좁게 말려 오므라들기를 되풀이(건드리면 순식간에 말려 숨는 식물). 밤엔 잎 테와 줄기 마디가 은은히 빛남.
+       움직임: 나선 펼침 ↔ 말림 · 감김 돌기 · 줄기 흔들 · 발광 맥박 -->
+  <ellipse cx="7" cy="29" rx="4" ry="0.9" fill="#3b5a2e" fill-opacity="0.22"/>
+  <g class="s1axgnwze2">
+    <path d="M6 29 C6.2 24 5.8 20 6.4 15 L7.8 15 C8.4 20 7.8 24 8 29 Z" fill="#c9a24a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M6.5 28 C6.6 24 6.3 20 6.8 16" stroke="#e8c86a" stroke-width="0.4" fill="none"/>
+    <g stroke="#8a6a2a" stroke-width="0.3" stroke-linecap="round"><path d="M6.1 16.4 Q7 16.9 7.9 16.4"/><path d="M6.1 18 Q7 18.5 7.9 18"/><path d="M6.1 19.6 Q7 20.1 7.9 19.6"/><path d="M6.1 21.2 Q7 21.7 7.9 21.2"/><path d="M6.1 22.8 Q7 23.3 7.9 22.8"/><path d="M6.1 24.4 Q7 24.9 7.9 24.4"/><path d="M6.1 26 Q7 26.5 7.9 26"/><path d="M6.1 27.6 Q7 28.1 7.9 27.6"/></g>
+    <g stroke="#ffe7a0" stroke-width="0.3" style="fill-opacity: var(--night, 0); stroke-opacity: var(--night, 0)"><path d="M6.1 18 Q7 18.5 7.9 18"/><path d="M6.1 21.2 Q7 21.7 7.9 21.2"/><path d="M6.1 24.4 Q7 24.9 7.9 24.4"/><path d="M6.1 27.6 Q7 28.1 7.9 27.6"/></g>
+    <!-- 나선 원뿔: 가로로 펼쳤다(넓게) 말았다(좁게), 세로로 살짝 늘었다 줄었다 — 축은 줄기 (7, 15) -->
+    <g transform="translate(7 15)"><g class="s1axgnwze3"><g transform="translate(-7 -15)">
+      <g fill="#a8401e" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"><path d="M8.45 14.40A1.67 0.50 0 0 0 5.10 13.40L5.10 11.80A1.67 0.50 0 0 1 8.45 12.80ZM9.35 12.40A2.58 0.65 0 0 0 4.20 11.40L4.20 9.80A2.58 0.65 0 0 1 9.35 10.80ZM10.25 10.40A3.48 0.80 0 0 0 3.30 9.40L3.30 7.80A3.48 0.80 0 0 1 10.25 8.80ZM11.15 8.40A4.38 0.95 0 0 0 2.40 7.40L2.40 5.80A4.38 0.95 0 0 1 11.15 6.80ZM12.05 6.40A5.28 1.10 0 0 0 1.50 5.40L1.50 3.80A5.28 1.10 0 0 1 12.05 4.80ZM12.95 4.40A6.18 1.25 0 0 0 0.60 3.40L0.60 1.80A6.18 1.25 0 0 1 12.95 2.80Z"/></g>
+      <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"><path d="M6.00 15.40A1.23 0.50 0 0 0 8.45 14.40L8.45 12.80A1.23 0.50 0 0 1 6.00 13.80ZM4.20 11.40A3.02 0.80 0 0 0 10.25 10.40L10.25 8.80A3.02 0.80 0 0 1 4.20 9.80ZM2.40 7.40A4.82 1.10 0 0 0 12.05 6.40L12.05 4.80A4.82 1.10 0 0 1 2.40 5.80Z" fill="#e8703a"/><path d="M5.10 13.40A2.12 0.65 0 0 0 9.35 12.40L9.35 10.80A2.12 0.65 0 0 1 5.10 11.80ZM3.30 9.40A3.93 0.95 0 0 0 11.15 8.40L11.15 6.80A3.93 0.95 0 0 1 3.30 7.80ZM1.50 5.40A5.72 1.25 0 0 0 12.95 4.40L12.95 2.80A5.72 1.25 0 0 1 1.50 3.80Z" fill="#f08a3a"/><path d="M6.26 15.56l0 -1.60M6.75 15.44l0 -1.60M7.25 15.24l0 -1.60M7.74 14.96l0 -1.60M5.72 13.67l0 -1.60M6.58 13.57l0 -1.60M7.42 13.37l0 -1.60M8.28 13.07l0 -1.60M5.19 11.78l0 -1.60M6.39 11.71l0 -1.60M7.61 11.51l0 -1.60M8.81 11.18l0 -1.60M4.64 9.88l0 -1.60M6.21 9.84l0 -1.60M7.79 9.64l0 -1.60M9.36 9.28l0 -1.60M4.11 7.99l0 -1.60M6.04 7.97l0 -1.60M7.96 7.77l0 -1.60M9.89 7.39l0 -1.60M3.57 6.10l0 -1.60M5.86 6.10l0 -1.60M8.14 5.90l0 -1.60M10.43 5.50l0 -1.60" stroke="#a83a1e" stroke-width="0.2" fill="none"/><path d="M6.00 13.80A1.23 0.50 0 0 0 8.45 12.80M5.10 11.80A2.12 0.65 0 0 0 9.35 10.80M4.20 9.80A3.02 0.80 0 0 0 10.25 8.80M3.30 7.80A3.93 0.95 0 0 0 11.15 6.80M2.40 5.80A4.82 1.10 0 0 0 12.05 4.80M1.50 3.80A5.72 1.25 0 0 0 12.95 2.80" stroke="#ffd06a" stroke-width="0.35" fill="none"/></g>
+      <g style="fill-opacity: var(--night, 0); stroke-opacity: var(--night, 0)"><path d="M6.00 13.80A1.23 0.50 0 0 0 8.45 12.80M5.10 11.80A2.12 0.65 0 0 0 9.35 10.80M4.20 9.80A3.02 0.80 0 0 0 10.25 8.80M3.30 7.80A3.93 0.95 0 0 0 11.15 6.80M2.40 5.80A4.82 1.10 0 0 0 12.05 4.80M1.50 3.80A5.72 1.25 0 0 0 12.95 2.80" stroke="#ffe7a0" stroke-width="0.4" fill="none"/></g>
+      <path d="M7 15 L7 2.6" stroke="#8a6a2a" stroke-width="0.35" fill-opacity="0.6" stroke-opacity="0.6"/>
+    </g></g></g>
+  </g>
+</svg>

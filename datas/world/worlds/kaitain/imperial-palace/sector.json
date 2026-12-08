@@ -1,0 +1,34 @@
+{
+  "local": {"size": [960, 673], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/landmark/imperial-palace.svg", "at": [480, 300], "scale": 1.5},
+    {"use": "dune/structure/banner.svg", "at": [[300, 300], [660, 300], [300, 480], [660, 480], [445, 615], [515, 615]], "scale": 1.3, "vars": {"--banner": "#e0a83a"}},
+    {"use": "dune/structure/imperial-fountain.svg", "at": [[250, 478], [710, 478]], "scale": 1.8},
+    {"use": "italy/nature/cypress.svg", "at": [[365, 372], [365, 412], [365, 520], [365, 560], [365, 600], [595, 372], [595, 412], [595, 520], [595, 560], [595, 600]], "scale": 0.9},
+    {"use": "spain/nature/palm.svg", "at": [[205, 455], [295, 455], [665, 455], [755, 455]], "scale": 0.9},
+    {"use": "nature/round-tree.svg", "count": 14, "area": [40, 60, 210, 120], "scale": 0.9, "spacing": 22},
+    {"use": "nature/round-tree.svg", "count": 12, "area": [720, 50, 200, 140], "scale": 0.9, "spacing": 22},
+    {"use": "nature/round-tree.svg", "count": 10, "area": [40, 520, 160, 110], "scale": 0.9, "spacing": 22},
+    {"use": "nature/round-tree.svg", "count": 10, "area": [760, 520, 170, 110], "scale": 0.9, "spacing": 22},
+    {"use": "nature/flowers.svg", "count": 10, "area": [260, 140, 440, 50], "scale": 0.8, "spacing": 16},
+    {"use": "dune/people/emperor.svg", "count": 1, "area": [420, 330, 120, 16], "scale": 0.9, "behavior": {"type": "wander", "speed": 2, "pause": [6, 14]}},
+    {"use": "dune/people/irulan.svg", "count": 1, "area": [190, 440, 160, 40], "scale": 0.85, "behavior": {"type": "wander", "speed": 2.5, "pause": [4, 12]}},
+    {"use": "dune/people/fenring.svg", "count": 1, "area": [560, 320, 120, 24], "scale": 0.85, "behavior": {"type": "wander", "speed": 3, "pause": [3, 9]}},
+    {"use": "dune/people/margot.svg", "count": 1, "area": [580, 320, 110, 24], "scale": 0.85, "behavior": {"type": "wander", "speed": 2.5, "pause": [4, 10]}},
+    {"use": "dune/people/mohiam.svg", "count": 1, "area": [300, 320, 110, 24], "scale": 0.85, "behavior": {"type": "wander", "speed": 1.6, "pause": [6, 14]}},
+    {"use": "dune/people/navigator.svg", "at": [640, 322], "scale": 1.4},
+    {"use": "dune/people/sardaukar.svg", "at": [[455, 330], [505, 330]], "scale": 0.9},
+    {"use": "dune/people/sardaukar.svg", "count": 6, "scale": 0.85, "behavior": {"type": "route", "path": "M468 625 L468 372 L492 372 L492 625 Z", "dur": 90}},
+    {"use": "dune/people/bashar.svg", "count": 1, "area": [420, 470, 120, 14], "scale": 0.9, "behavior": {"type": "wander", "speed": 2, "pause": [5, 12]}},
+    {"use": "people/walker", "count": 14, "area": [180, 220, 600, 420], "scale": 0.75, "spacing": 10, "vars": {"--shirt": ["#f2c14e", "#e9d9f5", "#bcd9ee", "#f6e2b0", "#d9534f"], "--pants": ["#6b4f8a", "#5d6f94", "#8a5a3f"], "--hair": ["#2a2421", "#b5562f", "#f1d17a", "#5c4033"], "--skin": ["#ffe0c7", "#f1cfae", "#d9a77e", "#a8754e"]}},
+    {"use": "animal/butterfly", "count": 5, "area": [180, 360, 600, 240], "spacing": 10},
+    {"use": "animal/birds.svg", "count": 1, "z": 30, "behavior": {"type": "route", "path": "M-60 180 C240 140 620 230 1020 160", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "황궁", "en": "Imperial Palace", "zh": "皇宫"}, "at": [480, 150], "size": 11, "info": {"emoji": "🏰", "kind": "지명", "title": {"ko": "황궁", "en": "Imperial Palace", "zh": "皇宫"}, "desc": {"ko": "파디샤 황제 샤담 4세가 알려진 우주를 다스리는 황금빛 궁전이에요. 황제는 이곳에서 대가문들의 사절을 맞고, 베네 게세리트 대모의 조언을 듣는답니다.", "en": "The golden palace from which Padishah Emperor Shaddam IV rules the Known Universe. Here he receives envoys of the Great Houses and hears the counsel of the Bene Gesserit Reverend Mother.", "zh": "帕迪沙皇帝沙达姆四世统治已知宇宙的金色宫殿。皇帝在这里接见各大家族的使节，听取比·吉斯特圣母的建议。"}}},
+    {"text": {"ko": "황실 정원", "en": "Imperial Gardens", "zh": "皇家花园"}, "at": [480, 600], "size": 9, "info": {"emoji": "🌷", "kind": "지명", "title": {"ko": "황실 정원", "en": "Imperial Gardens", "zh": "皇家花园"}, "desc": {"ko": "반사 연못과 꽃밭이 길게 이어진 황궁 앞 정원이에요. 이룰란 공주는 여기서 아버지의 역사를 기록하며 산책하곤 했어요.", "en": "The gardens before the palace, with long reflecting pools and flower beds. Princess Irulan liked to stroll here while writing her father's history.", "zh": "皇宫前延伸着倒影池和花坛的花园。伊勒琅公主常在这里一边散步一边记录父亲的历史。"}}},
+    {"text": {"ko": "의장대 길", "en": "Parade Avenue", "zh": "仪仗大道"}, "at": [480, 520], "size": 8, "info": {"emoji": "💂", "kind": "지명", "title": {"ko": "의장대 길", "en": "Parade Avenue", "zh": "仪仗大道"}, "desc": {"ko": "사다우카 근위대가 발맞춰 행진하는 넓은 길이에요. 황제의 정예병 사다우카는 우주에서 가장 무서운 군대로 알려져 있어요.", "en": "The broad avenue where the Sardaukar guard march in step. The Emperor's Sardaukar are known as the most fearsome soldiers in the universe.", "zh": "萨多卡近卫军踏着整齐步伐行进的宽阔大道。皇帝的精锐萨多卡被称为宇宙中最可怕的军队。"}}},
+    {"text": {"ko": "분수 광장", "en": "Fountain Court", "zh": "喷泉广场"}, "at": [250, 425], "size": 8, "info": {"emoji": "⛲", "kind": "지명", "title": {"ko": "분수 광장", "en": "Fountain Court", "zh": "喷泉广场"}, "desc": {"ko": "물이 귀한 아라키스와 달리, 카이테인에서는 분수가 쉬지 않고 물을 뿜어요. 넘치는 물은 황제가 가진 부와 힘을 보여 준답니다.", "en": "Unlike water-starved Arrakis, Kaitain's fountains never stop flowing — the overflowing water shows off the Emperor's wealth and power.", "zh": "与缺水的厄拉科斯不同，凯坦的喷泉从不停歇。满溢的水彰显着皇帝的财富与权力。"}}},
+    {"text": {"ko": "길드 사절", "en": "Guild Envoy", "zh": "宇航公会使节"}, "at": [640, 285], "size": 7.5, "info": {"emoji": "🛸", "kind": "지명", "title": {"ko": "길드 사절", "en": "Guild Envoy", "zh": "宇航公会使节"}, "desc": {"ko": "우주 길드 항해사가 스파이스 가스 탱크째로 황궁을 찾아왔어요. 길드는 우주 여행을 독점해서, 황제조차 그들의 말을 무시하지 못해요.", "en": "A Spacing Guild Navigator has come to the palace, tank of spice gas and all. The Guild holds a monopoly on space travel, so even the Emperor must listen.", "zh": "宇航公会领航员连同香料气体舱一起来到皇宫。公会垄断着太空旅行，连皇帝都不得不听他们的话。"}}}
+  ]
+}

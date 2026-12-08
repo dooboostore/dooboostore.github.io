@@ -1,0 +1,16 @@
+{
+  "local": {"size": [960, 600], "ground": "ground.svg"},
+  "placements": [
+    {"use": "hailmary/structure/xenonite-wall.svg", "at": [480, 378], "scale": 3.8},
+    {"use": "hailmary/structure/fist-bump.svg", "at": [480, 300], "scale": 3.2},
+    {"use": "hailmary/structure/astrophage-jar.svg", "at": [[290, 358], [680, 252]], "scale": 2.4},
+    {"use": "hailmary/structure/chord-bubble.svg", "at": [[600, 262]], "scale": 3},
+    {"use": "hailmary/people/grace.svg", "count": 1, "area": [300, 270, 120, 80], "scale": 2.4, "behavior": {"type": "wander", "speed": 6, "pause": [2, 6]}},
+    {"use": "hailmary/people/rocky.svg", "count": 1, "area": [540, 280, 130, 70], "scale": 2.4, "behavior": {"type": "wander", "speed": 6, "pause": [2, 6]}}
+  ],
+  "labels": [
+    {"text": {"ko": "헤일메리호 쪽", "en": "Hail Mary side", "zh": "万福玛丽号这边"}, "at": [300, 195], "size": 11, "info": {"emoji": "🧑‍🚀", "kind": "지명", "title": {"ko": "헤일메리호 쪽", "en": "Hail Mary side", "zh": "万福玛丽号这边"}, "desc": {"ko": "그레이스가 지내는 쪽이에요. 지구와 같은 공기와 온도라서, 로키는 이 너머로 건너올 수 없어요.", "en": "Grace's side, with Earth-like air and temperature — Rocky can't cross over to it.", "zh": "格雷斯这一侧，空气和温度与地球相同，洛基无法过来。"}}},
+    {"text": {"ko": "블립-A 쪽", "en": "Blip-A side", "zh": "布利普-A这边"}, "at": [660, 195], "size": 11, "info": {"emoji": "🪨", "kind": "지명", "title": {"ko": "블립-A 쪽", "en": "Blip-A side", "zh": "布利普-A这边"}, "desc": {"ko": "로키의 배 쪽이에요. 뜨겁고 무거운 암모니아 공기가 가득해서, 그레이스는 이쪽으로 건너갈 수 없어요.", "en": "Rocky's side, filled with hot, heavy ammonia air — Grace can't cross into it.", "zh": "洛基的飞船这一侧，充满炽热沉重的氨气，格雷斯无法过去。"}}},
+    {"text": {"ko": "제노나이트 벽", "en": "Xenonite Wall", "zh": "氙岩墙"}, "at": [480, 410], "size": 10, "info": {"emoji": "🧱", "kind": "지명", "title": {"ko": "제노나이트 벽", "en": "Xenonite Wall", "zh": "氙岩墙"}, "desc": {"ko": "에리디언이 만든 아주 단단한 투명 재료로 된 벽이에요. 둘은 이 벽을 사이에 두고 말을 배우고, 함께 실험하고, 주먹을 맞대며 친구가 된답니다.", "en": "A wall of the incredibly strong, clear material the Eridians make. With it between them, the two learn each other's language, work on experiments together — and become friends with a fist bump.", "zh": "由埃里迪安人制造的极其坚固的透明材料筑成的墙。两人隔着这面墙学习彼此的语言、一起做实验，碰拳成了朋友。"}}}
+  ]
+}

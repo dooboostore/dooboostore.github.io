@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><style>
+    @keyframes sy298d4_0{0%{opacity:0.6}50%{opacity:1}100%{opacity:0.6}}
+    @keyframes sy298d4_1{0%{cy:9px}100%{cy:1px}}
+    @keyframes sy298d4_2{0%{opacity:0.7}100%{opacity:0}}
+    @keyframes sy298d4_3{0%{cy:9px}100%{cy:2px}}
+    @keyframes sy298d4_4{0%{opacity:0.6}100%{opacity:0}}
+    .sy298d4e5{animation:sy298d4_0 2.2s linear 0s infinite}
+    .sy298d4e6{animation:sy298d4_1 3s linear 0s infinite,sy298d4_2 3s linear 0s infinite}
+    .sy298d4e7{animation:sy298d4_3 3s linear 1.5s infinite,sy298d4_4 3s linear 1.5s infinite}
+  </style>
+  <!-- 에리드의 열기 구멍: 뜨거운 행성 속 열이 바위 틈으로 주황빛을 내며 김을 뿜어요 -->
+  <ellipse cx="8" cy="15.4" rx="7" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"><path d="M1.4 15 C1.4 11 4 9.4 8 9.4 C12 9.4 14.6 11 14.6 15 Z" fill="#7a5a44"/></g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 14.4 L4.6 12.6 L4 11.6 M12.6 14.4 L11.4 12.8 L12.2 11.8 M7 14.6 L7.6 13" stroke="#ff9a4a" stroke-width="0.6" opacity="0.85"/></g><g fill="#8a6a50" stroke="#5b4636" stroke-width="0.3"><ellipse cx="2.6" cy="14.8" rx="1.2" ry="0.6"/><ellipse cx="13.6" cy="14.8" rx="1" ry="0.5"/></g><path d="M3 12.4 Q5 10 8 9.8" stroke="#fff" stroke-opacity="0.25" stroke-width="0.5" fill="none" stroke-linecap="round"/><ellipse cx="8" cy="10.4" rx="3.6" ry="1.2" fill="#ff8a3a" class="sy298d4e5"/>
+  <g fill="#fff3e0">
+    <circle cx="7" cy="8" r="1.2" opacity="0.6" class="sy298d4e6"/>
+    <circle cx="9" cy="8" r="1" opacity="0.5" class="sy298d4e7"/>
+  </g>
+</svg>

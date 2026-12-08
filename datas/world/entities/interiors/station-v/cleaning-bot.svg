@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 10" data-foot="0.5 0.92"><style>
+    @keyframes s1mjufpn_0{0%{transform:translate(0px, 0px) rotate(0deg) translate(0px, 0px)}100%{transform:translate(0px, 0px) rotate(360deg) translate(0px, 0px)}}
+    @keyframes s1mjufpn_1{0%{opacity:1}50%{opacity:0.2}100%{opacity:1}}
+    .s1mjufpne2{transform-box:view-box;transform-origin:0 0;animation:s1mjufpn_0 0.8s linear 0s infinite}
+    .s1mjufpne3{animation:s1mjufpn_1 1.4s linear 0s infinite}
+  </style>
+  <!-- 청소 로봇: 둥근 하얀 돔에 파란 눈 두 개, 앞쪽에서 빙글 도는 솔, 등에 깜빡이는 노란 불. 바닥을 졸졸 닦고 다닌다 (오른쪽을 향함) -->
+  <ellipse cx="7" cy="9.4" rx="5.6" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1.4 7.6 C1.4 4 3.8 2.2 7 2.2 C10.2 2.2 12.6 4 12.6 7.6 C12.6 8.6 11.8 9 10.6 9 L3.4 9 C2.2 9 1.4 8.6 1.4 7.6 Z" fill="#f7f6f2"/>
+    <path d="M1.6 7.2 L12.4 7.2 L12.4 8 C12.4 8.6 11.8 9 10.6 9 L3.4 9 C2.2 9 1.6 8.6 1.6 8 Z" fill="#9aa7af"/>
+    <rect x="7.6" y="4.2" width="3.8" height="1.8" rx="0.9" fill="#2f4a6e"/>
+    <circle cx="4.2" cy="2.4" r="0.7" fill="#ffd77a"/>
+    <g transform="translate(12.6 8.4)"><g class="s1mjufpne2"><path d="M-1.2 0 H1.2 M0 -1.2 V1.2" stroke="#c9604f" stroke-width="0.5"/></g></g>
+  </g>
+  <g fill="#9fe0ff"><ellipse cx="8.7" cy="5.1" rx="0.42" ry="0.55"/><ellipse cx="10.3" cy="5.1" rx="0.42" ry="0.55"/></g>
+  <circle cx="4.2" cy="2.4" r="0.7" fill="#fff4b8" class="s1mjufpne3"/>
+  <path d="M3 5.4 C3.4 4 4.6 3.2 6 3" stroke="#fff" stroke-opacity="0.7" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+</svg>

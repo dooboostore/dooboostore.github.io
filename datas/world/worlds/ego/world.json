@@ -1,0 +1,118 @@
+{
+  "radiusKm": 3000,
+  "surface": [
+    "#fbe6f4",
+    "#b08ae0"
+  ],
+  "glow": "#fff0c8",
+  "features": "features.json",
+  "styles": {
+    "meadow-pink": {
+      "fill": "#ffb6d9",
+      "opacity": 0.85
+    },
+    "meadow-mint": {
+      "fill": "#a8ecd2",
+      "opacity": 0.85
+    },
+    "meadow-gold": {
+      "fill": "#ffe08a",
+      "opacity": 0.85
+    },
+    "meadow-sky": {
+      "fill": "#b6dcff",
+      "opacity": 0.85
+    },
+    "bloom": {
+      "fill": "#ffffff",
+      "opacity": 0.7
+    },
+    "pond": {
+      "fill": "#9fe0f0",
+      "stroke": "#fff3a0",
+      "opacity": 0.95
+    },
+    "palace": {
+      "fill": "#f8f0fe",
+      "stroke": "#e6c27a",
+      "opacity": 1
+    },
+    "aura": {
+      "stroke": "#fff6d0",
+      "opacity": 0.45
+    }
+  },
+  "spin": 1.6,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "gotg/vehicle/milano.svg",
+      "kind": "space",
+      "z": 360,
+      "name": {
+        "ko": "밀라노호 (가디언즈의 우주선)",
+        "en": "The Milano (the Guardians' ship)",
+        "zh": "米兰号（护卫队的飞船）"
+      },
+      "dur": 80,
+      "count": 1,
+      "size": 30,
+      "path": [
+        [
+          20.0,
+          0.0
+        ],
+        [
+          50.0,
+          12.0
+        ],
+        [
+          80.0,
+          20.8
+        ],
+        [
+          110.0,
+          24.0
+        ],
+        [
+          140.0,
+          20.8
+        ],
+        [
+          170.0,
+          12.0
+        ],
+        [
+          -160.0,
+          0.0
+        ],
+        [
+          -130.0,
+          -12.0
+        ],
+        [
+          -100.0,
+          -20.8
+        ],
+        [
+          -70.0,
+          -24.0
+        ],
+        [
+          -40.0,
+          -20.8
+        ],
+        [
+          -10.0,
+          -12.0
+        ],
+        [
+          20.0,
+          -0.0
+        ]
+      ]
+    }
+  ]
+}

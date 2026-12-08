@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-18 -18 36 36" data-foot="0.5 0.5"><style>
+    @keyframes s4uurx1_0{0%{transform:translate(0px, 0px) rotate(0deg) translate(0px, 0px)}100%{transform:translate(0px, 0px) rotate(360deg) translate(0px, 0px)}}
+    @keyframes s4uurx1_1{0%{opacity:1}50%{opacity:0.4}100%{opacity:1}}
+    .s4uurx1e2{transform-box:view-box;transform-origin:0 0;animation:s4uurx1_0 60s linear 0s infinite}
+    .s4uurx1e3{animation:s4uurx1_1 2s linear 0s infinite}
+  </style>
+  <!-- 우주정거장 V: 지구 궤도를 천천히 도는 바퀴 정거장. 완성된 큰 바퀴(창 불빛 줄), 짓고 있는 두 번째 바퀴의 비계, 네 바큇살, 가운데 도킹 허브 — 회전으로 중력을 만든다 -->
+  <g class="s4uurx1e2">
+    
+    <g stroke="#5b4636" stroke-width="0.6" stroke-linecap="round" fill="none">
+      <path d="M-15.6 3 A15.8 15.8 0 0 1 3 -15.6" stroke="#cfccc2" stroke-width="2.4"/>
+      <path d="M-15.6 3 A15.8 15.8 0 0 1 3 -15.6" stroke-dasharray="0.5 1.2" stroke-width="0.4"/>
+      <circle r="13.4" stroke="#eceae4" stroke-width="3.6"/>
+      <circle r="11.6" stroke-width="0.45"/><circle r="15.2" stroke-width="0.45"/>
+      <path d="M0 -11.6 V11.6 M-11.6 0 H11.6" stroke="#d6d3ca" stroke-width="1.6"/>
+      <path d="M0 -11.6 V11.6 M-11.6 0 H11.6" stroke-width="0.35"/>
+    </g>
+    <g fill="#ffd77a" opacity="0.85"><circle cx="13.40" cy="0.00" r="0.42"/><circle cx="12.94" cy="3.47" r="0.42"/><circle cx="11.60" cy="6.70" r="0.42"/><circle cx="9.48" cy="9.48" r="0.42"/><circle cx="6.70" cy="11.60" r="0.42"/><circle cx="3.47" cy="12.94" r="0.42"/><circle cx="0.00" cy="13.40" r="0.42"/><circle cx="-3.47" cy="12.94" r="0.42"/><circle cx="-6.70" cy="11.60" r="0.42"/><circle cx="-9.48" cy="9.48" r="0.42"/><circle cx="-11.60" cy="6.70" r="0.42"/><circle cx="-12.94" cy="3.47" r="0.42"/><circle cx="-13.40" cy="0.00" r="0.42"/><circle cx="-12.94" cy="-3.47" r="0.42"/><circle cx="-11.60" cy="-6.70" r="0.42"/><circle cx="-9.48" cy="-9.48" r="0.42"/><circle cx="-6.70" cy="-11.60" r="0.42"/><circle cx="-3.47" cy="-12.94" r="0.42"/><circle cx="-0.00" cy="-13.40" r="0.42"/><circle cx="3.47" cy="-12.94" r="0.42"/><circle cx="6.70" cy="-11.60" r="0.42"/><circle cx="9.48" cy="-9.48" r="0.42"/><circle cx="11.60" cy="-6.70" r="0.42"/><circle cx="12.94" cy="-3.47" r="0.42"/></g>
+    <path d="M-9 -9.6 A13.4 13.4 0 0 1 4 -12.8" stroke="#fff" stroke-width="0.7" opacity="0.6" fill="none" stroke-linecap="round"/>
+  </g>
+  <circle r="3.2" fill="#f4f2ec" stroke="#5b4636" stroke-width="0.5"/>
+  <rect x="-1.4" y="-1.4" width="2.8" height="2.8" rx="0.6" fill="#2a2d33"/>
+  <circle r="0.5" fill="#ffd77a" class="s4uurx1e3"/>
+</svg>

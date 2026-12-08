@@ -1,0 +1,15 @@
+{
+  "local": {"size": [960, 640], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "hailmary/structure/eridian-dome.svg", "at": [[300, 300], [380, 240], [600, 250], [680, 320], [330, 440], [620, 430], [200, 380], [760, 240], [540, 520], [420, 560]], "scale": 3.2, "vars": {"--dome": ["#c98a4a", "#b87a42", "#d49a5a", "#a86e3a"]}},
+    {"use": "hailmary/structure/heat-vent.svg", "at": [[150, 250], [820, 400], [260, 560], [700, 560], [860, 120], [120, 470]], "scale": 2.6},
+    {"use": "hailmary/people/rocky.svg", "count": 1, "area": [400, 290, 160, 90], "scale": 2.4, "behavior": {"type": "wander", "speed": 7, "pause": [2, 6]}},
+    {"use": "hailmary/people/eridian.svg", "count": 9, "area": [120, 180, 720, 380], "scale": 2.3, "spacing": 40, "vars": {"--shell": ["#b39a7a", "#a88a6a", "#c0a684", "#9c8a72", "#b8a088"]}, "behavior": {"type": "wander", "speed": 6, "pause": [2, 8]}},
+    {"use": "hailmary/structure/chord-bubble.svg", "at": [[470, 262], [330, 200], [690, 380]], "scale": 2.6}
+  ],
+  "labels": [
+    {"text": {"ko": "로키의 마을", "en": "Rocky's Village", "zh": "洛基的村庄"}, "at": [480, 120], "size": 13, "info": {"emoji": "🪨", "kind": "지명", "title": {"ko": "로키의 마을", "en": "Rocky's Village", "zh": "洛基的村庄"}, "desc": {"ko": "에리드에 있는 로키의 고향 마을이에요. 둥근 제노나이트 집들 사이로 에리디언들이 다섯 다리로 오가며 화음으로 인사해요.", "en": "Rocky's home village on Erid. Between the round xenonite homes, Eridians bustle about on five legs, greeting each other in chords.", "zh": "洛基在埃里德的故乡村庄。在圆形氙岩房屋之间，埃里迪安人迈着五条腿来来往往，用和弦互相打招呼。"}}},
+    {"text": {"ko": "노래 광장", "en": "Chord Square", "zh": "和弦广场"}, "at": [480, 395], "size": 10, "info": {"emoji": "🎵", "kind": "지명", "title": {"ko": "노래 광장", "en": "Chord Square", "zh": "和弦广场"}, "desc": {"ko": "마을 사람들이 모여 이야기를 나누는 광장이에요. 땅속 열기가 은은하게 올라와 늘 포근하답니다.", "en": "The square where villagers gather to talk. Warmth rises gently from the ground, so it is always cozy.", "zh": "村民们聚在一起聊天的广场。地下的热气缓缓上升，这里总是暖洋洋的。"}}},
+    {"text": {"ko": "열기 구멍", "en": "Heat Vents", "zh": "热气孔"}, "at": [150, 215], "size": 10, "info": {"emoji": "♨️", "kind": "지명", "title": {"ko": "열기 구멍", "en": "Heat Vents", "zh": "热气孔"}, "desc": {"ko": "행성 속 열이 바위 틈으로 올라오는 구멍이에요. 에리디언들은 이 따뜻함 곁에서 쉬기를 좋아해요.", "en": "Openings where the planet's inner heat rises through the rock. Eridians love to rest beside the warmth.", "zh": "行星内部的热量从岩缝中冒出的孔。埃里迪安人喜欢在这份温暖旁休息。"}}}
+  ]
+}

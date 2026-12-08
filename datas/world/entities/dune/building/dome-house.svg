@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+  <!-- 돔 지붕 집: 두꺼운 흙벽 위에 둥근 돔(햇빛 반사하는 흰 회칠), 돔 꼭대기 작은 환기 구멍. 나무 격자창(마쉬라비야), 징 박은 나무 문과 아치 테두리, 문 옆 물항아리와 화분 선인장. 밤엔 격자 사이로 불빛 -->
+  <ellipse cx="14" cy="27" rx="13" ry="1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="3" y="12" width="22" height="14.6" rx="2.4" fill="var(--wall, #e6caa0)"/>
+    <path d="M4 12.4 Q4 2.6 14 2.6 Q24 2.6 24 12.4 Z" fill="#f6efe2"/>
+    <path d="M12.6 2.8 Q12.6 1.2 14 1.2 Q15.4 1.2 15.4 2.8" fill="#e6dccb"/>
+    <rect x="2.4" y="11.2" width="23.2" height="2" rx="1" fill="#d6b582"/>
+    <!-- 아치 문 -->
+    <path d="M10.6 26.6 L10.6 19.4 Q14 15.6 17.4 19.4 L17.4 26.6 Z" fill="#c9a774"/>
+    <path d="M11.4 26.6 L11.4 19.8 Q14 16.8 16.6 19.8 L16.6 26.6 Z" fill="#8a5a3a"/>
+    <!-- 격자창 -->
+    <rect x="4.6" y="15" width="4" height="4.6" rx="1.4" fill="#8a6446"/>
+    <rect x="19.4" y="15" width="4" height="4.6" rx="1.4" fill="#8a6446"/>
+    <!-- 물항아리 · 화분 선인장 -->
+    <path d="M19.2 26.6 Q18.6 23.4 20.2 23 L20.2 22.4 L21 22.4 L21 23 Q22.6 23.4 22 26.6 Z" fill="#c98a5a"/>
+    <path d="M5.4 26.6 L5.8 24.4 L8 24.4 L8.4 26.6 Z" fill="#b86a42"/>
+    <path d="M6.9 24.4 V21.6 Q6.9 20.8 7.4 21 Q7.8 21.2 7.8 22 V24.4 M6.9 23 H6.2 V22.2" fill="#7cb366"/>
+  </g>
+  <g stroke="#e6caa0" stroke-width="0.3"><path d="M5.9 15.2 V19.4 M7.3 15.2 V19.4 M4.8 16.8 H8.4 M4.8 18.2 H8.4 M20.7 15.2 V19.4 M22.1 15.2 V19.4 M19.6 16.8 H23.2 M19.6 18.2 H23.2"/></g>
+  <g fill="#c9a24a"><circle cx="12.4" cy="21.6" r="0.25"/><circle cx="12.4" cy="24" r="0.25"/><circle cx="15.6" cy="21.6" r="0.25"/><circle cx="15.6" cy="24" r="0.25"/><circle cx="15.2" cy="23" r="0.35"/></g>
+  <path d="M7 5.6 Q10 3.6 13 3.4" stroke="#fff" stroke-width="1.1" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M18 11.6 Q22 10.6 23.6 8" stroke="#000" stroke-opacity="0.08" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <rect x="3" y="23.6" width="22" height="3" rx="1.4" fill="#000" opacity="0.08"/>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="5" y="15.4" width="3.2" height="3.8" rx="1.2"/><rect x="19.8" y="15.4" width="3.2" height="3.8" rx="1.2"/></g>
+</svg>

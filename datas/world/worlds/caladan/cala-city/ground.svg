@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 840">
+  <!-- 칼라 시 해안 — 칼라단 성 아래 어촌 도시. 가상 행성이라 손그림 (scratchpad/M/scenes.py 로 생성) -->
+  <defs>
+    <pattern id="grass" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="6" fill="#bfe5a0" opacity="0.45"/>
+      <path d="M3 8 l1.2 -2.4 l1.2 2.4 M11 17 l1 -2 l1 2 M17 5 l0.9 -1.8 l0.9 1.8" stroke="#7cb862" stroke-width="0.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="8" cy="13" r="0.7" fill="#fff8d6"/>
+      <circle cx="19.5" cy="11" r="0.6" fill="#e9f0ff"/>
+    </pattern>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="880" fill="#a9d98a"/>
+  <rect x="-20" y="-20" width="1000" height="880" fill="url(#grass)"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-60.0 560.0 C-23.3 491.7 100.0 580.0 160.0 590.0 C220.0 600.0 256.7 618.3 300.0 620.0 C343.3 621.7 376.7 596.7 420.0 600.0 C463.3 603.3 513.3 636.7 560.0 640.0 C606.7 643.3 650.0 618.3 700.0 620.0 C750.0 621.7 806.7 650.0 860.0 650.0 C913.3 650.0 993.3 561.7 1020.0 620.0 C1046.7 678.3 1200.0 936.7 1020.0 1000.0 C840.0 1063.3 120.0 1073.3 -60.0 1000.0 C-240.0 926.7 -96.7 628.3 -60.0 560.0 Z" fill="#cdeead" stroke="#cdeead" stroke-width="14"/>
+    <path d="M-60.0 560.0 C-23.3 491.7 100.0 580.0 160.0 590.0 C220.0 600.0 256.7 618.3 300.0 620.0 C343.3 621.7 376.7 596.7 420.0 600.0 C463.3 603.3 513.3 636.7 560.0 640.0 C606.7 643.3 650.0 618.3 700.0 620.0 C750.0 621.7 806.7 650.0 860.0 650.0 C913.3 650.0 993.3 561.7 1020.0 620.0 C1046.7 678.3 1200.0 936.7 1020.0 1000.0 C840.0 1063.3 120.0 1073.3 -60.0 1000.0 C-240.0 926.7 -96.7 628.3 -60.0 560.0 Z" fill="#efe2c2" stroke="#5b4636" stroke-width="7.2"/>
+    <path d="M-60.0 560.0 C-23.3 491.7 100.0 580.0 160.0 590.0 C220.0 600.0 256.7 618.3 300.0 620.0 C343.3 621.7 376.7 596.7 420.0 600.0 C463.3 603.3 513.3 636.7 560.0 640.0 C606.7 643.3 650.0 618.3 700.0 620.0 C750.0 621.7 806.7 650.0 860.0 650.0 C913.3 650.0 993.3 561.7 1020.0 620.0 C1046.7 678.3 1200.0 936.7 1020.0 1000.0 C840.0 1063.3 120.0 1073.3 -60.0 1000.0 C-240.0 926.7 -96.7 628.3 -60.0 560.0 Z" fill="#efe2c2" stroke="#efe2c2" stroke-width="5.6"/>
+    <path d="M-60.0 560.0 C-23.3 491.7 100.0 580.0 160.0 590.0 C220.0 600.0 256.7 618.3 300.0 620.0 C343.3 621.7 376.7 596.7 420.0 600.0 C463.3 603.3 513.3 636.7 560.0 640.0 C606.7 643.3 650.0 618.3 700.0 620.0 C750.0 621.7 806.7 650.0 860.0 650.0 C913.3 650.0 993.3 561.7 1020.0 620.0 C1046.7 678.3 1200.0 936.7 1020.0 1000.0 C840.0 1063.3 120.0 1073.3 -60.0 1000.0 C-240.0 926.7 -96.7 628.3 -60.0 560.0 Z" fill="#6aaed6" stroke="#ffffff" stroke-width="1.6" data-zone="water"/>
+    <path d="M-60.0 560.0 C-23.3 491.7 100.0 580.0 160.0 590.0 C220.0 600.0 256.7 618.3 300.0 620.0 C343.3 621.7 376.7 596.7 420.0 600.0 C463.3 603.3 513.3 636.7 560.0 640.0 C606.7 643.3 650.0 618.3 700.0 620.0 C750.0 621.7 806.7 650.0 860.0 650.0 C913.3 650.0 993.3 561.7 1020.0 620.0 C1046.7 678.3 1200.0 936.7 1020.0 1000.0 C840.0 1063.3 120.0 1073.3 -60.0 1000.0 C-240.0 926.7 -96.7 628.3 -60.0 560.0 Z" fill="url(#ripple)"/>
+  </g>
+  <!-- 모래 해변 -->
+  <path d="M120 560 Q300 540 420 548 Q560 556 700 548 L700 575 Q560 590 420 580 Q300 572 120 590 Z" fill="#efe2c2" opacity="0.9"/>
+  <!-- 잔교 (사람은 위로 걷는다) -->
+  <g><path d="M420 560 L420 720" stroke="#5b4636" stroke-width="15" stroke-linecap="round"/><path d="M420 560 L420 720" stroke="#b08a60" stroke-width="12" stroke-linecap="round" data-zone="bridge"/><path d="M414 575 H426 M414 600 H426 M414 625 H426 M414 650 H426 M414 675 H426 M414 700 H426" stroke="#8a6446" stroke-width="1.2"/></g>
+  <!-- 마을 광장 · 골목 -->
+  <ellipse cx="380" cy="380" rx="90" ry="50" fill="#d6cfc3" stroke="#5b4636" stroke-width="1.3"/>
+  <circle cx="380" cy="380" r="14" fill="#9fd6ef" stroke="#5b4636" stroke-width="1.2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M380.0 430.0 C383.3 441.7 393.3 478.3 400.0 500.0 C406.7 521.7 416.7 550.0 420.0 560.0" stroke="#5b4636" stroke-width="7.4"/>
+    <path d="M380.0 430.0 C383.3 441.7 393.3 478.3 400.0 500.0 C406.7 521.7 416.7 550.0 420.0 560.0" stroke="#e9e3d7" stroke-width="6"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M290.0 380.0 C271.7 376.7 218.3 360.0 180.0 360.0 C141.7 360.0 80.0 376.7 60.0 380.0" stroke="#5b4636" stroke-width="6.4"/>
+    <path d="M290.0 380.0 C271.7 376.7 218.3 360.0 180.0 360.0 C141.7 360.0 80.0 376.7 60.0 380.0" stroke="#e9e3d7" stroke-width="5"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M470.0 380.0 C488.3 371.7 545.0 343.3 580.0 330.0 C615.0 316.7 663.3 305.0 680.0 300.0" stroke="#5b4636" stroke-width="6.4"/>
+    <path d="M470.0 380.0 C488.3 371.7 545.0 343.3 580.0 330.0 C615.0 316.7 663.3 305.0 680.0 300.0" stroke="#e9e3d7" stroke-width="5"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M380.0 330.0 C383.3 311.7 386.7 255.0 400.0 220.0 C413.3 185.0 433.3 150.0 460.0 120.0 C486.7 90.0 543.3 53.3 560.0 40.0" stroke="#5b4636" stroke-width="6.4"/>
+    <path d="M380.0 330.0 C383.3 311.7 386.7 255.0 400.0 220.0 C413.3 185.0 433.3 150.0 460.0 120.0 C486.7 90.0 543.3 53.3 560.0 40.0" stroke="#e9e3d7" stroke-width="5"/>
+  </g>
+  <!-- 푼디 쌀 논 -->
+  <rect x="630" y="230" width="70" height="44" rx="10" fill="#9fd0c2" stroke="#7cb88a" stroke-width="3"/><path d="M638 242 H692 M638 252 H692 M638 262 H692" stroke="#6fae6a" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><rect x="630" y="286" width="70" height="44" rx="10" fill="#9fd0c2" stroke="#7cb88a" stroke-width="3"/><path d="M638 298 H692 M638 308 H692 M638 318 H692" stroke="#6fae6a" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><rect x="630" y="342" width="70" height="44" rx="10" fill="#9fd0c2" stroke="#7cb88a" stroke-width="3"/><path d="M638 354 H692 M638 364 H692 M638 374 H692" stroke="#6fae6a" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><rect x="710" y="230" width="70" height="44" rx="10" fill="#9fd0c2" stroke="#7cb88a" stroke-width="3"/><path d="M718 242 H772 M718 252 H772 M718 262 H772" stroke="#6fae6a" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><rect x="710" y="286" width="70" height="44" rx="10" fill="#9fd0c2" stroke="#7cb88a" stroke-width="3"/><path d="M718 298 H772 M718 308 H772 M718 318 H772" stroke="#6fae6a" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><rect x="710" y="342" width="70" height="44" rx="10" fill="#9fd0c2" stroke="#7cb88a" stroke-width="3"/><path d="M718 354 H772 M718 364 H772 M718 374 H772" stroke="#6fae6a" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><rect x="790" y="230" width="70" height="44" rx="10" fill="#9fd0c2" stroke="#7cb88a" stroke-width="3"/><path d="M798 242 H852 M798 252 H852 M798 262 H852" stroke="#6fae6a" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><rect x="790" y="286" width="70" height="44" rx="10" fill="#9fd0c2" stroke="#7cb88a" stroke-width="3"/><path d="M798 298 H852 M798 308 H852 M798 318 H852" stroke="#6fae6a" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><rect x="790" y="342" width="70" height="44" rx="10" fill="#9fd0c2" stroke="#7cb88a" stroke-width="3"/><path d="M798 354 H852 M798 364 H852 M798 374 H852" stroke="#6fae6a" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/>
+</svg>

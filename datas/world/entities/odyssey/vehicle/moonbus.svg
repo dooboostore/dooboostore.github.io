@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><style>
+    @keyframes sltegif_0{0%{rx:1.6px}50%{rx:3.6px}100%{rx:1.6px}}
+    @keyframes sltegif_1{0%{opacity:0.8}50%{opacity:0.2}100%{opacity:0.8}}
+    @keyframes sltegif_2{0%{rx:3.6px}50%{rx:1.6px}100%{rx:3.6px}}
+    @keyframes sltegif_3{0%{opacity:0.2}50%{opacity:0.8}100%{opacity:0.2}}
+    @keyframes sltegif_4{0%{opacity:1}50%{opacity:0.3}100%{opacity:1}}
+    .sltegife5{animation:sltegif_0 1.1s linear 0s infinite,sltegif_1 1.1s linear 0s infinite}
+    .sltegife6{animation:sltegif_2 1.1s linear 0s infinite,sltegif_3 1.1s linear 0s infinite}
+    .sltegife7{animation:sltegif_4 1.6s linear 0s infinite}
+  </style>
+  <!-- 달 버스 (오른쪽을 향함): 클라비우스 기지와 TMA-1 발굴지를 오가는 로켓 버스. 둥근 앞창, 승객 창 줄, 옆문, 파란 띠, 착륙 다리 넷, 안테나, 아래로 번갈아 뿜는 분사 -->
+  <defs><linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f4ee"/><stop offset="1" stop-color="#cfccc2"/></linearGradient></defs>
+  <ellipse cx="20" cy="19.4" rx="16" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <g fill="#f4f7f8"><ellipse cx="14" cy="17.4" rx="2.6" ry="0.8" class="sltegife5"/>
+    <ellipse cx="26" cy="17.4" rx="2.6" ry="0.8" class="sltegife6"/></g>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8 14 L5.6 18 M12 14 L10.6 18 M28 14 L29.4 18 M32 14 L34.4 18" fill="none" stroke-width="0.8"/>
+    <path d="M4.2 18.2 H7 M9.4 18.2 H11.8 M28.2 18.2 H30.6 M33 18.2 H35.8" stroke-width="1"/>
+    <path d="M10 4.4 L10 2 M10 2 L12.4 2" fill="none"/>
+    <rect x="3" y="4.4" width="31" height="10.6" rx="3.8" fill="url(#hull)"/>
+    <path d="M31 4.8 C35.4 5.4 37 8.2 36.4 11.4 L35.2 15 L31 15 Z" fill="#e4e1d8"/>
+    <path d="M31.6 6.2 C34.4 6.8 35.4 8.4 35.2 10.4 L31.6 10.4 Z" fill="#9fd0e8"/>
+    <rect x="23" y="6.2" width="4.6" height="7.4" rx="1.2" fill="#d6d3ca"/>
+    <rect x="14" y="13.6" width="12" height="2.4" rx="0.8" fill="#9aa0aa"/>
+  </g>
+  <g fill="#bfe3f2" stroke="#5b4636" stroke-width="0.35"><rect x="6" y="6.6" width="3.4" height="3" rx="1.2"/><rect x="10.6" y="6.6" width="3.4" height="3" rx="1.2"/><rect x="15.2" y="6.6" width="3.4" height="3" rx="1.2"/><rect x="19.8" y="6.6" width="2.4" height="3" rx="1"/></g>
+  <g fill="#ffd77a" style="opacity: calc(0.25 + var(--night, 0) * 0.75)"><rect x="6.4" y="7" width="2.6" height="2.2" rx="0.9"/><rect x="11" y="7" width="2.6" height="2.2" rx="0.9"/><rect x="15.6" y="7" width="2.6" height="2.2" rx="0.9"/></g>
+  <path d="M6 5.8 Q16 4.8 30 5.6" stroke="#fff" stroke-width="0.6" opacity="0.8" fill="none" stroke-linecap="round"/>
+  <path d="M3.4 12.2 H31" stroke="#3f6ea8" stroke-width="0.7"/>
+  <path d="M33 7.2 Q34 7.6 34.4 8.6" stroke="#fff" stroke-width="0.5" opacity="0.8" fill="none" stroke-linecap="round"/>
+  <circle cx="12.4" cy="2" r="0.5" fill="#e0703a" class="sltegife7"/>
+</svg>

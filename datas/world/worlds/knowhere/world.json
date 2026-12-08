@@ -1,0 +1,192 @@
+{
+  "radiusKm": 1200,
+  "surface": [
+    "#cfa882",
+    "#6e4a36"
+  ],
+  "glow": "#f0c79a",
+  "features": "features.json",
+  "styles": {
+    "socket": {
+      "fill": "#4a3328",
+      "opacity": 0.92
+    },
+    "socket-in": {
+      "fill": "#5e4232",
+      "opacity": 0.9
+    },
+    "nostril": {
+      "fill": "#4a3328",
+      "opacity": 0.85
+    },
+    "jaw": {
+      "stroke": "#7a5640",
+      "opacity": 0.9
+    },
+    "tooth": {
+      "stroke": "#ecdcc4",
+      "opacity": 0.9
+    },
+    "brow": {
+      "stroke": "#e0c09a",
+      "opacity": 0.7
+    },
+    "crack": {
+      "stroke": "#5e4232",
+      "opacity": 0.6
+    },
+    "light": {
+      "fill": "#ffb35a",
+      "opacity": 0.95
+    },
+    "town": {
+      "fill": "#ffcf7a",
+      "stroke": "#ff9a4a",
+      "opacity": 0.9
+    },
+    "bone": {
+      "fill": "#e8d2b4",
+      "opacity": 0.6
+    }
+  },
+  "spin": 1.6,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "gotg/vehicle/milano.svg",
+      "kind": "space",
+      "z": 144,
+      "name": {
+        "ko": "밀라노호 (가디언즈의 우주선)",
+        "en": "The Milano (the Guardians' ship)",
+        "zh": "米兰号（护卫队的飞船）"
+      },
+      "dur": 60,
+      "count": 1,
+      "size": 30,
+      "path": [
+        [
+          -20.0,
+          0.0
+        ],
+        [
+          10.0,
+          10.0
+        ],
+        [
+          40.0,
+          17.3
+        ],
+        [
+          70.0,
+          20.0
+        ],
+        [
+          100.0,
+          17.3
+        ],
+        [
+          130.0,
+          10.0
+        ],
+        [
+          160.0,
+          0.0
+        ],
+        [
+          -170.0,
+          -10.0
+        ],
+        [
+          -140.0,
+          -17.3
+        ],
+        [
+          -110.0,
+          -20.0
+        ],
+        [
+          -80.0,
+          -17.3
+        ],
+        [
+          -50.0,
+          -10.0
+        ],
+        [
+          -20.0,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "use": "gotg/vehicle/bowie.svg",
+      "kind": "space",
+      "z": 144,
+      "name": {
+        "ko": "보위호 (Vol.3 가디언즈의 우주선)",
+        "en": "The Bowie (the Guardians' ship in Vol. 3)",
+        "zh": "鲍伊号（第三部护卫队的飞船）"
+      },
+      "dur": 75,
+      "count": 1,
+      "size": 32,
+      "path": [
+        [
+          60.0,
+          -0.0
+        ],
+        [
+          90.0,
+          -15.0
+        ],
+        [
+          120.0,
+          -26.0
+        ],
+        [
+          150.0,
+          -30.0
+        ],
+        [
+          -180.0,
+          -26.0
+        ],
+        [
+          -150.0,
+          -15.0
+        ],
+        [
+          -120.0,
+          -0.0
+        ],
+        [
+          -90.0,
+          15.0
+        ],
+        [
+          -60.0,
+          26.0
+        ],
+        [
+          -30.0,
+          30.0
+        ],
+        [
+          0.0,
+          26.0
+        ],
+        [
+          30.0,
+          15.0
+        ],
+        [
+          60.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

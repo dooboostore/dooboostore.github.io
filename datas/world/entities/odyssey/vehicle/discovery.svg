@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 -36 14 72" data-foot="0.5 0.5"><style>
+    @keyframes s1tr2dpk_0{0%{opacity:1}50%{opacity:0.5}100%{opacity:1}}
+    .s1tr2dpke1{animation:s1tr2dpk_0 1s linear 0s infinite}
+  </style>
+  <!-- 디스커버리 1호 (위에서 본 모습, 앞이 위쪽): 둥근 지휘 모듈 머리(창·포드 베이 구멍), 마디마디 이어진 긴 척추, 옆으로 뻗은 접시 안테나, 뒤쪽 원자로와 엔진 셋 -->
+  <defs><radialGradient id="head" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfccc2"/></radialGradient></defs>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-0.7" y="-22" width="1.4" height="40" rx="0.5" fill="#cfccc2"/>
+    <rect x="-1.6" y="-18" width="3.2" height="3" rx="0.7" fill="#e4e2db"/><rect x="-1.6" y="-14" width="3.2" height="3" rx="0.7" fill="#e4e2db"/><rect x="-1.6" y="-10" width="3.2" height="3" rx="0.7" fill="#e4e2db"/><rect x="-1.6" y="-6" width="3.2" height="3" rx="0.7" fill="#e4e2db"/><rect x="-1.6" y="-2" width="3.2" height="3" rx="0.7" fill="#e4e2db"/><rect x="-1.6" y="2" width="3.2" height="3" rx="0.7" fill="#e4e2db"/><rect x="-1.6" y="6" width="3.2" height="3" rx="0.7" fill="#e4e2db"/><rect x="-1.6" y="10" width="3.2" height="3" rx="0.7" fill="#e4e2db"/>
+    <path d="M1 8 L4.6 6 L5.6 4.4" fill="none"/>
+    <circle cx="5.8" cy="3.6" r="1.7" fill="#eceef0"/><circle cx="5.8" cy="3.6" r="0.6" fill="#c9ccd2"/>
+    <rect x="-4.2" y="17" width="8.4" height="8" rx="2" fill="#c9ccd2"/>
+    <path d="M-4.2 20 H4.2 M-4.2 22.6 H4.2" stroke-width="0.35" opacity="0.6"/>
+    <g fill="#8a9098"><rect x="-3.8" y="25" width="2" height="3" rx="0.6"/><rect x="-1" y="25" width="2" height="3" rx="0.6"/><rect x="1.8" y="25" width="2" height="3" rx="0.6"/></g>
+    <circle cx="0" cy="-27.4" r="5.8" fill="url(#head)"/>
+    <path d="M-2.8 -32.2 Q0 -33.6 2.8 -32.2 L2.4 -30.6 Q0 -31.6 -2.4 -30.6 Z" fill="#2a2d33"/>
+    <rect x="-1.6" y="-22.4" width="3.2" height="2" rx="0.6" fill="#e4e2db"/>
+  </g>
+  <g fill="#7fb0c8" opacity="0.7"><rect x="-2.2" y="-32" width="4.4" height="0.8" rx="0.4"/></g>
+  <circle cx="-3.4" cy="-25.6" r="0.6" fill="#2a2d33"/><circle cx="3.4" cy="-25.6" r="0.6" fill="#2a2d33"/><circle cx="0" cy="-23.4" r="0.7" fill="#2a2d33"/>
+  <path d="M-4 -29.6 Q-2.4 -32.4 0.6 -33" stroke="#fff" stroke-width="0.7" opacity="0.85" fill="none" stroke-linecap="round"/>
+  <g fill="#ffb15a"><circle cx="-2.8" cy="28.6" r="0.6" class="s1tr2dpke1"/><circle cx="0" cy="28.6" r="0.6"/><circle cx="2.8" cy="28.6" r="0.6"/></g>
+</svg>

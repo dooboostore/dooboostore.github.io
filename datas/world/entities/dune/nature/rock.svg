@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 20">
+  <!-- 사막 바위: 바람에 둥글게 깎인 붉은 사암 바위 셋이 기대어 있다. 가로 지층 줄무늬, 위쪽은 햇빛에 밝고 아래는 그늘, 발치에 모래가 쌓이고 작은 돌멩이들 -->
+  <ellipse cx="16" cy="19" rx="15" ry="1" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M18 18.6 C17 13 19 8.6 23 8 C27.6 7.4 30.4 11 30 18.6 Z" fill="var(--rock, #b98760)"/>
+    <path d="M2.4 18.6 C1.8 12.6 4.6 6 10.4 5 C16 4.2 19.4 9 19 18.6 Z" fill="var(--rock, #c4936a)"/>
+    <path d="M12 18.6 C11.6 15.4 13.4 13.2 16 13.2 C18.8 13.2 20.4 15.6 20 18.6 Z" fill="#a8764f"/>
+  </g>
+  <!-- 지층 -->
+  <g stroke="#9a6a46" stroke-width="0.45" fill="none" stroke-linecap="round" opacity="0.7">
+    <path d="M3.4 11 Q10 9.8 18 11.4"/><path d="M2.8 14 Q10 12.8 18.6 14.4"/><path d="M19 12 Q24 11.2 29.6 12.4"/><path d="M18.6 15 Q24 14.2 30 15.4"/>
+  </g>
+  <!-- 빛 · 그늘 (2톤) -->
+  <path d="M5 8 C7 6 11 5.6 14 6.6" stroke="#f0c9a0" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M20.6 9.6 C22.4 8.6 25 8.6 27 9.8" stroke="#f0c9a0" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M14 18.4 C16 16 17.6 12 17.4 8 C18.8 12 18.6 16 18.4 18.4 Z" fill="#000" opacity="0.1"/>
+  <!-- 발치 모래와 돌멩이 -->
+  <path d="M0.6 19 Q8 15.6 16 17.6 Q24 15.8 31.4 19 Z" fill="#f1d3a0"/>
+  <g fill="#b98760" stroke="#5b4636" stroke-width="0.3"><ellipse cx="6" cy="18.2" rx="1" ry="0.6"/><ellipse cx="24.6" cy="18.4" rx="0.8" ry="0.5"/><ellipse cx="28" cy="18.3" rx="0.6" ry="0.4"/></g>
+</svg>

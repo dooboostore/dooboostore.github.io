@@ -1,0 +1,275 @@
+{
+  "radiusKm": 1737.4,
+  "surface": [
+    "#ecebf0",
+    "#a9a8b5"
+  ],
+  "glow": "#ffffff",
+  "styles": {
+    "basin": {
+      "fill": "#8f8e9c",
+      "opacity": 0.16
+    },
+    "mare": {
+      "fill": "#9c9baa",
+      "opacity": 0.8
+    },
+    "mare-line": {
+      "stroke": "#9c9baa",
+      "opacity": 0.75
+    },
+    "mare-deep": {
+      "fill": "#8b8a99",
+      "opacity": 0.45
+    },
+    "crater-s": {
+      "fill": "#c9c8d2",
+      "stroke": "#a3a2ae",
+      "opacity": 0.85
+    },
+    "crater-s-in": {
+      "fill": "#e6e5ec",
+      "opacity": 0.8
+    },
+    "crater": {
+      "fill": "#c6c5cf",
+      "stroke": "#8c8b98"
+    },
+    "crater-in": {
+      "fill": "#e2e1e8",
+      "opacity": 0.9
+    },
+    "crater-dark": {
+      "fill": "#8a8998",
+      "stroke": "#6f6e7c"
+    },
+    "crater-bright": {
+      "fill": "#f7f7fa",
+      "stroke": "#a3a2ae"
+    },
+    "ray": {
+      "stroke": "#fbfbfd",
+      "opacity": 0.45
+    },
+    "odyssey-site": {
+      "fill": "#ffd77a",
+      "stroke": "#5b4636"
+    },
+    "odyssey-tma": {
+      "fill": "#14161c",
+      "stroke": "#ffd77a"
+    }
+  },
+  "spin": 2,
+  "features": "features.json",
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "odyssey/vehicle/moonbus.svg",
+      "kind": "space",
+      "orbitR": 1.08,
+      "name": {
+        "ko": "달 버스 (기지 ↔ 발굴지)",
+        "en": "Moonbus (base ↔ dig site)",
+        "zh": "月球巴士（基地↔发掘点）"
+      },
+      "dur": 90,
+      "count": 1,
+      "size": 22,
+      "path": [
+        [
+          -180,
+          -40.0
+        ],
+        [
+          -150,
+          -43.0
+        ],
+        [
+          -120,
+          -45.2
+        ],
+        [
+          -90,
+          -46.0
+        ],
+        [
+          -60,
+          -45.2
+        ],
+        [
+          -30,
+          -43.0
+        ],
+        [
+          0,
+          -40.0
+        ],
+        [
+          30,
+          -37.0
+        ],
+        [
+          60,
+          -34.8
+        ],
+        [
+          90,
+          -34.0
+        ],
+        [
+          120,
+          -34.8
+        ],
+        [
+          150,
+          -37.0
+        ],
+        [
+          180,
+          -40.0
+        ]
+      ],
+      "z": 6000000,
+      "upright": true
+    },
+    {
+      "use": "odyssey/vehicle/orion.svg",
+      "kind": "space",
+      "orbitR": 1.9,
+      "name": {
+        "ko": "오리온 III 우주왕복선 (지구 → 우주정거장 V)",
+        "en": "Orion III spaceplane (Earth → Space Station V)",
+        "zh": "猎户座III号航天飞机（地球→五号空间站）"
+      },
+      "dur": 140,
+      "count": 1,
+      "size": 24,
+      "path": [
+        [
+          -180,
+          12.0
+        ],
+        [
+          -150,
+          5.0
+        ],
+        [
+          -120,
+          -0.1
+        ],
+        [
+          -90,
+          -2.0
+        ],
+        [
+          -60,
+          -0.1
+        ],
+        [
+          -30,
+          5.0
+        ],
+        [
+          0,
+          12.0
+        ],
+        [
+          30,
+          19.0
+        ],
+        [
+          60,
+          24.1
+        ],
+        [
+          90,
+          26.0
+        ],
+        [
+          120,
+          24.1
+        ],
+        [
+          150,
+          19.0
+        ],
+        [
+          180,
+          12.0
+        ]
+      ],
+      "z": 6000000
+    },
+    {
+      "use": "odyssey/vehicle/station-v.svg",
+      "kind": "space",
+      "orbitR": 2.4,
+      "name": {
+        "ko": "우주정거장 V (지구 궤도의 바퀴 정거장 — 달로 가는 길목)",
+        "en": "Space Station V (the wheel in Earth orbit, on the way to the Moon)",
+        "zh": "五号空间站（地球轨道上的轮形空间站，去月球的中转站）"
+      },
+      "dur": 400,
+      "count": 1,
+      "size": 40,
+      "path": [
+        [
+          -180,
+          24.0
+        ],
+        [
+          -150,
+          21.0
+        ],
+        [
+          -120,
+          18.8
+        ],
+        [
+          -90,
+          18.0
+        ],
+        [
+          -60,
+          18.8
+        ],
+        [
+          -30,
+          21.0
+        ],
+        [
+          0,
+          24.0
+        ],
+        [
+          30,
+          27.0
+        ],
+        [
+          60,
+          29.2
+        ],
+        [
+          90,
+          30.0
+        ],
+        [
+          120,
+          29.2
+        ],
+        [
+          150,
+          27.0
+        ],
+        [
+          180,
+          24.0
+        ]
+      ],
+      "z": 6000000
+    }
+  ]
+}

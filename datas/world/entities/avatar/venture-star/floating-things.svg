@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 12" data-foot="0.5 0.5"><style>
+    @keyframes s9vs169_0{0%{transform:translate(4px, 6px) rotate(0deg) translate(-4px, -6px)}100%{transform:translate(4px, 6px) rotate(360deg) translate(-4px, -6px)}}
+    @keyframes s9vs169_1{0%{transform:translate(10px, 3px) rotate(0deg) translate(-10px, -3px)}100%{transform:translate(10px, 3px) rotate(-360deg) translate(-10px, -3px)}}
+    @keyframes s9vs169_2{0%{transform:translate(14.4px, 8.4px) rotate(-10deg) translate(-14.4px, -8.4px)}50%{transform:translate(14.4px, 8.4px) rotate(14deg) translate(-14.4px, -8.4px)}100%{transform:translate(14.4px, 8.4px) rotate(-10deg) translate(-14.4px, -8.4px)}}
+    @keyframes s9vs169_3{0%{cy:8.4px}50%{cy:7.4px}100%{cy:8.4px}}
+    @keyframes s9vs169_4{0%{cy:9.6px}50%{cy:10.4px}100%{cy:9.6px}}
+    @keyframes s9vs169_5{0%{cx:16.6px}50%{cx:15.6px}100%{cx:16.6px}}
+    .s9vs169e6{transform-box:view-box;transform-origin:0 0;animation:s9vs169_0 22s linear 0s infinite}
+    .s9vs169e7{transform-box:view-box;transform-origin:0 0;animation:s9vs169_1 15s linear 0s infinite}
+    .s9vs169e8{transform-box:view-box;transform-origin:0 0;animation:s9vs169_2 6s linear 0s infinite}
+    .s9vs169e9{animation:s9vs169_3 4.2s linear 0s infinite}
+    .s9vs169e10{animation:s9vs169_4 5.4s linear 0s infinite}
+    .s9vs169e11{animation:s9vs169_5 6.6s linear 0s infinite}
+  </style>
+  <!-- 무중력에 떠다니는 작은 물건들: 빨대 꽂힌 음료 주머니, 펜, 동그란 물방울 셋, 접힌 쪽지. 저마다 다른 빠르기로 빙글 돌며 둥실 -->
+  <g stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 음료 주머니 -->
+    <g class="s9vs169e6">
+      
+      <rect x="2.4" y="4.2" width="3.2" height="4" rx="1" fill="#f2c26b"/>
+      <path d="M4.6 4.2 L5.6 2.2" fill="none" stroke="#e0606b" stroke-width="0.4"/>
+      <rect x="2.8" y="5.6" width="2.4" height="1.2" rx="0.3" fill="#fff6dd" stroke-width="0.2"/>
+    </g>
+    <!-- 펜 -->
+    <g class="s9vs169e7">
+      
+      <rect x="8" y="2.6" width="4.2" height="0.8" rx="0.4" fill="#4f7fa8"/>
+      <path d="M12.2 2.6 L13 3 L12.2 3.4 Z" fill="#e9e3d7"/>
+    </g>
+    <!-- 접힌 쪽지 -->
+    <g class="s9vs169e8">
+      
+      <path d="M12.8 7.2 L16 7.2 L16 9.6 L12.8 9.6 Z" fill="#fbf8f2"/>
+      <path d="M13.4 8 h2 M13.4 8.8 h1.4" fill="none" stroke="#b8a68a" stroke-width="0.2"/>
+    </g>
+  </g>
+  <!-- 물방울 -->
+  <g fill="#bfe8ff" stroke="#5b8fb0" stroke-width="0.18">
+    <circle cx="8" cy="8.4" r="0.8" class="s9vs169e9"/>
+    <circle cx="9.8" cy="9.6" r="0.5" class="s9vs169e10"/>
+    <circle cx="16.6" cy="3" r="0.6" class="s9vs169e11"/>
+  </g>
+</svg>

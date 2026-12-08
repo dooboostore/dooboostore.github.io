@@ -1,0 +1,166 @@
+{
+ "radiusKm": 8000,
+ "surface": [
+  "#b07a50",
+  "#4a2c1c"
+ ],
+ "glow": "#ffb070",
+ "features": "features.json",
+ "styles": {
+  "ammonia": {
+   "stroke": "#e8c8a0",
+   "opacity": 0.3
+  },
+  "cloud-blob": {
+   "fill": "#d8b48c",
+   "opacity": 0.22
+  },
+  "cloud-dark": {
+   "fill": "#2e1a10",
+   "opacity": 0.22
+  },
+  "heat": {
+   "fill": "#ff8a3a",
+   "opacity": 0.75
+  },
+  "city-lights": {
+   "fill": "#ffc27a",
+   "opacity": 0.85
+  },
+  "city": {
+   "fill": "#ffe0a8",
+   "opacity": 0.95,
+   "stroke": "#fff4d8"
+  },
+  "hot": {
+   "fill": "#d0603a",
+   "opacity": 0.35
+  },
+  "cloud-thick": {
+   "fill": "#e8d2b4",
+   "opacity": 0.35
+  }
+ },
+ "spin": 1.2,
+ "radio": false,
+ "atmosphere": false,
+ "graticule": false,
+ "traffic": [
+  {
+   "use": "hailmary/vehicle/blip-a.svg",
+   "kind": "space",
+   "z": 3000000,
+   "orbitR": 1.4,
+   "name": {
+    "ko": "블립-A (로키의 배)",
+    "en": "Blip-A (Rocky's ship)",
+    "zh": "布利普-A（洛基的飞船）"
+   },
+   "dur": 100,
+   "count": 1,
+   "size": 30,
+   "path": [
+    [
+     -180,
+     -10
+    ],
+    [
+     -165,
+     -10
+    ],
+    [
+     -150,
+     -10
+    ],
+    [
+     -135,
+     -10
+    ],
+    [
+     -120,
+     -10
+    ],
+    [
+     -105,
+     -10
+    ],
+    [
+     -90,
+     -10
+    ],
+    [
+     -75,
+     -10
+    ],
+    [
+     -60,
+     -10
+    ],
+    [
+     -45,
+     -10
+    ],
+    [
+     -30,
+     -10
+    ],
+    [
+     -15,
+     -10
+    ],
+    [
+     0,
+     -10
+    ],
+    [
+     15,
+     -10
+    ],
+    [
+     30,
+     -10
+    ],
+    [
+     45,
+     -10
+    ],
+    [
+     60,
+     -10
+    ],
+    [
+     75,
+     -10
+    ],
+    [
+     90,
+     -10
+    ],
+    [
+     105,
+     -10
+    ],
+    [
+     120,
+     -10
+    ],
+    [
+     135,
+     -10
+    ],
+    [
+     150,
+     -10
+    ],
+    [
+     165,
+     -10
+    ],
+    [
+     180,
+     -10
+    ]
+   ]
+  }
+ ]
+}

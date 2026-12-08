@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58 34"><style>
+    @keyframes s1ke6006_0{0%{r:2px}50%{r:5px}100%{r:2px}}
+    @keyframes s1ke6006_1{0%{opacity:0.8}50%{opacity:0}100%{opacity:0.8}}
+    @keyframes s1ke6006_2{0%{r:1.6px}50%{r:4.2px}100%{r:1.6px}}
+    @keyframes s1ke6006_3{0%{opacity:0.7}50%{opacity:0}100%{opacity:0.7}}
+    .s1ke6006e4{animation:s1ke6006_0 3s linear 0s infinite,s1ke6006_1 3s linear 0s infinite}
+    .s1ke6006e5{animation:s1ke6006_2 3s linear 1s infinite,s1ke6006_3 3s linear 1s infinite}
+  </style>
+  <!-- 스파이스 채취기 (하베스터, 오른쪽을 향함): 커다란 궤도 바퀴 위 둥근 몸통, 앞쪽 흡입구로 모래를 빨아들이고 뒤로 주황 스파이스 먼지를 뿜는다. 밤엔 창 불빛 -->
+  <ellipse cx="29" cy="33" rx="27" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+  <g fill="#f0a058">
+    <circle cx="8" cy="10" r="3" class="s1ke6006e4"/>
+    <circle cx="4" cy="6" r="2.4" class="s1ke6006e5"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="4" y="24" width="50" height="8" rx="4" fill="#6e6a66"/>
+    <g fill="#8d8882"><circle cx="10" cy="28" r="2.4"/><circle cx="20" cy="28" r="2.4"/><circle cx="30" cy="28" r="2.4"/><circle cx="40" cy="28" r="2.4"/><circle cx="49" cy="28" r="2.4"/></g>
+    <path d="M7 24 L9 12 Q11 8 16 8 L42 8 Q48 8 50 13 L53 24 Z" fill="#d8a45e"/>
+    <path d="M50 18 L57 21 L57 26 L52 24 Z" fill="#a37a52"/>
+    <rect x="12" y="5" width="6" height="5" rx="1.4" fill="#b98a5a"/>
+    <g fill="#9fd0e6"><rect x="38" y="11" width="9" height="4.4" rx="1.6"/></g>
+    <path d="M20 12 H34 M20 16 H34 M20 20 H34" fill="none" stroke="#a37a52" stroke-width="0.7"/>
+  </g>
+  <path d="M11 11 Q14 9 20 9" stroke="#fff" stroke-opacity="0.3" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+  <rect x="38.6" y="11.6" width="7.8" height="3.2" rx="1.2" fill="#ffd77a" style="opacity: var(--night, 0)"/>
+</svg>

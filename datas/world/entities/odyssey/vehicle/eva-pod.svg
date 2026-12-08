@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" data-foot="0.5 0.5"><style>
+    @keyframes s1dozkw0_0{0%{opacity:1}50%{opacity:0.3}100%{opacity:1}}
+    .s1dozkw0e1{animation:s1dozkw0_0 1.6s linear 0s infinite}
+  </style>
+  <!-- EVA 포드: 디스커버리 1호의 동그란 1인용 작업 포드. 앞 창, 관절 있는 집게 팔 둘, 양옆 분사구, 빨간 띠와 번호 3, 깜빡이는 표시등 -->
+  <defs><radialGradient id="body" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9ccd2"/></radialGradient></defs>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5 13.4 L2.6 15.4 L1.4 14.8 M2.6 15.4 L2 16.8" fill="none" stroke-width="0.7"/>
+    <path d="M15 13.4 L17.4 15.4 L18.6 14.8 M17.4 15.4 L18 16.8" fill="none" stroke-width="0.7"/>
+    <circle cx="10" cy="10" r="7.4" fill="url(#body)"/>
+    <circle cx="10" cy="8.6" r="3.2" fill="#2a2d33"/>
+    <rect x="7.2" y="13.6" width="5.6" height="2" rx="0.8" fill="#c9ccd2"/>
+    <rect x="3.4" y="8.6" width="1.6" height="1.8" rx="0.5" fill="#9aa0aa"/><rect x="15" y="8.6" width="1.6" height="1.8" rx="0.5" fill="#9aa0aa"/>
+    <rect x="9" y="1.8" width="2" height="1.4" rx="0.5" fill="#9aa0aa"/>
+  </g>
+  <circle cx="10" cy="8.6" r="2.2" fill="#7fb0c8" opacity="0.45"/><path d="M8.4 7.4 Q9.2 6.4 10.6 6.3" stroke="#fff" stroke-width="0.5" opacity="0.8" fill="none" stroke-linecap="round"/>
+  <path d="M3.4 11.8 Q10 13.4 16.6 11.8" stroke="#c63a32" stroke-width="0.8" fill="none"/>
+  <text x="13.6" y="6.2" font-size="1.6" font-family="sans-serif" font-weight="800" fill="#c63a32">3</text>
+  <path d="M5 6 Q6.6 3.4 9.6 2.8" stroke="#fff" stroke-width="0.8" opacity="0.8" fill="none" stroke-linecap="round"/>
+  <circle cx="14.2" cy="4.6" r="0.5" fill="#e0703a" class="s1dozkw0e1"/>
+</svg>

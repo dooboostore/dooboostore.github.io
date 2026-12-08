@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -1 14 21">
+  <!-- 카운터-어스 주민: 동물에서 진화한 사람. 둥근 귀와 길쭉한 주둥이의 털복숭이 얼굴(털 색 변수 fur), 1980년대 줄무늬 스웨터(색 변수 shirt)와 청바지, 운동화. 손을 흔든다 -->
+  <ellipse cx="7" cy="19.4" rx="4" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="4.8" y="14.6" width="1.8" height="4.4" rx="0.8" fill="#5a7aa8"/><rect x="7.4" y="14.6" width="1.8" height="4.4" rx="0.8" fill="#5a7aa8"/>
+    <ellipse cx="5.6" cy="19" rx="1.2" ry="0.5" fill="#fbfaf6"/><ellipse cx="8.4" cy="19" rx="1.2" ry="0.5" fill="#fbfaf6"/>
+    <path d="M4.2 15.2 Q4 11.2 7 10.6 Q10 11.2 9.8 15.2 Q7 15.8 4.2 15.2 Z" fill="var(--shirt, #e9785a)"/>
+    <path d="M4.4 11.8 Q3.4 13.4 4 15" fill="none" stroke="var(--shirt, #e9785a)" stroke-width="1.1"/>
+    <path d="M9.6 11.6 Q11 10.4 11.4 8.8" fill="none" stroke="var(--shirt, #e9785a)" stroke-width="1.1"/>
+    <circle cx="4" cy="15.2" r="0.6" fill="var(--fur, #c9a27a)"/><circle cx="11.5" cy="8.4" r="0.65" fill="var(--fur, #c9a27a)"/>
+    <circle cx="4" cy="2.4" r="1.4" fill="var(--fur, #c9a27a)"/><circle cx="10" cy="2.4" r="1.4" fill="var(--fur, #c9a27a)"/>
+    <ellipse cx="7" cy="5.8" rx="4.2" ry="4.1" fill="var(--fur, #c9a27a)"/>
+    <ellipse cx="8.6" cy="7.4" rx="2.4" ry="1.7" fill="#f3e6d6"/>
+    <ellipse cx="10.4" cy="6.9" rx="0.6" ry="0.45" fill="#2a2421"/>
+  </g>
+  <circle cx="4" cy="2.4" r="0.6" fill="#f0c0b0"/><circle cx="10" cy="2.4" r="0.6" fill="#f0c0b0"/>
+  <g stroke="#ffffff" stroke-opacity="0.7" stroke-width="0.5"><path d="M4.4 12.4 Q7 12.8 9.6 12.4 M4.3 13.8 Q7 14.2 9.7 13.8"/></g>
+  <g><ellipse cx="6.4" cy="5.2" rx="0.5" ry="0.66" fill="#2a2421"/><ellipse cx="8.5" cy="5" rx="0.46" ry="0.62" fill="#2a2421"/><circle cx="6.53" cy="5" r="0.17" fill="#fff"/><circle cx="8.62" cy="4.8" r="0.16" fill="#fff"/></g>
+  <path d="M8.6 8.4 Q9.3 8.9 10 8.4" stroke="#8a4f3f" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="5.2" cy="3.6" rx="1" ry="0.45" fill="#fff" opacity="0.3"/>
+  <ellipse cx="10.6" cy="7.9" rx="0.5" ry="0.28" fill="#ff9e9e" opacity="0.5"/>
+</svg>

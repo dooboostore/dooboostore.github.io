@@ -1,5 +1,2002 @@
 {
+  "systems": {
+    "solar": {
+      "name": {
+        "ko": "태양계",
+        "en": "Solar System",
+        "zh": "太阳系"
+      },
+      "icon": "☀️",
+      "desc": {
+        "ko": "우리가 사는 태양계예요. 지구와 달, 태양과 여덟 행성, 명왕성까지 실제 모습 그대로 둘러볼 수 있어요.",
+        "en": "Our own Solar System — Earth and the Moon, the Sun, the planets and Pluto, just as they really are.",
+        "zh": "我们生活的太阳系。地球和月球、太阳、各大行星以及冥王星，都按真实模样呈现。"
+      }
+    },
+    "dune": {
+      "name": {
+        "ko": "듄",
+        "en": "Dune",
+        "zh": "沙丘"
+      },
+      "icon": "🏜️",
+      "desc": {
+        "ko": "프랭크 허버트의 소설 『듄』(1965)과 드니 빌뇌브 감독의 영화 속 우주예요. 사막 행성 아라키스에서만 나는 스파이스를 둘러싼 이야기랍니다.",
+        "en": "The universe of Frank Herbert's novel Dune (1965) and Denis Villeneuve's films — a story about the spice found only on the desert planet Arrakis.",
+        "zh": "弗兰克·赫伯特小说《沙丘》（1965）与丹尼斯·维伦纽瓦电影中的宇宙。围绕只产于沙漠星球厄拉科斯的香料展开的故事。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 『듄』 © Frank Herbert (원작 소설) · 영화 © Legendary Pictures / Warner Bros. · 그림은 이 세계 그림체로 새로 그렸어요",
+        "en": "Unofficial fan guide · Dune © Frank Herbert (novels) · films © Legendary Pictures / Warner Bros. · All art is newly drawn in this world's style",
+        "zh": "非官方粉丝导览 · 《沙丘》© 弗兰克·赫伯特（原著小说）· 电影 © 传奇影业 / 华纳兄弟 · 所有图画均以本世界画风重新绘制"
+      },
+      "people": [
+        {
+          "book": {
+            "ko": "듄",
+            "en": "Dune",
+            "zh": "沙丘"
+          },
+          "list": [
+            {
+              "use": "dune/caladan/leto.svg",
+              "world": "caladan"
+            },
+            {
+              "use": "dune/caladan/jessica.svg",
+              "world": "caladan"
+            },
+            {
+              "use": "dune/caladan/paul.svg",
+              "world": "caladan"
+            },
+            {
+              "use": "dune/caladan/duncan.svg",
+              "world": "caladan"
+            },
+            {
+              "use": "dune/caladan/gurney.svg",
+              "world": "caladan"
+            },
+            {
+              "use": "dune/caladan/thufir.svg",
+              "world": "caladan"
+            },
+            {
+              "use": "dune/caladan/yueh.svg",
+              "world": "caladan"
+            },
+            {
+              "use": "dune/caladan/mohiam.svg",
+              "world": "caladan"
+            },
+            {
+              "use": "dune/giedi/baron.svg",
+              "world": "giedi-prime"
+            },
+            {
+              "use": "dune/giedi/feyd.svg",
+              "world": "giedi-prime"
+            },
+            {
+              "use": "dune/giedi/rabban.svg",
+              "world": "giedi-prime"
+            },
+            {
+              "use": "dune/giedi/piter.svg",
+              "world": "giedi-prime"
+            },
+            {
+              "use": "dune/giedi/soldier.svg",
+              "world": "giedi-prime"
+            },
+            {
+              "use": "dune/people/emperor.svg",
+              "world": "kaitain"
+            },
+            {
+              "use": "dune/people/irulan.svg",
+              "world": "kaitain"
+            },
+            {
+              "use": "dune/people/fenring.svg",
+              "world": "kaitain"
+            },
+            {
+              "use": "dune/people/margot.svg",
+              "world": "kaitain"
+            },
+            {
+              "use": "dune/people/mohiam.svg",
+              "world": "kaitain"
+            },
+            {
+              "use": "dune/people/sardaukar.svg",
+              "world": "salusa-secundus"
+            },
+            {
+              "use": "dune/people/bashar.svg",
+              "world": "salusa-secundus"
+            },
+            {
+              "use": "dune/people/navigator.svg",
+              "world": "kaitain"
+            },
+            {
+              "use": "dune/people/paul.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/jessica.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/chani.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/stilgar.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/kynes.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/alia.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/mapes.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/jamis.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/harah.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/otheym.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/shishakli.svg",
+              "world": "arrakis"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "듄의 메시아",
+            "en": "Dune Messiah",
+            "zh": "沙丘救世主"
+          },
+          "list": [
+            {
+              "use": "dune/people/duncan-ghola.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/scytale.svg",
+              "world": "tleilax"
+            },
+            {
+              "use": "dune/people/edric.svg",
+              "world": "junction"
+            },
+            {
+              "use": "dune/people/bijaz.svg",
+              "world": "tleilax"
+            },
+            {
+              "use": "dune/people/korba.svg",
+              "world": "arrakis"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "듄의 아이들",
+            "en": "Children of Dune",
+            "zh": "沙丘之子"
+          },
+          "list": [
+            {
+              "use": "dune/people/leto-ii.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/ghanima.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/farad-n.svg",
+              "world": "salusa-secundus"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "듄의 신황제",
+            "en": "God Emperor of Dune",
+            "zh": "沙丘神帝"
+          },
+          "list": [
+            {
+              "use": "dune/people/leto-ii.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/hwi-noree.svg",
+              "world": "ix"
+            },
+            {
+              "use": "dune/people/moneo.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/siona.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/duncan-ghola.svg",
+              "world": "arrakis"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "듄의 이단자들",
+            "en": "Heretics of Dune",
+            "zh": "沙丘异端"
+          },
+          "list": [
+            {
+              "use": "dune/people/miles-teg.svg"
+            },
+            {
+              "use": "dune/people/lucilla.svg"
+            },
+            {
+              "use": "dune/people/waff.svg",
+              "world": "tleilax"
+            },
+            {
+              "use": "dune/people/darwi-odrade.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/sheeana.svg",
+              "world": "arrakis"
+            },
+            {
+              "use": "dune/people/murbella.svg"
+            },
+            {
+              "use": "dune/people/duncan-ghola.svg"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "듄의 신전",
+            "en": "Chapterhouse: Dune",
+            "zh": "圣殿沙丘"
+          },
+          "list": [
+            {
+              "use": "dune/people/darwi-odrade.svg",
+              "world": "chapterhouse"
+            },
+            {
+              "use": "dune/people/bellonda.svg",
+              "world": "chapterhouse"
+            },
+            {
+              "use": "dune/people/sheeana.svg",
+              "world": "chapterhouse"
+            },
+            {
+              "use": "dune/people/murbella.svg",
+              "world": "chapterhouse"
+            },
+            {
+              "use": "dune/people/duncan-ghola.svg",
+              "world": "chapterhouse"
+            },
+            {
+              "use": "dune/people/miles-teg.svg",
+              "world": "chapterhouse"
+            }
+          ]
+        }
+      ],
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "📜",
+              "name": {
+                "ko": "듄 (1965)",
+                "en": "Dune (1965)",
+                "zh": "沙丘（1965）"
+              },
+              "desc": {
+                "ko": "먼 미래, 황제의 명령으로 아트레이데스 가문이 사막 행성 아라키스를 맡게 되며 이야기가 시작돼요. 우주에서 가장 귀한 스파이스가 나는 이 행성에서 어린 폴은 사막의 사람들 프레멘을 만나요.",
+                "en": "In the far future, the Emperor hands House Atreides the desert planet Arrakis. On this world, the only source of the precious spice, young Paul meets the desert people, the Fremen.",
+                "zh": "遥远的未来，皇帝命令厄崔迪家族接管沙漠星球厄拉科斯。在这颗唯一出产珍贵香料的星球上，少年保罗遇见了沙漠之民弗雷曼人。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "영화 듄 (2021) · 파트 2 (2024)",
+                "en": "Dune (2021) · Part Two (2024)",
+                "zh": "电影《沙丘》（2021）·《沙丘2》（2024）"
+              },
+              "desc": {
+                "ko": "드니 빌뇌브 감독이 원작 1권을 두 편으로 나눠 영화로 옮겼어요. 거대한 사막과 모래벌레의 크기를 화면 가득 담았답니다.",
+                "en": "Director Denis Villeneuve split the first novel into two films, filling the screen with vast deserts and towering sandworms.",
+                "zh": "丹尼斯·维伦纽瓦导演把原著第一部拆成两部电影，把辽阔的沙漠和巨大的沙虫装满了银幕。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "세력",
+            "en": "Factions",
+            "zh": "势力"
+          },
+          "items": [
+            {
+              "icon": "🦅",
+              "name": {
+                "ko": "아트레이데스 가문",
+                "en": "House Atreides",
+                "zh": "厄崔迪家族"
+              },
+              "desc": {
+                "ko": "바다 행성 칼라단에서 온 공정하고 명예로운 가문이에요. 레토 공작과 레이디 제시카, 아들 폴이 아라키스로 와요.",
+                "en": "A fair and honourable house from the ocean world Caladan. Duke Leto, Lady Jessica and their son Paul come to Arrakis.",
+                "zh": "来自海洋星球卡拉丹、公正而重荣誉的家族。雷托公爵、杰西卡夫人和儿子保罗来到厄拉科斯。"
+              }
+            },
+            {
+              "icon": "🔺",
+              "name": {
+                "ko": "하코넨 가문",
+                "en": "House Harkonnen",
+                "zh": "哈克南家族"
+              },
+              "desc": {
+                "ko": "검은 행성 지에디 프라임의 가문으로, 아트레이데스와 오랜 원수예요. 블라디미르 남작이 이끌어요.",
+                "en": "A house from the dark world Giedi Prime and the Atreides' old rivals, led by Baron Vladimir.",
+                "zh": "来自黑暗星球杰迪主星的家族，是厄崔迪的宿敌，由弗拉基米尔男爵统领。"
+              }
+            },
+            {
+              "icon": "👑",
+              "name": {
+                "ko": "코리노 황가",
+                "en": "House Corrino",
+                "zh": "柯里诺皇室"
+              },
+              "desc": {
+                "ko": "카이테인 황궁에서 우주를 다스리는 황제 샤담 4세의 가문이에요. 무시무시한 정예병 사다우카를 거느려요.",
+                "en": "The imperial house of Emperor Shaddam IV, ruling from the palace on Kaitain, with the elite Sardaukar troops.",
+                "zh": "在凯坦皇宫统治宇宙的皇帝沙达姆四世的家族，麾下有精锐萨督卡军。"
+              }
+            },
+            {
+              "icon": "🏜️",
+              "name": {
+                "ko": "프레멘",
+                "en": "The Fremen",
+                "zh": "弗雷曼人"
+              },
+              "desc": {
+                "ko": "아라키스 깊은 사막에서 바위 속 시에치에 사는 사람들이에요. 물 한 방울도 아끼며, 언젠가 사막을 푸르게 바꾸는 꿈을 꿔요.",
+                "en": "The people of Arrakis's deep desert, living in rock sietches. They save every drop of water and dream of one day turning the desert green.",
+                "zh": "住在厄拉科斯深沙漠岩洞营地里的人们。他们珍惜每一滴水，梦想有朝一日让沙漠变绿。"
+              }
+            },
+            {
+              "icon": "🕯️",
+              "name": {
+                "ko": "베네 게세리트",
+                "en": "Bene Gesserit",
+                "zh": "贝尼·杰瑟里特"
+              },
+              "desc": {
+                "ko": "몸과 마음을 단련한 여성들의 수도회예요. 목소리 하나로 사람을 움직이고, 오랜 세월 핏줄을 이어 무언가를 기다려요.",
+                "en": "A sisterhood trained in body and mind. They can command with the Voice and have guided bloodlines for ages, waiting for someone.",
+                "zh": "一个身心皆经锤炼的女性修会。她们能用“魔音”驱使他人，几千年来引导血脉，等待着某个人。"
+              }
+            },
+            {
+              "icon": "🌀",
+              "name": {
+                "ko": "우주 길드",
+                "en": "Spacing Guild",
+                "zh": "宇航公会"
+              },
+              "desc": {
+                "ko": "스파이스로 미래를 보는 항법사가 거대한 하이라이너를 몰아 별과 별 사이를 접어 날아요. 길드 없이는 아무도 우주를 건널 수 없어요.",
+                "en": "Navigators who see ahead with spice steer huge Heighliners, folding space between stars. No one crosses the universe without the Guild.",
+                "zh": "借助香料预见未来的领航员驾驶巨型远航机折叠星际空间。没有公会，谁也无法穿越宇宙。"
+              }
+            },
+            {
+              "icon": "⚔️",
+              "name": {
+                "ko": "사다우카",
+                "en": "Sardaukar",
+                "zh": "萨督卡"
+              },
+              "desc": {
+                "ko": "황제의 정예 군대로, 감옥 행성 살루사 세쿤더스의 혹독한 환경에서 길러져요.",
+                "en": "The Emperor's elite soldiers, raised in the harsh conditions of the prison planet Salusa Secundus.",
+                "zh": "皇帝的精锐军队，在监狱星球萨鲁撒·塞康达斯的严酷环境中长大。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "핵심 개념",
+            "en": "Key Ideas",
+            "zh": "核心概念"
+          },
+          "items": [
+            {
+              "icon": "✨",
+              "name": {
+                "ko": "스파이스 멜란지",
+                "en": "Spice Melange",
+                "zh": "香料美琅脂"
+              },
+              "desc": {
+                "ko": "아라키스 모래에서만 나는 계피 향 주황 가루예요. 수명을 늘리고 미래를 엿보게 해 줘서 우주에서 가장 귀해요.",
+                "en": "A cinnamon-scented orange powder found only in Arrakis's sands. It extends life and grants glimpses of the future, making it the most precious thing in the universe.",
+                "zh": "只产于厄拉科斯沙地、带肉桂香气的橙色粉末。它能延年益寿、窥见未来，是宇宙中最珍贵的东西。"
+              }
+            },
+            {
+              "icon": "🪱",
+              "name": {
+                "ko": "모래벌레 (샤이훌루드)",
+                "en": "Sandworm (Shai-Hulud)",
+                "zh": "沙虫（夏胡露）"
+              },
+              "desc": {
+                "ko": "길이가 수백 미터나 되는 사막의 거대한 벌레예요. 프레멘은 \"사막의 할아버지\"라 부르며 그 등에 올라타요.",
+                "en": "Giant desert worms hundreds of metres long. The Fremen call them \"Old Man of the Desert\" and ride on their backs.",
+                "zh": "长达数百米的沙漠巨虫。弗雷曼人称它们为“沙漠老人”，还会骑在它们背上。"
+              }
+            },
+            {
+              "icon": "🧥",
+              "name": {
+                "ko": "스틸슈트",
+                "en": "Stillsuit",
+                "zh": "蒸馏服"
+              },
+              "desc": {
+                "ko": "몸에서 나오는 물을 모아 다시 마실 수 있게 만든 사막 옷이에요. 제대로 입으면 하루에 물을 한 모금만 잃어요.",
+                "en": "A desert suit that recycles the body's water so it can be drunk again. Worn properly, you lose only a mouthful a day.",
+                "zh": "回收身体水分以便再次饮用的沙漠服。穿戴得当，一天只会流失一口水。"
+              }
+            },
+            {
+              "icon": "🥁",
+              "name": {
+                "ko": "썸퍼",
+                "en": "Thumper",
+                "zh": "重击器"
+              },
+              "desc": {
+                "ko": "모래에 꽂으면 쿵쿵 박자를 울려 모래벌레를 부르는 말뚝이에요. 벌레를 타려는 프레멘이 써요.",
+                "en": "A stake that thumps a rhythm into the sand to call a sandworm, used by Fremen who want to ride one.",
+                "zh": "插进沙里发出咚咚节奏、召唤沙虫的桩子，想骑沙虫的弗雷曼人会用它。"
+              }
+            },
+            {
+              "icon": "💧",
+              "name": {
+                "ko": "생명의 물",
+                "en": "Water of Life",
+                "zh": "生命之水"
+              },
+              "desc": {
+                "ko": "어린 모래벌레에서 얻는 푸른 액체예요. 베네 게세리트의 대모만이 마시고 견딜 수 있다고 전해져요.",
+                "en": "A blue liquid taken from a young sandworm. Legend says only a Reverend Mother can drink it and survive.",
+                "zh": "从幼沙虫身上取得的蓝色液体。传说只有贝尼·杰瑟里特的圣母喝了才能存活。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "alien": {
+      "name": {
+        "ko": "에어리언",
+        "en": "Alien",
+        "zh": "异形"
+      },
+      "icon": "👽",
+      "desc": {
+        "ko": "리들리 스콧 감독의 에어리언(1979)에서 시작된 SF 시리즈의 우주예요. 안개 낀 외계 행성과 고요한 우주선, 그리고 인류의 기원을 찾는 이야기랍니다.",
+        "en": "The universe of the sci-fi series begun by Ridley Scott's Alien (1979) — foggy alien worlds, quiet starships and a search for humanity's origins.",
+        "zh": "始于雷德利·斯科特导演《异形》（1979）的科幻系列宇宙——雾气弥漫的外星球、寂静的飞船，以及寻找人类起源的故事。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · Alien © 20th Century Studios / Disney · 그림은 이 세계 그림체로 새로 그렸어요 · 무서운 장면 없이 차분한 탐사 분위기로 담았어요",
+        "en": "Unofficial fan guide · Alien © 20th Century Studios / Disney · All art is newly drawn in this world's style · Told as a calm voyage of discovery, without the scary bits",
+        "zh": "非官方粉丝导览 · Alien © 20th Century Studios / Disney · 所有图画均以本世界画风重新绘制 · 以平静的探险氛围呈现，没有恐怖场面"
+      },
+      "people": [
+        {
+          "book": {
+            "ko": "에어리언 (1979)",
+            "en": "Alien (1979)",
+            "zh": "异形（1979）"
+          },
+          "list": [
+            {
+              "use": "alien/people/dallas.svg",
+              "world": "lv-426"
+            },
+            {
+              "use": "alien/people/kane.svg",
+              "world": "lv-426"
+            },
+            {
+              "use": "alien/people/ripley.svg",
+              "world": "lv-426"
+            },
+            {
+              "use": "alien/people/lambert.svg",
+              "world": "lv-426"
+            },
+            {
+              "use": "alien/people/ash.svg",
+              "world": "lv-426"
+            },
+            {
+              "use": "alien/people/parker.svg",
+              "world": "lv-426"
+            },
+            {
+              "use": "alien/people/brett.svg",
+              "world": "lv-426"
+            },
+            {
+              "use": "alien/animal/jones.svg",
+              "world": "lv-426"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "에일리언 2 (1986)",
+            "en": "Aliens (1986)",
+            "zh": "异形2（1986）"
+          },
+          "list": [
+            {
+              "use": "alien/people/newt.svg",
+              "world": "lv-426"
+            },
+            {
+              "use": "alien/people/hicks.svg",
+              "world": "lv-426"
+            },
+            {
+              "use": "alien/people/bishop.svg",
+              "world": "lv-426"
+            },
+            {
+              "use": "alien/people/burke.svg",
+              "world": "lv-426"
+            },
+            {
+              "use": "alien/people/marine.svg",
+              "world": "lv-426"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "프로메테우스 (2012)",
+            "en": "Prometheus (2012)",
+            "zh": "普罗米修斯（2012）"
+          },
+          "list": [
+            {
+              "use": "alien/people/shaw.svg",
+              "world": "lv-223"
+            },
+            {
+              "use": "alien/people/david.svg",
+              "world": "lv-223"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "에이리언: 커버넌트 (2017)",
+            "en": "Alien: Covenant (2017)",
+            "zh": "异形：契约（2017）"
+          },
+          "list": [
+            {
+              "use": "alien/people/walter.svg",
+              "world": "engineer-world"
+            },
+            {
+              "use": "alien/people/daniels.svg",
+              "world": "engineer-world"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "에이리언: 로물루스 (2024)",
+            "en": "Alien: Romulus (2024)",
+            "zh": "异形：夺命舰（2024）"
+          },
+          "list": [
+            {
+              "use": "alien/people/rain.svg",
+              "world": "jacksons-star"
+            },
+            {
+              "use": "alien/people/andy.svg",
+              "world": "jacksons-star"
+            }
+          ]
+        }
+      ],
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "에어리언 (1979)",
+                "en": "Alien (1979)",
+                "zh": "异形（1979）"
+              },
+              "desc": {
+                "ko": "우주 화물선 노스트로모호가 정체 모를 신호를 받고 작은 행성 LV-426에 내려요. 거기서 승무원들은 말굽 모양의 거대한 외계 우주선을 만나요.",
+                "en": "The space freighter Nostromo picks up a mysterious signal and lands on the small world LV-426, where the crew find a colossal horseshoe-shaped alien ship.",
+                "zh": "太空货船诺史莫号收到神秘信号，降落在小星球LV-426上，船员们在那里发现了巨大的马蹄形外星飞船。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "에일리언 2 (1986)",
+                "en": "Aliens (1986)",
+                "zh": "异形2（1986）"
+              },
+              "desc": {
+                "ko": "57년 만에 깨어난 리플리가 콜로니 해병대와 함께 연락이 끊긴 LV-426 정착지 해들리스 호프로 돌아가요. 거기서 꼬마 뉴트를 만나요.",
+                "en": "Waking after 57 years, Ripley returns to LV-426 with the Colonial Marines to check on the silent colony of Hadley's Hope, where she meets little Newt.",
+                "zh": "沉睡57年后醒来的蕾普莉，与殖民地海军陆战队一起返回失联的LV-426定居点哈德利希望镇，在那里遇见了小纽特。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "에이리언 3 (1992)",
+                "en": "Alien 3 (1992)",
+                "zh": "异形3（1992）"
+              },
+              "desc": {
+                "ko": "리플리가 탄 탈출선이 외딴 교도소 행성 피오리나 161에 내려앉아요. 머리를 깎은 수감자들과 함께 지내며 이야기가 펼쳐져요.",
+                "en": "Ripley's escape pod comes down on the remote prison planet Fiorina 161, and the story unfolds among its shaven-headed inmates.",
+                "zh": "蕾普莉乘坐的逃生舱降落在偏远的监狱星球菲奥里纳161，故事在剃光头的囚犯们之间展开。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "에이리언 4 (1997)",
+                "en": "Alien: Resurrection (1997)",
+                "zh": "异形4（1997）"
+              },
+              "desc": {
+                "ko": "200년 뒤, 군 연구선 아우리가호에서 리플리가 다시 태어나요. 밀수선 베티호 사람들, 안드로이드 콜과 함께 지구로 향하는 이야기예요.",
+                "en": "Two hundred years later, Ripley is reborn aboard the military research ship Auriga, heading for Earth alongside the smugglers of the Betty and the android Call.",
+                "zh": "两百年后，蕾普莉在军方研究船奥利加号上重生，与走私船贝蒂号的人们和仿生人卡尔一起驶向地球。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "프로메테우스 (2012)",
+                "en": "Prometheus (2012)",
+                "zh": "普罗米修斯（2012）"
+              },
+              "desc": {
+                "ko": "2093년, 쇼 박사와 탐사대가 옛 벽화 속 별지도를 따라 LV-223에 가요. 인류를 만든 존재 ‘엔지니어’의 흔적을 찾는 이야기예요.",
+                "en": "In 2093 Dr Shaw and her team follow a star map from ancient paintings to LV-223, seeking traces of the \"Engineers\" who made humankind.",
+                "zh": "2093年，肖博士和探险队循着古代壁画中的星图来到LV-223，寻找创造人类的“工程师”的踪迹。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "에이리언: 커버넌트 (2017)",
+                "en": "Alien: Covenant (2017)",
+                "zh": "异形：契约（2017）"
+              },
+              "desc": {
+                "ko": "이주민 2,000명을 태운 식민선 커버넌트호가 낯선 신호를 따라 엔지니어의 고향 행성에 내려요. 그곳에서 오래전 떠났던 데이비드를 만나요.",
+                "en": "The colony ship Covenant, carrying 2,000 settlers, follows a strange signal to the Engineers' homeworld — and meets David, who left long ago.",
+                "zh": "载有2000名移民的殖民船契约号循着陌生信号降落在工程师的故乡星球，在那里遇见了很久以前离开的戴维。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "에이리언: 로물루스 (2024)",
+                "en": "Alien: Romulus (2024)",
+                "zh": "异形：夺命舰（2024）"
+              },
+              "desc": {
+                "ko": "햇빛이 들지 않는 광산 식민지 잭슨스 스타의 청년들이 하늘 위 버려진 정거장 르네상스로 올라가요. 레인과 안드로이드 동생 앤디의 이야기예요.",
+                "en": "Young people from the sunless mining colony Jackson's Star climb up to the abandoned station Renaissance overhead — the story of Rain and her android brother Andy.",
+                "zh": "来自没有阳光的采矿殖民地杰克逊之星的年轻人登上头顶废弃的空间站“复兴”，这是蕾恩和她的仿生人弟弟安迪的故事。"
+              }
+            },
+            {
+              "icon": "📺",
+              "name": {
+                "ko": "그 다음 이야기",
+                "en": "What comes next",
+                "zh": "后续故事"
+              },
+              "desc": {
+                "ko": "시리즈는 드라마 등으로 계속 이어지고 있어요. 이 안내는 극장 영화 일곱 편을 중심으로 담았어요.",
+                "en": "The series continues in further stories such as television. This guide focuses on the seven theatrical films.",
+                "zh": "这个系列还在以剧集等形式延续。本导览以七部院线电影为主。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "세력",
+            "en": "Factions",
+            "zh": "势力"
+          },
+          "items": [
+            {
+              "icon": "🏢",
+              "name": {
+                "ko": "웨이랜드-유타니",
+                "en": "Weyland-Yutani",
+                "zh": "维兰德-汤谷"
+              },
+              "desc": {
+                "ko": "우주 화물·개척·연구를 도맡는 거대 기업이에요. 시리즈 곳곳에 노란 로고가 보이고, 늘 무언가를 몰래 계획해요.",
+                "en": "The mega-corporation behind space freight, colonies and research. Its yellow logo is everywhere in the series, and it is always quietly scheming.",
+                "zh": "包揽太空货运、殖民与研究的巨型企业。系列里到处可见它的黄色标志，总在暗中盘算着什么。"
+              }
+            },
+            {
+              "icon": "🪖",
+              "name": {
+                "ko": "콜로니 해병대",
+                "en": "Colonial Marines",
+                "zh": "殖民地海军陆战队"
+              },
+              "desc": {
+                "ko": "먼 개척지를 지키는 우주 해병들이에요. 시끌벅적하지만 서로를 끝까지 챙기는 동료들이에요.",
+                "en": "Space marines who guard far-flung colonies — noisy, but always looking out for one another.",
+                "zh": "守卫遥远殖民地的太空陆战队员，吵吵闹闹，却总是互相照应到底。"
+              }
+            },
+            {
+              "icon": "🗿",
+              "name": {
+                "ko": "엔지니어",
+                "en": "Engineers",
+                "zh": "工程师"
+              },
+              "desc": {
+                "ko": "먼 옛날 지구에 생명의 씨앗을 뿌렸다고 전해지는 창백한 거인들이에요. 프로메테우스와 커버넌트에서 그 비밀이 조금씩 드러나요.",
+                "en": "Pale giants said to have seeded life on Earth long ago. Prometheus and Covenant slowly reveal their secrets.",
+                "zh": "传说很久以前在地球播下生命种子的苍白巨人，其秘密在《普罗米修斯》和《契约》中逐渐揭开。"
+              }
+            },
+            {
+              "icon": "🤖",
+              "name": {
+                "ko": "안드로이드",
+                "en": "Androids",
+                "zh": "仿生人"
+              },
+              "desc": {
+                "ko": "사람과 꼭 닮은 인공 인간이에요. 애시·비숍·데이비드·월터·앤디처럼 저마다 성격이 달라요.",
+                "en": "Artificial people who look just like humans — Ash, Bishop, David, Walter and Andy each have their own personality.",
+                "zh": "和人一模一样的人造人，阿什、毕晓普、戴维、沃尔特、安迪性格各不相同。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "핵심 개념",
+            "en": "Key Ideas",
+            "zh": "核心概念"
+          },
+          "items": [
+            {
+              "icon": "🛌",
+              "name": {
+                "ko": "하이퍼슬립",
+                "en": "Hypersleep",
+                "zh": "超眠"
+              },
+              "desc": {
+                "ko": "먼 별까지 가는 몇 달, 몇 년 동안 캡슐에서 잠들어 나이를 먹지 않는 방법이에요.",
+                "en": "Sleeping in a pod through the months or years of travel between stars, without growing older.",
+                "zh": "在星际航行的几个月甚至几年里睡在舱中、不会变老的方法。"
+              }
+            },
+            {
+              "icon": "🌬️",
+              "name": {
+                "ko": "테라포밍",
+                "en": "Terraforming",
+                "zh": "地球化改造"
+              },
+              "desc": {
+                "ko": "대기 처리기로 낯선 행성의 공기를 수십 년에 걸쳐 사람이 살 수 있게 바꾸는 일이에요.",
+                "en": "Using atmosphere processors to change an alien world's air over decades until people can live there.",
+                "zh": "用大气处理器花数十年把陌生星球的空气改造成人类能居住的样子。"
+              }
+            },
+            {
+              "icon": "👾",
+              "name": {
+                "ko": "제노모프",
+                "en": "Xenomorph",
+                "zh": "异形"
+              },
+              "desc": {
+                "ko": "시리즈의 상징인 외계 생물이에요. 영화에선 아주 무섭지만, 이 세계에서는 귀여운 꼬마로만 그렸어요.",
+                "en": "The iconic alien creature of the series. Terrifying in the films — here it appears only as a cute little one.",
+                "zh": "系列的标志性外星生物。电影里非常可怕，在这个世界里只画成可爱的小家伙。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "avatar": {
+      "name": {
+        "ko": "아바타",
+        "en": "Avatar",
+        "zh": "阿凡达"
+      },
+      "icon": "🌿",
+      "desc": {
+        "ko": "제임스 카메론 감독의 영화 『아바타』 속 알파 센타우리 A 별자리예요. 가스 행성 폴리페무스를 도는 위성 판도라의 숲과 바다, 화산 땅을 둘러볼 수 있어요.",
+        "en": "The Alpha Centauri A system of James Cameron's Avatar films — explore the forests, seas and volcanic lands of Pandora, a moon orbiting the gas giant Polyphemus.",
+        "zh": "詹姆斯·卡梅隆电影《阿凡达》中的半人马座α星A星系——游览环绕气态巨行星波吕斐摩斯的卫星潘多拉的森林、海洋和火山之地。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · Avatar © 20th Century Studios / Disney · 그림은 이 세계 그림체로 새로 그렸어요 · 다툼 장면 없이 평화로운 일상으로 담았어요",
+        "en": "Unofficial fan guide · Avatar © 20th Century Studios / Disney · All art is newly drawn in this world's style · shown as peaceful everyday life, without battles",
+        "zh": "非官方粉丝导览 · Avatar © 20th Century Studios / Disney · 所有图画均以本世界画风重新绘制 · 以和平日常呈现，不含战斗场面"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "영화",
+            "en": "The films",
+            "zh": "电影"
+          },
+          "items": [
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "아바타 (2009)",
+                "en": "Avatar (2009)",
+                "zh": "阿凡达（2009）"
+              },
+              "desc": {
+                "ko": "다리를 다친 전직 해병대원 제이크가 나비족 몸(아바타)으로 판도라 숲에 들어가, 오마티카야 부족과 함께 살며 이 세계를 사랑하게 되는 이야기예요.",
+                "en": "Former Marine Jake enters Pandora's forest in a Na'vi body — an Avatar — and comes to love this world while living with the Omaticaya clan.",
+                "zh": "前海军陆战队员杰克以纳美人身体（阿凡达）进入潘多拉森林，与奥玛蒂卡亚部落一起生活并爱上这个世界的故事。"
+              }
+            },
+            {
+              "icon": "🌊",
+              "name": {
+                "ko": "아바타: 물의 길 (2022)",
+                "en": "Avatar: The Way of Water (2022)",
+                "zh": "阿凡达：水之道（2022）"
+              },
+              "desc": {
+                "ko": "가족을 이룬 제이크와 네이티리가 아이들을 지키려 숲을 떠나 바다 부족 멧케이나에게 몸을 의탁해요. 아이들은 바다와 툴쿤을 배우며 자라요.",
+                "en": "Now a family, Jake and Neytiri leave the forest to protect their children and take refuge with the ocean clan Metkayina, where the kids grow up learning the sea and the tulkun.",
+                "zh": "组建家庭的杰克和奈蒂莉为保护孩子离开森林，投靠海洋部落梅特卡伊纳。孩子们在学习大海与图鲲中成长。"
+              }
+            },
+            {
+              "icon": "🔥",
+              "name": {
+                "ko": "아바타: 불과 재 (2025)",
+                "en": "Avatar: Fire and Ash (2025)",
+                "zh": "阿凡达：火与灰（2025）"
+              },
+              "desc": {
+                "ko": "설리 가족 앞에 화산 땅의 재의 부족(망콴)과 하늘을 떠도는 바람 상인(틀랄림)이 나타나요. 나비족도 모두 같은 마음은 아니라는 걸 보여 주는 이야기예요.",
+                "en": "The Sully family meets the Ash People (Mangkwan) of the volcanic lands and the sky-drifting Wind Traders (Tlalim) — a story showing that not all Na'vi share one heart.",
+                "zh": "萨利一家遇见了火山之地的灰烬部落（曼宽）和在天空漂流的风之商人（特拉利姆）——讲述并非所有纳美人都同心同德的故事。"
+              }
+            },
+            {
+              "icon": "🗓️",
+              "name": {
+                "ko": "4편 · 5편 (예정)",
+                "en": "Parts 4 & 5 (planned)",
+                "zh": "第4部·第5部（计划中）"
+              },
+              "desc": {
+                "ko": "이야기는 앞으로 두 편 더 이어질 예정이에요. 개봉 시기는 바뀔 수 있어요.",
+                "en": "Two more films are planned to continue the story. Release timing may change.",
+                "zh": "故事计划还将延续两部，上映时间可能会有变动。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "부족",
+            "en": "The clans",
+            "zh": "部落"
+          },
+          "items": [
+            {
+              "icon": "🌳",
+              "name": {
+                "ko": "오마티카야",
+                "en": "Omaticaya",
+                "zh": "奥玛蒂卡亚"
+              },
+              "desc": {
+                "ko": "거대한 홈트리에 사는 숲의 부족. 이크란을 타고 하늘을 날아요.",
+                "en": "The forest clan who live in the giant Hometree and fly on ikran.",
+                "zh": "住在巨大家园树里的森林部落，骑伊卡兰在空中飞翔。"
+              }
+            },
+            {
+              "icon": "🌊",
+              "name": {
+                "ko": "멧케이나",
+                "en": "Metkayina",
+                "zh": "梅特卡伊纳"
+              },
+              "desc": {
+                "ko": "산호초 위 마루이 집에 사는 바다의 부족. 툴쿤과 영혼의 형제예요.",
+                "en": "The ocean clan living in marui homes over the reef — spirit siblings of the tulkun.",
+                "zh": "住在珊瑚礁上玛鲁伊屋里的海洋部落，与图鲲是灵魂兄弟。"
+              }
+            },
+            {
+              "icon": "🔥",
+              "name": {
+                "ko": "망콴 (재의 부족)",
+                "en": "Mangkwan (Ash People)",
+                "zh": "曼宽（灰烬部落）"
+              },
+              "desc": {
+                "ko": "화산 곁 잿빛 땅에 사는 거친 부족이에요.",
+                "en": "A fierce clan of the grey lands beside the volcanoes.",
+                "zh": "生活在火山旁灰色大地上的强悍部落。"
+              }
+            },
+            {
+              "icon": "🪁",
+              "name": {
+                "ko": "틀랄림 (바람 상인)",
+                "en": "Tlalim (Wind Traders)",
+                "zh": "特拉利姆（风之商人）"
+              },
+              "desc": {
+                "ko": "공기주머니 생물이 끄는 배로 하늘을 떠다니며 장사해요.",
+                "en": "They drift through the sky trading, aboard ships carried by air-bladder creatures.",
+                "zh": "乘坐由气囊生物拖拽的船在空中漂流经商。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to know",
+            "zh": "小知识"
+          },
+          "items": [
+            {
+              "icon": "💫",
+              "name": {
+                "ko": "에이와",
+                "en": "Eywa",
+                "zh": "爱娃"
+              },
+              "desc": {
+                "ko": "판도라의 모든 생명을 잇는 어머니 같은 존재예요. 나비족은 에이와가 생명의 균형을 지킨다고 믿어요.",
+                "en": "The motherly presence that links all life on Pandora. The Na'vi believe Eywa keeps the balance of life.",
+                "zh": "连结潘多拉所有生命、如母亲般的存在。纳美人相信爱娃守护着生命的平衡。"
+              }
+            },
+            {
+              "icon": "🔗",
+              "name": {
+                "ko": "차헤일루 (교감)",
+                "en": "Tsaheylu (the bond)",
+                "zh": "灵魂连结"
+              },
+              "desc": {
+                "ko": "나비족이 땋은 머리끝을 동물·나무의 촉수와 이어 마음을 나누는 것이에요.",
+                "en": "How the Na'vi share minds with animals and trees by joining the tip of their queue to the creature's tendrils.",
+                "zh": "纳美人把发辫末端与动物或树木的触须相连、心灵相通的方式。"
+              }
+            },
+            {
+              "icon": "🧍",
+              "name": {
+                "ko": "아바타",
+                "en": "Avatar",
+                "zh": "阿凡达"
+              },
+              "desc": {
+                "ko": "사람의 DNA를 섞어 만든 나비족 몸이에요. 사람이 잠든 동안 정신을 이어 움직여요.",
+                "en": "A Na'vi body grown with mixed human DNA. A human links their mind to it while their own body sleeps.",
+                "zh": "混合人类DNA培育的纳美人身体。人类在沉睡时把意识连接上去操控它。"
+              }
+            },
+            {
+              "icon": "💎",
+              "name": {
+                "ko": "언옵테늄",
+                "en": "Unobtanium",
+                "zh": "难得素"
+              },
+              "desc": {
+                "ko": "판도라 땅속의 귀한 광물로, 사람들이 판도라에 온 이유예요. 떠 있는 산도 이 광물의 힘 때문이라고 해요.",
+                "en": "A precious mineral beneath Pandora — the reason humans came. It is said to be what keeps the mountains afloat.",
+                "zh": "潘多拉地下的珍贵矿物，是人类来到这里的原因。据说悬浮山也是因为它的力量。"
+              }
+            },
+            {
+              "icon": "🌌",
+              "name": {
+                "ko": "알파 센타우리",
+                "en": "Alpha Centauri",
+                "zh": "半人马座α星"
+              },
+              "desc": {
+                "ko": "지구에서 가장 가까운 별 무리예요. 판도라는 그중 알파 센타우리 A 쪽 가스 행성 폴리페무스를 돌아요.",
+                "en": "The nearest star system to Earth. Pandora orbits Polyphemus, a gas giant around Alpha Centauri A.",
+                "zh": "离地球最近的恒星系。潘多拉环绕半人马座α星A附近的气态巨行星波吕斐摩斯运行。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "아바타 (2009)",
+            "en": "Avatar (2009)",
+            "zh": "阿凡达（2009）"
+          },
+          "list": [
+            {
+              "use": "avatar/people/jake-sully",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/neytiri",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/moat",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/tsutey",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/grace-augustine",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/norm-spellman",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/miles-quaritch",
+              "world": "pandora"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "아바타: 물의 길 (2022)",
+            "en": "Avatar: The Way of Water (2022)",
+            "zh": "阿凡达：水之道（2022）"
+          },
+          "list": [
+            {
+              "use": "avatar/people/neteyam",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/loak",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/kiri",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/tuk",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/spider",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/tonowari",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/ronal",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/tsireya",
+              "world": "pandora"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "아바타: 불과 재 (2025)",
+            "en": "Avatar: Fire and Ash (2025)",
+            "zh": "阿凡达：火与灰（2025）"
+          },
+          "list": [
+            {
+              "use": "avatar/people/varang",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/mangkwan",
+              "world": "pandora"
+            },
+            {
+              "use": "avatar/people/tlalim",
+              "world": "pandora"
+            }
+          ]
+        }
+      ]
+    },
+    "gotg": {
+      "name": {
+        "ko": "가디언즈 오브 갤럭시",
+        "en": "Guardians of the Galaxy",
+        "zh": "银河护卫队"
+      },
+      "icon": "🚀",
+      "desc": {
+        "ko": "제임스 건 감독의 영화 『가디언즈 오브 갤럭시』(2014·2017·2023) 속 은하예요. 엉뚱한 외톨이들이 모여 가족이 되는 유쾌한 우주 모험이랍니다.",
+        "en": "The galaxy of James Gunn's Guardians of the Galaxy films (2014, 2017, 2023) — a joyful space adventure about a band of misfits who become a family.",
+        "zh": "詹姆斯·古恩执导的电影《银河护卫队》（2014、2017、2023）中的银河。一群古怪的独行者聚在一起、成为一家人的欢乐太空冒险。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · Guardians of the Galaxy © Marvel Studios / Disney · 그림은 이 세계 그림체로 새로 그렸고, 영화 음악은 싣지 않았어요",
+        "en": "Unofficial fan guide · Guardians of the Galaxy © Marvel Studios / Disney · All art is newly drawn in this world's style; no film music is included",
+        "zh": "非官方粉丝导览 · 银河护卫队 © 漫威影业 / 迪士尼 · 所有图画均以本世界画风重新绘制，不含电影音乐"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "가디언즈 오브 갤럭시 (2014)",
+                "en": "Guardians of the Galaxy (2014)",
+                "zh": "银河护卫队（2014）"
+              },
+              "desc": {
+                "ko": "지구에서 온 피터 퀼이 신비한 '오브'를 손에 넣으며 가모라·로켓·그루트·드랙스를 만나요. 서로 티격태격하던 다섯은 은하를 지키며 '가디언즈'가 돼요.",
+                "en": "Earth-born Peter Quill grabs a mysterious Orb and runs into Gamora, Rocket, Groot and Drax. The squabbling five end up saving the galaxy — and become the Guardians.",
+                "zh": "来自地球的彼得·奎尔得到神秘的“宝珠”，遇见了卡魔拉、火箭、格鲁特和德拉克斯。吵吵闹闹的五人最终守护了银河，成为“护卫队”。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "Vol.2 (2017)",
+                "en": "Vol. 2 (2017)",
+                "zh": "第二部（2017）"
+              },
+              "desc": {
+                "ko": "피터는 아버지라는 '이고'를 만나 살아 있는 행성에 가요. 진짜 가족은 피를 나눈 사람이 아니라 곁을 지켜 준 사람이라는 걸 깨닫는 이야기예요.",
+                "en": "Peter meets Ego, who claims to be his father, and visits his living planet — a story about learning that real family is who stands by you.",
+                "zh": "彼得遇见自称是他父亲的伊戈，来到了一颗活星球。这是一个明白真正的家人是守在身边的人的故事。"
+              }
+            },
+            {
+              "icon": "🎄",
+              "name": {
+                "ko": "홀리데이 스페셜 (2022)",
+                "en": "The Holiday Special (2022)",
+                "zh": "假日特辑（2022）"
+              },
+              "desc": {
+                "ko": "크리스마스를 맞아 맨티스와 드랙스가 피터에게 깜짝 선물을 주려고 지구로 떠나는 짧은 이야기예요. 노웨어 본부도 반짝이는 장식으로 꾸며져요.",
+                "en": "A short Christmas tale in which Mantis and Drax head to Earth to find Peter a surprise present — while Knowhere HQ is decked out in twinkling lights.",
+                "zh": "圣诞节到了，螳螂女和德拉克斯前往地球给彼得找惊喜礼物的短篇故事。虚无知地总部也挂满了闪亮的装饰。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "Vol.3 (2023)",
+                "en": "Vol. 3 (2023)",
+                "zh": "第三部（2023）"
+              },
+              "desc": {
+                "ko": "노웨어에 자리 잡은 가디언즈가 로켓을 지키려 그의 과거를 찾아 나서요. 로켓이 어린 시절 친구들과 나눈 약속이 마음을 따뜻하게 하는 마지막 모험이에요.",
+                "en": "Settled on Knowhere, the Guardians set out into Rocket's past to save him. A final adventure warmed by the promises Rocket shared with his childhood friends.",
+                "zh": "在虚无知地安家的护卫队，为了守护火箭去追寻他的过去。火箭和童年朋友之间的约定温暖人心的最后一次冒险。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "가디언즈",
+            "en": "The Guardians",
+            "zh": "护卫队"
+          },
+          "items": [
+            {
+              "icon": "🎧",
+              "name": {
+                "ko": "엉뚱한 가족",
+                "en": "A Family of Misfits",
+                "zh": "古怪的一家人"
+              },
+              "desc": {
+                "ko": "도둑, 암살자, 너구리, 나무, 무뚝뚝한 전사 — 서로 전혀 안 맞을 것 같던 외톨이들이 함께 모험하며 가장 끈끈한 가족이 돼요.",
+                "en": "A thief, an assassin, a raccoon, a tree and a blunt warrior — loners who seem like they'd never fit, until their adventures make them the closest of families.",
+                "zh": "小偷、刺客、浣熊、大树和直肠子战士——这群看似完全合不来的独行者，在冒险中成了最亲密的家人。"
+              }
+            },
+            {
+              "icon": "📼",
+              "name": {
+                "ko": "어썸 믹스",
+                "en": "Awesome Mix",
+                "zh": "超赞金曲"
+              },
+              "desc": {
+                "ko": "피터가 엄마에게 받은 1970년대 노래 모음 테이프예요. 가디언즈의 모험 장면마다 이 노래들이 흘러서 영화의 상징이 됐어요. (이 세계에는 음악을 싣지 않았어요)",
+                "en": "The tape of 1970s songs Peter got from his mother. These songs play through the Guardians' adventures and became the films' signature. (No music is included in this world.)",
+                "zh": "彼得从妈妈那里得到的1970年代歌曲合集磁带。这些歌贯穿护卫队的冒险，成了电影的标志。（本世界不含音乐）"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "세력",
+            "en": "Factions",
+            "zh": "势力"
+          },
+          "items": [
+            {
+              "icon": "⭐",
+              "name": {
+                "ko": "노바 군단",
+                "en": "Nova Corps",
+                "zh": "新星军团"
+              },
+              "desc": {
+                "ko": "잔다르를 지키는 은하 경찰이에요.",
+                "en": "The galactic police who protect Xandar.",
+                "zh": "守护桑达尔的银河警察。"
+              }
+            },
+            {
+              "icon": "🏴‍☠️",
+              "name": {
+                "ko": "라바저스",
+                "en": "Ravagers",
+                "zh": "掠夺者"
+              },
+              "desc": {
+                "ko": "욘두가 이끌던 우주 해적단이에요. 거칠지만 의리가 있어요.",
+                "en": "The space pirates once led by Yondu — rough, but loyal.",
+                "zh": "勇度曾率领的宇宙海盗团，粗犷却讲义气。"
+              }
+            },
+            {
+              "icon": "👑",
+              "name": {
+                "ko": "소버린",
+                "en": "The Sovereign",
+                "zh": "君主族"
+              },
+              "desc": {
+                "ko": "스스로를 완벽하다고 여기는 황금빛 종족이에요.",
+                "en": "A golden people who believe themselves perfect.",
+                "zh": "自认完美的金色种族。"
+              }
+            },
+            {
+              "icon": "🧪",
+              "name": {
+                "ko": "하이 에볼루셔너리",
+                "en": "The High Evolutionary",
+                "zh": "至高进化者"
+              },
+              "desc": {
+                "ko": "'완벽한 세상'을 만들려 생명을 고치는 과학자와 그의 연구 기지예요.",
+                "en": "A scientist who alters life to build a \"perfect world,\" and his research station.",
+                "zh": "为打造“完美世界”而改造生命的科学家和他的研究基地。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "가디언즈 오브 갤럭시 (2014)",
+            "en": "Guardians of the Galaxy (2014)",
+            "zh": "银河护卫队（2014）"
+          },
+          "list": [
+            {
+              "use": "gotg/people/star-lord.svg",
+              "world": "morag"
+            },
+            {
+              "use": "gotg/people/gamora.svg",
+              "world": "xandar"
+            },
+            {
+              "use": "gotg/people/drax.svg",
+              "world": "knowhere"
+            },
+            {
+              "use": "gotg/people/rocket.svg",
+              "world": "xandar"
+            },
+            {
+              "use": "gotg/people/yondu.svg",
+              "world": "contraxia"
+            },
+            {
+              "use": "gotg/people/nebula.svg",
+              "world": "knowhere"
+            },
+            {
+              "use": "gotg/people/ronan.svg",
+              "world": "xandar"
+            },
+            {
+              "use": "gotg/people/collector.svg",
+              "world": "knowhere"
+            },
+            {
+              "use": "gotg/people/nova-officer.svg",
+              "world": "xandar"
+            },
+            {
+              "use": "gotg/people/star-lord-dance.svg",
+              "world": "morag"
+            },
+            {
+              "use": "gotg/animal/orloni.svg",
+              "world": "morag"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "Vol.2 (2017)",
+            "en": "Vol. 2 (2017)",
+            "zh": "第二部（2017）"
+          },
+          "list": [
+            {
+              "use": "gotg/people/baby-groot.svg",
+              "world": "berhert"
+            },
+            {
+              "use": "gotg/people/ego.svg",
+              "world": "ego"
+            },
+            {
+              "use": "gotg/people/mantis.svg",
+              "world": "ego"
+            },
+            {
+              "use": "gotg/people/ayesha.svg",
+              "world": "sovereign"
+            },
+            {
+              "use": "gotg/people/sovereign-attendant.svg",
+              "world": "sovereign"
+            },
+            {
+              "use": "gotg/people/kraglin.svg",
+              "world": "contraxia"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "홀리데이 스페셜 (2022)",
+            "en": "The Holiday Special (2022)",
+            "zh": "假日特辑（2022）"
+          },
+          "list": [
+            {
+              "use": "gotg/animal/cosmo.svg",
+              "world": "knowhere"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "Vol.3 (2023)",
+            "en": "Vol. 3 (2023)",
+            "zh": "第三部（2023）"
+          },
+          "list": [
+            {
+              "use": "gotg/people/teen-groot.svg",
+              "world": "knowhere"
+            },
+            {
+              "use": "gotg/people/adam-warlock.svg",
+              "world": "knowhere"
+            },
+            {
+              "use": "gotg/people/high-evolutionary.svg",
+              "world": "counter-earth"
+            },
+            {
+              "use": "gotg/people/counter-earther.svg",
+              "world": "counter-earth"
+            },
+            {
+              "use": "gotg/animal/lylla.svg",
+              "world": "knowhere"
+            },
+            {
+              "use": "gotg/animal/teefs.svg",
+              "world": "knowhere"
+            },
+            {
+              "use": "gotg/animal/floor.svg",
+              "world": "knowhere"
+            }
+          ]
+        }
+      ]
+    },
+    "hailmary": {
+      "name": {
+        "ko": "프로젝트 헤일메리",
+        "en": "Project Hail Mary",
+        "zh": "挽救计划"
+      },
+      "icon": "🌠",
+      "desc": {
+        "ko": "앤디 위어의 소설 『프로젝트 헤일메리』(2021)와 영화 속 우주예요. 태양이 어두워지는 위기 속에서, 홀로 깨어난 과학 선생님 그레이스가 머나먼 별에서 뜻밖의 친구를 만나요.",
+        "en": "The universe of Andy Weir's novel Project Hail Mary (2021) and its film. As the Sun begins to dim, a science teacher named Grace wakes up alone far from home — and meets an unexpected friend among the stars.",
+        "zh": "安迪·威尔小说《挽救计划》（2021）及其电影中的宇宙。在太阳逐渐变暗的危机中，独自醒来的科学老师格雷斯在遥远的星空遇见了意想不到的朋友。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 『프로젝트 헤일메리』 © Andy Weir (원작 소설) · 영화 © Amazon MGM Studios · 그림은 이 세계 그림체로 새로 그렸어요 · 스포일러는 최대한 줄였어요",
+        "en": "Unofficial fan guide · Project Hail Mary © Andy Weir (novel) · film © Amazon MGM Studios · All art is newly drawn in this world's style · Spoilers kept to a minimum",
+        "zh": "非官方粉丝导览 · 《挽救计划》© 安迪·威尔（原著小说）· 电影 © Amazon MGM Studios · 所有图画均以本世界画风重新绘制 · 尽量减少剧透"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "프로젝트 헤일메리 (소설, 2021)",
+                "en": "Project Hail Mary (novel, 2021)",
+                "zh": "挽救计划（小说，2021）"
+              },
+              "desc": {
+                "ko": "『마션』의 작가 앤디 위어의 소설이에요. 우주선에서 홀로 깨어난 그레이스가 기억을 더듬으며, 태양을 구할 방법을 찾아 과학으로 한 걸음씩 나아가요.",
+                "en": "A novel by Andy Weir, author of The Martian. Waking alone aboard a spaceship, Grace pieces together his memory and works step by step, with science, to find a way to save the Sun.",
+                "zh": "《火星救援》作者安迪·威尔的小说。在飞船上独自醒来的格雷斯一边拼凑记忆，一边用科学一步步寻找拯救太阳的方法。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "프로젝트 헤일메리 (영화)",
+                "en": "Project Hail Mary (film)",
+                "zh": "挽救计划（电影）"
+              },
+              "desc": {
+                "ko": "아마존 MGM 스튜디오가 만든 영화판이에요. 소설 속 그레이스와 로키의 우정을 큰 화면으로 옮겼어요.",
+                "en": "The film adaptation from Amazon MGM Studios, bringing Grace and Rocky's friendship from the novel to the big screen.",
+                "zh": "由Amazon MGM Studios制作的电影版，把小说中格雷斯与洛基的友谊搬上了大银幕。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to Know",
+            "zh": "值得了解"
+          },
+          "items": [
+            {
+              "icon": "🦠",
+              "name": {
+                "ko": "아스트로파지",
+                "en": "Astrophage",
+                "zh": "噬星体"
+              },
+              "desc": {
+                "ko": "별빛을 먹고 사는 아주 작은 생물이에요. 태양의 빛을 조금씩 먹어 지구를 춥게 만들지만, 동시에 엄청난 에너지를 품은 연료가 되기도 해요.",
+                "en": "Tiny organisms that feed on starlight. They are slowly eating the Sun's light and cooling the Earth — yet they also store enormous energy, making them a fuel.",
+                "zh": "以星光为食的微小生物。它们一点点吃掉太阳的光，让地球变冷，但同时也储存着巨大能量，能当作燃料。"
+              }
+            },
+            {
+              "icon": "🔴",
+              "name": {
+                "ko": "페트로바 선",
+                "en": "Petrova Line",
+                "zh": "佩特洛娃线"
+              },
+              "desc": {
+                "ko": "아스트로파지가 별과 행성 사이를 오갈 때 생기는 희미한 적외선 줄이에요. 우리 태양계에선 태양에서 금성까지 이어져 있어요.",
+                "en": "A faint infrared line made as Astrophage travel between a star and a planet. In our Solar System it stretches from the Sun to Venus.",
+                "zh": "噬星体往返于恒星和行星之间时形成的微弱红外光线。在我们的太阳系里，它从太阳一直延伸到金星。"
+              }
+            },
+            {
+              "icon": "🚀",
+              "name": {
+                "ko": "스핀 드라이브",
+                "en": "Spin Drive",
+                "zh": "自旋驱动"
+              },
+              "desc": {
+                "ko": "아스트로파지를 연료로 쓰는 엔진이에요. 이 엔진 덕분에 헤일메리호가 타우 세티까지 날아갈 수 있었어요.",
+                "en": "An engine fuelled by Astrophage. It is what let the Hail Mary fly all the way to Tau Ceti.",
+                "zh": "以噬星体为燃料的引擎。多亏了它，“万福玛丽号”才能一路飞到鲸鱼座τ。"
+              }
+            },
+            {
+              "icon": "🧱",
+              "name": {
+                "ko": "제노나이트",
+                "en": "Xenonite",
+                "zh": "氙岩"
+              },
+              "desc": {
+                "ko": "에리디언이 만드는 아주 단단한 재료예요. 로키는 이걸로 그레이스와 함께 쓸 물건과 벽을 척척 만들어 내요.",
+                "en": "An incredibly strong material the Eridians make. Rocky uses it to craft walls and tools he and Grace can share.",
+                "zh": "埃里迪安人制造的极其坚固的材料。洛基用它熟练地做出墙壁和两人可以共用的东西。"
+              }
+            },
+            {
+              "icon": "🎵",
+              "name": {
+                "ko": "에리디언의 말",
+                "en": "Eridian Speech",
+                "zh": "埃里迪安语"
+              },
+              "desc": {
+                "ko": "에리디언은 여러 음을 한꺼번에 내는 화음으로 말해요. 그레이스는 컴퓨터로 음을 단어로 바꾸며 로키의 말을 배워요.",
+                "en": "Eridians speak in chords, several notes at once. Grace learns Rocky's language by using a computer to turn the notes into words.",
+                "zh": "埃里迪安人用同时发出多个音的和弦说话。格雷斯借助电脑把音符转换成单词，学会了洛基的语言。"
+              }
+            },
+            {
+              "icon": "🪲",
+              "name": {
+                "ko": "비틀즈 탐사선",
+                "en": "The Beetles",
+                "zh": "甲壳虫探测器"
+              },
+              "desc": {
+                "ko": "연구 결과를 싣고 지구로 돌아가도록 만든 작은 무인 우주선 넷이에요. 이름은 존·폴·조지·링고랍니다.",
+                "en": "Four small uncrewed ships built to carry research results back to Earth, named John, Paul, George and Ringo.",
+                "zh": "四艘小型无人飞船，用来把研究成果带回地球，名字分别是约翰、保罗、乔治和林戈。"
+              }
+            },
+            {
+              "icon": "✊",
+              "name": {
+                "ko": "주먹 맞대기",
+                "en": "Fist My Bump",
+                "zh": "碰拳"
+              },
+              "desc": {
+                "ko": "그레이스가 알려 준 지구식 인사를 로키가 자기 말투로 따라 하는 장면이에요. 두 친구의 우정을 보여 주는 가장 사랑받는 순간 중 하나예요.",
+                "en": "Rocky's own way of saying the Earth greeting Grace taught him — one of the most beloved moments showing the two friends' bond.",
+                "zh": "洛基用自己的说法模仿格雷斯教他的地球式问候——这是展现两位朋友友谊最受喜爱的瞬间之一。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "프로젝트 헤일메리",
+            "en": "Project Hail Mary",
+            "zh": "挽救计划"
+          },
+          "list": [
+            {
+              "use": "hailmary/people/grace.svg",
+              "world": "adrian"
+            },
+            {
+              "use": "hailmary/people/rocky.svg",
+              "world": "erid"
+            },
+            {
+              "use": "hailmary/people/yao.svg",
+              "world": "adrian"
+            },
+            {
+              "use": "hailmary/people/ilyukhina.svg",
+              "world": "adrian"
+            },
+            {
+              "use": "hailmary/people/stratt.svg",
+              "world": "earth"
+            },
+            {
+              "use": "hailmary/people/dimitri.svg",
+              "world": "earth"
+            },
+            {
+              "use": "hailmary/people/lokken.svg",
+              "world": "earth"
+            },
+            {
+              "use": "hailmary/people/eridian.svg",
+              "world": "erid"
+            }
+          ]
+        }
+      ]
+    },
+    "odyssey": {
+      "name": {
+        "ko": "2001 스페이스 오디세이",
+        "en": "2001: A Space Odyssey",
+        "zh": "2001太空漫游"
+      },
+      "icon": "🌑",
+      "desc": {
+        "ko": "스탠리 큐브릭 감독과 아서 C. 클라크가 함께 만든 SF 고전의 우주예요. 수수께끼의 검은 모노리스를 따라 달에서 목성, 그리고 별 너머로 가는 이야기랍니다.",
+        "en": "The universe of the science-fiction classic made by Stanley Kubrick and Arthur C. Clarke — following a mysterious black monolith from the Moon to Jupiter and beyond the stars.",
+        "zh": "斯坦利·库布里克与亚瑟·C·克拉克共同创作的科幻经典宇宙——追随神秘的黑色石碑，从月球到木星，再到群星之外。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 2001: A Space Odyssey © Turner Entertainment / Warner Bros., 원작 Arthur C. Clarke · 그림은 이 세계 그림체로 새로 그렸어요",
+        "en": "Unofficial fan guide · 2001: A Space Odyssey © Turner Entertainment / Warner Bros., original story Arthur C. Clarke · All art is newly drawn in this world's style",
+        "zh": "非官方粉丝导览 · 2001: A Space Odyssey © Turner Entertainment / Warner Bros.，原作 Arthur C. Clarke · 所有图画均以本世界画风重新绘制"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "2001: 스페이스 오디세이 (1968)",
+                "en": "2001: A Space Odyssey (1968)",
+                "zh": "2001太空漫游（1968）"
+              },
+              "desc": {
+                "ko": "300만 년 전 유인원들 앞에 검은 모노리스가 나타나요. 2001년, 달의 티코 크레이터에서 같은 판이 발굴되고, 신호를 따라 디스커버리 1호가 목성으로 떠나요.",
+                "en": "Three million years ago a black monolith appears before a tribe of apes. In 2001 the same kind of slab is dug up in Tycho on the Moon, and Discovery One sets off for Jupiter following its signal.",
+                "zh": "三百万年前，一块黑色石碑出现在猿人面前。2001年，同样的石板在月球第谷环形山被发掘出来，发现号循着它的信号飞往木星。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "2010 (1984)",
+                "en": "2010: The Year We Make Contact (1984)",
+                "zh": "2010太空漫游（1984）"
+              },
+              "desc": {
+                "ko": "9년 뒤, 플로이드 박사가 소련 우주선 레오노프호를 타고 목성으로 가요. 멈춰 있던 디스커버리호와 HAL 을 깨우고 그때 무슨 일이 있었는지 알아내요.",
+                "en": "Nine years later, Dr Floyd travels to Jupiter aboard the Soviet ship Leonov to wake the silent Discovery and HAL and find out what happened.",
+                "zh": "九年后，弗洛伊德博士乘苏联飞船列昂诺夫号前往木星，唤醒停摆的发现号和HAL，查明当年发生了什么。"
+              }
+            },
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "소설 『2001』 (1968)",
+                "en": "Novel 2001 (1968)",
+                "zh": "小说《2001》（1968）"
+              },
+              "desc": {
+                "ko": "영화와 함께 쓴 클라크의 소설이에요. 디스커버리호의 목적지가 목성이 아니라 토성의 위성 야페투스예요.",
+                "en": "Clarke's novel, written alongside the film. Here Discovery's destination is not Jupiter but Saturn's moon Iapetus.",
+                "zh": "与电影同步创作的克拉克小说。在小说里，发现号的目的地不是木星，而是土星的卫星土卫八。"
+              }
+            },
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "소설 『2010: 오디세이 투』 (1982)",
+                "en": "Novel 2010: Odyssey Two (1982)",
+                "zh": "小说《2010：太空漫游》（1982）"
+              },
+              "desc": {
+                "ko": "영화 2010 의 원작이에요. 목성이 작은 별 루시퍼로 다시 태어나고, 유로파에 대한 경고가 전해져요.",
+                "en": "The basis of the film 2010. Jupiter is reborn as a small star, Lucifer, and a warning about Europa arrives.",
+                "zh": "电影《2010》的原著。木星重生为小恒星“路西法”，关于木卫二的警告也随之而来。"
+              }
+            },
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "소설 『2061: 오디세이 쓰리』 (1987)",
+                "en": "Novel 2061: Odyssey Three (1987)",
+                "zh": "小说《2061：太空漫游》（1987）"
+              },
+              "desc": {
+                "ko": "백 살이 넘은 플로이드 박사가 핼리 혜성을 보러 우주선에 오르고, 이야기는 다시 유로파로 이어져요.",
+                "en": "Dr Floyd, now over a hundred years old, boards a ship to visit Halley's Comet, and the story leads back to Europa.",
+                "zh": "年过百岁的弗洛伊德博士登上飞船去看哈雷彗星，故事再次回到木卫二。"
+              }
+            },
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "소설 『3001: 최후의 오디세이』 (1997)",
+                "en": "Novel 3001: The Final Odyssey (1997)",
+                "zh": "小说《3001：最后的太空漫游》（1997）"
+              },
+              "desc": {
+                "ko": "천 년 동안 우주를 떠돌던 프랭크 풀이 발견되어 3001년의 세상에서 깨어나는 이야기예요.",
+                "en": "Frank Poole, adrift in space for a thousand years, is found and wakes up in the world of 3001.",
+                "zh": "在太空中漂流了一千年的弗兰克·普尔被发现，在3001年的世界里醒来。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "주요 장소·물건",
+            "en": "Places & Things",
+            "zh": "主要地点与物品"
+          },
+          "items": [
+            {
+              "icon": "⬛",
+              "name": {
+                "ko": "모노리스",
+                "en": "Monolith",
+                "zh": "石碑"
+              },
+              "desc": {
+                "ko": "1:4:9 비율의 검은 판이에요. 지구·달·목성에 나타나 인류의 다음 걸음을 이끌어요.",
+                "en": "The 1:4:9 black slab that appears on Earth, the Moon and at Jupiter, guiding humankind's next step.",
+                "zh": "比例为1:4:9的黑色石板，出现在地球、月球和木星，引领人类迈出下一步。"
+              }
+            },
+            {
+              "icon": "🎡",
+              "name": {
+                "ko": "우주정거장 V",
+                "en": "Space Station V",
+                "zh": "五号空间站"
+              },
+              "desc": {
+                "ko": "지구 궤도의 바퀴 정거장이에요. 지구에서 달로 가는 길에 들르는 곳이에요.",
+                "en": "The wheel station in Earth orbit, the stopover on the way from Earth to the Moon.",
+                "zh": "地球轨道上的轮形空间站，是从地球前往月球途中的中转站。"
+              }
+            },
+            {
+              "icon": "🌌",
+              "name": {
+                "ko": "스타게이트",
+                "en": "Star Gate",
+                "zh": "星门"
+              },
+              "desc": {
+                "ko": "목성의 모노리스 너머로 열리는 빛의 길이에요. 보먼은 이 길을 지나 아주 먼 곳의 하얀 방에 닿아요.",
+                "en": "The road of light that opens beyond the monolith at Jupiter. Bowman travels down it to a quiet white room very far away.",
+                "zh": "在木星石碑另一侧开启的光之通道。鲍曼穿过它，来到遥远之处一个安静的白色房间。"
+              }
+            },
+            {
+              "icon": "🎵",
+              "name": {
+                "ko": "데이지 벨",
+                "en": "Daisy Bell",
+                "zh": "黛西·贝尔"
+              },
+              "desc": {
+                "ko": "HAL 이 부르는 1892년의 옛 노래예요. 실제로 1961년 컴퓨터가 처음 노래한 곡이기도 해요.",
+                "en": "The old 1892 song HAL sings — in real life, one of the first songs ever sung by a computer, in 1961.",
+                "zh": "HAL唱的1892年老歌。现实中，它也是1961年最早由电脑演唱的歌曲之一。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "2001: 스페이스 오디세이 (1968)",
+            "en": "2001: A Space Odyssey (1968)",
+            "zh": "2001太空漫游（1968）"
+          },
+          "list": [
+            {
+              "use": "odyssey/people/moonwatcher.svg"
+            },
+            {
+              "use": "odyssey/people/floyd.svg",
+              "world": "odyssey-moon"
+            },
+            {
+              "use": "odyssey/people/bowman.svg",
+              "world": "odyssey-jupiter"
+            },
+            {
+              "use": "odyssey/people/poole.svg",
+              "world": "odyssey-jupiter"
+            },
+            {
+              "use": "odyssey/structure/hal9000.svg",
+              "world": "odyssey-jupiter"
+            },
+            {
+              "use": "odyssey/people/starchild.svg",
+              "world": "odyssey-jupiter"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "2010 (1984)",
+            "en": "2010: The Year We Make Contact (1984)",
+            "zh": "2010太空漫游（1984）"
+          },
+          "list": [
+            {
+              "use": "odyssey/people/floyd.svg",
+              "world": "odyssey-jupiter"
+            },
+            {
+              "use": "odyssey/people/curnow.svg",
+              "world": "odyssey-jupiter"
+            },
+            {
+              "use": "odyssey/people/chandra.svg",
+              "world": "odyssey-jupiter"
+            },
+            {
+              "use": "odyssey/structure/sal9000.svg"
+            }
+          ]
+        }
+      ]
+    }
+  },
   "worlds": [
+    {
+      "id": "sun",
+      "name": {
+        "ko": "태양",
+        "en": "Sun",
+        "zh": "太阳"
+      },
+      "icon": "☀️",
+      "sectors": [],
+      "system": "solar",
+      "desc": {
+        "ko": "태양계 한가운데에서 빛과 열을 보내 주는 별이에요. 지구를 109개 늘어놓아야 지름이 될 만큼 크고, 표면 흑점은 실시간 관측 데이터로 그려져요.",
+        "en": "The star at the heart of the Solar System, sending us light and warmth. It's so big that 109 Earths would fit across it, and the sunspots here are drawn from live observations.",
+        "zh": "位于太阳系中心、为我们送来光和热的恒星。它的直径能并排放下109个地球，表面的黑子是根据实时观测数据绘制的。"
+      }
+    },
+    {
+      "id": "mercury",
+      "name": {
+        "ko": "수성",
+        "en": "Mercury",
+        "zh": "水星"
+      },
+      "icon": "⚫",
+      "sectors": [],
+      "system": "solar",
+      "desc": {
+        "ko": "태양에 가장 가까운 작은 행성이에요. 공기가 거의 없어서 낮엔 430℃, 밤엔 영하 180℃까지 내려가고, 얼굴이 크레이터로 가득해요.",
+        "en": "The small planet closest to the Sun. With almost no air, days reach 430°C and nights drop to −180°C, and its face is covered in craters.",
+        "zh": "离太阳最近的小行星。几乎没有大气，白天高达430℃，夜晚降到零下180℃，表面布满陨石坑。"
+      }
+    },
+    {
+      "id": "venus",
+      "name": {
+        "ko": "금성",
+        "en": "Venus",
+        "zh": "金星"
+      },
+      "icon": "🟡",
+      "sectors": [],
+      "system": "solar",
+      "desc": {
+        "ko": "두꺼운 노란 구름에 싸인 지구의 쌍둥이 같은 행성이에요. 구름은 4일 만에 행성을 한 바퀴 돌 만큼 빠르지만, 행성 자체는 243일에 한 번 거꾸로 천천히 돌아요.",
+        "en": "A planet like Earth's twin, wrapped in thick yellow clouds. The clouds race around it in four days, while the planet itself turns slowly backward once every 243 days.",
+        "zh": "被厚厚黄色云层包裹、像地球双胞胎一样的行星。云层四天就绕行星一圈，而行星本身却要243天才缓慢地逆向自转一周。"
+      }
+    },
     {
       "id": "earth",
       "name": {
@@ -9071,9 +11068,223 @@
               -1.5678
             ]
           ]
+        },
+        {
+          "id": "jordan/wadi-rum",
+          "name": {
+            "ko": "와디럼 (듄 촬영지)",
+            "en": "Wadi Rum (Dune filming location)",
+            "zh": "瓦迪拉姆（沙丘拍摄地）"
+          },
+          "geo": {
+            "lat": 29.58,
+            "lon": 35.425
+          },
+          "bounds": [
+            [
+              35.33,
+              29.5
+            ],
+            [
+              35.52,
+              29.66
+            ]
+          ],
+          "zoom": [
+            3,
+            400
+          ],
+          "local": true,
+          "country": "JO",
+          "outline": [
+            [
+              35.3757,
+              29.5219
+            ],
+            [
+              35.3487,
+              29.5445
+            ],
+            [
+              35.3388,
+              29.5645
+            ],
+            [
+              35.3411,
+              29.603
+            ],
+            [
+              35.3543,
+              29.6264
+            ],
+            [
+              35.3719,
+              29.6372
+            ],
+            [
+              35.4176,
+              29.6523
+            ],
+            [
+              35.448,
+              29.6566
+            ],
+            [
+              35.4974,
+              29.6314
+            ],
+            [
+              35.5057,
+              29.616
+            ],
+            [
+              35.509,
+              29.5812
+            ],
+            [
+              35.5057,
+              29.5288
+            ],
+            [
+              35.5014,
+              29.5204
+            ],
+            [
+              35.4917,
+              29.5162
+            ],
+            [
+              35.4726,
+              29.5174
+            ],
+            [
+              35.4555,
+              29.5088
+            ],
+            [
+              35.395,
+              29.5034
+            ],
+            [
+              35.3836,
+              29.5079
+            ],
+            [
+              35.3757,
+              29.5219
+            ]
+          ]
+        },
+        {
+          "id": "uae/liwa",
+          "name": {
+            "ko": "리와 오아시스 (듄 촬영지)",
+            "en": "Liwa Oasis (Dune filming location)",
+            "zh": "利瓦绿洲（沙丘拍摄地）"
+          },
+          "geo": {
+            "lat": 23.03,
+            "lon": 54.05
+          },
+          "bounds": [
+            [
+              53.7,
+              22.86
+            ],
+            [
+              54.4,
+              23.2
+            ]
+          ],
+          "zoom": [
+            3,
+            400
+          ],
+          "local": true,
+          "country": "AE",
+          "outline": [
+            [
+              53.7564,
+              23.097
+            ],
+            [
+              53.7317,
+              23.1328
+            ],
+            [
+              53.732,
+              23.1581
+            ],
+            [
+              53.7731,
+              23.1885
+            ],
+            [
+              53.8422,
+              23.1644
+            ],
+            [
+              54.0521,
+              23.1799
+            ],
+            [
+              54.241,
+              23.149
+            ],
+            [
+              54.2942,
+              23.1165
+            ],
+            [
+              54.3642,
+              23.0169
+            ],
+            [
+              54.3832,
+              22.9339
+            ],
+            [
+              54.3726,
+              22.8873
+            ],
+            [
+              54.334,
+              22.8641
+            ],
+            [
+              54.266,
+              22.8989
+            ],
+            [
+              54.1581,
+              22.8855
+            ],
+            [
+              53.9988,
+              22.8895
+            ],
+            [
+              53.8421,
+              22.9178
+            ],
+            [
+              53.7499,
+              22.9777
+            ],
+            [
+              53.7564,
+              23.097
+            ]
+          ]
         }
       ],
-      "icon": "🌏"
+      "icon": "🌏",
+      "system": "solar",
+      "desc": {
+        "ko": "우리가 사는 푸른 행성이에요. 나라와 도시를 돌아다니며 실제 날씨·오로라·국제우주정거장을 보고, 그 지역 라디오도 들을 수 있어요.",
+        "en": "The blue planet we live on. Wander through countries and cities, see live weather, auroras and the International Space Station, and listen to local radio.",
+        "zh": "我们居住的蓝色星球。可以游览各个国家和城市，看实时天气、极光和国际空间站，还能收听当地电台。"
+      }
     },
     {
       "id": "moon",
@@ -9504,7 +11715,14 @@
             ]
           ]
         }
-      ]
+      ],
+      "system": "solar",
+      "around": "earth",
+      "desc": {
+        "ko": "지구를 도는 하나뿐인 위성이에요. 늘 같은 얼굴만 지구 쪽으로 향하고, 어두운 '바다'는 아주 오래전 용암이 굳은 들판이에요.",
+        "en": "Earth's only moon. It always turns the same face toward us, and its dark 'seas' are plains of lava that cooled long, long ago.",
+        "zh": "地球唯一的卫星。它总是以同一面朝向地球，那些暗色的“海”是很久以前熔岩冷却形成的平原。"
+      }
     },
     {
       "id": "mars",
@@ -9919,37 +12137,13 @@
             ]
           ]
         }
-      ]
-    },
-    {
-      "id": "sun",
-      "name": {
-        "ko": "태양",
-        "en": "Sun",
-        "zh": "太阳"
-      },
-      "icon": "☀️",
-      "sectors": []
-    },
-    {
-      "id": "mercury",
-      "name": {
-        "ko": "수성",
-        "en": "Mercury",
-        "zh": "水星"
-      },
-      "icon": "⚫",
-      "sectors": []
-    },
-    {
-      "id": "venus",
-      "name": {
-        "ko": "금성",
-        "en": "Venus",
-        "zh": "金星"
-      },
-      "icon": "🟡",
-      "sectors": []
+      ],
+      "system": "solar",
+      "desc": {
+        "ko": "붉은 흙먼지로 덮인 행성이에요. 태양계에서 가장 높은 올림푸스 화산과 거대한 매리너스 협곡이 있고, 지금도 탐사 로버들이 돌아다녀요.",
+        "en": "A planet covered in red dust, home to Olympus Mons — the tallest volcano in the Solar System — and the vast Valles Marineris canyon. Rovers are still exploring it today.",
+        "zh": "覆盖着红色尘土的行星，拥有太阳系最高的奥林帕斯火山和巨大的水手号峡谷，至今仍有探测车在上面探索。"
+      }
     },
     {
       "id": "jupiter",
@@ -9959,7 +12153,13 @@
         "zh": "木星"
       },
       "icon": "🟠",
-      "sectors": []
+      "sectors": [],
+      "system": "solar",
+      "desc": {
+        "ko": "태양계에서 가장 큰 가스 행성이에요. 줄무늬 구름 띠가 서로 반대로 흐르고, 지구보다 큰 소용돌이 폭풍 '대적점'이 수백 년째 불고 있어요.",
+        "en": "The largest gas planet in the Solar System. Its striped cloud bands flow in opposite directions, and the Great Red Spot — a storm bigger than Earth — has raged for centuries.",
+        "zh": "太阳系最大的气态行星。条纹状的云带朝相反方向流动，比地球还大的风暴“大红斑”已经刮了几百年。"
+      }
     },
     {
       "id": "saturn",
@@ -9969,7 +12169,13 @@
         "zh": "土星"
       },
       "icon": "🪐",
-      "sectors": []
+      "sectors": [],
+      "system": "solar",
+      "desc": {
+        "ko": "아름다운 고리를 두른 행성이에요. 고리는 얼음과 바위 조각이 모인 것이고, 북극에는 신기한 육각형 소용돌이가 있어요.",
+        "en": "The planet wearing beautiful rings made of pieces of ice and rock. At its north pole spins a curious hexagon-shaped storm.",
+        "zh": "戴着美丽光环的行星。光环由冰块和岩石碎片组成，北极还有一个奇特的六边形漩涡。"
+      }
     },
     {
       "id": "uranus",
@@ -9979,7 +12185,13 @@
         "zh": "天王星"
       },
       "icon": "🩵",
-      "sectors": []
+      "sectors": [],
+      "system": "solar",
+      "desc": {
+        "ko": "옆으로 누운 채 굴러가듯 도는 청록빛 행성이에요. 자전축이 98°나 기울어 있어서 고리도 세로로 서 있고, 극지방은 42년 동안 낮이 이어져요.",
+        "en": "A teal planet that rolls along on its side. Its axis is tipped 98°, so its rings stand upright and each pole gets 42 years of daylight in a row.",
+        "zh": "侧躺着像滚动一样旋转的青绿色行星。自转轴倾斜98°，所以光环是竖着的，两极会连续42年都是白天。"
+      }
     },
     {
       "id": "neptune",
@@ -9989,7 +12201,13 @@
         "zh": "海王星"
       },
       "icon": "🔵",
-      "sectors": []
+      "sectors": [],
+      "system": "solar",
+      "desc": {
+        "ko": "태양에서 가장 먼 짙은 파란 행성이에요. 태양계에서 바람이 가장 세게 부는 곳이라 흰 메탄 구름이 쌩쌩 흐르고, 위성 트리톤은 거꾸로 돌아요.",
+        "en": "The deep-blue planet farthest from the Sun. It has the fastest winds in the Solar System, so white methane clouds whip across it, and its moon Triton orbits backward.",
+        "zh": "离太阳最远的深蓝色行星。这里是太阳系风最大的地方，白色甲烷云飞快流动，它的卫星海卫一还是逆向公转的。"
+      }
     },
     {
       "id": "pluto",
@@ -9999,7 +12217,2202 @@
         "zh": "冥王星"
       },
       "icon": "🤎",
+      "sectors": [],
+      "system": "solar",
+      "desc": {
+        "ko": "한때 아홉 번째 행성이었던 작은 왜행성이에요. 2015년 뉴허라이즌스호가 찍은 사진 속 커다란 하트 무늬(톰보 지역)로 사랑받게 됐어요.",
+        "en": "A small dwarf planet that was once called the ninth planet. It won hearts in 2015 when New Horizons photographed the big heart-shaped Tombaugh Regio.",
+        "zh": "曾经被称为第九大行星的小矮行星。2015年新视野号拍下它表面巨大的心形图案（汤博区）后，它便备受喜爱。"
+      }
+    },
+    {
+      "id": "arrakis",
+      "name": {
+        "ko": "아라키스",
+        "en": "Arrakis",
+        "zh": "厄拉科斯"
+      },
+      "icon": "🏜️",
+      "sectors": [
+        {
+          "id": "arrakeen",
+          "name": {
+            "ko": "아라킨",
+            "en": "Arrakeen",
+            "zh": "厄拉奇恩"
+          },
+          "geo": {
+            "lat": 59.0,
+            "lon": 10.0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              9.78116,
+              58.88729
+            ],
+            [
+              10.21884,
+              59.11271
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              10.214,
+              59.0
+            ],
+            [
+              10.1989,
+              58.9726
+            ],
+            [
+              10.1151,
+              58.9154
+            ],
+            [
+              10.0,
+              58.894
+            ],
+            [
+              9.9443,
+              58.8929
+            ],
+            [
+              9.8952,
+              58.9065
+            ],
+            [
+              9.8251,
+              58.948
+            ],
+            [
+              9.8079,
+              58.9735
+            ],
+            [
+              9.8057,
+              59.0268
+            ],
+            [
+              9.8164,
+              59.0546
+            ],
+            [
+              9.8519,
+              59.0763
+            ],
+            [
+              9.9288,
+              59.1008
+            ],
+            [
+              9.9821,
+              59.1052
+            ],
+            [
+              10.1457,
+              59.075
+            ],
+            [
+              10.1937,
+              59.0363
+            ],
+            [
+              10.214,
+              59.0
+            ]
+          ]
+        },
+        {
+          "id": "sietch-tabr",
+          "name": {
+            "ko": "시에치 타브르",
+            "en": "Sietch Tabr",
+            "zh": "塔布尔营地"
+          },
+          "geo": {
+            "lat": 48.0,
+            "lon": 26.0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              25.90174,
+              47.9474
+            ],
+            [
+              26.09826,
+              48.0526
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              26.093,
+              48.0
+            ],
+            [
+              26.093,
+              47.9867
+            ],
+            [
+              26.0809,
+              47.975
+            ],
+            [
+              26.0378,
+              47.9566
+            ],
+            [
+              26.0078,
+              47.9525
+            ],
+            [
+              25.9681,
+              47.953
+            ],
+            [
+              25.9446,
+              47.9576
+            ],
+            [
+              25.9248,
+              47.9718
+            ],
+            [
+              25.9097,
+              47.9958
+            ],
+            [
+              25.9227,
+              48.0239
+            ],
+            [
+              25.9331,
+              48.0358
+            ],
+            [
+              25.9529,
+              48.0436
+            ],
+            [
+              26.0,
+              48.0504
+            ],
+            [
+              26.0236,
+              48.0472
+            ],
+            [
+              26.0745,
+              48.0279
+            ],
+            [
+              26.0865,
+              48.0168
+            ],
+            [
+              26.093,
+              48.0
+            ]
+          ]
+        },
+        {
+          "id": "deep-desert",
+          "name": {
+            "ko": "깊은 사막 · 대평원",
+            "en": "Deep Desert · The Great Flat",
+            "zh": "深沙漠 · 大平原"
+          },
+          "geo": {
+            "lat": 30.0,
+            "lon": 4.0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              3.83731,
+              29.90138
+            ],
+            [
+              4.16269,
+              30.09862
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              4.1512,
+              30.0
+            ],
+            [
+              4.1428,
+              29.9596
+            ],
+            [
+              4.1216,
+              29.9382
+            ],
+            [
+              4.0,
+              29.9098
+            ],
+            [
+              3.9122,
+              29.924
+            ],
+            [
+              3.8776,
+              29.9377
+            ],
+            [
+              3.8592,
+              29.9602
+            ],
+            [
+              3.8486,
+              30.0
+            ],
+            [
+              3.8616,
+              30.0305
+            ],
+            [
+              3.9224,
+              30.0815
+            ],
+            [
+              3.9597,
+              30.0912
+            ],
+            [
+              4.0135,
+              30.0933
+            ],
+            [
+              4.0535,
+              30.0891
+            ],
+            [
+              4.0858,
+              30.0743
+            ],
+            [
+              4.1405,
+              30.031
+            ],
+            [
+              4.1512,
+              30.0
+            ]
+          ]
+        }
+      ],
+      "system": "dune",
+      "source": "film",
+      "desc": {
+        "ko": "모래벌레와 스파이스의 사막 행성 — 이야기의 중심이에요. 후기 책에서는 라키스(Rakis)라 불려요.",
+        "en": "The desert planet of sandworms and spice, at the heart of the story. In the later books it is called Rakis.",
+        "zh": "沙虫与香料的沙漠星球，故事的核心。在后期的书中被称为拉吉斯（Rakis）。"
+      }
+    },
+    {
+      "id": "caladan",
+      "name": {
+        "ko": "칼라단",
+        "en": "Caladan",
+        "zh": "卡拉丹"
+      },
+      "icon": "🌊",
+      "system": "dune",
+      "source": "film",
+      "desc": {
+        "ko": "아트레이데스 가문의 고향인 바다 행성이에요. 영화 1편은 비 내리는 칼라단 성에서 폴이 아라키스로 떠나기 전 모습으로 시작해요. 원작 신황제 시기에는 \"단(Dan)\"이라는 이름으로 불려요.",
+        "en": "The ocean home world of House Atreides. Part One opens at rainy Castle Caladan, before Paul leaves for Arrakis. In the time of the God Emperor it is called \"Dan.\"",
+        "zh": "厄崔迪家族的故乡海洋星球。电影第一部从保罗前往厄拉科斯之前、下着雨的卡拉丹城堡开始。 在原著神帝时期，它被称为\"丹（Dan）\"。"
+      },
+      "sectors": [
+        {
+          "id": "castle",
+          "name": {
+            "ko": "칼라단 성",
+            "en": "Castle Caladan",
+            "zh": "卡拉丹城堡"
+          },
+          "geo": {
+            "lat": 20.0,
+            "lon": 30.0
+          },
+          "bounds": [
+            [
+              29.97,
+              19.975
+            ],
+            [
+              30.03,
+              20.025
+            ]
+          ],
+          "zoom": [
+            3,
+            4000
+          ],
+          "local": true,
+          "outline": [
+            [
+              30.0282,
+              20.0
+            ],
+            [
+              30.0254,
+              19.9878
+            ],
+            [
+              30.0192,
+              19.9812
+            ],
+            [
+              30.0098,
+              19.9787
+            ],
+            [
+              29.9891,
+              19.9781
+            ],
+            [
+              29.982,
+              19.9805
+            ],
+            [
+              29.9767,
+              19.9859
+            ],
+            [
+              29.9728,
+              19.997
+            ],
+            [
+              29.9718,
+              20.0076
+            ],
+            [
+              29.9756,
+              20.0156
+            ],
+            [
+              29.9832,
+              20.0204
+            ],
+            [
+              29.993,
+              20.0219
+            ],
+            [
+              30.0087,
+              20.0205
+            ],
+            [
+              30.0188,
+              20.0183
+            ],
+            [
+              30.025,
+              20.0143
+            ],
+            [
+              30.0282,
+              20.0083
+            ],
+            [
+              30.0282,
+              20.0
+            ]
+          ]
+        },
+        {
+          "id": "cala-city",
+          "name": {
+            "ko": "칼라 시 해안",
+            "en": "Cala City Shore",
+            "zh": "卡拉城海岸"
+          },
+          "geo": {
+            "lat": 18.0,
+            "lon": 33.0
+          },
+          "bounds": [
+            [
+              32.97,
+              17.975
+            ],
+            [
+              33.03,
+              18.025
+            ]
+          ],
+          "zoom": [
+            3,
+            4000
+          ],
+          "local": true,
+          "outline": [
+            [
+              33.026,
+              18.0
+            ],
+            [
+              33.023,
+              17.9861
+            ],
+            [
+              33.0173,
+              17.9791
+            ],
+            [
+              33.0069,
+              17.976
+            ],
+            [
+              32.9912,
+              17.9774
+            ],
+            [
+              32.9821,
+              17.9805
+            ],
+            [
+              32.9769,
+              17.986
+            ],
+            [
+              32.9733,
+              18.0099
+            ],
+            [
+              32.9763,
+              18.016
+            ],
+            [
+              32.9832,
+              18.0203
+            ],
+            [
+              32.9971,
+              18.0228
+            ],
+            [
+              33.0104,
+              18.0227
+            ],
+            [
+              33.0182,
+              18.0198
+            ],
+            [
+              33.0234,
+              18.015
+            ],
+            [
+              33.0261,
+              18.0084
+            ],
+            [
+              33.026,
+              18.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "giedi-prime",
+      "name": {
+        "ko": "지에디 프라임",
+        "en": "Giedi Prime",
+        "zh": "吉迪主星"
+      },
+      "icon": "⚫",
+      "system": "dune",
+      "source": "film",
+      "desc": {
+        "ko": "하코넨 가문의 고향인 공업 행성이에요. 검은 태양 아래 세상이 흑백으로 보여서, 영화 2편의 경기장 장면이 흑백으로 찍혔어요. 후기 책(이단자·성전)에서는 \"가무(Gammu)\"로 불려요.",
+        "en": "The industrial home world of House Harkonnen. Under its black sun the world looks black and white, which is why Part Two's arena scene was shot in monochrome. In the later books (Heretics and Chapterhouse) it is called \"Gammu.\"",
+        "zh": "哈克南家族的故乡工业星球。在黑色太阳下世界看起来是黑白的，所以电影第二部的竞技场场景是黑白拍摄的。 在后期的书（《异端》《圣殿》）中，它被称为\"伽穆（Gammu）\"。"
+      },
+      "sectors": [
+        {
+          "id": "harko-city",
+          "name": {
+            "ko": "하코 시",
+            "en": "Harko City",
+            "zh": "哈克城"
+          },
+          "geo": {
+            "lat": 10.0,
+            "lon": 0.0
+          },
+          "bounds": [
+            [
+              -0.03,
+              9.975
+            ],
+            [
+              0.03,
+              10.025
+            ]
+          ],
+          "zoom": [
+            3,
+            4000
+          ],
+          "local": true,
+          "outline": [
+            [
+              0.0254,
+              10.0
+            ],
+            [
+              0.0242,
+              9.9861
+            ],
+            [
+              0.0192,
+              9.9792
+            ],
+            [
+              0.01,
+              9.9764
+            ],
+            [
+              -0.0087,
+              9.9778
+            ],
+            [
+              -0.017,
+              9.9805
+            ],
+            [
+              -0.0224,
+              9.9857
+            ],
+            [
+              -0.0263,
+              9.9977
+            ],
+            [
+              -0.0272,
+              10.008
+            ],
+            [
+              -0.0237,
+              10.0152
+            ],
+            [
+              -0.0159,
+              10.0204
+            ],
+            [
+              -0.0044,
+              10.0231
+            ],
+            [
+              0.0081,
+              10.0229
+            ],
+            [
+              0.0174,
+              10.0199
+            ],
+            [
+              0.0229,
+              10.0154
+            ],
+            [
+              0.0257,
+              10.0089
+            ],
+            [
+              0.0254,
+              10.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kaitain",
+      "name": {
+        "ko": "카이테인",
+        "en": "Kaitain",
+        "zh": "凯坦"
+      },
+      "icon": "👑",
+      "system": "dune",
+      "source": "film",
+      "sectors": [
+        {
+          "id": "imperial-palace",
+          "name": {
+            "ko": "카이테인 황궁",
+            "en": "Imperial Palace of Kaitain",
+            "zh": "凯坦皇宫"
+          },
+          "geo": {
+            "lat": 18,
+            "lon": 20
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              19.85,
+              17.9
+            ],
+            [
+              20.15,
+              18.1
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              20.1407,
+              18.0
+            ],
+            [
+              20.1227,
+              17.9528
+            ],
+            [
+              20.0884,
+              17.9232
+            ],
+            [
+              20.0429,
+              17.912
+            ],
+            [
+              19.9621,
+              17.9146
+            ],
+            [
+              19.9129,
+              17.9243
+            ],
+            [
+              19.8829,
+              17.9433
+            ],
+            [
+              19.866,
+              17.9735
+            ],
+            [
+              19.8586,
+              18.0253
+            ],
+            [
+              19.8728,
+              18.0551
+            ],
+            [
+              19.9054,
+              18.0739
+            ],
+            [
+              19.956,
+              18.0829
+            ],
+            [
+              20.0452,
+              18.0852
+            ],
+            [
+              20.0877,
+              18.0762
+            ],
+            [
+              20.12,
+              18.0581
+            ],
+            [
+              20.1384,
+              18.0327
+            ],
+            [
+              20.1407,
+              18.0
+            ]
+          ]
+        }
+      ],
+      "desc": {
+        "ko": "『듄』에서 파디샤 황제 샤담 4세가 다스리는 제국의 수도 행성이에요. 온화한 날씨에 정원과 분수가 가득한 황금빛 궁전 도시가 펼쳐져 있어요.",
+        "en": "In Dune, the capital world of the Imperium ruled by Padishah Emperor Shaddam IV. Its mild climate is home to a golden palace city full of gardens and fountains.",
+        "zh": "《沙丘》中帕迪沙皇帝沙达姆四世统治的帝国首都星。气候温和，遍布花园与喷泉的金色宫殿之城在这里展开。"
+      }
+    },
+    {
+      "id": "salusa-secundus",
+      "name": {
+        "ko": "살루사 세쿤더스",
+        "en": "Salusa Secundus",
+        "zh": "萨鲁撒·塞康达斯"
+      },
+      "icon": "⚔️",
+      "system": "dune",
+      "source": "film",
+      "sectors": [
+        {
+          "id": "training-grounds",
+          "name": {
+            "ko": "사다우카 훈련장",
+            "en": "Sardaukar Training Grounds",
+            "zh": "萨多卡训练场"
+          },
+          "geo": {
+            "lat": -12,
+            "lon": -40
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -40.15,
+              -12.1
+            ],
+            [
+              -39.85,
+              -11.9
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -39.8734,
+              -12.0
+            ],
+            [
+              -39.877,
+              -12.0418
+            ],
+            [
+              -39.8948,
+              -12.0666
+            ],
+            [
+              -39.9351,
+              -12.0849
+            ],
+            [
+              -39.9927,
+              -12.0926
+            ],
+            [
+              -40.0481,
+              -12.0906
+            ],
+            [
+              -40.0923,
+              -12.076
+            ],
+            [
+              -40.1243,
+              -12.0479
+            ],
+            [
+              -40.1366,
+              -12.012
+            ],
+            [
+              -40.1275,
+              -11.9699
+            ],
+            [
+              -40.1007,
+              -11.9363
+            ],
+            [
+              -40.0602,
+              -11.9158
+            ],
+            [
+              -40.0072,
+              -11.9083
+            ],
+            [
+              -39.9396,
+              -11.9096
+            ],
+            [
+              -39.8935,
+              -11.9252
+            ],
+            [
+              -39.8723,
+              -11.9538
+            ],
+            [
+              -39.8734,
+              -12.0
+            ]
+          ]
+        }
+      ],
+      "desc": {
+        "ko": "『듄』에서 황제의 감옥 행성이자 사다우카 군단의 훈련지예요. 옛 재앙으로 거칠어진 붉은 황무지에서 강인한 병사들이 길러져요.",
+        "en": "In Dune, the Emperor's prison planet and training ground of the Sardaukar. Hardy soldiers are raised on its red wastelands, scarred by an ancient disaster.",
+        "zh": "《沙丘》中皇帝的监狱星，也是萨督卡军团的训练地。在因古老灾难而荒芜的红色荒原上，培养出强悍的士兵。"
+      }
+    },
+    {
+      "id": "ix",
+      "name": {
+        "ko": "익스",
+        "en": "Ix",
+        "zh": "伊克斯"
+      },
+      "icon": "⚙️",
+      "sectors": [],
+      "system": "dune",
+      "desc": {
+        "ko": "기계 문명으로 이름난 행성이에요. 원작 용어집에는 리체스와 함께 기계 문화의 으뜸으로 적혀 있고, 신황제의 하위 노리와 이단자·성전의 ‘무의 함선’이 여기서 나와요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
+        "en": "A planet famed for its machine culture. The original glossary ranks it with Richese as supreme in machine culture, and God Emperor's Hwi Noree and the no-ships of Heretics and Chapterhouse come from here. (The books barely describe how it looks, so this picture is imagined.)",
+        "zh": "以机器文明闻名的行星。原著术语表把它与里奇斯并列为机器文化的翘楚，《沙丘神帝》的惠·诺丽和《异端》《圣殿》中的无影飞船都来自这里。（原著几乎没有描写它的外观，所以这幅图是想象画的。）"
+      },
+      "source": "book"
+    },
+    {
+      "id": "tleilax",
+      "name": {
+        "ko": "틀레이락스",
+        "en": "Tleilax",
+        "zh": "特莱拉克斯"
+      },
+      "icon": "🧬",
+      "sectors": [],
+      "system": "dune",
+      "desc": {
+        "ko": "탈림 별의 하나뿐인 행성으로, 베네 틀레이락스의 고향이에요. 듄 용어집에는 비뚤어진 멘타트를 길러 내는 곳으로, 듄 메시아와 이단자에는 골라·얼굴 춤꾼을 만드는 이들의 고향으로 나와요.",
+        "en": "The sole planet of the star Thalim and home of the Bene Tleilax. The Dune glossary calls it a center for training \"twisted\" Mentats, and Dune Messiah and Heretics show it as the home of ghola and Face Dancer makers.",
+        "zh": "塔利姆星唯一的行星，贝尼·特莱拉克斯的故乡。《沙丘》术语表称这里培养“扭曲的门泰特”，《沙丘救世主》和《异端》中它是制造死灵和变脸者之人的故乡。"
+      },
+      "source": "book"
+    },
+    {
+      "id": "wallach-ix",
+      "name": {
+        "ko": "왈라크 IX",
+        "en": "Wallach IX",
+        "zh": "瓦拉赫九号"
+      },
+      "icon": "🕯️",
+      "sectors": [],
+      "system": "dune",
+      "desc": {
+        "ko": "라오우진 별의 아홉째 행성으로, 베네 게세리트 어머니 학교가 있는 곳이에요. 듄의 제시카 부인이 바로 이곳에서 자매회의 가르침을 받았어요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
+        "en": "The ninth planet of the star Laoujin, site of the Bene Gesserit Mother School. Lady Jessica of Dune was trained by the sisterhood here. (The books barely describe how it looks, so this picture is imagined.)",
+        "zh": "劳乌金星的第九颗行星，贝尼·杰瑟里特母校所在地。《沙丘》中的杰西卡夫人正是在这里接受姐妹会的教导。（原著几乎没有描写它的外观，所以这幅图是想象画的。）"
+      },
+      "source": "book"
+    },
+    {
+      "id": "ecaz",
+      "name": {
+        "ko": "에카즈",
+        "en": "Ecaz",
+        "zh": "埃卡兹"
+      },
+      "icon": "🌫️",
+      "sectors": [],
+      "system": "dune",
+      "desc": {
+        "ko": "알파 켄타우리 B의 넷째 행성으로 ‘조각가의 낙원’이라 불려요. 사람의 생각만으로 자라는 모양을 바꿀 수 있는 안개나무가 자라는 곳이에요.",
+        "en": "The fourth planet of Alpha Centauri B, called \"the sculptors' paradise.\" It is home to fogwood, which can be shaped as it grows by human thought alone.",
+        "zh": "半人马座α星B的第四颗行星，被称为“雕塑家的天堂”。这里生长着只凭人的意念就能塑造形状的雾木。"
+      },
+      "source": "book"
+    },
+    {
+      "id": "richese",
+      "name": {
+        "ko": "리체스",
+        "en": "Richese",
+        "zh": "里奇斯"
+      },
+      "icon": "🔧",
+      "sectors": [],
+      "system": "dune",
+      "desc": {
+        "ko": "에리다니 A의 넷째 행성이에요. 원작 용어집에는 익스와 함께 기계 문화의 으뜸이고, 특히 물건을 아주 작게 만드는 기술로 이름났다고 적혀 있어요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
+        "en": "The fourth planet of Eridani A. The original glossary ranks it with Ix as supreme in machine culture, noted especially for miniaturization. (The books barely describe how it looks, so this picture is imagined.)",
+        "zh": "波江座A星的第四颗行星。原著术语表把它与伊克斯并列为机器文化的翘楚，尤以微型化技术著称。（原著几乎没有描写它的外观，所以这幅图是想象画的。）"
+      },
+      "source": "book"
+    },
+    {
+      "id": "ginaz",
+      "name": {
+        "ko": "지나즈",
+        "en": "Ginaz",
+        "zh": "吉纳兹"
+      },
+      "icon": "⚔️",
+      "sectors": [],
+      "system": "dune",
+      "desc": {
+        "ko": "뛰어난 검술사를 길러 낸 지나즈 가문의 이름이에요. 듄에서 던컨 아이다호는 ‘지나즈의 검술사’로 소개되고, 지나즈 가문은 레토 공작의 옛 동맹으로 그루만 가문과 암살자 전쟁을 치렀다고 나와요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
+        "en": "The name of House Ginaz, famed for its swordmasters. In Dune, Duncan Idaho is introduced as a \"Swordmaster of the Ginaz,\" and House Ginaz was Duke Leto's former ally, defeated by Grumman in the War of Assassins. (The books barely describe how it looks, so this picture is imagined.)",
+        "zh": "以培养剑术大师闻名的吉纳兹家族之名。《沙丘》中邓肯·艾达荷被介绍为“吉纳兹剑术大师”，吉纳兹家族曾是雷托公爵的盟友，在刺客战争中败给了格鲁曼家族。（原著几乎没有描写它的外观，所以这幅图是想象画的。）"
+      },
+      "source": "book"
+    },
+    {
+      "id": "lankiveil",
+      "name": {
+        "ko": "랑키벨",
+        "en": "Lankiveil",
+        "zh": "兰基维尔"
+      },
+      "icon": "🐋",
+      "sectors": [],
+      "system": "dune",
+      "desc": {
+        "ko": "하코넨 가문의 영지 중 하나예요. 듄에서 글로수 라반은 ‘랑키벨 백작’이라는 작위로 불려요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
+        "en": "One of House Harkonnen's holdings. In Dune, Glossu Rabban bears the title \"Count of Lankiveil.\" (The books barely describe how it looks, so this picture is imagined.)",
+        "zh": "哈克南家族的领地之一。《沙丘》中格罗苏·拉班的爵位是“兰基维尔伯爵”。（原著几乎没有描写它的外观，所以这幅图是想象画的。）"
+      },
+      "source": "book"
+    },
+    {
+      "id": "chusuk",
+      "name": {
+        "ko": "츄숙",
+        "en": "Chusuk",
+        "zh": "丘苏克"
+      },
+      "icon": "🎵",
+      "sectors": [],
+      "system": "dune",
+      "desc": {
+        "ko": "세타 샤오웨이 별의 넷째 행성으로 ‘음악의 행성’이라 불려요. 질 좋은 악기로 이름났고, 듄에서 거니 할렉이 아끼는 아홉 줄 발리셋도 츄숙의 장인 바로타가 만든 거예요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
+        "en": "The fourth planet of Theta Shaowei, called \"the Music Planet\" for its fine instruments. Gurney Halleck's beloved nine-string baliset in Dune was made by Varota of Chusuk. (The books barely describe how it looks, so this picture is imagined.)",
+        "zh": "西塔·少微星的第四颗行星，因出产优质乐器被称为“音乐星球”。《沙丘》中格尼·哈莱克珍爱的九弦巴厘琴就出自丘苏克的工匠瓦罗塔之手。（原著几乎没有描写它的外观，所以这幅图是想象画的。）"
+      },
+      "source": "book"
+    },
+    {
+      "id": "tupile",
+      "name": {
+        "ko": "투필레",
+        "en": "Tupile",
+        "zh": "图皮勒"
+      },
+      "icon": "🌀",
+      "sectors": [],
+      "system": "dune",
+      "desc": {
+        "ko": "싸움에서 진 제국의 가문들이 숨어 사는 피난처 행성이에요. 원작 용어집에는 아마 여러 행성일 것이고, 그 위치는 우주 길드만 안다고 적혀 있어요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
+        "en": "A sanctuary planet where defeated Houses of the Imperium hide. The original glossary says it is probably several planets, and only the Spacing Guild knows where. (The books barely describe how it looks, so this picture is imagined.)",
+        "zh": "战败的帝国家族隐居的避难星球。原著术语表写道，它可能是好几颗行星，位置只有宇宙公会知道。（原著几乎没有描写它的外观，所以这幅图是想象画的。）"
+      },
+      "source": "book"
+    },
+    {
+      "id": "chapterhouse",
+      "name": {
+        "ko": "성전 (챕터하우스)",
+        "en": "Chapterhouse",
+        "zh": "圣殿星（总部星）"
+      },
+      "icon": "🍎",
+      "sectors": [],
+      "system": "dune",
+      "desc": {
+        "ko": "이단자와 성전에 나오는 베네 게세리트의 숨은 본거지 행성이에요. 자매회는 모래송어를 풀어 이 초록 행성을 일부러 사막으로 바꿔, 모래벌레가 살 수 있게 만들어요.",
+        "en": "The hidden home world of the Bene Gesserit in Heretics and Chapterhouse. The sisterhood releases sandtrout to turn this green planet into desert on purpose, so sandworms can live there.",
+        "zh": "《异端》《圣殿》中贝尼·杰瑟里特隐秘的大本营星球。姐妹会放出沙鳟，刻意把这颗绿色行星变成沙漠，好让沙虫能在这里生存。"
+      },
+      "source": "book"
+    },
+    {
+      "id": "junction",
+      "name": {
+        "ko": "정션",
+        "en": "Junction",
+        "zh": "交汇星"
+      },
+      "icon": "🛸",
+      "sectors": [],
+      "system": "dune",
+      "desc": {
+        "ko": "이단자와 성전에 나오는 우주 길드의 행성이에요. 길드 항해사들과 관계된 곳으로 나오고, 성전에서는 존경받는 어머니들이 이곳을 차지해요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
+        "en": "A Spacing Guild planet that appears in Heretics and Chapterhouse, tied to the Guild Navigators. In Chapterhouse the Honored Matres take it over. (The books barely describe how it looks, so this picture is imagined.)",
+        "zh": "《异端》《圣殿》中出现的宇宙公会行星，与公会领航员有关。在《圣殿》中它被尊母们占领。（原著几乎没有描写它的外观，所以这幅图是想象画的。）"
+      },
+      "source": "book"
+    },
+    {
+      "id": "lv-426",
+      "name": {
+        "ko": "LV-426 (아케론)",
+        "en": "LV-426 (Acheron)",
+        "zh": "LV-426（阿刻戎）"
+      },
+      "icon": "🌫️",
+      "sectors": [
+        {
+          "id": "hadleys-hope",
+          "name": {
+            "ko": "해들리스 호프",
+            "en": "Hadley's Hope",
+            "zh": "哈德利希望镇"
+          },
+          "geo": {
+            "lat": 8.0,
+            "lon": 20.0
+          },
+          "zoom": [
+            1.2,
+            400
+          ],
+          "bounds": [
+            [
+              19.975,
+              7.975243
+            ],
+            [
+              20.025,
+              8.024757
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              20.0227,
+              8.0
+            ],
+            [
+              20.0226,
+              7.9909
+            ],
+            [
+              20.0198,
+              7.9853
+            ],
+            [
+              20.0118,
+              7.9803
+            ],
+            [
+              20.0029,
+              7.979
+            ],
+            [
+              19.9944,
+              7.9799
+            ],
+            [
+              19.9847,
+              7.9852
+            ],
+            [
+              19.9783,
+              7.9913
+            ],
+            [
+              19.9751,
+              8.0
+            ],
+            [
+              19.9766,
+              8.0061
+            ],
+            [
+              19.982,
+              8.0134
+            ],
+            [
+              19.9886,
+              8.0191
+            ],
+            [
+              19.997,
+              8.0218
+            ],
+            [
+              20.0085,
+              8.0198
+            ],
+            [
+              20.016,
+              8.0155
+            ],
+            [
+              20.0207,
+              8.0083
+            ],
+            [
+              20.0227,
+              8.0
+            ]
+          ]
+        }
+      ],
+      "system": "alien",
+      "source": "film",
+      "desc": {
+        "ko": "에어리언(1979)과 에일리언 2(1986)의 무대. 폭풍과 안개가 가득한 작은 행성이에요.",
+        "en": "Setting of Alien (1979) and Aliens (1986) — a small world of storms and fog.",
+        "zh": "《异形》（1979）与《异形2》（1986）的舞台，一颗充满风暴与浓雾的小星球。"
+      }
+    },
+    {
+      "id": "fiorina-161",
+      "name": {
+        "ko": "피오리나 161 (퓨리)",
+        "en": "Fiorina 161 (Fury)",
+        "zh": "菲奥里纳161（愤怒）"
+      },
+      "icon": "🏭",
+      "sectors": [],
+      "system": "alien",
+      "source": "film",
+      "desc": {
+        "ko": "에이리언 3(1992)의 교도소 행성. 잿빛 바다와 낡은 정련소가 있는 외딴 곳이에요.",
+        "en": "The prison planet of Alien 3 (1992) — a lonely world of grey seas and an old refinery.",
+        "zh": "《异形3》（1992）的监狱星球，有灰色海洋和旧冶炼厂的偏远之地。"
+      }
+    },
+    {
+      "id": "lv-223",
+      "name": {
+        "ko": "LV-223",
+        "en": "LV-223",
+        "zh": "LV-223"
+      },
+      "icon": "🗿",
+      "sectors": [
+        {
+          "id": "engineer-ruins",
+          "name": {
+            "ko": "엔지니어 유적",
+            "en": "Engineer Ruins",
+            "zh": "工程师遗迹"
+          },
+          "geo": {
+            "lat": -5.0,
+            "lon": 30.0
+          },
+          "zoom": [
+            1.2,
+            400
+          ],
+          "bounds": [
+            [
+              29.975,
+              -5.024905
+            ],
+            [
+              30.025,
+              -4.975095
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              30.0242,
+              -5.001
+            ],
+            [
+              30.0209,
+              -5.0093
+            ],
+            [
+              30.0139,
+              -5.0183
+            ],
+            [
+              30.0088,
+              -5.0213
+            ],
+            [
+              30.0,
+              -5.0222
+            ],
+            [
+              29.9889,
+              -5.0193
+            ],
+            [
+              29.982,
+              -5.0142
+            ],
+            [
+              29.9768,
+              -5.0039
+            ],
+            [
+              29.976,
+              -4.9949
+            ],
+            [
+              29.9785,
+              -4.9893
+            ],
+            [
+              29.9834,
+              -4.9853
+            ],
+            [
+              29.9972,
+              -4.9812
+            ],
+            [
+              30.0057,
+              -4.9809
+            ],
+            [
+              30.0138,
+              -4.9839
+            ],
+            [
+              30.0208,
+              -4.9896
+            ],
+            [
+              30.0238,
+              -4.995
+            ],
+            [
+              30.0242,
+              -5.001
+            ]
+          ]
+        }
+      ],
+      "system": "alien",
+      "source": "film",
+      "desc": {
+        "ko": "프로메테우스(2012)의 무대. 바위 골짜기에 엔지니어의 신전이 숨어 있는 위성이에요.",
+        "en": "Setting of Prometheus (2012) — a moon whose rocky valleys hide an Engineer temple.",
+        "zh": "《普罗米修斯》（2012）的舞台，岩石山谷里藏着工程师神殿的卫星。"
+      }
+    },
+    {
+      "id": "engineer-world",
+      "name": {
+        "ko": "엔지니어 행성",
+        "en": "Engineer Homeworld",
+        "zh": "工程师母星"
+      },
+      "icon": "🌾",
+      "sectors": [],
+      "system": "alien",
+      "source": "film",
+      "desc": {
+        "ko": "에이리언: 커버넌트(2017)에서 대원들이 내려선 엔지니어의 고향 행성이에요. 제작진은 흔히 ‘파라다이스’라 불렀어요.",
+        "en": "The Engineers' homeworld visited in Alien: Covenant (2017), often called \"Paradise\" by the filmmakers.",
+        "zh": "《异形：契约》（2017）中队员们降落的工程师故乡星球，制作团队常称它为“天堂”。"
+      }
+    },
+    {
+      "id": "origae-6",
+      "name": {
+        "ko": "오리가에-6",
+        "en": "Origae-6",
+        "zh": "奥利加-6"
+      },
+      "icon": "🌍",
+      "sectors": [],
+      "system": "alien",
+      "source": "film",
+      "desc": {
+        "ko": "에이리언: 커버넌트(2017)에서 식민선이 향하던 목적지. 영화에는 이름만 나와요.",
+        "en": "The colony ship's destination in Alien: Covenant (2017) — only its name appears in the film.",
+        "zh": "《异形：契约》（2017）中殖民船的目的地，电影里只出现了名字。"
+      }
+    },
+    {
+      "id": "jacksons-star",
+      "name": {
+        "ko": "잭슨스 스타",
+        "en": "Jackson's Star",
+        "zh": "杰克逊之星"
+      },
+      "icon": "⛏️",
+      "sectors": [],
+      "system": "alien",
+      "source": "film",
+      "desc": {
+        "ko": "에이리언: 로물루스(2024)의 광산 식민지 행성. 하늘 위로 버려진 르네상스 정거장이 떠 있어요.",
+        "en": "The mining colony world of Alien: Romulus (2024), with the abandoned Renaissance station drifting overhead.",
+        "zh": "《异形：夺命舰》（2024）的采矿殖民星球，头顶漂着废弃的复兴空间站。"
+      }
+    },
+    {
+      "id": "odyssey-moon",
+      "name": {
+        "ko": "달 (2001)",
+        "en": "The Moon (2001)",
+        "zh": "月球（2001）"
+      },
+      "icon": "🌕",
+      "sectors": [
+        {
+          "id": "clavius-tma1",
+          "name": {
+            "ko": "클라비우스 기지 · TMA-1",
+            "en": "Clavius Base · TMA-1",
+            "zh": "克拉维斯基地·TMA-1"
+          },
+          "geo": {
+            "lat": -49.5,
+            "lon": -12.8
+          },
+          "zoom": [
+            1.2,
+            400
+          ],
+          "bounds": [
+            [
+              -12.825,
+              -49.513868
+            ],
+            [
+              -12.775,
+              -49.486132
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -12.7748,
+              -49.5
+            ],
+            [
+              -12.776,
+              -49.5036
+            ],
+            [
+              -12.7814,
+              -49.508
+            ],
+            [
+              -12.7918,
+              -49.5112
+            ],
+            [
+              -12.8029,
+              -49.5125
+            ],
+            [
+              -12.812,
+              -49.5117
+            ],
+            [
+              -12.8175,
+              -49.5099
+            ],
+            [
+              -12.8216,
+              -49.507
+            ],
+            [
+              -12.8239,
+              -49.5018
+            ],
+            [
+              -12.8225,
+              -49.4966
+            ],
+            [
+              -12.8183,
+              -49.4921
+            ],
+            [
+              -12.8116,
+              -49.4887
+            ],
+            [
+              -12.803,
+              -49.4872
+            ],
+            [
+              -12.7941,
+              -49.4877
+            ],
+            [
+              -12.7836,
+              -49.4908
+            ],
+            [
+              -12.7775,
+              -49.4948
+            ],
+            [
+              -12.7748,
+              -49.5
+            ]
+          ]
+        }
+      ],
+      "system": "odyssey",
+      "source": "film",
+      "desc": {
+        "ko": "2001: 스페이스 오디세이의 달이에요. 클라비우스 기지와 티코 크레이터에서 파낸 검은 모노리스 TMA-1 이 이야기를 열어요. (실제 달은 태양계 묶음에 있어요.)",
+        "en": "The Moon of 2001: A Space Odyssey, where Clavius Base and the black monolith TMA-1 dug up in Tycho crater set the story going. (The real Moon is in the Solar System group.)",
+        "zh": "《2001太空漫游》里的月球。克拉维斯基地和从第谷环形山挖出的黑色石碑TMA-1拉开了故事序幕。（真实的月球在太阳系分组里。）"
+      }
+    },
+    {
+      "id": "odyssey-jupiter",
+      "name": {
+        "ko": "목성 (2001·2010)",
+        "en": "Jupiter (2001 · 2010)",
+        "zh": "木星（2001·2010）"
+      },
+      "icon": "🟠",
+      "sectors": [],
+      "system": "odyssey",
+      "source": "film",
+      "desc": {
+        "ko": "디스커버리 1호가 목성에 닿아 궤도의 거대한 모노리스(‘빅 브라더’)를 만나요. 보먼은 그 너머 스타게이트로 떠나고, 2010 에서는 레오노프호가 돌아와요. 원작 『2010』에선 목성이 작은 별 ‘루시퍼’로 다시 태어나요.",
+        "en": "Discovery One reaches Jupiter and meets the giant monolith in orbit ('Big Brother'). Bowman travels on through the Star Gate, and in 2010 the Leonov returns. In the novel 2010, Jupiter is reborn as a small star called Lucifer.",
+        "zh": "发现号抵达木星，遇见轨道上的巨大石碑（“老大哥”）。鲍曼穿过它后面的星门远去；《2010》中列昂诺夫号回到这里。在小说《2010》里，木星重生为一颗名叫“路西法”的小恒星。"
+      }
+    },
+    {
+      "id": "europa",
+      "name": {
+        "ko": "유로파 (2010)",
+        "en": "Europa (2010)",
+        "zh": "木卫二（2010）"
+      },
+      "icon": "🧊",
+      "sectors": [],
+      "system": "odyssey",
+      "source": "film",
+      "desc": {
+        "ko": "목성의 얼음 위성이에요. 『2010』에서 수수께끼의 메시지가 전해져요 — “이 모든 세계는 너희 것이다, 유로파만 빼고. 그곳엔 착륙하지 마라.” (2010, 1984)",
+        "en": "Jupiter's icy moon. In 2010 a mysterious message arrives: \"All these worlds are yours except Europa. Attempt no landing there.\" (2010, 1984)",
+        "zh": "木星的冰卫星。在《2010》中传来神秘讯息：“这些世界都是你们的，除了木卫二。不要试图在那里着陆。”（《2010》，1984）"
+      }
+    },
+    {
+      "id": "iapetus",
+      "name": {
+        "ko": "야페투스 (소설 2001)",
+        "en": "Iapetus (novel 2001)",
+        "zh": "土卫八（小说2001）"
+      },
+      "icon": "🌗",
+      "sectors": [],
+      "system": "odyssey",
+      "source": "book",
+      "desc": {
+        "ko": "토성의 위성으로, 아서 C. 클라크 소설 『2001』에서 디스커버리호가 향하는 곳이에요. 영화는 이 무대를 목성으로 옮겼어요. 반쪽은 검고 반쪽은 하얀 신기한 위성이에요.",
+        "en": "Saturn's moon — the destination of Discovery in Arthur C. Clarke's novel 2001 (the film moved it to Jupiter). A curious moon, half black and half white.",
+        "zh": "土星的卫星，在亚瑟·C·克拉克的小说《2001》中是发现号的目的地（电影把舞台移到了木星）。这是一颗半黑半白的奇妙卫星。"
+      }
+    },
+    {
+      "id": "tau-ceti",
+      "name": {
+        "ko": "타우 세티",
+        "en": "Tau Ceti",
+        "zh": "鲸鱼座τ"
+      },
+      "icon": "⭐",
+      "system": "hailmary",
+      "source": "film",
+      "desc": {
+        "ko": "지구에서 약 12광년 떨어진, 태양을 닮은 별이에요. 아스트로파지가 사는데도 이 별만 멀쩡해서, 인류를 구할 실마리를 찾으러 헤일메리호가 날아왔어요.",
+        "en": "A Sun-like star about 12 light-years from Earth. Astrophage live here too, yet this star alone stays healthy — so the Hail Mary flew here looking for a way to save humanity.",
+        "zh": "距地球约12光年、与太阳相似的恒星。这里也有噬星体，却只有它安然无恙，于是“万福玛丽号”飞来寻找拯救人类的线索。"
+      },
       "sectors": []
+    },
+    {
+      "id": "adrian",
+      "name": {
+        "ko": "에이드리언",
+        "en": "Adrian",
+        "zh": "阿德里安"
+      },
+      "icon": "🟣",
+      "system": "hailmary",
+      "source": "film",
+      "desc": {
+        "ko": "타우 세티를 도는 행성이에요. 페트로바 선이 닿는 이곳 하늘에서 해답의 실마리를 찾게 되고, 헤일메리호와 로키의 배 블립-A가 나란히 궤도를 돌아요.",
+        "en": "A planet orbiting Tau Ceti. In the skies where the Petrova Line ends lies the clue to the answer, and the Hail Mary and Rocky's ship Blip-A orbit side by side.",
+        "zh": "环绕鲸鱼座τ运行的行星。在佩特洛娃线抵达的这片天空中藏着答案的线索，“万福玛丽号”和洛基的飞船“布利普-A”并排绕轨道飞行。"
+      },
+      "sectors": []
+    },
+    {
+      "id": "erid",
+      "name": {
+        "ko": "에리드",
+        "en": "Erid",
+        "zh": "埃里德"
+      },
+      "icon": "🪨",
+      "system": "hailmary",
+      "source": "film",
+      "desc": {
+        "ko": "40 에리다니 별을 도는 로키의 고향 행성이에요. 뜨겁고 무거운 암모니아 공기 속에서, 눈 없이 소리로 세상을 보는 에리디언들이 살아요.",
+        "en": "Rocky's home planet, orbiting the star 40 Eridani. In its hot, heavy ammonia air live the Eridians, who see the world through sound rather than eyes.",
+        "zh": "绕波江座40运行的洛基的故乡行星。在炽热沉重的氨气中，生活着不用眼睛、靠声音感知世界的埃里迪安人。"
+      },
+      "sectors": [
+        {
+          "id": "rocky-village",
+          "name": {
+            "ko": "로키의 마을",
+            "en": "Rocky's Village",
+            "zh": "洛基的村庄"
+          },
+          "geo": {
+            "lat": 8,
+            "lon": 20
+          },
+          "zoom": [
+            1.2,
+            400
+          ],
+          "bounds": [
+            [
+              19.85,
+              7.900973
+            ],
+            [
+              20.15,
+              8.099027
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              20.141,
+              8.0
+            ],
+            [
+              20.139,
+              7.9547
+            ],
+            [
+              20.1309,
+              7.9337
+            ],
+            [
+              20.1186,
+              7.9217
+            ],
+            [
+              20.09,
+              7.9111
+            ],
+            [
+              19.91,
+              7.9111
+            ],
+            [
+              19.8745,
+              7.9273
+            ],
+            [
+              19.861,
+              7.9547
+            ],
+            [
+              19.8627,
+              8.0524
+            ],
+            [
+              19.8814,
+              8.0783
+            ],
+            [
+              19.91,
+              8.089
+            ],
+            [
+              20.0477,
+              8.0928
+            ],
+            [
+              20.1101,
+              8.0829
+            ],
+            [
+              20.1347,
+              8.0594
+            ],
+            [
+              20.141,
+              8.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polyphemus",
+      "name": {
+        "ko": "폴리페무스",
+        "en": "Polyphemus",
+        "zh": "波吕斐摩斯"
+      },
+      "icon": "🔵",
+      "sectors": [],
+      "system": "avatar",
+      "source": "film",
+      "desc": {
+        "ko": "판도라가 도는 푸른 줄무늬 가스 행성이에요.",
+        "en": "The blue-striped gas giant that Pandora orbits.",
+        "zh": "潘多拉环绕运行的蓝色条纹气态巨行星。"
+      }
+    },
+    {
+      "id": "pandora",
+      "name": {
+        "ko": "판도라",
+        "en": "Pandora",
+        "zh": "潘多拉"
+      },
+      "icon": "🌿",
+      "sectors": [
+        {
+          "id": "hometree",
+          "name": {
+            "ko": "오마티카야 홈트리 숲",
+            "en": "Omaticaya Hometree Forest",
+            "zh": "奥玛蒂卡亚家园树森林"
+          },
+          "geo": {
+            "lat": 10,
+            "lon": 20
+          },
+          "zoom": [
+            2,
+            600
+          ],
+          "bounds": [
+            [
+              19.6,
+              9.70456
+            ],
+            [
+              20.4,
+              10.29544
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              20.3754,
+              10.0
+            ],
+            [
+              20.3754,
+              10.0
+            ]
+          ]
+        },
+        {
+          "id": "hallelujah",
+          "name": {
+            "ko": "할렐루야 산",
+            "en": "Hallelujah Mountains",
+            "zh": "哈利路亚山"
+          },
+          "geo": {
+            "lat": 24,
+            "lon": 38
+          },
+          "zoom": [
+            2,
+            600
+          ],
+          "bounds": [
+            [
+              37.6,
+              23.72594
+            ],
+            [
+              38.4,
+              24.27406
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              38.3787,
+              24.0
+            ],
+            [
+              38.3787,
+              24.0
+            ]
+          ]
+        },
+        {
+          "id": "metkayina",
+          "name": {
+            "ko": "멧케이나 산호초 마을",
+            "en": "Metkayina Reef Village",
+            "zh": "梅特卡伊纳礁石村"
+          },
+          "geo": {
+            "lat": -13,
+            "lon": -46
+          },
+          "zoom": [
+            2,
+            600
+          ],
+          "bounds": [
+            [
+              -46.4,
+              -13.29231
+            ],
+            [
+              -45.6,
+              -12.70769
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -45.6414,
+              -13.0
+            ],
+            [
+              -45.6414,
+              -13.0
+            ]
+          ]
+        },
+        {
+          "id": "mangkwan",
+          "name": {
+            "ko": "재의 부족 망콴 화산 지대",
+            "en": "Mangkwan Ash Lands",
+            "zh": "灰烬部落曼宽火山地带"
+          },
+          "geo": {
+            "lat": 35,
+            "lon": 87
+          },
+          "zoom": [
+            2,
+            600
+          ],
+          "bounds": [
+            [
+              86.6,
+              34.75425
+            ],
+            [
+              87.4,
+              35.24575
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              87.3785,
+              35.0
+            ],
+            [
+              87.3785,
+              35.0
+            ]
+          ]
+        }
+      ],
+      "system": "avatar",
+      "source": "film",
+      "desc": {
+        "ko": "빛나는 정글과 맑은 산호초, 화산 땅의 위성 — 아바타 이야기의 무대예요.",
+        "en": "A moon of glowing jungles, clear reefs and volcanic lands — the stage of the Avatar story.",
+        "zh": "拥有发光丛林、清澈珊瑚礁和火山之地的卫星——阿凡达故事的舞台。"
+      }
+    },
+    {
+      "id": "xandar",
+      "name": {
+        "ko": "잔다르",
+        "en": "Xandar",
+        "zh": "桑达尔"
+      },
+      "icon": "🌐",
+      "desc": {
+        "ko": "노바 군단이 지키는 노바 제국의 평화로운 수도 행성 (1편)",
+        "en": "Peaceful capital world of the Nova Empire, guarded by the Nova Corps (Vol. 1)",
+        "zh": "新星军团守护的新星帝国和平首都星球（第一部）"
+      },
+      "sectors": [
+        {
+          "id": "nova-city",
+          "name": {
+            "ko": "잔다르 · 노바 시",
+            "en": "Xandar · Nova City",
+            "zh": "桑达尔 · 新星城"
+          },
+          "geo": {
+            "lat": 12,
+            "lon": -40
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -40.06,
+              11.94
+            ],
+            [
+              -39.94,
+              12.06
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "gotg",
+      "source": "film"
+    },
+    {
+      "id": "morag",
+      "name": {
+        "ko": "모라그",
+        "en": "Morag",
+        "zh": "莫拉格"
+      },
+      "icon": "🌧️",
+      "desc": {
+        "ko": "바다에 잠겨 버려진 비의 행성, 오브가 잠든 신전 (1편 첫 장면)",
+        "en": "An abandoned, rain-soaked planet sinking into the sea, where the Orb slept (Vol. 1 opening)",
+        "zh": "被海水淹没而荒废的雨之星，沉睡着宝珠的神殿（第一部开场）"
+      },
+      "sectors": [
+        {
+          "id": "temple",
+          "name": {
+            "ko": "모라그 신전",
+            "en": "Temple of Morag",
+            "zh": "莫拉格神殿"
+          },
+          "geo": {
+            "lat": 20,
+            "lon": 120
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              119.94,
+              19.94
+            ],
+            [
+              120.06,
+              20.06
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "gotg",
+      "source": "film"
+    },
+    {
+      "id": "knowhere",
+      "name": {
+        "ko": "노웨어",
+        "en": "Knowhere",
+        "zh": "虚无知地"
+      },
+      "icon": "💀",
+      "desc": {
+        "ko": "죽은 셀레스티얼의 머리뼈 속 광산 도시, Vol.3 가디언즈의 집",
+        "en": "A mining town inside a dead Celestial's skull — the Guardians' home in Vol. 3",
+        "zh": "死去天神族头骨里的矿城，第三部护卫队的家"
+      },
+      "sectors": [
+        {
+          "id": "mining-town",
+          "name": {
+            "ko": "노웨어 광산 마을",
+            "en": "Knowhere Mining Town",
+            "zh": "虚无知地矿镇"
+          },
+          "geo": {
+            "lat": 5,
+            "lon": 10
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              9.94,
+              4.94
+            ],
+            [
+              10.06,
+              5.06
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "gotg",
+      "source": "film"
+    },
+    {
+      "id": "berhert",
+      "name": {
+        "ko": "버헛",
+        "en": "Berhert",
+        "zh": "伯赫特"
+      },
+      "icon": "🌲",
+      "desc": {
+        "ko": "밀라노호가 불시착한 조용한 숲 행성 (Vol.2)",
+        "en": "The quiet forest planet where the Milano crash-landed (Vol. 2)",
+        "zh": "米兰号迫降的宁静森林星球（第二部）"
+      },
+      "sectors": [
+        {
+          "id": "crash-forest",
+          "name": {
+            "ko": "버헛 · 밀라노 불시착 숲",
+            "en": "Berhert · Milano Crash Forest",
+            "zh": "伯赫特 · 米兰号迫降森林"
+          },
+          "geo": {
+            "lat": 30,
+            "lon": -20
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -20.06,
+              29.94
+            ],
+            [
+              -19.94,
+              30.06
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "gotg",
+      "source": "film"
+    },
+    {
+      "id": "ego",
+      "name": {
+        "ko": "이고",
+        "en": "Ego",
+        "zh": "伊戈"
+      },
+      "icon": "🌸",
+      "desc": {
+        "ko": "행성 전체가 살아 있는 존재인 꽃의 행성 (Vol.2)",
+        "en": "A flower world that is itself a living being (Vol. 2)",
+        "zh": "整颗星球都是活着的存在的花之星球（第二部）"
+      },
+      "sectors": [
+        {
+          "id": "garden",
+          "name": {
+            "ko": "이고의 정원",
+            "en": "Ego's Garden",
+            "zh": "伊戈的花园"
+          },
+          "geo": {
+            "lat": -8,
+            "lon": 60
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              59.94,
+              -8.06
+            ],
+            [
+              60.06,
+              -7.94
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "gotg",
+      "source": "film"
+    },
+    {
+      "id": "sovereign",
+      "name": {
+        "ko": "소버린",
+        "en": "Sovereign",
+        "zh": "君主星"
+      },
+      "icon": "👑",
+      "desc": {
+        "ko": "황금빛 종족 소버린의 고향 (Vol.2)",
+        "en": "Homeworld of the golden Sovereign (Vol. 2)",
+        "zh": "金色君主族的母星（第二部）"
+      },
+      "sectors": [
+        {
+          "id": "golden-palace",
+          "name": {
+            "ko": "소버린 황금 궁전",
+            "en": "Golden Palace of the Sovereign",
+            "zh": "君主族黄金宫殿"
+          },
+          "geo": {
+            "lat": 10,
+            "lon": 0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -0.06,
+              9.94
+            ],
+            [
+              0.06,
+              10.06
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "gotg",
+      "source": "film"
+    },
+    {
+      "id": "contraxia",
+      "name": {
+        "ko": "콘트락시아",
+        "en": "Contraxia",
+        "zh": "康特拉夏"
+      },
+      "icon": "❄️",
+      "desc": {
+        "ko": "눈 덮인 행성의 네온 거리, 라바저스의 쉼터 (Vol.2)",
+        "en": "Neon streets on a snowbound planet, a Ravager hangout (Vol. 2)",
+        "zh": "冰雪星球上的霓虹街，掠夺者的落脚处（第二部）"
+      },
+      "sectors": [
+        {
+          "id": "neon-street",
+          "name": {
+            "ko": "콘트락시아 네온 거리",
+            "en": "Neon Street of Contraxia",
+            "zh": "康特拉夏霓虹街"
+          },
+          "geo": {
+            "lat": 40,
+            "lon": -60
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -60.06,
+              39.94
+            ],
+            [
+              -59.94,
+              40.06
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "gotg",
+      "source": "film"
+    },
+    {
+      "id": "counter-earth",
+      "name": {
+        "ko": "카운터-어스",
+        "en": "Counter-Earth",
+        "zh": "反地球"
+      },
+      "icon": "🌍",
+      "desc": {
+        "ko": "하이 에볼루셔너리가 지구를 본떠 만든 인공 행성 (Vol.3)",
+        "en": "An artificial copy of Earth built by the High Evolutionary (Vol. 3)",
+        "zh": "至高进化者仿照地球建造的人造星球（第三部）"
+      },
+      "sectors": [
+        {
+          "id": "suburb",
+          "name": {
+            "ko": "카운터-어스 교외 마을",
+            "en": "Counter-Earth Suburb",
+            "zh": "反地球郊区"
+          },
+          "geo": {
+            "lat": 30,
+            "lon": 20
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              19.94,
+              29.94
+            ],
+            [
+              20.06,
+              30.06
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "gotg",
+      "source": "film"
     }
   ]
 }

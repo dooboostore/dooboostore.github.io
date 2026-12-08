@@ -1,0 +1,177 @@
+{
+  "radiusKm": 6300,
+  "surface": [
+    "#a7e3d6",
+    "#3f9aa8"
+  ],
+  "glow": "#c8f2ea",
+  "features": "features.json",
+  "styles": {
+    "land": {
+      "fill": "#a8dba0",
+      "opacity": 0.95
+    },
+    "land-in": {
+      "fill": "#c3e8a2",
+      "opacity": 0.8
+    },
+    "city": {
+      "fill": "#f6f7f9",
+      "stroke": "#e6c27a",
+      "opacity": 0.95
+    },
+    "capital": {
+      "fill": "#fff6dc",
+      "stroke": "#f0c24a",
+      "opacity": 1
+    },
+    "cloud": {
+      "stroke": "#ffffff",
+      "opacity": 0.55
+    },
+    "polar": {
+      "fill": "#f4fbff",
+      "opacity": 0.9
+    }
+  },
+  "spin": 1.6,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "gotg/vehicle/milano.svg",
+      "kind": "space",
+      "z": 756,
+      "name": {
+        "ko": "밀라노호 (가디언즈의 우주선)",
+        "en": "The Milano (the Guardians' ship)",
+        "zh": "米兰号（护卫队的飞船）"
+      },
+      "dur": 110,
+      "count": 1,
+      "size": 30,
+      "path": [
+        [
+          -60.0,
+          0.0
+        ],
+        [
+          -30.0,
+          14.0
+        ],
+        [
+          0.0,
+          24.2
+        ],
+        [
+          30.0,
+          28.0
+        ],
+        [
+          60.0,
+          24.2
+        ],
+        [
+          90.0,
+          14.0
+        ],
+        [
+          120.0,
+          0.0
+        ],
+        [
+          150.0,
+          -14.0
+        ],
+        [
+          -180.0,
+          -24.2
+        ],
+        [
+          -150.0,
+          -28.0
+        ],
+        [
+          -120.0,
+          -24.2
+        ],
+        [
+          -90.0,
+          -14.0
+        ],
+        [
+          -60.0,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "use": "gotg/vehicle/nova-starblaster.svg",
+      "kind": "space",
+      "z": 756,
+      "name": {
+        "ko": "노바 군단 스타블래스터 순찰",
+        "en": "Nova Corps Starblaster patrol",
+        "zh": "新星军团星爆机巡逻"
+      },
+      "dur": 70,
+      "count": 3,
+      "size": 24,
+      "path": [
+        [
+          -40.0,
+          -0.0
+        ],
+        [
+          -10.0,
+          -10.0
+        ],
+        [
+          20.0,
+          -17.3
+        ],
+        [
+          50.0,
+          -20.0
+        ],
+        [
+          80.0,
+          -17.3
+        ],
+        [
+          110.0,
+          -10.0
+        ],
+        [
+          140.0,
+          -0.0
+        ],
+        [
+          170.0,
+          10.0
+        ],
+        [
+          -160.0,
+          17.3
+        ],
+        [
+          -130.0,
+          20.0
+        ],
+        [
+          -100.0,
+          17.3
+        ],
+        [
+          -70.0,
+          10.0
+        ],
+        [
+          -40.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

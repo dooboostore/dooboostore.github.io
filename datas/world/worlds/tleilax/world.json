@@ -1,0 +1,38 @@
+{
+ "radiusKm": 6000,
+ "surface": [
+  "#d9c7a4",
+  "#7f6a4f"
+ ],
+ "glow": "#e6d4b2",
+ "features": "features.json",
+ "styles": {
+  "plain": {
+   "fill": "#c8b38c",
+   "opacity": 0.6
+  },
+  "ridge": {
+   "stroke": "#9c8463",
+   "opacity": 0.55
+  },
+  "city": {
+   "fill": "#f2e3c4",
+   "stroke": "#8a7253",
+   "opacity": 0.95
+  },
+  "wall": {
+   "fill": "none",
+   "stroke": "#a88e68",
+   "opacity": 0.7
+  },
+  "halo": {
+   "fill": "#ffffff",
+   "opacity": 0.16
+  }
+ },
+ "spin": 1.3,
+ "graticule": false,
+ "radio": false,
+ "atmosphere": false,
+ "traffic": []
+}

@@ -1,0 +1,25 @@
+{
+  "local": {"size": [960, 720], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "avatar/landmark/floating-mountain.svg", "at": [230, 470], "scale": 2.2, "z": 110},
+    {"use": "avatar/landmark/floating-mountain.svg", "at": [520, 430], "scale": 2.6, "z": 150},
+    {"use": "avatar/landmark/floating-mountain.svg", "at": [790, 470], "scale": 2.0, "z": 100},
+    {"use": "avatar/landmark/floating-mountain.svg", "at": [360, 380], "scale": 1.3, "z": 70},
+    {"use": "avatar/landmark/floating-mountain.svg", "at": [670, 370], "scale": 1.1, "z": 60},
+    {"use": "avatar/landmark/floating-mountain.svg", "at": [170, 330], "scale": 1.2, "z": 120},
+    {"use": "avatar/landmark/floating-mountain.svg", "at": [800, 270], "scale": 1.3, "z": 130},
+    {"use": "avatar/nature/pandora-tree.svg", "count": 30, "area": [20, 600, 920, 110], "scale": 1.4, "spacing": 30},
+    {"use": "avatar/nature/pandora-tree.svg", "count": 16, "area": [20, 440, 920, 70], "scale": 1.3, "spacing": 34},
+    {"use": "avatar/nature/glow-fern.svg", "count": 18, "area": [40, 470, 880, 220], "scale": 1.2, "spacing": 24},
+    {"use": "avatar/animal/direhorse.svg", "count": 3, "area": [120, 480, 300, 40], "scale": 0.62, "spacing": 30, "behavior": {"type": "wander", "speed": 4, "pause": [4, 12]}},
+    {"use": "avatar/animal/ikran.svg", "count": 4, "z": 200, "scale": 1.2, "behavior": {"type": "route", "path": "M-60 260 C240 140 560 320 1020 180", "dur": 36}},
+    {"use": "avatar/animal/ikran.svg", "count": 3, "z": 260, "scale": 1.1, "behavior": {"type": "route", "path": "M1020 380 C700 260 380 380 -60 220", "dur": 44}},
+    {"use": "avatar/animal/toruk.svg", "count": 1, "z": 320, "scale": 1.6, "behavior": {"type": "route", "path": "M-120 120 C300 40 700 200 1100 80", "dur": 70}},
+    {"use": "avatar/people/omaticaya", "count": 5, "area": [460, 470, 200, 40], "scale": 0.85, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [3, 10]}}
+  ],
+  "labels": [
+    {"text": {"ko": "할렐루야 산", "en": "Hallelujah Mountains", "zh": "哈利路亚山"}, "at": [520, 90], "size": 14, "info": {"emoji": "⛰️", "kind": "지명", "title": {"ko": "할렐루야 산", "en": "Hallelujah Mountains", "zh": "哈利路亚山"}, "desc": {"ko": "거대한 바위섬들이 공중에 둥실 떠 있는 산이에요. 언옵테늄이 만드는 강한 자기장 때문에 떠 있다고 해요.", "en": "Mountains of huge rock islands floating in mid-air — held aloft, it is said, by the powerful magnetic field of unobtanium.", "zh": "巨大岩石岛屿悬浮于空中的山脉。据说是难得素产生的强大磁场让它们漂浮着。"}}},
+    {"text": {"ko": "이크니마야", "en": "Iknimaya", "zh": "伊克尼玛亚"}, "at": [230, 250], "size": 11, "info": {"emoji": "🪢", "kind": "지명", "title": {"ko": "이크니마야", "en": "Iknimaya", "zh": "伊克尼玛亚"}, "desc": {"ko": "떠 있는 산으로 이어지는 덩굴과 바위 길로, 이크란의 둥지까지 오르는 성인식 길이에요. 여기서 평생 함께할 이크란과 교감해요.", "en": "The path of vines and rock leading up the floating mountains to the ikran rookery — a rite of passage where a young warrior bonds with an ikran for life.", "zh": "通往浮山上伊卡兰巢穴的藤蔓与岩石之路，是成年礼之路。年轻战士在这里与终生相伴的伊卡兰建立连结。"}}},
+    {"text": {"ko": "토루크의 하늘", "en": "Sky of Toruk", "zh": "魅影骑士的天空"}, "at": [800, 90], "size": 11, "info": {"emoji": "🐉", "kind": "지명", "title": {"ko": "토루크의 하늘", "en": "Sky of Toruk", "zh": "魅影骑士的天空"}, "desc": {"ko": "가장 큰 하늘 짐승 토루크가 나는 높은 하늘이에요. 토루크를 탄 자, 토루크 막토는 나비족의 전설로 전해져요.", "en": "The high sky where Toruk, the greatest flier, soars. One who rides Toruk — Toruk Makto — is a legend among the Na'vi.", "zh": "最大的飞兽魅影（托鲁克）翱翔的高空。驾驭托鲁克的人——托鲁克·马克托——是纳美人的传说。"}}}
+  ]
+}

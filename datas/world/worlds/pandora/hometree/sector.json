@@ -1,0 +1,32 @@
+{
+  "local": {"size": [960, 720], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "avatar/landmark/hometree.svg", "at": [420, 470], "scale": 1.55},
+    {"use": "avatar/landmark/tree-of-souls.svg", "at": [790, 396], "scale": 1.5},
+    {"use": "avatar/landmark/hells-gate.svg", "at": [225, 612], "scale": 0.9},
+    {"use": "avatar/vehicle/amp-suit.svg", "at": [[290, 628], [318, 596]], "scale": 0.9},
+    {"use": "avatar/nature/pandora-tree.svg", "count": 18, "area": [20, 20, 920, 220], "scale": 1.6, "spacing": 40},
+    {"use": "avatar/nature/pandora-tree.svg", "count": 9, "area": [20, 240, 160, 300], "scale": 1.5, "spacing": 40},
+    {"use": "avatar/nature/pandora-tree.svg", "count": 7, "area": [820, 480, 120, 220], "scale": 1.5, "spacing": 40},
+    {"use": "avatar/nature/glow-fern.svg", "count": 26, "area": [40, 200, 880, 500], "scale": 1.2, "spacing": 22},
+    {"use": "avatar/nature/helicoradian.svg", "count": 10, "area": [480, 420, 360, 220], "scale": 1.2, "spacing": 20},
+    {"use": "avatar/nature/woodsprite.svg", "count": 14, "area": [640, 280, 260, 220], "scale": 1.3, "spacing": 14, "z": 10, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 6]}},
+    {"use": "avatar/animal/direhorse.svg", "count": 4, "area": [540, 450, 220, 130], "scale": 0.62, "spacing": 30, "behavior": {"type": "wander", "speed": 4, "pause": [4, 12]}},
+    {"use": "avatar/people/omaticaya", "count": 14, "area": [260, 500, 320, 110], "scale": 0.85, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [3, 10]}, "vars": {"--cloth": ["#b5643c", "#c9673f", "#8a5a3e", "#d9a441"]}},
+    {"use": "avatar/people/jake-sully", "count": 1, "area": [460, 540, 60, 30], "scale": 0.9, "behavior": {"type": "wander", "speed": 3, "pause": [3, 10]}},
+    {"use": "avatar/people/neytiri", "count": 1, "area": [480, 540, 60, 30], "scale": 0.88, "behavior": {"type": "wander", "speed": 3, "pause": [3, 10]}},
+    {"use": "avatar/people/moat", "at": [400, 600], "scale": 0.9},
+    {"use": "avatar/people/tsutey", "count": 1, "area": [340, 560, 80, 40], "scale": 0.9, "behavior": {"type": "wander", "speed": 3, "pause": [3, 10]}},
+    {"use": "avatar/people/grace-augustine", "count": 1, "area": [260, 560, 70, 30], "scale": 0.75, "behavior": {"type": "wander", "speed": 2.5, "pause": [3, 10]}},
+    {"use": "avatar/people/norm-spellman", "count": 1, "area": [280, 565, 70, 30], "scale": 0.75, "behavior": {"type": "wander", "speed": 2.5, "pause": [3, 10]}},
+    {"use": "avatar/animal/ikran.svg", "count": 3, "z": 70, "scale": 1.1, "behavior": {"type": "route", "path": "M-60 200 C200 120 520 260 1020 140", "dur": 40}},
+    {"use": "avatar/animal/ikran.svg", "count": 2, "z": 90, "scale": 1, "behavior": {"type": "route", "path": "M1020 320 C760 260 420 360 -60 260", "dur": 52}},
+    {"use": "avatar/vehicle/samson.svg", "count": 1, "z": 50, "scale": 1, "behavior": {"type": "route", "path": "M225 600 C240 500 160 380 -60 300", "dur": 30}}
+  ],
+  "labels": [
+    {"text": {"ko": "홈트리", "en": "Hometree", "zh": "家园树"}, "at": [420, 150], "size": 14, "info": {"emoji": "🌳", "kind": "지명", "title": {"ko": "홈트리", "en": "Hometree", "zh": "家园树"}, "desc": {"ko": "오마티카야 부족 수백 명이 함께 사는 거대한 나무예요. 뿌리 아치 아래 모닥불을 피우고, 가지 선반 해먹에서 잠들어요.", "en": "A giant tree where hundreds of the Omaticaya live together. They light fires under its arching roots and sleep in hammocks on its branches.", "zh": "数百名奥玛蒂卡亚族人共同居住的巨树。他们在拱形树根下生火，在枝桠上的吊床里入睡。"}}},
+    {"text": {"ko": "영혼의 나무", "en": "Tree of Souls", "zh": "灵魂之树"}, "at": [790, 330], "size": 12, "info": {"emoji": "💜", "kind": "지명", "title": {"ko": "영혼의 나무", "en": "Tree of Souls", "zh": "灵魂之树"}, "desc": {"ko": "나비족이 에이와와 가장 가까이 이어지는 신성한 곳이에요. 빛나는 가지에 머리끝(차헤일루)을 이으면 조상의 목소리가 들려요.", "en": "The Na'vi's most sacred place, closest to Eywa. Linking their queue (tsaheylu) to the glowing tendrils lets them hear their ancestors.", "zh": "纳美人与爱娃最接近的神圣之地。把发辫（灵魂连结）连上发光的枝条，就能听到祖先的声音。"}}},
+    {"text": {"ko": "헬스 게이트", "en": "Hell's Gate", "zh": "地狱之门"}, "at": [225, 548], "size": 11, "info": {"emoji": "🏭", "kind": "지명", "title": {"ko": "헬스 게이트", "en": "Hell's Gate", "zh": "地狱之门"}, "desc": {"ko": "사람들의 회사 RDA의 기지예요. 판도라 공기를 마실 수 없어 사람들은 마스크를 쓰고, 아바타 몸으로 숲에 들어가요.", "en": "The base of the human company RDA. Humans can't breathe Pandora's air, so they wear masks — and enter the forest in Avatar bodies.", "zh": "人类公司RDA的基地。人类无法呼吸潘多拉的空气，所以戴着面罩，以阿凡达身体进入森林。"}}},
+    {"text": {"ko": "오마티카야 숲", "en": "Omaticaya Forest", "zh": "奥玛蒂卡亚森林"}, "at": [680, 80], "size": 13, "info": {"emoji": "🌿", "kind": "지명", "title": {"ko": "오마티카야 숲", "en": "Omaticaya Forest", "zh": "奥玛蒂卡亚森林"}, "desc": {"ko": "밤이 되면 숲 바닥 이끼와 버섯이 발걸음마다 빛을 내요. 나비족은 이 숲의 모든 생명이 에이와로 이어져 있다고 믿어요.", "en": "At night the moss and mushrooms on the forest floor light up with every step. The Na'vi believe every life in this forest is linked through Eywa.", "zh": "入夜后，森林地面的苔藓和蘑菇随着每一步发光。纳美人相信这片森林里的所有生命都通过爱娃相连。"}}}
+  ]
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 스파이스 상인: 통통한 몸에 겹쳐 입은 청록·금빛 비단 겉옷, 넓은 허리띠에 꽂은 작은 저울, 술 달린 둥근 모자, 콧수염을 기르고 손바닥 위에 스파이스 한 줌을 보여 준다 -->
+  <ellipse cx="6" cy="17.4" rx="4.6" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3 10.4 C1.8 12.8 1.4 15 1.6 16.9 Q6 17.9 10.4 16.9 C10.6 15 10.2 12.8 9 10.4 Q6 9.6 3 10.4 Z" fill="#3f8a86"/>
+    <path d="M4.4 10.4 L6 17.4 M7.6 10.4 L6 17.4" stroke="#e8c66a" stroke-width="0.35" fill="none"/>
+    <path d="M2 13.6 Q6 15 10 13.6 L9.9 14.8 Q6 16.2 2.1 14.8 Z" fill="#e8c66a"/>
+    <!-- 허리 저울 -->
+    <path d="M8.2 14.6 L8.2 16 M7.2 16 H9.2" stroke="#8a6a2a" stroke-width="0.3" fill="none"/>
+    <path d="M6.8 16 Q7.2 16.6 7.6 16 M8.8 16 Q9.2 16.6 9.6 16" stroke="#8a6a2a" stroke-width="0.25" fill="#e8c66a"/>
+    <ellipse cx="2.8" cy="12.4" rx="0.85" ry="1.6" fill="#3f8a86" transform="rotate(14 2.8 12.4)"/>
+    <ellipse cx="9.4" cy="11.6" rx="0.85" ry="1.5" fill="#3f8a86" transform="rotate(-50 9.4 11.6)"/>
+    <circle cx="2.4" cy="13.9" r="0.55" fill="#c99a72"/>
+    <!-- 손바닥 위 스파이스 -->
+    <ellipse cx="10.4" cy="11" rx="0.9" ry="0.5" fill="#c99a72"/>
+    <path d="M9.8 10.8 Q10.4 10 11 10.8 Z" fill="#e8792f"/>
+  </g>
+  <circle cx="6" cy="6.2" r="4.6" fill="#c99a72" stroke="#5b4636" stroke-width="0.4"/>
+  <!-- 술 달린 둥근 모자 -->
+  <path d="M2.2 4.4 Q2.4 1 6 0.8 Q9.6 1 9.8 4.4 Q6 3.6 2.2 4.4 Z" fill="#a8473a" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M2.2 4.4 Q6 3.4 9.8 4.4" stroke="#e8c66a" stroke-width="0.4" fill="none"/>
+  <path d="M6 0.8 Q8 0.6 8.6 2.4" stroke="#2e2420" stroke-width="0.3" fill="none"/><circle cx="8.7" cy="2.6" r="0.35" fill="#2e2420"/>
+  <path d="M1.6 7 Q1.6 5.4 2.4 4.8 M10.4 7 Q10.4 5.4 9.6 4.8" stroke="#2e2420" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <!-- 웃는 눈 · 콧수염 -->
+  <path d="M3.6 7.3 Q4.2 6.8 4.8 7.3 M7.2 7.3 Q7.8 6.8 8.4 7.3" stroke="#3d2b22" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <path d="M4.4 8.8 Q5.2 8.2 6 8.7 Q6.8 8.2 7.6 8.8 Q6.8 9.2 6 8.9 Q5.2 9.2 4.4 8.8 Z" fill="#2e2420"/>
+  <path d="M5.4 9.6 Q6 10 6.6 9.6" stroke="#8a4a40" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="3" cy="8.4" rx="0.8" ry="0.45" fill="#ff9e9e" opacity="0.55"/><ellipse cx="9" cy="8.4" rx="0.8" ry="0.45" fill="#ff9e9e" opacity="0.55"/>
+  <ellipse cx="4.6" cy="1.8" rx="1.1" ry="0.35" fill="#fff" opacity="0.3" transform="rotate(-15 4.6 1.8)"/>
+</svg>

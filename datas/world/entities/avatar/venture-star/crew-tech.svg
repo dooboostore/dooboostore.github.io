@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 22"><style>
+    @keyframes snyumdj_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.9px)}100%{transform:translate(0px, 0px)}}
+    @keyframes snyumdj_1{0%{transform:translate(8px, 12px) rotate(-3deg) translate(-8px, -12px)}50%{transform:translate(8px, 12px) rotate(3deg) translate(-8px, -12px)}100%{transform:translate(8px, 12px) rotate(-3deg) translate(-8px, -12px)}}
+    @keyframes snyumdj_2{0%{transform:translate(5px, 3px) rotate(-6deg) translate(-5px, -3px)}50%{transform:translate(5px, 3px) rotate(6deg) translate(-5px, -3px)}100%{transform:translate(5px, 3px) rotate(-6deg) translate(-5px, -3px)}}
+    @keyframes snyumdj_3{0%{opacity:0.6}50%{opacity:1}100%{opacity:0.6}}
+    @keyframes snyumdj_4{0%{ry:0.68px}90%{ry:0.68px}94%{ry:0.08px}100%{ry:0.68px}}
+    @keyframes snyumdj_5{0%{ry:0.66px}90%{ry:0.66px}94%{ry:0.08px}100%{ry:0.66px}}
+    .snyumdje6{transform-box:view-box;transform-origin:0 0;animation:snyumdj_0 4.6s linear 0s infinite}
+    .snyumdje7{transform-box:view-box;transform-origin:0 0;animation:snyumdj_1 7s linear 0s infinite}
+    .snyumdje8{transform-box:view-box;transform-origin:0 0;animation:snyumdj_2 3.4s linear 0s infinite}
+    .snyumdje9{animation:snyumdj_3 2.2s linear 0s infinite}
+    .snyumdje10{animation:snyumdj_4 4.3s linear 0s infinite}
+    .snyumdje11{animation:snyumdj_5 4.3s linear 0s infinite}
+  </style>
+  <!-- 무중력 승무원(정비 담당): 둥실 떠서 천천히 오르내리며 몸이 살짝 기운다. 위로 떠오른 붉은 갈색 포니테일이 살랑,
+       청록 작업복(주머니·이름 패치·지퍼), 손에 빛나는 태블릿, 가끔 눈을 깜빡인다 (오른쪽을 향함) -->
+  <g class="snyumdje6">
+    
+    <g class="snyumdje7">
+      
+      <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+        <!-- 떠오른 포니테일 -->
+        <path d="M4.6 3.2 C3.2 1.4 3.6 -0.2 5.2 0.4 C6 0.8 5.8 2 5.6 3" fill="#a5523a" class="snyumdje8">
+          
+        </path>
+        <!-- 다리 (무중력이라 살짝 굽힘) -->
+        <path d="M6 16 L5.4 18.6 Q5.2 19.6 6.2 19.6 L6.8 19.6" fill="#3f8f8a"/>
+        <path d="M9.2 16 L10.4 18.2 Q10.8 19.2 9.8 19.4 L9.2 19.4" fill="#3f8f8a"/>
+        <ellipse cx="6.4" cy="19.8" rx="1.1" ry="0.55" fill="#3d4a55"/>
+        <ellipse cx="9.6" cy="19.6" rx="1.1" ry="0.55" fill="#3d4a55"/>
+        <!-- 몸통 작업복 -->
+        <path d="M4.4 10.8 C4 12.8 4.2 14.8 4.8 16.4 Q8 17.2 11.2 16.4 C11.8 14.8 12 12.8 11.6 10.8 Q8 9.8 4.4 10.8 Z" fill="#4fa7a0"/>
+        <rect x="5.2" y="13.6" width="2" height="1.6" rx="0.4" fill="#3f8f8a" stroke-width="0.3"/>
+        <rect x="8.8" y="13.6" width="2" height="1.6" rx="0.4" fill="#3f8f8a" stroke-width="0.3"/>
+        <path d="M8 10.6 L8 16.6" fill="none" stroke-width="0.3"/>
+        <rect x="8.6" y="11.6" width="2" height="0.9" rx="0.3" fill="#f4f1ea" stroke-width="0.25"/>
+        <!-- 왼팔 -->
+        <path d="M4.6 11.4 C3.4 12.2 3 13.4 3.2 14.4" fill="none" stroke-width="1.6"/>
+        <path d="M4.6 11.4 C3.4 12.2 3 13.4 3.2 14.4" fill="none" stroke="#4fa7a0" stroke-width="0.9"/>
+        <circle cx="3.2" cy="14.6" r="0.65" fill="#f6d6bd"/>
+        <!-- 오른팔 + 태블릿 -->
+        <path d="M11.4 11.4 C12.6 12 13.2 12.8 13.2 13.6" fill="none" stroke-width="1.6"/>
+        <path d="M11.4 11.4 C12.6 12 13.2 12.8 13.2 13.6" fill="none" stroke="#4fa7a0" stroke-width="0.9"/>
+        <rect x="11.8" y="12.6" width="3.4" height="2.4" rx="0.5" fill="#2f3f4c" stroke-width="0.32"/>
+        <circle cx="13.4" cy="15" r="0.6" fill="#f6d6bd"/>
+        <!-- 머리 -->
+        <circle cx="8" cy="6" r="4.5" fill="#f6d6bd"/>
+        <path d="M3.4 7 A4.8 4.8 0 1 1 12.6 7 C12 4.8 10.4 3.8 8 4 C6 3.8 4.4 4.6 3.4 7 Z" fill="#b0603f"/>
+        <path d="M6.2 3.6 Q8 2.6 10.2 3.6" fill="none" stroke="#8a4630" stroke-width="0.3"/>
+      </g>
+      <!-- 태블릿 화면 빛 -->
+      <rect x="12.2" y="13" width="2.6" height="1.6" rx="0.3" fill="#8fe3ff" class="snyumdje9">
+        
+      </rect>
+      <path d="M12.6 13.6 h1.6 M12.6 14.1 h1" stroke="#2f6f8c" stroke-width="0.2" stroke-linecap="round"/>
+      <!-- 눈: 가끔 깜빡 -->
+      <ellipse cx="9.3" cy="6.9" rx="0.5" ry="0.68" fill="#3d2b22" class="snyumdje10">
+        
+      </ellipse>
+      <ellipse cx="6.5" cy="6.9" rx="0.48" ry="0.66" fill="#3d2b22" class="snyumdje11">
+        
+      </ellipse>
+      <circle cx="9.45" cy="6.7" r="0.18" fill="#fff"/><circle cx="6.65" cy="6.7" r="0.17" fill="#fff"/>
+      <ellipse cx="10.5" cy="8.1" rx="0.8" ry="0.45" fill="#ff9e9e" opacity="0.6"/>
+      <ellipse cx="5.6" cy="8.1" rx="0.7" ry="0.4" fill="#ff9e9e" opacity="0.5"/>
+      <path d="M7.4 8.6 Q8 9.1 8.6 8.6" stroke="#c0504a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+      <!-- 머리·옷 하이라이트 -->
+      <ellipse cx="6.4" cy="3.2" rx="1.4" ry="0.45" fill="#fff" opacity="0.35"/>
+      <path d="M5 12 C4.8 13.4 4.8 14.6 5.2 15.6" stroke="#fff" stroke-opacity="0.5" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+      <path d="M10.6 11.6 C11 13 11 14.6 10.6 16" stroke="#000" stroke-opacity="0.1" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

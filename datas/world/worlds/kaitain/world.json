@@ -1,0 +1,172 @@
+{
+ "radiusKm": 6200,
+ "surface": [
+  "#c9ecb0",
+  "#5f9a5e"
+ ],
+ "glow": "#fff1c4",
+ "features": "features.json",
+ "styles": {
+  "sea": {
+   "fill": "#7cc6ea",
+   "opacity": 0.95
+  },
+  "sea-in": {
+   "fill": "#a8dcf2",
+   "opacity": 0.6
+  },
+  "forest": {
+   "fill": "#4f8a52",
+   "opacity": 0.55
+  },
+  "garden": {
+   "stroke": "#d8f2b8",
+   "opacity": 0.7
+  },
+  "city": {
+   "fill": "#f2c14e",
+   "opacity": 0.95
+  },
+  "city-glow": {
+   "fill": "#fff1b0",
+   "opacity": 0.5
+  },
+  "town": {
+   "fill": "#f6d98a",
+   "opacity": 0.85
+  },
+  "cloud": {
+   "stroke": "#ffffff",
+   "opacity": 0.55
+  },
+  "polar": {
+   "fill": "#f4fbff",
+   "opacity": 0.85
+  }
+ },
+ "spin": 2,
+ "radio": false,
+ "graticule": false,
+ "traffic": [
+  {
+   "use": "dune/vehicle/heighliner.svg",
+   "kind": "space",
+   "z": 9000,
+   "name": {
+    "ko": "길드 하이라이너 (행성 사이를 접어 건너는 우주선)",
+    "en": "Guild Heighliner (folds space between worlds)",
+    "zh": "宇航公会巨型运输舰（折叠空间穿梭星球）"
+   },
+   "dur": 70,
+   "period": 260,
+   "count": 1,
+   "size": 62,
+   "path": [
+    [
+     -150,
+     10.0
+    ],
+    [
+     -120,
+     12.0
+    ],
+    [
+     -90,
+     14.0
+    ],
+    [
+     -60,
+     16.0
+    ],
+    [
+     -30,
+     18.0
+    ],
+    [
+     0,
+     20.0
+    ],
+    [
+     30,
+     22.0
+    ],
+    [
+     60,
+     24.0
+    ],
+    [
+     90,
+     26.0
+    ],
+    [
+     120,
+     28.0
+    ],
+    [
+     150,
+     30.0
+    ]
+   ]
+  },
+  {
+   "use": "dune/vehicle/heighliner.svg",
+   "kind": "space",
+   "z": 9000,
+   "name": {
+    "ko": "길드 하이라이너 (행성 사이를 접어 건너는 우주선)",
+    "en": "Guild Heighliner (folds space between worlds)",
+    "zh": "宇航公会巨型运输舰（折叠空间穿梭星球）"
+   },
+   "dur": 80,
+   "period": 410,
+   "count": 1,
+   "size": 54,
+   "path": [
+    [
+     -150,
+     -30.0
+    ],
+    [
+     -120,
+     -27.5
+    ],
+    [
+     -90,
+     -25.0
+    ],
+    [
+     -60,
+     -22.5
+    ],
+    [
+     -30,
+     -20.0
+    ],
+    [
+     0,
+     -17.5
+    ],
+    [
+     30,
+     -15.0
+    ],
+    [
+     60,
+     -12.5
+    ],
+    [
+     90,
+     -10.0
+    ],
+    [
+     120,
+     -7.5
+    ],
+    [
+     150,
+     -5.0
+    ]
+   ]
+  }
+ ]
+}

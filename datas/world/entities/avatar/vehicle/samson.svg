@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 32" data-foot="0.5 0.5"><style>
+    @keyframes s1sjuzj2_0{0%{transform:translate(32px, 16px) rotate(-1.5deg) translate(-32px, -16px)}50%{transform:translate(32px, 16px) rotate(1.5deg) translate(-32px, -16px)}100%{transform:translate(32px, 16px) rotate(-1.5deg) translate(-32px, -16px)}}
+    @keyframes s1sjuzj2_1{0%{stroke-dashoffset:0}100%{stroke-dashoffset:8}}
+    @keyframes s1sjuzj2_2{0%{stroke-dashoffset:8}100%{stroke-dashoffset:0}}
+    @keyframes s1sjuzj2_3{0%{opacity:1}50%{opacity:0.2}100%{opacity:1}}
+    @keyframes s1sjuzj2_4{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    .s1sjuzj2e5{transform-box:view-box;transform-origin:0 0;animation:s1sjuzj2_0 3s linear 0s infinite}
+    .s1sjuzj2e6{animation:s1sjuzj2_1 0.18s linear 0s infinite}
+    .s1sjuzj2e7{animation:s1sjuzj2_2 0.18s linear 0s infinite}
+    .s1sjuzj2e8{animation:s1sjuzj2_3 1.2s linear 0s infinite}
+    .s1sjuzj2e9{animation:s1sjuzj2_4 1.2s linear 0s infinite}
+  </style>
+  <!-- 삼손 헬기 (오른쪽으로 감): 사람들이 타는 쌍발 덕트 팬 헬기. 짧은 날개 끝 둥근 팬 통 두 개(통 속 날개가 돌아 흐릿), 열린 옆문 너머 좌석과 손잡이 줄, 유리 조종석, 랜딩 스키드, 꼬리 수직날개, 노랑 경고 띠와 회사 무늬, 깜빡이는 항법등.
+       움직임: 팬 날개 회전 · 기체 살짝 기울며 떠 있음 · 항법등 깜빡 -->
+  <g class="s1sjuzj2e5">
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 랜딩 스키드 -->
+    <path d="M18 22.6 L17 27 M38 22.6 L39 27" stroke="#5a6258" stroke-width="0.9"/>
+    <path d="M13 27 L44 27 Q46 27 46.6 25.8" fill="none" stroke="#5a6258" stroke-width="1"/>
+    <!-- 꼬리 붐 + 수직날개 -->
+    <path d="M10 15 L1.6 13.4 L1.6 17 L10 18.6 Z" fill="#9aa494"/>
+    <path d="M3.4 13.6 L1.4 7.6 L4.6 7.6 L6.6 13.8 Z" fill="#8a9488"/>
+    <path d="M2.4 9.4 L4.4 9.4" stroke="#f2c84b" stroke-width="0.8"/>
+    <!-- 동체 -->
+    <path d="M8 15.6 Q8 10 15 10 L40 10 Q52 10 56 15.6 Q52 22.6 40 22.6 L15 22.6 Q8 22.6 8 15.6 Z" fill="#a8b4a0"/>
+    <path d="M10 19.6 Q12 22.4 16 22.4 L40 22.4 Q50 22.4 54.4 18 Q50 21 40 21 L16 21 Q12 21 10 19.6 Z" fill="#7e8a78"/>
+    <!-- 조종석 유리 -->
+    <path d="M42 11 Q52 11 55 15.2 L44 15.2 Q42.4 13.4 42 11 Z" fill="#8fb4cf"/>
+    <path d="M44.6 12 Q50 12 52.6 14.2" stroke="#fff" stroke-opacity="0.6" stroke-width="0.6" fill="none"/>
+    <!-- 열린 옆문 + 안쪽 -->
+    <rect x="20" y="12" width="13" height="8.6" rx="1.2" fill="#3d4a40"/>
+    <g fill="#6a7266" stroke-width="0.3"><rect x="21" y="16" width="3" height="3.6" rx="0.6"/><rect x="25" y="16" width="3" height="3.6" rx="0.6"/><rect x="29" y="16" width="3" height="3.6" rx="0.6"/></g>
+    <path d="M21 13.2 L32 13.2" stroke="#c9c2b0" stroke-width="0.4" fill="none"/>
+    <path d="M23 13.2 L23 14.6 M27 13.2 L27 14.6 M31 13.2 L31 14.6" stroke="#c9c2b0" stroke-width="0.35"/>
+    <rect x="34" y="12" width="2.6" height="8.6" rx="0.6" fill="#929e8c"/>
+  </g>
+  <!-- 경고 띠 · 회사 무늬 · 패널 · 리벳 -->
+  <g><path d="M12 16.6 L18 16.6 L18 18 L12 18 Z" fill="#f2c84b"/><path d="M13 16.6 L12.4 18 M14.6 16.6 L14 18 M16.2 16.6 L15.6 18 M17.8 16.6 L17.2 18" stroke="#2a2a2a" stroke-width="0.5"/></g>
+  <circle cx="39.6" cy="18" r="1.6" fill="#e8e2d0" stroke="#5b4636" stroke-width="0.35"/><path d="M38.6 18.6 L39.6 16.8 L40.6 18.6 Z" fill="#c23b2c"/>
+  <g stroke="#7e8a78" stroke-width="0.3" fill="none"><path d="M18 10.6 L18 21.6 M37.6 10.6 L37.6 21.6"/></g>
+  <path d="M14 11.4 L40 11.4" stroke="#fff" stroke-opacity="0.4" stroke-width="0.7" stroke-linecap="round"/>
+  <!-- 짧은 날개 + 덕트 팬 둘 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <path d="M24 10.6 L28 6.6 L32 6.6 L30 10.6 Z" fill="#8a9488"/>
+    <ellipse cx="17" cy="5.6" rx="8" ry="2.8" fill="#6a7266"/><ellipse cx="17" cy="5.6" rx="6.6" ry="1.8" fill="#3d4440"/>
+    <ellipse cx="41" cy="5.6" rx="8" ry="2.8" fill="#6a7266"/><ellipse cx="41" cy="5.6" rx="6.6" ry="1.8" fill="#3d4440"/>
+  </g>
+  <g stroke="#d8dcd4" stroke-width="0.8" stroke-linecap="round">
+    <path d="M11 5.6 L23 5.6" stroke-dasharray="2.4 1.6" class="s1sjuzj2e6"/>
+    <path d="M35 5.6 L47 5.6" stroke-dasharray="2.4 1.6" class="s1sjuzj2e7"/>
+  </g>
+  <path d="M10 4 Q17 2.4 24 4 M34 4 Q41 2.4 48 4" stroke="#fff" stroke-opacity="0.4" stroke-width="0.5" fill="none"/>
+  <circle cx="56" cy="15.6" r="0.8" fill="#6aff8a" class="s1sjuzj2e8"/>
+  <circle cx="1.8" cy="15" r="0.7" fill="#ff5a4a" class="s1sjuzj2e9"/>
+  </g>
+</svg>

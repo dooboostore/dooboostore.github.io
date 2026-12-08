@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 16">
+  <!-- 물항아리 무더기: 시에치가 모아 둔 크고 작은 흙 항아리 넷. 천으로 덮고 끈으로 묶은 뚜껑, 몸통의 손잡이와 띠 무늬, 하나엔 물 반지 표시가 새겨져 있다 -->
+  <ellipse cx="11" cy="15.2" rx="10" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2 15 Q1 9 4.6 8.4 L4.6 7.4 L6.6 7.4 L6.6 8.4 Q10.2 9 9.2 15 Z" fill="#c98a5a"/>
+    <path d="M12 15 Q11.2 10.6 14 10.2 L14 9.4 L15.6 9.4 L15.6 10.2 Q18.4 10.6 17.6 15 Z" fill="#b97a4a"/>
+    <path d="M8.6 15 Q8 12 10 11.8 L10 11.2 L11.2 11.2 L11.2 11.8 Q13.2 12 12.6 15 Z" fill="#d49a66"/>
+    <path d="M17 15 Q16.6 12.6 18.4 12.4 L18.4 11.8 L19.4 11.8 L19.4 12.4 Q21.2 12.6 20.8 15 Z" fill="#c98a5a"/>
+    <!-- 천 뚜껑과 끈 -->
+    <path d="M4 7.6 Q5.6 5.8 7.2 7.6 Z" fill="#e2c597"/><path d="M13.4 9.6 Q14.8 8 16.2 9.6 Z" fill="#a8473a"/>
+    <path d="M4.2 8 H7" stroke="#8a6446" stroke-width="0.35"/><path d="M13.6 9.9 H16" stroke="#8a6446" stroke-width="0.35"/>
+    <!-- 손잡이 -->
+    <path d="M2.4 10.6 Q1.2 11.2 2.2 12.2 M9 10.6 Q10.2 11.2 9.2 12.2" fill="none" stroke-width="0.4"/>
+  </g>
+  <g stroke="#8a5a32" stroke-width="0.35" fill="none"><path d="M2.4 12 Q5.6 12.8 8.8 12"/><path d="M12.4 12.6 Q14.8 13.2 17.2 12.6"/></g>
+  <g fill="none" stroke="#e8dcc0" stroke-width="0.3"><circle cx="5.6" cy="13.4" r="0.6"/><circle cx="6.6" cy="13.4" r="0.6"/></g>
+  <path d="M3.4 10 Q4 9.4 5 9.4" stroke="#fff" stroke-opacity="0.4" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <path d="M13.2 11.2 Q13.6 10.8 14.4 10.8" stroke="#fff" stroke-opacity="0.4" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+</svg>

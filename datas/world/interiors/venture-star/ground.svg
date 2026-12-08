@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600"><style>
+    @keyframes say6mei_0{0%{opacity:0.3}50%{opacity:1}100%{opacity:0.3}}
+    @keyframes say6mei_1{0%{opacity:1}50%{opacity:0.3}100%{opacity:1}}
+    @keyframes say6mei_2{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    @keyframes say6mei_3{0%{opacity:1}50%{opacity:0.25}100%{opacity:1}}
+    @keyframes say6mei_4{0%{opacity:0.3}50%{opacity:1}100%{opacity:0.3}}
+    @keyframes say6mei_5{0%{transform:translate(0px, 0px)}50%{transform:translate(14px, 0px)}100%{transform:translate(0px, 0px)}}
+    @keyframes say6mei_6{0%{transform:translate(0px, 0px)}50%{transform:translate(-12px, 0px)}100%{transform:translate(0px, 0px)}}
+    @keyframes say6mei_7{0%{r:22px}50%{r:27px}100%{r:22px}}
+    @keyframes say6mei_8{0%{opacity:0.45}50%{opacity:0.1}100%{opacity:0.45}}
+    @keyframes say6mei_9{0%{opacity:0.03}50%{opacity:0.12}100%{opacity:0.03}}
+    @keyframes say6mei_10{0%{opacity:1}20%{opacity:0.2}90%{opacity:0.2}100%{opacity:1}}
+    @keyframes say6mei_11{0%{opacity:0.2}20%{opacity:1}40%{opacity:0.2}100%{opacity:0.2}}
+    @keyframes say6mei_12{0%{opacity:0.2}30%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    @keyframes say6mei_13{0%{opacity:0.2}45%{opacity:0.2}60%{opacity:1}100%{opacity:0.2}}
+    @keyframes say6mei_14{0%{opacity:0.2}55%{opacity:0.2}70%{opacity:1}100%{opacity:0.2}}
+    @keyframes say6mei_15{0%{opacity:0.2}65%{opacity:0.2}80%{opacity:1}100%{opacity:0.2}}
+    @keyframes say6mei_16{0%{opacity:0.2}75%{opacity:0.2}90%{opacity:1}100%{opacity:0.2}}
+    @keyframes say6mei_17{0%{r:3px}50%{r:7px}100%{r:3px}}
+    @keyframes say6mei_18{0%{opacity:1}50%{opacity:0.3}100%{opacity:1}}
+    @keyframes say6mei_19{0%{fill:#7cf0a8}50%{fill:#ffd77a}100%{fill:#7cf0a8}}
+    @keyframes say6mei_20{0%{cx:140px}100%{cx:820px}}
+    @keyframes say6mei_21{0%{opacity:0}10%{opacity:1}90%{opacity:1}100%{opacity:0}}
+    @keyframes say6mei_22{0%{cx:140px}100%{cx:820px}}
+    @keyframes say6mei_23{0%{opacity:0}10%{opacity:1}90%{opacity:1}100%{opacity:0}}
+    .say6meie24{animation:say6mei_0 3.4s linear 0s infinite}
+    .say6meie25{animation:say6mei_1 4.1s linear 0s infinite}
+    .say6meie26{animation:say6mei_2 2.8s linear 0s infinite}
+    .say6meie27{animation:say6mei_3 3.6s linear 0s infinite}
+    .say6meie28{animation:say6mei_4 4.3s linear 0s infinite}
+    .say6meie29{transform-box:view-box;transform-origin:0 0;animation:say6mei_5 40s linear 0s infinite}
+    .say6meie30{transform-box:view-box;transform-origin:0 0;animation:say6mei_6 34s linear 0s infinite}
+    .say6meie31{animation:say6mei_7 6s linear 0s infinite,say6mei_8 6s linear 0s infinite}
+    .say6meie32{animation:say6mei_9 8s linear 0s infinite}
+    .say6meie33{animation:say6mei_10 3s linear 0s infinite}
+    .say6meie34{animation:say6mei_11 3s linear 0s infinite}
+    .say6meie35{animation:say6mei_12 3s linear 0s infinite}
+    .say6meie36{animation:say6mei_13 3s linear 0s infinite}
+    .say6meie37{animation:say6mei_14 3s linear 0s infinite}
+    .say6meie38{animation:say6mei_15 3s linear 0s infinite}
+    .say6meie39{animation:say6mei_16 3s linear 0s infinite}
+    .say6meie40{animation:say6mei_17 2.6s linear 0s infinite}
+    .say6meie41{animation:say6mei_18 1.4s linear 0s infinite}
+    .say6meie42{animation:say6mei_19 3s linear 0s infinite}
+    .say6meie43{animation:say6mei_20 7s linear 0s infinite,say6mei_21 7s linear 0s infinite}
+    .say6meie44{animation:say6mei_22 7s linear 3.5s infinite,say6mei_23 7s linear 3.5s infinite}
+  </style>
+  <!-- ISV 벤처 스타호 내부 (판도라 궤도에 도착한 날): 위쪽 큰 관측 창 너머로 거대한 폴리페무스의 푸른 띠와 작은 판도라, 별.
+       가운데는 냉동 수면실 — 벽 선반 두 줄에 캡슐이 누워 있고(캡슐은 개체), 그 사이 통로를 무중력 승무원들이 둥실 떠다닌다.
+       아래는 손잡이 레일이 이어진 무중력 복도와 흐르는 안내등, 왼쪽 끝 조종 구역, 오른쪽 끝 발키리 도킹 해치.
+       이 세계 그림체로 새로 그렸다 (영화 디자인 복제 아님) -->
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1a33"/><stop offset="1" stop-color="#1e2d52"/>
+    </linearGradient>
+    <radialGradient id="poly" cx="0.42" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#e9f6fc"/><stop offset="0.55" stop-color="#8fc3e4"/><stop offset="1" stop-color="#3f7fb8"/>
+    </radialGradient>
+    <radialGradient id="pand" cx="0.38" cy="0.32" r="0.8">
+      <stop offset="0" stop-color="#d9f6ee"/><stop offset="0.5" stop-color="#5fb7a6"/><stop offset="1" stop-color="#2f6f8c"/>
+    </radialGradient>
+    <clipPath id="win"><rect x="150" y="70" width="660" height="140" rx="58"/></clipPath>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 H0 V24" fill="none" stroke="#d3dce3" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#c6d0d8"/>
+    </pattern>
+  </defs>
+  <!-- 바깥 우주 -->
+  <rect x="-20" y="-20" width="1000" height="640" fill="#14203d"/>
+  <g fill="#ffffff">
+    <circle cx="40" cy="40" r="1.4"/><circle cx="930" cy="70" r="1.2"/><circle cx="20" cy="560" r="1.3"/><circle cx="945" cy="560" r="1.5"/>
+    <circle cx="900" cy="20" r="1" class="say6meie24"/>
+    <circle cx="70" cy="590" r="1.1" class="say6meie25"/>
+  </g>
+
+  <!-- 선체: 둥근 단면, 바깥 갈비뼈 -->
+  <rect x="34" y="40" width="892" height="530" rx="130" fill="#c5cfd8" stroke="#5b4636" stroke-width="5"/>
+  <rect x="50" y="56" width="860" height="498" rx="116" fill="#e9eef2" stroke="#5b4636" stroke-width="2"/>
+  <g stroke="#b9c4cd" stroke-width="6" stroke-linecap="round">
+    <path d="M130 62 V548 M270 58 V552 M410 58 V552 M550 58 V552 M690 58 V552 M830 62 V548"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.6">
+    <path d="M127 64 V546 M267 60 V550 M407 60 V550 M547 60 V550 M687 60 V550 M827 64 V546"/>
+  </g>
+
+  <!-- 관측 창: 폴리페무스와 판도라 -->
+  <rect x="142" y="62" width="676" height="156" rx="66" fill="#8e9aa4" stroke="#5b4636" stroke-width="4"/>
+  <g clip-path="url(#win)">
+    <rect x="150" y="70" width="660" height="140" fill="url(#space)"/>
+    <g fill="#ffffff">
+      <circle cx="190" cy="96" r="1.4"/><circle cx="260" cy="150" r="1"/><circle cx="330" cy="88" r="1.2"/><circle cx="780" cy="160" r="1.1"/><circle cx="610" cy="84" r="1"/>
+      <circle cx="420" cy="104" r="1.3" class="say6meie26"/>
+      <circle cx="745" cy="96" r="1.2" class="say6meie27"/>
+      <circle cx="220" cy="186" r="1" class="say6meie28"/>
+    </g>
+    <!-- 폴리페무스: 창 아래쪽을 가득 채우는 거대한 띠 행성 -->
+    <circle cx="430" cy="470" r="320" fill="url(#poly)" stroke="#2f5f98" stroke-width="3"/>
+    <g fill="none" stroke-linecap="round">
+      <g class="say6meie29">
+        
+        <path d="M120 196 Q430 150 740 196" stroke="#eaf6fb" stroke-width="9" opacity="0.7"/>
+        <path d="M150 178 Q430 134 712 178" stroke="#3d74ad" stroke-width="7" opacity="0.7"/>
+        <path d="M200 162 Q430 124 662 162" stroke="#dff1f9" stroke-width="4" opacity="0.7"/>
+      </g>
+      <g class="say6meie30">
+        
+        <path d="M240 152 Q300 146 330 152 Q360 158 400 150" stroke="#2f5f98" stroke-width="2" opacity="0.6"/>
+        <path d="M480 146 Q520 140 560 146 Q590 152 620 146" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+      </g>
+      <!-- 큰 푸른 소용돌이 -->
+      <ellipse cx="560" cy="192" rx="24" ry="9" fill="#2b5c9e" stroke="#d9f0fa" stroke-width="3" opacity="0.9"/>
+      <ellipse cx="560" cy="192" rx="9" ry="3.6" fill="#1d3f78"/>
+    </g>
+    <!-- 폴리페무스 가장자리 빛 -->
+    <circle cx="430" cy="470" r="326" fill="none" stroke="#cfe8f6" stroke-width="5" opacity="0.5"/>
+    <!-- 판도라 -->
+    <circle cx="700" cy="112" r="19" fill="url(#pand)" stroke="#5b4636" stroke-width="2"/>
+    <path d="M686 104 Q694 98 704 102 M690 118 Q700 114 712 119" stroke="#ffffff" stroke-width="2.4" fill="none" stroke-linecap="round" opacity="0.75"/>
+    <circle cx="700" cy="112" r="24" fill="none" stroke="#bfe8e0" stroke-width="2" opacity="0.4" class="say6meie31">
+      
+      
+    </circle>
+    <!-- 창 반사 -->
+    <path d="M190 80 L250 80 L190 140 Z" fill="#ffffff" opacity="0.08"/>
+    <path d="M280 72 L300 72 L210 210 L190 210 Z" fill="#ffffff" opacity="0.07" class="say6meie32">
+      
+    </path>
+  </g>
+  <!-- 창살 -->
+  <g stroke="#5b4636" stroke-width="3" stroke-linecap="round"><path d="M316 66 V214 M480 64 V216 M644 66 V214"/></g>
+  <g stroke="#c5cfd8" stroke-width="1.6" stroke-linecap="round"><path d="M316 68 V212 M480 66 V214 M644 68 V212"/></g>
+  <!-- 창틀 아래 손잡이 레일 -->
+  <rect x="190" y="226" width="580" height="8" rx="4" fill="#f2c26b" stroke="#5b4636" stroke-width="2"/>
+
+  <!-- 냉동 수면실 바닥: 격자 패널 -->
+  <rect x="86" y="244" width="788" height="228" rx="34" fill="#f3f6f8" stroke="#5b4636" stroke-width="2.5"/>
+  <rect x="86" y="244" width="788" height="228" rx="34" fill="url(#grid)"/>
+  <!-- 캡슐 선반 두 줄 (선반 뒤판) -->
+  <g stroke="#5b4636" stroke-width="2" stroke-linejoin="round">
+    <rect x="110" y="256" width="740" height="62" rx="18" fill="#dbe3ea"/>
+    <rect x="110" y="388" width="740" height="62" rx="18" fill="#dbe3ea"/>
+  </g>
+  <g stroke="#c2ccd5" stroke-width="2"><path d="M220 260 V314 M330 260 V314 M440 260 V314 M550 260 V314 M660 260 V314 M770 260 V314 M220 392 V446 M330 392 V446 M440 392 V446 M550 392 V446 M660 392 V446 M770 392 V446"/></g>
+  <!-- 가운데 통로 바닥 안내 띠 -->
+  <rect x="120" y="330" width="720" height="44" rx="22" fill="#e1e8ee" stroke="#c6d0d8" stroke-width="2"/>
+  <g fill="#7fb6d8">
+    <circle cx="160" cy="352" r="3.4" class="say6meie33"/>
+    <circle cx="260" cy="352" r="3.4" class="say6meie34"/>
+    <circle cx="360" cy="352" r="3.4" class="say6meie35"/>
+    <circle cx="460" cy="352" r="3.4" class="say6meie36"/>
+    <circle cx="560" cy="352" r="3.4" class="say6meie37"/>
+    <circle cx="660" cy="352" r="3.4" class="say6meie38"/>
+    <circle cx="760" cy="352" r="3.4" class="say6meie39"/>
+  </g>
+
+  <!-- 왼쪽 끝 조종 구역: 계기판 화면 셋 -->
+  <g stroke="#5b4636" stroke-width="2" stroke-linejoin="round">
+    <rect x="62" y="300" width="40" height="120" rx="14" fill="#cfd8df"/>
+    <rect x="68" y="312" width="28" height="22" rx="5" fill="#2f3f4c"/>
+    <rect x="68" y="342" width="28" height="22" rx="5" fill="#2f3f4c"/>
+    <rect x="68" y="372" width="28" height="22" rx="5" fill="#2f3f4c"/>
+  </g>
+  <path d="M72 326 L76 320 L80 324 L86 316 L92 322" stroke="#7cf0a8" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="82" cy="353" r="6" fill="none" stroke="#8fe3ff" stroke-width="1.6" class="say6meie40"/>
+  <g fill="#ffd77a"><rect x="72" y="378" width="6" height="3" rx="1"/><rect x="82" y="378" width="10" height="3" rx="1" class="say6meie41"/><rect x="72" y="385" width="14" height="3" rx="1"/></g>
+
+  <!-- 오른쪽 끝 발키리 도킹 해치 -->
+  <g stroke="#5b4636" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="858" y="296" width="46" height="128" rx="18" fill="#d5dde4"/>
+    <rect x="866" y="312" width="30" height="96" rx="12" fill="#a9b5bf"/>
+    <circle cx="881" cy="340" r="9" fill="#e9eef2"/>
+    <path d="M881 331 V349 M872 340 H890" stroke-width="1.6"/>
+  </g>
+  <g stroke="#2f3f4c" stroke-width="5"><path d="M868 394 L878 404 M878 394 L888 404 M888 394 L896 402" stroke="#f2c26b"/></g>
+  <circle cx="881" cy="302" r="4" fill="#7cf0a8" stroke="#5b4636" stroke-width="1.4" class="say6meie42"/>
+
+  <!-- 아래 무중력 복도: 튜브, 손잡이 레일, 흐르는 안내등 -->
+  <rect x="110" y="486" width="740" height="46" rx="23" fill="#d5dde4" stroke="#5b4636" stroke-width="2.5"/>
+  <path d="M130 496 H830" stroke="#f2c26b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M130 522 H830" stroke="#f2c26b" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="1.6"><path d="M170 492 V500 M290 492 V500 M410 492 V500 M530 492 V500 M650 492 V500 M770 492 V500 M170 518 V526 M290 518 V526 M410 518 V526 M530 518 V526 M650 518 V526 M770 518 V526"/></g>
+  <g fill="#ffffff">
+    <circle cx="140" cy="509" r="3" class="say6meie43"/>
+    <circle cx="140" cy="509" r="3" class="say6meie44"/>
+  </g>
+
+  <!-- 천장 조명 띠 (캡슐 줄 위) -->
+  <g fill="#fff6dd" stroke="#5b4636" stroke-width="1.4">
+    <rect x="180" y="248" width="80" height="6" rx="3"/><rect x="440" y="248" width="80" height="6" rx="3"/><rect x="700" y="248" width="80" height="6" rx="3"/>
+  </g>
+  <g fill="#fff6dd" opacity="0.25"><ellipse cx="220" cy="262" rx="60" ry="10"/><ellipse cx="480" cy="262" rx="60" ry="10"/><ellipse cx="740" cy="262" rx="60" ry="10"/></g>
+  <!-- 배관·케이블 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M92 470 Q100 482 120 484 H200" stroke="#8fa0ad" stroke-width="5"/>
+    <path d="M868 470 Q860 482 840 484 H760" stroke="#c97a5a" stroke-width="5"/>
+    <path d="M92 250 Q96 238 120 236 H180" stroke="#7fb6d8" stroke-width="4"/>
+  </g>
+  <!-- 비상 사물함 -->
+  <g stroke="#5b4636" stroke-width="1.6"><rect x="842" y="250" width="22" height="30" rx="4" fill="#e9eef2"/><path d="M850 258 h6 M853 255 v6" stroke="#e0606b" stroke-width="2"/></g>
+</svg>

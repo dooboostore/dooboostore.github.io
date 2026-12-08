@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64"><style>
+    @keyframes sybhpo2_0_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+    @keyframes sybhpo2_0_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    .sybhpo2_0_0{animation:sybhpo2_0_0 3s linear 0s infinite}
+    .sybhpo2_0_1{animation:sybhpo2_0_1 3s linear 0s infinite}
+  </style>
+  <!-- 아라킨 저택 (아트레이데스): 두꺼운 모래빛 벽이 계단처럼 층층이 오르는 성채, 가운데 큰 홀의 길쭉한 창, 안뜰 온실의 야자, 지붕의 녹색 매 깃발. 밤엔 창마다 불빛 -->
+  <ellipse cx="48" cy="62" rx="44" ry="2.2" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="4" y="40" width="88" height="21" rx="3" fill="#d9b884"/>
+    <rect x="12" y="28" width="72" height="14" rx="3" fill="#e4c492"/>
+    <rect x="24" y="14" width="48" height="16" rx="3" fill="#ecd0a2"/>
+    <rect x="36" y="6" width="24" height="10" rx="3" fill="#f2dcb2"/>
+    <!-- 큰 문과 계단 -->
+    <path d="M42 61 L42 50 Q48 44 54 50 L54 61 Z" fill="#7a5236"/>
+    <rect x="38" y="59.4" width="20" height="2" rx="0.8" fill="#c9a774"/>
+    <!-- 길쭉한 창 -->
+    <g fill="#8a6446">
+      <rect x="29" y="17" width="3" height="9" rx="1.5"/><rect x="36" y="17" width="3" height="9" rx="1.5"/><rect x="57" y="17" width="3" height="9" rx="1.5"/><rect x="64" y="17" width="3" height="9" rx="1.5"/>
+      <rect x="17" y="31" width="3" height="7" rx="1.5"/><rect x="24" y="31" width="3" height="7" rx="1.5"/><rect x="69" y="31" width="3" height="7" rx="1.5"/><rect x="76" y="31" width="3" height="7" rx="1.5"/>
+      <rect x="9" y="45" width="4" height="8" rx="2"/><rect x="19" y="45" width="4" height="8" rx="2"/><rect x="73" y="45" width="4" height="8" rx="2"/><rect x="83" y="45" width="4" height="8" rx="2"/>
+      <rect x="43" y="9" width="10" height="4" rx="2"/>
+    </g>
+    <!-- 바람덫 탑 둘 -->
+    <rect x="6" y="22" width="6" height="19" rx="2.5" fill="#cfae7c"/><rect x="84" y="22" width="6" height="19" rx="2.5" fill="#cfae7c"/>
+    <g fill="none" stroke-width="0.4"><path d="M7.5 25 H10.5 M7.5 28 H10.5 M7.5 31 H10.5 M85.5 25 H88.5 M85.5 28 H88.5 M85.5 31 H88.5"/></g>
+    <!-- 깃대와 매 깃발 -->
+    <path d="M48 6 L48 -2" fill="none"/>
+  </g>
+  <g>
+    <path d="M48.3 -2 Q53 -3 57 -1.6 Q53 0.2 48.3 1 Z" fill="#4f7a4a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" class="sybhpo2_0_0">
+      
+    </path><path d="M48.3 -2 Q53 -1 57 -2.4 Q53 1 48.3 1 Z" fill="#4f7a4a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" class="sybhpo2_0_1">
+      
+    </path>
+    <path d="M51 -1 L52.3 0 L53.6 -1" stroke="#e8c66a" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 안뜰 온실 야자 (지붕 너머로 보이는 초록) -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <path d="M28 14 Q26 8 22 7 Q26 6 28 9 Q29 5 33 4 Q30 8 29 14 Z" fill="#7cb366"/>
+    <path d="M68 14 Q70 8 74 7 Q70 6 68 9 Q67 5 63 4 Q66 8 67 14 Z" fill="#7cb366"/>
+  </g>
+  <!-- 2톤: 윗면 빛, 아랫단 그늘 -->
+  <g fill="#fff" opacity="0.25"><rect x="26" y="15" width="44" height="2" rx="1"/><rect x="14" y="29" width="68" height="2" rx="1"/><rect x="6" y="41" width="84" height="2" rx="1"/></g>
+  <rect x="4" y="56" width="88" height="5" rx="2.5" fill="#000" opacity="0.08"/>
+  <!-- 밤 불빛 -->
+  <g fill="#ffd77a" style="opacity: var(--night, 0)">
+    <rect x="29.6" y="18" width="1.8" height="7" rx="0.9"/><rect x="36.6" y="18" width="1.8" height="7" rx="0.9"/><rect x="57.6" y="18" width="1.8" height="7" rx="0.9"/><rect x="64.6" y="18" width="1.8" height="7" rx="0.9"/>
+    <rect x="9.8" y="46" width="2.4" height="6" rx="1.2"/><rect x="83.8" y="46" width="2.4" height="6" rx="1.2"/><path d="M43.5 60 L43.5 51 Q48 46.4 52.5 51 L52.5 60 Z" opacity="0.6"/>
+  </g>
+</svg>

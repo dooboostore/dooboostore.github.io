@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 975">
+  <!-- 소버린 궁전 앞 — 반듯한 금빛 대리석 광장, 대칭 반사 연못 둘, 가운데 금빛 길, 다듬어진 둥근 나무 줄 -->
+  <defs>
+    <pattern id="base" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="17" cy="15" r="6" fill="#fbf0cc" opacity="0.45"/>
+      <circle cx="5" cy="6" r="0.9" fill="#e6c886"/><circle cx="12" cy="20" r="0.7" fill="#e6c886"/><circle cx="21" cy="4" r="0.6" fill="#e6c886"/>
+    </pattern>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="1015" fill="#f6e6b4"/>
+  <rect x="-20" y="-20" width="1000" height="1015" fill="url(#base)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M480 900 L480 300" stroke="#c99a2e" stroke-width="61.4"/><path d="M480 900 L480 300" stroke="#fff6dc" stroke-width="60" data-zone="road"/></g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M160 560 L800 560" stroke="#c99a2e" stroke-width="31.4"/><path d="M160 560 L800 560" stroke="#fff6dc" stroke-width="30" data-zone="road"/></g>
+  <g stroke-linejoin="round"><rect x="124" y="634" width="252" height="172" rx="14" fill="#e6c27a" stroke="#5b4636" stroke-width="3"/><rect x="130" y="640" width="240" height="160" rx="10" fill="#9fd8ec" stroke="#ffffff" stroke-width="1.6" data-zone="water"/><rect x="130" y="640" width="240" height="160" rx="10" fill="url(#ripple)"/></g>
+  <g stroke-linejoin="round"><rect x="584" y="634" width="252" height="172" rx="14" fill="#e6c27a" stroke="#5b4636" stroke-width="3"/><rect x="590" y="640" width="240" height="160" rx="10" fill="#9fd8ec" stroke="#ffffff" stroke-width="1.6" data-zone="water"/><rect x="590" y="640" width="240" height="160" rx="10" fill="url(#ripple)"/></g>
+  <g fill="none" stroke="#e6c886" stroke-width="1"><path d="M40 300 L40 900"/><path d="M100 300 L100 900"/><path d="M160 300 L160 900"/><path d="M220 300 L220 900"/><path d="M280 300 L280 900"/><path d="M340 300 L340 900"/><path d="M400 300 L400 900"/><path d="M460 300 L460 900"/><path d="M520 300 L520 900"/><path d="M580 300 L580 900"/><path d="M640 300 L640 900"/><path d="M700 300 L700 900"/><path d="M760 300 L760 900"/><path d="M820 300 L820 900"/><path d="M880 300 L880 900"/><path d="M20 300 L940 300"/><path d="M20 360 L940 360"/><path d="M20 420 L940 420"/><path d="M20 480 L940 480"/><path d="M20 540 L940 540"/><path d="M20 600 L940 600"/><path d="M20 660 L940 660"/><path d="M20 720 L940 720"/><path d="M20 780 L940 780"/><path d="M20 840 L940 840"/><path d="M20 900 L940 900"/></g>
+  <g fill="#e6b33a" opacity="0.7"><path d="M70 464 L75 470 L70 476 L65 470 Z"/><path d="M70 814 L75 820 L70 826 L65 820 Z"/><path d="M190 464 L195 470 L190 476 L185 470 Z"/><path d="M190 814 L195 820 L190 826 L185 820 Z"/><path d="M310 464 L315 470 L310 476 L305 470 Z"/><path d="M310 814 L315 820 L310 826 L305 820 Z"/><path d="M430 464 L435 470 L430 476 L425 470 Z"/><path d="M430 814 L435 820 L430 826 L425 820 Z"/><path d="M550 464 L555 470 L550 476 L545 470 Z"/><path d="M550 814 L555 820 L550 826 L545 820 Z"/><path d="M670 464 L675 470 L670 476 L665 470 Z"/><path d="M670 814 L675 820 L670 826 L665 820 Z"/><path d="M790 464 L795 470 L790 476 L785 470 Z"/><path d="M790 814 L795 820 L790 826 L785 820 Z"/></g>
+</svg>

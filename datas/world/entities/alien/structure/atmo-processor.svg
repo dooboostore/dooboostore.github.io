@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 70"><style>
+    @keyframes s1n5hf88_0{0%{cy:10px}50%{cy:0px}100%{cy:10px}}
+    @keyframes s1n5hf88_1{0%{r:2px}50%{r:5px}100%{r:2px}}
+    @keyframes s1n5hf88_2{0%{opacity:0.9}50%{opacity:0}100%{opacity:0.9}}
+    @keyframes s1n5hf88_3{0%{cy:9px}50%{cy:-1px}100%{cy:9px}}
+    @keyframes s1n5hf88_4{0%{r:2px}50%{r:5.5px}100%{r:2px}}
+    @keyframes s1n5hf88_5{0%{opacity:0.9}50%{opacity:0}100%{opacity:0.9}}
+    @keyframes s1n5hf88_6{0%{opacity:1}50%{opacity:0.25}100%{opacity:1}}
+    .s1n5hf88e7{animation:s1n5hf88_0 6s linear 0s infinite,s1n5hf88_1 6s linear 0s infinite,s1n5hf88_2 6s linear 0s infinite}
+    .s1n5hf88e8{animation:s1n5hf88_3 7s linear 2s infinite,s1n5hf88_4 7s linear 2s infinite,s1n5hf88_5 7s linear 2s infinite}
+    .s1n5hf88e9{animation:s1n5hf88_6 1.6s linear 0s infinite}
+  </style>
+  <!-- 대기 처리기: 행성 공기를 바꾸는 거대한 공장 탑. 넓은 콘크리트 기단, 층층이 쌓인 기계 몸통과 난간 통로·사다리, 두 굴뚝에서 피어오르는 하얀 김, 꼭대기 빨간 항공등 깜빡, 노랑·검정 경고 띠, 밤엔 창 불빛 -->
+
+  <ellipse cx="30" cy="68" rx="27" ry="1.8" fill="#3b5a2e" opacity="0.2"/>
+  <g fill="#f4f6f8">
+    <circle cx="20" cy="8" r="3" class="s1n5hf88e7"/>
+    <circle cx="40" cy="6" r="3" class="s1n5hf88e8"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="3" y="60" width="54" height="8" rx="2" fill="#b9b4aa"/>
+    <rect x="8" y="40" width="44" height="21" rx="2.4" fill="#8e949c"/>
+    <rect x="12" y="24" width="36" height="17" rx="2.2" fill="#9ca2aa"/>
+    <rect x="17" y="12" width="7" height="13" rx="1.6" fill="#7f858d"/>
+    <rect x="36" y="10" width="7" height="15" rx="1.6" fill="#7f858d"/>
+    <rect x="16" y="10.6" width="9" height="2.4" rx="1" fill="#6a7078"/>
+    <rect x="35" y="8.6" width="9" height="2.4" rx="1" fill="#6a7078"/>
+    <rect x="26" y="16" width="8" height="9" rx="1.4" fill="#a6acb4"/>
+    <circle cx="30" cy="31" r="4.2" fill="#6a7078"/>
+    <circle cx="30" cy="31" r="2.2" fill="#4f555c"/>
+  </g>
+  <g stroke="#5f656c" stroke-width="0.5" fill="none"><path d="M30 26.8 v8.4 M25.8 31 h8.4"/></g>
+  <g fill="none" stroke="#5b4636" stroke-width="0.5"><path d="M6 40 h48 M6 37.6 h48 M8 37.6 v2.4 M18 37.6 v2.4 M28 37.6 v2.4 M38 37.6 v2.4 M48 37.6 v2.4"/></g>
+  <g stroke="#5b4636" stroke-width="0.45"><path d="M50 41 v19 M52.4 41 v19" fill="none"/><path d="M50 44 h2.4 M50 47 h2.4 M50 50 h2.4 M50 53 h2.4 M50 56 h2.4" fill="none"/></g>
+  <g fill="#f2c14e" stroke="#5b4636" stroke-width="0.45"><rect x="10" y="56" width="38" height="3" rx="0.8"/></g>
+  <g fill="#3a3436"><path d="M12 56 l3 3 h2.4 l-3 -3 Z M18 56 l3 3 h2.4 l-3 -3 Z M24 56 l3 3 h2.4 l-3 -3 Z M30 56 l3 3 h2.4 l-3 -3 Z M36 56 l3 3 h2.4 l-3 -3 Z M42 56 l3 3 h2.4 l-3 -3 Z"/></g>
+  <g stroke="#5b4636" stroke-width="0.45" fill="#5a646e"><rect x="12" y="44" width="5" height="4" rx="0.8"/><rect x="20" y="44" width="5" height="4" rx="0.8"/><rect x="35" y="44" width="5" height="4" rx="0.8"/><rect x="15" y="28" width="5" height="4" rx="0.8"/><rect x="40" y="28" width="5" height="4" rx="0.8"/></g>
+  <g fill="#ffd77a" style="opacity: calc(0.25 + var(--night, 0) * 0.75)"><rect x="12.6" y="44.6" width="3.8" height="2.8" rx="0.5"/><rect x="35.6" y="44.6" width="3.8" height="2.8" rx="0.5"/><rect x="40.6" y="28.6" width="3.8" height="2.8" rx="0.5"/></g>
+  <rect x="26" y="52" width="8" height="8" rx="1" fill="#4f555c" stroke="#5b4636" stroke-width="0.5"/>
+  <path d="M10 41.5 Q30 39.5 50 41.5" stroke="#fff" stroke-opacity="0.25" stroke-width="1" fill="none"/>
+  <path d="M14 25.5 Q30 23.5 46 25.5" stroke="#fff" stroke-opacity="0.25" stroke-width="1" fill="none"/>
+  <rect x="28.6" y="13" width="2.8" height="3.2" rx="0.6" fill="#6a7078" stroke="#5b4636" stroke-width="0.4"/>
+  <circle cx="30" cy="12.2" r="1.1" fill="#e0483a" class="s1n5hf88e9"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 44" data-foot="0.5 0.86"><style>
+    @keyframes srjtdlv_0{0%{rx:16px}50%{rx:24px}100%{rx:16px}}
+    @keyframes srjtdlv_1{0%{opacity:0.9}50%{opacity:0.2}100%{opacity:0.9}}
+    @keyframes srjtdlv_2{0%{transform:translate(26px, 20px) rotate(-3deg) translate(-26px, -20px)}50%{transform:translate(26px, 20px) rotate(3deg) translate(-26px, -20px)}100%{transform:translate(26px, 20px) rotate(-3deg) translate(-26px, -20px)}}
+    @keyframes srjtdlv_3{0%{transform:translate(26px, 27px) rotate(-4deg) translate(-26px, -27px)}50%{transform:translate(26px, 27px) rotate(4deg) translate(-26px, -27px)}100%{transform:translate(26px, 27px) rotate(-4deg) translate(-26px, -27px)}}
+    @keyframes srjtdlv_4{0%{transform:translate(41px, 16px) rotate(-8deg) translate(-41px, -16px)}50%{transform:translate(41px, 16px) rotate(8deg) translate(-41px, -16px)}100%{transform:translate(41px, 16px) rotate(-8deg) translate(-41px, -16px)}}
+    .srjtdlve5{animation:srjtdlv_0 4s linear 0s infinite,srjtdlv_1 4s linear 0s infinite}
+    .srjtdlve6{transform-box:view-box;transform-origin:0 0;animation:srjtdlv_2 3.6s linear 0s infinite}
+    .srjtdlve7{transform-box:view-box;transform-origin:0 0;animation:srjtdlv_3 2.8s linear 0s infinite}
+    .srjtdlve8{transform-box:view-box;transform-origin:0 0;animation:srjtdlv_4 2.4s linear 0s infinite}
+  </style>
+  <!-- 마루이 (멧케이나의 집): 물에 뿌리 내린 맹그로브 기둥 위, 갈대를 엮어 지은 둥근 지붕(엮음 결이 보임). 넓게 열린 입구 안에 해먹, 처마에 늘어진 조개 줄, 바람에 펄럭이는 천 자락, 옆으로 이어진 널빤지 다리, 밤엔 안쪽 등불.
+       움직임: 물결 동심원 · 천 자락 펄럭 · 조개 줄 살랑 · 해먹 흔들 -->
+  <g fill="none" stroke="#ffffff" stroke-linecap="round">
+    <ellipse cx="26" cy="38.6" rx="20" ry="3" stroke-opacity="0.7" stroke-width="0.8" class="srjtdlve5"/>
+  </g>
+  <ellipse cx="26" cy="38" rx="18" ry="2.6" fill="#bff3f0" fill-opacity="0.6"/>
+  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 뿌리 기둥 -->
+    <path d="M10 38.4 Q12 32 15 27.4 M17 38.6 Q17.6 32.6 18.4 27.4 M35 38.6 Q34.4 32.6 33.6 27.4 M42 38.4 Q40 32 37 27.4 M24 38.8 L24.6 27.6 M28 38.8 L27.4 27.6" stroke="#6a4e36" stroke-width="1.5" fill="none"/>
+    <!-- 널빤지 다리 -->
+    <path d="M42 30 L55 33.6 L55 35 L42 31.6 Z" fill="#b08a5a"/>
+    <path d="M45 30.8 L45 32.4 M48 31.6 L48 33.2 M51 32.4 L51 34 M54 33.2 L54 34.8" stroke="#8a6a44" stroke-width="0.4"/>
+    <path d="M47 31.4 L47 37.4 M53 33 L53 38.4" stroke="#6a4e36" stroke-width="0.9"/>
+    <!-- 바닥 마루 -->
+    <path d="M6 28.4 Q26 24.4 46 28.4 L44 30.6 Q26 27.4 8 30.6 Z" fill="#b08a5a"/>
+    <path d="M10 29 Q26 26 42 29" stroke="#8a6a44" stroke-width="0.4" fill="none"/>
+    <!-- 지붕 -->
+    <path d="M8 28.4 C8 13 16 5 26 5 C36 5 44 13 44 28.4 Z" fill="#e3c48a"/>
+  </g>
+  <!-- 엮음 결 -->
+  <g fill="none" stroke="#b8945a" stroke-width="0.45" stroke-linecap="round">
+    <path d="M11 24 Q26 20 41 24 M12.4 19 Q26 15 39.6 19 M15 14 Q26 10.4 37 14 M19 9.6 Q26 7.6 33 9.6"/>
+    <path d="M14 27.6 Q14.6 16 20 8.6 M20 27.4 Q20 15 23.6 6.4 M26 27.2 L26 5.4 M32 27.4 Q32 15 28.4 6.4 M38 27.6 Q37.4 16 32 8.6"/>
+  </g>
+  <g fill="#c9a46a" fill-opacity="0.6" stroke-opacity="0.6"><circle cx="17" cy="21.6" r="0.35"/><circle cx="23" cy="21" r="0.35"/><circle cx="29" cy="21" r="0.35"/><circle cx="35" cy="21.6" r="0.35"/><circle cx="17.6" cy="16.6" r="0.35"/><circle cx="23" cy="15.8" r="0.35"/><circle cx="29" cy="15.8" r="0.35"/><circle cx="34.4" cy="16.6" r="0.35"/><circle cx="21" cy="11.4" r="0.35"/><circle cx="26" cy="10.6" r="0.35"/><circle cx="31" cy="11.4" r="0.35"/></g>
+  <path d="M14 12 Q20 6.6 27 6.2" stroke="#fff" stroke-opacity="0.45" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M38 14 Q42 20 43 27" stroke="#000" stroke-opacity="0.1" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- 입구 + 해먹 -->
+  <path d="M18 28 C18 20 21.4 15 26 15 C30.6 15 34 20 34 28 Z" fill="#5a3f2e" stroke="#5b4636" stroke-width="0.5"/>
+  <ellipse cx="26" cy="23" rx="6" ry="4" fill="#ffd77a" style="opacity: var(--night, 0)"/>
+  <g class="srjtdlve6">
+    <path d="M20 21 Q26 26.6 32 21" stroke="#e8582e" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M20 21 L19 19.6 M32 21 L33 19.6" stroke="#8a6a44" stroke-width="0.5"/></g>
+  <!-- 조개 줄 (살랑) -->
+  <g class="srjtdlve7">
+    <path d="M10 27.6 Q16 30 22 28.6" stroke="#8a6a44" stroke-width="0.35" fill="none"/>
+    <g fill="#fbf2e2" stroke="#5b4636" stroke-width="0.25"><circle cx="12" cy="28.6" r="0.6"/><circle cx="15" cy="29.4" r="0.6"/><circle cx="18" cy="29.6" r="0.6"/><circle cx="21" cy="29" r="0.6"/></g>
+  </g>
+  <!-- 천 자락 (펄럭) -->
+  <g class="srjtdlve8">
+    <path d="M41 16 Q45 18 46 23 Q43.4 21.6 41.6 21 Z" fill="#3fa8a0" stroke="#5b4636" stroke-width="0.4"/>
+    <path d="M42 17.4 Q44.4 19.4 45 22" stroke="#e8c46a" stroke-width="0.35" fill="none"/></g>
+  <g fill="#ffd77a" style="fill-opacity: var(--night, 0); stroke-opacity: var(--night, 0)"><circle cx="10" cy="27" r="0.8"/><circle cx="42" cy="27" r="0.8"/></g>
+</svg>

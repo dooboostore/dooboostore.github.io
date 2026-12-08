@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30">
+  <!-- 골목 아치 문: 두 집 사이를 잇는 두꺼운 흙 아치. 아치 둘레에 새긴 톱니 무늬 띠, 꼭대기 작은 창, 아치 아래 매달린 놋쇠 등불, 양옆 벽에 걸린 녹색 매 깃발과 화분. 밤엔 등불이 골목을 비춘다 -->
+  <ellipse cx="15" cy="29" rx="14" ry="1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1.6 28.6 L1.6 8 Q1.6 4 6 4 L24 4 Q28.4 4 28.4 8 L28.4 28.6 L20.6 28.6 L20.6 18 Q20.6 11.4 15 11.4 Q9.4 11.4 9.4 18 L9.4 28.6 Z" fill="#dfc191"/>
+    <rect x="1" y="2.6" width="28" height="2.4" rx="1.1" fill="#cfae7c"/>
+    <path d="M9.4 18 Q9.4 11.4 15 11.4 Q20.6 11.4 20.6 18" fill="none" stroke="#c9644a" stroke-width="1"/>
+    <rect x="12.6" y="5.6" width="4.8" height="3.4" rx="1.4" fill="#8a6446"/>
+    <!-- 등불 -->
+    <path d="M15 11.4 V13.6" stroke-width="0.35"/>
+    <path d="M13.8 13.6 h2.4 l-0.4 2.8 h-1.6 Z" fill="#c9a24a"/>
+    <!-- 깃발 · 화분 -->
+    <path d="M4 7 L4 16" stroke="#8a6446" stroke-width="0.5"/>
+    <path d="M4.2 7.4 Q6.4 7 7.6 7.8 L7.6 12.6 Q6.4 11.8 4.2 12.4 Z" fill="#4f7a4a"/>
+    <path d="M24 26.6 L24.4 24.6 L27.2 24.6 L27.6 26.6 Z" fill="#b86a42"/>
+  </g>
+  <!-- 톱니 무늬 띠 -->
+  <path d="M10.4 18 Q10.4 12.6 15 12.6 Q19.6 12.6 19.6 18" stroke="#e8c66a" stroke-width="0.4" stroke-dasharray="0.8 0.6" fill="none"/>
+  <path d="M5.2 9.2 L5.9 9.9 L6.6 9.2 L5.9 9.5 Z" fill="#e8c66a"/>
+  <g fill="#7cb366" stroke="#5b4636" stroke-width="0.3"><circle cx="25" cy="24" r="0.9"/><circle cx="26.4" cy="23.6" r="0.9"/></g>
+  <g fill="#e46a8a"><circle cx="25.4" cy="23.4" r="0.35"/><circle cx="26.6" cy="23" r="0.35"/></g>
+  <!-- 아치 안쪽 그늘 · 윗면 빛 -->
+  <path d="M10 28.6 L10 18.4 Q10 12.4 15 12.4 Q20 12.4 20 18.4 L20 28.6 Z" fill="#7a5236" opacity="0.18"/>
+  <rect x="2.4" y="4.6" width="25" height="1.2" rx="0.6" fill="#fff" opacity="0.25"/>
+  <circle cx="15" cy="15" r="0.9" fill="#ffd77a" style="opacity: calc(0.35 + var(--night, 0) * 0.65)"/>
+  <ellipse cx="15" cy="27.6" rx="5" ry="1.4" fill="#ffd77a" style="opacity: calc(var(--night, 0) * 0.35)"/>
+</svg>

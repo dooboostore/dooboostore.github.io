@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-foot="0.5 0.5"><style>
+    @keyframes snwh4vv_0{0%{opacity:0.6}50%{opacity:1}100%{opacity:0.6}}
+    @keyframes snwh4vv_1{0%{opacity:1}50%{opacity:0.2}100%{opacity:1}}
+    @keyframes snwh4vv_2{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    @keyframes snwh4vv_3{0%{opacity:1}50%{opacity:0.3}100%{opacity:1}}
+    .snwh4vve4{animation:snwh4vv_0 4.5s linear 0s infinite}
+    .snwh4vve5{animation:snwh4vv_1 2.4s linear 0s infinite}
+    .snwh4vve6{animation:snwh4vv_2 3s linear 0s infinite}
+    .snwh4vve7{animation:snwh4vv_3 2s linear 0s infinite}
+  </style>
+  <!-- 스타차일드: 2001 마지막의 별의 아이. 은은히 맥동하는 빛의 구 속에 웅크린 동글동글한 아기가 큰 눈으로 바깥을 바라본다. 둘레에 작은 별빛이 반짝 -->
+  <defs>
+    <radialGradient id="orb" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="0.55" stop-color="#d8ecff" stop-opacity="0.75"/><stop offset="1" stop-color="#9fc4e8" stop-opacity="0.45"/></radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0.6" stop-color="#cfe6ff" stop-opacity="0.45"/><stop offset="1" stop-color="#cfe6ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="12" cy="12" r="11.8" fill="url(#halo)" class="snwh4vve4"/>
+  <circle cx="12" cy="12" r="8.6" fill="url(#orb)" stroke="#8fb6dc" stroke-width="0.45"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8.2 14.2 C7.6 11.6 9.2 10.4 11 10.8 C13.4 11.2 15.4 12.8 15.2 15 C15 16.6 13.2 17.2 11.6 16.8 C10 16.4 8.6 15.6 8.2 14.2 Z" fill="#ffd9c2"/>
+    <ellipse cx="13.8" cy="16.2" rx="1.3" ry="0.8" fill="#ffd9c2" transform="rotate(-20 13.8 16.2)"/>
+    <ellipse cx="9.8" cy="15.4" rx="0.8" ry="0.6" fill="#ffd9c2"/>
+    <circle cx="11" cy="9.4" r="3.4" fill="#ffe0c7"/>
+  </g>
+  <path d="M9.6 6.6 Q11 5.8 12.4 6.4" stroke="#e8c49a" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <g fill="#3d2b22"><ellipse cx="10" cy="9.6" rx="0.48" ry="0.65"/><ellipse cx="12.2" cy="9.6" rx="0.48" ry="0.65"/></g><g fill="#fff"><circle cx="10.31" cy="9.35" r="0.18"/><circle cx="12.51" cy="9.35" r="0.18"/></g>
+  <g fill="#ff9e9e" opacity="0.6"><ellipse cx="8.9" cy="10.7" rx="0.6" ry="0.35"/><ellipse cx="13.2" cy="10.7" rx="0.6" ry="0.35"/></g>
+  <path d="M10.6 11.2 Q11.1 11.6 11.6 11.2" stroke="#c0504a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <path d="M6.6 8.2 Q8 5.6 11 5" stroke="#fff" stroke-width="0.8" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="16" cy="7.4" r="0.6" fill="#fff" opacity="0.9"/>
+  <g fill="#fff6d0"><path d="M3 4 l0.35 0.9 0.9 0.35 -0.9 0.35 -0.35 0.9 -0.35 -0.9 -0.9 -0.35 0.9 -0.35 Z" class="snwh4vve5"/>
+    <path d="M20.4 18.4 l0.3 0.8 0.8 0.3 -0.8 0.3 -0.3 0.8 -0.3 -0.8 -0.8 -0.3 0.8 -0.3 Z" class="snwh4vve6"/>
+    <circle cx="21" cy="5" r="0.4" class="snwh4vve7"/></g>
+</svg>

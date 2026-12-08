@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -44 32 88" data-foot="0.5 0.5"><style>
+    @keyframes sbscet9_0{0%{ry:6px}25%{ry:7.6px}50%{ry:6.4px}75%{ry:7.2px}100%{ry:6px}}
+    @keyframes sbscet9_1{0%{opacity:0.75}25%{opacity:0.95}50%{opacity:0.8}75%{opacity:0.9}100%{opacity:0.75}}
+    @keyframes sbscet9_2{0%{opacity:0.15}50%{opacity:0.45}100%{opacity:0.15}}
+    @keyframes sbscet9_3{0%{opacity:0.2}50%{opacity:0.85}100%{opacity:0.2}}
+    @keyframes sbscet9_4{0%{opacity:1}50%{opacity:0.15}100%{opacity:1}}
+    @keyframes sbscet9_5{0%{opacity:0.15}50%{opacity:1}100%{opacity:0.15}}
+    @keyframes sbscet9_6{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    .sbscet9e7{animation:sbscet9_0 1.3s linear 0s infinite,sbscet9_1 1.3s linear 0s infinite}
+    .sbscet9e8{animation:sbscet9_2 4.2s linear 0s infinite}
+    .sbscet9e9{animation:sbscet9_3 6s linear 0s infinite}
+    .sbscet9e10{animation:sbscet9_4 1.6s linear 0s infinite}
+    .sbscet9e11{animation:sbscet9_5 1.6s linear 0s infinite}
+    .sbscet9e12{animation:sbscet9_6 2.4s linear 0s infinite}
+  </style>
+  <!-- ISV 벤처 스타 (위에서 본 모습, 앞이 위쪽): 인류가 알파 센타우리까지 6년 가까이 날아가는 성간 우주선.
+       앞머리의 둥근 먼지 방패, 길게 이어진 트러스 척추, 가운데 냉동 수면 거주 모듈, 뒤쪽에 넓게 펼친 주황빛 방열판, 꼬리의 엔진 불꽃.
+       이 세계 그림체로 새로 디자인했다 (영화 디자인 복제 아님) -->
+  <defs>
+    <radialGradient id="shield" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#d9e6ef"/><stop offset="1" stop-color="#8fa5b6"/>
+    </radialGradient>
+    <linearGradient id="rad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb35a"/><stop offset="0.5" stop-color="#ff8a3d"/><stop offset="1" stop-color="#e25f2b"/>
+    </linearGradient>
+    <radialGradient id="plume" cx="0.5" cy="0" r="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#bfe6ff"/><stop offset="1" stop-color="#6fb7ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- 엔진 불꽃 (뒤) -->
+  <ellipse cx="0" cy="40" rx="3.2" ry="7" fill="url(#plume)" opacity="0.85" class="sbscet9e7">
+    
+    
+  </ellipse>
+  <ellipse cx="0" cy="36.5" rx="1.6" ry="3" fill="#ffffff" opacity="0.9"/>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 방열판 날개 (주황빛, 뒤쪽으로 비스듬히) -->
+    <g stroke-width="0.4">
+      <path d="M-2.2 12 L-14.5 21 Q-15.4 22 -14.6 23.2 L-13.4 24.4 Q-12.6 25 -11.8 24.2 L-2.2 17.4 Z" fill="url(#rad)"/>
+      <path d="M2.2 12 L14.5 21 Q15.4 22 14.6 23.2 L13.4 24.4 Q12.6 25 11.8 24.2 L2.2 17.4 Z" fill="url(#rad)"/>
+      <path d="M-2.2 18.6 L-11.5 26.4 Q-12.2 27.4 -11.4 28.4 L-10.6 29 Q-9.8 29.4 -9.2 28.8 L-2.2 23 Z" fill="url(#rad)"/>
+      <path d="M2.2 18.6 L11.5 26.4 Q12.2 27.4 11.4 28.4 L10.6 29 Q9.8 29.4 9.2 28.8 L2.2 23 Z" fill="url(#rad)"/>
+    </g>
+    <!-- 방열판 결 (가는 핀) -->
+    <g stroke="#b8532a" stroke-width="0.18" opacity="0.7" fill="none">
+      <path d="M-4 14.6 L-5 18.6 M-6 16 L-7 20 M-8 17.4 L-9 21.4 M-10 18.8 L-11 22.8 M-12 20.2 L-12.8 23.6"/>
+      <path d="M4 14.6 L5 18.6 M6 16 L7 20 M8 17.4 L9 21.4 M10 18.8 L11 22.8 M12 20.2 L12.8 23.6"/>
+      <path d="M-4 20.8 L-4.8 23.8 M-6 22.4 L-6.8 25.4 M-8 24 L-8.6 26.8"/>
+      <path d="M4 20.8 L4.8 23.8 M6 22.4 L6.8 25.4 M8 24 L8.6 26.8"/>
+    </g>
+    <!-- 방열판 빛이 은은하게 숨 쉰다 -->
+    <g fill="#fff2c6" stroke="none" opacity="0.35" class="sbscet9e8">
+      <path d="M-3 13.2 L-12 19.8 L-11.4 20.8 L-3 15 Z"/><path d="M3 13.2 L12 19.8 L11.4 20.8 L3 15 Z"/>
+      
+    </g>
+    <!-- 트러스 척추: 두 줄 레일 + 지그재그 보강 -->
+    <path d="M-1.3 -29 L-1.3 31 M1.3 -29 L1.3 31" stroke-width="0.5" fill="none"/>
+    <path d="M-1.3 -27 L1.3 -24 L-1.3 -21 L1.3 -18 L-1.3 -15 L1.3 -12 L-1.3 -9 M-1.3 20 L1.3 23 L-1.3 26 L1.3 29" stroke="#8a7a6a" stroke-width="0.28" fill="none"/>
+    <!-- 냉동 수면 거주 모듈: 둥근 원통 다섯 개 -->
+    <g stroke-width="0.4">
+      <rect x="-5.2" y="-8" width="10.4" height="5" rx="2.4" fill="#e9eef2"/>
+      <rect x="-6" y="-2.4" width="12" height="5.4" rx="2.6" fill="#f3f6f8"/>
+      <rect x="-6" y="3.6" width="12" height="5.4" rx="2.6" fill="#e9eef2"/>
+      <rect x="-5.2" y="9.6" width="10.4" height="4.4" rx="2.1" fill="#dde4ea"/>
+    </g>
+    <!-- 모듈 그늘·하이라이트 (2톤) -->
+    <g stroke="none">
+      <rect x="2.4" y="-7.4" width="2.2" height="3.8" rx="1.1" fill="#000" opacity="0.08"/>
+      <rect x="3" y="-1.8" width="2.4" height="4.2" rx="1.2" fill="#000" opacity="0.08"/>
+      <rect x="3" y="4.2" width="2.4" height="4.2" rx="1.2" fill="#000" opacity="0.08"/>
+      <rect x="-4.4" y="-7.2" width="2" height="1" rx="0.5" fill="#fff" opacity="0.7"/>
+      <rect x="-5" y="-1.6" width="2.2" height="1.1" rx="0.55" fill="#fff" opacity="0.7"/>
+      <rect x="-5" y="4.4" width="2.2" height="1.1" rx="0.55" fill="#fff" opacity="0.7"/>
+    </g>
+    <!-- 창 불빛 (늘 조금, 밤에 더) -->
+    <g fill="#ffd77a" stroke="none" style="opacity: calc(0.5 + var(--night, 0) * 0.5)">
+      <circle cx="-2.4" cy="0.3" r="0.45"/><circle cx="0" cy="0.3" r="0.45"/><circle cx="2.4" cy="0.3" r="0.45"/>
+      <circle cx="-2.4" cy="6.3" r="0.45"/><circle cx="0" cy="6.3" r="0.45"/><circle cx="2.4" cy="6.3" r="0.45"/>
+    </g>
+    <!-- 화물 컨테이너 (모듈 앞) -->
+    <g stroke-width="0.32">
+      <rect x="-3.4" y="-15" width="3" height="5" rx="0.8" fill="#c9b18a"/>
+      <rect x="0.4" y="-15" width="3" height="5" rx="0.8" fill="#b8c7a0"/>
+      <rect x="-3.4" y="-21" width="3" height="5" rx="0.8" fill="#a8bccc"/>
+      <rect x="0.4" y="-21" width="3" height="5" rx="0.8" fill="#d9b49a"/>
+    </g>
+    <!-- 엔진 몸통 + 노즐 -->
+    <rect x="-3" y="29" width="6" height="4.4" rx="1.6" fill="#a7b2bb" stroke-width="0.4"/>
+    <path d="M-2.4 33.4 L-3.4 36.4 Q0 37.6 3.4 36.4 L2.4 33.4 Z" fill="#6f7a84" stroke-width="0.4"/>
+    <!-- 앞머리 먼지 방패: 둥근 은빛 원반, 동심원 결 -->
+    <circle cx="0" cy="-33.5" r="8.6" fill="url(#shield)" stroke-width="0.55"/>
+    <g fill="none" stroke="#8fa5b6" stroke-width="0.22" opacity="0.8">
+      <circle cx="0" cy="-33.5" r="6.4"/><circle cx="0" cy="-33.5" r="4"/><circle cx="0" cy="-33.5" r="1.6"/>
+    </g>
+    <!-- 방패 위를 미끄러지는 반사 빛 -->
+    <path d="M-5.6 -38 Q-2 -41.2 2.6 -40" stroke="#ffffff" stroke-width="0.9" fill="none" opacity="0.7" class="sbscet9e9">
+      
+    </path>
+  </g>
+  <!-- 항법등: 왼쪽 빨강·오른쪽 초록·꼬리 흰빛이 번갈아 깜빡 -->
+  <circle cx="-14.6" cy="22.4" r="0.7" fill="#ff5a5a" class="sbscet9e10"/>
+  <circle cx="14.6" cy="22.4" r="0.7" fill="#5aff8a" class="sbscet9e11"/>
+  <circle cx="0" cy="-42.4" r="0.6" fill="#ffffff" class="sbscet9e12"/>
+</svg>

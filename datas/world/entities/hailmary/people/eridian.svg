@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 18"><style>
+    @keyframes seqhuxu_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.25px)}100%{transform:translate(0px, 0px)}}
+    @keyframes seqhuxu_1_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+    @keyframes seqhuxu_1_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    .seqhuxu_1_0{animation:seqhuxu_1_0 1.3s linear 0s infinite}
+    .seqhuxu_1_1{animation:seqhuxu_1_1 1.3s linear 0s infinite}
+    .seqhuxue2{transform-box:view-box;transform-origin:0 0;animation:seqhuxu_0 1.3s linear 0s infinite}
+  </style>
+  <!-- 에리디언 마을 사람: 로키와 같은 종족(얼굴·눈 없는 오각 갑각, 다섯 다리, 세 손가락 손)이지만 몸집이 더 크고 납작한 어른. 모래빛 갑각에 짙은 얼룩 무늬, 갑각 위에 제노나이트 그릇을 얹고 다섯 다리로 느긋하게 걸어요. 갑각 색은 변수 shell -->
+  <ellipse cx="13" cy="17.2" rx="11.6" ry="0.8" fill="#3b5a2e" opacity="0.22"/>
+  <g class="seqhuxue2">
+    
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      
+      <path d="M11.4 6 Q13 1.4 14.6 6" stroke="#5b4636" stroke-width="2.4"/><path d="M11.4 6 Q13 1.4 14.6 6" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/><path d="M6.6 7.6 Q3 4.8 2.4 7.6 L2 15.4" stroke="#5b4636" stroke-width="2.4"/><path d="M6.6 7.6 Q3 4.8 2.4 7.6 L2 15.4" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/>
+      <path d="M19.4 7.6 Q23 4.8 23.6 7.6 L24 15.4" stroke="#5b4636" stroke-width="2.4"/><path d="M19.4 7.6 Q23 4.8 23.6 7.6 L24 15.4" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/>
+      <path d="M2 15.4 L0.8 16.6 M2 15.4 L2 17 M2 15.4 L3.2 16.6 M24 15.4 L22.8 16.6 M24 15.4 L24 17 M24 15.4 L25.2 16.6" stroke="#5b4636" stroke-width="1.2"/><path d="M2 15.4 L0.8 16.6 M2 15.4 L2 17 M2 15.4 L3.2 16.6 M24 15.4 L22.8 16.6 M24 15.4 L24 17 M24 15.4 L25.2 16.6" stroke="var(--shell, #b39a7a)" stroke-width="0.6"/>
+    </g>
+    <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round">
+      <path d="M6.40 8.40 Q6.4 8.0 6.97 8.92 L8.43 11.28 Q9.0 12.2 10.76 12.20 L15.24 12.20 Q17.0 12.2 17.57 11.28 L19.03 8.92 Q19.6 8.0 19.60 8.40 L19.60 9.40 Q19.6 9.8 19.07 10.72 L17.73 13.08 Q17.2 14.0 15.35 14.00 L10.65 14.00 Q8.8 14.0 8.27 13.08 L6.93 10.72 Q6.4 9.8 6.40 9.40 Z" fill="#7a6a58"/>
+      <path d="M11.10 5.50 Q13.0 4.6 14.90 5.50 L17.90 6.90 Q19.8 7.8 19.02 9.03 L17.78 10.97 Q17.0 12.2 14.76 12.20 L11.24 12.20 Q9.0 12.2 8.22 10.97 L6.98 9.03 Q6.2 7.8 8.10 6.90 Z" fill="var(--shell, #b39a7a)"/>
+    </g>
+    <g fill="#5b4636" opacity="0.28"><ellipse cx="10.4" cy="8.4" rx="1.2" ry="0.7"/><ellipse cx="15.4" cy="9.4" rx="1" ry="0.6"/><ellipse cx="12.6" cy="10.8" rx="0.8" ry="0.45"/><ellipse cx="16.8" cy="7.6" rx="0.6" ry="0.4"/></g>
+    <path d="M8 7.6 L12.4 5.4" stroke="#fff" stroke-opacity="0.35" stroke-width="0.7" stroke-linecap="round"/>
+    <!-- 갑각 위 제노나이트 그릇 -->
+    <circle cx="13" cy="3.7" r="0.8" fill="var(--shell, #b39a7a)" stroke="#5b4636" stroke-width="0.35"/><g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"><path d="M10.6 6.6 Q13 9.4 15.4 6.6 Z" fill="#e8b45a" fill-opacity="0.85"/><ellipse cx="13" cy="6.6" rx="2.4" ry="0.6" fill="#f4cf86"/></g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 12.6 Q6.6 11 5.8 13 L5.6 16" class="seqhuxu_1_0"/><path d="M9 12.6 Q6.8 10.4 6.2 12.4 L6.2 15.6" class="seqhuxu_1_1"/>
+      <path d="M9 12.6 Q6.6 11 5.8 13 L5.6 16" stroke="#5b4636" stroke-width="2.4"/><path d="M9 12.6 Q6.6 11 5.8 13 L5.6 16" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/>
+      <path d="M17 12.6 Q19.4 11 20.2 13 L20.4 16" stroke="#5b4636" stroke-width="2.4"/><path d="M17 12.6 Q19.4 11 20.2 13 L20.4 16" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/>
+      <path d="M5.6 16 L4.4 17.2 M5.6 16 L5.6 17.6 M5.6 16 L6.8 17.2 M20.4 16 L19.2 17.2 M20.4 16 L20.4 17.6 M20.4 16 L21.6 17.2" stroke="#5b4636" stroke-width="1.2"/><path d="M5.6 16 L4.4 17.2 M5.6 16 L5.6 17.6 M5.6 16 L6.8 17.2 M20.4 16 L19.2 17.2 M20.4 16 L20.4 17.6 M20.4 16 L21.6 17.2" stroke="var(--shell, #b39a7a)" stroke-width="0.6"/>
+    </g>
+    <path d="M9.4 13.6 Q13 14.4 16.6 13.6" stroke="#000" stroke-opacity="0.15" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,155 @@
+{
+  "radiusKm": 6800,
+  "surface": [
+    "#a6a6aa",
+    "#4c4c52"
+  ],
+  "glow": "#f2f2f6",
+  "features": "features.json",
+  "styles": {
+    "grid": {
+      "stroke": "#3e3e44",
+      "opacity": 0.55
+    },
+    "pit": {
+      "fill": "#5a5a60",
+      "stroke": "#3a3a40",
+      "opacity": 0.8
+    },
+    "oil": {
+      "fill": "#2a2a30",
+      "stroke": "#6a6a72",
+      "opacity": 0.92
+    },
+    "city": {
+      "fill": "#cfcfd4",
+      "stroke": "#3a3a40",
+      "opacity": 0.9
+    },
+    "city-core": {
+      "fill": "#2c2c32",
+      "opacity": 0.9
+    },
+    "mine": {
+      "fill": "#78787e",
+      "stroke": "#3e3e44",
+      "opacity": 0.75
+    },
+    "smog": {
+      "stroke": "#e2e2e6",
+      "opacity": 0.35
+    }
+  },
+  "spin": 1,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "dune/giedi/black-sun.svg",
+      "kind": "space",
+      "orbitR": 1.7,
+      "upright": true,
+      "name": {
+        "ko": "지에디 프라임의 검은 태양",
+        "en": "Black sun of Giedi Prime",
+        "zh": "吉迪主星的黑太阳"
+      },
+      "dur": 600,
+      "count": 1,
+      "size": 46,
+      "path": [
+        [
+          -60,
+          28
+        ],
+        [
+          -40,
+          28
+        ],
+        [
+          -20,
+          28
+        ],
+        [
+          0,
+          28
+        ],
+        [
+          20,
+          28
+        ],
+        [
+          40,
+          28
+        ],
+        [
+          60,
+          28
+        ]
+      ],
+      "pingpong": true,
+      "z": 6000000
+    },
+    {
+      "use": "dune/vehicle/heighliner.svg",
+      "kind": "space",
+      "z": 9000,
+      "name": {
+        "ko": "길드 하이라이너 (행성 사이를 접어 건너는 우주선)",
+        "en": "Guild Heighliner (folds space between worlds)",
+        "zh": "宇航公会巨型运输舰（折叠空间穿梭星球）"
+      },
+      "dur": 75,
+      "period": 300,
+      "count": 1,
+      "size": 60,
+      "path": [
+        [
+          -150,
+          10
+        ],
+        [
+          -120,
+          12
+        ],
+        [
+          -90,
+          14
+        ],
+        [
+          -60,
+          16
+        ],
+        [
+          -30,
+          18
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          30,
+          22
+        ],
+        [
+          60,
+          24
+        ],
+        [
+          90,
+          26
+        ],
+        [
+          120,
+          28
+        ],
+        [
+          150,
+          30
+        ]
+      ]
+    }
+  ]
+}

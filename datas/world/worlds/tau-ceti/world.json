@@ -1,0 +1,106 @@
+{
+ "radiusKm": 550000,
+ "surface": [
+  "#ffe08a",
+  "#d07a2c"
+ ],
+ "glow": "#ffd27a",
+ "features": "features.json",
+ "styles": {
+  "gran": {
+   "fill": "#fff3c0",
+   "opacity": 0.22
+  },
+  "veil": {
+   "fill": "#8a4a2a",
+   "opacity": 0.14
+  },
+  "veil-named": {
+   "fill": "#7a4030",
+   "opacity": 0.2
+  },
+  "petrova-glow": {
+   "stroke": "#ff7a5a",
+   "opacity": 0.22
+  },
+  "petrova": {
+   "stroke": "#ff5a3a",
+   "opacity": 0.75
+  }
+ },
+ "spin": 0.5,
+ "radio": false,
+ "atmosphere": false,
+ "graticule": false,
+ "traffic": [
+  {
+   "use": "hailmary/space/astrophage-glint.svg",
+   "kind": "space",
+   "z": 4000000,
+   "upright": true,
+   "orbitR": 1.25,
+   "name": {
+    "ko": "아스트로파지 흐름 (페트로바 선)",
+    "en": "Astrophage stream (Petrova Line)",
+    "zh": "噬星体流（佩特洛娃线）"
+   },
+   "dur": 50,
+   "count": 6,
+   "size": 14,
+   "path": [
+    [
+     -180,
+     4
+    ],
+    [
+     -150,
+     4
+    ],
+    [
+     -120,
+     4
+    ],
+    [
+     -90,
+     4
+    ],
+    [
+     -60,
+     4
+    ],
+    [
+     -30,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     30,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     90,
+     4
+    ],
+    [
+     120,
+     4
+    ],
+    [
+     150,
+     4
+    ],
+    [
+     180,
+     4
+    ]
+   ]
+  }
+ ]
+}

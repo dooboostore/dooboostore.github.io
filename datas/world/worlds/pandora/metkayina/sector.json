@@ -1,0 +1,32 @@
+{
+  "local": {"size": [960, 720], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "avatar/landmark/marui.svg", "layer": "water", "at": [[430, 330], [470, 360], [450, 410], [410, 450], [520, 340], [530, 400], [700, 260], [720, 330]], "scale": 1.3},
+    {"use": "avatar/nature/mangrove.svg", "count": 14, "area": [180, 310, 240, 140], "scale": 1.3, "spacing": 28},
+    {"use": "avatar/nature/mangrove.svg", "count": 7, "area": [540, 260, 160, 80], "scale": 1.2, "spacing": 26},
+    {"use": "avatar/nature/mangrove.svg", "count": 5, "area": [700, 520, 120, 70], "scale": 1.2, "spacing": 26},
+    {"use": "avatar/nature/mangrove.svg", "count": 3, "area": [110, 580, 100, 40], "scale": 1.1, "spacing": 24},
+    {"use": "avatar/people/metkayina", "count": 10, "area": [200, 330, 200, 100], "scale": 0.85, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [3, 10]}},
+    {"use": "avatar/people/tonowari", "at": [300, 360], "scale": 0.95},
+    {"use": "avatar/people/ronal", "at": [320, 368], "scale": 0.9},
+    {"use": "avatar/people/tsireya", "count": 1, "area": [230, 380, 120, 40], "scale": 0.85, "behavior": {"type": "wander", "speed": 3, "pause": [3, 10]}},
+    {"use": "avatar/people/kiri", "count": 1, "area": [580, 280, 80, 40], "scale": 0.85, "behavior": {"type": "wander", "speed": 2.5, "pause": [3, 10]}},
+    {"use": "avatar/people/loak", "count": 1, "area": [240, 400, 120, 30], "scale": 0.85, "behavior": {"type": "wander", "speed": 3.5, "pause": [3, 10]}},
+    {"use": "avatar/people/neteyam", "count": 1, "area": [260, 340, 100, 30], "scale": 0.88, "behavior": {"type": "wander", "speed": 3, "pause": [3, 10]}},
+    {"use": "avatar/people/tuk", "count": 1, "area": [600, 300, 60, 30], "scale": 0.75, "behavior": {"type": "wander", "speed": 3, "pause": [3, 10]}},
+    {"use": "avatar/people/spider", "count": 1, "area": [740, 540, 60, 30], "scale": 0.75, "behavior": {"type": "wander", "speed": 3, "pause": [3, 10]}},
+    {"use": "avatar/people/jake-sully", "count": 1, "area": [620, 290, 60, 20], "scale": 0.9, "behavior": {"type": "wander", "speed": 2.5, "pause": [3, 10]}},
+    {"use": "avatar/people/neytiri", "count": 1, "area": [600, 300, 60, 20], "scale": 0.88, "behavior": {"type": "wander", "speed": 2.5, "pause": [3, 10]}},
+    {"use": "avatar/animal/ilu.svg", "layer": "water", "count": 3, "scale": 1.3, "behavior": {"type": "route", "path": "M20 200 C200 170 400 200 620 180 C760 170 880 200 940 190", "dur": 46}},
+    {"use": "avatar/animal/ilu.svg", "layer": "water", "count": 2, "scale": 1.2, "behavior": {"type": "route", "path": "M20 520 C200 515 400 500 560 495 C680 480 840 470 940 470", "dur": 52}},
+    {"use": "avatar/animal/skimwing.svg", "layer": "water", "count": 2, "scale": 1.3, "behavior": {"type": "route", "path": "M20 110 C300 90 640 130 940 100", "dur": 22}},
+    {"use": "avatar/animal/skimwing.svg", "layer": "water", "count": 1, "scale": 1.2, "behavior": {"type": "route", "path": "M20 690 C300 685 600 695 940 680", "dur": 26}},
+    {"use": "avatar/animal/tulkun.svg", "layer": "water", "count": 1, "scale": 2.2, "behavior": {"type": "route", "path": "M20 50 C300 40 640 70 940 45", "dur": 120}},
+    {"use": "avatar/animal/tulkun.svg", "layer": "water", "count": 1, "scale": 1.6, "behavior": {"type": "route", "path": "M20 700 C200 695 380 705 520 690", "dur": 90}}
+  ],
+  "labels": [
+    {"text": {"ko": "아와틀루 (멧케이나 마을)", "en": "Awa'atlu (Metkayina village)", "zh": "阿瓦特鲁（梅特卡伊纳村落）"}, "at": [330, 270], "size": 13, "info": {"emoji": "🏝️", "kind": "지명", "title": {"ko": "아와틀루 (멧케이나 마을)", "en": "Awa'atlu (Metkayina village)", "zh": "阿瓦特鲁（梅特卡伊纳村落）"}, "desc": {"ko": "바다 부족 멧케이나의 마을이에요. 맹그로브 뿌리 사이 물 위에 엮은 집 마루이를 짓고, 바다와 함께 숨 쉬며 살아요.", "en": "The village of the ocean clan Metkayina. They weave marui homes over the water among mangrove roots and live breathing with the sea.", "zh": "海洋部落梅特卡伊纳的村落。他们在红树林根之间的水面上编织玛鲁伊屋，与大海一同呼吸生活。"}}},
+    {"text": {"ko": "바닷속 영혼의 나무", "en": "Spirit Tree under the sea", "zh": "海底灵魂之树"}, "at": [480, 560], "size": 11, "info": {"emoji": "💜", "kind": "지명", "title": {"ko": "바닷속 영혼의 나무", "en": "Spirit Tree under the sea", "zh": "海底灵魂之树"}, "desc": {"ko": "산호초 아래 잠긴 멧케이나의 영혼의 나무예요. 물속에서 빛나는 가지와 이어지면 바다의 조상들을 만날 수 있어요.", "en": "The Metkayina Spirit Tree, sunk beneath the reef. Linking to its glowing underwater tendrils lets them meet the ancestors of the sea.", "zh": "沉在珊瑚礁下的梅特卡伊纳灵魂之树。与水中发光的枝条相连，就能见到大海的祖先。"}}},
+    {"text": {"ko": "툴쿤이 오는 바다", "en": "Where the tulkun come", "zh": "图鲲到来的海"}, "at": [520, 80], "size": 11, "info": {"emoji": "🐋", "kind": "지명", "title": {"ko": "툴쿤이 오는 바다", "en": "Where the tulkun come", "zh": "图鲲到来的海"}, "desc": {"ko": "해마다 툴쿤 고래들이 돌아오는 깊은 바다예요. 멧케이나는 툴쿤을 영혼의 형제로 여기고 함께 노래해요.", "en": "The deep sea where tulkun return every year. The Metkayina see the tulkun as spirit siblings and sing with them.", "zh": "图鲲每年归来的深海。梅特卡伊纳人把图鲲视为灵魂兄弟，与它们一同歌唱。"}}}
+  ]
+}

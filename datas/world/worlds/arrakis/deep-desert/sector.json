@@ -1,0 +1,31 @@
+{
+  "local": {"size": [960, 672], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/animal/sandworm.svg", "at": [[640, 470], [230, 300]], "scale": 2.4},
+    {"use": "dune/nature/spice-mist.svg", "at": [[420, 380], [470, 366], [700, 250], [200, 520], [372, 398]], "scale": 1.5},
+    {"use": "dune/vehicle/harvester.svg", "count": 1, "scale": 1.4, "behavior": {"type": "route", "path": "M300 400 C360 360 480 360 560 400 C600 420 520 440 420 430 C340 424 280 420 300 400", "dur": 160}},
+    {"use": "dune/vehicle/carryall.svg", "count": 1, "z": 80, "scale": 1.4, "behavior": {"type": "route", "path": "M-80 220 C260 160 560 300 1040 180", "dur": 80}},
+    {"use": "dune/vehicle/ornithopter.svg", "count": 2, "z": 50, "scale": 1.0, "spacing": 40, "behavior": {"type": "route", "path": "M1020 520 C700 560 380 480 -60 560", "dur": 60}},
+    {"use": "dune/people/spice-worker.svg", "count": 4, "area": [360, 430, 200, 70], "scale": 0.85, "spacing": 12, "behavior": {"type": "wander", "speed": 4, "pause": [2, 8]}},
+    {"use": "dune/people/kynes.svg", "count": 1, "area": [170, 200, 140, 60], "scale": 0.9, "behavior": {"type": "wander", "speed": 4, "pause": [2, 8]}},
+    {"use": "dune/people/fremen-man.svg", "count": 2, "area": [170, 200, 160, 60], "scale": 0.85, "spacing": 14, "behavior": {"type": "wander", "speed": 3.6, "pause": [1, 6]}},
+    {"use": "dune/structure/thumper.svg", "at": [[300, 240]], "scale": 1.3},
+    {"use": "dune/structure/hawk-banner.svg", "at": [[330, 360], [520, 350]], "scale": 1.0},
+    {"use": "dune/structure/water-jars.svg", "at": [[240, 196]], "scale": 1.2},
+    {"use": "dune/people/fremen-man.svg", "count": 4, "scale": 0.85, "spacing": 18, "behavior": {"type": "route", "path": "M300 230 C420 280 520 300 640 290 C760 280 840 330 900 380", "dur": 110}},
+    {"use": "dune/people/fremen-woman.svg", "count": 1, "scale": 0.85, "behavior": {"type": "route", "path": "M300 230 C420 280 520 300 640 290 C760 280 840 330 900 380", "dur": 110}},
+    {"use": "dune/people/spice-worker.svg", "count": 3, "area": [660, 230, 100, 50], "scale": 0.85, "spacing": 12, "behavior": {"type": "wander", "speed": 4, "pause": [2, 8]}},
+    {"use": "dune/nature/rock.svg", "at": [[560, 180], [900, 460], [420, 600]], "scale": 1.3},
+    {"use": "dune/vehicle/ornithopter.svg", "at": [[600, 420]], "scale": 0.9},
+    {"use": "dune/people/shishakli.svg", "count": 1, "area": [260, 220, 80, 40], "scale": 0.9, "behavior": {"type": "wander", "speed": 4, "pause": [2, 8]}},
+    {"use": "dune/people/stilgar.svg", "count": 1, "area": [180, 190, 120, 40], "scale": 0.9, "behavior": {"type": "wander", "speed": 4, "pause": [2, 8]}},
+    {"use": "dune/nature/rock.svg", "at": [[170, 170], [800, 520], [780, 170]], "scale": 1.6},
+    {"use": "dune/animal/muaddib.svg", "count": 2, "area": [60, 180, 200, 60], "scale": 1.2, "spacing": 40, "behavior": {"type": "wander", "speed": 3, "pause": [2, 7]}}
+  ],
+  "labels": [
+    {"text": {"ko": "대평원 (그레이트 플랫)", "en": "The Great Flat", "zh": "大平原"}, "at": [480, 120], "size": 13, "info": {"emoji": "🏜️", "kind": "지명", "title": {"ko": "대평원 (그레이트 플랫)", "en": "The Great Flat", "zh": "大平原"}, "desc": {"ko": "방어벽 남쪽의 끝없는 모래바다예요. 바람이 만든 사구가 파도처럼 줄지어 있어요.", "en": "The endless sea of sand south of the Shield Wall, its wind-carved dunes lined up like waves.", "zh": "屏障墙以南无边的沙海，风塑造的沙丘像波浪一样排列。"}}},
+    {"text": {"ko": "스파이스 채취기", "en": "Spice Harvester", "zh": "香料采集车"}, "at": [430, 470], "size": 9, "info": {"emoji": "✨", "kind": "지명", "title": {"ko": "스파이스 채취기", "en": "Spice Harvester", "zh": "香料采集车"}, "desc": {"ko": "모래와 함께 스파이스를 빨아들여 걸러 내는 커다란 기계예요. 모래벌레가 오면 캐리올이 들어 올려 피해요.", "en": "A huge machine that sucks up sand with the spice and sifts it out. When a sandworm comes, a carryall lifts it away.", "zh": "把香料连同沙子一起吸进去筛选的大机器。沙虫来时，运载机会把它吊走避开。"}}},
+    {"text": {"ko": "샤이훌루드", "en": "Shai-Hulud", "zh": "夏胡露"}, "at": [640, 400], "size": 9, "info": {"emoji": "🪱", "kind": "지명", "title": {"ko": "샤이훌루드", "en": "Shai-Hulud", "zh": "夏胡露"}, "desc": {"ko": "프레멘이 \"사막의 할아버지\"라 부르는 모래벌레예요. 가끔 사구 사이로 고개를 내밀었다가 다시 모래 속으로 사라져요.", "en": "The sandworm the Fremen call \"Old Man of the Desert.\" Now and then it rises between the dunes and slips back under the sand.", "zh": "弗雷曼人称为“沙漠老人”的沙虫。它不时在沙丘间探出头，又潜回沙里。"}}},
+    {"text": {"ko": "바위섬", "en": "Rock Outcrop", "zh": "岩石孤岛"}, "at": [230, 126], "size": 9, "info": {"emoji": "🪨", "kind": "지명", "title": {"ko": "바위섬", "en": "Rock Outcrop", "zh": "岩石孤岛"}, "desc": {"ko": "모래벌레가 들어오지 못하는 바위 땅이에요. 사막을 건너는 사람들이 쉬어 가는 피난처랍니다.", "en": "Rocky ground where sandworms cannot reach — a refuge where desert travellers rest.", "zh": "沙虫进不来的岩石地带，是穿越沙漠的人们歇脚的避难所。"}}}
+  ]
+}

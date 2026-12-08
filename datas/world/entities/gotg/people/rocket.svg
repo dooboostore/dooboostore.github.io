@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 20">
+  <!-- 로켓: 작은 너구리, 눈가 짙은 털 가면, 주황 비행복, 줄무늬 꼬리, 두 손에 몸보다 큰 총 (big gun) -->
+  <ellipse cx="7" cy="19.4" rx="4.6" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.6 16.4 C1 16.4 0.4 13.6 1.4 12.2 C2 13.6 3 14.4 4.4 14.6 Z" fill="#8a6a50"/>
+    <path d="M1.2 13 L2.2 12.6 M1.4 14.4 L2.6 14 M2.2 15.6 L3.4 15" fill="none" stroke="#4a3a2e" stroke-width="0.5"/>
+    <rect x="5" y="15.4" width="1.8" height="3.4" rx="0.8" fill="#d98a3a"/><rect x="7.4" y="15.4" width="1.8" height="3.4" rx="0.8" fill="#d98a3a"/>
+    <ellipse cx="5.9" cy="18.9" rx="1.1" ry="0.5" fill="#4a3a2e"/><ellipse cx="8.3" cy="18.9" rx="1.1" ry="0.5" fill="#4a3a2e"/>
+    <path d="M4.2 16.2 C4 13.2 5 12 7.1 12 C9.2 12 10.2 13.2 10 16.2 Q7.1 16.9 4.2 16.2 Z" fill="#d98a3a"/>
+    <rect x="5.8" y="12.6" width="2.6" height="1.4" rx="0.4" fill="#3f6fb8"/>
+    <circle cx="4.1" cy="15" r="0.7" fill="#8a6a50"/><circle cx="10.1" cy="15" r="0.7" fill="#8a6a50"/>
+    <path d="M3.4 5.2 L3 1.8 L5.6 3.6 Z M10.8 5 L11.6 1.8 L8.8 3.4 Z" fill="#8a6a50"/>
+    <path d="M3.9 4.3 L3.7 2.8 L5 3.8 Z M10.3 4.1 L10.8 2.8 L9.4 3.6 Z" fill="#f0c9a8" stroke="none"/>
+    <ellipse cx="7.2" cy="7.4" rx="4.4" ry="4.1" fill="#9a7a5e"/>
+    <path d="M3.4 7.2 Q5 5.6 7.2 6.4 Q9.4 5.6 11.2 7 Q10.6 8.6 9.2 8.2 Q7.2 7.6 5.4 8.4 Q4 8.6 3.4 7.2 Z" fill="#3d2e24"/>
+    <ellipse cx="8.4" cy="9.6" rx="2.6" ry="1.8" fill="#f3e6d6"/>
+    <ellipse cx="10.4" cy="9" rx="0.7" ry="0.55" fill="#2a2421"/>
+  </g>
+  <ellipse cx="6" cy="7.4" rx="0.5" ry="0.65" fill="#f8f4ee"/><ellipse cx="8.9" cy="7.2" rx="0.45" ry="0.6" fill="#f8f4ee"/>
+  <circle cx="6.05" cy="7.45" r="0.28" fill="#2a2421"/><circle cx="8.95" cy="7.25" r="0.26" fill="#2a2421"/>
+  <path d="M8.4 10.6 Q9.2 11.1 10 10.6" stroke="#8a4f3f" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <!-- big gun: 몸보다 큰 짙은 회색 총을 두 손으로 든다 (주황 줄, 파란 에너지 창) -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="3.4" y="13" width="10.2" height="2.6" rx="1.1" fill="#5a5f6a"/>
+    <rect x="12.6" y="13.5" width="1.6" height="1.6" rx="0.5" fill="#3f444e"/>
+    <rect x="5.2" y="15.2" width="1.6" height="2" rx="0.5" fill="#4a4f5a"/>
+    <rect x="7" y="12.2" width="3.2" height="1.2" rx="0.5" fill="#8f99a3"/>
+    <rect x="8.2" y="13.6" width="3" height="0.9" rx="0.4" fill="#8fe0ff"/>
+    <path d="M4 14.3 L7.4 14.3" stroke="#e8893a" stroke-width="0.5"/>
+  </g>
+  <circle cx="4.1" cy="15" r="0.7" fill="#8a6a50" stroke="#5b4636" stroke-width="0.4"/><circle cx="9.6" cy="15.6" r="0.7" fill="#8a6a50" stroke="#5b4636" stroke-width="0.4"/>
+</svg>

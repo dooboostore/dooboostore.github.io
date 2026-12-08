@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 14"><style>
+    @keyframes s1uh82ky_0{0%{transform:translate(8px, 6.2px) rotate(0deg) translate(-8px, -6.2px)}100%{transform:translate(8px, 6.2px) rotate(360deg) translate(-8px, -6.2px)}}
+    .s1uh82kye1{transform-box:view-box;transform-origin:0 0;animation:s1uh82ky_0 1.6s linear 0s infinite}
+  </style>
+  <!-- 원심분리기: 둥근 통 위 투명 뚜껑 아래로 시료관 꽂이가 빙글빙글 돌아요 -->
+  <ellipse cx="8" cy="13.4" rx="7" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="1.4" y="6" width="13.2" height="7" rx="2.4" fill="#eef1f3"/>
+    <ellipse cx="8" cy="6.2" rx="6.6" ry="2.6" fill="#cfd6dc"/>
+  </g>
+  <g class="s1uh82kye1">
+    <g fill="#f2c14e" stroke="#5b4636" stroke-width="0.3"><ellipse cx="8" cy="4.4" rx="0.8" ry="0.5"/><ellipse cx="8" cy="8" rx="0.8" ry="0.5" fill="#e05a4f"/><ellipse cx="4.4" cy="6.2" rx="0.8" ry="0.5" fill="#7fc8a9"/><ellipse cx="11.6" cy="6.2" rx="0.8" ry="0.5" fill="#8fb4ff"/></g>
+  </g>
+  <ellipse cx="8" cy="6.2" rx="6.6" ry="2.6" fill="#eaf6ff" fill-opacity="0.35" stroke="#5b4636" stroke-width="0.4"/>
+  <circle cx="12.4" cy="10.4" r="0.7" fill="#7fe08a" style="opacity: calc(0.5 + var(--night, 0) * 0.5)"/>
+  <path d="M2.6 9 Q8 10.4 13.4 9" stroke="#fff" stroke-opacity="0.5" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+</svg>

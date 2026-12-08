@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 600], "ground": "ground.svg"},
+  "placements": [
+    {"use": "interiors/station-v/reception-desk.svg", "at": [150, 445], "scale": 3.0},
+    {"use": "interiors/station-v/receptionist.svg", "count": 1, "area": [120, 395, 60, 18], "scale": 2.2, "behavior": {"type": "wander", "speed": 3, "pause": [3, 9]}},
+    {"use": "interiors/station-v/lounge-table.svg", "at": [[300, 385], [560, 362]], "scale": 2.6},
+    {"use": "interiors/station-v/lounge-chair.svg", "at": [[248, 380], [352, 380], [300, 352], [508, 357], [612, 357], [560, 330]], "scale": 2.3},
+    {"use": "interiors/station-v/phone-booth.svg", "at": [[730, 345], [782, 352], [834, 362]], "scale": 2.6},
+    {"use": "interiors/station-v/planter.svg", "at": [[90, 345], [205, 300], [420, 292], [690, 296], [890, 345], [440, 520], [520, 520]], "scale": 2.3},
+    {"use": "interiors/station-v/cleaning-bot.svg", "count": 1, "area": [380, 425, 300, 55], "scale": 2.2, "behavior": {"type": "wander", "speed": 7, "pause": [1, 4]}},
+    {"use": "interiors/station-v/hostess.svg", "count": 1, "area": [230, 405, 420, 55], "scale": 2.2, "behavior": {"type": "wander", "speed": 5, "pause": [2, 7]}},
+    {"use": "interiors/station-v/balloon-kid.svg", "count": 1, "area": [420, 385, 200, 80], "scale": 2.0, "behavior": {"type": "wander", "speed": 6, "pause": [1, 5]}},
+    {"use": "interiors/station-v/grandpa.svg", "at": [268, 425], "scale": 2.2},
+    {"use": "odyssey/people/floyd.svg", "count": 1, "area": [620, 395, 200, 70], "scale": 2.2, "behavior": {"type": "wander", "speed": 4, "pause": [3, 10]}}
+  ],
+  "labels": [
+    {"text": {"ko": "창 밖의 지구", "en": "Earth outside the window", "zh": "窗外的地球"}, "at": [520, 30], "size": 13, "info": {"emoji": "🌍", "kind": "지명", "title": {"ko": "창 밖의 지구", "en": "Earth outside the window", "zh": "窗外的地球"}, "desc": {"ko": "바퀴가 천천히 돌 때마다 큰 창 너머로 푸른 지구가 지나가요. 정거장 사람들이 제일 좋아하는 풍경이에요.", "en": "Each slow turn of the wheel brings the blue Earth past the big windows — everyone on the station loves this view.", "zh": "轮子每缓缓转一圈，蓝色的地球就从大窗外经过。这是空间站里大家最喜欢的风景。"}}},
+    {"text": {"ko": "라운지", "en": "Lounge", "zh": "休息厅"}, "at": [430, 300], "size": 12, "info": {"emoji": "🛋️", "kind": "지명", "title": {"ko": "라운지", "en": "Lounge", "zh": "休息厅"}, "desc": {"ko": "둥근 빨간 의자에 앉아 차를 마시며 달로 가는 배를 기다리는 곳이에요. 바퀴가 돌며 만든 중력 덕분에 찻잔도 얌전히 놓여 있어요.", "en": "Sit in the round red chairs, sip tea and wait for the shuttle to the Moon. Thanks to the gravity made by the spinning wheel, even teacups stay put.", "zh": "坐在圆圆的红椅子上喝茶，等待去月球的飞船。多亏轮子旋转产生的重力，茶杯也能稳稳放着。"}}},
+    {"text": {"ko": "영상 전화 부스", "en": "Picturephone booths", "zh": "可视电话亭"}, "at": [782, 405], "size": 11, "info": {"emoji": "📞", "kind": "지명", "title": {"ko": "영상 전화 부스", "en": "Picturephone booths", "zh": "可视电话亭"}, "desc": {"ko": "지구에 있는 가족과 얼굴을 보며 통화하는 부스예요. 화면 속 아이가 손을 흔들고 있네요.", "en": "Booths for calling family on Earth face to face. A child on the screen is waving hello.", "zh": "和地球上的家人面对面通话的电话亭。屏幕里的孩子正在挥手呢。"}}},
+    {"text": {"ko": "안내 데스크", "en": "Reception", "zh": "服务台"}, "at": [150, 482], "size": 11, "info": {"emoji": "🛎️", "kind": "지명", "title": {"ko": "안내 데스크", "en": "Reception", "zh": "服务台"}, "desc": {"ko": "정거장에 처음 온 손님을 맞는 곳이에요. 달 버스 시간표와 객실 열쇠를 여기서 받아요.", "en": "Where new arrivals are welcomed. Get your Moon shuttle timetable and room key here.", "zh": "迎接初到空间站客人的地方。在这里领取月球班车时刻表和房间钥匙。"}}},
+    {"text": {"ko": "허브 엘리베이터", "en": "Hub elevator", "zh": "轴心电梯"}, "at": [480, 592], "size": 10, "info": {"emoji": "🛗", "kind": "지명", "title": {"ko": "허브 엘리베이터", "en": "Hub elevator", "zh": "轴心电梯"}, "desc": {"ko": "바퀴 가운데 허브로 올라가는 엘리베이터예요. 가운데로 갈수록 몸이 둥실 가벼워지고, 거기서 우주선이 드나들어요.", "en": "The elevator up to the hub at the centre of the wheel. You feel lighter and lighter on the way, and spacecraft dock up there.", "zh": "通往轮子中心轴心的电梯。越往中心身体越轻飘飘，飞船就在那里停靠。"}}}
+  ]
+}

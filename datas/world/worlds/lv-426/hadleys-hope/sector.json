@@ -1,0 +1,29 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "alien/landmark/derelict.svg", "at": [250, 300], "scale": 1.25},
+    {"use": "alien/structure/egg-nest.svg", "at": [282, 362], "scale": 1.1},
+    {"use": "alien/animal/xeno-chibi.svg", "at": [336, 368], "scale": 1.3},
+    {"use": "alien/structure/atmo-processor.svg", "at": [775, 315], "scale": 1.9},
+    {"use": "alien/structure/colony-module.svg", "at": [[452, 452], [540, 446], [450, 556], [542, 562]], "scale": 1.6, "vars": {"--wall": ["#a9b1b8", "#b8b2a6", "#9fb0b8"]}},
+    {"use": "alien/structure/colony-module.svg", "at": [650, 520], "scale": 1.6, "vars": {"--wall": "#c9d3d6"}},
+    {"use": "alien/structure/specimen-jar.svg", "at": [[612, 548], [690, 548]], "scale": 1.4},
+    {"use": "alien/structure/warning-light.svg", "at": [[330, 600], [400, 520], [560, 420], [680, 360], [380, 410], [290, 350]], "scale": 1.4},
+    {"use": "alien/structure/wy-crate.svg", "at": [[318, 690], [336, 700], [324, 714], [300, 706]], "scale": 1.3},
+    {"use": "alien/vehicle/dropship.svg", "at": [240, 652], "scale": 2.4},
+    {"use": "alien/vehicle/power-loader.svg", "count": 1, "scale": 1.6, "behavior": {"type": "route", "path": "M318 650 C370 600 410 560 452 520", "dur": 26}},
+    {"use": "alien/people/ripley.svg", "count": 1, "area": [460, 470, 160, 90], "scale": 1.3},
+    {"use": "alien/people/newt.svg", "count": 1, "area": [460, 470, 160, 90], "scale": 1.1},
+    {"use": "alien/people/hicks.svg", "count": 1, "area": [420, 410, 200, 150], "scale": 1.3},
+    {"use": "alien/people/bishop.svg", "count": 1, "area": [250, 600, 120, 90], "scale": 1.3},
+    {"use": "alien/people/burke.svg", "count": 1, "area": [600, 480, 90, 60], "scale": 1.3},
+    {"use": "alien/people/marine.svg", "count": 5, "area": [320, 360, 420, 300], "scale": 1.2, "spacing": 20}
+  ],
+  "labels": [
+    {"text": {"ko": "해들리스 호프", "en": "Hadley's Hope", "zh": "哈德利希望镇"}, "at": [530, 380], "size": 15, "color": "#3f464c", "info": {"emoji": "🏘️", "kind": "지명", "title": {"ko": "해들리스 호프", "en": "Hadley's Hope", "zh": "哈德利希望镇"}, "desc": {"ko": "LV-426의 개척 정착지예요. 둥근 지붕 조립식 건물에 개척민 가족 백여 명이 살았고, 아이들은 환기구를 놀이터 삼아 뛰어다녔어요.", "en": "LV-426's frontier colony. About a hundred colonist families lived in round-roofed prefab modules, and the kids used the air ducts as a playground.", "zh": "LV-426的开拓定居点。约百户殖民者家庭住在圆顶预制房屋里，孩子们把通风管当作游乐场。"}}},
+    {"text": {"ko": "착륙장", "en": "Landing Pad", "zh": "着陆场"}, "at": [240, 548], "size": 13, "color": "#3f464c", "info": {"emoji": "🛬", "kind": "지명", "title": {"ko": "착륙장", "en": "Landing Pad", "zh": "着陆场"}, "desc": {"ko": "술라코호에서 내려온 드롭쉽이 쉬는 곳이에요. 노란 경고 띠가 빙 둘러 그려져 있어요.", "en": "Where the dropship from the Sulaco rests, ringed by yellow hazard stripes.", "zh": "从苏拉科号降下的运输机停靠的地方，四周画着黄色警示条纹。"}}},
+    {"text": {"ko": "대기 처리기", "en": "Atmosphere Processor", "zh": "大气处理器"}, "at": [775, 200], "size": 13, "color": "#3f464c", "info": {"emoji": "🏭", "kind": "지명", "title": {"ko": "대기 처리기", "en": "Atmosphere Processor", "zh": "大气处理器"}, "desc": {"ko": "행성의 공기를 수십 년에 걸쳐 바꾸는 거대한 기계예요. 굴뚝에서 하얀 김이 쉬지 않고 피어올라요.", "en": "A giant machine that changes the air over decades. White steam rises from its stacks without pause.", "zh": "花数十年改造空气的巨型机器，烟囱里不停冒出白色蒸汽。"}}},
+    {"text": {"ko": "연구동", "en": "Medlab", "zh": "医疗实验室"}, "at": [650, 600], "size": 13, "color": "#3f464c", "info": {"emoji": "🧪", "kind": "지명", "title": {"ko": "연구동", "en": "Medlab", "zh": "医疗实验室"}, "desc": {"ko": "정착지의 연구실이에요. 유리관 속에 낯선 생물 표본이 조용히 떠 있어요.", "en": "The colony's lab, where strange specimens float quietly in glass tubes.", "zh": "定居点的研究室，玻璃管里静静漂着陌生的生物标本。"}}},
+    {"text": {"ko": "버려진 우주선 (멀리)", "en": "Derelict Ship (far off)", "zh": "废弃飞船（远处）"}, "at": [250, 205], "size": 13, "color": "#3f464c", "info": {"emoji": "🛸", "kind": "지명", "title": {"ko": "버려진 우주선 (멀리)", "en": "Derelict Ship (far off)", "zh": "废弃飞船（远处）"}, "desc": {"ko": "정착지에서 멀리 떨어진 곳에 누운 엔지니어 우주선이에요. 깊은 곳에 알 둥지가 고요히 놓여 있어요.", "en": "The Engineer ship lying far from the colony. Deep inside, a nest of eggs rests in silence.", "zh": "躺在远离定居点之处的工程师飞船，深处静静躺着一窝卵。"}}}
+  ]
+}

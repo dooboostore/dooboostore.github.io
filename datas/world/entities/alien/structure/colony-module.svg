@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 24"><style>
+    @keyframes s11yeoi5_0{0%{transform:skewY(0deg)}50%{transform:skewY(-6deg)}100%{transform:skewY(0deg)}}
+    .s11yeoi5e1{transform-box:view-box;transform-origin:0 0;animation:s11yeoi5_0 2.4s linear 0s infinite}
+  </style>
+  <!-- 해들리스 호프 주거 모듈: 둥근 지붕의 조립식 금속 집, 리벳 박힌 패널, 둥근 창의 따뜻한 불빛, 계단 달린 출입문과 번호판, 옆 환기구와 지붕 위 안테나·풍향 자루 -->
+
+  <ellipse cx="17" cy="23" rx="15.5" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M27 6.4 L27 2.0" fill="none"/>
+    <path d="M27 2.2 L30.6 2.9 L27 3.8 Z" fill="#e8743a" class="s11yeoi5e1">
+      
+    </path>
+    <rect x="2" y="9" width="30" height="13" rx="1.8" fill="#9aa4ae"/>
+    <path d="M1.4 9.6 C3 5.4 31 5.4 32.6 9.6 Z" fill="#7f8a96"/>
+    <rect x="1.6" y="9" width="30.8" height="1.3" rx="0.6" fill="#6f7a86"/>
+    <rect x="14" y="13" width="6" height="9" rx="1" fill="#5d6772"/>
+    <path d="M13 22 h8 v1 h-8 Z" fill="#8e8a84"/>
+    <circle cx="7.4" cy="14.6" r="2.4" fill="#4d5762"/>
+    <circle cx="26.6" cy="14.6" r="2.4" fill="#4d5762"/>
+    <rect x="22" y="18.4" width="6" height="2.4" rx="0.6" fill="#7f8a96"/>
+  </g>
+  <g fill="#ffd77a" style="opacity: calc(0.35 + var(--night, 0) * 0.65)"><circle cx="7.4" cy="14.6" r="1.7"/><circle cx="26.6" cy="14.6" r="1.7"/><rect x="14.8" y="14" width="4.4" height="2.6" rx="0.5"/></g>
+  <g stroke="#5d6772" stroke-width="0.25" fill="none"><path d="M22.6 19 v1.2 M23.6 19 v1.2 M24.6 19 v1.2 M25.6 19 v1.2 M26.6 19 v1.2 M27.6 19 v1.2"/><path d="M11 10.3 v11.7 M23 10.3 v7.7"/></g>
+  <g fill="#6f7a86"><circle cx="3.2" cy="11.4" r="0.25"/><circle cx="3.2" cy="20.6" r="0.25"/><circle cx="30.8" cy="11.4" r="0.25"/><circle cx="30.8" cy="20.6" r="0.25"/><circle cx="12.2" cy="11.4" r="0.25"/><circle cx="21.8" cy="11.4" r="0.25"/></g>
+  <rect x="15.4" y="11.0" width="3.2" height="1.3" rx="0.3" fill="#f2c14e" stroke="#5b4636" stroke-width="0.25"/>
+  <path d="M16 11.65 h2" stroke="#5b4636" stroke-width="0.25" stroke-dasharray="0.4 0.25"/>
+  <path d="M4 8.4 Q17 5.6 30 8.4" stroke="#fff" stroke-opacity="0.3" stroke-width="0.7" fill="none"/>
+  <path d="M2.6 21 H31.4" stroke="#000" stroke-opacity="0.1" stroke-width="1"/>
+  <path d="M8 7.6 L8 4.4 M7 4.6 h2" stroke="#5b4636" stroke-width="0.4"/>
+</svg>

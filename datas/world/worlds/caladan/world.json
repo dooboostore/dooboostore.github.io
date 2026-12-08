@@ -1,0 +1,189 @@
+{
+  "radiusKm": 6300,
+  "surface": [
+    "#5f9fd0",
+    "#2c5f8e"
+  ],
+  "glow": "#bfe0f4",
+  "features": "features.json",
+  "styles": {
+    "isle-s": {
+      "fill": "#8cc36e",
+      "stroke": "#4f7a46",
+      "opacity": 0.95
+    },
+    "isle": {
+      "fill": "#7db866",
+      "stroke": "#4a7440",
+      "opacity": 1
+    },
+    "isle-top": {
+      "fill": "#a6d68a",
+      "opacity": 0.85
+    },
+    "paddy": {
+      "fill": "#c9e6a0",
+      "stroke": "#8cb86a",
+      "opacity": 0.95
+    },
+    "castle": {
+      "fill": "#c2bcb1",
+      "stroke": "#5b4636"
+    },
+    "town": {
+      "fill": "#e8e2d6",
+      "stroke": "#5b4636"
+    },
+    "cloud": {
+      "stroke": "#f4f7fa",
+      "opacity": 0.55
+    },
+    "storm": {
+      "stroke": "#e6edf3",
+      "opacity": 0.7
+    },
+    "storm-eye": {
+      "stroke": "#9fb4c6",
+      "opacity": 0.6
+    },
+    "polar": {
+      "fill": "#eef5f8",
+      "opacity": 0.85
+    }
+  },
+  "spin": 1.4,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "dune/caladan/moon.svg",
+      "kind": "space",
+      "orbitR": 1.5,
+      "upright": true,
+      "name": {
+        "ko": "칼라단의 달",
+        "en": "Moon of Caladan",
+        "zh": "卡拉丹之月"
+      },
+      "dur": 90,
+      "count": 1,
+      "size": 22,
+      "path": [
+        [
+          -180,
+          6
+        ],
+        [
+          -150,
+          6
+        ],
+        [
+          -120,
+          6
+        ],
+        [
+          -90,
+          6
+        ],
+        [
+          -60,
+          6
+        ],
+        [
+          -30,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          30,
+          6
+        ],
+        [
+          60,
+          6
+        ],
+        [
+          90,
+          6
+        ],
+        [
+          120,
+          6
+        ],
+        [
+          150,
+          6
+        ],
+        [
+          180,
+          6
+        ]
+      ],
+      "z": 6000000
+    },
+    {
+      "use": "dune/vehicle/heighliner.svg",
+      "kind": "space",
+      "z": 9000,
+      "name": {
+        "ko": "길드 하이라이너 (행성 사이를 접어 건너는 우주선)",
+        "en": "Guild Heighliner (folds space between worlds)",
+        "zh": "宇航公会巨型运输舰（折叠空间穿梭星球）"
+      },
+      "dur": 75,
+      "period": 300,
+      "count": 1,
+      "size": 60,
+      "path": [
+        [
+          -150,
+          10
+        ],
+        [
+          -120,
+          12
+        ],
+        [
+          -90,
+          14
+        ],
+        [
+          -60,
+          16
+        ],
+        [
+          -30,
+          18
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          30,
+          22
+        ],
+        [
+          60,
+          24
+        ],
+        [
+          90,
+          26
+        ],
+        [
+          120,
+          28
+        ],
+        [
+          150,
+          30
+        ]
+      ]
+    }
+  ]
+}

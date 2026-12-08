@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -15 30 30" data-foot="0.5 0.5"><style>
+    @keyframes soigr35_0{0%{transform:translate(0px, 0px) rotate(0deg) translate(0px, 0px)}100%{transform:translate(0px, 0px) rotate(-360deg) translate(0px, 0px)}}
+    .soigr35e1{transform-box:view-box;transform-origin:0 0;animation:soigr35_0 26s linear 0s infinite}
+  </style>
+  <!-- 코리올리 폭풍 (위에서 본 모습): 모래빛 소용돌이 팔 넷이 겹겹이 휘감아 천천히 돈다. 팔마다 밝은 모래결과 그늘 결, 가운데 눈은 조용한 갈색 -->
+  <circle r="14" fill="#e8c38c" opacity="0.18"/>
+  <g stroke-linecap="round" fill="none" class="soigr35e1">
+    
+    <!-- 바깥 그늘 결 -->
+    <g stroke="#c49058" stroke-width="3.6" opacity="0.45">
+      <path d="M1 -1 C6 -2 10 -6 9 -12"/><path d="M1 1 C-0 6 -4 10 -11 10"/><path d="M-1 1 C-6 2 -10 6 -9 12"/><path d="M-1 -1 C0 -6 4 -10 11 -10"/>
+    </g>
+    <!-- 밝은 모래 팔 -->
+    <g stroke="#f3dcb4" stroke-width="2.8" opacity="0.92">
+      <path d="M0 0 C5 -1 8 -5 7.4 -11"/><path d="M0 0 C1 5 -3 8 -9.6 8"/><path d="M0 0 C-5 1 -8 5 -7.4 11"/><path d="M0 0 C-1 -5 3 -8 9.6 -8"/>
+    </g>
+    <!-- 가는 모래결 (하이라이트) -->
+    <g stroke="#fff6e2" stroke-width="0.7" opacity="0.8">
+      <path d="M2 -1.4 C5.6 -3 7.4 -6 7 -9.6"/><path d="M1.4 2 C2.6 5.4 -1 7.6 -6.6 7.8"/><path d="M-2 1.4 C-5.6 3 -7.4 6 -7 9.6"/><path d="M-1.4 -2 C-2.6 -5.4 1 -7.6 6.6 -7.8"/>
+    </g>
+    <!-- 흩날리는 작은 모래 조각 -->
+    <g stroke="#e2bd85" stroke-width="1.2" opacity="0.7"><path d="M11 -3 q1.4 1 1 2.6"/><path d="M-11 3 q-1.4 -1 -1 -2.6"/><path d="M3 11 q-1 1.4 -2.6 1"/><path d="M-3 -11 q1 -1.4 2.6 -1"/></g>
+  </g>
+  <circle r="2.4" fill="#c99a62" opacity="0.85"/>
+  <circle r="1.2" fill="#a8764a" opacity="0.8"/>
+</svg>

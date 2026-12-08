@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 15">
+  <!-- 라운지 둥근 안락의자: 통통한 빨간 통 의자, 등받이가 몸을 감싸고 방석이 폭신. 하얀 원반 받침 -->
+  <ellipse cx="8" cy="14.2" rx="6.4" ry="0.9" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="8" cy="13" rx="3.2" ry="0.9" fill="#f4f1ea"/>
+    <rect x="7.3" y="10.6" width="1.4" height="2.4" rx="0.5" fill="#dfe4e7"/>
+    <path d="M1.6 8.2 C1.2 4.2 3.6 1.6 8 1.6 C12.4 1.6 14.8 4.2 14.4 8.2 C14.2 10.4 12 11.6 8 11.6 C4 11.6 1.8 10.4 1.6 8.2 Z" fill="var(--chair, #e2574c)"/>
+    <path d="M3.4 7.6 C3.4 5.6 5.2 4.6 8 4.6 C10.8 4.6 12.6 5.6 12.6 7.6 C12.6 9.2 10.8 10 8 10 C5.2 10 3.4 9.2 3.4 7.6 Z" fill="#b83f37"/>
+    <path d="M4.2 8.6 C4.2 7.3 5.8 6.7 8 6.7 C10.2 6.7 11.8 7.3 11.8 8.6 C11.8 9.6 10.2 10.2 8 10.2 C5.8 10.2 4.2 9.6 4.2 8.6 Z" fill="#f07a6c"/>
+  </g>
+  <path d="M5.4 7.8 Q8 7 10.6 7.8" stroke="#fff" stroke-opacity="0.45" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <path d="M3 5.2 C3.8 3.4 5.6 2.6 7.6 2.5" stroke="#fff" stroke-opacity="0.35" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+  <path d="M2.4 9.4 C4 10.8 12 10.8 13.6 9.4" stroke="#000" stroke-opacity="0.12" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <g fill="#c94a40" opacity="0.6"><circle cx="5.6" cy="3.6" r="0.25"/><circle cx="8" cy="3.2" r="0.25"/><circle cx="10.4" cy="3.6" r="0.25"/></g>
+</svg>

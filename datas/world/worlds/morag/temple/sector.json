@@ -1,0 +1,18 @@
+{
+  "local": {"size": [960, 1022], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gotg/landmark/morag-temple.svg", "at": [640, 470], "scale": 2.6},
+    {"use": "gotg/vehicle/milano.svg", "at": [170, 300], "scale": 2.6},
+    {"use": "gotg/people/star-lord-dance.svg", "at": [410, 500], "scale": 0.9},
+    {"use": "gotg/structure/walkman.svg", "at": [214, 352], "scale": 1.1},
+    {"use": "gotg/structure/morag-ruin.svg", "avoid": ["water", "road"], "count": 22, "area": [60, 180, 840, 640], "scale": 1.7, "spacing": 60},
+    {"use": "gotg/nature/morag-rain.svg", "count": 22, "area": [40, 160, 880, 680], "scale": 3, "spacing": 110},
+    {"use": "gotg/animal/orloni.svg", "count": 8, "area": [300, 420, 260, 160], "scale": 0.8, "spacing": 14, "behavior": {"type": "wander", "speed": 7, "pause": [2, 9]}},
+    {"use": "gotg/animal/orloni.svg", "count": 5, "area": [100, 500, 300, 220], "scale": 0.8, "spacing": 14, "behavior": {"type": "wander", "speed": 7, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "모라그 신전", "en": "Temple of Morag", "zh": "莫拉格神殿"}, "at": [640, 380], "size": 13, "info": {"emoji": "🔮", "kind": "지명", "title": {"ko": "모라그 신전", "en": "Temple of Morag", "zh": "莫拉格神殿"}, "desc": {"ko": "물에 잠겨 가는 행성 모라그의 옛 신전이에요. 안쪽 받침대 위에 보랏빛 '오브'가 잠들어 있었고, 피터가 이것을 꺼내 오며 가디언즈의 이야기가 시작돼요.", "en": "The ancient temple of Morag, a planet slowly sinking beneath the sea. The purple Orb slept on a pedestal inside — and when Peter took it, the Guardians' story began.", "zh": "逐渐被海水淹没的星球莫拉格上的古老神殿。紫色的“宝珠”曾沉睡在里面的台座上，彼得把它取走，护卫队的故事由此展开。"}}},
+    {"text": {"ko": "밀라노 착륙 자리", "en": "Where the Milano Landed", "zh": "米兰号着陆点"}, "at": [170, 236], "size": 11, "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "밀라노 착륙 자리", "en": "Where the Milano Landed", "zh": "米兰号着陆点"}, "desc": {"ko": "피터가 밀라노호를 세워 두고 신전까지 걸어간 자리예요. 피터는 헤드폰을 쓰고 노래에 맞춰 춤추며 빗속을 걸어갔어요.", "en": "Where Peter parked the Milano and set off on foot for the temple — headphones on, dancing through the rain to his music.", "zh": "彼得停下米兰号、步行前往神殿的地方。他戴着耳机，随着音乐在雨中一路跳着舞。"}}},
+    {"text": {"ko": "물에 잠긴 바다", "en": "The Rising Sea", "zh": "上涨的海"}, "at": [480, 70], "size": 11, "color": "#3f6a80", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "물에 잠긴 바다", "en": "The Rising Sea", "zh": "上涨的海"}, "desc": {"ko": "모라그의 바다는 해마다 차올라 도시들을 삼켰어요. 사람들은 모두 떠났고, 지금은 비와 파도와 작은 오를로니만 남았어요.", "en": "Morag's seas rose year after year, swallowing its cities. Everyone left; now only rain, waves and little orloni remain.", "zh": "莫拉格的海水年年上涨，吞没了一座座城市。人们都离开了，如今只剩下雨、海浪和小小的奥洛尼。"}}}
+  ]
+}

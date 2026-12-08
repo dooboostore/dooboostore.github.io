@@ -1,0 +1,33 @@
+{
+ "radiusKm": 6000,
+ "surface": [
+  "#f0d6a8",
+  "#b0814c"
+ ],
+ "glow": "#f6e2bc",
+ "features": "features.json",
+ "styles": {
+  "warm": {
+   "fill": "#e4c18e",
+   "opacity": 0.55
+  },
+  "string": {
+   "stroke": "#fff6e2",
+   "opacity": 0.6
+  },
+  "workshop": {
+   "fill": "#8a5a33",
+   "stroke": "#fff6e2",
+   "opacity": 0.9
+  },
+  "halo": {
+   "fill": "#ffffff",
+   "opacity": 0.16
+  }
+ },
+ "spin": 1.3,
+ "graticule": false,
+ "radio": false,
+ "atmosphere": false,
+ "traffic": []
+}

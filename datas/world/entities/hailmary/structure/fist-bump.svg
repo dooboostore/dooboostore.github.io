@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 14" data-foot="0.5 1"><style>
+    @keyframes s1d81at7_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0.5px, 0px)}100%{transform:translate(0px, 0px)}}
+    @keyframes s1d81at7_1{0%{transform:translate(0px, 0px)}50%{transform:translate(-0.5px, 0px)}100%{transform:translate(0px, 0px)}}
+    @keyframes s1d81at7_2{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    .s1d81at7e3{transform-box:view-box;transform-origin:0 0;animation:s1d81at7_0 1.4s linear 0s infinite}
+    .s1d81at7e4{transform-box:view-box;transform-origin:0 0;animation:s1d81at7_1 1.4s linear 0s infinite}
+    .s1d81at7e5{animation:s1d81at7_2 1.4s linear 0s infinite}
+  </style>
+  <!-- 주먹 맞대기: 호박빛 제노나이트 벽을 사이에 두고, 왼쪽에선 파란 소매의 그레이스 주먹이, 오른쪽에선 로키의 세 손가락 손이 톡 맞닿아요. 맞닿는 순간 작은 하트가 퐁 -->
+  <ellipse cx="12" cy="13.4" rx="10" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <rect x="10.8" y="0.8" width="2.4" height="12.4" rx="1" fill="#e8b45a" fill-opacity="0.6" stroke="#5b4636" stroke-width="0.45"/>
+  <path d="M11.4 2 L11.4 12" stroke="#fff" stroke-opacity="0.5" stroke-width="0.4" stroke-linecap="round"/>
+  <g class="s1d81at7e3">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="0.6" y="5.4" width="5.6" height="3.4" rx="1.4" fill="#5b8fd0"/>
+      <rect x="5.4" y="5.2" width="1.2" height="3.8" rx="0.5" fill="#46719f"/>
+      <path d="M6.6 5.2 C9.6 4.8 10.6 5.6 10.6 7.1 C10.6 8.8 9.6 9.4 6.6 9.1 Z" fill="#f4d6bd"/>
+      <path d="M8 5.1 Q8.4 6.2 8 7 M9.3 5.2 Q9.7 6.2 9.4 7.1" fill="none" stroke-width="0.3"/>
+      <path d="M7 7.6 Q8.2 8.2 9.6 7.6" fill="none" stroke-width="0.3"/>
+    </g>
+  </g>
+  <g class="s1d81at7e4">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M23.4 7.2 L16.6 7.2" stroke="#5b4636" stroke-width="2.8"/><path d="M23.4 7.2 L16.6 7.2" stroke="#9a8a78" stroke-width="1.8"/>
+      <path d="M16.6 7.2 L13.6 5.6 M16.6 7.2 L13.4 7.2 M16.6 7.2 L13.6 8.8" stroke="#5b4636" stroke-width="1.5"/>
+      <path d="M16.6 7.2 L13.6 5.6 M16.6 7.2 L13.4 7.2 M16.6 7.2 L13.6 8.8" stroke="#9a8a78" stroke-width="0.8"/>
+    </g>
+    <circle cx="16.8" cy="7.2" r="1.1" fill="#8a7a68" stroke="#5b4636" stroke-width="0.35"/>
+    <g fill="#8a7a68" opacity="0.8"><circle cx="20" cy="6.9" r="0.35"/><circle cx="21.6" cy="7.5" r="0.3"/></g>
+  </g>
+  <path d="M12 0.6 C12.6 -0.6 14 0 12 1.8 C10 0 11.4 -0.6 12 0.6 Z" fill="#ff9fb8" stroke="#5b4636" stroke-width="0.2" class="s1d81at7e5"/>
+</svg>

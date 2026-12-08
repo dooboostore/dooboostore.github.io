@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 30"><style>
+    @keyframes s1rv4yqp_0{0%{opacity:0.55}50%{opacity:1}100%{opacity:0.55}}
+    @keyframes s1rv4yqp_1{0%{transform:translate(11px, 16px) rotate(-3deg) translate(-11px, -16px)}50%{transform:translate(11px, 16px) rotate(3deg) translate(-11px, -16px)}100%{transform:translate(11px, 16px) rotate(-3deg) translate(-11px, -16px)}}
+    @keyframes s1rv4yqp_2{0%{cy:13px}100%{cy:29px}}
+    @keyframes s1rv4yqp_3{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes s1rv4yqp_4{0%{cy:12px}100%{cy:29px}}
+    @keyframes s1rv4yqp_5{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes s1rv4yqp_6{0%{cy:6px}100%{cy:29px}}
+    @keyframes s1rv4yqp_7{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    .s1rv4yqpe8{animation:s1rv4yqp_0 2.6s linear 0s infinite}
+    .s1rv4yqpe9{transform-box:view-box;transform-origin:0 0;animation:s1rv4yqp_1 4.6s linear 0s infinite}
+    .s1rv4yqpe10{animation:s1rv4yqp_2 5s linear 0s infinite,s1rv4yqp_3 5s linear 0s infinite}
+    .s1rv4yqpe11{animation:s1rv4yqp_4 6s linear 2s infinite,s1rv4yqp_5 6s linear 2s infinite}
+    .s1rv4yqpe12{animation:s1rv4yqp_6 7s linear 1s infinite,s1rv4yqp_7 7s linear 1s infinite}
+  </style>
+  <!-- 애쉬 트리: 화산재 땅에서 버티는 나무. 불에 그을린 잿빛 둥치는 깊게 갈라졌고 갈라진 틈 속에 아직 꺼지지 않은 불씨가 주황으로 숨 쉬듯 빛남. 비틀린 가지 끝엔 검붉은 작은 잎 뭉치, 발치엔 재 더미, 가지에서 재 가루가 날림.
+       움직임: 불씨 틈 맥박 · 잎 뭉치 흔들 · 재 가루 떨어짐 -->
+  <ellipse cx="11" cy="29.2" rx="8" ry="1" fill="#3b5a2e" fill-opacity="0.22"/>
+  <path d="M4 29.4 Q11 26.6 18 29.4 Z" fill="#8a8078" stroke="#5b4636" stroke-width="0.35"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M9 29 C9.6 24 8.6 20 10 15 L12.4 15 C13.4 20 12.4 24 13 29 Z" fill="#5a5050"/>
+    <path d="M11.2 29 C11.6 24 11.2 20 11.8 15 L12.4 15 C13.4 20 12.4 24 13 29 Z" fill="#3e3636" stroke="none"/>
+    <g fill="none" stroke="#4a4242" stroke-width="1.1"><path d="M10.4 17 C8 14 5.6 12.6 3 12.4 M12 16 C14 12.6 16.6 11 19.4 10.6 M11 15.4 C10.6 11 11.6 7 10.6 4 M10 13 L7 8.6 M13.6 13.6 L16 15"/></g>
+  </g>
+  <g fill="none" stroke="#7a6e6a" stroke-width="0.35" stroke-linecap="round"><path d="M9.8 27 C10.2 23 9.6 20 10.6 16.4"/></g>
+  <!-- 불씨 틈 -->
+  <g fill="none" stroke-linecap="round" stroke-width="0.6" class="s1rv4yqpe8">
+    <path d="M11 27 L11.6 24.6 L11 22.4 L11.8 20" stroke="#ff7a2a"/><path d="M12.2 19 L12 17.4" stroke="#ff7a2a"/></g>
+  <g fill="none" stroke="#ffd06a" stroke-width="1.4" stroke-linecap="round" style="fill-opacity: var(--night, 0); stroke-opacity: var(--night, 0)"><path d="M11 27 L11.6 24.6 L11 22.4 L11.8 20"/></g>
+  <!-- 검붉은 잎 뭉치 -->
+  <g class="s1rv4yqpe9">
+    <g stroke="#5b4636" stroke-width="0.3"><path d="M5.10 12.06 Q5.02 13.13 3.49 13.10 Q2.12 13.59 1.39 12.65 Q0.10 12.06 0.90 11.14 Q0.98 10.07 2.51 10.10 Q3.88 9.61 4.61 10.55 Q5.90 11.14 5.10 12.06 Z" fill="#7a2e2a"/><path d="M3.44 11.05 Q3.43 11.52 2.76 11.68 Q2.08 11.82 1.65 11.44 Q1.24 11.05 1.65 10.66 Q2.08 10.28 2.76 10.42 Q3.43 10.58 3.44 11.05 Z" fill="#a8483a" stroke="none"/><path d="M21.69 10.50 Q21.61 11.67 19.93 11.64 Q18.44 12.17 17.64 11.14 Q16.24 10.50 17.11 9.50 Q17.19 8.33 18.87 8.36 Q20.36 7.83 21.16 8.86 Q22.56 9.50 21.69 10.50 Z" fill="#7a2e2a"/><path d="M19.88 9.40 Q19.87 9.92 19.13 10.08 Q18.39 10.24 17.93 9.82 Q17.48 9.40 17.93 8.98 Q18.39 8.56 19.13 8.72 Q19.87 8.88 19.88 9.40 Z" fill="#a8483a" stroke="none"/><path d="M12.89 4.10 Q12.81 5.27 11.13 5.24 Q9.64 5.77 8.84 4.74 Q7.44 4.10 8.31 3.10 Q8.39 1.93 10.07 1.96 Q11.56 1.43 12.36 2.46 Q13.76 3.10 12.89 4.10 Z" fill="#7a2e2a"/><path d="M11.08 3.00 Q11.07 3.52 10.33 3.68 Q9.59 3.84 9.13 3.42 Q8.68 3.00 9.13 2.58 Q9.59 2.16 10.33 2.32 Q11.07 2.48 11.08 3.00 Z" fill="#a8483a" stroke="none"/><path d="M8.72 8.37 Q8.65 9.25 7.40 9.23 Q6.28 9.63 5.68 8.86 Q4.63 8.38 5.28 7.63 Q5.35 6.75 6.60 6.77 Q7.72 6.37 8.32 7.14 Q9.37 7.62 8.72 8.37 Z" fill="#7a2e2a"/><path d="M7.36 7.55 Q7.35 7.94 6.80 8.06 Q6.24 8.18 5.89 7.87 Q5.56 7.55 5.89 7.23 Q6.24 6.92 6.80 7.04 Q7.35 7.16 7.36 7.55 Z" fill="#a8483a" stroke="none"/><path d="M17.53 14.93 Q17.47 15.71 16.35 15.69 Q15.36 16.05 14.83 15.36 Q13.89 14.94 14.47 14.27 Q14.53 13.49 15.65 13.51 Q16.64 13.15 17.17 13.84 Q18.11 14.26 17.53 14.93 Z" fill="#7a2e2a"/><path d="M16.32 14.20 Q16.31 14.54 15.82 14.66 Q15.33 14.76 15.02 14.48 Q14.72 14.20 15.02 13.92 Q15.33 13.64 15.82 13.74 Q16.31 13.86 16.32 14.20 Z" fill="#a8483a" stroke="none"/></g>
+    <g fill="#ff8a4a" style="fill-opacity: calc(0.3 + var(--night, 0) * 0.7); stroke-opacity: calc(0.3 + var(--night, 0) * 0.7)"><circle cx="3" cy="12.4" r="0.35"/><circle cx="19.4" cy="10.8" r="0.35"/><circle cx="10.6" cy="4.4" r="0.35"/></g>
+  </g>
+  <!-- 재 가루 -->
+  <g fill="#c8c0bc"><circle cx="4" cy="13" r="0.35" class="s1rv4yqpe10"/><circle cx="18" cy="12" r="0.35" class="s1rv4yqpe11"/><circle cx="12" cy="6" r="0.35" class="s1rv4yqpe12"/></g>
+</svg>

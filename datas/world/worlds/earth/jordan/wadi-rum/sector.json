@@ -1,0 +1,25 @@
+{
+  "local": {"size": [960, 930], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "jordan/landmark/rock-bridge.svg", "at": [808, 756], "scale": 1.6},
+    {"use": "jordan/structure/bedouin-tent.svg", "at": [[700, 640], [330, 830], [560, 300], [420, 700]], "scale": 1.4},
+    {"use": "saudi/structure/dallah-stand.svg", "at": [[740, 650], [600, 310]], "scale": 0.9},
+    {"use": "egypt/animal/camel", "count": 8, "area": [420, 620, 360, 220], "scale": 1.0, "spacing": 30},
+    {"use": "jordan/vehicle/pickup.svg", "count": 2, "scale": 1.3, "spacing": 60, "behavior": {"type": "route", "path": "M527 0 L527 121 C520 240 480 360 464 495 C560 560 640 640 808 756", "dur": 80}},
+    {"use": "jordan/vehicle/pickup.svg", "count": 1, "scale": 1.3, "behavior": {"type": "route", "path": "M464 495 C452 600 420 700 472 825", "dur": 50}},
+    {"use": "saudi/people/thobe", "count": 5, "area": [420, 560, 120, 260], "scale": 0.9, "spacing": 10},
+    {"use": "usa/people/tourist", "count": 8, "area": [430, 250, 110, 560], "scale": 0.9, "spacing": 10},
+    {"use": "egypt/people/galabeya", "count": 3, "area": [480, 740, 280, 120], "scale": 0.9, "spacing": 10},
+    {"use": "dune/nature/rock.svg", "count": 10, "area": [60, 80, 840, 780], "scale": 1.6, "spacing": 60, "vars": {"--rock": ["#c47452", "#b9684a", "#d08060"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "와디럼", "en": "Wadi Rum", "zh": "瓦迪拉姆"}, "at": [470, 120], "size": 14, "info": {"emoji": "🏜️", "kind": "지명", "title": {"ko": "와디럼", "en": "Wadi Rum", "zh": "瓦迪拉姆"}, "desc": {"ko": "요르단 남쪽의 붉은 사막 계곡이에요. 이 근처 사막에서 영화 『듄』(2021)과 『듄: 파트 2』(2024)의 아라키스 장면을 찍었어요. 바위산과 붉은 모래가 아라키스 그 자체랍니다.", "en": "A red desert valley in southern Jordan. Scenes of Arrakis for the films Dune (2021) and Dune: Part Two (2024) were shot in the desert around here. Its rock mountains and red sand are Arrakis itself.", "zh": "约旦南部的红色沙漠山谷。电影《沙丘》（2021）和《沙丘2》（2024）中厄拉科斯的场景就在这一带沙漠拍摄。岩山和红沙就是厄拉科斯本身。"}, "world": "arrakis"}},
+    {"text": {"ko": "와디럼 방문자 센터", "en": "Wadi Rum Visitor Center", "zh": "瓦迪拉姆游客中心"}, "at": [527, 121], "size": 9, "info": {"emoji": "🏛️", "kind": "지명", "title": {"ko": "와디럼 방문자 센터", "en": "Wadi Rum Visitor Center", "zh": "瓦迪拉姆游客中心"}, "desc": {"ko": "와디럼 보호구역으로 들어가는 문이에요. 여기서 지프 투어와 낙타 트레킹이 시작돼요.", "en": "The gateway to the Wadi Rum protected area, where jeep tours and camel treks begin.", "zh": "进入瓦迪拉姆保护区的大门，吉普车之旅和骑骆驼徒步都从这里出发。"}}},
+    {"text": {"ko": "칠지혜의 기둥", "en": "Seven Pillars of Wisdom", "zh": "智慧七柱"}, "at": [600, 100], "size": 9, "info": {"emoji": "🪨", "kind": "지명", "title": {"ko": "칠지혜의 기둥", "en": "Seven Pillars of Wisdom", "zh": "智慧七柱"}, "desc": {"ko": "일곱 개의 기둥처럼 갈라진 거대한 바위예요. 로렌스의 책 이름을 따서 불러요.", "en": "A huge rock split like seven pillars, named after T. E. Lawrence's book.", "zh": "裂成七根柱子般的巨大岩石，以劳伦斯的著作命名。"}}},
+    {"text": {"ko": "룸 마을", "en": "Rum Village", "zh": "鲁姆村"}, "at": [464, 495], "size": 9, "info": {"emoji": "🏘️", "kind": "지명", "title": {"ko": "룸 마을", "en": "Rum Village", "zh": "鲁姆村"}, "desc": {"ko": "와디럼 한가운데의 작은 베두인 마을이에요. 천막 캠프에서 하룻밤 머물며 별을 볼 수 있어요.", "en": "A small Bedouin village in the heart of Wadi Rum. You can spend a night at a tent camp and watch the stars.", "zh": "瓦迪拉姆中心的贝都因小村庄，可以在帐篷营地住一晚看星星。"}}},
+    {"text": {"ko": "자발 룸", "en": "Jebel Rum", "zh": "鲁姆山"}, "at": [300, 250], "size": 11, "info": {"emoji": "⛰️", "kind": "지명", "title": {"ko": "자발 룸", "en": "Jebel Rum", "zh": "鲁姆山"}, "desc": {"ko": "요르단에서 손꼽히게 높은 붉은 사암 산이에요. 이 근처 사막에서 영화 『듄』(2021)과 『듄: 파트 2』(2024)의 아라키스 장면을 찍었어요. 영화 속 아라키스 바위산이 바로 이런 모습이에요.", "en": "One of Jordan's highest red sandstone peaks. Scenes of Arrakis for the films Dune (2021) and Dune: Part Two (2024) were shot in the desert around here. The rocky mountains of Arrakis on screen look just like this.", "zh": "约旦屈指可数的红色砂岩高山。电影《沙丘》（2021）和《沙丘2》（2024）中厄拉科斯的场景就在这一带沙漠拍摄。电影里厄拉科斯的岩山正是这副模样。"}, "world": "arrakis"}},
+    {"text": {"ko": "로렌스의 샘", "en": "Lawrence's Spring", "zh": "劳伦斯之泉"}, "at": [400, 560], "size": 9, "info": {"emoji": "💧", "kind": "지명", "title": {"ko": "로렌스의 샘", "en": "Lawrence's Spring", "zh": "劳伦斯之泉"}, "desc": {"ko": "바위 틈에서 물이 솟는 작은 샘이에요. 사막에서 물 한 방울이 얼마나 귀한지 느끼게 해 줘요.", "en": "A little spring trickling from a crack in the rock — a reminder of how precious water is in the desert.", "zh": "从岩缝中涌出的小泉，让人感受到沙漠里一滴水有多珍贵。"}}},
+    {"text": {"ko": "카잘리 협곡", "en": "Khazali Canyon", "zh": "卡扎利峡谷"}, "at": [472, 825], "size": 9, "info": {"emoji": "🪨", "kind": "지명", "title": {"ko": "카잘리 협곡", "en": "Khazali Canyon", "zh": "卡扎利峡谷"}, "desc": {"ko": "좁은 바위 틈 협곡으로, 벽에 아주 오래된 그림과 글씨가 새겨져 있어요.", "en": "A narrow slot canyon whose walls bear ancient drawings and inscriptions.", "zh": "狭窄的岩缝峡谷，岩壁上刻着古老的图画和文字。"}}},
+    {"text": {"ko": "움 프루스 바위 다리", "en": "Um Fruth Rock Bridge", "zh": "乌姆弗鲁斯石桥"}, "at": [808, 690], "size": 9, "info": {"emoji": "🌉", "kind": "지명", "title": {"ko": "움 프루스 바위 다리", "en": "Um Fruth Rock Bridge", "zh": "乌姆弗鲁斯石桥"}, "desc": {"ko": "바람이 깎아 만든 붉은 바위 아치예요. 꼭대기에 올라 사막을 내려다보는 게 인기랍니다.", "en": "A red rock arch carved by the wind. Climbing to the top to look over the desert is a favourite.", "zh": "风蚀出的红色岩石拱门，爬到顶上俯瞰沙漠很受欢迎。"}}}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "local": {"size": [960, 850], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/caladan/castle.svg", "at": [500, 360], "scale": 1.5},
+    {"use": "dune/caladan/hawk-banner.svg", "at": [[410, 440], [590, 440], [640, 470], [720, 490]], "scale": 1},
+    {"use": "canada/nature/douglas-fir.svg", "count": 20, "area": [380, 100, 300, 160], "scale": 0.6, "spacing": 24},
+    {"use": "switzerland/nature/spruce.svg", "count": 16, "area": [640, 560, 300, 200], "scale": 1.1, "spacing": 26},
+    {"use": "nature/round-tree.svg", "count": 10, "area": [780, 380, 160, 120], "scale": 0.9, "spacing": 24},
+    {"use": "nature/flowers.svg", "count": 10, "area": [400, 480, 330, 120], "scale": 0.7, "spacing": 14},
+    {"use": "dune/caladan/bull.svg", "count": 6, "area": [740, 160, 170, 120], "scale": 0.75, "spacing": 20, "behavior": {"type": "wander", "speed": 1.4, "pause": [5, 16]}},
+    {"use": "dune/caladan/leto.svg", "at": [492, 440], "scale": 1},
+    {"use": "dune/caladan/jessica.svg", "at": [512, 442], "scale": 1},
+    {"use": "dune/caladan/mohiam.svg", "at": [548, 410], "scale": 1},
+    {"use": "dune/caladan/paul.svg", "at": [650, 335], "scale": 1, "behavior": {"type": "wander", "speed": 3, "pause": [2, 6]}},
+    {"use": "dune/caladan/duncan.svg", "at": [690, 340], "scale": 1, "behavior": {"type": "wander", "speed": 3, "pause": [2, 6]}},
+    {"use": "dune/caladan/gurney.svg", "at": [460, 410], "scale": 1},
+    {"use": "dune/caladan/thufir.svg", "at": [470, 445], "scale": 1},
+    {"use": "dune/caladan/yueh.svg", "at": [530, 395], "scale": 1},
+    {"use": "people/walker", "count": 8, "area": [420, 380, 300, 160], "scale": 0.85, "spacing": 12, "vars": {"--shirt": ["#2f7a4f", "#3f6b5a", "#5a6a3e"], "--pants": ["#2f3a34", "#3a3f48"], "--hair": ["#2a2421", "#4a3329", "#8a6a4a"]}},
+    {"use": "dune/caladan/fishing-boat.svg", "count": 3, "scale": 1.2, "layer": "water", "behavior": {"type": "route", "path": "M120 760 C200 720 300 760 400 780 C520 800 620 760 760 760", "dur": 140}},
+    {"use": "dune/caladan/fishing-boat.svg", "count": 1, "scale": 1.1, "layer": "water", "behavior": {"type": "route", "path": "M150 650 C120 480 160 300 120 90", "dur": 110}},
+    {"use": "dune/caladan/rain-cloud.svg", "count": 3, "z": 70, "scale": 2.2, "behavior": {"type": "route", "path": "M-80 200 C200 160 520 260 1040 180", "dur": 160}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 520 C240 440 560 560 1020 460", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "칼라단 성", "en": "Castle Caladan", "zh": "卡拉丹城堡"}, "at": [500, 470], "size": 11, "info": {"emoji": "🏰", "kind": "지명", "title": {"ko": "칼라단 성", "en": "Castle Caladan", "zh": "卡拉丹城堡"}, "desc": {"ko": "바다를 내려다보는 절벽 위의 아트레이데스 가문 성이에요. 레토 공작과 레이디 제시카, 아들 폴이 이곳에서 살았어요.", "en": "The Atreides castle on the cliffs above the sea, home of Duke Leto, Lady Jessica and their son Paul.", "zh": "俯瞰大海的悬崖上的厄崔迪家族城堡，雷托公爵、杰西卡夫人和儿子保罗曾住在这里。"}}},
+    {"text": {"ko": "훈련장", "en": "Training Yard", "zh": "训练场"}, "at": [670, 385], "size": 9, "info": {"emoji": "⚔️", "kind": "지명", "title": {"ko": "훈련장", "en": "Training Yard", "zh": "训练场"}, "desc": {"ko": "던컨 아이다호와 거니 할렉이 폴에게 검술과 방어막 싸움을 가르치던 곳이에요. \"느린 칼날은 방어막을 뚫는다\"가 첫 가르침이었대요.", "en": "Where Duncan Idaho and Gurney Halleck taught Paul swordplay and shield fighting. The first lesson: \"the slow blade penetrates the shield.\"", "zh": "邓肯·艾达荷和格尼·哈莱克教保罗剑术和护盾格斗的地方。第一课是\"慢刀能穿透护盾\"。"}}},
+    {"text": {"ko": "목초지", "en": "Pasture", "zh": "牧场"}, "at": [820, 210], "size": 9, "info": {"emoji": "🐂", "kind": "지명", "title": {"ko": "목초지", "en": "Pasture", "zh": "牧场"}, "desc": {"ko": "칼라단의 검은 소들이 풀을 뜯는 목초지예요. 레토 공작의 아버지는 투우를 즐기다 소에게 목숨을 잃었고, 그 소의 머리가 성에 걸려 있었어요.", "en": "A pasture where Caladan's black bulls graze. Duke Leto's father died in a bullfight, and the bull's head hung in the castle.", "zh": "卡拉丹黑牛吃草的牧场。雷托公爵的父亲在斗牛中丧生，那头牛的头被挂在城堡里。"}}},
+    {"text": {"ko": "칼라단의 바다", "en": "Sea of Caladan", "zh": "卡拉丹之海"}, "at": [160, 420], "size": 9, "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "칼라단의 바다", "en": "Sea of Caladan", "zh": "卡拉丹之海"}, "desc": {"ko": "칼라단은 땅보다 바다가 훨씬 넓은 물의 행성이에요. 아라키스로 떠난 뒤 폴은 이 바다와 비를 그리워했어요.", "en": "Caladan is a world of water, with far more sea than land. After leaving for Arrakis, Paul longed for its sea and rain.", "zh": "卡拉丹是一颗水的星球，海洋远比陆地广阔。去了厄拉科斯后，保罗一直怀念这里的海和雨。"}}},
+    {"text": {"ko": "절벽", "en": "Sea Cliffs", "zh": "海崖"}, "at": [505, 600], "size": 9, "info": {"emoji": "🪨", "kind": "지명", "title": {"ko": "절벽", "en": "Sea Cliffs", "zh": "海崖"}, "desc": {"ko": "성 아래로 깎아지른 바다 절벽이에요. 거센 파도가 부딪혀 흰 물거품이 끝없이 일어요.", "en": "Sheer sea cliffs below the castle, where heavy waves break into endless white foam.", "zh": "城堡下方陡峭的海崖，巨浪拍打出无尽的白色浪花。"}}}
+  ]
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 38">
+  <!-- 카스르 알 사랍 ("신기루의 성"): 리와 사구 한가운데 모래빛 요새처럼 지은 사막 리조트. 둥근 망루 둘(톱니 성가퀴·나무 들보 끝), 가운데 높은 탑과 아치 창 격자, 큰 나무 문과 등불, 벽 앞 야자와 물항아리. 밤엔 창마다 따뜻한 불 -->
+  <ellipse cx="35" cy="37" rx="33" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 성벽 -->
+    <rect x="8" y="17" width="54" height="19.6" rx="2.6" fill="#e2c08c"/>
+    <path d="M8 19 h4 v-2 h4 v2 h4 v-2 h4 v2 h4 v-2 h4 v2 h4 v-2 h4 v2 h4 v-2 h4 v2 h4 v-2 h4 v2" fill="none" stroke="#c9a06a" stroke-width="0.4"/>
+    <!-- 망루 둘 -->
+    <path d="M3 36.6 L3.6 12 Q8 9 12.4 12 L13 36.6 Z" fill="#d6b07a"/>
+    <path d="M57 36.6 L57.6 12 Q62 9 66.4 12 L67 36.6 Z" fill="#d6b07a"/>
+    <g fill="#d6b07a"><rect x="3.4" y="9.6" width="2" height="2.6" rx="0.6"/><rect x="7" y="8.8" width="2" height="2.6" rx="0.6"/><rect x="10.6" y="9.6" width="2" height="2.6" rx="0.6"/><rect x="57.4" y="9.6" width="2" height="2.6" rx="0.6"/><rect x="61" y="8.8" width="2" height="2.6" rx="0.6"/><rect x="64.6" y="9.6" width="2" height="2.6" rx="0.6"/></g>
+    <!-- 가운데 탑 -->
+    <rect x="27" y="6" width="16" height="13" rx="2" fill="#e9cc9a"/>
+    <g fill="#e9cc9a"><rect x="27.4" y="3.6" width="2.4" height="2.8" rx="0.6"/><rect x="33.8" y="3" width="2.4" height="3.2" rx="0.6"/><rect x="40.2" y="3.6" width="2.4" height="2.8" rx="0.6"/></g>
+    <!-- 큰 나무 문 -->
+    <path d="M30 36.6 L30 28 Q35 22.6 40 28 L40 36.6 Z" fill="#7a5236"/>
+    <path d="M35 24.4 V36.6 M31 30 H39 M31 33.4 H39" stroke="#5a3a26" stroke-width="0.35" fill="none"/>
+    <!-- 아치 창들 (격자) -->
+    <g fill="#8a6446"><path d="M16 28 L16 24 Q18 22 20 24 L20 28 Z"/><path d="M50 28 L50 24 Q52 22 54 24 L54 28 Z"/><path d="M31 15 L31 11 Q33 9 35 11 L35 15 Z"/><path d="M36 15 L36 11 Q38 9 40 11 L40 15 Z"/><path d="M6.4 24 L6.4 20 Q8 18.4 9.6 20 L9.6 24 Z"/><path d="M60.4 24 L60.4 20 Q62 18.4 63.6 20 L63.6 24 Z"/></g>
+  </g>
+  <!-- 창 격자 -->
+  <g stroke="#e2c08c" stroke-width="0.3"><path d="M18 22.6 V28 M16 25.4 H20 M52 22.6 V28 M50 25.4 H54 M33 9.6 V15 M38 9.6 V15"/></g>
+  <!-- 나무 들보 끝 (벽에 박힌) -->
+  <g fill="#8a6446" stroke="#5b4636" stroke-width="0.25"><circle cx="6" cy="15" r="0.5"/><circle cx="10" cy="15" r="0.5"/><circle cx="60" cy="15" r="0.5"/><circle cx="64" cy="15" r="0.5"/><circle cx="30" cy="8" r="0.45"/><circle cx="40" cy="8" r="0.45"/></g>
+  <!-- 문 옆 등불 · 야자 · 물항아리 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <path d="M27.6 26 h1.6 v2.4 h-1.6 Z M40.8 26 h1.6 v2.4 h-1.6 Z" fill="#c9a24a"/>
+    <path d="M22 36.6 L22.6 27 M48 36.6 L47.4 27" stroke="#8a6446" stroke-width="0.7" fill="none"/>
+    <path d="M22.6 27 Q19 25 17 26.4 Q20 26.6 22.6 27.6 Q20.6 23.6 22.4 21.6 Q23 24.6 23 27 Q25.6 24.6 28 25.4 Q25 26 23 27.6 Z" fill="#7cb366"/>
+    <path d="M47.4 27 Q51 25 53 26.4 Q50 26.6 47.4 27.6 Q49.4 23.6 47.6 21.6 Q47 24.6 47 27 Q44.4 24.6 42 25.4 Q45 26 47 27.6 Z" fill="#7cb366"/>
+    <path d="M13.4 36.6 Q13 33.6 14.6 33.4 Q16.2 33.6 15.8 36.6 Z" fill="#c98a5a"/><path d="M54.2 36.6 Q53.8 33.6 55.4 33.4 Q57 33.6 56.6 36.6 Z" fill="#c98a5a"/>
+  </g>
+  <!-- 2톤 -->
+  <g fill="#fff" opacity="0.28"><rect x="10" y="17.6" width="50" height="1.2" rx="0.6"/><rect x="28.4" y="6.6" width="13" height="1.2" rx="0.6"/></g>
+  <path d="M8 33 h54 v3.6 h-54 Z" fill="#000" opacity="0.07"/>
+  <!-- 밤 불빛 -->
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><path d="M16.6 27.4 L16.6 24.2 Q18 22.8 19.4 24.2 L19.4 27.4 Z"/><path d="M50.6 27.4 L50.6 24.2 Q52 22.8 53.4 24.2 L53.4 27.4 Z"/><path d="M31.6 14.4 L31.6 11.2 Q33 9.8 34.4 11.2 L34.4 14.4 Z"/><path d="M36.6 14.4 L36.6 11.2 Q38 9.8 39.4 11.2 L39.4 14.4 Z"/></g>
+  <g fill="#ffe08a"><circle cx="28.4" cy="27.2" r="0.6" style="opacity: calc(0.4 + var(--night, 0) * 0.6)"/><circle cx="41.6" cy="27.2" r="0.6" style="opacity: calc(0.4 + var(--night, 0) * 0.6)"/></g>
+</svg>

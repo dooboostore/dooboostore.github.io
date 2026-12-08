@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 24"><style>
+    @keyframes s1hxtdro_0{0%{opacity:0.65}50%{opacity:1}100%{opacity:0.65}}
+    .s1hxtdroe1{animation:s1hxtdro_0 4s linear 0s infinite}
+  </style>
+  <!-- SAL 9000: 2010 에서 지구의 찬드라 박사 연구실에 있는 HAL 의 자매 컴퓨터. 하얀 판, 하늘색 렌즈, 동그란 스피커 구멍 격자 -->
+  <defs>
+    <radialGradient id="lens" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#effcff"/><stop offset="0.2" stop-color="#8fe0f0"/><stop offset="0.55" stop-color="#3a8ab0"/><stop offset="0.88" stop-color="#14303e"/><stop offset="1" stop-color="#1d1f24"/></radialGradient>
+  </defs>
+  <ellipse cx="6" cy="23.4" rx="5" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <rect x="1.2" y="1" width="9.6" height="22" rx="1.8" fill="#eceef0"/>
+    <rect x="2" y="1.8" width="8" height="2.4" rx="0.6" fill="#8a909a"/>
+    <circle cx="6" cy="10.6" r="3.9" fill="#c9ccd2"/>
+    <circle cx="6" cy="10.6" r="3.1" fill="url(#lens)"/>
+    <rect x="2.4" y="16" width="7.2" height="5.4" rx="0.8" fill="#d6d9de"/>
+  </g>
+  <text x="6" y="3.55" font-size="1.45" font-family="sans-serif" font-weight="800" fill="#f4f5f7" text-anchor="middle">SAL 9000</text>
+  <circle cx="6" cy="10.6" r="1.1" fill="#d8faff" class="s1hxtdroe1"/>
+  <path d="M3.9 8.8 Q4.8 7.8 6.2 7.7" stroke="#fff" stroke-opacity="0.8" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  <g fill="#9aa0aa"><circle cx="3.6" cy="17.4" r="0.35"/><circle cx="4.8" cy="17.4" r="0.35"/><circle cx="6" cy="17.4" r="0.35"/><circle cx="7.2" cy="17.4" r="0.35"/><circle cx="8.4" cy="17.4" r="0.35"/>
+    <circle cx="3.6" cy="18.8" r="0.35"/><circle cx="4.8" cy="18.8" r="0.35"/><circle cx="6" cy="18.8" r="0.35"/><circle cx="7.2" cy="18.8" r="0.35"/><circle cx="8.4" cy="18.8" r="0.35"/>
+    <circle cx="3.6" cy="20.2" r="0.35"/><circle cx="4.8" cy="20.2" r="0.35"/><circle cx="6" cy="20.2" r="0.35"/><circle cx="7.2" cy="20.2" r="0.35"/><circle cx="8.4" cy="20.2" r="0.35"/></g>
+  <path d="M10.2 2 V22" stroke="#000" stroke-opacity="0.08" stroke-width="0.6"/>
+</svg>

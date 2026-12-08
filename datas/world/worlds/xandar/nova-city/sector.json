@@ -1,0 +1,30 @@
+{
+  "local": {"size": [960, 981], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gotg/landmark/nova-tower.svg", "at": [480, 470], "scale": 1.8},
+    {"use": "gotg/structure/xandar-fountain.svg", "at": [480, 580], "scale": 1.7},
+    {"use": "gotg/building/xandar-house.svg", "avoid": ["water", "road"], "count": 12, "area": [120, 80, 720, 160], "scale": 1.3, "spacing": 50, "vars": {"--dome": ["#e9f0f6", "#f6eedc", "#e6f4ec", "#f0e8f6"]}},
+    {"use": "gotg/building/xandar-house.svg", "avoid": ["water", "road"], "count": 9, "area": [60, 300, 200, 420], "scale": 1.3, "spacing": 50, "vars": {"--dome": ["#e9f0f6", "#f6eedc", "#e6f4ec", "#f0e8f6"]}},
+    {"use": "gotg/building/xandar-house.svg", "avoid": ["water", "road"], "count": 9, "area": [700, 300, 200, 300], "scale": 1.3, "spacing": 50, "vars": {"--dome": ["#e9f0f6", "#f6eedc", "#e6f4ec", "#f0e8f6"]}},
+    {"use": "gotg/building/xandar-house.svg", "avoid": ["water", "road"], "count": 8, "area": [300, 760, 300, 180], "scale": 1.3, "spacing": 50, "vars": {"--dome": ["#e9f0f6", "#f6eedc", "#e6f4ec", "#f0e8f6"]}},
+    {"use": "nature/round-tree.svg", "avoid": ["water", "road"], "count": 9, "area": [130, 170, 140, 100], "scale": 0.9, "spacing": 20},
+    {"use": "nature/round-tree.svg", "avoid": ["water", "road"], "count": 9, "area": [690, 170, 140, 100], "scale": 0.9, "spacing": 20},
+    {"use": "nature/round-tree.svg", "avoid": ["water", "road"], "count": 9, "area": [130, 710, 140, 100], "scale": 0.9, "spacing": 20},
+    {"use": "nature/flowers.svg", "count": 12, "area": [360, 420, 240, 180], "scale": 0.7, "spacing": 14},
+    {"use": "gotg/vehicle/nova-starblaster.svg", "count": 5, "scale": 1.6, "z": 60, "behavior": {"type": "route", "rotate": "auto", "path": "M-80 300 C200 200 500 160 1040 260", "dur": 30}},
+    {"use": "gotg/vehicle/nova-starblaster.svg", "count": 3, "scale": 1.6, "z": 70, "behavior": {"type": "route", "rotate": "auto", "path": "M1040 720 C760 820 400 860 -80 780", "dur": 36}},
+    {"use": "gotg/vehicle/milano.svg", "at": [250, 590], "scale": 2.4},
+    {"use": "gotg/people/nova-officer.svg", "count": 6, "area": [380, 440, 200, 130], "scale": 0.75, "spacing": 12, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/star-lord.svg", "count": 1, "area": [420, 540, 120, 70], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/gamora.svg", "count": 1, "area": [420, 540, 120, 70], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/rocket.svg", "count": 1, "area": [430, 550, 100, 60], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 16, "area": [360, 430, 240, 150], "scale": 0.7, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#9fd8c8", "#c9b0e8", "#f0c9a0", "#8fb8e6"], "--hair": ["#2a2421", "#6b4a35", "#a7a29d", "#d94f8a", "#3f6fb8"], "--shirt": ["#e9785a", "#8cbfdc", "#f3d38a", "#a8d5b0", "#c9a6f2", "#fbfbf8"], "--pants": ["#3d4a6b", "#56627e", "#6a4a3a", "#4a5a4a"]}},
+    {"use": "people/walker", "count": 10, "area": [140, 200, 680, 120], "scale": 0.7, "spacing": 10, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#9fd8c8", "#c9b0e8", "#f0c9a0", "#8fb8e6"], "--hair": ["#2a2421", "#6b4a35", "#a7a29d", "#d94f8a", "#3f6fb8"], "--shirt": ["#e9785a", "#8cbfdc", "#f3d38a", "#a8d5b0", "#c9a6f2", "#fbfbf8"], "--pants": ["#3d4a6b", "#56627e", "#6a4a3a", "#4a5a4a"]}},
+    {"use": "animal/butterfly", "count": 8, "area": [120, 160, 720, 640], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#a6dcff"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "노바 군단 본부", "en": "Nova Corps Headquarters", "zh": "新星军团总部"}, "at": [480, 300], "size": 13, "info": {"emoji": "⭐", "kind": "지명", "title": {"ko": "노바 군단 본부", "en": "Nova Corps Headquarters", "zh": "新星军团总部"}, "desc": {"ko": "은하 경찰 노바 군단의 본부가 선 잔다르 수도의 한가운데예요. 노바 대원들이 광장을 순찰하고, 하늘엔 노랑·파랑 스타블래스터가 줄지어 날아요.", "en": "The heart of Xandar's capital, home of the galactic police, the Nova Corps. Officers patrol the plaza while yellow-and-blue Starblasters fly in formation overhead.", "zh": "银河警察新星军团总部所在的桑达尔首都中心。新星队员在广场巡逻，天空中黄蓝色的星爆机列队飞过。"}}},
+    {"text": {"ko": "잔다르 광장", "en": "Xandar Plaza", "zh": "桑达尔广场"}, "at": [480, 640], "size": 11, "info": {"emoji": "⛲", "kind": "지명", "title": {"ko": "잔다르 광장", "en": "Xandar Plaza", "zh": "桑达尔广场"}, "desc": {"ko": "분수가 시원하게 솟는 잔다르의 둥근 광장이에요. 1편에서 피터·가모라·로켓·그루트가 오브를 두고 처음 티격태격 만난 곳이에요.", "en": "Xandar's round plaza with its splashing fountain. In Vol. 1, Peter, Gamora, Rocket and Groot first met here — squabbling over the Orb.", "zh": "喷泉清凉涌出的桑达尔圆形广场。第一部中彼得、卡魔拉、火箭和格鲁特为了宝珠在这里第一次吵吵闹闹地相遇。"}}},
+    {"text": {"ko": "노바 호수", "en": "Nova Lake", "zh": "新星湖"}, "at": [760, 760], "size": 11, "color": "#3f6fb8", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "노바 호수", "en": "Nova Lake", "zh": "新星湖"}, "desc": {"ko": "도시 남동쪽의 맑은 호수예요. 잔다르 사람들은 호숫가 공원에서 쉬며 평화로운 하루를 보내요.", "en": "A clear lake in the southeast of the city, where Xandarians relax in the lakeside parks on peaceful days.", "zh": "城市东南的清澈湖泊。桑达尔人在湖边公园里休息，度过平静的一天。"}}}
+  ]
+}

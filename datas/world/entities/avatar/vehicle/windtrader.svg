@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" data-foot="0.5 0.5"><style>
+    @keyframes s9trvs1_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -1.8px)}100%{transform:translate(0px, 0px)}}
+    @keyframes s9trvs1_1{0%{transform:scale(1, 1)}50%{transform:scale(1.02, 0.97)}100%{transform:scale(1, 1)}}
+    @keyframes s9trvs1_2{0%{transform:skewX(-5deg)}50%{transform:skewX(5deg)}100%{transform:skewX(-5deg)}}
+    @keyframes s9trvs1_3{0%{transform:skewY(0deg)}50%{transform:skewY(5deg)}100%{transform:skewY(0deg)}}
+    @keyframes s9trvs1_4{0%{r:0.9px}50%{r:1.2px}100%{r:0.9px}}
+    .s9trvs1e5{transform-box:view-box;transform-origin:0 0;animation:s9trvs1_0 6s linear 0s infinite}
+    .s9trvs1e6{transform-box:view-box;transform-origin:0 0;animation:s9trvs1_1 4s linear 0s infinite}
+    .s9trvs1e7{transform-box:view-box;transform-origin:0 0;animation:s9trvs1_2 3.2s linear 0s infinite}
+    .s9trvs1e8{transform-box:view-box;transform-origin:0 0;animation:s9trvs1_3 2.2s linear 0s infinite}
+    .s9trvs1e9{animation:s9trvs1_4 1.4s linear 0s infinite}
+  </style>
+  <!-- 바람 상인(틀랄림)의 비행 배 (오른쪽으로 감): 해파리 같은 거대한 공기주머니 생물(메두소이드). 반투명 보랏빛 갓 속으로 맥이 갈래갈래 비치고, 가장자리는 물결 주름, 아래로 구슬 달린 촉수 여덟. 촉수에 엮어 매단 배엔 돛 두 장·짐 그물·등불·작은 깃발, 스카프를 두른 상인들.
+       움직임: 둥실 오르내림 · 갓이 숨 쉬듯 부풀었다 줄어듦 · 촉수 살랑 · 돛 펄럭 · 등불 깜빡 -->
+  <g class="s9trvs1e5">
+    <g class="s9trvs1e6">
+      <path d="M8 20 C8 8 18 2 32 2 C46 2 56 8 56 20 Q53 22.6 50 21 Q47 23.4 44 21.4 Q41 23.8 38 21.8 Q35 24 32 22 Q29 24 26 21.8 Q23 23.8 20 21.4 Q17 23.4 14 21 Q11 22.6 8 20 Z" fill="#c9a6e8" fill-opacity="0.92" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round"/>
+      <path d="M12 12 C16 6 24 3.6 32 3.6 C40 3.6 48 6 52 12 Q32 8 12 12 Z" fill="#e3cdf6" fill-opacity="0.8"/>
+      <g fill="none" stroke="#9a78c8" stroke-width="0.55" stroke-linecap="round" fill-opacity="0.85" stroke-opacity="0.85">
+        <path d="M32 4 L32 21 M32 9 L28 14 M32 12 L36 17"/><path d="M22 5.6 Q19.4 12 20 20.6 M20.4 11 L17 15"/><path d="M42 5.6 Q44.6 12 44 20.6 M43.6 11 L47 15"/><path d="M14 9.6 Q12 14 13 19.6 M50 9.6 Q52 14 51 19.6"/>
+      </g>
+      <ellipse cx="32" cy="13" rx="16" ry="7" fill="#f0e0ff" style="opacity: calc(0.3 + var(--night, 0) * 0.7)" opacity="0.4"/>
+      <path d="M16 7 Q24 3 32 3.4" stroke="#fff" stroke-opacity="0.6" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    </g>
+    <!-- 촉수 여덟 (살랑) -->
+    <g class="s9trvs1e7">
+      <g fill="none" stroke="#b08ad8" stroke-width="0.8" stroke-linecap="round">
+        <path d="M11 22 Q9 28 12 34"/><path d="M17 23 Q15.6 30 18 38"/><path d="M23 23.6 Q22 31 24 39"/><path d="M29 24 Q28.4 32 30 38"/>
+        <path d="M35 24 Q35.6 32 34 38"/><path d="M41 23.6 Q42 31 40 39"/><path d="M47 23 Q48.4 30 46 38"/><path d="M53 22 Q55 28 52 34"/>
+      </g>
+      <g fill="#e3cdf6" stroke="#5b4636" stroke-width="0.2"><circle cx="10.6" cy="28" r="0.5"/><circle cx="16.4" cy="30" r="0.5"/><circle cx="22.6" cy="31" r="0.5"/><circle cx="28.8" cy="31" r="0.5"/><circle cx="35.2" cy="31" r="0.5"/><circle cx="41.4" cy="31" r="0.5"/><circle cx="47.6" cy="30" r="0.5"/><circle cx="53.4" cy="28" r="0.5"/></g>
+    </g>
+    <!-- 매단 배 -->
+    <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M8 44 Q32 52 56 44 L53 50 Q32 57 11 50 Z" fill="#b08a5a"/>
+      <path d="M10 46 Q32 53 54 46 M11.4 48 Q32 55 52.6 48" fill="none" stroke="#8a6a44" stroke-width="0.45"/>
+      <path d="M8 44 L5 42.6 M56 44 L59 42.6" stroke="#8a6a44" stroke-width="0.8"/>
+      <path d="M24 46 L24 30 M40 46 L40 32" stroke="#7a5a3e" stroke-width="0.9"/>
+    </g>
+    <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+      <g class="s9trvs1e8">
+        <path d="M24 31 L33 38 Q28.6 41 24 41.6 Z" fill="#e8b84a"/><path d="M24 34 L30 38.6" stroke="#d65a7a" stroke-width="0.6"/>
+        <path d="M40 33 L47 39 Q43.4 41.6 40 42 Z" fill="#7ad0c8"/><path d="M40 36 L45 40" stroke="#e8b84a" stroke-width="0.5"/></g>
+      <path d="M24 30 L28 31.4 L24 32.6 Z" fill="#d65a7a"/>
+    </g>
+    <!-- 짐 그물 · 상인 -->
+    <g stroke="#5b4636" stroke-width="0.4"><rect x="12" y="41" width="6" height="4.4" rx="1.2" fill="#c9673f"/><ellipse cx="50" cy="43" rx="3.6" ry="2.4" fill="#6f9a5a"/><path d="M12.6 41.6 L17.4 44.8 M17.4 41.6 L12.6 44.8" stroke="#8a6a44"/></g>
+    <g stroke="#5b4636" stroke-width="0.35"><circle cx="30" cy="42" r="1.4" fill="#7aa4d8"/><path d="M28.6 43.6 L31.4 43.6 L31 46 L29 46 Z" fill="#e8b84a"/><circle cx="34.6" cy="42.6" r="1.3" fill="#7aa4d8"/><path d="M33.4 44 L35.8 44 L35.4 46 L33.6 46 Z" fill="#8a5aa8"/></g>
+    <g fill="#ffd77a"><circle cx="7" cy="43.6" r="1" style="opacity: calc(0.3 + var(--night, 0) * 0.7)" class="s9trvs1e9"/><circle cx="57" cy="43.6" r="1" style="opacity: calc(0.3 + var(--night, 0) * 0.7)"/></g>
+  </g>
+</svg>

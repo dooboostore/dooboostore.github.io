@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -6 92 38" data-foot="0.5 0.78"><style>
+    @keyframes s16eu300_0{0%{ry:0.4px}50%{ry:6px}100%{ry:0.4px}}
+    @keyframes s16eu300_1{0%{opacity:0}50%{opacity:0.95}100%{opacity:0}}
+    @keyframes s16eu300_2{0%{ry:0.3px}50%{ry:3.6px}100%{ry:0.3px}}
+    @keyframes s16eu300_3{0%{opacity:0}50%{opacity:0.8}100%{opacity:0}}
+    @keyframes s16eu300_4{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.9px)}100%{transform:translate(0px, 0px)}}
+    @keyframes s16eu300_5{0%{transform:translate(12px, 20px) rotate(-7deg) translate(-12px, -20px)}50%{transform:translate(12px, 20px) rotate(7deg) translate(-12px, -20px)}100%{transform:translate(12px, 20px) rotate(-7deg) translate(-12px, -20px)}}
+    @keyframes s16eu300_6{0%{opacity:0}90%{opacity:0}93%{opacity:1}96%{opacity:0}100%{opacity:0}}
+    @keyframes s16eu300_7{0%{transform:translate(48px, 21px) rotate(-10deg) translate(-48px, -21px)}50%{transform:translate(48px, 21px) rotate(14deg) translate(-48px, -21px)}100%{transform:translate(48px, 21px) rotate(-10deg) translate(-48px, -21px)}}
+    @keyframes s16eu300_8{0%{transform:translate(60px, 21px) rotate(12deg) translate(-60px, -21px)}50%{transform:translate(60px, 21px) rotate(-10deg) translate(-60px, -21px)}100%{transform:translate(60px, 21px) rotate(12deg) translate(-60px, -21px)}}
+    .s16eu300e9{animation:s16eu300_0 8s linear 0s infinite,s16eu300_1 8s linear 0s infinite}
+    .s16eu300e10{animation:s16eu300_2 8s linear 0s infinite,s16eu300_3 8s linear 0s infinite}
+    .s16eu300e11{transform-box:view-box;transform-origin:0 0;animation:s16eu300_4 4.8s linear 0s infinite}
+    .s16eu300e12{transform-box:view-box;transform-origin:0 0;animation:s16eu300_5 3.6s linear 0s infinite}
+    .s16eu300e13{animation:s16eu300_6 6.4s linear 0s infinite}
+    .s16eu300e14{transform-box:view-box;transform-origin:0 0;animation:s16eu300_7 3s linear 0s infinite}
+    .s16eu300e15{transform-box:view-box;transform-origin:0 0;animation:s16eu300_8 3s linear 0s infinite}
+  </style>
+  <!-- 툴쿤 (오른쪽으로 헤엄): 고래보다 큰 바다의 현자. 짙은 등·푸른 옆·하얀 배(3톤), 등을 따라 이어진 판, 배 쪽 주름, 몸 곳곳 따개비와 오래된 흉터 세 줄.
+       갑옷 같은 이마판엔 소용돌이·점 문양(멧케이나 문신을 닮음), 다정한 눈과 웃는 입. 옆 지느러미 셋(지느러미 결), 넓은 꼬리지느러미.
+       움직임: 꼬리지느러미 오르내림 · 가까운 지느러미 젓기 · 몸 출렁 · 숨구멍 물 뿜기 · 눈 깜빡 -->
+  <ellipse cx="46" cy="27.4" rx="44" ry="3.4" fill="#e8fbff" fill-opacity="0.7"/>
+  <g fill="#f2fbff">
+    <ellipse cx="64" cy="0" rx="1.6" ry="3" class="s16eu300e9"/>
+    <ellipse cx="62.4" cy="1.6" rx="1.1" ry="2" class="s16eu300e10"/>
+  </g>
+  <g class="s16eu300e11">
+    <path d="M36 21 C34.6 25 31.4 27.6 27.6 28.4 C30 26 31.6 23.6 32 20.6 Z" fill="#3f5f8e" stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round"/>
+    <!-- 꼬리지느러미 (오르내림) -->
+    <g class="s16eu300e12">
+      <path d="M13 20 C8.6 15.4 4.6 13.6 0.6 14 C2.8 17 3.4 19.6 2.8 22.8 C5.8 21.6 9 21.6 13 23 Z" fill="#5a7aa6" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round"/>
+      <path d="M10 19.6 L3 15.6 M10 20.6 L3.4 19.4 M10 21.8 L4 22" stroke="#3f5f8e" stroke-width="0.35" stroke-linecap="round"/>
+    </g>
+    <!-- 몸 -->
+    <path d="M10 21.6 Q22 8.4 46 7.6 Q68 7.2 80 14 Q84.4 18.6 76 22.2 Q46 26.8 10 21.6 Z" fill="#5a7aa6" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round"/>
+    <path d="M16 15.6 Q30 9.4 48 9 Q62 9 72 12.4 Q60 10.6 48 10.8 Q30 11.4 16 15.6 Z" fill="#3f5f8e" fill-opacity="0.8"/>
+    <path d="M14 21.6 Q42 25.4 72 22.6 Q50 27.6 14 21.6 Z" fill="#d4e2ee"/>
+    <g stroke="#b8c8d8" stroke-width="0.35" fill="none" stroke-linecap="round"><path d="M24 23 Q44 25 64 23.4 M28 24 Q44 25.8 60 24.4"/></g>
+    <path d="M22 13.6 Q36 9.6 52 9.8" stroke="#fff" stroke-opacity="0.3" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+    <!-- 등판 -->
+    <g fill="#3f5f8e" stroke="#5b4636" stroke-width="0.4"><path d="M24 12.4 L26 10 L28.4 11.6 Z"/><path d="M30 10.6 L32.2 8.4 L34.6 10 Z"/><path d="M36.4 9.4 L38.6 7.4 L41 8.8 Z"/><path d="M42.8 8.6 L45 6.8 L47.4 8.2 Z"/></g>
+    <!-- 흉터 세 줄 · 따개비 · 몸 점 -->
+    <g stroke="#c8d4e2" stroke-width="0.5" stroke-linecap="round"><path d="M38 14.4 L44 13.2 M38.6 16 L44.8 14.8 M39.4 17.6 L45.2 16.6"/></g>
+    <g fill="#dfe8ea" stroke="#5b4636" stroke-width="0.25"><circle cx="30" cy="15.4" r="0.55"/><circle cx="31.2" cy="16.4" r="0.4"/><circle cx="52" cy="12.4" r="0.5"/><circle cx="26" cy="18" r="0.45"/></g>
+    <g fill="#7a98c2" fill-opacity="0.8" stroke-opacity="0.8"><circle cx="34" cy="18.6" r="0.6"/><circle cx="48" cy="17.6" r="0.6"/><circle cx="56" cy="15.6" r="0.5"/><circle cx="22" cy="18.4" r="0.5"/></g>
+    <!-- 이마판 + 문양 -->
+    <path d="M56 10 Q68 7.4 78 12.8 Q76.6 17.6 66 17.6 Q58 17 56 10 Z" fill="#8aa6c8" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round"/>
+    <g fill="none" stroke="#2f4a70" stroke-linecap="round"><path d="M62 11.6 C63.6 10.4 65.6 11 65.4 12.6 C65.2 13.8 63.4 13.8 63.4 12.8" stroke-width="0.55"/><path d="M69.6 11.4 C71 10.6 72.6 11.4 72.2 12.8 C71.8 13.8 70.4 13.6 70.6 12.6" stroke-width="0.55"/>
+      <path d="M58.4 13 Q66 11.2 75 14" stroke-width="0.4"/><path d="M59.6 15.4 Q66 14.2 73.4 16" stroke-width="0.4"/></g>
+    <g fill="#2f4a70"><circle cx="60" cy="11.6" r="0.4"/><circle cx="67.6" cy="10.2" r="0.4"/><circle cx="74.6" cy="12.4" r="0.4"/><circle cx="67.4" cy="16.2" r="0.35"/></g>
+    <g fill="#bff8ff" style="fill-opacity: calc(0.35 + var(--night, 0) * 0.65); stroke-opacity: calc(0.35 + var(--night, 0) * 0.65)"><circle cx="62" cy="15.2" r="0.35"/><circle cx="66" cy="15" r="0.35"/><circle cx="70" cy="15.4" r="0.35"/></g>
+    <ellipse cx="64" cy="8.6" rx="1.1" ry="0.45" fill="#2f4a70"/>
+    <!-- 눈 · 입 -->
+    <ellipse cx="73.6" cy="18.8" rx="1.05" ry="0.85" fill="#2a2421"/><circle cx="73.95" cy="18.5" r="0.32" fill="#fff"/>
+    <ellipse cx="73.6" cy="18.8" rx="1.2" ry="1" fill="#5a7aa6" opacity="0" class="s16eu300e13"/>
+    <path d="M71 20.6 Q74.6 22 78.6 19.8" stroke="#5b4636" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+    <!-- 가까운 옆 지느러미 둘 (젓기) -->
+    <g class="s16eu300e14">
+      <path d="M48 21 C46.4 25.4 42.6 28.2 38.4 28.8 C41 26.4 42.6 23.6 43 20.6 Z" fill="#3f5f8e" stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round"/>
+      <path d="M46.4 22 L40.6 27.4 M45 21.6 L41.6 26" stroke="#5a7aa6" stroke-width="0.35" stroke-linecap="round"/></g>
+    <g class="s16eu300e15">
+      <path d="M60 21.4 C59.2 24.6 57 26.6 54.4 27.2 C56 25.4 56.8 23.4 56.8 21.4 Z" fill="#3f5f8e" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/></g>
+  </g>
+</svg>

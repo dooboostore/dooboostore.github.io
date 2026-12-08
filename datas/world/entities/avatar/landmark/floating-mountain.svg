@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" data-foot="0.5 0.98"><style>
+    @keyframes s1cedm79_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -2px)}100%{transform:translate(0px, 0px)}}
+    @keyframes s1cedm79_1{0%{transform:skewX(-3deg)}50%{transform:skewX(3deg)}100%{transform:skewX(-3deg)}}
+    @keyframes s1cedm79_2{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-15}}
+    @keyframes s1cedm79_3{0%{rx:3px}50%{rx:7px}100%{rx:3px}}
+    @keyframes s1cedm79_4{0%{opacity:0.7}50%{opacity:0.2}100%{opacity:0.7}}
+    @keyframes s1cedm79_5{0%{cx:10px}50%{cx:34px}100%{cx:10px}}
+    @keyframes s1cedm79_6{0%{transform:translate(0px, 0px)}25%{transform:translate(30px, 4px)}50%{transform:translate(50px, -2px)}75%{transform:translate(20px, -6px)}100%{transform:translate(0px, 0px)}}
+    .s1cedm79e7{transform-box:view-box;transform-origin:0 0;animation:s1cedm79_0 10s linear 0s infinite}
+    .s1cedm79e8{transform-box:view-box;transform-origin:0 0;animation:s1cedm79_1 5s linear 0s infinite}
+    .s1cedm79e9{animation:s1cedm79_2 0.9s linear 0s infinite}
+    .s1cedm79e10{animation:s1cedm79_3 3s linear 0s infinite,s1cedm79_4 3s linear 0s infinite}
+    .s1cedm79e11{animation:s1cedm79_5 16s linear 0s infinite}
+    .s1cedm79e12{transform-box:view-box;transform-origin:0 0;animation:s1cedm79_6 14s linear 0s infinite}
+  </style>
+  <!-- 떠 있는 산: 공중에 뜬 바위섬. 위는 정글이 덮고, 옆면엔 비스듬한 지층 결과 갈라진 틈, 아래로 뾰족하게 좁아지는 바위 뿌리에 매달린 덩굴과 뿌리. 가장자리에서 떨어지는 폭포는 공중에서 안개로 흩어짐. 바위 틈엔 이크란 둥지.
+       움직임: 섬 전체 둥실 · 폭포 흐름 · 안개 번짐 · 덩굴 흔들 · 구름 띠 흐름 · 이크란 선회 -->
+  <g class="s1cedm79e7">
+  <!-- 바위 몸 -->
+  <path d="M8 30 C10 24 20 20 30 21 L62 20 C74 20 84 24 84 32 C82 42 74 50 66 58 C60 66 54 76 46 88 C40 78 32 66 24 56 C16 48 8 40 8 30 Z" fill="#9a8a7a" stroke="#5b4636" stroke-width="0.8" stroke-linejoin="round"/>
+  <path d="M50 22 L62 20 C74 20 84 24 84 32 C82 42 74 50 66 58 C60 66 54 76 46 88 C48 70 54 52 50 22 Z" fill="#6e6052" fill-opacity="0.7"/>
+  <path d="M12 32 C14 40 20 46 26 52" stroke="#bcae9a" stroke-width="2" fill="none" stroke-linecap="round" stroke-opacity="0.8"/>
+  <g fill="none" stroke="#6e6052" stroke-width="0.6" stroke-linecap="round">
+    <path d="M10 34 Q30 40 50 36 Q66 34 82 36"/><path d="M14 42 Q32 48 50 44 Q64 42 78 44"/><path d="M20 50 Q34 56 50 52 Q62 50 72 52"/><path d="M28 60 Q38 64 50 62 Q58 60 64 62"/><path d="M36 70 Q44 72 52 70"/>
+    <path d="M34 36 L30 46 L34 52 M60 38 L64 48 L60 56 M44 54 L42 64"/>
+  </g>
+  <g fill="#6e6052" stroke="#5b4636" stroke-width="0.4"><path d="M22 40 L26 38 L27 42 Z"/><path d="M70 44 L74 42 L73 46 Z"/></g>
+  <!-- 이크란 둥지 -->
+  <path d="M64 40 Q68 37 72 40 Q68 42 64 40 Z" fill="#b08a5a" stroke="#5b4636" stroke-width="0.4"/><circle cx="67" cy="39" r="0.7" fill="#3f7fc0"/><circle cx="69" cy="39.2" r="0.6" fill="#f2c84b"/>
+  <!-- 매달린 덩굴·뿌리 (흔들) -->
+  <g class="s1cedm79e8">
+    <g fill="none" stroke="#3a6a3a" stroke-width="0.9" stroke-linecap="round"><path d="M16 46 Q14 56 17 66"/><path d="M26 56 Q24 66 27 76"/><path d="M62 60 Q64 70 61 80"/><path d="M72 50 Q75 60 72 68"/><path d="M40 70 Q38 78 41 86"/></g>
+    <g fill="#6ab07a" stroke="#5b4636" stroke-width="0.25"><ellipse cx="15" cy="54" rx="1" ry="0.6"/><ellipse cx="17" cy="62" rx="1" ry="0.6"/><ellipse cx="25" cy="64" rx="1" ry="0.6"/><ellipse cx="27" cy="72" rx="1" ry="0.6"/><ellipse cx="63" cy="66" rx="1" ry="0.6"/><ellipse cx="62" cy="76" rx="1" ry="0.6"/><ellipse cx="74" cy="58" rx="1" ry="0.6"/><ellipse cx="39" cy="78" rx="1" ry="0.6"/></g>
+    <g fill="#5ff0e8" style="fill-opacity: calc(0.3 + var(--night, 0) * 0.7); stroke-opacity: calc(0.3 + var(--night, 0) * 0.7)"><circle cx="17" cy="66" r="0.7"/><circle cx="27" cy="76" r="0.7"/><circle cx="61" cy="80" r="0.7"/><circle cx="72" cy="68" r="0.7"/><circle cx="41" cy="86" r="0.7"/></g>
+  </g>
+  <!-- 폭포 + 안개 -->
+  <path d="M78 30 C80 40 80 52 79 64" stroke="#e8fbff" stroke-width="3" fill="none" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M78 30 C80 40 80 52 79 64" stroke="#9adcf0" stroke-width="1" fill="none" stroke-dasharray="2 3" class="s1cedm79e9"/>
+  <g fill="#ffffff"><ellipse cx="79" cy="68" rx="5" ry="2.4" opacity="0.6" class="s1cedm79e10"/></g>
+  <!-- 정글 지붕 -->
+  <path d="M8 30 C14 24 24 22 32 22 L62 21 C72 21 80 24 84 30 Q46 36 8 30 Z" fill="#2a6444" stroke="#5b4636" stroke-width="0.6"/>
+  <path d="M24.60 23.77 Q25.06 27.01 20.20 27.31 Q17.09 29.81 13.34 27.73 Q8.48 28.04 8.04 24.80 Q4.28 22.73 7.40 20.23 Q6.94 16.99 11.80 16.69 Q14.91 14.19 18.66 16.27 Q23.52 15.96 23.96 19.20 Q27.72 21.27 24.60 23.77 Z" fill="#3f8a5a" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/><path d="M23.77 24.74 Q23.65 26.48 20.16 26.86 Q17.55 28.05 14.54 27.12 Q10.97 27.06 10.19 25.36 Q7.76 24.09 9.67 22.62 Q9.79 20.88 13.28 20.50 Q15.89 19.31 18.90 20.24 Q22.47 20.30 23.25 22.00 Q25.68 23.27 23.77 24.74 Z" fill="#33754e"/><path d="M18.68 20.87 Q18.55 22.16 16.02 22.32 Q13.95 23.07 12.13 22.17 Q9.68 21.82 9.93 20.54 Q8.95 19.35 11.08 18.65 Q12.31 17.52 14.72 17.93 Q17.23 17.71 18.10 18.92 Q20.01 19.77 18.68 20.87 Z" fill="#61a874"/><path d="M20.97 23.29q0.72 -0.60 1.44 0M16.38 25.29q0.72 -0.60 1.44 0M11.37 23.70q0.72 -0.60 1.44 0M11.42 20.25q0.72 -0.60 1.44 0M16.47 18.71q0.72 -0.60 1.44 0M20.51 20.18q0.72 -0.60 1.44 0" stroke="#2a6444" stroke-width="0.3" fill="none" stroke-linecap="round"/><path d="M39.08 20.52 Q38.38 24.51 32.96 23.70 Q28.90 26.43 25.46 23.29 Q19.94 23.48 20.08 19.46 Q15.68 17.03 19.34 14.01 Q18.13 10.09 23.59 9.50 Q26.13 5.92 30.84 8.02 Q35.94 6.47 37.69 10.28 Q42.97 11.47 40.95 15.22 Q43.94 18.60 39.08 20.52 Z" fill="#3f8a5a" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/><path d="M38.32 20.95 Q37.29 23.00 33.31 22.86 Q30.04 24.08 27.16 22.61 Q23.18 22.43 22.75 20.32 Q19.93 18.81 22.14 17.05 Q21.80 14.93 25.63 14.34 Q27.92 12.60 31.57 13.45 Q35.42 12.91 37.19 14.81 Q40.80 15.71 39.86 17.77 Q41.54 19.69 38.32 20.95 Z" fill="#33754e"/><path d="M32.56 15.32 Q31.49 16.93 28.42 16.63 Q25.47 17.17 23.98 15.66 Q21.37 14.73 22.58 13.14 Q22.28 11.43 25.28 10.96 Q27.51 9.77 30.04 10.77 Q33.12 10.99 33.28 12.71 Q34.89 14.18 32.56 15.32 Z" fill="#61a874"/><path d="M36.08 17.71q0.88 -0.80 1.76 0M30.47 20.39q0.88 -0.80 1.76 0M24.34 18.27q0.88 -0.80 1.76 0M24.40 13.67q0.88 -0.80 1.76 0M30.58 11.62q0.88 -0.80 1.76 0M35.51 13.58q0.88 -0.80 1.76 0" stroke="#2a6444" stroke-width="0.3" fill="none" stroke-linecap="round"/><path d="M59.94 14.90 Q62.14 19.11 56.38 20.44 Q54.45 24.73 48.89 22.98 Q43.74 25.33 40.99 21.31 Q35.03 20.63 36.37 16.22 Q32.38 12.82 37.19 10.09 Q37.04 5.57 43.07 5.80 Q46.83 2.26 51.25 5.34 Q57.17 4.44 57.92 8.93 Q63.21 11.10 59.94 14.90 Z" fill="#3f8a5a" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/><path d="M58.75 17.06 Q59.77 19.38 55.83 20.39 Q53.89 22.53 49.69 21.91 Q45.71 22.86 43.21 20.90 Q39.04 20.23 39.42 17.85 Q37.02 15.86 40.10 14.18 Q40.58 11.80 44.92 11.60 Q48.07 9.95 51.63 11.32 Q55.97 11.17 57.09 13.48 Q60.59 14.90 58.75 17.06 Z" fill="#33754e"/><path d="M51.81 11.64 Q52.31 13.56 49.09 14.17 Q46.78 15.59 43.93 14.54 Q40.54 14.39 40.20 12.47 Q38.29 10.87 40.72 9.52 Q41.73 7.67 45.10 7.91 Q48.26 7.20 50.03 8.85 Q52.97 9.82 51.81 11.64 Z" fill="#61a874"/><path d="M54.63 15.93q0.96 -0.90 1.92 0M48.51 18.94q0.96 -0.90 1.92 0M41.83 16.55q0.96 -0.90 1.92 0M41.89 11.38q0.96 -0.90 1.92 0M48.63 9.07q0.96 -0.90 1.92 0M54.01 11.27q0.96 -0.90 1.92 0" stroke="#2a6444" stroke-width="0.3" fill="none" stroke-linecap="round"/><path d="M70.97 22.02 Q68.83 25.51 63.85 24.00 Q58.82 25.41 56.83 21.88 Q51.84 20.38 54.00 16.90 Q51.99 13.37 57.03 11.98 Q59.17 8.49 64.15 10.00 Q69.18 8.59 71.17 12.12 Q76.16 13.62 74.00 17.10 Q76.01 20.63 70.97 22.02 Z" fill="#3f8a5a" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/><path d="M70.51 21.97 Q68.49 23.72 64.68 23.16 Q60.84 23.66 58.92 21.89 Q55.50 20.85 56.60 18.90 Q55.61 16.93 59.09 15.95 Q61.11 14.20 64.92 14.76 Q68.76 14.26 70.68 16.03 Q74.10 17.07 73.00 19.02 Q73.99 20.99 70.51 21.97 Z" fill="#33754e"/><path d="M65.68 16.81 Q64.20 18.09 61.57 17.54 Q58.76 17.72 57.93 16.28 Q55.91 15.23 57.51 13.98 Q57.80 12.49 60.62 12.38 Q63.00 11.56 64.92 12.67 Q67.60 13.15 67.18 14.64 Q68.13 16.06 65.68 16.81 Z" fill="#61a874"/><path d="M69.53 18.50q0.80 -0.70 1.60 0M64.42 20.84q0.80 -0.70 1.60 0M58.86 18.98q0.80 -0.70 1.60 0M58.91 14.96q0.80 -0.70 1.60 0M64.52 13.16q0.80 -0.70 1.60 0M69.01 14.88q0.80 -0.70 1.60 0" stroke="#2a6444" stroke-width="0.3" fill="none" stroke-linecap="round"/><path d="M84.37 24.34 Q84.34 27.59 80.01 27.56 Q76.92 29.85 73.88 27.53 Q69.55 27.51 69.59 24.26 Q66.54 21.94 69.63 19.66 Q69.66 16.41 73.99 16.44 Q77.08 14.15 80.12 16.47 Q84.45 16.49 84.41 19.74 Q87.46 22.06 84.37 24.34 Z" fill="#3f8a5a" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/><path d="M83.68 25.08 Q83.26 26.81 80.11 27.02 Q77.58 28.07 75.09 27.00 Q71.94 26.76 71.56 25.03 Q69.64 23.65 71.60 22.28 Q72.02 20.55 75.17 20.34 Q77.70 19.29 80.19 20.36 Q83.34 20.60 83.72 22.33 Q85.64 23.71 83.68 25.08 Z" fill="#33754e"/><path d="M79.24 21.09 Q78.90 22.36 76.64 22.40 Q74.68 23.04 73.22 22.05 Q71.12 21.58 71.56 20.31 Q70.90 19.08 72.92 18.49 Q74.20 17.42 76.26 17.96 Q78.52 17.86 79.07 19.11 Q80.61 20.06 79.24 21.09 Z" fill="#61a874"/><path d="M81.42 23.29q0.64 -0.60 1.28 0M77.34 25.29q0.64 -0.60 1.28 0M72.89 23.70q0.64 -0.60 1.28 0M72.93 20.25q0.64 -0.60 1.28 0M77.42 18.71q0.64 -0.60 1.28 0M81.01 20.18q0.64 -0.60 1.28 0" stroke="#2a6444" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <g fill="#5ff0e8" style="fill-opacity: calc(0.3 + var(--night, 0) * 0.7); stroke-opacity: calc(0.3 + var(--night, 0) * 0.7)"><circle cx="26" cy="18" r="0.6"/><circle cx="46" cy="12" r="0.6"/><circle cx="62" cy="16" r="0.6"/><circle cx="14" cy="22" r="0.5"/></g>
+  </g>
+  <!-- 구름 띠 -->
+  <g fill="#ffffff" fill-opacity="0.55" stroke-opacity="0.55"><ellipse cx="20" cy="62" rx="14" ry="2.4" class="s1cedm79e11"/></g>
+  <!-- 선회하는 이크란 -->
+  <g class="s1cedm79e12">
+    <path d="M14 6 L11 4 L13 7 L10 8 L14 8 L17 7 Z" fill="#3f7fc0" stroke="#5b4636" stroke-width="0.3"/></g>
+</svg>

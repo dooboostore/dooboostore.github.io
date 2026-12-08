@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 14"><style>
+    @keyframes sludquz_0{0%{opacity:0.25}50%{opacity:0.65}100%{opacity:0.25}}
+    @keyframes sludquz_1{0%{opacity:1}50%{opacity:0.3}100%{opacity:1}}
+    .sludquze2{animation:sludquz_0 4s linear 0s infinite}
+    .sludquze3{animation:sludquz_1 2s linear 0s infinite}
+  </style>
+  <!-- 냉동 수면 캡슐: 하얀 둥근 껍데기에 서리 낀 유리 뚜껑, 안의 베개와 푸른 냉기, 옆면 상태등과 숫자판, 은은하게 숨 쉬듯 밝아졌다 어두워지는 빛 -->
+
+  <ellipse cx="13" cy="13.3" rx="12" ry="0.65" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2 11.6 L24 11.6 L23 13 L3 13 Z" fill="#b9bfc6"/>
+    <path d="M1.4 8.8 C1.4 5.4 4 3.6 7 3.6 L19 3.6 C22 3.6 24.6 5.4 24.6 8.8 L24.6 9.8 C24.6 11 23.8 11.8 22.6 11.8 L3.4 11.8 C2.2 11.8 1.4 11 1.4 9.8 Z" fill="#f4f6f8"/>
+    <path d="M3.4 8.6 C3.4 6.2 5.2 5.0 7.4 5.0 L18.6 5.0 C20.8 5.0 22.6 6.2 22.6 8.6 Z" fill="#a9dcef"/>
+    <ellipse cx="6.2" cy="8.2" rx="1.8" ry="0.9" fill="#f8f8f4"/>
+  </g>
+  <path d="M3.6 8.6 C3.6 6.4 5.3 5.2 7.4 5.2 L18.6 5.2 C20.7 5.2 22.4 6.4 22.4 8.6 Z" fill="#dff4fb" opacity="0.5" class="sludquze2"/>
+  <g fill="#fff" opacity="0.85"><path d="M9 6.2 l0.6 0.6 M9.6 6.2 l-0.6 0.6" stroke="#fff" stroke-width="0.2"/><path d="M15 6.6 l0.6 0.6 M15.6 6.6 l-0.6 0.6" stroke="#fff" stroke-width="0.2"/><circle cx="19" cy="6.4" r="0.25"/><circle cx="12" cy="7.2" r="0.2"/></g>
+  <path d="M5 5.6 Q9 4.8 13 5.2" stroke="#fff" stroke-width="0.4" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <rect x="8.4" y="9.6" width="9.2" height="1.4" rx="0.5" fill="#dfe3e8" stroke="#5b4636" stroke-width="0.3"/>
+  <g fill="#6fd08a"><circle cx="9.4" cy="10.3" r="0.35" class="sludquze3"/></g>
+  <g fill="#8fa6b8"><rect x="10.6" y="10.0" width="0.7" height="0.6" rx="0.15"/><rect x="11.6" y="10.0" width="0.7" height="0.6" rx="0.15"/><rect x="12.6" y="10.0" width="0.7" height="0.6" rx="0.15"/></g>
+  <path d="M14.6 10.3 h2.4" stroke="#8fa6b8" stroke-width="0.3" stroke-linecap="round"/>
+</svg>

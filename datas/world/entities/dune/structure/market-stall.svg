@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 24"><style>
+    @keyframes s12g8nxg_0{0%{transform:translate(15px, 9px) rotate(0deg) translate(-15px, -9px)}25%{transform:translate(15px, 9px) rotate(1.4deg) translate(-15px, -9px)}50%{transform:translate(15px, 9px) rotate(0deg) translate(-15px, -9px)}75%{transform:translate(15px, 9px) rotate(-1deg) translate(-15px, -9px)}100%{transform:translate(15px, 9px) rotate(0deg) translate(-15px, -9px)}}
+    @keyframes s12g8nxg_1_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+    @keyframes s12g8nxg_1_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes s12g8nxg_2{0%{transform:translate(27px, 8.6px) rotate(-6deg) translate(-27px, -8.6px)}50%{transform:translate(27px, 8.6px) rotate(6deg) translate(-27px, -8.6px)}100%{transform:translate(27px, 8.6px) rotate(-6deg) translate(-27px, -8.6px)}}
+    .s12g8nxg_1_0{animation:s12g8nxg_1_0 2.6s linear 0s infinite}
+    .s12g8nxg_1_1{animation:s12g8nxg_1_1 2.6s linear 0s infinite}
+    .s12g8nxge3{transform-box:view-box;transform-origin:0 0;animation:s12g8nxg_0 2.2s linear 0s infinite}
+    .s12g8nxge4{transform-box:view-box;transform-origin:0 0;animation:s12g8nxg_2 3s linear 0s infinite}
+  </style>
+  <!-- 아라킨 시장 노점: 술 장식이 흔들리는 줄무늬 차양, 나무 판대 위 스파이스 가루 더미 셋(주황·붉은·노란), 물병과 사막 망토 두루마리, 바구니의 대추야자, 걸어 둔 놋쇠 등불. 차양 끝 천이 바람에 살랑 -->
+  <ellipse cx="15" cy="23" rx="14" ry="1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3 22.6 L3 8.4 M27 22.6 L27 8.4" fill="none" stroke="#8a6446" stroke-width="0.8"/>
+    <rect x="2" y="14.6" width="26" height="8" rx="1.6" fill="#b98a5a"/>
+    <path d="M2 17.6 H28" stroke="#9a6e48" stroke-width="0.4" fill="none"/>
+    <path d="M7 17.6 V22.6 M15 17.6 V22.6 M23 17.6 V22.6" stroke="#9a6e48" stroke-width="0.35" fill="none"/>
+    <path d="M0.6 8.6 Q15 2.6 29.4 8.6 L28.4 11.4 Q15 9 1.6 11.4 Z" fill="#efe0bc"/>
+    <path d="M4.6 6.4 L5.4 10.6 M10 4.8 L10.4 9.8 M15 4.4 V9.6 M20 4.8 L19.6 9.8 M25.4 6.4 L24.6 10.6" stroke="#c9644a" stroke-width="1.4" fill="none"/>
+    <path d="M3.4 14.6 Q5.6 10.6 7.8 14.6 Z" fill="#e8792f"/>
+    <path d="M8.4 14.6 Q10.4 11.4 12.4 14.6 Z" fill="#c4453a"/>
+    <path d="M13 14.6 Q14.8 11.8 16.6 14.6 Z" fill="#e8c34a"/>
+    <path d="M17.6 14.6 Q17.2 12 18.4 11.6 L18.4 10.8 L19.2 10.8 L19.2 11.6 Q20.4 12 20 14.6 Z" fill="#7cc6ea"/>
+    <path d="M20.6 14.6 Q20.4 12.6 21.4 12.4 L21.4 11.8 L22 11.8 L22 12.4 Q22.8 12.6 22.6 14.6 Z" fill="#9fd6ea"/>
+    <rect x="23.4" y="12.6" width="4" height="2" rx="1" fill="#a8473a"/>
+    <path d="M4 18.6 L9.6 18.6 L9 21.4 Q6.8 22 4.6 21.4 Z" fill="#c9a06a"/>
+  </g>
+  <!-- 흔들리는 술 -->
+  <g fill="#e8c66a" class="s12g8nxge3"><circle cx="3" cy="11.8" r="0.5"/><circle cx="7.6" cy="11" r="0.5"/><circle cx="12.4" cy="10.6" r="0.5"/><circle cx="17.6" cy="10.6" r="0.5"/><circle cx="22.4" cy="11" r="0.5"/><circle cx="27" cy="11.8" r="0.5"/></g>
+  <g fill="#8a4a2e"><circle cx="5.4" cy="18.4" r="0.45"/><circle cx="6.6" cy="18.2" r="0.45"/><circle cx="7.8" cy="18.4" r="0.45"/></g>
+  <path d="M4.4 12.4 L5.2 12 M9.4 12.8 L10 12.4 M14 13 L14.6 12.6" stroke="#fff" stroke-opacity="0.5" stroke-width="0.4" stroke-linecap="round"/>
+  <g fill="#c9644a" opacity="0.8"><path d="M12 19.4 l1 1.2 l-1 1.2 l-1 -1.2 Z"/><path d="M17 19.4 l1 1.2 l-1 1.2 l-1 -1.2 Z"/><path d="M22 19.4 l1 1.2 l-1 1.2 l-1 -1.2 Z"/></g>
+  <path d="M1.6 11.4 Q2.2 13.2 1.2 14.4" stroke="#c9644a" stroke-width="0.8" fill="none" stroke-linecap="round" class="s12g8nxg_1_0">
+    
+  </path><path d="M1.6 11.4 Q0.8 13.2 1.8 14.4" stroke="#c9644a" stroke-width="0.8" fill="none" stroke-linecap="round" class="s12g8nxg_1_1">
+    
+  </path>
+  <path d="M27 8.4 V9.6" stroke="#5b4636" stroke-width="0.35"/>
+  <g class="s12g8nxge4">
+    <path d="M26 9.6 h2 l-0.3 2.4 h-1.4 Z" fill="#c9a24a" stroke="#5b4636" stroke-width="0.3"/>
+    <circle cx="27" cy="10.8" r="0.7" fill="#ffd77a" style="opacity: calc(0.3 + var(--night, 0) * 0.7)"/>
+  </g>
+  <rect x="2" y="20.4" width="26" height="2.2" rx="1.1" fill="#000" opacity="0.08"/>
+</svg>

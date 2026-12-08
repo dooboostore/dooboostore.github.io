@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -10 24 20" data-foot="0.5 0.5"><style>
+    @keyframes spmu6ed_0{0%{opacity:0}60%{opacity:0}70%{opacity:0}72%{opacity:0.7}75%{opacity:0.1}78%{opacity:0.55}84%{opacity:0}95%{opacity:0}100%{opacity:0}}
+    @keyframes spmu6ed_1{0%{opacity:0}60%{opacity:0}70%{opacity:0}72%{opacity:1}75%{opacity:0.2}78%{opacity:0.9}84%{opacity:0}95%{opacity:0}100%{opacity:0}}
+    @keyframes spmu6ed_2{0%{opacity:0}20%{opacity:0}30%{opacity:0}31%{opacity:0}33%{opacity:1}36%{opacity:0}100%{opacity:0}}
+    .spmu6ede3{animation:spmu6ed_0 7s linear 0s infinite}
+    .spmu6ede4{animation:spmu6ed_1 7s linear 0s infinite}
+    .spmu6ede5{animation:spmu6ed_2 9s linear 0s infinite}
+  </style>
+  <!-- 폴리페무스의 번개 폭풍: 띠 사이 두툼한 구름 덩어리 속에서 가끔 번쩍. 무섭지 않게 은은한 빛이 퍼졌다 사라진다 -->
+  <!-- 구름 덩어리 (위에서 본 몽글몽글) -->
+  <g fill="#e6f3fa" opacity="0.85">
+    <circle cx="-5" cy="1" r="4"/><circle cx="0" cy="-1.6" r="5"/><circle cx="5.2" cy="0.6" r="4.2"/><circle cx="1" cy="3" r="4"/>
+  </g>
+  <g fill="#9cc2dc" opacity="0.45"><circle cx="-4.4" cy="2.6" r="2.4"/><circle cx="2.6" cy="4" r="2.6"/><circle cx="6" cy="2.2" r="2"/></g>
+  <g fill="#ffffff" opacity="0.9"><circle cx="-1" cy="-2.6" r="3"/><circle cx="4.2" cy="-0.8" r="2.2"/></g>
+  <!-- 번쩍: 구름 속 빛 번짐 -->
+  <circle cx="0.6" cy="0.4" r="7" fill="#fff6c8" opacity="0" class="spmu6ede3">
+    
+  </circle>
+  <!-- 번개 줄기 -->
+  <path d="M-1.2 -4 L1.4 -0.6 L-0.4 0.2 L2.2 4" stroke="#fffbe0" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0" class="spmu6ede4">
+    
+  </path>
+  <path d="M4 -2.6 L5.6 0 L4.6 0.6 L6.2 2.8" stroke="#fffbe0" stroke-width="0.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0" class="spmu6ede5">
+    
+  </path>
+</svg>

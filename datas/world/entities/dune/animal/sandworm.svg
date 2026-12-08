@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 44"><style>
+    @keyframes sd45plp_0{0%{transform:translate(0px, 40px)}45%{transform:translate(0px, 40px)}62%{transform:translate(0px, 0px)}82%{transform:translate(0px, 0px)}100%{transform:translate(0px, 40px)}}
+    @keyframes sd45plp_1{0%{ry:3.2px}50%{ry:3.9px}100%{ry:3.2px}}
+    @keyframes sd45plp_2{0%{opacity:0.6}50%{opacity:1}100%{opacity:0.6}}
+    @keyframes sd45plp_3{0%{cy:14px}70%{cy:34px}100%{cy:34px}}
+    @keyframes sd45plp_4{0%{opacity:1}70%{opacity:1}80%{opacity:0}}
+    @keyframes sd45plp_5{0%{cy:16px}70%{cy:34px}100%{cy:34px}}
+    @keyframes sd45plp_6{0%{opacity:1}70%{opacity:1}80%{opacity:0}}
+    @keyframes sd45plp_7{0%{cy:10px}75%{cy:34px}100%{cy:34px}}
+    @keyframes sd45plp_8{0%{opacity:1}75%{opacity:1}85%{opacity:0}}
+    @keyframes sd45plp_9{0%{opacity:0}45%{opacity:0}55%{opacity:0.9}70%{opacity:0}100%{opacity:0}}
+    @keyframes sd45plp_10{0%{opacity:0}46%{opacity:0}57%{opacity:0.9}72%{opacity:0}100%{opacity:0}}
+    @keyframes sd45plp_11{0%{opacity:0}80%{opacity:0}86%{opacity:0.8}95%{opacity:0}100%{opacity:0}}
+    .sd45plpe12{transform-box:view-box;transform-origin:0 0;animation:sd45plp_0 20s linear 0s infinite}
+    .sd45plpe13{animation:sd45plp_1 2.2s linear 0s infinite}
+    .sd45plpe14{animation:sd45plp_2 2.2s linear 0s infinite}
+    .sd45plpe15{animation:sd45plp_3 1.8s linear 0s infinite,sd45plp_4 1.8s linear 0s infinite}
+    .sd45plpe16{animation:sd45plp_5 2.1s linear 0.6s infinite,sd45plp_6 2.1s linear 0.6s infinite}
+    .sd45plpe17{animation:sd45plp_7 2.4s linear 1.1s infinite,sd45plp_8 2.4s linear 1.1s infinite}
+    .sd45plpe18{animation:sd45plp_9 20s linear 0s infinite}
+    .sd45plpe19{animation:sd45plp_10 20s linear 0s infinite}
+    .sd45plpe20{animation:sd45plp_11 20s linear 0s infinite}
+  </style>
+  <!-- 샤이훌루드 (모래벌레): 사구 사이로 가끔 고개를 내밀었다 다시 모래로 잠긴다. 마디진 몸, 꽃처럼 열린 입술 셋, 둥근 입 둘레에 작은 이빨(무섭지 않게), 숨 쉬듯 입이 열렸다 닫히고 몸에서 모래가 흘러내린다. 솟을 때 둘레로 모래가 흩날린다 -->
+  <defs><clipPath id="sand"><rect x="-10" y="-30" width="84" height="66"/></clipPath></defs>
+  <ellipse cx="32" cy="43" rx="30" ry="1.4" fill="#3b5a2e" opacity="0.15"/>
+  <g clip-path="url(#sand)">
+    <g class="sd45plpe12">
+      
+      <g stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M14 38 C14 20 20 8 32 6 C44 8 50 20 50 38 Z" fill="#c9a074"/>
+        <path d="M40 9 C46 13 50 22 50 38 L44 38 C44 24 42 15 40 9 Z" fill="#b08a60" stroke="none"/>
+        <g fill="none" stroke="#a37a52" stroke-width="0.8"><path d="M15.6 30 Q32 26 48.4 30"/><path d="M17.4 22 Q32 18 46.6 22"/><path d="M21 15 Q32 11.6 43 15"/></g>
+        <g fill="#b89068" stroke="none" opacity="0.7"><ellipse cx="22" cy="26" rx="1.2" ry="0.6"/><ellipse cx="38" cy="18" rx="1" ry="0.5"/><ellipse cx="30" cy="33" rx="1.4" ry="0.6"/></g>
+        <path d="M22 9 Q26 0 32 1 Q38 0 42 9 Q37 6 32 6.4 Q27 6 22 9 Z" fill="#d9b088"/>
+        <ellipse cx="32" cy="7" rx="7" ry="3.2" fill="#6a3a2a" class="sd45plpe13"/>
+        <g fill="#fff6e6" stroke="none"><circle cx="27" cy="6" r="0.6"/><circle cx="29.4" cy="5" r="0.6"/><circle cx="32" cy="4.7" r="0.6"/><circle cx="34.6" cy="5" r="0.6"/><circle cx="37" cy="6" r="0.6"/></g>
+        <ellipse cx="32" cy="7.6" rx="3.6" ry="1.4" fill="#e8792f" opacity="0.8" class="sd45plpe14"/>
+      </g>
+      <path d="M18 34 C18 22 22 13 28 10" stroke="#fff" stroke-opacity="0.3" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <g fill="#f1d3a0">
+        <circle cx="20" cy="16" r="0.8" class="sd45plpe15"/>
+        <circle cx="44" cy="18" r="0.7" class="sd45plpe16"/>
+        <circle cx="26" cy="12" r="0.6" class="sd45plpe17"/>
+      </g>
+    </g>
+  </g>
+  <!-- 모래 둔덕과 흩날리는 모래 -->
+  <path d="M2 43 Q12 34 22 37 Q32 33 42 37 Q52 34 62 43 Z" fill="#f1d3a0" stroke="#c99a62" stroke-width="0.5"/>
+  <path d="M10 39 Q16 36 22 38 M42 38 Q48 36 54 39" stroke="#fde6bf" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+  <g fill="#f1d3a0">
+    <circle cx="14" cy="34" r="1.4" class="sd45plpe18"/>
+    <circle cx="50" cy="33" r="1.2" class="sd45plpe19"/>
+    <circle cx="20" cy="30" r="1" class="sd45plpe20"/>
+  </g>
+</svg>

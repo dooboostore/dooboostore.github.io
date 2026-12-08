@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 18"><style>
+    @keyframes s1iu38gj_0{0%{cx:2.8px}50%{cx:5.2px}100%{cx:2.8px}}
+    @keyframes s1iu38gj_1{0%{opacity:1}50%{opacity:0.4}100%{opacity:1}}
+    .s1iu38gje2{animation:s1iu38gj_0 1.2s linear 0s infinite,s1iu38gj_1 1.2s linear 0s infinite}
+  </style>
+  <!-- 회전 경고등: 노랑·검정 경고 띠를 두른 받침 기둥, 꼭대기 주황 유리 돔 안에서 빛이 빙글빙글 돈다 -->
+
+  <ellipse cx="4" cy="17.5" rx="2.6" ry="0.45" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <rect x="1.6" y="15.4" width="4.8" height="1.8" rx="0.5" fill="#6a7078"/>
+    <rect x="3.2" y="5.4" width="1.6" height="10.2" rx="0.6" fill="#8e949c"/>
+    <rect x="2.6" y="11.6" width="2.8" height="2.4" rx="0.4" fill="#f2c14e"/>
+    <rect x="1.8" y="4.4" width="4.4" height="1.4" rx="0.5" fill="#4f555c"/>
+    <path d="M2.0 4.6 C2.0 1.6 6.0 1.6 6.0 4.6 Z" fill="#f5a03a" fill-opacity="0.9"/>
+  </g>
+  <g fill="#3a3436"><path d="M2.8 11.6 l1.0 2.4 h0.7 l-1.0 -2.4 Z M4.0 11.6 l1.0 2.4 h0.4 v-0.8 l-0.6 -1.6 Z"/></g>
+  <ellipse cx="4" cy="3.4" rx="1.1" ry="0.7" fill="#fff4b8" class="s1iu38gje2"/>
+  <circle cx="4" cy="3.4" r="3.4" fill="#ffb84a" style="opacity: calc(var(--night, 0) * 0.35)"/>
+  <path d="M2.6 3.4 Q3 2.2 4 2.0" stroke="#fff" stroke-width="0.3" fill="none" stroke-linecap="round" opacity="0.7"/>
+</svg>
