@@ -1,23 +1,39 @@
 {
  "radiusKm": 6052,
  "surface": [
-  "#e8d9a0",
-  "#c49a5a"
+  "#f6e6b4",
+  "#c9a05e"
  ],
- "glow": "#f0dca8",
+ "glow": "#f8e2ae",
  "features": "features.json",
  "styles": {
-  "plain": {
-   "fill": "#efdfae",
-   "opacity": 0.6
-  },
   "highland": {
-   "fill": "#f4e6bc",
-   "opacity": 0.7
+   "fill": "none"
+  },
+  "cloud-light": {
+   "stroke": "#fdf3d6",
+   "opacity": 0.45
+  },
+  "cloud-polar": {
+   "stroke": "#e8cf92",
+   "opacity": 0.5
+  },
+  "cloud-v": {
+   "stroke": "#d2ab70",
+   "opacity": 0.22
+  },
+  "cloud-v-soft": {
+   "stroke": "#e2c084",
+   "opacity": 0.18
+  },
+  "cloud-dark": {
+   "stroke": "#d8b273",
+   "opacity": 0.25
   }
  },
  "spin": 1.5,
  "radio": false,
  "atmosphere": false,
- "traffic": []
+ "traffic": [],
+ "graticule": false
 }

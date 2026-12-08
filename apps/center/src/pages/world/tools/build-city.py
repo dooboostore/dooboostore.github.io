@@ -43,7 +43,8 @@ CITIES = {
     'korea/jeju': {'name': '제주', 'queries': ['Jeju Island, South Korea'], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.01, 'island': 3.5},
     'korea/ulleungdo': {'name': '울릉도', 'queries': ['Ulleungdo, South Korea'], 'roads': 'primary|secondary|tertiary', 'min_water_km2': 0.005, 'island': 0.8},
     'korea/dokdo': {'name': '독도', 'queries': ['Dokdo, South Korea'], 'roads': 'primary', 'min_water_km2': 0.0001, 'island': 0.25, 'simplify': 0.000015},
-    'italy/rome': {'name': '로마', 'queries': ['Roma Municipio I, Italy'], 'roads': 'motorway|trunk|primary', 'min_water_km2': 0.005},
+    'italy/rome': {'name': '로마', 'queries': ['Roma Municipio I, Italy', 'Vatican City'],  # 성 베드로 대성당이 있는 바티칸은 다른 나라라 1구에서 빠져 있다 → 합쳐야 대성당이 잘리지 않는다
+                   'roads': 'motorway|trunk|primary', 'min_water_km2': 0.005},
     # 카이로: OSM 에 구(qism) 경계가 없어 카이로시 ∪ 기자주 를 피라미드~시타델 사각형으로 자른다 (나일강이 두 행정구역 경계)
     'egypt/cairo': {'name': '카이로', 'queries': ['Cairo Governorate, Egypt', 'Giza Governorate, Egypt'], 'roads': 'motorway|trunk|primary', 'min_water_km2': 0.005,
                     'clip': (31.115, 29.965, 31.275, 30.075), 'palette': 'desert'},
@@ -66,7 +67,8 @@ CITIES = {
     'peru/machu-picchu': {'name': '마추픽추', 'queries': ['Cusco Region, Peru'], 'roads': 'motorway|trunk|primary', 'min_water_km2': 0.5},
     'vietnam/hanoi': {'name': '하노이', 'queries': ['Hanoi, Vietnam'], 'roads': 'motorway|trunk|primary', 'min_water_km2': 0.01},
     'south-africa/cape-town': {'name': '케이프타운', 'queries': ['City of Cape Town, Western Cape, South Africa'], 'roads': 'motorway|trunk|primary', 'min_water_km2': 0.005, 'sea_margin': 1.0},
-    'morocco/marrakech': {'name': '마라케시', 'queries': ['Marrakech, Morocco'], 'roads': 'motorway|trunk|primary', 'min_water_km2': 0.005, 'palette': 'desert'},
+    'morocco/marrakech': {'name': '마라케시', 'queries': ['Marrakech, Morocco', 'Mechouar Kasbah, Marrakech'],  # 메디나 남쪽 왕궁·아그달(메슈아르 카스바)은 따로 떨어진 자치구라 빼면 메디나가 V자로 잘린다
+                          'roads': 'motorway|trunk|primary', 'min_water_km2': 0.005, 'palette': 'desert'},
     'canada/vancouver': {'name': '밴쿠버', 'queries': ['Vancouver, British Columbia, Canada'], 'roads': 'motorway|trunk|primary', 'min_water_km2': 0.005, 'sea_margin': 1.0},
     'netherlands/amsterdam': {'name': '암스테르담', 'queries': ['Amsterdam, Netherlands'], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.01},
     'switzerland/zermatt': {'name': '체르마트', 'queries': ['Zermatt, Switzerland'], 'roads': 'primary|secondary|tertiary', 'min_water_km2': 0.005},
@@ -95,6 +97,94 @@ CITIES = {
     'south-africa/cape-town': {'name': '케이프타운', 'queries': ['City of Cape Town, Western Cape, South Africa'], 'roads': 'motorway|trunk', 'min_water_km2': 0.01},
     'india/agra': {'name': '아그라', 'queries': ['Agra, India'], 'roads': 'motorway|trunk|primary', 'min_water_km2': 0.01, 'clip': (77.98, 27.14, 78.08, 27.22), 'palette': 'desert'},  # 시 전체는 넓어 타지마할·아그라 요새·야무나강 둘레만
 }
+
+# 장면 경계 다듬기 (2026-12-08): 사각형(bbox·clip)으로 딱 잘린 경계가 인위적이라
+#   real:  실제 행정·보호구역(Nominatim 합집합)        ∩ 유기 윤곽
+#   rect:  알맞은 실제 경계가 bounds 보다 훨씬 큼          → 유기 윤곽만
+#   old:   위에서 만든 경계(해안 등 실제 선) 유지          ∩ 유기 윤곽 (clip 사각 직선만 사라진다)
+#   coast: 실제 행정경계 ∪ 앞바다 km (이웃 행정구역 땅은 뺀다 — 지면 물이 거친 NE 일 때도 해안 앞이 잘리지 않게)
+# 유기 윤곽 = 둥근 사각(초타원 p 2.6)에 저주파 물결(최대 0.95 → bounds 변에 닿지 않음) ∪ 그 밖의 핵심 배치(명시 좌표·라벨·영역 중심)를 품는 원(변까지 거리 이하)
+#   → 닫힘으로 한 덩어리. sector.json 이 있어야 한다. 다시 다듬기만: build-city.py --id <id> --fit-only
+FIT = {
+    'greece/athens': ('real', ['Municipality of Athens, Greece']),
+    'china/beijing': ('real', ['Dongcheng District, Beijing', 'Xicheng District, Beijing']),
+    'usa/new-orleans': ('real', ['New Orleans, Louisiana']),
+    'vietnam/hanoi': ('real', ['Quận Hoàn Kiếm', 'Quận Ba Đình', 'Quận Đống Đa', 'Quận Tây Hồ', 'Quận Long Biên', 'Quận Hai Bà Trưng']),
+    'usa/grand-canyon': ('rect',), 'antarctica/king-george': ('rect',), 'canada/vancouver': ('rect',), 'peru/machu-picchu': ('rect',),
+    'kenya/masai-mara': ('rect',), 'cambodia/angkor': ('rect',), 'new-zealand/queenstown': ('rect',), 'south-africa/cape-town': ('rect',), 'usa/yellowstone': ('rect',),
+    'egypt/cairo': ('old',), 'india/agra': ('old',), 'saudi/riyadh': ('old',), 'arctic/ny-alesund': ('old',), 'usa/honolulu': ('old',),
+    'iceland/reykjavik': ('coast', ['Reykjavik, Iceland'], 1.0, ['Seltjarnarnes, Iceland', 'Kópavogur, Iceland', 'Mosfellsbær, Iceland', 'Garðabær, Iceland']),
+}
+
+def sector_core(sec):
+    """sector.json 의 핵심 배치 (로컬 좌표): 명시 좌표 · 라벨 · 영역 중심. route·영역 모서리는 가장자리로 나가도 되니 뺀다"""
+    pts = []
+    for p in sec['placements']:
+        at = p.get('at')
+        if at:
+            pts += [tuple(q) for q in (at if isinstance(at[0], list) else [at])]
+        elif p.get('area'):
+            x, y, w, h = p['area']
+            pts.append((x + w / 2, y + h / 2))
+    pts += [tuple(l['at']) for l in sec.get('labels', [])]
+    return pts
+
+def fit_boundary(sid, out_dir):
+    from shapely import affinity
+    kind = FIT[sid]
+    meta = next(x for x in json.load(open('datas/world/worlds.json'))['worlds'] if x['id'] == 'earth')
+    (w0, s0), (e0, n0) = next(x for x in meta['sectors'] if x['id'] == sid)['bounds']
+    sec = json.load(open(os.path.join(out_dir, 'sector.json')))
+    W, H = sec['local']['size']
+    geoL = lambda g: affinity.affine_transform(g, [W / (e0 - w0), 0, 0, -H / (n0 - s0), -w0 * W / (e0 - w0), n0 * H / (n0 - s0)])
+    geoG = lambda g: affinity.affine_transform(g, [(e0 - w0) / W, 0, 0, -(n0 - s0) / H, w0, n0])
+    B = box(0, 0, W, H)
+    bpath = os.path.join(out_dir, 'boundary.json')
+    old = geoL(shape(json.load(open(bpath))['geometry']).buffer(0))
+    core = sector_core(sec)
+    if kind[0] == 'coast':
+        real = geoL(unary_union([nominatim(q) for q in kind[1]]).buffer(0))
+        m = kind[2] * W / ((e0 - w0) * 111.32 * math.cos(math.radians((s0 + n0) / 2)))
+        others = unary_union([geoL(nominatim(q).buffer(0)) for q in kind[3]])
+        out = unary_union([real, real.buffer(m, 16).difference(others)]).buffer(0)
+        if out.geom_type == 'MultiPolygon':
+            big = max(out.geoms, key=lambda q: q.area)
+            out = unary_union([q for q in out.geoms if q.distance(big) < m])
+        r = max(W, H) * 0.006  # 반도·항구가 깎이지 않게 soften 의 절반
+    else:
+        seed = sum(map(ord, sid))
+        ph = [(seed * k * 2.399) % (2 * math.pi) for k in (1, 2, 3, 4)]
+        ring = []
+        for i in range(360):
+            t = 2 * math.pi * i / 360
+            sc = 0.86 + 0.04 * math.sin(2 * t + ph[0]) + 0.025 * math.sin(3 * t + ph[1]) + 0.015 * math.sin(5 * t + ph[2]) + 0.01 * math.sin(7 * t + ph[3])
+            c, sn = math.cos(t), math.sin(t)
+            rr = (abs(c) ** 2.6 + abs(sn) ** 2.6) ** (-1 / 2.6)
+            ring.append((W / 2 + W / 2 * sc * rr * c, H / 2 + H / 2 * sc * rr * sn))
+        D = math.hypot(W, H)
+        discs = [Point(x, y).buffer(min(0.06 * D, 0.9 * min(x, y, W - x, H - y)), 24) for x, y in core
+                 if 0 <= x <= W and 0 <= y <= H and min(x, y, W - x, H - y) > 2.3]
+        c = 0.07 * D
+        blob = unary_union([Polygon(ring)] + discs).buffer(c, 24).buffer(-c, 24)
+        real = geoL(unary_union([nominatim(q) for q in kind[1]]).buffer(0)) if kind[0] == 'real' else B if kind[0] == 'rect' else old
+        out = blob.intersection(real)
+        if out.geom_type == 'MultiPolygon':
+            big = max(out.geoms, key=lambda q: q.area)
+            out = unary_union([q for q in out.geoms if q.area > big.area * 0.04])
+        r = max(W, H) * 0.012
+    out = out.buffer(r, 16).buffer(-2 * r, 16).buffer(r, 16).simplify(r / 10).intersection(B.buffer(-0.5))
+    miss = [(round(x), round(y)) for x, y in core if 0 <= x <= W and 0 <= y <= H and not out.contains(Point(x, y))]
+    g = geoG(out)
+    g = orient(g, -1) if g.geom_type == 'Polygon' else MultiPolygon([orient(q, -1) for q in g.geoms])
+    gb = mapping(g)
+    name = json.load(open(bpath))['properties'].get('name', '')
+    q = ', '.join(kind[1]) if len(kind) > 1 else ''
+    src = {'real': f'OpenStreetMap (Nominatim: {q}) ∩ 유기 윤곽', 'rect': '유기 윤곽 (실제 경계가 장면보다 훨씬 큼)',
+           'old': 'OpenStreetMap/Natural Earth ∩ 유기 윤곽', 'coast': f'OpenStreetMap (Nominatim: {q}) ∪ 앞바다 {kind[-2] if kind[0] == "coast" else ""} km'}[kind[0]]
+    json.dump({'type': 'Feature', 'properties': {'name': name, 'source': src + ' — tools/build-city.py FIT'}, 'geometry': {
+        'type': gb['type'], 'coordinates': json.loads(json.dumps(gb['coordinates']), parse_float=lambda v: round(float(v), 4))}},
+        open(bpath, 'w'), ensure_ascii=False)
+    print(f'{sid}: 경계 다듬음 ({kind[0]}) — 핵심 배치 중 경계 밖 {len(miss)}개 {miss[:8]}', file=sys.stderr)
 
 def get(url, data=None, tries=5):
     for t in range(tries):  # Overpass 는 붐비면 429/502/504 — 기다렸다 다시
@@ -221,7 +311,8 @@ def km2(geom, lat0):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--id', required=True)
-    ap.add_argument('--land', required=True)
+    ap.add_argument('--land')
+    ap.add_argument('--fit-only', action='store_true', help='boundary.json 만 FIT 규칙으로 다시 다듬는다 (ground.svg·sector.json 은 손대지 않음)')
     ap.add_argument('--out', default='datas/world/worlds/earth')
     ap.add_argument('--bbox', help='w,s,e,n — 행정경계 대신 이 사각형으로 장면을 자른다')
     ap.add_argument('--rect', action='store_true', help='--bbox 영역을 그대로 행정경계(사각형)로 쓴다')
@@ -229,6 +320,10 @@ def main():
     ap.add_argument('--no-osm', action='store_true', help='OSM 을 쓰지 않는다 (차단·장애 시 내륙용): 경계는 bbox, 물·도로 없음, 육지는 NE')
     a = ap.parse_args()
     cfg = CITIES[a.id]
+    if a.fit_only:
+        return fit_boundary(a.id, os.path.join(a.out, a.id))
+    if not a.land:
+        ap.error('--land 필요')
 
     if a.no_osm and a.bbox:
         boundary = box(*[float(v) for v in a.bbox.split(',')])
@@ -380,6 +475,8 @@ def main():
         open(sp, 'w').write('{\n  "local": ' + json.dumps({'size': [W, H], 'ground': 'ground.svg', 'boundary': 'boundary.json'}) + ',\n  "placements": [\n  ]\n}\n')
     print(json.dumps({'id': a.id, 'name': cfg['name'], 'bounds': [[w0, s0], [e0, n0]], 'size': [W, H],
                       'center': [round((w0 + e0) / 2, 4), round((s0 + n0) / 2, 4)], 'water_polys': len(water), 'svg_kb': round(len(svg) / 1024)}, ensure_ascii=False))
+    if a.id in FIT:
+        fit_boundary(a.id, out_dir)
 
 if __name__ == '__main__':
     main()

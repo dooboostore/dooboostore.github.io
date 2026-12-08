@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 13"><style>
+    @keyframes s1li2ry5_0{0%{transform:translate(13.4px, 5.6px) rotate(0deg) translate(-13.4px, -5.6px)}40%{transform:translate(13.4px, 5.6px) rotate(0deg) translate(-13.4px, -5.6px)}50%{transform:translate(13.4px, 5.6px) rotate(22deg) translate(-13.4px, -5.6px)}80%{transform:translate(13.4px, 5.6px) rotate(22deg) translate(-13.4px, -5.6px)}100%{transform:translate(13.4px, 5.6px) rotate(0deg) translate(-13.4px, -5.6px)}}
+    .s1li2ry5e1{transform-box:view-box;transform-origin:0 0;animation:s1li2ry5_0 5s linear 0s infinite}
+  </style>
+  <!-- 양 (오른쪽을 향함): 몽실몽실 구름 같은 털, 까만 얼굴과 다리, 풀 뜯으며 고개를 까딱 -->
+  <ellipse cx="9" cy="12.5" rx="7" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.38" stroke-linejoin="round" stroke-linecap="round">
+    <g fill="#4a4446"><rect x="4" y="8.6" width="1.2" height="3.6" rx="0.55"/><rect x="5.8" y="8.8" width="1.2" height="3.4" rx="0.55"/><rect x="10.6" y="8.8" width="1.2" height="3.4" rx="0.55"/><rect x="12.2" y="8.6" width="1.2" height="3.6" rx="0.55"/></g>
+    <!-- 털: 외곽선 원 위에 선 없는 원 -->
+    <g fill="#fbf8f1"><circle cx="4" cy="6.4" r="2.4"/><circle cx="6.6" cy="4.4" r="2.4"/><circle cx="9.6" cy="4.2" r="2.4"/><circle cx="12.2" cy="5.6" r="2.3"/><circle cx="11.4" cy="8.2" r="2.2"/><circle cx="7.6" cy="8.6" r="2.4"/><circle cx="4.6" cy="8.4" r="2"/></g>
+    <g fill="#fbf8f1" stroke="none"><circle cx="4" cy="6.4" r="2.4"/><circle cx="6.6" cy="4.4" r="2.4"/><circle cx="9.6" cy="4.2" r="2.4"/><circle cx="12.2" cy="5.6" r="2.3"/><circle cx="11.4" cy="8.2" r="2.2"/><circle cx="7.6" cy="8.6" r="2.4"/><circle cx="4.6" cy="8.4" r="2"/><circle cx="8" cy="6.4" r="3"/></g>
+    <!-- 머리 (풀 뜯기) -->
+    <g class="s1li2ry5e1">
+      
+      <path d="M13 4.2 C13.6 3.2 15.2 3 16.2 3.8 C17.2 4.6 17.2 6 16.4 6.8 C15.6 7.4 14.2 7.2 13.4 6.4 Z" fill="#4a4446"/>
+      <path d="M13.6 4.2 Q12.4 3.8 12 4.6 Q12.8 5.2 13.6 5 Z" fill="#4a4446"/>
+      <circle cx="14.6" cy="3.6" r="1" fill="#fbf8f1"/>
+      <circle cx="15.4" cy="5" r="0.32" fill="#fff" stroke="none"/>
+    </g>
+  </g>
+  <path d="M5 3.6 Q8 1.8 11 3" stroke="#fff" stroke-opacity="0.8" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <path d="M4 10.2 Q8 11 12.4 10" stroke="#000" stroke-opacity="0.08" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+</svg>

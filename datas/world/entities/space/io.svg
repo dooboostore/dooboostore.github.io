@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 20 20" data-foot="0.5 0.5">
+  <!-- 이오 (목성의 위성): 태양계에서 화산이 가장 활발한 달. 황 때문에 노랑·주황·흰 얼룩, 검은 화산 구멍과 붉은 고리(펠레) -->
+  <defs><radialGradient id="g" cx="0.36" cy="0.34" r="0.75"><stop offset="0" stop-color="#fbe98a"/><stop offset="1" stop-color="#d9a63c"/></radialGradient></defs>
+  <circle r="9" fill="url(#g)" stroke="#5b4636" stroke-width="0.5"/>
+  <g stroke="none"><ellipse cx="-2.6" cy="1.6" rx="3" ry="2.2" fill="#f6f2d8" opacity="0.8"/><ellipse cx="3.4" cy="-2.6" rx="2.4" ry="1.6" fill="#e98a3c" opacity="0.7"/><circle cx="2.2" cy="3.6" r="2.4" fill="none" stroke="#d9563a" stroke-width="0.8" opacity="0.75"/><circle cx="2.2" cy="3.6" r="0.7" fill="#3b2a24"/><circle cx="-4.6" cy="-3" r="0.55" fill="#3b2a24"/><circle cx="-0.6" cy="-5.4" r="0.45" fill="#3b2a24"/><circle cx="5.6" cy="1" r="0.4" fill="#3b2a24"/></g>
+  <path d="M-6.4 -3.6 A7.2 7.2 0 0 1 -1.6 -7.4" stroke="#fff" stroke-opacity="0.45" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <path d="M7.6 2.4 A8.2 8.2 0 0 1 1.6 8.2" stroke="#000" stroke-opacity="0.12" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</svg>

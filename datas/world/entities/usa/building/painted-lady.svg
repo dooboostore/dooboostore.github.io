@@ -1,25 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 40">
-  <!-- 페인티드 레이디: 빅토리아식 주택, 뾰족 박공과 둥근 창, 화려한 장식 몰딩. 밤엔 창 불빛 -->
-  <ellipse cx="15" cy="39" rx="13.5" ry="1" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="20" y="1.4" width="2.2" height="3.4" rx="0.6" fill="#d98a6a"/>
-    <path d="M4 12 L10 3.4 Q10.6 2.6 11.6 2.6 L18.4 2.6 Q19.4 2.6 20 3.4 L26 12 Z" fill="var(--roof, #5f7a8a)"/>
-    <path d="M6 10 L10 4.6 L20 4.6 L24 10 Z" fill="#fff" opacity="0.2"/>
-    <rect x="4" y="12" width="22" height="26.4" rx="0.9" fill="var(--wall, #e8b7c4)"/>
-    <rect x="4" y="32.4" width="22" height="6" rx="0.6" fill="var(--base, #9a6a8a)"/>
-    <rect x="3.4" y="31.8" width="23.2" height="1.2" rx="0.6" fill="#f6e3e8"/>
-    <path d="M4 13.4 Q15 14.2 26 13.4 L25.6 12 L4.4 12 Z" fill="#fff" opacity="0.25"/>
-    <g fill="#fdfbf4"><circle cx="15" cy="8.6" r="2.2"/><path d="M12.8 8.6 L15 6.4 L17.2 8.6 L17.2 10.4 L12.8 10.4 Z"/></g>
-    <g fill="#a9c4d6"><rect x="6.4" y="15" width="3" height="3.6" rx="0.7"/><rect x="11.4" y="15" width="3" height="3.6" rx="0.7"/><rect x="16.4" y="15" width="3" height="3.6" rx="0.7"/><rect x="6.4" y="20.4" width="3" height="3.6" rx="0.7"/><rect x="20.6" y="20.4" width="3" height="3.6" rx="0.7"/><rect x="11.4" y="25.8" width="3" height="3.6" rx="0.7"/><rect x="16.4" y="25.8" width="3" height="3.6" rx="0.7"/></g>
-    <g fill="none"><path d="M5.4 23 L11.4 23 M19.6 23 L24.6 23" stroke-width="0.7"/><path d="M5.4 24.4 L8 24.4 M6.4 24.4 L6.4 23 M11.4 24.4 L11.4 23 M19.6 24.4 L19.6 23 M24.6 24.4 L24.6 23" stroke-width="0.4"/></g>
-    <g fill="#8a5a3f"><path d="M5.2 24.4 L8.4 24.4 L8 25.4 L5.6 25.4 Z"/><path d="M21.6 24.4 L24.8 24.4 L24.4 25.4 L22 25.4 Z"/></g>
-    <path d="M13 38.4 L13 35.4 C13 33.4 17 33.4 17 35.4 L17 38.4 Z" fill="var(--door, #6b4a3a)"/>
-    <circle cx="16" cy="37" r="0.32" fill="#e8b64a"/>
-    <g fill="#b9c7d4"><path d="M6.4 37.6 L6.4 35.8 C6.4 34.4 9.6 34.4 9.6 35.8 L9.6 37.6 Z"/><path d="M20.4 37.6 L20.4 35.8 C20.4 34.4 23.6 34.4 23.6 35.8 L23.6 37.6 Z"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 44">
+  <!-- 페인티드 레이디 (빅토리아풍 집): 파스텔 벽(변수 wall), 가파른 박공지붕(변수 roof)과 물고기 비늘 지붕널·둥근 다락창,
+       왼쪽으로 튀어나온 세 칸 퇴창, 흰 장식 몰딩(변수 trim), 오른쪽 현관문(변수 door)과 계단·난간, 창가 꽃상자(변수 flower). 밤엔 창에 불이 든다 -->
+  <ellipse cx="15" cy="42.6" rx="14" ry="1.3" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 몸통 -->
+    <rect x="4" y="13" width="22" height="27" rx="1" fill="var(--wall, #f3b8c6)"/>
+    <!-- 기단 -->
+    <rect x="3.4" y="36.6" width="23.2" height="4.4" rx="1" fill="var(--base, #b9b2a6)"/>
+    <!-- 박공지붕 -->
+    <path d="M2 14.4 L13.4 2.4 Q15 1 16.6 2.4 L28 14.4 C27.4 15.4 26.4 15.4 25.6 14.8 L15 4.6 L4.4 14.8 C3.6 15.4 2.6 15.4 2 14.4 Z" fill="var(--roof, #6b5a8a)"/>
+    <!-- 박공 안 비늘 지붕널 -->
+    <path d="M5.4 14.4 L15 5.2 L24.6 14.4 Z" fill="var(--trim, #fbf3e1)"/>
   </g>
-  <g fill="var(--flower, #e9574a)"><circle cx="5.8" cy="24.1" r="0.5"/><circle cx="7" cy="23.9" r="0.45"/><circle cx="22.2" cy="24.1" r="0.5"/><circle cx="23.4" cy="23.9" r="0.45"/></g>
-  <g fill="#7cb366"><circle cx="6.4" cy="24.3" r="0.35"/><circle cx="22.8" cy="24.3" r="0.35"/></g>
-  <g fill="#fff" opacity="0.25"><rect x="4.6" y="13.8" width="0.9" height="17" rx="0.45"/></g>
-  <rect x="24.4" y="13.6" width="1.2" height="24.2" rx="0.6" fill="#000" opacity="0.08"/>
-  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="6.7" y="15.3" width="2.4" height="3" rx="0.5"/><rect x="16.7" y="15.3" width="2.4" height="3" rx="0.5"/><rect x="11.7" y="26.1" width="2.4" height="3" rx="0.5"/><circle cx="15" cy="8.6" r="2.2"/></g>
+  <g fill="none" stroke="var(--roof, #6b5a8a)" stroke-width="0.35" opacity="0.7">
+    <path d="M12.6 8.6 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0"/>
+    <path d="M10.4 10.8 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0"/>
+    <path d="M8.2 13 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0 a0.8 0.8 0 0 0 1.6 0"/>
+  </g>
+  <!-- 둥근 다락창 -->
+  <circle cx="15" cy="9.2" r="1.7" fill="#7d93a6" stroke="#5b4636" stroke-width="0.4"/>
+  <circle cx="15" cy="9.2" r="1.3" fill="#ffd77a" style="opacity: var(--night, 0)"/>
+  <!-- 처마 몰딩 (빈틈 없게) -->
+  <rect x="3.6" y="14" width="22.8" height="1.6" rx="0.8" fill="var(--trim, #fbf3e1)" stroke="#5b4636" stroke-width="0.4"/>
+  <g fill="#5b4636" opacity="0.5"><circle cx="6" cy="14.8" r="0.3"/><circle cx="8.4" cy="14.8" r="0.3"/><circle cx="10.8" cy="14.8" r="0.3"/><circle cx="13.2" cy="14.8" r="0.3"/><circle cx="15.6" cy="14.8" r="0.3"/><circle cx="18" cy="14.8" r="0.3"/><circle cx="20.4" cy="14.8" r="0.3"/><circle cx="22.8" cy="14.8" r="0.3"/></g>
+  <!-- 층 몰딩 -->
+  <rect x="4" y="25.6" width="22" height="1.2" rx="0.6" fill="var(--trim, #fbf3e1)" stroke="#5b4636" stroke-width="0.35"/>
+  <!-- 2층 창 둘 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <path d="M6.4 24 V18.6 C6.4 17.4 7.2 16.8 8.4 16.8 C9.6 16.8 10.4 17.4 10.4 18.6 V24 Z" fill="#7d93a6"/>
+    <path d="M13 24 V18.6 C13 17.4 13.8 16.8 15 16.8 C16.2 16.8 17 17.4 17 18.6 V24 Z" fill="#7d93a6"/>
+    <path d="M19.6 24 V18.6 C19.6 17.4 20.4 16.8 21.6 16.8 C22.8 16.8 23.6 17.4 23.6 18.6 V24 Z" fill="#7d93a6"/>
+  </g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><path d="M6.8 23.6 V18.8 C6.8 17.8 7.4 17.2 8.4 17.2 C9.4 17.2 10 17.8 10 18.8 V23.6 Z"/><path d="M19.9 23.6 V18.8 C19.9 17.8 20.5 17.2 21.6 17.2 C22.6 17.2 23.2 17.8 23.2 18.8 V23.6 Z"/></g>
+  <g fill="var(--trim, #fbf3e1)" stroke="#5b4636" stroke-width="0.3"><rect x="5.8" y="24" width="5.2" height="1" rx="0.5"/><rect x="12.4" y="24" width="5.2" height="1" rx="0.5"/><rect x="19" y="24" width="5.2" height="1" rx="0.5"/></g>
+  <g fill="var(--flower, #f08fb0)" stroke="#5b4636" stroke-width="0.2"><circle cx="13.4" cy="23.8" r="0.5"/><circle cx="15" cy="23.6" r="0.55"/><circle cx="16.6" cy="23.8" r="0.5"/></g>
+  <path d="M7 18.4 L8 17.6" stroke="#fff" stroke-width="0.4" opacity="0.6" stroke-linecap="round"/>
+  <!-- 1층 퇴창 (왼쪽으로 튀어나옴) -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <path d="M3 27.4 H16.4 L17 29 H2.4 Z" fill="var(--roof, #6b5a8a)"/>
+    <rect x="3" y="29" width="13.4" height="7.6" rx="0.6" fill="var(--wall, #f3b8c6)"/>
+    <rect x="4" y="30" width="3.2" height="5.2" rx="0.8" fill="#7d93a6"/>
+    <rect x="8.1" y="30" width="3.8" height="5.2" rx="0.8" fill="#7d93a6"/>
+    <rect x="12.8" y="30" width="2.8" height="5.2" rx="0.8" fill="#7d93a6"/>
+  </g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="4.3" y="30.3" width="2.6" height="4.6" rx="0.6"/><rect x="8.4" y="30.3" width="3.2" height="4.6" rx="0.6"/><rect x="13.1" y="30.3" width="2.2" height="4.6" rx="0.6"/></g>
+  <path d="M4.6 30.8 L5.6 30.2 M8.8 30.8 L9.8 30.2" stroke="#fff" stroke-width="0.4" opacity="0.6" stroke-linecap="round"/>
+  <!-- 현관 · 계단 · 난간 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M18.6 36.6 V30 C18.6 28.8 19.6 28 21 28 C22.4 28 23.4 28.8 23.4 30 V36.6 Z" fill="var(--door, #8a5a3f)"/>
+    <path d="M17.6 37 H24.4 V38.4 H17 Z M17 38.4 H25 V39.8 H16.4 Z M16.4 39.8 H25.6 V41.2 H15.8 Z" fill="#ece6da"/>
+    <path d="M24.8 36.4 L26.2 41" fill="none" stroke-width="0.5"/>
+    <path d="M17.4 36.4 L15.6 41" fill="none" stroke-width="0.5"/>
+  </g>
+  <circle cx="22.6" cy="32.6" r="0.3" fill="#f2c641"/>
+  <rect x="19.6" y="29.2" width="2.8" height="1.6" rx="0.6" fill="#ffd77a" style="opacity: calc(0.25 + var(--night, 0) * 0.75)"/>
+  <!-- 2톤 명암 -->
+  <path d="M24.6 16 V36" stroke="#000" stroke-opacity="0.08" stroke-width="2"/>
+  <path d="M5 4.6 L13 0" stroke="none"/>
+  <path d="M8 9.6 L13.4 4" stroke="#fff" stroke-width="0.6" opacity="0.3" stroke-linecap="round"/>
 </svg>

@@ -1,15 +1,40 @@
 {
   "local": {"size": [960, 1153], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
-    {"use": "usa/nature/geyser.svg", "at": [493, 860], "scale": 1.0},
-    {"use": "usa/nature/hotspring.svg", "at": [424, 240], "scale": 1.2},
-    {"use": "usa/animal/bison.svg", "count": 5, "area": [250, 450, 450, 300], "scale": 0.9, "spacing": 20},
-    {"use": "people/walker", "count": 8, "area": [300, 650, 350, 250], "scale": 0.7, "spacing": 8, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#d9a77e"], "--hair": ["#2a2421", "#3d302a", "#6b4a35"], "--shirt": ["#e9785a", "#8cbfdc", "#a8d5b0"], "--pants": ["#3d4a6b", "#56627e"]}},
-    {"use": "animal/birds.svg", "count": 1, "z": 30, "behavior": {"type": "route", "path": "M-60 500 C240 460 560 560 1020 480", "dur": 80}}
+    {"use": "usa/nature/geyser.svg", "at": [490, 866], "scale": 2},
+    {"use": "usa/nature/geyser.svg", "at": [430, 828], "scale": 1.1},
+    {"use": "usa/nature/hotspring.svg", "at": [398, 264], "scale": 1.8},
+    {"use": "usa/nature/hotspring.svg", "at": [436, 304], "scale": 0.55},
+    {"use": "usa/nature/hotspring.svg", "at": [384, 776], "scale": 0.6},
+    {"use": "usa/nature/hotspring.svg", "at": [298, 606], "scale": 0.5},
+    {"use": "nature/pine.svg", "count": 70, "area": [0, 0, 250, 1153], "scale": 0.6, "spacing": 22, "avoid": ["water", "road"]},
+    {"use": "nature/pine.svg", "count": 44, "area": [700, 0, 260, 700], "scale": 0.6, "spacing": 22, "avoid": ["water", "road"]},
+    {"use": "nature/pine.svg", "count": 34, "area": [620, 1000, 340, 153], "scale": 0.6, "spacing": 20, "avoid": ["water", "road"]},
+    {"use": "nature/pine.svg", "count": 20, "area": [540, 640, 160, 220], "scale": 0.55, "spacing": 20, "avoid": ["water", "road"]},
+    {"use": "nature/pine.svg", "count": 14, "area": [250, 960, 260, 193], "scale": 0.55, "spacing": 20, "avoid": ["water", "road"]},
+    {"use": "nature/pine.svg", "count": 12, "area": [520, 330, 140, 90], "scale": 0.55, "spacing": 18, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 14, "area": [500, 420, 280, 200], "scale": 0.6, "spacing": 14, "avoid": ["water", "road"]},
+    {"use": "usa/animal/bison.svg", "count": 7, "area": [510, 430, 260, 190], "scale": 0.55, "spacing": 14, "behavior": {"type": "wander", "speed": 2.2, "pause": [4, 14], "avoid": ["water", "road"]}},
+    {"use": "usa/animal/bison.svg", "count": 4, "area": [170, 760, 110, 170], "scale": 0.55, "spacing": 14, "behavior": {"type": "wander", "speed": 2.2, "pause": [4, 14], "avoid": ["water", "road"]}},
+    {"use": "usa/animal/bison.svg", "count": 3, "area": [500, 100, 120, 80], "scale": 0.55, "spacing": 14, "behavior": {"type": "wander", "speed": 2.2, "pause": [4, 14], "avoid": ["water", "road"]}},
+    {"use": "usa/people/tourist", "count": 10, "area": [420, 884, 130, 16], "scale": 0.6, "spacing": 6, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9], "avoid": ["water", "road"], "allow": ["bridge"]}},
+    {"use": "people/walker", "count": 6, "area": [400, 784, 160, 20], "scale": 0.6, "spacing": 8, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#d9a77e", "#a8714f"], "--hair": ["#2a2421", "#3d302a", "#6b4a35", "#c9a26a"], "--shirt": ["#e9785a", "#8cbfdc", "#f3d38a", "#a8d5b0", "#f2a6c0"], "--pants": ["#3d4a6b", "#56627e", "#6b5a48"]}, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9], "avoid": ["water", "road"], "allow": ["bridge"]}},
+    {"use": "usa/people/kid", "count": 2, "area": [440, 880, 90, 16], "scale": 0.6, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9], "avoid": ["water", "road"], "allow": ["bridge"]}},
+    {"use": "usa/people/ranger", "count": 2, "area": [400, 860, 160, 40], "scale": 0.6, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9], "avoid": ["water", "road"], "allow": ["bridge"]}},
+    {"use": "usa/people/tourist", "count": 6, "area": [340, 290, 120, 14], "scale": 0.6, "spacing": 6, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9], "avoid": ["water", "road"], "allow": ["bridge"]}},
+    {"use": "usa/people/tourist", "count": 3, "area": [290, 636, 60, 14], "scale": 0.6, "spacing": 6, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9], "avoid": ["water", "road"], "allow": ["bridge"]}},
+    {"use": "usa/animal/squirrel", "count": 4, "area": [560, 820, 120, 120], "scale": 0.5},
+    {"use": "usa/vehicle/car.svg", "count": 4, "scale": 0.5, "vars": {"--car": ["#e9785a", "#8cbfdc", "#f3d38a", "#a8d5b0", "#f2f2ee"]}, "behavior": {"type": "route", "path": "M990 1010 C961.7 1005 868.3 990 820 980 C771.7 970 733.3 958.3 700 950 C666.7 941.7 643.3 930 620 930 C596.7 930 583.3 945 560 950 C536.7 955 510 963.3 480 960 C450 956.7 410 946.7 380 930 C350 913.3 318.3 888.3 300 860 C281.7 831.7 273.3 796.7 270 760 C266.7 723.3 276.7 680 280 640 C283.3 600 286.7 556.7 290 520 C293.3 483.3 293.3 451.7 300 420 C306.7 388.3 331.7 358.3 330 330 C328.3 301.7 295 280 290 250 C285 220 293.3 185 300 150 C306.7 115 323.3 71.7 330 40 C336.7 8.3 338.3 -26.7 340 -40", "dur": 200}},
+    {"use": "usa/vehicle/city-bus.svg", "count": 1, "scale": 0.45, "vars": {"--bus": "#f2c641"}, "behavior": {"type": "route", "path": "M340 -40 C338.3 -26.7 336.7 8.3 330 40 C323.3 71.7 306.7 115 300 150 C293.3 185 285 220 290 250 C295 280 328.3 301.7 330 330 C331.7 358.3 306.7 388.3 300 420 C293.3 451.7 293.3 483.3 290 520 C286.7 556.7 283.3 600 280 640 C276.7 680 266.7 723.3 270 760 C273.3 796.7 281.7 831.7 300 860 C318.3 888.3 350 913.3 380 930 C410 946.7 450 956.7 480 960 C510 963.3 536.7 955 560 950 C583.3 945 596.7 930 620 930 C643.3 930 666.7 941.7 700 950 C733.3 958.3 771.7 970 820 980 C868.3 990 961.7 1005 990 1010", "dur": 230}},
+    {"use": "usa/animal/ducks.svg", "count": 2, "layer": "water", "scale": 0.45, "behavior": {"type": "route", "path": "M492 774 C482 768 449.7 751.3 432 738 C414.3 724.7 400.5 708.7 386 694 C371.5 679.3 353 669 345 650 C337 631 333.5 605 338 580 C342.5 555 366.3 513.3 372 500", "dur": 160}},
+    {"use": "animal/birds.svg", "count": 1, "z": 40, "behavior": {"type": "route", "path": "M-60 520 C240 460 560 600 1020 480", "dur": 90}},
+    {"use": "animal/butterfly", "count": 4, "area": [520, 440, 240, 160], "spacing": 6, "vars": {"--wing": ["#ffffff", "#ffd36e", "#c9e6ff"]}}
   ],
   "labels": [
-    {"text": {"ko": "올드페이스풀", "en": "Old Faithful", "zh": "老忠实泉"}, "at": [493, 895], "size": 10.5, "info": {"emoji": "⛲", "kind": "지명", "title": {"ko": "올드페이스풀", "en": "Old Faithful", "zh": "老忠实泉"}, "desc": {"ko": "시간 맞춰 뜨거운 물을 뿜는 간헐천이에요. 수증기 기둥이 하늘 높이 올라가요.", "en": "A geyser that erupts hot water right on schedule. Its steam column rises high into the sky.", "zh": "按时喷出热水的间歇泉。水蒸气柱直冲云霄。"}}},
-    {"text": {"ko": "그랜드프리즈매틱", "en": "Grand Prismatic Spring", "zh": "大棱镜温泉"}, "at": [424, 275], "size": 9, "info": {"emoji": "🌈", "kind": "지명", "title": {"ko": "그랜드프리즈매틱", "en": "Grand Prismatic Spring", "zh": "大棱镜温泉"}, "desc": {"ko": "무지갯빛으로 물든 미국 최대 온천이에요. 열을 좋아하는 미생물들이 색을 입혔어요.", "en": "The biggest hot spring in the US, dyed rainbow colours by heat-loving microbes.", "zh": "美国最大的温泉，被喜热微生物染成了彩虹色。"}}},
-    {"text": {"ko": "들소 무리", "en": "Bison Herd", "zh": "野牛群"}, "at": [475, 640], "size": 8.4, "info": {"emoji": "🦬", "kind": "지명", "title": {"ko": "들소 무리", "en": "Bison Herd", "zh": "野牛群"}, "desc": {"ko": "옐로스톤의 터줏감 들소예요. 커다란 어깨 혹이 멋져요.", "en": "The boss of Yellowstone. Its big shoulder hump looks magnificent.", "zh": "黄石的主人野牛。宽大的肩峰很威风。"}}}
+    {"text": {"ko": "올드페이스풀", "en": "Old Faithful", "zh": "老忠实泉"}, "at": [496, 918], "size": 10.5, "info": {"emoji": "⛲", "kind": "지명", "title": {"ko": "올드페이스풀", "en": "Old Faithful", "zh": "老忠实泉"}, "desc": {"ko": "시간 맞춰 뜨거운 물을 뿜는 간헐천이에요. 수증기 기둥이 하늘 높이 올라가요.", "en": "A geyser that erupts hot water right on schedule. Its steam column rises high into the sky.", "zh": "按时喷出热水的间歇泉。水蒸气柱直冲云霄。"}}},
+    {"text": {"ko": "그랜드프리즈매틱", "en": "Grand Prismatic Spring", "zh": "大棱镜温泉"}, "at": [400, 326], "size": 9, "info": {"emoji": "🌈", "kind": "지명", "title": {"ko": "그랜드프리즈매틱", "en": "Grand Prismatic Spring", "zh": "大棱镜温泉"}, "desc": {"ko": "무지갯빛으로 물든 미국 최대 온천이에요. 열을 좋아하는 미생물들이 색을 입혔어요.", "en": "The biggest hot spring in the US, dyed rainbow colours by heat-loving microbes.", "zh": "美国最大的温泉，被喜热微生物染成了彩虹色。"}}},
+    {"text": {"ko": "들소 무리", "en": "Bison Herd", "zh": "野牛群"}, "at": [640, 640], "size": 8.4, "info": {"emoji": "🦬", "kind": "지명", "title": {"ko": "들소 무리", "en": "Bison Herd", "zh": "野牛群"}, "desc": {"ko": "옐로스톤의 터줏감 들소예요. 커다란 어깨 혹이 멋져요.", "en": "The boss of Yellowstone. Its big shoulder hump looks magnificent.", "zh": "黄石的主人野牛。宽大的肩峰很威风。"}}},
+    {"text": {"ko": "파이어홀강", "en": "Firehole River", "zh": "火洞河"}, "at": [300, 700], "size": 8, "info": {"emoji": "🏞️", "kind": "지명", "title": {"ko": "파이어홀강", "en": "Firehole River", "zh": "火洞河"}, "desc": {"ko": "온천물이 흘러들어 한겨울에도 얼지 않는 따뜻한 강이에요. 분지 사이를 굽이굽이 흘러요.", "en": "Hot-spring water flows into it, so this warm river never freezes, winding between the geyser basins.", "zh": "温泉水流入，冬天也不结冰的温暖河流，在间歇泉盆地之间蜿蜒流淌。"}}},
+    {"text": {"ko": "올드페이스풀 인", "en": "Old Faithful Inn", "zh": "老忠实客栈"}, "at": [662, 896], "size": 7.4, "info": {"emoji": "🏨", "kind": "지명", "title": {"ko": "올드페이스풀 인", "en": "Old Faithful Inn", "zh": "老忠实客栈"}, "desc": {"ko": "통나무로 지은 커다란 산장이에요. 간헐천이 뿜는 걸 기다리며 쉬어 가요.", "en": "A huge lodge built of logs. Rest here while you wait for the geyser to erupt.", "zh": "用原木建造的大旅馆，可以在这里休息等待间歇泉喷发。"}}}
   ]
 }

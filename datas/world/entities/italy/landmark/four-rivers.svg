@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 38"><style>
+    @keyframes s1e0mw0t_0{0%{transform:translate(25.4px, 18.4px) rotate(-3deg) translate(-25.4px, -18.4px)}50%{transform:translate(25.4px, 18.4px) rotate(3deg) translate(-25.4px, -18.4px)}100%{transform:translate(25.4px, 18.4px) rotate(-3deg) translate(-25.4px, -18.4px)}}
+    @keyframes s1e0mw0t_1{0%{opacity:1}50%{opacity:0.35}100%{opacity:1}}
+    @keyframes s1e0mw0t_2{0%{opacity:0.35}50%{opacity:1}100%{opacity:0.35}}
+    @keyframes s1e0mw0t_3{0%{rx:1.4px}100%{rx:4px}}
+    @keyframes s1e0mw0t_4{0%{opacity:0.8}100%{opacity:0}}
+    @keyframes s1e0mw0t_5{0%{rx:1.4px}100%{rx:4px}}
+    @keyframes s1e0mw0t_6{0%{opacity:0.8}100%{opacity:0}}
+    .s1e0mw0te7{transform-box:view-box;transform-origin:0 0;animation:s1e0mw0t_0 5s linear 0s infinite}
+    .s1e0mw0te8{animation:s1e0mw0t_1 1.6s linear 0s infinite}
+    .s1e0mw0te9{animation:s1e0mw0t_2 1.6s linear 0s infinite}
+    .s1e0mw0te10{animation:s1e0mw0t_3 2.6s linear 0s infinite,s1e0mw0t_4 2.6s linear 0s infinite}
+    .s1e0mw0te11{animation:s1e0mw0t_5 2.6s linear 1.3s infinite,s1e0mw0t_6 2.6s linear 1.3s infinite}
+  </style>
+  <!-- 나보나 광장 피우미 분수 (베르니니): 넓은 타원 수반 위 울퉁불퉁한 트래버틴 바위산, 가운데 뚫린 동굴 아치, 바위에 기대 누운 하얀 강의 신 둘, 옆으로 기운 야자나무, 꼭대기 이집트 오벨리스크와 비둘기. 바위 틈에서 물이 쏟아져 수반에 물결이 번진다. 밤엔 수면이 은은히 빛난다 -->
+  <ellipse cx="15" cy="36.9" rx="14.4" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 수반 -->
+    <ellipse cx="15" cy="33.6" rx="14" ry="3.4" fill="#e6dcc8" stroke-width="0.55"/>
+    <ellipse cx="15" cy="33.2" rx="12.6" ry="2.6" fill="#8fd0ee" stroke-width="0.45"/>
+    <path d="M1 34 Q1 36.6 15 36.8 Q29 36.6 29 34" fill="none" stroke-width="0.55"/>
+    <!-- 오벨리스크 (분홍 화강암, 위에 비둘기) -->
+    <path d="M13.8 18 L14.2 4.6 L15 3.4 L15.8 4.6 L16.2 18 Z" fill="#e7c2a6" stroke-width="0.45"/>
+    <rect x="12.8" y="17.4" width="4.4" height="1.8" rx="0.5" fill="#d8cdb8" stroke-width="0.4"/>
+    <path d="M13.6 2.8 Q15 1.6 16.4 2.8 Q15.8 3.4 15 3.2 Q14.2 3.4 13.6 2.8 Z" fill="#fbfbf8" stroke-width="0.3"/>
+    <!-- 바위산 -->
+    <path d="M5 32.6 C4.4 29.6 5.8 27.4 7.4 26.2 C7 24 8.8 22 10.6 21.6 C11 19.8 12.6 19 15 19 C17.4 19 19 19.8 19.4 21.6 C21.2 22 23 24 22.6 26.2 C24.2 27.4 25.6 29.6 25 32.6 Q15 34.6 5 32.6 Z" fill="#e9dfc9" stroke-width="0.55"/>
+    <!-- 동굴 아치 -->
+    <path d="M12.6 32.8 V29.6 Q15 26.4 17.4 29.6 V32.8 Z" fill="#8c7a66" stroke-width="0.45"/>
+  </g>
+  <!-- 바위 결 · 그늘 -->
+  <g fill="none" stroke="#c9b896" stroke-width="0.4" stroke-linecap="round"><path d="M8 28.4 Q9.4 27.6 10.4 28.6 M20 28.6 Q21 27.6 22.2 28.4 M11 23.6 Q12.4 22.8 13.2 23.8 M17 23.4 Q18 22.8 19.2 23.6 M7 31 Q8 30.4 9 31.2 M21 31.2 Q22 30.4 23.2 31"/></g>
+  <path d="M5.6 31.6 Q15 33.6 24.4 31.6 L24.8 32.6 Q15 34.6 5.2 32.6 Z" fill="#000" opacity="0.08"/>
+  <path d="M11 21.6 Q15 19.6 19 21.6" fill="none" stroke="#fff" stroke-opacity="0.5" stroke-width="0.6" stroke-linecap="round"/>
+  <!-- 강의 신 둘 (하얀 대리석, 비스듬히 기대 누움) -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" fill="#fbf8f0">
+    <path d="M5.4 30 Q6.6 27.4 9.4 27.8 Q10.6 28.4 10.4 29.6 Q8.4 29.4 7.4 30.6 Z"/><circle cx="9.6" cy="26.8" r="1.2"/>
+    <path d="M24.6 30 Q23.4 27.4 20.6 27.8 Q19.4 28.4 19.6 29.6 Q21.6 29.4 22.6 30.6 Z"/><circle cx="20.4" cy="26.8" r="1.2"/>
+  </g>
+  <g fill="#e6dcc8"><path d="M9 26 Q9.6 25.2 10.4 25.8 Q9.8 26.2 9 26 Z"/><path d="M21 26 Q20.4 25.2 19.6 25.8 Q20.2 26.2 21 26 Z"/></g>
+  <!-- 야자나무 (바위에서 비스듬히) -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M21.4 24 Q23.4 20.6 25.4 18.4" fill="none" stroke="#8a6446" stroke-width="0.9"/>
+    <g fill="#7fae63" class="s1e0mw0te7">
+      <path d="M25.4 18.4 Q27.8 17.4 29 18.6 Q27.4 18.6 25.4 18.4 Z"/><path d="M25.4 18.4 Q26.8 15.6 28.6 15.4 Q27.2 16.6 25.4 18.4 Z"/><path d="M25.4 18.4 Q24.8 15.6 25.8 14.2 Q26 16.4 25.4 18.4 Z"/><path d="M25.4 18.4 Q22.8 16.8 22.2 17.6 Q24 17.6 25.4 18.4 Z"/>
+      
+    </g>
+  </g>
+  <!-- 쏟아지는 물 (두 모양 번갈아) -->
+  <g fill="none" stroke="#ffffff" stroke-width="0.55" stroke-linecap="round">
+    <path d="M12.8 30 Q11.4 31 11 33 M17.2 30 Q18.6 31 19 33 M8.4 29.2 Q6.6 30.4 6.6 32.6 M21.6 29.2 Q23.4 30.4 23.4 32.6" class="s1e0mw0te8">
+      
+    </path>
+    <path d="M13 30.2 Q12 31.4 11.8 33.2 M17 30.2 Q18 31.4 18.2 33.2 M8.6 29.4 Q7.4 30.8 7.4 32.8 M21.4 29.4 Q22.6 30.8 22.6 32.8" class="s1e0mw0te9">
+      
+    </path>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-width="0.35">
+    <ellipse cx="9" cy="33.6" rx="1.4" ry="0.4" class="s1e0mw0te10"/>
+    <ellipse cx="21" cy="33.6" rx="1.4" ry="0.4" class="s1e0mw0te11"/>
+  </g>
+  <ellipse cx="15" cy="33.2" rx="12" ry="2.4" fill="#cfefff" style="opacity: calc(var(--night, 0) * 0.45)"/>
+</svg>

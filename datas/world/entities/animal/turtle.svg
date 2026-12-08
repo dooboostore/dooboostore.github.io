@@ -1,22 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 24 24" data-foot="0.5 0.5"><style>
-    @keyframes turt0{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
-    .turte1{animation:turt0 3.2s ease-in-out 0s infinite;transform-box:fill-box;transform-origin:50% 50%}
+    @keyframes s1rbnhq9_0{0%{transform:translate(-3.6px, -3.6px) rotate(12deg) translate(3.6px, 3.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(-3.6px, -3.6px) rotate(-22deg) translate(3.6px, 3.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(-3.6px, -3.6px) rotate(12deg) translate(3.6px, 3.6px)}}
+    @keyframes s1rbnhq9_1{0%{transform:translate(3.6px, -3.6px) rotate(-12deg) translate(-3.6px, 3.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(3.6px, -3.6px) rotate(22deg) translate(-3.6px, 3.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(3.6px, -3.6px) rotate(-12deg) translate(-3.6px, 3.6px)}}
+    .s1rbnhq9e2{transform-box:view-box;transform-origin:0 0;animation:s1rbnhq9_0 3.4s linear 0s infinite}
+    .s1rbnhq9e3{transform-box:view-box;transform-origin:0 0;animation:s1rbnhq9_1 3.4s linear 0s infinite}
   </style>
-  <!-- 아기 바다거북 (위에서 본 모습, 머리가 위쪽): 앞지느러미로 퐁퐁 젓는다 -->
-  <g class="turte1">
-    <ellipse cx="0" cy="3" rx="4.6" ry="6.4" fill="#7fae6a" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/>
-    <path d="M-3 0.4 Q0 -1.4 3 0.4 Q2.2 4.6 0 7 Q-2.2 4.6 -3 0.4 Z" fill="#c4e2a4" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
-    <path d="M-1.4 1.6 Q0 1 1.4 1.6 M-1.6 4 Q0 3.4 1.6 4" stroke="#5b4636" stroke-width="0.3" fill="none" opacity="0.5"/>
-    <path d="M-3.8 -1.6 C-7.4 -2.6 -8.4 -0.4 -7.4 1.6 C-5.2 0.8 -4 0 -3.2 -0.4 Z" fill="#9ccb86" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
-    <path d="M3.8 -1.6 C7.4 -2.6 8.4 -0.4 7.4 1.6 C5.2 0.8 4 0 3.2 -0.4 Z" fill="#9ccb86" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
-    <path d="M-3.4 -5 C-5 -6 -5.2 -8 -3.8 -8.8 C-2.4 -8 -2 -6 -1.8 -4.6 Z" fill="#9ccb86" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
-    <path d="M3.4 -5 C5 -6 5.2 -8 3.8 -8.8 C2.4 -8 2 -6 1.8 -4.6 Z" fill="#9ccb86" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
-    <circle cx="0" cy="-7" r="3.1" fill="#9ccb86" stroke="#5b4636" stroke-width="0.5"/>
-    <circle cx="-1.2" cy="-7.2" r="0.85" fill="#fff"/><circle cx="1.2" cy="-7.2" r="0.85" fill="#fff"/>
-    <circle cx="-1.2" cy="-7.1" r="0.45" fill="#2a2421"/><circle cx="1.2" cy="-7.1" r="0.45" fill="#2a2421"/>
-    <circle cx="-0.95" cy="-7.35" r="0.16" fill="#fff"/><circle cx="1.45" cy="-7.35" r="0.16" fill="#fff"/>
-    <ellipse cx="-2.1" cy="-5.9" rx="0.55" ry="0.35" fill="#f4a08a" opacity="0.8"/><ellipse cx="2.1" cy="-5.9" rx="0.55" ry="0.35" fill="#f4a08a" opacity="0.8"/>
-    <path d="M-0.7 -5.6 Q0 -5.1 0.7 -5.6" stroke="#5b4636" stroke-width="0.35" fill="none" stroke-linecap="round"/>
-    <path d="M-2.6 8.2 L0 10.6 L2.6 8.2" fill="#9ccb86" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+  <!-- 푸른바다거북 (위에서 본 모습, 머리가 위쪽): 육각 무늬 등딱지, 비늘 무늬 머리, 긴 앞지느러미를 날개처럼 천천히 젓고 뒷지느러미로 방향을 잡는다 -->
+  <ellipse cx="0" cy="0.6" rx="8.4" ry="10.4" fill="#ffffff" opacity="0.28"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 앞지느러미 -->
+    <g class="s1rbnhq9e2">
+      
+      <path d="M-3.6 -4.4 C-6.6 -5.4 -9.4 -4.2 -10.6 -1.6 C-11 -0.6 -10.2 0 -9.2 -0.6 C-7.4 -1.8 -5.4 -2.4 -3.4 -2.2 Z" fill="#c4b27a"/>
+      <path d="M-6.4 -3.8 l0.4 0.8 M-8.2 -2.8 l0.4 0.7" fill="none" stroke-width="0.3" opacity="0.6"/>
+    </g>
+    <g class="s1rbnhq9e3">
+      
+      <path d="M3.6 -4.4 C6.6 -5.4 9.4 -4.2 10.6 -1.6 C11 -0.6 10.2 0 9.2 -0.6 C7.4 -1.8 5.4 -2.4 3.4 -2.2 Z" fill="#c4b27a"/>
+      <path d="M6.4 -3.8 l-0.4 0.8 M8.2 -2.8 l-0.4 0.7" fill="none" stroke-width="0.3" opacity="0.6"/>
+    </g>
+    <!-- 뒷지느러미 · 꼬리 -->
+    <path d="M-3 5.4 C-4.6 6 -5.6 7.6 -5.4 8.8 C-4 8.8 -2.8 7.8 -2.2 6.4 Z" fill="#c4b27a"/>
+    <path d="M3 5.4 C4.6 6 5.6 7.6 5.4 8.8 C4 8.8 2.8 7.8 2.2 6.4 Z" fill="#c4b27a"/>
+    <path d="M-0.6 7.4 L0 9.4 L0.6 7.4 Z" fill="#c4b27a"/>
+    <!-- 머리 -->
+    <path d="M0 -11.2 C2 -11.2 2.6 -9.4 2.4 -7.6 C2.2 -6.4 1.4 -5.8 0 -5.8 C-1.4 -5.8 -2.2 -6.4 -2.4 -7.6 C-2.6 -9.4 -2 -11.2 0 -11.2 Z" fill="#d1bf86"/>
+    <!-- 등딱지 -->
+    <path d="M0 -6.8 C4.8 -6.8 6.6 -3 6.4 0.8 C6.2 4.8 3.4 7.8 0 7.8 C-3.4 7.8 -6.2 4.8 -6.4 0.8 C-6.6 -3 -4.8 -6.8 0 -6.8 Z" fill="#6f9a5a"/>
   </g>
+  <!-- 비늘판 (가운데 줄 + 양옆) -->
+  <g fill="#8db773" stroke="#4e7440" stroke-width="0.3" stroke-linejoin="round">
+    <path d="M-1.6 -4.8 L1.6 -4.8 L2.2 -2.6 L0 -1.6 L-2.2 -2.6 Z"/>
+    <path d="M-2.2 -1.6 L0 -0.8 L2.2 -1.6 L2.4 1.6 L0 2.6 L-2.4 1.6 Z"/>
+    <path d="M-2.2 2.6 L0 3.6 L2.2 2.6 L1.6 5.6 L-1.6 5.6 Z"/>
+    <path d="M-3.4 -4.4 L-3.2 -2.2 L-5.4 -0.8 C-5.6 -2.6 -4.8 -3.8 -3.4 -4.4 Z"/>
+    <path d="M3.4 -4.4 L3.2 -2.2 L5.4 -0.8 C5.6 -2.6 4.8 -3.8 3.4 -4.4 Z"/>
+    <path d="M-3.4 -0.8 L-5.6 0.4 L-5.4 3 L-3.4 2.2 Z"/>
+    <path d="M3.4 -0.8 L5.6 0.4 L5.4 3 L3.4 2.2 Z"/>
+    <path d="M-3.2 3.4 L-5 4.2 C-4.2 5.6 -3.2 6.4 -2.4 6.6 Z"/>
+    <path d="M3.2 3.4 L5 4.2 C4.2 5.6 3.2 6.4 2.4 6.6 Z"/>
+  </g>
+  <path d="M-3.6 -5 Q0 -6.8 3.6 -5" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <path d="M-5.4 3 Q-3 7.4 0 7.4 Q3 7.4 5.4 3" stroke="#000" stroke-opacity="0.12" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+  <!-- 머리 비늘 · 눈 -->
+  <g fill="none" stroke="#9a874e" stroke-width="0.25" stroke-linejoin="round"><path d="M-0.8 -9.6 L0 -10.2 L0.8 -9.6 L0 -8.8 Z M-1.4 -8.2 L-0.4 -8.2 M0.4 -8.2 L1.4 -8.2"/></g>
+  <g fill="#2a2421"><circle cx="-1.6" cy="-8.8" r="0.45"/><circle cx="1.6" cy="-8.8" r="0.45"/></g>
+  <g fill="#ffffff"><circle cx="-1.45" cy="-8.95" r="0.15"/><circle cx="1.75" cy="-8.95" r="0.15"/></g>
 </svg>

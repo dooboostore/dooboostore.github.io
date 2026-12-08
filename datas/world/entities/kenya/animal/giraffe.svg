@@ -1,23 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 56" data-foot="0.5 0.96">
-  <!-- 기린: 목 긴 점박이, 아카시아 잎을 뜯는다 -->
-  <ellipse cx="20" cy="54.4" rx="16" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="11" y="42" width="4" height="10" rx="1.4" fill="#e8b96a"/>
-    <rect x="19" y="42" width="4" height="10" rx="1.4" fill="#e8b96a"/>
-    <rect x="27" y="42" width="4" height="10" rx="1.4" fill="#e8b96a"/>
-    <g fill="#b0783a"><ellipse cx="13" cy="49" rx="2" ry="2.4"/><ellipse cx="21" cy="49" rx="2" ry="2.4"/><ellipse cx="29" cy="49" rx="2" ry="2.4"/></g>
-    <path d="M8 30 Q20 24 34 27 L33 44 L9 44 Z" fill="#e8b96a"/>
-    <g fill="#b0783a"><ellipse cx="16" cy="32" rx="2.6" ry="3.2"/><ellipse cx="24" cy="29" rx="2.8" ry="3.4"/><ellipse cx="22" cy="38" rx="2.4" ry="2.8"/><ellipse cx="29" cy="35" rx="2.2" ry="2.6"/><ellipse cx="14" cy="39" rx="2" ry="2.4"/></g>
-    <path d="M21 28 L19.6 8.4 L27.4 8.4 L26 28 Z" fill="#e8b96a"/>
-    <path d="M21 28 L22.6 12 L23.6 28 Z" fill="#b0783a" opacity="0.55"/>
-    <path d="M19.6 8.4 L18.2 3.4 Q19 2.6 20.4 2.8 L22.6 3.2 L24.6 2.4 Q26.4 2.2 26.6 3.8 L27.4 8.4 Z" fill="#e8b96a"/>
-    <circle cx="25.2" cy="5.4" r="1" fill="#fff"/><circle cx="25.2" cy="5.4" r="0.5" fill="#2a2421"/><circle cx="25.5" cy="5.1" r="0.17" fill="#fff"/>
-    <ellipse cx="23.4" cy="6.6" rx="0.55" ry="0.38" fill="#f4a08a" opacity="0.85"/>
-    <path d="M26.6 4.6 Q27.6 4.4 28 5.2" fill="none" stroke-width="0.35"/>
-    <path d="M28.2 6.4 Q29.6 6.2 30.2 7.2" fill="none" stroke-width="0.35"/>
-    <path d="M21.4 2.4 L20.4 0.6 L22.2 0.4 L22.8 2.2 Z M24.6 2.2 L24.4 0.2 L26.2 0.4 L26.2 2.4 Z" fill="#e8b96a"/>
-    <circle cx="21.3" cy="0.6" r="0.7" fill="#8a5a2e"/><circle cx="25.3" cy="0.4" r="0.7" fill="#8a5a2e"/>
-    <path d="M33 40 L36 38.4" fill="none" opacity="0.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 50" data-foot="0.5 0.98"><style>
+    @keyframes s1m1tfv2_0{0%{transform:translate(6px, 27px) rotate(0deg) translate(-6px, -27px)}25%{transform:translate(6px, 27px) rotate(10deg) translate(-6px, -27px)}50%{transform:translate(6px, 27px) rotate(0deg) translate(-6px, -27px)}75%{transform:translate(6px, 27px) rotate(-6deg) translate(-6px, -27px)}100%{transform:translate(6px, 27px) rotate(0deg) translate(-6px, -27px)}}
+    @keyframes s1m1tfv2_1{0%{transform:translate(20px, 26px) rotate(0deg) translate(-20px, -26px)}25%{transform:translate(20px, 26px) rotate(-4deg) translate(-20px, -26px)}50%{transform:translate(20px, 26px) rotate(0deg) translate(-20px, -26px)}75%{transform:translate(20px, 26px) rotate(2deg) translate(-20px, -26px)}100%{transform:translate(20px, 26px) rotate(0deg) translate(-20px, -26px)}}
+    .s1m1tfv2e2{transform-box:view-box;transform-origin:0 0;animation:s1m1tfv2_0 2.8s linear 0s infinite}
+    .s1m1tfv2e3{transform-box:view-box;transform-origin:0 0;animation:s1m1tfv2_1 7s linear 0s infinite}
+  </style>
+  <!-- 기린 (오른쪽을 향함): 긴 목을 천천히 흔들고, 그물 무늬, 끝이 동그란 뿔(오시콘), 꼬리 술 살랑 -->
+  <ellipse cx="14" cy="49" rx="10" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 꼬리 -->
+    <g class="s1m1tfv2e2">
+      
+      <path d="M6 27 Q4.8 30 5 34" fill="none" stroke-width="0.5"/>
+      <path d="M4.4 33.6 Q5 33 5.6 33.6 L5.4 35.6 Q5 36.2 4.6 35.6 Z" fill="#5a3a26"/>
+    </g>
+    <!-- 먼 쪽 다리 -->
+    <rect x="9.6" y="31" width="1.9" height="17" rx="0.95" fill="#d9a65e"/>
+    <rect x="19.6" y="30" width="1.9" height="18" rx="0.95" fill="#d9a65e"/>
+    <!-- 몸 (어깨가 높고 엉덩이가 낮다) -->
+    <path d="M5.6 28.6 C5.4 26.4 7 25.6 9.6 25.2 L18 23.2 C21 22.6 23 24 23 27 L22.6 31 C22.4 33 21 33.6 19 33.6 L9 33.6 C6.8 33.6 5.8 31.4 5.6 28.6 Z" fill="#f1c47c"/>
+    <!-- 가까운 다리 -->
+    <rect x="7.4" y="31.4" width="2" height="16.8" rx="1" fill="#f1c47c"/>
+    <rect x="17.8" y="30.6" width="2" height="17.6" rx="1" fill="#f1c47c"/>
+    <g fill="#5a3a26" stroke-width="0.3"><rect x="7.2" y="47" width="2.4" height="1.4" rx="0.6"/><rect x="17.6" y="47" width="2.4" height="1.4" rx="0.6"/><rect x="9.4" y="47" width="2.3" height="1.3" rx="0.6"/><rect x="19.4" y="47" width="2.3" height="1.3" rx="0.6"/></g>
+    <!-- 목·머리 (함께 천천히 흔든다) -->
+    <g class="s1m1tfv2e3">
+      
+      <path d="M17 26 C17.6 18.6 19.6 11.6 21.6 6.4 L25 7.4 C23.6 12.6 22.6 19.6 22.6 26 Z" fill="#f1c47c"/>
+      <path d="M17.6 23.6 C18.2 17.4 19.8 11.4 21.4 7" fill="none" stroke="#a8682e" stroke-width="1.1"/>
+      <!-- 목 무늬 -->
+      <g fill="#c07a3c" stroke="none">
+        <path d="M19.8 21.4 Q20.2 19.2 21.8 19 Q22.4 20.6 21.8 22.6 Q20.6 23 19.8 21.4 Z"/>
+        <path d="M20.6 16.4 Q21 14.6 22.6 14.4 Q23.2 15.8 22.6 17.6 Q21.4 18 20.6 16.4 Z"/>
+        <path d="M21.8 11.8 Q22.2 10.4 23.6 10.2 Q24 11.4 23.6 12.8 Q22.6 13.2 21.8 11.8 Z"/>
+        <path d="M18.2 24.4 Q18.4 22.8 19.4 22.8 Q19.8 24 19.4 25 Z"/>
+      </g>
+      <!-- 귀 -->
+      <path d="M21.6 4.6 Q19.4 4 18.6 4.8 Q19.6 6 21.8 5.8 Z" fill="#f1c47c"/>
+      <!-- 머리 -->
+      <path d="M21.2 5.6 C21.2 3.2 23.2 2.2 25.2 2.6 C27.2 3 28.8 4.6 28.6 6.4 C28.4 7.8 27.2 8.2 25.8 7.8 L23 7.6 C21.8 7.4 21.2 6.8 21.2 5.6 Z" fill="#f1c47c"/>
+      <path d="M26 4.4 C27.6 4.6 28.8 5.4 28.6 6.4 C28.4 7.6 27.2 8 26 7.6 Z" fill="#e6b06a" stroke="none"/>
+      <!-- 오시콘 -->
+      <path d="M22.6 2.8 L22.2 0.9 M24.2 2.4 L24.2 0.5" fill="none" stroke-width="0.7"/>
+      <circle cx="22.2" cy="0.8" r="0.65" fill="#5a3a26"/>
+      <circle cx="24.2" cy="0.5" r="0.65" fill="#5a3a26"/>
+      <circle cx="24.6" cy="4.6" r="0.55" fill="#2f2a2b" stroke="none"/>
+      <circle cx="24.8" cy="4.4" r="0.18" fill="#fff" stroke="none"/>
+      <path d="M23.9 3.7 Q24.6 3.4 25.2 3.8" fill="none" stroke-width="0.25"/>
+      <ellipse cx="25.6" cy="6.2" rx="0.7" ry="0.4" fill="#f4a08a" opacity="0.7" stroke="none"/>
+      <circle cx="28" cy="5.6" r="0.2" fill="#5b4636" stroke="none"/>
+    </g>
   </g>
-  <path d="M12 26 Q20 24 30 26" stroke="#fff" stroke-width="0.5" opacity="0.3" fill="none" stroke-linecap="round"/>
+  <!-- 몸 무늬 -->
+  <g fill="#c07a3c">
+    <path d="M8 28 Q8.4 26.4 10.2 26.4 Q11.4 27.6 10.8 29.4 Q9 30 8 28 Z"/>
+    <path d="M12.2 26.6 Q12.8 25 14.6 25 Q15.6 26.4 15 28 Q13.2 28.4 12.2 26.6 Z"/>
+    <path d="M16.6 25.4 Q17.2 24 19 24.2 Q19.6 25.6 19 27 Q17.4 27.2 16.6 25.4 Z"/>
+    <path d="M12 30.2 Q12.4 28.8 14.2 28.8 Q15 30.2 14.4 31.8 Q12.8 32 12 30.2 Z"/>
+    <path d="M16.4 29.2 Q17 27.8 18.8 28 Q19.4 29.4 18.8 30.8 Q17.2 31 16.4 29.2 Z"/>
+    <path d="M20.2 28.6 Q20.6 27.4 21.8 27.6 Q22.2 29 21.6 30.2 Q20.6 30.2 20.2 28.6 Z"/>
+    <path d="M7.4 37 Q7.6 36 8.6 36 Q8.8 37 8.4 38 Z"/><path d="M17.8 36 Q18 35 19 35 Q19.2 36 18.8 37 Z"/>
+  </g>
+  <path d="M8 26.4 Q13 24.8 19 23.8" stroke="#fff" stroke-opacity="0.35" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <path d="M7.4 32.4 Q14 34 21.6 32.2" stroke="#000" stroke-opacity="0.1" stroke-width="0.8" fill="none" stroke-linecap="round"/>
 </svg>

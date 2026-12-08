@@ -1,27 +1,58 @@
 {
  "radiusKm": 2440,
  "surface": [
-  "#c9b8a6",
-  "#8a7563"
+  "#c4b6a8",
+  "#7d6e62"
  ],
- "glow": "#d8c4ae",
+ "glow": "#d8c8b8",
  "features": "features.json",
  "styles": {
-  "plain": {
-   "fill": "#d4c2ae",
+  "basin": {
+   "fill": "#cbbba7",
+   "opacity": 0.75
+  },
+  "basin-ring": {
+   "fill": "none",
+   "stroke": "#9a8774",
    "opacity": 0.6
   },
+  "plain": {
+   "fill": "#d4c6b6",
+   "opacity": 0.55
+  },
+  "dark": {
+   "fill": "#8a8494",
+   "opacity": 0.35
+  },
+  "crater-s": {
+   "fill": "#a8988a",
+   "stroke": "#857565",
+   "opacity": 0.85
+  },
+  "crater-s-in": {
+   "fill": "#c9bbac",
+   "opacity": 0.8
+  },
   "crater": {
-   "fill": "#b09a84",
+   "fill": "#a59484",
    "stroke": "#7a6552"
   },
-  "basin": {
-   "fill": "#cbb89f",
-   "opacity": 0.8
+  "crater-in": {
+   "fill": "#c6b6a6",
+   "opacity": 0.85
+  },
+  "crater-bright": {
+   "fill": "#f1e9df",
+   "stroke": "#b8a896"
+  },
+  "ray": {
+   "stroke": "#efe6da",
+   "opacity": 0.28
   }
  },
  "spin": 2,
  "radio": false,
  "atmosphere": false,
- "traffic": []
+ "traffic": [],
+ "graticule": false
 }

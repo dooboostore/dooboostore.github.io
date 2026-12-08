@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 20">
+  <!-- 지하철 출입구: 둥근 유리 지붕 아래 땅속으로 내려가는 계단, 낮은 돌 난간, 노선색 띠(색 변수 line)와 번호 동그라미 표지판. 밤엔 지붕 아래와 계단에 불이 켜진다 -->
+  <ellipse cx="12" cy="19" rx="11" ry="1" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 밤 불빛: 지붕 아래 -->
+  <path d="M4 7 L16 7 L17 17.6 L3 17.6 Z" fill="#fff3c4" style="opacity: calc(var(--night, 0) * 0.5)"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 바닥 돌판 -->
+    <rect x="1.6" y="15" width="17" height="3.4" rx="1.2" fill="#d6cfc3"/>
+    <!-- 계단 입구 (땅속으로 어두워진다) -->
+    <path d="M5 17.4 L5.6 9.6 Q10.2 8.4 14.8 9.6 L15.4 17.4 Z" fill="#4a4743"/>
+    <g fill="#9a948b" stroke-width="0.3">
+      <rect x="5.4" y="15.6" width="9.6" height="1.4" rx="0.4"/>
+      <rect x="5.7" y="13.6" width="9" height="1.3" rx="0.4" fill="#837d75"/>
+      <rect x="6" y="11.8" width="8.4" height="1.2" rx="0.4" fill="#6d6760"/>
+    </g>
+    <!-- 돌 난간 양옆 -->
+    <rect x="3.4" y="10.6" width="2" height="7.2" rx="0.8" fill="#e8e2d6"/>
+    <rect x="15" y="10.6" width="2" height="7.2" rx="0.8" fill="#e8e2d6"/>
+    <!-- 둥근 유리 지붕 + 노선색 띠 -->
+    <rect x="3.6" y="7.6" width="1" height="3.4" rx="0.5" fill="#8c939a"/>
+    <rect x="15.8" y="7.6" width="1" height="3.4" rx="0.5" fill="#8c939a"/>
+    <path d="M2.4 8.4 Q10.2 3.6 18 8.4 L18 9.4 Q10.2 5.2 2.4 9.4 Z" fill="#d8eff9"/>
+    <path d="M2.2 9.2 Q10.2 5 18.2 9.2 L18.2 10.4 Q10.2 6.4 2.2 10.4 Z" fill="var(--line, #00A84D)"/>
+    <!-- 표지판 기둥 + 번호 동그라미 -->
+    <path d="M21 6.4 L21 18.2" stroke-width="0.6"/>
+    <rect x="18.6" y="1.4" width="4.8" height="5.4" rx="1.6" fill="#ffffff"/>
+    <circle cx="21" cy="4.1" r="1.7" fill="var(--line, #00A84D)"/>
+  </g>
+  <!-- 표지판 기차 그림 (흰 동그라미 위 작은 열차) -->
+  <rect x="20" y="3.2" width="2" height="1.6" rx="0.6" fill="#ffffff"/>
+  <circle cx="20.5" cy="5.1" r="0.22" fill="#ffffff"/><circle cx="21.5" cy="5.1" r="0.22" fill="#ffffff"/>
+  <!-- 하이라이트 · 그늘 -->
+  <path d="M4 8 Q10.2 4.4 16.6 8" stroke="#ffffff" stroke-opacity="0.6" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <rect x="2.2" y="17.2" width="16.2" height="0.8" rx="0.4" fill="#000" opacity="0.08"/>
+  <!-- 계단 불빛 (밤) -->
+  <path d="M6.2 11.2 Q10.2 10.4 14.2 11.2" stroke="#ffe08a" stroke-width="0.5" fill="none" stroke-linecap="round" style="opacity: var(--night, 0)"/>
+  <circle cx="21" cy="4.1" r="2.4" fill="#fff4b8" style="opacity: calc(var(--night, 0) * 0.35)"/>
+</svg>

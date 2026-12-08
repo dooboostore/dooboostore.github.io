@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -1 20 23">
+  <!-- 정자: 낮은 돌 기단, 붉은 기둥, 처마 끝이 말려 오른 겹지붕(색 변수 roof), 꼭대기 금빛 보주. 언덕 꼭대기·호숫가 쉼터 -->
+  <ellipse cx="10" cy="21.2" rx="9" ry="0.9" fill="#3b5a2e" fill-opacity="0.2"/>
+  <rect x="2.4" y="18.6" width="15.2" height="2.8" rx="1.12" fill="#e8e2d6" stroke="#5b4636" stroke-width="0.4"/>
+  <path fill="none" d="M3 20.56 L17 20.56" stroke="#000" stroke-opacity="0.08" stroke-width="1.4" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"><g fill="#8f3a2c"><rect x="4.2" y="11" width="1.2" height="7.8" rx="0.5"/><rect x="9.4" y="11" width="1.2" height="7.8" rx="0.5"/><rect x="14.6" y="11" width="1.2" height="7.8" rx="0.5"/></g><path d="M4.6 16.6 L15.4 16.6" stroke-width="0.4"/></g>
+  <path d="M5 12.6 Q10 13.6 15 12.6" stroke="#3f9a80" stroke-width="0.8" fill="none"/>
+  <path d="M2.41 12 Q10 13.05 17.59 12 L17.21 10.29 L2.79 10.29 Z" fill="#3f9a80" stroke="#5b4636" stroke-width="0.41" stroke-linejoin="round"/>
+  <path d="M1 12 C1.89 12.4 3.04 11.87 4.45 10.56 L15.55 10.56 C16.96 11.87 18.11 12.4 19 12 C18.74 11.08 17.47 9.76 16.06 8.32 C15.55 7.73 15.04 7.4 14.4 7.4 L5.6 7.4 C4.96 7.4 4.45 7.73 3.94 8.32 C2.53 9.76 1.26 11.08 1 12 Z" fill="var(--roof, #e8b64a)" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M5.6 7.4 L14.4 7.4 C14.91 7.4 15.17 7.92 15.04 8.72 L4.96 8.72 C4.83 7.92 5.09 7.4 5.6 7.4 Z" fill="#fff" fill-opacity="0.26"/>
+  <rect x="4.32" y="6.63" width="11.36" height="1.15" rx="0.57" fill="#d99a2e" stroke="#5b4636" stroke-width="0.41"/>
+  <circle cx="4.45" cy="7.02" r="0.7" fill="#d99a2e" stroke="#5b4636" stroke-width="0.36"/>
+  <circle cx="15.55" cy="7.02" r="0.7" fill="#d99a2e" stroke="#5b4636" stroke-width="0.36"/>
+  <path d="M5.88 7.6 Q10 8.56 14.12 7.6 L13.77 6.04 L6.23 6.04 Z" fill="#3f9a80" stroke="#5b4636" stroke-width="0.41" stroke-linejoin="round"/>
+  <path d="M4.6 7.6 C5.42 7.96 6.47 7.48 7.75 6.28 L12.25 6.28 C13.53 7.48 14.58 7.96 15.4 7.6 C15.17 6.76 14 5.56 12.72 4.24 C12.25 3.7 11.78 3.4 11.2 3.4 L8.8 3.4 C8.22 3.4 7.75 3.7 7.28 4.24 C6 5.56 4.83 6.76 4.6 7.6 Z" fill="var(--roof, #e8b64a)" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M8.8 3.4 L11.2 3.4 C11.67 3.4 11.9 3.88 11.78 4.6 L8.22 4.6 C8.1 3.88 8.33 3.4 8.8 3.4 Z" fill="#fff" fill-opacity="0.26"/>
+  <rect x="7.63" y="2.7" width="4.73" height="1.05" rx="0.52" fill="#d99a2e" stroke="#5b4636" stroke-width="0.41"/>
+  <circle cx="7.75" cy="3.05" r="0.64" fill="#d99a2e" stroke="#5b4636" stroke-width="0.36"/>
+  <circle cx="12.25" cy="3.05" r="0.64" fill="#d99a2e" stroke="#5b4636" stroke-width="0.36"/>
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"><path d="M9.2 2.6 Q10 0 10.8 2.6 Z" fill="#d99a2e"/><circle cx="10" cy="0.6" r="0.8" fill="#d99a2e"/></g>
+</svg>

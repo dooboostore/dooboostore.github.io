@@ -1,12 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 40">
-  <!-- 테이블마운틴: 평평한 정상과 흘러내리는 구름 -->
-  <ellipse cx="40" cy="38.4" rx="37" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M4 38 Q8 26 18 22 Q22 14 30 14 Q38 14 42 22 Q52 26 56 38 Z" fill="#8a9a7a"/>
-    <path d="M6 38 L10 30 L14 30 L12 38 M26 38 L28 26 L34 26 L34 38 M48 38 L50 30 L54 30 L52 38" fill="#7a8a6a" opacity="0.7"/>
-    <path d="M22 14 L58 14 L56 10 L24 10 Z" fill="#9aab8a"/>
-    <g fill="#fff" opacity="0.85"><ellipse cx="30" cy="10" rx="12" ry="2.6"/><ellipse cx="46" cy="8.6" rx="10" ry="2.2"/><ellipse cx="58" cy="10.4" rx="8" ry="2"/></g>
-    <path d="M24 10 Q30 12 36 10.4 M40 9.4 Q48 11 56 10" fill="none" stroke="#dfe8ea" stroke-width="0.5" opacity="0.8"/>
-    <g fill="#7cb366"><circle cx="8" cy="36" r="1.6"/><circle cx="72" cy="36" r="1.6"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 44"><style>
+    @keyframes s1iikjjc_0{0%{transform:translate(60.6px, 33px)}4.167%{transform:translate(61.13px, 31.03px)}8.333%{transform:translate(61.67px, 29.07px)}12.5%{transform:translate(62.2px, 27.1px)}16.667%{transform:translate(62.73px, 25.13px)}20.833%{transform:translate(63.27px, 23.17px)}25%{transform:translate(63.8px, 21.2px)}29.167%{transform:translate(64.33px, 19.23px)}33.333%{transform:translate(64.87px, 17.27px)}37.5%{transform:translate(65.4px, 15.3px)}41.667%{transform:translate(65.93px, 13.33px)}45.833%{transform:translate(66.47px, 11.37px)}50%{transform:translate(67px, 9.4px)}54.167%{transform:translate(66.47px, 11.37px)}58.333%{transform:translate(65.93px, 13.33px)}62.5%{transform:translate(65.4px, 15.3px)}66.667%{transform:translate(64.87px, 17.27px)}70.833%{transform:translate(64.33px, 19.23px)}75%{transform:translate(63.8px, 21.2px)}79.167%{transform:translate(63.27px, 23.17px)}83.333%{transform:translate(62.73px, 25.13px)}87.5%{transform:translate(62.2px, 27.1px)}91.667%{transform:translate(61.67px, 29.07px)}95.833%{transform:translate(61.13px, 31.03px)}100%{transform:translate(60.6px, 33px)}}
+    @keyframes s1iikjjc_1{0%{transform:translate(-2px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(2px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(-2px, 0px)}}
+    @keyframes s1iikjjc_2{0%{opacity:0.3}50%{opacity:1}100%{opacity:0.3}}
+    @keyframes s1iikjjc_3{0%{opacity:1}50%{opacity:0.3}100%{opacity:1}}
+    @keyframes s1iikjjc_4{0%{opacity:0.4}50%{opacity:1}100%{opacity:0.4}}
+    .s1iikjjce5{transform-box:view-box;transform-origin:0 0;animation:s1iikjjc_0 26s linear 0s infinite}
+    .s1iikjjce6{transform-box:view-box;transform-origin:0 0;animation:s1iikjjc_1 18s linear 0s infinite}
+    .s1iikjjce7{animation:s1iikjjc_2 5s linear 0s infinite}
+    .s1iikjjce8{animation:s1iikjjc_3 6s linear 0s infinite}
+    .s1iikjjce9{animation:s1iikjjc_4 4.4s linear 0s infinite}
+  </style>
+  <!-- 테이블마운틴: 칼로 자른 듯 평평한 꼭대기와 회색 사암 절벽(가로 결), 왼쪽 뾰족한 데블스 피크, 아래는 핀보스 덤불 초록 비탈.
+       꼭대기에 '식탁보' 구름이 덮여 절벽 앞으로 흘러내리고, 케이블카가 아래 정거장과 꼭대기 사이를 천천히 오간다.
+       밤엔 정거장 불빛 -->
+  <ellipse cx="48" cy="42.6" rx="46" ry="1.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 데블스 피크 -->
+    <path d="M2 42 Q4 30 10 18 Q13 11 15.6 8.6 Q17.6 8.2 19.4 12 Q22.4 18 26 24 L30 42 Z" fill="#9ea6a4" stroke-width="0.8"/>
+    <!-- 테이블마운틴 절벽 -->
+    <path d="M22 26 Q23.4 14 25.6 10 Q26.6 8.6 28.4 8.4 L82.4 8.4 Q85 8.6 86 10.6 Q88.6 16 90 26 L90 42 L22 42 Z" fill="#a9b1ae" stroke-width="0.8"/>
+  </g>
+  <!-- 절벽 가로 결 · 세로 골 -->
+  <g stroke="#7f8986" stroke-width="0.45" fill="none" stroke-linecap="round" opacity="0.8">
+    <path d="M26 13 Q52 14 87 13 M24.6 17 Q52 18.4 88.4 17 M23.6 21 Q52 22.4 89.2 21"/>
+    <path d="M32 10 Q31 16 32.4 24 M42 10 Q41.4 15 42.6 23 M54 10 Q53 16 54.2 24 M66 10 Q65.4 16 66.4 23 M76 10 Q75 15 76.4 23 M12 14 Q11 22 12.4 30"/>
+  </g>
+  <!-- 오른쪽 그늘 -->
+  <path d="M82.4 8.4 Q85 8.6 86 10.6 Q88.6 16 90 26 L90 30 Q84 28 80 26 Q82 18 82.4 8.4 Z" fill="#000" opacity="0.08"/>
+  <path d="M28.4 8.4 L82.4 8.4" stroke="#fff" stroke-width="0.8" opacity="0.45" stroke-linecap="round"/>
+  <!-- 핀보스 비탈 -->
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0.6 42 Q4 34 12 32 Q20 29 28 30 Q36 24 46 26 Q56 25 64 27 Q74 25 82 28 Q90 29 95.4 42 Z" fill="#8fbf6e" stroke-width="0.8"/>
+  </g>
+  <g fill="#78a95c">
+    <ellipse cx="14" cy="36" rx="3" ry="1.4"/><ellipse cx="30" cy="34" rx="3.6" ry="1.5"/><ellipse cx="48" cy="33" rx="4" ry="1.5"/><ellipse cx="74" cy="34" rx="3.4" ry="1.4"/><ellipse cx="86" cy="37" rx="2.6" ry="1.2"/>
+  </g>
+  <g fill="#f29bb4"><circle cx="22" cy="38" r="0.7"/><circle cx="40" cy="37.4" r="0.6"/><circle cx="58" cy="38.2" r="0.7"/><circle cx="80" cy="38.6" r="0.6"/></g>
+  <g fill="#f6d55c"><circle cx="34" cy="39" r="0.5"/><circle cx="66" cy="36" r="0.5"/></g>
+  <path d="M8 34 Q18 30 28 30.6 Q36 25.4 46 26.8" stroke="#fff" stroke-width="0.6" opacity="0.4" fill="none" stroke-linecap="round"/>
+
+  <!-- 케이블카 -->
+  <path d="M60 33.4 L67.4 8.6" stroke="#5b4636" stroke-width="0.35"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <rect x="57.6" y="32.6" width="5.4" height="3.4" rx="0.8" fill="#f3ece0"/>
+    <path d="M57.2 33 L63.4 33" stroke-width="0.6"/>
+    <rect x="64.6" y="5.6" width="6" height="3" rx="0.8" fill="#f3ece0"/>
+  </g>
+  <g class="s1iikjjce5">
+    
+    <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+      <path d="M0 0 V1"/>
+      <rect x="-1.5" y="1" width="3" height="2.4" rx="1" fill="#e0533f"/>
+      <rect x="-1" y="1.5" width="2" height="0.9" rx="0.3" fill="#cfeaf5"/>
+    </g>
+  </g>
+
+  <!-- 식탁보 구름: 꼭대기를 덮고 절벽 앞으로 흘러내림 -->
+  <g class="s1iikjjce6">
+    
+    <path d="M24 9.6 Q26 5.6 32 6.4 Q36 3.6 42 5.6 Q48 3.4 54 5.4 Q60 4 62.4 8.8 Q44 11 24 9.6 Z M74 9.4 Q75 6.4 79 6.6 Q84 5.6 86.4 9.6 Q80 10.6 74 9.4 Z" fill="#ffffff" stroke="#d9e3ea" stroke-width="0.5" stroke-linejoin="round"/>
+    <g fill="#ffffff" opacity="0.75">
+      <path d="M36 10 Q37 13.6 36.4 16 Q35.6 13 35 10.4 Z" class="s1iikjjce7"/>
+      <path d="M48 10.2 Q49.4 15 48.6 18 Q47.4 14 47 10.4 Z" class="s1iikjjce8"/>
+      <path d="M72 10 Q73 13 72.6 15 Q71.6 12.6 71.2 10.2 Z" class="s1iikjjce9"/>
+    </g>
+  </g>
+
+  <!-- 밤 불빛 -->
+  <g fill="#ffd77a" style="opacity: var(--night, 0)">
+    <rect x="58.4" y="33.6" width="3.8" height="1.4" rx="0.4"/><rect x="65.4" y="6.4" width="4.4" height="1.2" rx="0.4"/>
   </g>
 </svg>

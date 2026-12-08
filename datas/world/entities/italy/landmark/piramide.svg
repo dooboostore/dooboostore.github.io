@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 22">
+  <!-- 케스티우스 피라미드: 아우렐리아누스 성벽에 박힌 하얀 대리석 피라미드(끝은 둥글게), 세월에 바랜 회색 얼룩, 왼쪽 벽돌 성벽 조각, 발치의 사이프러스와 풀. 밤엔 아래에서 은은한 조명 -->
+  <ellipse cx="12" cy="21" rx="11.4" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 성벽 조각 -->
+    <rect x="0.6" y="14" width="6" height="6.6" rx="0.6" fill="#d59a6b" stroke-width="0.45"/>
+    <!-- 피라미드: 앞면 밝고, 오른쪽 면 그늘 -->
+    <path d="M4.4 20.6 L11.6 2.2 Q12 1.6 12.4 2.2 L19.6 20.6 Z" fill="#f3efe6" stroke-width="0.55"/>
+    <path d="M12 1.9 L19.6 20.6 L14.8 20.6 Z" fill="#d9d3c6" stroke-width="0.45"/>
+    <!-- 작은 입구 -->
+    <path d="M10.6 20.6 V18.6 A1.4 1.4 0 0 1 13.4 18.6 V20.6 Z" fill="#7a6a5a" stroke-width="0.35"/>
+  </g>
+  <g stroke="#b07a52" stroke-width="0.3" opacity="0.8"><path d="M1.2 16 H6 M1.2 18 H6"/></g>
+  <g stroke="#b9b2a6" stroke-width="0.4" stroke-linecap="round" opacity="0.8"><path d="M9.6 9 V12 M8.4 13 V16.4 M13 8 V10.6 M7.2 16.6 V19"/></g>
+  <path d="M11.4 3.6 L6 17.4" stroke="#fff" stroke-opacity="0.55" stroke-width="0.6" stroke-linecap="round"/>
+  <!-- 사이프러스 · 풀 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <path d="M21.6 8.6 C22.8 11 23.2 15 22.6 18.6 Q21.6 19.6 20.6 18.6 C20 15 20.4 11 21.6 8.6 Z" fill="#4f7d4a"/>
+    <rect x="21.2" y="18.6" width="0.8" height="2" rx="0.3" fill="#8a6446"/>
+  </g>
+  <g fill="#7fae63" stroke="#5b4636" stroke-width="0.25"><circle cx="3.4" cy="20.4" r="0.9"/><circle cx="17.6" cy="20.6" r="0.8"/></g>
+  <path d="M4.4 20.6 L11.6 2.6 L19.6 20.6 Z" fill="#ffe3b0" style="opacity: calc(var(--night, 0) * 0.3)"/>
+</svg>

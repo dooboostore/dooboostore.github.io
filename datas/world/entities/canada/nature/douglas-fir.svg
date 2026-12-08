@@ -1,14 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 52" data-foot="0.5 0.97">
-  <!-- 더글러스전나무: 곧게 뻗은 바늘잎 거목 -->
-  <ellipse cx="15" cy="50.6" rx="11" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 46"><style>
+    @keyframes s5kvn72_0{0%{transform:translate(12px, 36px) rotate(0deg) translate(-12px, -36px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}33.333%{transform:translate(12px, 36px) rotate(1.2deg) translate(-12px, -36px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}66.667%{transform:translate(12px, 36px) rotate(-0.9deg) translate(-12px, -36px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(12px, 36px) rotate(0deg) translate(-12px, -36px)}}
+    .s5kvn72e1{transform-box:view-box;transform-origin:0 0;animation:s5kvn72_0 8s linear 0s infinite}
+  </style>
+  <!-- 더글러스 전나무: 곧고 키 큰 침엽수. 끝이 둥글게 처진 가지 층 다섯, 짙은 초록에 위쪽 연두 하이라이트, 갈색 솔방울, 두꺼운 껍질 줄기.
+       우듬지가 바람에 천천히 흔들린다 -->
+  <ellipse cx="12" cy="44.8" rx="8.4" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M13.4 50 L14.2 34 L15.8 34 L16.6 50 Z" fill="#8a6a4e"/>
-    <g fill="#3f7a4e">
-      <path d="M15 2 Q24 14 25 24 Q20 21 15 22 Q10 21 5 24 Q6 14 15 2 Z"/>
-      <path d="M15 12 Q26 22 28 34 Q21 31 15 32 Q9 31 2 34 Q4 22 15 12 Z"/>
-      <path d="M15 24 Q27 33 29 44 Q21 41 15 42 Q9 41 1 44 Q3 33 15 24 Z"/>
+    <path d="M10.4 44.6 L10.8 34 L13.2 34 L13.6 44.6 Q12 45.2 10.4 44.6 Z" fill="#8a5a3f"/>
+  </g>
+  <path d="M11.6 36 V43.6 M12.6 35 V42" stroke="#6b4430" stroke-width="0.3" stroke-linecap="round"/>
+  <g class="s5kvn72e1">
+    
+    <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" fill="#3f7a52">
+      <!-- 아래 → 위 가지 층: 끝이 둥글게 처진다 -->
+      <path d="M1.6 36 Q3 32 6.4 29 L17.6 29 Q21 32 22.4 36 Q22.6 37.2 21.4 37 Q18 35.6 16 36.4 Q14 37.4 12 36.6 Q10 37.4 8 36.4 Q6 35.6 2.6 37 Q1.4 37.2 1.6 36 Z"/>
+      <path d="M3.4 29.4 Q4.8 25.6 7.6 22.8 L16.4 22.8 Q19.2 25.6 20.6 29.4 Q20.8 30.6 19.6 30.4 Q16.8 29.2 15 30 Q13.4 30.8 12 30.2 Q10.6 30.8 9 30 Q7.2 29.2 4.4 30.4 Q3.2 30.6 3.4 29.4 Z"/>
+      <path d="M5 23.2 Q6.4 19.6 8.6 17 L15.4 17 Q17.6 19.6 19 23.2 Q19.2 24.4 18 24.2 Q15.8 23.2 14.2 23.8 Q13 24.4 12 24 Q11 24.4 9.8 23.8 Q8.2 23.2 6 24.2 Q4.8 24.4 5 23.2 Z"/>
+      <path d="M6.8 17.4 Q8 14 9.8 11.4 L14.2 11.4 Q16 14 17.2 17.4 Q17.4 18.4 16.4 18.2 Q14.6 17.4 13.2 18 Q12.4 18.4 12 18.2 Q11.6 18.4 10.8 18 Q9.4 17.4 7.6 18.2 Q6.6 18.4 6.8 17.4 Z"/>
+      <path d="M8.6 11.8 Q10 6 12 1.6 Q14 6 15.4 11.8 Q15.6 12.8 14.6 12.6 Q13.2 12 12 12.6 Q10.8 12 9.4 12.6 Q8.4 12.8 8.6 11.8 Z"/>
     </g>
-    <path d="M15 4 Q19 10 20 16 M15 4 Q11 10 10 16" fill="none" stroke="#2f5e3c" stroke-width="0.4" opacity="0.7"/>
-    <g fill="#5da85f"><circle cx="11" cy="28" r="0.8"/><circle cx="19" cy="26" r="0.8"/><circle cx="14" cy="38" r="0.8"/></g>
+    <!-- 층 윗면 하이라이트 -->
+    <g fill="#5f9a68">
+      <path d="M7 30 Q12 28.2 17 30 Q12 31.2 7 30 Z"/><path d="M8.2 23.6 Q12 22 15.8 23.6 Q12 24.8 8.2 23.6 Z"/><path d="M9.4 17.6 Q12 16.4 14.6 17.6 Q12 18.6 9.4 17.6 Z"/><path d="M10.4 11.6 Q12 10.6 13.6 11.6 Q12 12.4 10.4 11.6 Z"/>
+    </g>
+    <path d="M11.4 4 Q10 8 9.6 10.6 M7.6 18.6 Q6.6 20.6 6 22.4 M5 29 Q4 31 3.4 34" stroke="#a9d39a" stroke-width="0.5" opacity="0.7" fill="none" stroke-linecap="round"/>
+    <!-- 솔방울 -->
+    <g fill="#a5714d" stroke="#5b4636" stroke-width="0.3"><ellipse cx="7.4" cy="37.4" rx="0.6" ry="0.95"/><ellipse cx="17.4" cy="31" rx="0.55" ry="0.9"/><ellipse cx="9.6" cy="24.8" rx="0.5" ry="0.8"/></g>
   </g>
 </svg>

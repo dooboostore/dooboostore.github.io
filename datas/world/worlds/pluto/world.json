@@ -1,23 +1,124 @@
 {
  "radiusKm": 1188,
  "surface": [
-  "#d8c2a6",
-  "#9a7a5e"
+  "#e7d3ba",
+  "#a5805f"
  ],
- "glow": "#e2cdb2",
+ "glow": "#ead8c2",
  "features": "features.json",
  "styles": {
-  "heart": {
-   "fill": "#eeddcc",
-   "opacity": 0.9
-  },
   "dark": {
-   "fill": "#6e4e38",
-   "opacity": 0.8
+   "stroke": "#7a4a32",
+   "opacity": 0.85
+  },
+  "dark-soft": {
+   "stroke": "#8e5c40",
+   "opacity": 0.6
+  },
+  "polar": {
+   "fill": "#efe2d2",
+   "opacity": 0.6
+  },
+  "heart": {
+   "fill": "#f6ece0",
+   "opacity": 0.95
+  },
+  "sputnik": {
+   "fill": "#f9f3ea",
+   "opacity": 0.6
+  },
+  "ice-cell": {
+   "fill": "none",
+   "stroke": "#e2d2bf",
+   "opacity": 0.55
+  },
+  "crater-s": {
+   "fill": "#c4a688",
+   "stroke": "#a3836a",
+   "opacity": 0.6
+  },
+  "crater-s-in": {
+   "fill": "#d8bfa4",
+   "opacity": 0.6
+  },
+  "heart-line": {
+   "stroke": "#f6ece0",
+   "opacity": 0.95
   }
  },
  "spin": 1.5,
  "radio": false,
  "atmosphere": false,
- "traffic": []
+ "traffic": [
+  {
+   "use": "space/charon.svg",
+   "kind": "space",
+   "orbitR": 2.3,
+   "upright": true,
+   "name": {
+    "ko": "카론 (명왕성의 짝꿍 위성)",
+    "en": "Charon (Pluto's partner moon)",
+    "zh": "冥卫一（冥王星的伙伴）"
+   },
+   "dur": 300,
+   "count": 1,
+   "size": 30,
+   "path": [
+    [
+     -180,
+     0
+    ],
+    [
+     -150,
+     0
+    ],
+    [
+     -120,
+     0
+    ],
+    [
+     -90,
+     0
+    ],
+    [
+     -60,
+     0
+    ],
+    [
+     -30,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     60,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     120,
+     0
+    ],
+    [
+     150,
+     0
+    ],
+    [
+     180,
+     0
+    ]
+   ],
+   "z": 6000000
+  }
+ ],
+ "graticule": false
 }

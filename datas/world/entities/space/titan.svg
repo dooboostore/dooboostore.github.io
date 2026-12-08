@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 20 20" data-foot="0.5 0.5">
+  <!-- 타이탄 (토성의 위성): 두꺼운 주황 안개 대기에 싸인 달. 메탄 호수와 비가 있다. 둘레로 옅은 푸른 안개층 -->
+  <defs><radialGradient id="g" cx="0.36" cy="0.34" r="0.75"><stop offset="0" stop-color="#f4c77a"/><stop offset="1" stop-color="#c9813c"/></radialGradient></defs>
+  <circle r="9" fill="url(#g)" stroke="#5b4636" stroke-width="0.5"/>
+  <circle r="9.6" fill="none" stroke="#9fb8d8" stroke-width="0.8" opacity="0.6"/><g stroke="none" opacity="0.35"><path d="M-8 -2 Q0 -4 8 -2" stroke="#e8a85c" stroke-width="1.6" fill="none"/><path d="M-7 3 Q0 1.6 7 3" stroke="#b9743a" stroke-width="1.2" fill="none"/></g>
+  <path d="M-6.4 -3.6 A7.2 7.2 0 0 1 -1.6 -7.4" stroke="#fff" stroke-opacity="0.45" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <path d="M7.6 2.4 A8.2 8.2 0 0 1 1.6 8.2" stroke="#000" stroke-opacity="0.12" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</svg>

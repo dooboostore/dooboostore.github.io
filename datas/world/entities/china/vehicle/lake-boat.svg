@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 14" data-foot="0.5 0.84"><style>
+    @keyframes s9qhbqt_0{0%{transform:translate(0px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(0px, 0.35px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(0px, 0px)}}
+    @keyframes s9qhbqt_1{0%{transform:translate(6.4px, 5.6px) rotate(-14deg) translate(-6.4px, -5.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(6.4px, 5.6px) rotate(10deg) translate(-6.4px, -5.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(6.4px, 5.6px) rotate(-14deg) translate(-6.4px, -5.6px)}}
+    .s9qhbqte2{transform-box:view-box;transform-origin:0 0;animation:s9qhbqt_0 3.4s linear 0s infinite}
+    .s9qhbqte3{transform-box:view-box;transform-origin:0 0;animation:s9qhbqt_1 2.8s linear 0s infinite}
+  </style>
+  <!-- 호수 나룻배 (오른쪽을 향함, 옆모습): 나무 배(색 변수 hull) 위 붉은 아치 차양(canopy), 손님 둘, 뒤에서 노 젓는 뱃사공, 뱃머리 홍등. 물결에 살짝 출렁 -->
+  <g class="s9qhbqte2">
+  <path d="M0.4 11.4 Q3 10.6 5.6 11.4 M2 12.8 Q4.4 12.2 6.8 12.8" stroke="#fff" stroke-width="0.5" fill="none" stroke-linecap="round" stroke-opacity="0.8"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round"><path d="M3.4 8.6 L27.8 8.6 C27.6 10.4 25.6 11.8 23 11.8 L8 11.8 C5.6 11.8 4 10.4 3.4 8.6 Z" fill="var(--hull, #a8714a)"/><path d="M3 8.2 L28.4 8.2" stroke-width="0.6"/></g>
+  <path fill="none" d="M6 10.6 L25 10.6" stroke="#000" stroke-opacity="0.12" stroke-width="0.6"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="4" width="0.8" height="4.4" rx="0.3" fill="#8f3a2c"/><rect x="19.2" y="4" width="0.8" height="4.4" rx="0.3" fill="#8f3a2c"/><path d="M8.6 4.6 Q15 0.6 21.4 4.6 Q15 3.6 8.6 4.6 Z" fill="var(--canopy, #c2523f)"/></g>
+  <path d="M10 4 Q15 2 20 4" stroke="#e8b64a" stroke-width="0.4" fill="none"/>
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round"><circle cx="13" cy="6.6" r="1.1" fill="#f4d6bd"/><circle cx="16.6" cy="6.6" r="1.1" fill="#eac3a2"/></g>
+  <path d="M11.9 6.2 A1.15 1.15 0 1 1 14.1 6.2 Z" fill="#2a2421"/><path d="M15.5 6.2 A1.15 1.15 0 1 1 17.7 6.2 Z" fill="#3d302a"/>
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round"><circle cx="6" cy="4.2" r="1.1" fill="#f4d6bd"/><path d="M5 8.4 L5.4 5.4 L6.8 5.4 L7 8.4 Z" fill="#4f6d8a"/><path d="M4.4 4 Q6 1.8 7.6 4 Z" fill="#d9c07a"/></g>
+  <g class="s9qhbqte3"><path fill="none" d="M6.4 5.6 L1.6 12.4" stroke="#8a5a3f" stroke-width="0.6" stroke-linecap="round"/><path fill="none" d="M1.6 12.4 L1 13.4" stroke="#8a5a3f" stroke-width="1.2" stroke-linecap="round"/></g>
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round"><path d="M26.6 8.2 L26.6 4.6 L28.6 4.6" fill="none" stroke-width="0.35"/><ellipse cx="28.6" cy="5.8" rx="0.9" ry="1" fill="#e05547"/></g>
+  <circle cx="28.6" cy="5.8" r="2" fill="#ffcf6a" style="opacity: calc(var(--night, 0) * 0.6)"/>
+  <path d="M27.6 11.6 Q29.4 11 30 11.8" stroke="#fff" stroke-width="0.5" fill="none" stroke-linecap="round" stroke-opacity="0.9"/>
+  </g>
+</svg>

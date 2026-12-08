@@ -1,17 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 26">
-  <!-- 서베이어 7호: 티코에 앉은 무인 착륙선, 세 다리와 태양전지판 -->
-  <ellipse cx="15" cy="24.4" rx="13" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M15 12 L7 23 M15 12 L23 23 M15 12 L15 23" fill="none"/>
-    <circle cx="7" cy="23.4" r="1.2" fill="#8a8f98"/><circle cx="23" cy="23.4" r="1.2" fill="#8a8f98"/><circle cx="15" cy="23.4" r="1.2" fill="#8a8f98"/>
-    <rect x="10" y="8" width="10" height="5" rx="1" fill="#c9ccd4"/>
-    <rect x="10" y="8" width="10" height="1.8" rx="0.9" fill="#000" opacity="0.1"/>
-    <rect x="2" y="9.4" width="6" height="3.4" rx="0.5" fill="#4f6fb0"/>
-    <path d="M2.6 10 L7.4 10 M2.6 11.6 L7.4 11.6" stroke="#a8c4e8" stroke-width="0.35"/>
-    <rect x="22" y="9.4" width="6" height="3.4" rx="0.5" fill="#4f6fb0"/>
-    <path d="M22.6 10 L27.4 10 M22.6 11.6 L27.4 11.6" stroke="#a8c4e8" stroke-width="0.35"/>
-    <circle cx="15" cy="5.6" r="1.6" fill="#e8ecf2"/>
-    <circle cx="15" cy="5.6" r="0.7" fill="#4f6fb0"/>
-    <path d="M15 7.2 L15 8" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 26"><style>
+    @keyframes s1lifdj4_0{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+    .s1lifdj4e1{animation:s1lifdj4_0 3.6s linear 0s infinite}
+  </style>
+  <!-- 서베이어 7호 (앞모습): 티코 북쪽에 내려앉은 무인 착륙선. 세모 알루미늄 뼈대에 바깥으로 벌어진 세 다리와 둥근 발판, 흰 보온 상자 둘, 가운데 높은 돛대 위에 기울어진 태양전지판과 평판 안테나, 거울 달린 원통 TV 카메라, 오른쪽에 흙을 판 국자 팔. 판 끝의 작은 표시등이 천천히 깜빡인다 -->
+  <ellipse cx="15" cy="24.6" rx="13.6" ry="1.2" fill="#3a3632" opacity="0.2"/>
+  <!-- 국자 팔이 파 놓은 고랑 -->
+  <path d="M22.6 24.4 Q25 23.8 27.4 24.4" fill="none" stroke="#7b7873" stroke-width="0.7" stroke-linecap="round" opacity="0.6"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 다리: 갈색 외곽 + 은색 -->
+    <g stroke="#5b4636" stroke-width="1.5"><path d="M11 17 L4.6 23.6 M19 17 L25.4 23.6 M15 18 L15 23.4"/></g>
+    <g stroke="#cfd3d8" stroke-width="0.7"><path d="M11 17 L4.6 23.6 M19 17 L25.4 23.6 M15 18 L15 23.4"/></g>
+    <g stroke="#5b4636" stroke-width="0.4"><path d="M8.4 19.8 L12.6 19.4 M21.6 19.8 L17.4 19.4"/></g>
   </g>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 둥근 발판 -->
+    <ellipse cx="4.4" cy="23.8" rx="2" ry="0.8" fill="#d4d8dc"/>
+    <ellipse cx="25.6" cy="23.8" rx="2" ry="0.8" fill="#d4d8dc"/>
+    <ellipse cx="15" cy="23.7" rx="1.6" ry="0.7" fill="#d4d8dc"/>
+    <!-- 세모 뼈대 -->
+    <path d="M9 18 Q15 19.6 21 18 L19.4 15.6 Q15 16.6 10.6 15.6 Z" fill="#bfc4cb"/>
+    <!-- 보온 상자 둘 -->
+    <rect x="7.2" y="12.4" width="5" height="4" rx="0.8" fill="#f4f2ec"/>
+    <rect x="17.8" y="12.6" width="4.6" height="3.8" rx="0.8" fill="#f4f2ec"/>
+    <!-- 금박 감싼 연료통 -->
+    <ellipse cx="15" cy="15.6" rx="2.4" ry="1.6" fill="#e8b84a"/>
+    <!-- 돛대 -->
+    <rect x="14.4" y="4" width="1.2" height="11" rx="0.5" fill="#cfd3d8"/>
+    <!-- 태양전지판 (기울어짐) -->
+    <path d="M8.4 4.4 L14.2 2.6 Q14.8 2.6 14.8 3.2 L14.8 6.4 Q14.8 6.8 14.2 6.9 L8.6 7.8 Q8 7.8 8 7.2 L8 5 Q8 4.5 8.4 4.4 Z" fill="#3f63a8"/>
+    <!-- 평판 안테나 -->
+    <rect x="15.6" y="2.4" width="5" height="4.2" rx="0.6" fill="#e6e8ec"/>
+    <!-- TV 카메라 (원통 + 거울 덮개) -->
+    <rect x="10.4" y="9" width="2.4" height="3.6" rx="1" fill="#d8dce2"/>
+    <path d="M10.2 9.2 Q11.6 7.8 13 9.2 Z" fill="#9aa4ae"/>
+    <!-- 국자 팔 -->
+    <path d="M20.6 14 L24.6 18.6 L26.2 22.4" fill="none" stroke-width="0.6"/>
+    <path d="M25.4 22 L27.4 22.6 L26.8 23.6 L25.2 23.2 Z" fill="#9aa4ae"/>
+  </g>
+  <!-- 전지판 칸 · 안테나 격자 · 금박 주름 -->
+  <g fill="none" stroke="#a8c4e8" stroke-width="0.25" stroke-linecap="round">
+    <path d="M10.2 4.2 L10.4 7.4 M12.4 3.6 L12.6 7.1 M8.2 6 L14.6 4.6"/>
+  </g>
+  <g fill="none" stroke="#b9bec4" stroke-width="0.25"><path d="M17.2 2.6 L17.2 6.4 M18.8 2.6 L18.8 6.4 M15.8 4.5 L20.4 4.5"/></g>
+  <path d="M13.4 15.2 Q14.6 14.6 15.6 15.6 T16.8 15.6" fill="none" stroke="#b5832a" stroke-width="0.3" stroke-linecap="round" opacity="0.7"/>
+  <rect x="11" y="9.6" width="1" height="1" rx="0.3" fill="#4a4f57"/>
+  <!-- 하이라이트 · 그늘 -->
+  <path d="M7.8 13 L11.6 13 M18.4 13.2 L21.8 13.2" stroke="#ffffff" stroke-opacity="0.6" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M7.6 15.8 L11.8 15.8 M18.2 15.8 L22 15.8" stroke="#000" stroke-opacity="0.1" stroke-width="0.6" stroke-linecap="round"/>
+  <!-- 표시등 -->
+  <circle cx="20.6" cy="2.2" r="0.45" fill="#ff8a6a" class="s1lifdj4e1">
+    
+  </circle>
 </svg>

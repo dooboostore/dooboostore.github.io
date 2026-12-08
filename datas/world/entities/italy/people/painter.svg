@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 18"><style>
+    @keyframes se1k0pd_0{0%{transform:translate(6.4px, 10.6px) rotate(0deg) translate(-6.4px, -10.6px)}33.333%{transform:translate(6.4px, 10.6px) rotate(-14deg) translate(-6.4px, -10.6px)}66.667%{transform:translate(6.4px, 10.6px) rotate(4deg) translate(-6.4px, -10.6px)}100%{transform:translate(6.4px, 10.6px) rotate(0deg) translate(-6.4px, -10.6px)}}
+    .se1k0pde1{transform-box:view-box;transform-origin:0 0;animation:se1k0pd_0 3.2s linear 0s infinite}
+  </style>
+  <!-- 거리의 화가: 빨간 베레모, 줄무늬 셔츠, 작은 접이의자에 앉아 이젤 캔버스에 콜로세움을 그린다. 붓 든 팔이 천천히 오르내린다 -->
+  <ellipse cx="10" cy="17.4" rx="8.4" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 이젤 -->
+    <path d="M14 17.4 L15.4 6.4 L16.8 17.4 M15.4 6.4 V17.4" fill="none" stroke="#8a6446" stroke-width="0.5"/>
+    <rect x="12.4" y="6.6" width="6" height="5.6" rx="0.4" fill="#fbf7ef"/>
+    <rect x="12.2" y="12" width="6.4" height="0.8" rx="0.3" fill="#a8784e"/>
+    <!-- 의자 -->
+    <path d="M3.4 17.4 L6.6 14.2 M6.6 17.4 L3.4 14.2" fill="none" stroke="#8a6446" stroke-width="0.5"/>
+    <rect x="2.8" y="13.6" width="4.4" height="0.9" rx="0.4" fill="#a8784e"/>
+    <!-- 몸 (앉은 모습) -->
+    <path d="M3 14 C2.8 11.4 3.4 9.8 5 9.6 C6.6 9.8 7.4 11.4 7.2 14 Z" fill="#f4f1e8"/>
+    <ellipse cx="7" cy="15" rx="2.2" ry="1" fill="#3d4a6b"/>
+    <ellipse cx="8.8" cy="16.8" rx="1" ry="0.6" fill="#2f2a2a"/>
+  </g>
+  <g stroke="#3f5f8a" stroke-width="0.35" opacity="0.8"><path d="M3.2 11.2 H7 M3.1 12.4 H7.1 M3 13.4 H7.2"/></g>
+  <!-- 캔버스 그림: 하늘 · 콜로세움 -->
+  <rect x="12.8" y="7" width="5.2" height="2.4" fill="#cfe9f7"/>
+  <path d="M13.2 11.6 V9.8 Q15.4 8.6 17.6 9.8 V11.6 Z" fill="#e6d4ae" stroke="#8c6c52" stroke-width="0.25"/>
+  <g fill="#8c6c52"><rect x="13.8" y="10.2" width="0.5" height="0.8" rx="0.2"/><rect x="15.1" y="10" width="0.5" height="0.8" rx="0.2"/><rect x="16.4" y="10.2" width="0.5" height="0.8" rx="0.2"/></g>
+  <!-- 머리 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <circle cx="5" cy="5.6" r="4.2" fill="var(--skin, #f4d6bd)"/>
+    <path d="M1 6.4 A4.4 4.4 0 0 1 9 5.4 C8 4.6 6.6 4.2 5 4.2 C3.4 4.2 2 5 1 6.4 Z" fill="var(--hair, #3d302a)"/>
+    <path d="M1.4 3.4 Q5 0.4 8.8 3 Q9.2 3.8 8.6 4 Q5 2.6 1.6 4.2 Q1 4 1.4 3.4 Z" fill="#d9483b"/>
+    <circle cx="5.6" cy="1.2" r="0.5" fill="#d9483b"/>
+  </g>
+  <ellipse cx="6.6" cy="6.2" rx="0.5" ry="0.7" fill="#3d2b22"/><circle cx="6.75" cy="6" r="0.18" fill="#fff"/>
+  <ellipse cx="7.4" cy="7.6" rx="0.7" ry="0.45" fill="#ff9e9e" opacity="0.55"/>
+  <path d="M6.6 8.2 Q7.2 8.6 7.8 8.2" stroke="#8a4f3f" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <!-- 붓 든 팔 (오르내림) -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" class="se1k0pde1">
+    
+    <path d="M6.4 10.6 Q9 10.4 11 9.6" fill="none" stroke="#f4f1e8" stroke-width="1.3"/>
+    <path d="M6.4 10.6 Q9 10.4 11 9.6" fill="none"/>
+    <circle cx="11.2" cy="9.5" r="0.55" fill="var(--skin, #f4d6bd)"/>
+    <path d="M11.4 9.4 L13 8.4" fill="none" stroke="#8a6446" stroke-width="0.35"/>
+    <circle cx="13.1" cy="8.3" r="0.3" fill="#e2554a" stroke="none"/>
+  </g>
+  <!-- 팔레트 -->
+  <g stroke="#5b4636" stroke-width="0.3"><ellipse cx="3" cy="11.8" rx="1.6" ry="1" fill="#e3b26a"/></g>
+  <g><circle cx="2.4" cy="11.5" r="0.3" fill="#e2554a"/><circle cx="3.2" cy="11.3" r="0.3" fill="#3f7fb8"/><circle cx="3.6" cy="12" r="0.3" fill="#f2c94c"/></g>
+</svg>

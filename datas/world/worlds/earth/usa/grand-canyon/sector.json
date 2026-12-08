@@ -1,193 +1,31 @@
 {
-  "local": {
-    "size": [
-      960,
-      324
-    ],
-    "ground": "ground.svg",
-    "boundary": "boundary.json"
-  },
+  "local": {"size": [960, 324], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
-    {
-      "use": "usa/landmark/watchtower.svg",
-      "at": [
-        910,
-        122
-      ],
-      "scale": 0.7
-    },
-    {
-      "use": "usa/animal/condor.svg",
-      "count": 3,
-      "area": [
-        250,
-        30,
-        450,
-        90
-      ],
-      "scale": 0.9,
-      "spacing": 30
-    },
-    {
-      "use": "usa/animal/mule.svg",
-      "count": 3,
-      "area": [
-        280,
-        210,
-        350,
-        80
-      ],
-      "scale": 0.9,
-      "spacing": 20
-    },
-    {
-      "use": "people/walker",
-      "count": 8,
-      "area": [
-        250,
-        20,
-        550,
-        60
-      ],
-      "scale": 0.7,
-      "spacing": 8,
-      "vars": {
-        "--skin": [
-          "#f4d6bd",
-          "#eac3a2",
-          "#d9a77e"
-        ],
-        "--hair": [
-          "#2a2421",
-          "#3d302a",
-          "#6b4a35"
-        ],
-        "--shirt": [
-          "#e9785a",
-          "#8cbfdc",
-          "#f3d38a"
-        ],
-        "--pants": [
-          "#3d4a6b",
-          "#56627e"
-        ]
-      }
-    },
-    {
-      "use": "animal/birds.svg",
-      "count": 1,
-      "z": 30,
-      "behavior": {
-        "type": "route",
-        "path": "M-60 120 C240 80 560 160 1020 100",
-        "dur": 80
-      }
-    }
+    {"use": "usa/landmark/watchtower.svg", "at": [916, 124], "scale": 0.72},
+    {"use": "nature/pine.svg", "count": 34, "area": [0, 128, 340, 196], "scale": 0.55, "spacing": 16, "avoid": ["water", "road"]},
+    {"use": "nature/pine.svg", "count": 22, "area": [420, 150, 160, 174], "scale": 0.55, "spacing": 16, "avoid": ["water", "road"]},
+    {"use": "nature/pine.svg", "count": 18, "area": [580, 262, 380, 62], "scale": 0.5, "spacing": 16, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 16, "area": [760, 200, 200, 124], "scale": 0.45, "spacing": 14, "avoid": ["water", "road"], "vars": {"--leaf": ["#7a9a5a", "#8aa868"]}},
+    {"use": "nature/round-tree.svg", "count": 12, "area": [0, 100, 330, 60], "scale": 0.42, "spacing": 14, "avoid": ["water", "road"], "vars": {"--leaf": ["#7a9a5a", "#8aa868"]}},
+    {"use": "usa/animal/mule.svg", "count": 4, "scale": 0.5, "behavior": {"type": "route", "path": "M360 108 C362 106 368.7 99.3 372 96 C375.3 92.7 380.7 90.3 380 88 C379.3 85.7 367.7 84 368 82 C368.3 80 381.7 78 382 76 C382.3 74 369.3 72.3 370 70 C370.7 67.7 384.3 64.7 386 62 C387.7 59.3 379.3 56.3 380 54 C380.7 51.7 387.7 50.7 390 48 C392.3 45.3 393 41 394 38 C395 35 395.7 31.3 396 30", "dur": 70}},
+    {"use": "usa/people/tourist", "count": 7, "area": [346, 102, 58, 10], "scale": 0.55, "spacing": 5, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9], "avoid": ["water", "road"], "allow": ["bridge"]}},
+    {"use": "usa/people/tourist", "count": 5, "area": [408, 92, 40, 7], "scale": 0.55, "spacing": 5, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9], "avoid": ["water", "road"], "allow": ["bridge"]}},
+    {"use": "people/walker", "count": 6, "area": [250, 96, 200, 10], "scale": 0.55, "spacing": 8, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#d9a77e", "#a8714f"], "--hair": ["#2a2421", "#3d302a", "#6b4a35", "#c9a26a"], "--shirt": ["#e9785a", "#8cbfdc", "#f3d38a", "#a8d5b0", "#f2a6c0"], "--pants": ["#3d4a6b", "#56627e", "#6b5a48"]}, "behavior": {"type": "wander", "speed": 4.5, "pause": [2, 9], "avoid": ["water", "road"], "allow": ["bridge"]}},
+    {"use": "usa/people/tourist", "count": 5, "area": [884, 128, 48, 10], "scale": 0.55, "spacing": 5, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9], "avoid": ["water", "road"], "allow": ["bridge"]}},
+    {"use": "usa/people/ranger", "count": 2, "area": [350, 104, 90, 8], "scale": 0.55, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9], "avoid": ["water", "road"], "allow": ["bridge"]}},
+    {"use": "usa/animal/squirrel", "count": 4, "area": [200, 140, 280, 120], "scale": 0.45},
+    {"use": "usa/vehicle/car.svg", "count": 3, "scale": 0.45, "vars": {"--car": ["#e9785a", "#8cbfdc", "#f3d38a", "#a8d5b0"]}, "behavior": {"type": "route", "path": "M-30 122 C-5 120.3 74.3 115 120 112 C165.7 109 214 103.7 244 104 C274 104.3 277.3 112 300 114 C322.7 116 358.3 117 380 116 C401.7 115 415 110 430 108 C445 106 455 97 470 104 C485 111 505 136 520 150 C535 164 546.7 175.3 560 188 C573.3 200.7 586.7 217 600 226 C613.3 235 623.3 240.7 640 242 C656.7 243.3 681.7 236.7 700 234 C718.3 231.3 733.3 230.7 750 226 C766.7 221.3 783.3 213.7 800 206 C816.7 198.3 833.3 189.3 850 180 C866.7 170.7 886.7 156.3 900 150 C913.3 143.7 915 141.7 930 142 C945 142.3 980 150.3 990 152", "dur": 150}},
+    {"use": "usa/vehicle/car.svg", "count": 1, "scale": 0.45, "vars": {"--car": "#f2f2ee"}, "behavior": {"type": "route", "path": "M366 340 C367 326.7 370 286.7 372 260 C374 233.3 376.7 203.7 378 180 C379.3 156.3 379.7 128.3 380 118", "dur": 40}},
+    {"use": "usa/vehicle/kayak.svg", "count": 3, "layer": "water", "scale": 0.32, "behavior": {"type": "route", "path": "M8 19 C16.7 18.5 36.3 15.2 60 16 C83.7 16.8 120 24.3 150 24 C180 23.7 210 14.7 240 14 C270 13.3 303.3 20.3 330 20 C356.7 19.7 376.7 11.7 400 12 C423.3 12.3 443.3 21.2 470 22 C496.7 22.8 531.7 16.3 560 17 C588.3 17.7 613.3 26 640 26 C666.7 26 695 16.7 720 17 C745 17.3 770 23.5 790 28 C810 32.5 826.3 41.3 840 44 C853.7 46.7 866.7 44 872 44", "dur": 260}},
+    {"use": "usa/animal/condor.svg", "count": 3, "z": 34, "scale": 0.7, "area": [200, 20, 640, 130], "behavior": {"type": "wander", "speed": 7, "pause": [0, 0.6], "avoid": []}},
+    {"use": "animal/birds.svg", "count": 1, "z": 40, "behavior": {"type": "route", "path": "M-60 150 C240 110 560 190 1020 130", "dur": 90}}
   ],
   "labels": [
-    {
-      "text": {
-        "ko": "매더포인트",
-        "en": "Mather Point",
-        "zh": "马瑟角"
-      },
-      "at": [
-        419,
-        52
-      ],
-      "size": 9,
-      "info": {
-        "emoji": "🏞️",
-        "kind": "지명",
-        "title": {
-          "ko": "매더포인트",
-          "en": "Mather Point",
-          "zh": "马瑟角"
-        },
-        "desc": {
-          "ko": "남쪽 림에서 가장 유명한 전망대예요. 협곡과 콜로라도강이 한눈에 보여요.",
-          "en": "The most famous viewpoint on the South Rim. The canyon and the Colorado River lie before you.",
-          "zh": "南缘最有名的观景点。峡谷和科罗拉多河尽收眼底。"
-        }
-      }
-    },
-    {
-      "text": {
-        "ko": "야바파이 포인트",
-        "en": "Yavapai Point",
-        "zh": "亚瓦帕伊角"
-      },
-      "at": [
-        442,
-        55
-      ],
-      "size": 7.7,
-      "info": {
-        "emoji": "🏘️",
-        "kind": "지명",
-        "title": {
-          "ko": "야바파이 포인트",
-          "en": "Yavapai Point",
-          "zh": "亚瓦帕伊角"
-        },
-        "desc": {
-          "ko": "남쪽 림의 전망대예요. 협곡의 지층이 책장처럼 보여요.",
-          "en": "A viewpoint on the South Rim. The canyon strata look like bookshelves.",
-          "zh": "南缘的观景点。峡谷岩层像书架一样。"
-        }
-      }
-    },
-    {
-      "text": {
-        "ko": "데저트뷰",
-        "en": "Desert View",
-        "zh": "沙漠景观"
-      },
-      "at": [
-        910,
-        155
-      ],
-      "size": 8.4,
-      "info": {
-        "emoji": "🗼",
-        "kind": "지명",
-        "title": {
-          "ko": "데저트뷰",
-          "en": "Desert View",
-          "zh": "沙漠景观"
-        },
-        "desc": {
-          "ko": "동쪽 끝 돌탑 전망대예요. 올라가면 협곡과 콜로라도강이 한눈에 보여요.",
-          "en": "The stone watchtower at the east end. Climb up and the canyon and the Colorado River lie before you.",
-          "zh": "东端的石塔观景点。爬上去峡谷和科罗拉多河尽收眼底。"
-        }
-      }
-    },
-    {
-      "text": {
-        "ko": "콜로라도강",
-        "en": "Colorado River",
-        "zh": "科罗拉多河"
-      },
-      "at": [
-        620,
-        200
-      ],
-      "size": 7.7,
-      "info": {
-        "emoji": "🌊",
-        "kind": "지명",
-        "title": {
-          "ko": "콜로라도강",
-          "en": "Colorado River",
-          "zh": "科罗拉多河"
-        },
-        "desc": {
-          "ko": "협곡을 깎아 만든 강이에요. 600만 년 동안 파내려가 지금의 협곡이 됐어요.",
-          "en": "The river that carved the canyon. It has been cutting down for six million years.",
-          "zh": "切出峡谷的河。用600万年时间向下切割形成了如今的峡谷。"
-        }
-      }
-    }
+    {"text": {"ko": "매더포인트", "en": "Mather Point", "zh": "马瑟角"}, "at": [430, 108], "size": 9, "info": {"emoji": "🏞️", "kind": "지명", "title": {"ko": "매더포인트", "en": "Mather Point", "zh": "马瑟角"}, "desc": {"ko": "남쪽 림에서 가장 유명한 전망대예요. 협곡과 콜로라도강이 한눈에 보여요.", "en": "The most famous viewpoint on the South Rim. The canyon and the Colorado River lie before you.", "zh": "南缘最有名的观景点。峡谷和科罗拉多河尽收眼底。"}}},
+    {"text": {"ko": "야바파이 포인트", "en": "Yavapai Point", "zh": "亚瓦帕伊角"}, "at": [414, 62], "size": 7.7, "info": {"emoji": "🏘️", "kind": "지명", "title": {"ko": "야바파이 포인트", "en": "Yavapai Point", "zh": "亚瓦帕伊角"}, "desc": {"ko": "남쪽 림의 전망대예요. 협곡의 지층이 책장처럼 보여요.", "en": "A viewpoint on the South Rim. The canyon strata look like bookshelves.", "zh": "南缘的观景点。峡谷岩层像书架一样。"}}},
+    {"text": {"ko": "데저트뷰", "en": "Desert View", "zh": "沙漠景观"}, "at": [916, 158], "size": 8.4, "info": {"emoji": "🗼", "kind": "지명", "title": {"ko": "데저트뷰", "en": "Desert View", "zh": "沙漠景观"}, "desc": {"ko": "동쪽 끝 돌탑 전망대예요. 올라가면 협곡과 콜로라도강이 한눈에 보여요.", "en": "The stone watchtower at the east end. Climb up and the canyon and the Colorado River lie before you.", "zh": "东端的石塔观景点。爬上去峡谷和科罗拉多河尽收眼底。"}}},
+    {"text": {"ko": "콜로라도강", "en": "Colorado River", "zh": "科罗拉多河"}, "at": [560, 37], "size": 7.7, "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "콜로라도강", "en": "Colorado River", "zh": "科罗拉多河"}, "desc": {"ko": "협곡을 깎아 만든 강이에요. 600만 년 동안 파내려가 지금의 협곡이 됐어요.", "en": "The river that carved the canyon. It has been cutting down for six million years.", "zh": "切出峡谷的河。用600万年时间向下切割形成了如今的峡谷。"}}},
+    {"text": {"ko": "브라이트 엔젤 트레일", "en": "Bright Angel Trail", "zh": "光明天使步道"}, "at": [298, 58], "size": 7.4, "info": {"emoji": "🫏", "kind": "지명", "title": {"ko": "브라이트 엔젤 트레일", "en": "Bright Angel Trail", "zh": "光明天使步道"}, "desc": {"ko": "빌리지에서 협곡 바닥까지 지그재그로 내려가는 길이에요. 노새들이 짐을 지고 줄지어 오르내려요.", "en": "A zigzag trail from the village down to the canyon floor. Mules carry packs up and down in a line.", "zh": "从村庄蜿蜒下到峡谷底部的步道。骡子驮着行李排队上下。"}}},
+    {"text": {"ko": "그랜드캐니언 빌리지", "en": "Grand Canyon Village", "zh": "大峡谷村"}, "at": [372, 154], "size": 8.4, "info": {"emoji": "🏕️", "kind": "지명", "title": {"ko": "그랜드캐니언 빌리지", "en": "Grand Canyon Village", "zh": "大峡谷村"}, "desc": {"ko": "남쪽 림의 작은 마을이에요. 통나무 롯지와 전망대가 협곡 바로 앞에 있어요.", "en": "A small village on the South Rim, with log lodges and viewpoints right at the canyon edge.", "zh": "南缘的小村庄，原木小屋和观景台就在峡谷边上。"}}}
   ]
 }

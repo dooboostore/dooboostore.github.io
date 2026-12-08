@@ -10,7 +10,8 @@ export type Box = { x: number; y: number; w: number; h: number };
 export type Behavior =
   // avoid: 들어가면 안 되는 지면 구역(data-zone), allow: avoid 안이라도 허용되는 구역 (예: 물 위의 다리)
   | { type: 'wander'; speed: number; pause?: [number, number]; avoid?: string[]; allow?: string[] }
-  | { type: 'route'; path: string; dur: number };
+  // rotate "auto": SVG animateMotion 의 rotate="auto" 처럼 경로 방향으로 돌린다 — 위에서 본 그림(앞이 위쪽, 예: 선로 위 기차)에 쓴다. 없으면 옆모습 그림을 좌우로만 뒤집는다
+  | { type: 'route'; path: string; dur: number; rotate?: 'auto' };
 export type Part = { use: string; at: [number, number]; scale?: number; rotate?: number; anim?: string; under?: boolean };
 type View = { svg?: string; mirror?: string; parts?: Part[] };
 // z: 기본 높이(지면 위, 로컬 좌표 단위) — 나비처럼 원래 떠 있는 것. 배치(placement.z)가 덮어쓴다

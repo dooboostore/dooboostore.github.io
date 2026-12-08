@@ -1,13 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 22">
-  <!-- 제트보트: 협곡 강을 쌩쌩 달리는 노란 보트 -->
-  <ellipse cx="24" cy="19.8" rx="21" ry="1.5" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M4 18 Q6 10 14 9 L34 9 Q42 10 44 16 L42 18 Z" fill="var(--hull, #e8b64a)"/>
-    <path d="M4 18 Q6 10 14 9 L16 9 L10 18 Z" fill="#000" opacity="0.12"/>
-    <path d="M12 9 Q22 7.4 32 9 L30 12.4 L14 12.4 Z" fill="#3d4a5c"/>
-    <g fill="#d8eff9"><rect x="15" y="9.6" width="3" height="2.2" rx="0.4"/><rect x="19" y="9.6" width="3" height="2.2" rx="0.4"/><rect x="23" y="9.6" width="3" height="2.2" rx="0.4"/></g>
-    <path d="M30 9.4 Q34 9.6 36.4 8.4 L37.4 9.8 Q35 11 32.6 11 L30 14.4 Z" fill="#3d4a5c"/>
-    <path d="M6 18.4 Q24 19.6 42 18" fill="none" stroke="#fff" stroke-width="0.6" opacity="0.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 16" data-foot="0.5 0.86"><style>
+    @keyframes syhbma5_0{0%{r:1.2px}50%{r:2px}100%{r:1.2px}}
+    @keyframes syhbma5_1{0%{r:1.4px}50%{r:0.8px}100%{r:1.4px}}
+    @keyframes syhbma5_2{0%{cy:8.6px}50%{cy:7.4px}100%{cy:8.6px}}
+    .syhbma5e3{animation:syhbma5_0 0.8s linear 0s infinite}
+    .syhbma5e4{animation:syhbma5_1 0.8s linear 0s infinite}
+    .syhbma5e5{animation:syhbma5_2 0.6s linear 0s infinite}
+  </style>
+  <!-- 쇼토버 제트보트 (오른쪽으로 감): 빨간 날렵한 선체, 구명조끼 입은 사람들, 꼬리 쪽 하얀 물보라가 부서진다 -->
+  <!-- 물보라 -->
+  <g fill="#ffffff" stroke="#bfe3f2" stroke-width="0.3">
+    <circle cx="4" cy="10.6" r="1.6" class="syhbma5e3"/>
+    <circle cx="2.2" cy="9" r="1.1" class="syhbma5e4"/>
+    <circle cx="5.6" cy="8.4" r="1" class="syhbma5e5"/>
+    <circle cx="1.2" cy="11.6" r="0.9"/>
   </g>
-  <g fill="#fff" opacity="0.8"><ellipse cx="8" cy="14" rx="2" ry="0.8"/><ellipse cx="12" cy="15.4" rx="2.6" ry="1"/></g>
+  <path d="M6 13.8 Q14 12.6 22 13.8" stroke="#fff" stroke-width="0.6" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 사람 (구명조끼) -->
+    <g stroke-width="0.35">
+      <rect x="11" y="5.4" width="3" height="3.4" rx="1" fill="#f2c641"/><circle cx="12.5" cy="4.4" r="1.4" fill="#f4d6bd"/>
+      <rect x="16.4" y="5.4" width="3" height="3.4" rx="1" fill="#f2c641"/><circle cx="17.9" cy="4.4" r="1.4" fill="#d9a77e"/>
+      <rect x="21.8" y="5.4" width="3" height="3.4" rx="1" fill="#f2c641"/><circle cx="23.3" cy="4.4" r="1.4" fill="#eac3a2"/>
+    </g>
+    <g stroke="none"><path d="M11.1 4.2 A1.45 1.45 0 0 1 13.9 3.9 Z" fill="#6b4a35"/><path d="M16.5 4.2 A1.45 1.45 0 0 1 19.3 3.9 Z" fill="#2a2421"/><path d="M21.9 4.2 A1.45 1.45 0 0 1 24.7 3.9 Z" fill="#f2c641"/></g>
+    <!-- 앞유리 -->
+    <path d="M27.4 8.4 L28.6 5.4 L31 5.6 L30.6 8.4 Z" fill="#cfe7ef"/>
+    <!-- 선체 -->
+    <path d="M6 8.4 L33 8.4 C36 8.4 38.4 9.4 39 10.4 C37.2 12.6 34 13.6 30 13.6 L9 13.6 C7 13.6 6 12.6 6 11.2 Z" fill="var(--hull, #d9463b)"/>
+    <path d="M6.4 10.4 L38 10.4" stroke="#fbf6ea" stroke-width="0.8" fill="none"/>
+    <path d="M8 9 L33 9" stroke="#fff" stroke-opacity="0.35" stroke-width="0.6" fill="none"/>
+  </g>
 </svg>

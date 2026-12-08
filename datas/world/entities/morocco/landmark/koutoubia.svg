@@ -1,24 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 56">
-  <!-- 쿠투비아: 마라케시 분홍 미나렛, 밤엔 꼭대기 불빛 -->
-  <ellipse cx="20" cy="54.4" rx="17" ry="1.3" fill="#3b5a2e" opacity="0.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -7 44 71">
+  <!-- 쿠투비아 모스크: 장밋빛 사암 네모 미나렛(층마다 다른 아치 무늬 판), 꼭대기 청록 타일 띠와 둥근 톱니 성가퀴,
+       작은 등탑 위 금빛 구슬 셋(자무르). 옆으로 초록 기와 예배당 지붕. 해 질 녘 기도 시간처럼 밤엔 창과 등탑에 불이 든다 -->
+  <ellipse cx="22" cy="62.6" rx="21" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
+
   <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="6" y="40" width="28" height="13" rx="1" fill="var(--wall, #e0a878)"/>
-    <rect x="6" y="40" width="28" height="3" rx="1" fill="#000" opacity="0.08"/>
-    <g fill="#fdfbf4"><path d="M10 50 L10 46.4 C10 44.8 13.2 44.8 13.2 46.4 L13.2 50 Z"/><path d="M18.4 50 L18.4 46.4 C18.4 44.8 21.6 44.8 21.6 46.4 L21.6 50 Z"/><path d="M26.8 50 L26.8 46.4 C26.8 44.8 30 44.8 30 46.4 L30 50 Z"/></g>
-    <rect x="13" y="12" width="14" height="29" rx="1" fill="var(--tower, #e8b088)"/>
-    <rect x="13" y="12" width="14" height="4" rx="1" fill="#000" opacity="0.08"/>
-    <g stroke="#a06a50" stroke-width="0.4" fill="none" opacity="0.7"><path d="M14 18 L26 18 M14 22 L26 22 M14 26 L26 26 M14 30 L26 30 M14 34 L26 34"/></g>
-    <g fill="#7d8a96"><rect x="18" y="19" width="4" height="5" rx="1"/><rect x="18" y="27" width="4" height="5" rx="1"/></g>
-    <rect x="11" y="8" width="18" height="4.4" rx="1" fill="#c98a64"/>
-    <rect x="16" y="2.4" width="8" height="6" rx="1" fill="#e8b088"/>
-    <path d="M20 2.4 L20 0.4" fill="none"/>
-    <circle cx="20" cy="1" r="1" fill="#e8b64a"/>
+    <!-- 예배당 (낮은 몸채) + 초록 기와 -->
+    <rect x="1.6" y="50" width="40.8" height="12.2" rx="1.2" fill="#e3b08e"/>
+    <path d="M1 51 L4 46.4 L40 46.4 L43 51 Z" fill="#4f9a74"/>
+    <g fill="none" stroke="#3a7a5a" stroke-width="0.35"><path d="M8 46.8 L7 50.6 M14 46.8 L13.6 50.6 M30 46.8 L30.4 50.6 M36 46.8 L37 50.6"/></g>
+    <path d="M4 46.4 L40 46.4" stroke-width="0.6"/>
+    <!-- 예배당 아치 문 -->
+    <path d="M4.6 62 V56 Q6.6 53.4 8.6 56 V62 Z" fill="#8a5a3f"/>
+    <path d="M35.4 62 V56 Q37.4 53.4 39.4 56 V62 Z" fill="#8a5a3f"/>
+    <!-- 미나렛 몸통 -->
+    <rect x="12.6" y="12" width="18.8" height="50" rx="0.8" fill="#dd9c78"/>
+    <!-- 큰 대문 -->
+    <path d="M18.4 62 V55.4 Q22 51.6 25.6 55.4 V62 Z" fill="#7a4a35"/>
   </g>
-  <g fill="#fff" opacity="0.25"><rect x="13.6" y="13.4" width="0.9" height="26" rx="0.45"/></g>
+  <!-- 오른쪽 그늘 -->
+  <rect x="26.6" y="12.4" width="4.4" height="49.4" fill="#000" opacity="0.08"/>
+  <path d="M13.6 13 V60" stroke="#fff" stroke-width="0.6" opacity="0.3" stroke-linecap="round"/>
+  <!-- 층마다 다른 장식 판 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <!-- 3층: 다엽 아치 창 셋 -->
+    <rect x="14.6" y="15" width="14.8" height="10" rx="0.6" fill="#cf8a66"/>
+    <path d="M16.6 24 V19 Q17.6 17 18.6 19 V24 Z M21 24 V18.4 Q22 16.2 23 18.4 V24 Z M25.4 24 V19 Q26.4 17 27.4 19 V24 Z" fill="#7a4a35"/>
+    <!-- 2층: 격자 마름모 판 -->
+    <rect x="14.6" y="28" width="14.8" height="12" rx="0.6" fill="#cf8a66"/>
+    <path d="M20 39 V33 Q22 30 24 33 V39 Z" fill="#7a4a35"/>
+    <!-- 1층: 말발굽 아치 -->
+    <rect x="14.6" y="43" width="14.8" height="8.6" rx="0.6" fill="#cf8a66"/>
+    <path d="M19.6 50.6 V47.4 Q19.4 44.6 22 44.4 Q24.6 44.6 24.4 47.4 V50.6 Z" fill="#7a4a35"/>
+  </g>
+  <g stroke="#b06f4c" stroke-width="0.35" fill="none" stroke-linecap="round">
+    <path d="M15.4 30 L17.6 32.4 L15.4 34.8 M28.6 30 L26.4 32.4 L28.6 34.8 M15.4 34.8 L17.6 37.2 L15.4 39.6 M28.6 34.8 L26.4 37.2 L28.6 39.6"/>
+    <path d="M15.4 16 Q22 14.6 28.6 16 M15.4 44 Q16.4 46 15.4 48 M28.6 44 Q27.6 46 28.6 48"/>
+  </g>
+  <!-- 청록 타일 띠 -->
+  <rect x="12.6" y="9.4" width="18.8" height="2.8" rx="0.6" fill="#3aa39a" stroke="#5b4636" stroke-width="0.5"/>
+  <g fill="#ffffff" opacity="0.6"><circle cx="15" cy="10.8" r="0.4"/><circle cx="18" cy="10.8" r="0.4"/><circle cx="21" cy="10.8" r="0.4"/><circle cx="24" cy="10.8" r="0.4"/><circle cx="27" cy="10.8" r="0.4"/><circle cx="30" cy="10.8" r="0.4"/></g>
+  <!-- 둥근 톱니 성가퀴 -->
+  <g fill="#dd9c78" stroke="#5b4636" stroke-width="0.45">
+    <path d="M12.6 9.6 V7.6 Q13.8 6.4 15 7.6 V9.6 Z"/><path d="M16.4 9.6 V7.6 Q17.6 6.4 18.8 7.6 V9.6 Z"/><path d="M20.2 9.6 V7.6 Q21.4 6.4 22.6 7.6 V9.6 Z" transform="translate(0.4 0)"/><path d="M24.4 9.6 V7.6 Q25.6 6.4 26.8 7.6 V9.6 Z"/><path d="M28.2 9.6 V7.6 Q29.4 6.4 30.6 7.6 V9.6 Z" transform="translate(0.8 0)"/>
+  </g>
+  <!-- 등탑 + 돔 + 금빛 구슬 셋 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="18.2" y="2.6" width="7.6" height="6.4" rx="0.6" fill="#dd9c78"/>
+    <path d="M20.6 8.6 V5.6 Q22 4 23.4 5.6 V8.6 Z" fill="#7a4a35"/>
+    <path d="M18 2.8 Q22 -0.6 26 2.8 Z" fill="#4f9a74"/>
+  </g>
+  <path d="M22 1.4 V-6" stroke="#5b4636" stroke-width="0.4"/>
+  <g fill="#f2c14e" stroke="#5b4636" stroke-width="0.35"><circle cx="22" cy="-0.4" r="1.1"/><circle cx="22" cy="-2.8" r="0.9"/><circle cx="22" cy="-4.8" r="0.7"/></g>
+
+  <!-- 밤 불빛 -->
   <g fill="#ffd77a" style="opacity: var(--night, 0)">
-    <rect x="18.3" y="19.3" width="3.4" height="4.4" rx="0.8"/><rect x="18.3" y="27.3" width="3.4" height="4.4" rx="0.8"/>
-    <circle cx="20" cy="1" r="1"/>
-    <rect x="10.4" y="46.8" width="2.4" height="3" rx="0.5"/><rect x="27.2" y="46.8" width="2.4" height="3" rx="0.5"/>
+    <path d="M16.9 23.7 V19 Q17.6 17.4 18.3 19 V23.7 Z M21.3 23.7 V18.4 Q22 16.6 22.7 18.4 V23.7 Z M25.7 23.7 V19 Q26.4 17.4 27.1 19 V23.7 Z"/>
+    <path d="M20.3 38.7 V33 Q22 30.6 23.7 33 V38.7 Z"/><path d="M20.9 8.3 V5.7 Q22 4.4 23.1 5.7 V8.3 Z"/>
+    <path d="M18.7 61.7 V55.6 Q22 52 25.3 55.6 V61.7 Z"/>
   </g>
-  <g fill="#7cb366"><circle cx="4" cy="52" r="1.6"/><circle cx="36" cy="52" r="1.6"/></g>
+  <rect x="12.6" y="12" width="18.8" height="50" fill="#ffb27a" style="opacity: calc(var(--night, 0) * 0.18)"/>
 </svg>

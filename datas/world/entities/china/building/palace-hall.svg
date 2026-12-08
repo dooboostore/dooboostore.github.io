@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 26">
+  <!-- 궁궐 전각: 흰 기단 위 다섯 칸 붉은 집, 금빛 격자문, 처마가 둥글게 들린 우진각 지붕(색 변수 roof — 자금성은 노랑, 옹화궁·사당은 초록). 밤엔 문살에 불빛 -->
+  <ellipse cx="20" cy="25" rx="18.6" ry="1" fill="#3b5a2e" fill-opacity="0.2"/>
+  <rect x="3" y="21.4" width="34" height="3.6" rx="1.2" fill="#f4f1ea" stroke="#5b4636" stroke-width="0.45"/>
+  <path fill="none" d="M3.6 23.92 L36.4 23.92" stroke="#000" stroke-opacity="0.08" stroke-width="1.8" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"><path d="M17.4 25 L18 21.6 L22 21.6 L22.6 25 Z" fill="#ebe4d6"/></g>
+  <rect x="7.6" y="12.4" width="24.8" height="9.2" rx="0.5" fill="#d96a50" stroke="#5b4636" stroke-width="0.45"/>
+  <g fill="#e8b64a" stroke="#5b4636" stroke-width="0.27"><rect x="8.59" y="14.98" width="2.98" height="6.62" rx="0.36"/><rect x="13.55" y="14.98" width="2.98" height="6.62" rx="0.36"/><rect x="18.51" y="14.98" width="2.98" height="6.62" rx="0.36"/><rect x="23.47" y="14.98" width="2.98" height="6.62" rx="0.36"/><rect x="28.43" y="14.98" width="2.98" height="6.62" rx="0.36"/></g>
+  <g fill="#ffd77a" style="opacity: calc(0.1 + var(--night, 0) * 0.9)"><rect x="8.95" y="15.64" width="2.26" height="3.31" rx="0.3"/><rect x="13.91" y="15.64" width="2.26" height="3.31" rx="0.3"/><rect x="18.87" y="15.64" width="2.26" height="3.31" rx="0.3"/><rect x="23.83" y="15.64" width="2.26" height="3.31" rx="0.3"/><rect x="28.79" y="15.64" width="2.26" height="3.31" rx="0.3"/></g>
+  <path fill="none" d="M7.6 14.98 L32.4 14.98" stroke="#c98a2e" stroke-width="0.23" opacity="0.7"/>
+  <g fill="#8f3a2c" stroke="#5b4636" stroke-width="0.27"><rect x="7.15" y="12.4" width="0.89" height="9.2" rx="0.4"/><rect x="12.11" y="12.4" width="0.89" height="9.2" rx="0.4"/><rect x="17.07" y="12.4" width="0.89" height="9.2" rx="0.4"/><rect x="22.03" y="12.4" width="0.89" height="9.2" rx="0.4"/><rect x="26.99" y="12.4" width="0.89" height="9.2" rx="0.4"/><rect x="31.95" y="12.4" width="0.89" height="9.2" rx="0.4"/></g>
+  <path d="M5.2 13.6 Q20 15.25 34.8 13.6 L34.2 10.93 L5.8 10.93 Z" fill="#3f9a80" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M3 13.6 C4.4 14.22 6.2 13.39 8.4 11.34 L31.6 11.34 C33.8 13.39 35.6 14.22 37 13.6 C36.6 12.16 34.6 10.1 32.4 7.84 C31.6 6.91 30.8 6.4 29.8 6.4 L10.2 6.4 C9.2 6.4 8.4 6.91 7.6 7.84 C5.4 10.1 3.4 12.16 3 13.6 Z" fill="var(--roof, #e8b64a)" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/>
+  <path d="M10.2 6.4 L29.8 6.4 C30.6 6.4 31 7.22 30.8 8.46 L9.2 8.46 C9 7.22 9.4 6.4 10.2 6.4 Z" fill="#fff" fill-opacity="0.26"/>
+  <g stroke="#000" stroke-opacity="0.12" stroke-width="0.3" stroke-linecap="round"><line x1="10" y1="7" x2="7.6" y2="10.93"/><line x1="12.22" y1="7" x2="10.36" y2="10.93"/><line x1="14.44" y1="7" x2="13.11" y2="10.93"/><line x1="16.67" y1="7" x2="15.87" y2="10.93"/><line x1="18.89" y1="7" x2="18.62" y2="10.93"/><line x1="21.11" y1="7" x2="21.38" y2="10.93"/><line x1="23.33" y1="7" x2="24.13" y2="10.93"/><line x1="25.56" y1="7" x2="26.89" y2="10.93"/><line x1="27.78" y1="7" x2="29.64" y2="10.93"/><line x1="30" y1="7" x2="32.4" y2="10.93"/></g>
+  <rect x="8.2" y="5.2" width="23.6" height="1.8" rx="0.9" fill="#d99a2e" stroke="#5b4636" stroke-width="0.45"/>
+  <circle cx="8.4" cy="5.8" r="1.1" fill="#d99a2e" stroke="#5b4636" stroke-width="0.4"/>
+  <circle cx="31.6" cy="5.8" r="1.1" fill="#d99a2e" stroke="#5b4636" stroke-width="0.4"/>
+</svg>

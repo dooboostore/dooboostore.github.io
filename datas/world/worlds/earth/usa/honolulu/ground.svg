@@ -32,20 +32,55 @@
   </g>
 
   <!-- ==== 도시 장식 (손으로: 산·공원·광장·지명 라벨 등, 그림체 가이드 §8.6) ==== -->
-  <!-- 와이키키 앞바다 (손으로: OSM 차단 중이라 직접 그림) -->
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path d="M-20 430 Q120 412 260 420 Q400 428 480 416 Q600 404 720 414 Q840 424 980 410 L980 672 L-20 672 Z" fill="#b9de98"/>
-    <path d="M-20 430 Q120 412 260 420 Q400 428 480 416 Q600 404 720 414 Q840 424 980 410" fill="none" stroke="#b9de98" stroke-width="14"/>
-    <path d="M-20 436 Q120 418 260 426 Q400 434 480 422 Q600 410 720 420 Q840 430 980 416 L980 672 L-20 672 Z" fill="#f3e4bf"/>
-    <path d="M-20 436 Q120 418 260 426 Q400 434 480 422 Q600 410 720 420 Q840 430 980 416 L980 672 L-20 672 Z" fill="#7cc6ea" data-zone="water"/>
-    <path d="M-20 436 Q120 418 260 426 Q400 434 480 422 Q600 410 720 420 Q840 430 980 416" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.7"/>
-    <g fill="#fff" opacity="0.5"><path d="M60 480 q10 -8 20 0 t20 0 M300 540 q10 -8 20 0 t20 0 M600 520 q10 -8 20 0 t20 0 M820 480 q10 -8 20 0 t20 0 M150 580 q10 -8 20 0 t20 0 M700 590 q10 -8 20 0 t20 0"/></g>
+  <!-- 코올라우 산맥: 북쪽의 부드러운 초록 능선과 걸린 구름, 마노아 계곡 무지개 -->
+  <g stroke="#5b8f4e" stroke-width="1" stroke-linejoin="round">
+    <path d="M44 104 C80 70 120 90 180 50 C240 10 300 70 360 30 C420 0 480 60 540 24 C600 -6 680 50 740 20 C800 -6 840 20 860 30 C872 70 876 120 862 178 C800 186 720 160 600 180 C460 200 300 170 160 190 C110 196 84 190 72 172 Z" fill="#8cc56f" opacity="0.75"/>
   </g>
-  <!-- 와이키키 거리 (손으로) -->
+  <g fill="none" stroke="#6aa85a" stroke-width="1.2" stroke-linecap="round" opacity="0.6"><path d="M180 52 C176 90 170 130 160 180 M360 32 C356 80 350 120 340 170 M540 26 C536 70 532 120 520 180 M740 22 C736 70 732 120 724 170"/></g>
+  <g opacity="0.5" fill="#ffffff"><ellipse cx="300" cy="70" rx="40" ry="9"/><ellipse cx="330" cy="64" rx="24" ry="8"/><ellipse cx="640" cy="54" rx="36" ry="8"/></g>
+  <g fill="none" stroke-linecap="round" opacity="0.45" stroke-width="3">
+    <path d="M330 200 A70 70 0 0 1 470 200" stroke="#ef6a7a"/><path d="M333.4 200 A66.6 66.6 0 0 1 466.6 200" stroke="#f2a13a"/><path d="M336.8 200 A63.2 63.2 0 0 1 463.2 200" stroke="#f2d641"/>
+    <path d="M340.2 200 A59.8 59.8 0 0 1 459.8 200" stroke="#7cc06a"/><path d="M343.6 200 A56.4 56.4 0 0 1 456.4 200" stroke="#5aa0d6"/><path d="M347 200 A53 53 0 0 1 453 200" stroke="#9a7ad6"/>
+  </g>
+  <!-- 펀치볼 분화구 (국립묘지 언덕) -->
+  <ellipse cx="254" cy="256" rx="22" ry="11" fill="#9fd37f" stroke="#7fb466" stroke-width="1"/>
+  <ellipse cx="254" cy="255" rx="13" ry="6" fill="#b7e39a" stroke="#8cc56f" stroke-width="0.6"/>
+
+  <!-- 와이키키 · 알라모아나 모래 해변 + 물가 거품 -->
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M240 396 L940 386" stroke="#5b4636" stroke-width="5.6"/>
-    <path d="M240 396 L940 386" stroke="#ece6da" stroke-width="4.2" data-zone="road"/>
-    <path d="M350 396 L350 320 M600 392 L600 310" stroke="#5b4636" stroke-width="5.6"/>
-    <path d="M350 396 L350 320 M600 392 L600 310" stroke="#ece6da" stroke-width="4.2" data-zone="road"/>
+    <path d="M260.8 393.2 Q260.8 393.2 290.8 405.2 Q320.8 417.2 335.8 426.2 Q350.8 435.2 359.8 447.2 Q368.8 459.2 377.8 471.2 Q386.8 483.2 392.8 495.2 Q398.8 507.2 405.8 516.2 T412.8 525.2" stroke="#f3e4bf" stroke-width="9"/>
+    <path d="M257.3 396.7 Q257.3 396.7 287.3 408.7 Q317.3 420.7 332.3 429.7 Q347.3 438.7 356.3 450.7 Q365.3 462.7 374.3 474.7 Q383.3 486.7 389.3 498.7 Q395.3 510.7 402.3 519.7 T409.3 528.7" stroke="#ffffff" stroke-width="1" stroke-dasharray="6 4" opacity="0.85"/>
+  </g>
+  <g fill="#e8d4a8"><circle cx="330" cy="424" r="0.7"/><circle cx="352" cy="444" r="0.6"/><circle cx="372" cy="470" r="0.7"/><circle cx="388" cy="494" r="0.6"/></g>
+  <!-- 알라모아나 해변 공원 · 카피올라니 공원 -->
+  <path d="M214 362 C230 362 250 370 270 380 C262 386 246 386 228 380 C218 376 210 370 214 362 Z" fill="#a6d98a" stroke="#8cc56f" stroke-width="0.8"/>
+  <ellipse cx="402" cy="462" rx="17" ry="9" fill="#a6d98a" stroke="#8cc56f" stroke-width="0.8"/>
+  <path d="M390 466 C398 458 408 458 414 462" fill="none" stroke="#f3e4bf" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- 알라와이 운하 (사람은 다리로 건넌다) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M262 378 C290 372 320 368 350 374 C380 382 404 398 420 414 C428 422 432 430 434 438" stroke="#5b4636" stroke-width="6"/>
+    <path d="M262 378 C290 372 320 368 350 374 C380 382 404 398 420 414 C428 422 432 430 434 438" stroke="#7cc6ea" stroke-width="4.6" data-zone="water"/>
+    <path d="M262 378 C290 372 320 368 350 374 C380 382 404 398 420 414 C428 422 432 430 434 438" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="3 5" opacity="0.7"/>
+  </g>
+  <g stroke-linecap="round">
+    <line x1="318" y1="363" x2="322" y2="377" stroke="#5b4636" stroke-width="3.4"/>
+    <line x1="318" y1="363" x2="322" y2="377" stroke="#e6dfd2" stroke-width="2.4" data-zone="bridge"/>
+    <line x1="391" y1="377" x2="382" y2="392" stroke="#5b4636" stroke-width="3.4"/>
+    <line x1="391" y1="377" x2="382" y2="392" stroke="#e6dfd2" stroke-width="2.4" data-zone="bridge"/>
+  </g>
+
+  <!-- 손도로: H-1 고속도로 · 알라모아나 대로 · 칼라카우아 거리 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M126 310 C160 308 220 300 300 296 C420 290 560 288 700 298 C800 306 880 318 980 326" stroke="#5b4636" stroke-width="5.6"/>
+    <path d="M126 310 C160 308 220 300 300 296 C420 290 560 288 700 298 C800 306 880 318 980 326" stroke="#ece6da" stroke-width="4.2" data-zone="road"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M220.4 356.6 Q220.4 356.6 246.9 368.6 Q273.4 380.6 303.4 392.6 T333.4 404.6" stroke="#5b4636" stroke-width="5.6"/>
+    <path d="M220.4 356.6 Q220.4 356.6 246.9 368.6 Q273.4 380.6 303.4 392.6 T333.4 404.6" stroke="#ece6da" stroke-width="4.2" data-zone="road"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M339.0 399.0 Q339.0 399.0 354.0 408.0 Q369.0 417.0 378.0 429.0 Q387.0 441.0 396.0 453.0 T405.0 465.0" stroke="#5b4636" stroke-width="5.6"/>
+    <path d="M339.0 399.0 Q339.0 399.0 354.0 408.0 Q369.0 417.0 378.0 429.0 Q387.0 441.0 396.0 453.0 T405.0 465.0" stroke="#ece6da" stroke-width="4.2" data-zone="road"/>
   </g>
 </svg>

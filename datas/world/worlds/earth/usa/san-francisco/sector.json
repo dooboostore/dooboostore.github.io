@@ -1,272 +1,76 @@
 {
-  "local": {
-    "size": [
-      960,
-      825
-    ],
-    "ground": "ground.svg",
-    "boundary": "boundary.json"
-  },
+  "local": {"size": [960, 825], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
-    {
-      "use": "usa/landmark/golden-gate.svg",
-      "at": [
-        418,
-        472
-      ],
-      "scale": 0.85,
-      "layer": "water"
-    },
-    {
-      "use": "usa/landmark/alcatraz.svg",
-      "at": [
-        546,
-        387
-      ],
-      "scale": 0.9,
-      "layer": "water"
-    },
-    {
-      "use": "usa/animal/sealion.svg",
-      "at": [
-        560,
-        462
-      ],
-      "scale": 1
-    },
-    {
-      "use": "usa/building/painted-lady.svg",
-      "at": [
-        500,
-        551
-      ],
-      "scale": 0.9
-    },
-    {
-      "use": "usa/building/painted-lady.svg",
-      "at": [
-        543,
-        551
-      ],
-      "scale": 0.9,
-      "vars": {
-        "--wall": "#b7d4e8",
-        "--roof": "#8a5f7a"
-      }
-    },
-    {
-      "use": "people/walker",
-      "count": 10,
-      "area": [
-        480,
-        480,
-        140,
-        120
-      ],
-      "scale": 0.7,
-      "spacing": 6,
-      "vars": {
-        "--skin": [
-          "#f4d6bd",
-          "#eac3a2",
-          "#d9a77e"
-        ],
-        "--hair": [
-          "#2a2421",
-          "#3d302a",
-          "#6b4a35"
-        ],
-        "--shirt": [
-          "#e9785a",
-          "#8cbfdc",
-          "#f3d38a"
-        ],
-        "--pants": [
-          "#3d4a6b",
-          "#56627e"
-        ]
-      }
-    },
-    {
-      "use": "animal/pigeon",
-      "count": 5,
-      "area": [
-        480,
-        480,
-        140,
-        120
-      ],
-      "spacing": 5
-    },
-    {
-      "use": "animal/birds.svg",
-      "count": 1,
-      "z": 30,
-      "behavior": {
-        "type": "route",
-        "path": "M-60 380 C240 340 560 460 1020 400",
-        "dur": 80
-      }
-    },
-    {
-      "use": "usa/vehicle/cable-car.svg",
-      "count": 1,
-      "scale": 0.8,
-      "vars": {
-        "car": "#8a3d3d",
-        "trim": "#e8b64a"
-      },
-      "behavior": {
-        "type": "route",
-        "path": "M614 501 L556 501",
-        "dur": 40
-      }
-    },
-    {
-      "use": "usa/vehicle/cable-car.svg",
-      "count": 1,
-      "scale": 0.8,
-      "vars": {
-        "car": "#3e6b5a",
-        "trim": "#f2c641"
-      },
-      "behavior": {
-        "type": "route",
-        "path": "M585 523 L585 490",
-        "dur": 36
-      }
-    }
+    {"use": "korea/vehicle/ferry.svg", "count": 1, "scale": 0.26, "layer": "water", "vars": {"--hull": "#3e6b8a"}, "behavior": {"type": "route", "path": "M600 436 Q584 414 560 404 Q586 422 600 436", "dur": 90}},
+    {"use": "vehicle/boat.svg", "count": 2, "scale": 0.3, "layer": "water", "spacing": 20, "behavior": {"type": "route", "path": "M470 428 Q530 412 600 424 Q540 431 470 428", "dur": 110}},
+    {"use": "vehicle/boat.svg", "count": 1, "scale": 0.3, "layer": "water", "behavior": {"type": "route", "path": "M356 440 Q384 418 440 412 Q396 432 356 440", "dur": 80}},
+    {"use": "usa/landmark/golden-gate.svg", "at": [406, 453], "layer": "water"},
+    {"use": "usa/landmark/alcatraz.svg", "at": [546, 394], "scale": 0.85, "layer": "water"},
+    {"use": "usa/animal/sealion.svg", "at": [[574, 433.6], [578.6, 438], [574.4, 442.2]], "scale": 0.36, "layer": "water"},
+    {"use": "usa/animal/sealion.svg", "at": [[580.6, 434.4], [581.4, 438.6]], "scale": 0.34, "flip": true, "layer": "water"},
+    {"use": "usa/building/painted-lady.svg", "at": [[503, 551], [515.4, 551], [527.8, 551], [540.2, 551], [552.6, 551]], "scale": 0.5, "vars": {"--wall": ["#f3b8c6", "#b7d4e8", "#f6dc8c", "#c8e4b8", "#e3c4ec", "#f7c9a0"], "--roof": ["#6b5a8a", "#4f6f8a", "#8a5f7a", "#5e7a5a"], "--trim": ["#fbf3e1", "#ffffff"], "--door": ["#8a5a3f", "#4f6fb0", "#c2523f"], "--flower": ["#f08fb0", "#e9785a", "#f2c641"]}},
+    {"use": "usa/building/painted-lady.svg", "count": 9, "area": [470, 468, 76, 30], "scale": 0.46, "spacing": 13, "avoid": ["water", "road"], "vars": {"--wall": ["#f3b8c6", "#b7d4e8", "#f6dc8c", "#c8e4b8", "#e3c4ec", "#f7c9a0"], "--roof": ["#6b5a8a", "#4f6f8a", "#8a5f7a", "#5e7a5a"], "--trim": ["#fbf3e1", "#ffffff"], "--door": ["#8a5a3f", "#4f6fb0", "#c2523f"], "--flower": ["#f08fb0", "#e9785a", "#f2c641"]}},
+    {"use": "usa/building/painted-lady.svg", "count": 5, "area": [570, 475, 12, 22], "scale": 0.44, "spacing": 12, "avoid": ["water", "road"], "vars": {"--wall": ["#f3b8c6", "#b7d4e8", "#f6dc8c", "#c8e4b8", "#e3c4ec", "#f7c9a0"], "--roof": ["#6b5a8a", "#4f6f8a", "#8a5f7a", "#5e7a5a"], "--trim": ["#fbf3e1", "#ffffff"], "--door": ["#8a5a3f", "#4f6fb0", "#c2523f"], "--flower": ["#f08fb0", "#e9785a", "#f2c641"]}},
+    {"use": "usa/building/painted-lady.svg", "count": 8, "area": [552, 612, 40, 34], "scale": 0.46, "spacing": 13, "avoid": ["water", "road"], "vars": {"--wall": ["#f3b8c6", "#b7d4e8", "#f6dc8c", "#c8e4b8", "#e3c4ec", "#f7c9a0"], "--roof": ["#6b5a8a", "#4f6f8a", "#8a5f7a", "#5e7a5a"], "--trim": ["#fbf3e1", "#ffffff"], "--door": ["#8a5a3f", "#4f6fb0", "#c2523f"], "--flower": ["#f08fb0", "#e9785a", "#f2c641"]}},
+    {"use": "usa/building/painted-lady.svg", "count": 6, "area": [494, 594, 26, 24], "scale": 0.46, "spacing": 13, "avoid": ["water", "road"], "vars": {"--wall": ["#f3b8c6", "#b7d4e8", "#f6dc8c", "#c8e4b8", "#e3c4ec", "#f7c9a0"], "--roof": ["#6b5a8a", "#4f6f8a", "#8a5f7a", "#5e7a5a"], "--trim": ["#fbf3e1", "#ffffff"], "--door": ["#8a5a3f", "#4f6fb0", "#c2523f"], "--flower": ["#f08fb0", "#e9785a", "#f2c641"]}},
+    {"use": "usa/building/rowhouse.svg", "count": 14, "area": [336, 596, 120, 70], "scale": 0.62, "spacing": 12, "avoid": ["water", "road"], "vars": {"--wall": ["#f6efe0", "#f3d9c2", "#dfe9ef", "#f4e6b8", "#e8d8ea"], "--trim": ["#ffffff", "#e8e1d2"], "--door": ["#8a5a3f", "#4f6fb0"]}},
+    {"use": "usa/building/rowhouse.svg", "count": 8, "area": [336, 545, 70, 18], "scale": 0.62, "spacing": 12, "avoid": ["water", "road"], "vars": {"--wall": ["#f6efe0", "#f3d9c2", "#dfe9ef", "#f4e6b8"]}},
+    {"use": "usa/building/skyscraper.svg", "count": 7, "area": [603, 490, 22, 30], "scale": 0.5, "spacing": 8, "avoid": ["water", "road"], "vars": {"--stone": ["#e8e1d2", "#d6cfc3", "#c9d6df"], "--glass": ["#9fc4d6", "#8fb4c4", "#b7d4e8"]}},
+    {"use": "china/structure/lantern-pole.svg", "at": [[590, 494], [590, 502], [592.6, 498]], "scale": 0.45},
+    {"use": "china/people/taichi-elder", "count": 2, "area": [587, 488, 10, 8], "scale": 0.5, "spacing": 4},
+    {"use": "spain/nature/palm.svg", "at": [[590.4, 507.4], [600.6, 507.4], [590.4, 518.4], [600.6, 518.4]], "scale": 0.3},
+    {"use": "usa/structure/hotdog-cart.svg", "at": [598, 520.6], "scale": 0.35},
+    {"use": "nature/pine.svg", "count": 22, "area": [414, 464, 64, 54], "scale": 0.55, "spacing": 6, "avoid": ["water", "road"]},
+    {"use": "usa/nature/oak.svg", "count": 22, "area": [326, 568, 150, 17], "scale": 0.5, "spacing": 6, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 12, "area": [326, 568, 150, 17], "scale": 0.5, "spacing": 6, "avoid": ["water", "road"], "vars": {"--leaf": ["#7cb366", "#6aac63", "#8cc56f"]}},
+    {"use": "nature/flowers.svg", "count": 8, "area": [330, 570, 140, 14], "scale": 0.6, "spacing": 8, "avoid": ["water", "road"], "vars": {"--petal": ["#f08fb0", "#f2c641", "#ffffff"]}},
+    {"use": "nature/round-tree.svg", "at": [[506, 571], [512, 580], [541, 571], [544, 580]], "scale": 0.45},
+    {"use": "spain/nature/palm.svg", "at": [[526, 601], [546, 601], [528, 613], [545, 613]], "scale": 0.32},
+    {"use": "nature/round-tree.svg", "at": [[583, 468], [597, 469], [586, 471]], "scale": 0.4},
+    {"use": "usa/people/jogger", "count": 3, "area": [418, 452, 70, 5], "scale": 0.5, "spacing": 6},
+    {"use": "usa/people/jogger", "count": 2, "area": [400, 380, 10, 66], "scale": 0.46, "spacing": 10},
+    {"use": "usa/people/tourist", "count": 2, "area": [400, 400, 10, 46], "scale": 0.46, "spacing": 10},
+    {"use": "people/walker", "count": 6, "area": [418, 466, 60, 50], "scale": 0.5, "spacing": 6, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#d9a77e", "#b8835a"], "--hair": ["#2a2421", "#3d302a", "#6b4a35", "#c98a4a"], "--shirt": ["#8cbfdc", "#a8d5b0", "#f3d38a"], "--pants": ["#3d4a6b", "#56627e", "#6b5a4e", "#c9b48a"]}},
+    {"use": "people/walker", "count": 10, "area": [468, 466, 140, 40], "scale": 0.5, "spacing": 6, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#d9a77e", "#b8835a"], "--hair": ["#2a2421", "#3d302a", "#6b4a35", "#c98a4a"], "--shirt": ["#e9785a", "#8cbfdc", "#f3d38a", "#f08fb0", "#fbf8f2"], "--pants": ["#3d4a6b", "#56627e", "#6b5a4e", "#c9b48a"]}},
+    {"use": "usa/people/tourist", "count": 7, "area": [552, 446, 40, 8], "scale": 0.5, "spacing": 5},
+    {"use": "usa/people/tourist", "count": 5, "area": [588, 505, 14, 14], "scale": 0.5, "spacing": 4},
+    {"use": "usa/people/business", "count": 6, "area": [596, 486, 26, 34], "scale": 0.5, "spacing": 5},
+    {"use": "usa/people/student", "count": 3, "area": [556, 476, 30, 30], "scale": 0.5, "spacing": 5},
+    {"use": "usa/people/tourist", "count": 4, "area": [504, 568, 40, 12], "scale": 0.5, "spacing": 5},
+    {"use": "usa/people/kid", "count": 3, "area": [504, 568, 40, 12], "scale": 0.46, "spacing": 5},
+    {"use": "usa/people/jogger", "count": 4, "area": [330, 568, 140, 16], "scale": 0.5, "spacing": 8},
+    {"use": "usa/people/kid", "count": 3, "area": [380, 568, 80, 16], "scale": 0.46, "spacing": 8},
+    {"use": "people/walker", "count": 6, "area": [500, 595, 60, 40], "scale": 0.5, "spacing": 6, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#d9a77e", "#b8835a"], "--hair": ["#2a2421", "#3d302a", "#6b4a35", "#c98a4a"], "--shirt": ["#e9785a", "#a8d5b0", "#e3c4ec"], "--pants": ["#3d4a6b", "#56627e", "#6b5a4e", "#c9b48a"]}},
+    {"use": "people/walker", "count": 6, "area": [340, 598, 110, 70], "scale": 0.5, "spacing": 8, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#d9a77e", "#b8835a"], "--hair": ["#2a2421", "#3d302a", "#6b4a35", "#c98a4a"], "--shirt": ["#8cbfdc", "#fbf8f2", "#f3d38a"], "--pants": ["#3d4a6b", "#56627e", "#6b5a4e", "#c9b48a"]}},
+    {"use": "australia/people/surfer", "count": 4, "area": [316, 540, 8, 160], "scale": 0.5, "spacing": 12},
+    {"use": "brazil/people/beach-goer", "count": 3, "area": [316, 560, 8, 130], "scale": 0.5, "spacing": 14},
+    {"use": "korea/people/hiker", "count": 3, "area": [472, 620, 22, 8], "scale": 0.46, "spacing": 5},
+    {"use": "animal/pigeon", "count": 5, "area": [586, 504, 16, 16], "spacing": 3, "scale": 0.8},
+    {"use": "usa/animal/squirrel", "count": 4, "area": [330, 570, 140, 14], "scale": 0.6, "spacing": 10},
+    {"use": "animal/butterfly", "count": 4, "area": [503, 566, 44, 16], "spacing": 6, "vars": {"--wing": ["#ffc4e0", "#ffffff", "#ffd36e"]}},
+    {"use": "usa/vehicle/cable-car.svg", "count": 2, "scale": 0.3, "vars": {"--car": ["#8a3d3d", "#3e6b5a"], "--trim": "#e8b64a"}, "behavior": {"type": "route", "path": "M586 524 L585 489 L560 493 L553 456 L560 493 L585 489 L586 524", "dur": 110}},
+    {"use": "usa/vehicle/cable-car.svg", "count": 1, "scale": 0.3, "vars": {"--car": "#3e5a8a", "--trim": "#f2c641"}, "behavior": {"type": "route", "path": "M615 499 L553 504 L615 499", "dur": 70}},
+    {"use": "usa/vehicle/car.svg", "count": 2, "scale": 0.34, "vars": {"--car": ["#e9785a", "#8cbfdc", "#f2c641", "#a8d5b0", "#fbf8f2", "#c2523f"]}, "behavior": {"type": "route", "path": "M408.8 449 L404.6 376", "dur": 22}},
+    {"use": "usa/vehicle/car.svg", "count": 2, "scale": 0.34, "vars": {"--car": ["#e9785a", "#8cbfdc", "#f2c641", "#a8d5b0", "#fbf8f2", "#c2523f"]}, "behavior": {"type": "route", "path": "M402 376 L406.2 449", "dur": 24}},
+    {"use": "usa/vehicle/car.svg", "count": 2, "scale": 0.4, "vars": {"--car": ["#e9785a", "#8cbfdc", "#f2c641", "#a8d5b0", "#fbf8f2", "#c2523f"]}, "behavior": {"type": "route", "path": "M466.1 464.1 L474.7 464.2 L491 478.2 L542.1 470", "dur": 30}},
+    {"use": "usa/vehicle/taxi.svg", "count": 1, "scale": 0.4, "behavior": {"type": "route", "path": "M542.1 469.7 L490.9 477.8 L475 463.8 L466.2 463.2", "dur": 30}},
+    {"use": "usa/vehicle/taxi.svg", "count": 2, "scale": 0.4, "behavior": {"type": "route", "path": "M541.1 460.6 L590.1 452.5 L599.8 460.7 L611.1 476.7", "dur": 34}},
+    {"use": "usa/vehicle/city-bus.svg", "count": 1, "scale": 0.4, "vars": {"--bus": "#fbf8f2", "--stripe": "#c2523f"}, "behavior": {"type": "route", "path": "M343.8 540.6 L419.5 537.1 L462.5 534.6 L483.3 531.3", "dur": 60}},
+    {"use": "usa/vehicle/car.svg", "count": 2, "scale": 0.4, "vars": {"--car": ["#e9785a", "#8cbfdc", "#f2c641", "#a8d5b0", "#fbf8f2", "#c2523f"]}, "behavior": {"type": "route", "path": "M463.1 570 L467.2 566.9 L543.3 555.9", "dur": 30}},
+    {"use": "usa/vehicle/car.svg", "count": 2, "scale": 0.4, "vars": {"--car": ["#e9785a", "#8cbfdc", "#f2c641", "#a8d5b0", "#fbf8f2", "#c2523f"]}, "behavior": {"type": "route", "path": "M412.7 686.2 L407 586.3", "dur": 36}},
+    {"use": "usa/vehicle/car.svg", "count": 2, "scale": 0.4, "vars": {"--car": ["#e9785a", "#8cbfdc", "#f2c641", "#a8d5b0", "#fbf8f2", "#c2523f"]}, "behavior": {"type": "route", "path": "M635.8 511.2 L589.7 554.5 L587.9 561.8 L591.5 578.6", "dur": 34}},
+    {"use": "animal/birds.svg", "count": 2, "z": 34, "behavior": {"type": "route", "path": "M-60 380 C240 340 560 460 1020 400", "dur": 80}},
+    {"use": "animal/birds.svg", "count": 1, "z": 26, "behavior": {"type": "route", "path": "M300 700 C420 560 520 460 700 380", "dur": 64}}
   ],
   "labels": [
-    {
-      "text": {
-        "ko": "금문교",
-        "en": "Golden Gate Bridge",
-        "zh": "金门大桥"
-      },
-      "at": [
-        370,
-        440
-      ],
-      "size": 10.5,
-      "info": {
-        "emoji": "🌉",
-        "kind": "지명",
-        "title": {
-          "ko": "금문교",
-          "en": "Golden Gate Bridge",
-          "zh": "金门大桥"
-        },
-        "desc": {
-          "ko": "주황색 현수교예요. 안개 사이로 탑이 삐죽 나오면 모두가 카메라를 들어요.",
-          "en": "The orange suspension bridge. When its towers peek through the fog, everyone raises their camera.",
-          "zh": "橙色的悬索桥。当桥塔从雾中探出来时人人都会举起相机。"
-        }
-      }
-    },
-    {
-      "text": {
-        "ko": "알카트라즈",
-        "en": "Alcatraz",
-        "zh": "恶魔岛"
-      },
-      "at": [
-        604,
-        368
-      ],
-      "size": 9,
-      "info": {
-        "emoji": "🗼",
-        "kind": "지명",
-        "title": {
-          "ko": "알카트라즈",
-          "en": "Alcatraz",
-          "zh": "恶魔岛"
-        },
-        "desc": {
-          "ko": "만 한가운데 바위섬 감옥이에요. 탈출 불가능하다던 곳, 지금은 갈매기들의 섬이에요.",
-          "en": "A rock-island prison in the middle of the bay. Said to be inescapable, now it belongs to the seagulls.",
-          "zh": "海湾中央岩石岛上的监狱。曾号称无法逃脱如今是海鸥们的岛。"
-        }
-      }
-    },
-    {
-      "text": {
-        "ko": "피어39",
-        "en": "Pier 39",
-        "zh": "39号码头"
-      },
-      "at": [
-        560,
-        472
-      ],
-      "size": 8.4,
-      "info": {
-        "emoji": "🦭",
-        "kind": "지명",
-        "title": {
-          "ko": "피어39",
-          "en": "Pier 39",
-          "zh": "39号码头"
-        },
-        "desc": {
-          "ko": "바다사자들이 낮잠 자는 부두예요. 낑낑거리는 소리가 끊이지 않아요.",
-          "en": "The pier where sea lions nap. Their barking never stops.",
-          "zh": "海狮们睡午觉的码头。嗷嗷的叫声不断。"
-        }
-      }
-    },
-    {
-      "text": {
-        "ko": "페인티드 레이디",
-        "en": "Painted Ladies",
-        "zh": "彩绘女士"
-      },
-      "at": [
-        521,
-        585
-      ],
-      "size": 8.4,
-      "info": {
-        "emoji": "🏠",
-        "kind": "지명",
-        "title": {
-          "ko": "페인티드 레이디",
-          "en": "Painted Ladies",
-          "zh": "彩绘女士"
-        },
-        "desc": {
-          "ko": "알록달록 빅토리아식 주택이에요. 파스텔 벽과 하얀 장식이 예뻐요.",
-          "en": "Colourful Victorian houses, pretty in pastel with white trim.",
-          "zh": "五颜六色的维多利亚式住宅粉彩墙面配白色装饰很漂亮。"
-        }
-      }
-    },
-    {
-      "text": {
-        "ko": "차이나타운",
-        "en": "Chinatown",
-        "zh": "唐人街"
-      },
-      "at": [
-        610,
-        540
-      ],
-      "size": 7.7,
-      "info": {
-        "emoji": "🏮",
-        "kind": "지명",
-        "title": {
-          "ko": "차이나타운",
-          "en": "Chinatown",
-          "zh": "唐人街"
-        },
-        "desc": {
-          "ko": "북미에서 가장 오래된 차이나타운이에요. 용 문패가 반겨줘요.",
-          "en": "The oldest Chinatown in North America. A dragon gate welcomes you.",
-          "zh": "北美最古老的唐人街。龙门牌楼迎接着你。"
-        }
-      }
-    }
+    {"text": {"ko": "금문교", "en": "Golden Gate Bridge", "zh": "金门大桥"}, "at": [384, 404], "size": 10.5, "info": {"emoji": "🌉", "kind": "지명", "title": {"ko": "금문교", "en": "Golden Gate Bridge", "zh": "金门大桥"}, "desc": {"ko": "주황색 현수교예요. 안개 사이로 탑이 삐죽 나오면 모두가 카메라를 들어요.", "en": "The orange suspension bridge. When its towers peek through the fog, everyone raises their camera.", "zh": "橙色的悬索桥。当桥塔从雾中探出来时人人都会举起相机。"}}},
+    {"text": {"ko": "알카트라즈", "en": "Alcatraz", "zh": "恶魔岛"}, "at": [546, 358], "size": 9, "info": {"emoji": "🗼", "kind": "지명", "title": {"ko": "알카트라즈", "en": "Alcatraz", "zh": "恶魔岛"}, "desc": {"ko": "만 한가운데 바위섬 감옥이에요. 탈출 불가능하다던 곳, 지금은 갈매기들의 섬이에요.", "en": "A rock-island prison in the middle of the bay. Said to be inescapable, now it belongs to the seagulls.", "zh": "海湾中央岩石岛上的监狱。曾号称无法逃脱如今是海鸥们的岛。"}}},
+    {"text": {"ko": "피어39", "en": "Pier 39", "zh": "39号码头"}, "at": [600, 426], "size": 8.4, "info": {"emoji": "🦭", "kind": "지명", "title": {"ko": "피어39", "en": "Pier 39", "zh": "39号码头"}, "desc": {"ko": "바다사자들이 낮잠 자는 부두예요. 낑낑거리는 소리가 끊이지 않아요.", "en": "The pier where sea lions nap. Their barking never stops.", "zh": "海狮们睡午觉的码头。嗷嗷的叫声不断。"}}},
+    {"text": {"ko": "페인티드 레이디", "en": "Painted Ladies", "zh": "彩绘女士"}, "at": [526, 527], "size": 8.4, "info": {"emoji": "🏠", "kind": "지명", "title": {"ko": "페인티드 레이디", "en": "Painted Ladies", "zh": "彩绘女士"}, "desc": {"ko": "알록달록 빅토리아식 주택이에요. 파스텔 벽과 하얀 장식이 예뻐요.", "en": "Colourful Victorian houses, pretty in pastel with white trim.", "zh": "五颜六色的维多利亚式住宅粉彩墙面配白色装饰很漂亮。"}}},
+    {"text": {"ko": "차이나타운", "en": "Chinatown", "zh": "唐人街"}, "at": [590, 486], "size": 7.7, "info": {"emoji": "🏮", "kind": "지명", "title": {"ko": "차이나타운", "en": "Chinatown", "zh": "唐人街"}, "desc": {"ko": "북미에서 가장 오래된 차이나타운이에요. 용 문패가 반겨줘요.", "en": "The oldest Chinatown in North America. A dragon gate welcomes you.", "zh": "北美最古老的唐人街。龙门牌楼迎接着你。"}}},
+    {"text": {"ko": "롬바드 거리", "en": "Lombard Street", "zh": "九曲花街"}, "at": [557, 458], "size": 7, "info": {"emoji": "🌸", "kind": "지명", "title": {"ko": "롬바드 거리", "en": "Lombard Street", "zh": "九曲花街"}, "desc": {"ko": "세상에서 가장 꼬불꼬불한 길이에요. 수국 꽃밭 사이로 차들이 천천히 지그재그로 내려가요.", "en": "The crookedest street in the world. Cars zigzag slowly down between hydrangea beds.", "zh": "世界上最弯曲的街道。汽车在绣球花丛间慢慢地之字形下行。"}}},
+    {"text": {"ko": "골든게이트 공원", "en": "Golden Gate Park", "zh": "金门公园"}, "at": [400, 596], "size": 8.4, "info": {"emoji": "🌳", "kind": "지명", "title": {"ko": "골든게이트 공원", "en": "Golden Gate Park", "zh": "金门公园"}, "desc": {"ko": "도시를 가로지르는 길쭉한 숲 공원이에요. 호수에서 보트를 타고 잔디에서 낮잠을 자요.", "en": "A long forest park across the city. Row a boat on the lake, nap on the lawn.", "zh": "横穿城市的狭长森林公园。在湖上划船，在草地上午睡。"}}},
+    {"text": {"ko": "오션 비치", "en": "Ocean Beach", "zh": "海洋海滩"}, "at": [306, 640], "size": 7.7, "info": {"emoji": "🏄", "kind": "지명", "title": {"ko": "오션 비치", "en": "Ocean Beach", "zh": "海洋海滩"}, "desc": {"ko": "태평양이 바로 앞인 긴 모래 해변이에요. 서퍼들이 차가운 파도를 기다려요.", "en": "A long sandy beach right on the Pacific. Surfers wait for cold waves.", "zh": "面朝太平洋的长沙滩。冲浪者们在等待冰凉的海浪。"}}},
+    {"text": {"ko": "유니언 스퀘어", "en": "Union Square", "zh": "联合广场"}, "at": [596, 530], "size": 7, "info": {"emoji": "❤️", "kind": "지명", "title": {"ko": "유니언 스퀘어", "en": "Union Square", "zh": "联合广场"}, "desc": {"ko": "케이블카가 출발하는 도심 광장이에요. 하트 조각과 야자수가 반겨요.", "en": "The downtown square where the cable cars start, with heart sculptures and palm trees.", "zh": "缆车出发的市中心广场，心形雕塑和棕榈树欢迎你。"}}}
   ]
 }

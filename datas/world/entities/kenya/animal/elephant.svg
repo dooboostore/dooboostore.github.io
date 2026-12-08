@@ -1,23 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 36">
-  <!-- 코끼리: 커다란 귀를 펄럭이는 초원의 거인 -->
-  <ellipse cx="28" cy="34.4" rx="25" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="12" y="24" width="4.5" height="8" rx="1.4" fill="#9aa0ac"/>
-    <rect x="21" y="24" width="4.5" height="8" rx="1.4" fill="#9aa0ac"/>
-    <rect x="33" y="24" width="4.5" height="8" rx="1.4" fill="#9aa0ac"/>
-    <rect x="41" y="24" width="4.5" height="8" rx="1.4" fill="#9aa0ac"/>
-    <g fill="#7a7f8a"><rect x="12" y="29" width="4.5" height="3" rx="1.2"/><rect x="21" y="29" width="4.5" height="3" rx="1.2"/><rect x="33" y="29" width="4.5" height="3" rx="1.2"/><rect x="41" y="29" width="4.5" height="3" rx="1.2"/></g>
-    <path d="M6 20 Q18 13 34 14 L46 15.4 Q48 18.6 44 21 Q32 25 18 24 Q7 23.4 6 20 Z" fill="#9aa0ac"/>
-    <path d="M6 20 Q18 13 34 14 L34.8 15.4 Q22 13.4 10 18.4 Q6.8 19.6 6 20 Z" fill="#000" opacity="0.08"/>
-    <path d="M8 24 Q5.4 25.4 4.8 27.6 Q7.4 28.2 9.4 26.4 Z" fill="#8a8f98"/>
-    <path d="M38 14 Q40 6.4 44.6 6 Q48.6 5.8 49.4 9.4 Q51.4 9 52.4 10.6 Q51 12 49.2 12.2 Q50.4 16.4 48.4 21.4 Q47.6 23.4 45.6 23.2 Q43.6 20.4 44.4 16.4 Q42.4 15.4 38 14 Z" fill="#9aa0ac"/>
-    <circle cx="47" cy="11" r="1" fill="#fff"/><circle cx="47" cy="11" r="0.5" fill="#2a2421"/><circle cx="47.3" cy="10.7" r="0.17" fill="#fff"/>
-    <ellipse cx="45.2" cy="12.8" rx="0.6" ry="0.4" fill="#f4a08a" opacity="0.85"/>
-    <path d="M42.6 19 Q41.4 14.6 39.4 12 Q37.6 10 35.6 10.4 L34.4 16.4 Z" fill="#8a8f98"/>
-    <path d="M46.6 19.4 Q46.2 24.6 44.6 29.2 Q43.9 31.2 42.3 30.8 Q42.9 27.6 43.5 23.4 Q43.8 21 44.6 19.2 Z" fill="#8a8f98"/>
-    <path d="M42.9 29.8 L41.7 31.4 L43.1 31.8" fill="none" stroke-width="0.35"/>
-    <path d="M50 19.4 Q52 24.4 50.4 29.4" fill="none" stroke-width="0.5" opacity="0.7"/>
-    <g fill="none" opacity="0.4"><path d="M18 19.4 Q26 18.4 34 19.4 M18 22.2 Q26 21.4 34 22.2" stroke-width="0.4"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 32"><style>
+    @keyframes sb0afhf_0{0%{transform:translate(7.6px, 12.4px) rotate(0deg) translate(-7.6px, -12.4px)}25%{transform:translate(7.6px, 12.4px) rotate(12deg) translate(-7.6px, -12.4px)}50%{transform:translate(7.6px, 12.4px) rotate(0deg) translate(-7.6px, -12.4px)}75%{transform:translate(7.6px, 12.4px) rotate(-4deg) translate(-7.6px, -12.4px)}100%{transform:translate(7.6px, 12.4px) rotate(0deg) translate(-7.6px, -12.4px)}}
+    @keyframes sb0afhf_1{0%{transform:translate(37.6px, 14.6px) rotate(0deg) translate(-37.6px, -14.6px)}40%{transform:translate(37.6px, 14.6px) rotate(5deg) translate(-37.6px, -14.6px)}75%{transform:translate(37.6px, 14.6px) rotate(-2deg) translate(-37.6px, -14.6px)}100%{transform:translate(37.6px, 14.6px) rotate(0deg) translate(-37.6px, -14.6px)}}
+    @keyframes sb0afhf_2{0%{transform:translate(32.6px, 8px) rotate(0deg) translate(-32.6px, -8px)}18%{transform:translate(32.6px, 8px) rotate(-9deg) translate(-32.6px, -8px)}40%{transform:translate(32.6px, 8px) rotate(0deg) translate(-32.6px, -8px)}100%{transform:translate(32.6px, 8px) rotate(0deg) translate(-32.6px, -8px)}}
+    .sb0afhfe3{transform-box:view-box;transform-origin:0 0;animation:sb0afhf_0 3.4s linear 0s infinite}
+    .sb0afhfe4{transform-box:view-box;transform-origin:0 0;animation:sb0afhf_1 4.6s linear 0s infinite}
+    .sb0afhfe5{transform-box:view-box;transform-origin:0 0;animation:sb0afhf_2 3.8s linear 0s infinite}
+  </style>
+  <!-- 아프리카코끼리 (오른쪽을 향함): 둥근 등, 아프리카 대륙 모양의 큰 귀(펄럭), 크림색 상아, 코를 살랑살랑, 꼬리 술. 무리로 두면 scale 0.6 은 아기 코끼리 -->
+  <ellipse cx="22" cy="30.8" rx="17" ry="1.3" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 꼬리 -->
+    <g class="sb0afhfe3">
+      
+      <path d="M7.6 12.4 Q5.6 15.4 5.8 19.6" fill="none" stroke-width="0.6"/>
+      <path d="M5.2 19.2 Q5.8 18.6 6.4 19.2 L6.2 21.4 Q5.8 22 5.4 21.4 Z" fill="#6f6a6e"/>
+    </g>
+    <!-- 먼 쪽 다리 -->
+    <rect x="12.6" y="19" width="4.6" height="10.6" rx="2" fill="#959aa3"/>
+    <rect x="29.8" y="19" width="4.6" height="10.6" rx="2" fill="#959aa3"/>
+    <!-- 몸 -->
+    <path d="M7.4 16.6 C6.6 10.6 10.6 6.6 17 6.2 C24 5.8 30 6.8 32.6 10.4 C34 12.6 33.8 17.4 33 20.4 C32.4 22.8 30.4 23.6 28 23.6 L12.4 23.6 C9.4 23.6 7.8 21 7.4 16.6 Z" fill="#aab0b9"/>
+    <!-- 가까운 다리 -->
+    <rect x="9.4" y="19.6" width="5" height="10.4" rx="2.1" fill="#aab0b9"/>
+    <rect x="26.4" y="19.6" width="5" height="10.4" rx="2.1" fill="#aab0b9"/>
+    <g fill="#f1e7d2" stroke-width="0.35"><ellipse cx="10.8" cy="29.6" rx="0.7" ry="0.45"/><ellipse cx="13" cy="29.6" rx="0.7" ry="0.45"/><ellipse cx="27.8" cy="29.6" rx="0.7" ry="0.45"/><ellipse cx="30" cy="29.6" rx="0.7" ry="0.45"/></g>
+    <!-- 머리 -->
+    <path d="M30.2 9.6 C31 6.2 34 5 36.6 5.6 C39.2 6.2 40.2 8.6 39.8 11.6 C39.6 13.4 38.8 15 37.4 16 L32.4 16.6 Z" fill="#aab0b9"/>
+    <!-- 코 (살랑) -->
+    <g class="sb0afhfe4">
+      
+      <path d="M36 14 C38.8 14.4 39.8 17.4 39.6 21 C39.4 24.4 40.2 26.6 42 26.6 C42.6 26.6 42.8 27.6 42.2 28 C39.2 29 37.2 26.8 37.2 23 C37.2 19.6 36.6 17.6 34.8 16.6 Z" fill="#aab0b9"/>
+      <g fill="none" stroke-width="0.3" opacity="0.5"><path d="M37.6 18.2 L39.4 18"/><path d="M37.8 20.4 L39.6 20.2"/><path d="M37.8 22.6 L39.5 22.6"/></g>
+    </g>
+    <!-- 상아 -->
+    <path d="M36.4 15.6 Q39.2 16.4 40.8 19 Q40.6 19.8 39.8 19.4 Q38.2 17.6 36 17 Z" fill="#fbf3dc" stroke-width="0.4"/>
+    <!-- 귀 (펄럭) -->
+    <g class="sb0afhfe5">
+      
+      <path d="M32.8 6.4 C28.6 4.6 24.6 6.8 24.2 11.4 C23.8 15.4 25.6 19.6 28.4 20.6 C29.8 21 30.4 19.6 31 18.4 C32.4 16.8 33.6 15.6 33.8 12.6 C34 10 33.8 7.6 32.8 6.4 Z" fill="#b8bdc5"/>
+      <path d="M31.6 8 C28.8 7.2 26.4 8.8 26.2 11.8 C26 14.6 27.2 17.4 28.8 18.2 C30.4 16.4 32 14.6 32.2 12 C32.4 10.2 32.2 8.8 31.6 8 Z" fill="#d9b8b4" opacity="0.55" stroke="none"/>
+    </g>
   </g>
-  <path d="M12 16.4 Q24 13.6 36 15" stroke="#fff" stroke-width="0.5" opacity="0.3" fill="none" stroke-linecap="round"/>
+  <!-- 눈·볼 -->
+  <ellipse cx="36.6" cy="10.4" rx="0.55" ry="0.7" fill="#2f2a2b"/>
+  <circle cx="36.8" cy="10.15" r="0.2" fill="#fff"/>
+  <path d="M35.8 9.3 Q36.5 8.9 37.3 9.3" stroke="#5b4636" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="37.6" cy="12.6" rx="0.9" ry="0.5" fill="#f4a08a" opacity="0.5"/>
+  <!-- 명암: 등 하이라이트, 배 그림자, 주름 -->
+  <path d="M11 9.6 Q19 6.4 29 8" stroke="#fff" stroke-opacity="0.35" stroke-width="0.9" fill="none" stroke-linecap="round"/>
+  <path d="M10 21.8 Q20 24.2 31 21.6" stroke="#000" stroke-opacity="0.1" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="0.28" opacity="0.35" fill="none" stroke-linecap="round"><path d="M10.4 25.6 L13.2 25.6"/><path d="M27.4 25.6 L30.2 25.6"/><path d="M15 12 Q16 13 15.6 14.4"/></g>
 </svg>

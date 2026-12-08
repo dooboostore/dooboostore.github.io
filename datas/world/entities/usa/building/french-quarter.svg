@@ -1,28 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 46">
-  <!-- 프렌치쿼터 주택: 레이스 철제 난간 발코니와 셔터, 파스텔 벽. 밤엔 창과 가스등 불빛 -->
-  <ellipse cx="22" cy="44.9" rx="20" ry="1" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="16" y="1.4" width="2.2" height="3" rx="0.6" fill="#d98a6a"/>
-    <rect x="4" y="5" width="36" height="39" rx="0.9" fill="var(--wall, #a8d0c8)"/>
-    <rect x="4" y="37" width="36" height="7" rx="0.6" fill="var(--base, #7a9e98)"/>
-    <rect x="3.4" y="36.4" width="37.2" height="1.2" rx="0.6" fill="#eef4f2"/>
-    <g fill="#a9c4d6"><rect x="7" y="8.6" width="3" height="4" rx="0.8"/><rect x="12" y="8.6" width="3" height="4" rx="0.8"/><rect x="29" y="8.6" width="3" height="4" rx="0.8"/><rect x="34" y="8.6" width="3" height="4" rx="0.8"/><rect x="18" y="24" width="3" height="6" rx="0.8"/><rect x="25" y="24" width="3" height="6" rx="0.8"/></g>
-    <g fill="var(--shutter, #3e6b5a)"><rect x="5.6" y="8.6" width="1.3" height="4" rx="0.4"/><rect x="15.1" y="8.6" width="1.3" height="4" rx="0.4"/><rect x="27.6" y="8.6" width="1.3" height="4" rx="0.4"/><rect x="37.1" y="8.6" width="1.3" height="4" rx="0.4"/></g>
-    <g fill="none" stroke="#3d3d44" stroke-width="0.35"><rect x="5" y="14.4" width="34" height="6.4" rx="0.6"/><path d="M8 14.4 L8 20.8 M12 14.4 L12 20.8 M16 14.4 L16 20.8 M20 14.4 L20 20.8 M24 14.4 L24 20.8 M28 14.4 L28 20.8 M32 14.4 L32 20.8 M36 14.4 L36 20.8"/></g>
-    <path d="M18 30 L18 38.4 M28 30 L28 38.4" stroke="#3d3d44" stroke-width="0.5"/>
-    <g fill="var(--door, #3e6b5a)"><path d="M18 44 L18 33.4 C18 31.2 23 31.2 23 33.4 L23 44 Z"/><path d="M28 44 L28 33.4 C28 31.2 33 31.2 33 33.4 L33 44 Z"/></g>
-    <g fill="#e8b64a"><circle cx="22.2" cy="32" r="0.4"/><circle cx="28.8" cy="32" r="0.4"/></g>
-    <path d="M22 32 L24 32 M27 32 L29 32" fill="none" stroke-width="0.3"/>
-    <g fill="#b9c7d4"><path d="M7 42.4 L7 40.4 C7 39 10.4 39 10.4 40.4 L10.4 42.4 Z"/><path d="M35.6 42.4 L35.6 40.4 C35.6 39 39 39 39 40.4 L39 42.4 Z"/></g>
-    <g fill="none"><path d="M14 44 L14 32 M32 44 L32 32" stroke-width="0.7"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 48">
+  <!-- 프렌치쿼터 크리올 주택: 파스텔 벽(wall 변수), 층마다 키 큰 프렌치 도어와 덧창(shutter 변수), 레이스 같은 철제 난간 발코니 두 층,
+       난간에 걸린 고사리 화분과 부겐빌레아 꽃, 1층 가게 차양과 가스등. 밤엔 창과 가스등이 켜진다 -->
+  <ellipse cx="22" cy="46.6" rx="21" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 벽·처마 -->
+    <rect x="4" y="7.6" width="36" height="38.6" rx="1" fill="var(--wall, #e8c8a0)"/>
+    <rect x="2.6" y="4.4" width="38.8" height="3.8" rx="1.4" fill="#f6f1e6"/>
+    <path d="M5 4.4 L5 2.6 C5 1.8 39 1.8 39 2.6 L39 4.4" fill="#f6f1e6"/>
+    <rect x="4" y="8.2" width="36" height="1.2" rx="0.4" fill="#000" opacity="0.08" stroke="none"/>
+    <!-- 3층 -->
+    <g>
+      <rect x="7" y="10.6" width="5.2" height="6.8" rx="0.6" fill="#cfe3e8"/><rect x="19.4" y="10.6" width="5.2" height="6.8" rx="0.6" fill="#cfe3e8"/><rect x="31.8" y="10.6" width="5.2" height="6.8" rx="0.6" fill="#cfe3e8"/>
+      <g fill="var(--shutter, #3e6b5a)"><rect x="5" y="10.4" width="1.8" height="7.2" rx="0.5"/><rect x="12.4" y="10.4" width="1.8" height="7.2" rx="0.5"/><rect x="17.4" y="10.4" width="1.8" height="7.2" rx="0.5"/><rect x="24.8" y="10.4" width="1.8" height="7.2" rx="0.5"/><rect x="29.8" y="10.4" width="1.8" height="7.2" rx="0.5"/><rect x="37.2" y="10.4" width="1.8" height="7.2" rx="0.5"/></g>
+    </g>
+    <!-- 2층 -->
+    <g>
+      <rect x="7" y="22.6" width="5.2" height="7.2" rx="0.6" fill="#cfe3e8"/><rect x="19.4" y="22.6" width="5.2" height="7.2" rx="0.6" fill="#cfe3e8"/><rect x="31.8" y="22.6" width="5.2" height="7.2" rx="0.6" fill="#cfe3e8"/>
+      <g fill="var(--shutter, #3e6b5a)"><rect x="5" y="22.4" width="1.8" height="7.6" rx="0.5"/><rect x="12.4" y="22.4" width="1.8" height="7.6" rx="0.5"/><rect x="17.4" y="22.4" width="1.8" height="7.6" rx="0.5"/><rect x="24.8" y="22.4" width="1.8" height="7.6" rx="0.5"/><rect x="29.8" y="22.4" width="1.8" height="7.6" rx="0.5"/><rect x="37.2" y="22.4" width="1.8" height="7.6" rx="0.5"/></g>
+    </g>
+    <!-- 1층: 가게 문·창, 차양 -->
+    <rect x="7" y="35.6" width="10" height="7.6" rx="0.8" fill="#cfe3e8"/>
+    <path d="M24 46.2 L24 37.6 C24 35.6 29.6 35.6 29.6 37.6 L29.6 46.2 Z" fill="#7a5a44"/>
+    <rect x="32.2" y="35.6" width="5.2" height="7.6" rx="0.8" fill="#cfe3e8"/>
+    <path d="M6 34.4 L18 34.4 L18.6 36.4 C17 37.2 15.8 36.4 14.6 37.2 C13.4 36.4 12.2 37.2 11 36.4 C9.8 37.2 8.6 36.4 7.4 37.2 C6.4 36.8 5.8 36 6 34.4 Z" fill="#c2523f"/>
+    <path d="M9 34.4 L8.6 37 M12 34.4 L11.8 36.8 M15 34.4 L15 36.8" fill="none" stroke="#f6f1e6" stroke-width="0.7"/>
+    <!-- 갤러리 기둥 -->
+    <g fill="#3e3a38" stroke="none"><rect x="3" y="20.4" width="0.9" height="26" rx="0.4"/><rect x="21.6" y="20.4" width="0.9" height="26" rx="0.4"/><rect x="40.2" y="20.4" width="0.9" height="26" rx="0.4"/></g>
+    <!-- 발코니 바닥 -->
+    <rect x="1.6" y="17.6" width="40.8" height="1.6" rx="0.6" fill="#4a4442"/>
+    <rect x="1.6" y="30" width="40.8" height="1.8" rx="0.6" fill="#4a4442"/>
   </g>
-  <g fill="var(--flower, #e9577a)"><circle cx="8" cy="21.4" r="0.55"/><circle cx="9.4" cy="21.2" r="0.5"/><circle cx="36" cy="21.4" r="0.55"/><circle cx="37.4" cy="21.2" r="0.5"/></g>
-  <g fill="#7cb366"><circle cx="8.7" cy="21.6" r="0.4"/><circle cx="36.7" cy="21.6" r="0.4"/></g>
-  <g fill="#fff" opacity="0.25"><rect x="4.6" y="6" width="0.9" height="30" rx="0.45"/></g>
-  <rect x="38.4" y="6.4" width="1.2" height="36.4" rx="0.6" fill="#000" opacity="0.08"/>
+  <!-- 철제 레이스 난간 (위·아래) -->
+  <g fill="none" stroke="#3e3a38" stroke-linecap="round">
+    <path d="M2 13.6 L42 13.6 M2 25.8 L42 25.8" stroke-width="0.6"/>
+    <path d="M3 13.6 V17.6 M4.6 13.6 V17.6 M6.2 13.6 V17.6 M7.8 13.6 V17.6 M9.4 13.6 V17.6 M11 13.6 V17.6 M12.6 13.6 V17.6 M14.2 13.6 V17.6 M15.8 13.6 V17.6 M17.4 13.6 V17.6 M19 13.6 V17.6 M20.6 13.6 V17.6 M22.2 13.6 V17.6 M23.8 13.6 V17.6 M25.4 13.6 V17.6 M27 13.6 V17.6 M28.6 13.6 V17.6 M30.2 13.6 V17.6 M31.8 13.6 V17.6 M33.4 13.6 V17.6 M35 13.6 V17.6 M36.6 13.6 V17.6 M38.2 13.6 V17.6 M39.8 13.6 V17.6 M41.4 13.6 V17.6" stroke-width="0.3"/>
+    <path d="M3 25.8 V30 M4.6 25.8 V30 M6.2 25.8 V30 M7.8 25.8 V30 M9.4 25.8 V30 M11 25.8 V30 M12.6 25.8 V30 M14.2 25.8 V30 M15.8 25.8 V30 M17.4 25.8 V30 M19 25.8 V30 M20.6 25.8 V30 M22.2 25.8 V30 M23.8 25.8 V30 M25.4 25.8 V30 M27 25.8 V30 M28.6 25.8 V30 M30.2 25.8 V30 M31.8 25.8 V30 M33.4 25.8 V30 M35 25.8 V30 M36.6 25.8 V30 M38.2 25.8 V30 M39.8 25.8 V30 M41.4 25.8 V30" stroke-width="0.3"/>
+    <path d="M2 15.6 Q3.6 14.4 5.2 15.6 Q6.8 16.8 8.4 15.6 Q10 14.4 11.6 15.6 Q13.2 16.8 14.8 15.6 Q16.4 14.4 18 15.6 Q19.6 16.8 21.2 15.6 Q22.8 14.4 24.4 15.6 Q26 16.8 27.6 15.6 Q29.2 14.4 30.8 15.6 Q32.4 16.8 34 15.6 Q35.6 14.4 37.2 15.6 Q38.8 16.8 40.4 15.6 Q41.4 15 42 15.4" stroke-width="0.45"/>
+    <path d="M2 27.8 Q3.6 26.6 5.2 27.8 Q6.8 29 8.4 27.8 Q10 26.6 11.6 27.8 Q13.2 29 14.8 27.8 Q16.4 26.6 18 27.8 Q19.6 29 21.2 27.8 Q22.8 26.6 24.4 27.8 Q26 29 27.6 27.8 Q29.2 26.6 30.8 27.8 Q32.4 29 34 27.8 Q35.6 26.6 37.2 27.8 Q38.8 29 40.4 27.8 Q41.4 27.2 42 27.6" stroke-width="0.45"/>
+  </g>
+  <!-- 고사리 화분·꽃 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <path d="M9.6 19.2 C8 19.6 7.6 21.6 9 22.2 C9.4 23.2 11.4 23.2 11.8 22.2 C13.2 21.6 12.8 19.6 11.2 19.2 Z" fill="#6fae5e"/>
+    <path d="M32.4 19.2 C30.8 19.6 30.4 21.6 31.8 22.2 C32.2 23.2 34.2 23.2 34.6 22.2 C36 21.6 35.6 19.6 34 19.2 Z" fill="#6fae5e"/>
+    <path d="M20.8 31.8 C19.2 32.2 18.8 34.2 20.2 34.8 C20.6 35.8 22.6 35.8 23 34.8 C24.4 34.2 24 32.2 22.4 31.8 Z" fill="#6fae5e"/>
+  </g>
+  <g fill="#e86a9a"><circle cx="5" cy="13.4" r="0.8"/><circle cx="6.4" cy="12.8" r="0.7"/><circle cx="16" cy="13.2" r="0.7"/><circle cx="27.6" cy="13.4" r="0.8"/><circle cx="29" cy="12.8" r="0.6"/><circle cx="38.6" cy="13.2" r="0.8"/>
+    <circle cx="10" cy="25.6" r="0.8"/><circle cx="11.4" cy="25" r="0.6"/><circle cx="25.6" cy="25.6" r="0.7"/><circle cx="34.6" cy="25.4" r="0.8"/><circle cx="36" cy="24.8" r="0.6"/></g>
+  <g fill="#7cba6a"><circle cx="5.8" cy="13.9" r="0.5"/><circle cx="28.4" cy="13.9" r="0.5"/><circle cx="10.8" cy="26.1" r="0.5"/><circle cx="35.4" cy="25.9" r="0.5"/></g>
+  <!-- 가스등 -->
+  <path d="M21.2 37.4 L23.2 37.4" stroke="#3e3a38" stroke-width="0.5" stroke-linecap="round"/>
+  <rect x="20.2" y="37.6" width="1.8" height="2.6" rx="0.6" fill="#fff1c0" stroke="#3e3a38" stroke-width="0.4"/>
+  <circle cx="21.1" cy="38.9" r="2.4" fill="#ffe08a" style="opacity: calc(0.2 + var(--night, 0) * 0.6)"/>
+  <!-- 하이라이트·명암 -->
+  <path d="M5 5.6 L39 5.6" stroke="#fff" stroke-opacity="0.6" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M4.6 45.6 L39.4 45.6" stroke="#000" stroke-opacity="0.12" stroke-width="0.9" stroke-linecap="round"/>
+  <rect x="36" y="9" width="4" height="37.2" fill="#000" opacity="0.06"/>
+  <!-- 밤 창 불빛 -->
   <g fill="#ffd77a" style="opacity: var(--night, 0)">
-    <rect x="7.3" y="8.9" width="2.4" height="3.4" rx="0.6"/><rect x="29.3" y="8.9" width="2.4" height="3.4" rx="0.6"/>
-    <rect x="18.3" y="24.3" width="2.4" height="5.4" rx="0.6"/><rect x="25.3" y="24.3" width="2.4" height="5.4" rx="0.6"/>
-    <path d="M18 44 L18 33.4 C18 31.2 23 31.2 23 33.4 L23 44 Z"/>
+    <rect x="7.4" y="11" width="4.4" height="6" rx="0.4"/><rect x="31.8" y="11" width="5.2" height="6.4" rx="0.4"/>
+    <rect x="7.4" y="23" width="4.4" height="6.4" rx="0.4"/><rect x="19.8" y="23" width="4.4" height="6.4" rx="0.4"/><rect x="32.2" y="23" width="4.4" height="6.4" rx="0.4"/>
+    <rect x="7.4" y="36" width="9.2" height="6.8" rx="0.6"/>
   </g>
 </svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 40"><style>
+    @keyframes s1imyefg_0{0%{opacity:1}50%{opacity:0.55}100%{opacity:1}}
+    .s1imyefge1{animation:s1imyefg_0 0.9s linear 0s infinite}
+  </style>
+  <!-- 비토리아노 (베네치아 광장의 '웨딩 케이크'): 새하얀 보티치노 대리석, 위쪽으로 휘어진 긴 열주랑, 양 끝 신전 지붕 위 청동 콰드리가(네 마리 말 전차와 날개 여신), 가운데 청동 기마상, 아래로 넓게 펼쳐진 계단과 꺼지지 않는 불, 이탈리아 삼색기. 밤엔 열주랑 사이에 불빛 -->
+  <ellipse cx="33" cy="38.8" rx="32" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 계단 3단 -->
+    <path d="M2 38.4 L4 34.6 H62 L64 38.4 Z" fill="#f3efe6" stroke-width="0.5"/>
+    <path d="M8 34.6 L9.6 31 H56.4 L58 34.6 Z" fill="#f7f4ee" stroke-width="0.5"/>
+    <!-- 본체 기단 -->
+    <rect x="10" y="22" width="46" height="9.2" rx="0.6" fill="#fbf9f4" stroke-width="0.55"/>
+    <!-- 열주랑 (위로 살짝 휜) -->
+    <path d="M9 22 V13.6 Q33 10.6 57 13.6 V22 Z" fill="#f7f4ee" stroke-width="0.55"/>
+    <path d="M8.4 13.8 Q33 10.6 57.6 13.8 L57.6 12 Q33 8.8 8.4 12 Z" fill="#ece6da" stroke-width="0.5"/>
+    <!-- 양 끝 신전 머리 -->
+    <path d="M6 22 V10.6 H15 V22 Z" fill="#fbf9f4" stroke-width="0.55"/>
+    <path d="M51 22 V10.6 H60 V22 Z" fill="#fbf9f4" stroke-width="0.55"/>
+    <path d="M5.4 10.8 L10.5 8 L15.6 10.8 Z" fill="#ece6da" stroke-width="0.45"/>
+    <path d="M50.4 10.8 L55.5 8 L60.6 10.8 Z" fill="#ece6da" stroke-width="0.45"/>
+  </g>
+  <!-- 열주랑 기둥 -->
+  <g fill="#e9e3d6" stroke="#5b4636" stroke-width="0.3">
+    <rect x="16.2" y="13" width="1.3" height="8.8" rx="0.4"/><rect x="19.4" y="12.6" width="1.3" height="9.2" rx="0.4"/><rect x="22.6" y="12.3" width="1.3" height="9.5" rx="0.4"/><rect x="25.8" y="12" width="1.3" height="9.8" rx="0.4"/><rect x="29" y="11.9" width="1.3" height="9.9" rx="0.4"/>
+    <rect x="35.7" y="11.9" width="1.3" height="9.9" rx="0.4"/><rect x="38.9" y="12" width="1.3" height="9.8" rx="0.4"/><rect x="42.1" y="12.3" width="1.3" height="9.5" rx="0.4"/><rect x="45.3" y="12.6" width="1.3" height="9.2" rx="0.4"/><rect x="48.5" y="13" width="1.3" height="8.8" rx="0.4"/>
+    <rect x="7.4" y="11.4" width="1.3" height="10.4" rx="0.4"/><rect x="12.4" y="11.4" width="1.3" height="10.4" rx="0.4"/><rect x="52.3" y="11.4" width="1.3" height="10.4" rx="0.4"/><rect x="57.3" y="11.4" width="1.3" height="10.4" rx="0.4"/>
+  </g>
+  <g fill="#ffd77a" style="opacity: calc(var(--night, 0) * 0.8)"><rect x="17.8" y="13.4" width="1.4" height="8" rx="0.4"/><rect x="24.2" y="12.8" width="1.4" height="8.6" rx="0.4"/><rect x="40.5" y="12.8" width="1.4" height="8.6" rx="0.4"/><rect x="46.9" y="13.4" width="1.4" height="8" rx="0.4"/></g>
+  <!-- 콰드리가 (청동 말 전차 + 날개 여신) -->
+  <g fill="#5f8578" stroke="#3f5a52" stroke-width="0.3" stroke-linejoin="round">
+    <path d="M6.6 8.4 Q7 6.2 8.6 6.4 L12.6 6.4 Q14 6.2 14.4 8.4 Z"/><path d="M7.6 6.6 Q7.4 4.8 8.6 4.6 M9.8 6.6 Q9.8 4.4 11 4.4 M12 6.6 Q12.4 4.8 13.4 5" fill="none" stroke-width="0.6"/>
+    <path d="M10.2 4.6 L10.5 2.4 L10.8 4.6 Z"/><path d="M9.2 3 Q10.5 1.6 11.8 3 Q10.5 2.6 9.2 3 Z"/>
+    <path d="M51.6 8.4 Q52 6.2 53.6 6.4 L57.6 6.4 Q59 6.2 59.4 8.4 Z"/><path d="M52.6 6.6 Q52.4 4.8 53.6 4.6 M54.8 6.6 Q54.8 4.4 56 4.4 M57 6.6 Q57.4 4.8 58.4 5" fill="none" stroke-width="0.6"/>
+    <path d="M55.2 4.6 L55.5 2.4 L55.8 4.6 Z"/><path d="M54.2 3 Q55.5 1.6 56.8 3 Q55.5 2.6 54.2 3 Z"/>
+  </g>
+  <!-- 가운데 기마상 · 꺼지지 않는 불 · 삼색기 -->
+  <g stroke="#3f5a52" stroke-width="0.3" stroke-linejoin="round">
+    <rect x="29.4" y="26.6" width="7.2" height="4.4" rx="0.6" fill="#f3efe6" stroke="#5b4636"/>
+    <path d="M30 26.6 Q30.4 23.4 33 23.4 Q35.6 23.4 36 26.6 Z" fill="#5f8578"/>
+    <path d="M32.2 23.6 L32.6 21.6 Q33.4 21 33.8 21.8 L33.8 23.4 Z" fill="#5f8578"/>
+    <path d="M34.6 24 L36 22.4 L36.4 23 L35.4 24.6 Z" fill="#5f8578"/>
+  </g>
+  <path d="M32.4 33.8 Q33 32.4 33.6 33.8 Q33 34.4 32.4 33.8 Z" fill="#ffb347" class="s1imyefge1">
+    
+  </path>
+  <g stroke="#5b4636" stroke-width="0.25">
+    <path d="M4.4 34.6 V28.6 M61.6 34.6 V28.6" fill="none"/>
+    <g transform="translate(4.4 28.6)"><path d="M0 0 H1 V1.8 H0 Z" fill="#3f9a5a"/><path d="M1 0 H2 V1.8 H1 Z" fill="#fbfbf8"/><path d="M2 0 H3 V1.8 H2 Z" fill="#d9483b"/></g>
+    <g transform="translate(61.6 28.6)"><path d="M0 0 H1 V1.8 H0 Z" fill="#3f9a5a"/><path d="M1 0 H2 V1.8 H1 Z" fill="#fbfbf8"/><path d="M2 0 H3 V1.8 H2 Z" fill="#d9483b"/></g>
+  </g>
+  <!-- 명암 -->
+  <path d="M10 29.6 H56 V31.2 H10 Z" fill="#000" opacity="0.06"/>
+  <path d="M9.4 13.4 Q33 10.4 56.6 13.4" stroke="#fff" stroke-width="0.6" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M11 23.6 H55" stroke="#e6dfd0" stroke-width="0.4"/>
+</svg>

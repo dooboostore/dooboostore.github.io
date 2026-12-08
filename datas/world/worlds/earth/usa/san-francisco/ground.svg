@@ -32,13 +32,78 @@
   </g>
 
   <!-- ==== 도시 장식 (손으로: 산·공원·광장·지명 라벨 등, 그림체 가이드 §8.6) ==== -->
-  <!-- 캘리포니아·파웰 거리 (손으로: 케이블카 길) -->
+  <!-- 금문교 보행 구역: 상판 그림은 entity(usa/landmark/golden-gate.svg, layer water) — 여기는 걸어서 건너는 길 -->
+  <line x1="407.6" y1="449" x2="402.4" y2="372" stroke="#9aa0a6" stroke-width="5" stroke-linecap="round" data-zone="bridge"/>
+
+  <!-- 해변 모래: 오션 비치(서쪽 태평양) · 크리시 필드(북쪽 만) -->
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M556 501 L614 501" stroke="#5b4636" stroke-width="5.6"/>
-    <path d="M556 501 L614 501" stroke="#ece6da" stroke-width="4.2" data-zone="road"/>
-    <path d="M556 501 L614 501" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="4 4"/>
-    <path d="M585 490 L585 523" stroke="#5b4636" stroke-width="5.6"/>
-    <path d="M585 490 L585 523" stroke="#ece6da" stroke-width="4.2" data-zone="road"/>
-    <path d="M585 490 L585 523" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="4 4"/>
+    <path d="M318 522 C318 560 319 600 321 640 C322 670 323 690 326 704" stroke="#f3e4bf" stroke-width="7"/>
+    <path d="M315.4 524 C315.4 560 316.4 600 318.4 640 C319.4 670 320.4 690 323.4 704" stroke="#ffffff" stroke-width="0.9" stroke-dasharray="5 4" opacity="0.8"/>
+    <path d="M414 453.6 C430 456.4 450 456 470 452.6 C478 451.4 486 450.6 492 451" stroke="#f3e4bf" stroke-width="3.6"/>
   </g>
+  <g fill="#e8d4a8"><circle cx="319" cy="560" r="0.7"/><circle cx="321" cy="610" r="0.6"/><circle cx="322.6" cy="655" r="0.7"/><circle cx="440" cy="455" r="0.5"/></g>
+
+  <!-- 프레시디오 숲 바닥 -->
+  <ellipse cx="446" cy="490" rx="30" ry="24" fill="#8fc777" opacity="0.55"/>
+
+  <!-- 텔레그래프 언덕 · 코이트 타워 -->
+  <ellipse cx="591" cy="468" rx="11" ry="4.6" fill="#9fd37f" stroke="#8cc56f" stroke-width="0.8"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <path d="M588.6 467 L588.9 455 H592.1 L592.4 467 Z" fill="#f1ead9"/>
+    <rect x="588" y="453.6" width="5" height="1.8" rx="0.8" fill="#e2d6bd"/>
+    <path d="M588.8 453.8 Q590.5 451.8 592.2 453.8 Z" fill="#e2d6bd"/>
+  </g>
+  <g fill="#7a6248" opacity="0.6"><rect x="589.6" y="456.4" width="0.6" height="1.6" rx="0.3"/><rect x="590.9" y="456.4" width="0.6" height="1.6" rx="0.3"/></g>
+  <path d="M589.2 456 V466" stroke="#fff" stroke-width="0.4" opacity="0.5"/>
+
+  <!-- 롬바드 거리: 꽃밭 사이 꼬불꼬불 벽돌길 -->
+  <rect x="552.6" y="460.4" width="9.4" height="11.6" rx="2" fill="#7cb366" stroke="#5b8f4e" stroke-width="0.4"/>
+  <path d="M554 461 H560.4 L554.6 463.4 H560.4 L554.6 465.8 H560.4 L554.6 468.2 H560.4 L554.6 470.6 H560.6" fill="none" stroke="#c98a6a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#f08fb0"><circle cx="553.6" cy="462.2" r="0.5"/><circle cx="561" cy="464.6" r="0.5"/><circle cx="553.6" cy="467" r="0.5"/><circle cx="561" cy="469.4" r="0.5"/></g>
+  <g fill="#f2c641"><circle cx="557.2" cy="462.2" r="0.4"/><circle cx="557.6" cy="464.6" r="0.4"/><circle cx="557.2" cy="467" r="0.4"/><circle cx="557.6" cy="469.4" r="0.4"/></g>
+
+  <!-- 피어39: 나무 잔교와 바다사자 뗏목(K-dock) · 피셔맨스 워프 잔교 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="587.6" y="430" width="7" height="19" rx="1.4" fill="#c99a6a"/>
+    <rect x="563" y="438" width="4" height="10" rx="1" fill="#c99a6a"/>
+    <rect x="569" y="440" width="3.6" height="8" rx="1" fill="#c99a6a"/>
+    <rect x="571.4" y="432.4" width="7.2" height="2.6" rx="1" fill="#b98a5a"/>
+    <rect x="576.6" y="436.6" width="7.2" height="2.6" rx="1" fill="#b98a5a"/>
+    <rect x="571" y="440.8" width="7.2" height="2.6" rx="1" fill="#b98a5a"/>
+  </g>
+  <g stroke="#8a5a3f" stroke-width="0.25" opacity="0.6"><path d="M587.8 433 H594.4 M587.8 436 H594.4 M587.8 439 H594.4 M587.8 442 H594.4 M587.8 445 H594.4"/></g>
+  <g fill="#e9785a" stroke="#5b4636" stroke-width="0.35"><rect x="588.8" y="431.4" width="4.6" height="3" rx="0.8"/><rect x="588.8" y="438" width="4.6" height="3" rx="0.8"/></g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="589.6" y="432.4" width="3" height="1.2" rx="0.4"/><rect x="589.6" y="439" width="3" height="1.2" rx="0.4"/></g>
+
+  <!-- 케이블카 선로 (파웰-하이드 · 캘리포니아): 두 줄 레일 + 가운데 케이블 홈, 끝에 회전대 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M586 524 L585 489 L560 493 L553 456" stroke="#d6cfc3" stroke-width="3.4"/>
+    <path d="M586 524 L585 489 L560 493 L553 456" stroke="#8b9197" stroke-width="2.4"/>
+    <path d="M586 524 L585 489 L560 493 L553 456" stroke="#d6cfc3" stroke-width="1.4"/>
+    <path d="M586 524 L585 489 L560 493 L553 456" stroke="#5b4636" stroke-width="0.3" stroke-dasharray="0.6 1.4"/>
+    <path d="M615 499 L553 504" stroke="#d6cfc3" stroke-width="3.4"/>
+    <path d="M615 499 L553 504" stroke="#8b9197" stroke-width="2.4"/>
+    <path d="M615 499 L553 504" stroke="#d6cfc3" stroke-width="1.4"/>
+    <path d="M615 499 L553 504" stroke="#5b4636" stroke-width="0.3" stroke-dasharray="0.6 1.4"/>
+  </g>
+  <g fill="#c9c2b4" stroke="#5b4636" stroke-width="0.4"><circle cx="586" cy="525" r="3"/><circle cx="553" cy="455" r="3"/></g>
+  <g fill="none" stroke="#8b9197" stroke-width="0.4"><circle cx="586" cy="525" r="1.8"/><circle cx="553" cy="455" r="1.8"/></g>
+
+  <!-- 유니언 스퀘어: 포석 광장과 하트 조형물 -->
+  <rect x="589" y="506" width="13" height="12" rx="2" fill="#ece6da" stroke="#c9c2b4" stroke-width="0.6"/>
+  <g stroke="#d6cfc3" stroke-width="0.3"><path d="M589.6 512 H601.4 M595.5 506.6 V517.4"/></g>
+  <path d="M595.5 514.4 C593 512.6 593.4 510.4 594.8 510.4 C595.2 510.4 595.5 510.8 595.5 511.2 C595.5 510.8 595.8 510.4 596.2 510.4 C597.6 510.4 598 512.6 595.5 514.4 Z" fill="#ef6a7a" stroke="#5b4636" stroke-width="0.35"/>
+
+  <!-- 알라모 스퀘어 공원 (페인티드 레이디 맞은편 언덕 잔디) · 미션 돌로레스 공원 -->
+  <rect x="503" y="567" width="43" height="15" rx="6" fill="#a6d98a" stroke="#8cc56f" stroke-width="0.8"/>
+  <path d="M507 578 C516 572 530 573 542 570" fill="none" stroke="#f3e4bf" stroke-width="1.4" stroke-linecap="round"/>
+  <rect x="524" y="598" width="24" height="16" rx="6" fill="#a6d98a" stroke="#8cc56f" stroke-width="0.8"/>
+  <path d="M526 610 C532 604 540 606 546 601" fill="none" stroke="#f3e4bf" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- 트윈 피크스: 나란한 두 봉우리 잔디 언덕 -->
+  <g stroke="#7fb466" stroke-width="0.8">
+    <ellipse cx="478" cy="626" rx="9" ry="5" fill="#a6d98a"/>
+    <ellipse cx="489" cy="624" rx="8" ry="4.6" fill="#b0df92"/>
+  </g>
+  <path d="M472 628 C478 622 486 622 494 626" fill="none" stroke="#f3e4bf" stroke-width="0.9" stroke-linecap="round"/>
 </svg>

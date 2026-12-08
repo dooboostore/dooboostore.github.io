@@ -1,7 +1,10 @@
 {
   "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
-    {"use": "moon/nature/moon-rock.svg", "count": 12, "area": [80, 80, 800, 800], "scale": 0.9, "spacing": 60}
+    {"use": "moon/nature/moon-rock.svg", "at": [[452, 470], [498, 452], [540, 476]], "scale": 2.0},
+    {"use": "moon/nature/moon-rock.svg", "count": 6, "area": [420, 420, 150, 110], "scale": 1.1, "spacing": 20},
+    {"use": "moon/nature/moon-rock.svg", "count": 14, "area": [160, 160, 640, 640], "scale": 0.9, "spacing": 50},
+    {"use": "moon/nature/moon-rock.svg", "count": 10, "area": [60, 60, 840, 840], "scale": 0.8, "spacing": 60}
   ],
   "labels": [
     {"text": {"ko": "코페르니쿠스 크레이터", "en": "Copernicus Crater", "zh": "哥白尼环形山"}, "at": [480, 120], "size": 14, "color": "#6f6a7a", "info": {"emoji": "🌕", "kind": "지명", "title": {"ko": "코페르니쿠스 크레이터", "en": "Copernicus Crater", "zh": "哥白尼环形山"}, "desc": {"ko": "계단식 절벽과 중앙 봉우리가 멋진 크레이터예요. 지름이 93km나 돼요.", "en": "A crater with splendid terraced walls and central peaks. It's 93 km across.", "zh": "有着漂亮阶梯状峭壁和中央峰的环形山。直径达93公里。"}}},

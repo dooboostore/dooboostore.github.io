@@ -1,15 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 22">
-  <!-- 운하보트: 암스테르담 운하의 납작 배, 꽃상자 가득 -->
-  <ellipse cx="22" cy="19.6" rx="20" ry="1.6" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M2 14 Q22 17 42 13 L40 9.4 Q22 12 4 9.6 Z" fill="var(--hull, #3e6b5a)"/>
-    <path d="M2 14 Q22 17 42 13" fill="none" stroke="#fff" stroke-width="0.5" opacity="0.3"/>
-    <rect x="12" y="5" width="20" height="5" rx="1.2" fill="#f1ece0"/>
-    <g fill="#a9c4d6"><rect x="13.6" y="6" width="3" height="2.6" rx="0.5"/><rect x="18" y="6" width="3" height="2.6" rx="0.5"/><rect x="22.4" y="6" width="3" height="2.6" rx="0.5"/><rect x="26.8" y="6" width="3" height="2.6" rx="0.5"/></g>
-    <rect x="19" y="1.4" width="6" height="3.8" rx="0.8" fill="#8a5a3f"/>
-    <g fill="var(--flower, #e9577a)"><circle cx="6" cy="8.8" r="0.7"/><circle cx="8" cy="8.4" r="0.7"/><circle cx="10" cy="8.8" r="0.7"/><circle cx="34" cy="8.8" r="0.7"/><circle cx="36" cy="8.4" r="0.7"/><circle cx="38" cy="8.8" r="0.7"/></g>
-    <g fill="#7cb366"><circle cx="7" cy="9.4" r="0.5"/><circle cx="37" cy="9.4" r="0.5"/></g>
-    <path d="M8 9.6 L8 13 M36 9.6 L36 13" fill="none" stroke-width="0.4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 16" data-foot="0.5 0.86"><style>
+    @keyframes s1tygrke_0{0%{opacity:0.9}50%{opacity:0.3}100%{opacity:0.9}}
+    @keyframes s1tygrke_1{0%{opacity:0.4}50%{opacity:1}100%{opacity:0.4}}
+    .s1tygrkee2{animation:s1tygrke_0 2.4s linear 0s infinite}
+    .s1tygrkee3{animation:s1tygrke_1 1.6s linear 0s infinite}
+  </style>
+  <!-- 운하 유람선 (오른쪽으로 감): 낮고 긴 배에 유리 지붕, 창 너머 승객들, 뱃머리 물살. 밤엔 실내등 -->
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-width="0.6" opacity="0.8">
+    <path d="M2 14.2 Q5 13 8 14.2 Q11 15.4 14 14.2" class="s1tygrkee2">
+      
+    </path>
+    <path d="M42 13.4 Q44.4 12.4 46.6 13.6" class="s1tygrkee3"/>
   </g>
-  <g style="opacity: var(--night, 0)"><rect x="13.9" y="6.3" width="2.4" height="2" rx="0.4" fill="#ffd77a"/><rect x="22.7" y="6.3" width="2.4" height="2" rx="0.4" fill="#ffd77a"/></g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 선체 -->
+    <path d="M3 9.6 L44 9.6 C46 9.6 46.8 10.6 45.8 11.8 C44.4 13.2 42.6 13.8 40.6 13.8 L7 13.8 C5 13.8 3.4 13 3 11.6 Z" fill="var(--hull, #2f5d7c)"/>
+    <path d="M3.4 11.2 L45.6 11.2" stroke="#fbf6ea" stroke-width="0.7" fill="none"/>
+    <!-- 유리 객실 -->
+    <path d="M7 9.8 L7 6.6 C7 5 8.4 4 10.4 4 L36 4 C39.6 4 41.6 5.6 42.2 9.8 Z" fill="#cfe7ef"/>
+    <path d="M7 6.8 C7.2 5 8.6 4 10.4 4 L36 4 C38.6 4 40.4 5 41.4 6.8 Z" fill="#9fd0e2" opacity="0.8"/>
+    <path d="M12.4 4 L12.4 9.8 M17.8 4 L17.8 9.8 M23.2 4 L23.2 9.8 M28.6 4 L28.6 9.8 M34 4 L34 9.8" fill="none" stroke-width="0.4"/>
+    <!-- 승객 -->
+    <g stroke-width="0.3"><circle cx="9.8" cy="8.2" r="1.1" fill="#f4d6bd"/><circle cx="15" cy="8.2" r="1.1" fill="#eac3a2"/><circle cx="20.6" cy="8.2" r="1.1" fill="#f4d6bd"/><circle cx="26" cy="8.2" r="1.1" fill="#d9a77e"/><circle cx="31.4" cy="8.2" r="1.1" fill="#f4d6bd"/><circle cx="37" cy="8.2" r="1.1" fill="#eac3a2"/></g>
+    <g stroke="none"><path d="M8.8 8 A1.1 1.1 0 0 1 10.9 7.7 Z" fill="#6b4a35"/><path d="M14 8 A1.1 1.1 0 0 1 16.1 7.7 Z" fill="#f2c641"/><path d="M19.6 8 A1.1 1.1 0 0 1 21.7 7.7 Z" fill="#2a2421"/><path d="M30.4 8 A1.1 1.1 0 0 1 32.5 7.7 Z" fill="#a7a29d"/></g>
+    <rect x="40" y="7.6" width="2.6" height="2.2" rx="0.6" fill="#fbf6ea"/>
+  </g>
+  <path d="M9 4.8 L36 4.8" stroke="#fff" stroke-opacity="0.6" stroke-width="0.6" stroke-linecap="round"/>
+  <rect x="7.4" y="6.6" width="34" height="3" rx="0.6" fill="#ffd77a" style="opacity: calc(var(--night, 0) * 0.45)"/>
 </svg>

@@ -1,11 +1,12 @@
 import { attribute, elementDefine, event, eventDelegate, innerHtml, onConnectedAfter, onConnectedBefore, onConnectedBodyShadow, onDisconnected, query, requestAnimationFrame, resizeObserver, setInterval } from '@dooboostore/simple-web-component';
 import { Router } from '@dooboostore/core-web';
-import { geoArea, geoCentroid, geoInterpolate, geoCircle, geoContains, geoDistance, geoGraticule10, geoOrthographic, geoPath } from 'd3-geo';
+import { geoArea, geoCentroid, geoInterpolate, geoCircle, geoContains, geoDistance, geoGraticule10, geoOrthographic, geoPath, geoRotation } from 'd3-geo';
 import { EntityRegistry, SVGNS, Win } from './entity';
 import { mountScene, Picked, Scene } from './scene';
 import { getLang, isLang, LANGS, setLang, t, Text, tKind, tr } from './i18n';
-import { liveClouds, liveStorms, liveWeather } from './live';
+import { Aurora, auroraAt, cityLights, Light, liveAurora, liveClouds, liveIss, liveQuakes, liveSea, liveStorms, liveSunspots, liveWeather } from './live';
 import { distanceKm, Station, stationsNear } from './radio';
+import { drawLine, drawTrains, fetchTrains, LineBox, MetroData, sizeLine, Train } from './metro';
 import { Route, Traffic } from './traffic';
 
 const tagName = 'center-world-page';
@@ -15,7 +16,7 @@ type LL = [number, number];
 type LonLat = { lon: number; lat: number };
 type View = LonLat & { k: number };
 type Bounds = [[number, number], [number, number]]; // [[서경, 남위], [동경, 북위]]
-type Sector = { id: string; name: Text; geo: LonLat; zoom: [number, number]; local?: boolean; bounds?: Bounds; focus?: Bounds; country?: string; outline?: LL[] }; // outline: 미리 줄여 둔 경계 실루엣 (tools/build-outlines.py)
+type Sector = { id: string; name: Text; geo: LonLat; zoom: [number, number]; local?: boolean; bounds?: Bounds; focus?: Bounds; country?: string; outline?: LL[]; metro?: string }; // outline: 미리 줄여 둔 경계 실루엣 (tools/build-outlines.py). metro: 실시간 지하철 노선도 파일 (sector 폴더 기준, metro.ts)
 type WorldMeta = { id: string; name: Text; icon: string; sectors: Sector[] };
 type Style = { fill?: string; stroke?: string; opacity?: number };
 type WorldJson = {
@@ -30,13 +31,16 @@ type WorldJson = {
   spin: number;
   radio?: boolean;
   atmosphere?: boolean;
+  graticule?: boolean; // false: 경위선을 그리지 않는다 (태양처럼 땅이 없는 세계)
+  // 고리: 자전축 pole([경도, 위도], 기본 북극) 둘레의 띠 [안 반지름, 바깥 반지름 (행성 반지름 배), 색, 불투명도]. 뒤쪽 반은 행성 뒤에, 앞쪽 반은 앞에 그린다 (토성·천왕성·해왕성)
+  rings?: { pole?: LL; bands: [number, number, string, number][] };
   traffic?: Route[];
 };
 type Country = { type: 'Feature'; properties: { iso: string; name: Text }; geometry: any };
-type FeatureJson = { name?: Text; kind: string; circle?: [number, number, number]; line?: LL[]; width?: number };
+type FeatureJson = { name?: Text; kind: string; circle?: [number, number, number]; line?: LL[]; width?: number; desc?: Text; drift?: number }; // desc: 누르면 도감. drift: 자전과 따로 경도 방향으로 흐르는 빠르기 °/초 (목성 띠·금성 구름)
 type Feat = { f: FeatureJson; geo: any; el: SVGPathElement };
 // 도감 항목: entities.json 의 개체 항목, sector.json 의 info[지명]
-type DexEntry = { name?: Text; title?: Text; emoji?: string; kind?: string; desc?: Text };
+type DexEntry = { name?: Text; title?: Text; emoji?: string; kind?: string; desc?: Text; metro?: boolean }; // metro: 누르면 그 지역 실시간 지하철로 들어가는 입구
 // 누른 것: 장면 개체(use)·지명(label) 또는 지구본 교통(use + place = 항로 이름). geo = 지금 위치
 type Dex = { use?: string; label?: import('./scene').Label; sectorId?: string; place?: Text; moving: boolean; geo?: () => LL | undefined };
 type Mounted = { scene: Scene; wrap: SVGGElement; clip: SVGClipPathElement; line: SVGPathElement; at: number };
@@ -45,6 +49,20 @@ const K_MIN = 0.7;
 const K_MAX = 30000; // 독도처럼 아주 작은 섬도 화면에 채울 수 있게
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 const wrap = (d: number) => ((((d + 180) % 360) + 360) % 360) - 180;
+// 태양 직하점 [경도, 위도] — 천문 연감 근사식 (오차 0.01° 수준). n = J2000.0 이후 일수
+const subsolar = (ms: number): LL => {
+  const n = ms / 86400000 - 10957.5;
+  const rad = Math.PI / 180;
+  const g = (357.528 + 0.9856003 * n) * rad;
+  const lam = (280.46 + 0.9856474 * n + 1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * rad;
+  const eps = (23.439 - 0.0000004 * n) * rad;
+  const ra = Math.atan2(Math.cos(eps) * Math.sin(lam), Math.cos(lam)) / rad;
+  return [wrap(ra - (280.46061837 + 360.98564736629 * n)), Math.asin(Math.sin(eps) * Math.sin(lam)) / rad];
+};
+const unit = ([lon, lat]: LL) => {
+  const a = (lon * Math.PI) / 180, b = (lat * Math.PI) / 180;
+  return [Math.cos(b) * Math.cos(a), Math.cos(b) * Math.sin(a), Math.sin(b)] as const;
+};
 const flagOf = (iso?: string) => (iso && /^[A-Z]{2}$/.test(iso) ? String.fromCodePoint(...[...iso].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65)) : '');
 const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7);
 // 언어와 상관없이 같은 값 (색 고르기·중복 판정 키)
@@ -193,6 +211,10 @@ export default (win: Window) => {
     @query('#env-time') private envTimeEl!: HTMLElement;
     @query('#env-weather') private envWeatherEl!: HTMLElement;
     @query('#features') private featuresEl!: SVGGElement;
+    @query('#disk-clip-c') private diskClipEl!: SVGCircleElement;
+    @query('#rings-back') private ringsBackEl!: SVGGElement;
+    @query('#rings-front') private ringsFrontEl!: SVGGElement;
+    private drifting = false;
     @query('#glow') private glowEl!: SVGCircleElement;
     @query('#glow-a') private glowAEl!: SVGStopElement;
     @query('#glow-b') private glowBEl!: SVGStopElement;
@@ -210,6 +232,15 @@ export default (win: Window) => {
     @query('#info-kind') private infoKindEl!: HTMLElement;
     @query('#info-desc') private infoDescEl!: HTMLElement;
     @query('#btn-follow') private btnFollowEl!: HTMLElement;
+    @query('#btn-metro-go') private btnMetroGoEl!: HTMLElement;
+    @query('#btn-metro') private btnMetroEl!: HTMLElement;
+    @query('#metro') private metroEl!: HTMLElement;
+    @query('#metro-title') private metroTitleEl!: HTMLElement;
+    @query('#metro-tabs') private metroTabsEl!: HTMLElement;
+    @query('#metro-status') private metroStatusEl!: HTMLElement;
+    @query('#metro-body') private metroBodyEl!: HTMLElement;
+    @query('#metro-svg') private metroSvgEl!: SVGSVGElement;
+    @query('#metro-info') private metroInfoEl!: HTMLElement;
     @query('#soon-text') private soonTextEl!: HTMLElement;
     @query('#stage') private stageEl!: SVGSVGElement;
     @query('#stars') private starsEl!: SVGGElement;
@@ -217,14 +248,17 @@ export default (win: Window) => {
     @query('#stations-list') private stationsListEl!: HTMLElement;
     @query('#stations-title') private stationsTitleEl!: HTMLElement;
     @query('#surface') private surfaceEl!: SVGCircleElement;
-    @query('#sunrim-a') private sunrimAEl!: SVGCircleElement;
-    @query('#sunrim-b') private sunrimBEl!: SVGCircleElement;
+    @query('#sun-gran') private sunGranEl!: SVGCircleElement;
     @query('#corona') private coronaEl!: SVGGElement;
     @query('#surface-a') private surfaceAEl!: SVGStopElement;
     @query('#surface-b') private surfaceBEl!: SVGStopElement;
     @query('#tint') private tintEl!: SVGRectElement;
     @query('#toast') private toastEl!: HTMLElement;
     @query('#traffic') private trafficEl!: SVGGElement;
+    @query('#night') private nightEl!: SVGGElement;
+    @query('.night-shade', { pick: 'all' }) private nightShadeEls!: SVGPathElement[];
+    @query('.lights', { pick: 'all' }) private lightEls!: SVGPathElement[];
+    @query('.aurora-h', { pick: 'all' }) private auroraEls!: SVGGElement[];
     @query('#weather') private weatherEl!: HTMLElement;
     @query('#world-list') private worldListEl!: HTMLElement;
     @query('#worlds') private worldsEl!: HTMLElement;
@@ -249,6 +283,9 @@ export default (win: Window) => {
         if (isTime(saved?.time)) this.timeMode = saved.time;
         if (isWeather(saved?.weather)) this.weather = saved.weather;
         if (typeof saved?.globe === 'boolean') this.globeWx = saved.globe;
+        if (typeof saved?.quake === 'boolean') this.quake = saved.quake;
+        if (typeof saved?.night === 'boolean') this.nightOn = saved.night;
+        if (typeof saved?.aurora === 'boolean') this.auroraOn = saved.aurora;
         if (typeof saved?.spin === 'number') this.spin = clamp(saved.spin, 0, 100);
       } catch {
         /* 기본값 */
@@ -292,6 +329,8 @@ export default (win: Window) => {
         const id = this.worlds.some((it) => it.id === q.get('w')) ? q.get('w')! : 'earth';
         await this.loadWorld(id, view);
         if (view) this.lastInteract = now() + 25000; // 공유 링크로 들어왔으면 한동안 자전하지 않고 그 자리를 보여준다
+        const ms = this.sectors.find((s) => s.id === q.get('metro') && s.metro);
+        if (ms) this.openMetro(ms, q.get('line') ?? undefined); // 지하철 화면을 공유받은 링크
       } catch (e) {
         console.error('[world] 데이터 로드 실패', e);
         this.setPlace(t('loadFail'));
@@ -303,6 +342,7 @@ export default (win: Window) => {
       w.clearTimeout(this.placeTimer);
       w.clearTimeout(this.radioTimer);
       w.clearTimeout(this.toastTimer);
+      w.clearTimeout(this.metroTimer);
       [...this.mounted.keys()].forEach((id) => this.unmount(id));
       this.audioEl?.pause();
     }
@@ -331,6 +371,63 @@ export default (win: Window) => {
     // ---------------- 세계 (지구 · 달 · 화성) ----------------
     private get meta() {
       return this.worlds.find((it) => it.id === this.worldId)!;
+    }
+
+    // 고리: 축 n 에 수직인 원(반지름 s·R)을 정사영 → 타원. 깊이(화면 쪽 +)로 앞·뒤 반을 나눠 뒤 반은 행성 뒤, 앞 반은 행성 앞에 그린다
+    private renderRings(R: number, k: number) {
+      const rings = this.world?.rings;
+      const show = !!rings && k < 12;
+      this.ringsBackEl.style.display = this.ringsFrontEl.style.display = show ? '' : 'none';
+      if (!show) return;
+      const [plon, plat] = rings!.pole ?? [0, 90];
+      const [l, f] = geoRotation(this.proj.rotate() as [number, number, number])([plon, plat]).map((d) => (d * Math.PI) / 180);
+      const n = [Math.cos(f) * Math.sin(l), Math.sin(f), Math.cos(f) * Math.cos(l)]; // x 오른쪽, y 위, z 화면 쪽
+      const h = Math.hypot(n[0], n[1]);
+      const u = h > 1e-6 ? [n[1] / h, -n[0] / h, 0] : [1, 0, 0];
+      const v = [n[1] * u[2] - n[2] * u[1], n[2] * u[0] - n[0] * u[2], n[0] * u[1] - n[1] * u[0]];
+      const cx = this.W / 2, cy = this.H / 2;
+      const pt = (s: number, t: number) => `${(cx + R * s * (u[0] * Math.cos(t) + v[0] * Math.sin(t))).toFixed(1)} ${(cy - R * s * (u[1] * Math.cos(t) + v[1] * Math.sin(t))).toFixed(1)}`;
+      const half = (r1: number, r2: number, a: number) => {
+        const out: string[] = [], inn: string[] = [];
+        for (let i = 0; i <= 48; i++) {
+          const t = a + (Math.PI * i) / 48;
+          out.push(pt(r2, t));
+          inn.unshift(pt(r1, t));
+        }
+        return `M${out.join('L')}L${inn.join('L')}Z`;
+      };
+      // sin t · v_z > 0 인 반이 앞
+      const front = v[2] >= 0 ? 0 : Math.PI;
+      const draw = (g: SVGGElement, a: number) => {
+        const bands = rings!.bands;
+        while (g.children.length < bands.length) g.appendChild(w.document.createElementNS(SVGNS, 'path'));
+        while (g.children.length > bands.length) g.lastElementChild!.remove(); // 세계를 바꿨을 때 남은 띠
+        bands.forEach(([r1, r2, fill, op], i) => {
+          const p = g.children[i] as SVGPathElement;
+          p.setAttribute('d', half(r1, r2, a));
+          p.setAttribute('fill', fill);
+          p.setAttribute('opacity', String(op));
+        });
+      };
+      draw(this.ringsBackEl, front + Math.PI);
+      draw(this.ringsFrontEl, front);
+    }
+
+    private makeFeat(f: FeatureJson): Feat {
+      const st = this.world!.styles?.[f.kind] ?? {};
+      const el = w.document.createElementNS(SVGNS, 'path') as SVGPathElement;
+      el.setAttribute('class', 'feat' + (f.line ? ' line' : ''));
+      if (f.line) {
+        el.setAttribute('fill', 'none');
+        el.setAttribute('stroke', st.stroke ?? '#000');
+      } else {
+        el.setAttribute('fill', st.fill ?? 'none');
+        if (st.stroke) el.setAttribute('stroke', st.stroke);
+      }
+      if (st.opacity != null) el.setAttribute('opacity', String(st.opacity));
+      this.featuresEl.appendChild(el);
+      const geo = f.circle ? geoCircle().center([f.circle[0], f.circle[1]]).radius(f.circle[2]).precision(3)() : { type: 'LineString', coordinates: f.line };
+      return { f, geo, el };
     }
 
     private async loadWorld(id: string, view?: View) {
@@ -370,24 +467,17 @@ export default (win: Window) => {
         return p;
       });
 
-      const fg = this.featuresEl;
-      fg.replaceChildren();
-      this.feats = features.map((f) => {
-        const st = world.styles?.[f.kind] ?? {};
-        const el = ns('path') as SVGPathElement;
-        el.setAttribute('class', 'feat' + (f.line ? ' line' : ''));
-        if (f.line) {
-          el.setAttribute('fill', 'none');
-          el.setAttribute('stroke', st.stroke ?? '#000');
-        } else {
-          el.setAttribute('fill', st.fill ?? 'none');
-          if (st.stroke) el.setAttribute('stroke', st.stroke);
-        }
-        if (st.opacity != null) el.setAttribute('opacity', String(st.opacity));
-        fg.appendChild(el);
-        const geo = f.circle ? geoCircle().center([f.circle[0], f.circle[1]]).radius(f.circle[2]).precision(3)() : { type: 'LineString', coordinates: f.line };
-        return { f, geo, el };
-      });
+      this.featuresEl.replaceChildren();
+      this.feats = features.map((f) => this.makeFeat(f));
+      this.drifting = features.some((f) => f.drift);
+      // 태양: 실시간 흑점(NOAA)이 오면 그림용 흑점을 갈아끼운다 (실패하면 features.json 그대로)
+      if (id === 'sun')
+        liveSunspots(w).then((rs) => {
+          if (!rs?.length || token !== this.loadToken) return;
+          this.feats.filter(({ f }) => f.kind === 'spot').forEach(({ el }) => el.remove());
+          this.feats = [...this.feats.filter(({ f }) => f.kind !== 'spot'), ...rs.flatMap((r) => r.circles.map((c) => this.makeFeat({ kind: 'spot', name: r.name, desc: r.desc, circle: c })))];
+          this.dirty = true;
+        });
 
       const mg = this.markersEl;
       mg.replaceChildren();
@@ -408,7 +498,7 @@ export default (win: Window) => {
 
       this.live = {};
       // 지구: 장식 구름·태풍은 그리지 않고, 실시간이 오면 그리고 실패해야 장식을 깐다 (처음부터 있으면 한국 근처 장식이 팍 튐)
-      const weatherish = (r: Route) => r.use === 'globe/cloud.svg' || r.use === 'globe/typhoon';
+      const weatherish = (r: Route) => r.use === 'globe/cloud.svg' || r.use === 'globe/typhoon' || r.use === 'globe/iss.svg';
       this.traffic?.set(id === 'earth' ? (world.traffic ?? []).filter((r) => !weatherish(r)) : world.traffic ?? [], world.radiusKm);
       // 실시간이 캐시로 먼저 와 있으면 Traffic 보다 먼저 도착해 유실된다 → 여기서 한 번 깔아 둔다
       this.applyTraffic();
@@ -506,6 +596,7 @@ export default (win: Window) => {
         this.lon = wrap(this.lon + this.world.spin * (spinX(this.spin)) * dt); // 아무것도 안 하면 천천히 자전
         this.dirty = true;
       }
+      if (this.drifting && this.k < 12) this.dirty = true; // 흐르는 지형(목성 띠·금성 구름)이 있으면 매 프레임
       if (this.dirty) {
         this.dirty = false;
         this.render();
@@ -551,23 +642,36 @@ export default (win: Window) => {
       glow.style.display = k > 3 ? 'none' : '';
       // 태양: 코로나·림라이트 (지구의 구름·경위선 대신)
       const isSun = this.worldId === 'sun';
-      for (const [el, wdt] of [[this.sunrimAEl, 0.09], [this.sunrimBEl, 0.03]] as const) {
-        el.setAttribute('cx', String(W / 2));
-        el.setAttribute('cy', String(H / 2));
-        el.setAttribute('r', String(Math.max(1, R * 0.985)));
-        el.setAttribute('stroke-width', String(Math.max(1, R * wdt)));
-        el.style.display = isSun ? '' : 'none';
+      // 쌀알무늬(그림 한 장)를 원판에 덮는다 — 태양에서만
+      const gran = this.sunGranEl;
+      gran.style.display = isSun ? '' : 'none';
+      if (isSun) {
+        gran.setAttribute('cx', String(W / 2));
+        gran.setAttribute('cy', String(H / 2));
+        gran.setAttribute('r', r);
       }
       this.coronaEl.style.display = isSun ? '' : 'none';
       if (isSun) this.coronaEl.setAttribute('transform', `translate(${W / 2} ${H / 2}) scale(${R})`);
-      this.graticuleEl.setAttribute('d', k < 12 ? this.path(geoGraticule10()) ?? '' : '');
+      this.graticuleEl.setAttribute('d', k < 12 && this.world?.graticule !== false ? this.path(geoGraticule10()) ?? '' : '');
       this.countryEls.forEach((el, i) => el.setAttribute('d', this.path(this.countries[i]) ?? ''));
       this.countriesEl.style.strokeWidth = String(clamp(0.6 + Math.log(k) * 0.25, 0.6, 1.6));
       const pxPerDeg = (R * Math.PI) / 180;
+      const tSec = now() / 1000;
       for (const { f, geo, el } of this.feats) {
-        el.setAttribute('d', this.path(geo) ?? '');
+        let g = geo;
+        if (f.drift) {
+          // 흐르는 지형: 경도만 시간만큼 민다 (띠마다 빠르기·방향이 달라 서로 엇갈려 흐른다)
+          const d = (f.drift * tSec) % 360;
+          g = f.circle ? geoCircle().center([f.circle[0] + d, f.circle[1]]).radius(f.circle[2]).precision(3)() : { type: 'LineString', coordinates: f.line!.map(([lo, la]) => [lo + d, la]) };
+        }
+        el.setAttribute('d', this.path(g) ?? '');
         if (f.line) el.style.strokeWidth = String(Math.max(1, (f.width ?? 1) * pxPerDeg));
       }
+      // 지형은 원판 안으로만 (굵은 띠 선이 가장자리 밖으로 삐져나오지 않게)
+      this.diskClipEl.setAttribute('cx', String(W / 2));
+      this.diskClipEl.setAttribute('cy', String(H / 2));
+      this.diskClipEl.setAttribute('r', r);
+      this.renderRings(R, k);
 
       const loading = this.loadingShown;
       if (this.loadingEl.classList.contains('show') !== loading) {
@@ -598,6 +702,8 @@ export default (win: Window) => {
         if (clash !== m.classList.contains('nolabel')) m.classList.toggle('nolabel', clash);
         if (!clash) placed.push([x, y]);
       }
+
+      this.renderNight();
 
       const me = this.meEl;
       const meFront = this.worldId === 'earth' && this.me && geoDistance([this.me.lon, this.me.lat], center) < 1.5;
@@ -686,7 +792,7 @@ export default (win: Window) => {
           pend.boundary = b;
           this.dirty = true;
         }).catch(() => undefined);
-        p = mountScene(w, this.registry!, dir, slug, wrapEl).then((scene) => {
+        p = mountScene(w, this.registry!, dir, slug, wrapEl, s.bounds).then((scene) => {
           if (this.scenes.get(s.id) !== p) {
             scene.stop(); // 로딩 중에 멀어짐
             wrapEl.remove();
@@ -822,6 +928,7 @@ export default (win: Window) => {
         place = here ? `${flagOf(here.properties.iso)} ${tr(here.properties.name)}${sub ? ' · ' + tr(sub.name) : ''}` : t('sea');
         soon = !!here && this.k >= 6 && !sceneShown;
         if (this.weather === 'live') this.fetchLiveWeather();
+        if (this.weather === 'live' && sceneShown) this.fetchLiveSea();
         // 1.2초 머문 나라로 라디오를 맞춘다. 같은 나라를 이미 기다리는 중이면 타이머를 다시 걸지 않는다 (계속 갱신돼도 맞춰지게)
         const want = this.radioOn && !this.pinned && here && here.properties.iso !== this.playing?.iso && /^[A-Z]{2}$/.test(here.properties.iso) ? here : undefined;
         if (want?.properties.iso !== this.radioWant) {
@@ -844,6 +951,8 @@ export default (win: Window) => {
       }
       this.soonTextEl.textContent = this.worldId === 'earth' ? t('soon') : t('soonSpace');
       this.soonEl.classList.toggle('show', soon && !this.loadingShown);
+      this.metroHere = sub?.metro ? sub : undefined;
+      this.btnMetroEl.style.display = this.metroHere ? '' : 'none';
       this.setPlace(place);
       this.syncOpenSheets(); // 하늘과 날씨 시트는 위의 applyTime 이 매번 다시 그린다
       this.writeUrl();
@@ -1197,6 +1306,7 @@ export default (win: Window) => {
 
     // 손가락 끝은 크다: 누른 점과 주변 몇 점을 훑어 처음 걸리는 것 (장면 개체·지명, 지구본 교통)
     private tapPick(x: number, y: number) {
+      this.tapAt = [x, y]; // 지하철로 들어가는 원이 여기서 퍼진다
       const root = this.shadowRoot ?? w.document;
       // 마커(나라·지역 이름)가 먼저
       const marker = root.elementFromPoint(x, y)?.closest('.marker');
@@ -1215,6 +1325,22 @@ export default (win: Window) => {
           if (tr) return void this.showInfo({ use: tr.route.use, place: tr.route.name, moving: true, geo: tr.geo });
         }
       }
+      // 설명이 붙은 지형(실시간 흑점): 누르면 출처·관측일을 지명 도감 모양으로
+      for (const el of root.elementsFromPoint(x, y)) {
+        const ft = this.feats.find((it) => it.el === el && it.f.desc);
+        if (ft) return void this.showInfo({ label: { text: ft.f.name ?? '', at: [0, 0], info: { emoji: this.worldId === 'sun' ? '🌞' : this.meta?.icon ?? '🪐', kind: this.worldId === 'sun' ? '흑점' : '지형', title: ft.f.name, desc: ft.f.desc } }, moving: false });
+      }
+      // 밤 지구 층(오로라·도시 불빛): 위의 개체·교통이 하나도 안 걸렸을 때만 — 출처·관측 시각을 지명 도감 모양으로
+      for (const [dx, dy] of [[0, 0], [5, 0], [-5, 0], [0, 5], [0, -5]])
+        for (const el of root.elementsFromPoint(x + dx, y + dy)) {
+          if (!this.nightEl.contains(el)) continue;
+          const aurora = !!el.closest('.aurora-h');
+          if (!aurora && !el.classList.contains('lights')) continue;
+          const max = Math.max(0, ...(this.aurora?.hemis.map((h) => h.max) ?? []));
+          const title = aurora ? t('auroraTitle') : t('lightsTitle');
+          const desc = aurora ? t('auroraDesc', max, this.aurora?.at.slice(0, 16).replace('T', ' ') + ' UTC') : t('lightsDesc');
+          return void this.showInfo({ label: { text: title, at: [0, 0], info: { emoji: aurora ? '🌌' : '🌃', kind: '하늘', title, desc } }, moving: false });
+        }
     }
 
     // 장면 개체·지명 → Dex (로컬 좌표 → 경위도)
@@ -1246,9 +1372,189 @@ export default (win: Window) => {
       this.infoKindEl.textContent = [e?.kind ? tKind(e.kind) : d.label ? t('placeName') : '', tr(d.place)].filter(Boolean).join(' · ');
       this.infoDescEl.textContent = tr(e?.desc) || t('noStory');
       this.btnFollowEl.style.display = d.moving ? '' : 'none';
+      this.btnMetroGoEl.style.display = e?.metro && this.sectors.find((s) => s.id === d.sectorId)?.metro ? '' : 'none';
       this.btnFollowEl.textContent = this.follow?.dex === d ? t('unfollow') : t('follow');
       this.onSheetClose();
       this.infoEl.classList.add('show');
+    }
+
+    // ---------------- 🚇 실시간 지하철 (metro.ts) — 입구를 누르거나 🚇 버튼으로 들어간다. 주소 metro=<sector>&line=<호선> ----------------
+    private metroHere?: Sector; // 지금 보이는 지역 중 지하철이 있는 곳 (🚇 버튼)
+    private metroOpen?: { sector: Sector; data: MetroData; line: string };
+    private metroTrains: Train[] = [];
+    private metroTimer = 0;
+    private metroToken = 0;
+    private tapAt?: LL;
+
+    @event('#btn-metro-go', 'click')
+    onMetroGo() {
+      const s = this.sectors.find((it) => it.id === this.infoPick?.sectorId);
+      if (s?.metro) this.openMetro(s, undefined, this.tapAt);
+    }
+
+    @event('#btn-metro', 'click')
+    onMetroButton(e: MouseEvent) {
+      if (this.metroHere) this.openMetro(this.metroHere, undefined, [e.clientX, e.clientY]);
+    }
+
+    private async openMetro(sector: Sector, line?: string, from?: LL) {
+      this.onSheetClose();
+      const r = this.wrapEl.getBoundingClientRect();
+      const [fx, fy] = from ?? [r.width / 2, r.height / 2];
+      this.metroEl.style.setProperty('--mx', `${fx - r.left}px`);
+      this.metroEl.style.setProperty('--my', `${fy - r.top}px`);
+      this.metroEl.classList.add('show');
+      this.metroTitleEl.textContent = t('metroTitle', tr(sector.name));
+      try {
+        const data: MetroData = this.metroOpen?.sector === sector ? this.metroOpen.data : await (await w.fetch(`${DATA}worlds/${this.worldId}/${sector.id}/${sector.metro}`)).json();
+        const pick = data.lines.find((l) => l.id === line) ?? data.lines.find((l) => l.id === this.metroOpen?.line) ?? data.lines[1] ?? data.lines[0];
+        this.metroOpen = { sector, data, line: pick.id };
+        this.metroTabsEl.innerHTML = data.lines.map((l) => `<button class="m-tab" data-line="${l.id}" style="--c:${l.color}">${l.id}</button>`).join('');
+        this.setMetroLine(pick.id);
+      } catch {
+        this.metroStatusEl.textContent = t('metroFail');
+      }
+    }
+
+    private setMetroLine(id: string) {
+      const m = this.metroOpen;
+      const line = m?.data.lines.find((l) => l.id === id);
+      if (!m || !line) return;
+      m.line = id;
+      this.metroTabsEl.querySelectorAll<HTMLElement>('.m-tab').forEach((b) => b.classList.toggle('on', b.dataset.line === id));
+      this.metroBox = drawLine(this.metroSvgEl, line, w.innerWidth < 640 ? 0 : 0.72, this.metroBodyEl.clientWidth - 8); // 모바일은 처음에 노선 전체 → 핀치로 들어간다
+      this.metroZ = 1;
+      // 처음엔 노선 한가운데가 보이게 (스크롤되는 긴 노선)
+      this.metroBodyEl.scrollLeft = (this.metroBodyEl.scrollWidth - this.metroBodyEl.clientWidth) / 2;
+      this.metroBodyEl.scrollTop = (this.metroBodyEl.scrollHeight - this.metroBodyEl.clientHeight) / 2;
+      this.metroTrains = [];
+      this.metroInfoEl.textContent = t('metroHint');
+      this.metroStatusEl.textContent = t('metroLoading');
+      this.writeMetroUrl();
+      w.clearTimeout(this.metroTimer);
+      this.pollMetro();
+    }
+
+    // 열린 노선만 20초마다. 늦게 온 이전 노선 응답은 버린다
+    private async pollMetro() {
+      const m = this.metroOpen;
+      if (!m || !this.metroEl.classList.contains('show')) return;
+      const token = ++this.metroToken;
+      const line = m.data.lines.find((l) => l.id === m.line)!;
+      try {
+        const trains = await fetchTrains(w, m.data, line);
+        if (token !== this.metroToken) return;
+        this.metroTrains = trains;
+        drawTrains(w, this.metroSvgEl, trains);
+        const time = new Date().toLocaleTimeString(getLang() === 'ko' ? 'ko-KR' : getLang() === 'zh' ? 'zh-CN' : 'en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+        this.metroStatusEl.textContent = t('metroCount', trains.length, time);
+      } catch {
+        if (token === this.metroToken) this.metroStatusEl.textContent = t('metroFail');
+      }
+      if (token === this.metroToken) this.metroTimer = w.setTimeout(() => this.pollMetro(), 20000);
+    }
+
+    // 줌: 휠(트랙패드 핀치 포함) · 두 손가락 핀치 · ＋/－ 버튼. 누른 곳이 제자리에 있게 크기를 바꾸고 스크롤을 맞춘다.
+    // 한 손가락 이동은 브라우저 스크롤 그대로 (touch-action: pan-x pan-y), 마우스는 끌어서 옮긴다
+    private metroBox?: LineBox;
+    private metroZ = 1;
+    private metroPointers = new Map<number, { x: number; y: number }>();
+
+    private metroZoomAt(cx: number, cy: number, f: number) {
+      const b = this.metroBox;
+      if (!b) return;
+      const z = clamp(this.metroZ * f, 0.6, 5);
+      if (z === this.metroZ) return;
+      const before = this.metroSvgEl.getBoundingClientRect();
+      const ux = (cx - before.left) / before.width, uy = (cy - before.top) / before.height;
+      this.metroZ = z;
+      sizeLine(this.metroSvgEl, b, z);
+      const after = this.metroSvgEl.getBoundingClientRect();
+      this.metroBodyEl.scrollLeft += after.left + ux * after.width - cx;
+      this.metroBodyEl.scrollTop += after.top + uy * after.height - cy;
+    }
+
+    @event('#metro-body', 'wheel', { passive: false })
+    onMetroWheel(e: WheelEvent) {
+      e.preventDefault();
+      this.metroZoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0018)));
+    }
+
+    @eventDelegate('.m-zoom', 'click')
+    onMetroZoomBtn(e: MouseEvent) {
+      const r = this.metroBodyEl.getBoundingClientRect();
+      this.metroZoomAt(r.left + r.width / 2, r.top + r.height / 2, (e.target as Element).closest<HTMLElement>('.m-zoom')?.dataset.z === 'in' ? 1.5 : 1 / 1.5);
+    }
+
+    @event('#metro-body', 'pointerdown')
+    onMetroDown(e: PointerEvent) {
+      this.metroPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    }
+
+    @event('#metro-body', 'pointermove')
+    onMetroMove(e: PointerEvent) {
+      const prev = this.metroPointers.get(e.pointerId);
+      if (!prev) return;
+      if (this.metroPointers.size === 2) {
+        const [a, b] = [...this.metroPointers.values()];
+        const before = Math.hypot(a.x - b.x, a.y - b.y);
+        this.metroPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        const [c, d] = [...this.metroPointers.values()];
+        if (before > 0) this.metroZoomAt((c.x + d.x) / 2, (c.y + d.y) / 2, Math.hypot(c.x - d.x, c.y - d.y) / before);
+        return;
+      }
+      if (e.pointerType === 'mouse' && e.buttons) {
+        this.metroBodyEl.scrollLeft -= e.clientX - prev.x;
+        this.metroBodyEl.scrollTop -= e.clientY - prev.y;
+      }
+      this.metroPointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    }
+
+    @event('#metro-body', ['pointerup', 'pointercancel', 'pointerleave'])
+    onMetroUp(e: PointerEvent) {
+      this.metroPointers.delete(e.pointerId);
+    }
+
+    @eventDelegate('#metro-tabs .m-tab', 'click')
+    onMetroTab(e: MouseEvent) {
+      const id = (e.target as Element).closest<HTMLElement>('.m-tab')?.dataset.line;
+      if (id) this.setMetroLine(id);
+    }
+
+    @eventDelegate('#metro-svg', 'click')
+    onMetroPick(e: MouseEvent) {
+      const el = e.target as Element;
+      const tr = el.closest<SVGGElement>('.m-tr');
+      if (tr) return void (this.metroInfoEl.textContent = `🚇 ${(tr.dataset.title ?? '').replace(/^(\S+?)열차 /, '$1열차 · ').replace(/ (도착|출발|접근|이동|진입|정차) /, ' $1 · ')}`);
+      const st = el.closest<SVGGElement>('.m-st');
+      const line = this.metroOpen?.data.lines.find((l) => l.id === this.metroOpen?.line);
+      if (!st || !line) return;
+      const name = line.stations[Number(st.dataset.i)][1];
+      const base = name.replace(/\(.*\)$/, '');
+      const here = this.metroTrains.filter((it) => it.station === name || it.station === base || name.startsWith(it.station));
+      this.metroInfoEl.textContent = here.length ? `🚉 ${t('metroAt', name)} — ${here.map((it) => `${it.no}열차 ${it.state} · ${it.dest}`).join(' / ')}` : `🚉 ${name} — ${t('metroNone')}`;
+    }
+
+    @event('#btn-metro-close', 'click')
+    closeMetro() {
+      this.metroEl.classList.remove('show');
+      w.clearTimeout(this.metroTimer);
+      this.metroToken++;
+      this.writeMetroUrl();
+    }
+
+    // 지하철 화면 상태를 주소에 (공유 링크로 그대로 들어오게). 닫으면 뺀다. 나머지 파라미터는 writeUrl 이 그대로 둔다
+    private writeMetroUrl() {
+      const q = new URLSearchParams(w.location.search);
+      const open = this.metroEl.classList.contains('show') && this.metroOpen;
+      if (open) {
+        q.set('metro', open.sector.id);
+        q.set('line', open.line);
+      } else {
+        q.delete('metro');
+        q.delete('line');
+      }
+      w.history.replaceState(w.history.state, '', `${w.location.pathname}?${q.toString()}`);
     }
 
     @event('#btn-follow', 'click')
@@ -1494,6 +1800,8 @@ export default (win: Window) => {
     // 1분마다 현지 시각 반영 — SWC @setInterval
     @setInterval(60000)
     onClock() {
+      this.sunAt = 0; // 해 위치 다시 계산 (1분에 0.25°)
+      this.dirty = true;
       this.applyTime();
     }
 
@@ -1513,7 +1821,12 @@ export default (win: Window) => {
     // 지구본 구름·태풍을 실제 것으로 — 오기 전엔 안 그리고, 실패한 쪽만 world.json 의 그림용 것을 깐다
     private globeWx = true; // ⛅ 시트의 "지구" 토글: 지구본 구름·태풍 보이기
     private spin = 58; // ⛅ 시트의 "자전" 슬라이더 (58 ≈ 배율 1)
-    private live: { clouds?: Route[] | null; storms?: Route[] | null } = {}; // undefined = 오는 중, null = 실패(장식)
+    private live: { clouds?: Route[] | null; storms?: Route[] | null; iss?: Route | null; quakes?: Route[] | null } = {}; // undefined = 오는 중, null = 실패(장식)
+    private quake = false; // ⛅ 시트의 "지진" 토글 (기본 꺼짐)
+    private nightOn = true; // ⛅ 시트의 "밤" 토글: 낮밤 경계 + 도시 불빛
+    private auroraOn = true; // ⛅ 시트의 "오로라" 토글: 지구본 오로라 + 장면 하늘 오로라
+    private aurora?: Aurora;
+    private lights?: Light[];
 
     // 구름·태풍은 각자 도착하는 대로 반영한다 (한쪽이 느리거나 멈춰도 다른 쪽은 바로 보이게)
     // 10초 안에 안 오면 실패로 치고 장식을 깐다 (그대로 두면 구름 없는 지구가 된다)
@@ -1536,16 +1849,128 @@ export default (win: Window) => {
         this.live = { ...this.live, storms: storms === undefined ? null : storms };
         this.applyTraffic();
       });
+      const fakeIss = this.world?.traffic?.find((r) => r.use === 'globe/iss.svg');
+      if (fakeIss)
+        timed(liveIss(w, fakeIss), 15000).then((iss) => {
+          if (this.worldId !== 'earth') return;
+          this.live = { ...this.live, iss: iss ?? null };
+          this.applyTraffic();
+        });
+      if (this.quake) this.loadQuakes();
+      liveAurora(w).then((a) => {
+        if (!a) return;
+        this.aurora = a;
+        this.dirty = true;
+        this.applyTime();
+      });
+      if (!this.lights)
+        cityLights(w).then((l) => {
+          this.lights = l;
+          this.lightUnits = undefined;
+          this.dirty = true;
+        });
+    }
+
+    // ---------------- 🌙 밤 지구: 낮밤 경계·도시 불빛·오로라 (지구본에서만, k 2.5~5 에서 사라진다) ----------------
+    private sunAt = 0; // 해 위치를 계산한 시각 (0 = 다시)
+    private nightGeo?: { anti: LL; au: readonly number[]; shades: GeoJSON.Polygon[] };
+    private lightUnits?: { ll: LL; u: readonly number[]; b: number }[];
+    private auroraGeo?: { ring: GeoJSON.LineString; core: GeoJSON.MultiLineString; fringe: GeoJSON.MultiLineString; width: number; op: number }[];
+    private auroraSrc?: Aurora;
+
+    private renderNight() {
+      const op = this.worldId === 'earth' && (this.nightOn || this.auroraOn) ? clamp((5 - this.k) / 2.5, 0, 1) : 0;
+      this.nightEl.style.display = op > 0 ? '' : 'none';
+      if (!op) return;
+      this.nightEl.style.opacity = String(op);
+      if (!this.sunAt || !this.nightGeo) {
+        this.sunAt = now();
+        const [sl, sb] = subsolar(Date.now());
+        const anti: LL = [wrap(sl + 180), -sb];
+        const circle = (r: number) => geoCircle().center(anti).radius(r)();
+        // 경계를 부드럽게: 반지름을 2°씩 달리한 옅은 남색 8겹 (가운데로 갈수록 짙다)
+        this.nightGeo = { anti, au: unit(anti), shades: [98, 96, 94, 92, 90, 88, 86, 84].map(circle) };
+      }
+      const g = this.nightGeo;
+      // 밤을 끄면 남색 겹·도시 불빛을 비운다 (오로라는 따로 켜고 끈다)
+      this.nightShadeEls.forEach((el, i) => el.setAttribute('d', this.nightOn ? (this.path(g.shades[i]) ?? '') : ''));
+      const k = this.k;
+      // 도시 불빛: 앞면이고 밤쪽(해에서 88° 넘게)인 점만 — 점은 둥근 끝 0 길이 선
+      if (this.lights && !this.lightUnits) this.lightUnits = this.lights.map(([lon, lat, b]) => ({ ll: [lon, lat] as LL, u: unit([lon, lat]), b }));
+      const c = unit([this.lon, this.lat]);
+      const a = g.au;
+      const d = ['', ''];
+      for (const L of this.lightUnits ?? []) {
+        const u = L.u;
+        if (!this.nightOn || u[0] * c[0] + u[1] * c[1] + u[2] * c[2] < 0.03 || u[0] * a[0] + u[1] * a[1] + u[2] * a[2] < 0.035) continue;
+        const p = this.proj(L.ll);
+        if (p) d[L.b - 1] += `M${p[0].toFixed(1)} ${p[1].toFixed(1)}h0`;
+      }
+      const dot = clamp(1.1 + k * 0.5, 1.5, 3.2);
+      this.lightEls.forEach((el, i) => {
+        el.setAttribute('d', d[i]);
+        el.style.strokeWidth = String(dot * (i ? 1.5 : 1));
+      });
+      // 오로라: 반구마다 띠 가운데 선을 굵기 다른 세 겹으로 (넓은 초록 빛무리 · 보라 가장자리 · 흐르는 밝은 커튼)
+      if (this.aurora && this.auroraSrc !== this.aurora) {
+        this.auroraSrc = this.aurora;
+        this.auroraGeo = this.aurora.hemis.map((h, i) => ({
+          ring: { type: 'LineString', coordinates: h.ring },
+          core: { type: 'MultiLineString', coordinates: h.lines },
+          fringe: { type: 'MultiLineString', coordinates: h.lines.map((l) => l.map(([lo, la]) => [lo, la + (i ? -1 : 1) * h.width * 0.45])) },
+          width: Math.max(3, h.width),
+          op: h.max < 3 ? 0 : 0.35 + 0.65 * clamp(h.max / 30, 0, 1),
+        }));
+      }
+      const pxPerDeg = (this.R0 * k * Math.PI) / 180;
+      this.auroraEls.forEach((el, i) => {
+        const h = this.auroraGeo?.[i];
+        el.style.display = this.auroraOn && h && h.op ? '' : 'none';
+        if (!this.auroraOn || !h || !h.op) return;
+        el.setAttribute('opacity', h.op.toFixed(2));
+        const [glow, fringe, core] = Array.from(el.children) as SVGPathElement[];
+        const cd = this.path(h.core) ?? '';
+        glow.setAttribute('d', this.path(h.ring) ?? ''); // 옅은 빛무리는 고리 전체, 밝은 커튼·가장자리는 실제로 센 구간만
+        core.setAttribute('d', cd);
+        fringe.setAttribute('d', this.path(h.fringe) ?? '');
+        glow.style.strokeWidth = String(Math.max(4, h.width * pxPerDeg * 0.9));
+        fringe.style.strokeWidth = String(Math.max(1.5, h.width * pxPerDeg * 0.3));
+        core.style.strokeWidth = String(Math.max(2, h.width * pxPerDeg * 0.45));
+      });
+    }
+
+    // 화면 중심의 파도·대기질 — 장면이 보일 때만, 1° 칸이 바뀌었거나 15분이 지났을 때만 묻는다
+    private sea?: { key: string; at: number; wave?: number; pm25?: number };
+    private async fetchLiveSea() {
+      const key = `${Math.round(this.lat)},${Math.round(this.lon)}`;
+      const t0 = now();
+      if (this.sea && this.sea.key === key && t0 - this.sea.at < 15 * 60000) return;
+      this.sea = { key, at: t0 };
+      const r = await liveSea(w, this.lon, this.lat);
+      if (this.sea.key !== key) return;
+      Object.assign(this.sea, r);
+      this.applyTime();
+    }
+
+    private loadQuakes() {
+      liveQuakes(w).then((q) => {
+        if (this.worldId !== 'earth') return;
+        this.live = { ...this.live, quakes: q ?? null };
+        this.applyTraffic();
+      });
     }
 
     private applyTraffic() {
       if (this.worldId !== 'earth' || !this.world) return;
       const { clouds, storms } = this.live;
       // 오는 중(undefined)은 아무것도 안 깔고, 실패(null)는 장식을 깐다. 배·비행기는 loadWorld 때 깔아 그대로 둔다
+      const { iss, quakes } = this.live;
       const wx = [...(clouds ?? []), ...(storms ?? [])];
       if (clouds === null) wx.push(...(this.world.traffic ?? []).filter((r) => r.use === 'globe/cloud.svg'));
       if (storms === null) wx.push(...(this.world.traffic ?? []).filter((r) => r.use === 'globe/typhoon'));
-      this.traffic?.setWeather(this.globeWx ? wx : [], this.world.radiusKm);
+      // ISS 는 구름 토글과 상관없이 늘. 실패하면 그림용 궤도
+      const sat = iss ? [iss] : iss === null ? (this.world.traffic ?? []).filter((r) => r.use === 'globe/iss.svg') : [];
+      this.traffic?.setWeather([...(this.globeWx ? wx : []), ...sat, ...(this.quake ? quakes ?? [] : [])], this.world.radiusKm);
     }
 
     @setInterval(30 * 60000)
@@ -1581,6 +2006,14 @@ export default (win: Window) => {
       tint.setAttribute('fill', ph.tint);
       tint.style.opacity = String(ph.op * near);
       this.scenesEl.style.setProperty('--night', String(ph.night));
+      // 실시간(📡)일 때만: 연무 = PM2.5, 물 위 흔들림 = 파고, 장면 하늘 오로라 = 그 자리 오로라 세기
+      const sea = this.weather === 'live' ? this.sea : undefined;
+      this.weatherEl.style.setProperty('--haze', String(sea?.pm25 != null ? clamp((sea.pm25 - 15) / 80, 0, 0.45) : 0));
+      const wave = sea?.wave;
+      if (wave != null) this.scenesEl.setAttribute('data-sea', String(wave < 0.5 ? 0 : wave < 1.5 ? 1 : wave < 3 ? 2 : 3));
+      else this.scenesEl.removeAttribute('data-sea');
+      if (!this.auroraOn) this.scenesEl.style.setProperty('--aurora', '0');
+      else if (this.aurora) this.scenesEl.style.setProperty('--aurora', clamp(0.15 + auroraAt(this.aurora, this.lon, this.lat) / 20, 0.15, 1).toFixed(2));
       const wx = this.weatherEl;
       wx.setAttribute('data-w', weather);
       wx.style.opacity = String(near);
@@ -1596,7 +2029,12 @@ export default (win: Window) => {
       const auto = this.timeMode === 'random' && this.weather === 'random';
       this.envCycleEl.innerHTML = air ? `<button class="chip${auto ? ' on' : ''}" data-cycle>${auto ? '⏸️' : '▶️'} ${t('autoLoop')}</button>` : '';
       this.envGlobeEl.innerHTML =
-        this.worldId === 'earth' ? `<button class="chip${this.globeWx ? ' on' : ''}" data-globe>🌍 ${this.globeWx ? t('globeOn') : t('globeOff')}</button>` : '';
+        this.worldId === 'earth'
+          ? `<button class="chip${this.globeWx ? ' on' : ''}" data-globe>🌍 ${this.globeWx ? t('globeOn') : t('globeOff')}</button>` +
+            `<button class="chip${this.quake ? ' on' : ''}" data-quake>〰️ ${this.quake ? t('quakeOn') : t('quakeOff')}</button>` +
+            `<button class="chip${this.nightOn ? ' on' : ''}" data-night>🌗 ${this.nightOn ? t('nightOn') : t('nightOff')}</button>` +
+            `<button class="chip${this.auroraOn ? ' on' : ''}" data-aurora>🌌 ${this.auroraOn ? t('auroraOn') : t('auroraOff')}</button>`
+          : '';
       if (!air) {
         this.envTimeEl.innerHTML = `<div class="st-empty">${esc(t('noAir', tr(this.meta?.name)))}</div>`;
         this.envWeatherEl.innerHTML = '';
@@ -1635,7 +2073,7 @@ export default (win: Window) => {
 
     private saveEnv() {
       try {
-        w.localStorage.setItem(ENV_KEY, JSON.stringify({ time: this.timeMode, weather: this.weather, globe: this.globeWx, spin: this.spin }));
+        w.localStorage.setItem(ENV_KEY, JSON.stringify({ time: this.timeMode, weather: this.weather, globe: this.globeWx, quake: this.quake, night: this.nightOn, aurora: this.auroraOn, spin: this.spin }));
       } catch {
         /* 저장 못 해도 이번 화면에는 적용 */
       }
@@ -1658,6 +2096,14 @@ export default (win: Window) => {
       if (b?.dataset.globe != null) {
         this.globeWx = !this.globeWx;
         this.applyTraffic();
+      } else if (b?.dataset.quake != null) {
+        this.quake = !this.quake;
+        if (this.quake && !this.live.quakes) this.loadQuakes();
+        this.applyTraffic();
+      } else if (b?.dataset.night != null || b?.dataset.aurora != null) {
+        if (b.dataset.night != null) this.nightOn = !this.nightOn;
+        else this.auroraOn = !this.auroraOn;
+        this.dirty = true;
       } else if (!b?.dataset.time && !b?.dataset.weather) return;
       const changed = (b.dataset.time && b.dataset.time !== this.timeMode) || (b.dataset.weather && b.dataset.weather !== this.weather);
       // 돌아가며를 켜는 순간 지금 화면에 보이는 값과 다른 것이 나오게: 지금 보이는 값을 '직전 값'으로 둔다
@@ -1700,8 +2146,14 @@ export default (win: Window) => {
           #stars circle { fill: #fff; }
           #stars .tw { animation: tw 6s ease-in-out infinite; }
           @keyframes tw { 50% { opacity: 0.1; } }
-          #corona-rot { animation: coronaspin 140s linear infinite; transform-box: fill-box; transform-origin: center; }
-          @keyframes coronaspin { to { transform: rotate(360deg); } }
+          .wrap[data-world="sun"] #surface { fill: url(#sun-grad); }
+          .prom path { fill: none; stroke: #ff8a50; stroke-width: 0.016; stroke-linecap: round; opacity: 0.8; }
+          .prom { animation: prom 9s ease-in-out infinite alternate; transform-box: view-box; transform-origin: 0 0; }
+          .prom:nth-child(2) { animation-duration: 11s; animation-delay: -3s; }
+          .prom:nth-child(3) { animation-duration: 13s; animation-delay: -6s; }
+          .prom:nth-child(4) { animation-duration: 10s; animation-delay: -2s; }
+          .prom:nth-child(5) { animation-duration: 12s; animation-delay: -8s; }
+          @keyframes prom { from { transform: rotate(-1.2deg) scale(0.985); opacity: 0.55; } to { transform: rotate(1.2deg) scale(1.02); opacity: 1; } }
           #corona-fx { animation: coronapulse 5s ease-in-out infinite alternate; }
           @keyframes coronapulse { from { opacity: 0.75; } to { opacity: 1; } }
           #sun-flare { animation: sunflare 9s linear infinite; }
@@ -1724,6 +2176,8 @@ export default (win: Window) => {
           /* ---- 날씨 (HTML 레이어, 합성 스레드 애니메이션) ---- */
           #weather { position: absolute; inset: 0; overflow: hidden; pointer-events: none; transition: opacity .6s; opacity: 0; }
           #weather .wx { position: absolute; display: none; pointer-events: none; }
+          /* 실시간 대기질(Open-Meteo PM2.5): 탁한 만큼 옅은 모래빛 연무 */
+          #weather .wx-haze { display: block; inset: 0; background: #e3d6bb; opacity: var(--haze, 0); transition: opacity 2s; }
           #weather[data-w="cloudy"] :is(.wx-dim, .wx-shade), #weather[data-w="rain"] :is(.wx-dim, .wx-shade, .wx-rain-a, .wx-rain-b),
           #weather[data-w="storm"] :is(.wx-dim, .wx-shade, .wx-rain-a, .wx-rain-b, .wx-rain-c, .wx-flash),
           #weather[data-w="snow"] :is(.wx-snow-a, .wx-snow-b, .wx-dim), #weather[data-w="fog"] :is(.wx-fog, .wx-shade) { display: block; }
@@ -1757,6 +2211,28 @@ export default (win: Window) => {
           #me .pulse { fill: #3b82f6; opacity: 0.35; transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out infinite; }
           @keyframes pulse { from { transform: scale(0.6); opacity: 0.5; } to { transform: scale(2.4); opacity: 0; } }
           .walking .body { animation: bob 0.44s ease-in-out infinite alternate; }
+          /* 실시간 파도(Open-Meteo Marine): 물 위 것이 파고만큼 흔들린다 — 1 잔잔 0.5~1.5 m · 2 1.5~3 m · 3 그 이상 */
+          #scenes[data-sea] .water-l .body { transform-box: view-box; transform-origin: 0 0; }
+          #scenes[data-sea="1"] .water-l .body { animation: sea1 3.4s ease-in-out infinite alternate; }
+          #scenes[data-sea="2"] .water-l .body { animation: sea2 2.5s ease-in-out infinite alternate; }
+          #scenes[data-sea="3"] .water-l .body { animation: sea3 1.8s ease-in-out infinite alternate; }
+          @keyframes sea1 { from { transform: rotate(-1.2deg); } to { transform: translateY(-0.3px) rotate(1.2deg); } }
+          @keyframes sea2 { from { transform: translateY(0.3px) rotate(-2.6deg); } to { transform: translateY(-0.8px) rotate(2.6deg); } }
+          @keyframes sea3 { from { transform: translateY(0.6px) rotate(-4.5deg); } to { transform: translateY(-1.4px) rotate(4.5deg); } }
+          /* 밤 지구 */
+          #night { pointer-events: none; }
+          .night-shade { fill: #142055; opacity: 0.085; }
+          .lights { fill: none; stroke: #ffd98a; stroke-linecap: round; opacity: 0.75; pointer-events: visibleStroke; }
+          .lights-b { stroke: #fff2c4; opacity: 0.95; animation: twinkle 3.5s ease-in-out infinite alternate; }
+          @keyframes twinkle { from { opacity: 0.6; } to { opacity: 1; } }
+          .aurora-h path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+          .aurora-glow { stroke: #6df0b0; opacity: 0.22; }
+          .aurora-core { stroke: #b4ffd8; opacity: 0.5; stroke-dasharray: 2 5; animation: auroraDrift 14s linear infinite; pointer-events: visibleStroke; }
+          .aurora-fringe { stroke: #c9a6f2; opacity: 0.3; }
+          .aurora-h { animation: auroraGlow 6s ease-in-out infinite alternate; }
+          .aurora-h + .aurora-h { animation-delay: -3s; }
+          @keyframes auroraGlow { from { filter: none; opacity: 0.65; } to { opacity: 1; } }
+          @keyframes auroraDrift { to { stroke-dashoffset: -70; } }
           @keyframes bob { to { transform: translateY(-0.7px); } }
           /* entity 부품 회전 (바퀴 등): entity.ts 의 anim: "spin" */
           .part-spin { transform-box: view-box; transform-origin: 0 0; animation: partSpin 0.9s linear infinite; }
@@ -1843,7 +2319,42 @@ export default (win: Window) => {
           #search-input:focus { border-color: #f0c96a; }
           #search-list { display: flex; flex-direction: column; gap: 6px; }
 
+
+          /* 🚇 실시간 지하철: 누른 자리에서 원이 퍼지며 '땅속으로 들어간다' */
+          #metro { position: absolute; inset: 0; z-index: 15; display: flex; flex-direction: column; gap: 8px; padding: calc(14px + env(safe-area-inset-top, 0px)) 16px calc(14px + env(safe-area-inset-bottom, 0px));
+            border-radius: 0; border: 0; background: radial-gradient(circle at 50% 30%, #fffaf0 0%, #fbefd9 100%);
+            clip-path: circle(0 at var(--mx, 50%) var(--my, 50%)); visibility: hidden; transition: clip-path .7s cubic-bezier(.4,0,.2,1), visibility 0s .7s; }
+          #metro.show { clip-path: circle(150% at var(--mx, 50%) var(--my, 50%)); visibility: visible; transition: clip-path .7s cubic-bezier(.4,0,.2,1); }
+          .m-head { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; color: #5b4636; }
+          .m-status { flex: 1; min-width: 0; font-size: 12px; font-weight: 700; color: #9a7b5c; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+          .m-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+          .m-tab { width: 38px; height: 38px; border-radius: 50%; font-size: 15px; font-weight: 900; color: #fff; background: var(--c); border: 3px solid #fffaf0; box-shadow: 0 2px 0 rgba(91,70,54,0.25); opacity: 0.55; }
+          .m-tab:hover { background: var(--c); opacity: 0.85; } /* 전역 button:hover(흰 배경)가 노선색을 덮지 않게 */
+          .m-tab.on { opacity: 1; transform: scale(1.12); box-shadow: 0 0 0 2px var(--c), 0 3px 0 rgba(91,70,54,0.3); }
+          .m-body { flex: 1; min-height: 0; overflow: auto; border-radius: 18px; background: #fffdf6 radial-gradient(#efe2c8 1px, transparent 1.2px) 0 0 / 18px 18px; border: 2px solid #ead7b8;
+            -webkit-overflow-scrolling: touch; overscroll-behavior: contain; display: grid; touch-action: pan-x pan-y; cursor: grab; }
+          .m-body:active { cursor: grabbing; }
+          .m-zoom { width: 32px; height: 32px; font-size: 16px; font-weight: 900; border-radius: 10px; box-shadow: 0 2px 0 #dcc29b; flex: none; }
+          #metro-svg { margin: auto; display: block; font-family: inherit; }
+          #metro-svg .m-case { fill: none; stroke: #5b4636; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; opacity: 0.85; }
+          #metro-svg .m-line { fill: none; stroke: var(--line); stroke-width: 7.6; stroke-linecap: round; stroke-linejoin: round; }
+          #metro-svg .m-shine { fill: none; stroke: #fff; stroke-opacity: 0.35; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transform: translate(-1px, -1.4px); }
+          #metro-svg .m-st { cursor: pointer; }
+          #metro-svg .m-st circle { fill: #fff; stroke: #5b4636; stroke-width: 1.8; }
+          #metro-svg .m-st:hover circle { fill: #ffe7a8; }
+          #metro-svg .m-st text { font-size: 12px; font-weight: 800; fill: #6b4f3a; text-anchor: middle; paint-order: stroke; stroke: #fffdf6; stroke-width: 3px; stroke-linejoin: round; }
+          #metro-svg .m-st text[text-anchor] { text-anchor: start; }
+          #metro-svg .m-tr { cursor: pointer; transition: transform 3.2s cubic-bezier(.45,0,.3,1), opacity .7s; }
+          #metro-svg .m-tr.new { opacity: 0; }
+          #metro-svg .m-tb-wrap { transition: transform 1.2s ease; }
+          #metro-svg .m-tb { fill: var(--line); stroke: #5b4636; stroke-width: 1.2; }
+          .m-info { min-height: 22px; font-size: 14px; font-weight: 800; color: #5b4636; word-break: keep-all; }
+          .m-src { font-size: 11px; color: #a78b6c; }
+
           @media (max-width: 640px) {
+            #metro { padding-left: 12px; padding-right: 12px; }
+            .m-tabs { gap: 6px; flex-wrap: nowrap; }
+            .m-tab { width: 34px; height: 34px; font-size: 14px; }
             .bar { left: 10px; right: 10px; top: calc(10px + env(safe-area-inset-top, 0px)); }
             .title, .hint { display: none; }
             .btns { gap: 6px; }
@@ -1871,42 +2382,76 @@ export default (win: Window) => {
                 <stop id="glow-a" offset="0.82" stop-color="#9fd3ff" stop-opacity="0.35"/>
                 <stop id="glow-b" offset="1" stop-color="#9fd3ff" stop-opacity="0"/>
               </radialGradient>
+              <!-- 흑점: 짙은 본영(가운데 1/3) + 결이 보이는 밝은 반영 + 부드러운 가장자리 -->
               <radialGradient id="spot-grad">
-                <stop offset="0" stop-color="#2e0e02"/>
-                <stop offset="0.28" stop-color="#5e2408"/>
-                <stop offset="0.52" stop-color="#a34d1e"/>
-                <stop offset="0.74" stop-color="#d37b33" stop-opacity="0.55"/>
-                <stop offset="1" stop-color="#d37b33" stop-opacity="0"/>
+                <stop offset="0" stop-color="#2b0d03"/>
+                <stop offset="0.3" stop-color="#3e1606"/>
+                <stop offset="0.37" stop-color="#8f3f14"/>
+                <stop offset="0.72" stop-color="#b8592a" stop-opacity="0.85"/>
+                <stop offset="0.88" stop-color="#cf7a33" stop-opacity="0.35"/>
+                <stop offset="1" stop-color="#cf7a33" stop-opacity="0"/>
               </radialGradient>
+              <!-- 태양 원판: 스스로 빛나니 가운데가 밝고 가장자리로 갈수록 어둡고 붉다 (주연 감광) -->
+              <radialGradient id="sun-grad" cx="0.5" cy="0.5" r="0.5">
+                <stop offset="0" stop-color="#ffe7a0"/>
+                <stop offset="0.5" stop-color="#ffc04d"/>
+                <stop offset="0.8" stop-color="#f68a26"/>
+                <stop offset="0.94" stop-color="#dc5714"/>
+                <stop offset="1" stop-color="#bd3c0c"/>
+              </radialGradient>
+              <radialGradient id="corona-grad">
+                <stop offset="0.64" stop-color="#ffd98a" stop-opacity="0.65"/>
+                <stop offset="0.7" stop-color="#ffb860" stop-opacity="0.38"/>
+                <stop offset="0.82" stop-color="#ff8a4a" stop-opacity="0.13"/>
+                <stop offset="1" stop-color="#ff8a4a" stop-opacity="0"/>
+              </radialGradient>
+              <!-- 쌀알무늬: 밝은 알갱이 몇 개를 반복 (그림 한 장) -->
+              <pattern id="sun-gran-pat" width="34" height="30" patternUnits="userSpaceOnUse">
+                <g fill="#fff3c2" opacity="0.22"><circle cx="11.0" cy="4.5" r="2.6"/><circle cx="2.5" cy="16.1" r="2.2"/><circle cx="14.7" cy="2.1" r="1.7"/><circle cx="14.4" cy="24.8" r="1.8"/><circle cx="7.6" cy="18.8" r="3.1"/><circle cx="19.6" cy="11.9" r="3.2"/><circle cx="1.6" cy="25.8" r="2.1"/><circle cx="4.9" cy="3.5" r="2.1"/><circle cx="27.7" cy="5.4" r="2.5"/><circle cx="27.0" cy="21.0" r="2.0"/><circle cx="21.5" cy="19.8" r="2.4"/><circle cx="31.5" cy="13.5" r="2.2"/></g>
+              </pattern>
             </defs>
             <defs id="entity-defs"></defs>
             <defs id="scene-defs"></defs>
             <g id="stars"></g>
             <circle id="glow" fill="url(#glow-grad)"/>
+            <!-- 태양 코로나: 원판 가장자리부터 부드럽게 번지는 빛무리(틈 없이) + 가장자리 홍염 -->
             <g id="corona" style="display:none">
-              <g id="corona-rot">
-                <circle cx="0" cy="0" r="1.1" fill="none" stroke="#ff3d00" stroke-width="0.1" opacity="0.2"/>
-                <circle cx="0" cy="0" r="1.22" fill="none" stroke="#ff3d00" stroke-width="0.16" opacity="0.09"/>
-              </g>
+              <circle r="1.5" fill="url(#corona-grad)"/>
               <g id="corona-fx">
+                <g class="prom"><path d="M0.876 0.466 C0.933 0.534 0.889 0.604 0.803 0.583"/></g>
+                <g class="prom"><path d="M-0.811 0.572 C-0.881 0.589 -0.916 0.534 -0.869 0.478"/></g>
+                <g class="prom"><path d="M-0.880 -0.458 C-0.944 -0.535 -0.894 -0.614 -0.797 -0.590"/></g>
+                <g class="prom"><path d="M0.695 -0.708 C0.767 -0.739 0.815 -0.686 0.776 -0.618"/></g>
+                <g class="prom"><path d="M-0.076 0.989 C-0.102 1.045 -0.154 1.039 -0.165 0.978"/></g>
                 <ellipse id="sun-flare" cx="0.5" cy="-0.6" rx="0.12" ry="0.07" fill="#fffbe8"/>
               </g>
             </g>
+            <g id="rings-back"></g>
             <circle id="surface" fill="url(#surface-grad)"/>
-            <circle id="sunrim-a" style="display:none" fill="none" stroke="#ff5a1a" opacity="0.55"/>
-            <circle id="sunrim-b" style="display:none" fill="none" stroke="#ffd27a" opacity="0.8"/>
-            <g id="features"></g>
+            <circle id="sun-gran" style="display:none" fill="url(#sun-gran-pat)" opacity="0.45"/>
+            <clipPath id="disk-clip"><circle id="disk-clip-c"/></clipPath>
+            <g id="features" clip-path="url(#disk-clip)"></g>
             <path id="graticule"/>
             <g id="countries"></g>
+            <g id="rings-front"></g>
             <g id="scenes"></g>
             <g id="boundaries"></g>
             <g id="traffic"></g>
+            <!-- 밤 지구: 낮밤 경계(지금 해 위치)·도시 불빛(NASA Black Marble)·오로라(NOAA). 지구본에서만, 다가가면 사라진다 -->
+            <g id="night" style="display:none">
+              <path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/>
+              <path class="lights"/><path class="lights lights-b"/>
+              <!-- 오로라: 밤쪽으로 자르지 않고 고리 전체 (낮밤 경계를 꺼도 보이므로 반쪽만 그리면 부채꼴로 끊겨 보였다) -->
+              <g class="aurora-h"><path class="aurora-glow"/><path class="aurora-fringe"/><path class="aurora-core"/></g>
+              <g class="aurora-h"><path class="aurora-glow"/><path class="aurora-fringe"/><path class="aurora-core"/></g>
+            </g>
             <rect id="tint" class="tint" x="0" y="0" width="100%" height="100%" style="opacity:0"/>
             <g id="markers"></g>
             <g id="me" style="display:none"><circle class="pulse" r="9"/><circle class="dot" r="6"/></g>
           </svg>
           <!-- 날씨: SVG 밖 HTML 레이어. transform 애니메이션은 GPU 합성 스레드에서 돌아서 폰의 메인 스레드가 바빠도 멈추지 않는다 -->
           <div id="weather" data-w="clear">
+            <div class="wx wx-haze"></div>
             <div class="wx wx-dim"></div>
             <div class="wx wx-shade"></div>
             <div class="wx wx-rain-b"></div><div class="wx wx-rain-a"></div><div class="wx wx-rain-c"></div>
@@ -1929,7 +2474,7 @@ export default (win: Window) => {
             <div class="sheet-body">
               <div id="info-kind" class="info-kind"></div>
               <p id="info-desc" class="info-desc"></p>
-              <div class="chips"><button id="btn-follow" class="chip" data-t="follow"></button></div>
+              <div class="chips"><button id="btn-follow" class="chip" data-t="follow"></button><button id="btn-metro-go" class="chip" data-t="metroGo" style="display:none"></button></div>
             </div>
           </div>
           <div id="env" class="sheet panel">
@@ -1964,7 +2509,15 @@ export default (win: Window) => {
             <div class="here-row"><button id="btn-me" data-t-title="me">📍</button><div id="place" class="panel">지구</div></div>
             <div class="hint" data-t="hint"></div>
           </div>
+          <div id="metro" class="panel">
+            <div class="m-head"><span id="metro-title"></span><span id="metro-status" class="m-status"></span><button class="m-zoom" data-z="out" aria-label="-">－</button><button class="m-zoom" data-z="in" aria-label="+">＋</button><button id="btn-metro-close" class="sheet-close" data-t-title="close">✕</button></div>
+            <div id="metro-tabs" class="m-tabs"></div>
+            <div id="metro-body" class="m-body"><svg id="metro-svg" xmlns="${SVGNS}"></svg></div>
+            <div id="metro-info" class="m-info"></div>
+            <div class="m-src" data-t="metroSource"></div>
+          </div>
           <div class="fabs">
+            <button id="btn-metro" class="fab" data-t-title="metro" style="display:none">🚇</button>
             <button id="btn-fab" class="fab" data-t-title="radio">📻<span class="eq"><i></i><i></i><i></i></span></button>
             <button id="btn-share" class="fab" data-t-title="share">🔗</button>
           </div>

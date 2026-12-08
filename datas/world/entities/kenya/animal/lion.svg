@@ -1,24 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 34">
-  <!-- 사자: 마사이마라의 왕, 풍성한 갈기 -->
-  <ellipse cx="28" cy="32.4" rx="24" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="12" y="22" width="4" height="8" rx="1.4" fill="#d9a75e"/>
-    <rect x="20" y="22" width="4" height="8" rx="1.4" fill="#d9a75e"/>
-    <rect x="34" y="22" width="4" height="8" rx="1.4" fill="#d9a75e"/>
-    <rect x="42" y="22" width="4" height="8" rx="1.4" fill="#d9a75e"/>
-    <g fill="#8a5a2e"><rect x="12" y="27" width="4" height="3" rx="1.2"/><rect x="20" y="27" width="4" height="3" rx="1.2"/><rect x="34" y="27" width="4" height="3" rx="1.2"/><rect x="42" y="27" width="4" height="3" rx="1.2"/></g>
-    <path d="M6 20 Q20 13 38 15 L44 16.4 Q45.4 19.4 41 21 Q28 24 14 23 Q6 22.4 6 20 Z" fill="#d9a75e"/>
-    <path d="M6 20 Q20 13 38 15 L38.8 16.4 Q24 14 10 18.4 Q6.8 19.2 6 20 Z" fill="#000" opacity="0.08"/>
-    <path d="M8 21 Q5 22 4 24.4 Q7.4 25 9.4 23.2 Z" fill="#8a5a2e"/>
-    <path d="M36 12 Q34 4.6 26 3.4 Q17.4 2.2 13.6 8.6 Q11.4 12.8 12.4 18.4 Q14.8 14.4 20 13.2 Q27.4 11.8 33.4 14.4 Q35.4 17.4 34.4 21 Q37.6 19 37.2 15.6 Q38.4 14.4 38 12.6 Q39.4 11.8 38.8 10.4 Q38 9.4 36 12 Z" fill="#8a5a2e"/>
-    <circle cx="36.6" cy="13.4" r="5.6" fill="#d9a75e"/>
-    <ellipse cx="39.4" cy="16.4" rx="2.6" ry="2.2" fill="#e8cfa0"/>
-    <ellipse cx="39.8" cy="15.4" rx="1" ry="0.7" fill="#7a4a34"/>
-    <path d="M39.8 15.4 Q40.4 16.4 40 17.4 Q39.4 16.6 38.6 16.2 Q36.4 16.4 35.4 15.2 Q36.8 14.4 39.8 15.4 Z" fill="#7a4a34"/>
-    <circle cx="35" cy="12" r="0.85" fill="#fff"/><circle cx="35" cy="12" r="0.42" fill="#2a2421"/><circle cx="35.3" cy="11.7" r="0.15" fill="#fff"/>
-    <ellipse cx="33.6" cy="14" rx="0.55" ry="0.38" fill="#f4a08a" opacity="0.85"/>
-    <g fill="#2a2421"><circle cx="42" cy="12.6" r="0.2"/><circle cx="42.8" cy="13.2" r="0.2"/></g>
-    <path d="M32.6 4.6 Q31 3.4 31.2 1.6 Q32.8 2 33.6 3.6 Z M38.6 4.2 Q39.6 2.8 39 1.2 Q37.6 2 37 3.6 Z" fill="#8a5a2e"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 22"><style>
+    @keyframes s18qf2we_0{0%{transform:translate(6.4px, 10.6px) rotate(0deg) translate(-6.4px, -10.6px)}25%{transform:translate(6.4px, 10.6px) rotate(-14deg) translate(-6.4px, -10.6px)}50%{transform:translate(6.4px, 10.6px) rotate(0deg) translate(-6.4px, -10.6px)}75%{transform:translate(6.4px, 10.6px) rotate(6deg) translate(-6.4px, -10.6px)}100%{transform:translate(6.4px, 10.6px) rotate(0deg) translate(-6.4px, -10.6px)}}
+    .s18qf2wee1{transform-box:view-box;transform-origin:0 0;animation:s18qf2we_0 3.2s linear 0s infinite}
+  </style>
+  <!-- 사자 (오른쪽을 향함): 몽실몽실한 갈기, 느긋하게 감은 눈, 꼬리 끝 술을 살랑. 암사자는 vars 의 갈기색을 몸색(#e0ad62)으로 -->
+  <ellipse cx="17" cy="21" rx="13" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 꼬리 -->
+    <g class="s18qf2wee1">
+      
+      <path d="M6.4 10.6 C4 11.4 2.6 13.6 2.4 11.2 C2.2 9.6 2.4 8.6 2 7.8" fill="none" stroke-width="0.6"/>
+      <path d="M1 7.8 C1 6.6 2.2 6 3 6.6 C3.6 7.2 3.2 8.6 2.2 8.8 C1.6 8.9 1 8.6 1 7.8 Z" fill="#a65a30"/>
+    </g>
+    <!-- 먼 쪽 다리 -->
+    <rect x="8.4" y="14" width="2.4" height="6.4" rx="1.1" fill="#cc9450"/>
+    <rect x="20.8" y="14" width="2.4" height="6.4" rx="1.1" fill="#cc9450"/>
+    <!-- 몸 -->
+    <path d="M6 12.4 C6 9.4 8.2 8.2 11 8.2 L21 8.2 C23.4 8.2 24.6 9.8 24.4 12.4 L24 15 C23.8 16.4 22.6 17 21 17 L9.2 17 C7.2 17 6.1 15.2 6 12.4 Z" fill="#e0ad62"/>
+    <!-- 가까운 다리 -->
+    <rect x="10.2" y="14.6" width="2.6" height="6" rx="1.2" fill="#e0ad62"/>
+    <rect x="18.8" y="14.6" width="2.6" height="6" rx="1.2" fill="#e0ad62"/>
+    <g fill="#f3d9a6" stroke-width="0.3"><ellipse cx="11.5" cy="20.4" rx="1.6" ry="0.6"/><ellipse cx="20.1" cy="20.4" rx="1.6" ry="0.6"/></g>
+    <!-- 갈기: 외곽선 원 → 같은 원을 선 없이 덮어 구름처럼 -->
+    <g fill="var(--mane, #b8673a)">
+      <circle cx="23.4" cy="4.8" r="3"/><circle cx="26.8" cy="3.6" r="3"/><circle cx="30" cy="5.6" r="2.8"/><circle cx="30.6" cy="9.2" r="2.7"/>
+      <circle cx="28.4" cy="12.2" r="2.8"/><circle cx="24.6" cy="12.4" r="2.9"/><circle cx="21.8" cy="9" r="3"/>
+    </g>
+    <g fill="var(--mane, #b8673a)" stroke="none">
+      <circle cx="23.4" cy="4.8" r="3"/><circle cx="26.8" cy="3.6" r="3"/><circle cx="30" cy="5.6" r="2.8"/><circle cx="30.6" cy="9.2" r="2.7"/>
+      <circle cx="28.4" cy="12.2" r="2.8"/><circle cx="24.6" cy="12.4" r="2.9"/><circle cx="21.8" cy="9" r="3"/><circle cx="26.2" cy="8.4" r="4"/>
+    </g>
+    <path d="M22.4 6.4 Q23.4 5.4 24.6 5.4 M27.6 13.4 Q29 13 29.6 11.8" fill="none" stroke="#8e4a28" stroke-width="0.35" opacity="0.6"/>
+    <!-- 얼굴 -->
+    <circle cx="25.8" cy="5.2" r="1.1" fill="#e0ad62"/><circle cx="29" cy="5.4" r="1.1" fill="#e0ad62"/>
+    <circle cx="25.8" cy="5.2" r="0.5" fill="#c98a6c" stroke="none"/><circle cx="29" cy="5.4" r="0.5" fill="#c98a6c" stroke="none"/>
+    <path d="M24.6 8.6 C24.6 6.4 26 5.4 27.6 5.6 C29.4 5.8 30.4 7 30.2 9 C30 10.8 28.8 11.6 27.4 11.6 C25.8 11.6 24.6 10.6 24.6 8.6 Z" fill="#e0ad62"/>
+    <ellipse cx="28.6" cy="9.8" rx="1.7" ry="1.2" fill="#f6e2bc" stroke-width="0.3"/>
+    <path d="M28.4 8.6 Q29.2 8.3 29.8 8.6 Q29.6 9.4 29.1 9.5 Q28.5 9.3 28.4 8.6 Z" fill="#8a4c3c" stroke-width="0.25"/>
   </g>
-  <path d="M12 16 Q24 13.4 36 15" stroke="#fff" stroke-width="0.5" opacity="0.35" fill="none" stroke-linecap="round"/>
+  <path d="M26 7.6 Q26.6 8.1 27.2 7.6" stroke="#3d2b22" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <path d="M28.8 7.7 Q29.3 8.1 29.8 7.7" stroke="#3d2b22" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="26.4" cy="9.2" rx="0.6" ry="0.35" fill="#f4a08a" opacity="0.8"/>
+  <path d="M29.1 9.5 L29.1 10.1 M28.4 10.3 Q29.1 10.7 29.8 10.3" stroke="#5b4636" stroke-width="0.25" fill="none" stroke-linecap="round"/>
+  <path d="M9 9.6 Q15 8 21 9" stroke="#fff" stroke-opacity="0.35" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+  <path d="M8.6 16 Q15 17.4 22.4 15.8" stroke="#000" stroke-opacity="0.1" stroke-width="0.8" fill="none" stroke-linecap="round"/>
 </svg>

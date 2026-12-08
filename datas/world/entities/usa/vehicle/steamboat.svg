@@ -1,23 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 30">
-  <!-- 미시시피 외륜선: 하얀 증기선, 빨간 외륜과 쌍둥이 굴뚝. 밤엔 창 불빛 -->
-  <ellipse cx="28" cy="28.4" rx="26" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M2 24 Q28 27 54 22 L52 16 Q28 19 4 17 Z" fill="var(--hull, #f1ece0)"/>
-    <path d="M2 24 Q28 27 54 22" fill="none" stroke="#c2523f" stroke-width="0.8"/>
-    <rect x="10" y="10" width="32" height="8" rx="1.4" fill="#fdfbf4"/>
-    <g fill="#a9c4d6"><rect x="12" y="11.4" width="3" height="3" rx="0.6"/><rect x="16.4" y="11.4" width="3" height="3" rx="0.6"/><rect x="20.8" y="11.4" width="3" height="3" rx="0.6"/><rect x="25.2" y="11.4" width="3" height="3" rx="0.6"/><rect x="29.6" y="11.4" width="3" height="3" rx="0.6"/><rect x="34" y="11.4" width="3" height="3" rx="0.6"/><rect x="12" y="15" width="3" height="2.4" rx="0.6"/><rect x="16.4" y="15" width="3" height="2.4" rx="0.6"/><rect x="20.8" y="15" width="3" height="2.4" rx="0.6"/><rect x="25.2" y="15" width="3" height="2.4" rx="0.6"/><rect x="29.6" y="15" width="3" height="2.4" rx="0.6"/><rect x="34" y="15" width="3" height="2.4" rx="0.6"/></g>
-    <rect x="16" y="4" width="20" height="6.4" rx="1.2" fill="#fdfbf4"/>
-    <g fill="#a9c4d6"><rect x="18" y="5.2" width="2.4" height="2.4" rx="0.5"/><rect x="22" y="5.2" width="2.4" height="2.4" rx="0.5"/><rect x="26" y="5.2" width="2.4" height="2.4" rx="0.5"/><rect x="30" y="5.2" width="2.4" height="2.4" rx="0.5"/></g>
-    <g fill="#3d3d44"><rect x="19" y="0.6" width="2.6" height="4" rx="0.6"/><rect x="27" y="0.6" width="2.6" height="4" rx="0.6"/></g>
-    <g fill="#8a8a90" opacity="0.9"><ellipse cx="20.3" cy="0.2" rx="1.4" ry="0.6"/><ellipse cx="28.3" cy="0.2" rx="1.4" ry="0.6"/></g>
-    <circle cx="47" cy="20" r="4.6" fill="#c2523f"/>
-    <circle cx="47" cy="20" r="2.8" fill="#fdfbf4"/>
-    <g stroke="#8a5a3f" stroke-width="0.5"><path d="M47 15.4 L47 24.6 M42.4 20 L51.6 20 M43.7 16.7 L50.3 23.3 M50.3 16.7 L43.7 23.3"/></g>
-    <circle cx="47" cy="20" r="0.9" fill="#e8b64a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 34" data-foot="0.5 0.86"><style>
+    @keyframes sypxj8z_0{0%{cy:1.2px}100%{cy:-7px}}
+    @keyframes sypxj8z_1{0%{r:1px}100%{r:3px}}
+    @keyframes sypxj8z_2{0%{opacity:0.85}100%{opacity:0}}
+    @keyframes sypxj8z_3{0%{cy:1.2px}100%{cy:-7px}}
+    @keyframes sypxj8z_4{0%{r:1px}100%{r:3px}}
+    @keyframes sypxj8z_5{0%{opacity:0.85}100%{opacity:0}}
+    @keyframes sypxj8z_6{0%{transform:translate(0px, 0px) rotate(0deg) translate(0px, 0px)}100%{transform:translate(0px, 0px) rotate(-360deg) translate(0px, 0px)}}
+    @keyframes sypxj8z_7{0%{opacity:0.3}50%{opacity:0.9}100%{opacity:0.3}}
+    @keyframes sypxj8z_8{0%{opacity:0.9}50%{opacity:0.3}100%{opacity:0.9}}
+    .sypxj8ze9{animation:sypxj8z_0 3.6s linear 0s infinite,sypxj8z_1 3.6s linear 0s infinite,sypxj8z_2 3.6s linear 0s infinite}
+    .sypxj8ze10{animation:sypxj8z_3 3.6s linear 1.8s infinite,sypxj8z_4 3.6s linear 1.8s infinite,sypxj8z_5 3.6s linear 1.8s infinite}
+    .sypxj8ze11{transform-box:view-box;transform-origin:0 0;animation:sypxj8z_6 3s linear 0s infinite}
+    .sypxj8ze12{animation:sypxj8z_7 1.5s linear 0s infinite}
+    .sypxj8ze13{animation:sypxj8z_8 1.5s linear 0s infinite}
+  </style>
+  <!-- 미시시피 외륜선 (오른쪽을 향함, 나체즈 호 같은 선미 외륜): 하얀 3층 갑판에 빨간 테, 쌍둥이 검은 굴뚝 꼭대기 금빛 왕관 장식,
+       맨 위 조타실과 깃발. 뒤쪽 빨간 외륜이 돌며 물살을 일으키고, 굴뚝에서 김이 퐁퐁. 밤엔 창과 갑판 전구 줄이 켜진다 -->
+  <ellipse cx="31" cy="29.6" rx="29" ry="2" fill="#2a6a8a" opacity="0.2"/>
+  <!-- 굴뚝 연기 -->
+  <g fill="#fbfaf6">
+    <circle cx="42.4" cy="1" r="1.2" class="sypxj8ze9"/>
+    <circle cx="47" cy="1" r="1.2" class="sypxj8ze10"/>
   </g>
-  <path d="M6 20 Q28 22.4 50 20.4" stroke="#fff" stroke-width="0.5" opacity="0.5" fill="none" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 외륜 (돈다) -->
+    <g transform="translate(7.6 21.4)">
+      <g class="sypxj8ze11">
+        
+        <circle r="6.2" fill="#c2523f"/>
+        <circle r="4.4" fill="#d9675a"/>
+        <g stroke="#7a2e24" stroke-width="0.6"><path d="M0 -6 L0 6 M-6 0 L6 0 M-4.2 -4.2 L4.2 4.2 M-4.2 4.2 L4.2 -4.2"/></g>
+        <circle r="1.4" fill="#f6f1e6"/>
+      </g>
+    </g>
+    <!-- 선체 -->
+    <path d="M11 22 L55 22 C57.6 22 59.6 23 60.6 24.6 C59.6 26.4 57.4 27.6 54.6 27.6 L14 27.6 C12 27.6 10.6 26.2 10.6 24.6 Z" fill="#f6f1e6"/>
+    <path d="M10.8 25.2 L59.4 25.2" fill="none" stroke="#c2523f" stroke-width="0.9"/>
+    <!-- 1층 갑판 -->
+    <rect x="11.4" y="16.4" width="42" height="5.8" rx="0.8" fill="#fbf8f2"/>
+    <g fill="#cfe3e8" stroke-width="0.35"><rect x="14" y="17.6" width="2.4" height="3" rx="1"/><rect x="18.4" y="17.6" width="2.4" height="3" rx="1"/><rect x="22.8" y="17.6" width="2.4" height="3" rx="1"/><rect x="27.2" y="17.6" width="2.4" height="3" rx="1"/><rect x="31.6" y="17.6" width="2.4" height="3" rx="1"/><rect x="36" y="17.6" width="2.4" height="3" rx="1"/><rect x="40.4" y="17.6" width="2.4" height="3" rx="1"/><rect x="44.8" y="17.6" width="2.4" height="3" rx="1"/><rect x="49.2" y="17.6" width="2.4" height="3" rx="1"/></g>
+    <rect x="10.6" y="15.4" width="44" height="1.6" rx="0.8" fill="#c2523f"/>
+    <!-- 2층 갑판 + 난간 -->
+    <rect x="14" y="10.8" width="36" height="5" rx="0.8" fill="#fbf8f2"/>
+    <g fill="#cfe3e8" stroke-width="0.35"><rect x="16.4" y="12" width="2" height="2.6" rx="0.9"/><rect x="20.6" y="12" width="2" height="2.6" rx="0.9"/><rect x="24.8" y="12" width="2" height="2.6" rx="0.9"/><rect x="29" y="12" width="2" height="2.6" rx="0.9"/><rect x="33.2" y="12" width="2" height="2.6" rx="0.9"/><rect x="37.4" y="12" width="2" height="2.6" rx="0.9"/><rect x="41.6" y="12" width="2" height="2.6" rx="0.9"/><rect x="45.8" y="12" width="2" height="2.6" rx="0.9"/></g>
+    <rect x="13.2" y="9.8" width="37.6" height="1.4" rx="0.7" fill="#c2523f"/>
+    <!-- 조타실 -->
+    <rect x="28" y="5.4" width="10" height="4.8" rx="0.8" fill="#fbf8f2"/>
+    <g fill="#cfe3e8" stroke-width="0.35"><rect x="29.4" y="6.6" width="2.2" height="2.2" rx="0.6"/><rect x="32" y="6.6" width="2.2" height="2.2" rx="0.6"/><rect x="34.6" y="6.6" width="2.2" height="2.2" rx="0.6"/></g>
+    <rect x="27.2" y="4.4" width="11.6" height="1.6" rx="0.8" fill="#c2523f"/>
+    <path d="M33 4.4 L33 0.4" fill="none" stroke-width="0.4"/>
+    <path d="M33 0.6 L36 1.4 L33 2.2 Z" fill="#5d8fd6" stroke-width="0.3"/>
+    <!-- 굴뚝 -->
+    <rect x="41.2" y="2.4" width="2.4" height="8" rx="0.7" fill="#2e2a2c"/>
+    <rect x="45.8" y="2.4" width="2.4" height="8" rx="0.7" fill="#2e2a2c"/>
+    <path d="M40.4 2.8 C40.4 1.2 41 1.6 41.6 0.8 C42 1.6 42.4 0.6 42.8 1.4 C43.4 0.6 43.8 1.6 44.4 0.8 L44.4 2.8 Z" fill="#e3b64a"/>
+    <path d="M45 2.8 C45 1.2 45.6 1.6 46.2 0.8 C46.6 1.6 47 0.6 47.4 1.4 C48 0.6 48.4 1.6 49 0.8 L49 2.8 Z" fill="#e3b64a"/>
+  </g>
+  <!-- 물살 -->
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="0.8">
+    <path d="M1 27.6 Q4 26.4 7 27.6 Q10 28.8 13 27.6" class="sypxj8ze12"/>
+    <path d="M0.4 29.6 Q3.4 28.6 6.4 29.6" class="sypxj8ze13"/>
+    <path d="M57.6 27.4 Q59.6 27 61.4 27.8" opacity="0.7"/>
+  </g>
+  <!-- 하이라이트 -->
+  <path d="M15 17 L52 17 M16 11.4 L48 11.4" stroke="#fff" stroke-opacity="0.6" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M14 27 L54 27" stroke="#000" stroke-opacity="0.1" stroke-width="0.6" stroke-linecap="round"/>
+  <!-- 밤: 창 + 전구 줄 -->
   <g fill="#ffd77a" style="opacity: var(--night, 0)">
-    <rect x="12.3" y="11.7" width="2.4" height="2.4" rx="0.5"/><rect x="21.1" y="11.7" width="2.4" height="2.4" rx="0.5"/><rect x="29.9" y="11.7" width="2.4" height="2.4" rx="0.5"/>
-    <rect x="12.3" y="15.3" width="2.4" height="1.8" rx="0.5"/><rect x="25.5" y="15.3" width="2.4" height="1.8" rx="0.5"/>
+    <rect x="14.3" y="17.9" width="1.8" height="2.4" rx="0.8"/><rect x="22.9" y="17.9" width="1.8" height="2.4" rx="0.8"/><rect x="31.9" y="17.9" width="1.8" height="2.4" rx="0.8"/><rect x="40.7" y="17.9" width="1.8" height="2.4" rx="0.8"/><rect x="49.5" y="17.9" width="1.8" height="2.4" rx="0.8"/>
+    <rect x="20.8" y="12.2" width="1.6" height="2.2" rx="0.7"/><rect x="29.2" y="12.2" width="1.6" height="2.2" rx="0.7"/><rect x="37.6" y="12.2" width="1.6" height="2.2" rx="0.7"/><rect x="46" y="12.2" width="1.6" height="2.2" rx="0.7"/>
+    <rect x="29.6" y="6.8" width="7" height="1.8" rx="0.6"/>
+    <circle cx="13" cy="9.6" r="0.4"/><circle cx="17" cy="9.4" r="0.4"/><circle cx="21" cy="9.6" r="0.4"/><circle cx="25" cy="9.4" r="0.4"/><circle cx="39" cy="9.4" r="0.4"/><circle cx="43" cy="9.6" r="0.4"/><circle cx="50" cy="9.6" r="0.4"/>
   </g>
 </svg>

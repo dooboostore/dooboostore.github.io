@@ -1,29 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 26">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 24"><style>
+    @keyframes sa5cwvb_0{0%{transform:translate(32.6px, 15.2px) rotate(0deg) translate(-32.6px, -15.2px)}50%{transform:translate(32.6px, 15.2px) rotate(-35deg) translate(-32.6px, -15.2px)}100%{transform:translate(32.6px, 15.2px) rotate(0deg) translate(-32.6px, -15.2px)}}
+    .sa5cwvbe1{transform-box:view-box;transform-origin:0 0;animation:sa5cwvb_0 1.2s linear 0s infinite}
+  </style>
   <style>@keyframes whspin{to{transform:rotate(360deg)}}</style>
-  <!-- 케이블카: 언덕 전차, 종과 운전수, 밤엔 실내등 -->
-  <ellipse cx="17" cy="24.6" rx="15" ry="1.3" fill="#3b5a2e" opacity="0.22"/>
-  <g transform="translate(17 24.6) translate(0 0) scale(1.4)">
-  <ellipse rx="5" ry="1.5" fill="#3b5a2e" opacity="0.22"/>
-</g>
-  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="4" y="8" width="26" height="13" rx="2" fill="var(--car, #8a3d3d)"/>
-    <rect x="4" y="8" width="26" height="4" rx="2" fill="#000" opacity="0.12"/>
-    <rect x="11" y="2.4" width="12" height="6.4" rx="1.4" fill="var(--roof, #e8dcc0)"/>
-    <path d="M14 2.4 L14 0.8 M20 2.4 L20 0.8" fill="none"/>
-    <g fill="#d8eff9"><rect x="6" y="10" width="4.4" height="4.6" rx="0.8"/><rect x="11.4" y="10" width="4.4" height="4.6" rx="0.8"/><rect x="18.2" y="10" width="4.4" height="4.6" rx="0.8"/><rect x="23.6" y="10" width="4" height="4.6" rx="0.8"/></g>
-    <rect x="6" y="16" width="22" height="3.4" rx="1" fill="var(--trim, #e8b64a)"/>
-    <circle cx="17" cy="6" r="1.3" fill="#e8b64a"/>
-    <rect x="16.6" y="3.4" width="0.8" height="1.4" fill="#8a5a3f"/>
+  <!-- 샌프란시스코 케이블카 (오른쪽을 향함): 가운데는 아치 창이 있는 닫힌 객실, 앞뒤는 벤치가 바깥을 보는 열린 칸.
+       자주색 차체(변수 car)에 금빛 띠(변수 trim), 둥근 이중 지붕(변수 roof)과 행선판, 앞 지붕엔 종.
+       앞칸엔 손잡이를 잡은 그립맨, 옆 기둥엔 매달린 승객이 손을 흔든다. 밤엔 전조등과 객실 창에 불이 든다 -->
+  <g transform="translate(17 23.4)"><ellipse rx="15" ry="1.2" fill="#3b5a2e" opacity="0.22"/></g>
+  <path d="M33 13.4 L42 11 L42 17.4 L33 15.6 Z" fill="#fff2b0" style="opacity: calc(var(--night, 0) * 0.5)"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 지붕 -->
+    <rect x="0.8" y="3.4" width="32.4" height="2.4" rx="1.2" fill="var(--roof, #f4efe2)"/>
+    <rect x="7" y="1.8" width="20" height="2" rx="1" fill="var(--roof, #f4efe2)"/>
+    <!-- 행선판 -->
+    <rect x="11" y="0.4" width="12" height="2" rx="0.8" fill="#f2c641"/>
+    <!-- 객실 -->
+    <rect x="9" y="5.6" width="16" height="8.4" rx="0.6" fill="#f4efe2"/>
+    <!-- 열린 칸 기둥 -->
+    <path d="M2.4 5.8 V14 M5.6 5.8 V14 M28.4 5.8 V14 M31.6 5.8 V14" fill="none" stroke-width="0.5"/>
+    <!-- 차체 -->
+    <rect x="1" y="13.4" width="32" height="5.4" rx="1.6" fill="var(--car, #8a3d3d)"/>
+    <!-- 발판 -->
+    <rect x="0.4" y="18.4" width="33.2" height="1.4" rx="0.7" fill="#6b4f3a"/>
   </g>
-  <g fill="#ffd77a" style="opacity: var(--night, 0)">
-    <rect x="6.4" y="10.4" width="3.6" height="3.8" rx="0.6"/><rect x="18.6" y="10.4" width="3.6" height="3.8" rx="0.6"/>
+  <g fill="#3e4348" opacity="0.55"><rect x="12.4" y="0.9" width="4" height="1" rx="0.4"/><rect x="17.6" y="0.9" width="4" height="1" rx="0.4"/></g>
+  <!-- 금빛 띠 · 장식 -->
+  <rect x="1.4" y="15.4" width="31.2" height="0.9" rx="0.45" fill="var(--trim, #e8b64a)"/>
+  <g fill="var(--trim, #e8b64a)"><circle cx="6" cy="17.4" r="0.5"/><circle cx="17" cy="17.4" r="0.5"/><circle cx="28" cy="17.4" r="0.5"/></g>
+  <rect x="1.6" y="13.8" width="30.8" height="0.8" rx="0.4" fill="#fff" opacity="0.3"/>
+  <!-- 객실 아치 창 -->
+  <g stroke="#5b4636" stroke-width="0.35" fill="#9fc4d6">
+    <path d="M10.2 12.6 V8 C10.2 7 10.8 6.6 11.6 6.6 C12.4 6.6 13 7 13 8 V12.6 Z"/>
+    <path d="M14 12.6 V8 C14 7 14.6 6.6 15.4 6.6 C16.2 6.6 16.8 7 16.8 8 V12.6 Z"/>
+    <path d="M17.2 12.6 V8 C17.2 7 17.8 6.6 18.6 6.6 C19.4 6.6 20 7 20 8 V12.6 Z"/>
+    <path d="M21 12.6 V8 C21 7 21.6 6.6 22.4 6.6 C23.2 6.6 23.8 7 23.8 8 V12.6 Z"/>
   </g>
-  <g transform="translate(9 21)"><g class="w" style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin .9s linear infinite;"><g transform="translate(0 0) scale(0.7)">
+  <g fill="#ffe08a" style="opacity: var(--night, 0)"><path d="M10.5 12.3 V8.1 C10.5 7.3 11 6.9 11.6 6.9 C12.2 6.9 12.7 7.3 12.7 8.1 V12.3 Z"/><path d="M14.3 12.3 V8.1 C14.3 7.3 14.8 6.9 15.4 6.9 C16 6.9 16.5 7.3 16.5 8.1 V12.3 Z"/><path d="M17.5 12.3 V8.1 C17.5 7.3 18 6.9 18.6 6.9 C19.2 6.9 19.7 7.3 19.7 8.1 V12.3 Z"/><path d="M21.3 12.3 V8.1 C21.3 7.3 21.8 6.9 22.4 6.9 C23 6.9 23.5 7.3 23.5 8.1 V12.3 Z"/></g>
+  <!-- 창 안 승객 -->
+  <g stroke="#5b4636" stroke-width="0.25"><circle cx="15.4" cy="10.4" r="1.1" fill="#ffe0c7"/><circle cx="22.4" cy="10.6" r="1.1" fill="#eac3a2"/></g>
+  <path d="M14.3 10.2 A1.2 1.2 0 0 1 16.5 10.2 Z" fill="#4a3329"/><path d="M21.3 10.4 A1.2 1.2 0 0 1 23.5 10.4 Z" fill="#c98a4a"/>
+  <!-- 뒤 열린 칸: 벤치 승객 -->
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+    <rect x="2" y="12" width="6.4" height="1.6" rx="0.6" fill="#b07a52"/>
+    <path d="M3 12.4 C3 10.6 3.6 10 4.4 10 C5.2 10 5.6 10.6 5.6 12.4 Z" fill="#8cbfdc"/>
+    <circle cx="4.3" cy="8.8" r="1.3" fill="#ffe0c7"/>
+    <path d="M6.2 12.4 C6.2 10.8 6.6 10.4 7.4 10.4 C8 10.4 8.4 10.8 8.4 12.4 Z" fill="#f3d38a"/>
+    <circle cx="7.3" cy="9.3" r="1.2" fill="#d9a77e"/>
+  </g>
+  <path d="M3 8.6 A1.35 1.35 0 0 1 5.6 8.4 L5.4 9 Q4.2 8.2 3 9 Z" fill="#2a2421"/>
+  <path d="M6.1 9.1 A1.25 1.25 0 0 1 8.5 9 Z" fill="#6b4a35"/>
+  <!-- 앞 열린 칸: 그립맨 -->
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M27.4 13.6 L28.6 9.2" fill="none" stroke-width="0.6"/>
+    <circle cx="28.6" cy="9" r="0.5" fill="#3e4348"/>
+    <path d="M25.6 13.6 C25.6 11 26.2 10.2 27.2 10.2 C28.2 10.2 28.8 11 28.8 13.6 Z" fill="#4a5a7a"/>
+    <circle cx="27.2" cy="8.8" r="1.35" fill="#f4d6bd"/>
+    <rect x="25.6" y="7.2" width="3.2" height="1.1" rx="0.5" fill="#4a5a7a"/>
+    <rect x="26.2" y="6.6" width="2" height="0.9" rx="0.45" fill="#4a5a7a"/>
+  </g>
+  <circle cx="27.7" cy="8.9" r="0.22" fill="#2a2421"/>
+  <!-- 옆 기둥에 매달린 승객 (손 흔들기) -->
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M30.6 18.6 L31 15.4 C31.2 14.6 32.6 14.6 32.8 15.4 L33 18.6 Z" fill="#e9785a"/>
+    <circle cx="31.9" cy="13.4" r="1.3" fill="#ffe0c7"/>
+    <path d="M32.6 15.2 L33.6 13.6" fill="none" stroke-width="0.6" class="sa5cwvbe1">
+      
+    </path>
+  </g>
+  <path d="M30.6 13.2 A1.35 1.35 0 0 1 33.2 13 Q32 12.6 30.6 13.6 Z" fill="#c98a4a"/>
+  <!-- 종 · 전조등 · 뒤등 -->
+  <path d="M30.4 3.4 C30.4 2.2 31 1.8 31.6 1.8 C32.2 1.8 32.8 2.2 32.8 3.4 Z" fill="#e8b64a" stroke="#5b4636" stroke-width="0.3"/>
+  <circle cx="33.2" cy="14.6" r="0.75" fill="#fff4b8" stroke="#5b4636" stroke-width="0.25"/>
+  <rect x="0.4" y="14" width="0.8" height="1.4" rx="0.4" fill="#e2493b" stroke="#5b4636" stroke-width="0.2"/>
+  <rect x="1.4" y="17.2" width="31.2" height="1.3" rx="0.6" fill="#000" opacity="0.12"/>
+  <!-- 바퀴 -->
+  <g transform="translate(7 20.4)"><g class="w" style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin .9s linear infinite;"><g transform="scale(0.6)">
   <circle r="2" fill="#3e4348" stroke="#5b4636" stroke-width="0.4"/>
   <circle r="1" fill="var(--hub, #d3d8dd)"/>
   <rect x="-0.25" y="-1" width="0.5" height="2" fill="#8b9197"/>
 </g></g></g>
-  <g transform="translate(25 21)"><g class="w" style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin .9s linear infinite;"><g transform="translate(0 0) scale(0.7)">
+  <g transform="translate(11 20.4)"><g class="w" style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin .9s linear infinite;"><g transform="scale(0.6)">
+  <circle r="2" fill="#3e4348" stroke="#5b4636" stroke-width="0.4"/>
+  <circle r="1" fill="var(--hub, #d3d8dd)"/>
+  <rect x="-0.25" y="-1" width="0.5" height="2" fill="#8b9197"/>
+</g></g></g>
+  <g transform="translate(23 20.4)"><g class="w" style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin .9s linear infinite;"><g transform="scale(0.6)">
+  <circle r="2" fill="#3e4348" stroke="#5b4636" stroke-width="0.4"/>
+  <circle r="1" fill="var(--hub, #d3d8dd)"/>
+  <rect x="-0.25" y="-1" width="0.5" height="2" fill="#8b9197"/>
+</g></g></g>
+  <g transform="translate(27 20.4)"><g class="w" style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin .9s linear infinite;"><g transform="scale(0.6)">
   <circle r="2" fill="#3e4348" stroke="#5b4636" stroke-width="0.4"/>
   <circle r="1" fill="var(--hub, #d3d8dd)"/>
   <rect x="-0.25" y="-1" width="0.5" height="2" fill="#8b9197"/>

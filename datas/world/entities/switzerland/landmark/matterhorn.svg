@@ -1,12 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 52">
-  <!-- 마터호른: 뿔처럼 솟은 피라미드 봉우리와 빙하 -->
-  <ellipse cx="30" cy="50.4" rx="28" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M6 50 Q12 34 20 26 Q26 12 30 4 Q34 12 40 26 Q48 34 54 50 Z" fill="#8a8f9e"/>
-    <path d="M20 26 Q26 12 30 4 Q34 12 40 26 Q36 24 30 24.6 Q24 24 20 26 Z" fill="#f2f4f8"/>
-    <path d="M30 4 L30 24.6 M24 18 Q30 20 36 18 M22 32 Q30 34 38 32" fill="none" stroke="#fff" stroke-width="0.6" opacity="0.5"/>
-    <path d="M12 50 Q16 40 22 36 Q28 42 34 40 Q44 40 48 50 Z" fill="#eef2f6"/>
-    <path d="M14 38 Q22 35 30 37 M36 36 Q42 35 46 37" fill="none" stroke="#b9c7d4" stroke-width="0.5" opacity="0.8"/>
-    <g fill="#7cb366"><circle cx="6" cy="48" r="1.6"/><circle cx="54" cy="48" r="1.6"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><style>
+    @keyframes sm0r4x_0{0%{transform:translate(0px, 0px)}50%{transform:translate(6px, -0.6px)}100%{transform:translate(0px, 0px)}}
+    .sm0r4xe1{transform-box:view-box;transform-origin:0 0;animation:sm0r4x_0 12s linear 0s infinite}
+  </style>
+  <!-- 마터호른: 한쪽으로 살짝 꺾인 뿔 모양 봉우리, 눈 덮인 능선과 바위 면, 꼭대기에 깃발구름이 흘러간다. 밑단은 초원과 전나무로 둥글게 땅에 앉는다 -->
+  <ellipse cx="40" cy="62.6" rx="38" ry="1.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 뒤 산자락 -->
+    <path d="M2 62 C6 50 12 44 20 42 C26 40.4 30 42 33 44 L48 44 C52 40 58 39 64 41 C71 43.4 76 50 78 62 Z" fill="#a7bccb" stroke-width="0.8"/>
+    <path d="M10 46 C14 43 19 41.6 23 42.2 L21 45 L17 44.4 L13 47 Z M60 41 C64 41 68 42.4 71 45 L67 45.6 L63 44 L59 45.4 Z" fill="#fbfdff" stroke-width="0.5"/>
+    <!-- 본봉: 바위 -->
+    <path d="M16 62 C20 52 26 44 30 36 C33 30 35 22 37 14 C38 9 39 5 41.4 3.2 C43 2 44.4 2.6 45 4.4 C46 7.6 46.6 10.6 47.8 14 C50 20 53 27 56 33 C60 41 65 50 68 62 Z" fill="#8f97a6" stroke-width="1"/>
+    <!-- 빛 받는 동면 -->
+    <path d="M41.4 3.2 C43 2 44.4 2.6 45 4.4 C46 7.6 46.6 10.6 47.8 14 C50 20 53 27 56 33 C60 41 65 50 68 62 L46 62 C45 50 44 38 43.6 26 C43.2 16 42.4 8 41.4 3.2 Z" fill="#a9b1be" stroke="none"/>
+    <!-- 눈 -->
+    <path d="M41.4 3.2 C43 2 44.4 2.6 45 4.4 C46 7.6 46.6 10.6 47.8 14 C46.4 14.6 45.4 13.4 44.6 14.4 C43.6 15.6 42.6 14 41.6 15 C40.6 16 39.4 14.8 38.4 15.6 C37.6 16 36.8 15.4 36.6 15 C37.6 11 38.6 6 41.4 3.2 Z" fill="#fbfdff" stroke-width="0.6"/>
+    <path d="M43.6 18 C44.6 21 45 24 44.8 27 C46 25.4 47.4 25 48.4 26.4 C49.4 25 51 24.6 52 25.6 C50.6 22.6 49.4 19.6 48.4 16.6 C47 17.6 45.2 17 43.6 18 Z" fill="#fbfdff" stroke-width="0.5"/>
+    <path d="M33.6 26.6 C35 28.4 36.4 28.6 37.6 27.6 C37.4 31 36.4 33.6 35 35 C33.4 34 32.2 33.6 30.6 34.4 C31.8 31.8 32.8 29.4 33.6 26.6 Z" fill="#fbfdff" stroke-width="0.5"/>
+    <path d="M54 30.6 C55.4 32 57.4 32.4 58.8 31.8 C60 35 61.4 37.6 63 40 C61 40.6 59 39.6 57.6 40.6 C56.4 37.4 55.2 34 54 30.6 Z" fill="#fbfdff" stroke-width="0.5"/>
+    <!-- 바위 결 -->
+    <path d="M40 20 L38.6 30 M44 30 L45 40 M36 38 L34.4 46 M50 36 L52.4 44 M42 44 L42.6 52" fill="none" stroke="#6f7686" stroke-width="0.5" opacity="0.7"/>
+    <!-- 밑단 초원 언덕 -->
+    <path d="M0 62.4 C4 56.6 12 54 20 55 C26 52.6 34 53 40 55.4 C46 53 55 52.6 62 55.2 C69 53.8 76 56.4 80 62.4 Z" fill="#9fd07e" stroke-width="0.7"/>
+    <path d="M6 58 Q20 54.6 34 56.6 M48 56 Q62 54 74 58" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="0.9"/>
+    <!-- 전나무 -->
+    <g stroke-width="0.45" fill="#4f8a5b">
+      <path d="M9 60.6 L11 54.6 L13 60.6 Z"/><path d="M14.4 61 L16.6 54 L18.8 61 Z"/><path d="M62 60.4 L64.2 53.8 L66.4 60.4 Z"/><path d="M67.6 61 L69.6 55 L71.6 61 Z"/><path d="M27 61.4 L28.6 56.6 L30.2 61.4 Z"/>
+    </g>
+  </g>
+  <path d="M42.6 5 Q44.6 10 45.4 16" stroke="#fff" stroke-opacity="0.5" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+  <!-- 깃발구름 -->
+  <g fill="#ffffff" opacity="0.85" class="sm0r4xe1">
+    
+    <ellipse cx="51" cy="5.4" rx="5.4" ry="1.8"/><ellipse cx="56.4" cy="4.6" rx="4" ry="1.5"/><ellipse cx="47.8" cy="6.4" rx="2.6" ry="1.2"/>
   </g>
 </svg>

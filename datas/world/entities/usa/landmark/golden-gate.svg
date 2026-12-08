@@ -1,31 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 48">
-  <!-- 금문교: 주황색 현수교 한 경간, 아르데코 탑 2개와 케이블. 밤엔 가로등 불빛 -->
-  <ellipse cx="48" cy="46.4" rx="45" ry="1.5" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M4 40 Q24 36 48 40 Q72 44 92 40 L92 44 Q72 48 48 44 Q24 40 4 44 Z" fill="#7cc6ea"/>
-    <path d="M4 40 Q24 36 48 40 Q72 44 92 40" fill="none" stroke="#fff" stroke-width="0.7" opacity="0.7"/>
-    <g fill="none" stroke="#c2523f" stroke-width="1.6">
-      <path d="M4 40 Q26 30 48 36 Q70 42 92 34"/>
-      <path d="M4 40 Q26 34 48 39 Q70 44 92 38"/>
-    </g>
-    <g fill="#c2523f">
-      <rect x="26" y="14" width="5" height="28" rx="1"/>
-      <rect x="65" y="16" width="5" height="28" rx="1"/>
-    </g>
-    <g fill="#e0785a">
-      <rect x="25" y="12" width="7" height="3" rx="1"/>
-      <rect x="64" y="14" width="7" height="3" rx="1"/>
-      <path d="M27 20 L30 20 M27 26 L30 26 M66 22 L69 22 M66 28 L69 28" stroke-width="0.5"/>
-    </g>
-    <g stroke="#c2523f" stroke-width="0.35">
-      <path d="M8 39.4 L8 36.4 M14 38.2 L14 35 M20 37.2 L20 33.6 M26 36.4 L26 32 M32 35.8 L32 32.6 M38 35.6 L38 33 M44 35.6 L44 33.4 M50 35.8 L50 33.6 M56 36.2 L56 34 M62 36.6 L62 33.4 M68 36.6 L68 33 M74 36.2 L74 32.6 M80 35.6 L80 32.2 M86 34.8 L86 31.6"/>
-    </g>
-    <rect x="4" y="39" width="88" height="3.4" rx="1" fill="#8a5a3f"/>
-    <g fill="#3d3d44"><rect x="30" y="38.2" width="4" height="1.6" rx="0.5"/><rect x="52" y="38.2" width="4" height="1.6" rx="0.5"/><rect x="70" y="37.6" width="4" height="1.6" rx="0.5"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 106"><style>
+    @keyframes sjnvh7i_0{0%{opacity:0.15}50%{opacity:1}100%{opacity:0.15}}
+    @keyframes sjnvh7i_1{0%{opacity:0.15}50%{opacity:1}100%{opacity:0.15}}
+    @keyframes sjnvh7i_2{0%{opacity:0.15}50%{opacity:1}100%{opacity:0.15}}
+    @keyframes sjnvh7i_3{0%{opacity:0.15}50%{opacity:1}100%{opacity:0.15}}
+    @keyframes sjnvh7i_4{0%{transform:translate(-14px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(16px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(-14px, 0px)}}
+    @keyframes sjnvh7i_5{0%{opacity:0.15}50%{opacity:0.6}100%{opacity:0.15}}
+    @keyframes sjnvh7i_6{0%{transform:translate(12px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(-12px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(12px, 0px)}}
+    @keyframes sjnvh7i_7{0%{opacity:0.5}50%{opacity:0.1}100%{opacity:0.5}}
+    .sjnvh7ie8{animation:sjnvh7i_0 2.2s linear 0s infinite}
+    .sjnvh7ie9{animation:sjnvh7i_1 2.2s linear 0s infinite}
+    .sjnvh7ie10{animation:sjnvh7i_2 2.2s linear 0s infinite}
+    .sjnvh7ie11{animation:sjnvh7i_3 2.2s linear 0s infinite}
+    .sjnvh7ie12{transform-box:view-box;transform-origin:0 0;animation:sjnvh7i_4 26s linear 0s infinite,sjnvh7i_5 13s linear 0s infinite}
+    .sjnvh7ie13{transform-box:view-box;transform-origin:0 0;animation:sjnvh7i_6 31s linear 0s infinite,sjnvh7i_7 15s linear 0s infinite}
+  </style>
+  <!-- 금문교: 남북으로 놓인 다리를 남쪽에서 바라본 모습. 주황빛(인터내셔널 오렌지) 상판 양옆으로 아르데코 탑 두 개가 서고,
+       주케이블이 탑 꼭대기를 잇고 행어가 상판까지 내려온다. 기준점(바닥 중앙) = 남쪽 끝, 상판은 위(북)로 이어진다.
+       안개가 천천히 흘러가고, 탑 꼭대기 항공등이 깜빡인다. 밤엔 상판 가로등이 켜진다.
+       장면에서는 layer water 로 깔아 사람·차가 그 위를 지나가게 한다 -->
+  <ellipse cx="20" cy="104.4" rx="9" ry="1.2" fill="#3b5a2e" opacity="0.18"/>
+  <rect x="17.6" y="22" width="9.6" height="81" rx="3" fill="#1d4a66" opacity="0.16"/>
+  <!-- 상판 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="15.8" y="19" width="8.4" height="85" rx="2.2" fill="#d0563a"/>
+    <rect x="17.2" y="19.6" width="5.6" height="83.8" rx="1.6" fill="#9aa0a6"/>
   </g>
-  <g fill="#ffd77a" style="opacity: var(--night, 0)">
-    <rect x="25.6" y="16" width="1" height="1.6"/><rect x="28.6" y="16" width="1" height="1.6"/><rect x="64.6" y="18" width="1" height="1.6"/><rect x="67.6" y="18" width="1" height="1.6"/>
-    <rect x="40" y="37.4" width="16" height="1" rx="0.5" opacity="0.8"/>
+  <path d="M20 21 V102" stroke="#fff" stroke-width="0.4" stroke-dasharray="1.6 1.6" opacity="0.85"/>
+  <path d="M16.4 21 V102" stroke="#fff" stroke-width="0.4" opacity="0.3"/>
+  <g fill="#ffe08a" style="opacity: var(--night, 0)"><circle cx="16.4" cy="23" r="0.55"/><circle cx="23.6" cy="23" r="0.55"/><circle cx="16.4" cy="30" r="0.55"/><circle cx="23.6" cy="30" r="0.55"/><circle cx="16.4" cy="37" r="0.55"/><circle cx="23.6" cy="37" r="0.55"/><circle cx="16.4" cy="44" r="0.55"/><circle cx="23.6" cy="44" r="0.55"/><circle cx="16.4" cy="51" r="0.55"/><circle cx="23.6" cy="51" r="0.55"/><circle cx="16.4" cy="58" r="0.55"/><circle cx="23.6" cy="58" r="0.55"/><circle cx="16.4" cy="65" r="0.55"/><circle cx="23.6" cy="65" r="0.55"/><circle cx="16.4" cy="72" r="0.55"/><circle cx="23.6" cy="72" r="0.55"/><circle cx="16.4" cy="79" r="0.55"/><circle cx="23.6" cy="79" r="0.55"/><circle cx="16.4" cy="86" r="0.55"/><circle cx="23.6" cy="86" r="0.55"/><circle cx="16.4" cy="93" r="0.55"/><circle cx="23.6" cy="93" r="0.55"/><circle cx="16.4" cy="100" r="0.55"/><circle cx="23.6" cy="100" r="0.55"/></g>
+  <!-- 북탑 (뒤) -->
+    <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M9.7 44 L10.2 17 H13.0 L13.5 44 Z" fill="#d0563a"/>
+      <path d="M26.5 44 L27.0 17 H29.799999999999997 L30.299999999999997 44 Z" fill="#d0563a"/>
+      <rect x="11.6" y="18.4" width="16.799999999999997" height="2.6" rx="1.1" fill="#d0563a"/>
+      <rect x="11.6" y="26.7" width="16.799999999999997" height="1.8" rx="0.9" fill="#d0563a"/>
+      <rect x="9.6" y="15.8" width="4" height="2" rx="1" fill="#b8472f"/>
+      <rect x="26.4" y="15.8" width="4" height="2" rx="1" fill="#b8472f"/>
+    </g>
+    <g stroke="#9c3b26" stroke-width="0.3" stroke-linecap="round" opacity="0.7"><path d="M11.1 21.4 V43 M12.1 21.4 V43 M27.9 21.4 V43 M28.9 21.4 V43"/></g>
+    <g fill="#9c3b26" opacity="0.55"><rect x="15" y="19.2" width="2" height="1" rx="0.5"/><rect x="19" y="19.2" width="2" height="1" rx="0.5"/><rect x="23" y="19.2" width="2" height="1" rx="0.5"/></g>
+    <path d="M10.6 18 L10.299999999999999 43" stroke="#fff" stroke-width="0.6" opacity="0.35" stroke-linecap="round"/>
+    <path d="M27.4 18 L27.099999999999998 43" stroke="#fff" stroke-width="0.6" opacity="0.35" stroke-linecap="round"/>
+    <circle cx="11.6" cy="15.2" r="0.7" fill="#ff5a4a" class="sjnvh7ie8"/>
+    <circle cx="28.4" cy="15.2" r="0.7" fill="#ff5a4a" class="sjnvh7ie9"/>
+  <!-- 주케이블 · 행어 -->
+  <path d="M10.9 58.1 L16.4 59.5 M29.1 58.1 L23.6 59.5 M10.3 55.2 L16.4 56.6 M29.7 55.2 L23.6 56.6 M9.8 52.2 L16.4 53.6 M30.2 52.2 L23.6 53.6 M9.5 49.2 L16.4 50.6 M30.5 49.2 L23.6 50.6 M9.2 46.2 L16.4 47.6 M30.8 46.2 L23.6 47.6 M9.1 43.1 L16.4 44.5 M30.9 43.1 L23.6 44.5 M9.0 40.0 L16.4 41.4 M31.0 40.0 L23.6 41.4 M9.1 36.8 L16.4 38.2 M30.9 36.8 L23.6 38.2 M9.2 33.6 L16.4 35.0 M30.8 33.6 L23.6 35.0 M9.5 30.4 L16.4 31.8 M30.5 30.4 L23.6 31.8 M9.8 27.1 L16.4 28.5 M30.2 27.1 L23.6 28.5 M10.3 23.8 L16.4 25.2 M29.7 23.8 L23.6 25.2 M10.9 20.4 L16.4 21.8 M29.1 20.4 L23.6 21.8 " stroke="#b8472f" stroke-width="0.25" fill="none" opacity="0.85"/>
+  <g fill="none" stroke="#5b4636" stroke-width="1.3" stroke-linecap="round">
+      <path d="M11.6 61 Q6.4 41.0 11.6 17"/>
+      <path d="M11.6 61 Q10.3 82.0 16.4 103"/>
+      <path d="M11.6 17 Q10.8 18.0 16.4 19"/>
+      <path d="M28.4 61 Q33.6 41.0 28.4 17"/>
+      <path d="M28.4 61 Q29.7 82.0 23.6 103"/>
+      <path d="M28.4 17 Q29.2 18.0 23.6 19"/>
   </g>
-  <g fill="#5da85f"><path d="M2 44 Q6 38 12 40 Q8 42 4 44 Z"/><path d="M94 44 Q90 38 84 40 Q88 42 92 44 Z"/></g>
+  <g fill="none" stroke="#d0563a" stroke-width="0.7" stroke-linecap="round">
+      <path d="M11.6 61 Q6.4 41.0 11.6 17"/>
+      <path d="M11.6 61 Q10.3 82.0 16.4 103"/>
+      <path d="M11.6 17 Q10.8 18.0 16.4 19"/>
+      <path d="M28.4 61 Q33.6 41.0 28.4 17"/>
+      <path d="M28.4 61 Q29.7 82.0 23.6 103"/>
+      <path d="M28.4 17 Q29.2 18.0 23.6 19"/>
+  </g>
+  <!-- 남탑 (앞) -->
+    <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M9.7 88 L10.2 61 H13.0 L13.5 88 Z" fill="#d0563a"/>
+      <path d="M26.5 88 L27.0 61 H29.799999999999997 L30.299999999999997 88 Z" fill="#d0563a"/>
+      <rect x="11.6" y="62.4" width="16.799999999999997" height="2.6" rx="1.1" fill="#d0563a"/>
+      <rect x="11.6" y="70.7" width="16.799999999999997" height="1.8" rx="0.9" fill="#d0563a"/>
+      <rect x="9.6" y="59.8" width="4" height="2" rx="1" fill="#b8472f"/>
+      <rect x="26.4" y="59.8" width="4" height="2" rx="1" fill="#b8472f"/>
+    </g>
+    <g stroke="#9c3b26" stroke-width="0.3" stroke-linecap="round" opacity="0.7"><path d="M11.1 65.4 V87 M12.1 65.4 V87 M27.9 65.4 V87 M28.9 65.4 V87"/></g>
+    <g fill="#9c3b26" opacity="0.55"><rect x="15" y="63.2" width="2" height="1" rx="0.5"/><rect x="19" y="63.2" width="2" height="1" rx="0.5"/><rect x="23" y="63.2" width="2" height="1" rx="0.5"/></g>
+    <path d="M10.6 62 L10.299999999999999 87" stroke="#fff" stroke-width="0.6" opacity="0.35" stroke-linecap="round"/>
+    <path d="M27.4 62 L27.099999999999998 87" stroke="#fff" stroke-width="0.6" opacity="0.35" stroke-linecap="round"/>
+    <circle cx="11.6" cy="59.2" r="0.7" fill="#ff5a4a" class="sjnvh7ie10"/>
+    <circle cx="28.4" cy="59.2" r="0.7" fill="#ff5a4a" class="sjnvh7ie11"/>
+  <!-- 흘러가는 안개 -->
+  <g fill="#ffffff">
+    <g opacity="0.55" class="sjnvh7ie12">
+      
+      
+      <ellipse cx="14" cy="34" rx="7" ry="2.4"/><ellipse cx="20" cy="32.6" rx="5" ry="2.2"/><ellipse cx="25" cy="34.4" rx="6" ry="2"/>
+    </g>
+    <g opacity="0.45" class="sjnvh7ie13">
+      
+      
+      <ellipse cx="18" cy="56" rx="8" ry="2.2"/><ellipse cx="25" cy="55" rx="4.6" ry="1.9"/>
+    </g>
+  </g>
 </svg>

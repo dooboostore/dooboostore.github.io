@@ -1,15 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 44">
-  <!-- 데저트뷰 전망탑: 협곡 절벽 위 돌탑, 둥근 창과 전망대. 밤엔 창 불빛 -->
-  <ellipse cx="13" cy="42.8" rx="11.5" ry="1" fill="#3b5a2e" opacity="0.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 52">
+  <!-- 데저트뷰 워치타워: 협곡 동쪽 끝 바위 위의 둥근 돌탑 (메리 콜터, 1932). 울퉁불퉁 사암 돌쌓기, 위로 갈수록 살짝 좁아지는 몸통,
+       꼭대기 넓은 전망층 큰 창과 둥근 성가퀴, 옆에 낮고 둥근 키바 건물. 발밑엔 향나무. 밤엔 창마다 불빛 -->
+  <ellipse cx="20" cy="50.4" rx="18.4" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M4 42.8 L6 30 Q12 28 13 20 Q14 12 11 6 L15 6 L14 0 L16 0 L16 6 L21 6 Q18 12 19 20 Q20 28 26 30 L28 42.8 Z" fill="#a88968"/>
-    <path d="M8 36 Q14 34 24 36 M9 30 Q16 28 23 30" fill="none" opacity="0.4"/>
-    <rect x="6" y="26" width="20" height="2.4" rx="0.8" fill="#7c6a52"/>
-    <rect x="7" y="20" width="18" height="2" rx="0.7" fill="#7c6a52"/>
-    <rect x="8" y="12" width="16" height="2" rx="0.7" fill="#7c6a52"/>
-    <g fill="#3d3d44"><rect x="10.6" y="11" width="1.2" height="2" rx="0.4"/><rect x="14" y="11" width="1.2" height="2" rx="0.4"/><rect x="11.6" y="26.6" width="1.2" height="3" rx="0.4"/><rect x="15" y="26.6" width="1.2" height="3" rx="0.4"/></g>
-    <g fill="#7cc6ea"><circle cx="16" cy="6" r="1.6"/><path d="M16 8.4 L16 10.4 M14 7.6 L14 10 M18 7.6 L18 10" stroke-width="0.3"/></g>
+    <!-- 바위 받침 -->
+    <path d="M1.6 50 C1.4 47 3.4 45.2 7 44.8 L33 44.6 C36.8 44.8 38.8 46.8 38.4 50 Z" fill="#d9a877"/>
+    <path d="M4 47.4 Q10 46.4 16 47.2 M22 46.8 Q28 46 35 47" fill="none" stroke="#b5845a" stroke-width="0.4"/>
+    <!-- 키바 (낮은 원통 건물) -->
+    <path d="M21.6 45.2 L22.2 37.2 C26 35.8 33 35.8 36.4 37.2 L36.8 45.2 Z" fill="#c99a6e"/>
+    <rect x="21.4" y="35.6" width="15.6" height="2.4" rx="1.2" fill="#b5845a"/>
+    <g fill="#8a6a50" stroke-width="0.3"><rect x="31.8" y="34.4" width="1" height="1.6" rx="0.4"/><rect x="25" y="34.6" width="1" height="1.4" rx="0.4"/></g>
+    <rect x="27.6" y="39.6" width="3.2" height="2.8" rx="1.2" fill="#5d4a3c"/>
+    <path d="M34 40 L34 43.6" fill="none" stroke="#5d4a3c" stroke-width="1.2"/>
+    <!-- 탑 몸통 -->
+    <path d="M9.6 45.4 L11.4 13 L24.6 13 L26.4 45.4 Z" fill="#d6a878"/>
+    <path d="M21.6 13 L24.6 13 L26.4 45.4 L22.8 45.4 Z" fill="#000" opacity="0.09" stroke="none"/>
+    <!-- 돌쌓기 무늬 -->
+    <g fill="#b98a5e" stroke="none" opacity="0.75">
+      <rect x="12.4" y="16" width="3.2" height="1.6" rx="0.7"/><rect x="18" y="18.4" width="3.6" height="1.6" rx="0.7"/><rect x="13" y="22" width="2.6" height="1.4" rx="0.6"/>
+      <rect x="19.4" y="24.6" width="3.2" height="1.6" rx="0.7"/><rect x="11.6" y="28" width="4" height="1.6" rx="0.7"/><rect x="17" y="30.4" width="2.8" height="1.4" rx="0.6"/>
+      <rect x="21.4" y="33.6" width="3.4" height="1.6" rx="0.7"/><rect x="11" y="35.4" width="3.6" height="1.6" rx="0.7"/><rect x="15.4" y="38.6" width="3.2" height="1.6" rx="0.7"/>
+      <rect x="20.6" y="41.4" width="3.8" height="1.6" rx="0.7"/><rect x="10.6" y="42" width="3" height="1.4" rx="0.6"/>
+    </g>
+    <g fill="#e8c094" stroke="none" opacity="0.8">
+      <rect x="15.8" y="14.6" width="2.6" height="1.2" rx="0.5"/><rect x="21" y="21.2" width="2.4" height="1.2" rx="0.5"/><rect x="15.2" y="26" width="3" height="1.2" rx="0.5"/>
+      <rect x="12.8" y="32.4" width="2.6" height="1.2" rx="0.5"/><rect x="19" y="36.6" width="2.6" height="1.2" rx="0.5"/><rect x="13.6" y="44" width="3" height="1" rx="0.4"/>
+    </g>
+    <!-- 작은 창들 -->
+    <g fill="#5d4a3c" stroke-width="0.35">
+      <rect x="15" y="19.6" width="1.6" height="2" rx="0.6"/><rect x="20.6" y="27.6" width="1.6" height="2" rx="0.6"/><rect x="14.2" y="33.6" width="1.6" height="2" rx="0.6"/><rect x="19.2" y="39.6" width="1.6" height="2" rx="0.6"/>
+    </g>
+    <path d="M16.4 45.4 L16.4 42 C16.4 40.4 19.6 40.4 19.6 42 L19.6 45.4 Z" fill="#7a5a44"/>
+    <!-- 전망층 -->
+    <path d="M10.8 13.4 L10.2 8.6 L25.8 8.6 L25.2 13.4 Z" fill="#c99a6e"/>
+    <g fill="#4f4038" stroke-width="0.35"><rect x="12" y="9.4" width="2.8" height="3" rx="1.2"/><rect x="16.6" y="9.4" width="2.8" height="3" rx="1.2"/><rect x="21.2" y="9.4" width="2.8" height="3" rx="1.2"/></g>
+    <rect x="9.6" y="7.4" width="16.8" height="1.8" rx="0.9" fill="#b5845a"/>
+    <g fill="#c99a6e"><rect x="9.8" y="5" width="3" height="2.8" rx="1"/><rect x="14.4" y="5" width="3" height="2.8" rx="1"/><rect x="19" y="5" width="3" height="2.8" rx="1"/><rect x="23.4" y="5" width="2.8" height="2.8" rx="1"/></g>
+    <!-- 향나무 -->
+    <g fill="#7a9a5a"><path d="M3 45.6 C1.6 44.6 2 42.4 3.6 42 C3.8 40.6 6 40.4 6.6 41.6 C8.2 41.6 8.8 43.6 7.6 44.6 C7.4 45.8 4.2 46.2 3 45.6 Z"/><path d="M34.6 46.2 C33.6 45.4 34 43.8 35.2 43.6 C35.6 42.6 37.4 42.6 37.8 43.6 C38.8 44 38.8 45.6 37.8 46.2 Z"/></g>
   </g>
-  <g fill="#7cb366"><circle cx="4" cy="41" r="1.6"/><circle cx="28" cy="41" r="1.6"/></g>
-  <g fill="#ffd77a" style="opacity: var(--night, 0)"><circle cx="16" cy="6" r="1.6"/><rect x="10.6" y="11" width="1.2" height="2" rx="0.4"/><rect x="14" y="11" width="1.2" height="2" rx="0.4"/></g>
+  <!-- 하이라이트 -->
+  <path d="M12.4 14.4 L11 43.6" stroke="#fff" stroke-opacity="0.25" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M10.6 5.6 L25.4 5.6" stroke="#fff" stroke-opacity="0.3" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M3 48.4 Q20 49.6 37 48.4" stroke="#000" stroke-opacity="0.1" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+  <!-- 밤 불빛 -->
+  <g fill="#ffd77a" style="opacity: var(--night, 0)">
+    <rect x="12.4" y="9.8" width="2" height="2.2" rx="0.9"/><rect x="17" y="9.8" width="2" height="2.2" rx="0.9"/><rect x="21.6" y="9.8" width="2" height="2.2" rx="0.9"/>
+    <rect x="15.3" y="19.9" width="1" height="1.4" rx="0.4"/><rect x="20.9" y="27.9" width="1" height="1.4" rx="0.4"/><rect x="14.5" y="33.9" width="1" height="1.4" rx="0.4"/>
+    <rect x="28" y="40" width="2.4" height="2" rx="0.9"/>
+  </g>
 </svg>

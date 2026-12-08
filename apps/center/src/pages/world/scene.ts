@@ -52,7 +52,8 @@ const rand = (a: number, b: number) => a + Math.random() * (b - a);
 const pick = <T>(v: T | T[]) => (Array.isArray(v) ? v[Math.floor(Math.random() * v.length)] : v);
 
 // parent 에 먼저 붙인다: 지형 비트맵을 구울 때 getCTM·계산된 스타일(fill/stroke-width)은 문서에 붙은 요소에서만 정확하다
-export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPrefix: string, parent: SVGGElement): Promise<Scene> {
+// bounds: 색인의 경위도 사각형 — 경계(경위도)를 로컬 좌표로 펴서 '경계 안' 판정에 쓴다
+export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPrefix: string, parent: SVGGElement, bounds?: [XY, XY]): Promise<Scene> {
   const doc = w.document;
   const g = (cls?: string) => {
     const el = doc.createElementNS(SVGNS, 'g');
@@ -68,7 +69,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
   const ground = parseSvg(w, prefixIds(groundText, idPrefix + '_g_'));
 
   const root = g('scene');
-  const [groundL, waterL, overL, worldL] = [g(), g(), g(), g()];
+  const [groundL, waterL, overL, worldL] = [g(), g('water-l'), g(), g()]; // water-l: 실시간 파도 세기로 흔들림 (WorldPage 의 #scenes[data-sea])
   const routeDefs = doc.createElementNS(SVGNS, 'defs'); // 경로 위치 계산용 (그리지 않음)
   root.append(routeDefs, groundL, waterL, overL, worldL);
   parent.appendChild(root);
@@ -77,10 +78,10 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
     ((node as Element).getAttribute?.('data-layer') === 'over' ? overL : groundL).appendChild(node);
   });
 
-  // 지명 라벨: 지면 위·개체 아래 (예전 ground.svg 안 글자와 같은 자리·모양)
+  // 지명 라벨: 맨 위 (개체 아래에 두니 사람·노점이 많은 광장에서 글자가 가려졌다, 2026-12-08)
   const labelL = g('labels');
   Object.entries({ 'font-family': "'Apple SD Gothic Neo', 'Noto Sans KR', 'PingFang SC', 'Microsoft YaHei', sans-serif", 'font-weight': '800', fill: '#7a5a3f', 'text-anchor': 'middle', stroke: '#fffaf0', 'stroke-width': '3', 'paint-order': 'stroke', 'stroke-linejoin': 'round' }).forEach(([k, v]) => labelL.setAttribute(k, v));
-  groundL.appendChild(labelL);
+  root.appendChild(labelL);
   const labelEls = (sector.labels ?? []).map((lb) => {
     const t = doc.createElementNS(SVGNS, 'text');
     t.setAttribute('class', 'label');
@@ -145,8 +146,24 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
     if (px < 0 || py < 0 || px >= zw || py >= zh) return false;
     return zoneData[(py * zw + px) * 4 + ch] > 127;
   };
+  // 경계 밖(clipPath 로 잘려 안 보이는 곳)에는 놓지도 걷지도 않는다 — 무작위 배치가 잘려 사라지던 문제 (2026-12-08)
+  const rings: XY[][] = (() => {
+    const g = boundary?.geometry ?? boundary;
+    if (!g || !bounds) return [];
+    const [[w0, s0], [e0, n0]] = bounds;
+    const polys: number[][][][] = g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
+    return polys.flat().map((r) => r.map(([lon, lat]) => [((lon - w0) / (e0 - w0)) * sw, ((n0 - lat) / (n0 - s0)) * sh] as XY));
+  })();
+  const inside = (x: number, y: number) => {
+    if (!rings.length) return true;
+    let c = false; // 짝홀 규칙: 구멍(안쪽 고리)도 그대로 처리된다
+    for (const r of rings)
+      for (let i = 0, j = r.length - 1; i < r.length; j = i++)
+        if (r[i][1] > y !== r[j][1] > y && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) c = !c;
+    return c;
+  };
   const walkable = (x: number, y: number, avoid = DEFAULT_AVOID, allow = DEFAULT_ALLOW) =>
-    x >= 0 && y >= 0 && x <= sw && y <= sh && (!avoid.some((z) => inZone(x, y, z)) || allow.some((z) => inZone(x, y, z)));
+    x >= 0 && y >= 0 && x <= sw && y <= sh && inside(x, y) && (!avoid.some((z) => inZone(x, y, z)) || allow.some((z) => inZone(x, y, z)));
   const pathOk = (a: XY, b: XY, avoid?: string[], allow?: string[]) => {
     const n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 1)); // 1단위 간격 — 3단위면 좁은 개울을 건너뛰어 버린다
     for (let i = 1; i <= n; i++) if (!walkable(a[0] + ((b[0] - a[0]) * i) / n, a[1] + ((b[1] - a[1]) * i) / n, avoid, allow)) return false;
@@ -306,9 +323,19 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
         }
         const N = Math.max(24, Math.min(400, Math.ceil(len / 3)));
         const offs = [...new Set([...Array.from({ length: N + 1 }, (_, k) => k / N), 0.04, 0.96])].sort((a, b) => a - b);
+        const turn = behavior.rotate === 'auto';
+        let prevA: number | undefined;
         const frames = offs.map((o) => {
           const q = geo.getPointAtLength(o * len);
-          return { offset: o, transform: `translate(${q.x.toFixed(2)}px, ${q.y.toFixed(2)}px)`, opacity: o < 0.04 ? o / 0.04 : o > 0.96 ? (1 - o) / 0.04 : 1 };
+          let rot = '';
+          if (turn) {
+            const a0 = geo.getPointAtLength(Math.max(0, o * len - 1)), a1 = geo.getPointAtLength(Math.min(len, o * len + 1));
+            let a = (Math.atan2(a1.x - a0.x, -(a1.y - a0.y)) * 180) / Math.PI; // 앞(위쪽) 기준 진행 방향
+            if (prevA != null) a = prevA + ((((a - prevA) % 360) + 540) % 360) - 180; // 359°→1° 를 한 바퀴 돌지 않게
+            prevA = a;
+            rot = ` rotate(${a.toFixed(1)}deg)`;
+          }
+          return { offset: o, transform: `translate(${q.x.toFixed(2)}px, ${q.y.toFixed(2)}px)${rot}`, opacity: o < 0.04 ? o / 0.04 : o > 0.96 ? (1 - o) / 0.04 : 1 };
         });
         const durMs = behavior.dur * 1000;
         const anim = inst.animate(frames, { duration: durMs, delay: begin * 1000, iterations: Infinity, easing: 'linear' });
@@ -317,7 +344,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
           const ct = Number(anim.currentTime ?? 0) - begin * 1000;
           const s = ((((ct / durMs) % 1) + 1) % 1) * len;
           const pt = geo.getPointAtLength(s);
-          face(geo.getPointAtLength(Math.min(len, s + 2)).x - pt.x);
+          if (!turn) face(geo.getPointAtLength(Math.min(len, s + 2)).x - pt.x);
           return [pt.x, pt.y];
         });
       } else if (wanderB) {

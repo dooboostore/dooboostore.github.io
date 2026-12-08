@@ -1,20 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 28">
-  <!-- 라마: 안데스의 털뭉치, 목도리를 두른 것 같다 -->
-  <ellipse cx="18" cy="26.4" rx="15" ry="1.3" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M10 26 L10 18 M15 26 L15 18 M26 26 L26 18 M31 26 L30 18.4" fill="none"/>
-    <path d="M7 12 Q18 8 31 11 L29.4 19 Q18 20.4 8.6 19 Z" fill="#e8dcc8"/>
-    <path d="M7 12 Q18 8 31 11 L30.6 12.6 Q18 9.6 7.6 13.4 Z" fill="#000" opacity="0.08"/>
-    <path d="M28 11 Q29 4 27.4 2.4 Q25.4 2 25 4.4 Q24.6 7.4 24.4 11 Z" fill="#e8dcc8"/>
-    <path d="M24.4 4.4 L23 1.6 L24.6 1.2 L26 3.6 Z M27.4 4.2 L27.6 1.4 L29 1.8 L28.6 4.4 Z" fill="#e8dcc8"/>
-    <circle cx="26.6" cy="5" r="0.45" fill="#2a2421"/>
-    <ellipse cx="24.6" cy="6.4" rx="0.55" ry="0.4" fill="#f4a08a" opacity="0.85"/>
-    <path d="M27.6 8.4 Q29.6 8.8 30.4 10" fill="none" stroke-width="0.35"/>
-    <g fill="none" opacity="0.5"><path d="M12 11.4 Q14 12.4 14.4 14.6 M18 10.8 Q19.4 12.4 19.4 14.8 M24 11 Q25 12.6 25 14.6" stroke-width="0.4"/></g>
-    <path d="M15 20 Q16 22.4 18.4 22.6 Q20.8 22.8 21.6 20.6 L21.4 19 L15.2 19 Z" fill="var(--blanket, #c2523f)"/>
-    <path d="M15 20 L21.4 20 M15.6 21.2 L21 21.2" stroke="#f6e3bf" stroke-width="0.4"/>
-    <g fill="#c2523f"><circle cx="15.2" cy="23" r="0.5"/><circle cx="18.4" cy="23.2" r="0.5"/><circle cx="21.2" cy="23" r="0.5"/></g>
-    <path d="M31 11 Q33.4 11.4 33.8 13.4 Q32 14.6 29.8 13.8 Z" fill="#d9cbb2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 28"><style>
+    @keyframes s1crhmuj_0{0%{transform:translate(3.4px, 13.6px) rotate(0deg) translate(-3.4px, -13.6px)}12%{transform:translate(3.4px, 13.6px) rotate(-14deg) translate(-3.4px, -13.6px)}25%{transform:translate(3.4px, 13.6px) rotate(0deg) translate(-3.4px, -13.6px)}100%{transform:translate(3.4px, 13.6px) rotate(0deg) translate(-3.4px, -13.6px)}}
+    @keyframes s1crhmuj_1{0%{transform:translate(17.6px, 6px) rotate(0deg) translate(-17.6px, -6px)}60%{transform:translate(17.6px, 6px) rotate(0deg) translate(-17.6px, -6px)}80%{transform:translate(17.6px, 6px) rotate(3deg) translate(-17.6px, -6px)}100%{transform:translate(17.6px, 6px) rotate(0deg) translate(-17.6px, -6px)}}
+    @keyframes s1crhmuj_2{0%{transform:translate(16.8px, 3px) rotate(0deg) translate(-16.8px, -3px)}70%{transform:translate(16.8px, 3px) rotate(0deg) translate(-16.8px, -3px)}78%{transform:translate(16.8px, 3px) rotate(-12deg) translate(-16.8px, -3px)}86%{transform:translate(16.8px, 3px) rotate(0deg) translate(-16.8px, -3px)}}
+    @keyframes s1crhmuj_3{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, 0.25px)}100%{transform:translate(0px, 0px)}}
+    .s1crhmuje4{transform-box:view-box;transform-origin:0 0;animation:s1crhmuj_0 4.5s linear 0s infinite}
+    .s1crhmuje5{transform-box:view-box;transform-origin:0 0;animation:s1crhmuj_1 6s linear 0s infinite}
+    .s1crhmuje6{transform-box:view-box;transform-origin:0 0;animation:s1crhmuj_2 5s linear 0s infinite}
+    .s1crhmuje7{transform-box:view-box;transform-origin:0 0;animation:s1crhmuj_3 0.8s linear 0s infinite}
+  </style>
+  <!-- 라마 (오른쪽을 향함): 몽실몽실한 털, 긴 목, 바나나 같은 귀에 분홍·주황 술 장식, 등에 안데스 줄무늬 담요.
+       귀를 쫑긋, 꼬리를 살랑, 입을 오물오물. 털색은 coat 변수 -->
+  <ellipse cx="12" cy="26.9" rx="9.6" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 다리 (뒤쪽 두 개 먼저) -->
+    <rect x="6.4" y="19" width="2.2" height="7.2" rx="1" fill="#e6d8c0"/>
+    <rect x="14.6" y="19" width="2.2" height="7.2" rx="1" fill="#e6d8c0"/>
+    <rect x="4.4" y="19.4" width="2.3" height="7" rx="1" fill="var(--coat, #f6efe2)"/>
+    <rect x="12.4" y="19.4" width="2.3" height="7" rx="1" fill="var(--coat, #f6efe2)"/>
+    <g fill="#6b5546"><rect x="4.3" y="25.2" width="2.5" height="1.3" rx="0.6"/><rect x="12.3" y="25.2" width="2.5" height="1.3" rx="0.6"/><rect x="6.3" y="25.2" width="2.4" height="1.2" rx="0.6"/><rect x="14.5" y="25.2" width="2.4" height="1.2" rx="0.6"/></g>
+    <!-- 꼬리 -->
+    <g class="s1crhmuje4">
+      
+      <path d="M3.6 13 Q1 13.2 1.2 15.4 Q1.6 16.8 3.4 16 Q4.4 15.2 4.2 13.6 Z" fill="var(--coat, #f6efe2)"/>
+    </g>
+    <!-- 몸통: 몽실몽실 -->
+    <path d="M3.4 15.6 Q2.6 13.2 4.6 12.2 Q5.8 10.8 8 11.4 Q9.6 10.4 11.6 11.2 Q13.6 10.4 15.4 11.6 Q17.6 11.6 18.2 13.6 Q19.4 15.6 17.8 17.6 Q17.4 20.2 14.8 20.2 Q13 21.2 10.8 20.4 Q8.6 21.2 6.8 20.2 Q4.2 20.2 4 18.2 Q2.6 17.2 3.4 15.6 Z" fill="var(--coat, #f6efe2)"/>
+    <!-- 목 -->
+    <path d="M14.6 13 Q15.4 9.6 15.6 6.6 Q15.8 4.6 17.4 4.4 L19.6 4.8 Q20.4 7.6 19.6 10.6 Q19.2 13 18.6 14.6 Z" fill="var(--coat, #f6efe2)"/>
+    <!-- 담요 -->
+    <path d="M7 11.2 Q11 10 15 11.4 L15.4 16.8 Q11.2 17.8 6.6 16.8 Z" fill="#d9534f"/>
   </g>
-  <path d="M10 10.4 Q18 8.4 28 10.4" stroke="#fff" stroke-width="0.5" opacity="0.4" fill="none" stroke-linecap="round"/>
+  <g stroke-linecap="round">
+    <path d="M6.9 12.6 Q11 11.6 15.1 12.8" stroke="#f6c94a" stroke-width="0.9" fill="none"/>
+    <path d="M6.8 14.4 Q11 13.6 15.2 14.6" stroke="#3f9a90" stroke-width="0.9" fill="none"/>
+    <path d="M6.8 15.9 Q11 15.4 15.3 16" stroke="#fff4dc" stroke-width="0.5" fill="none" stroke-dasharray="0.8 0.8"/>
+  </g>
+  <g fill="#f6c94a" stroke="#5b4636" stroke-width="0.25"><circle cx="7.2" cy="17.4" r="0.5"/><circle cx="9.4" cy="17.7" r="0.5"/><circle cx="11.6" cy="17.8" r="0.5"/><circle cx="13.8" cy="17.6" r="0.5"/></g>
+  <!-- 털 결 -->
+  <g stroke="#d8c9ae" stroke-width="0.35" fill="none" stroke-linecap="round">
+    <path d="M4.6 17.4 q0.8 0.6 1.4 0 M16.2 17.6 q0.8 0.6 1.4 0 M16.4 8.6 q0.8 0.5 1.4 0 M16.2 11 q0.8 0.5 1.4 0 M5 14 q0.6 0.5 1.2 0"/>
+  </g>
+  <!-- 머리 -->
+  <g class="s1crhmuje5">
+    
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 귀: 바나나 모양 + 술 -->
+      <g class="s1crhmuje6">
+        
+        <path d="M16.6 3.4 Q15.4 1 16.2 -0.4 Q17.4 0.4 17.6 3 Z" fill="var(--coat, #f6efe2)"/>
+        <circle cx="16.1" cy="0.2" r="0.6" fill="#ff7fa8" stroke-width="0.25"/>
+      </g>
+      <path d="M18.6 3.2 Q18.6 0.6 19.8 -0.2 Q20.6 1.2 19.8 3.4 Z" fill="var(--coat, #f6efe2)"/>
+      <circle cx="19.8" cy="0.1" r="0.6" fill="#ff9f43" stroke-width="0.25"/>
+      <!-- 얼굴·주둥이 -->
+      <path d="M15.8 5.4 Q15.8 2.6 18.4 2.6 Q20.6 2.6 21.2 4.4 L23 4.8 Q24.4 5.4 24 6.8 Q23.4 8 21.6 7.8 Q19.8 8.6 17.6 8 Q15.8 7.4 15.8 5.4 Z" fill="var(--coat, #f6efe2)"/>
+      <path d="M17 2.8 Q18.4 1.8 20 2.8 Q18.6 3.6 17 2.8 Z" fill="#fff" stroke-width="0.3"/>
+    </g>
+    <ellipse cx="22.4" cy="6.4" rx="1.8" ry="1.3" fill="#eadfcc"/>
+    <path d="M23.4 5.6 q0.5 0.3 0.4 0.8" stroke="#5b4636" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+    <!-- 오물오물 입 -->
+    <path d="M22.2 7.3 q0.7 0.5 1.4 0" stroke="#5b4636" stroke-width="0.35" fill="none" stroke-linecap="round" class="s1crhmuje7">
+      
+    </path>
+    <!-- 눈: 크고 속눈썹 -->
+    <ellipse cx="19.4" cy="4.9" rx="0.75" ry="0.85" fill="#3e3a38"/>
+    <circle cx="19.65" cy="4.6" r="0.28" fill="#fff"/>
+    <path d="M18.6 4.1 l-0.5 -0.4 M19.2 3.9 l-0.2 -0.5" stroke="#5b4636" stroke-width="0.25" stroke-linecap="round"/>
+    <ellipse cx="20.6" cy="6.6" rx="0.7" ry="0.4" fill="#f4a08a" opacity="0.75"/>
+  </g>
+  <path d="M5 12.4 Q8 11 10.6 11.8" stroke="#fff" stroke-width="0.5" opacity="0.6" fill="none" stroke-linecap="round"/>
 </svg>

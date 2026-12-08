@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 22"><style>
+    @keyframes s1ihm4hr_0{0%{transform:skewX(0deg)}25%{transform:skewX(1.4deg)}50%{transform:skewX(0deg)}75%{transform:skewX(-1deg)}100%{transform:skewX(0deg)}}
+    @keyframes s1ihm4hr_1{0%{transform:skewX(0deg)}25%{transform:skewX(-1.2deg)}50%{transform:skewX(0deg)}75%{transform:skewX(1deg)}100%{transform:skewX(0deg)}}
+    .s1ihm4hre2{transform-box:view-box;transform-origin:0 0;animation:s1ihm4hr_0 4s linear 0s infinite}
+    .s1ihm4hre3{transform-box:view-box;transform-origin:0 0;animation:s1ihm4hr_1 4.6s linear 0s infinite}
+  </style>
+  <!-- 광장 노천 카페: 크림색 파라솔 둘(가장자리 띠 변수 umbrella, 술이 살랑), 동그란 대리석 테이블과 등나무 의자, 에스프레소 잔·물병, 메뉴 칠판, 화분. 밤엔 파라솔 아래 전구 줄 -->
+  <ellipse cx="15" cy="20.8" rx="14" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 메뉴 칠판 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1.2 20.6 L2.4 14.2 M5 20.6 L3.8 14.2" fill="none"/>
+    <rect x="1.4" y="13.4" width="3.4" height="4.6" rx="0.5" fill="#3d4a44"/>
+  </g>
+  <g stroke="#fffaf0" stroke-width="0.25" stroke-linecap="round" opacity="0.8"><path d="M2.2 14.6 H4 M2.2 15.6 H3.6 M2.2 16.6 H3.8"/></g>
+  <!-- 화분 -->
+  <g stroke="#5b4636" stroke-width="0.35"><path d="M26.4 18.4 H29 L28.6 20.6 H26.8 Z" fill="#c8643b"/><circle cx="27.7" cy="17.2" r="1.6" fill="#7fae63"/></g>
+  <g fill="#e2554a"><circle cx="27" cy="16.6" r="0.4"/><circle cx="28.3" cy="17.4" r="0.4"/></g>
+  <!-- 파라솔 둘: 기둥 → 테이블·의자 → 천 -->
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10 8.4 V19.6 M21 7.6 V19.6" stroke-width="0.5"/>
+    <!-- 의자 (등나무) -->
+    <g fill="#d9a66a" stroke-width="0.35">
+      <path d="M5.8 20.4 V15.8 Q5.8 15 6.6 15 H7.2 V17.6 H8.4 V20.4"/><path d="M14.2 20.4 V15.8 Q14.2 15 13.4 15 H12.8 V17.6 H11.6 V20.4"/>
+      <path d="M16.8 20.4 V15.8 Q16.8 15 17.6 15 H18.2 V17.6 H19.4 V20.4"/><path d="M25.2 20.4 V15.8 Q25.2 15 24.4 15 H23.8 V17.6 H22.6 V20.4"/>
+    </g>
+    <!-- 테이블 -->
+    <g stroke-width="0.4"><ellipse cx="10" cy="16.4" rx="3" ry="0.9" fill="#f3efe6"/><path d="M10 17.3 V20 M8.6 20.4 H11.4" fill="none"/><ellipse cx="21" cy="16.4" rx="3" ry="0.9" fill="#f3efe6"/><path d="M21 17.3 V20 M19.6 20.4 H22.4" fill="none"/></g>
+    <!-- 잔 · 물병 -->
+    <g stroke-width="0.25"><rect x="8.4" y="15.2" width="1.1" height="0.9" rx="0.3" fill="#fff"/><rect x="11" y="14.4" width="0.8" height="1.7" rx="0.3" fill="#a8d5e6"/><rect x="20" y="15.2" width="1.1" height="0.9" rx="0.3" fill="#fff"/><rect x="21.8" y="15.3" width="1.1" height="0.8" rx="0.3" fill="#fff"/></g>
+    <!-- 파라솔 천: 둥근 지붕 + 가장자리 띠 -->
+    <path d="M3.6 9 Q10 3.2 16.4 9 Q10 10.2 3.6 9 Z" fill="#fbf4e4" stroke-width="0.5"/>
+    <path d="M14.6 8.2 Q21 2.4 27.4 8.2 Q21 9.4 14.6 8.2 Z" fill="#fbf4e4" stroke-width="0.5"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round" fill="var(--umbrella, #c2523f)">
+    <path d="M3.6 9 Q10 10.2 16.4 9 L16 10.2 Q15.2 10.8 14.4 10.2 Q13.6 10.8 12.8 10.2 Q12 10.8 11.2 10.2 Q10.4 10.8 9.6 10.2 Q8.8 10.8 8 10.2 Q7.2 10.8 6.4 10.2 Q5.6 10.8 4.8 10.2 Q4 10.8 3.6 10 Z" class="s1ihm4hre2">
+      
+    </path>
+    <path d="M14.6 8.2 Q21 9.4 27.4 8.2 L27 9.4 Q26.2 10 25.4 9.4 Q24.6 10 23.8 9.4 Q23 10 22.2 9.4 Q21.4 10 20.6 9.4 Q19.8 10 19 9.4 Q18.2 10 17.4 9.4 Q16.6 10 15.8 9.4 Q15 10 14.6 9.2 Z" class="s1ihm4hre3">
+      
+    </path>
+  </g>
+  <g stroke="var(--umbrella, #c2523f)" stroke-width="0.5" opacity="0.6" stroke-linecap="round"><path d="M10 4.8 Q8.4 6.6 7.4 9.2 M10 4.8 Q11.6 6.6 12.6 9.2 M21 4 Q19.4 5.8 18.4 8.4 M21 4 Q22.6 5.8 23.6 8.4" fill="none"/></g>
+  <g fill="#fff" opacity="0.4"><path d="M5.6 7.8 Q8 5.4 10 4.8 Q7.4 6.4 6.6 8.4 Z"/><path d="M16.6 7 Q19 4.6 21 4 Q18.4 5.6 17.6 7.6 Z"/></g>
+  <circle cx="10" cy="4.6" r="0.5" fill="#5b4636"/><circle cx="21" cy="3.8" r="0.5" fill="#5b4636"/>
+  <!-- 밤 전구 -->
+  <g fill="#ffe08a" style="opacity: var(--night, 0)"><circle cx="6" cy="10.8" r="0.45"/><circle cx="10" cy="11.2" r="0.45"/><circle cx="14" cy="10.8" r="0.45"/><circle cx="17" cy="10" r="0.45"/><circle cx="21" cy="10.4" r="0.45"/><circle cx="25" cy="10" r="0.45"/></g>
+  <ellipse cx="15.5" cy="16.4" rx="12" ry="3" fill="#ffe08a" style="opacity: calc(var(--night, 0) * 0.25)"/>
+</svg>

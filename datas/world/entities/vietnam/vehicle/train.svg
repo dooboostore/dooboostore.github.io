@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -40 12 80" data-foot="0.5 0.5">
+  <!-- 하노이 기찻길 마을을 지나는 베트남 철도 열차 (위에서 본 모습, 앞이 위쪽): 파란 디젤기관차 + 파란 객차 셋. 지붕 환기구, 옆창 줄, 흰 띠, 차량 사이 주름 연결부. 밤엔 전조등 빛줄기와 창 불빛 -->
+  <!-- 바닥 그림자 -->
+  <rect x="-4.6" y="-37" width="10" height="77" rx="4" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 전조등 빛줄기 (밤) -->
+  <path d="M-2.4 -38.6 L-5.6 -48 L5.6 -48 L2.4 -38.6 Z" fill="#fff1b0" style="opacity: calc(var(--night, 0) * 0.45)"/>
+  <!-- 차량 사이 주름 연결부 -->
+  <g fill="#6d6660" stroke="#5b4636" stroke-width="0.35">
+    <rect x="-2.4" y="-18.4" width="4.8" height="2.4" rx="0.6"/>
+    <rect x="-2.4" y="0.8" width="4.8" height="2.4" rx="0.6"/>
+    <rect x="-2.4" y="20" width="4.8" height="2.4" rx="0.6"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 기관차: 앞머리가 둥근 파란 차체, 노란 앞 띠 -->
+    <path d="M-4 -33.6 Q-4 -38.6 0 -38.8 Q4 -38.6 4 -33.6 L4 -19.6 Q4 -17.8 2.4 -17.8 L-2.4 -17.8 Q-4 -17.8 -4 -19.6 Z" fill="var(--loco, #2f6fb0)"/>
+    <path d="M-3.4 -34.6 Q-3 -37.8 0 -37.9 Q3 -37.8 3.4 -34.6 Z" fill="#f2c94c"/>
+    <!-- 운전실 앞창 -->
+    <rect x="-2.6" y="-34" width="5.2" height="2.2" rx="0.8" fill="#bfe3f2"/>
+    <!-- 엔진 덮개: 방열 그릴과 배기구 -->
+    <rect x="-2.6" y="-30.4" width="5.2" height="9.4" rx="1.2" fill="#285f99"/>
+    <g stroke="#1f4b78" stroke-width="0.35"><path d="M-1.8 -29 H1.8 M-1.8 -27.8 H1.8 M-1.8 -26.6 H1.8"/></g>
+    <circle cx="0" cy="-23.4" r="1.1" fill="#4a4a4a"/>
+    <circle cx="0" cy="-23.4" r="0.5" fill="#2a2421" stroke="none"/>
+    <!-- 객차 셋: 둥근 모서리 파란 차체, 흰 띠, 회색 지붕 -->
+    <g fill="var(--coach, #3a7cc0)">
+      <rect x="-4" y="-16.6" width="8" height="18" rx="1.6"/>
+      <rect x="-4" y="2.6" width="8" height="18" rx="1.6"/>
+      <rect x="-4" y="21.8" width="8" height="17" rx="1.6"/>
+    </g>
+    <g fill="#d9dde0">
+      <rect x="-2.8" y="-15.6" width="5.6" height="16" rx="1.2"/>
+      <rect x="-2.8" y="3.6" width="5.6" height="16" rx="1.2"/>
+      <rect x="-2.8" y="22.8" width="5.6" height="15" rx="1.2"/>
+    </g>
+  </g>
+  <!-- 객차 옆 흰 띠 -->
+  <g stroke="#ffffff" stroke-width="0.5" stroke-linecap="round" opacity="0.85">
+    <path d="M-3.4 -15.4 V0 M3.4 -15.4 V0 M-3.4 3.8 V19.2 M3.4 3.8 V19.2 M-3.4 23 V37.4 M3.4 23 V37.4"/>
+  </g>
+  <!-- 지붕 환기구 -->
+  <g fill="#b8bec3" stroke="#5b4636" stroke-width="0.3">
+    <rect x="-1" y="-12" width="2" height="1.6" rx="0.5"/><rect x="-1" y="-5" width="2" height="1.6" rx="0.5"/>
+    <rect x="-1" y="7.2" width="2" height="1.6" rx="0.5"/><rect x="-1" y="14.2" width="2" height="1.6" rx="0.5"/>
+    <rect x="-1" y="26.4" width="2" height="1.6" rx="0.5"/><rect x="-1" y="33" width="2" height="1.6" rx="0.5"/>
+  </g>
+  <!-- 지붕 하이라이트 · 아래쪽 그늘 (2톤 명암) -->
+  <g fill="#ffffff" opacity="0.28">
+    <rect x="-2.4" y="-15" width="1.2" height="14.6" rx="0.6"/><rect x="-2.4" y="4.2" width="1.2" height="14.6" rx="0.6"/><rect x="-2.4" y="23.4" width="1.2" height="13.6" rx="0.6"/>
+    <path d="M-3.2 -33.6 Q-3 -36.6 -1 -37.4 L-1.6 -33.6 Z"/>
+  </g>
+  <g fill="#000000" opacity="0.1">
+    <rect x="2.6" y="-16.2" width="1.2" height="17" rx="0.6"/><rect x="2.6" y="3" width="1.2" height="17" rx="0.6"/><rect x="2.6" y="22.2" width="1.2" height="16" rx="0.6"/>
+  </g>
+  <!-- 창 불빛 (밤) -->
+  <g fill="#ffd77a" style="opacity: var(--night, 0)">
+    <rect x="-3.9" y="-14" width="0.7" height="12" rx="0.3"/><rect x="3.2" y="-14" width="0.7" height="12" rx="0.3"/>
+    <rect x="-3.9" y="5.2" width="0.7" height="12" rx="0.3"/><rect x="3.2" y="5.2" width="0.7" height="12" rx="0.3"/>
+    <rect x="-3.9" y="24.4" width="0.7" height="11" rx="0.3"/><rect x="3.2" y="24.4" width="0.7" height="11" rx="0.3"/>
+  </g>
+  <!-- 전조등 -->
+  <g fill="#fff4b8" stroke="#5b4636" stroke-width="0.25">
+    <circle cx="-2.2" cy="-37" r="0.6"/><circle cx="2.2" cy="-37" r="0.6"/>
+  </g>
+</svg>

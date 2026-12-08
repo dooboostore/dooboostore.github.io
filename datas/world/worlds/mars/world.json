@@ -9,36 +9,60 @@
   "styles": {
     "highland": {
       "fill": "#f2ad7f",
-      "opacity": 0.6
-    },
-    "plain-dark": {
-      "fill": "#a9553a",
       "opacity": 0.55
     },
+    "plain-dark": {
+      "fill": "#9e4f36",
+      "opacity": 0.5
+    },
     "basin": {
-      "fill": "#f3c09b",
-      "opacity": 0.7
+      "fill": "#f5cba8",
+      "opacity": 0.75
     },
     "crater-s": {
       "fill": "#d98a5f",
       "stroke": "#a55a3b",
-      "opacity": 0.8
+      "opacity": 0.75
+    },
+    "crater-s-in": {
+      "fill": "#eba57a",
+      "opacity": 0.7
     },
     "crater": {
       "fill": "#d07b52",
       "stroke": "#8f4329"
     },
     "canyon": {
-      "stroke": "#7e3520",
-      "opacity": 0.9
+      "stroke": "#8a3c24",
+      "opacity": 0.85
+    },
+    "canyon-deep": {
+      "stroke": "#5e2414",
+      "opacity": 0.8
+    },
+    "volcano-shade": {
+      "fill": "#8a3c24",
+      "opacity": 0.45
     },
     "volcano": {
       "fill": "#f6b68a",
-      "stroke": "#9a4a2e"
+      "stroke": "#b0603c"
+    },
+    "caldera": {
+      "fill": "#b0603c",
+      "stroke": "#8a3c24"
     },
     "ice": {
       "fill": "#fbf6ef",
       "stroke": "#e5d6c6"
+    },
+    "trough": {
+      "stroke": "#d9c2ad",
+      "opacity": 0.9
+    },
+    "dust": {
+      "fill": "#f3c79c",
+      "opacity": 0.28
     }
   },
   "spin": 2.5,
@@ -55,5 +79,6 @@
     {"use": "space/meteor.svg", "kind": "air", "z": 80, "name": {"ko": "화성의 유성 (별똥별)", "en": "Martian meteor (shooting star)", "zh": "火星流星（划过天空的星星）"}, "dur": 3, "period": 17, "count": 1, "size": 30, "upright": false, "path": [[70, 30], [95, 10]]},
     {"use": "space/meteor.svg", "kind": "air", "z": 80, "name": {"ko": "화성의 유성 (별똥별)", "en": "Martian meteor (shooting star)", "zh": "火星流星（划过天空的星星）"}, "dur": 3, "period": 29, "count": 1, "size": 26, "path": [[-60, -5], [-80, -30]]},
     {"use": "space/meteor.svg", "kind": "air", "z": 80, "name": {"ko": "화성의 유성 (별똥별)", "en": "Martian meteor (shooting star)", "zh": "火星流星（划过天空的星星）"}, "dur": 3, "period": 41, "count": 1, "size": 28, "path": [[150, 10], [180, 25]]}
-  ]
+  ],
+  "graticule": false
 }

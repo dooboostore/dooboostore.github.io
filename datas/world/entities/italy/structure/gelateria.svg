@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 24">
+  <!-- 젤라테리아: 크림색 작은 가게, 분홍·민트 줄무늬 차양(물결 끝), 지붕 위 커다란 콘 간판, 유리 진열대에 알록달록 젤라또 통(피스타치오·딸기·레몬·초콜릿·바닐라), 문 옆 작은 벤치. 밤엔 진열대와 간판에 불 -->
+  <ellipse cx="11" cy="22.8" rx="10.4" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 지붕 위 콘 간판 -->
+    <path d="M9.6 6.4 L11 10 L12.4 6.4 Z" fill="#e3b26a"/>
+    <circle cx="11" cy="5.4" r="1.8" fill="#ffb3c8"/>
+    <circle cx="10" cy="4.2" r="1.3" fill="#b8e0a8"/>
+    <circle cx="12" cy="4.1" r="1.2" fill="#fff1a8"/>
+    <!-- 가게 몸 -->
+    <rect x="2" y="9.4" width="18" height="12.8" rx="1" fill="#fbf3e1"/>
+    <rect x="1.4" y="8.6" width="19.2" height="1.8" rx="0.8" fill="#e6d8bd"/>
+  </g>
+  <g stroke="#b9925f" stroke-width="0.35" stroke-linecap="round" opacity="0.8"><path d="M10.2 7.2 L11.8 8.4 M10.6 8.6 L11.6 7.4"/></g>
+  <!-- 줄무늬 차양 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <path d="M1.2 10.6 H20.8 L21.6 13.4 Q20.6 14.4 19.6 13.4 Q18.6 14.4 17.6 13.4 Q16.6 14.4 15.6 13.4 Q14.6 14.4 13.6 13.4 Q12.6 14.4 11.6 13.4 Q10.6 14.4 9.6 13.4 Q8.6 14.4 7.6 13.4 Q6.6 14.4 5.6 13.4 Q4.6 14.4 3.6 13.4 Q2.6 14.4 1.6 13.4 Q0.8 13.8 0.4 13.4 Z" fill="#ffc4d6"/>
+  </g>
+  <g fill="#bfe8d6"><path d="M3.6 10.8 H5.6 L5.6 13.4 Q4.6 14.2 3.6 13.4 Z"/><path d="M7.6 10.8 H9.6 L9.6 13.4 Q8.6 14.2 7.6 13.4 Z"/><path d="M11.6 10.8 H13.6 L13.6 13.4 Q12.6 14.2 11.6 13.4 Z"/><path d="M15.6 10.8 H17.6 L17.6 13.4 Q16.6 14.2 15.6 13.4 Z"/><path d="M19.6 10.8 H20.8 L21.2 12.6 L21.2 13.6 Q20.4 14 19.6 13.4 Z"/></g>
+  <path d="M1.6 11.2 H20.4" stroke="#fff" stroke-opacity="0.6" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- 진열대 (유리 + 통) -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <rect x="3" y="15.4" width="10.4" height="5.6" rx="0.8" fill="#dff1f7"/>
+    <g stroke-width="0.3"><ellipse cx="4.8" cy="17.4" rx="1.1" ry="0.7" fill="#b8e0a8"/><ellipse cx="7" cy="17.4" rx="1.1" ry="0.7" fill="#ffb3c8"/><ellipse cx="9.2" cy="17.4" rx="1.1" ry="0.7" fill="#fff1a8"/><ellipse cx="11.4" cy="17.4" rx="1.1" ry="0.7" fill="#a0715a"/><ellipse cx="5.9" cy="19" rx="1.1" ry="0.7" fill="#fbf4e4"/><ellipse cx="8.1" cy="19" rx="1.1" ry="0.7" fill="#c9b6ff"/><ellipse cx="10.3" cy="19" rx="1.1" ry="0.7" fill="#ffd2a6"/></g>
+    <!-- 문 -->
+    <rect x="14.6" y="15" width="4" height="7" rx="0.8" fill="#9fd4c4"/>
+    <rect x="15.3" y="15.8" width="2.6" height="2.8" rx="0.5" fill="#dff1f7" stroke-width="0.3"/>
+  </g>
+  <path d="M3.6 16 L5 15.6" stroke="#fff" stroke-width="0.4" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="17.8" cy="19.2" r="0.25" fill="#5b4636"/>
+  <rect x="2.2" y="21.2" width="17.6" height="0.9" rx="0.4" fill="#000" opacity="0.08"/>
+  <!-- 밤 불빛 -->
+  <rect x="3.2" y="15.6" width="10" height="5.2" rx="0.7" fill="#ffe9a3" style="opacity: calc(var(--night, 0) * 0.55)"/>
+  <circle cx="11" cy="5" r="3.4" fill="#ffe08a" style="opacity: calc(var(--night, 0) * 0.3)"/>
+</svg>

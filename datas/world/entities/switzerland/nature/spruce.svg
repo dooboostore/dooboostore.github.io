@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 24">
+  <!-- 알프스 가문비나무: 세 겹 둥근 삼각 가지, 가지 끝에 눈 한 줌 (흰 눈은 vars snow 로 끈다) -->
+  <ellipse cx="7" cy="23.3" rx="5.6" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="6.2" y="19" width="1.6" height="4.4" rx="0.6" fill="#7a5236"/>
+    <path d="M1.4 19.6 C3 17.6 4.4 15.6 5.4 13.4 L8.6 13.4 C9.6 15.6 11 17.6 12.6 19.6 C10 20.6 4 20.6 1.4 19.6 Z" fill="var(--leaf, #3f7d55)"/>
+    <path d="M2.6 14.6 C4 12.8 5 11 5.8 8.8 L8.2 8.8 C9 11 10 12.8 11.4 14.6 C9.2 15.4 4.8 15.4 2.6 14.6 Z" fill="var(--leaf, #3f7d55)"/>
+    <path d="M3.8 9.6 C5 8 5.8 6 7 1.4 C8.2 6 9 8 10.2 9.6 C8.6 10.4 5.4 10.4 3.8 9.6 Z" fill="var(--leaf, #3f7d55)"/>
+  </g>
+  <g fill="#ffffff" style="opacity: var(--snow, 0)"><path d="M5.6 4.4 Q7 3.4 8.4 4.4 Q7 5.2 5.6 4.4 Z"/><path d="M3.4 14.4 Q4.6 13.8 5.6 14.6 Q4.4 15 3.4 14.4 Z"/><path d="M9.2 9.6 Q10 9 10.6 9.6 Q9.8 10 9.2 9.6 Z"/><path d="M8.6 19.6 Q10 19 11.4 19.8 Q10 20.2 8.6 19.6 Z"/></g>
+  <path d="M6.4 3.6 Q5.6 7 4.6 9.2 M5.6 10 Q4.6 12.6 3.4 14.2 M5 15.2 Q3.8 17.6 2.4 19.2" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <path d="M8 13.6 Q9.6 17 11.8 19.4" stroke="#000" stroke-opacity="0.12" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+</svg>

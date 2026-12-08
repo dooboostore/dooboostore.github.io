@@ -1,13 +1,27 @@
 {
   "local": {"size": [960, 591], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
-    {"use": "peru/landmark/machu-terrace.svg", "at": [528, 522], "scale": 1.0},
-    {"use": "peru/animal/llama.svg", "count": 3, "area": [350, 300, 250, 120], "scale": 0.9, "spacing": 20},
-    {"use": "people/walker", "count": 8, "area": [350, 380, 300, 120], "scale": 0.7, "spacing": 6, "vars": {"--skin": ["#eac3a2", "#d9a77e", "#b97f55"], "--hair": ["#191410", "#2a2421"], "--shirt": ["#e9785a", "#f2c641", "#a8d5b0"], "--pants": ["#3d4a6b", "#56627e"]}},
-    {"use": "animal/birds.svg", "count": 1, "z": 30, "behavior": {"type": "route", "path": "M-60 200 C240 160 560 260 1020 180", "dur": 80}}
+    {"use": "peru/landmark/machu-terrace.svg", "at": [528, 526], "scale": 1.5},
+    {"use": "brazil/building/colorful-house.svg", "count": 12, "area": [680, 456, 110, 40], "scale": 0.5, "spacing": 14, "avoid": ["water", "road"]},
+    {"use": "mexico/building/colonial-house.svg", "count": 5, "area": [690, 460, 90, 30], "scale": 0.45, "spacing": 16, "avoid": ["water", "road"], "vars": {"--wall": ["#f2d27a", "#f6b39a"]}},
+    {"use": "nature/round-tree.svg", "count": 110, "area": [10, 20, 940, 560], "scale": 0.55, "spacing": 14, "avoid": ["water", "road"]},
+    {"use": "nature/pine.svg", "count": 30, "area": [10, 20, 940, 330], "scale": 0.6, "spacing": 30, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 8, "area": [470, 520, 120, 50], "scale": 0.6, "spacing": 8, "avoid": ["water", "road"]},
+    {"use": "peru/animal/llama.svg", "count": 6, "area": [470, 515, 110, 40], "scale": 0.55, "spacing": 10, "behavior": {"type": "wander", "speed": 1.6, "pause": [4, 14], "avoid": ["water", "road"]}, "vars": {"--coat": ["#f6efe2", "#f6efe2", "#c99a6e", "#8a6a55"]}},
+    {"use": "korea/people/hiker", "count": 6, "area": [520, 520, 90, 60], "scale": 0.6, "spacing": 6},
+    {"use": "usa/people/tourist", "count": 8, "area": [480, 515, 110, 40], "scale": 0.6, "spacing": 6},
+    {"use": "mexico/people/local", "count": 5, "area": [680, 450, 110, 40], "scale": 0.6, "spacing": 6, "vars": {"--skin": ["#d9a77e", "#c98d5a"], "--hair": ["#1e1a18", "#2a211d"]}},
+    {"use": "people/walker", "count": 6, "area": [680, 450, 110, 40], "scale": 0.6, "spacing": 6},
+    {"use": "vehicle/bus.svg", "count": 2, "scale": 0.4, "vars": {"--bus": "#4f9a74"}, "behavior": {"type": "route", "path": "M617 470L628 478L602 484L626 490L600 496L624 502L598 508L620 514L590 522L604 530L542.4 539.8L604 530L590 522L620 514L598 508L624 502L600 496L626 490L602 484L628 478L617 470", "dur": 80}},
+    {"use": "japan/vehicle/train.svg", "count": 1, "scale": 0.45, "behavior": {"type": "route", "path": "M990 396 C965.8 402.0 885.0 422.7 845 432 C805.0 441.3 775.8 446.3 750 452 C724.2 457.7 700.0 463.7 690 466", "dur": 50}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 300 C240 200 560 380 1020 260", "dur": 90}}
   ],
   "labels": [
-    {"text": {"ko": "마추픽추", "en": "Machu Picchu", "zh": "马丘比丘"}, "at": [528, 480], "size": 10.5, "info": {"emoji": "🏔️", "kind": "지명", "title": {"ko": "마추픽추", "en": "Machu Picchu", "zh": "马丘比丘"}, "desc": {"ko": "돌 테라스 마을과 뒤의 와이나픽추 봉우리예요. 공중 도시라 불려요.", "en": "A stone-terrace village with Huayna Picchu behind. It is called the city in the sky.", "zh": "石头梯田村落身后是华纳比丘峰。被称为天空之城。"}}},
-    {"text": {"ko": "인티푼쿠 (태양의 문)", "en": "Inti Punku (Sun Gate)", "zh": "因蒂彭库（太阳门）"}, "at": [672, 580], "size": 8.4, "info": {"emoji": "🌅", "kind": "지명", "title": {"ko": "인티푼쿠", "en": "Inti Punku", "zh": "因蒂彭库"}, "desc": {"ko": "잉카 트레일 끝에 있는 돌문이에요. 여기서 보면 마추픽추가 한눈에 보여요.", "en": "A stone gate at the end of the Inca Trail. Machu Picchu opens up before you here.", "zh": "印加古道尽头的石门。在这里马丘比丘尽收眼底。"}}}
+    {"text": {"ko": "마추픽추", "en": "Machu Picchu", "zh": "马丘比丘"}, "at": [468, 446], "size": 10.5, "info": {"emoji": "🏔️", "kind": "지명", "title": {"ko": "마추픽추", "en": "Machu Picchu", "zh": "马丘比丘"}, "desc": {"ko": "해발 2,430m 산마루에 숨은 잉카의 공중 도시예요. 돌을 칼날도 안 들어가게 맞춰 쌓았고, 층층이 계단밭에서 감자와 옥수수를 길렀어요.", "en": "The Inca city in the clouds, 2,430 m up on a mountain ridge. Its stones fit so tightly not even a blade slips between, and terraces grew potatoes and corn.", "zh": "海拔2430米山脊上的印加“空中之城”。石块严丝合缝，梯田里种着土豆和玉米。"}}},
+    {"text": {"ko": "와이나픽추", "en": "Huayna Picchu", "zh": "瓦伊纳比丘"}, "at": [590, 432], "size": 8, "info": {"emoji": "⛰️", "kind": "지명", "title": {"ko": "와이나픽추", "en": "Huayna Picchu", "zh": "瓦伊纳比丘"}, "desc": {"ko": "마추픽추 사진 뒤에 뾰족하게 솟은 봉우리예요. 잉카인들이 깎아 만든 가파른 돌계단으로 꼭대기까지 오를 수 있어요.", "en": "The pointed peak rising behind every photo of Machu Picchu. You can climb to the top on steep stone stairs carved by the Inca.", "zh": "马丘比丘照片背后那座尖尖的山峰。可以沿着印加人凿出的陡峭石阶爬到山顶。"}}},
+    {"text": {"ko": "인티푼쿠 (태양의 문)", "en": "Inti Punku (Sun Gate)", "zh": "太阳门"}, "at": [604.8, 560.2], "size": 7.5, "info": {"emoji": "🌅", "kind": "지명", "title": {"ko": "인티푼쿠 (태양의 문)", "en": "Inti Punku (Sun Gate)", "zh": "太阳门"}, "desc": {"ko": "잉카 트레일 끝에 있는 돌문이에요. 동지 무렵 아침 해가 이 문을 지나 마추픽추를 비춰서 '태양의 문'이라 불려요.", "en": "A stone gate at the end of the Inca Trail. Around the solstice the morning sun shines through it onto Machu Picchu, hence 'Sun Gate.'", "zh": "印加古道尽头的石门。冬至前后，清晨的阳光穿过这道门照到马丘比丘，因此叫“太阳门”。"}}},
+    {"text": {"ko": "아과스칼리엔테스", "en": "Aguas Calientes", "zh": "热水镇"}, "at": [736, 508], "size": 8.5, "info": {"emoji": "♨️", "kind": "지명", "title": {"ko": "아과스칼리엔테스", "en": "Aguas Calientes", "zh": "热水镇"}, "desc": {"ko": "마추픽추 아래 강가의 작은 마을로, 이름은 '따뜻한 물'이라는 뜻이에요. 기차역과 온천이 있어 여행자들이 쉬어 가요.", "en": "The little riverside town below Machu Picchu; its name means 'hot waters.' Travellers rest here at the train station and hot springs.", "zh": "马丘比丘山下河边的小镇，名字意为“温泉水”。这里有火车站和温泉，旅行者在此歇脚。"}}},
+    {"text": {"ko": "우루밤바강", "en": "Urubamba River", "zh": "乌鲁班巴河"}, "at": [300, 568], "size": 8.5, "info": {"emoji": "🏞️", "kind": "지명", "title": {"ko": "우루밤바강", "en": "Urubamba River", "zh": "乌鲁班巴河"}, "desc": {"ko": "마추픽추 산을 세 면으로 감싸 흐르는 강이에요. 잉카의 '성스러운 계곡'을 지나 아마존으로 흘러간답니다.", "en": "The river that wraps around Machu Picchu's mountain on three sides. It flows through the Inca 'Sacred Valley' and on to the Amazon.", "zh": "从三面环绕马丘比丘山的河流。它流经印加的“圣谷”，最终汇入亚马孙。"}}},
+    {"text": {"ko": "하이럼 빙엄 길", "en": "Hiram Bingham Road", "zh": "海勒姆·宾厄姆公路"}, "at": [656, 520], "size": 7, "info": {"emoji": "🚌", "kind": "지명", "title": {"ko": "하이럼 빙엄 길", "en": "Hiram Bingham Road", "zh": "海勒姆·宾厄姆公路"}, "desc": {"ko": "마을에서 마추픽추까지 지그재그로 오르는 버스 길이에요. 1911년 마추픽추를 세상에 알린 탐험가의 이름을 따왔어요.", "en": "The zigzag bus road climbing from town up to Machu Picchu. It's named after the explorer who made Machu Picchu known to the world in 1911.", "zh": "从小镇之字形爬上马丘比丘的巴士公路。以1911年让马丘比丘闻名世界的探险家命名。"}}}
   ]
 }

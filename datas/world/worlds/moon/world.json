@@ -9,24 +9,36 @@
   "styles": {
     "basin": {
       "fill": "#8f8e9c",
-      "opacity": 0.18
+      "opacity": 0.16
     },
     "mare": {
-      "fill": "#9a99a8",
-      "opacity": 0.85
-    },
-    "mare-line": {
-      "stroke": "#9a99a8",
+      "fill": "#9c9baa",
       "opacity": 0.8
     },
+    "mare-line": {
+      "stroke": "#9c9baa",
+      "opacity": 0.75
+    },
+    "mare-deep": {
+      "fill": "#8b8a99",
+      "opacity": 0.45
+    },
     "crater-s": {
-      "fill": "#dad9e0",
+      "fill": "#c9c8d2",
       "stroke": "#a3a2ae",
-      "opacity": 0.9
+      "opacity": 0.85
+    },
+    "crater-s-in": {
+      "fill": "#e6e5ec",
+      "opacity": 0.8
     },
     "crater": {
-      "fill": "#d4d3db",
+      "fill": "#c6c5cf",
       "stroke": "#8c8b98"
+    },
+    "crater-in": {
+      "fill": "#e2e1e8",
+      "opacity": 0.9
     },
     "crater-dark": {
       "fill": "#8a8998",
@@ -38,7 +50,7 @@
     },
     "ray": {
       "stroke": "#fbfbfd",
-      "opacity": 0.55
+      "opacity": 0.45
     }
   },
   "spin": 2,
@@ -52,5 +64,6 @@
     {"use": "globe/comet.svg", "kind": "space", "z": 3500, "name": {"ko": "혜성", "en": "Comet", "zh": "彗星"}, "dur": 320, "count": 1, "size": 60, "path": [[100.0, 0.0], [122.5, 11.0], [145.0, 20.7], [167.5, 27.5], [-170.0, 30.0], [-147.5, 27.5], [-125.0, 20.7], [-102.5, 11.0], [-80.0, 0.0], [-57.5, -11.0], [-35.0, -20.7], [-12.5, -27.5], [10.0, -30.0], [32.5, -27.5], [55.0, -20.7], [77.5, -11.0], [100.0, -0.0]]},
     {"use": "space/meteor.svg", "kind": "space", "z": 60, "name": {"ko": "유성체 (공기가 없어 그대로 떨어져요)", "en": "Meteoroid (no air, so it falls straight down)", "zh": "流星体（没有空气，直接落下来）"}, "dur": 4, "period": 23, "count": 1, "size": 34, "path": [[-30, 40], [10, 10]]},
     {"use": "space/meteor.svg", "kind": "space", "z": 60, "name": {"ko": "유성체 (공기가 없어 그대로 떨어져요)", "en": "Meteoroid (no air, so it falls straight down)", "zh": "流星体（没有空气，直接落下来）"}, "dur": 4, "period": 37, "count": 1, "size": 30, "path": [[60, -10], [25, -35]]}
-  ]
+  ],
+  "graticule": false
 }

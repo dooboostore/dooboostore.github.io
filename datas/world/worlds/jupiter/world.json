@@ -1,31 +1,345 @@
 {
  "radiusKm": 69911,
  "surface": [
-  "#e8c8a0",
-  "#b98a5e"
+  "#f3dfc0",
+  "#c49468"
  ],
- "glow": "#f0d0a0",
+ "glow": "#f4d9b0",
  "features": "features.json",
  "styles": {
-  "banda": {
-   "stroke": "#f4e2c4",
-   "opacity": 0.85
+  "polar": {
+   "stroke": "#b89a84",
+   "opacity": 0.55
   },
-  "bandb": {
-   "stroke": "#d9a06a",
-   "opacity": 0.85
-  },
-  "bandc": {
-   "stroke": "#c98a5a",
+  "zone-eq": {
+   "stroke": "#f7ead4",
    "opacity": 0.8
   },
-  "spot": {
-   "fill": "#d95f3c",
-   "stroke": "#a53e20"
+  "belt-faint": {
+   "stroke": "#d6aa82",
+   "opacity": 0.6
+  },
+  "belt": {
+   "stroke": "#c98d62",
+   "opacity": 0.75
+  },
+  "belt-strong": {
+   "stroke": "#b0714a",
+   "opacity": 0.85
+  },
+  "belt-edge": {
+   "stroke": "#e9cfac",
+   "opacity": 0.6
+  },
+  "festoon": {
+   "stroke": "#8e9aa4",
+   "opacity": 0.5
+  },
+  "grs-hollow": {
+   "stroke": "#f6e4c8",
+   "opacity": 0.9
+  },
+  "grs": {
+   "stroke": "#d0623c",
+   "opacity": 0.95
+  },
+  "grs-core": {
+   "stroke": "#a9432a",
+   "opacity": 0.9
+  },
+  "grs-swirl": {
+   "stroke": "#f2c6a0",
+   "opacity": 0.8
+  },
+  "white-oval": {
+   "stroke": "#fbf6ee",
+   "opacity": 0.9
+  },
+  "oval-ba": {
+   "stroke": "#e0946c",
+   "opacity": 0.9
   }
  },
  "spin": 2.5,
  "radio": false,
  "atmosphere": false,
- "traffic": []
+ "traffic": [
+  {
+   "use": "space/io.svg",
+   "kind": "space",
+   "orbitR": 1.42,
+   "upright": true,
+   "name": {
+    "ko": "이오 (목성의 위성 · 화산)",
+    "en": "Io (volcanic moon of Jupiter)",
+    "zh": "木卫一（火山卫星）"
+   },
+   "dur": 60,
+   "count": 1,
+   "size": 20,
+   "path": [
+    [
+     -180,
+     0
+    ],
+    [
+     -150,
+     0
+    ],
+    [
+     -120,
+     0
+    ],
+    [
+     -90,
+     0
+    ],
+    [
+     -60,
+     0
+    ],
+    [
+     -30,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     60,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     120,
+     0
+    ],
+    [
+     150,
+     0
+    ],
+    [
+     180,
+     0
+    ]
+   ],
+   "z": 6000000
+  },
+  {
+   "use": "space/europa.svg",
+   "kind": "space",
+   "orbitR": 1.72,
+   "upright": true,
+   "name": {
+    "ko": "유로파 (목성의 위성 · 얼음 아래 바다)",
+    "en": "Europa (ice-covered ocean moon)",
+    "zh": "木卫二（冰下海洋）"
+   },
+   "dur": 120,
+   "count": 1,
+   "size": 18,
+   "path": [
+    [
+     -180,
+     0
+    ],
+    [
+     -150,
+     0
+    ],
+    [
+     -120,
+     0
+    ],
+    [
+     -90,
+     0
+    ],
+    [
+     -60,
+     0
+    ],
+    [
+     -30,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     60,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     120,
+     0
+    ],
+    [
+     150,
+     0
+    ],
+    [
+     180,
+     0
+    ]
+   ],
+   "z": 6000000
+  },
+  {
+   "use": "space/ganymede.svg",
+   "kind": "space",
+   "orbitR": 2.08,
+   "upright": true,
+   "name": {
+    "ko": "가니메데 (태양계에서 가장 큰 위성)",
+    "en": "Ganymede (largest moon in the solar system)",
+    "zh": "木卫三（太阳系最大卫星）"
+   },
+   "dur": 240,
+   "count": 1,
+   "size": 28,
+   "path": [
+    [
+     -180,
+     0
+    ],
+    [
+     -150,
+     0
+    ],
+    [
+     -120,
+     0
+    ],
+    [
+     -90,
+     0
+    ],
+    [
+     -60,
+     0
+    ],
+    [
+     -30,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     60,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     120,
+     0
+    ],
+    [
+     150,
+     0
+    ],
+    [
+     180,
+     0
+    ]
+   ],
+   "z": 6000000
+  },
+  {
+   "use": "space/callisto.svg",
+   "kind": "space",
+   "orbitR": 2.55,
+   "upright": true,
+   "name": {
+    "ko": "칼리스토 (크레이터가 가장 빽빽한 위성)",
+    "en": "Callisto (most cratered moon)",
+    "zh": "木卫四（陨石坑最多的卫星）"
+   },
+   "dur": 560,
+   "count": 1,
+   "size": 26,
+   "path": [
+    [
+     -180,
+     0
+    ],
+    [
+     -150,
+     0
+    ],
+    [
+     -120,
+     0
+    ],
+    [
+     -90,
+     0
+    ],
+    [
+     -60,
+     0
+    ],
+    [
+     -30,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     60,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     120,
+     0
+    ],
+    [
+     150,
+     0
+    ],
+    [
+     180,
+     0
+    ]
+   ],
+   "z": 6000000
+  }
+ ],
+ "graticule": false
 }

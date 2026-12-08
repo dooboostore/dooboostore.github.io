@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 14"><style>
+    @keyframes s18unr12_0{0%{opacity:1}50%{opacity:0.3}100%{opacity:1}}
+    @keyframes s18unr12_1{0%{opacity:0.3}50%{opacity:1}100%{opacity:0.3}}
+    @keyframes s18unr12_2{0%{rx:2px}100%{rx:5.6px}}
+    @keyframes s18unr12_3{0%{ry:0.6px}100%{ry:1.6px}}
+    @keyframes s18unr12_4{0%{opacity:0.8}100%{opacity:0}}
+    @keyframes s18unr12_5{0%{rx:2px}100%{rx:5.6px}}
+    @keyframes s18unr12_6{0%{ry:0.6px}100%{ry:1.6px}}
+    @keyframes s18unr12_7{0%{opacity:0.8}100%{opacity:0}}
+    .s18unr12e8{animation:s18unr12_0 1.4s linear 0s infinite}
+    .s18unr12e9{animation:s18unr12_1 1.4s linear 0s infinite}
+    .s18unr12e10{animation:s18unr12_2 2.4s linear 0s infinite,s18unr12_3 2.4s linear 0s infinite,s18unr12_4 2.4s linear 0s infinite}
+    .s18unr12e11{animation:s18unr12_5 2.4s linear 1.2s infinite,s18unr12_6 2.4s linear 1.2s infinite,s18unr12_7 2.4s linear 1.2s infinite}
+  </style>
+  <!-- 광장 분수 (나보나 양끝 · 포폴로 광장 같은 둥근 트래버틴 분수): 낮은 둥근 수반, 가운데 기둥 위 조개 접시에서 물이 사방으로 넘쳐 흐르고, 수면에 동그란 물결이 번진다 -->
+  <ellipse cx="9" cy="13.1" rx="8.6" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="9" cy="10.6" rx="8.2" ry="2.6" fill="#e6dcc8"/>
+    <ellipse cx="9" cy="10.2" rx="7" ry="1.9" fill="#8fd0ee"/>
+    <path d="M1.2 10.8 Q1.2 12.8 9 13 Q16.8 12.8 16.8 10.8" fill="none"/>
+    <path d="M8.2 10.4 V6 H9.8 V10.4 Z" fill="#e6dcc8"/>
+    <path d="M5.8 6 Q9 7.4 12.2 6 Q11.6 4.8 9 4.8 Q6.4 4.8 5.8 6 Z" fill="#efe6d4"/>
+    <circle cx="9" cy="4.2" r="0.9" fill="#efe6d4"/>
+    <path d="M9 3.3 Q9.4 2.4 9 1.8 Q8.6 2.4 9 3.3 Z" fill="#cfefff" stroke-width="0.3"/>
+  </g>
+  <path d="M2.4 9.6 Q9 8 15.6 9.6" stroke="#fff" stroke-opacity="0.5" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <!-- 넘쳐 흐르는 물 (두 모양이 번갈아) -->
+  <g fill="none" stroke="#ffffff" stroke-width="0.55" stroke-linecap="round">
+    <path d="M8.4 3.6 Q7.6 2.6 6.8 3.6 M9.6 3.6 Q10.4 2.6 11.2 3.6 M6 6.2 Q5 7.4 5.2 9.4 M12 6.2 Q13 7.4 12.8 9.4" class="s18unr12e8">
+      
+    </path>
+    <path d="M6.4 6.4 Q5.6 7.8 5.8 9.6 M11.6 6.4 Q12.4 7.8 12.2 9.6" class="s18unr12e9">
+      
+    </path>
+  </g>
+  <!-- 수면 물결 -->
+  <g fill="none" stroke="#ffffff" stroke-width="0.35">
+    <ellipse cx="9" cy="10.4" rx="2" ry="0.6" class="s18unr12e10">
+      
+      
+      
+    </ellipse>
+    <ellipse cx="9" cy="10.4" rx="2" ry="0.6" class="s18unr12e11">
+      
+      
+      
+    </ellipse>
+  </g>
+</svg>

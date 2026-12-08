@@ -1,25 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 22">
-  <style>@keyframes whspin{to{transform:rotate(360deg)}}</style>
-  <!-- 달 버기 (LRV): 아폴로 17호의 월면차, 접이식 의자와 파라볼라 안테나 -->
-  <ellipse cx="22" cy="20.4" rx="19" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="10" y="10" width="24" height="5" rx="1.4" fill="#9aa0ac"/>
-    <path d="M10 10 L12 6.4 L14 6.4 L13 10 Z M20 10 L21 5.6 L24 5.6 L24 10 Z" fill="#7d8492"/>
-    <rect x="12" y="6.4" width="2" height="1.6" rx="0.4" fill="#5f6a7a"/>
-    <rect x="21" y="5.6" width="3" height="1.8" rx="0.4" fill="#5f6a7a"/>
-    <path d="M32 10 L36 3.4" fill="none"/>
-    <path d="M33.4 5.4 A2.6 2.6 0 0 1 38.6 5.4 L36 5.4 Z" fill="#d8dce3"/>
-    <rect x="8" y="9" width="3" height="2.4" rx="0.5" fill="#e8b64a"/>
-    <g fill="#7d8492"><rect x="14" y="14.6" width="4" height="1" rx="0.5"/><rect x="26" y="14.6" width="4" height="1" rx="0.5"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 22"><style>
+    @keyframes s1joyqpb_0{0%{transform:translate(0px, 0px) rotate(0deg) translate(0px, 0px)}100%{transform:translate(0px, 0px) rotate(360deg) translate(0px, 0px)}}
+    @keyframes s1joyqpb_1{0%{transform:translate(0px, 0px) rotate(0deg) translate(0px, 0px)}100%{transform:translate(0px, 0px) rotate(360deg) translate(0px, 0px)}}
+    @keyframes s1joyqpb_2{0%{opacity:0.7}50%{opacity:0}100%{opacity:0.7}}
+    @keyframes s1joyqpb_3{0%{opacity:0}50%{opacity:0.6}100%{opacity:0}}
+    .s1joyqpbe4{transform-box:view-box;transform-origin:0 0;animation:s1joyqpb_0 1.6s linear 0s infinite}
+    .s1joyqpbe5{transform-box:view-box;transform-origin:0 0;animation:s1joyqpb_1 1.6s linear 0s infinite}
+    .s1joyqpbe6{animation:s1joyqpb_2 1.6s linear 0s infinite}
+    .s1joyqpbe7{animation:s1joyqpb_3 1.6s linear 0s infinite}
+  </style>
+  <!-- 월면차 LRV (옆모습, 오른쪽으로 달린다): 납작한 알루미늄 차대, 접이식 의자 둘, 회청색 바퀴덮개, 철망 바퀴(굴러간다), 앞에 우산 같은 고이득 안테나와 TV 카메라, 뒤에 공구함과 주황 깃발 -->
+  <ellipse cx="22" cy="20.6" rx="19.6" ry="1.3" fill="#3a3632" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 깃대 -->
+    <path d="M7 11 L6 2.6" fill="none" stroke-width="0.4"/>
+    <path d="M6.1 2.6 L9.2 3.2 L6.3 4.6 Z" fill="#f08a4b"/>
+    <!-- 안테나 돛대 + 우산 접시 -->
+    <path d="M33 11 L34.6 4.4" fill="none" stroke-width="0.5"/>
+    <path d="M31.4 4.6 Q34.6 0.6 37.8 4.6 Q34.6 5.6 31.4 4.6 Z" fill="#eef0f3"/>
+    <path d="M34.6 1.6 L34.6 4.9 M33 3.2 L33.4 4.8 M36.2 3.2 L35.8 4.8" fill="none" stroke="#b9bec4" stroke-width="0.25"/>
+    <!-- TV 카메라 -->
+    <path d="M36 10.8 L36 8.4" fill="none" stroke-width="0.4"/>
+    <rect x="35" y="6.6" width="3.4" height="2.2" rx="0.6" fill="#d8dce2"/>
+    <circle cx="38.4" cy="7.7" r="0.6" fill="#4a4f57"/>
+    <!-- 의자 둘 (철망 등받이) -->
+    <path d="M14.2 11 L13.2 6.6 Q13.2 6 13.8 6 L15.4 6 Q16 6 16 6.6 L16.4 11 Z" fill="#d6d9de"/>
+    <path d="M20.2 11 L19.2 6.6 Q19.2 6 19.8 6 L21.4 6 Q22 6 22 6.6 L22.4 11 Z" fill="#d6d9de"/>
+    <!-- 공구함 -->
+    <rect x="6" y="8.4" width="5" height="3" rx="0.7" fill="#c8b48a"/>
+    <!-- 제어반 -->
+    <rect x="26" y="8" width="3.4" height="3" rx="0.6" fill="#9aa0ac"/>
+    <!-- 차대 -->
+    <rect x="5" y="10.8" width="34" height="2.6" rx="1.2" fill="#bfc4cb"/>
+    <!-- 바퀴덮개 -->
+    <path d="M7.6 13.2 Q8 9.8 12 9.8 Q16 9.8 16.4 13.2 Z" fill="#7d93a8"/>
+    <path d="M27.6 13.2 Q28 9.8 32 9.8 Q36 9.8 36.4 13.2 Z" fill="#7d93a8"/>
   </g>
-  <g transform="translate(12 17.4)"><g class="w" style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin 1.1s linear infinite;"><g transform="translate(0 0) scale(0.62)">
-  <circle r="2" fill="#3e4348" stroke="#5b4636" stroke-width="0.4"/>
-  <circle r="1" fill="var(--hub, #8a8f98)"/>
-  <rect x="-0.25" y="-1" width="0.5" height="2" fill="#6a6f78"/>
-</g></g></g>
-  <g transform="translate(32 17.4)"><g class="w" style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin 1.1s linear infinite;"><g transform="translate(0 0) scale(0.62)">
-  <circle r="2" fill="#3e4348" stroke="#5b4636" stroke-width="0.4"/>
-  <circle r="1" fill="var(--hub, #8a8f98)"/>
-  <rect x="-0.25" y="-1" width="0.5" height="2" fill="#6a6f78"/>
-</g></g></g>
+  <!-- 의자 철망 · 공구함 띠 · 하이라이트 -->
+  <g fill="none" stroke="#a7acb4" stroke-width="0.22"><path d="M13.6 7.4 L15.8 7.4 M13.8 8.6 L16 8.6 M14 9.8 L16.2 9.8 M19.6 7.4 L21.8 7.4 M19.8 8.6 L22 8.6 M20 9.8 L22.2 9.8"/></g>
+  <path d="M6.6 9.6 L10.4 9.6" stroke="#8a7650" stroke-width="0.35" stroke-linecap="round"/>
+  <path d="M6 11.4 L38 11.4" stroke="#ffffff" stroke-opacity="0.5" stroke-width="0.45" stroke-linecap="round"/>
+  <path d="M9 11 Q12 10.2 15 11 M29 11 Q32 10.2 35 11" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <g fill="#ffd77a"><circle cx="27.1" cy="9.3" r="0.35"/><circle cx="28.3" cy="9.3" r="0.35"/></g>
+  <!-- 철망 바퀴 (굴러간다) -->
+  <g transform="translate(12 16.4)">
+    <g class="s1joyqpbe4">
+      
+      <circle r="3.6" fill="#a9a59a" stroke="#5b4636" stroke-width="0.45"/>
+      <circle r="2.9" fill="none" stroke="#d9d4c6" stroke-width="0.35" stroke-dasharray="0.6 0.5"/>
+      <circle r="1.4" fill="#8a8f98" stroke="#5b4636" stroke-width="0.35"/>
+      <path d="M0 -2.8 L0 2.8 M-2.8 0 L2.8 0" stroke="#6a6f78" stroke-width="0.35" stroke-linecap="round"/>
+      <circle r="0.5" fill="#e8b84a"/>
+    </g>
+  </g>
+  <g transform="translate(32 16.4)">
+    <g class="s1joyqpbe5">
+      
+      <circle r="3.6" fill="#a9a59a" stroke="#5b4636" stroke-width="0.45"/>
+      <circle r="2.9" fill="none" stroke="#d9d4c6" stroke-width="0.35" stroke-dasharray="0.6 0.5"/>
+      <circle r="1.4" fill="#8a8f98" stroke="#5b4636" stroke-width="0.35"/>
+      <path d="M0 -2.8 L0 2.8 M-2.8 0 L2.8 0" stroke="#6a6f78" stroke-width="0.35" stroke-linecap="round"/>
+      <circle r="0.5" fill="#e8b84a"/>
+    </g>
+  </g>
+  <!-- 바퀴 뒤 먼지 -->
+  <g fill="#cfcac0">
+    <circle cx="7" cy="19" r="0.8" class="s1joyqpbe6"/>
+    <circle cx="5.4" cy="18" r="0.55" class="s1joyqpbe7"/>
+  </g>
 </svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 44"><style>
+    @keyframes skjq22l_0{0%{opacity:1}50%{opacity:0.35}100%{opacity:1}}
+    .skjq22le1{animation:skjq22l_0 1.5s linear 0s infinite}
+  </style>
+  <!-- 스페인 계단: 아래로 갈수록 나비 날개처럼 넓게 퍼지는 트래버틴 계단(층마다 둥근 테라스), 양옆 분홍 진달래 화분, 맨 위 쌍둥이 종탑의 트리니타 데이 몬티 성당과 그 앞 오벨리스크, 맨 아래 바르카치아(가라앉은 배 모양) 분수. 밤엔 성당 창과 분수에 불빛 -->
+  <ellipse cx="26" cy="42.8" rx="25" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 성당: 쌍둥이 종탑 + 가운데 박공 -->
+    <path d="M15 17 V8.6 H18.6 V17 Z" fill="#f2e3c6" stroke-width="0.5"/>
+    <path d="M33.4 17 V8.6 H37 V17 Z" fill="#f2e3c6" stroke-width="0.5"/>
+    <path d="M14.6 8.8 Q16.8 5.4 19 8.8 Z" fill="#8f9aa4" stroke-width="0.45"/>
+    <path d="M33 8.8 Q35.2 5.4 37.4 8.8 Z" fill="#8f9aa4" stroke-width="0.45"/>
+    <rect x="18.6" y="11" width="14.8" height="6.4" rx="0.5" fill="#f6ead2" stroke-width="0.5"/>
+    <path d="M18.2 11.2 L26 7.4 L33.8 11.2 Z" fill="#efdfc0" stroke-width="0.5"/>
+    <!-- 오벨리스크 -->
+    <path d="M25.3 18 L25.6 9.2 L26 8.4 L26.4 9.2 L26.7 18 Z" fill="#e7c2a6" stroke-width="0.35"/>
+    <!-- 계단 (위 좁고 → 아래 넓게, 층마다 둥근 테라스) -->
+    <path d="M16 18 H36 Q37.6 18 37.8 19.6 L38.6 22 H13.4 L14.2 19.6 Q14.4 18 16 18 Z" fill="#efe6d4" stroke-width="0.5"/>
+    <path d="M12.6 22 H39.4 Q41.4 22 41.8 23.8 L43.2 28 H8.8 L10.2 23.8 Q10.6 22 12.6 22 Z" fill="#e9dfca" stroke-width="0.5"/>
+    <path d="M8 28 H44 Q46.4 28 46.8 30 L48.6 35.4 H3.4 L5.2 30 Q5.6 28 8 28 Z" fill="#efe6d4" stroke-width="0.5"/>
+    <path d="M3 35.4 H49 Q50.6 35.4 50.8 37 L51.2 40.8 H0.8 L1.2 37 Q1.4 35.4 3 35.4 Z" fill="#e9dfca" stroke-width="0.5"/>
+  </g>
+  <!-- 계단 디딤 줄 -->
+  <g stroke="#cbbd9f" stroke-width="0.35" stroke-linecap="round" fill="none">
+    <path d="M14.6 19.4 H37.4 M14 20.8 H38"/>
+    <path d="M10.8 23.6 H41.2 M10.2 25.2 H41.8 M9.6 26.6 H42.4"/>
+    <path d="M5.8 29.8 H46.2 M5.2 31.6 H46.8 M4.6 33.4 H47.4"/>
+    <path d="M1.6 37 H50.4 M1.2 38.8 H50.8"/>
+  </g>
+  <path d="M16 18.4 H36 M12.6 22.4 H39.4 M8 28.4 H44 M3 35.8 H49" stroke="#fff" stroke-opacity="0.55" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- 진달래 화분 (계단 양 끝) -->
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+    <g fill="#c8643b"><rect x="12.2" y="20.6" width="1.6" height="1.4" rx="0.3"/><rect x="38.2" y="20.6" width="1.6" height="1.4" rx="0.3"/><rect x="8" y="26.4" width="1.8" height="1.6" rx="0.3"/><rect x="42.2" y="26.4" width="1.8" height="1.6" rx="0.3"/><rect x="3.2" y="33.6" width="2" height="1.8" rx="0.3"/><rect x="46.8" y="33.6" width="2" height="1.8" rx="0.3"/></g>
+    <g fill="#f58fb4"><circle cx="13" cy="19.8" r="1.1"/><circle cx="39" cy="19.8" r="1.1"/><circle cx="8.9" cy="25.4" r="1.3"/><circle cx="43.1" cy="25.4" r="1.3"/><circle cx="4.2" cy="32.4" r="1.5"/><circle cx="47.8" cy="32.4" r="1.5"/></g>
+  </g>
+  <g fill="#ffd0e2"><circle cx="12.6" cy="19.4" r="0.35"/><circle cx="8.4" cy="24.9" r="0.4"/><circle cx="3.7" cy="31.8" r="0.45"/><circle cx="38.6" cy="19.4" r="0.35"/><circle cx="42.6" cy="24.9" r="0.4"/><circle cx="47.3" cy="31.8" r="0.45"/></g>
+  <!-- 성당 창 · 문 · 시계 -->
+  <g stroke="#5b4636" stroke-width="0.3">
+    <g fill="#7a6a5a"><rect x="16.1" y="10.4" width="1.4" height="2" rx="0.6"/><rect x="34.5" y="10.4" width="1.4" height="2" rx="0.6"/><path d="M24.4 17.4 V15.2 A1.6 1.6 0 0 1 27.6 15.2 V17.4 Z"/></g>
+    <circle cx="26" cy="9.8" r="0.8" fill="#fbfbf8"/>
+  </g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="16.2" y="10.6" width="1.2" height="1.6" rx="0.5"/><rect x="34.6" y="10.6" width="1.2" height="1.6" rx="0.5"/><path d="M24.6 17.2 V15.3 A1.4 1.4 0 0 1 27.4 15.3 V17.2 Z"/></g>
+  <!-- 바르카치아 분수 (가라앉은 배) -->
+  <g stroke="#5b4636" stroke-linejoin="round">
+    <ellipse cx="26" cy="41" rx="8.4" ry="1.9" fill="#8fd0ee" stroke-width="0.45"/>
+    <path d="M20.4 40.6 Q20.8 38.2 22.6 38.6 L29.4 38.6 Q31.2 38.2 31.6 40.6 Q26 42.2 20.4 40.6 Z" fill="#d9cdb4" stroke-width="0.45"/>
+    <circle cx="26" cy="38.2" r="0.8" fill="#d9cdb4" stroke-width="0.35"/>
+  </g>
+  <path d="M26 37.4 Q26 36 26 36.8 M25.2 38 Q24 37.2 23.4 38.6 M26.8 38 Q28 37.2 28.6 38.6" stroke="#fff" stroke-width="0.45" fill="none" stroke-linecap="round" class="skjq22le1">
+    
+  </path>
+  <ellipse cx="26" cy="41" rx="7.6" ry="1.5" fill="#cfefff" style="opacity: calc(var(--night, 0) * 0.5)"/>
+</svg>

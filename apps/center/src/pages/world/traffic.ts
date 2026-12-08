@@ -12,7 +12,8 @@ import { EntityRegistry, SVGNS, useAt, Win } from './entity';
 type LL = [number, number];
 // upright: 진행 방향으로 돌리지 않고 늘 세워 둔다 (구름). opacity: 그림 자체 투명도
 // period: 이 초마다 한 번만 지나간다 (유성처럼 가끔 스치는 것). 지나가는 데는 dur 초, 나머지 시간은 안 보임
-export type Route = { use: string; kind: 'sea' | 'air' | 'space'; name?: import('./i18n').Text; upright?: boolean; opacity?: number; period?: number; path: LL[]; dur: number; count?: number; pingpong?: boolean; z?: number; size?: number; vars?: Record<string, string>; orbitR?: number };
+// t0: 실제 시각(유닉스 초)에 맞춰 한 번만 간다 — path 첫 점이 t0, 마지막 점이 t0+dur (실시간 ISS). 끝나면 끝점에 머문다
+export type Route = { use: string; kind: 'sea' | 'air' | 'space'; name?: import('./i18n').Text; upright?: boolean; opacity?: number; period?: number; path: LL[]; dur: number; count?: number; pingpong?: boolean; z?: number; size?: number; vars?: Record<string, string>; orbitR?: number; t0?: number };
 
 // body: 진행 방향으로 돌고 크기가 붙는 그림 · shadow: 비행기처럼 낮게 나는 것의 땅 그림자 (몸체를 위로 띄워 고도가 느껴지게)
 const flyer = (r: Route) => r.kind === 'air' && (r.z ?? 0) > 0 && (r.z ?? 0) <= 100;
@@ -24,7 +25,7 @@ const altScale = (r: Route) => {
   return 1 + 0.045 * (1 - Math.exp(-z / 6));
 };
 let RADIUS_REF = 6371;
-type Vehicle = { el: SVGGElement; body: SVGGElement; shadow?: SVGGElement; route: Route; offset: number; at: (u: number) => LL; total: number; born: number; wx: boolean };
+type Vehicle = { el: SVGGElement; body: SVGGElement; shadow?: SVGGElement; route: Route; offset: number; at: (u: number) => LL; total: number; born: number; wx: boolean; face?: (left: boolean) => void; left?: boolean };
 
 export class Traffic {
   private vehicles: Vehicle[] = [];
@@ -52,15 +53,21 @@ export class Traffic {
     surface.setAttribute('clip-path', `url(#${clip.id})`);
     surface.append(this.sea, this.air, this.wx);
     this.sky = w.document.createElementNS(SVGNS, 'g'); // 비행기 몸체: 지구 원판 밖으로도 나간다 (그림자는 air 에서 원판 안으로 잘림)
-    parent.replaceChildren(shade, clip, surface, this.sky, this.space);
+    this.wxSpace = w.document.createElementNS(SVGNS, 'g'); // 실시간 층 중 우주 것(ISS): 원판에 안 잘리게
+    parent.replaceChildren(shade, clip, surface, this.sky, this.space, this.wxSpace);
   }
   private disk: SVGCircleElement;
   private sky: SVGGElement;
+  private wxSpace: SVGGElement;
   private setToken = 0;
 
   // 지금 시각의 위치 (경위도) · 진행 방향 부호
   private where(v: Vehicle, nowSec: number) {
     const r = v.route;
+    if (r.t0 != null) {
+      const t = Math.min(1, Math.max(0, (Date.now() / 1000 - r.t0) / r.dur));
+      return { t, dir: 1, ll: v.at(t), gone: false };
+    }
     if (r.period) {
       const u = (((nowSec + v.offset * r.period) % r.period) + r.period) % r.period;
       return { t: Math.min(1, u / r.dur), dir: 1, ll: v.at(Math.min(1, u / r.dur)), gone: u > r.dur };
@@ -111,6 +118,7 @@ export class Traffic {
     this.radiusKm = radiusKm;
     RADIUS_REF = radiusKm;
     this.wx.replaceChildren();
+    this.wxSpace.replaceChildren();
     this.vehicles = this.vehicles.filter((v) => !v.wx);
     this.add(routes, entities, true);
   }
@@ -150,9 +158,15 @@ export class Traffic {
           this.air.appendChild(shadow);
         }
         el.appendChild(body);
-        if (wx) this.wx.appendChild(el);
+        // 세워 두는(upright) 옆모습 동물: left/right view 가 있으면 가는 쪽을 보게 갈아 끼운다 (scene.ts 와 같은 규칙. 위에서 본 구름은 view 가 하나라 그대로)
+        const face =
+          route.upright && e.views.left && e.views.right
+            ? (left: boolean) => [u, ...(shadow ? [shadow.querySelector('use')!] : [])].forEach((it) => it.setAttribute('href', '#' + e.views[left ? 'left' : 'right']))
+            : undefined;
+        el.appendChild(body);
+        if (wx) (route.kind === 'space' ? this.wxSpace : this.wx).appendChild(el);
         else (route.kind === 'space' ? this.space : flyer(route) ? this.sky : route.kind === 'air' ? this.air : this.sea).appendChild(el);
-        this.vehicles.push({ el, body, shadow, route, offset: i / n + ri * 0.137, at, total, born: this.w.performance.now() / 1000, wx });
+        this.vehicles.push({ el, body, shadow, route, offset: i / n + ri * 0.137, at, total, born: this.w.performance.now() / 1000, wx, face });
       }
     });
   }
@@ -201,6 +215,10 @@ export class Traffic {
       if (!p || !q || p[0] < -60 || p[1] < -60 || p[0] > W + 60 || p[1] > H + 60) {
         hide();
         continue;
+      }
+      if (v.face && Math.abs(q[0] - p[0]) > 0.01 && v.left !== q[0] < p[0]) {
+        v.left = q[0] < p[0];
+        v.face(v.left);
       }
       const ang = r.upright ? 0 : (Math.atan2(q[0] - p[0], -(q[1] - p[1])) * 180) / Math.PI; // 기수(위쪽) 기준 진행 방향
       // 새로 붙은 것은 1.2초에 걸쳐 스르륵 나타난다 (실시간 구름이 팍 튀던 문제)

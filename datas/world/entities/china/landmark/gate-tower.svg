@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 40">
+  <!-- 성루: 회색 벽돌 대 위 아치 통로, 붉은 기둥 누각과 회녹색 겹처마 지붕, 처마 밑 홍등 (고루·정양문). 벽돌·지붕 색 변수 brick, roof. 밤엔 홍등과 통로에 불빛 -->
+  <ellipse cx="22" cy="39" rx="21" ry="1.2" fill="#3b5a2e" fill-opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="22" width="40" height="17" rx="1.4" fill="var(--brick, #9a9ea2)"/><path d="M17.6 39 L17.6 32 C17.6 26.6 26.4 26.6 26.4 32 L26.4 39 Z" fill="#5d4a3e"/></g>
+  <g stroke="#000" stroke-opacity="0.13" stroke-width="0.35" stroke-linecap="round"><path d="M3 26 L16 26 M28 26 L41 26 M3 30 L16 30 M28 30 L41 30 M3 34 L17 34 M27 34 L41 34 M8 22.4 L8 26 M12 26 L12 30 M34 22.4 L34 26 M38 26 L38 30 M6 30 L6 34 M32 30 L32 34"/></g>
+  <rect x="1.4" y="21" width="41.2" height="2.2" rx="1" fill="#b8bbbd" stroke="#5b4636" stroke-width="0.45"/>
+  <rect x="8" y="14.6" width="28" height="6.8" rx="0.56" fill="#d96a50" stroke="#5b4636" stroke-width="0.5"/>
+  <g fill="#e8b64a" stroke="#5b4636" stroke-width="0.3"><rect x="9.12" y="16.5" width="3.36" height="4.9" rx="0.4"/><rect x="14.72" y="16.5" width="3.36" height="4.9" rx="0.4"/><rect x="20.32" y="16.5" width="3.36" height="4.9" rx="0.4"/><rect x="25.92" y="16.5" width="3.36" height="4.9" rx="0.4"/><rect x="31.52" y="16.5" width="3.36" height="4.9" rx="0.4"/></g>
+  <g fill="#ffd77a" style="opacity: calc(0.1 + var(--night, 0) * 0.9)"><rect x="9.52" y="16.99" width="2.55" height="2.45" rx="0.34"/><rect x="15.12" y="16.99" width="2.55" height="2.45" rx="0.34"/><rect x="20.72" y="16.99" width="2.55" height="2.45" rx="0.34"/><rect x="26.32" y="16.99" width="2.55" height="2.45" rx="0.34"/><rect x="31.92" y="16.99" width="2.55" height="2.45" rx="0.34"/></g>
+  <path fill="none" d="M8 16.5 L36 16.5" stroke="#c98a2e" stroke-width="0.25" opacity="0.7"/>
+  <g fill="#8f3a2c" stroke="#5b4636" stroke-width="0.3"><rect x="7.5" y="14.6" width="1.01" height="6.8" rx="0.45"/><rect x="13.1" y="14.6" width="1.01" height="6.8" rx="0.45"/><rect x="18.7" y="14.6" width="1.01" height="6.8" rx="0.45"/><rect x="24.3" y="14.6" width="1.01" height="6.8" rx="0.45"/><rect x="29.9" y="14.6" width="1.01" height="6.8" rx="0.45"/><rect x="35.5" y="14.6" width="1.01" height="6.8" rx="0.45"/></g>
+  <path d="M5.23 16 Q22 17.38 38.77 16 L38.27 13.78 L5.73 13.78 Z" fill="#3f9a80" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/>
+  <path d="M3.4 16 C4.57 16.52 6.07 15.82 7.9 14.12 L36.1 14.12 C37.93 15.82 39.43 16.52 40.6 16 C40.27 14.8 38.6 13.08 36.77 11.2 C36.1 10.43 35.43 10 34.6 10 L9.4 10 C8.57 10 7.9 10.43 7.23 11.2 C5.4 13.08 3.73 14.8 3.4 16 Z" fill="var(--roof, #6f7f86)" stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round"/>
+  <path d="M9.4 10 L34.6 10 C35.27 10 35.6 10.68 35.43 11.72 L8.57 11.72 C8.4 10.68 8.73 10 9.4 10 Z" fill="#fff" fill-opacity="0.26"/>
+  <g stroke="#000" stroke-opacity="0.12" stroke-width="0.33" stroke-linecap="round"><line x1="9.23" y1="10.5" x2="7.23" y2="13.78"/><line x1="11.36" y1="10.5" x2="9.69" y2="13.78"/><line x1="13.49" y1="10.5" x2="12.16" y2="13.78"/><line x1="15.62" y1="10.5" x2="14.62" y2="13.78"/><line x1="17.74" y1="10.5" x2="17.08" y2="13.78"/><line x1="19.87" y1="10.5" x2="19.54" y2="13.78"/><line x1="22" y1="10.5" x2="22" y2="13.78"/><line x1="24.13" y1="10.5" x2="24.46" y2="13.78"/><line x1="26.26" y1="10.5" x2="26.92" y2="13.78"/><line x1="28.38" y1="10.5" x2="29.38" y2="13.78"/><line x1="30.51" y1="10.5" x2="31.84" y2="13.78"/><line x1="32.64" y1="10.5" x2="34.31" y2="13.78"/><line x1="34.77" y1="10.5" x2="36.77" y2="13.78"/></g>
+  <rect x="7.73" y="9" width="28.53" height="1.5" rx="0.75" fill="#5a676d" stroke="#5b4636" stroke-width="0.5"/>
+  <circle cx="7.9" cy="9.5" r="0.92" fill="#5a676d" stroke="#5b4636" stroke-width="0.44"/>
+  <circle cx="36.1" cy="9.5" r="0.92" fill="#5a676d" stroke="#5b4636" stroke-width="0.44"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"><rect x="10.6" y="7" width="22.8" height="3.8" rx="0.5" fill="#d96a50"/></g>
+  <path d="M9.02 8 Q22 9.51 34.98 8 L34.43 5.55 L9.57 5.55 Z" fill="#3f9a80" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/>
+  <path d="M7 8 C8.28 8.57 9.93 7.81 11.95 5.93 L32.05 5.93 C34.07 7.81 35.72 8.57 37 8 C36.63 6.68 34.8 4.79 32.78 2.72 C32.05 1.87 31.32 1.4 30.4 1.4 L13.6 1.4 C12.68 1.4 11.95 1.87 11.22 2.72 C9.2 4.79 7.37 6.68 7 8 Z" fill="var(--roof, #6f7f86)" stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round"/>
+  <path d="M13.6 1.4 L30.4 1.4 C31.13 1.4 31.5 2.15 31.32 3.29 L12.68 3.29 C12.5 2.15 12.87 1.4 13.6 1.4 Z" fill="#fff" fill-opacity="0.26"/>
+  <g stroke="#000" stroke-opacity="0.12" stroke-width="0.33" stroke-linecap="round"><line x1="13.42" y1="1.95" x2="11.22" y2="5.55"/><line x1="15.32" y1="1.95" x2="13.61" y2="5.55"/><line x1="17.23" y1="1.95" x2="16.01" y2="5.55"/><line x1="19.14" y1="1.95" x2="18.41" y2="5.55"/><line x1="21.05" y1="1.95" x2="20.8" y2="5.55"/><line x1="22.95" y1="1.95" x2="23.2" y2="5.55"/><line x1="24.86" y1="1.95" x2="25.59" y2="5.55"/><line x1="26.77" y1="1.95" x2="27.99" y2="5.55"/><line x1="28.68" y1="1.95" x2="30.39" y2="5.55"/><line x1="30.58" y1="1.95" x2="32.78" y2="5.55"/></g>
+  <rect x="11.77" y="0.3" width="20.47" height="1.65" rx="0.82" fill="#5a676d" stroke="#5b4636" stroke-width="0.5"/>
+  <circle cx="11.95" cy="0.85" r="1.01" fill="#5a676d" stroke="#5b4636" stroke-width="0.44"/>
+  <circle cx="32.05" cy="0.85" r="1.01" fill="#5a676d" stroke="#5b4636" stroke-width="0.44"/>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><path d="M18.4 39 L18.4 32.2 C18.4 27.6 25.6 27.6 25.6 32.2 L25.6 39 Z" fill-opacity="0.45"/></g>
+  <g fill="#e05547" stroke="#5b4636" stroke-width="0.3"><ellipse cx="11" cy="17.6" rx="1" ry="1.3"/><ellipse cx="33" cy="17.6" rx="1" ry="1.3"/></g>
+  <g fill="#ffcf6a" style="opacity: var(--night, 0)"><circle cx="11" cy="17.6" r="1.8" fill-opacity="0.5"/><circle cx="33" cy="17.6" r="1.8" fill-opacity="0.5"/></g>
+</svg>

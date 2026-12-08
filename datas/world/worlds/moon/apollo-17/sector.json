@@ -2,10 +2,16 @@
   "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
     {"use": "moon/landmark/eagle.svg", "at": [480, 480], "scale": 1.0},
-    {"use": "moon/structure/us-flag.svg", "at": [450, 488], "scale": 0.8},
-    {"use": "moon/vehicle/rover.svg", "at": [560, 545], "scale": 0.9},
-    {"use": "moon/people/astronaut", "count": 2, "area": [430, 445, 120, 100], "scale": 0.75, "spacing": 10},
-    {"use": "moon/nature/footprints.svg", "at": [[460, 500], [540, 560], [500, 430]], "scale": 1.2},
+    {"use": "moon/structure/us-flag.svg", "at": [448, 490], "scale": 0.8},
+    {"use": "moon/structure/plaque.svg", "at": [497, 487], "scale": 0.6},
+    {"use": "moon/structure/seismometer.svg", "at": [[392, 452], [372, 468]], "scale": 0.7},
+    {"use": "moon/structure/tv-camera.svg", "at": [404, 474], "scale": 0.6},
+    {"use": "moon/nature/footprints.svg", "at": [[458, 500], [432, 476], [410, 462], [520, 520], [565, 560], [610, 590]], "scale": 1.2},
+    {"use": "moon/people/astronaut", "count": 2, "area": [400, 450, 130, 90], "scale": 0.75, "spacing": 14},
+    {"use": "moon/vehicle/rover.svg", "count": 1, "scale": 0.9, "behavior": {"type": "route", "path": "M515 510 C545 520 575 545 600 565 C615 578 625 585 632 588 C625 585 615 578 600 565 C575 545 545 520 515 510", "dur": 110}},
+    {"use": "moon/nature/moon-rock.svg", "at": [[296, 250], [318, 262], [282, 268]], "scale": 1.8},
+    {"use": "moon/nature/moon-rock.svg", "count": 10, "area": [240, 180, 200, 140], "scale": 0.9, "spacing": 24},
+    {"use": "moon/nature/moon-rock.svg", "count": 6, "area": [630, 560, 90, 90], "scale": 0.7, "spacing": 14},
     {"use": "moon/nature/moon-rock.svg", "count": 12, "area": [60, 60, 840, 840], "scale": 0.8, "spacing": 50}
   ],
   "labels": [

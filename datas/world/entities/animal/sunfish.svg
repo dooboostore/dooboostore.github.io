@@ -1,17 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 24 24" data-foot="0.5 0.5"><style>
-    @keyframes sun0{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
-    .sune1{animation:sun0 2.6s ease-in-out 0s infinite;transform-box:fill-box;transform-origin:50% 50%}
+    @keyframes s12jb6ej_0{0%{transform:translate(3.8px, 2.6px) rotate(-16deg) translate(-3.8px, -2.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(3.8px, 2.6px) rotate(14deg) translate(-3.8px, -2.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(3.8px, 2.6px) rotate(-16deg) translate(-3.8px, -2.6px)}}
+    @keyframes s12jb6ej_1{0%{transform:translate(-3.8px, 2.6px) rotate(16deg) translate(3.8px, -2.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(-3.8px, 2.6px) rotate(-14deg) translate(3.8px, -2.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(-3.8px, 2.6px) rotate(16deg) translate(3.8px, -2.6px)}}
+    .s12jb6eje2{transform-box:view-box;transform-origin:0 0;animation:s12jb6ej_0 4s linear 0s infinite}
+    .s12jb6eje3{transform-box:view-box;transform-origin:0 0;animation:s12jb6ej_1 4s linear 0s infinite}
   </style>
-  <!-- 아기 개복치 (위에서 본 모습, 머리가 위쪽): 동그란 몸으로 둥실둥실 -->
-  <g class="sune1">
-    <ellipse cx="0" cy="0.4" rx="5" ry="7" fill="#a8b6c4" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/>
-    <path d="M-3 -2.6 Q0 -4.4 3 -2.6 Q2.2 2.6 0 5.4 Q-2.2 2.6 -3 -2.6 Z" fill="#c2cdd8" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
-    <path d="M-1.6 -8.6 C-2.6 -6.6 -2.4 -4.8 0 -4 Q2.4 -4.8 2.6 -6.6 C1.8 -8.4 -1.8 -8.4 -1.6 -8.6 Z" fill="#98a6b8" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
-    <path d="M-1.6 8.6 C-2.6 6.6 -2.4 4.8 0 4 Q2.4 4.8 2.6 6.6 C1.8 8.4 -1.8 8.4 -1.6 8.6 Z" fill="#98a6b8" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
-    <circle cx="-1.7" cy="-4.4" r="1" fill="#fff"/><circle cx="1.7" cy="-4.4" r="1" fill="#fff"/>
-    <circle cx="-1.7" cy="-4.3" r="0.5" fill="#2a2421"/><circle cx="1.7" cy="-4.3" r="0.5" fill="#2a2421"/>
-    <circle cx="-1.4" cy="-4.6" r="0.18" fill="#fff"/><circle cx="2" cy="-4.6" r="0.18" fill="#fff"/>
-    <ellipse cx="-2.9" cy="-3" rx="0.6" ry="0.4" fill="#f4a08a" opacity="0.8"/><ellipse cx="2.9" cy="-3" rx="0.6" ry="0.4" fill="#f4a08a" opacity="0.8"/>
-    <ellipse cx="0" cy="-1.8" rx="0.7" ry="0.9" fill="#5b6a7a" stroke="#5b4636" stroke-width="0.3"/>
+  <!-- 개복치 (수면에 옆으로 누워 햇볕을 쬐는 모습, 머리가 위쪽): 동그란 은회색 원반 몸, 양쪽으로 뻗은 키 큰 등·뒷지느러미를 번갈아 저어 나아가고, 꼬리 대신 물결 모양 키지느러미. 작은 입과 멍한 눈 -->
+  <ellipse cx="0" cy="0.4" rx="9.6" ry="9" fill="#ffffff" opacity="0.28"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 등지느러미 (오른쪽) -->
+    <g class="s12jb6eje2">
+      
+      <path d="M3.4 0.6 C6.4 0.4 9.4 1.6 10.6 3.2 C11 4 10.4 4.6 9.4 4.6 C7.4 4.6 5.4 4.4 3.6 4.2 Z" fill="#8f9cab"/>
+    </g>
+    <!-- 뒷지느러미 (왼쪽) -->
+    <g class="s12jb6eje3">
+      
+      <path d="M-3.4 0.6 C-6.4 0.4 -9.4 1.6 -10.6 3.2 C-11 4 -10.4 4.6 -9.4 4.6 C-7.4 4.6 -5.4 4.4 -3.6 4.2 Z" fill="#8f9cab"/>
+    </g>
+    <!-- 키지느러미 (물결 테두리) -->
+    <path d="M-5.4 4.6 C-5.6 6.6 -4.4 8.4 -3 8.6 C-2.6 9.6 -1.4 9.8 -0.6 9.2 C0 10 1.2 10 1.8 9.2 C2.8 9.6 3.8 9 3.8 8 C5 7.6 5.8 6 5.4 4.6 Z" fill="#a3afbd"/>
+    <!-- 몸통 원반 -->
+    <path d="M0 -9 C4.6 -9 6.4 -5 6.2 -0.6 C6 3.2 3.6 6.6 0 6.6 C-3.6 6.6 -6 3.2 -6.2 -0.6 C-6.4 -5 -4.6 -9 0 -9 Z" fill="#b7c2ce"/>
   </g>
+  <!-- 배 쪽 밝은 무늬 · 반점 · 그늘 -->
+  <path d="M-4.6 1.6 C-3.6 4.8 3.6 4.8 4.6 1.6 C3 3.6 -3 3.6 -4.6 1.6 Z" fill="#ffffff" opacity="0.35"/>
+  <g fill="#8693a3" opacity="0.55"><circle cx="-2.6" cy="-1.4" r="0.6"/><circle cx="1.8" cy="-2.6" r="0.5"/><circle cx="2.8" cy="0.6" r="0.6"/><circle cx="-1" cy="1.8" r="0.45"/><circle cx="0.4" cy="-0.6" r="0.4"/></g>
+  <path d="M-3.6 -6.8 Q0 -9 3.6 -6.8" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <path d="M-4.4 4.2 Q0 7.2 4.4 4.2" stroke="#000" stroke-opacity="0.1" stroke-width="0.9" fill="none" stroke-linecap="round"/>
+  <!-- 얼굴: 동그란 눈, 작은 오므린 입, 아가미 구멍, 볼 -->
+  <circle cx="-2.4" cy="-5.4" r="1.05" fill="#ffffff" stroke="#5b4636" stroke-width="0.25"/>
+  <circle cx="-2.3" cy="-5.3" r="0.55" fill="#2a2421"/>
+  <circle cx="-2.1" cy="-5.5" r="0.18" fill="#ffffff"/>
+  <ellipse cx="0" cy="-8.6" rx="0.7" ry="0.5" fill="#d98c8c" stroke="#5b4636" stroke-width="0.25"/>
+  <ellipse cx="-0.6" cy="-3.6" rx="0.4" ry="0.6" fill="#7a8594" opacity="0.6"/>
+  <ellipse cx="-3.8" cy="-4" rx="0.7" ry="0.45" fill="#f4a08a" opacity="0.7"/>
 </svg>

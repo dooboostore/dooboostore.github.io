@@ -1,17 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 26" data-foot="0.5 0.9">
-  <!-- 연꽃: 하노이 호수 위 분홍 연꽃 -->
-  <ellipse cx="15" cy="23.6" rx="12" ry="1.6" fill="#3b5a2e" opacity="0.2"/>
-  <ellipse cx="15" cy="21.4" rx="11" ry="2.2" fill="#7cc6ea"/>
-  <ellipse cx="15" cy="20.8" rx="11" ry="1.9" fill="#a8dcf5"/>
-  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
-    <path d="M15 20 Q15 12 15 9" fill="none"/>
-    <g fill="var(--petal, #f2a4c0)">
-      <path d="M15 20 Q11 14 11 8 Q14 10 15 14 Q16 10 19 8 Q19 14 15 20 Z"/>
-      <path d="M15 20 Q9 16 5 16 Q8 19 13 20 Q9 20 7 23 Q11 23.4 15 20 Z"/>
-      <path d="M15 20 Q21 16 25 16 Q22 19 17 20 Q21 20 23 23 Q19 23.4 15 20 Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14" data-foot="0.5 0.75"><style>
+    @keyframes sca6orc_0{0%{rx:3px}100%{rx:9px}}
+    @keyframes sca6orc_1{0%{ry:1px}100%{ry:2.8px}}
+    @keyframes sca6orc_2{0%{opacity:0.8}100%{opacity:0}}
+    @keyframes sca6orc_3{0%{transform:translate(0px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(0.3px, -0.25px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(0px, 0px)}}
+    @keyframes sca6orc_4{0%{transform:translate(9px, 10px) rotate(0deg) translate(-9px, -10px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}33.333%{transform:translate(9px, 10px) rotate(3deg) translate(-9px, -10px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}66.667%{transform:translate(9px, 10px) rotate(-2deg) translate(-9px, -10px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(9px, 10px) rotate(0deg) translate(-9px, -10px)}}
+    .sca6orce5{animation:sca6orc_0 4.5s linear 0s infinite,sca6orc_1 4.5s linear 0s infinite,sca6orc_2 4.5s linear 0s infinite}
+    .sca6orce6{transform-box:view-box;transform-origin:0 0;animation:sca6orc_3 4s linear 0s infinite}
+    .sca6orce7{transform-box:view-box;transform-origin:0 0;animation:sca6orc_4 6s linear 0s infinite}
+  </style>
+  <!-- 연꽃 무리 (물 위): 홈이 파인 둥근 연잎 셋, 꽃대 위로 핀 분홍 연꽃 한 송이와 봉오리. 잎이 물결에 살랑, 둘레로 물결이 번진다 -->
+  <ellipse cx="11" cy="10.6" rx="3" ry="1" fill="none" stroke="#ffffff" stroke-width="0.4" class="sca6orce5">
+    
+    
+    
+  </ellipse>
+  <g class="sca6orce6">
+    
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+      <!-- 연잎: 한쪽에 V 홈 -->
+      <path d="M3 10 A4 2 0 1 1 7.6 11.6 L5.2 10.2 Z" fill="#5ea85a"/>
+      <path d="M12.4 11.2 A4.6 2.2 0 1 1 18.6 10.4 L15.4 10.6 Z" fill="#6fb36a"/>
+      <path d="M9.6 8.4 A2.8 1.3 0 1 1 13.4 8.4 L11.6 8.2 Z" fill="#7bbf72"/>
     </g>
-    <circle cx="15" cy="13.4" r="1.6" fill="#f2c641"/>
-    <circle cx="13.8" cy="13" r="0.5" fill="#e8913f"/><circle cx="15.4" cy="12.6" r="0.5" fill="#e8913f"/><circle cx="16" cy="13.8" r="0.5" fill="#e8913f"/>
-    <path d="M15 21 Q10 19 6 21 Q10 23 15 22.4 Q20 23 24 21 Q20 19 15 21" fill="#5da85f"/>
+    <g stroke="#3f7f45" stroke-width="0.25" fill="none" stroke-linecap="round" opacity="0.8">
+      <path d="M5.2 10.2 l-1.8 -0.8 M5.2 10.2 l0.4 -1.6 M5.2 10.2 l2.4 -0.6 M15.4 10.6 l-2.2 -0.4 M15.4 10.6 l0.6 -1.8 M15.4 10.6 l2.6 0.2"/>
+    </g>
+    <ellipse cx="15" cy="9.6" rx="1.4" ry="0.4" fill="#fff" opacity="0.35"/>
+  </g>
+  <!-- 꽃대 + 꽃 (천천히 흔들림) -->
+  <g class="sca6orce7">
+    
+    <path d="M9 10 Q8.6 7.6 9 5.6 M15 9.6 Q15.6 7.4 15.4 5.6" stroke="#4f8f4a" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+    <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+      <path d="M9 6 Q6 5.6 5.6 3.4 Q7.6 3.2 9 5 Z" fill="#f59ab9"/>
+      <path d="M9 6 Q12 5.6 12.4 3.4 Q10.4 3.2 9 5 Z" fill="#f59ab9"/>
+      <path d="M9 5.8 Q7.2 3.6 8 1.4 Q9 0.6 10 1.4 Q10.8 3.6 9 5.8 Z" fill="#ffc3d6"/>
+      <path d="M9 5.8 Q6.8 4.6 6.8 2.4 Q8 2.4 9 4.4 Z" fill="#fbb1ca"/>
+      <path d="M9 5.8 Q11.2 4.6 11.2 2.4 Q10 2.4 9 4.4 Z" fill="#fbb1ca"/>
+      <!-- 봉오리 -->
+      <path d="M15.4 5.8 Q14.2 4.4 15 2.8 Q15.4 2.2 15.8 2.8 Q16.6 4.4 15.4 5.8 Z" fill="#f7a8c4"/>
+    </g>
+    <path d="M8.4 1.8 Q8.6 3 8.8 4.4" stroke="#fff" stroke-width="0.35" opacity="0.7" fill="none" stroke-linecap="round"/>
+    <circle cx="9" cy="4.2" r="0.6" fill="#f6d55c"/>
   </g>
 </svg>

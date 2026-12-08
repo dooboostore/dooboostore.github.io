@@ -1,27 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 48">
-  <!-- 앙코르와트: 5개 봉우리 사원, 해자 위. 밤엔 창 불빛 -->
-  <ellipse cx="48" cy="46.4" rx="45" ry="1.5" fill="#3b5a2e" opacity="0.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -8 100 64">
+  <!-- 앙코르와트 서쪽 정면: 연꽃 봉오리 모양 탑 다섯(가운데가 가장 높다), 층층이 둘러싼 회랑, 이끼 낀 사암, 앞쪽 돌 참배로와 나가 난간. 밤엔 회랑 창에 불빛 -->
+  <ellipse cx="50" cy="54.6" rx="48" ry="1.6" fill="#3b5a2e" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M2 44 Q48 46 94 43 L94 46 L2 46 Z" fill="#7cc6ea"/>
-    <path d="M2 44 Q48 46 94 43" fill="none" stroke="#fff" stroke-width="0.7" opacity="0.6"/>
-    <rect x="14" y="30" width="68" height="13" rx="1" fill="#b8a482"/>
-    <path d="M14 30 L18 26 L78 26 L82 30 Z" fill="#c9b896"/>
-    <rect x="24" y="22" width="48" height="7" rx="1" fill="#c9b896"/>
-    <g fill="#c9b896">
-      <path d="M40 22 L42 8 L46 8 L48 22 Z"/>
-      <path d="M28 22 L30 12 L34 12 L36 22 Z"/>
-      <path d="M52 22 L54 12 L58 12 L60 22 Z"/>
-      <path d="M60 22 L62 8 L66 8 L68 22 Z"/>
-      <path d="M18 22 L20 13 L24 13 L26 22 Z"/>
-      <path d="M70 22 L72 13 L76 13 L78 22 Z"/>
+    <!-- 바깥 회랑 (가장 넓고 낮다) -->
+    <rect x="3" y="42" width="94" height="12" rx="1.8" fill="#c6ab84"/>
+    <path d="M3.6 44.4 L96.4 44.4" fill="none" stroke="#a88e68" stroke-width="0.5"/>
+    <rect x="2" y="39.6" width="96" height="3" rx="1.4" fill="#a89070"/>
+    <!-- 둘째 단 -->
+    <rect x="15" y="31" width="70" height="11" rx="1.6" fill="#cdb38c"/>
+    <rect x="14" y="29" width="72" height="2.8" rx="1.3" fill="#a89070"/>
+    <!-- 셋째 단 (중앙 기단) -->
+    <path d="M27 31 L29 21 L71 21 L73 31 Z" fill="#d4ba92"/>
+    <path d="M30 23.4 L70 23.4 M29.4 26.6 L70.6 26.6" fill="none" stroke="#b49a72" stroke-width="0.45"/>
+    <rect x="27.6" y="19.6" width="44.8" height="2.4" rx="1.1" fill="#a89070"/>
+    <!-- 연꽃 봉오리 탑 (바깥 둘 → 안쪽 둘 → 가운데) -->
+    <g fill="#c9ae86">
+      <path d="M8 40 L8 33 C8 30 9.2 27 10.6 24.6 C11.4 23.2 11.8 21.4 12 19.6 C12.2 21.4 12.6 23.2 13.4 24.6 C14.8 27 16 30 16 33 L16 40 Z"/>
+      <path d="M84 40 L84 33 C84 30 85.2 27 86.6 24.6 C87.4 23.2 87.8 21.4 88 19.6 C88.2 21.4 88.6 23.2 89.4 24.6 C90.8 27 92 30 92 33 L92 40 Z"/>
+      <path d="M29 21 L29 14 C29 10.6 30.4 7.4 32 4.8 C32.8 3.4 33.4 1.8 33.6 0.4 C33.8 1.8 34.4 3.4 35.2 4.8 C36.8 7.4 38.2 10.6 38.2 14 L38.2 21 Z"/>
+      <path d="M61.8 21 L61.8 14 C61.8 10.6 63.2 7.4 64.8 4.8 C65.6 3.4 66.2 1.8 66.4 0.4 C66.6 1.8 67.2 3.4 68 4.8 C69.6 7.4 71 10.6 71 14 L71 21 Z"/>
     </g>
-    <g fill="#8a7a62">
-      <path d="M42.6 8 L45.4 8 L45 4.4 L43 4.4 Z"/><path d="M30.6 12 L33.4 12 L33 9 L30.9 9 Z"/><path d="M54.6 12 L57.4 12 L57 9 L54.9 9 Z"/><path d="M62.6 8 L65.4 8 L65 4.4 L63 4.4 Z"/><path d="M20.6 13 L23.4 13 L23 10.2 L20.9 10.2 Z"/><path d="M72.6 13 L75.4 13 L75 10.2 L72.9 10.2 Z"/>
+    <path d="M43 21 L43 10 C43 5.4 44.8 1.8 47 -1.6 C48 -3.2 49.4 -5 50 -6.6 C50.6 -5 52 -3.2 53 -1.6 C55.2 1.8 57 5.4 57 10 L57 21 Z" fill="#d1b68e"/>
+    <!-- 탑의 층 결 -->
+    <g fill="none" stroke="#9e8462" stroke-width="0.45">
+      <path d="M9 36 L15 36 M9 32.4 L15 32.4 M9.6 29 L14.4 29 M10.6 26 L13.4 26"/>
+      <path d="M85 36 L91 36 M85 32.4 L91 32.4 M85.6 29 L90.4 29 M86.6 26 L89.4 26"/>
+      <path d="M30 17 L37.2 17 M30 13.4 L37.2 13.4 M30.6 10 L36.6 10 M31.4 7 L35.8 7 M32.4 4.4 L34.8 4.4"/>
+      <path d="M62.8 17 L70 17 M62.8 13.4 L70 13.4 M63.4 10 L69.4 10 M64.2 7 L68.6 7 M65.2 4.4 L67.6 4.4"/>
+      <path d="M44 17 L56 17 M44 13 L56 13 M44.4 9 L55.6 9 M45.4 5.4 L54.6 5.4 M46.6 2 L53.4 2 M48 -1.2 L52 -1.2"/>
     </g>
-    <g fill="#7d6a58"><rect x="44" y="25" width="8" height="12" rx="0.8"/><rect x="36" y="33" width="4" height="7" rx="0.6"/><rect x="56" y="33" width="4" height="7" rx="0.6"/></g>
-    <g fill="#7cb366"><circle cx="10" cy="41" r="1.6"/><circle cx="86" cy="41" r="1.6"/></g>
+    <!-- 회랑 창 (발루스터 창) -->
+    <g fill="#6e5a44">
+      <rect x="20" y="33.6" width="2.4" height="5.6" rx="1.1"/><rect x="26" y="33.6" width="2.4" height="5.6" rx="1.1"/><rect x="32" y="33.6" width="2.4" height="5.6" rx="1.1"/><rect x="38" y="33.6" width="2.4" height="5.6" rx="1.1"/>
+      <rect x="59.6" y="33.6" width="2.4" height="5.6" rx="1.1"/><rect x="65.6" y="33.6" width="2.4" height="5.6" rx="1.1"/><rect x="71.6" y="33.6" width="2.4" height="5.6" rx="1.1"/><rect x="77.6" y="33.6" width="2.4" height="5.6" rx="1.1"/>
+      <rect x="22" y="46" width="2.2" height="5" rx="1"/><rect x="28" y="46" width="2.2" height="5" rx="1"/><rect x="34" y="46" width="2.2" height="5" rx="1"/>
+      <rect x="64" y="46" width="2.2" height="5" rx="1"/><rect x="70" y="46" width="2.2" height="5" rx="1"/><rect x="76" y="46" width="2.2" height="5" rx="1"/>
+    </g>
+    <!-- 정문 고푸라 -->
+    <path d="M44 54 L44 40 C44 37 46.6 35 50 35 C53.4 35 56 37 56 40 L56 54 Z" fill="#bfa47c"/>
+    <path d="M47 54 L47 44 Q50 40.6 53 44 L53 54 Z" fill="#5d4a3a"/>
+    <path d="M42 38.6 Q50 31.6 58 38.6" fill="none" stroke-width="0.7"/>
   </g>
-  <g fill="#ffd77a" style="opacity: var(--night, 0)">
-    <rect x="44.4" y="25.4" width="7.2" height="11.2" rx="0.6"/>
+  <!-- 이끼 -->
+  <g fill="#7fa95a" opacity="0.55">
+    <ellipse cx="6" cy="52.6" rx="3" ry="1"/><ellipse cx="40" cy="53" rx="2.6" ry="0.8"/><ellipse cx="90" cy="52.4" rx="3.4" ry="1"/><ellipse cx="18" cy="41.2" rx="2" ry="0.6"/><ellipse cx="80" cy="41" rx="2.2" ry="0.6"/>
+    <ellipse cx="31" cy="20.4" rx="1.6" ry="0.5"/><ellipse cx="70" cy="30.4" rx="1.8" ry="0.5"/>
+  </g>
+  <path d="M45.6 16 Q46.6 6 50 -4" stroke="#fff" stroke-opacity="0.35" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+  <path d="M4 52.6 L96 52.6" stroke="#000" stroke-opacity="0.08" stroke-width="1.4" stroke-linecap="round"/>
+  <g fill="#ffd77a" style="opacity: calc(var(--night, 0) * 0.85)">
+    <rect x="20.4" y="34" width="1.6" height="4.8" rx="0.8"/><rect x="32.4" y="34" width="1.6" height="4.8" rx="0.8"/><rect x="66" y="34" width="1.6" height="4.8" rx="0.8"/><rect x="78" y="34" width="1.6" height="4.8" rx="0.8"/>
+    <path d="M47.4 54 L47.4 44.2 Q50 41.2 52.6 44.2 L52.6 54 Z" opacity="0.7"/>
   </g>
 </svg>

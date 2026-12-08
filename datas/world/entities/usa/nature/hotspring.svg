@@ -1,12 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 24">
-  <!-- 온천 테라스: 그랜드프리즈매틱처럼 무지갯빛 단구, 김이 오른다 -->
-  <ellipse cx="22" cy="22.4" rx="20" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M2 21 Q22 23 42 20 L40 14 Q22 16.4 4 14 Z" fill="#e8e2d0"/>
-    <path d="M6 18.4 Q22 20.4 38 18 L37 14.6 Q22 16.6 7 14.8 Z" fill="#f2c641"/>
-    <path d="M11 17 Q22 18.4 33 16.8 L32.4 15 Q22 16.4 11.6 15.2 Z" fill="#e9785a"/>
-    <path d="M15 16 Q22 16.8 29 15.8 L28.6 14.4 Q22 15.2 15.4 14.6 Z" fill="#4f9ab0"/>
-    <path d="M18 15 Q22 15.4 26 14.8 L25.6 13.6 Q22 14 18.4 13.8 Z" fill="#3f7a9a"/>
-    <g fill="#fff" opacity="0.7"><circle cx="17" cy="9" r="1.2"/><circle cx="23" cy="7.6" r="1.5"/><circle cx="28" cy="9.4" r="1"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 30" data-foot="0.5 0.6"><style>
+    @keyframes s1dab97c_0{0%{opacity:0.15}50%{opacity:0.65}100%{opacity:0.15}}
+    @keyframes s1dab97c_1{0%{cy:16px}100%{cy:4px}}
+    @keyframes s1dab97c_2{0%{rx:2.4px}100%{rx:6px}}
+    @keyframes s1dab97c_3{0%{opacity:0.75}100%{opacity:0}}
+    @keyframes s1dab97c_4{0%{cy:17px}100%{cy:3px}}
+    @keyframes s1dab97c_5{0%{rx:2.4px}100%{rx:6.4px}}
+    @keyframes s1dab97c_6{0%{opacity:0.75}100%{opacity:0}}
+    @keyframes s1dab97c_7{0%{cy:16.4px}100%{cy:2px}}
+    @keyframes s1dab97c_8{0%{rx:2.4px}100%{rx:5.6px}}
+    @keyframes s1dab97c_9{0%{opacity:0.7}100%{opacity:0}}
+    .s1dab97ce10{animation:s1dab97c_0 4.5s linear 0s infinite}
+    .s1dab97ce11{animation:s1dab97c_1 7s linear 0s infinite,s1dab97c_2 7s linear 0s infinite,s1dab97c_3 7s linear 0s infinite}
+    .s1dab97ce12{animation:s1dab97c_4 7s linear 2.4s infinite,s1dab97c_5 7s linear 2.4s infinite,s1dab97c_6 7s linear 2.4s infinite}
+    .s1dab97ce13{animation:s1dab97c_7 7s linear 4.8s infinite,s1dab97c_8 7s linear 4.8s infinite,s1dab97c_9 7s linear 4.8s infinite}
+  </style>
+  <!-- 그랜드프리즈매틱 온천: 가운데 짙은 파랑 → 하늘색 → 초록 → 노랑 → 주황 띠, 바깥으로 햇살처럼 뻗는 주황 미생물 무늬.
+       물빛이 일렁이고 김이 천천히 피어오른다 (위에서 비스듬히 본 납작한 원) -->
+  <defs><clipPath id="rim"><ellipse cx="32" cy="18" rx="30.4" ry="10.9"/></clipPath></defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- 바깥 규화암 테두리 -->
+    <ellipse cx="32" cy="18" rx="31" ry="11.4" fill="#ece6da" stroke="#5b4636" stroke-width="0.6"/>
+    <!-- 햇살 무늬 -->
+    <g fill="#e2763c" opacity="0.9" clip-path="url(#rim)">
+      <path d="M32 18 L1.6 16 Q2 19 3.4 21.6 Z"/><path d="M32 18 L6 25 Q9.4 27 13 27.8 Z"/><path d="M32 18 L24 29.2 Q28 29.6 31 29.5 Z"/>
+      <path d="M32 18 L42 29.2 Q46 28.8 49 27.8 Z"/><path d="M32 18 L58 25 Q61 22.8 62.4 20.4 Z"/><path d="M32 18 L62.6 15.4 Q61.8 12.6 60 10.6 Z"/>
+      <path d="M32 18 L52 8 Q48 7 44.6 6.8 Z"/><path d="M32 18 L20 7 Q16.4 7.6 13 8.8 Z"/><path d="M32 18 L4 11.4 Q2.4 13.4 1.8 15 Z"/>
+    </g>
+    <ellipse cx="32" cy="18" rx="23.4" ry="8.6" fill="#ef9a48"/>
+    <ellipse cx="32" cy="17.8" rx="19.6" ry="7.2" fill="#f4cd58"/>
+    <ellipse cx="32" cy="17.6" rx="16.4" ry="6" fill="#9fd06c"/>
+    <ellipse cx="32" cy="17.4" rx="13.6" ry="5" fill="#7ad6e6" stroke="#ffffff" stroke-width="0.6"/>
+    <ellipse cx="32" cy="17.2" rx="10.2" ry="3.7" fill="#3aa6d8"/>
+    <ellipse cx="32" cy="17" rx="6" ry="2.1" fill="#1f7fbf"/>
+    <!-- 물빛 일렁임 -->
+    <path d="M24 15.6 Q28 14.6 32 15 M33.6 19.2 Q37 19.6 40 18.8" fill="none" stroke="#fff" stroke-width="0.6" opacity="0.5" class="s1dab97ce10">
+      
+    </path>
+  </g>
+  <!-- 김: 물빛을 받아 살짝 푸르스름 -->
+  <g fill="#f4fbff">
+    <ellipse cx="26" cy="15" rx="3" ry="1.6" class="s1dab97ce11">
+      
+      
+      
+    </ellipse>
+    <ellipse cx="36" cy="15" rx="3" ry="1.6" class="s1dab97ce12">
+      
+      
+      
+    </ellipse>
+    <ellipse cx="31" cy="15" rx="3" ry="1.6" class="s1dab97ce13">
+      
+      
+      
+    </ellipse>
   </g>
 </svg>

@@ -1,13 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 40">
-  <!-- 올드페이스풀: 정시에 뿜는 간헐천, 하얀 수증기와 무지개. 밤엔 조명 불빛 -->
-  <ellipse cx="18" cy="38.4" rx="15" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 60"><style>
+    @keyframes spzl783_0{0%{cy:49px}100%{cy:38px}}
+    @keyframes spzl783_1{0%{r:1.2px}100%{r:3.6px}}
+    @keyframes spzl783_2{0%{opacity:0.9}100%{opacity:0}}
+    @keyframes spzl783_3{0%{cy:49px}100%{cy:36px}}
+    @keyframes spzl783_4{0%{r:1px}100%{r:3.2px}}
+    @keyframes spzl783_5{0%{opacity:0.9}100%{opacity:0}}
+    @keyframes spzl783_6{0%{transform:scale(1, 0)}55%{transform:scale(1, 0)}64%{transform:scale(1, 1)}72%{transform:scale(1, 0.92)}80%{transform:scale(1, 1)}90%{transform:scale(1, 0)}100%{transform:scale(1, 0)}}
+    @keyframes spzl783_7{0%{opacity:0}62%{opacity:0}68%{opacity:0.55}84%{opacity:0.55}90%{opacity:0}100%{opacity:0}}
+    .spzl783e8{animation:spzl783_0 4s linear 0s infinite,spzl783_1 4s linear 0s infinite,spzl783_2 4s linear 0s infinite}
+    .spzl783e9{animation:spzl783_3 4s linear 2s infinite,spzl783_4 4s linear 2s infinite,spzl783_5 4s linear 2s infinite}
+    .spzl783e10{transform-box:view-box;transform-origin:0 0;animation:spzl783_6 14s linear 0s infinite}
+    .spzl783e11{animation:spzl783_7 14s linear 0s infinite}
+  </style>
+  <!-- 올드페이스풀 간헐천: 하얀 규화암 둔덕에 주황·노랑 미생물 물길, 가운데 파란 분출구. 평소엔 김이 모락모락,
+       14초마다 물기둥이 솟았다가 가라앉고 물보라·옅은 무지개가 뜬다 -->
+  <ellipse cx="20" cy="58.4" rx="18.6" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M4 38 Q8 30 18 29 Q28 30 32 38 Q24 36.4 18 36.4 Q12 36.4 4 38 Z" fill="#e8e2d0"/>
-    <path d="M10 34 Q14 31 18 31.4 Q24 31 28 34 Q22 33 18 33 Q14 33 10 34 Z" fill="#c9d8d4"/>
-    <path d="M15 31.4 Q16 26 14.4 20 Q13.6 16.4 15.4 12 M21 31.4 Q20 26 21.6 20 Q22.4 16.4 20.6 12" fill="none" stroke="#fff" stroke-width="1.6" opacity="0.85"/>
-    <path d="M18 31.4 Q18 24 16.4 17 M18 31.4 Q18.4 24 19.6 17" fill="none" stroke="#dff1fb" stroke-width="0.7"/>
-    <g fill="#fff" opacity="0.75"><circle cx="15.4" cy="10" r="1.6"/><circle cx="20.6" cy="9" r="1.9"/><circle cx="18" cy="6.4" r="1.4"/><circle cx="13.4" cy="13.4" r="1.1"/><circle cx="22.6" cy="13" r="1.2"/></g>
-    <g fill="#ffd77a" opacity="0.8"><circle cx="17" cy="24" r="0.8"/><circle cx="19.4" cy="26.4" r="0.7"/><circle cx="16" cy="28.4" r="0.6"/></g>
-    <g fill="#7cb366"><circle cx="5" cy="36" r="1.4"/><circle cx="31" cy="36" r="1.4"/></g>
+    <!-- 규화암 둔덕 -->
+    <path d="M1.6 58 C3 53.4 9 50.4 20 50.4 C31 50.4 37 53.4 38.4 58 Z" fill="#ece6da"/>
+    <path d="M6 56.4 C9 53.6 14 52.4 20 52.4 C26 52.4 31 53.6 34 56.4" fill="none" stroke="#d6cdbc" stroke-width="0.5"/>
+    <!-- 미생물 물길 (주황·노랑) -->
+    <path d="M21.4 52.6 C23 54.4 26.4 55.4 30.6 57.8 L26.4 57.8 C24.8 56.4 22.6 55.2 20.6 53.4 Z" fill="#f0b450" stroke="none"/>
+    <path d="M22 53.4 C24 55 26.4 56 28.6 57.8 L27.2 57.8 C25.4 56.4 23.4 55 21.6 53.8 Z" fill="#e0783e" stroke="none"/>
+    <path d="M18.4 52.8 C16.6 54.6 13.6 55.8 9.4 57.8 L12.6 57.8 C14.6 56.6 16.8 55.2 19 53.6 Z" fill="#f2cf6a" stroke="none"/>
+    <!-- 분출구 -->
+    <ellipse cx="20" cy="51.8" rx="3.6" ry="1.2" fill="#7cc6ea"/>
+    <ellipse cx="20" cy="51.7" rx="1.8" ry="0.5" fill="#3f9fd0" stroke="none"/>
   </g>
+  <!-- 평소 김 -->
+  <g fill="#fbfaf6" opacity="0.85">
+    <circle cx="19" cy="49" r="1.4" class="spzl783e8">
+      
+      
+      
+    </circle>
+    <circle cx="21.4" cy="49" r="1.4" class="spzl783e9">
+      
+      
+      
+    </circle>
+  </g>
+  <!-- 분출 (14초 주기): 분출구를 원점으로 세로로 자랐다 줄어든다 -->
+  <g transform="translate(20 51.6)">
+    <g class="spzl783e10">
+      
+      <g transform="translate(-20 -51.6)">
+        <path d="M17.6 51.8 C16.8 42 17.4 26 18.8 12 C19.2 9.6 20.8 9.6 21.2 12 C22.6 26 23.2 42 22.4 51.8 Z" fill="#eef8fc" stroke="#9fcfe6" stroke-width="0.5" stroke-linejoin="round"/>
+        <path d="M19.4 50 C19 40 19.4 26 20 14" fill="none" stroke="#fff" stroke-width="0.8" stroke-linecap="round" opacity="0.9"/>
+        <g fill="#ffffff" stroke="#cfe6f0" stroke-width="0.4">
+          <circle cx="20" cy="10" r="4"/><circle cx="16.4" cy="12.4" r="3"/><circle cx="23.8" cy="12" r="3.2"/><circle cx="18" cy="7.4" r="2.6"/><circle cx="22.4" cy="7.6" r="2.8"/>
+          <circle cx="14.6" cy="20" r="1.6"/><circle cx="25.6" cy="22" r="1.4"/><circle cx="13.8" cy="30" r="1"/><circle cx="26.4" cy="32" r="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <!-- 물보라에 뜨는 옅은 무지개 -->
+  <g fill="none" stroke-width="0.9" stroke-linecap="round" opacity="0" class="spzl783e11">
+    
+    <path d="M27 40 C28 32 32 28 36 28" stroke="#f08a7a"/>
+    <path d="M28 40.4 C29 33 32.6 29.2 36.4 29.2" stroke="#f6d36e"/>
+    <path d="M29 40.8 C30 34 33.2 30.4 36.8 30.4" stroke="#8fd0a0"/>
+    <path d="M30 41.2 C31 35 33.8 31.6 37.2 31.6" stroke="#8fbfe8"/>
+  </g>
+  <!-- 하이라이트·명암 -->
+  <path d="M8 53.4 Q14 51.4 20 51" stroke="#fff" stroke-opacity="0.6" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <path d="M4 57.2 Q20 59 36 57.2" stroke="#000" stroke-opacity="0.08" stroke-width="0.8" fill="none" stroke-linecap="round"/>
 </svg>

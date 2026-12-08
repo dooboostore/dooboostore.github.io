@@ -32,4 +32,68 @@
   </g>
 
   <!-- ==== 도시 장식 (손으로: 산·공원·광장·지명 라벨 등, 그림체 가이드 §8.6) ==== -->
+  <!-- 사그라다 파밀리아 광장 (성당 둘레 포석 + 가우디 광장 연못) -->
+  <rect x="624" y="438" width="62" height="44" rx="10" fill="#efe4cc" stroke="#d9c6a0" stroke-width="1"/>
+  <g stroke="#e2d4b4" stroke-width="0.4"><path d="M628 452 H682 M628 466 H682 M640 440 V480 M655 440 V480 M670 440 V480"/></g>
+  <ellipse cx="636" cy="478" rx="7" ry="2.6" fill="#7cc6ea" stroke="#5b4636" stroke-width="0.5" data-zone="water"/>
+  <path d="M632 478 q2 -1 4 0 q2 1 4 0" stroke="#fff" stroke-width="0.4" fill="none" opacity="0.8"/>
+
+  <!-- 구엘 공원: 언덕 잔디 + 구불 산책로 -->
+  <path d="M506 424 C504 404 516 386 538 382 C560 378 580 390 582 408 C584 422 572 430 546 431 C524 432 508 432 506 424 Z" fill="#a6d98a" stroke="#8cc56f" stroke-width="0.9"/>
+  <path d="M514 420 C524 404 536 400 548 404 C560 408 568 402 574 394" fill="none" stroke="#f3e4bf" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M520 392 C530 388 540 390 548 394" fill="none" stroke="#f3e4bf" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- 카탈루냐 광장: 둥근 포석 광장 + 분수 -->
+  <circle cx="632" cy="586" r="10" fill="#efe4cc" stroke="#d9c6a0" stroke-width="0.8"/>
+  <path d="M632 576 L634 584 L642 586 L634 588 L632 596 L630 588 L622 586 L630 584 Z" fill="#e2d4b4"/>
+  <circle cx="632" cy="586" r="2.6" fill="#7cc6ea" stroke="#5b4636" stroke-width="0.4" data-zone="water"/>
+  <circle cx="632" cy="586" r="1" fill="#fff" opacity="0.8"/>
+
+  <!-- 람블라스: 가로수 사이 넓은 보행로 + 미로 모자이크 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M633 594 L641 610 L650 627 L659 643 L668 657" stroke="#d9c6a0" stroke-width="7.4"/>
+    <path d="M633 594 L641 610 L650 627 L659 643 L668 657" stroke="#efe4cc" stroke-width="6"/>
+    <path d="M633 594 L641 610 L650 627 L659 643 L668 657" stroke="#e2d4b4" stroke-width="0.5" stroke-dasharray="1.6 1.6"/>
+  </g>
+  <circle cx="650" cy="627" r="2.4" fill="#f2c641" stroke="#5b4636" stroke-width="0.35"/>
+  <g fill="#c2523f"><circle cx="649" cy="626.2" r="0.6"/></g><g fill="#4f6fb0"><circle cx="651" cy="627.6" r="0.5"/></g>
+
+  <!-- 콜럼버스 기념탑 -->
+  <circle cx="670" cy="662" r="4" fill="#efe4cc" stroke="#d9c6a0" stroke-width="0.6"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <rect x="667.6" y="657.4" width="4.8" height="3.4" rx="0.8" fill="#d6cfc3"/>
+    <rect x="669.2" y="645" width="1.6" height="12.6" rx="0.6" fill="#c9b48a"/>
+    <circle cx="670" cy="644" r="1.3" fill="#8b9197"/>
+  </g>
+
+  <!-- 개선문 (붉은 벽돌 아치) -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <path d="M682 560 V552 Q682 549 685 549 H689 Q692 549 692 552 V560 H690 V555 Q690 553 687 553 Q684 553 684 555 V560 Z" fill="#c2774e"/>
+    <rect x="681.4" y="547.6" width="11.2" height="2" rx="0.8" fill="#b0653f"/>
+  </g>
+
+  <!-- 시우타데야 공원: 잔디 + 호수 -->
+  <path d="M704 572 C704 566 708 564 714 564 L734 564 C740 564 743 568 743 574 L743 590 C743 596 740 599 734 599 L712 599 C706 599 704 596 704 590 Z" fill="#a6d98a" stroke="#8cc56f" stroke-width="0.9"/>
+  <path d="M716 586 C716 582 720 580 725 580 C731 580 734 583 733 587 C732 591 728 592 723 592 C718 592 716 590 716 586 Z" fill="#7cc6ea" stroke="#5b4636" stroke-width="0.5" data-zone="water"/>
+  <path d="M719 585 q2 -1 4 0 q2 1 4 0" stroke="#fff" stroke-width="0.4" fill="none" opacity="0.8"/>
+  <path d="M708 596 C712 590 712 576 710 568" fill="none" stroke="#f3e4bf" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- 바르셀로네타 해변: 모래 + 물가 거품 · 산책로 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M733 692 C734 684 736 676 740 666 C743 658 746 652 748 645 C750 640 753 633 757 626 C760 620 763 614 767 608" stroke="#f3e4bf" stroke-width="6.4"/>
+    <path d="M736.4 692 C737.4 684 739.4 676 743.4 666 C746.4 658 749.4 652 751.4 645 C753.4 640 756.4 633 760.4 626 C763.4 620 766.4 614 770.4 608" stroke="#ffffff" stroke-width="0.9" stroke-dasharray="5 3" opacity="0.85"/>
+    <path d="M727 690 C729 678 733 668 737 658 C740 650 744 640 748 632 C752 624 756 618 760 612" stroke="#e2d4b4" stroke-width="1.4" stroke-dasharray="1 2"/>
+  </g>
+
+  <!-- 포트 벨 요트 계류장 (나무 잔교) -->
+  <g stroke="#5b4636" stroke-width="0.4">
+    <rect x="696" y="640" width="2.2" height="34" rx="0.8" fill="#c99a6a"/>
+    <rect x="696" y="648" width="12" height="1.8" rx="0.7" fill="#c99a6a"/>
+    <rect x="696" y="658" width="12" height="1.8" rx="0.7" fill="#c99a6a"/>
+    <rect x="696" y="668" width="12" height="1.8" rx="0.7" fill="#c99a6a"/>
+  </g>
+
+  <!-- 몬주익 언덕 -->
+  <path d="M556 776 C560 744 580 712 610 704 C634 698 652 712 656 730 C660 750 650 772 630 782 C606 790 568 790 556 776 Z" fill="#9fd37f" opacity="0.8" stroke="#8cc56f" stroke-width="0.9"/>
+  <path d="M572 770 C586 752 600 742 616 738 C628 735 640 726 646 716" fill="none" stroke="#f3e4bf" stroke-width="1.2" stroke-linecap="round"/>
 </svg>

@@ -1,30 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 44">
-  <!-- 람블라스 상점 건물: 1층 가게(변수 awning 줄무늬 차양과 간판), 2층 발코니와 화분, 옥상 빨래줄. 밤엔 가게 불빛 -->
-  <ellipse cx="24" cy="42.9" rx="22" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><style>
+    @keyframes s7vli7w_0{0%{transform:skewX(0deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}25%{transform:skewX(-2.4deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:skewX(0deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}75%{transform:skewX(1.6deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewX(0deg)}}
+    .s7vli7we1{transform-box:view-box;transform-origin:0 0;animation:s7vli7w_0 4.2s linear 0s infinite}
+  </style>
+  <!-- 골목 가게 집: 위 2층은 덧창(변수 shutter)과 꽃 발코니(변수 flower), 1층은 줄무늬 차양(변수 awning)이 바람에 살랑이는 카페·가게.
+       간판(변수 sign), 진열창 속 빵·과일, 문 앞 동그란 테이블 두 개와 화분. 밤엔 가게와 창에 불이 든다 -->
+  <ellipse cx="24" cy="46.6" rx="23" ry="1.5" fill="#3b5a2e" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="17" y="1" width="2.4" height="3.2" rx="0.6" fill="#d98a6a"/>
-    <g fill="none"><path d="M6 8.4 L42 8.4 M6 8.4 L6 6.6 M12 8.4 L12 6.6 M18 8.4 L18 6.6 M24 8.4 L24 6.6 M30 8.4 L30 6.6 M36 8.4 L36 6.6 M42 8.4 L42 6.6"/></g>
-    <rect x="5" y="8.4" width="38" height="34.2" rx="0.9" fill="var(--wall, #efc98f)"/>
-    <rect x="5" y="27" width="38" height="1.4" rx="0.7" fill="#f6e3bf"/>
-    <g fill="#a9c4d6"><rect x="8.6" y="11" width="2.4" height="3" rx="0.6"/><rect x="16.8" y="11" width="2.4" height="3" rx="0.6"/><rect x="29.2" y="11" width="2.4" height="3" rx="0.6"/><rect x="37.4" y="11" width="2.4" height="3" rx="0.6"/><rect x="8.6" y="16.4" width="2.4" height="3" rx="0.6"/><rect x="37.4" y="16.4" width="2.4" height="3" rx="0.6"/></g>
-    <g fill="var(--shutter, #4f6fb0)"><rect x="7.2" y="11" width="1.3" height="3" rx="0.4"/><rect x="11.1" y="11" width="1.3" height="3" rx="0.4"/><rect x="27.8" y="11" width="1.3" height="3" rx="0.4"/><rect x="31.7" y="11" width="1.3" height="3" rx="0.4"/></g>
-    <g fill="none"><path d="M14 19.4 L26 19.4 M14 18 L26 18 M14 19.4 L14 14.6 M26 19.4 L26 14.6"/></g>
-    <rect x="14.5" y="15" width="11" height="4" rx="0.6" fill="#fdfbf4"/>
-    <path d="M14.5 17 L25.5 17" fill="none"/>
-    <rect x="5" y="29" width="38" height="13.6" rx="0.6" fill="var(--shop, #f6ecd4)"/>
-    <rect x="8" y="31" width="15" height="2" rx="0.6" fill="var(--sign, #c2523f)"/>
-    <path d="M8.6 31.7 L9.8 31.7 M11 31.7 L12.4 31.7" stroke="#f6ecd4" stroke-width="0.5"/>
-    <g fill="#a9c4d6"><rect x="8" y="34" width="15" height="6.4" rx="0.6"/><path d="M15.5 34 L15.5 40.4 M8 37.2 L23 37.2" fill="none"/></g>
-    <path d="M29 34 L29 40.4 C29 38.4 35 38.4 35 40.4 L35 40.4 Z" fill="var(--door, #3e6b8a)"/>
-    <path d="M6 30.4 L24 30.4 L22.6 26.6 L7.4 26.6 Z" fill="var(--awning, #e9785a)"/>
-    <g fill="#fdfbf4" opacity="0.85"><path d="M9.4 30.4 L10.4 26.6 L12.4 26.6 L11.4 30.4 Z"/><path d="M14 30.4 L15 26.6 L17 26.6 L16 30.4 Z"/><path d="M18.6 30.4 L19.6 26.6 L21.6 26.6 L20.6 30.4 Z"/></g>
-    <circle cx="33.8" cy="37" r="0.35" fill="#e8b64a"/>
+    <rect x="5" y="5" width="38" height="40" rx="1.6" fill="var(--wall, #efc98f)"/>
+    <rect x="4.4" y="3.4" width="39.2" height="2.6" rx="1" fill="#f6ead2"/>
+    <rect x="3.8" y="5.6" width="40.4" height="2" rx="1" fill="#e9dcc2"/>
+    <!-- 1층 가게 정면 -->
+    <rect x="5" y="27" width="38" height="18" rx="1" fill="var(--shop, #fbf3e1)"/>
+    <!-- 간판 -->
+    <rect x="12" y="24.4" width="24" height="4" rx="1.6" fill="var(--sign, #c2523f)"/>
   </g>
-  <g fill="var(--flower, #e9785a)"><circle cx="8" cy="18.6" r="0.5"/><circle cx="9.2" cy="18.4" r="0.45"/><circle cx="38" cy="18.6" r="0.5"/><circle cx="39.2" cy="18.4" r="0.45"/></g>
-  <g fill="#7cb366"><circle cx="8.6" cy="18.8" r="0.35"/><circle cx="38.6" cy="18.8" r="0.35"/></g>
-  <g fill="#3d3d44"><rect x="6" y="13.4" width="36" height="0.7" rx="0.35"/></g>
-  <g fill="#fff" opacity="0.25"><rect x="5.6" y="9.8" width="0.9" height="16" rx="0.45"/></g>
-  <rect x="41.4" y="10.4" width="1.2" height="26" rx="0.6" fill="#000" opacity="0.08"/>
-  <g style="opacity: var(--night, 0)"><rect x="8" y="34" width="15" height="6.4" rx="0.6" fill="#ffd77a"/><rect x="17.1" y="11.3" width="1.8" height="2.4" rx="0.4" fill="#ffd77a"/></g>
-  <g fill="none" stroke="#5b4636" stroke-width="0.3"><path d="M28 6.6 Q32 4.6 36 6.4 Q34 6.8 32 6.4 Q30 6 28 6.6 Z"/><circle cx="30" cy="6.8" r="0.5" fill="#e9785a"/><circle cx="33" cy="6.8" r="0.5" fill="#f2c641"/></g>
+  <!-- 간판 글씨 대신 작은 장식 -->
+  <g fill="#fff6dc"><circle cx="16" cy="26.4" r="0.6"/><rect x="18" y="25.8" width="12" height="1.2" rx="0.6"/><circle cx="32" cy="26.4" r="0.6"/></g>
+  <!-- 위 2층 창 -->
+  <g id="win">
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+      <rect x="9.4" y="9" width="4.4" height="6.4" rx="1.6" fill="#7d93a6"/>
+      <rect x="7.6" y="9" width="1.7" height="6.4" rx="0.5" fill="var(--shutter, #4f6fb0)"/>
+      <rect x="13.9" y="9" width="1.7" height="6.4" rx="0.5" fill="var(--shutter, #4f6fb0)"/>
+    </g>
+    <path d="M8 10.6 H9 M8 12 H9 M8 13.4 H9 M14.3 10.6 H15.3 M14.3 12 H15.3 M14.3 13.4 H15.3" stroke="#000" stroke-opacity="0.18" stroke-width="0.3"/>
+    <rect x="9.8" y="9.6" width="3.6" height="5.6" rx="1.3" fill="#ffd77a" style="opacity: var(--night, 0)"/>
+    <path d="M10.2 10.4 L11.2 9.8" stroke="#fff" stroke-width="0.4" opacity="0.6" stroke-linecap="round"/>
+    <g fill="var(--flower, #f08fb0)" stroke="#5b4636" stroke-width="0.25"><circle cx="9" cy="14.5" r="0.75"/><circle cx="14.2" cy="14.6" r="0.7"/><circle cx="11.6" cy="14.4" r="0.6"/></g>
+    <rect x="7.4" y="15" width="8.4" height="1.8" rx="0.6" fill="none" stroke="#4a3f3a" stroke-width="0.4"/>
+    <path d="M9 15.1 V16.8 M10.6 15.1 V16.8 M12.2 15.1 V16.8 M13.8 15.1 V16.8" stroke="#4a3f3a" stroke-width="0.25"/>
+  </g>
+  <use href="#win" x="11"/><use href="#win" x="22"/>
+  <use href="#win" y="9"/><use href="#win" x="11" y="9"/><use href="#win" x="22" y="9"/>
+  <g fill="#5f7184" style="opacity: var(--night, 0)"><rect x="20.8" y="18.6" width="3.6" height="5.6" rx="1.3"/></g>
+  <!-- 진열창 · 문 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="8" y="33" width="13" height="9.6" rx="1.4" fill="#cbe3ee"/>
+    <rect x="31" y="33" width="9" height="9.6" rx="1.4" fill="#cbe3ee"/>
+    <path d="M23 45 V35 C23 33.4 24 32.6 25.6 32.6 C27.2 32.6 28.2 33.4 28.2 35 V45 Z" fill="var(--door, #8a5a3f)"/>
+  </g>
+  <rect x="8.4" y="33.4" width="12.2" height="8.8" rx="1.2" fill="#ffe08a" style="opacity: calc(0.2 + var(--night, 0) * 0.8)"/>
+  <rect x="31.4" y="33.4" width="8.2" height="8.8" rx="1.2" fill="#ffe08a" style="opacity: calc(0.2 + var(--night, 0) * 0.8)"/>
+  <!-- 진열: 빵 · 과일 바구니 -->
+  <g stroke="#5b4636" stroke-width="0.3">
+    <path d="M9 40.6 H20" stroke-width="0.4"/>
+    <ellipse cx="11.4" cy="39.6" rx="1.8" ry="1" fill="#d99a52"/>
+    <ellipse cx="15" cy="39.4" rx="1.6" ry="1.1" fill="#e8b86a"/>
+    <circle cx="18" cy="39.6" r="0.8" fill="#ef6a5e"/><circle cx="19" cy="39.8" r="0.7" fill="#f2c641"/>
+    <rect x="32.4" y="38.6" width="6.2" height="2" rx="0.8" fill="#b07a52"/>
+    <circle cx="33.6" cy="38.3" r="0.7" fill="#7cb366"/><circle cx="35.4" cy="38.2" r="0.75" fill="#ef6a5e"/><circle cx="37.2" cy="38.3" r="0.7" fill="#f2a13a"/>
+  </g>
+  <path d="M9 34.2 L11 33.8" stroke="#fff" stroke-width="0.5" opacity="0.7" stroke-linecap="round"/>
+  <circle cx="27.2" cy="39" r="0.35" fill="#f2c641"/>
+  <!-- 줄무늬 차양: 끝단이 바람에 살짝 -->
+  <g transform="translate(0 28.4)"><g class="s7vli7we1">
+    
+    <g transform="translate(0 -28.4)">
+    <path d="M6.4 28.4 L41.6 28.4 L43.4 32.2 Q41.6 33.6 39.8 32.2 Q38 33.6 36.2 32.2 Q34.4 33.6 32.6 32.2 Q30.8 33.6 29 32.2 Q27.2 33.6 25.4 32.2 Q23.6 33.6 21.8 32.2 Q20 33.6 18.2 32.2 Q16.4 33.6 14.6 32.2 Q12.8 33.6 11 32.2 Q9.2 33.6 7.4 32.2 Q5.6 33.6 4.6 32.2 Z" fill="var(--awning, #e9785a)" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/>
+    <g fill="#fffaf0" opacity="0.85"><path d="M9.6 28.6 H12.6 L13.4 32.4 H10.2 Z M16.8 28.6 H19.8 L20.4 32.4 H17.2 Z M24 28.6 H27 L27.4 32.4 H24.2 Z M31.2 28.6 H34.2 L34.4 32.4 H31.2 Z M38.4 28.6 H41.2 L41.4 32.4 H38.2 Z"/></g>
+    </g>
+  </g></g>
+  <!-- 문 앞 테이블 · 의자 · 화분 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.6 46 V43.6 M5.8 46 V43.6" fill="none"/>
+    <rect x="2.4" y="42.6" width="4.6" height="1.4" rx="0.7" fill="#fbf8f2"/>
+    <path d="M4.7 44 V46" fill="none"/>
+    <ellipse cx="4.7" cy="42.3" rx="0.9" ry="0.5" fill="#f4a8a0"/>
+    <path d="M44.4 46 V43.6" fill="none"/>
+    <rect x="42" y="42.6" width="4.8" height="1.4" rx="0.7" fill="#fbf8f2"/>
+    <circle cx="43.2" cy="42.1" r="0.55" fill="#fbf8f2"/><circle cx="45.6" cy="42.1" r="0.5" fill="#8a5a3f"/>
+    <path d="M28.8 46 L29.2 43.4 H32 L32.4 46 Z" fill="#c2774e"/>
+    <circle cx="29.8" cy="42.4" r="1.1" fill="#7cb366"/><circle cx="31.4" cy="42.2" r="1.1" fill="#8cc56f"/><circle cx="30.6" cy="41.2" r="0.6" fill="#f08fb0"/>
+  </g>
+  <!-- 2톤 명암 -->
+  <rect x="5.6" y="7.8" width="36.8" height="1" rx="0.5" fill="#fff" opacity="0.3"/>
+  <path d="M40.8 8 V24" stroke="#000" stroke-opacity="0.08" stroke-width="2.4"/>
+  <rect x="5.4" y="43.2" width="37.2" height="1.4" rx="0.7" fill="#000" opacity="0.1"/>
 </svg>

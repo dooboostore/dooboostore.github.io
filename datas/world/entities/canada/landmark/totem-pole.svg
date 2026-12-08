@@ -1,23 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 52" data-foot="0.5 1">
-  <!-- 토템폴: 스탠리파크의 하이다 토템, 곰·까마귀·연어가 쌓여 있다 -->
-  <ellipse cx="12" cy="50.8" rx="10" ry="1" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
-    <rect x="7" y="42" width="10" height="8" rx="1" fill="#8a6a4e"/>
-    <path d="M7 46 Q12 44.4 17 46 M7 48.4 Q12 46.8 17 48.4" fill="none" opacity="0.4" stroke-width="0.35"/>
-    <rect x="8" y="30" width="8" height="12" rx="1" fill="#5f7a8a"/>
-    <circle cx="10.6" cy="34" r="1" fill="#fff"/><circle cx="13.4" cy="34" r="1" fill="#fff"/>
-    <circle cx="10.6" cy="34" r="0.45" fill="#2a2421"/><circle cx="13.4" cy="34" r="0.45" fill="#2a2421"/>
-    <path d="M10.4 38.4 Q12 37.4 13.6 38.4" fill="none" stroke-width="0.35"/>
-    <path d="M8 30 L6.4 27.6 L17.6 27.6 L16 30 Z" fill="#3d4a5c"/>
-    <rect x="8.6" y="16" width="6.8" height="12" rx="1" fill="#a34a3a"/>
-    <path d="M8.6 22 Q12 20.4 15.4 22 M8.6 25 Q12 23.4 15.4 25" fill="none" stroke="#5f2a22" stroke-width="0.6"/>
-    <circle cx="10.8" cy="19.4" r="0.8" fill="#fff"/><circle cx="13.2" cy="19.4" r="0.8" fill="#fff"/>
-    <circle cx="10.8" cy="19.4" r="0.35" fill="#2a2421"/><circle cx="13.2" cy="19.4" r="0.35" fill="#2a2421"/>
-    <path d="M8.6 16 L7 13.4 L17 13.4 L15.4 16 Z" fill="#3d4a5c"/>
-    <rect x="9.4" y="4" width="5.2" height="9.4" rx="1" fill="#2f6b4f"/>
-    <path d="M9.4 7 Q12 6 14.6 7 M9.4 9.6 Q12 8.6 14.6 9.6" fill="none" stroke="#1e4a34" stroke-width="0.5"/>
-    <circle cx="11" cy="6.4" r="0.5" fill="#f2c641"/><circle cx="13" cy="6.4" r="0.5" fill="#f2c641"/>
-    <path d="M10.4 10.4 Q12 11.4 13.6 10.4 L13 12.4 L11 12.4 Z" fill="#e8b64a"/>
-    <path d="M9.4 4 L8 1.4 L16 1.4 L14.6 4 Z" fill="#3d4a5c"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 56"><style>
+    @keyframes s15o549g_0{0%{transform:translate(0px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(0px, -0.3px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(0px, 0px)}}
+    .s15o549ge1{transform-box:view-box;transform-origin:0 0;animation:s15o549g_0 5s linear 0s infinite}
+  </style>
+  <!-- 토템폴 (스탠리공원 브록턴 포인트): 붉은 삼나무 기둥에 위에서부터 날개 편 천둥새, 굽은 부리 독수리, 둥근 얼굴의 사람, 혀 내민 곰.
+       북서부 해안 원주민의 '포름라인' 무늬(검정 테두리 · 빨강 · 청록 달걀꼴). 꼭대기 천둥새 날개가 바람에 아주 살짝 들린다 -->
+  <ellipse cx="16" cy="54.8" rx="9" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 받침돌 -->
+    <rect x="9" y="51.6" width="14" height="3" rx="1.2" fill="#b9b2a4"/>
+    <!-- 기둥 -->
+    <rect x="10.6" y="10" width="10.8" height="42" rx="2" fill="#b7794b"/>
   </g>
+  <path d="M11.8 11 V50.6" stroke="#fff" stroke-width="0.6" opacity="0.3" stroke-linecap="round"/>
+  <rect x="18.6" y="10.4" width="2.4" height="41.2" fill="#000" opacity="0.08"/>
+
+  <!-- 곰 (맨 아래): 큰 귀, 둥근 눈, 이빨 드러낸 입과 혀 -->
+  <g stroke="#2f2a28" stroke-width="0.45" stroke-linejoin="round">
+    <circle cx="11.4" cy="39.6" r="1.4" fill="#2f2a28"/><circle cx="20.6" cy="39.6" r="1.4" fill="#2f2a28"/>
+    <ellipse cx="13.6" cy="42.6" rx="1.8" ry="1.3" fill="#fff4e4"/><ellipse cx="18.4" cy="42.6" rx="1.8" ry="1.3" fill="#fff4e4"/>
+    <ellipse cx="13.6" cy="42.6" rx="0.8" ry="0.9" fill="#2f2a28"/><ellipse cx="18.4" cy="42.6" rx="0.8" ry="0.9" fill="#2f2a28"/>
+    <path d="M12.2 46.6 Q16 49.6 19.8 46.6 Q16 48 12.2 46.6 Z" fill="#c2523f"/>
+    <path d="M15 47.6 Q16 50.2 17 47.6 Z" fill="#e8838a"/>
+    <path d="M10.8 50 Q12.4 48.6 14 50 M18 50 Q19.6 48.6 21.2 50" fill="#3f9a90"/>
+  </g>
+  <path d="M15.2 44.2 Q16 45.4 16.8 44.2" stroke="#2f2a28" stroke-width="0.45" fill="none"/>
+
+  <!-- 사람 얼굴 (가운데) -->
+  <g stroke="#2f2a28" stroke-width="0.45" stroke-linejoin="round">
+    <path d="M11 28.4 Q16 26.6 21 28.4 L21 30 Q16 28.6 11 30 Z" fill="#2f2a28"/>
+    <path d="M12 31.4 Q13.8 30.2 15.4 31.6 Q13.8 33 12 31.4 Z" fill="#fff4e4"/><path d="M16.6 31.6 Q18.2 30.2 20 31.4 Q18.2 33 16.6 31.6 Z" fill="#fff4e4"/>
+    <circle cx="13.8" cy="31.6" r="0.55" fill="#2f2a28"/><circle cx="18.2" cy="31.6" r="0.55" fill="#2f2a28"/>
+    <path d="M16 32 L15.2 34.6 L16.8 34.6 Z" fill="#c98d62"/>
+    <path d="M13.6 35.8 Q16 37 18.4 35.8" fill="none" stroke="#c2523f" stroke-width="0.8"/>
+    <path d="M10.6 33 Q12 34 11 36 M21.4 33 Q20 34 21 36" fill="none" stroke="#3f9a90" stroke-width="0.7"/>
+  </g>
+
+  <!-- 독수리: 아래로 굽은 부리 -->
+  <g stroke="#2f2a28" stroke-width="0.45" stroke-linejoin="round">
+    <ellipse cx="13" cy="18.6" rx="1.9" ry="1.4" fill="#fff4e4"/><ellipse cx="19" cy="18.6" rx="1.9" ry="1.4" fill="#fff4e4"/>
+    <circle cx="13.2" cy="18.6" r="0.75" fill="#2f2a28"/><circle cx="18.8" cy="18.6" r="0.75" fill="#2f2a28"/>
+    <path d="M11 16.6 Q13 15.4 15 16.6 M17 16.6 Q19 15.4 21 16.6" fill="none" stroke-width="0.8"/>
+    <path d="M14.4 20 Q16 19.4 17.6 20 Q18.6 23.6 16.4 25.6 Q16.2 24 15 23.4 Q14 22 14.4 20 Z" fill="#c2523f"/>
+    <path d="M10.8 24 Q12.4 22.4 13.8 24.6 M21.2 24 Q19.6 22.4 18.2 24.6" fill="none" stroke="#3f9a90" stroke-width="0.8"/>
+  </g>
+
+  <!-- 천둥새 (꼭대기, 날개 폄) -->
+  <g class="s15o549ge1">
+    
+    <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+      <path d="M11.4 12 Q5.6 12 1 8.4 Q-0.4 6.4 0.6 3.4 Q1.6 2.6 2.4 3.6 Q6 6.6 11.6 7 Z" fill="#b7794b"/>
+      <path d="M20.6 12 Q26.4 12 31 8.4 Q32.4 6.4 31.4 3.4 Q30.4 2.6 29.6 3.6 Q26 6.6 20.4 7 Z" fill="#b7794b"/>
+      <path d="M11 12 Q10.6 6 12.6 4 Q14.6 2 16 2 Q17.4 2 19.4 4 Q21.4 6 21 12 Z" fill="#b7794b"/>
+      <!-- 뿔 같은 귀깃 -->
+      <path d="M12.6 4 Q12 1.6 13 0.6 Q14 1.6 14 3 Z M19.4 4 Q20 1.6 19 0.6 Q18 1.6 18 3 Z" fill="#2f2a28"/>
+    </g>
+    <!-- 날개 깃 무늬 -->
+    <g fill="#2f2a28" stroke="#5b4636" stroke-width="0.25"><path d="M1.2 4.6 Q2.6 6.6 2 9 Q0.6 7 1.2 4.6 Z"/><path d="M3.6 6.4 Q5 8.2 4.6 10.4 Q3.2 8.6 3.6 6.4 Z"/><path d="M6.2 7.6 Q7.4 9.2 7.2 11.2 Q5.8 9.6 6.2 7.6 Z"/><path d="M30.8 4.6 Q29.4 6.6 30 9 Q31.4 7 30.8 4.6 Z"/><path d="M28.4 6.4 Q27 8.2 27.4 10.4 Q28.8 8.6 28.4 6.4 Z"/><path d="M25.8 7.6 Q24.6 9.2 24.8 11.2 Q26.2 9.6 25.8 7.6 Z"/></g>
+    <g fill="#c2523f" stroke="#2f2a28" stroke-width="0.3"><ellipse cx="9.4" cy="9.6" rx="1.3" ry="0.8"/><ellipse cx="22.6" cy="9.6" rx="1.3" ry="0.8"/></g><g fill="#3f9a90"><ellipse cx="2.6" cy="4.6" rx="0.6" ry="0.9"/><ellipse cx="29.4" cy="4.6" rx="0.6" ry="0.9"/></g>
+    <g stroke="#2f2a28" stroke-width="0.4" stroke-linejoin="round">
+      <ellipse cx="14" cy="6.6" rx="1.3" ry="1" fill="#fff4e4"/><ellipse cx="18" cy="6.6" rx="1.3" ry="1" fill="#fff4e4"/>
+      <circle cx="14.1" cy="6.6" r="0.5" fill="#2f2a28"/><circle cx="17.9" cy="6.6" r="0.5" fill="#2f2a28"/>
+      <path d="M15 8 Q16 7.6 17 8 Q17.6 10.4 16 11.4 Q15.8 10.4 15 10 Q14.6 9 15 8 Z" fill="#3f9a90"/>
+    </g>
+  </g>
+  <!-- 나무 결 -->
+  <g stroke="#8a5a35" stroke-width="0.3" fill="none" stroke-linecap="round" opacity="0.7"><path d="M12 26.6 V27.6 M20 26 V27.4 M12.4 37 V38 M19.6 36.4 V37.8"/></g>
 </svg>

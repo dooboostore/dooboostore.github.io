@@ -1,7 +1,8 @@
 {
   "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
-    {"use": "mars/nature/mars-rock.svg", "count": 14, "area": [80, 80, 800, 800], "scale": 0.9, "spacing": 60}
+    {"use": "mars/nature/mars-rock.svg", "count": 14, "area": [80, 80, 800, 800], "scale": 0.9, "spacing": 60},
+    {"use": "mars/nature/dust-devil", "count": 2, "area": [200, 380, 560, 180], "scale": 1.0, "spacing": 120}
   ],
   "labels": [
     {"text": {"ko": "멜라스 협곡", "en": "Melas Chasma", "zh": "梅拉斯峡谷"}, "at": [480, 453], "size": 14, "color": "#6f6a7a", "info": {"emoji": "🏞️", "kind": "지명", "title": {"ko": "멜라스 협곡", "en": "Melas Chasma", "zh": "梅拉斯峡谷"}, "desc": {"ko": "밸리스 매리너리스 한가운데 깊은 골짜기예요. 깊이가 7km로 지구 그랜드캐니언의 4배랍니다.", "en": "A deep valley in the middle of Valles Marineris. At 7 km deep, it's four times Earth's Grand Canyon.", "zh": "水手谷正中间的深谷。深7公里是地球大峡谷的4倍。"}}},

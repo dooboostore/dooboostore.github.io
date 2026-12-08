@@ -1,12 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 30">
-  <!-- 블루라군: 하얀 실리카 바닥의 파란 온천 -->
-  <ellipse cx="24" cy="28" rx="22" ry="1.6" fill="#3b5a2e" opacity="0.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 24"><style>
+    @keyframes sgry7zu_0{0%{cy:10px}100%{cy:2px}}
+    @keyframes sgry7zu_1{0%{opacity:0.6}100%{opacity:0}}
+    @keyframes sgry7zu_2{0%{cy:10px}100%{cy:1px}}
+    @keyframes sgry7zu_3{0%{opacity:0.6}100%{opacity:0}}
+    @keyframes sgry7zu_4{0%{cy:10px}100%{cy:2px}}
+    @keyframes sgry7zu_5{0%{opacity:0.6}100%{opacity:0}}
+    .sgry7zue6{animation:sgry7zu_0 6s linear 0s infinite,sgry7zu_1 6s linear 0s infinite}
+    .sgry7zue7{animation:sgry7zu_2 7s linear 2s infinite,sgry7zu_3 7s linear 2s infinite}
+    .sgry7zue8{animation:sgry7zu_4 5.4s linear 4s infinite,sgry7zu_5 5.4s linear 4s infinite}
+  </style>
+  <!-- 지열 라군 (스카이 라군): 검은 용암 바위로 둘러싼 우윳빛 하늘색 온천, 김이 모락모락 피어오르고 사람들이 머리만 내놓고 쉰다 -->
+  <ellipse cx="24" cy="22.8" rx="23" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M2 26 Q4 16 14 13 Q24 10 34 13 Q44 16 46 26 Q36 28.4 24 28.4 Q12 28.4 2 26 Z" fill="#4a4e58"/>
-    <path d="M6 24 Q10 17 18 15 Q26 13.4 34 15 Q42 17 43 24 Q34 26 24 26 Q14 26 6 24 Z" fill="#f1f4f6"/>
-    <path d="M10 22.6 Q16 17.4 24 16.6 Q32 17.4 38 22.6 Q30 24.4 24 24.4 Q18 24.4 10 22.6 Z" fill="#7cc6ea"/>
-    <path d="M14 21 Q20 18.4 28 18.6 Q34 19.4 36 22 Q28 23.4 24 23.4 Q19 23.4 14 21 Z" fill="#a8dcf5"/>
-    <g fill="#fff" opacity="0.75"><circle cx="18" cy="12.4" r="1.3"/><circle cx="28" cy="10.8" r="1.6"/><circle cx="34" cy="13" r="1"/></g>
-    <g fill="#7cb366"><circle cx="4" cy="26" r="1.6"/><circle cx="44" cy="26" r="1.6"/></g>
+    <!-- 물가 (검은 용암 모래) -->
+    <path d="M2.4 15 C2 11 6 8.4 12 8 C18 7.4 24 7.8 30 7.4 C37 7.2 43 8.6 45.4 11.6 C47.4 14.4 45.6 18.6 40 20.4 C34 22 26 22 18 21.8 C10 21.6 3 19.4 2.4 15 Z" fill="#6e6a6e"/>
+    <!-- 온천물 -->
+    <path d="M4.6 14.6 C4.4 11.6 8 9.8 13 9.6 C18 9.2 24 9.6 29 9.2 C35 9 41 10 43.4 12.4 C45 14.2 43.6 17 39 18.4 C34 19.8 26 20 19 19.8 C11 19.6 5 17.8 4.6 14.6 Z" fill="#a8e3e6"/>
+    <path d="M8 12.6 Q16 10.8 26 11.2 Q35 10.8 41 12.2" fill="none" stroke="#e6faf9" stroke-width="0.9"/>
+    <!-- 용암 바위 -->
+    <g fill="#55525a" stroke-width="0.45">
+      <path d="M1.6 17 C1.2 14.6 3 13 5 13.4 C7 13.8 7.8 16 7 17.8 C6 19.4 2.2 19.2 1.6 17 Z"/>
+      <path d="M9 21 C8.6 19.4 10.2 18.4 12 18.8 C13.6 19.2 14 20.8 13.2 21.8 C12 22.6 9.4 22.4 9 21 Z"/>
+      <path d="M31 21.4 C30.8 19.8 32.6 19 34.4 19.4 C36 19.8 36.2 21.2 35.4 22 C34 22.6 31.4 22.6 31 21.4 Z"/>
+      <path d="M41.4 18.4 C41 16.4 43 15 45 15.6 C46.8 16.2 47.2 18.2 46.2 19.4 C44.8 20.6 41.8 20.2 41.4 18.4 Z"/>
+      <path d="M17 8.4 C16.8 7 18.4 6.2 20 6.6 C21.4 7 21.6 8.2 20.8 8.8 C19.6 9.4 17.4 9.4 17 8.4 Z"/>
+      <path d="M36 8.8 C35.8 7.4 37.6 6.6 39.2 7.2 C40.6 7.6 40.6 8.8 39.8 9.4 C38.6 10 36.4 9.8 36 8.8 Z"/>
+    </g>
+    <g fill="#77737c" stroke="none"><ellipse cx="4" cy="15" rx="1.2" ry="0.6"/><ellipse cx="43.6" cy="17" rx="1.1" ry="0.5"/><ellipse cx="11.4" cy="19.8" rx="0.9" ry="0.4"/></g>
+    <!-- 사람들 -->
+    <g stroke-width="0.35"><circle cx="15" cy="15.2" r="1.3" fill="#f7e0cc"/><circle cx="21" cy="14.4" r="1.3" fill="#f4d6bd"/><circle cx="30.6" cy="15" r="1.3" fill="#eac3a2"/></g>
+    <g stroke="none"><path d="M13.7 15 A1.3 1.3 0 0 1 16.3 14.8 Z" fill="#e8d3a8"/><path d="M19.7 14.2 A1.3 1.3 0 0 1 22.3 14 Z" fill="#6b4a35"/><path d="M29.3 14.8 A1.3 1.3 0 0 1 31.9 14.6 Z" fill="#2a2421"/></g>
+    <path d="M13.6 16.4 Q15 17 16.4 16.4 M19.6 15.6 Q21 16.2 22.4 15.6 M29.2 16.2 Q30.6 16.8 32 16.2" fill="none" stroke="#ffffff" stroke-width="0.4"/>
+    <!-- 이끼 -->
+    <g fill="#9cc673" stroke-width="0.3"><ellipse cx="3.6" cy="13.2" rx="1.6" ry="0.8"/><ellipse cx="45" cy="15.4" rx="1.3" ry="0.7"/><ellipse cx="19" cy="6.6" rx="1.4" ry="0.5"/><ellipse cx="38.4" cy="7" rx="1.2" ry="0.5"/></g>
+  </g>
+  <!-- 김 -->
+  <g fill="#ffffff">
+    <ellipse cx="12" cy="9" rx="2.4" ry="1.4" opacity="0.5" class="sgry7zue6"/>
+    <ellipse cx="26" cy="8" rx="2.8" ry="1.6" opacity="0.5" class="sgry7zue7"/>
+    <ellipse cx="37" cy="9" rx="2.2" ry="1.3" opacity="0.5" class="sgry7zue8"/>
   </g>
 </svg>

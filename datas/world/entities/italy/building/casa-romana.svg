@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 30"><style>
+    @keyframes s13vesxc_0{0%{transform:translate(5.9px, 17.7px) rotate(-4deg) translate(-5.9px, -17.7px)}50%{transform:translate(5.9px, 17.7px) rotate(5deg) translate(-5.9px, -17.7px)}100%{transform:translate(5.9px, 17.7px) rotate(-4deg) translate(-5.9px, -17.7px)}}
+    @keyframes s13vesxc_1{0%{transform:translate(7.6px, 18px) rotate(4deg) translate(-7.6px, -18px)}50%{transform:translate(7.6px, 18px) rotate(-5deg) translate(-7.6px, -18px)}100%{transform:translate(7.6px, 18px) rotate(4deg) translate(-7.6px, -18px)}}
+    .s13vesxce2{transform-box:view-box;transform-origin:0 0;animation:s13vesxc_0 2.6s linear 0s infinite}
+    .s13vesxce3{transform-box:view-box;transform-origin:0 0;animation:s13vesxc_1 2.2s linear 0s infinite}
+  </style>
+  <!-- 트라스테베레 골목집: 오커·살구빛 회벽(변수 wall), 초록 나무 덧창(변수 shutter), 테라코타 기와지붕과 처마 띠(빈틈 없이), 제라늄 꽃 발코니, 창 사이 빨래줄의 빨래가 바람에 살랑, 벽을 타는 담쟁이, 아치 나무문과 작은 벽등. 밤엔 창과 벽등에 불 -->
+  <ellipse cx="13" cy="28.8" rx="12" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 벽 -->
+    <rect x="3" y="8.6" width="20" height="19.6" rx="0.8" fill="var(--wall, #eab174)"/>
+    <!-- 처마 밑 띠 (지붕과 벽 사이를 메운다) -->
+    <path d="M2.2 9.6 Q13 10.6 23.8 9.6 L23.6 8 L2.4 8 Z" fill="#b8754c"/>
+    <!-- 테라코타 지붕: 끝이 살짝 들린 낮은 경사 -->
+    <path d="M1 9.4 C2 9.8 3 9.2 4.4 7.6 L8 3.6 Q13 2 18 3.6 L21.6 7.6 C23 9.2 24 9.8 25 9.4 C24.4 8.2 23.4 7 22 5.6 L18.6 2.6 Q13 0.6 7.4 2.6 L4 5.6 C2.6 7 1.6 8.2 1 9.4 Z" fill="var(--roof, #c8643b)"/>
+    <!-- 굴뚝 -->
+    <rect x="17.2" y="0.6" width="2.4" height="3.6" rx="0.6" fill="#d98a5e"/>
+  </g>
+  <!-- 기와 줄 (가로로 겹친 둥근 기와) -->
+  <g stroke="#9c4a2a" stroke-width="0.35" stroke-linecap="round" fill="none" opacity="0.75">
+    <path d="M6.6 4.6 Q13 2.8 19.4 4.6"/><path d="M5 6.4 Q13 4.6 21 6.4"/><path d="M3.6 8 Q13 6.4 22.4 8"/>
+  </g>
+  <g fill="#e07a4f" opacity="0.8"><circle cx="5.4" cy="8.6" r="0.45"/><circle cx="8" cy="8.3" r="0.45"/><circle cx="10.6" cy="8.1" r="0.45"/><circle cx="13.2" cy="8" r="0.45"/><circle cx="15.8" cy="8.1" r="0.45"/><circle cx="18.4" cy="8.3" r="0.45"/><circle cx="21" cy="8.6" r="0.45"/></g>
+  <path d="M7.6 3.4 Q13 1.6 18.4 3.4" stroke="#fff" stroke-opacity="0.35" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+  <!-- 벽 그늘 · 빛 -->
+  <rect x="3.25" y="24.6" width="19.5" height="3.4" rx="0.6" fill="#000" opacity="0.08"/>
+  <rect x="3.6" y="10.4" width="1.2" height="13" rx="0.6" fill="#fff" opacity="0.25"/>
+  <!-- 창: 덧창 달린 2층 창 셋 + 1층 창 하나 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <g fill="#f6e6c4"><rect x="5.6" y="11.4" width="3.2" height="4.4" rx="0.5"/><rect x="11.4" y="11.4" width="3.2" height="4.4" rx="0.5"/><rect x="17.2" y="11.4" width="3.2" height="4.4" rx="0.5"/><rect x="16.6" y="20" width="3.6" height="4.2" rx="0.5"/></g>
+    <g fill="var(--shutter, #5f8f5a)">
+      <rect x="4.4" y="11.2" width="1.3" height="4.8" rx="0.4"/><rect x="8.7" y="11.2" width="1.3" height="4.8" rx="0.4"/>
+      <rect x="10.2" y="11.2" width="1.3" height="4.8" rx="0.4"/><rect x="14.5" y="11.2" width="1.3" height="4.8" rx="0.4"/>
+      <rect x="16" y="11.2" width="1.3" height="4.8" rx="0.4"/><rect x="20.3" y="11.2" width="1.3" height="4.8" rx="0.4"/>
+      <rect x="15.4" y="19.8" width="1.3" height="4.6" rx="0.4"/><rect x="20.1" y="19.8" width="1.3" height="4.6" rx="0.4"/>
+    </g>
+  </g>
+  <g stroke="#3f6a3c" stroke-width="0.25" opacity="0.6"><path d="M4.6 12.4 H5.5 M4.6 13.6 H5.5 M4.6 14.8 H5.5 M8.9 12.4 H9.8 M8.9 13.6 H9.8 M8.9 14.8 H9.8 M16.2 12.4 H17.1 M16.2 13.6 H17.1 M16.2 14.8 H17.1 M20.5 12.4 H21.4 M20.5 13.6 H21.4 M20.5 14.8 H21.4"/></g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="5.9" y="11.7" width="2.6" height="3.8" rx="0.4"/><rect x="17.5" y="11.7" width="2.6" height="3.8" rx="0.4"/><rect x="16.9" y="20.3" width="3" height="3.6" rx="0.4"/></g>
+  <!-- 가운데 창 아래 꽃 발코니 (제라늄) -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <rect x="9.8" y="15.8" width="6.4" height="1.6" rx="0.5" fill="#b8754c"/>
+    <path d="M10 17.4 V18.6 M11.6 17.4 V18.6 M13 17.4 V18.6 M14.4 17.4 V18.6 M16 17.4 V18.6 M9.8 18.6 H16.2" fill="none" stroke-width="0.3"/>
+    <g fill="#e2554a"><circle cx="10.6" cy="15.4" r="0.7"/><circle cx="12.2" cy="15.1" r="0.75"/><circle cx="13.9" cy="15.3" r="0.7"/><circle cx="15.4" cy="15.1" r="0.7"/></g>
+  </g>
+  <g fill="#7fae63"><circle cx="11.4" cy="15.9" r="0.45"/><circle cx="13.1" cy="15.9" r="0.45"/><circle cx="14.7" cy="15.9" r="0.45"/></g>
+  <!-- 빨래줄: 왼쪽 창과 가운데 창 사이, 빨래가 살랑 -->
+  <path d="M8.8 17.6 Q9.6 18.6 10.4 17.6" fill="none" stroke="#5b4636" stroke-width="0.25"/>
+  <path d="M4.6 17.4 Q6.6 18.6 9 17.6" fill="none" stroke="#5b4636" stroke-width="0.25"/>
+  <g stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round">
+    <path d="M5.2 17.7 h1.4 v1.8 q-0.7 0.4 -1.4 0 Z" fill="#ffffff" class="s13vesxce2">
+      
+    </path>
+    <path d="M7 18 h1.2 v1.4 h-1.2 Z" fill="#8cbfdc" class="s13vesxce3">
+      
+    </path>
+  </g>
+  <!-- 아치 나무문 · 계단 · 벽등 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <path d="M8.4 28.2 V22.6 A2.6 2.6 0 0 1 13.6 22.6 V28.2 Z" fill="#8a5a3f"/>
+    <path d="M11 20.2 V28.2" stroke="#6b4430" stroke-width="0.3" fill="none"/>
+    <rect x="7.6" y="27.6" width="6.8" height="1" rx="0.4" fill="#d6cfc3"/>
+    <circle cx="6.4" cy="21.6" r="0.7" fill="#fff4b8"/>
+  </g>
+  <circle cx="6.4" cy="21.6" r="1.6" fill="#ffe08a" style="opacity: calc(var(--night, 0) * 0.5)"/>
+  <circle cx="12.3" cy="25.4" r="0.25" fill="#f2c94c"/>
+  <!-- 담쟁이 (오른쪽 모서리를 타고 오른다) -->
+  <g fill="#6f9f58" stroke="#5b4636" stroke-width="0.25">
+    <circle cx="22.6" cy="27.2" r="1.1"/><circle cx="23" cy="25.4" r="0.9"/><circle cx="22.4" cy="23.8" r="0.8"/><circle cx="22.9" cy="22.2" r="0.7"/><circle cx="22.5" cy="20.8" r="0.6"/>
+    <circle cx="3.4" cy="27.4" r="0.9"/><circle cx="3.1" cy="26" r="0.7"/>
+  </g>
+</svg>

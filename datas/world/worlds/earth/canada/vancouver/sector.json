@@ -1,127 +1,44 @@
 {
-  "local": {
-    "size": [
-      960,
-      1138
-    ],
-    "ground": "ground.svg",
-    "boundary": "boundary.json"
-  },
+  "local": {"size": [960, 1138], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
-    {
-      "use": "canada/landmark/totem-pole.svg",
-      "at": [
-        640,
-        620
-      ],
-      "scale": 1
-    },
-    {
-      "use": "canada/nature/douglas-fir.svg",
-      "count": 12,
-      "area": [
-        200,
-        700,
-        300,
-        200
-      ],
-      "scale": 0.9,
-      "spacing": 20
-    },
-    {
-      "use": "people/walker",
-      "count": 8,
-      "area": [
-        300,
-        620,
-        350,
-        150
-      ],
-      "scale": 0.7,
-      "spacing": 6,
-      "vars": {
-        "--skin": [
-          "#f4d6bd",
-          "#eac3a2"
-        ],
-        "--hair": [
-          "#2a2421",
-          "#6b4a35"
-        ],
-        "--shirt": [
-          "#8cbfdc",
-          "#a8d5b0",
-          "#f3d38a"
-        ],
-        "--pants": [
-          "#3d4a6b"
-        ]
-      }
-    },
-    {
-      "use": "usa/animal/squirrel",
-      "count": 4,
-      "area": [
-        250,
-        650,
-        300,
-        150
-      ],
-      "spacing": 8
-    }
+    {"use": "canada/landmark/totem-pole.svg", "at": [[612.1, 471.3], [624.1, 477.3], [636.1, 473.3], [600.1, 477.3], [648.1, 479.3]], "scale": 0.55},
+    {"use": "korea/structure/lighthouse.svg", "at": [656.1, 489.3], "scale": 0.6},
+    {"use": "canada/nature/douglas-fir.svg", "count": 70, "area": [316.4, 301.3, 316.30000000000007, 250.99999999999994], "scale": 0.55, "spacing": 10, "avoid": ["water", "road"]},
+    {"use": "usa/nature/red-maple.svg", "count": 8, "area": [316.4, 301.3, 316.30000000000007, 250.99999999999994], "scale": 0.5, "spacing": 20, "avoid": ["water", "road"]},
+    {"use": "canada/nature/douglas-fir.svg", "count": 40, "area": [0, 0, 960, 110], "scale": 0.55, "spacing": 18, "avoid": ["water", "road"]},
+    {"use": "canada/nature/douglas-fir.svg", "count": 20, "area": [0, 900, 960, 238], "scale": 0.5, "spacing": 30, "avoid": ["water", "road"]},
+    {"use": "usa/building/skyscraper.svg", "count": 18, "area": [549.1, 676.1, 150, 80], "scale": 0.4, "spacing": 14, "avoid": ["water", "road"]},
+    {"use": "usa/building/brownstone.svg", "count": 10, "area": [539.1, 736.1, 130, 60], "scale": 0.4, "spacing": 14, "avoid": ["water", "road"]},
+    {"use": "brazil/building/colorful-house.svg", "count": 22, "area": [60, 940, 860, 190], "scale": 0.42, "spacing": 26, "avoid": ["water", "road"], "vars": {"--wall": ["#fbf6ec", "#9fc9e8", "#f2d27a", "#c7d9a8", "#f6d9c0"]}},
+    {"use": "brazil/building/colorful-house.svg", "count": 18, "area": [40, 10, 900, 90], "scale": 0.42, "spacing": 30, "avoid": ["water", "road"], "vars": {"--wall": ["#fbf6ec", "#9fc9e8", "#f2d27a"]}},
+    {"use": "brazil/building/colorful-house.svg", "count": 6, "area": [456.0, 969.9, 48, 16], "scale": 0.4, "spacing": 10, "avoid": ["water", "road"], "vars": {"--wall": ["#e0533f", "#f2c14e", "#3f9a90", "#5d8fd6"]}},
+    {"use": "nature/flowers.svg", "count": 8, "area": [316.4, 301.3, 316.30000000000007, 250.99999999999994], "scale": 0.6, "spacing": 10, "avoid": ["water", "road"]},
+    {"use": "usa/people/jogger", "count": 8, "area": [316.4, 301.3, 316.30000000000007, 250.99999999999994], "scale": 0.6, "spacing": 6},
+    {"use": "people/walker", "count": 12, "area": [549.1, 676.1, 150, 80], "scale": 0.6, "spacing": 6},
+    {"use": "usa/people/tourist", "count": 6, "area": [588.1, 461.3, 70, 30], "scale": 0.6, "spacing": 6},
+    {"use": "people/walker", "count": 8, "area": [200, 960, 500, 120], "scale": 0.6, "spacing": 6},
+    {"use": "usa/animal/squirrel", "count": 8, "area": [316.4, 301.3, 316.30000000000007, 250.99999999999994], "spacing": 8},
+    {"use": "usa/animal/goose.svg", "count": 3, "scale": 0.5, "layer": "water", "behavior": {"type": "route", "path": "M412.9 567.4 C415.9 563.0 430.0 558.9 437.7 559.8 C445.3 560.7 457.7 568.0 458.9 572.9 C460.1 577.7 451.2 587.0 444.8 589.2 C438.3 591.3 425.3 589.5 420.0 585.9 C414.7 582.3 410.0 571.7 412.9 567.4 Z", "dur": 70}},
+    {"use": "vehicle/bus.svg", "count": 2, "scale": 0.4, "vars": {"--bus": "#5d8fd6"}, "behavior": {"type": "route", "path": "M861.7 820.0 C830.8 802.7 730.8 748.3 676.3 716.2 C621.8 684.1 570.0 656.3 534.5 627.6 C499.1 598.9 480.9 584.3 463.6 543.9 C446.3 503.5 436.9 433.8 430.9 385.0 C424.9 336.2 428.9 299.1 427.6 251.1 C426.3 203.1 423.7 129.3 423.3 97.2 C422.9 65.1 425.1 65.1 425.5 58.7 C425.9 52.3 389.1 40.6 425.5 58.7 C461.9 76.8 570.9 135.4 643.6 167.5 C716.3 199.6 798.1 233.0 861.7 251.1 C925.3 269.2 998.0 272.0 1025.3 276.2", "dur": 110}},
+    {"use": "usa/vehicle/car.svg", "count": 4, "scale": 0.4, "behavior": {"type": "route", "path": "M-65.3 1091.0 C16.5 1092.7 271.0 1099.3 425.5 1101.0 C580.0 1102.7 761.7 1101.0 861.7 1101.0 C961.7 1101.0 998.0 1101.0 1025.3 1101.0", "dur": 90}},
+    {"use": "usa/vehicle/car.svg", "count": 3, "scale": 0.4, "behavior": {"type": "route", "path": "M676.3 761.4 C661.8 772.5 613.1 806.8 589.1 828.3 C565.1 849.8 548.4 867.1 532.4 890.2 C516.4 913.4 507.3 939.9 493.1 967.2 C478.9 994.5 456.8 1025.8 447.3 1054.2 C437.9 1082.6 438.2 1123.9 436.4 1137.8", "dur": 70}},
+    {"use": "usa/vehicle/car.svg", "count": 3, "scale": 0.4, "behavior": {"type": "route", "path": "M643.6 686.1 C627.2 700.0 574.9 743.3 545.4 769.8 C515.9 796.3 486.5 819.2 466.9 845.1 C447.3 871.0 441.8 898.9 427.6 925.4 C413.4 951.9 393.1 971.4 381.8 1004.0 C370.5 1036.6 363.6 1101.6 360.0 1121.1", "dur": 70}},
+    {"use": "korea/vehicle/ferry.svg", "count": 1, "scale": 0.4, "layer": "water", "behavior": {"type": "route", "path": "M741.8 644.3 C761.8 620.6 827.2 545.3 861.7 502.1 C896.2 458.9 934.5 404.5 949.0 385.0", "dur": 60}},
+    {"use": "vehicle/boat.svg", "count": 3, "scale": 0.35, "layer": "water", "spacing": 20, "behavior": {"type": "route", "path": "M741.8 958.8 C725.4 959.6 683.6 968.5 643.6 963.8 C603.6 959.1 541.8 951.6 501.8 930.4 C461.8 909.2 420.1 852.3 403.7 836.7", "dur": 60}},
+    {"use": "usa/vehicle/kayak.svg", "count": 3, "scale": 0.4, "layer": "water", "spacing": 20, "behavior": {"type": "route", "path": "M229.1 836.7 C240.0 822.8 291.0 789.2 294.6 753.0 C298.2 716.8 269.2 663.8 251.0 619.2 C232.8 574.6 196.4 507.6 185.5 485.3", "dur": 70}},
+    {"use": "vehicle/boat.svg", "count": 2, "scale": 0.4, "layer": "water", "spacing": 40, "behavior": {"type": "route", "path": "M54.6 836.7 C71.0 792.1 127.4 655.5 152.8 569.0 C178.2 482.6 171.0 386.3 207.3 318.0 C243.7 249.7 298.2 161.9 370.9 159.1 C443.6 156.3 547.2 246.9 643.6 301.3 C740.0 355.7 898.1 454.6 949.0 485.3", "dur": 120}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 400 C240 320 560 460 1020 360", "dur": 80}}
   ],
   "labels": [
-    {
-      "text": {
-        "ko": "토템폴",
-        "en": "Totem Pole",
-        "zh": "图腾柱"
-      },
-      "at": [
-        640,
-        578
-      ],
-      "size": 9,
-      "info": {
-        "emoji": "🗿",
-        "kind": "지명",
-        "title": {
-          "ko": "토템폴",
-          "en": "Totem Pole",
-          "zh": "图腾柱"
-        },
-        "desc": {
-          "ko": "곰·까마귀·연어가 쌓인 하이다 토템이에요. 이야기를 담고 있어요.",
-          "en": "A Haida totem stacked with bear, raven and salmon. It holds stories.",
-          "zh": "叠着熊、乌鸦和鲑鱼的海达图腾。里面藏着故事。"
-        }
-      }
-    },
-    {
-      "text": {
-        "ko": "스탠리공원",
-        "en": "Stanley Park",
-        "zh": "斯坦利公园"
-      },
-      "at": [
-        350,
-        780
-      ],
-      "size": 9,
-      "info": {
-        "emoji": "🌲",
-        "kind": "지명",
-        "title": {
-          "ko": "스탠리공원",
-          "en": "Stanley Park",
-          "zh": "斯坦利公园"
-        },
-        "desc": {
-          "ko": "도심 옆 거대한 숲 공원이에요. 바닷가 산책로가 10km나 이어져요.",
-          "en": "A huge forest park beside downtown. Its seaside walk stretches 10 km.",
-          "zh": "市中心旁边的巨大森林公园。海滨步道绵延10公里。"
-        }
-      }
-    }
+    {"text": {"ko": "스탠리공원", "en": "Stanley Park", "zh": "史丹利公园"}, "at": [436.4, 418.4], "size": 10, "info": {"emoji": "🌲", "kind": "지명", "title": {"ko": "스탠리공원", "en": "Stanley Park", "zh": "史丹利公园"}, "desc": {"ko": "도시 바로 옆에 붙은 커다란 숲 공원이에요. 둘레 9km 방파제 산책로(시월)를 따라 걷고 달리고 자전거를 타요.", "en": "A huge forest park right next to downtown. People walk, run and cycle the 9 km seawall around it.", "zh": "紧挨市中心的大森林公园，人们沿着9公里海堤步道散步、跑步、骑车。"}}},
+    {"text": {"ko": "토템폴 (브록턴 포인트)", "en": "Totem Poles (Brockton Point)", "zh": "图腾柱"}, "at": [624.1, 499.3], "size": 8, "info": {"emoji": "🪶", "kind": "지명", "title": {"ko": "토템폴 (브록턴 포인트)", "en": "Totem Poles (Brockton Point)", "zh": "图腾柱"}, "desc": {"ko": "북서부 해안 원주민들이 붉은 삼나무를 깎아 만든 기둥이에요. 맨 위 천둥새가 날개를 펴고 있어요.", "en": "Poles carved from red cedar by Northwest Coast First Nations. A thunderbird spreads its wings on top.", "zh": "西北海岸原住民用红雪松雕刻的柱子，顶上的雷鸟展翅。"}}},
+    {"text": {"ko": "라이온스게이트 다리", "en": "Lions Gate Bridge", "zh": "狮门大桥"}, "at": [477.6, 172.45], "size": 8, "info": {"emoji": "🌉", "kind": "지명", "title": {"ko": "라이온스게이트 다리", "en": "Lions Gate Bridge", "zh": "狮门大桥"}, "desc": {"ko": "스탠리공원과 노스밴쿠버를 잇는 초록색 현수교예요. 다리 입구의 사자상 두 마리가 항구로 들어오는 배를 맞아 줘요.", "en": "A green suspension bridge linking Stanley Park and North Vancouver. Two lion statues at its entrance welcome ships into the harbour.", "zh": "连接斯坦利公园和北温哥华的绿色悬索桥。桥头的两座狮子像迎接驶入港口的船只。"}}},
+    {"text": {"ko": "다운타운", "en": "Downtown", "zh": "市中心"}, "at": [619.1, 776.1], "size": 8.5, "info": {"emoji": "🏙️", "kind": "지명", "title": {"ko": "다운타운", "en": "Downtown", "zh": "市中心"}, "desc": {"ko": "바다와 산 사이에 유리 빌딩이 모여 있는 밴쿠버 시내예요. 빌딩 사이로 수상비행기가 뜨고 내려요.", "en": "Vancouver's centre, a cluster of glass towers between sea and mountains. Seaplanes take off and land right beside the skyscrapers.", "zh": "大海和群山之间玻璃大楼林立的温哥华市中心。水上飞机就在高楼旁起降。"}}},
+    {"text": {"ko": "잉글리시베이", "en": "English Bay", "zh": "英吉利湾"}, "at": [260, 760], "size": 9, "info": {"emoji": "🌅", "kind": "지명", "title": {"ko": "잉글리시베이", "en": "English Bay", "zh": "英吉利湾"}, "desc": {"ko": "시내 바로 옆의 모래 해변이에요. 해 질 녘 노을 명소이고, 새해 첫날엔 사람들이 차가운 바다에 뛰어들어요.", "en": "A sandy beach right next to downtown. It's the place for sunsets, and on New Year's Day people plunge into the icy sea.", "zh": "紧挨市中心的沙滩。这里是看日落的好地方，元旦那天人们会跳进冰冷的海里。"}}},
+    {"text": {"ko": "폴스크리크", "en": "False Creek", "zh": "福溪"}, "at": [698.1, 958.2], "size": 8, "info": {"emoji": "⛵", "kind": "지명", "title": {"ko": "폴스크리크", "en": "False Creek", "zh": "福溪"}, "desc": {"ko": "시내와 그랜빌 아일랜드 사이로 들어온 좁은 바닷물길이에요. 알록달록한 작은 아쿠아버스가 물길 위를 통통 오가요.", "en": "A narrow inlet between downtown and Granville Island. Little colourful Aquabus ferries bob back and forth across it.", "zh": "市中心和格兰维尔岛之间的狭窄海湾。五颜六色的小渡轮在水面上来回穿梭。"}}},
+    {"text": {"ko": "그랜빌 아일랜드", "en": "Granville Island", "zh": "格兰维尔岛"}, "at": [480.0, 997.9], "size": 8, "info": {"emoji": "🧺", "kind": "지명", "title": {"ko": "그랜빌 아일랜드", "en": "Granville Island", "zh": "格兰维尔岛"}, "desc": {"ko": "옛 공장 섬을 시장과 공방으로 바꾼 곳이에요. 퍼블릭 마켓에서 과일과 빵을 사서 물가에 앉아 먹기 좋아요.", "en": "An old factory island turned into a market and craft studios. Buy fruit and bread at the Public Market and eat by the water.", "zh": "由旧工厂岛改造成的市场和手工作坊区。在公共市场买些水果面包，坐在水边吃再好不过。"}}},
+    {"text": {"ko": "버라드 해협", "en": "Burrard Inlet", "zh": "布勒内湾"}, "at": [720, 400], "size": 9, "info": {"emoji": "🛳️", "kind": "지명", "title": {"ko": "버라드 해협", "en": "Burrard Inlet", "zh": "布勒内湾"}, "desc": {"ko": "밴쿠버 항구로 들어가는 바닷길이에요. 큰 크루즈선과 화물선, 수상비행기가 바쁘게 오가요.", "en": "The waterway leading into Vancouver's harbour. Cruise ships, freighters and seaplanes bustle along it.", "zh": "通往温哥华港的海道。大型邮轮、货船和水上飞机忙碌地来来往往。"}}},
+    {"text": {"ko": "키칠라노", "en": "Kitsilano", "zh": "基斯兰奴"}, "at": [260, 960], "size": 8, "info": {"emoji": "🏄", "kind": "지명", "title": {"ko": "키칠라노", "en": "Kitsilano", "zh": "基斯兰奴"}, "desc": {"ko": "해변과 요가, 카페로 유명한 느긋한 동네예요. 키칠라노 해변의 바닷물 수영장은 캐나다에서 가장 길어요.", "en": "A laid-back neighbourhood known for beaches, yoga and cafés. Kitsilano Beach's saltwater pool is the longest in Canada.", "zh": "以海滩、瑜伽和咖啡馆闻名的悠闲街区。基斯兰奴海滩的海水泳池是加拿大最长的。"}}},
+    {"text": {"ko": "노스밴쿠버", "en": "North Vancouver", "zh": "北温哥华"}, "at": [760, 30], "size": 8, "info": {"emoji": "🚠", "kind": "지명", "title": {"ko": "노스밴쿠버", "en": "North Vancouver", "zh": "北温哥华"}, "desc": {"ko": "항구 건너편 산자락 마을이에요. 그라우스산 곤돌라와 흔들거리는 카필라노 현수교가 있어요.", "en": "The town on the mountainside across the harbour, home to the Grouse Mountain gondola and the swaying Capilano Suspension Bridge.", "zh": "港口对岸山坡上的城镇，有松鸡山缆车和摇摇晃晃的卡皮拉诺吊桥。"}}}
   ]
 }

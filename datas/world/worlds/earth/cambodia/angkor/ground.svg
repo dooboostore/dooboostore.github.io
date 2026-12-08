@@ -32,9 +32,74 @@
   </g>
 
   <!-- ==== 도시 장식 (손으로: 산·공원·광장·지명 라벨 등, 그림체 가이드 §8.6) ==== -->
-  <!-- 해자 (손으로): 사원 둘레 물 -->
-  <g stroke-linejoin="round" stroke-linecap="round" fill="none">
-    <rect x="430" y="230" width="270" height="230" stroke="#5b4636" stroke-width="9"/>
-    <rect x="430" y="230" width="270" height="230" stroke="#7cc6ea" stroke-width="6" data-zone="water"/>
+  <!-- 앙코르: 실측 위치의 앙코르와트 해자(직사각) · 서쪽 참배 둑길 · 앙코르톰 남쪽 해자와 승리의 문 길 · 프놈바켕 언덕 · 타프롬 숲 · 스라스랑 · 서바라이 · 시엠립강 · 붉은 흙길 · 논 -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- 정글 그늘 (짙은 숲 바닥) -->
+    <g fill="#6db85e" opacity="0.5"><ellipse cx="380" cy="160" rx="150" ry="80"/><ellipse cx="760" cy="200" rx="140" ry="100"/><ellipse cx="820" cy="420" rx="120" ry="90"/><ellipse cx="300" cy="400" rx="120" ry="90"/><ellipse cx="160" cy="240" rx="100" ry="70"/></g>
+    <!-- 논 (남쪽, 시엠립 가는 길) -->
+    <g fill="#c6e89a" stroke="#9fc97a" stroke-width="0.8"><rect x="300" y="560" width="70" height="40" rx="4"/><rect x="300" y="606" width="70" height="40" rx="4"/><rect x="376" y="580" width="60" height="44" rx="4"/><rect x="560" y="680" width="80" height="40" rx="4"/><rect x="690" y="600" width="70" height="46" rx="4"/><rect x="766" y="600" width="70" height="46" rx="4"/></g>
+    <g fill="none" stroke="#e6f6c8" stroke-width="0.8"><path d="M306 572 L364 572 M306 586 L364 586 M306 618 L364 618 M306 632 L364 632 M382 594 L430 594 M382 608 L430 608 M696 614 L754 614 M696 628 L754 628 M772 614 L830 614 M772 628 L830 628"/></g>
+    <!-- 프놈바켕 언덕 (등고선 두 겹 + 꼭대기 사원 터) -->
+    <ellipse cx="432" cy="204" rx="34" ry="22" fill="#8fcb72" stroke="#6fa85a" stroke-width="1"/>
+    <ellipse cx="432" cy="200" rx="20" ry="12" fill="#a6d886" stroke="#86b86a" stroke-width="0.8"/>
+    <rect x="422" y="190" width="20" height="10" rx="2" fill="#c6ab84" stroke="#5b4636" stroke-width="0.6"/>
+    <path d="M426 190 L429 184 L432 190 M432 190 L435 182 L438 190" fill="#c9ae86" stroke="#5b4636" stroke-width="0.5"/>
+    <!-- 앙코르와트 바깥 담(라테라이트) 섬 -->
+    <path d="M506.0 286.0 H622.0 Q628.0 286.0 628.0 292.0 V386.0 Q628.0 392.0 622.0 392.0 H506.0 Q500.0 392.0 500.0 386.0 V292.0 Q500.0 286.0 506.0 286.0 Z" fill="#cfe7a8" stroke="#b49a72" stroke-width="2"/>
+    <path d="M500 339 L556 339" fill="none" stroke="#d6c7ad" stroke-width="5"/>
+    <g fill="#7cc6ea" stroke="#5b4636" stroke-width="0.6"><rect x="514" y="325" width="14" height="8" rx="2"/><rect x="514" y="345" width="14" height="8" rx="2"/></g>
+    <!-- 타프롬: 숲에 잠긴 무너진 회랑 -->
+    <g fill="#bda882" stroke="#5b4636" stroke-width="0.6"><rect x="806" y="52" width="48" height="10" rx="2"/><rect x="806" y="72" width="48" height="10" rx="2"/><rect x="822" y="42" width="16" height="44" rx="2"/></g>
+    <g fill="#7fa95a" opacity="0.6"><ellipse cx="814" cy="56" rx="6" ry="2"/><ellipse cx="846" cy="78" rx="7" ry="2"/></g>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-30 -30 L250 -30 C256 20 254 60 246 96 C200 104 100 106 -30 100 Z" fill="#cdeead" stroke="#cdeead" stroke-width="12"/>
+    <path d="M-30 -30 L250 -30 C256 20 254 60 246 96 C200 104 100 106 -30 100 Z" fill="#f3e4bf" stroke="#5b4636" stroke-width="6"/>
+    <path d="M-30 -30 L250 -30 C256 20 254 60 246 96 C200 104 100 106 -30 100 Z" fill="#f3e4bf" stroke="#f3e4bf" stroke-width="4.6"/>
+    <path d="M-30 -30 L250 -30 C256 20 254 60 246 96 C200 104 100 106 -30 100 Z" fill="#7cc6ea" stroke="#ffffff" stroke-width="1.4" data-zone="water"/>
+    <path d="M-30 -30 L250 -30 C256 20 254 60 246 96 C200 104 100 106 -30 100 Z" fill="url(#ripple)"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M880.0 105.0 H944.0 Q952.0 105.0 952.0 113.0 V133.0 Q952.0 141.0 944.0 141.0 H880.0 Q872.0 141.0 872.0 133.0 V113.0 Q872.0 105.0 880.0 105.0 Z" fill="#cdeead" stroke="#cdeead" stroke-width="12"/>
+    <path d="M880.0 105.0 H944.0 Q952.0 105.0 952.0 113.0 V133.0 Q952.0 141.0 944.0 141.0 H880.0 Q872.0 141.0 872.0 133.0 V113.0 Q872.0 105.0 880.0 105.0 Z" fill="#f3e4bf" stroke="#5b4636" stroke-width="6"/>
+    <path d="M880.0 105.0 H944.0 Q952.0 105.0 952.0 113.0 V133.0 Q952.0 141.0 944.0 141.0 H880.0 Q872.0 141.0 872.0 133.0 V113.0 Q872.0 105.0 880.0 105.0 Z" fill="#f3e4bf" stroke="#f3e4bf" stroke-width="4.6"/>
+    <path d="M880.0 105.0 H944.0 Q952.0 105.0 952.0 113.0 V133.0 Q952.0 141.0 944.0 141.0 H880.0 Q872.0 141.0 872.0 133.0 V113.0 Q872.0 105.0 880.0 105.0 Z" fill="#7cc6ea" stroke="#ffffff" stroke-width="1.4" data-zone="water"/>
+    <path d="M880.0 105.0 H944.0 Q952.0 105.0 952.0 113.0 V133.0 Q952.0 141.0 944.0 141.0 H880.0 Q872.0 141.0 872.0 133.0 V113.0 Q872.0 105.0 880.0 105.0 Z" fill="url(#ripple)"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 112 L452 112 M480 112 L612 112" stroke="#cdeead" stroke-width="24"/>
+    <path d="M300 112 L452 112 M480 112 L612 112" stroke="#5b4636" stroke-width="18"/>
+    <path d="M300 112 L452 112 M480 112 L612 112" stroke="#f3e4bf" stroke-width="16.4"/>
+    <path d="M300 112 L452 112 M480 112 L612 112" stroke="#7cc6ea" stroke-width="14" data-zone="water"/>
+    <path d="M300 112 L452 112 M480 112 L612 112" stroke="#ffffff" stroke-width="1.7" stroke-dasharray="8.4 22.4" opacity="0.55"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M712 -10 C710.0 11.7 706.0 75.0 700 120 C694.0 165.0 682.0 210.0 676 260 C670.0 310.0 673.3 370.0 664 420 C654.7 470.0 637.3 521.7 620 560 C602.7 598.3 576.7 618.3 560 650 C543.3 681.7 526.7 733.3 520 750" stroke="#cdeead" stroke-width="17"/>
+    <path d="M712 -10 C710.0 11.7 706.0 75.0 700 120 C694.0 165.0 682.0 210.0 676 260 C670.0 310.0 673.3 370.0 664 420 C654.7 470.0 637.3 521.7 620 560 C602.7 598.3 576.7 618.3 560 650 C543.3 681.7 526.7 733.3 520 750" stroke="#5b4636" stroke-width="11"/>
+    <path d="M712 -10 C710.0 11.7 706.0 75.0 700 120 C694.0 165.0 682.0 210.0 676 260 C670.0 310.0 673.3 370.0 664 420 C654.7 470.0 637.3 521.7 620 560 C602.7 598.3 576.7 618.3 560 650 C543.3 681.7 526.7 733.3 520 750" stroke="#f3e4bf" stroke-width="9.4"/>
+    <path d="M712 -10 C710.0 11.7 706.0 75.0 700 120 C694.0 165.0 682.0 210.0 676 260 C670.0 310.0 673.3 370.0 664 420 C654.7 470.0 637.3 521.7 620 560 C602.7 598.3 576.7 618.3 560 650 C543.3 681.7 526.7 733.3 520 750" stroke="#7cc6ea" stroke-width="7" data-zone="water"/>
+    <path d="M712 -10 C710.0 11.7 706.0 75.0 700 120 C694.0 165.0 682.0 210.0 676 260 C670.0 310.0 673.3 370.0 664 420 C654.7 470.0 637.3 521.7 620 560 C602.7 598.3 576.7 618.3 560 650 C543.3 681.7 526.7 733.3 520 750" stroke="#ffffff" stroke-width="0.8" stroke-dasharray="4.2 11.2" opacity="0.55"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M490.0 266.0 H638.0 Q648.0 266.0 648.0 276.0 V402.0 Q648.0 412.0 638.0 412.0 H490.0 Q480.0 412.0 480.0 402.0 V276.0 Q480.0 266.0 490.0 266.0 Z M506.0 286.0 H622.0 Q628.0 286.0 628.0 292.0 V386.0 Q628.0 392.0 622.0 392.0 H506.0 Q500.0 392.0 500.0 386.0 V292.0 Q500.0 286.0 506.0 286.0 Z" fill="#cdeead" stroke="#cdeead" stroke-width="10" fill-rule="evenodd"/>
+    <path d="M490.0 266.0 H638.0 Q648.0 266.0 648.0 276.0 V402.0 Q648.0 412.0 638.0 412.0 H490.0 Q480.0 412.0 480.0 402.0 V276.0 Q480.0 266.0 490.0 266.0 Z M506.0 286.0 H622.0 Q628.0 286.0 628.0 292.0 V386.0 Q628.0 392.0 622.0 392.0 H506.0 Q500.0 392.0 500.0 386.0 V292.0 Q500.0 286.0 506.0 286.0 Z" fill="#f3e4bf" stroke="#5b4636" stroke-width="3.6" fill-rule="evenodd"/>
+    <path d="M490.0 266.0 H638.0 Q648.0 266.0 648.0 276.0 V402.0 Q648.0 412.0 638.0 412.0 H490.0 Q480.0 412.0 480.0 402.0 V276.0 Q480.0 266.0 490.0 266.0 Z M506.0 286.0 H622.0 Q628.0 286.0 628.0 292.0 V386.0 Q628.0 392.0 622.0 392.0 H506.0 Q500.0 392.0 500.0 386.0 V292.0 Q500.0 286.0 506.0 286.0 Z" fill="#7cc6ea" stroke="#ffffff" stroke-width="1.2" fill-rule="evenodd" data-zone="water"/>
+    <path d="M490.0 266.0 H638.0 Q648.0 266.0 648.0 276.0 V402.0 Q648.0 412.0 638.0 412.0 H490.0 Q480.0 412.0 480.0 402.0 V276.0 Q480.0 266.0 490.0 266.0 Z M506.0 286.0 H622.0 Q628.0 286.0 628.0 292.0 V386.0 Q628.0 392.0 622.0 392.0 H506.0 Q500.0 392.0 500.0 386.0 V292.0 Q500.0 286.0 506.0 286.0 Z" fill="url(#ripple)" fill-rule="evenodd"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M470 750 C470.7 725.0 474.0 646.7 474 600 C474.0 553.3 473.7 500.0 470 470 C466.3 440.0 455.0 441.8 452 420 C449.0 398.2 452.0 367.3 452 339 C452.0 310.7 450.7 279.8 452 250 C453.3 220.2 457.7 185.0 460 160 C462.3 135.0 465.0 110.0 466 100" stroke="#5b4636" stroke-width="6.2"/><path d="M470 750 C470.7 725.0 474.0 646.7 474 600 C474.0 553.3 473.7 500.0 470 470 C466.3 440.0 455.0 441.8 452 420 C449.0 398.2 452.0 367.3 452 339 C452.0 310.7 450.7 279.8 452 250 C453.3 220.2 457.7 185.0 460 160 C462.3 135.0 465.0 110.0 466 100" stroke="#d9a173" stroke-width="5"/>
+    <path d="M466 140 C481.7 143.3 529.3 158.3 560 160 C590.7 161.7 616.7 161.7 650 150 C683.3 138.3 730.0 101.7 760 90 C790.0 78.3 806.7 73.3 830 80 C853.3 86.7 888.3 121.7 900 130" stroke="#5b4636" stroke-width="5"/><path d="M466 140 C481.7 143.3 529.3 158.3 560 160 C590.7 161.7 616.7 161.7 650 150 C683.3 138.3 730.0 101.7 760 90 C790.0 78.3 806.7 73.3 830 80 C853.3 86.7 888.3 121.7 900 130" stroke="#d9a173" stroke-width="3.8"/>
+    <path d="M452 339 L514 339" stroke="#5b4636" stroke-width="6"/><path d="M452 339 L514 339" stroke="#d6c7ad" stroke-width="4.8"/>
+  </g>
+  <g data-layer="over" stroke-linecap="round">
+    <g stroke="#5b4636" stroke-width="5.1"><line data-zone="bridge" x1="474.0" y1="339" x2="506.0" y2="339"/><line data-zone="bridge" x1="622.0" y1="339" x2="654.0" y2="339"/><line data-zone="bridge" x1="466" y1="98" x2="466" y2="126"/><line data-zone="bridge" x1="713.6" y1="70.1" x2="695.7" y2="68.4"/><line data-zone="bridge" x1="654.5" y1="480.2" x2="637.3" y2="474.8"/></g>
+    <g stroke="#d6c7ad" stroke-width="4" fill="none"><line data-zone="bridge" x1="474.0" y1="339" x2="506.0" y2="339"/><line data-zone="bridge" x1="622.0" y1="339" x2="654.0" y2="339"/><line data-zone="bridge" x1="466" y1="98" x2="466" y2="126"/><line data-zone="bridge" x1="713.6" y1="70.1" x2="695.7" y2="68.4"/><line data-zone="bridge" x1="654.5" y1="480.2" x2="637.3" y2="474.8"/></g>
+    <g stroke="#ffffff" stroke-width="0.4" stroke-opacity="0.6" fill="none"><line x1="474.0" y1="339" x2="506.0" y2="339"/><line x1="622.0" y1="339" x2="654.0" y2="339"/><line x1="466" y1="98" x2="466" y2="126"/><line x1="713.6" y1="70.1" x2="695.7" y2="68.4"/><line x1="654.5" y1="480.2" x2="637.3" y2="474.8"/></g>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round">
+    <rect x="452" y="84" width="28" height="12" rx="2" fill="#c6ab84"/>
+    <path d="M458 84 L458 74 Q466 64 474 74 L474 84 Z" fill="#cdb38c"/>
+    <path d="M462 96 L462 89 Q466 85 470 89 L470 96 Z" fill="#5d4a3a"/>
+    <g fill="#5b4636" stroke="none"><circle cx="463.6" cy="76" r="0.8"/><circle cx="468.4" cy="76" r="0.8"/><path d="M463.6 79 Q466 80.4 468.4 79" fill="none" stroke="#5b4636" stroke-width="0.6"/></g>
   </g>
 </svg>

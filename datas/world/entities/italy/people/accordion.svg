@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 20"><style>
+    @keyframes s138ulzi_0{0%{transform:scale(1, 1)}50%{transform:scale(1.3, 1)}100%{transform:scale(1, 1)}}
+    @keyframes s138ulzi_1{0%{transform:translate(0px, 0px)}100%{transform:translate(-1px, -5px)}}
+    @keyframes s138ulzi_2{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes s138ulzi_3{0%{transform:translate(0px, 0px)}100%{transform:translate(1px, -5px)}}
+    @keyframes s138ulzi_4{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    .s138ulzie5{transform-box:view-box;transform-origin:0 0;animation:s138ulzi_0 1.2s linear 0s infinite}
+    .s138ulzie6{transform-box:view-box;transform-origin:0 0;animation:s138ulzi_1 2.8s linear 0s infinite,s138ulzi_2 2.8s linear 0s infinite}
+    .s138ulzie7{transform-box:view-box;transform-origin:0 0;animation:s138ulzi_3 2.8s linear 1.4s infinite,s138ulzi_4 2.8s linear 1.4s infinite}
+  </style>
+  <!-- 아코디언 연주자: 중절모, 조끼, 빨간 아코디언 주름이 늘었다 줄었다, 발치의 모자에 동전, 음표가 둥실 떠오른다 -->
+  <ellipse cx="7" cy="19.4" rx="6" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 바닥 모자 · 동전 -->
+  <g stroke="#5b4636" stroke-width="0.35"><ellipse cx="13.2" cy="19" rx="2.2" ry="0.7" fill="#3d3a44"/><path d="M11.8 18.9 Q13.2 17.4 14.6 18.9 Z" fill="#3d3a44"/></g>
+  <circle cx="12.8" cy="18.7" r="0.3" fill="#f2c94c"/><circle cx="13.6" cy="18.8" r="0.3" fill="#f2c94c"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 다리 · 몸 -->
+    <rect x="4.6" y="15" width="1.4" height="4" rx="0.6" fill="#3d4a6b"/><rect x="7" y="15" width="1.4" height="4" rx="0.6" fill="#3d4a6b"/>
+    <path d="M3.6 15.6 C3.4 12.6 4.2 10.6 6.5 10.4 C8.8 10.6 9.6 12.6 9.4 15.6 Z" fill="#fbf7ef"/>
+    <path d="M4 15.4 L4.4 11.4 Q5 10.8 5.6 11 L5.6 15.4 Z M9 15.4 L8.6 11.4 Q8 10.8 7.4 11 L7.4 15.4 Z" fill="#5d4a3e"/>
+    <!-- 머리 · 중절모 -->
+    <circle cx="6.5" cy="6.6" r="4.2" fill="var(--skin, #f0cfb2)"/>
+    <path d="M2.4 7.2 A4.4 4.4 0 0 1 10.6 7.2 C9.6 6.2 8.2 5.8 6.5 5.8 C4.8 5.8 3.4 6.2 2.4 7.2 Z" fill="var(--hair, #6b5a4e)"/>
+    <path d="M1.6 4.6 Q6.5 3.4 11.4 4.6 Q11.6 5.2 11 5.2 Q6.5 4.2 2 5.2 Q1.4 5.2 1.6 4.6 Z" fill="#3d3a44"/>
+    <path d="M3.4 4.6 Q3.6 1.6 6.5 1.4 Q9.4 1.6 9.6 4.6 Q6.5 3.8 3.4 4.6 Z" fill="#3d3a44"/>
+  </g>
+  <rect x="3.6" y="3.6" width="5.8" height="0.6" rx="0.3" fill="#c2523f"/>
+  <ellipse cx="5" cy="7.6" rx="0.5" ry="0.7" fill="#3d2b22"/><ellipse cx="8" cy="7.6" rx="0.5" ry="0.7" fill="#3d2b22"/>
+  <circle cx="5.15" cy="7.4" r="0.18" fill="#fff"/><circle cx="8.15" cy="7.4" r="0.18" fill="#fff"/>
+  <path d="M5.2 9.2 Q6.5 9.6 7.8 9.2" stroke="#5b4636" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="3.8" cy="8.8" rx="0.7" ry="0.4" fill="#ff9e9e" opacity="0.55"/><ellipse cx="9.2" cy="8.8" rx="0.7" ry="0.4" fill="#ff9e9e" opacity="0.55"/>
+  <!-- 아코디언: 양손 건반 + 가운데 주름(가로로 늘었다 줄었다) -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <rect x="2.2" y="11.6" width="2" height="3.8" rx="0.5" fill="#fbf7ef"/>
+    <rect x="8.8" y="11.6" width="2" height="3.8" rx="0.5" fill="#2f2a2a"/>
+  </g>
+  <!-- 주름: 가운데(6.5, 13.5)를 축으로 가로 늘였다 줄였다 -->
+  <g transform="translate(6.5 13.5)">
+    <g class="s138ulzie5">
+      
+      <rect x="-2.3" y="-1.7" width="4.6" height="3.4" rx="0.4" fill="#d9483b" stroke="#5b4636" stroke-width="0.35"/>
+      <path d="M-1.5 -1.6 V1.6 M-0.6 -1.6 V1.6 M0.3 -1.6 V1.6 M1.2 -1.6 V1.6" stroke="#a8342a" stroke-width="0.3"/>
+    </g>
+  </g>
+  <!-- 음표 -->
+  <g fill="#7a5a3f">
+    <g class="s138ulzie6"><circle cx="12" cy="9" r="0.6"/><path d="M12.5 9 V6.6 L13.6 6.2" fill="none" stroke="#7a5a3f" stroke-width="0.3"/></g>
+    <g class="s138ulzie7"><circle cx="1.6" cy="9.4" r="0.6"/><path d="M2.1 9.4 V7" fill="none" stroke="#7a5a3f" stroke-width="0.3"/></g>
+  </g>
+</svg>

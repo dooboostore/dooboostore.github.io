@@ -32,4 +32,10 @@
   </g>
 
   <!-- ==== 도시 장식 (손으로: 산·공원·광장·지명 라벨 등, 그림체 가이드 §8.6) ==== -->
+  <!-- 밤의 오로라: 세기는 실시간 NOAA 예보 (엔진이 장면에 aurora 변수로 넣는다) -->
+  <g fill="none" stroke-linecap="round" style="opacity: calc(var(--night, 0) * var(--aurora, 0.55))">
+    <path d="M180 200 C280 140 380 210 480 150 C580 90 680 160 800 110" stroke="#7df0b8" stroke-width="18" opacity="0.5"/>
+    <path d="M200 182 C300 122 400 192 500 132 C600 72 700 142 820 92" stroke="#b6f7d4" stroke-width="5" opacity="0.7"/>
+    <path d="M160 236 C260 186 360 236 460 186" stroke="#c9a6f2" stroke-width="7" opacity="0.35"/>
+  </g>
 </svg>

@@ -32,11 +32,51 @@
   </g>
 
   <!-- ==== 도시 장식 (손으로: 산·공원·광장·지명 라벨 등, 그림체 가이드 §8.6) ==== -->
-  <!-- 팍사플로이만 (손으로): 북쪽 바다 -->
+  <!-- 레이캬비크: 실측 위치의 도심(할그림스키르캬 · 트요르닌 연못 · 옛 항구) · 엘리다강 · 에샤산 · 이끼 덮인 용암 들판 · 지열 김 · 밤의 오로라 -->
   <g stroke-linejoin="round" stroke-linecap="round">
-    <path d="M-20 -20 L980 -20 L980 180 Q700 150 450 175 Q200 200 -20 160 Z" fill="#b9de98"/>
-    <path d="M-20 -20 L980 -20 L980 180 Q700 150 450 175 Q200 200 -20 160 Z" fill="#7cc6ea" data-zone="water"/>
-    <path d="M-20 -20 L980 -20 L980 180 Q700 150 450 175 Q200 200 -20 160 Z" fill="none" stroke="#fff" stroke-width="1.2" opacity="0.5"/>
-    <g fill="#fff" opacity="0.5"><path d="M150 80 q10 -8 20 0 t20 0 M450 60 q10 -8 20 0 t20 0 M750 90 q10 -8 20 0 t20 0"/></g>
+    <path d="M380 380 C400 320 460 280 530 276 C600 274 660 300 690 340 C700 360 690 380 660 388 C580 400 470 400 410 396 C388 394 376 390 380 380 Z" fill="#a9c48a" stroke="#86a870" stroke-width="1"/>
+    <path d="M430 372 C446 330 490 304 540 302 C590 300 630 320 648 352 C620 366 560 370 500 370 C460 370 436 376 430 372 Z" fill="#9aa88a" stroke="#7f8f72" stroke-width="0.9"/>
+    <path d="M480 350 C494 330 520 320 548 320 C576 320 600 332 610 348 C580 356 530 358 500 356 C488 356 480 354 480 350 Z" fill="#b6b2a8" stroke="#9a968c" stroke-width="0.8"/>
+    <g fill="none" stroke="#f4f8fb" stroke-width="2.4"><path d="M512 326 L506 342"/><path d="M540 322 L536 340"/><path d="M570 326 L572 344"/><path d="M596 336 L600 348"/></g>
+    <!-- 이끼 덮인 용암 들판 (남동) -->
+    <path d="M380 760 C390 724 420 704 452 708 C484 712 500 736 498 764 C496 794 470 812 440 812 C408 812 376 794 380 760 Z" fill="#9cb87a" stroke="#7f9e64" stroke-width="1"/>
+    <g fill="#7d8a6a" opacity="0.6"><ellipse cx="420" cy="740" rx="10" ry="4"/><ellipse cx="460" cy="760" rx="12" ry="5"/><ellipse cx="430" cy="790" rx="11" ry="4"/><ellipse cx="400" cy="770" rx="7" ry="3"/></g>
+    <g fill="#c6d6a0" opacity="0.8"><circle cx="440" cy="750" r="2"/><circle cx="474" cy="776" r="2.2"/><circle cx="412" cy="784" r="1.8"/></g>
+    <!-- 지열 김 (용암 들판·온천) -->
+    <g fill="#ffffff" opacity="0.6"><ellipse cx="450" cy="730" rx="6" ry="2.6"/><ellipse cx="455" cy="723" rx="4" ry="2"/><ellipse cx="480" cy="790" rx="5" ry="2.2"/></g>
+    <!-- 도심 길: 라우가베귀르 (항구→교회) · 호숫가 -->
+    <path d="M110 640 C120 646 124 652 127 662 M127 662 C150 656 176 650 200 650" fill="none" stroke="#5b4636" stroke-width="4"/>
+    <path d="M110 640 C120 646 124 652 127 662 M127 662 C150 656 176 650 200 650" fill="none" stroke="#e9e3d7" stroke-width="3"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M96 648 C96 643 101 641 106 642 C111 643 113 647 112 651 C111 656 104 658 100 656 C97 654 96 651 96 648 Z" fill="#cdeead" stroke="#cdeead" stroke-width="12"/>
+    <path d="M96 648 C96 643 101 641 106 642 C111 643 113 647 112 651 C111 656 104 658 100 656 C97 654 96 651 96 648 Z" fill="#f3e4bf" stroke="#5b4636" stroke-width="3.4"/>
+    <path d="M96 648 C96 643 101 641 106 642 C111 643 113 647 112 651 C111 656 104 658 100 656 C97 654 96 651 96 648 Z" fill="#f3e4bf" stroke="#f3e4bf" stroke-width="2.2"/>
+    <path d="M96 648 C96 643 101 641 106 642 C111 643 113 647 112 651 C111 656 104 658 100 656 C97 654 96 651 96 648 Z" fill="#7cc6ea" stroke="#ffffff" stroke-width="1.4" data-zone="water"/>
+    <path d="M96 648 C96 643 101 641 106 642 C111 643 113 647 112 651 C111 656 104 658 100 656 C97 654 96 651 96 648 Z" fill="url(#ripple)"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M352 856 C352 846 362 840 374 842 C386 844 392 852 390 860 C388 868 376 872 366 870 C356 868 352 862 352 856 Z" fill="#cdeead" stroke="#cdeead" stroke-width="12"/>
+    <path d="M352 856 C352 846 362 840 374 842 C386 844 392 852 390 860 C388 868 376 872 366 870 C356 868 352 862 352 856 Z" fill="#f3e4bf" stroke="#5b4636" stroke-width="6"/>
+    <path d="M352 856 C352 846 362 840 374 842 C386 844 392 852 390 860 C388 868 376 872 366 870 C356 868 352 862 352 856 Z" fill="#f3e4bf" stroke="#f3e4bf" stroke-width="4.6"/>
+    <path d="M352 856 C352 846 362 840 374 842 C386 844 392 852 390 860 C388 868 376 872 366 870 C356 868 352 862 352 856 Z" fill="#7cc6ea" stroke="#ffffff" stroke-width="1.4" data-zone="water"/>
+    <path d="M352 856 C352 846 362 840 374 842 C386 844 392 852 390 860 C388 868 376 872 366 870 C356 868 352 862 352 856 Z" fill="url(#ripple)"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M364 852 C358.3 846.7 340.7 830.3 330 820 C319.3 809.7 309.0 801.3 300 790 C291.0 778.7 283.0 763.3 276 752 C269.0 740.7 261.0 727.0 258 722" stroke="#cdeead" stroke-width="14"/>
+    <path d="M364 852 C358.3 846.7 340.7 830.3 330 820 C319.3 809.7 309.0 801.3 300 790 C291.0 778.7 283.0 763.3 276 752 C269.0 740.7 261.0 727.0 258 722" stroke="#5b4636" stroke-width="8"/>
+    <path d="M364 852 C358.3 846.7 340.7 830.3 330 820 C319.3 809.7 309.0 801.3 300 790 C291.0 778.7 283.0 763.3 276 752 C269.0 740.7 261.0 727.0 258 722" stroke="#f3e4bf" stroke-width="6.4"/>
+    <path d="M364 852 C358.3 846.7 340.7 830.3 330 820 C319.3 809.7 309.0 801.3 300 790 C291.0 778.7 283.0 763.3 276 752 C269.0 740.7 261.0 727.0 258 722" stroke="#7cc6ea" stroke-width="4" data-zone="water"/>
+    <path d="M364 852 C358.3 846.7 340.7 830.3 330 820 C319.3 809.7 309.0 801.3 300 790 C291.0 778.7 283.0 763.3 276 752 C269.0 740.7 261.0 727.0 258 722" stroke="#ffffff" stroke-width="0.6" stroke-dasharray="2.4 6.4" opacity="0.55"/>
+  </g>
+  <g data-layer="over" stroke-linecap="round">
+    <g stroke="#5b4636" stroke-width="4.1"><line data-zone="bridge" x1="291.2" y1="791.0" x2="304.7" y2="782.5"/></g>
+    <g stroke="#b98f5e" stroke-width="3" fill="none"><line data-zone="bridge" x1="291.2" y1="791.0" x2="304.7" y2="782.5"/></g>
+    <g stroke="#ffffff" stroke-width="0.4" stroke-opacity="0.6" fill="none"><line x1="291.2" y1="791.0" x2="304.7" y2="782.5"/></g>
+  </g>
+  <g fill="none" stroke-linecap="round" style="opacity: calc(var(--night, 0) * var(--aurora, 0.55))">
+    <path d="M300 300 C380 240 460 300 540 240 C620 180 700 250 780 200" stroke="#7df0b8" stroke-width="16" opacity="0.5"/>
+    <path d="M320 280 C400 220 480 280 560 220 C640 160 720 230 800 180" stroke="#b6f7d4" stroke-width="5" opacity="0.7"/>
+    <path d="M280 330 C360 280 440 330 520 280" stroke="#c9a6f2" stroke-width="7" opacity="0.35"/>
   </g>
 </svg>

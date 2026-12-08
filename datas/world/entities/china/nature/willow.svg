@@ -1,24 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 28"><style>
-    @keyframes s1ig3pz0_0{0%{transform:translate(12px, 6px) rotate(-1.5deg) translate(-12px, -6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(12px, 6px) rotate(1.5deg) translate(-12px, -6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(12px, 6px) rotate(-1.5deg) translate(-12px, -6px)}}
-    .s1ig3pz0e1{transform-box:view-box;transform-origin:0 0;animation:s1ig3pz0_0 5s linear 0s infinite}
+    @keyframes s1ig3pz0_0{0%{transform:translate(3.4px, 9.4px) rotate(-4deg) translate(-3.4px, -9.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(3.4px, 9.4px) rotate(5deg) translate(-3.4px, -9.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(3.4px, 9.4px) rotate(-4deg) translate(-3.4px, -9.4px)}}
+    @keyframes s1ig3pz0_1{0%{transform:translate(6.4px, 12.2px) rotate(-4deg) translate(-6.4px, -12.2px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(6.4px, 12.2px) rotate(5deg) translate(-6.4px, -12.2px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(6.4px, 12.2px) rotate(-4deg) translate(-6.4px, -12.2px)}}
+    @keyframes s1ig3pz0_2{0%{transform:translate(9.4px, 13px) rotate(-4deg) translate(-9.4px, -13px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(9.4px, 13px) rotate(5deg) translate(-9.4px, -13px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(9.4px, 13px) rotate(-4deg) translate(-9.4px, -13px)}}
+    @keyframes s1ig3pz0_3{0%{transform:translate(14.6px, 13px) rotate(-4deg) translate(-14.6px, -13px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(14.6px, 13px) rotate(5deg) translate(-14.6px, -13px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(14.6px, 13px) rotate(-4deg) translate(-14.6px, -13px)}}
+    @keyframes s1ig3pz0_4{0%{transform:translate(17.6px, 12.2px) rotate(-4deg) translate(-17.6px, -12.2px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(17.6px, 12.2px) rotate(5deg) translate(-17.6px, -12.2px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(17.6px, 12.2px) rotate(-4deg) translate(-17.6px, -12.2px)}}
+    @keyframes s1ig3pz0_5{0%{transform:translate(20.6px, 9.4px) rotate(-4deg) translate(-20.6px, -9.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(20.6px, 9.4px) rotate(5deg) translate(-20.6px, -9.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(20.6px, 9.4px) rotate(-4deg) translate(-20.6px, -9.4px)}}
+    .s1ig3pz0e6{transform-box:view-box;transform-origin:0 0;animation:s1ig3pz0_0 3.4s linear 0s infinite}
+    .s1ig3pz0e7{transform-box:view-box;transform-origin:0 0;animation:s1ig3pz0_1 4s linear -0.4s infinite}
+    .s1ig3pz0e8{transform-box:view-box;transform-origin:0 0;animation:s1ig3pz0_2 4.6s linear -0.8s infinite}
+    .s1ig3pz0e9{transform-box:view-box;transform-origin:0 0;animation:s1ig3pz0_3 3.4s linear -1.2s infinite}
+    .s1ig3pz0e10{transform-box:view-box;transform-origin:0 0;animation:s1ig3pz0_4 4s linear -1.6s infinite}
+    .s1ig3pz0e11{transform-box:view-box;transform-origin:0 0;animation:s1ig3pz0_5 4.6s linear -2s infinite}
   </style>
-  <!-- 수양버들: 굵고 짧은 줄기, 둥근 머리에서 축 늘어진 연두색 가지들이 바람에 살랑 -->
-  <ellipse cx="12" cy="27" rx="7" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M10.4 27.2 C10.8 23 10 19.6 11 15 L13.2 15 C14 19.6 13.2 23 13.6 27.2 Z" fill="#8a6650" stroke-width="0.5"/>
-  </g>
-  <g class="s1ig3pz0e1">
-    
-    <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" fill="var(--leaf, #9ccc6a)">
-      <path d="M2.4 20 C1.6 14 1.8 9 3.6 6.4 C4.8 7.6 5 12 4.6 19.4 C4.2 20.6 2.8 21 2.4 20 Z"/>
-      <path d="M19.4 19.4 C19 12 19.2 7.6 20.4 6.4 C22.2 9 22.4 14 21.6 20 C21.2 21 19.8 20.6 19.4 19.4 Z"/>
-      <path d="M2.6 8 C2.2 3.8 6.4 1 12 1 C17.6 1 21.8 3.8 21.4 8 C20.6 10.4 3.4 10.4 2.6 8 Z"/>
-      <path d="M5.4 22 C4.8 16 5 11 6.4 8.4 C7.8 9.6 8 14 7.6 21.4 C7.2 22.6 5.8 23 5.4 22 Z"/>
-      <path d="M16.4 21.4 C16 14 16.2 9.6 17.6 8.4 C19 11 19.2 16 18.6 22 C18.2 23 16.8 22.6 16.4 21.4 Z"/>
-      <path d="M8.8 18.6 C8.4 14 8.8 10.6 10 8.8 C11.2 10.6 11.4 14 11 18.6 C10.6 19.6 9.2 19.6 8.8 18.6 Z"/>
-      <path d="M13 18.6 C12.6 14 12.8 10.6 14 8.8 C15.2 10.6 15.6 14 15.2 18.6 C14.8 19.6 13.4 19.6 13 18.6 Z"/>
-    </g>
-    <g fill="#c4e39a" opacity="0.9"><ellipse cx="9" cy="3.6" rx="3.4" ry="0.9"/><ellipse cx="15.6" cy="4.6" rx="2.6" ry="0.7"/></g>
-    <g stroke="#7aae52" stroke-width="0.35" fill="none" stroke-linecap="round"><path d="M3.4 9 L3.4 18 M6.4 10.6 L6.4 20 M17.6 10.6 L17.6 20 M20.6 9 L20.6 18 M10 10.6 L10 17.6 M14 10.6 L14 17.6"/></g>
-  </g>
+  <!-- 수양버들: 휘어진 줄기, 둥근 연둣빛 머리, 길게 늘어진 가지들이 바람에 하늘하늘 (베이징 호숫가) -->
+  <ellipse cx="12" cy="27.2" rx="8" ry="1" fill="#3b5a2e" fill-opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round"><path d="M10.6 27 C10.8 22 9.6 18.6 11 14.4 L13.2 14.4 C14 18.6 13 22 13.6 27 Z" fill="#8a6a4a"/><path d="M11.6 17 Q8 14 6 12.6 M12.6 16 Q16 13.6 18.2 12.4" stroke-width="0.7" fill="none" stroke="#8a6a4a"/></g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="12" cy="8.6" rx="10" ry="6.6" fill="#8cc46a"/></g>
+  <ellipse cx="9.6" cy="6.4" rx="5" ry="2.6" fill="#b4dc8c" fill-opacity="0.8"/>
+  <g class="s1ig3pz0e6"><path d="M3.4 9.4 Q2.5999999999999996 14.5 3.1999999999999997 19.6" stroke="#5b4636" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M3.4 9.4 Q2.5999999999999996 14.5 3.1999999999999997 19.6" stroke="#7cbc5c" stroke-width="0.9" fill="none" stroke-linecap="round"/></g><g class="s1ig3pz0e7"><path d="M6.4 12.2 Q5.6000000000000005 17.4 6.2 22.6" stroke="#5b4636" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M6.4 12.2 Q5.6000000000000005 17.4 6.2 22.6" stroke="#7cbc5c" stroke-width="0.9" fill="none" stroke-linecap="round"/></g><g class="s1ig3pz0e8"><path d="M9.4 13 Q8.6 18.4 9.200000000000001 23.8" stroke="#5b4636" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M9.4 13 Q8.6 18.4 9.200000000000001 23.8" stroke="#7cbc5c" stroke-width="0.9" fill="none" stroke-linecap="round"/></g><g class="s1ig3pz0e9"><path d="M14.6 13 Q13.799999999999999 18.2 14.4 23.4" stroke="#5b4636" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M14.6 13 Q13.799999999999999 18.2 14.4 23.4" stroke="#7cbc5c" stroke-width="0.9" fill="none" stroke-linecap="round"/></g><g class="s1ig3pz0e10"><path d="M17.6 12.2 Q16.8 17.299999999999997 17.400000000000002 22.4" stroke="#5b4636" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M17.6 12.2 Q16.8 17.299999999999997 17.400000000000002 22.4" stroke="#7cbc5c" stroke-width="0.9" fill="none" stroke-linecap="round"/></g><g class="s1ig3pz0e11"><path d="M20.6 9.4 Q19.8 14.2 20.400000000000002 19" stroke="#5b4636" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M20.6 9.4 Q19.8 14.2 20.400000000000002 19" stroke="#7cbc5c" stroke-width="0.9" fill="none" stroke-linecap="round"/></g>
 </svg>

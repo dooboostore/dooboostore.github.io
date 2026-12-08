@@ -1,30 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 44">
-  <!-- 카사 바트요: 파도 같은 외벽과 가면 모양 발코니, 용 비늘 지붕. 밤엔 창이 빛난다 -->
-  <ellipse cx="27" cy="42.2" rx="24" ry="1.6" fill="#3b5a2e" opacity="0.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 58"><style>
+    @keyframes shkbiys_0{0%{opacity:0}50%{opacity:0.9}100%{opacity:0}}
+    @keyframes shkbiys_1{0%{opacity:0}50%{opacity:0.9}100%{opacity:0}}
+    @keyframes shkbiys_2{0%{opacity:0}50%{opacity:0.8}100%{opacity:0}}
+    .shkbiyse3{animation:shkbiys_0 3s linear 0s infinite}
+    .shkbiyse4{animation:shkbiys_1 3s linear 1.2s infinite}
+    .shkbiyse5{animation:shkbiys_2 3s linear 2.1s infinite}
+  </style>
+  <!-- 카사 바트요 (가우디): 용의 등처럼 비늘 기와가 덮인 둥근 지붕, 왼쪽엔 십자 꽃봉오리 탑, 파스텔 조각 타일(트렌카디스)이 반짝이는 물결 벽,
+       가면 모양 흰 발코니, 2층엔 뼈처럼 마디진 기둥의 큰 창, 1층은 물결 아치. 지붕 비늘이 천천히 반짝이고, 밤엔 창에 불이 든다 -->
+  <ellipse cx="20" cy="56.6" rx="18.6" ry="1.5" fill="#3b5a2e" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M8 42 L8 16 Q16 12 27 14 Q38 16 46 12 L46 42 Z" fill="#f2e3c8"/>
-    <path d="M8 20 Q18 16 27 18 Q37 20 46 16 L46 12 Q38 16 27 14 Q16 12 8 16 Z" fill="#7cc6ea"/>
-    <path d="M14 15 Q15 12 18 12 M24 14 Q25 11 28 11 M34 14 Q35 11 38 11" fill="none"/>
-    <path d="M27 14 L27 8 M24 10.4 L30 10.4" fill="none"/>
-    <circle cx="27" cy="6.6" r="1.6" fill="#f2c641"/>
-    <g fill="#fdfbf4">
-      <ellipse cx="17" cy="26" rx="4.4" ry="5"/>
-      <ellipse cx="27" cy="26" rx="4.4" ry="5"/>
-      <ellipse cx="37" cy="26" rx="4.4" ry="5"/>
-      <ellipse cx="22" cy="35" rx="4" ry="4.4"/>
-      <ellipse cx="32" cy="35" rx="4" ry="4.4"/>
-    </g>
-    <g fill="#4f6fb0">
-      <ellipse cx="17" cy="26.4" rx="2.4" ry="3"/>
-      <ellipse cx="27" cy="26.4" rx="2.4" ry="3"/>
-      <ellipse cx="37" cy="26.4" rx="2.4" ry="3"/>
-      <ellipse cx="22" cy="35.2" rx="2.2" ry="2.6"/>
-      <ellipse cx="32" cy="35.2" rx="2.2" ry="2.6"/>
-    </g>
+    <!-- 물결 벽 -->
+    <path d="M4 55 V16 C4 13 6 11.6 9 11.6 C14 11.6 16 13.4 20 13.4 C24 13.4 27 11.4 31.6 11.4 C34.4 11.4 36 13 36 16 V55 Z" fill="#f1ead9"/>
+    <!-- 용 등 지붕 -->
+    <path d="M10.6 13.2 C11 7.4 15.4 4 21.6 4 C28.6 4 34.4 7.6 36.4 13.6 C33 12.4 31 12 27.6 12.8 C23.6 13.8 18 14.2 10.6 13.2 Z" fill="#5aa38f"/>
   </g>
-  <g fill="#ffd77a" style="opacity: var(--night, 0)">
-    <ellipse cx="17" cy="26.4" rx="2.4" ry="3"/>
-    <ellipse cx="27" cy="26.4" rx="2.4" ry="3"/>
-    <ellipse cx="37" cy="26.4" rx="2.4" ry="3"/>
+  <!-- 비늘 기와 (청록 → 분홍 → 금빛) -->
+  <g stroke="#5b4636" stroke-width="0.25">
+    <g fill="#7cc0b0"><path d="M13 11.6 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M16.4 12 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M19.8 12.2 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M23.2 12 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M26.6 11.4 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M30 11 a1.6 1.6 0 0 1 3.2 0 Z"/></g>
+    <g fill="#e9a6b8"><path d="M14.4 9.2 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M17.8 9.4 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M21.2 9.4 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M24.6 9.2 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M28 9 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M31.2 9.6 a1.4 1.4 0 0 1 2.8 0 Z"/></g>
+    <g fill="#f2c96a"><path d="M16.2 6.8 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M19.6 6.4 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M23 6.4 a1.6 1.6 0 0 1 3.2 0 Z"/><path d="M26.4 6.8 a1.6 1.6 0 0 1 3.2 0 Z"/></g>
   </g>
+  <!-- 용 등뼈 -->
+  <path d="M14 7 C17 4.2 26 3.4 31.6 7.4" fill="none" stroke="#c2523f" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M14 7 C17 4.2 26 3.4 31.6 7.4" fill="none" stroke="#5b4636" stroke-width="0.3" stroke-dasharray="0.6 1.2" stroke-linecap="round"/>
+  <!-- 비늘이 햇빛에 반짝 -->
+  <g fill="#fff">
+    <circle cx="20" cy="8.6" r="0.5" class="shkbiyse3"/>
+    <circle cx="27" cy="10.4" r="0.45" class="shkbiyse4"/>
+    <circle cx="16" cy="11" r="0.4" class="shkbiyse5"/>
+  </g>
+  <!-- 십자 꽃봉오리 탑 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6.8 14 L7.6 6.6 Q8.6 5.8 9.6 6.6 L10.4 14 Z" fill="#f1ead9"/>
+    <circle cx="8.6" cy="4.6" r="2.2" fill="#f2c96a"/>
+    <path d="M8.6 1 V8.2 M5 4.6 H12.2" stroke="#4f6fb0" stroke-width="0.9"/>
+    <circle cx="8.6" cy="4.6" r="0.8" fill="#c2523f"/>
+  </g>
+  <g fill="#7cc0b0" opacity="0.8"><circle cx="8" cy="9" r="0.45"/><circle cx="9.2" cy="11" r="0.45"/></g>
+  <!-- 트렌카디스 조각 타일 -->
+  <g opacity="0.75">
+    <g fill="#8cc6e6"><circle cx="7" cy="18" r="0.6"/><circle cx="33" cy="20" r="0.7"/><circle cx="12" cy="27" r="0.5"/><circle cx="29" cy="31" r="0.6"/><circle cx="18" cy="17" r="0.5"/><circle cx="25" cy="22.6" r="0.5"/></g>
+    <g fill="#9fd4a8"><circle cx="10" cy="15.6" r="0.5"/><circle cx="30" cy="16" r="0.6"/><circle cx="21" cy="28" r="0.55"/><circle cx="6.6" cy="31" r="0.5"/><circle cx="34" cy="27" r="0.5"/></g>
+    <g fill="#f4b6c8"><circle cx="15" cy="21.4" r="0.55"/><circle cx="27" cy="16.6" r="0.5"/><circle cx="33.6" cy="33" r="0.5"/><circle cx="9" cy="23" r="0.45"/></g>
+    <g fill="#f2c96a"><circle cx="23" cy="16.4" r="0.45"/><circle cx="12.6" cy="32" r="0.45"/><circle cx="31" cy="24.8" r="0.45"/></g>
+  </g>
+  <!-- 가면 발코니 + 창 : 3층 × 3칸 -->
+  <g id="mask">
+    <rect x="8.2" y="16.4" width="4.4" height="5.8" rx="2" fill="#7d93a6" stroke="#5b4636" stroke-width="0.4"/>
+    <rect x="8.6" y="16.8" width="3.6" height="5" rx="1.7" fill="#ffd77a" style="opacity: var(--night, 0)"/>
+    <path d="M7.4 20.6 C7.4 19.4 8.6 19 10.4 19.6 C12.2 19 13.4 19.4 13.4 20.6 C13.4 22.4 12.2 23.2 10.4 23.2 C8.6 23.2 7.4 22.4 7.4 20.6 Z" fill="#fbf8f2" stroke="#5b4636" stroke-width="0.4"/>
+    <ellipse cx="9.3" cy="20.8" rx="0.55" ry="0.7" fill="#5b4636"/><ellipse cx="11.5" cy="20.8" rx="0.55" ry="0.7" fill="#5b4636"/>
+  </g>
+  <use href="#mask" x="9.6" y="-1"/><use href="#mask" x="19.2"/>
+  <use href="#mask" y="7.6"/><use href="#mask" x="9.6" y="6.8"/><use href="#mask" x="19.2" y="7.6"/>
+  <!-- 2층: 뼈 기둥 큰 창 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <path d="M5.6 44 V36.4 C5.6 34 8 33 11 33.4 C14 32.6 16 34 20 34 C24 34 26 32.6 29 33.4 C32 33 34.4 34 34.4 36.4 V44 Z" fill="#8fb4c4"/>
+  </g>
+  <path d="M6.2 43.4 V36.8 C6.2 34.8 8.2 33.9 11 34.2 C14 33.4 16 34.8 20 34.8 C24 34.8 26 33.4 29 34.2 C31.8 33.9 33.8 34.8 33.8 36.8 V43.4 Z" fill="#ffd77a" style="opacity: var(--night, 0)"/>
+  <path d="M8 36 L11.6 35.2" stroke="#fff" stroke-width="0.6" opacity="0.6" stroke-linecap="round"/>
+  <g fill="#fbf8f2" stroke="#5b4636" stroke-width="0.35">
+    <path d="M10.6 44 V35 C10.6 34 12.2 34 12.2 35 V44 Z"/><ellipse cx="11.4" cy="38.6" rx="1.2" ry="0.7"/>
+    <path d="M19.2 44 V35.6 C19.2 34.6 20.8 34.6 20.8 35.6 V44 Z"/><ellipse cx="20" cy="39.4" rx="1.2" ry="0.7"/>
+    <path d="M27.8 44 V35 C27.8 34 29.4 34 29.4 35 V44 Z"/><ellipse cx="28.6" cy="38.6" rx="1.2" ry="0.7"/>
+  </g>
+  <!-- 1층: 물결 아치 (석재) -->
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round">
+    <path d="M4 55 V45 C6 43.4 9 43.6 11 45 C13.6 43.4 17 43.6 20 45 C23 43.6 26.4 43.4 29 45 C31 43.6 34 43.4 36 45 V55 Z" fill="#cdbb98"/>
+    <path d="M7 55 V50 C7 48 8.4 47 10 47 C11.6 47 13 48 13 50 V55 Z" fill="#7d93a6"/>
+    <path d="M16.6 55 V49.4 C16.6 47.4 18.2 46.4 20 46.4 C21.8 46.4 23.4 47.4 23.4 49.4 V55 Z" fill="#8a5a3f"/>
+    <path d="M27 55 V50 C27 48 28.4 47 30 47 C31.6 47 33 48 33 50 V55 Z" fill="#7d93a6"/>
+  </g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><path d="M7.5 54.6 V50.2 C7.5 48.5 8.6 47.5 10 47.5 C11.4 47.5 12.5 48.5 12.5 50.2 V54.6 Z"/><path d="M27.5 54.6 V50.2 C27.5 48.5 28.6 47.5 30 47.5 C31.4 47.5 32.5 48.5 32.5 50.2 V54.6 Z"/></g>
+  <!-- 2톤 명암 -->
+  <path d="M5.2 16 C5.2 14 6.6 12.8 9 12.8" stroke="#fff" stroke-width="0.8" opacity="0.4" fill="none" stroke-linecap="round"/>
+  <path d="M34 16 V54" stroke="#000" stroke-opacity="0.08" stroke-width="2.4"/>
+  <path d="M15 6 C18 4.8 22 4.6 25 5" stroke="#fff" stroke-width="0.7" opacity="0.35" fill="none" stroke-linecap="round"/>
 </svg>

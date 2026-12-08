@@ -1,17 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 24 24" data-foot="0.5 0.5">
-  <!-- 파커 탐사선 (위에서 본 모습, 머리가 위쪽): 하얀 방열판과 파란 태양전지 날개 -->
-  <ellipse cx="0" cy="2" rx="6" ry="10" fill="#fff" opacity="0.25"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 24 24" data-foot="0.5 0.5"><style>
+    @keyframes sgpx1fh_0{0%{opacity:0.2}50%{opacity:0.5}100%{opacity:0.2}}
+    .sgpx1fhe1{animation:sgpx1fh_0 2.6s linear 0s infinite}
+  </style>
+  <!-- 파커 태양 탐사선 (위에서 본 모습, 앞이 위쪽): 맨 앞에 두툼한 흰 방열 방패(태양 쪽 면이 뜨겁게 달아오른다), 그 그늘 뒤에 숨은 팔각 본체, 뒤로 젖힌 작은 태양전지 날개 두 장, 뒤쪽 고이득 안테나 접시와 자력계 막대 -->
+  <!-- 방패 앞 열기 -->
+  <ellipse cx="0" cy="-8.6" rx="8" ry="2.4" fill="#ffb458" opacity="0.35" class="sgpx1fhe1">
+    
+  </ellipse>
   <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M-7 -1 L-3.4 -1 L-3.4 3 L-7 3 Z" fill="#4f6fb0"/>
-    <path d="M-7 -1 L-4.5 -1 M-7 0.4 L-4.5 0.4 M-7 1.8 L-4.5 1.8" stroke="#a8c4e8" stroke-width="0.3"/>
-    <path d="M7 -1 L3.4 -1 L3.4 3 L7 3 Z" fill="#4f6fb0"/>
-    <path d="M7 -1 L4.5 -1 M7 0.4 L4.5 0.4 M7 1.8 L4.5 1.8" stroke="#a8c4e8" stroke-width="0.3"/>
-    <path d="M0 -9.4 L3.4 -5.4 L2.2 2.4 L0 5 L-2.2 2.4 L-3.4 -5.4 Z" fill="#f2f4f6"/>
-    <path d="M0 -9.4 L3.4 -5.4 L2.2 2.4 L0 5 L-2.2 2.4 L-3.4 -5.4 Z" fill="none"/>
-    <path d="M0 -9.4 L1.4 -5.8 L0.8 1.4 L0 3.4 L-0.8 1.4 L-1.4 -5.8 Z" fill="#d8dce2"/>
-    <rect x="-1.2" y="4.6" width="2.4" height="2.6" rx="0.5" fill="#8a8f98"/>
-    <path d="M0 7.2 L0 9.4" fill="none"/>
-    <path d="M-1.6 8.2 L1.6 8.2 L1 9.6 L-1 9.6 Z" fill="#e8b64a"/>
-    <circle cx="0" cy="-3" r="0.9" fill="#4f6fb0"/>
+    <!-- 자력계 막대 -->
+    <path d="M0 3.4 L0 10.4" fill="none" stroke-width="0.5"/>
+    <circle cx="0" cy="10.6" r="0.7" fill="#c9ccd4"/>
+    <!-- 버팀대 -->
+    <path d="M-3 -5.6 L-2 -2.2 M3 -5.6 L2 -2.2 M0 -5.8 L0 -2.4" fill="none" stroke-width="0.4"/>
+    <!-- 태양전지 날개 (뒤로 젖힘) -->
+    <path d="M-2.6 -0.6 L-7.6 2.4 Q-8.2 3.2 -7.4 3.6 L-2.6 1.6 Z" fill="#3f63a8"/>
+    <path d="M2.6 -0.6 L7.6 2.4 Q8.2 3.2 7.4 3.6 L2.6 1.6 Z" fill="#3f63a8"/>
+    <path d="M-4 0.4 L-4.4 2.2 M-5.6 1.4 L-6 2.8 M4 0.4 L4.4 2.2 M5.6 1.4 L6 2.8" fill="none" stroke="#a8c4e8" stroke-width="0.25"/>
+    <!-- 팔각 본체 (금박) -->
+    <path d="M-1.6 -2.6 L1.6 -2.6 L2.8 -1.4 L2.8 2 L1.6 3.4 L-1.6 3.4 L-2.8 2 L-2.8 -1.4 Z" fill="#e8b84a"/>
+    <!-- 안테나 접시 -->
+    <ellipse cx="0" cy="4.4" rx="2" ry="1.1" fill="#eef0f3"/>
+    <circle cx="0" cy="4.4" r="0.35" fill="#8a8f98"/>
+    <!-- 방열 방패: 두툼한 원반을 위에서 본 모양 -->
+    <path d="M-7.6 -8.2 C-7.6 -10 -4 -10.8 0 -10.8 C4 -10.8 7.6 -10 7.6 -8.2 L7.6 -6.6 C7.6 -5 4 -4.4 0 -4.4 C-4 -4.4 -7.6 -5 -7.6 -6.6 Z" fill="#f4f1ea"/>
+    <path d="M-7.6 -8.2 C-7.6 -6.6 -4 -6 0 -6 C4 -6 7.6 -6.6 7.6 -8.2" fill="none" stroke-width="0.35"/>
   </g>
+  <!-- 금박 주름 · 방패 그을림 · 하이라이트 -->
+  <path d="M-1.6 -1 Q-0.4 -1.6 0.6 -0.6 T2 0.6 M-2 1.4 Q-0.8 0.6 0.4 1.8" fill="none" stroke="#b5832a" stroke-width="0.3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M-7.2 -8.6 C-6.4 -10 -3 -10.4 0 -10.4 C3 -10.4 6.4 -10 7.2 -8.6" fill="none" stroke="#e0a25a" stroke-width="0.6" stroke-linecap="round" opacity="0.6"/>
+  <path d="M-5 -6.8 Q0 -6.2 5 -6.8" fill="none" stroke="#000" stroke-opacity="0.1" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M-1.8 -2 L1.4 -2" stroke="#ffffff" stroke-opacity="0.5" stroke-width="0.4" stroke-linecap="round"/>
 </svg>

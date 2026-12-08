@@ -1,15 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" data-foot="0.5 0.9">
-  <!-- 하이비스커스: 하와이의 꽃, 큰 꽃잎과 긴 수술 -->
-  <ellipse cx="12" cy="22.2" rx="8" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M12 22 L12 12" fill="none"/>
-    <g fill="#7cb366"><path d="M12 18 Q8 17 6 14 Q10 14 12 16 Z"/><path d="M12 20 Q16 19 18 16 Q14 16 12 18 Z"/></g>
-    <g fill="var(--petal, #e9577a)">
-      <path d="M12 12 Q9 6 4 5 Q5 10 9 12 Q6 12 4 15 Q8 17 12 12 Z"/>
-      <path d="M12 12 Q15 6 20 5 Q19 10 15 12 Q18 12 20 15 Q16 17 12 12 Z"/>
-      <path d="M12 12 Q12 6 12 3 Q10 6 10.4 12 Q8 10 6 11 Q8.4 13.4 12 12 Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 24" data-foot="0.5 0.92"><style>
+    @keyframes sjtumn8_0{0%{transform:translate(13px, 22px) rotate(-1.6deg) translate(-13px, -22px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(13px, 22px) rotate(1.6deg) translate(-13px, -22px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(13px, 22px) rotate(-1.6deg) translate(-13px, -22px)}}
+    .sjtumn8e1{transform-box:view-box;transform-origin:0 0;animation:sjtumn8_0 4.6s linear 0s infinite}
+  </style>
+  <!-- 히비스커스 덤불 (하와이 주 꽃): 반질반질한 잎이 둥글게 모인 덤불에 큰 꽃 네 송이(변수 petal).
+       꽃잎 다섯 장은 가장자리가 물결치고, 가운데는 짙은 눈과 길게 뻗은 수술. 덤불이 바람에 살랑인다 -->
+  <ellipse cx="13" cy="22.2" rx="11" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+  <g class="sjtumn8e1">
+    
+    <!-- 덤불 -->
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+      <path d="M2.6 21.6 C1 18.6 2.4 14.6 5.6 13.6 C5.6 9.4 9.6 7 13 8.4 C16.4 6.6 20.6 9 20.6 13 C23.6 13.6 25 17.6 23.4 21.6 Z" fill="#4f8a55"/>
     </g>
-    <path d="M12 12 L15.5 8.5" fill="none"/>
-    <g fill="#f2c641"><circle cx="15.8" cy="8.2" r="0.9"/><circle cx="15" cy="7.4" r="0.4"/><circle cx="16.4" cy="7.6" r="0.4"/><circle cx="15.4" cy="9" r="0.4"/></g>
+    <!-- 잎 -->
+    <g fill="#6aac63" stroke="#5b4636" stroke-width="0.3">
+      <path d="M5 16 C5.4 13.6 7.4 12.8 8.6 13.4 C8 15.4 6.6 16.4 5 16 Z"/>
+      <path d="M19.6 12.2 C21.6 12 23 13.6 22.6 15 C21 15 19.8 13.8 19.6 12.2 Z"/>
+      <path d="M10 10.4 C10.6 8.6 12.6 8.2 13.6 9 C12.8 10.6 11.4 11 10 10.4 Z"/>
+      <path d="M15 19.6 C16.4 18.2 18.6 18.6 19 19.8 C17.6 20.8 16 20.6 15 19.6 Z"/>
+      <path d="M3.6 20 C4.2 18.4 6 18 7 18.8 C6.2 20 4.8 20.4 3.6 20 Z"/>
+    </g>
+    <g stroke="#fff" stroke-width="0.4" opacity="0.35" fill="none" stroke-linecap="round"><path d="M6 14.6 L7.4 13.8"/><path d="M20.4 13 L21.8 14"/><path d="M11 9.8 L12.6 9.2"/></g>
+    <!-- 꽃 -->
+    <g id="flower">
+      <g fill="var(--petal, #ef5a6f)" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+        <path d="M8 12 C6.6 10.8 6.8 8.8 8.2 8.6 C9 8.4 9.4 9.4 9 10.4 Z"/>
+        <path d="M9 10.4 C9.4 8.6 11.4 8.2 12 9.4 C12.4 10.2 11.4 11 10.2 11.4 Z"/>
+        <path d="M10.2 11.4 C12 11.4 13 13.2 11.8 14 C11 14.6 10.2 13.8 9.8 12.8 Z"/>
+        <path d="M9.8 12.8 C9.6 14.6 7.6 15 7 13.8 C6.6 13 7.6 12.4 8.4 12.2 Z"/>
+        <path d="M8.4 12.2 C6.8 12.8 5.2 11.6 5.8 10.4 C6.2 9.6 7.4 9.8 8 10.6 Z"/>
+      </g>
+      <circle cx="9" cy="11.4" r="1.1" fill="#9c2a3e"/>
+      <path d="M9 11.4 L11.4 8.6" stroke="#f2c641" stroke-width="0.4" stroke-linecap="round"/>
+      <circle cx="11.5" cy="8.5" r="0.45" fill="#f2c641" stroke="#5b4636" stroke-width="0.2"/>
+      <path d="M7.4 9.4 L8 9.2" stroke="#fff" stroke-width="0.4" opacity="0.5" stroke-linecap="round"/>
+    </g>
+    <use href="#flower" x="8.6" y="-2.6"/>
+    <use href="#flower" x="5.4" y="5.4"/>
+    <use href="#flower" x="-3.4" y="5.2" transform="rotate(-12 6 16)"/>
   </g>
 </svg>

@@ -1,27 +1,134 @@
 {
  "radiusKm": 24622,
  "surface": [
-  "#5f7fe8",
-  "#2c3fa0"
+  "#6f8df0",
+  "#2a3a9c"
  ],
- "glow": "#7f9ff0",
+ "glow": "#86a2f2",
  "features": "features.json",
  "styles": {
-  "band": {
-   "stroke": "#8fa8f0",
+  "band-light": {
+   "stroke": "#7f9cf0",
+   "opacity": 0.45
+  },
+  "band-dark": {
+   "stroke": "#2b3c96",
+   "opacity": 0.5
+  },
+  "polar": {
+   "stroke": "#3b4fae",
+   "opacity": 0.5
+  },
+  "gds-halo": {
+   "stroke": "#3b56c8",
    "opacity": 0.6
   },
-  "spot": {
-   "fill": "#1c2a6e",
-   "stroke": "#101a4e"
+  "gds": {
+   "stroke": "#182463",
+   "opacity": 0.9
   },
-  "streak": {
-   "stroke": "#dfe8ff",
-   "opacity": 0.8
+  "methane": {
+   "stroke": "#f3f7ff",
+   "opacity": 0.85
+  },
+  "scooter": {
+   "stroke": "#eef3ff",
+   "opacity": 0.9
   }
  },
  "spin": 2,
  "radio": false,
  "atmosphere": false,
- "traffic": []
+ "traffic": [
+  {
+   "use": "space/triton.svg",
+   "kind": "space",
+   "orbitR": 2.85,
+   "upright": true,
+   "name": {
+    "ko": "트리톤 (해왕성을 거꾸로 도는 위성)",
+    "en": "Triton (Neptune's backward-orbiting moon)",
+    "zh": "海卫一（逆行卫星）"
+   },
+   "dur": 300,
+   "count": 1,
+   "size": 24,
+   "path": [
+    [
+     180,
+     0
+    ],
+    [
+     150,
+     -12
+    ],
+    [
+     120,
+     -20
+    ],
+    [
+     90,
+     -23
+    ],
+    [
+     60,
+     -20
+    ],
+    [
+     30,
+     -12
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     -30,
+     12
+    ],
+    [
+     -60,
+     20
+    ],
+    [
+     -90,
+     23
+    ],
+    [
+     -120,
+     20
+    ],
+    [
+     -150,
+     12
+    ],
+    [
+     -180,
+     0
+    ]
+   ],
+   "z": 6000000
+  }
+ ],
+ "graticule": false,
+ "rings": {
+  "pole": [
+   0,
+   90
+  ],
+  "bands": [
+   [
+    2.14,
+    2.155,
+    "#9fb0e8",
+    0.35
+   ],
+   [
+    2.53,
+    2.55,
+    "#b8c6f0",
+    0.45
+   ]
+  ]
+ }
 }

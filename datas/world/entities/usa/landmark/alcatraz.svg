@@ -1,20 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 36">
-  <!-- 알카트라즈: 만 한가운데 바위섬, 등대와 감옥. 밤엔 등대 불빛이 빙빙 돈다 -->
-  <ellipse cx="28" cy="34" rx="25" ry="1.6" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M4 34 Q6 26 14 24 Q22 22 30 23 Q40 24 48 28 Q52 30 52 34 Z" fill="#8a8a72"/>
-    <path d="M10 29 Q18 26 28 26.4 Q38 26.8 46 29" fill="none" opacity="0.4"/>
-    <rect x="16" y="14" width="22" height="11" rx="1.4" fill="#d8d2c2"/>
-    <rect x="16" y="14" width="22" height="3" rx="1.4" fill="#000" opacity="0.08"/>
-    <g fill="#7d8a96"><rect x="18.6" y="17.4" width="2" height="3" rx="0.5"/><rect x="22.4" y="17.4" width="2" height="3" rx="0.5"/><rect x="26.4" y="17.4" width="2" height="3" rx="0.5"/><rect x="30.4" y="17.4" width="2" height="3" rx="0.5"/><rect x="34.4" y="17.4" width="2" height="3" rx="0.5"/><rect x="18.6" y="21.4" width="2" height="2.6" rx="0.5"/><rect x="22.4" y="21.4" width="2" height="2.6" rx="0.5"/><rect x="26.4" y="21.4" width="2" height="2.6" rx="0.5"/><rect x="30.4" y="21.4" width="2" height="2.6" rx="0.5"/><rect x="34.4" y="21.4" width="2" height="2.6" rx="0.5"/></g>
-    <rect x="24" y="4" width="6" height="11" rx="1" fill="#f1ece0"/>
-    <path d="M23 4 L31 4 L29.6 0.8 L24.4 0.8 Z" fill="#5f7a8a"/>
-    <rect x="26" y="7" width="2" height="3" rx="0.5" fill="#4f6fb0"/>
-    <rect x="25" y="12.6" width="4" height="1.6" rx="0.6" fill="#8a5a3f"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40"><style>
+    @keyframes somkvct_0{0%{rx:27px;animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{rx:29.4px;animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{rx:27px}}
+    @keyframes somkvct_1{0%{opacity:0.55}50%{opacity:0.25}100%{opacity:0.55}}
+    @keyframes somkvct_2{0%{opacity:1}50%{opacity:0.1}100%{opacity:1}}
+    @keyframes somkvct_3{0%{opacity:0.1}50%{opacity:1}100%{opacity:0.1}}
+    .somkvcte4{animation:somkvct_0 3.4s linear 0s infinite,somkvct_1 3.4s linear 0s infinite}
+    .somkvcte5{animation:somkvct_2 4s linear 0s infinite}
+    .somkvcte6{animation:somkvct_3 4s linear 0s infinite}
+  </style>
+  <!-- 알카트라즈 섬: 바위 절벽 섬 위에 길쭉한 흰 감옥 건물(창살 창이 줄지어), 왼쪽엔 흰 등대, 오른쪽엔 다리 달린 급수탑,
+       아래 선착장과 작은 정원·나무. 섬 둘레로 하얀 물거품이 찰랑이고, 밤엔 등대 불빛이 돈다. 장면에선 layer water -->
+  <!-- 물거품 -->
+  <ellipse cx="30" cy="35" rx="28" ry="3.6" fill="#ffffff" opacity="0.5" class="somkvcte4">
+    
+    
+  </ellipse>
+  <ellipse cx="30" cy="35.4" rx="26" ry="2.6" fill="#1d4a66" opacity="0.12"/>
+  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 바위 섬 -->
+    <path d="M4 34.6 C3 31 5 28 8 26.6 C10 22 14 20 19 20 L44 19.6 C49 19.6 53 22 54.4 26 C57 27.6 58 31 56.4 34.6 C46 36.8 14 36.8 4 34.6 Z" fill="#a8977a"/>
+    <!-- 윗면 풀밭 -->
+    <path d="M9.4 26.4 C11 22.6 14.6 21 19 21 L44 20.8 C48 20.8 51.4 22.6 52.6 25.8 C46 27.4 16 27.6 9.4 26.4 Z" fill="#8cc56f"/>
   </g>
-  <g fill="#ffd77a" style="opacity: var(--night, 0)">
-    <rect x="26" y="7" width="2" height="3" rx="0.5"/>
-    <rect x="18.9" y="17.7" width="1.4" height="2.4" rx="0.4"/><rect x="26.7" y="17.7" width="1.4" height="2.4" rx="0.4"/>
+  <!-- 절벽 결 -->
+  <g stroke="#7a6a52" stroke-width="0.4" stroke-linecap="round" opacity="0.6" fill="none"><path d="M10 30 l1.2 3 M16 29 l0.8 4 M24 30 l0.4 3.6 M33 30 l-0.2 3.8 M41 29.6 l-0.6 3.8 M48 29 l-1 3.6 M53 30 l-1.4 3"/></g>
+  <path d="M6 33.6 C16 35.4 44 35.4 55 33.6" stroke="#000" stroke-opacity="0.12" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <!-- 급수탑 (뒤 오른쪽) -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M46 22 L47 13.4 M52 22 L51 13.4 M46.6 18 L51.4 18" fill="none"/>
+    <rect x="45" y="8" width="8" height="5.8" rx="1.6" fill="#ece6da"/>
+    <path d="M45.4 8.4 Q49 5.6 52.6 8.4 Z" fill="#c2774e"/>
   </g>
-  <path d="M8 31 Q18 29 28 29.4" stroke="#fff" stroke-width="0.6" opacity="0.4" fill="none" stroke-linecap="round"/>
+  <path d="M46 10.8 H52" stroke="#c2774e" stroke-width="0.6" opacity="0.6"/>
+  <!-- 감옥 건물 -->
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round">
+    <rect x="15" y="11.4" width="28" height="12" rx="1.2" fill="#ece6da"/>
+    <rect x="14.2" y="10" width="29.6" height="2.4" rx="1" fill="#c9c2b4"/>
+    <rect x="20" y="8.4" width="18" height="2.4" rx="1" fill="#d6cfc3"/>
+  </g>
+  <!-- 창살 창 -->
+  <g fill="#5f6b78">
+    <rect x="17" y="14" width="2" height="3.2" rx="0.5"/><rect x="20.6" y="14" width="2" height="3.2" rx="0.5"/><rect x="24.2" y="14" width="2" height="3.2" rx="0.5"/><rect x="27.8" y="14" width="2" height="3.2" rx="0.5"/><rect x="31.4" y="14" width="2" height="3.2" rx="0.5"/><rect x="35" y="14" width="2" height="3.2" rx="0.5"/><rect x="38.6" y="14" width="2" height="3.2" rx="0.5"/>
+    <rect x="17" y="18.6" width="2" height="3.2" rx="0.5"/><rect x="20.6" y="18.6" width="2" height="3.2" rx="0.5"/><rect x="24.2" y="18.6" width="2" height="3.2" rx="0.5"/><rect x="31.4" y="18.6" width="2" height="3.2" rx="0.5"/><rect x="35" y="18.6" width="2" height="3.2" rx="0.5"/><rect x="38.6" y="18.6" width="2" height="3.2" rx="0.5"/>
+  </g>
+  <g stroke="#ece6da" stroke-width="0.3" opacity="0.8"><path d="M18 14 V17.2 M21.6 14 V17.2 M25.2 14 V17.2 M28.8 14 V17.2 M32.4 14 V17.2 M36 14 V17.2 M39.6 14 V17.2 M18 18.6 V21.8 M21.6 18.6 V21.8 M25.2 18.6 V21.8 M32.4 18.6 V21.8 M36 18.6 V21.8 M39.6 18.6 V21.8"/></g>
+  <path d="M27.6 23.4 V20 C27.6 18.8 28.4 18.2 29 18.2 C29.6 18.2 30.4 18.8 30.4 20 V23.4 Z" fill="#6b4f3a" stroke="#5b4636" stroke-width="0.4"/>
+  <g fill="#ffd77a" style="opacity: calc(var(--night, 0) * 0.8)"><rect x="20.6" y="14" width="2" height="3.2" rx="0.5"/><rect x="31.4" y="14" width="2" height="3.2" rx="0.5"/><rect x="35" y="18.6" width="2" height="3.2" rx="0.5"/></g>
+  <rect x="15.6" y="12.6" width="26.8" height="0.8" rx="0.4" fill="#fff" opacity="0.4"/>
+  <rect x="15.6" y="21.6" width="26.8" height="1.4" rx="0.6" fill="#000" opacity="0.08"/>
+  <!-- 등대 (왼쪽) -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M9.8 24.4 L10.6 8.6 L13.4 8.6 L14.2 24.4 Z" fill="#fbf8f2"/>
+    <rect x="9.6" y="7" width="4.8" height="1.8" rx="0.7" fill="#5f6b78"/>
+    <rect x="10.4" y="4.4" width="3.2" height="2.8" rx="0.8" fill="#ffe9a3"/>
+    <path d="M10 4.6 Q12 2.6 14 4.6 Z" fill="#3e4348"/>
+  </g>
+  <path d="M10.9 10 L10.6 23" stroke="#fff" stroke-width="0.5" opacity="0.6"/>
+  <circle cx="12" cy="5.8" r="1.2" fill="#fff4b8" style="opacity: calc(0.3 + var(--night, 0) * 0.7)"/>
+  <!-- 밤: 도는 등대 빛 -->
+  <g style="opacity: calc(var(--night, 0) * 0.45)">
+    <path d="M12 5.8 L-4 2.6 L-4 8.6 Z" fill="#ffe08a" class="somkvcte5">
+      
+    </path>
+    <path d="M12 5.8 L28 2.6 L28 8.6 Z" fill="#ffe08a" class="somkvcte6">
+      
+    </path>
+  </g>
+  <!-- 정원 · 나무 -->
+  <g stroke="#5b4636" stroke-width="0.4">
+    <circle cx="7.6" cy="26.4" r="1.8" fill="#6aac63"/><circle cx="45" cy="24.4" r="1.6" fill="#6aac63"/><circle cx="51.6" cy="25.4" r="1.4" fill="#7cb366"/>
+    <circle cx="18" cy="25" r="0.6" fill="#f08fb0"/><circle cx="20" cy="25.4" r="0.6" fill="#f2c641"/><circle cx="37" cy="25.2" r="0.6" fill="#f08fb0"/>
+  </g>
+  <!-- 선착장 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <rect x="38" y="30.6" width="13" height="2.2" rx="0.8" fill="#b07a52"/>
+    <rect x="40" y="27" width="7" height="4" rx="0.8" fill="#ece6da"/>
+    <path d="M39.6 27.4 L43.5 25.4 L47.4 27.4 Z" fill="#c2774e"/>
+  </g>
+  <rect x="42.2" y="28.4" width="2.4" height="1.6" rx="0.4" fill="#7d93a6"/>
 </svg>

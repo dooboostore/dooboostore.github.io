@@ -1,21 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 24 24" data-foot="0.5 0.5"><style>
-    @keyframes sqd0{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
-    .sqde1{animation:sqd0 2.2s ease-in-out 0s infinite;transform-box:fill-box;transform-origin:50% 40%}
+    @keyframes s1flxgz5_0{0%{transform:translate(-0.6px, 3px) rotate(-6deg) translate(0.6px, -3px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(-0.6px, 3px) rotate(8deg) translate(0.6px, -3px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(-0.6px, 3px) rotate(-6deg) translate(0.6px, -3px)}}
+    @keyframes s1flxgz5_1{0%{transform:translate(0.6px, 3px) rotate(6deg) translate(-0.6px, -3px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(0.6px, 3px) rotate(-8deg) translate(-0.6px, -3px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(0.6px, 3px) rotate(6deg) translate(-0.6px, -3px)}}
+    @keyframes s1flxgz5_2{0%{transform:skewX(-5deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:skewX(5deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewX(-5deg)}}
+    .s1flxgz5e3{transform-box:view-box;transform-origin:0 0;animation:s1flxgz5_0 3s linear 0s infinite}
+    .s1flxgz5e4{transform-box:view-box;transform-origin:0 0;animation:s1flxgz5_1 3.4s linear 0s infinite}
+    .s1flxgz5e5{transform-box:view-box;transform-origin:0 0;animation:s1flxgz5_2 2.4s linear 0s infinite}
   </style>
-  <!-- 아기 대왕오징어 (위에서 본 모습, 머리가 위쪽): 왕눈이에 짧은 다리 10개 -->
-  <g class="sqde1">
-    <g stroke="#5b4636" stroke-width="0.4" fill="none" stroke-linecap="round" opacity="0.9">
-      <path d="M-2.2 3 Q-3.8 6.8 -3.4 10.4"/><path d="M-0.7 3.2 Q-1.4 7 -0.7 10.8"/><path d="M0.7 3.2 Q1.4 7 0.7 10.8"/><path d="M2.2 3 Q3.8 6.8 3.4 10.4"/>
-      <path d="M-3 3.2 Q-5.6 5.8 -5.8 8.8 M3 3.2 Q5.6 5.8 5.8 8.8"/>
+  <!-- 대왕오징어 (위에서 본 모습, 외투막 끝이 진행 방향인 위쪽): 붉은 반점의 긴 외투막과 끝의 둥근 지느러미, 접시만 한 큰 눈, 뒤로 나풀거리는 여덟 다리와 끝이 넓적한 긴 촉완 두 개 -->
+  <ellipse cx="0" cy="0.4" rx="5" ry="11" fill="#ffffff" opacity="0.28"/>
+  <!-- 긴 촉완 두 개 -->
+  <g fill="none" stroke-linecap="round">
+    <g class="s1flxgz5e3">
+      
+      <path d="M-0.6 3 C-1.4 6 -3.4 7.6 -3.6 9.8 C-3.8 10.8 -4.6 11.4 -5.4 11.6" stroke="#5b4636" stroke-width="0.9"/>
+      <path d="M-0.6 3 C-1.4 6 -3.4 7.6 -3.6 9.8 C-3.8 10.8 -4.6 11.4 -5.4 11.6" stroke="#d9786e" stroke-width="0.45"/>
+      <ellipse cx="-4.6" cy="11.1" rx="1" ry="0.6" fill="#d9786e" stroke="#5b4636" stroke-width="0.3" transform="rotate(-30 -4.6 11.1)"/>
     </g>
-    <g fill="#d89aae" stroke="#5b4636" stroke-width="0.35"><circle cx="-3.4" cy="10.8" r="0.7"/><circle cx="-0.7" cy="11.2" r="0.7"/><circle cx="0.7" cy="11.2" r="0.7"/><circle cx="3.4" cy="10.8" r="0.7"/><circle cx="-5.8" cy="9" r="0.6"/><circle cx="5.8" cy="9" r="0.6"/></g>
-    <path d="M0 -10.6 C2.8 -10.6 3.8 -6 3.4 -0.4 C3.1 3.4 2 5.4 0 5.8 C-2 5.4 -3.1 3.4 -3.4 -0.4 C-3.8 -6 -2.8 -10.6 0 -10.6 Z" fill="#cf8ba0" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/>
-    <path d="M0 -10.6 C1.2 -10.6 1.7 -7.6 1.5 -3.6 L-1.5 -3.6 C-1.7 -7.6 -1.2 -10.6 0 -10.6 Z" fill="#e8b4c2"/>
-    <path d="M-3.4 -7.6 C-5 -8.4 -5.6 -6.4 -4.8 -5 M3.4 -7.6 C5 -8.4 5.6 -6.4 4.8 -5" fill="#cf8ba0" stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round"/>
-    <circle cx="-1.9" cy="-2.6" r="1.5" fill="#fff" stroke="#5b4636" stroke-width="0.35"/><circle cx="1.9" cy="-2.6" r="1.5" fill="#fff" stroke="#5b4636" stroke-width="0.35"/>
-    <circle cx="-1.9" cy="-2.5" r="0.7" fill="#2a2421"/><circle cx="1.9" cy="-2.5" r="0.7" fill="#2a2421"/>
-    <circle cx="-1.6" cy="-2.8" r="0.24" fill="#fff"/><circle cx="2.2" cy="-2.8" r="0.24" fill="#fff"/>
-    <ellipse cx="-3.4" cy="-0.8" rx="0.55" ry="0.38" fill="#f4a08a" opacity="0.85"/><ellipse cx="3.4" cy="-0.8" rx="0.55" ry="0.38" fill="#f4a08a" opacity="0.85"/>
-    <path d="M-0.6 0.2 Q0 0.6 0.6 0.2" stroke="#5b4636" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <g class="s1flxgz5e4">
+      
+      <path d="M0.6 3 C1.4 6 3.4 7.6 3.6 9.8 C3.8 10.8 4.6 11.4 5.4 11.6" stroke="#5b4636" stroke-width="0.9"/>
+      <path d="M0.6 3 C1.4 6 3.4 7.6 3.6 9.8 C3.8 10.8 4.6 11.4 5.4 11.6" stroke="#d9786e" stroke-width="0.45"/>
+      <ellipse cx="4.6" cy="11.1" rx="1" ry="0.6" fill="#d9786e" stroke="#5b4636" stroke-width="0.3" transform="rotate(30 4.6 11.1)"/>
+    </g>
   </g>
+  <!-- 여덟 다리: 통통한 붓끝 모양이 살랑거린다 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round" fill="#d06a62" class="s1flxgz5e5">
+    
+    <path d="M-2.2 2.6 C-3.4 4 -4.2 5.6 -4.2 7.4 C-3.6 7.2 -3 5.8 -1.4 3.4 Z"/>
+    <path d="M2.2 2.6 C3.4 4 4.2 5.6 4.2 7.4 C3.6 7.2 3 5.8 1.4 3.4 Z"/>
+    <path d="M-1.6 3 C-2.4 4.8 -2.6 6.6 -2.2 8.4 C-1.6 8 -1.4 6.4 -0.8 3.4 Z"/>
+    <path d="M1.6 3 C2.4 4.8 2.6 6.6 2.2 8.4 C1.6 8 1.4 6.4 0.8 3.4 Z"/>
+    <path d="M-0.8 3.2 C-1 5.2 -0.8 7.2 -0.4 8.8 C0 8.4 0 6.4 0 3.4 Z"/>
+    <path d="M0.8 3.2 C1 5.2 0.8 7.2 0.4 8.8 C0 8.4 0 6.4 0 3.4 Z"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 머리 (눈 자리) -->
+    <path d="M-2.8 -0.4 C-3.2 1.4 -2.6 3 0 3.4 C2.6 3 3.2 1.4 2.8 -0.4 Z" fill="#c95f58"/>
+    <!-- 외투막 끝 지느러미 -->
+    <path d="M0 -11.6 C2.8 -10.8 4.4 -9 4.2 -7.4 C3.4 -7 2.2 -7.2 1.6 -7.6 L-1.6 -7.6 C-2.2 -7.2 -3.4 -7 -4.2 -7.4 C-4.4 -9 -2.8 -10.8 0 -11.6 Z" fill="#c95f58"/>
+    <!-- 외투막 -->
+    <path d="M0 -10.8 C2 -10.8 2.9 -7.4 2.9 -4.2 C2.9 -2 2.8 -0.8 2.6 0 L-2.6 0 C-2.8 -0.8 -2.9 -2 -2.9 -4.2 C-2.9 -7.4 -2 -10.8 0 -10.8 Z" fill="#df7c70"/>
+  </g>
+  <!-- 반점 · 하이라이트 · 그늘 -->
+  <g fill="#b14d48" opacity="0.6"><circle cx="-1.2" cy="-6.6" r="0.4"/><circle cx="1" cy="-5.2" r="0.35"/><circle cx="-0.8" cy="-3.4" r="0.45"/><circle cx="1.4" cy="-2" r="0.3"/><circle cx="0.2" cy="-8.4" r="0.3"/><circle cx="-1.6" cy="-1.2" r="0.3"/></g>
+  <path d="M-1 -9.4 Q-1.6 -6 -1.4 -2" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.55" fill="none" stroke-linecap="round"/>
+  <path d="M2.4 -5 Q2.4 -2 2.2 -0.4" stroke="#000" stroke-opacity="0.12" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+  <!-- 큰 눈 (양옆) -->
+  <g stroke="#5b4636" stroke-width="0.25"><circle cx="-2.6" cy="1.2" r="1.15" fill="#ffffff"/><circle cx="2.6" cy="1.2" r="1.15" fill="#ffffff"/></g>
+  <g fill="#2a2421"><circle cx="-2.7" cy="1.3" r="0.65"/><circle cx="2.7" cy="1.3" r="0.65"/></g>
+  <g fill="#ffffff"><circle cx="-2.45" cy="1" r="0.22"/><circle cx="2.95" cy="1" r="0.22"/></g>
 </svg>

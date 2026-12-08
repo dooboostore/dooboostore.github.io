@@ -1,22 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48">
-  <!-- 마추픽추: 돌 테라스 마을과 뒤의 와이나픽추 봉우리. 밤엔 창 불빛 -->
-  <ellipse cx="36" cy="46.4" rx="34" ry="1.5" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M48 44 Q52 20 58 8 Q62 14 64 24 Q66 34 68 44 Z" fill="#7a8a5a"/>
-    <path d="M52 40 Q55 22 58 10 Q61 18 62 28 Q63 36 64 42" fill="none" opacity="0.4"/>
-    <path d="M58 8 L60 4 L62 8 Z" fill="#9aa86e"/>
-    <g fill="#b8a482">
-      <path d="M4 44 L6 32 L34 32 L36 44 Z"/>
-      <path d="M8 32 L9.5 24 L30 24 L32 32 Z"/>
-      <path d="M12 24 L13.5 17 L26 17 L28 24 Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 60"><style>
+    @keyframes suexwfn_0{0%{transform:translate(-4px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(5px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(-4px, 0px)}}
+    .suexwfne1{transform-box:view-box;transform-origin:0 0;animation:suexwfn_0 22s linear 0s infinite}
+  </style>
+  <!-- 마추픽추: 뒤로 솟은 와이나픽추 봉우리(허리에 구름이 흘러간다), 능선 안부에 앉은 회색 화강암 집터와 초가지붕,
+       가운데 잔디 광장, 왼쪽으로 층층이 내려가는 계단식 밭(돌 축대), 둥근 태양의 신전, 사다리꼴 창과 문 -->
+  <ellipse cx="48" cy="58" rx="46" ry="2" fill="#3b5a2e" opacity="0.2"/>
+
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 와이나픽추 + 작은 우냐픽추 -->
+    <path d="M78 46 Q82 34 86 30 Q89 28 91 32 Q94 40 95 48 Z" fill="#6aa462" stroke-width="0.7"/>
+    <path d="M50 48 Q56 40 60 28 Q63 14 67 6 Q69.4 2.4 71.8 5.6 Q75.6 12 78 24 Q80.6 36 86 48 Z" fill="#6aa462" stroke-width="0.8"/>
+    <path d="M70 4.6 Q74.4 12 77 24 Q79.6 36 86 48 L74 48 Q76 34 73 20 Q71.6 11 70 4.6 Z" fill="#4f8650" stroke="none"/>
+  </g>
+  <!-- 봉우리 바위 결 · 꼭대기 작은 계단밭 -->
+  <g stroke="#3f6e40" stroke-width="0.4" fill="none" stroke-linecap="round" opacity="0.7">
+    <path d="M64 18 q2 3 1 7 M60.6 30 q2 3 0.6 7 M72.6 22 q1.6 4 0.4 8"/>
+  </g>
+  <g stroke="#b9ad97" stroke-width="0.6" fill="none" stroke-linecap="round">
+    <path d="M67.4 7.4 Q69.4 6.6 71.6 7.4 M66.6 9.4 Q69.4 8.4 72.4 9.4"/>
+  </g>
+  <path d="M63 14 Q65.6 6 69 4.4" stroke="#fff" stroke-width="0.6" opacity="0.4" fill="none" stroke-linecap="round"/>
+
+  <!-- 봉우리 허리에 흐르는 구름 -->
+  <g opacity="0.85" class="suexwfne1">
+    
+    <g fill="#ffffff" stroke="#d9e3ea" stroke-width="0.4">
+      <ellipse cx="62" cy="24" rx="7" ry="2.4"/><ellipse cx="68" cy="22.6" rx="5" ry="2.4"/><ellipse cx="74" cy="24.4" rx="6" ry="2"/>
     </g>
-    <path d="M4 44 L36 44 M8 32 L32 32 M12 24 L28 24" stroke-width="0.7" fill="none"/>
-    <g stroke="#6e6252" stroke-width="0.4"><path d="M10 38 L10 34 M16 38 L16 34 M22 38 L22 34 M28 38 L28 34 M14 28 L14 25.4 M20 28 L20 25.4 M26 28 L26 25.4 M16 21 L16 19 M22 21 L22 19" fill="none" opacity="0.7"/></g>
-    <g fill="#7d6a58"><rect x="16" y="36" width="4" height="8" rx="0.6"/><rect x="18" y="26" width="3" height="6" rx="0.5"/></g>
-    <path d="M6 32 L8 29 L32 29 L34 32 Z" fill="#8a7a62"/>
-    <g fill="#7cb366"><circle cx="8" cy="42" r="1.6"/><circle cx="44" cy="43" r="1.6"/><circle cx="66" cy="45" r="1.4"/></g>
   </g>
-  <g fill="#ffd77a" style="opacity: var(--night, 0)">
-    <rect x="10.6" y="34.4" width="1.4" height="3" rx="0.4"/><rect x="22.6" y="34.4" width="1.4" height="3" rx="0.4"/>
+
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 능선 (안부) -->
+    <path d="M2 56 Q2 44 10 38 Q20 32 34 32 Q50 31 62 34 Q76 37 86 44 Q94 50 94 56 Q94 58 92 58 L4 58 Q2 58 2 56 Z" fill="#8cc06e" stroke-width="0.8"/>
+    <!-- 오른쪽 아래 절벽 -->
+    <path d="M74 58 Q77 52 82 49 Q89 50 92.6 55 Q93 58 90 58 Z" fill="#b4a891" stroke-width="0.6"/><path d="M78 55 q3 -2 6 -1 M82 57 q3 -2 7 -1" stroke="#8f846f" stroke-width="0.35" fill="none"/>
+    <!-- 계단식 밭: 위 → 아래, 앞쪽일수록 아래 -->
+    <g stroke-width="0.5">
+      <path d="M11 39 Q18.0 34.8 33 34.4 L33 37.6 Q18.0 37.8 11 42.4 Z" fill="#a8d07e"/>
+      <path d="M11 42.4 Q18.0 37.8 33 37.6 L33 38.8 Q18.0 39.199999999999996 11 43.8 Z" fill="#b9ad97"/>
+      <path d="M8 44 Q16.0 39.8 32 39.4 L32 42.6 Q16.0 42.8 8 47.4 Z" fill="#a8d07e"/>
+      <path d="M8 47.4 Q16.0 42.8 32 42.6 L32 43.8 Q16.0 44.199999999999996 8 48.8 Z" fill="#b9ad97"/>
+      <path d="M5.4 49 Q14.2 44.8 31 44.4 L31 47.6 Q14.2 47.8 5.4 52.4 Z" fill="#a8d07e"/>
+      <path d="M5.4 52.4 Q14.2 47.8 31 47.6 L31 48.8 Q14.2 49.199999999999996 5.4 53.8 Z" fill="#b9ad97"/>
+      <path d="M3.6 54 Q12.8 49.8 30 49.4 L30 52.6 Q12.8 52.8 3.6 57.4 Z" fill="#a8d07e"/>
+      <path d="M3.6 57.4 Q12.8 52.8 30 52.6 L30 53.8 Q12.8 54.199999999999996 3.6 58.8 Z" fill="#b9ad97"/>
+    </g>
   </g>
+
+  <!-- 가운데 잔디 광장 -->
+  <ellipse cx="54" cy="44.6" rx="9" ry="2.6" fill="#b5dc8c" stroke="#5b4636" stroke-width="0.45"/>
+
+  <!-- 집터: 회색 화강암, 박공벽, 몇 채는 초가지붕 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 뒷줄 -->
+    <path d="M36 39 L36 33.6 Q38.6 30.4 41.2 33.6 L41.2 39 Z" fill="#cfc8b8"/>
+    <path d="M42.4 38.4 L42.4 34 L47.6 34 L47.6 38.4 Z" fill="#c4bdac"/>
+    <path d="M58 39 L58 34.2 L63.6 34.2 L63.6 39 Z" fill="#c4bdac"/>
+    <path d="M64.4 40 L64.4 34.6 Q67.2 31.4 70 34.6 L70 40 Z" fill="#cfc8b8"/>
+    <!-- 초가지붕 -->
+    <path d="M35.2 34.2 Q38.6 28.6 42 34.2 Q38.6 33.4 35.2 34.2 Z" fill="#d8b35c"/>
+    <path d="M63.6 35.2 Q67.2 29.6 70.8 35.2 Q67.2 34.4 63.6 35.2 Z" fill="#d8b35c"/>
+    <!-- 태양의 신전 (둥근 탑) -->
+    <path d="M48.6 40 L48.6 35.4 Q52 33.6 55.4 35.4 L55.4 40 Q52 41.2 48.6 40 Z" fill="#ddd6c6"/>
+    <path d="M48.6 35.4 Q52 37 55.4 35.4" fill="none" stroke-width="0.4"/>
+    <!-- 앞줄 -->
+    <path d="M38 44 L38 38.6 Q41 35.4 44 38.6 L44 44 Z" fill="#d6cfbf"/>
+    <path d="M37.2 39.2 Q41 33.4 44.8 39.2 Q41 38.4 37.2 39.2 Z" fill="#d8b35c"/>
+    <path d="M45.2 44.4 L45.2 40 L49.4 40 L49.4 44.4 Z" fill="#c9c2b2"/>
+    <path d="M60 44.6 L60 39.6 L65 39.6 L65 44.6 Z" fill="#c9c2b2"/>
+    <path d="M66 45.4 L66 40.2 Q69 37 72 40.2 L72 45.4 Z" fill="#d6cfbf"/>
+    <path d="M65.2 40.8 Q69 35 72.8 40.8 Q69 40 65.2 40.8 Z" fill="#d8b35c"/>
+  </g>
+  <!-- 초가 결 -->
+  <g stroke="#b08c3c" stroke-width="0.3" stroke-linecap="round" opacity="0.8">
+    <path d="M37.4 33.4 l1 -2.6 M39.4 33.4 l0 -3 M41 33.4 l-0.6 -2.4 M65.8 34.4 l1 -2.6 M67.8 34.4 l0 -3 M69.4 34.4 l-0.6 -2.4 M39.4 38.4 l1 -2.6 M41.4 38.4 l0 -3 M43 38.4 l-0.6 -2.4 M67.4 40 l1 -2.6 M69.4 40 l0 -3 M71 40 l-0.6 -2.4"/>
+  </g>
+  <!-- 사다리꼴 문·창 (잉카식) -->
+  <g fill="#6d6458">
+    <path d="M40.2 44 L40.6 40.6 L41.6 40.6 L42 44 Z"/><path d="M46.6 42.6 L46.8 41.2 L47.8 41.2 L48 42.6 Z"/>
+    <path d="M61.2 42.8 L61.4 41.2 L62.2 41.2 L62.4 42.8 Z"/><path d="M63 42.8 L63.2 41.2 L64 41.2 L64.2 42.8 Z"/>
+    <path d="M68.2 45.4 L68.6 42 L69.6 42 L70 45.4 Z"/><path d="M51 39 L51.2 37.4 L52 37.4 L52.2 39 Z"/>
+    <path d="M44.2 37 L44.4 35.6 L45.2 35.6 L45.4 37 Z"/><path d="M60.2 37.4 L60.4 36 L61.2 36 L61.4 37.4 Z"/>
+  </g>
+  <!-- 돌 블록 줄눈 -->
+  <g stroke="#a39b8a" stroke-width="0.25" stroke-linecap="round" opacity="0.9">
+    <path d="M45.4 42 H49.2 M60.2 41.6 H64.8 M38.2 41.6 H39.8 M42.2 41.6 H43.8 M66.2 43 H67.8 M70.2 43 H71.8 M42.6 36 H43.8 M58.2 36.6 H59.8 M62.2 36.6 H63.4"/>
+  </g>
+  <!-- 하이라이트 -->
+  <path d="M12 38 Q22 33 36 32.6" stroke="#fff" stroke-width="0.6" opacity="0.45" fill="none" stroke-linecap="round"/>
+  <!-- 돌계단길 -->
+  <path d="M56 46.8 Q58 50 56 53 Q54 55.4 56 57.6" stroke="#d8cfbd" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M56 46.8 Q58 50 56 53 Q54 55.4 56 57.6" stroke="#a39b8a" stroke-width="1.4" fill="none" stroke-dasharray="0.3 1.1" stroke-linecap="round"/>
 </svg>
