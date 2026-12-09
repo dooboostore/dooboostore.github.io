@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 -14 14 28" data-foot="0.5 0.5"><style>
+    @keyframes nsc_sh{0%,100%{opacity:0.5}50%{opacity:1}}
+    @keyframes nsc_streak{to{stroke-dashoffset:-16}}
+    .nsc-sh{animation:nsc_sh 1.8s ease-in-out infinite}
+    .nsc-st{animation:nsc_streak 0.8s linear infinite}
+  </style>
+  <!-- 스쿠터: 보이저 2호가 1989년 해왕성에서 본 빠른 흰 구름. 대흑점보다 훨씬 빨리 행성을 돌아 '스쿠터'라는 별명이 붙었다. 세모꼴로 뭉친 메탄 얼음 구름, 뒤로 휘날리는 줄무늬. 위에서 본 그림이라 길을 따라 방향을 튼다 (앞이 위쪽) -->
+  <g transform="rotate(-90)">
+  <g fill="none" stroke="#e8f0ff" stroke-linecap="round" stroke-dasharray="5 3" class="nsc-st">
+    <path d="M-13 -2 H-3" stroke-width="0.6" opacity="0.7"/><path d="M-13 1.4 H-2" stroke-width="0.7" opacity="0.8"/><path d="M-11 4 H-3" stroke-width="0.5" opacity="0.6"/>
+  </g>
+  <path d="M-5 -3.4 C0 -5.8 8 -4.6 11 -0.6 C12 0.8 11 2 9.4 2.4 C5 4.6 -1 5.4 -5 3.8 C-7.4 2.8 -7.6 -2 -5 -3.4 Z" fill="#f4f8ff" stroke="#3a4f9a" stroke-width="0.45" stroke-opacity="0.8"/>
+  <path d="M-3 -1.6 C1 -3.6 6 -3 9 -0.6" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" class="nsc-sh"/>
+  <path d="M-3 2.4 C1 3.2 5 2.8 8 1.6" fill="none" stroke="#c4d2f4" stroke-width="0.7" stroke-linecap="round"/>
+  <path d="M-1 0.4 L4 -0.2" stroke="#a8b8e8" stroke-width="0.4" stroke-linecap="round"/>
+  </g>
+</svg>

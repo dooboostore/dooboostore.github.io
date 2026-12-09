@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 30"><style>
+    @keyframes lkh_s{0%{transform:translate(0,0) scale(.5);opacity:0}25%{opacity:.85}100%{transform:translate(-2px,-7px) scale(1.6);opacity:0}}
+    @keyframes lkh_f{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+    .lkh-s{transform-box:fill-box;transform-origin:center;animation:lkh_s 5s ease-out infinite}.lkh-s2{animation-delay:2.5s}
+    .lkh-f{transform-box:fill-box;transform-origin:50% 0;animation:lkh_f 3.4s ease-in-out infinite}
+  </style>
+  <!-- 랑키벨 어부 오두막: 차가운 바닷가 돌 기단 위 짙은 통나무 집. 눈이 소복이 쌓인 가파른 지붕, 돌 굴뚝에서 오르는 연기, 노란 불빛 작은 창 둘. 옆 건조대엔 생선과 털가죽이 걸려 바람에 흔들리고, 문 앞엔 나무 통과 그물 -->
+  <ellipse cx="16" cy="28.8" rx="15" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+  <g fill="#f4f4f0"><circle cx="20.6" cy="2.6" r="1" class="lkh-s"/><circle cx="20.6" cy="2.6" r="1" class="lkh-s lkh-s2"/></g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="19.4" y="3.2" width="2.6" height="7" rx="0.6" fill="#8a8f9a"/>
+    <rect x="2" y="24.8" width="20" height="3.8" rx="1" fill="#9aa0aa"/>
+    <rect x="3.6" y="13.6" width="16.8" height="11.6" rx="0.6" fill="var(--wall, #6b4a35)"/>
+    <path d="M1.6 14.6 L12 5 L22.4 14.6 Z" fill="var(--roof, #4a4f5a)"/>
+    <path d="M1.4 14.8 L12 5 L22.6 14.8 L21 15 L12 6.8 L3 15 Z" fill="#f4f7fa"/>
+    <path d="M10.2 25.2 V19.6 Q12 18.2 13.8 19.6 V25.2 Z" fill="#4a3226"/>
+    <rect x="5.2" y="17.2" width="3" height="2.8" rx="0.4" fill="#3a2a20"/><rect x="15.8" y="17.2" width="3" height="2.8" rx="0.4" fill="#3a2a20"/>
+    <path d="M23 28.6 V15.4 M31 28.6 V15.4 M22.4 16 H31.6" fill="none"/>
+    <rect x="1.4" y="25.8" width="2.6" height="2.8" rx="0.8" fill="#9a6a44"/>
+  </g>
+  <g stroke="#8a6446" stroke-width="0.35"><path d="M3.6 16 H5 M8.4 16 H10 M14 16 H15.6 M18.8 16 H20.4 M3.6 21.6 H10 M14 21.6 H20.4 M3.6 23.6 H10 M14 23.6 H20.4"/></g>
+  <path d="M6.7 17.2 V20 M5.2 18.6 H8.2 M17.3 17.2 V20 M15.8 18.6 H18.8" stroke="#5b4636" stroke-width="0.3"/>
+  <g fill="#ffd77a" style="opacity: calc(0.25 + var(--night, 0) * 0.75)"><rect x="5.5" y="17.5" width="2.4" height="2.2" rx="0.3"/><rect x="16.1" y="17.5" width="2.4" height="2.2" rx="0.3"/></g>
+  <!-- 건조대: 생선 둘, 털가죽 하나 -->
+  <g class="lkh-f"><path d="M24.4 16 V17 M24.4 17 C23.6 18 23.6 20 24.4 21 C25.2 20 25.2 18 24.4 17 Z M23.8 21.6 L24.4 21 L25 21.6" stroke="#5b4636" stroke-width="0.3" fill="#a8b4c0"/></g>
+  <g class="lkh-f" style="animation-delay:.8s"><path d="M27 16 V16.6 M25.8 16.6 H28.2 L28.6 22 Q27 23 25.4 22 Z" stroke="#5b4636" stroke-width="0.3" fill="#8a7a6a"/><path d="M26.2 18 q0.4 -0.6 0.8 0 q0.4 -0.6 0.8 0 M26.2 20 q0.4 -0.6 0.8 0 q0.4 -0.6 0.8 0" stroke="#b0a090" stroke-width="0.25" fill="none"/></g>
+  <g class="lkh-f" style="animation-delay:1.6s"><path d="M29.8 16 V17 M29.8 17 C29 18 29 20 29.8 21 C30.6 20 30.6 18 29.8 17 Z M29.2 21.6 L29.8 21 L30.4 21.6" stroke="#5b4636" stroke-width="0.3" fill="#c0b0a0"/></g>
+  <!-- 그물 -->
+  <path d="M22.6 28.6 Q24 26 26 27 Q27.4 27.6 27 28.6 Z" fill="#b8a888" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M23.4 28 L26.4 27.4 M24 27 L25 28.4 M25.4 27 L26 28.4" stroke="#8a7a5a" stroke-width="0.2"/>
+  <path d="M1.6 26.6 H4" stroke="#6a4a32" stroke-width="0.3"/>
+  <g fill="#f4f7fa"><ellipse cx="20" cy="3.2" rx="1.6" ry="0.5"/><ellipse cx="12" cy="25.2" rx="2" ry="0.3"/></g>
+  <path d="M4 14 L11 7.6" stroke="#fff" stroke-width="0.4" opacity="0.6"/>
+</svg>

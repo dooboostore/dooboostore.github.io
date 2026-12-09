@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 클레멘스: 퓨리 161의 의무관. 밝은 피부에 짧게 민 머리, 차분한 눈매, 회색 셔츠 위 소매 걷은 흰 가운, 목에 건 청진기, 주머니의 펜과 손에 든 따뜻한 차 한 잔 -->
+  <ellipse cx="6" cy="17.55" rx="3.4" ry="0.55" fill="#3b3a3e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="4.2" y="14.3" width="1.6" height="2.6" rx="0.6" fill="#5a5650"/>
+    <rect x="6.2" y="14.3" width="1.6" height="2.6" rx="0.6" fill="#5a5650"/>
+    <path d="M3.9 16.5 h2.1 v0.6 q0 0.55 -0.55 0.55 h-1.2 q-0.55 0 -0.55 -0.55 Z" fill="#3a302a"/>
+    <path d="M6.0 16.5 h2.1 v0.6 q0 0.55 -0.55 0.55 h-1.2 q-0.55 0 -0.55 -0.55 Z" fill="#3a302a"/>
+    <!-- 셔츠 -->
+    <path d="M4.4 14.8 L4.6 10.4 L7.4 10.4 L7.6 14.8 Z" fill="#8a8c90"/>
+    <!-- 가운 -->
+    <path d="M3.0 15.2 C2.7 12.4 3.0 10.3 4.6 10.2 L5.0 15.2 Z" fill="#f4f2ec"/>
+    <path d="M9.0 15.2 C9.3 12.4 9.0 10.3 7.4 10.2 L7.0 15.2 Z" fill="#f4f2ec"/>
+    <rect x="7.6" y="12.6" width="1.1" height="1.2" rx="0.2" fill="#e6e2d8"/>
+    <path d="M3.3 11 C2.6 11.8 2.6 12.8 3.2 13.4" fill="none" stroke="#f4f2ec" stroke-width="1.05"/>
+    <path d="M8.7 11 C9.4 11.6 9.6 12.2 9.2 12.8" fill="none" stroke="#f4f2ec" stroke-width="1.05"/>
+  </g>
+  <path d="M7.9 12.6 v-0.7" stroke="#3f6fb8" stroke-width="0.25"/>
+  <!-- 청진기 -->
+  <path d="M4.8 10.4 C4.6 12 5.2 12.8 6 12.8 C6.8 12.8 7.4 12 7.2 10.4" fill="none" stroke="#3a3a3e" stroke-width="0.28"/>
+  <circle cx="6" cy="12.9" r="0.35" fill="#c9ccd2" stroke="#3a3a3e" stroke-width="0.18"/>
+  <!-- 손과 차 -->
+  <g stroke="#5b4636" stroke-width="0.3"><circle cx="3.2" cy="13.5" r="0.45" fill="#efc9aa"/><circle cx="9.2" cy="12.9" r="0.45" fill="#efc9aa"/></g>
+  <path d="M8.9 12.0 h1.4 v1.1 q0 0.5 -0.5 0.5 h-0.4 q-0.5 0 -0.5 -0.5 Z" fill="#e8e0d0" stroke="#5b4636" stroke-width="0.22"/>
+  <path d="M10.3 12.3 q0.5 0 0.5 0.4 q0 0.4 -0.5 0.4" fill="none" stroke="#5b4636" stroke-width="0.18"/>
+  <path d="M9.3 11.6 q0.2 -0.4 0 -0.8 M9.8 11.6 q0.2 -0.4 0 -0.8" stroke="#ffffff" stroke-width="0.18" fill="none" opacity="0.8"/>
+  <!-- 머리 -->
+  <circle cx="6" cy="6.3" r="4.1" fill="#efc9aa" stroke="#5b4636" stroke-width="0.42"/>
+  <path d="M2.2 5.6 C2.4 3.2 4 2.2 6 2.2 C8 2.2 9.6 3.2 9.8 5.6 C9 4.4 8 4.0 6 4.0 C4 4.0 3 4.4 2.2 5.6 Z" fill="#a89a88" opacity="0.6"/>
+  <g fill="#8a7c6a" opacity="0.5"><circle cx="4" cy="3.6" r="0.12"/><circle cx="5" cy="3.1" r="0.12"/><circle cx="6.2" cy="3" r="0.12"/><circle cx="7.4" cy="3.2" r="0.12"/><circle cx="8.2" cy="3.7" r="0.12"/><circle cx="4.6" cy="3.6" r="0.1"/><circle cx="6.8" cy="3.5" r="0.1"/></g>
+  <path d="M3.4 4.1 Q4.6 3 6.4 2.9" stroke="#fff" stroke-opacity="0.35" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  <path d="M3.8 6.0 Q4.5 5.6 5.2 6.0 M6.8 6.0 Q7.5 5.6 8.2 6.0" stroke="#8a6a52" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <g fill="#3d2b22"><ellipse cx="4.5" cy="7.0" rx="0.42" ry="0.55"/><ellipse cx="7.5" cy="7.0" rx="0.42" ry="0.55"/></g>
+  <g fill="#fff"><circle cx="4.64" cy="6.8" r="0.15"/><circle cx="7.64" cy="6.8" r="0.15"/></g>
+  <g fill="#ff9e9e" opacity="0.4"><ellipse cx="3.4" cy="8.2" rx="0.7" ry="0.4"/><ellipse cx="8.6" cy="8.2" rx="0.7" ry="0.4"/></g>
+  <path d="M5.3 8.6 Q6 9.15 6.7 8.6" stroke="#a8503f" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+</svg>

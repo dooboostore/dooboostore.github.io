@@ -1,0 +1,46 @@
+{
+  "radiusKm": 5000,
+  "surface": [
+    "#f0d8a8",
+    "#9a6a3a"
+  ],
+  "glow": "#ffe6b8",
+  "features": "features.json",
+  "styles": {
+    "sand": {
+      "fill": "#e8c890",
+      "opacity": 0.9
+    },
+    "dune": {
+      "fill": "#d8b078",
+      "opacity": 0.8
+    },
+    "grid": {
+      "stroke": "#7ae0ff",
+      "opacity": 0.35
+    },
+    "army": {
+      "fill": "#e2cfa2",
+      "stroke": "#c24a3a",
+      "opacity": 0.95
+    },
+    "pyramid": {
+      "fill": "#f2dca8",
+      "stroke": "#8a6a3a",
+      "opacity": 1
+    },
+    "pendulum": {
+      "fill": "#b8862e",
+      "stroke": "#6e4a2a",
+      "opacity": 1
+    },
+    "frozen": {
+      "fill": "#eef6ff",
+      "opacity": 0.85
+    }
+  },
+  "spin": 1.4,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false
+}

@@ -1,0 +1,26 @@
+{
+  "local": {"size": [960, 964], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/ecaz/fogwood.svg", "at": [[330, 380], [560, 360], [520, 520], [350, 500]], "scale": 2.0},
+    {"use": "dune/ecaz/fogwood-dancer.svg", "at": [[440, 330], [440, 540], [260, 430]], "scale": 2.0},
+    {"use": "dune/ecaz/lodge.svg", "at": [[200, 250], [600, 180], [250, 690], [770, 770], [130, 380], [740, 300]], "scale": 1.8},
+    {"use": "dune/ecaz/elacca.svg", "count": 18, "area": [60, 60, 840, 120], "scale": 1.5, "spacing": 44, "avoid": ["water", "road"]},
+    {"use": "dune/ecaz/elacca.svg", "count": 14, "area": [640, 380, 280, 200], "scale": 1.5, "spacing": 44, "avoid": ["water", "road"]},
+    {"use": "dune/ecaz/elacca.svg", "count": 14, "area": [60, 760, 460, 180], "scale": 1.5, "spacing": 44, "avoid": ["water", "road"]},
+    {"use": "dune/ecaz/elacca.svg", "count": 8, "area": [60, 440, 160, 220], "scale": 1.5, "spacing": 44, "avoid": ["water", "road"]},
+    {"use": "dune/ecaz/elacca.svg", "count": 10, "area": [80, 560, 260, 160], "scale": 1.4, "spacing": 44, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 14, "area": [560, 160, 300, 160], "scale": 1.2, "spacing": 36, "avoid": ["water", "road"]},
+    {"use": "dune/ecaz/fogwood.svg", "count": 4, "area": [700, 650, 220, 120], "scale": 1.6, "spacing": 60, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 22, "area": [300, 320, 280, 220], "scale": 0.7, "spacing": 16},
+    {"use": "dune/ecaz/sculptor.svg", "count": 5, "area": [320, 340, 240, 180], "scale": 0.9, "spacing": 40, "behavior": {"type": "wander", "speed": 1.8, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 8, "area": [300, 320, 300, 240], "scale": 0.72, "spacing": 12, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#e8c4a2", "#d9a88a", "#f2d6c0", "#c98a6a"], "--hair": ["#7a4a2e", "#2a2421", "#a86a3a"], "--shirt": ["#6f8f4e", "#a8c47a", "#b88a5a", "#e8dcc0"], "--pants": ["#5f4a3a", "#4a5a3a"]}},
+    {"use": "people/walker", "count": 4, "area": [700, 700, 160, 120], "scale": 0.72, "spacing": 12, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#e8c4a2", "#d9a88a", "#f2d6c0", "#c98a6a"], "--hair": ["#7a4a2e", "#2a2421", "#a86a3a"], "--shirt": ["#6f8f4e", "#a8c47a", "#b88a5a", "#e8dcc0"], "--pants": ["#5f4a3a", "#4a5a3a"]}},
+    {"use": "animal/butterfly", "count": 14, "area": [100, 120, 760, 720], "spacing": 30, "vars": {"--wing": ["#ffffff", "#d8ffb0", "#a6dcff", "#ffd36e"]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 300 C240 240 600 360 1020 260", "dur": 80}}
+  ],
+  "labels": [
+    {"text": {"ko": "안개나무 숲", "en": "Fogwood Grove", "zh": "雾木林"}, "at": [440, 260], "size": 14, "info": {"emoji": "🌫️", "kind": "지명", "title": {"ko": "안개나무 숲", "en": "Fogwood Grove", "zh": "雾木林"}, "desc": {"ko": "에카즈는 ‘조각가의 낙원’이라 불려요. 이곳 안개나무는 사람이 바라는 모양을 마음속으로 그리면 그대로 자라나서, 조각가들이 칼 대신 생각으로 나무를 빚어요. 고리 모양, 춤추는 사람 모양 나무가 모두 그렇게 자랐어요.", "en": "Ecaz is called \"the sculptors' paradise.\" Its fogwood grows into whatever shape a person holds in mind, so sculptors here shape trees with thought instead of knives. The ring-shaped and dancing trees all grew that way.", "zh": "埃卡兹被称为“雕刻家的天堂”。这里的雾木会长成人心中所想的样子，所以雕刻家们用意念而不是刀来塑造树木。环形的树、跳舞的人形树都是这样长成的。"}}},
+    {"text": {"ko": "조각가의 빈터", "en": "Sculptors' Clearing", "zh": "雕刻家空地"}, "at": [440, 590], "size": 10, "info": {"emoji": "🗿", "kind": "지명", "title": {"ko": "조각가의 빈터", "en": "Sculptors' Clearing", "zh": "雕刻家空地"}, "desc": {"ko": "이끼 낀 납작 돌이 둥글게 놓인 빈터예요. 조각가들이 눈을 감고 손을 들면 손끝에서 빛망울이 피어오르며 나무가 천천히 모양을 바꿔요.", "en": "A clearing ringed with flat, mossy stones. When sculptors close their eyes and raise their hands, motes of light rise from their fingertips and the trees slowly change shape.", "zh": "一圈长着青苔的扁石围成的空地。雕刻家闭上眼睛举起手，指尖就飘起点点光芒，树木慢慢改变形状。"}}},
+    {"text": {"ko": "엘라카 숲", "en": "Elacca Woods", "zh": "埃拉卡树林"}, "at": [800, 470], "size": 9, "info": {"emoji": "🌳", "kind": "지명", "title": {"ko": "엘라카 숲", "en": "Elacca Woods", "zh": "埃拉卡树林"}, "desc": {"ko": "붉은 결이 핏줄처럼 흐르는 엘라카 나무 숲이에요. 원작 용어집에는 에카즈의 엘라카 나무가 이 붉은 결로 이름났다고 나와요.", "en": "Woods of elacca trees, their grain running red like veins. The original glossary names Ecaz's elacca wood for this blood-red grain.", "zh": "木纹像血管一样流淌着红色的埃拉卡树林。原著术语表提到埃卡兹的埃拉卡木正以这种血红色木纹闻名。"}}}
+  ]
+}

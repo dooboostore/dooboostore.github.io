@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes ecs_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.2px)}}
+    @keyframes ecs_a{0%,100%{transform:rotate(0)}50%{transform:rotate(-9deg)}}
+    @keyframes ecs_a2{0%,100%{transform:rotate(0)}50%{transform:rotate(9deg)}}
+    @keyframes ecs_m{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-4px);opacity:0}}
+    .ecs-b{animation:ecs_b 4s ease-in-out infinite}
+    .ecs-a{transform-box:fill-box;transform-origin:100% 100%;animation:ecs_a 4s ease-in-out infinite}
+    .ecs-a2{transform-box:fill-box;transform-origin:0 100%;animation:ecs_a2 4s ease-in-out infinite}
+    .ecs-m{animation:ecs_m 3s ease-out infinite}.ecs-m2{animation-delay:1s}.ecs-m3{animation-delay:2s}
+  </style>
+  <!-- 에카즈의 안개나무 조각가 (치비): 칼 대신 마음으로 나무를 빚는 사람. 눈을 감고 두 손을 들어 천천히 흔들면 손끝에서 연둣빛 빛망울이 피어오른다. 이끼색 긴 조끼, 갈색 땋은 머리에 꽂은 잎, 허리에 찬 작은 씨앗 주머니 -->
+  <ellipse cx="6" cy="17.45" rx="3.6" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g class="ecs-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.4 15.4 L4.3 17.2 H5.8 L5.8 15.4 Z M6.2 15.4 L6.2 17.2 H7.7 L7.6 15.4 Z" fill="#6b5040"/>
+    <path d="M3.4 10.4 C3 12.6 3 14.6 3.4 15.8 H8.6 C9 14.6 9 12.6 8.6 10.4 Q6 9.6 3.4 10.4 Z" fill="#f2e6cc"/>
+    <path d="M3.6 10.6 C3.2 12.8 3.2 14.8 3.6 16 H5.4 L5.6 10.2 Z M8.4 10.6 C8.8 12.8 8.8 14.8 8.4 16 H6.6 L6.4 10.2 Z" fill="#6f8f4e"/>
+    <path d="M7.6 14 Q8.6 14 8.6 15.2 Q7.6 15.6 7.2 14.8 Z" fill="#b88a5a"/>
+    <rect x="5.4" y="9.4" width="1.2" height="1.3" rx="0.4" fill="#e8c4a2"/>
+    <g class="ecs-a"><path d="M3.6 11 C2.6 10.6 1.8 9.6 1.6 8.4" fill="none" stroke-width="1.5"/><path d="M3.6 11 C2.6 10.6 1.8 9.6 1.6 8.4" fill="none" stroke="#f2e6cc" stroke-width="0.8"/><circle cx="1.5" cy="8" r="0.5" fill="#e8c4a2" stroke-width="0.28"/></g>
+    <g class="ecs-a2"><path d="M8.4 11 C9.4 10.6 10.2 9.6 10.4 8.4" fill="none" stroke-width="1.5"/><path d="M8.4 11 C9.4 10.6 10.2 9.6 10.4 8.4" fill="none" stroke="#f2e6cc" stroke-width="0.8"/><circle cx="10.5" cy="8" r="0.5" fill="#e8c4a2" stroke-width="0.28"/></g>
+    <circle cx="6" cy="5.8" r="4.4" fill="#e8c4a2"/>
+    <path d="M1.6 6.6 C1.2 2.6 3.4 1.2 6 1.2 C8.6 1.2 10.8 2.6 10.4 6.6 C9.8 4.6 8.6 3.4 6 3.4 C3.4 3.4 2.2 4.6 1.6 6.6 Z" fill="#7a4a2e"/>
+    <path d="M9.8 6 C10.6 8 10.6 10.2 9.8 12" fill="none" stroke="#7a4a2e" stroke-width="1.1"/>
+  </g>
+  <path d="M9.9 7.4 l0.6 0.2 M10.1 8.8 l0.6 0.1 M10.1 10.2 l0.6 0" stroke="#5b4636" stroke-width="0.22"/>
+  <path d="M8 2.2 Q9.4 1.2 10 2.4 Q9 3 8 2.2 Z" fill="#8cbf6a" stroke="#5b4636" stroke-width="0.2"/>
+  <!-- 감은 눈, 웃는 입 -->
+  <path d="M3.8 6.8 Q4.4 7.3 5 6.8 M7 6.8 Q7.6 7.3 8.2 6.8" stroke="#3d2b22" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  <path d="M5.4 8.3 Q6 8.8 6.6 8.3" stroke="#a0564a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="3.4" cy="7.8" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.45"/><ellipse cx="8.6" cy="7.8" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.45"/>
+  <g fill="#d8ffb0"><circle cx="1.4" cy="7.2" r="0.35" class="ecs-m"/><circle cx="10.6" cy="7.2" r="0.35" class="ecs-m ecs-m2"/><circle cx="2" cy="7" r="0.25" class="ecs-m ecs-m3"/><circle cx="10" cy="7" r="0.25" class="ecs-m"/></g>
+  <path d="M2.8 3 Q4 1.8 5.6 1.7" stroke="#fff" stroke-opacity="0.3" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

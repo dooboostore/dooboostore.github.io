@@ -1,0 +1,19 @@
+{
+  "local": {"size": [960, 972], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "odyssey/nature/ice-geyser.svg", "at": [[300, 512], [470, 498], [580, 484]], "scale": 3.2, "layer": "water"},
+    {"use": "odyssey/nature/europa-life.svg", "at": [[200, 712], [560, 832]], "scale": 3.6, "layer": "water"},
+    {"use": "odyssey/nature/europa-life.svg", "at": [[820, 650]], "scale": 2.6, "layer": "water"},
+    {"use": "odyssey/vehicle/tsien.svg", "at": [300, 380], "scale": 3.4},
+    {"use": "odyssey/structure/monolith.svg", "at": [660, 720], "scale": 3.6},
+    {"use": "odyssey/vehicle/leonov.svg", "count": 1, "scale": 2.4, "behavior": {"type": "route", "rotate": "auto", "path": "M-40 900 C200 780 400 700 560 600 C720 500 840 360 1000 260", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "코나마라 혼돈 지형", "en": "Conamara Chaos", "zh": "科纳马拉混沌区"}, "at": [720, 90], "size": 14, "color": "#3f464c", "info": {"emoji": "🧊", "kind": "지명", "title": {"ko": "코나마라 혼돈 지형", "en": "Conamara Chaos", "zh": "科纳马拉混沌区"}, "desc": {"ko": "얼음 껍질이 부서져 뗏목처럼 떠다니다 다시 얼어붙은 곳이에요. 실제 탐사선 갈릴레오가 찍은 모습을 본떠 그렸어요.", "en": "Where the ice shell broke into rafts that drifted and froze again — drawn after real images from the Galileo spacecraft.", "zh": "冰壳碎裂成浮筏漂移、又重新冻结的地方，参照伽利略号探测器拍摄的真实画面绘制。"}}},
+    {"text": {"ko": "붉은 줄무늬 (리니아)", "en": "Red Lineae", "zh": "红色条纹"}, "at": [140, 820], "size": 12, "color": "#3f464c", "info": {"emoji": "〰️", "kind": "지명", "title": {"ko": "붉은 줄무늬 (리니아)", "en": "Red Lineae", "zh": "红色条纹"}, "desc": {"ko": "얼음 위를 길게 가로지르는 두 줄 능선이에요. 갈라진 틈으로 올라온 바닷물 속 소금이 붉은 갈색으로 물들였다고 해요.", "en": "Long double ridges running across the ice — stained reddish-brown, it's thought, by salts from the ocean welling up through the cracks.", "zh": "横跨冰面的长长双脊。据说是从裂缝中涌上来的海水里的盐把它染成了红褐色。"}}},
+    {"text": {"ko": "얼음 분수", "en": "Ice Plumes", "zh": "冰羽流"}, "at": [430, 440], "size": 12, "color": "#3f464c", "info": {"emoji": "⛲", "kind": "지명", "title": {"ko": "얼음 분수", "en": "Ice Plumes", "zh": "冰羽流"}, "desc": {"ko": "열린 틈에서 아래 바다의 물이 김이 되어 솟구쳐요. 얼음 아래에는 지구의 모든 바다보다 많은 물이 있다고 해요.", "en": "Water from the ocean below jets up through the open crack as vapour. There may be more water beneath this ice than in all of Earth's seas.", "zh": "冰下海洋的水从敞开的裂缝中化作水汽喷涌而出。据说冰下的水比地球所有海洋加起来还多。"}}},
+    {"text": {"ko": "첸호 착륙지 (원작 소설)", "en": "Tsien Landing Site (novel)", "zh": "钱学森号着陆点（原著小说）"}, "at": [300, 250], "size": 12, "color": "#3f464c", "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "첸호 착륙지 (원작 소설)", "en": "Tsien Landing Site (novel)", "zh": "钱学森号着陆点（原著小说）"}, "desc": {"ko": "원작 소설에서 중국 우주선 첸호가 레오노프호보다 먼저 내려앉은 곳이에요. 얼음물을 퍼 올려 연료로 쓰려 했어요.", "en": "In the novel, the Chinese ship Tsien landed here ahead of the Leonov, meaning to pump up ice-water for fuel.", "zh": "原著小说中，中国飞船钱学森号抢在列昂诺夫号之前降落在这里，想抽取冰水当燃料。"}}},
+    {"text": {"ko": "생명의 웅덩이", "en": "Pools of Life", "zh": "生命之池"}, "at": [560, 900], "size": 12, "color": "#3f464c", "info": {"emoji": "🌿", "kind": "지명", "title": {"ko": "생명의 웅덩이", "en": "Pools of Life", "zh": "生命之池"}, "desc": {"ko": "『2010』의 마지막, 목성이 작은 별 ‘루시퍼’로 다시 태어나 유로파를 데워요. 녹은 물웅덩이마다 초록 생명이 피어나기 시작해요.", "en": "At the end of 2010, Jupiter is reborn as the little star Lucifer and warms Europa. Green life begins to bloom in every pool of meltwater.", "zh": "《2010》结尾，木星重生为小恒星“路西法”，温暖了木卫二。每个融水池里都开始萌发绿色的生命。"}}},
+    {"text": {"ko": "유로파의 모노리스", "en": "Monolith of Europa", "zh": "木卫二石碑"}, "at": [660, 560], "size": 12, "color": "#3f464c", "info": {"emoji": "⬛", "kind": "지명", "title": {"ko": "유로파의 모노리스", "en": "Monolith of Europa", "zh": "木卫二石碑"}, "desc": {"ko": "“이 모든 세계는 너희 것이다, 유로파만 빼고. 그곳엔 착륙하지 마라.” 영화의 마지막 장면, 유로파의 새 생명 곁에 모노리스가 조용히 서 있어요.", "en": "\"All these worlds are yours except Europa. Attempt no landing there.\" In the film's final shot, a monolith stands quietly beside Europa's new life.", "zh": "“这些世界都是你们的，除了木卫二。不要试图在那里着陆。”电影最后一幕，一座石碑静静地立在木卫二的新生命旁。"}}}
+  ]
+}

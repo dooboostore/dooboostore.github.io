@@ -1,0 +1,15 @@
+{
+  "local": {"size": [960, 961], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "odyssey/structure/monolith.svg", "at": [460, 560], "scale": 4.2},
+    {"use": "odyssey/vehicle/eva-pod.svg", "count": 1, "scale": 2.2, "behavior": {"type": "route", "path": "M100 60 C200 160 260 300 320 400 C360 470 400 520 430 548 C460 520 520 470 560 420", "dur": 40}},
+    {"use": "odyssey/vehicle/discovery.svg", "count": 1, "scale": 2.4, "behavior": {"type": "route", "rotate": "auto", "path": "M-40 60 C200 30 500 60 700 40 C820 30 900 60 1000 80", "dur": 60}},
+    {"use": "odyssey/people/bowman.svg", "count": 1, "area": [380, 600, 150, 70], "scale": 1.6, "spacing": 10, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "야페투스의 눈 (소설)", "en": "The Eye of Japetus (novel)", "zh": "伊阿珀托斯之眼（小说）"}, "at": [460, 270], "size": 15, "color": "#3f464c", "info": {"emoji": "👁️", "kind": "지명", "title": {"ko": "야페투스의 눈 (소설)", "en": "The Eye of Japetus (novel)", "zh": "伊阿珀托斯之眼（小说）"}, "desc": {"ko": "아서 C. 클라크의 소설 『2001』에서 디스커버리호가 향한 곳은 토성의 위성 이아페투스예요. 밝은 반구에 놓인 커다란 새하얀 타원 ‘눈’의 한가운데, 검은 점 하나가 보먼을 기다려요.", "en": "In Arthur C. Clarke's novel 2001, the Discovery heads for Saturn's moon Iapetus. At the centre of a huge white oval — the \"Eye\" on its bright side — a single black dot waits for Bowman.", "zh": "在阿瑟·克拉克的小说《2001》中，发现号的目的地是土星的卫星伊阿珀托斯。在亮半球上一个巨大的白色椭圆“眼睛”正中央，一个黑点在等待鲍曼。"}}},
+    {"text": {"ko": "눈동자의 모노리스", "en": "Monolith at the Pupil", "zh": "瞳孔里的石碑"}, "at": [460, 680], "size": 12, "color": "#3f464c", "info": {"emoji": "⬛", "kind": "지명", "title": {"ko": "눈동자의 모노리스", "en": "Monolith at the Pupil", "zh": "瞳孔里的石碑"}, "desc": {"ko": "눈의 가운데 검은 점은 가까이 가 보니 거대한 모노리스였어요. 소설에서는 이것이 바로 스타게이트예요.", "en": "Up close, the black dot at the centre of the Eye turns out to be a giant monolith — in the novel, this is the Star Gate itself.", "zh": "靠近一看，眼睛中央的黑点原来是一块巨大的石碑。在小说里，这就是星门本身。"}}},
+    {"text": {"ko": "적도 산맥", "en": "Equatorial Ridge", "zh": "赤道山脊"}, "at": [300, 110], "size": 12, "color": "#3f464c", "info": {"emoji": "⛰️", "kind": "지명", "title": {"ko": "적도 산맥", "en": "Equatorial Ridge", "zh": "赤道山脊"}, "desc": {"ko": "이아페투스 적도를 따라 높이 20킬로미터의 산맥이 호두 이음새처럼 둘러 있어요. 실제 카시니 탐사선이 발견했어요.", "en": "A mountain ridge up to 20 km high runs around Iapetus's equator like the seam of a walnut — discovered by the real Cassini spacecraft.", "zh": "一条高达20公里的山脊沿伊阿珀托斯赤道环绕，像核桃的接缝，是真实的卡西尼号探测器发现的。"}}},
+    {"text": {"ko": "카시니 지역 가장자리", "en": "Edge of Cassini Regio", "zh": "卡西尼区边缘"}, "at": [880, 560], "size": 11, "color": "#3f464c", "info": {"emoji": "🌑", "kind": "지명", "title": {"ko": "카시니 지역 가장자리", "en": "Edge of Cassini Regio", "zh": "卡西尼区边缘"}, "desc": {"ko": "이아페투스의 반쪽은 숯처럼 검고 반쪽은 눈처럼 하얘요. 오른쪽부터 검은 카시니 지역이 시작돼요.", "en": "Half of Iapetus is coal-dark and half is snow-white. The dark Cassini Regio begins at the right.", "zh": "伊阿珀托斯一半像炭一样黑，一半像雪一样白。右边开始就是黑色的卡西尼区。"}}}
+  ]
+}

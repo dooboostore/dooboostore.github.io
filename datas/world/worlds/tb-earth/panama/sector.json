@@ -1,0 +1,27 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/structure/nano-pole.svg", "at": [[500, 440], [552, 440], [604, 440], [656, 440], [708, 440], [760, 440]], "scale": 2.2},
+    {"use": "three-body/structure/nano-pole.svg", "at": [[500, 612], [552, 612], [604, 612], [656, 612], [708, 612], [760, 612]], "scale": 2.2},
+    {"use": "three-body/vehicle/judgment-day.svg", "count": 1, "scale": 2.6, "layer": "water", "behavior": {"type": "route", "path": "M6 522 C200 518 560 528 954 520", "dur": 120}},
+    {"use": "brazil/nature/coconut-palm.svg", "count": 34, "area": [20, 740, 920, 220], "scale": 1.6, "spacing": 34, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 50, "area": [20, 20, 920, 290], "scale": 1.6, "spacing": 32, "avoid": ["water", "road"]},
+    {"use": "brazil/nature/coconut-palm.svg", "count": 16, "area": [20, 20, 540, 290], "scale": 1.6, "spacing": 34, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 24, "area": [20, 740, 920, 220], "scale": 1.5, "spacing": 32, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 16, "area": [20, 740, 920, 220], "scale": 0.8, "spacing": 22, "avoid": ["water", "road"]},
+    {"use": "france/animal/swan.svg", "at": [[700, 150], [760, 200], [840, 140]], "scale": 0.6, "layer": "water"},
+    {"use": "three-body/people/wang-miao.svg", "count": 1, "area": [240, 650, 160, 40], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/shi-qiang.svg", "count": 1, "area": [240, 650, 160, 40], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/chang-weisi.svg", "count": 1, "area": [240, 650, 160, 40], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/thomas-wade.svg", "count": 1, "area": [240, 650, 160, 40], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/auggie.svg", "count": 1, "area": [240, 650, 160, 40], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/mike-evans.svg", "count": 1, "area": [744, 600, 30, 50], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 1.5, "pause": [3, 10], "avoid": ["water"]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 380 C240 300 620 420 1020 300", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "파나마 운하 · 고쟁 작전", "en": "Panama Canal · Operation Guzheng", "zh": "巴拿马运河 · 古筝行动"}, "at": [480, 400], "size": 15, "color": "#1f4f7a", "info": {"emoji": "🚢", "kind": "지명", "title": {"ko": "파나마 운하 · 고쟁 작전", "en": "Panama Canal · Operation Guzheng", "zh": "巴拿马运河 · 古筝行动"}, "desc": {"ko": "지구삼체조직의 본부선 '심판의 날호' 에는 삼체 세계와 주고받은 메시지가 잠들어 있었어요. 사람들은 운하 양쪽 둑에 기둥을 세우고 머리카락보다 수천 배 가는 나노 섬유를 거문고 줄처럼 걸어, 배가 지나가는 순간 그 기록을 되찾기로 했어요. 그래서 이름도 '고쟁(거문고) 작전' 이에요.", "en": "The ETO flagship Judgment Day held the messages exchanged with Trisolaris. Poles were set along both banks and nano-filaments thousands of times finer than a hair were strung across like zither strings, to recover those records as the ship passed. Hence its name — Operation Guzheng (zither).", "zh": "地球三体组织的大本营“审判日号”中保存着与三体世界往来的信息。人们在运河两岸立起柱子，像古筝的弦一样拉上比头发细几千倍的纳米丝，在船驶过时夺回那些记录——这就是“古筝行动”这个名字的由来。"}}},
+    {"text": {"ko": "관측소 데크", "en": "Observation Deck", "zh": "观察台"}, "at": [320, 730], "size": 12, "info": {"emoji": "🔭", "kind": "지명", "title": {"ko": "관측소 데크", "en": "Observation Deck", "zh": "观察台"}, "desc": {"ko": "작전을 지켜보던 사람들이 모인 남쪽 둑 위 나무 데크예요. 나노 섬유를 만든 왕먀오, 작전을 짠 스창 형사, 창웨이쓰 장군이 함께 지켜봤어요.", "en": "The wooden deck on the south bank where the watchers gathered — Wang Miao who made the filaments, Detective Shi Qiang who planned it, and General Chang Weisi.", "zh": "南岸上观看行动的木平台。制造纳米丝的汪淼、出主意的史强警官和常伟思将军都在这里注视着。"}}},
+    {"text": {"ko": "나노 섬유 기둥", "en": "Nano-filament Poles", "zh": "纳米丝柱"}, "at": [630, 640], "size": 11, "info": {"emoji": "🧵", "kind": "지명", "title": {"ko": "나노 섬유 기둥", "en": "Nano-filament Poles", "zh": "纳米丝柱"}, "desc": {"ko": "운하 양쪽 둑에 줄지어 선 은빛 기둥이에요. 사이에 걸린 섬유는 눈에 거의 보이지 않아서, 빛이 닿을 때만 실처럼 반짝여요.", "en": "Silver poles lined up along both banks. The filaments between them are nearly invisible, glinting like thread only when the light catches them.", "zh": "运河两岸成排的银色柱子。它们之间的纤维几乎看不见，只有光照到时才像丝线一样闪一下。"}}},
+    {"text": {"ko": "가툰 호수", "en": "Gatún Lake", "zh": "加通湖"}, "at": [760, 90], "size": 11, "color": "#3f6fb8", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "가툰 호수", "en": "Gatún Lake", "zh": "加通湖"}, "desc": {"ko": "파나마 운하 한가운데의 커다란 인공 호수예요. 배들은 갑문을 오르내리며 이 호수를 건너 대서양과 태평양을 오가요.", "en": "The great artificial lake at the heart of the Panama Canal. Ships climb and descend the locks to cross it between the Atlantic and Pacific.", "zh": "巴拿马运河中央的巨大人工湖。船只经过船闸升降，穿过它往返大西洋和太平洋。"}}}
+  ]
+}

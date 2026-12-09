@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -14 60 46"><style>
+    @keyframes sxfr1py_0{0%{transform:translate(31px, 7px) rotate(-6deg) translate(-31px, -7px)}50%{transform:translate(31px, 7px) rotate(6deg) translate(-31px, -7px)}100%{transform:translate(31px, 7px) rotate(-6deg) translate(-31px, -7px)}}
+    @keyframes sxfr1py_1{0%{transform:skewY(-9deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:skewY(9deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewY(-9deg)}}
+    .sxfr1pye2{transform-box:view-box;transform-origin:0 0;animation:sxfr1py_0 2.2s linear 0s infinite}
+    .sxfr1pye3{transform-box:view-box;transform-origin:0 0;animation:sxfr1py_1 1.6s linear 0s infinite}
+  </style>
+  <!-- 샹브르리 거리 바리케이드 (1832년 6월 봉기): 뽑아 쌓은 포석, 뒤집힌 짐마차와 바퀴, 쌓아 올린 의자·탁자·장롱·피아노·통·매트리스·창문 덧문, 그 사이 끼워 넣은 문짝과 사다리, 맨 꼭대기에 꽂은 붉은 깃발, 군데군데 삼색 천. 깃발이 펄럭이고 매달린 천 조각이 나부낀다 -->
+  <ellipse cx="30" cy="30.8" rx="29" ry="1.4" fill="#3b2a22" opacity="0.22"/>
+  <g stroke="#4a3a30" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 바닥 포석 더미 -->
+    <path d="M1 30.6 Q2 26 6 25 L54 24.6 Q58 26 59 30.6 Z" fill="#9a968e"/>
+    <!-- 뒤집힌 짐마차 (왼쪽, 바퀴 하나 위로) -->
+    <path d="M3 25 L5 16 L24 15 L23 24.6 Z" fill="#9a6e44"/>
+    <!-- 장롱 (가운데 세움) -->
+    <rect x="22" y="6" width="9" height="19" rx="0.6" fill="#7a5236"/>
+    <!-- 피아노 (오른쪽, 옆으로 눕힘) -->
+    <path d="M33 25 L33 14 Q33 11 36 11 L48 11 Q50 11 50 13 L50 25 Z" fill="#3a2e2c"/>
+    <!-- 통 둘 -->
+    <path d="M50.4 25 Q50 21 50.4 17 Q53 16.2 55.6 17 Q56 21 55.6 25 Z" fill="#b8885a"/>
+    <!-- 매트리스 (걸쳐짐) -->
+    <path d="M10 15.6 Q14 12 22 11.4 L22.4 14.6 Q15 15 10.8 17.4 Z" fill="#e8d8b4"/>
+    <!-- 의자들 -->
+    <path d="M14 15 L15 7.4 L18.4 7.6 L17.6 15 Z" fill="#a8784e"/>
+    <path d="M37 11 L36 5.4 L40.2 5 L40.8 11 Z" fill="#a8784e"/>
+    <!-- 탁자 (거꾸로, 다리 위로) -->
+    <path d="M31.4 6 L44.6 5.4 L44.8 7.2 L31.6 7.8 Z" fill="#b8885a"/>
+    <!-- 덧문 (기울여 기댐) -->
+    <path d="M43 11 L46.4 2 L49.6 2.8 L47 11 Z" fill="#6f8a9a"/>
+    <!-- 사다리 -->
+    <path d="M8 25 L13.4 8 M10.6 25.4 L16 8.4" fill="none" stroke="#8a6440" stroke-width="0.7"/>
+  </g>
+  <!-- 포석 결 (한 개씩) -->
+  <g fill="#b2aea6" stroke="#6e6a64" stroke-width="0.28">
+    <rect x="3" y="26.6" width="3.4" height="2" rx="0.5"/><rect x="7" y="27.4" width="3.4" height="2" rx="0.5"/><rect x="11" y="26.4" width="3.4" height="2" rx="0.5"/><rect x="15" y="27.2" width="3.4" height="2" rx="0.5"/><rect x="19" y="26.2" width="3.4" height="2" rx="0.5"/><rect x="23" y="27.4" width="3.4" height="2" rx="0.5"/><rect x="27" y="26.4" width="3.4" height="2" rx="0.5"/><rect x="31" y="27.2" width="3.4" height="2" rx="0.5"/><rect x="35" y="26.2" width="3.4" height="2" rx="0.5"/><rect x="39" y="27.4" width="3.4" height="2" rx="0.5"/><rect x="43" y="26.4" width="3.4" height="2" rx="0.5"/><rect x="47" y="27.2" width="3.4" height="2" rx="0.5"/><rect x="51" y="26.2" width="3.4" height="2" rx="0.5"/><rect x="55" y="27.6" width="2.8" height="1.8" rx="0.5"/>
+  </g>
+  <!-- 짐마차 판자 + 위로 솟은 바퀴 -->
+  <path d="M4.4 19 L23.4 18.4 M4 22 L23.2 21.6 M9 15.6 L8.4 24.8 M15 15.3 L14.6 24.7" stroke="#6a4a2e" stroke-width="0.3"/>
+  <g transform="translate(6 12)">
+    <circle r="4.6" fill="none" stroke="#4a3a30" stroke-width="1.1"/>
+    <circle r="4.6" fill="none" stroke="#a8784e" stroke-width="0.6"/>
+    <g stroke="#a8784e" stroke-width="0.4"><path d="M0 -4.6 L0 4.6 M-4.6 0 L4.6 0 M-3.2 -3.2 L3.2 3.2 M3.2 -3.2 L-3.2 3.2"/></g>
+    <circle r="0.9" fill="#6a4a2e" stroke="#4a3a30" stroke-width="0.3"/>
+  </g>
+  <!-- 장롱 문·손잡이 -->
+  <path d="M26.5 7 L26.5 24 M23.2 8 L25.8 8 L25.8 23 L23.2 23 Z M27.2 8 L29.8 8 L29.8 23 L27.2 23 Z" fill="none" stroke="#5a3a26" stroke-width="0.3"/>
+  <circle cx="26" cy="15" r="0.3" fill="#e8c46a"/><circle cx="27" cy="15" r="0.3" fill="#e8c46a"/>
+  <!-- 피아노 건반 -->
+  <rect x="34.4" y="20" width="14" height="2" rx="0.2" fill="#fbf8ef" stroke="#4a3a30" stroke-width="0.2"/>
+  <path d="M35.4 20 L35.4 21.2 M36.6 20 L36.6 21.2 M38.4 20 L38.4 21.2 M39.6 20 L39.6 21.2 M40.8 20 L40.8 21.2 M42.6 20 L42.6 21.2 M43.8 20 L43.8 21.2 M45.6 20 L45.6 21.2 M46.8 20 L46.8 21.2" stroke="#1a1618" stroke-width="0.5"/>
+  <path d="M34 13 Q36 12 40 12" stroke="#fff" stroke-width="0.4" opacity="0.2" fill="none"/>
+  <!-- 통 쇠테 -->
+  <path d="M50.3 19 Q53 19.8 55.7 19 M50.3 23 Q53 23.8 55.7 23" stroke="#6e6a66" stroke-width="0.4" fill="none"/>
+  <!-- 의자 등받이 살 -->
+  <path d="M15.2 9 L17.8 9.2 M15 11 L17.6 11.2 M37 7 L40.3 6.7 M37.2 8.8 L40.5 8.6" stroke="#6a4a2e" stroke-width="0.3"/>
+  <!-- 탁자 다리 -->
+  <path d="M33 5.9 L33 3 M43 5.5 L43 2.6" stroke="#8a6440" stroke-width="0.6" stroke-linecap="round"/>
+  <!-- 덧문 살 -->
+  <path d="M44 9 L47.8 9.8 M44.8 7 L48.4 7.8 M45.6 5 L49 5.8" stroke="#4f6a78" stroke-width="0.25"/>
+  <!-- 사다리 가로대 -->
+  <path d="M9 22 L11.6 22.4 M10 19 L12.6 19.4 M11 16 L13.6 16.4 M12 13 L14.6 13.4 M13 10 L15.6 10.4" stroke="#8a6440" stroke-width="0.4"/>
+  <!-- 매트리스 줄무늬 -->
+  <path d="M12 15.2 Q16 13.4 22 12.6 M11.4 16.4 Q16 14.6 22.2 13.8" stroke="#a8a0c8" stroke-width="0.24" fill="none"/>
+  <!-- 매달린 삼색 천 (나부낌) -->
+  <g class="sxfr1pye2">
+    
+    <path d="M31 7 L32.2 7 L32.4 11 L31 11.4 Z" fill="#3f63b0" stroke="#4a3a30" stroke-width="0.18"/>
+    <path d="M32.2 7 L33.4 7 L33.6 10.8 L32.4 11 Z" fill="#fbfbf6" stroke="#4a3a30" stroke-width="0.18"/>
+    <path d="M33.4 7 L34.6 7 L34.8 10.4 L33.6 10.8 Z" fill="#d0453c" stroke="#4a3a30" stroke-width="0.18"/>
+  </g>
+  <!-- 꼭대기 깃대 + 붉은 깃발 -->
+  <path d="M27 6 L27 -13" stroke="#5a4232" stroke-width="0.6" stroke-linecap="round"/>
+  <circle cx="27" cy="-13.2" r="0.5" fill="#e8c46a" stroke="#4a3a30" stroke-width="0.2"/>
+  <g transform="translate(27.2 -12.6)"><g class="sxfr1pye3">
+    
+    <path d="M0 0 Q4 -1 8 0.4 Q10.4 1.2 12 0.6 L12 6.6 Q10.2 7.4 8 6.6 Q4 5.4 0 6.4 Z" fill="#cf3a3a" stroke="#4a3a30" stroke-width="0.34" stroke-linejoin="round"/>
+    <path d="M1 1 Q4 0.2 7 1" stroke="#fff" stroke-width="0.4" opacity="0.28" fill="none" stroke-linecap="round"/>
+    <path d="M0 5.4 Q4 4.4 8 5.6" stroke="#9a2428" stroke-width="0.34" opacity="0.5" fill="none"/>
+  </g></g>
+  <!-- 하이라이트 -->
+  <path d="M23 7 L23 24" stroke="#fff" stroke-width="0.5" opacity="0.25"/>
+  <path d="M4 26 Q30 24.6 56 26" stroke="#fff" stroke-width="0.4" opacity="0.2" fill="none"/>
+</svg>

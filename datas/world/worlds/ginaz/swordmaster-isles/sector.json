@@ -1,0 +1,26 @@
+{
+  "local": {"size": [960, 964], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/ginaz/dojo.svg", "at": [480, 430], "scale": 4.0},
+    {"use": "dune/ginaz/dojo.svg", "at": [800, 200], "scale": 2.0},
+    {"use": "spain/nature/palm.svg", "count": 6, "area": [100, 150, 140, 90], "scale": 1.0, "spacing": 26},
+    {"use": "spain/nature/palm.svg", "count": 5, "area": [110, 740, 130, 90], "scale": 1.0, "spacing": 26},
+    {"use": "spain/nature/palm.svg", "count": 5, "area": [720, 740, 150, 90], "scale": 1.0, "spacing": 26},
+    {"use": "spain/nature/palm.svg", "count": 10, "area": [260, 330, 440, 280], "scale": 1.0, "spacing": 40, "avoid": ["water", "road"]},
+    {"use": "dune/nature/rock.svg", "at": [[130, 210], [820, 770], [200, 800]], "scale": 1.2},
+    {"use": "nature/flowers.svg", "count": 14, "area": [300, 360, 360, 220], "scale": 0.7, "spacing": 16, "avoid": ["water", "road"]},
+    {"use": "dune/caladan/fishing-boat.svg", "count": 2, "scale": 1.2, "layer": "water", "behavior": {"type": "route", "path": "M20 60 C300 40 660 80 940 50", "dur": 90}},
+    {"use": "animal/dolphins.svg", "count": 1, "scale": 1.3, "layer": "water", "behavior": {"type": "route", "path": "M890 330 C870 450 890 560 875 660", "dur": 40}},
+    {"use": "dune/caladan/fishing-boat.svg", "count": 1, "scale": 1.2, "layer": "water", "behavior": {"type": "route", "path": "M940 935 C700 955 300 925 20 945", "dur": 100}},
+    {"use": "dune/ginaz/swordmaster.svg", "count": 6, "area": [400, 520, 160, 80], "scale": 0.95, "spacing": 26, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "dune/caladan/duncan.svg", "count": 1, "area": [420, 530, 120, 60], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "dune/ginaz/swordmaster.svg", "count": 2, "area": [730, 200, 130, 60], "scale": 0.95, "spacing": 26, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 8, "area": [330, 380, 300, 220], "scale": 0.72, "spacing": 12, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#e8c4a2", "#c98a6a", "#f2d6c0", "#a8704a"], "--hair": ["#231c1c", "#4a3329", "#6b4a35"], "--shirt": ["#4d8aa0", "#f6f1e4", "#3a6a80", "#a9d3dd"], "--pants": ["#3a6a80", "#2f3a48"]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 120 C240 80 600 160 1020 90", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "지나즈 검술 학교", "en": "Swordmaster School of Ginaz", "zh": "吉纳兹剑术学校"}, "at": [480, 300], "size": 14, "info": {"emoji": "⚔️", "kind": "지명", "title": {"ko": "지나즈 검술 학교", "en": "Swordmaster School of Ginaz", "zh": "吉纳兹剑术学校"}, "desc": {"ko": "던컨 아이다호가 바로 ‘지나즈의 검술사’예요. 원작은 지나즈가 어떤 곳인지보다 그곳 검술사들이 얼마나 뛰어난지를 이야기하고, 후속 프리퀄 소설에서는 바다 위 섬들에 검술 학교가 있다고 그려요. 이 그림은 그 이야기를 바탕으로 상상했어요.", "en": "Duncan Idaho is a \"Swordmaster of Ginaz.\" The original books talk less about the place than about how skilled its swordmasters are, and the later prequel novels place the school on islands in the sea. This picture imagines it from those tales.", "zh": "邓肯·艾达荷正是“吉纳兹的剑术大师”。原著与其说吉纳兹是什么样的地方，不如说那里的剑术大师有多出色；后来的前传小说把剑术学校画在海上的群岛上。这幅图就是据此想象的。"}}},
+    {"text": {"ko": "수련 마당", "en": "Practice Yard", "zh": "练剑场"}, "at": [480, 640], "size": 10, "info": {"emoji": "🤺", "kind": "지명", "title": {"ko": "수련 마당", "en": "Practice Yard", "zh": "练剑场"}, "desc": {"ko": "모래를 고르게 깐 둥근 수련 마당이에요. 검술사들이 천천히 베기를 되풀이하면 칼끝에 은빛 궤적이 남아요. 젊은 던컨도 여기서 수련했다고 상상해 봤어요.", "en": "A round yard of smoothed sand. As swordmasters repeat their slow cuts, silver trails linger behind their blades. We imagined young Duncan training here.", "zh": "铺平细沙的圆形练剑场。剑术大师一遍遍缓缓挥剑，剑尖留下银色的轨迹。我们想象年轻的邓肯也在这里练过剑。"}}},
+    {"text": {"ko": "지나즈의 바다", "en": "Sea of Ginaz", "zh": "吉纳兹之海"}, "at": [480, 900], "size": 9, "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "지나즈의 바다", "en": "Sea of Ginaz", "zh": "吉纳兹之海"}, "desc": {"ko": "섬과 섬 사이를 나무 다리로 잇는 맑은 바다예요. 고깃배와 돌고래가 섬 둘레를 천천히 돌아요.", "en": "Clear sea between the islands, linked by wooden bridges. Fishing boats and dolphins drift slowly around the isles.", "zh": "岛与岛之间用木桥相连的清澈海面。渔船和海豚绕着小岛慢慢游弋。"}}}
+  ]
+}

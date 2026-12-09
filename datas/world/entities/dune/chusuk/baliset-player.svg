@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes chp_b{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-0.15px) rotate(-1.5deg)}75%{transform:translateY(-0.15px) rotate(1.5deg)}}
+    @keyframes chp_s{0%,100%{transform:translateY(0)}50%{transform:translateY(0.9px)}}
+    @keyframes chp_n{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(2px,-5px);opacity:0}}
+    @keyframes chp_q{0%,100%{opacity:.3}50%{opacity:1}}
+    .chp-b{transform-box:fill-box;transform-origin:50% 100%;animation:chp_b 2s ease-in-out infinite}
+    .chp-s{animation:chp_s .5s ease-in-out infinite}
+    .chp-n{animation:chp_n 3s ease-out infinite}.chp-n2{animation-delay:1s}.chp-n3{animation-delay:2s}
+    .chp-q{animation:chp_q .5s ease-in-out infinite}
+  </style>
+  <!-- 발리셋 악사 (치비): 츄숙 거리의 젊은 악사. 깃털 꽂은 차양 모자, 황금빛 짧은 망토와 붉은 조끼. 아홉 줄 발리셋을 비스듬히 안고 오른손으로 줄을 퉁기면 줄이 떨리고 음표가 둥실둥실, 몸이 박자에 맞춰 살랑인다 -->
+  <ellipse cx="6" cy="17.45" rx="3.6" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g fill="#5b4636" font-family="serif"><text x="8.6" y="6" font-size="2" class="chp-n">♪</text><text x="1" y="7" font-size="1.8" class="chp-n chp-n2">♫</text><text x="9.4" y="9" font-size="1.6" class="chp-n chp-n3">♪</text></g>
+  <g class="chp-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.4 15.4 L4.3 17.2 H5.8 L5.8 15.4 Z M6.2 15.4 L6.2 17.2 H7.7 L7.6 15.4 Z" fill="#4a3a5a"/>
+    <path d="M4.1 17.3 Q4.1 16.7 5 16.7 Q5.9 16.7 5.9 17.3 Z M6.1 17.3 Q6.1 16.7 7 16.7 Q7.9 16.7 7.9 17.3 Z" fill="#6b4a35"/>
+    <path d="M3.4 10.4 C3 12.6 3 14.6 3.4 15.8 H8.6 C9 14.6 9 12.6 8.6 10.4 Q6 9.6 3.4 10.4 Z" fill="#c45a4a"/>
+    <path d="M2.6 10.6 C2.4 12 2.6 13.4 3 14.4 L4.2 10.2 Z M9.4 10.6 C9.6 12 9.4 13.4 9 14.4 L7.8 10.2 Z" fill="#e0b04a"/>
+    <rect x="5.4" y="9.4" width="1.2" height="1.2" rx="0.4" fill="#f2d6c0"/>
+    <path d="M2.6 9.6 L8.2 14.6" fill="none" stroke-width="0.75"/>
+    <path d="M2.6 9.6 L8.2 14.6" fill="none" stroke="#8a5a3a" stroke-width="0.4"/>
+    <path d="M7.4 13 C9.6 12.6 10.6 15.2 9.2 16.2 C7.8 17 5.8 15.6 6.6 13.6 Z" fill="#e0a65a"/>
+    <circle cx="8.4" cy="14.8" r="0.55" fill="#3a2a20"/>
+    <circle cx="2.4" cy="9.4" r="0.5" fill="#f2d6c0" stroke-width="0.28"/>
+    <circle cx="6" cy="5.8" r="4.4" fill="#f2d6c0"/>
+    <path d="M1.8 6.4 C1.6 4 3 2.8 6 2.8 C9 2.8 10.4 4 10.2 6.4 C9.6 5.4 8.6 4.8 6 4.8 C3.4 4.8 2.4 5.4 1.8 6.4 Z" fill="#c9803a"/>
+    <path d="M0.4 4 C2 3.2 4 3 6 3 C8 3 10 3.2 11.6 4 C10.6 4.6 8.4 4.8 6 4.8 C3.6 4.8 1.4 4.6 0.4 4 Z" fill="#5a7a4a"/>
+    <path d="M3.4 3.4 C3.4 1.6 4.6 0.8 6 0.8 C7.4 0.8 8.6 1.6 8.6 3.4 Z" fill="#5a7a4a"/>
+    <path d="M8 2.4 C9.6 1 11 0.6 11.6 0.8 C10.8 1.8 9.6 2.6 8.2 3 Z" fill="#f6efe2"/>
+  </g>
+  <g class="chp-q"><path d="M3.2 10 L7.8 14 M3.4 9.6 L8 13.6 M3 10.4 L7.4 14.4" stroke="#f6efe2" stroke-width="0.12"/></g>
+  <g class="chp-s"><ellipse cx="8.8" cy="13.4" rx="0.7" ry="1.2" fill="#c45a4a" stroke="#5b4636" stroke-width="0.35" transform="rotate(-30 8.8 13.4)"/><circle cx="8" cy="14" r="0.45" fill="#f2d6c0" stroke="#5b4636" stroke-width="0.28"/></g>
+  <path d="M4 6.6 Q4.6 7.1 5.2 6.6 M6.8 6.6 Q7.4 7.1 8 6.6" stroke="#3d2b22" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  <path d="M5.2 8.2 Q6 9 6.8 8.2 Z" fill="#a0564a" stroke="#a0564a" stroke-width="0.2" stroke-linejoin="round"/>
+  <ellipse cx="3.4" cy="7.6" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.5"/><ellipse cx="8.6" cy="7.6" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.5"/>
+  <path d="M8.6 2.2 L10.6 1.2" stroke="#d8d0c4" stroke-width="0.15"/>
+  </g>
+</svg>

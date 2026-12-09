@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -6 60 50"><style>
+    @keyframes s218nae_0{0%{cy:4px}50%{cy:-3px}100%{cy:4px}}
+    @keyframes s218nae_1{0%{opacity:0.8}50%{opacity:0}100%{opacity:0.8}}
+    @keyframes s218nae_2{0%{r:1.4px}50%{r:3px}100%{r:1.4px}}
+    @keyframes s218nae_3{0%{cy:4px}50%{cy:-3px}100%{cy:4px}}
+    @keyframes s218nae_4{0%{opacity:0.8}50%{opacity:0}100%{opacity:0.8}}
+    @keyframes s218nae_5{0%{r:1.4px}50%{r:3px}100%{r:1.4px}}
+    @keyframes s218nae_6{0%{opacity:0.5}25%{opacity:0.9}50%{opacity:0.6}75%{opacity:0.85}100%{opacity:0.5}}
+    @keyframes s218nae_7{0%{opacity:0.8}25%{opacity:0.5}50%{opacity:0.9}75%{opacity:0.6}100%{opacity:0.8}}
+    .s218naee8{animation:s218nae_0 5s linear 0s infinite,s218nae_1 5s linear 0s infinite,s218nae_2 5s linear 0s infinite}
+    .s218naee9{animation:s218nae_3 5s linear 2.5s infinite,s218nae_4 5s linear 2.5s infinite,s218nae_5 5s linear 2.5s infinite}
+    .s218naee10{animation:s218nae_6 2s linear 0s infinite}
+    .s218naee11{animation:s218nae_7 2.4s linear 0s infinite}
+  </style>
+  <!-- 몽트뢰유쉬르메르 검은 구슬 공장 (마들렌 씨가 세운 흑옥 대용 유리구슬 공장): 붉은 벽돌 2층 작업동과 큰 아치 창들, 슬레이트 지붕 위 환기 탑, 높은 벽돌 굴뚝, 정문 위 '마들렌 공장' 현판, 남자·여자 작업장을 나눈 두 출입구, 마당에 쌓인 나무 상자. 굴뚝 연기가 오르고 창 안 화로가 깜빡인다 -->
+  <ellipse cx="30" cy="42.6" rx="29" ry="1.3" fill="#3b2a22" opacity="0.2"/>
+  <g fill="#d8d4cc">
+    <circle cx="52" cy="2" r="2" class="s218naee8"/>
+    <circle cx="52" cy="2" r="2" class="s218naee9"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 굴뚝 -->
+    <path d="M49.6 42 L50.4 4.6 L53.6 4.6 L54.4 42 Z" fill="#a8553e"/>
+    <rect x="49.2" y="3.6" width="5.6" height="1.6" rx="0.5" fill="#8a4432"/>
+    <!-- 지붕 + 환기 탑 -->
+    <path d="M2 16 Q3 11.6 6 11.4 L44 11.4 Q47 11.6 48 16 Z" fill="#5e6a78"/>
+    <path d="M19 11.6 L19 7.4 L29 7.4 L29 11.6 Z" fill="#6e7a88"/>
+    <path d="M18 7.8 Q24 4.4 30 7.8 Z" fill="#5e6a78"/>
+    <!-- 벽 -->
+    <rect x="3" y="15.4" width="44" height="26.6" rx="0.8" fill="#c46a50"/>
+  </g>
+  <!-- 환기 탑 루버 -->
+  <path d="M20 8.8 L28 8.8 M20 9.8 L28 9.8 M20 10.8 L28 10.8" stroke="#3e4650" stroke-width="0.35"/>
+  <!-- 슬레이트 결 -->
+  <path d="M4 13.6 L46 13.6 M3.2 15 L46.8 15" stroke="#4a5462" stroke-width="0.3"/>
+  <!-- 벽돌 결 -->
+  <g stroke="#a8553e" stroke-width="0.24">
+    <path d="M3 18 L47 18 M3 21 L47 21 M3 24 L47 24 M3 27 L47 27 M3 30 L47 30 M3 33 L47 33 M3 36 L47 36 M3 39 L47 39"/>
+    <path d="M7 15.4 L7 18 M15 15.4 L15 18 M23 15.4 L23 18 M31 15.4 L31 18 M39 15.4 L39 18 M11 18 L11 21 M19 18 L19 21 M27 18 L27 21 M35 18 L35 21 M43 18 L43 21 M7 33 L7 36 M41 33 L41 36 M11 36 L11 39 M45 36 L45 39"/>
+  </g>
+  <!-- 2층 아치 창 다섯 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <path d="M6 26 L6 21 Q8 18.6 10 21 L10 26 Z M14.4 26 L14.4 21 Q16.4 18.6 18.4 21 L18.4 26 Z M22.8 26 L22.8 21 Q24.8 18.6 26.8 21 L26.8 26 Z M31.2 26 L31.2 21 Q33.2 18.6 35.2 21 L35.2 26 Z M39.6 26 L39.6 21 Q41.6 18.6 43.6 21 L43.6 26 Z" fill="#4a5a6e"/>
+    <!-- 1층: 문 둘 + 창 -->
+    <path d="M8 42 L8 34 Q11 31 14 34 L14 42 Z" fill="#5a4436"/>
+    <path d="M36 42 L36 34 Q39 31 42 34 L42 42 Z" fill="#5a4436"/>
+    <rect x="19" y="32" width="4.4" height="5.4" rx="0.6" fill="#4a5a6e"/>
+    <rect x="26.6" y="32" width="4.4" height="5.4" rx="0.6" fill="#4a5a6e"/>
+  </g>
+  <path d="M8 21 L10 21 M16.4 19.6 L16.4 26 M24.8 19.6 L24.8 26 M33.2 19.6 L33.2 26 M41.6 19.6 L41.6 26 M6 23.4 L10 23.4 M14.4 23.4 L18.4 23.4 M22.8 23.4 L26.8 23.4 M31.2 23.4 L35.2 23.4 M39.6 23.4 L43.6 23.4 M8 19.6 L8 26" stroke="#e8d8c0" stroke-width="0.25"/>
+  <path d="M21.2 32 L21.2 37.4 M28.8 32 L28.8 37.4 M19 34.6 L23.4 34.6 M26.6 34.6 L31 34.6" stroke="#e8d8c0" stroke-width="0.25"/>
+  <!-- 창 안 화로 불빛 (깜빡) -->
+  <g fill="#ffb05a">
+    <rect x="19.6" y="35.2" width="3.2" height="1.8" rx="0.4" class="s218naee10"/>
+    <rect x="27.2" y="35.2" width="3.2" height="1.8" rx="0.4" class="s218naee11"/>
+  </g>
+  <!-- 문 위 표지 (남·여 작업장) -->
+  <rect x="8.6" y="29.6" width="4.8" height="1.4" rx="0.3" fill="#efe4c8" stroke="#5b4636" stroke-width="0.24"/>
+  <rect x="36.6" y="29.6" width="4.8" height="1.4" rx="0.3" fill="#efe4c8" stroke="#5b4636" stroke-width="0.24"/>
+  <path d="M9.4 30.3 L12.6 30.3 M37.4 30.3 L40.6 30.3" stroke="#5b4636" stroke-width="0.4" stroke-dasharray="0.4 0.25"/>
+  <!-- 현판 -->
+  <rect x="17" y="27.4" width="16" height="2.6" rx="0.5" fill="#2f3e52" stroke="#5b4636" stroke-width="0.35"/>
+  <text x="25" y="29.28" font-size="1.6" font-family="Georgia, serif" font-weight="700" text-anchor="middle" fill="#e8c46a" textLength="13" lengthAdjust="spacingAndGlyphs">M. MADELEINE</text>
+  <!-- 마당의 나무 상자 + 검은 구슬 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <rect x="44.6" y="38.6" width="4" height="3.4" rx="0.3" fill="#c9a06e"/>
+    <rect x="45.6" y="35.6" width="3" height="3" rx="0.3" fill="#d6b07c"/>
+  </g>
+  <path d="M44.6 40.2 L48.6 40.2 M46.6 38.6 L46.6 42" stroke="#a8784e" stroke-width="0.24"/>
+  <g fill="#2a2628"><circle cx="46.4" cy="35.4" r="0.3"/><circle cx="47" cy="35.2" r="0.3"/><circle cx="47.6" cy="35.4" r="0.3"/><circle cx="46.9" cy="35.7" r="0.26"/></g>
+  <g fill="#fff" opacity="0.6"><circle cx="46.3" cy="35.3" r="0.08"/><circle cx="46.9" cy="35.1" r="0.08"/></g>
+  <!-- 하이라이트·밤 불빛 -->
+  <path d="M4 16.4 L4 41.4" stroke="#fff" stroke-width="0.6" opacity="0.25"/>
+  <path d="M50.8 6 L50.4 41" stroke="#fff" stroke-width="0.5" opacity="0.2"/>
+  <g fill="#ffd27a" style="opacity: calc(var(--night, 0) * 0.85)"><path d="M6 26 L6 21 Q8 18.6 10 21 L10 26 Z M22.8 26 L22.8 21 Q24.8 18.6 26.8 21 L26.8 26 Z M39.6 26 L39.6 21 Q41.6 18.6 43.6 21 L43.6 26 Z"/></g>
+</svg>

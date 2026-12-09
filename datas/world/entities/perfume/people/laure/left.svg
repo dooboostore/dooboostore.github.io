@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 로르 옆 (왼쪽을 봄): 등 뒤로 흘러내린 붉은 곱슬머리와 리본, 살짝 들린 드레스 자락 -->
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.1 11.2 C3.2 13.2 2.3 15.3 2.1 16.6 Q6 17.8 9.9 16.6 C9.7 15.3 8.8 13.2 7.9 11.2 Z" fill="var(--gown, #9cc3e6)"/>
+    <ellipse cx="3" cy="17.2" rx="0.95" ry="0.45" fill="#f0e4cf"/>
+    <path d="M7.6 4 Q11.2 4.4 10.8 8.4 Q10.6 10.8 11.2 12 Q9.4 12.4 8.4 10.6 Q7.6 8.6 7.4 6.6 Z" fill="var(--hair, #b8452c)"/>
+    <path d="M3.9 10.6 Q6 9.7 8 10.6 L7.8 12.2 Q6 13 4 12.2 Z" fill="var(--gown, #9cc3e6)"/>
+    <path d="M3.9 10.5 Q5 12 6.6 11 L6.2 11.8 Q5 12.4 4.3 11.4 Z" fill="#fffaf2"/>
+    <rect x="5.1" y="9.3" width="1.3" height="1.2" rx="0.4" fill="#f6d9c4"/>
+    <circle cx="5.6" cy="5.6" r="4.2" fill="#fbe3d2"/>
+    <path d="M1.6 4.8 Q2.2 1.2 5.8 1.3 Q9.6 1.4 9.9 5.6 Q9.8 7.6 8.8 8.6 Q8.2 7.4 8 6.4 Q7.6 5 6.6 4.6 Q5.4 3.4 3.4 3.8 Z" fill="var(--hair, #b8452c)"/>
+    <ellipse cx="6.4" cy="12.4" rx="0.85" ry="1.45" fill="var(--gown, #9cc3e6)" transform="rotate(-18 6.4 12.4)"/>
+    <circle cx="5.9" cy="13.8" r="0.5" fill="#fbe3d2"/>
+  </g>
+  <g fill="none" stroke="#8a3020" stroke-width="0.25" stroke-linecap="round"><path d="M9.6 7.4 Q10.2 7.8 9.8 8.4 Q9.4 9 10 9.6 M10.6 10 Q10.4 10.8 10.8 11.4"/></g>
+  <g stroke="#5b4636" stroke-width="0.22" stroke-linejoin="round"><path d="M8.6 4.2 L9.8 3.6 L9.7 4.9 Z M8.6 4.2 L9.4 5.4 L8.2 5.4 Z" fill="#7fb3e0"/><circle cx="8.6" cy="4.3" r="0.35" fill="#5f97c9"/></g>
+  <circle cx="7" cy="7" r="0.6" fill="#f6d2bc" stroke="#5b4636" stroke-width="0.25"/>
+  <path d="M3 15.6 C3.6 14 4 12.8 4.3 12.2" stroke="#fff" stroke-opacity="0.35" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="2.6" cy="6.7" rx="0.5" ry="0.72" fill="#3d2b22"/><circle cx="2.76" cy="6.45" r="0.18" fill="#fff"/>
+  <path d="M2 6 L1.7 5.7" stroke="#3d2b22" stroke-width="0.2" stroke-linecap="round"/>
+  <ellipse cx="2.4" cy="8.1" rx="0.7" ry="0.42" fill="#ff9e9e" opacity="0.55"/>
+  <path d="M1.6 8.6 Q1.9 8.9 2.3 8.7" stroke="#c0504a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="4.6" cy="2.4" rx="1.4" ry="0.45" fill="#fff" opacity="0.28" transform="rotate(-18 4.6 2.4)"/>
+</svg>

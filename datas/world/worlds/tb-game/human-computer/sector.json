@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/landmark/qin-platform.svg", "at": [480, 300], "scale": 2.6},
+    {"use": "three-body/people/qin-shi-huang.svg", "at": [480, 302], "scale": 0.95, "z": 40},
+    {"use": "three-body/structure/giant-pendulum.svg", "at": [[150, 272], [200, 262], [760, 262], [810, 272]], "scale": 2},
+    {"use": "three-body/people/qin-soldier.svg", "at": [[170, 398], [222, 398], [274, 398], [326, 398], [378, 398], [430, 398], [482, 398], [534, 398], [586, 398], [638, 398], [690, 398], [742, 398], [794, 398]], "scale": 0.8, "vars": {"--flag": ["#1f1c22", "#f4f0e6"], "--flagline": ["#e8e4d8", "#1f1c22"]}},
+    {"use": "three-body/people/qin-soldier.svg", "at": [[114, 460], [114, 530], [114, 600], [114, 670], [846, 460], [846, 530], [846, 600], [846, 670]], "scale": 0.8, "vars": {"--flag": ["#1f1c22", "#f4f0e6"], "--flagline": ["#e8e4d8", "#1f1c22"]}},
+    {"use": "three-body/people/von-neumann.svg", "count": 1, "area": [340, 330, 120, 40], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/newton.svg", "count": 1, "area": [520, 330, 120, 40], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/mozi.svg", "count": 1, "area": [130, 285, 100, 20], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/king-wen.svg", "count": 1, "area": [200, 120, 560, 80], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "three-body/people/copernicus.svg", "count": 1, "area": [740, 285, 100, 20], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/wang-miao.svg", "count": 1, "area": [300, 180, 360, 60], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "three-body/people/jin-cheng.svg", "count": 1, "area": [300, 180, 360, 60], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "three-body/people/jack-rooney.svg", "count": 1, "area": [300, 180, 360, 60], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "인간 컴퓨터 진법", "en": "The Human Computer", "zh": "人列计算机"}, "at": [480, 900], "size": 15, "info": {"emoji": "🧮", "kind": "지명", "title": {"ko": "인간 컴퓨터 진법", "en": "The Human Computer", "zh": "人列计算机"}, "desc": {"ko": "가상현실 게임 '삼체' 속에서 폰 노이만과 뉴턴이 진시황에게 제안한 거대한 계산기예요. 병사 한 명 한 명이 검은 깃발(0)과 흰 깃발(1)을 드는 논리 회로가 되어, 3천만 명이 함께 세 해의 움직임을 계산했어요.", "en": "In the VR game \"Three Body,\" von Neumann and Newton proposed this giant calculator to Qin Shi Huang. Each soldier became a logic gate raising a black flag (0) or white flag (1), and thirty million of them together computed the motion of the three suns.", "zh": "在虚拟现实游戏《三体》里，冯·诺伊曼和牛顿向秦始皇提出了这台巨大的计算机。每个士兵举起黑旗(0)或白旗(1)，成为一个逻辑门，三千万人一起计算三颗太阳的运动。"}}},
+    {"text": {"ko": "진시황의 단", "en": "Qin Shi Huang's Dais", "zh": "秦始皇的高台"}, "at": [480, 150], "size": 12, "info": {"emoji": "👑", "kind": "지명", "title": {"ko": "진시황의 단", "en": "Qin Shi Huang's Dais", "zh": "秦始皇的高台"}, "desc": {"ko": "진시황이 3천만 병사의 진을 내려다보며 계산을 지휘한 높은 단이에요.", "en": "The high dais from which Qin Shi Huang commanded the calculation, looking down on thirty million soldiers.", "zh": "秦始皇俯瞰三千万士兵之阵、指挥计算的高台。"}}},
+    {"text": {"ko": "거대 진자", "en": "Giant Pendulums", "zh": "巨摆"}, "at": [860, 170], "size": 11, "info": {"emoji": "⏳", "kind": "지명", "title": {"ko": "거대 진자", "en": "Giant Pendulums", "zh": "巨摆"}, "desc": {"ko": "게임 속 한 문명이 혼란한 태양을 달래 보려고 세운 커다란 청동 진자들이에요. 쉬지 않고 흔들리지만, 세 해는 여전히 제멋대로였어요.", "en": "Huge bronze pendulums raised by one of the game's civilizations to calm the chaotic suns. They swing endlessly — but the three suns stayed unpredictable.", "zh": "游戏中某个文明为安抚混乱的太阳而竖起的巨大青铜摆。它们不停摆动，可三颗太阳依旧毫无规律。"}}}
+  ]
+}

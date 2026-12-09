@@ -792,3 +792,27 @@ lazycollect 의 기존 SubLayer 데이터(비둘기 등)를 재사용하려면 *
 2. 들어갈 엔티티의 `entities.json` 항목에 `"enter": "interiors/<이름>"` 한 줄.
 3. `node apps/center/src/pages/world/tools/check-data.mjs` — enter 폴더·sector.json·ground viewBox·안쪽 배치 참조를 검사한다.
 - (추가) 가디언즈 세계 8개 모두 장면 1곳 이상: 버헛 불시착 숲 · 소버린 황금 궁전 · 콘트락시아 네온 거리 · 카운터-어스 교외 마을 추가.
+
+### 8.x 듄 원작 전용 행성 장면 11곳 (2026-12-09)
+
+- "모든 세계에 지역 하나 이상" 요청으로 장면이 0개이던 듄 세계 11곳에 하나씩 넣었다: 익스 지하 도시 · 틀레이락스 반달롱 · 왈라크 IX 어머니 학교 · 정션 길드 광장 · 에카즈 안개나무 숲 · 리체스 공방 거리 · 지나즈 검술 학교(군도) · 랑키벨 포구 · 츄숙 악기 장인 거리(바로타) · 투필레 피난처 · 성전 센트럴과 과수원.
+- 원작(프랭크 허버트)에 생김새가 거의 없는 곳은 도감 설명에 "상상으로 그렸어요"를, 후속 프리퀄 소설에서 온 모습(익스 지하 도시·지나즈 군도·랑키벨 털고래·리체스 코로나)은 출처를 밝혔다.
+- 새 엔티티 34개: `entities/dune/{ix,tleilax,wallach,junction,ecaz,richese,ginaz,lankiveil,chusuk,tupile,chapterhouse}/` — 하나씩 손으로 그린 것(템플릿 없음). 집 몇 종은 `--wall`·`--roof` 변수로 색을 나눠 쓴다.
+- 생성기: scratchpad `B/` (base.py 공통 — 강은 굵은 선 물 영역 `river()`, 다리 `bridge()`, 섬은 evenodd 구멍 바다; s_ix.py·s_tw.py·s_rest.py 장면, meta.py 도감, run.py 가 worlds.json 에 sector 병합). 바로타는 `systems.dune.people`(듄)에 넣었다.
+
+### 8.x 에어리언·2001·헤일메리·폴리페무스 빈 세계 장면 10곳 (2026-12-09)
+
+- "모든 세계에 지역 하나 이상" 요청으로 장면이 0개이던 10곳에 하나씩: 피오리나 161 `fury-161`(교도소·납 주조 공장·탈출정 해변) · 엔지니어 행성 `necropolis`(광장·대전당·밀밭) · 오리가에-6 `first-settlement`(상상 — 도감에 밝힘) · 잭슨스 스타 `mining-colony` · 목성(2001) `big-brother` · 유로파 `conamara` · 이아페투스 `the-eye`(소설) · 타우 세티 `petrova-root` · 에이드리언 `taumoeba-sky` · 폴리페무스 `pandora-rising`.
+- 땅이 없는 곳(목성·폴리페무스 구름 꼭대기, 타우 세티 광구, 에이드리언 구름층)은 '위에서 내려다본 구름/표면' 장면으로 두고, 위성·모노리스처럼 떠 있는 것은 `z` 로 띄웠다. 위에서 본 우주선(`앞이 위쪽`)은 `rotate:'auto'` 경로로만 (z 와 함께 쓰면 lift 도 같이 돌아 어긋나므로 z 없이).
+- 엔진 코드는 안 바꿨다. 새 엔티티 30개 (`alien/**` 23 · `odyssey/**` 4 · `hailmary/**` 3), 하나씩 손으로 그림. 에이리언 3 인물 묶음(`systems.alien.people`)을 연도 순서 자리에 넣었다.
+- 생성기는 레포 밖 scratchpad `C/` (base.py · gen_alien.py · gen_space.py · ents.py 도감 · merge.py 가 worlds.json/entities.json 에 내 항목만 갈아 끼움).
+
+### 8.x 레 미제라블 묶음 — 1815~1832년 프랑스 (2026-12-09)
+
+- 묶음 `systems.les-miserables` (🚩, 5부 줄거리·영화 속 노래 제목(가사·음악 없음)·이야기 속 역사·인물 목록 영화/원작 편·`notice` 비공식 팬 안내) + 세계 1개 `lesmis` (🕯️, `source: film`). 지금 지구(`earth`)와 섞지 않는다.
+- 지구본: 땅은 `countries: "../earth/countries.json"` 을 빌리되 `land` 한 색·`border` 를 땅색과 같게 해서 현대 국경이 안 보이는 옛 지도(양피지 땅·청회색 바다·경위선). `features`: 강 5(센·루아르·론·가론·라인), 1815년 파리 조약 국경선(사보이·니스는 아직 사르데냐 땅), 아라스·워털루 점, 옛 숲. 장면이 있는 도시는 점을 두지 않는다 (확대하면 둘레를 덮어서). 바다 교통: 툴롱↔알제, 르아브르↔포츠머스 프리깃함.
+- 장면 5곳 (실제 위치, 유기 윤곽 — 파리만 sc 0.97 로 넓게): 툴롱 조선소(1815, 선거에 끌려 드는 전열함·밧줄 당기는 죄수들) · 디뉴(1815, 주교의 집·생제롬 대성당·라벤더·올리브·블레온강 돌다리) · 몽트뢰유쉬르메르(1823, 성벽·시청·구슬 공장·포슐르방 수레) · 몽페르메유(1823 성탄 전야, 눈 마을·테나르디에 여관·장난감 노점·숲속 샘, 어린 코제트가 여관→샘 길을 route 로 걷는다) · 파리(1832, 센강·퐁토샹주·아르콜 다리·바리케이드·코랭트·바스티유 코끼리·픽퓌스·뤽상부르·플뤼메).
+- 들어가기 2곳: `interiors/bishop-house`(주교의 집 → 그날 밤 식탁, 벽난로 선반 위 은촛대) · `interiors/paris-sewer`(하수도 쇠살문 → 마리우스를 업은 장 발장이 물길을 건넌다, 출구엔 테나르디에).
+- 엔티티 64개 `entities/lesmis/**` — 인물 27명은 한 명씩 실루엣·옷·소품을 따로 (목·손·옷 주름 2톤, 숨쉬기·깜빡임). 군중(죄수·국민방위군·ABC 학생·마을 여인·노동자)만 `--coat`·`--shawl` 같은 변수로 색을 나눈다.
+- 한계: 몽페르메유와 파리가 실제로 0.05° 떨어져 있어 둘 다 붙어 있을 때 HUD 이름은 `sectors` 배열에서 먼저 나온 장면을 고른다(`updatePlace` 의 `sectors.find`). 엔진은 건드리지 않았다.
+- 생성기는 레포 밖 scratchpad `F/` (gen.py 장면·실내, world.py 지구본, merge.py 가 worlds.json/entities.json 의 lesmis 항목만 갈아 끼움, build.sh 가 셋 + 실내 지면 smil-to-css).

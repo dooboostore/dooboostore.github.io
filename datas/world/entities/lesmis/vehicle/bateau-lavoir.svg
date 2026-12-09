@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 44 26"><style>
+    @keyframes swuh0at_0{0%{transform:translate(22px, 19px) rotate(-0.8deg) translate(-22px, -19px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(22px, 19px) rotate(0.8deg) translate(-22px, -19px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(22px, 19px) rotate(-0.8deg) translate(-22px, -19px)}}
+    @keyframes swuh0at_1{0%{cy:1px}50%{cy:-3px}100%{cy:1px}}
+    @keyframes swuh0at_2{0%{opacity:0.8}50%{opacity:0}100%{opacity:0.8}}
+    @keyframes swuh0at_3{0%{transform:skewX(-8deg)}50%{transform:skewX(8deg)}100%{transform:skewX(-8deg)}}
+    @keyframes swuh0at_4{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, 0.4px)}100%{transform:translate(0px, 0px)}}
+    @keyframes swuh0at_5{0%{transform:translate(0px, 0.4px)}50%{transform:translate(0px, 0px)}100%{transform:translate(0px, 0.4px)}}
+    @keyframes swuh0at_6{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, 0.4px)}100%{transform:translate(0px, 0px)}}
+    @keyframes swuh0at_7{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes swuh0at_8{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+    @keyframes swuh0at_9{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    .swuh0ate10{transform-box:view-box;transform-origin:0 0;animation:swuh0at_0 4.6s linear 0s infinite}
+    .swuh0ate11{animation:swuh0at_1 4.4s linear 0s infinite,swuh0at_2 4.4s linear 0s infinite}
+    .swuh0ate12{transform-box:view-box;transform-origin:0 0;animation:swuh0at_3 2.2s linear 0s infinite}
+    .swuh0ate13{transform-box:view-box;transform-origin:0 0;animation:swuh0at_4 0.8s linear 0s infinite}
+    .swuh0ate14{transform-box:view-box;transform-origin:0 0;animation:swuh0at_5 0.9s linear 0s infinite}
+    .swuh0ate15{transform-box:view-box;transform-origin:0 0;animation:swuh0at_6 0.75s linear 0s infinite}
+    .swuh0ate16{animation:swuh0at_7 0.8s linear 0s infinite}
+    .swuh0ate17{animation:swuh0at_8 0.9s linear 0s infinite}
+    .swuh0ate18{animation:swuh0at_9 0.75s linear 0s infinite}
+  </style>
+  <!-- 센강의 빨래 배 '바토 라부아르': 강가에 묶어 둔 넓적한 나무 바지선 위 지붕 덮인 2층 빨래터, 아래층 물가 쪽 빨래판 앞에 줄지어 앉은 빨래꾼들, 위층 바람 통하는 널빤지 벽에 줄줄이 널린 빨래, 지붕 위 연기 나는 양철 굴뚝(물 데우는 솥). 빨래가 나부끼고 배가 물결에 흔들리며 방망이질 물보라가 튄다 -->
+  <ellipse cx="22" cy="21" rx="21" ry="1" fill="#2f5a72" opacity="0.3"/>
+  <g class="swuh0ate10">
+    
+    <g stroke="#4a3a30" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 굴뚝 + 연기 -->
+      <rect x="33" y="1.4" width="1.6" height="4" rx="0.2" fill="#8a9096"/>
+      <!-- 지붕 -->
+      <path d="M2 6 Q3 4.4 5 4.4 L39 4.4 Q41 4.4 42 6 Z" fill="#8a6a52"/>
+      <!-- 위층 널빤지 벽 -->
+      <rect x="3" y="5.8" width="38" height="5" rx="0.3" fill="#c9a87a"/>
+      <!-- 아래층 (열린 빨래터) -->
+      <path d="M3 10.8 L41 10.8 L41 16.4 L3 16.4 Z" fill="#7a5a42"/>
+      <!-- 바지선 선체 -->
+      <path d="M0.6 16.2 L43.4 16.2 L42 19.6 Q22 20.6 2 19.6 Z" fill="#6a4a36"/>
+    </g>
+    <g fill="#e6e4de">
+      <circle cx="33.8" cy="0.6" r="0.8" class="swuh0ate11"/>
+    </g>
+    <path d="M4 5.2 L40 5.2" stroke="#6a4e3a" stroke-width="0.3"/>
+    <path d="M9 5.8 L9 10.8 M15 5.8 L15 10.8 M21 5.8 L21 10.8 M27 5.8 L27 10.8 M33 5.8 L33 10.8 M39 5.8 L39 10.8" stroke="#a8885a" stroke-width="0.3"/>
+    <!-- 아래층 기둥 -->
+    <path d="M4 10.8 L4 16.2 M14 10.8 L14 16.2 M24 10.8 L24 16.2 M34 10.8 L34 16.2 M40.4 10.8 L40.4 16.2" stroke="#4a3a30" stroke-width="0.5"/>
+    <!-- 널린 빨래 (나부낌) -->
+    <path d="M3.6 6.6 L40.6 6.6" stroke="#6a6a6a" stroke-width="0.14"/>
+    <g transform="translate(0 6.6)"><g class="swuh0ate12">
+      <g transform="translate(0 -6.6)" stroke="#5b4636" stroke-width="0.16">
+      <rect x="5" y="6.6" width="2.4" height="3" fill="#fbf8f0"/><rect x="8" y="6.6" width="1.8" height="2.4" fill="#a8c8e8"/><rect x="11" y="6.6" width="2.6" height="3.4" fill="#f4d8d8"/>
+      <rect x="16" y="6.6" width="2" height="2.6" fill="#fbf8f0"/><rect x="18.6" y="6.6" width="2.2" height="3.2" fill="#e8dca8"/><rect x="22" y="6.6" width="2.4" height="2.8" fill="#fbf8f0"/>
+      <rect x="25.6" y="6.6" width="1.8" height="3.4" fill="#a8c8e8"/><rect x="28.6" y="6.6" width="2.4" height="2.6" fill="#fbf8f0"/><rect x="34.4" y="6.6" width="2.2" height="3" fill="#f4d8d8"/><rect x="37.2" y="6.6" width="2" height="2.4" fill="#fbf8f0"/>
+    </g></g></g>
+    <!-- 빨래꾼들 (방망이질) -->
+    <g stroke="#4a3a36" stroke-width="0.2">
+      <g class="swuh0ate13">
+        <circle cx="8" cy="12.6" r="0.9" fill="#f0cdb0"/><path d="M7 12.2 Q8 11 9 12.2 Z" fill="#fbf9f2"/><path d="M6.8 16 Q7 13.6 8 13.4 Q9 13.6 9.2 16 Z" fill="#6a7fa8"/></g>
+      <g class="swuh0ate14">
+        <circle cx="19" cy="12.6" r="0.9" fill="#e6bf9e"/><path d="M18 12.2 Q19 11 20 12.2 Z" fill="#fbf9f2"/><path d="M17.8 16 Q18 13.6 19 13.4 Q20 13.6 20.2 16 Z" fill="#c9604a"/></g>
+      <g class="swuh0ate15">
+        <circle cx="29" cy="12.6" r="0.9" fill="#f0cdb0"/><path d="M28 12.2 Q29 11 30 12.2 Z" fill="#fbf9f2"/><path d="M27.8 16 Q28 13.6 29 13.4 Q30 13.6 30.2 16 Z" fill="#6a9a6a"/></g>
+    </g>
+    <!-- 빨래판 -->
+    <path d="M6.4 16.2 L10 16.2 M17.4 16.2 L21 16.2 M27.4 16.2 L31 16.2" stroke="#d8c6a0" stroke-width="0.6"/>
+    <path d="M2 17.6 Q22 18.4 42 17.6" stroke="#fff" stroke-width="0.3" opacity="0.2" fill="none"/>
+  </g>
+  <!-- 물보라 -->
+  <g fill="#e6f4fc">
+    <circle cx="9" cy="19.6" r="0.4" class="swuh0ate16"/>
+    <circle cx="20" cy="19.8" r="0.35" class="swuh0ate17"/>
+    <circle cx="30" cy="19.6" r="0.4" class="swuh0ate18"/>
+  </g>
+  <path d="M1 20.2 Q5 19.6 9 20.2 M34 20.2 Q38 19.6 43 20.2" stroke="#fff" stroke-width="0.4" opacity="0.6" fill="none" stroke-linecap="round"/>
+</svg>

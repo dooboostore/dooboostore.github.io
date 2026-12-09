@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 12">
+  <!-- 탐사대의 짐 썰매: 계단 아래까지 물자를 내려 보낸 낮은 썰매. 휘어 올라간 썰매 날 둘, 위에 묶인 상자 셋(파란 물통·노란 공구 상자·흰 식량 상자, 위에 붉은 십자), 그물 끈과 끄는 손잡이. 상자 옆에 작은 인데버호 표시 -->
+  <ellipse cx="10" cy="11.4" rx="9" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#3e4450" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 날 -->
+    <path d="M1.4 10.6 L16.4 10.6 Q18.6 10.6 18.8 8.6" fill="none" stroke-width="0.8"/>
+    <path d="M1.4 10.6 L16.4 10.6 Q18.6 10.6 18.8 8.6" fill="none" stroke="#c8d0d8" stroke-width="0.35"/>
+    <path d="M3 10.6 L3 9.4 M8 10.6 L8 9.4 M13 10.6 L13 9.4" stroke-width="0.4"/>
+    <!-- 바닥판 -->
+    <rect x="1.8" y="8.6" width="14.6" height="0.9" rx="0.2" fill="#8a6a4a"/>
+    <!-- 상자들 -->
+    <rect x="2.4" y="4.4" width="4.4" height="4.2" rx="0.4" fill="#5a8ad0"/>
+    <rect x="7" y="5.4" width="4.2" height="3.2" rx="0.3" fill="#f2c14e"/>
+    <rect x="11.4" y="3.2" width="4.6" height="5.4" rx="0.3" fill="#f4f2ec"/>
+    <!-- 손잡이 -->
+    <path d="M18.8 8.6 L19.6 4.4" fill="none" stroke-width="0.5"/>
+    <rect x="18.8" y="3.6" width="1.2" height="0.8" rx="0.3" fill="#3a3a40"/>
+  </g>
+  <!-- 물통 뚜껑·눈금 -->
+  <rect x="3.8" y="3.8" width="1.6" height="0.6" rx="0.2" fill="#3a5a90" stroke="#3e4450" stroke-width="0.2"/>
+  <path d="M3 5.6 L3 7.8" stroke="#bfe0ff" stroke-width="0.3" stroke-linecap="round"/>
+  <!-- 공구 상자 걸쇠 -->
+  <rect x="8.6" y="6.6" width="1" height="0.6" rx="0.15" fill="#8a6a2a"/>
+  <path d="M7.4 6 L10.8 6" stroke="#c8a032" stroke-width="0.25"/>
+  <!-- 식량 상자 십자 -->
+  <path d="M13.7 4.8 L13.7 6.4 M12.9 5.6 L14.5 5.6" stroke="#e0503e" stroke-width="0.45"/>
+  <path d="M12.4 7.4 L15 7.4" stroke="#c8c4b8" stroke-width="0.25"/>
+  <!-- 그물 끈 -->
+  <path d="M2.4 6 L16 4.8 M2.4 7.6 L16 6.8" stroke="#c9a14e" stroke-width="0.3" stroke-dasharray="0.6 0.3" fill="none"/>
+  <path d="M2.8 4.8 L3.6 4.8" stroke="#ffffff" stroke-width="0.3" opacity="0.6"/>
+</svg>

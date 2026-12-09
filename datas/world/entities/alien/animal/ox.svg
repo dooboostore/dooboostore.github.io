@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.4 0 25.4 17"><style>
+    @keyframes cox_tail{0%,100%{transform:rotate(0deg)}50%{transform:rotate(14deg)}}
+    @keyframes cox_ear{0%,80%,100%{transform:rotate(0deg)}88%{transform:rotate(-16deg)}}
+    @keyframes cox_breath{0%,100%{opacity:0}30%{opacity:0.7}70%{opacity:0}}
+    .coxt{transform-box:fill-box;transform-origin:0% 0%;animation:cox_tail 2.8s ease-in-out 0s infinite}
+    .coxe{transform-box:fill-box;transform-origin:100% 50%;animation:cox_ear 5s ease-in-out 0s infinite}
+    .coxb{animation:cox_breath 4s ease-in-out 0s infinite}
+  </style>
+  <!-- 교도소의 일소 (어셈블리 컷): 잿빛 행성에서 짐을 끄는 순한 갈색 황소. 둥근 등, 짧은 뿔, 흰 이마 점과 분홍 코, 목에 걸린 가죽 멍에와 놋쇠 고리, 꼬리 끝 술이 살랑, 추운 공기에 하얀 입김 -->
+  <ellipse cx="12" cy="16.4" rx="10" ry="0.7" fill="#3b3a3e" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 꼬리 -->
+    <g class="coxt"><path d="M20.6 8.4 C22 9.6 22.2 11.6 21.8 13" fill="none" stroke="#8a5a3a" stroke-width="0.6"/><path d="M21.3 12.6 Q22.4 13.6 21.6 14.6 Q20.8 13.8 21.3 12.6 Z" fill="#4a3226"/></g>
+    <!-- 뒷다리 -->
+    <path d="M16.5 11.6 C16.4 13.2 16.9 14 16.8 15.6 L18.4 15.6 C18.3 14 18.8 13.2 18.7 11.6 Z" fill="#8a5a3a"/>
+    <path d="M7.5 11.6 C7.4 13.2 7.9 14 7.8 15.6 L9.4 15.6 C9.3 14 9.8 13.2 9.7 11.6 Z" fill="#8a5a3a"/>
+    <!-- 몸 -->
+    <path d="M5 9 C5 6 8 5.2 12 5.4 C16 5.2 20.6 5.6 21 8.6 C21.4 11.6 19 12.8 15 12.8 L9 12.8 C6 12.8 5 11.4 5 9 Z" fill="#a8704a"/>
+    <path d="M7 11.8 C9 12.6 15 12.8 19 12" fill="none" stroke="#8a5a3a" stroke-width="0.5"/>
+    <!-- 앞다리 -->
+    <path d="M14.3 11.8 C14.2 13.2 14.7 14 14.6 15.6 L16.2 15.6 C16.1 14 16.6 13.2 16.5 11.8 Z" fill="#a06844"/>
+    <path d="M5.3 11.8 C5.2 13.2 5.7 14 5.6 15.6 L7.2 15.6 C7.1 14 7.6 13.2 7.5 11.8 Z" fill="#a06844"/>
+    <!-- 발굽 -->
+    <path d="M5.4 15.4 h2 v0.7 h-2 Z M7.6 15.4 h2 v0.7 h-2 Z M14.4 15.4 h2 v0.7 h-2 Z M16.6 15.4 h2 v0.7 h-2 Z" fill="#3a2a22"/>
+    <!-- 멍에 -->
+    <path d="M6.6 5.6 C7.6 7.4 7.6 10 6.8 11.4" fill="none" stroke="#6a4a2e" stroke-width="1.3"/>
+    <!-- 머리 -->
+    <path d="M1.4 8.6 C1 6.4 2.2 4.6 4.2 4.6 C6.2 4.6 7 6 6.8 8.4 C6.6 10.2 5.6 11.2 4 11.2 C2.6 11.2 1.6 10.2 1.4 8.6 Z" fill="#b07a52"/>
+    <ellipse cx="3.6" cy="10" rx="2.1" ry="1.35" fill="#f0b8a8"/>
+    <!-- 뿔 -->
+    <path d="M2.4 4.9 C1.6 4.4 1.2 3.4 1.6 2.6 C2.2 3.4 2.8 3.8 3.2 4.6 Z" fill="#efe4cc"/>
+    <path d="M5.6 4.7 C6.6 4.2 7.2 3.2 6.9 2.3 C6.2 3.2 5.5 3.6 5 4.4 Z" fill="#efe4cc"/>
+    <!-- 귀 -->
+    <path d="M1.6 5.8 C0.4 5.6 -0.2 6.4 0.2 6.9 C0.8 7 1.4 6.8 1.7 6.5 Z" fill="#a06844" class="coxe"/>
+    <path d="M6.6 5.6 C7.8 5.2 8.6 5.8 8.4 6.4 C7.8 6.6 7.2 6.5 6.8 6.3 Z" fill="#a06844"/>
+  </g>
+  <!-- 멍에 놋쇠 고리 -->
+  <circle cx="7.3" cy="11.2" r="0.55" fill="none" stroke="#d9a84a" stroke-width="0.35"/>
+  <!-- 흰 이마 점 -->
+  <path d="M3.6 5.2 Q4.4 6 4.1 7 Q3.6 7.6 3.3 6.8 Q3.1 5.8 3.6 5.2 Z" fill="#f6eedc"/>
+  <!-- 눈 -->
+  <g fill="#2a1e18"><ellipse cx="2.5" cy="7.6" rx="0.38" ry="0.5"/><ellipse cx="5.4" cy="7.6" rx="0.38" ry="0.5"/></g>
+  <g fill="#fff"><circle cx="2.6" cy="7.45" r="0.13"/><circle cx="5.5" cy="7.45" r="0.13"/></g>
+  <g fill="#9a5a4a"><ellipse cx="2.9" cy="10.1" rx="0.3" ry="0.22"/><ellipse cx="4.3" cy="10.1" rx="0.3" ry="0.22"/></g>
+  <!-- 털 결·하이라이트 -->
+  <g stroke="#8a5a3a" stroke-width="0.25" fill="none" opacity="0.7"><path d="M10 6.4 q0.4 0.6 0 1.2 M13 6.2 q0.4 0.6 0 1.2 M16 6.4 q0.4 0.6 0 1.2 M18.6 7 q0.4 0.6 0 1.2"/></g>
+  <path d="M8.6 6 Q13 5 19 6.2" stroke="#fff" stroke-opacity="0.28" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <g fill="#ffffff" class="coxb"><circle cx="0.6" cy="10.6" r="0.5"/><circle cx="-0.4" cy="10.2" r="0.7"/></g>
+</svg>

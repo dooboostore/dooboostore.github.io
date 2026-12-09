@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 10">
+  <!-- 장미 드 메 (5월의 장미, 센티폴리아): 꽃잎이 백 장이라는 분홍 장미. 5월 한 달만 피어 그라스 향수의 심장이 돼요. 색은 vars -->
+  <ellipse cx="6" cy="9.6" rx="5.6" ry="0.4" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <path d="M0.8 9.4 Q0.2 6.4 2 5 Q2.4 2.6 4.6 2.6 Q6 1.2 7.6 2.4 Q10 2.4 10.4 4.8 Q12 6.4 11.2 9.4 Z" fill="#4f8a4a"/>
+  </g>
+  <g fill="#6aa65e"><ellipse cx="3" cy="6.4" rx="0.9" ry="0.45" transform="rotate(-30 3 6.4)"/><ellipse cx="9.2" cy="6.8" rx="0.9" ry="0.45" transform="rotate(30 9.2 6.8)"/><ellipse cx="6.2" cy="8.4" rx="0.9" ry="0.45"/></g>
+  <g stroke="#5b4636" stroke-width="0.2">
+    <circle cx="3.4" cy="4.4" r="1.1" fill="var(--rose, #f29ab4)"/><circle cx="6.4" cy="3.2" r="1.2" fill="var(--rose, #f29ab4)"/><circle cx="9" cy="4.6" r="1.05" fill="var(--rose, #f29ab4)"/>
+    <circle cx="4.6" cy="7" r="1" fill="var(--rose, #f29ab4)"/><circle cx="7.8" cy="7.2" r="1.05" fill="var(--rose, #f29ab4)"/><circle cx="2" cy="8.2" r="0.8" fill="var(--rose, #f29ab4)"/><circle cx="10.2" cy="8.4" r="0.8" fill="var(--rose, #f29ab4)"/>
+  </g>
+  <g fill="none" stroke="var(--rose2, #d86a8e)" stroke-width="0.22" stroke-linecap="round">
+    <path d="M3 4.3 Q3.4 3.9 3.8 4.3 Q3.4 4.8 3 4.4 M2.7 4.6 Q3.4 5.3 4.1 4.6"/>
+    <path d="M6 3.1 Q6.4 2.7 6.8 3.1 Q6.4 3.6 6 3.2 M5.6 3.4 Q6.4 4.2 7.2 3.4"/>
+    <path d="M8.6 4.5 Q9 4.1 9.4 4.5 Q9 5 8.6 4.6 M8.3 4.8 Q9 5.5 9.7 4.8"/>
+    <path d="M4.2 6.9 Q4.6 6.5 5 6.9 Q4.6 7.4 4.2 7 M7.4 7.1 Q7.8 6.7 8.2 7.1 Q7.8 7.6 7.4 7.2"/>
+  </g>
+  <g fill="#fff" opacity="0.45"><circle cx="3" cy="3.9" r="0.25"/><circle cx="6" cy="2.6" r="0.28"/><circle cx="8.6" cy="4.1" r="0.25"/></g>
+  <g fill="#3f7a46" stroke="#5b4636" stroke-width="0.12"><path d="M5.8 1.4 Q6.2 0.6 6.8 1.2 Q6.4 1.8 5.8 1.4 Z"/></g>
+</svg>

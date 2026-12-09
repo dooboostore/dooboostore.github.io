@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 24"><style>
+    @keyframes smsxomc_0{0%{r:2.4px}50%{r:3.1px}100%{r:2.4px}}
+    .smsxomce1{animation:smsxomc_0 3.2s linear 0s infinite}
+  </style>
+  <!-- 뉴욕 섬의 그물 구조물: 가는 금속 살이 엮인 커다란 공 모양 격자가 세 다리 받침 위에 놓여 있어요. 격자 사이로 하늘이 비치고, 가운데엔 은은한 하늘빛 핵이 천천히 맴돌며 빛나요. 받침 다리마다 둥근 발 -->
+  <ellipse cx="9" cy="23.2" rx="6.6" ry="0.8" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 다리 셋 -->
+  <g stroke="#3e4450" stroke-linecap="round" fill="none">
+    <path d="M6 14.4 L3 22.6 M12 14.4 L15 22.6 M9 15.6 L9 23" stroke-width="0.9"/>
+    <path d="M6 14.4 L3 22.6 M12 14.4 L15 22.6 M9 15.6 L9 23" stroke="#b8c0cc" stroke-width="0.45"/>
+  </g>
+  <g fill="#8a94a4" stroke="#3e4450" stroke-width="0.25"><ellipse cx="3" cy="22.8" rx="0.9" ry="0.35"/><ellipse cx="15" cy="22.8" rx="0.9" ry="0.35"/><ellipse cx="9" cy="23.1" rx="0.9" ry="0.35"/></g>
+  <!-- 핵 -->
+  <circle cx="9" cy="9" r="2.8" fill="#bff4ff" opacity="0.5" class="smsxomce1">
+    
+  </circle>
+  <circle cx="9" cy="9" r="1.4" fill="#e8fbff"/>
+  <!-- 격자 공 -->
+  <circle cx="9" cy="9" r="7.4" fill="#c8d4e2" fill-opacity="0.18" stroke="#3e4450" stroke-width="0.5"/>
+  <g fill="none" stroke="#7e8a9c" stroke-width="0.3">
+    <ellipse cx="9" cy="9" rx="7.4" ry="2.4"/>
+    <ellipse cx="9" cy="9" rx="7.4" ry="5"/>
+    <ellipse cx="9" cy="9" rx="2.4" ry="7.4"/>
+    <ellipse cx="9" cy="9" rx="5" ry="7.4"/>
+    <path d="M1.6 9 L16.4 9 M9 1.6 L9 16.4"/>
+  </g>
+  <g fill="#e8eef6" stroke="#3e4450" stroke-width="0.15">
+    <circle cx="9" cy="1.6" r="0.4"/><circle cx="1.6" cy="9" r="0.35"/><circle cx="16.4" cy="9" r="0.35"/><circle cx="4" cy="4.4" r="0.3"/><circle cx="14" cy="4.4" r="0.3"/>
+  </g>
+  <path d="M3.8 5 Q5.6 2.6 8.4 2.1" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-linecap="round" opacity="0.7"/>
+</svg>

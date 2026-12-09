@@ -1,0 +1,20 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/building/farmhouse-647.svg", "at": [480, 400], "scale": 2.8},
+    {"use": "three-body/structure/tea-table.svg", "at": [640, 480], "scale": 2.2},
+    {"use": "three-body/structure/eco-sphere.svg", "at": [370, 470], "scale": 2},
+    {"use": "nature/round-tree.svg", "count": 16, "area": [40, 60, 880, 300], "scale": 1.5, "spacing": 50, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 34, "area": [40, 40, 880, 900], "scale": 0.9, "spacing": 22, "avoid": ["water", "road"]},
+    {"use": "france/animal/ducks.svg", "at": [[740, 300], [790, 320]], "scale": 0.6, "layer": "water"},
+    {"use": "three-body/people/cheng-xin.svg", "count": 1, "area": [400, 500, 200, 100], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/guan-yifan.svg", "count": 1, "area": [400, 500, 200, 100], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/sophon.svg", "count": 1, "area": [600, 500, 100, 50], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 1.5, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 8, "area": [100, 100, 760, 760], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#a6dcff"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "소우주 647호", "en": "Mini-Universe 647", "zh": "647号小宇宙"}, "at": [480, 250], "size": 15, "info": {"emoji": "🌱", "kind": "지명", "title": {"ko": "소우주 647호", "en": "Mini-Universe 647", "zh": "647号小宇宙"}, "desc": {"ko": "윈톈밍이 청신에게 선물한 사방 1킬로미터짜리 작은 우주예요. 큰 우주가 끝나고 다시 태어나길 기다리며, 청신과 관이판은 이곳에서 텃밭을 가꾸고 지자가 내린 차를 마셨어요.", "en": "A tiny universe one kilometer on each side — Yun Tianming's gift to Cheng Xin. Waiting for the great universe to end and be reborn, she and Guan Yifan tended a vegetable garden here and drank tea poured by Sophon.", "zh": "一个每边一公里的小宇宙，是云天明送给程心的礼物。等待大宇宙终结并重生的时候，程心和关一帆在这里种菜，喝智子沏的茶。"}}},
+    {"text": {"ko": "지자의 다실", "en": "Sophon's Tea Corner", "zh": "智子的茶席"}, "at": [640, 420], "size": 11, "info": {"emoji": "🍵", "kind": "지명", "title": {"ko": "지자의 다실", "en": "Sophon's Tea Corner", "zh": "智子的茶席"}, "desc": {"ko": "기모노를 입은 지자가 손님에게 정성껏 차를 내던 자리예요.", "en": "Where Sophon, in her kimono, carefully served tea to her guests.", "zh": "身着和服的智子用心为客人奉茶的地方。"}}},
+    {"text": {"ko": "생태구", "en": "The Ecosphere", "zh": "生态球"}, "at": [370, 420], "size": 11, "info": {"emoji": "🐟", "kind": "지명", "title": {"ko": "생태구", "en": "The Ecosphere", "zh": "生态球"}, "desc": {"ko": "청신이 큰 우주로 돌려보내는 작은 유리 공이에요. 물고기 두 마리와 물풀, 작은 해가 담겨 있어요. 큰 우주에 생명의 흔적을 남기려는 마지막 선물이에요.", "en": "A small glass globe Cheng Xin sends back to the great universe, holding two fish, water plants and a tiny sun — a last gift to leave a trace of life.", "zh": "程心送回大宇宙的小玻璃球，里面有两条鱼、水草和一个小太阳——为大宇宙留下生命痕迹的最后礼物。"}}}
+  ]
+}

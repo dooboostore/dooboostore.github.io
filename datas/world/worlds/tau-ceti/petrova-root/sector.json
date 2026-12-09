@@ -1,0 +1,15 @@
+{
+  "local": {"size": [960, 965], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "hailmary/space/prominence.svg", "at": [[820, 420], [160, 760], [600, 890]], "scale": 4.0},
+    {"use": "hailmary/space/astrophage-glint.svg", "count": 10, "scale": 2.4, "behavior": {"type": "route", "path": "M120 990 C240 820 380 660 520 520 C640 400 780 250 980 60", "dur": 30}},
+    {"use": "hailmary/vehicle/hail-mary.svg", "count": 1, "scale": 3.0, "behavior": {"type": "route", "rotate": "auto", "path": "M-40 400 C200 380 380 300 520 260 C660 220 820 260 1000 320", "dur": 70}},
+    {"use": "hailmary/vehicle/blip-a.svg", "count": 1, "scale": 2.6, "behavior": {"type": "route", "rotate": "auto", "path": "M1000 700 C820 680 640 720 480 760 C320 800 160 780 -40 720", "dur": 80}}
+  ],
+  "labels": [
+    {"text": {"ko": "페트로바 선의 뿌리", "en": "Root of the Petrova Line", "zh": "佩特洛娃线的源头"}, "at": [560, 430], "size": 14, "color": "#3f464c", "info": {"emoji": "🌈", "kind": "지명", "title": {"ko": "페트로바 선의 뿌리", "en": "Root of the Petrova Line", "zh": "佩特洛娃线的源头"}, "desc": {"ko": "아스트로파지는 별 표면에서 에너지를 먹고, 짝짓기를 하러 가까운 행성 에이드리언으로 날아가요. 그 길이 적외선으로 빛나는 줄 ‘페트로바 선’이에요.", "en": "Astrophage feed on energy at the star's surface, then fly off to the nearby planet Adrian to breed. Their path glows in infrared — the \"Petrova line.\"", "zh": "噬星体在恒星表面摄取能量，再飞往附近的行星阿德里安繁殖。它们的路径在红外线下发光，这就是“佩特洛娃线”。"}}},
+    {"text": {"ko": "흑점", "en": "Starspots", "zh": "星斑"}, "at": [340, 610], "size": 12, "color": "#3f464c", "info": {"emoji": "⚫", "kind": "지명", "title": {"ko": "흑점", "en": "Starspots", "zh": "星斑"}, "desc": {"ko": "자기장이 엉켜 주변보다 조금 차가워진 곳이라 어둡게 보여요. 둘레의 가는 실 무늬는 반암부라고 해요.", "en": "Patches where tangled magnetic fields make the surface a little cooler, so they look dark. The fine threads around them are the penumbra.", "zh": "磁场纠缠使表面稍冷而显得暗的地方。周围细丝般的纹路叫半影。"}}},
+    {"text": {"ko": "멀쩡한 별", "en": "The Healthy Star", "zh": "安然无恙的恒星"}, "at": [200, 120], "size": 12, "color": "#3f464c", "info": {"emoji": "⭐", "kind": "지명", "title": {"ko": "멀쩡한 별", "en": "The Healthy Star", "zh": "安然无恙的恒星"}, "desc": {"ko": "근처 별들이 모두 아스트로파지 때문에 어두워지는데, 타우 세티만 밝기가 그대로예요. 그레이스는 그 이유를 찾으러 12광년을 날아왔어요.", "en": "All the nearby stars are dimming from Astrophage — except Tau Ceti. Grace flew twelve light-years to find out why.", "zh": "附近的恒星都因噬星体而变暗，只有鲸鱼座τ的亮度不变。格蕾丝飞了12光年来寻找原因。"}}},
+    {"text": {"ko": "홍염", "en": "Prominences", "zh": "日珥"}, "at": [820, 270], "size": 12, "color": "#3f464c", "info": {"emoji": "🔥", "kind": "지명", "title": {"ko": "홍염", "en": "Prominences", "zh": "日珥"}, "desc": {"ko": "뜨거운 가스가 자기력선을 따라 아치처럼 솟았다가 천천히 내려앉아요.", "en": "Hot gas arches up along magnetic field lines and slowly settles back down.", "zh": "炽热的气体沿磁力线拱起，又慢慢落下。"}}}
+  ]
+}

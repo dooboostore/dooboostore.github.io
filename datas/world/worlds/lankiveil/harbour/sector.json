@@ -1,0 +1,22 @@
+{
+  "local": {"size": [960, 1022], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/lankiveil/fisher-hut.svg", "at": [[130, 520], [240, 545], [420, 520], [540, 555], [760, 530], [870, 545], [350, 420], [680, 430], [220, 410], [800, 410]], "scale": 2.2, "vars": {"--roof": ["#4a4f5a", "#5a4a44", "#3e4a5a"], "--wall": ["#6b4a35", "#7a5640", "#5f4430"]}},
+    {"use": "dune/lankiveil/whaleboat.svg", "at": [[330, 690], [670, 705]], "scale": 1.5, "layer": "water"},
+    {"use": "switzerland/nature/spruce.svg", "count": 34, "area": [60, 80, 840, 230], "scale": 2.1, "spacing": 40},
+    {"use": "switzerland/nature/spruce.svg", "count": 6, "area": [60, 330, 130, 60], "scale": 2.1, "spacing": 40},
+    {"use": "switzerland/nature/spruce.svg", "count": 6, "area": [820, 330, 100, 60], "scale": 2.1, "spacing": 40},
+    {"use": "dune/lankiveil/fur-whale.svg", "count": 1, "scale": 2.4, "layer": "water", "behavior": {"type": "route", "path": "M940 860 C760 900 420 820 20 880", "dur": 140}},
+    {"use": "dune/lankiveil/fur-whale.svg", "count": 1, "scale": 1.6, "layer": "water", "behavior": {"type": "route", "path": "M20 760 C300 730 600 800 940 740", "dur": 110}},
+    {"use": "dune/lankiveil/whaleboat.svg", "count": 2, "scale": 1.6, "layer": "water", "behavior": {"type": "route", "path": "M20 700 C200 680 500 720 760 695 C860 685 920 700 940 695", "dur": 90}},
+    {"use": "gotg/nature/snowfall.svg", "count": 18, "area": [40, 80, 880, 860], "scale": 3.0, "spacing": 120},
+    {"use": "dune/lankiveil/fisher.svg", "count": 9, "area": [120, 470, 740, 90], "scale": 0.9, "spacing": 30, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 6, "area": [200, 380, 560, 120], "scale": 0.72, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#f2d6c0", "#eac3a2"], "--hair": ["#6b4a35", "#2a2421", "#c9a46a"], "--shirt": ["#4f6676", "#6b4a35", "#8a7a6a", "#b84a3a"], "--pants": ["#3e4656", "#5f4a3a"]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 620 C240 560 600 660 1020 580", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "랑키벨 포구", "en": "Lankiveil Harbour", "zh": "兰基维尔港"}, "at": [480, 380], "size": 14, "info": {"emoji": "🐋", "kind": "지명", "title": {"ko": "랑키벨 포구", "en": "Lankiveil Harbour", "zh": "兰基维尔港"}, "desc": {"ko": "하코넨 가문의 영지 중 하나예요. 원작에는 글로수 라반이 ‘랑키벨 백작’이라는 작위로 짧게 나오고, 후속 프리퀄 소설에서는 털고래를 잡는 추운 어촌으로 그려져요. 이 그림은 그 이야기를 바탕으로 상상했어요.", "en": "One of House Harkonnen's fiefs. The original books mention it only in Glossu Rabban's title, \"Count of Lankiveil,\" while the later prequel novels paint it as a cold fishing land of fur-whale hunters. This picture imagines it from those tales.", "zh": "哈克南家族的封地之一。原著只在格罗苏·拉班的爵位“兰基维尔伯爵”中一笔带过，后来的前传小说把它写成捕猎毛鲸的寒冷渔村。这幅图就是据此想象的。"}}},
+    {"text": {"ko": "털고래 바다", "en": "Fur-whale Sea", "zh": "毛鲸之海"}, "at": [480, 960], "size": 10, "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "털고래 바다", "en": "Fur-whale Sea", "zh": "毛鲸之海"}, "desc": {"ko": "북슬북슬한 털로 덮인 커다란 털고래가 사는 차가운 바다예요. 고래들은 천천히 헤엄치다 가끔 숨구멍으로 물을 뿜어요.", "en": "A cold sea home to huge whales covered in shaggy fur. They swim slowly and now and then puff a spout from their blowholes.", "zh": "住着浑身毛茸茸的巨大毛鲸的寒冷海域。鲸鱼慢慢游着，偶尔从气孔喷出水柱。"}}},
+    {"text": {"ko": "어부 마을", "en": "Fishing Village", "zh": "渔村"}, "at": [760, 470], "size": 9, "info": {"emoji": "🛖", "kind": "지명", "title": {"ko": "어부 마을", "en": "Fishing Village", "zh": "渔村"}, "desc": {"ko": "눈 쌓인 지붕 아래 굴뚝 연기가 피어오르는 어부 오두막들이에요. 건조대에선 생선과 털가죽이 바닷바람에 흔들려요.", "en": "Fishers' huts with chimney smoke rising under snowy roofs. Fish and furs sway on drying racks in the sea wind.", "zh": "积雪的屋顶下冒着炊烟的渔夫小屋。晾架上的鱼和毛皮在海风中轻轻摇晃。"}}}
+  ]
+}

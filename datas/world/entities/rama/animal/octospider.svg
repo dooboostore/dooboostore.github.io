@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 18"><style>
+    @keyframes s16tnvcl_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.35px)}100%{transform:translate(0px, 0px)}}
+    @keyframes s16tnvcl_1{0%{transform:skewX(0deg)}25%{transform:skewX(3deg)}50%{transform:skewX(0deg)}75%{transform:skewX(-3deg)}100%{transform:skewX(0deg)}}
+    @keyframes s16tnvcl_2{0%{fill:#e05a4a}16.667%{fill:#f2a03a}33.333%{fill:#f2d84a}50%{fill:#5fd08a}66.667%{fill:#4aa8f0}83.333%{fill:#a070e0}100%{fill:#e05a4a}}
+    .s16tnvcle3{transform-box:view-box;transform-origin:0 0;animation:s16tnvcl_0 2.2s linear 0s infinite}
+    .s16tnvcle4{transform-box:view-box;transform-origin:0 0;animation:s16tnvcl_1 2.4s linear 0s infinite}
+    .s16tnvcle5{animation:s16tnvcl_2 5s linear 0s infinite}
+  </style>
+  <!-- 옥토스파이더(라마 2·라마의 비밀): 둥근 검푸른 머리 몸통에 금빛 무늬, 머리를 한 바퀴 두른 '색 띠'로 말해요 — 빨강·주황·초록·파랑 빛이 차례로 흘러가며 바뀌어요. 띠 아래 반짝이는 눈 렌즈들, 몸에서 흘러내린 여덟 개의 부드러운 촉수(끝이 동그랗게 말림)가 천천히 물결쳐요 -->
+  <ellipse cx="11" cy="17.3" rx="7.6" ry="0.7" fill="#3b5a2e" opacity="0.22"/>
+  <g class="s16tnvcle3">
+    
+    <g stroke="#2a2a3a" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <!-- 뒤쪽 촉수 넷 -->
+      <path d="M8.2 10.6 C6 11.6 3.6 12.4 2.2 14.8 Q1.8 16 2.8 15.8" stroke-width="1.6"/>
+      <path d="M8.2 10.6 C6 11.6 3.6 12.4 2.2 14.8 Q1.8 16 2.8 15.8" stroke="#3a4a6a" stroke-width="0.85"/>
+      <path d="M13.8 10.6 C16 11.6 18.4 12.4 19.8 14.8 Q20.2 16 19.2 15.8" stroke-width="1.6"/>
+      <path d="M13.8 10.6 C16 11.6 18.4 12.4 19.8 14.8 Q20.2 16 19.2 15.8" stroke="#3a4a6a" stroke-width="0.85"/>
+      <path d="M9.2 11.2 C7.8 12.6 5.8 13.6 5.2 16 Q5.2 17 6.1 16.6" stroke-width="1.6"/>
+      <path d="M9.2 11.2 C7.8 12.6 5.8 13.6 5.2 16 Q5.2 17 6.1 16.6" stroke="#3a4a6a" stroke-width="0.85"/>
+      <path d="M12.8 11.2 C14.2 12.6 16.2 13.6 16.8 16 Q16.8 17 15.9 16.6" stroke-width="1.6"/>
+      <path d="M12.8 11.2 C14.2 12.6 16.2 13.6 16.8 16 Q16.8 17 15.9 16.6" stroke="#3a4a6a" stroke-width="0.85"/>
+    </g>
+    <!-- 앞쪽 촉수 넷: 물결 -->
+    <g stroke="#2a2a3a" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round" fill="none" class="s16tnvcle4">
+      
+      <path d="M9.8 11.6 C9 13.4 7.6 14.6 7.9 16.6 Q8.4 17.4 9 16.6" stroke-width="1.7"/>
+      <path d="M9.8 11.6 C9 13.4 7.6 14.6 7.9 16.6 Q8.4 17.4 9 16.6" stroke="#4a5c82" stroke-width="0.95"/>
+      <path d="M12.2 11.6 C13 13.4 14.4 14.6 14.1 16.6 Q13.6 17.4 13 16.6" stroke-width="1.7"/>
+      <path d="M12.2 11.6 C13 13.4 14.4 14.6 14.1 16.6 Q13.6 17.4 13 16.6" stroke="#4a5c82" stroke-width="0.95"/>
+      <path d="M10.6 11.8 C10.4 13.6 10 15.4 10.6 17 Q11 17.4 11.2 16.9" stroke-width="1.6"/>
+      <path d="M10.6 11.8 C10.4 13.6 10 15.4 10.6 17 Q11 17.4 11.2 16.9" stroke="#55689a" stroke-width="0.85"/>
+      <path d="M11.4 11.8 C11.8 13.4 12.6 15 12 16.8" stroke-width="1.5"/>
+      <path d="M11.4 11.8 C11.8 13.4 12.6 15 12 16.8" stroke="#55689a" stroke-width="0.75"/>
+    </g>
+    <g fill="#8aa0c8" opacity="0.7"><circle cx="8.2" cy="14.6" r="0.18"/><circle cx="8" cy="15.4" r="0.16"/><circle cx="13.8" cy="14.6" r="0.18"/><circle cx="14" cy="15.4" r="0.16"/><circle cx="10.3" cy="15" r="0.16"/></g>
+    <!-- 머리 몸통 -->
+    <path d="M11 1.4 C15.6 1.4 17.4 4.6 17 7.6 C16.6 10.4 14 12 11 12 C8 12 5.4 10.4 5 7.6 C4.6 4.6 6.4 1.4 11 1.4 Z" fill="#33405e" stroke="#2a2a3a" stroke-width="0.45"/>
+    <path d="M7 4 Q11 2 15 4" fill="none" stroke="#5a6c98" stroke-width="0.5" stroke-linecap="round"/>
+    <!-- 금빛 무늬 -->
+    <g fill="none" stroke="#d9b45a" stroke-width="0.28" stroke-linecap="round" opacity="0.85">
+      <path d="M8.4 9.6 Q9.6 10.6 11 10.6 Q12.4 10.6 13.6 9.6"/>
+      <path d="M7.2 3.6 Q8 2.8 9 3 M13 3 Q14 2.8 14.8 3.6"/>
+      <circle cx="11" cy="3.2" r="0.4"/>
+    </g>
+    <!-- 색 띠 (말하는 빛) -->
+    <path d="M5.2 6.4 Q11 8.4 16.8 6.4 L16.9 7.6 Q11 9.6 5.1 7.6 Z" fill="#e05a4a" stroke="#2a2a3a" stroke-width="0.3" class="s16tnvcle5">
+      
+    </path>
+    <path d="M6.4 6.9 Q11 8.5 15.6 6.9" fill="none" stroke="#ffffff" stroke-width="0.25" opacity="0.6"/>
+    <!-- 눈 렌즈 -->
+    <g stroke="#1a1a26" stroke-width="0.25">
+      <ellipse cx="8.6" cy="5.2" rx="0.75" ry="0.6" fill="#a8e8ff"/>
+      <ellipse cx="11" cy="5.6" rx="0.85" ry="0.68" fill="#a8e8ff"/>
+      <ellipse cx="13.4" cy="5.2" rx="0.75" ry="0.6" fill="#a8e8ff"/>
+    </g>
+    <g fill="#10202e"><circle cx="8.7" cy="5.25" r="0.32"/><circle cx="11.1" cy="5.65" r="0.36"/><circle cx="13.5" cy="5.25" r="0.32"/></g>
+    <g fill="#fff"><circle cx="8.85" cy="5.05" r="0.12"/><circle cx="11.27" cy="5.42" r="0.13"/><circle cx="13.65" cy="5.05" r="0.12"/></g>
+    <g fill="#ff9eb0" opacity="0.35"><ellipse cx="7" cy="9" rx="0.8" ry="0.4"/><ellipse cx="15" cy="9" rx="0.8" ry="0.4"/></g>
+    <path d="M6.6 3 Q7.6 2.2 9 2.2" stroke="#7f92c0" stroke-width="0.5" fill="none" stroke-linecap="round" opacity="0.8"/>
+  </g>
+</svg>

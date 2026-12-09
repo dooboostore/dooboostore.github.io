@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes jga_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.18px)}}
+    @keyframes jga_k{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+    @keyframes jga_t{0%,100%{opacity:.5}50%{opacity:1}}
+    .jga-b{animation:jga_b 3.6s ease-in-out infinite}
+    .jga-k{transform-box:fill-box;transform-origin:center;animation:jga_k 6s linear infinite}
+    .jga-t{animation:jga_t 2.2s ease-in-out infinite}
+  </style>
+  <!-- 길드 사절 (치비): 우주 길드의 사람 쪽 일꾼. 높이 선 깃의 잿빛 보라 긴 옷, 가슴에 주황 길드 휘장, 짧게 깎은 은회색 머리와 스파이스로 물든 파란 눈(파랑 속 파랑). 손에 든 작은 항로판이 깜빡인다 -->
+  <ellipse cx="6" cy="17.45" rx="3.6" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g class="jga-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.4 10.2 C2.8 12.8 2.4 15.4 2.4 17 Q6 17.9 9.6 17 C9.6 15.4 9.2 12.8 8.6 10.2 Q6 9.4 3.4 10.2 Z" fill="#8a84a8"/>
+    <path d="M6 10 V17.5" fill="none" stroke="#6e6890" stroke-width="0.3"/>
+    <path d="M4 9.2 L4.4 10.8 Q6 11.4 7.6 10.8 L8 9.2 Q6 9.8 4 9.2 Z" fill="#9e98bc"/>
+    <rect x="5.4" y="9.2" width="1.2" height="1" rx="0.4" fill="#ecd8cc"/>
+    <ellipse cx="3.4" cy="12.2" rx="0.75" ry="1.5" fill="#8a84a8" transform="rotate(18 3.4 12.2)"/>
+    <ellipse cx="8.6" cy="12.2" rx="0.75" ry="1.5" fill="#8a84a8" transform="rotate(-18 8.6 12.2)"/>
+    <rect x="6.6" y="12.4" width="2.4" height="1.6" rx="0.3" fill="#3a3460"/>
+    <circle cx="3.6" cy="13.6" r="0.45" fill="#ecd8cc" stroke-width="0.28"/><circle cx="8.2" cy="13.8" r="0.45" fill="#ecd8cc" stroke-width="0.28"/>
+    <circle cx="4.8" cy="11.6" r="0.55" fill="#e0884a"/>
+    <ellipse cx="1.6" cy="6.6" rx="0.7" ry="0.9" fill="#e4c8bc"/><ellipse cx="10.4" cy="6.6" rx="0.7" ry="0.9" fill="#e4c8bc"/>
+    <circle cx="6" cy="5.8" r="4.4" fill="#ecd8cc"/>
+    <path d="M2 4.8 C2.4 2.4 4.1 1.4 6 1.4 C7.9 1.4 9.6 2.4 10 4.8 C9.4 4 8.6 3.5 7.6 3.3 L7 3.9 L6.6 3.2 C6.2 3.2 5.8 3.2 5.4 3.2 L5 3.9 L4.4 3.3 C3.4 3.5 2.6 4 2 4.8 Z" fill="#b9b6c8"/>
+  </g>
+  <path d="M7.1 13 H8.6 M7.1 13.5 H8" stroke="#ffae5a" stroke-width="0.2" class="jga-t"/>
+  <path d="M4.6 11.6 h0.4" stroke="#fff" stroke-width="0.2"/>
+  <g transform="translate(4.3 6.6)"><g class="jga-k"><ellipse rx="0.55" ry="0.68" fill="#2a5fb8"/><ellipse rx="0.28" ry="0.38" fill="#123a7a"/><circle cx="0.16" cy="-0.22" r="0.15" fill="#fff"/></g></g>
+  <g transform="translate(7.7 6.6)"><g class="jga-k"><ellipse rx="0.55" ry="0.68" fill="#2a5fb8"/><ellipse rx="0.28" ry="0.38" fill="#123a7a"/><circle cx="0.16" cy="-0.22" r="0.15" fill="#fff"/></g></g>
+  <path d="M3.7 5.5 H4.9 M7.1 5.5 H8.3" stroke="#8a8798" stroke-width="0.22"/>
+  <path d="M5.5 8.4 H6.5" stroke="#a0564a" stroke-width="0.26" stroke-linecap="round"/>
+  <ellipse cx="3.3" cy="7.7" rx="0.55" ry="0.3" fill="#ff9e9e" opacity="0.35"/><ellipse cx="8.7" cy="7.7" rx="0.55" ry="0.3" fill="#ff9e9e" opacity="0.35"/>
+  <path d="M3.6 16.2 C3.6 14.4 3.8 12.4 4.2 11" stroke="#fff" stroke-opacity="0.2" stroke-width="0.4" fill="none"/>
+  <g fill="#9a97ac"><circle cx="3.6" cy="2.8" r="0.12"/><circle cx="4.6" cy="2.3" r="0.12"/><circle cx="7.4" cy="2.3" r="0.12"/><circle cx="8.4" cy="2.8" r="0.12"/><circle cx="6" cy="2.1" r="0.12"/></g>
+  <path d="M3 3 Q4.2 2 5.6 1.9" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

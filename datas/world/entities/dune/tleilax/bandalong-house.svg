@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 34"><style>
+    @keyframes tlh_f{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+    .tlh-f{transform-box:fill-box;transform-origin:0 100%;animation:tlh_f 3.2s ease-in-out infinite}
+  </style>
+  <!-- 반달롱의 탑집: 모래빛 흙벽을 층층이 쌓아 올린 둥근 탑, 띠마다 삼각 무늬 장식, 좁은 세로 창(밤엔 호박빛), 양파 모양 돔 지붕과 뾰족 첨탑의 작은 깃발, 옆에 낮은 부속채와 아치 문, 문 앞 물항아리 -->
+  <ellipse cx="13" cy="32.8" rx="12" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12.8 3.4 V0.8" fill="none"/>
+    <rect x="1.4" y="21.6" width="9.4" height="11" rx="1.6" fill="#d9b98a"/>
+    <path d="M1 22.2 Q6 19.2 11.2 22.2 Z" fill="#b98f5e"/>
+    <path d="M7 32.6 V12 C7 10.6 8 10 9 9.6 H17 C18 10 19 10.6 19 12 V32.6 Z" fill="#e8cfa4"/>
+    <path d="M15.6 32.6 V12 C15.6 10.8 16.6 10 17 9.6 C18 10 19 10.6 19 12 V32.6 Z" fill="#d4b483"/>
+    <path d="M8.4 10 C7.6 6.4 10 4.6 13 3.4 C16 4.6 18.4 6.4 17.6 10 Z" fill="#c9a06a"/>
+    <path d="M6.4 11.2 H19.6 V12.8 H6.4 Z M6.4 19.4 H19.6 V20.8 H6.4 Z M6.4 26.6 H19.6 V27.8 H6.4 Z" fill="#c29966"/>
+    <path d="M10.8 32.6 V29.6 Q13 27.6 15.2 29.6 V32.6 Z" fill="#7a5638"/>
+    <path d="M3.6 32.6 V28.4 Q5.4 26.8 7 28.4 V32.6" fill="#8a6446"/>
+    <rect x="11.9" y="14" width="2.2" height="4" rx="1.1" fill="#5f4430"/>
+    <rect x="11.9" y="22.4" width="2.2" height="3.4" rx="1.1" fill="#5f4430"/>
+    <rect x="8.6" y="14.4" width="1.6" height="3" rx="0.8" fill="#5f4430"/><rect x="16" y="14.4" width="1.4" height="3" rx="0.7" fill="#5f4430"/>
+    <rect x="3.4" y="24" width="1.8" height="2.4" rx="0.8" fill="#5f4430"/>
+    <path d="M17.6 32.6 Q17 30 18.2 29.6 V29 H19.2 V29.6 Q20.4 30 19.8 32.6 Z" fill="#c98a5a"/>
+  </g>
+  <g fill="#8a6446"><path d="M7.4 12.4 l0.8 -0.9 l0.8 0.9 Z M9.4 12.4 l0.8 -0.9 l0.8 0.9 Z M11.4 12.4 l0.8 -0.9 l0.8 0.9 Z M13.4 12.4 l0.8 -0.9 l0.8 0.9 Z M15.4 12.4 l0.8 -0.9 l0.8 0.9 Z M17.4 12.4 l0.8 -0.9 l0.8 0.9 Z"/>
+    <path d="M7.4 20.5 l0.8 -0.9 l0.8 0.9 Z M9.4 20.5 l0.8 -0.9 l0.8 0.9 Z M11.4 20.5 l0.8 -0.9 l0.8 0.9 Z M13.4 20.5 l0.8 -0.9 l0.8 0.9 Z M15.4 20.5 l0.8 -0.9 l0.8 0.9 Z M17.4 20.5 l0.8 -0.9 l0.8 0.9 Z"/></g>
+  <g fill="#ffc46a" style="opacity: var(--night, 0)"><rect x="12.3" y="14.4" width="1.4" height="3.2" rx="0.7"/><rect x="12.3" y="22.8" width="1.4" height="2.6" rx="0.7"/><rect x="8.9" y="14.8" width="1" height="2.2" rx="0.5"/><rect x="16.2" y="14.8" width="1" height="2.2" rx="0.5"/><rect x="3.8" y="24.4" width="1" height="1.6" rx="0.5"/></g>
+  <path d="M12.9 1 L16.4 1.8 L12.9 2.8 Z" fill="#7aa08a" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round" class="tlh-f"/>
+  <path d="M9.6 8.6 C9.6 6.6 11 5.2 12.6 4.6" stroke="#fff" stroke-width="0.7" fill="none" stroke-linecap="round" opacity="0.45"/>
+  <path d="M8.4 30 V13.6" stroke="#fff" stroke-width="0.6" opacity="0.25" stroke-linecap="round"/>
+</svg>

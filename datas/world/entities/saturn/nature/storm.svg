@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 24 24" data-foot="0.5 0.5"><style>
+    @keyframes sst_spin{to{transform:rotate(360deg)}}
+    .sst-spin{transform-box:view-box;transform-origin:0px 0px;animation:sst_spin 40s linear infinite}
+  </style>
+  <!-- 토성 소용돌이 폭풍 (위에서 본 모습): 육각형 제트 기류 가장자리에 줄지어 도는 작은 소용돌이들. 연노랑 구름이 휘감기고, 가운데 눈은 조금 깊어 어둡다. 카시니가 본 육각형 옆 작은 폭풍들처럼 -->
+  <circle r="10.6" fill="#d9bf8a" opacity="0.5"/>
+  <circle r="9.2" fill="#f1e2bc" stroke="#9a7a4e" stroke-width="0.45" stroke-opacity="0.6"/>
+  <g class="sst-spin" fill="none" stroke-linecap="round">
+    <path d="M0 -8 C6 -8 9 -2 7 3 C5 7 -1 8 -4 5" stroke="#c9a46a" stroke-width="1.6"/>
+    <path d="M0 8 C-6 8 -9 2 -7 -3 C-5 -7 1 -8 4 -5" stroke="#c9a46a" stroke-width="1.6"/>
+    <path d="M4 -5 C6 -2 4 3 0 3" stroke="#fffaf0" stroke-width="1.2"/>
+    <path d="M-4 5 C-6 2 -4 -3 0 -3" stroke="#fffaf0" stroke-width="1.2"/>
+  </g>
+  <circle r="2.2" fill="#a8844e"/>
+  <circle r="1" fill="#7a5a32"/>
+  <path d="M-6.8 -3.6 A7.6 7.6 0 0 1 -2.6 -7.4" fill="none" stroke="#fff" stroke-width="0.7" stroke-linecap="round" opacity="0.6"/>
+</svg>

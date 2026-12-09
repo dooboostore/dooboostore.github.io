@@ -1,0 +1,166 @@
+{
+ "radiusKm": 6371,
+ "surface": [
+  "#a8cfdc",
+  "#6d9fb8"
+ ],
+ "glow": "#f6e8c4",
+ "countries": "../earth/countries.json",
+ "land": [
+  "#e9ddb4"
+ ],
+ "border": "#e9ddb4",
+ "spin": 2,
+ "radio": false,
+ "atmosphere": false,
+ "traffic": [
+  {
+   "use": "perfume/vehicle/tall-ship.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "마르세유 ↔ 제노바 상선",
+    "en": "Marseille ↔ Genoa merchantman",
+    "zh": "马赛 ↔ 热那亚 商船"
+   },
+   "dur": 120,
+   "count": 1,
+   "pingpong": true,
+   "size": 26,
+   "path": [
+    [
+     5.33,
+     43.25
+    ],
+    [
+     5.6,
+     43.0
+    ],
+    [
+     6.4,
+     42.95
+    ],
+    [
+     7.0,
+     43.4
+    ],
+    [
+     7.4,
+     43.6
+    ],
+    [
+     8.0,
+     43.75
+    ],
+    [
+     8.6,
+     44.15
+    ],
+    [
+     8.9,
+     44.33
+    ]
+   ]
+  },
+  {
+   "use": "perfume/vehicle/tall-ship.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "르아브르 → 서인도 상선",
+    "en": "Le Havre → West Indies merchantman",
+    "zh": "勒阿弗尔 → 西印度 商船"
+   },
+   "dur": 240,
+   "count": 1,
+   "pingpong": true,
+   "size": 26,
+   "path": [
+    [
+     -0.3,
+     49.65
+    ],
+    [
+     -1.0,
+     49.9
+    ],
+    [
+     -3.0,
+     49.6
+    ],
+    [
+     -5.5,
+     49.0
+    ],
+    [
+     -10.0,
+     47.0
+    ],
+    [
+     -20.0,
+     40.0
+    ],
+    [
+     -35.0,
+     30.0
+    ],
+    [
+     -50.0,
+     22.0
+    ],
+    [
+     -61.0,
+     16.2
+    ]
+   ]
+  },
+  {
+   "use": "perfume/vehicle/tall-ship.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "보르도 → 리스본 상선",
+    "en": "Bordeaux → Lisbon merchantman",
+    "zh": "波尔多 → 里斯本 商船"
+   },
+   "dur": 160,
+   "count": 1,
+   "pingpong": true,
+   "size": 24,
+   "path": [
+    [
+     -1.25,
+     45.6
+    ],
+    [
+     -2.4,
+     45.4
+    ],
+    [
+     -4.0,
+     44.6
+    ],
+    [
+     -8.0,
+     44.0
+    ],
+    [
+     -9.6,
+     43.0
+    ],
+    [
+     -9.8,
+     41.0
+    ],
+    [
+     -9.8,
+     39.2
+    ],
+    [
+     -9.65,
+     38.55
+    ]
+   ]
+  }
+ ]
+}

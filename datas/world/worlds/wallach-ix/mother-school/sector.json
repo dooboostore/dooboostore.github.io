@@ -1,0 +1,24 @@
+{
+  "local": {"size": [960, 1059], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/wallach/mother-school.svg", "at": [480, 450], "scale": 4.6},
+    {"use": "dune/wallach/litany-stone.svg", "at": [[150, 330], [230, 430], [170, 470]], "scale": 1.6},
+    {"use": "nature/round-tree.svg", "count": 14, "area": [700, 260, 180, 240], "scale": 1.4, "spacing": 34},
+    {"use": "canada/nature/douglas-fir.svg", "count": 16, "area": [140, 110, 680, 110], "scale": 0.9, "spacing": 36},
+    {"use": "nature/round-tree.svg", "at": [[440, 530], [440, 590], [520, 530], [520, 590], [440, 790], [440, 850], [440, 910], [440, 970], [520, 790], [520, 850], [520, 910], [520, 970]], "scale": 1.1},
+    {"use": "nature/round-tree.svg", "count": 12, "area": [110, 780, 250, 180], "scale": 1.2, "spacing": 36, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 12, "area": [600, 780, 250, 180], "scale": 1.2, "spacing": 36, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 26, "area": [280, 600, 400, 220], "scale": 0.75, "spacing": 16, "avoid": ["water", "road"]},
+    {"use": "dune/wallach/acolyte.svg", "count": 9, "area": [280, 580, 400, 260], "scale": 0.85, "spacing": 24, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}},
+    {"use": "dune/wallach/acolyte.svg", "count": 3, "area": [110, 280, 160, 200], "scale": 0.85, "spacing": 20, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "dune/people/bene-gesserit.svg", "count": 3, "area": [300, 480, 360, 120], "scale": 0.9, "spacing": 30, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "dune/people/mohiam.svg", "count": 1, "area": [420, 490, 120, 60], "scale": 0.9, "spacing": 10, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "dune/people/lucilla.svg", "count": 1, "area": [300, 560, 360, 60], "scale": 0.9, "spacing": 10, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 8, "area": [120, 280, 720, 560], "spacing": 30, "vars": {"--wing": ["#ffffff", "#e8c8f0", "#a6dcff"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "어머니 학교", "en": "The Mother School", "zh": "母校"}, "at": [480, 270], "size": 14, "info": {"emoji": "🏛️", "kind": "지명", "title": {"ko": "어머니 학교", "en": "The Mother School", "zh": "母校"}, "desc": {"ko": "베네 게세리트 자매회가 소녀들을 가르치는 학교예요. 제시카 부인도 어린 시절 이곳에서 몸과 마음을 다스리는 법, ‘목소리’, 진실을 가려내는 법을 배웠어요. 원작에 생김새 묘사가 적어서 그림은 상상으로 그렸어요.", "en": "The school where the Bene Gesserit Sisterhood trains girls. Lady Jessica learned here as a child — control of body and mind, the Voice, and truthsaying. The books say little about how it looks, so this is imagined.", "zh": "贝尼·杰瑟里特姐妹会教导少女的学校。杰西卡夫人小时候也在这里学会了控制身心、“音言”和辨别真言。原著对外观着墨不多，所以这是想象画。"}}},
+    {"text": {"ko": "기도문 정원", "en": "Litany Garden", "zh": "祷文花园"}, "at": [190, 250], "size": 10, "info": {"emoji": "🪻", "kind": "지명", "title": {"ko": "기도문 정원", "en": "Litany Garden", "zh": "祷文花园"}, "desc": {"ko": "라벤더 밭 사이에 ‘두려움에 맞서는 기도문’을 새긴 돌이 서 있어요. “두려움은 마음을 죽이는 것. 나는 두려움에 맞서리라.” 수련생들이 마음이 흔들릴 때 이곳에 와요.", "en": "Stones carved with the Litany Against Fear stand among the lavender. \"Fear is the mind-killer. I will face my fear.\" Acolytes come here when their minds waver.", "zh": "薰衣草田间立着刻有《对抗恐惧的祷文》的石碑。“恐惧是思想的杀手。我要直面恐惧。”修习生心神不宁时会来这里。"}}},
+    {"text": {"ko": "거울 연못", "en": "Mirror Pond", "zh": "镜池"}, "at": [480, 640], "size": 10, "info": {"emoji": "🪞", "kind": "지명", "title": {"ko": "거울 연못", "en": "Mirror Pond", "zh": "镜池"}, "desc": {"ko": "생울타리 정원 가운데 둥근 연못이에요. 수련생들은 잔잔한 물처럼 마음을 고요하게 가라앉히는 연습을 해요.", "en": "A round pond at the heart of the hedge garden, where acolytes practise stilling their minds like the calm water.", "zh": "树篱花园中央的圆形池塘。修习生在这里练习让心像平静的水面一样沉静下来。"}}}
+  ]
+}

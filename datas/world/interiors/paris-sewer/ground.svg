@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560"><style>
+    @keyframes s2718sy_0{0%{cx:-20px}100%{cx:980px}}
+    @keyframes s2718sy_1{0%{cx:-20px}100%{cx:980px}}
+    @keyframes s2718sy_2{0%{opacity:0.45}50%{opacity:0.7}100%{opacity:0.45}}
+    @keyframes s2718sy_3{0%{opacity:0.45}50%{opacity:0.7}100%{opacity:0.45}}
+    @keyframes s2718sy_4{0%{opacity:0.45}50%{opacity:0.7}100%{opacity:0.45}}
+    .s2718sye5{animation:s2718sy_0 40s linear 0s infinite}
+    .s2718sye6{animation:s2718sy_1 52s linear -20s infinite}
+    .s2718sye7{animation:s2718sy_2 6s linear 0s infinite}
+    .s2718sye8{animation:s2718sy_3 6s linear 0s infinite}
+    .s2718sye9{animation:s2718sy_4 6s linear 0s infinite}
+  </style>
+  <!-- 파리 하수도 (1832년 6월 6일 밤): 둥근 아치가 이어지는 벽돌 터널, 가운데 흐르는 탁한 물길, 양옆 돌 보도, 쇠살문 구멍마다 내려오는 달빛 기둥, 오른쪽 끝 센강 쪽 출구 쇠창살 -->
+  <defs>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="brick" width="32" height="16" patternUnits="userSpaceOnUse">
+      <rect width="32" height="16" fill="#5a5450"/><rect x="1" y="1" width="14" height="6" rx="1.4" fill="#6e665e"/><rect x="17" y="1" width="14" height="6" rx="1.4" fill="#685f58"/><rect x="-7" y="9" width="14" height="6" rx="1.4" fill="#685f58"/><rect x="9" y="9" width="14" height="6" rx="1.4" fill="#6e665e"/><rect x="25" y="9" width="14" height="6" rx="1.4" fill="#685f58"/>
+    </pattern>
+    <pattern id="ledge" width="28" height="20" patternUnits="userSpaceOnUse">
+      <rect width="28" height="20" fill="#8a847a"/><rect x="1" y="1" width="12" height="8" rx="2" fill="#9a948a"/><rect x="15" y="1" width="12" height="8" rx="2" fill="#948e84"/><rect x="-6" y="11" width="12" height="8" rx="2" fill="#948e84"/><rect x="8" y="11" width="12" height="8" rx="2" fill="#9a948a"/><rect x="22" y="11" width="12" height="8" rx="2" fill="#948e84"/>
+    </pattern>
+    <radialGradient id="shaft" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6d8" stop-opacity="0.7"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="600" fill="#4a4440"/>
+  <rect x="-20" y="-20" width="1000" height="200" fill="url(#brick)"/>
+  <path d="M-40 180 L-40 80 Q40 -10 120 80 L120 180" fill="#3a3432" stroke="#2a2422" stroke-width="5"/>
+  <path d="M-30 180 L-30 86 Q40 10 110 86 L110 180" fill="#2a2624"/>
+  <path d="M-10 180 L-10 120 Q40 70 90 120 L90 180 Z" fill="#1e1a1a"/>
+  <path d="M120 180 L120 80 Q200 -10 280 80 L280 180" fill="#3a3432" stroke="#2a2422" stroke-width="5"/>
+  <path d="M130 180 L130 86 Q200 10 270 86 L270 180" fill="#2a2624"/>
+  <path d="M150 180 L150 120 Q200 70 250 120 L250 180 Z" fill="#1e1a1a"/>
+  <path d="M280 180 L280 80 Q360 -10 440 80 L440 180" fill="#3a3432" stroke="#2a2422" stroke-width="5"/>
+  <path d="M290 180 L290 86 Q360 10 430 86 L430 180" fill="#2a2624"/>
+  <path d="M310 180 L310 120 Q360 70 410 120 L410 180 Z" fill="#1e1a1a"/>
+  <path d="M440 180 L440 80 Q520 -10 600 80 L600 180" fill="#3a3432" stroke="#2a2422" stroke-width="5"/>
+  <path d="M450 180 L450 86 Q520 10 590 86 L590 180" fill="#2a2624"/>
+  <path d="M470 180 L470 120 Q520 70 570 120 L570 180 Z" fill="#1e1a1a"/>
+  <path d="M600 180 L600 80 Q680 -10 760 80 L760 180" fill="#3a3432" stroke="#2a2422" stroke-width="5"/>
+  <path d="M610 180 L610 86 Q680 10 750 86 L750 180" fill="#2a2624"/>
+  <path d="M630 180 L630 120 Q680 70 730 120 L730 180 Z" fill="#1e1a1a"/>
+  <path d="M760 180 L760 80 Q840 -10 920 80 L920 180" fill="#3a3432" stroke="#2a2422" stroke-width="5"/>
+  <path d="M770 180 L770 86 Q840 10 910 86 L910 180" fill="#2a2624"/>
+  <path d="M790 180 L790 120 Q840 70 890 120 L890 180 Z" fill="#1e1a1a"/>
+  <path d="M920 180 L920 80 Q1000 -10 1080 80 L1080 180" fill="#3a3432" stroke="#2a2422" stroke-width="5"/>
+  <path d="M930 180 L930 86 Q1000 10 1070 86 L1070 180" fill="#2a2624"/>
+  <path d="M950 180 L950 120 Q1000 70 1050 120 L1050 180 Z" fill="#1e1a1a"/>
+  <rect x="-20" y="176" width="1000" height="90" fill="url(#ledge)"/>
+  <rect x="-20" y="330" width="1000" height="250" fill="url(#ledge)"/>
+  <path d="M-20 178 L980 178" stroke="#b0a89a" stroke-width="4"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-20 250 C200 236 420 262 600 252 C760 244 860 232 980 244 L980 336 C860 324 760 340 600 346 C420 352 200 330 -20 344 Z" fill="#7a746a" stroke="#7a746a" stroke-width="16"/>
+    <path d="M-20 250 C200 236 420 262 600 252 C760 244 860 232 980 244 L980 336 C860 324 760 340 600 346 C420 352 200 330 -20 344 Z" fill="#5a6a4e" stroke="#3a3632" stroke-width="6"/>
+    <path d="M-20 250 C200 236 420 262 600 252 C760 244 860 232 980 244 L980 336 C860 324 760 340 600 346 C420 352 200 330 -20 344 Z" fill="#5a6a4e" stroke="#7a746a" stroke-width="3.4"/>
+    <path d="M-20 250 C200 236 420 262 600 252 C760 244 860 232 980 244 L980 336 C860 324 760 340 600 346 C420 352 200 330 -20 344 Z" fill="#5a6a4e" stroke="#ffffff" stroke-width="1.2" data-zone="water"/>
+    <path d="M-20 250 C200 236 420 262 600 252 C760 244 860 232 980 244 L980 336 C860 324 760 340 600 346 C420 352 200 330 -20 344 Z" fill="url(#ripple)"/>
+  </g>
+  <path d="M-20 250 C200 236 420 262 600 252 C760 244 860 232 980 244 L980 336 C860 324 760 340 600 346 C420 352 200 330 -20 344 Z" fill="#8a9a6a" opacity="0.25"/>
+  <g fill="#8a7a5a" opacity="0.7">
+    <ellipse cx="0" cy="296" rx="6" ry="2" class="s2718sye5"/>
+    <ellipse cx="0" cy="282" rx="4" ry="1.6" class="s2718sye6"/>
+  </g>
+  <path d="M154 -20 L206 -20 L250 320 L110 320 Z" fill="url(#shaft)" opacity="0.6" class="s2718sye7"/>
+  <ellipse cx="180" cy="300" rx="70" ry="22" fill="#fff6d8" opacity="0.18"/>
+  <path d="M474 -20 L526 -20 L570 320 L430 320 Z" fill="url(#shaft)" opacity="0.6" class="s2718sye8"/>
+  <ellipse cx="500" cy="300" rx="70" ry="22" fill="#fff6d8" opacity="0.18"/>
+  <path d="M754 -20 L806 -20 L850 320 L710 320 Z" fill="url(#shaft)" opacity="0.6" class="s2718sye9"/>
+  <ellipse cx="780" cy="300" rx="70" ry="22" fill="#fff6d8" opacity="0.18"/>
+  <path d="M 760 180 L 760 70 Q 800 30 840 70 L 840 180 Z" fill="#9ab8c8" stroke="#2a2422" stroke-width="5"/>
+  <path d="M 770 180 L 770 80 M 786 180 L 786 60 M 802 180 L 802 52 M 818 180 L 818 58 M 832 180 L 832 76 M 760 120 L 840 120" stroke="#2c2a30" stroke-width="5" stroke-linecap="round"/>
+  <path d="M-20 170 Q240 160 480 172 Q720 184 980 168" stroke="#5a7a4a" stroke-width="6" fill="none" opacity="0.6"/>
+<ellipse cx="311" cy="484" rx="8" ry="6" fill="#5a6a4a" opacity="0.4"/><ellipse cx="789" cy="560" rx="12" ry="4" fill="#5a6a4a" opacity="0.4"/><ellipse cx="53" cy="399" rx="8" ry="5" fill="#5a6a4a" opacity="0.4"/><ellipse cx="351" cy="523" rx="19" ry="4" fill="#5a6a4a" opacity="0.4"/><ellipse cx="160" cy="430" rx="8" ry="5" fill="#5a6a4a" opacity="0.4"/><ellipse cx="182" cy="390" rx="20" ry="4" fill="#5a6a4a" opacity="0.4"/><ellipse cx="908" cy="556" rx="17" ry="4" fill="#5a6a4a" opacity="0.4"/><ellipse cx="142" cy="409" rx="18" ry="5" fill="#5a6a4a" opacity="0.4"/><ellipse cx="286" cy="363" rx="13" ry="4" fill="#5a6a4a" opacity="0.4"/><ellipse cx="67" cy="410" rx="12" ry="4" fill="#5a6a4a" opacity="0.4"/><ellipse cx="474" cy="473" rx="20" ry="4" fill="#5a6a4a" opacity="0.4"/><ellipse cx="91" cy="421" rx="11" ry="5" fill="#5a6a4a" opacity="0.4"/><ellipse cx="457" cy="424" rx="9" ry="5" fill="#5a6a4a" opacity="0.4"/><ellipse cx="599" cy="485" rx="18" ry="6" fill="#5a6a4a" opacity="0.4"/><ellipse cx="34" cy="398" rx="15" ry="5" fill="#5a6a4a" opacity="0.4"/><ellipse cx="484" cy="461" rx="12" ry="4" fill="#5a6a4a" opacity="0.4"/><ellipse cx="839" cy="557" rx="15" ry="4" fill="#5a6a4a" opacity="0.4"/><ellipse cx="123" cy="480" rx="11" ry="5" fill="#5a6a4a" opacity="0.4"/><ellipse cx="267" cy="453" rx="20" ry="4" fill="#5a6a4a" opacity="0.4"/><ellipse cx="514" cy="424" rx="15" ry="6" fill="#5a6a4a" opacity="0.4"/></svg>

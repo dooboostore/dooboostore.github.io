@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 24"><style>
+    @keyframes cpr_flow{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-14}}
+    @keyframes cpr_breath{0%,100%{transform:scale(1,1);opacity:0.85}50%{transform:scale(1.04,1.1);opacity:1}}
+    .cprf{animation:cpr_flow 3s linear 0s infinite}
+    .cprf2{animation:cpr_flow 4.2s linear 0.8s infinite}
+    .cprb{transform-box:fill-box;transform-origin:50% 100%;animation:cpr_breath 7s ease-in-out 0s infinite}
+  </style>
+  <!-- 홍염: 타우 세티 표면에서 자기력선을 따라 솟았다 내려앉는 뜨거운 가스 고리. 주황과 노랑의 두 겹 아치, 아치를 따라 흘러가는 밝은 가스 알갱이, 발치의 밝게 끓는 쌀알 무늬 -->
+  <g class="cprb">
+    <path d="M6 23 C6 8 14 2 20 2 C26 2 34 8 34 23" fill="none" stroke="#ff8a3a" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M6 23 C6 8 14 2 20 2 C26 2 34 8 34 23" fill="none" stroke="#ffb35a" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M6 23 C6 8 14 2 20 2 C26 2 34 8 34 23" fill="none" stroke="#fff3b0" stroke-width="0.8" stroke-dasharray="3 4" stroke-linecap="round" class="cprf"/>
+    <path d="M10 23 C10.6 12 15 7 20 7 C25 7 29.4 12 30 23" fill="none" stroke="#ffd27a" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+    <path d="M10 23 C10.6 12 15 7 20 7 C25 7 29.4 12 30 23" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-dasharray="2 5" stroke-linecap="round" class="cprf2"/>
+    <g fill="#ff9a4a" opacity="0.6"><circle cx="13" cy="5" r="0.6"/><circle cx="27.4" cy="5.6" r="0.5"/><circle cx="20" cy="0.8" r="0.5"/></g>
+  </g>
+  <g fill="#fff0a8" stroke="#ffb35a" stroke-width="0.4"><ellipse cx="6" cy="23" rx="3" ry="0.9"/><ellipse cx="34" cy="23" rx="3" ry="0.9"/></g>
+</svg>

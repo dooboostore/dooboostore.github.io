@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -12 30 24" data-foot="0.5 0.5"><style>
+    @keyframes msg_tw{0%,100%{opacity:0.25}50%{opacity:0.7}}
+    .msg-tw{animation:msg_tw 2.8s ease-in-out infinite}
+  </style>
+  <!-- 메신저 수성 탐사선 (위에서 본 모습, 앞이 위쪽): 맨 앞 태양 쪽에 휜 흰 세라믹 천 차양, 그 그늘 뒤에 숨은 금박 본체, 양옆으로 뻗은 태양전지판 두 장(뜨거워지지 않게 거울 띠 2/3, 전지 띠 1/3), 뒤로 길게 뻗은 3.6m 자력계 막대, 본체 가장자리 위상배열 안테나 -->
+  <!-- 차양 앞 햇빛 반사 -->
+  <path d="M-8 -9.6 Q0 -12.4 8 -9.6" fill="none" stroke="#fff4c4" stroke-width="1.6" stroke-linecap="round" class="msg-tw"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 자력계 막대 (뒤로) -->
+    <path d="M0 3.6 V10.6" fill="none" stroke-width="0.55"/>
+    <path d="M-0.5 6 H0.5 M-0.5 8.2 H0.5" fill="none" stroke-width="0.3"/>
+    <rect x="-0.9" y="10.2" width="1.8" height="1.4" rx="0.5" fill="#c9ccd4"/>
+    <!-- 태양전지판 팔 -->
+    <path d="M-3.2 0.4 H-5.2 M3.2 0.4 H5.2" fill="none" stroke-width="0.6"/>
+    <!-- 왼쪽 태양전지판: 거울 띠(은빛)와 전지 띠(남색)가 번갈아 -->
+    <rect x="-14" y="-2.4" width="8.8" height="5.6" rx="0.8" fill="#dfe6ee"/>
+    <rect x="5.2" y="-2.4" width="8.8" height="5.6" rx="0.8" fill="#dfe6ee"/>
+  </g>
+  <g fill="#34508c">
+    <rect x="-13.2" y="-2" width="1.4" height="4.8" rx="0.3"/><rect x="-10.4" y="-2" width="1.4" height="4.8" rx="0.3"/><rect x="-7.6" y="-2" width="1.4" height="4.8" rx="0.3"/>
+    <rect x="6.2" y="-2" width="1.4" height="4.8" rx="0.3"/><rect x="9" y="-2" width="1.4" height="4.8" rx="0.3"/><rect x="11.8" y="-2" width="1.4" height="4.8" rx="0.3"/>
+  </g>
+  <g fill="#ffffff" opacity="0.6">
+    <rect x="-11.6" y="-1.8" width="0.9" height="4.4" rx="0.3"/><rect x="-8.8" y="-1.8" width="0.9" height="4.4" rx="0.3"/>
+    <rect x="7.8" y="-1.8" width="0.9" height="4.4" rx="0.3"/><rect x="10.6" y="-1.8" width="0.9" height="4.4" rx="0.3"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 금박 본체 -->
+    <rect x="-3.4" y="-4.2" width="6.8" height="7.8" rx="1.2" fill="#e8b84a"/>
+    <!-- 위상배열 안테나 (본체 옆, 납작한 판) -->
+    <rect x="-3.9" y="-1.2" width="0.9" height="3.4" rx="0.3" fill="#8a8f98"/>
+    <rect x="3" y="-1.2" width="0.9" height="3.4" rx="0.3" fill="#8a8f98"/>
+    <!-- 연료 탱크 둥근 등 (금박 아래 비치는) -->
+    <circle cx="0" cy="-0.4" r="1.8" fill="#f0c862"/>
+    <!-- 차양: 휜 흰 천 (가장자리 버팀대) -->
+    <path d="M-8.4 -7.6 Q0 -11 8.4 -7.6 L7.8 -5.6 Q0 -8.4 -7.8 -5.6 Z" fill="#f6f3ec"/>
+    <path d="M-5 -6.6 L-2.4 -4.2 M5 -6.6 L2.4 -4.2" fill="none" stroke-width="0.35"/>
+  </g>
+  <!-- 금박 주름 · 차양 천 결 · 하이라이트 -->
+  <path d="M-2.6 -3 Q-1 -3.8 0.4 -2.8 T2.6 -2.2 M-2.4 2.4 Q-0.6 1.6 1 2.6" fill="none" stroke="#b5832a" stroke-width="0.3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M-5.6 -7.6 Q0 -9.6 5.6 -7.6 M-6.6 -6.6 Q0 -8.8 6.6 -6.6" fill="none" stroke="#d9d2c2" stroke-width="0.3" stroke-linecap="round"/>
+  <circle cx="-0.6" cy="-1" r="0.6" fill="#fff" opacity="0.55"/>
+  <path d="M-13.4 -1.9 H-5.8" stroke="#fff" stroke-opacity="0.7" stroke-width="0.35" stroke-linecap="round"/>
+</svg>

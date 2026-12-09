@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 30"><style>
+    @keyframes sbsger6_0{0%{transform:translate(13px, 4.6px) rotate(-5deg) translate(-13px, -4.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(13px, 4.6px) rotate(5deg) translate(-13px, -4.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(13px, 4.6px) rotate(-5deg) translate(-13px, -4.6px)}}
+    @keyframes sbsger6_1{0%{opacity:0.8}25%{opacity:1}50%{opacity:0.7}75%{opacity:1}100%{opacity:0.8}}
+    .sbsger6e2{transform-box:view-box;transform-origin:0 0;animation:sbsger6_0 3.2s linear 0s infinite}
+    .sbsger6e3{animation:sbsger6_1 1.2s linear 0s infinite}
+  </style>
+  <!-- 1830년대 파리 기름 가로등 '레베르베르': 벽돌 받침 위 쇠기둥에서 뻗은 휜 쇠팔, 도르래로 내렸다 올리는 밧줄에 매달린 육각 유리 등, 등 위 반사갓. 가스등 이전의 노란 기름불이 일렁이고 등이 바람에 살짝 흔들린다 -->
+  <ellipse cx="5" cy="29.2" rx="3.2" ry="0.6" fill="#3b2a22" opacity="0.22"/>
+  <g stroke="#2c2a30" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 받침 + 기둥 -->
+    <path d="M3.4 29.2 L3.6 26.6 L6.4 26.6 L6.6 29.2 Z" fill="#8a7a6a" stroke-width="0.35"/>
+    <path d="M5 26.6 L5 4" stroke-width="0.9"/>
+    <path d="M5 26.6 L5 4" stroke="#4a4852" stroke-width="0.5"/>
+    <!-- 휜 쇠팔 -->
+    <path d="M5 5 Q9 3 13 4.4" fill="none" stroke-width="0.6"/>
+    <path d="M5 7.4 Q7.6 5 10.6 4.2" fill="none" stroke-width="0.35"/>
+    <path d="M6.4 6.6 Q7 5.6 7.8 6 Q7.4 6.8 6.4 6.6 Z" fill="none" stroke-width="0.25"/>
+    <!-- 도르래 밧줄 -->
+    <path d="M13 4.4 L13 9" stroke="#8a6440" stroke-width="0.2"/>
+    <path d="M5 8 L5.8 8 L5.8 9.6 L5 9.6" fill="none" stroke-width="0.3"/>
+    <circle cx="13" cy="4.6" r="0.5" fill="#4a4852" stroke-width="0.2"/>
+  </g>
+  <!-- 매달린 등 (흔들림) -->
+  <g class="sbsger6e2">
+    
+    <circle cx="13" cy="11.6" r="3.2" fill="#ffd98a" style="opacity: calc(0.12 + var(--night, 0) * 0.35)"/>
+    <g stroke="#2c2a30" stroke-width="0.3" stroke-linejoin="round">
+      <path d="M10.6 9.4 L15.4 9.4 L14 8.2 L12 8.2 Z" fill="#4a4852"/>
+      <path d="M11 9.4 L15 9.4 L14.4 13.4 L11.6 13.4 Z" fill="#fff2c0"/>
+      <path d="M11.4 13.4 L14.6 13.4 L13.6 14.4 L12.4 14.4 Z" fill="#4a4852"/>
+    </g>
+    <path d="M12.3 9.4 L12.5 13.4 M13.7 9.4 L13.5 13.4" stroke="#2c2a30" stroke-width="0.18"/>
+    <!-- 기름불 -->
+    <path d="M13 10.4 Q12.4 11.6 13 12.6 Q13.6 11.6 13 10.4 Z" fill="#ffb03a" class="sbsger6e3">
+      
+    </path>
+    <path d="M11.4 9.8 L11.8 13" stroke="#fff" stroke-width="0.24" opacity="0.6" stroke-linecap="round"/>
+  </g>
+  <path d="M4.6 26 L4.6 6" stroke="#fff" stroke-width="0.2" opacity="0.25"/>
+</svg>

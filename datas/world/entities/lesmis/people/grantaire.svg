@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes smy1g2j_0{0%{transform:translate(8px, 22.6px) rotate(-3deg) translate(-8px, -22.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(8px, 22.6px) rotate(3deg) translate(-8px, -22.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(8px, 22.6px) rotate(-3deg) translate(-8px, -22.6px)}}
+    @keyframes smy1g2j_1{0%{transform:translate(8px, 9px) rotate(4deg) translate(-8px, -9px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(8px, 9px) rotate(-2deg) translate(-8px, -9px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(8px, 9px) rotate(4deg) translate(-8px, -9px)}}
+    .smy1g2je2{transform-box:view-box;transform-origin:0 0;animation:smy1g2j_0 4.4s linear 0s infinite}
+    .smy1g2je3{transform-box:view-box;transform-origin:0 0;animation:smy1g2j_1 4.4s linear 0s infinite}
+  </style>
+  <!-- 그랑테르 (ABC의 벗들의 회의주의자): 헝클어진 짙은 갈색 곱슬머리, 졸린 반쯤 감긴 눈과 빨간 코, 풀어 헤친 크라바트와 단추 하나 어긋난 갈색 조끼, 소매를 걷은 셔츠, 한 손엔 압생트 대신 포도주병. 몸이 느릿느릿 흔들린다 -->
+  <ellipse cx="8" cy="23.3" rx="4.6" ry="0.6" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6.2 17.6 L6 22.2 L7.6 22.2 L7.8 17.6 Z" fill="#5a5650"/>
+    <path d="M8.2 17.6 L8.4 22.2 L10 22.2 L9.8 17.6 Z" fill="#5a5650"/>
+    <path d="M5.5 22.9 Q5.6 21.9 6.4 21.9 L7.7 22 Q7.9 22.8 7.6 23.1 L5.8 23.1 Z" fill="#4a3428"/>
+    <path d="M10.5 22.9 Q10.4 21.9 9.6 21.9 L8.3 22 Q8.1 22.8 8.4 23.1 L10.2 23.1 Z" fill="#4a3428"/>
+  </g>
+  <g class="smy1g2je2">
+    
+    <!-- 셔츠 (빠져나온 자락) -->
+    <path d="M5.2 11.3 Q8 10.5 10.8 11.3 Q11.2 13.6 10.9 16 L11 17.8 Q8 18.4 5 17.8 L5.1 16 Q4.8 13.6 5.2 11.3 Z" fill="#efe6d2" stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M5.6 16.8 Q6 17.4 5.8 18 M10.2 16.8 Q10 17.6 10.4 18" stroke="#c9bca0" stroke-width="0.22" fill="none" stroke-linecap="round"/>
+    <!-- 갈색 조끼 (단추 어긋남) -->
+    <path d="M5.4 11.6 L7.4 11.2 L7.6 16.6 Q6.4 17 5.4 16.6 Q5 14 5.4 11.6 Z" fill="#8a5a36" stroke="#4a3a36" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M10.6 11.6 L8.6 11.2 L8.4 16.2 Q9.6 16.8 10.6 16.4 Q11 14 10.6 11.6 Z" fill="#7a4e2e" stroke="#4a3a36" stroke-width="0.3" stroke-linejoin="round"/>
+    <g fill="#c9a86a" stroke="#4a3a36" stroke-width="0.1"><circle cx="7.2" cy="13" r="0.17"/><circle cx="7.3" cy="14.2" r="0.17"/><circle cx="7.4" cy="15.4" r="0.17"/></g>
+    <path d="M8.5 13.6 L8.9 13.6 M8.5 14.8 L8.9 14.8" stroke="#4a3a36" stroke-width="0.16" stroke-linecap="round"/>
+    <path d="M5.6 12.4 Q5.4 14 5.6 15.6" stroke="#fff" stroke-width="0.3" opacity="0.2" fill="none" stroke-linecap="round"/>
+    <!-- 팔: 걷은 셔츠 소매 -->
+    <g stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M5.2 11.4 Q3.8 12.2 3.8 14.2 L4 15.4 L5.2 15.3 L5.2 14 Q5.3 12.8 5.9 12.4 Z" fill="#efe6d2"/>
+      <path d="M3.9 15.2 L5.2 15.1 L5.2 16.6 Q4.6 17 3.9 16.6 Z" fill="#ebc4a2"/>
+      <path d="M3.8 16.5 Q3.7 17.5 4.5 17.6 Q5.3 17.5 5.2 16.5 Z" fill="#ebc4a2"/>
+      <!-- 포도주병을 든 손 -->
+      <path d="M10.8 11.4 Q12.2 12 12.4 13.8 L12.6 15.2 L11.4 15.4 L11.2 14 Q11 12.8 10.2 12.4 Z" fill="#efe6d2"/>
+      <path d="M11.4 15.2 L12.6 15.1 L12.8 16.4 L11.6 16.6 Z" fill="#ebc4a2"/>
+      <path d="M11.4 16.2 Q11.1 17.6 11.6 19.6 Q12.3 20 13 19.6 Q13.5 17.6 13.1 16.2 L12.7 15.6 L12.7 14.6 L11.8 14.6 L11.8 15.6 Z" fill="#3e5a3a"/>
+      <rect x="11.85" y="14.2" width="0.8" height="0.5" rx="0.1" fill="#b84a3a" stroke-width="0.16"/>
+      <path d="M11.4 17.2 Q12.25 17.5 13.15 17.2 L13.2 18.4 Q12.25 18.7 11.5 18.4 Z" fill="#efe2c0" stroke-width="0.16"/>
+      <ellipse cx="12.2" cy="16.6" rx="0.6" ry="0.5" fill="#ebc4a2"/>
+    </g>
+    <path d="M11.8 16.8 L11.9 19.2" stroke="#fff" stroke-width="0.2" opacity="0.4" stroke-linecap="round"/>
+    <!-- 풀어 헤친 크라바트 -->
+    <path d="M6.8 10.4 Q8 11.4 9.2 10.4 L9.4 11.2 Q8 12 6.6 11.2 Z" fill="#c8b48e" stroke="#4a3a36" stroke-width="0.22" stroke-linejoin="round"/>
+    <path d="M7.6 11.4 Q7.2 12.6 7.6 13.4 M8.4 11.4 Q8.8 12.2 8.6 12.8" stroke="#c8b48e" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+    <!-- 목 -->
+    <path d="M7.3 8.9 L7.35 10.6 Q8 11 8.65 10.6 L8.7 8.9 Z" fill="#ebc4a2" stroke="#4a3a36" stroke-width="0.3"/>
+    <path d="M7.35 9.3 Q8 9.8 8.65 9.3 L8.65 9.8 Q8 10.3 7.35 9.8 Z" fill="#c99a78" opacity="0.6"/>
+    <!-- 머리 -->
+    <g class="smy1g2je3">
+      
+      <path d="M4.8 6 Q4.7 2.9 8 2.8 Q11.3 2.9 11.2 6 Q11.3 8.4 9.9 9.2 Q8 10 6.1 9.2 Q4.7 8.4 4.8 6 Z" fill="#f0cdad" stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round"/>
+      <!-- 헝클어진 곱슬 -->
+      <g fill="#4a3226" stroke="#4a3a36" stroke-width="0.26">
+        <circle cx="5" cy="4.6" r="0.95"/><circle cx="6.4" cy="3.2" r="1.05"/><circle cx="8" cy="2.7" r="1.1"/><circle cx="9.6" cy="3.2" r="1.05"/><circle cx="11" cy="4.6" r="0.95"/><circle cx="4.6" cy="6" r="0.7"/><circle cx="11.4" cy="6" r="0.7"/><circle cx="7.2" cy="4.2" r="0.6"/><circle cx="8.9" cy="4.3" r="0.55"/>
+      </g>
+      <path d="M6 2.8 Q6.4 2.5 6.8 2.8 M7.6 2.2 Q8 1.9 8.4 2.2 M9.3 2.8 Q9.7 2.5 10.1 2.8" stroke="#7a5a46" stroke-width="0.18" fill="none" stroke-linecap="round"/>
+      <!-- 반쯤 감긴 졸린 눈 -->
+      <path d="M5.9 6 Q6.6 5.8 7.3 6.1 M8.7 6.1 Q9.4 5.8 10.1 6" stroke="#4a3226" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+      <path d="M6.2 6.7 Q6.7 6.3 7.2 6.7 Q6.7 7 6.2 6.7 Z M8.8 6.7 Q9.3 6.3 9.8 6.7 Q9.3 7 8.8 6.7 Z" fill="#3a2a2a"/>
+      <path d="M6.1 6.55 Q6.7 6.15 7.3 6.55 M8.7 6.55 Q9.3 6.15 9.9 6.55" stroke="#4a3a36" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+      <!-- 빨간 코 -->
+      <ellipse cx="8" cy="7.5" rx="0.42" ry="0.34" fill="#e8706a" stroke="#c99a78" stroke-width="0.14"/>
+      <path d="M7.3 8.6 Q8 8.85 8.7 8.5" stroke="#a8504a" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+      <ellipse cx="5.8" cy="7.7" rx="0.7" ry="0.4" fill="#ef7a76" opacity="0.6"/><ellipse cx="10.2" cy="7.7" rx="0.7" ry="0.4" fill="#ef7a76" opacity="0.6"/>
+    </g>
+  </g>
+</svg>

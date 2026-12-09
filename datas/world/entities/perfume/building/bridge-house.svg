@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 30">
+  <!-- 퐁토샹주 다리 위 집: 18세기 파리 다리엔 집들이 빼곡히 올라앉아 있었어요. 다리 난간 위에 나무 받침대(까치발)로 내민 좁은 3층 집, 가파른 지붕, 매달린 가게 간판. 색은 vars -->
+  <ellipse cx="8" cy="29.3" rx="7.6" ry="0.7" fill="#3b2e24" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1 7.6 L8 1.2 L15 7.6 Z" fill="var(--roof, #6f7f8e)"/>
+    <rect x="6.8" y="3.6" width="2.4" height="2.2" rx="0.4" fill="#9cc0d6"/>
+    <rect x="1.2" y="7.2" width="13.6" height="6.4" rx="0.3" fill="var(--wall, #efdcbc)"/>
+    <rect x="1.2" y="13.4" width="13.6" height="6.2" rx="0.3" fill="var(--wall, #efdcbc)"/>
+    <!-- 까치발 받침 -->
+    <path d="M1.6 19.6 L3.6 22.4 L3.6 19.6 Z M14.4 19.6 L12.4 22.4 L12.4 19.6 Z" fill="#7a5236"/>
+    <rect x="2.6" y="19.4" width="10.8" height="9.6" rx="0.3" fill="#d6c6aa"/>
+  </g>
+  <g stroke="var(--timber, #7a5236)" stroke-width="0.5" fill="none" stroke-linecap="round">
+    <path d="M1.3 7.3 H14.7 M1.3 13.5 H14.7 M1.3 19.5 H14.7 M8 7.3 V19.5 M1.4 7.3 V19.5 M14.6 7.3 V19.5 M1.5 13.3 L4 10.4 M14.5 13.3 L12 10.4"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+    <rect x="3.8" y="8.6" width="2.6" height="3.6" rx="0.3" fill="#9cc0d6"/><rect x="9.6" y="8.6" width="2.6" height="3.6" rx="0.3" fill="#9cc0d6"/>
+    <rect x="3.8" y="14.8" width="2.6" height="3.4" rx="0.3" fill="#9cc0d6"/><rect x="9.6" y="14.8" width="2.6" height="3.4" rx="0.3" fill="#9cc0d6"/>
+    <path d="M4.2 29 L4.2 24.4 Q4.2 22.6 6 22.6 Q7.8 22.6 7.8 24.4 L7.8 29 Z" fill="#8a6244"/>
+    <rect x="9" y="23" width="3.6" height="4" rx="0.3" fill="#a9c8da"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.18"><path d="M5.1 8.6 V12.2 M3.8 10.4 H6.4 M10.9 8.6 V12.2 M9.6 10.4 H12.2 M5.1 14.8 V18.2 M10.9 14.8 V18.2 M10.8 23 V27"/></g>
+  <!-- 매달린 간판 -->
+  <path d="M12.8 21.2 L15.6 21.2" stroke="#3a2e26" stroke-width="0.35"/>
+  <path d="M14.2 21.2 L14.2 21.8" stroke="#3a2e26" stroke-width="0.2"/>
+  <rect x="13" y="21.8" width="2.4" height="1.8" rx="0.3" fill="var(--sign, #e2bd5c)" stroke="#5b4636" stroke-width="0.25"/>
+  <circle cx="14.2" cy="22.7" r="0.45" fill="var(--signmark, #7a4a3a)"/>
+  <g stroke="#56636f" stroke-width="0.18" fill="none"><path d="M3.2 5.6 H6.2 M9.8 5.6 H12.8 M2.2 6.8 H13.8"/></g>
+  <g fill="#fff" opacity="0.45"><rect x="4.2" y="9" width="0.45" height="2.8" rx="0.2"/><rect x="10" y="9" width="0.45" height="2.8" rx="0.2"/><rect x="4.2" y="15.2" width="0.45" height="2.6" rx="0.2"/></g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="3.9" y="8.7" width="2.4" height="3.4" rx="0.3"/><rect x="9.7" y="14.9" width="2.4" height="3.2" rx="0.3"/><rect x="9.1" y="23.1" width="3.4" height="3.8" rx="0.3" opacity="0.85"/></g>
+</svg>

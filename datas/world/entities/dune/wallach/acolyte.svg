@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes wac_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.2px)}}
+    @keyframes wac_k{0%,88%,100%{transform:scaleY(1)}92%{transform:scaleY(.1)}}
+    @keyframes wac_p{0%,100%{transform:rotate(0)}50%{transform:rotate(-8deg)}}
+    .wac-b{animation:wac_b 3.8s ease-in-out infinite}
+    .wac-k{transform-box:fill-box;transform-origin:center;animation:wac_k 5.2s linear infinite}
+    .wac-p{transform-box:fill-box;transform-origin:0 100%;animation:wac_p 6s ease-in-out infinite}
+  </style>
+  <!-- 어머니 학교의 수련생 (치비): 단정하게 틀어 올린 검은 머리, 흰 수련복에 회색 허리끈과 긴 소매, 목 보이게. 두 손으로 펼친 책을 받쳐 들고 책장이 가끔 넘어가며 조용히 숨쉰다 -->
+  <ellipse cx="6" cy="17.45" rx="3.6" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g class="wac-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.6 10.4 C3 12.8 2.4 15.4 2.4 17 Q6 17.9 9.6 17 C9.6 15.4 9 12.8 8.4 10.4 Q6 9.6 3.6 10.4 Z" fill="#f6f3ee"/>
+    <path d="M3.4 13 Q6 13.8 8.6 13 L8.7 13.8 Q6 14.6 3.3 13.8 Z" fill="#9a98a8"/>
+    <rect x="5.4" y="9.4" width="1.2" height="1.4" rx="0.4" fill="#f2d6c0"/>
+    <ellipse cx="3.7" cy="12" rx="0.75" ry="1.4" fill="#f6f3ee" transform="rotate(30 3.7 12)"/>
+    <ellipse cx="8.3" cy="12" rx="0.75" ry="1.4" fill="#f6f3ee" transform="rotate(-30 8.3 12)"/>
+    <path d="M3.9 12.4 L6 12.9 L8.1 12.4 L8.1 14.2 L6 14.7 L3.9 14.2 Z" fill="#7a4a5a"/>
+    <path d="M6 12.9 V14.7" fill="none"/>
+    <circle cx="4" cy="13.4" r="0.45" fill="#f2d6c0" stroke-width="0.28"/><circle cx="8" cy="13.4" r="0.45" fill="#f2d6c0" stroke-width="0.28"/>
+    <circle cx="6" cy="5.8" r="4.4" fill="#f2d6c0"/>
+    <path d="M1.7 6.6 C1.2 2.8 3.4 1.2 6 1.2 C8.6 1.2 10.8 2.8 10.3 6.6 C9.8 4.8 8.8 3.8 7.4 3.6 C6.6 4.2 5.4 4.2 4.6 3.6 C3.2 3.8 2.2 4.8 1.7 6.6 Z" fill="#2a2228"/>
+    <circle cx="6" cy="1.2" r="1.5" fill="#2a2228"/>
+  </g>
+  <path d="M4.3 13 L5.8 13.3 M4.3 13.6 L5.8 13.9 M6.2 13.3 L7.7 13 M6.2 13.9 L7.7 13.6" stroke="#f6efe2" stroke-width="0.2"/>
+  <path d="M6 12.9 L7.9 12.45 L7.9 14.1 L6 14.6 Z" fill="#f6efe2" stroke="#5b4636" stroke-width="0.2" class="wac-p"/>
+  <path d="M5.2 0.6 Q6 0.2 6.8 0.6" stroke="#fff" stroke-opacity="0.35" stroke-width="0.3" fill="none"/>
+  <g transform="translate(4.4 6.6)"><g class="wac-k"><ellipse rx="0.48" ry="0.66" fill="#3d2b22"/><circle cx="0.15" cy="-0.22" r="0.16" fill="#fff"/></g></g>
+  <g transform="translate(7.6 6.6)"><g class="wac-k"><ellipse rx="0.48" ry="0.66" fill="#3d2b22"/><circle cx="0.15" cy="-0.22" r="0.16" fill="#fff"/></g></g>
+  <path d="M3.8 5.6 Q4.4 5.3 5 5.6 M7 5.6 Q7.6 5.3 8.2 5.6" stroke="#2a2228" stroke-width="0.2" fill="none"/>
+  <path d="M5.5 8.3 Q6 8.6 6.5 8.3" stroke="#a0564a" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+  <ellipse cx="3.4" cy="7.7" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.45"/><ellipse cx="8.6" cy="7.7" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.45"/>
+  <path d="M4 16.4 C4 14.6 4.2 12.4 4.6 11" stroke="#d6d2dc" stroke-width="0.3" fill="none"/>
+  <path d="M8 16.4 C8 14.6 7.8 12.4 7.4 11" stroke="#d6d2dc" stroke-width="0.3" fill="none"/>
+  <path d="M2.8 3.4 Q4 2 5.4 1.9" stroke="#fff" stroke-opacity="0.25" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

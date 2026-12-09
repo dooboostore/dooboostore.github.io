@@ -1,0 +1,16 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/landmark/pluto-museum.svg", "at": [480, 440], "scale": 3},
+    {"use": "three-body/structure/stone-tablet.svg", "at": [[230, 590], [300, 590], [370, 590], [590, 590], [660, 590], [730, 590], [250, 690], [330, 690], [630, 690], [710, 690]], "scale": 2.6},
+    {"use": "polar/nature/snow-rock.svg", "count": 12, "area": [40, 80, 880, 400], "scale": 1.2, "spacing": 60, "avoid": ["water", "road"]},
+    {"use": "three-body/people/luo-ji-old.svg", "count": 1, "area": [420, 470, 120, 60], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 1.5, "pause": [2, 9]}},
+    {"use": "three-body/people/cheng-xin.svg", "count": 1, "area": [380, 620, 200, 120], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/ai-aa.svg", "count": 1, "area": [380, 620, 200, 120], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "지구 문명 박물관", "en": "Museum of Earth Civilization", "zh": "地球文明博物馆"}, "at": [480, 240], "size": 15, "info": {"emoji": "🏛️", "kind": "지명", "title": {"ko": "지구 문명 박물관", "en": "Museum of Earth Civilization", "zh": "地球文明博物馆"}, "desc": {"ko": "태양계가 2차원으로 무너지기 직전, 사람들은 가장 먼 명왕성 땅속에 인류의 기억을 돌에 새겨 남겼어요. 이백 살이 넘은 뤄지가 마지막 관리인으로 이곳을 지켰고, 청신과 AA 가 찾아와 그를 만났어요.", "en": "Just before the Solar System collapsed into two dimensions, people carved humanity's memories in stone deep inside distant Pluto. Luo Ji, over two hundred years old, kept it as the last caretaker — and Cheng Xin and AA came to see him.", "zh": "就在太阳系跌落为二维之前，人们在最遥远的冥王星地下，把人类的记忆刻在了石头上。两百多岁的罗辑作为最后的守墓人守护着这里，程心和AA前来与他相见。"}}},
+    {"text": {"ko": "2차원이 된 태양계", "en": "The Two-Dimensional Solar System", "zh": "二维化的太阳系"}, "at": [760, 690], "size": 12, "color": "#2a3f7a", "info": {"emoji": "🖼️", "kind": "지명", "title": {"ko": "2차원이 된 태양계", "en": "The Two-Dimensional Solar System", "zh": "二维化的太阳系"}, "desc": {"ko": "'차원 쐐기' 하나에 3차원 공간이 종이처럼 납작하게 펼쳐지며 태양과 행성들이 거대한 그림이 됐어요. 그 모습이 고흐의 『별이 빛나는 밤』 같았다고 해요.", "en": "A single \"dimensional strike\" flattened 3D space like paper, spreading the Sun and planets into a vast painting — said to look like Van Gogh's The Starry Night.", "zh": "一张“二向箔”让三维空间像纸一样展平，太阳和行星化作一幅巨画——据说就像梵高的《星月夜》。"}}},
+    {"text": {"ko": "돌판의 길", "en": "Avenue of Tablets", "zh": "石碑之路"}, "at": [480, 760], "size": 11, "info": {"emoji": "🪨", "kind": "지명", "title": {"ko": "돌판의 길", "en": "Avenue of Tablets", "zh": "石碑之路"}, "desc": {"ko": "억 년을 견디도록 인류의 글과 그림을 깊이 새긴 화강암 판들이 늘어선 길이에요.", "en": "An avenue of granite tablets deeply carved with humanity's words and pictures, made to last a hundred million years.", "zh": "排列着花岗岩石碑的小路，碑上深深刻着人类的文字与图画，足以留存上亿年。"}}}
+  ]
+}

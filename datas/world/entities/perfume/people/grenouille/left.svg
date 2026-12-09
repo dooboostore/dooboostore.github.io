@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes pfgl_w{0%{transform:translate(-2.4px,.6px);opacity:0}30%{opacity:.9}100%{transform:translate(0,0);opacity:0}}
+    .pfgl-w{animation:pfgl_w 3s ease-in infinite}.pfgl-w2{animation:pfgl_w 3s ease-in 1.5s infinite}
+  </style>
+  <!-- 그르누이 옆 (왼쪽을 봄): 고개를 살짝 내밀고 코로 냄새를 좇는 자세, 등 뒤로 늘어진 코트 자락 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="5.4" y="14.4" width="1.3" height="2.7" rx="0.6" fill="#a49b8e"/>
+    <rect x="6.1" y="14.4" width="1.3" height="2.7" rx="0.6" fill="#b9b0a2" transform="rotate(10 6.7 15.8)"/>
+    <path d="M4.2 17.4 Q4.3 16.6 5.4 16.6 Q6.4 16.6 6.4 17.4 Z M5.7 17.4 Q5.9 16.6 6.9 16.7 Q7.8 16.8 7.7 17.4 Z" fill="#2e2622"/>
+    <path d="M5.1 13.2 L7.6 13.2 L7.8 15 Q6.5 15.4 5.2 15 Z" fill="#4a3c30"/>
+    <path d="M4.6 10.6 Q6.6 10 8 10.8 L9.4 15.6 Q8.2 16 7.4 15.6 L7.2 14 L5.2 14 L4.8 15.4 Q4 15.6 3.6 15.2 Z" fill="#7a5a3e"/>
+    <path d="M4.7 10.8 L5.4 10.6 L5.6 13.6 Q5 13.9 4.6 13.6 Z" fill="#a58a62"/>
+    <path d="M6.6 10.9 Q5.4 12.2 4.6 13.4 Q4.8 13.9 5.3 13.8 L7.4 12 Z" fill="#6c4f36"/>
+    <circle cx="4.5" cy="13.9" r="0.55" fill="#f1dcc6"/>
+    <rect x="5.4" y="9.3" width="1.4" height="1.4" rx="0.4" fill="#ecd2b8"/>
+    <circle cx="5.6" cy="5.5" r="4.4" fill="#f1dcc6"/>
+    <path d="M1.5 5 Q1.8 1.3 5.6 1.1 Q9.6 1 10.2 4.8 Q10.4 7.6 9.2 8.8 L8.6 7.6 L8 8.4 L7.8 6.6 Q7.6 5.2 6.6 4.6 L6 5.3 L5.6 4.2 L4.8 4.9 L4.3 3.9 L3.6 4.6 L3.2 3.8 L2.4 4.8 Z" fill="#3a2a20"/>
+  </g>
+  <path d="M4.8 10.2 Q5.4 10.8 6.2 10.3 L5.6 11.8 Z" fill="#efe6d4" stroke="#5b4636" stroke-width="0.28" stroke-linejoin="round"/>
+  <path d="M8.6 13.6 Q9 14.6 9.2 15.2" stroke="#000" stroke-opacity="0.12" stroke-width="0.4" fill="none"/>
+  <rect x="7.8" y="12.8" width="0.9" height="0.9" rx="0.15" fill="#8f6e4a" stroke="#5b4636" stroke-width="0.2"/>
+  <circle cx="7.4" cy="6.6" r="0.7" fill="#ecd2b8" stroke="#5b4636" stroke-width="0.28"/>
+  <ellipse cx="2.6" cy="6.5" rx="0.45" ry="0.58" fill="#2e2220"/><circle cx="2.72" cy="6.38" r="0.15" fill="#fff"/>
+  <path d="M2.1 5.45 L3.2 5.6" stroke="#3a2a20" stroke-width="0.25" stroke-linecap="round"/>
+  <path d="M1.3 6.6 Q0.7 7.3 1.3 7.7" stroke="#5b4636" stroke-width="0.32" fill="#f1dcc6" stroke-linecap="round"/>
+  <ellipse cx="2.4" cy="7.9" rx="0.6" ry="0.36" fill="#f2a9a0" opacity="0.4"/>
+  <path d="M1.7 8.8 L2.4 8.85" stroke="#8a4f3f" stroke-width="0.26" stroke-linecap="round"/>
+  <g fill="none" stroke-linecap="round" stroke-width="0.3">
+    <path class="pfgl-w" d="M0.9 7.2 q-.5 -.5 -1 0" stroke="#b48ad8"/>
+    <path class="pfgl-w2" d="M1 7.8 q-.5 -.5 -1 0" stroke="#e8b84a"/>
+  </g>
+</svg>

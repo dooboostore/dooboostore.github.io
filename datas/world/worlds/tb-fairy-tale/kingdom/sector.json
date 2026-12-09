@@ -1,0 +1,20 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/landmark/story-castle.svg", "at": [480, 480], "scale": 3.4},
+    {"use": "three-body/people/prince-deep-water.svg", "at": [[200, 790]], "scale": 3, "layer": "water"},
+    {"use": "three-body/animal/glutton-fish.svg", "count": 3, "scale": 2.2, "layer": "water", "behavior": {"type": "route", "path": "M900 120 C700 60 300 40 100 140 C40 300 40 640 120 820", "dur": 60}},
+    {"use": "three-body/animal/glutton-fish.svg", "count": 2, "scale": 2, "layer": "water", "behavior": {"type": "route", "path": "M880 300 C920 500 900 700 760 760", "dur": 40}},
+    {"use": "nature/round-tree.svg", "count": 22, "area": [220, 280, 520, 380], "scale": 1.4, "spacing": 40, "avoid": ["water", "road"]},
+    {"use": "three-body/people/princess-dewdrop.svg", "count": 1, "area": [320, 530, 320, 100], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/long-sail.svg", "count": 1, "area": [320, 530, 320, 100], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "three-body/people/needle-eye-painter.svg", "count": 1, "area": [580, 450, 140, 120], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/ice-sand.svg", "count": 1, "area": [240, 450, 140, 120], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 8, "area": [180, 240, 600, 460], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#ffb3c8"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "이야기 없는 왕국", "en": "The Kingdom Without Stories", "zh": "无故事王国"}, "at": [480, 200], "size": 15, "info": {"emoji": "🏰", "kind": "지명", "title": {"ko": "이야기 없는 왕국", "en": "The Kingdom Without Stories", "zh": "无故事王国"}, "desc": {"ko": "윈톈밍이 삼체 함대에 잡혀 있으면서 청신에게 들려준 동화 세 편 『왕궁의 새 화가』·『먹보 바다』·『깊은 물 왕자』의 무대예요. 겉으로는 공주와 왕자의 이야기지만, 그 안에 지구를 구할 비밀이 겹겹이 숨겨져 있었어요.", "en": "The setting of the three fairy tales Yun Tianming told Cheng Xin while held by the Trisolaran fleet: \"The New Royal Painter,\" \"The Glutton's Sea\" and \"Prince Deep Water.\" On the surface they are tales of princesses and princes — but layer upon layer of secrets to save Earth were hidden inside.", "zh": "云天明在被三体舰队扣留期间讲给程心的三个童话《王宫的新画师》《饕餮海》《深水王子》的舞台。表面上是公主和王子的故事，里面却层层藏着拯救地球的秘密。"}}},
+    {"text": {"ko": "먹보 바다", "en": "The Glutton's Sea", "zh": "饕餮海"}, "at": [150, 360], "size": 12, "color": "#1f4f7a", "info": {"emoji": "🐟", "kind": "지명", "title": {"ko": "먹보 바다", "en": "The Glutton's Sea", "zh": "饕餮海"}, "desc": {"ko": "뭐든 꿀꺽 삼키는 먹보 물고기들이 사는 바다예요. 물고기들이 서로 잡아먹어 바다가 텅 비게 되는 이야기가 숨어 있어요.", "en": "A sea of glutton fish that swallow anything — hiding a tale of fish devouring one another until the sea is empty.", "zh": "住着什么都吞的饕餮鱼的大海，里面藏着鱼群互相吞食、直到海里空空荡荡的故事。"}}},
+    {"text": {"ko": "깊은 물 왕자", "en": "Prince Deep Water", "zh": "深水王子"}, "at": [200, 830], "size": 12, "color": "#1f4f7a", "info": {"emoji": "🫅", "kind": "지명", "title": {"ko": "깊은 물 왕자", "en": "Prince Deep Water", "zh": "深水王子"}, "desc": {"ko": "아무리 멀리서 봐도 늘 같은 크기로 보이는 신비한 거인 왕자예요. 그가 바다를 건너 공주를 도우러 와요.", "en": "A mysterious giant prince who always looks the same size no matter how far away he is. He crosses the sea to help the princess.", "zh": "无论离多远看都一样大的神秘巨人王子，他渡海前来帮助公主。"}}}
+  ]
+}

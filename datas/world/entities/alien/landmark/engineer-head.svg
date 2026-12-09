@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 50"><style>
+    @keyframes ceh_mist{0%,100%{transform:translate(0px,0px);opacity:0.55}50%{transform:translate(4px,-0.6px);opacity:0.3}}
+    .cehm{animation:ceh_mist 14s ease-in-out 0s infinite}
+    .cehm2{animation:ceh_mist 18s ease-in-out 4s reverse infinite}
+  </style>
+  <!-- 엔지니어 머리 석상: 네크로폴리스 광장을 내려다보는 거대한 돌 두상. 매끈한 대머리와 깊은 눈두덩, 감은 듯 고요한 눈, 곧은 코와 다문 입, 목 아래 계단식 받침돌. 빗물 자국과 이끼, 갈라진 금, 발치에 낮게 깔린 안개 -->
+  <ellipse cx="24" cy="48.6" rx="22" ry="1.3" fill="#2f3a34" opacity="0.25"/>
+  <!-- 받침돌 -->
+  <g stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round">
+    <path d="M4 48.4 L6 43 L42 43 L44 48.4 Z" fill="#8a8a80"/>
+    <path d="M8 43 L10 39 L38 39 L40 43 Z" fill="#9a9a90"/>
+    <path d="M6 43 h36" fill="none" stroke-width="0.5"/>
+  </g>
+  <g stroke="#6e6e66" stroke-width="0.35" fill="none" opacity="0.8"><path d="M12 43 v5.2 M20 43 v5.2 M28 43 v5.2 M36 43 v5.2 M15 39 v4 M24 39 v4 M33 39 v4"/></g>
+  <!-- 목 -->
+  <path d="M15 39 C15 34 16 31 18 29 L30 29 C32 31 33 34 33 39 Z" fill="#a9aca2" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round"/>
+  <path d="M18 31 C19 34 19 37 18.6 39 M30 31 C29 34 29 37 29.4 39" fill="none" stroke="#8a8d84" stroke-width="0.5"/>
+  <!-- 머리 -->
+  <path d="M10 17 C10 6.6 16 2 24 2 C32 2 38 6.6 38 17 C38 22 37 25.4 35 28 C32.6 31.4 28.8 33 24 33 C19.2 33 15.4 31.4 13 28 C11 25.4 10 22 10 17 Z" fill="#c4c7bd" stroke="#5b4636" stroke-width="0.8" stroke-linejoin="round"/>
+  <!-- 그늘 -->
+  <path d="M33 6.4 C36.6 9 38 12.6 38 17 C38 22 37 25.4 35 28 C32.6 31.4 28.8 33 24 33 C29 31 33.6 26 34.4 19 C35 13 34.6 9.4 33 6.4 Z" fill="#9fa298" opacity="0.8"/>
+  <!-- 눈두덩·눈 -->
+  <path d="M14 16.4 C15.6 14.6 19 14.4 21.4 16 C19 17.4 16.4 17.6 14 16.4 Z" fill="#8f9288"/>
+  <path d="M26.6 16 C29 14.4 32.4 14.6 34 16.4 C31.6 17.6 29 17.4 26.6 16 Z" fill="#8f9288"/>
+  <path d="M15.2 16.6 Q17.6 17.6 20.4 16.4 M27.6 16.4 Q30.4 17.6 32.8 16.6" fill="none" stroke="#5b4636" stroke-width="0.55" stroke-linecap="round"/>
+  <path d="M13.4 14 Q17 12 21.6 13.6 M26.4 13.6 Q31 12 34.6 14" fill="none" stroke="#8a8d84" stroke-width="0.7" stroke-linecap="round"/>
+  <!-- 코 -->
+  <path d="M24 15.6 L23.2 22.6 Q24 23.6 25.4 22.8" fill="none" stroke="#7d8076" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 23.2 Q24 24.2 26 23.2" fill="none" stroke="#7d8076" stroke-width="0.45" stroke-linecap="round"/>
+  <!-- 입 -->
+  <path d="M20.6 27 Q24 27.8 27.4 27" fill="none" stroke="#5b4636" stroke-width="0.55" stroke-linecap="round"/>
+  <path d="M21.6 28.6 Q24 29.2 26.4 28.6" fill="none" stroke="#a6a99f" stroke-width="0.45" stroke-linecap="round"/>
+  <!-- 금과 빗물 자국 -->
+  <path d="M31 4.6 L29.6 8 L30.8 10 L29.4 13" fill="none" stroke="#6e6e66" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M12.6 21 L14.4 23.4 L13.6 25.6" fill="none" stroke="#6e6e66" stroke-width="0.35" stroke-linecap="round"/>
+  <g fill="#8e9186" opacity="0.45"><path d="M17 18 q0.4 5 0 9 q-0.8 -4.6 0 -9 Z"/><path d="M31 18 q0.4 4 0 8 q-0.8 -4 0 -8 Z"/></g>
+  <!-- 이끼 -->
+  <g fill="#6f8f5a" stroke="#4f6e3a" stroke-width="0.25">
+    <path d="M10.4 20 q1.6 -1 2.4 0.6 q-0.4 1.6 -2 1.4 Z"/>
+    <path d="M36.2 23 q1.4 -0.4 1.4 1 q-0.8 1.2 -1.8 0.6 Z"/>
+    <path d="M16 3.6 q2.4 -1.6 4.6 -1 q-1 1.4 -4.6 1 Z"/>
+    <path d="M6 43 q3 -1.6 5.6 0 Z M36 43 q3 -1.6 5.6 0 Z M10 39 q2 -1.2 4 0 Z"/>
+  </g>
+  <!-- 하이라이트 -->
+  <path d="M14.4 8.6 C16.4 5.2 20 3.6 23.6 3.6" stroke="#fff" stroke-opacity="0.45" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <!-- 안개 -->
+  <g fill="#e8eee6"><ellipse cx="12" cy="47" rx="10" ry="1.4" class="cehm"/><ellipse cx="36" cy="47.6" rx="9" ry="1.2" class="cehm2"/></g>
+</svg>

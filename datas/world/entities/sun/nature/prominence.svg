@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 64 42" data-foot="0.5 0.93"><style>
+    @keyframes prm_flow{to{stroke-dashoffset:-24}}
+    @keyframes prm_rain{to{stroke-dashoffset:18}}
+    @keyframes prm_glow{0%,100%{opacity:0.28}50%{opacity:0.5}}
+    @keyframes prm_sway{0%,100%{transform:skewX(0deg)}50%{transform:skewX(-2.4deg)}}
+    .prm-sway{transform-box:view-box;transform-origin:32px 35px;animation:prm_sway 7s ease-in-out infinite}
+    .prm-glow{animation:prm_glow 3.2s ease-in-out infinite}
+    .prm-flow{animation:prm_flow 2.4s linear infinite}
+    .prm-flow2{animation:prm_flow 3.4s linear infinite}
+    .prm-rain{animation:prm_rain 1.6s linear infinite}
+  </style>
+  <!-- 홍염 (태양 표면에서 솟은 플라스마 고리): 자기력선에 붙들린 붉은 수소 플라스마가 두 발을 광구에 딛고 아치로 떠 있다. 바깥 아지랑이 빛, 여러 가닥으로 꼬인 몸통, 가닥을 따라 흐르는 플라스마(점선 흐름), 다리로 흘러내리는 코로나 비, 두 발밑의 밝은 플라주 -->
+  <!-- 발밑 밝은 플라주 -->
+  <g>
+    <ellipse cx="15" cy="35" rx="8" ry="2.4" fill="#fff1b0" opacity="0.55"/>
+    <ellipse cx="49" cy="35" rx="8" ry="2.4" fill="#fff1b0" opacity="0.55"/>
+    <ellipse cx="15" cy="35" rx="4" ry="1.2" fill="#ffffff" opacity="0.7"/>
+    <ellipse cx="49" cy="35" rx="4" ry="1.2" fill="#ffffff" opacity="0.7"/>
+  </g>
+  <g class="prm-sway" fill="none" stroke-linecap="round">
+    <!-- 바깥 아지랑이 -->
+    <path d="M13 35 C10 22 16 6 30 4 C44 2 54 16 50 35" stroke="#ff9a4a" stroke-width="13" opacity="0.28" class="prm-glow"/>
+    <!-- 외곽선 -->
+    <path d="M13 35 C10 22 16 6 30 4 C44 2 54 16 50 35" stroke="#a8301a" stroke-width="7.6" opacity="0.6"/>
+    <!-- 몸통 가닥들 (서로 꼬인 플라스마 줄) -->
+    <path d="M13 35 C10 22 16 6 30 4 C44 2 54 16 50 35" stroke="#e8461c" stroke-width="6.4"/>
+    <path d="M11.6 34 C9.4 20 17 7.4 29 6.2 C42 5 52 18 48.6 35" stroke="#ff6a2a" stroke-width="2.6"/>
+    <path d="M14.8 35 C13 24 19 9 31 7.6 C42.6 6.4 51 17 51.4 34" stroke="#ff9a3c" stroke-width="2"/>
+    <path d="M12.4 30 C13.4 18 21 6 33 5.2 C40 4.8 47 10 50 22" stroke="#ffc35a" stroke-width="1.2"/>
+    <!-- 가닥을 따라 흐르는 플라스마 -->
+    <path d="M13 35 C10 22 16 6 30 4 C44 2 54 16 50 35" stroke="#ffe39a" stroke-width="1.1" stroke-dasharray="2 4 6 12" class="prm-flow"/>
+    <path d="M14.8 35 C13 24 19 9 31 7.6 C42.6 6.4 51 17 51.4 34" stroke="#fff4c8" stroke-width="0.7" stroke-dasharray="1 5 3 15" class="prm-flow2"/>
+    <!-- 꼬임 매듭 (가닥이 교차하는 곳) -->
+    <path d="M18.6 12.4 q2 1.2 1.2 3.2 M40.4 7.6 q-0.6 2.2 1.6 3 M47.6 19 q-2 0.6 -1.6 2.8" stroke="#a8341a" stroke-width="0.7" opacity="0.7"/>
+    <!-- 다리로 흘러내리는 코로나 비 (차가워진 플라스마 방울) -->
+    <path d="M12.2 22 C11 26 11.6 30 13 34" stroke="#ffd27a" stroke-width="0.9" stroke-dasharray="0.8 5" class="prm-rain"/>
+    <path d="M51.2 20 C52 25 51.6 30 50.4 34" stroke="#ffd27a" stroke-width="0.9" stroke-dasharray="0.8 4.4" class="prm-rain"/>
+    <!-- 꼭대기 하이라이트 -->
+    <path d="M22 8.6 C26 5.6 31 4.8 35.4 5" stroke="#fff6d6" stroke-width="0.9" opacity="0.8"/>
+  </g>
+  <!-- 떨어져 나와 떠다니는 플라스마 덩이 -->
+  <g class="prm-glow" fill="#ff8a3a">
+    <ellipse cx="57" cy="12" rx="1.6" ry="1" opacity="0.7"/><ellipse cx="7" cy="16" rx="1.2" ry="0.8" opacity="0.6"/>
+  </g>
+</svg>

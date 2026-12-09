@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 40"><style>
+    @keyframes chc_l{0%,100%{opacity:.5}50%{opacity:1}}
+    .chc-l{animation:chc_l 4s ease-in-out infinite}
+  </style>
+  <!-- 센트럴 (자매회 본부): 성전 행성 베네 게세리트의 본부. 군더더기 없는 회백색 돌 건물이 계단처럼 쌓였고, 가운데 높은 탑 꼭대기엔 대모의 방 둥근 유리창(은은한 불빛). 길고 좁은 창이 가지런히 줄지었고, 앞뜰엔 과수원으로 이어지는 넓은 돌계단과 둥근 화단 -->
+  <ellipse cx="22" cy="38.6" rx="21" ry="1.3" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="2" y="22" width="40" height="16.4" rx="1" fill="#dcd6c8"/>
+    <rect x="7" y="14" width="30" height="8.6" rx="0.8" fill="#e6e1d4"/>
+    <rect x="16" y="4.4" width="12" height="10.2" rx="0.8" fill="#eee9dc"/>
+    <path d="M15 4.8 Q22 0.6 29 4.8 Z" fill="#6a6a78"/>
+    <rect x="1.2" y="21.4" width="41.6" height="1.4" rx="0.5" fill="#c8c1b0"/>
+    <rect x="6.2" y="13.4" width="31.6" height="1.3" rx="0.5" fill="#c8c1b0"/>
+    <rect x="18.6" y="6.6" width="6.8" height="4.4" rx="2.2" fill="#3e4652"/>
+    <path d="M17 38.4 L18 32 H26 L27 38.4 Z" fill="#cfc8b6"/>
+    <path d="M19.4 32 V27.4 C19.4 25.8 20.6 24.8 22 24.8 C23.4 24.8 24.6 25.8 24.6 27.4 V32 Z" fill="#5a5048"/>
+  </g>
+  <circle cx="22" cy="8.8" r="3" fill="#ffd98a" opacity="0.15"/>
+  <rect x="19.2" y="7.2" width="5.6" height="3.2" rx="1.6" fill="#ffd98a" class="chc-l"/>
+  <path d="M22 6.6 V11" stroke="#5b4636" stroke-width="0.3"/>
+  <!-- 좁은 창 줄 -->
+  <g fill="#4a505c" stroke="#5b4636" stroke-width="0.25">
+    <rect x="9" y="16" width="1.2" height="4" rx="0.6"/><rect x="12.4" y="16" width="1.2" height="4" rx="0.6"/><rect x="15.8" y="16" width="1.2" height="4" rx="0.6"/><rect x="27" y="16" width="1.2" height="4" rx="0.6"/><rect x="30.4" y="16" width="1.2" height="4" rx="0.6"/><rect x="33.8" y="16" width="1.2" height="4" rx="0.6"/>
+    <rect x="4.4" y="25" width="1.2" height="4.4" rx="0.6"/><rect x="7.8" y="25" width="1.2" height="4.4" rx="0.6"/><rect x="11.2" y="25" width="1.2" height="4.4" rx="0.6"/><rect x="14.6" y="25" width="1.2" height="4.4" rx="0.6"/>
+    <rect x="28.2" y="25" width="1.2" height="4.4" rx="0.6"/><rect x="31.6" y="25" width="1.2" height="4.4" rx="0.6"/><rect x="35" y="25" width="1.2" height="4.4" rx="0.6"/><rect x="38.4" y="25" width="1.2" height="4.4" rx="0.6"/>
+    <rect x="4.4" y="31.4" width="1.2" height="4.4" rx="0.6"/><rect x="7.8" y="31.4" width="1.2" height="4.4" rx="0.6"/><rect x="11.2" y="31.4" width="1.2" height="4.4" rx="0.6"/><rect x="31.6" y="31.4" width="1.2" height="4.4" rx="0.6"/><rect x="35" y="31.4" width="1.2" height="4.4" rx="0.6"/><rect x="38.4" y="31.4" width="1.2" height="4.4" rx="0.6"/>
+  </g>
+  <g fill="#ffd98a" style="opacity: var(--night, 0)"><rect x="9.2" y="16.3" width="0.8" height="3.4" rx="0.4"/><rect x="15.9" y="16.3" width="0.8" height="3.4" rx="0.4"/><rect x="30.6" y="16.3" width="0.8" height="3.4" rx="0.4"/><rect x="4.6" y="25.3" width="0.8" height="3.8" rx="0.4"/><rect x="11.4" y="25.3" width="0.8" height="3.8" rx="0.4"/><rect x="31.8" y="25.3" width="0.8" height="3.8" rx="0.4"/><rect x="38.6" y="25.3" width="0.8" height="3.8" rx="0.4"/><rect x="8" y="31.7" width="0.8" height="3.8" rx="0.4"/><rect x="35.2" y="31.7" width="0.8" height="3.8" rx="0.4"/></g>
+  <g stroke="#b8b09e" stroke-width="0.3"><path d="M17.4 34 H26.6 M17.7 36.2 H26.3"/></g>
+  <!-- 둥근 화단 -->
+  <g stroke="#5b4636" stroke-width="0.35"><ellipse cx="11" cy="38" rx="3.4" ry="1" fill="#7db866"/><ellipse cx="33" cy="38" rx="3.4" ry="1" fill="#7db866"/></g>
+  <g fill="#ff8a8a"><circle cx="10" cy="37.6" r="0.4"/><circle cx="12" cy="37.8" r="0.4"/><circle cx="32" cy="37.6" r="0.4"/><circle cx="34" cy="37.8" r="0.4"/></g>
+  <path d="M3 36 V23.4 M8 21 V15" stroke="#fff" stroke-width="0.5" opacity="0.3" stroke-linecap="round"/>
+  <path d="M17 13 V5.6" stroke="#fff" stroke-width="0.5" opacity="0.4" stroke-linecap="round"/>
+  <rect x="2" y="36" width="40" height="2.4" fill="#000" opacity="0.06"/>
+</svg>

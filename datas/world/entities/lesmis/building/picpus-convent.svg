@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 56 44"><style>
+    @keyframes samll2p_0{0%{transform:translate(37.5px, 7px) rotate(-18deg) translate(-37.5px, -7px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(37.5px, 7px) rotate(18deg) translate(-37.5px, -7px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(37.5px, 7px) rotate(-18deg) translate(-37.5px, -7px)}}
+    @keyframes samll2p_1{0%{transform:translate(9px, 22px) rotate(-1.5deg) translate(-9px, -22px)}50%{transform:translate(9px, 22px) rotate(1.5deg) translate(-9px, -22px)}100%{transform:translate(9px, 22px) rotate(-1.5deg) translate(-9px, -22px)}}
+    @keyframes samll2p_2{0%{transform:translate(53px, 26.4px) rotate(-3deg) translate(-53px, -26.4px)}50%{transform:translate(53px, 26.4px) rotate(3deg) translate(-53px, -26.4px)}100%{transform:translate(53px, 26.4px) rotate(-3deg) translate(-53px, -26.4px)}}
+    .samll2pe3{transform-box:view-box;transform-origin:0 0;animation:samll2p_0 2.6s linear 0s infinite}
+    .samll2pe4{transform-box:view-box;transform-origin:0 0;animation:samll2p_1 5s linear 0s infinite}
+    .samll2pe5{transform-box:view-box;transform-origin:0 0;animation:samll2p_2 3.6s linear 0s infinite}
+  </style>
+  <!-- 프티 픽퓌스 수도원 (영원한 성체 조배 베네딕토회): 밖에서 안이 보이지 않는 높은 회색 담, 담 위로 보이는 작은 종탑 성당(뾰족 창·장미창), 회랑 아케이드의 둥근 기둥, 담 안 채소밭과 과일나무, 장 발장이 코제트를 안고 넘어온 담 모퉁이의 가로등과 밧줄. 종이 흔들려 울리고 담 너머 나무가 살랑인다 -->
+  <ellipse cx="28" cy="38.8" rx="27" ry="1.2" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 성당 종탑 -->
+    <rect x="34" y="4" width="7" height="20" rx="0.4" fill="#e8dcc0"/>
+    <path d="M33 4.4 L37.5 -2.4 L42 4.4 Z" fill="#5e6a7a"/>
+    <!-- 성당 신랑 -->
+    <path d="M18 14 L27 8 L36 14 Z" fill="#5e6a7a"/>
+    <rect x="19" y="13.6" width="16" height="12" rx="0.3" fill="#ece2c8"/>
+    <!-- 회랑 (낮은 아케이드 동) -->
+    <path d="M40 17 L41 14 L54 14 L55 17 Z" fill="#c96a4c"/>
+    <rect x="41" y="16.6" width="13" height="9" rx="0.3" fill="#ece2c8"/>
+    <!-- 높은 담 -->
+    <rect x="1" y="22" width="54" height="16.4" rx="0.6" fill="#b8b2a6"/>
+    <path d="M0.4 22.4 L55.6 22.4 L55.6 20.8 L0.4 20.8 Z" fill="#a8a296"/>
+  </g>
+  <!-- 종탑 종창 + 흔들리는 종 -->
+  <path d="M36 11 L36 6.6 Q37.5 5 39 6.6 L39 11 Z" fill="#3a3a44" stroke="#5b4636" stroke-width="0.3"/>
+  <g class="samll2pe3">
+    
+    <path d="M36.6 9.6 Q36.6 7.2 37.5 7.1 Q38.4 7.2 38.4 9.6 L38.8 10 L36.2 10 Z" fill="#d8b45a" stroke="#5b4636" stroke-width="0.24"/>
+  </g>
+  <path d="M37.5 -2.4 L37.5 -4 M36.8 -3.4 L38.2 -3.4" stroke="#5b4636" stroke-width="0.4" stroke-linecap="round"/>
+  <!-- 성당 창 -->
+  <circle cx="27" cy="16.4" r="1.6" fill="#6a8ab8" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M27 14.8 L27 18 M25.4 16.4 L28.6 16.4" stroke="#e8c46a" stroke-width="0.2"/>
+  <g fill="#6a8ab8" stroke="#5b4636" stroke-width="0.26"><path d="M21 21 L21 18.6 Q22 17.4 23 18.6 L23 21 Z M31 21 L31 18.6 Q32 17.4 33 18.6 L33 21 Z M36.4 18 L36.4 15.4 Q37.5 14.2 38.6 15.4 L38.6 18 Z"/></g>
+  <!-- 회랑 아치 기둥 -->
+  <g fill="#7a7068"><path d="M42.4 22 L42.4 19.6 Q43.6 18.2 44.8 19.6 L44.8 22 Z M46 22 L46 19.6 Q47.2 18.2 48.4 19.6 L48.4 22 Z M49.6 22 L49.6 19.6 Q50.8 18.2 52 19.6 L52 22 Z"/></g>
+  <!-- 담 너머 과일나무 (살랑) -->
+  <g class="samll2pe4">
+    
+    <path d="M8.4 22 L8.6 16 L9.6 16 L9.8 22 Z" fill="#7a5a3e" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M3 16 Q2.6 10.6 7 10.4 Q9 7.4 12.4 9.6 Q16.4 9.6 15.8 14 Q16.6 17.6 12.6 18 Q9 19.4 6 18 Q2.8 18.4 3 16 Z" fill="#7cae5a" stroke="#4a6a3a" stroke-width="0.4" stroke-linejoin="round"/>
+    <g fill="#e8604a" stroke="#8a3a2a" stroke-width="0.12"><circle cx="6" cy="14" r="0.5"/><circle cx="10" cy="12" r="0.5"/><circle cx="13.4" cy="15" r="0.5"/><circle cx="8.6" cy="16" r="0.45"/></g>
+  </g>
+  <!-- 담 돌 결·이끼·얼룩 -->
+  <path d="M1 26 L55 26 M1 30 L55 30 M1 34 L55 34 M8 22 L8 26 M20 22 L20 26 M32 22 L32 26 M44 22 L44 26 M14 26 L14 30 M26 26 L26 30 M38 26 L38 30 M50 26 L50 30 M6 30 L6 34 M18 30 L18 34 M30 30 L30 34 M42 30 L42 34 M12 34 L12 38.4 M24 34 L24 38.4 M36 34 L36 38.4 M48 34 L48 38.4" stroke="#9a948a" stroke-width="0.3"/>
+  <path d="M1.4 37.6 Q6 36 10 37.4 M44 37.4 Q50 35.6 55 37.2" stroke="#7a9a5a" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+  <!-- 작은 쪽문 (빗장) -->
+  <rect x="24" y="30.4" width="4" height="8" rx="0.4" fill="#5a4a3e" stroke="#5b4636" stroke-width="0.4"/>
+  <path d="M24.6 33.6 L27.4 33.6 M24.6 36 L27.4 36" stroke="#3a2e28" stroke-width="0.3"/>
+  <rect x="25.4" y="31.4" width="1.2" height="0.9" rx="0.2" fill="#2a2426"/>
+  <!-- 모퉁이 가로등 + 늘어진 밧줄 (장 발장이 담을 넘은 곳) -->
+  <path d="M53 38.4 L53 26 M53 26 L51 26" stroke="#2c2a30" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M50.2 26 L51.8 26 L51.4 28 L50.6 28 Z" fill="#ffe6a0" stroke="#2c2a30" stroke-width="0.25" style="opacity: calc(0.6 + var(--night, 0) * 0.4)"/>
+  <path d="M53 26.4 Q54.4 30 53.6 34 Q53.2 36 54 37.6" stroke="#c9a46a" stroke-width="0.34" fill="none" stroke-linecap="round" class="samll2pe5">
+    
+  </path>
+  <path d="M2 23 L2 38" stroke="#fff" stroke-width="0.4" opacity="0.3"/>
+</svg>

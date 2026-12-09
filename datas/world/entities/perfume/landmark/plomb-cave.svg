@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 22"><style>
+    @keyframes pfpc_d{0%,80%{transform:translateY(0);opacity:0}84%{opacity:.9}100%{transform:translateY(3px);opacity:0}}
+    .pfpc-d{animation:pfpc_d 3.4s linear infinite}
+  </style>
+  <!-- 플롱 뒤 캉탈의 동굴: 오베르뉴 화산 산꼭대기 바위 틈의 좁은 굴. 그르누이는 사람 냄새 하나 없는 이곳에서 7년을 홀로 지냈어요. 이끼 낀 현무암 기둥 바위, 입구에 드리운 고사리, 바위틈에서 똑똑 떨어지는 샘물 -->
+  <ellipse cx="17" cy="21.4" rx="16.6" ry="0.6" fill="#3b2e24" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0.6 21.2 L2 12 L5 8.4 L8.6 4.4 L13 2 L18 1.2 L23 2.6 L27.6 6 L31 10.6 L33.4 21.2 Z" fill="#7a7a84"/>
+    <path d="M5 8.4 L8.6 4.4 L13 2 L18 1.2 L23 2.6 L27.6 6 L26 8 L21 5.6 L16 5 L11 6.4 L7 9.6 Z" fill="#8f8f9a"/>
+    <path d="M11.6 21.2 Q11 14.2 16.6 13 Q22.2 14.2 21.4 21.2 Z" fill="#2a2630"/>
+  </g>
+  <!-- 현무암 기둥 결 -->
+  <g stroke="#5f5f6a" stroke-width="0.35" fill="none"><path d="M4 12 V20 M6.4 10.4 V20 M8.8 8.8 V12.4 M26.4 9 V20 M28.8 11 V20 M31 13.4 V20 M14 6 V11 M19.6 5.6 V11 M23 7 V12"/></g>
+  <!-- 이끼·풀 -->
+  <g fill="#7aa86a" stroke="#5b4636" stroke-width="0.25"><path d="M6 8.6 Q8 6.8 10 7.4 Q9 9 6 8.6 Z M21.6 4 Q24 3.4 26 5.4 Q23.4 5.8 21.6 4 Z M1.4 15 Q3 13.6 4.6 14.4 Q3.2 15.8 1.4 15 Z M28.8 9.4 Q31 9.6 31.8 11.8 Q29.6 11.4 28.8 9.4 Z"/></g>
+  <!-- 입구의 고사리 -->
+  <g stroke="#4f8a4a" stroke-width="0.4" fill="none" stroke-linecap="round">
+    <path d="M11.4 20.6 Q10.4 17.6 11.6 15.6"/><path d="M11.4 19 L10.6 18.6 M11.2 17.8 L10.4 17.2 M11.3 16.6 L10.6 16"/>
+    <path d="M21.6 20.6 Q22.6 17.4 21.4 15.4"/><path d="M21.7 19 L22.5 18.6 M21.9 17.8 L22.6 17.2 M21.8 16.6 L22.5 16"/>
+  </g>
+  <!-- 굴 안 깊이감 -->
+  <path d="M13.6 21.2 Q13.6 16.2 16.6 15.4 Q19.6 16.2 19.6 21.2 Z" fill="#1a1820"/>
+  <path d="M15 17 Q16.6 16.2 18.2 17" stroke="#3a3640" stroke-width="0.3" fill="none"/>
+  <!-- 샘물 -->
+  <path d="M24 12.6 Q24.4 15 24.2 18" stroke="#8fc8e8" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="24.4" cy="20.4" rx="2" ry="0.6" fill="#8fc8e8" stroke="#5b4636" stroke-width="0.3"/>
+  <ellipse class="pfpc-d" cx="24.2" cy="17.6" rx="0.2" ry="0.3" fill="#bfe6f6"/>
+  <!-- 빛 -->
+  <path d="M10 3.6 Q13 2 16 2" stroke="#fff" stroke-opacity="0.35" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes shizzre_0{0%{transform:translate(0px, 0.9px)}40%{transform:translate(0px, 0.9px)}50%{transform:translate(0px, 0px)}85%{transform:translate(0px, 0px)}100%{transform:translate(0px, 0.9px)}}
+    @keyframes shizzre_1{0%{transform:translate(0px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(0px, -0.12px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(0px, 0px)}}
+    @keyframes shizzre_2{0%{transform:translate(0px, 0px);animation-timing-function:cubic-bezier(0.2, 0.6, 0.4, 1)}25%{transform:translate(0px, -2.2px);animation-timing-function:cubic-bezier(0.6, 0, 0.8, 0.4)}50%{transform:translate(0px, 0px);animation-timing-function:cubic-bezier(0, 0, 1, 1)}100%{transform:translate(0px, 0px)}}
+    @keyframes shizzre_3{0%{rx:0.42px}25%{rx:0.08px}50%{rx:0.42px}75%{rx:0.08px}100%{rx:0.42px}}
+    @keyframes shizzre_4{0%{transform:translate(6px, 7.2px) rotate(-2deg) translate(-6px, -7.2px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(6px, 7.2px) rotate(2deg) translate(-6px, -7.2px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(6px, 7.2px) rotate(-2deg) translate(-6px, -7.2px)}}
+    @keyframes shizzre_5{0%{transform:translate(8.2px, 3px) rotate(-6deg) translate(-8.2px, -3px)}50%{transform:translate(8.2px, 3px) rotate(6deg) translate(-8.2px, -3px)}100%{transform:translate(8.2px, 3px) rotate(-6deg) translate(-8.2px, -3px)}}
+    @keyframes shizzre_6{0%{ry:0.5px}90%{ry:0.5px}93%{ry:0.06px}100%{ry:0.5px}}
+    @keyframes shizzre_7{0%{ry:0.5px}90%{ry:0.5px}93%{ry:0.06px}100%{ry:0.5px}}
+    .shizzree8{transform-box:view-box;transform-origin:0 0;animation:shizzre_0 5s linear 0s infinite}
+    .shizzree9{transform-box:view-box;transform-origin:0 0;animation:shizzre_1 2.6s linear 0s infinite}
+    .shizzree10{transform-box:view-box;transform-origin:0 0;animation:shizzre_2 2.6s linear 0s infinite}
+    .shizzree11{animation:shizzre_3 0.6s linear 0s infinite}
+    .shizzree12{transform-box:view-box;transform-origin:0 0;animation:shizzre_4 3.8s linear 0s infinite}
+    .shizzree13{transform-box:view-box;transform-origin:0 0;animation:shizzre_5 2.2s linear 0s infinite}
+    .shizzree14{animation:shizzre_6 3.6s linear 0s infinite}
+    .shizzree15{animation:shizzre_7 3.6s linear 0s infinite}
+  </style>
+  <!-- 꼬마 제르베 (사부아 지방에서 온 떠돌이 소년): 깃털 꽂은 펠트 모자, 볼이 빨간 동그란 얼굴, 짧은 갈색 재킷과 무릎 덧댄 바지, 등에 멘 마멋 상자(구멍으로 마멋이 빼꼼), 손바닥 위 40수 은화를 튕긴다 -->
+  <ellipse cx="6" cy="17.4" rx="3.6" ry="0.48" fill="#3b2a22" opacity="0.2"/>
+  <!-- 등에 멘 마멋 상자 -->
+  <g stroke="#4a3a36" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="7.4" y="7.6" width="3.4" height="3.6" rx="0.5" fill="#a87a4e"/>
+    <path d="M7.6 8.6 L10.6 8.6" stroke="#7a5638" stroke-width="0.2"/>
+    <ellipse cx="9.1" cy="7.6" rx="1" ry="0.6" fill="#2c2220"/>
+  </g>
+  <!-- 빼꼼 내민 마멋 -->
+  <g class="shizzree8">
+    
+    <path d="M8.3 7.8 Q8.3 6.2 9.1 6.1 Q9.9 6.2 9.9 7.8 Z" fill="#a8784e" stroke="#4a3a36" stroke-width="0.24" stroke-linejoin="round"/>
+    <circle cx="8.4" cy="6.4" r="0.24" fill="#a8784e" stroke="#4a3a36" stroke-width="0.14"/><circle cx="9.8" cy="6.4" r="0.24" fill="#a8784e" stroke="#4a3a36" stroke-width="0.14"/>
+    <circle cx="8.8" cy="6.8" r="0.13" fill="#2c2220"/><circle cx="9.4" cy="6.8" r="0.13" fill="#2c2220"/>
+    <ellipse cx="9.1" cy="7.2" rx="0.3" ry="0.2" fill="#e8d4b8"/>
+    <circle cx="9.1" cy="7.1" r="0.08" fill="#4a3a36"/>
+  </g>
+  <rect x="7.4" y="7.9" width="3.4" height="3.3" rx="0.5" fill="#a87a4e" stroke="#4a3a36" stroke-width="0.3" stroke-linejoin="round"/>
+  <path d="M7.8 9 L10.4 9 M7.8 10.2 L10.4 10.2" stroke="#7a5638" stroke-width="0.18"/>
+  <g class="shizzree9">
+    
+    <g stroke="#4a3a36" stroke-width="0.32" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 다리·나막신 -->
+      <path d="M4.4 12.8 L4.3 16.2 L5.5 16.2 L5.7 12.8 Z" fill="#7a6a52"/>
+      <path d="M6.3 12.8 L6.5 16.2 L7.7 16.2 L7.6 12.8 Z" fill="#7a6a52"/>
+      <path d="M3.8 17 Q3.9 16 4.9 16 Q5.8 16.1 5.8 17 Q4.8 17.3 3.8 17 Z" fill="#9a7048"/>
+      <path d="M8.2 17 Q8.1 16 7.1 16 Q6.2 16.1 6.2 17 Q7.2 17.3 8.2 17 Z" fill="#9a7048"/>
+      <!-- 짧은 재킷 -->
+      <path d="M3.6 8.4 Q6 7.6 8.4 8.4 Q8.9 10.6 8.4 12.8 Q6 13.4 3.6 12.8 Q3.1 10.6 3.6 8.4 Z" fill="#8a5a3a"/>
+    </g>
+    <rect x="4.5" y="14.4" width="0.9" height="0.8" rx="0.2" fill="#a8946a" stroke="#4a3a36" stroke-width="0.12"/>
+    <path d="M6 8.4 L6 12.9" stroke="#6a4228" stroke-width="0.2"/>
+    <g fill="#e8c46a"><circle cx="5.6" cy="9.6" r="0.16"/><circle cx="5.6" cy="10.6" r="0.16"/><circle cx="5.6" cy="11.6" r="0.16"/></g>
+    <path d="M7.8 9 Q8.2 10.8 7.9 12.6 L8.4 12.8 Q8.9 10.6 8.4 8.4 Z" fill="#000" opacity="0.15"/>
+    <path d="M4 12 Q6 12.6 8 12" stroke="#c9453e" stroke-width="0.34" fill="none" stroke-linecap="round"/>
+    <!-- 멜빵 -->
+    <path d="M4.2 8.6 L4.6 12.4 M7.8 8.6 L7.4 12.4" stroke="#5a3a26" stroke-width="0.3" stroke-linecap="round"/>
+    <!-- 팔: 은화를 튕기는 손 -->
+    <g stroke="#4a3a36" stroke-width="0.32" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M3.7 8.6 Q2.8 9.4 3 11 L4 11.1 Q3.9 10.1 4.4 9.4 Z" fill="#8a5a3a"/>
+      <ellipse cx="3.5" cy="11.3" rx="0.48" ry="0.42" fill="#f2cdae"/>
+      <path d="M8.3 8.6 Q9.2 9.6 8.8 10.8 L7.6 10.6 Q7.9 10 7.6 9.4 Z" fill="#8a5a3a"/>
+      <path d="M8.9 10.4 Q9.6 10.6 9.4 11.2 Q8.6 11.4 7.8 10.9 Z" fill="#f2cdae"/>
+    </g>
+    <!-- 튕겨 오르는 은화 -->
+    <g class="shizzree10">
+      
+      <ellipse cx="9" cy="9.8" rx="0.42" ry="0.42" fill="#dfe4ea" stroke="#4a3a36" stroke-width="0.14" class="shizzree11">
+        
+      </ellipse>
+    </g>
+    <!-- 목 -->
+    <path d="M5.55 7.1 L5.6 8.4 Q6 8.6 6.4 8.4 L6.45 7.1 Z" fill="#f2cdae" stroke="#4a3a36" stroke-width="0.26"/>
+    <path d="M5 8.2 Q6 8.9 7 8.2" stroke="#e8dcc4" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+    <!-- 머리 -->
+    <g class="shizzree12">
+      
+      <path d="M3.3 4.9 Q3.2 2.4 6 2.3 Q8.8 2.4 8.7 4.9 Q8.8 6.9 7.6 7.6 Q6 8.2 4.4 7.6 Q3.2 6.9 3.3 4.9 Z" fill="#f6d6ba" stroke="#4a3a36" stroke-width="0.32" stroke-linejoin="round"/>
+      <path d="M3.3 5 Q3 4 3.6 3.6 L4.2 4.4 Z M8.7 5 Q9 4 8.4 3.6 L7.8 4.4 Z" fill="#b87a4a" stroke="#4a3a36" stroke-width="0.2" stroke-linejoin="round"/>
+      <!-- 펠트 모자 + 깃털 -->
+      <path d="M3.6 3.8 Q3.4 1.2 6 1.1 Q8.6 1.2 8.4 3.8 Z" fill="#5a4a3e" stroke="#4a3a36" stroke-width="0.3" stroke-linejoin="round"/>
+      <path d="M2.2 3.9 Q6 2.8 9.8 3.9 Q9.9 4.4 9.5 4.4 Q6 3.5 2.5 4.4 Q2.1 4.4 2.2 3.9 Z" fill="#4a3c32" stroke="#4a3a36" stroke-width="0.28" stroke-linejoin="round"/>
+      <path d="M3.6 3.2 Q6 2.8 8.4 3.2" stroke="#c9453e" stroke-width="0.34" fill="none"/>
+      <path d="M8 3 Q9.8 1.2 10.4 0.2 Q9.6 1.8 8.4 3.2 Z" fill="#f4ecd8" stroke="#4a3a36" stroke-width="0.16" stroke-linejoin="round" class="shizzree13">
+        
+      </path>
+      <!-- 얼굴 -->
+      <g fill="#3a2a2a">
+        <ellipse cx="4.8" cy="5.4" rx="0.38" ry="0.5" class="shizzree14"/>
+        <ellipse cx="7.2" cy="5.4" rx="0.38" ry="0.5" class="shizzree15"/>
+      </g>
+      <circle cx="4.94" cy="5.18" r="0.15" fill="#fff"/><circle cx="7.34" cy="5.18" r="0.15" fill="#fff"/>
+      <path d="M5.3 6.6 Q6 7.3 6.7 6.6" stroke="#b5504a" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+      <ellipse cx="4" cy="6.4" rx="0.6" ry="0.38" fill="#f0766e" opacity="0.6"/><ellipse cx="8" cy="6.4" rx="0.6" ry="0.38" fill="#f0766e" opacity="0.6"/>
+    </g>
+  </g>
+</svg>

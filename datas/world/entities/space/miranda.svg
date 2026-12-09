@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 20 20" data-foot="0.5 0.5">
+  <!-- 미란다 (천왕성의 위성): 지름 470km의 작은 얼음 달. 조각보를 이어 붙인 듯 서로 다른 땅이 뒤섞였고, 가운데 '셰브런'이라 불리는 V자 밝은 무늬, 경마장처럼 줄무늬가 감긴 코로나 지형 셋, 한쪽 끝의 베로나 절벽(높이 약 20km, 태양계에서 가장 높은 절벽으로 꼽힌다) -->
+  <defs><radialGradient id="mir" cx="0.36" cy="0.34" r="0.75"><stop offset="0" stop-color="#e6e4de"/><stop offset="1" stop-color="#9c9a94"/></radialGradient></defs>
+  <circle r="9" fill="url(#mir)" stroke="#5b4636" stroke-width="0.5"/>
+  <!-- 코로나 (경마장 줄무늬) -->
+  <g fill="none" stroke="#8a8680" stroke-width="0.5" opacity="0.8">
+    <path d="M-7 -2 C-7 -6 -2 -7 0 -5 M-6.4 -1.4 C-6.2 -5 -2.4 -6 -0.6 -4.4 M-5.6 -0.8 C-5.4 -4 -2.6 -5 -1.2 -3.8"/>
+    <path d="M2 5 C5 6 7.4 3 7 0 M2.4 4.2 C4.8 5 6.6 2.6 6.2 0.2 M2.8 3.4 C4.6 4 5.8 2.2 5.4 0.4"/>
+    <path d="M-5 4 C-4 6.6 -1 7.4 1 7 M-4.4 3.6 C-3.6 5.8 -1.2 6.6 0.6 6.2"/>
+  </g>
+  <!-- 셰브런 -->
+  <path d="M-2.4 -2 L0 1.6 L2.6 -2.2" fill="none" stroke="#f6f4ee" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- 베로나 절벽 -->
+  <path d="M3.4 -7.2 L5.6 -4.6 L6.4 -1.8" fill="none" stroke="#4e4a46" stroke-width="0.8" stroke-linecap="round"/>
+  <path d="M3 -6.8 L5.1 -4.3 L5.9 -1.7" fill="none" stroke="#fbfaf6" stroke-width="0.4" stroke-linecap="round"/>
+  <g fill="#7e7a74"><circle cx="-2" cy="2.6" r="0.6"/><circle cx="4" cy="-0.6" r="0.4"/><circle cx="-6" cy="2" r="0.4"/></g>
+  <path d="M-6.4 -3.6 A7.2 7.2 0 0 1 -1.6 -7.4" stroke="#fff" stroke-opacity="0.45" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <path d="M7.6 2.4 A8.2 8.2 0 0 1 1.6 8.2" stroke="#000" stroke-opacity="0.12" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</svg>

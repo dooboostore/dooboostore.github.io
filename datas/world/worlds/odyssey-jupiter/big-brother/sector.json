@@ -1,0 +1,18 @@
+{
+  "local": {"size": [960, 964], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "odyssey/structure/monolith.svg", "at": [520, 470], "scale": 6, "z": 30},
+    {"use": "odyssey/space/stargate.svg", "at": [760, 330], "scale": 3.4, "z": 24},
+    {"use": "odyssey/vehicle/discovery.svg", "count": 1, "scale": 2.6, "behavior": {"type": "route", "rotate": "auto", "path": "M150 900 C200 700 260 520 300 420 C340 320 330 220 280 150 C220 80 140 110 120 220 C100 340 140 560 150 900", "dur": 140}},
+    {"use": "odyssey/vehicle/eva-pod.svg", "count": 1, "scale": 1.6, "behavior": {"type": "route", "rotate": "auto", "path": "M320 420 C400 380 460 400 500 440 C560 500 640 380 720 320 C760 290 800 300 820 340", "dur": 46}},
+    {"use": "odyssey/vehicle/leonov.svg", "count": 1, "scale": 2.6, "behavior": {"type": "route", "rotate": "auto", "path": "M900 980 C860 820 760 700 700 640 C620 560 600 640 640 700 C700 790 820 860 940 900", "dur": 160}},
+    {"use": "space/io.svg", "at": [740, 210], "scale": 3.2, "z": 36},
+    {"use": "space/europa.svg", "at": [120, 640], "scale": 2.6, "z": 36}
+  ],
+  "labels": [
+    {"text": {"ko": "빅 브라더", "en": "Big Brother", "zh": "老大哥"}, "at": [520, 230], "size": 15, "color": "#3f464c", "info": {"emoji": "⬛", "kind": "지명", "title": {"ko": "빅 브라더", "en": "Big Brother", "zh": "老大哥"}, "desc": {"ko": "목성 궤도에 떠 있는 거대한 모노리스예요. 달의 TMA-1과 꼭 같은 1:4:9 비율인데, 길이가 2킬로미터나 돼요. 레오노프호 대원들은 ‘빅 브라더’라고 불렀어요.", "en": "The giant monolith floating in Jupiter orbit — the same 1:4:9 shape as TMA-1 on the Moon, but two kilometres long. The Leonov's crew called it \"Big Brother.\"", "zh": "漂浮在木星轨道上的巨大石碑，和月球上的TMA-1一样是1:4:9的比例，却长达两公里。列昂诺夫号的船员称它为“老大哥”。"}}},
+    {"text": {"ko": "스타게이트", "en": "The Star Gate", "zh": "星门"}, "at": [760, 190], "size": 13, "color": "#3f464c", "info": {"emoji": "🌀", "kind": "지명", "title": {"ko": "스타게이트", "en": "The Star Gate", "zh": "星门"}, "desc": {"ko": "보먼은 EVA 포드를 타고 모노리스에 다가갔다가 빛의 문 속으로 빨려 들어가요. “세상에, 별들로 가득해!”라는 원작 소설의 마지막 무전이 유명해요.", "en": "Bowman flies his EVA pod toward the monolith and is drawn into the gate of light. His last message in the novel is famous: \"My God, it's full of stars!\"", "zh": "鲍曼驾驶EVA分离舱靠近石碑，被吸进了光之门。原著小说中他最后的呼叫广为人知：“天哪，里面全是星星！”"}}},
+    {"text": {"ko": "목성의 띠", "en": "Jupiter's Bands", "zh": "木星云带"}, "at": [480, 950], "size": 12, "color": "#3f464c", "info": {"emoji": "🟠", "kind": "지명", "title": {"ko": "목성의 띠", "en": "Jupiter's Bands", "zh": "木星云带"}, "desc": {"ko": "밝은 크림빛 띠와 주황·갈색 띠가 서로 반대 방향으로 흘러요. 띠 가장자리에서 구름이 갈고리처럼 말리고 하얀 타원 폭풍이 굴러가요.", "en": "Pale cream zones and orange-brown belts stream in opposite directions. Clouds curl like hooks at their edges and white oval storms roll along.", "zh": "浅奶油色的区和橙褐色的带朝相反方向流动。云带边缘的云卷成钩状，白色椭圆风暴滚滚而过。"}}},
+    {"text": {"ko": "레오노프호 항로", "en": "Leonov's Path", "zh": "列昂诺夫号航线"}, "at": [800, 860], "size": 12, "color": "#3f464c", "info": {"emoji": "🛰️", "kind": "지명", "title": {"ko": "레오노프호 항로", "en": "Leonov's Path", "zh": "列昂诺夫号航线"}, "desc": {"ko": "『2010』에서 9년 만에 목성에 온 소련 우주선 레오노프호예요. 버려진 디스커버리호를 깨워 함께 집으로 돌아가요.", "en": "In 2010 the Soviet ship Leonov reaches Jupiter nine years later, revives the abandoned Discovery and heads home with it.", "zh": "在《2010》中，苏联飞船列昂诺夫号在九年后抵达木星，唤醒被遗弃的发现号，一起踏上归途。"}}}
+  ]
+}

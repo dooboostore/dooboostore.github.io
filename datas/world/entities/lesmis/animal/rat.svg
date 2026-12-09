@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.4 0 12.4 7"><style>
+    @keyframes sit1rue_0{0%{transform:translate(8.6px, 5px) rotate(-10deg) translate(-8.6px, -5px)}50%{transform:translate(8.6px, 5px) rotate(10deg) translate(-8.6px, -5px)}100%{transform:translate(8.6px, 5px) rotate(-10deg) translate(-8.6px, -5px)}}
+    @keyframes sit1rue_1{0%{transform:translate(3px, 4.6px) rotate(0deg) translate(-3px, -4.6px)}25%{transform:translate(3px, 4.6px) rotate(-4deg) translate(-3px, -4.6px)}50%{transform:translate(3px, 4.6px) rotate(0deg) translate(-3px, -4.6px)}75%{transform:translate(3px, 4.6px) rotate(3deg) translate(-3px, -4.6px)}100%{transform:translate(3px, 4.6px) rotate(0deg) translate(-3px, -4.6px)}}
+    .sit1ruee2{transform-box:view-box;transform-origin:0 0;animation:sit1rue_0 1.6s linear 0s infinite}
+    .sit1ruee3{transform-box:view-box;transform-origin:0 0;animation:sit1rue_1 0.7s linear 0s infinite}
+  </style>
+  <!-- 하수도 쥐: 둥근 회갈색 몸, 분홍 귀와 코, 반짝이는 까만 눈, 긴 분홍 꼬리, 수염. 코를 킁킁 움직이고 꼬리를 살랑인다 -->
+  <ellipse cx="6" cy="6.6" rx="4" ry="0.4" fill="#1a1c22" opacity="0.25"/>
+  <path d="M8.6 5 Q10.6 4.6 11.2 6 Q11.6 6.6 11 6.6" stroke="#e8a8a8" stroke-width="0.34" fill="none" stroke-linecap="round" class="sit1ruee2">
+    
+  </path>
+  <path d="M2.6 4.6 Q3 2.6 5.6 2.6 Q8.6 2.6 9 4.8 Q9 6.2 6.4 6.2 L4 6.2 Q2.4 6 2.6 4.6 Z" fill="#8a7e76" stroke="#3a3436" stroke-width="0.3" stroke-linejoin="round"/>
+  <path d="M4 3.4 Q5.6 2.8 7.4 3.2" stroke="#b0a49a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <g class="sit1ruee3">
+    
+    <path d="M3.2 3.6 Q1.6 3.8 0.6 4.8 Q1.4 5.6 3 5.4 Z" fill="#8a7e76" stroke="#3a3436" stroke-width="0.28" stroke-linejoin="round"/>
+    <circle cx="0.7" cy="4.8" r="0.3" fill="#e8a0a0"/>
+    <circle cx="3" cy="3.2" r="0.6" fill="#e8b0b0" stroke="#3a3436" stroke-width="0.2"/>
+    <circle cx="1.9" cy="4.3" r="0.2" fill="#1a1618"/>
+    <circle cx="1.95" cy="4.22" r="0.07" fill="#fff"/>
+    <path d="M0.8 4.6 L-0.2 4.2 M0.8 4.9 L-0.2 5.1" stroke="#3a3436" stroke-width="0.08"/>
+  </g>
+  <path d="M4.2 6.2 L4.2 6.5 M7 6.2 L7 6.5" stroke="#e8a8a8" stroke-width="0.3" stroke-linecap="round"/>
+</svg>

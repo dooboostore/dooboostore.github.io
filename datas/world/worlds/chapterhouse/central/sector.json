@@ -1,0 +1,27 @@
+{
+  "local": {"size": [960, 1235], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/chapterhouse/central.svg", "at": [370, 400], "scale": 5.0},
+    {"use": "dune/chapterhouse/apple-tree.svg", "at": [[170, 530], [240, 530], [300, 530], [440, 530], [510, 530], [100, 600], [170, 600], [240, 600], [300, 600], [440, 600], [510, 600], [100, 670], [170, 670], [240, 670], [300, 670], [440, 670], [510, 670], [100, 740], [170, 740], [240, 740], [300, 740], [440, 740], [510, 740], [100, 810], [170, 810], [240, 810], [300, 810], [440, 810], [510, 810], [170, 880], [240, 880], [300, 880], [440, 880], [510, 880], [170, 950], [240, 950], [300, 950], [440, 950], [510, 950], [240, 1020], [300, 1020], [440, 1020], [510, 1020], [240, 1090], [300, 1090], [440, 1090], [510, 1090], [440, 1160], [510, 1160]], "scale": 1.9},
+    {"use": "dune/chapterhouse/apple-tree.svg", "at": [[140, 300], [120, 400]], "scale": 1.9},
+    {"use": "dune/chapterhouse/apple-tree-dry.svg", "at": [[580, 140], [560, 330], [540, 520], [570, 700], [530, 880], [560, 1060], [600, 420], [590, 800]], "scale": 1.8},
+    {"use": "dune/animal/sandworm.svg", "at": [[800, 560], [820, 980]], "scale": 2.2},
+    {"use": "dune/ix/no-ship.svg", "at": [740, 255], "scale": 2.6},
+    {"use": "dune/nature/rock.svg", "count": 6, "area": [700, 300, 220, 900], "scale": 1.2, "spacing": 80},
+    {"use": "dune/people/darwi-odrade.svg", "count": 1, "area": [200, 600, 300, 300], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "dune/people/bellonda.svg", "count": 1, "area": [200, 600, 300, 300], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "dune/people/sheeana.svg", "count": 1, "area": [650, 600, 140, 300], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "dune/people/murbella.svg", "count": 1, "area": [220, 460, 300, 60], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 2.4, "pause": [2, 9]}},
+    {"use": "dune/people/duncan-ghola.svg", "count": 1, "area": [700, 230, 160, 70], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "dune/people/miles-teg.svg", "count": 1, "area": [240, 460, 260, 60], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "dune/people/bene-gesserit.svg", "count": 4, "area": [180, 460, 380, 120], "scale": 0.9, "spacing": 30, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "dune/wallach/acolyte.svg", "count": 6, "area": [120, 560, 420, 600], "scale": 0.85, "spacing": 40, "behavior": {"type": "wander", "speed": 2.4, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 10, "area": [80, 500, 460, 680], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#ffc4e0"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "센트럴", "en": "Central", "zh": "中枢"}, "at": [370, 120], "size": 14, "info": {"emoji": "🏛️", "kind": "지명", "title": {"ko": "센트럴", "en": "Central", "zh": "中枢"}, "desc": {"ko": "성전 행성에 있는 베네 게세리트 자매회의 본부예요. 대모 다르위 오드라데가 꼭대기 방에서 자매회의 앞날을 고민하고, 이단자와 성전의 이야기 대부분이 이 건물 둘레에서 펼쳐져요.", "en": "The Bene Gesserit headquarters on Chapterhouse. Mother Superior Darwi Odrade ponders the Sisterhood's future from its top room, and much of Heretics and Chapterhouse unfolds around this building.", "zh": "圣殿星上贝尼·杰瑟里特姐妹会的总部。大圣母达薇·奥德雷德在顶层房间思考姐妹会的未来，《异端》《圣殿》的大部分故事都围绕这座建筑展开。"}}},
+    {"text": {"ko": "사과 과수원", "en": "Apple Orchards", "zh": "苹果园"}, "at": [300, 1210], "size": 10, "info": {"emoji": "🍎", "kind": "지명", "title": {"ko": "사과 과수원", "en": "Apple Orchards", "zh": "苹果园"}, "desc": {"ko": "센트럴 둘레에 펼쳐진 과수원이에요. 오드라데는 사막이 다가오는 걸 알면서도 이곳을 거닐며 마음을 가다듬어요. 사막 쪽 가장자리 나무들은 벌써 잎이 누렇게 말라 가요.", "en": "Orchards spread around Central. Knowing the desert is coming, Odrade still walks here to steady her mind. The trees at the desert edge are already yellowing.", "zh": "中枢周围的果园。奥德雷德明知沙漠正在逼近，仍在这里散步平复心绪。靠沙漠一侧的果树叶子已经开始枯黄。"}}},
+    {"text": {"ko": "다가오는 사막", "en": "The Coming Desert", "zh": "逼近的沙漠"}, "at": [800, 760], "size": 10, "info": {"emoji": "🏜️", "kind": "지명", "title": {"ko": "다가오는 사막", "en": "The Coming Desert", "zh": "逼近的沙漠"}, "desc": {"ko": "자매회가 아라키스에서 옮겨 온 모래송어가 물을 가두며 땅을 말려 가는 사막 띠예요. 해마다 넓어지고, 마침내 쉬아나가 이끄는 모래벌레가 나타나요.", "en": "The desert band spreading as sandtrout, brought from Arrakis by the Sisterhood, lock away the water. It widens every year, until at last the sandworms Sheeana tends appear.", "zh": "姐妹会从厄拉科斯带来的沙鳟锁住水分、让土地干涸而形成的沙漠带。它年年扩大，终于出现了希安娜照看的沙虫。"}}},
+    {"text": {"ko": "무의 함선 착륙장", "en": "No-ship Field", "zh": "无影飞船停机坪"}, "at": [740, 160], "size": 9, "info": {"emoji": "🛸", "kind": "지명", "title": {"ko": "무의 함선 착륙장", "en": "No-ship Field", "zh": "无影飞船停机坪"}, "desc": {"ko": "자매회가 던컨 아이다호 골라와 존경받는 어머니 머벨라를 붙잡아 둔 무의 함선이 내려앉은 곳이에요. 성전의 마지막엔 이 배가 멀리 떠나요.", "en": "Where the no-ship sits in which the Sisterhood kept the ghola Duncan Idaho and the Honored Matre Murbella. At the end of Chapterhouse, this ship escapes far away.", "zh": "姐妹会关押邓肯·艾达荷死灵和尊母默贝拉的无影飞船停在这里。《圣殿》结尾，这艘船远走高飞。"}}}
+  ]
+}

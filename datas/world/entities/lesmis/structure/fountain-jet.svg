@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 20"><style>
+    @keyframes s126hs0_0{0%{transform:translate(0px, 0.8px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(0px, -0.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(0px, 0.8px)}}
+    @keyframes s126hs0_1{0%{transform:translate(0px, 0.8px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(0px, -0.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(0px, 0.8px)}}
+    @keyframes s126hs0_2{0%{cy:8px}100%{cy:17.6px}}
+    @keyframes s126hs0_3{0%{cy:8px}100%{cy:17.6px}}
+    @keyframes s126hs0_4{0%{cy:6.4px}100%{cy:17.8px}}
+    @keyframes s126hs0_5{0%{cy:6.4px}100%{cy:17.8px}}
+    @keyframes s126hs0_6{0%{rx:0.6px}50%{rx:3px}100%{rx:0.6px}}
+    @keyframes s126hs0_7{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+    .s126hs0e8{transform-box:view-box;transform-origin:0 0;animation:s126hs0_0 2.6s linear 0s infinite}
+    .s126hs0e9{transform-box:view-box;transform-origin:0 0;animation:s126hs0_1 2.6s linear 0s infinite}
+    .s126hs0e10{animation:s126hs0_2 1.2s linear 0s infinite}
+    .s126hs0e11{animation:s126hs0_3 1.2s linear 0.6s infinite}
+    .s126hs0e12{animation:s126hs0_4 1.4s linear 0.3s infinite}
+    .s126hs0e13{animation:s126hs0_5 1.4s linear 0.9s infinite}
+    .s126hs0e14{animation:s126hs0_6 1.6s linear 0s infinite,s126hs0_7 1.6s linear 0s infinite}
+  </style>
+  <!-- 뤽상부르 정원 팔각 연못 가운데 분수: 둥근 돌 받침 위로 솟는 물줄기, 꼭대기에서 퍼져 떨어지는 물방울, 수면의 물보라 고리. 물줄기 높이가 숨 쉬듯 오르내리고 물방울이 떨어진다 -->
+  <ellipse cx="7" cy="18.4" rx="4.4" ry="1.2" fill="#c9bfa8" stroke="#5b5650" stroke-width="0.35"/>
+  <ellipse cx="7" cy="18" rx="3" ry="0.8" fill="#8ac2e2"/>
+  <!-- 물줄기 -->
+  <path d="M6.4 18 Q6.6 10 7 3 Q7.4 10 7.6 18 Z" fill="#d8eefa" stroke="#9ac8e2" stroke-width="0.2" class="s126hs0e8">
+    
+  </path>
+  <path d="M7 4 Q4 3 2.4 8 M7 4 Q10 3 11.6 8 M7 4 Q5.6 3.6 4.6 6 M7 4 Q8.4 3.6 9.4 6" stroke="#d8eefa" stroke-width="0.5" fill="none" stroke-linecap="round" class="s126hs0e9">
+    
+  </path>
+  <!-- 떨어지는 물방울 -->
+  <g fill="#e6f4fc">
+    <circle cx="3" cy="9" r="0.35" class="s126hs0e10"/>
+    <circle cx="11" cy="9" r="0.35" class="s126hs0e11"/>
+    <circle cx="4.6" cy="9" r="0.3" class="s126hs0e12"/>
+    <circle cx="9.4" cy="9" r="0.3" class="s126hs0e13"/>
+  </g>
+  <!-- 물보라 고리 -->
+  <ellipse cx="7" cy="18" rx="1" ry="0.3" fill="none" stroke="#fff" stroke-width="0.24" class="s126hs0e14">
+    
+    
+  </ellipse>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 40"><style>
+    @keyframes s14iqh54_0{0%{cy:6px}50%{cy:0px}100%{cy:6px}}
+    @keyframes s14iqh54_1{0%{opacity:0.8}50%{opacity:0}100%{opacity:0.8}}
+    @keyframes s14iqh54_2{0%{cy:6px}50%{cy:-0.4px}100%{cy:6px}}
+    @keyframes s14iqh54_3{0%{opacity:0.8}50%{opacity:0}100%{opacity:0.8}}
+    @keyframes s14iqh54_4{0%{transform:translate(36px, 16.4px) rotate(0deg) translate(-36px, -16.4px)}100%{transform:translate(36px, 16.4px) rotate(360deg) translate(-36px, -16.4px)}}
+    .s14iqh54e5{animation:s14iqh54_0 5s linear 0s infinite,s14iqh54_1 5s linear 0s infinite}
+    .s14iqh54e6{animation:s14iqh54_2 6s linear 0s infinite,s14iqh54_3 6s linear 0s infinite}
+    .s14iqh54e7{transform-box:view-box;transform-origin:0 0;animation:s14iqh54_4 60s linear 0s infinite}
+  </style>
+  <!-- 툴롱 도형장 (바뉴): 해군 조선소 안 길게 누운 2층 석조 건물, 1층 둥근 아치 회랑, 2층 쇠창살 창, 붉은 기와 지붕과 굴뚝, 가운데 삼각 박공에 큰 시계와 닻 문장, 정문 양옆 초소. 굴뚝 연기가 오르고 시계 바늘이 돈다 -->
+  <ellipse cx="36" cy="38.6" rx="34" ry="1.4" fill="#3b2a22" opacity="0.2"/>
+  <!-- 굴뚝 연기 -->
+  <g fill="#e8e4dc" opacity="0.7">
+    <circle cx="14" cy="5" r="1.4" class="s14iqh54e5"/>
+    <circle cx="58" cy="5" r="1.2" class="s14iqh54e6"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 굴뚝 -->
+    <rect x="12.6" y="6.6" width="3" height="6" rx="0.5" fill="#c9b49a"/>
+    <rect x="56.6" y="6.6" width="3" height="6" rx="0.5" fill="#c9b49a"/>
+    <!-- 지붕 -->
+    <path d="M2 14 Q3 10.6 6 10.4 L66 10.4 Q69 10.6 70 14 Z" fill="#c9644a"/>
+    <!-- 벽 -->
+    <rect x="3" y="13.4" width="66" height="24.4" rx="1" fill="#efe2c8"/>
+    <!-- 가운데 돌출부 + 박공 -->
+    <rect x="27" y="12" width="18" height="25.8" rx="0.8" fill="#f4e9d2"/>
+    <path d="M25.6 12.6 L36 4.4 L46.4 12.6 Z" fill="#e8d8b8"/>
+    <!-- 1층 아치 회랑 -->
+    <path d="M4.4 37.8 L4.4 29 Q4.4 26.4 7 26.4 Q9.6 26.4 9.6 29 L9.6 37.8 Z M11.8 37.8 L11.8 29 Q11.8 26.4 14.4 26.4 Q17 26.4 17 29 L17 37.8 Z M19.2 37.8 L19.2 29 Q19.2 26.4 21.8 26.4 Q24.4 26.4 24.4 29 L24.4 37.8 Z M47.6 37.8 L47.6 29 Q47.6 26.4 50.2 26.4 Q52.8 26.4 52.8 29 L52.8 37.8 Z M55 37.8 L55 29 Q55 26.4 57.6 26.4 Q60.2 26.4 60.2 29 L60.2 37.8 Z M62.4 37.8 L62.4 29 Q62.4 26.4 65 26.4 Q67.6 26.4 67.6 29 L67.6 37.8 Z" fill="#7a6656"/>
+    <!-- 정문 -->
+    <path d="M31.6 37.8 L31.6 28.4 Q31.6 24.4 36 24.4 Q40.4 24.4 40.4 28.4 L40.4 37.8 Z" fill="#5a4436"/>
+    <!-- 2층 창 (쇠창살) -->
+    <g fill="#5d6a7a"><rect x="5.6" y="16.4" width="2.8" height="4.6" rx="0.6"/><rect x="13" y="16.4" width="2.8" height="4.6" rx="0.6"/><rect x="20.4" y="16.4" width="2.8" height="4.6" rx="0.6"/><rect x="48.8" y="16.4" width="2.8" height="4.6" rx="0.6"/><rect x="56.2" y="16.4" width="2.8" height="4.6" rx="0.6"/><rect x="63.6" y="16.4" width="2.8" height="4.6" rx="0.6"/></g>
+    <!-- 시계 -->
+    <circle cx="36" cy="16.4" r="3.2" fill="#fbf8ef"/>
+  </g>
+  <!-- 기와 줄 -->
+  <path d="M4 12.4 L68 12.4 M3.4 13.6 L68.6 13.6" stroke="#a84a36" stroke-width="0.3"/>
+  <path d="M8 10.6 L7.6 13.4 M14 10.6 L13.8 13.4 M20 10.6 L19.8 13.4 M52 10.6 L52.2 13.4 M58 10.6 L58.2 13.4 M64 10.6 L64.4 13.4" stroke="#a84a36" stroke-width="0.25"/>
+  <!-- 쇠창살 -->
+  <path d="M6.5 16.6 L6.5 20.8 M7.5 16.6 L7.5 20.8 M13.9 16.6 L13.9 20.8 M14.9 16.6 L14.9 20.8 M21.3 16.6 L21.3 20.8 M22.3 16.6 L22.3 20.8 M49.7 16.6 L49.7 20.8 M50.7 16.6 L50.7 20.8 M57.1 16.6 L57.1 20.8 M58.1 16.6 L58.1 20.8 M64.5 16.6 L64.5 20.8 M65.5 16.6 L65.5 20.8" stroke="#2c2a30" stroke-width="0.35"/>
+  <!-- 층 사이 돌띠 · 돌 쌓은 결 -->
+  <path d="M3 23.6 L69 23.6" stroke="#cdb894" stroke-width="0.9"/>
+  <path d="M27 23.4 L45 23.4" stroke="#cdb894" stroke-width="0.9"/>
+  <path d="M4 32 L4.4 32 M9.6 32 L11.8 32 M17 32 L19.2 32 M24.4 32 L27 32 M45 32 L47.6 32 M52.8 32 L55 32 M60.2 32 L62.4 32 M67.6 32 L68 32" stroke="#d8c6a4" stroke-width="0.3"/>
+  <!-- 아치 안쪽 그늘·회랑 기둥 머리 -->
+  <path d="M5 30 Q7 28 9 30 M12.4 30 Q14.4 28 16.4 30 M19.8 30 Q21.8 28 23.8 30 M48.2 30 Q50.2 28 52.2 30 M55.6 30 Q57.6 28 59.6 30 M63 30 Q65 28 67 30" stroke="#5a4a3e" stroke-width="0.5" fill="none" opacity="0.6"/>
+  <!-- 정문 철문 -->
+  <path d="M33.6 37.8 L33.6 27 M36 37.8 L36 25 M38.4 37.8 L38.4 27 M31.8 31 L40.2 31" stroke="#2c2a30" stroke-width="0.4"/>
+  <!-- 시계 바늘 + 닻 문장 -->
+  <g stroke="#3a2e28" stroke-linecap="round">
+    <path d="M36 16.4 L36 14.4" stroke-width="0.4" class="s14iqh54e7"/>
+    <path d="M36 16.4 L37.4 16.4" stroke-width="0.5"/>
+  </g>
+  <path d="M36 6.6 L36 10.2 M34.8 7.4 L37.2 7.4 M34.4 9.2 Q36 11 37.6 9.2" stroke="#7a6a5a" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <circle cx="36" cy="6.6" r="0.4" fill="none" stroke="#7a6a5a" stroke-width="0.3"/>
+  <!-- 현판 -->
+  <rect x="31" y="21" width="10" height="1.8" rx="0.4" fill="#3a4a5e" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M32 21.9 L40 21.9" stroke="#e8c46a" stroke-width="0.5" stroke-dasharray="0.6 0.35"/>
+  <!-- 벽 하이라이트 -->
+  <path d="M4 15 L4 37" stroke="#fff" stroke-width="0.6" opacity="0.35"/>
+  <path d="M28 13 L28 37" stroke="#fff" stroke-width="0.6" opacity="0.35"/>
+  <!-- 밤: 창 불빛 -->
+  <g fill="#ffd27a" style="opacity: calc(var(--night, 0) * 0.85)"><rect x="5.6" y="16.4" width="2.8" height="4.6" rx="0.6"/><rect x="20.4" y="16.4" width="2.8" height="4.6" rx="0.6"/><rect x="56.2" y="16.4" width="2.8" height="4.6" rx="0.6"/></g>
+</svg>

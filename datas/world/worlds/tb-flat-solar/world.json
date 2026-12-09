@@ -1,0 +1,116 @@
+{
+  "radiusKm": 2400,
+  "surface": [
+    "#4a6ac8",
+    "#1a2a6a"
+  ],
+  "glow": "#c8d8ff",
+  "features": "features.json",
+  "styles": {
+    "swirl": {
+      "stroke": "#ffd36e",
+      "opacity": 0.85
+    },
+    "swirl2": {
+      "stroke": "#9fd0ff",
+      "opacity": 0.8
+    },
+    "star": {
+      "fill": "#fff6c8",
+      "opacity": 0.95
+    },
+    "sun": {
+      "fill": "#ffd36e",
+      "stroke": "#e8a83a",
+      "opacity": 1
+    },
+    "jupiter": {
+      "fill": "#e8b48a",
+      "stroke": "#c9905a",
+      "opacity": 1
+    },
+    "earth": {
+      "fill": "#6ab8e0",
+      "stroke": "#7cc26a",
+      "opacity": 1
+    },
+    "pluto": {
+      "fill": "#dfe8f4",
+      "stroke": "#b8c8dc",
+      "opacity": 1
+    }
+  },
+  "spin": 1,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "three-body/vehicle/halo.svg",
+      "kind": "space",
+      "z": 288,
+      "name": {
+        "ko": "성환호",
+        "en": "The Halo",
+        "zh": "星环号"
+      },
+      "dur": 40,
+      "count": 1,
+      "size": 22,
+      "path": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          30.0,
+          12.0
+        ],
+        [
+          60.0,
+          20.8
+        ],
+        [
+          90.0,
+          24.0
+        ],
+        [
+          120.0,
+          20.8
+        ],
+        [
+          150.0,
+          12.0
+        ],
+        [
+          -180.0,
+          0.0
+        ],
+        [
+          -150.0,
+          -12.0
+        ],
+        [
+          -120.0,
+          -20.8
+        ],
+        [
+          -90.0,
+          -24.0
+        ],
+        [
+          -60.0,
+          -20.8
+        ],
+        [
+          -30.0,
+          -12.0
+        ],
+        [
+          0.0,
+          -0.0
+        ]
+      ]
+    }
+  ]
+}

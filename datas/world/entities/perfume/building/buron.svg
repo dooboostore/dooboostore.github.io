@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 16"><style>
+    @keyframes pfbr_s{0%{transform:translate(0,0) scale(.5);opacity:.7}100%{transform:translate(1.4px,-4px) scale(1.5);opacity:0}}
+    .pfbr-s{animation:pfbr_s 4.6s ease-out infinite}
+  </style>
+  <!-- 뷔롱: 캉탈 고원의 돌 오두막. 여름 내 목동들이 소젖으로 캉탈 치즈를 만들던 곳. 납작한 현무암 돌판(라브) 지붕이 비늘처럼 덮이고, 반쯤 땅에 묻힌 낮은 돌벽 -->
+  <ellipse cx="11" cy="15.5" rx="10.6" ry="0.5" fill="#3b2e24" opacity="0.2"/>
+  <g fill="#f4efe6"><circle class="pfbr-s" cx="16" cy="1.2" r="0.7"/></g>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="15" y="1.6" width="1.8" height="3" rx="0.3" fill="#8a8a92"/>
+    <path d="M1 8 L6 2.6 L16 2.6 L21 8 Z" fill="#6a6a74"/>
+    <rect x="2" y="7.6" width="18" height="7.8" rx="0.3" fill="#a8a094"/>
+    <path d="M8.6 15.4 L8.6 11 Q8.6 9.6 10.4 9.6 Q12.2 9.6 12.2 11 L12.2 15.4 Z" fill="#6a4a36"/>
+    <rect x="15" y="10" width="2.4" height="2" rx="0.2" fill="#3a3640"/>
+  </g>
+  <g stroke="#55555e" stroke-width="0.25" fill="none"><path d="M4 4.6 Q5 4 6 4.6 Q7 4 8 4.6 Q9 4 10 4.6 Q11 4 12 4.6 Q13 4 14 4.6 Q15 4 16 4.6 Q17 4 18 4.6 M2.6 6.6 Q3.6 6 4.6 6.6 Q5.6 6 6.6 6.6 Q7.6 6 8.6 6.6 Q9.6 6 10.6 6.6 Q11.6 6 12.6 6.6 Q13.6 6 14.6 6.6 Q15.6 6 16.6 6.6 Q17.6 6 18.6 6.6 Q19.6 6 20.4 6.6"/></g>
+  <g stroke="#8a8276" stroke-width="0.25" fill="none"><path d="M2.4 9.4 H7.6 M13 9.4 H19.6 M2.4 11.4 H5 M6 11.4 H8.2 M12.8 12.6 H14.6 M17.8 12.6 H19.6 M2.4 13.6 H6.4 M4 9.4 V11.4 M6.4 11.4 V13.6 M18 9.4 V10"/></g>
+  <g fill="#8ab878" stroke="#5b4636" stroke-width="0.2"><path d="M0.4 15.4 Q1.4 13.6 3 14.4 Q4 13.4 5.2 15.4 Z M17.4 15.4 Q18.6 13.8 20 14.6 Q21 14 21.6 15.4 Z"/></g>
+  <!-- 문 옆 치즈 바퀴와 우유통 -->
+  <g stroke="#5b4636" stroke-width="0.25"><ellipse cx="14" cy="14.6" rx="1.3" ry="0.7" fill="#e8c878"/><path d="M5.6 15.4 L5.8 13.4 L7.2 13.4 L7.4 15.4 Z" fill="#c4c8cc"/></g>
+  <path d="M13 14.4 Q14 14.1 15 14.4" stroke="#c9a040" stroke-width="0.18" fill="none"/>
+</svg>

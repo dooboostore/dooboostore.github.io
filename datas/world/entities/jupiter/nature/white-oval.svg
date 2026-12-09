@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -14 40 28" data-foot="0.5 0.5"><style>
+    @keyframes wov_spin{to{transform:rotate(-360deg)}}
+    @keyframes wov_breathe{0%,100%{opacity:0.5}50%{opacity:0.85}}
+    .wov-spin{transform-box:view-box;transform-origin:0px 0px;animation:wov_spin 60s linear infinite}
+    .wov-b{animation:wov_breathe 5s ease-in-out infinite}
+  </style>
+  <!-- 목성 흰 타원 폭풍 (위에서 본 모습): 지구만 한 고기압 소용돌이. 둘레의 갈색 구름띠를 밀어내며 크림색 구름이 나선으로 감겨 들고, 한가운데는 높이 솟은 밝은 구름 꼭대기. 남반구 고기압이라 시계 반대 방향으로 천천히 돈다 -->
+  <!-- 바깥 테 (밀려난 띠 가장자리의 어두운 고리) -->
+  <ellipse rx="18.6" ry="11.6" fill="#b98a5e" opacity="0.5"/>
+  <ellipse rx="17" ry="10.4" fill="#f6ead4" stroke="#8a5a3a" stroke-width="0.5" stroke-opacity="0.6"/>
+  <g transform="scale(1 0.62)">
+    <g class="wov-spin" fill="none" stroke-linecap="round">
+      <path d="M0 0 C4 -2 8 2 6 7 C3 13 -8 13 -12 6 C-16 -2 -10 -13 0 -14 C10 -15 18 -6 16 4" stroke="#d9b48a" stroke-width="2.2" opacity="0.8"/>
+      <path d="M2 2 C-2 5 -7 2 -6 -3 C-4 -9 6 -10 10 -4 C14 3 9 12 0 13" stroke="#fffaf0" stroke-width="2.4"/>
+      <path d="M-1 -1 C-3 -4 0 -7 4 -6 C9 -4 10 3 5 6" stroke="#e8cfa8" stroke-width="1.4"/>
+      <path d="M-14 8 C-16 13 -8 17 0 17" stroke="#fffaf0" stroke-width="1.2" opacity="0.7"/>
+      <path d="M14 -8 C17 -12 10 -17 2 -17" stroke="#fffaf0" stroke-width="1.2" opacity="0.7"/>
+    </g>
+  </g>
+  <!-- 한가운데 솟은 구름 꼭대기 -->
+  <ellipse rx="3.4" ry="2.2" fill="#ffffff" class="wov-b"/>
+  <ellipse cx="-0.8" cy="-0.6" rx="1.4" ry="0.8" fill="#ffffff"/>
+  <path d="M-13 -5.6 A16 9.6 0 0 1 -2 -10" fill="none" stroke="#fff" stroke-width="0.8" stroke-linecap="round" opacity="0.6"/>
+</svg>

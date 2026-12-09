@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 8"><style>
+    @keyframes pflr_w{0%,100%{transform:skewX(0)}50%{transform:skewX(-5deg)}}
+    .pflr-w{transform-origin:0 6px;animation:pflr_w 4s ease-in-out infinite}
+  </style>
+  <!-- 라벤더 고랑: 둥글게 다듬은 라벤더 포기가 한 줄로 늘어서 바람에 살랑여요. 6~7월이면 들판이 온통 보랏빛, 꿀벌이 윙윙. 색은 vars -->
+  <ellipse cx="13" cy="7.4" rx="12.8" ry="0.6" fill="#5a4a2e" opacity="0.2"/>
+  <g class="pflr-w">
+    <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+      <path d="M0.4 7 Q0.4 3 3 2.6 Q5.6 3 5.6 7 Z" fill="var(--lav, #9a7ac8)"/>
+      <path d="M5.4 7 Q5.4 2.8 8 2.4 Q10.6 2.8 10.6 7 Z" fill="var(--lav, #9a7ac8)"/>
+      <path d="M10.4 7 Q10.4 3 13 2.6 Q15.6 3 15.6 7 Z" fill="var(--lav, #9a7ac8)"/>
+      <path d="M15.4 7 Q15.4 2.8 18 2.4 Q20.6 2.8 20.6 7 Z" fill="var(--lav, #9a7ac8)"/>
+      <path d="M20.4 7 Q20.4 3 23 2.6 Q25.6 3 25.6 7 Z" fill="var(--lav, #9a7ac8)"/>
+    </g>
+    <g stroke="var(--lav2, #b9a0e0)" stroke-width="0.35" stroke-linecap="round" fill="none">
+      <path d="M1.6 5 L1.4 3.8 M2.6 4.4 L2.6 3.2 M3.8 4.6 L4 3.4 M4.6 5.4 L5 4.4 M6.6 4.8 L6.4 3.6 M7.6 4.2 L7.6 3 M8.8 4.4 L9 3.2 M9.6 5.2 L10 4.2 M11.6 5 L11.4 3.8 M12.6 4.4 L12.6 3.2 M13.8 4.6 L14 3.4 M14.6 5.4 L15 4.4 M16.6 4.8 L16.4 3.6 M17.6 4.2 L17.6 3 M18.8 4.4 L19 3.2 M19.6 5.2 L20 4.2 M21.6 5 L21.4 3.8 M22.6 4.4 L22.6 3.2 M23.8 4.6 L24 3.4 M24.6 5.4 L25 4.4"/>
+    </g>
+    <g fill="#7ea86a"><rect x="1" y="6.2" width="4" height="0.7" rx="0.3"/><rect x="6" y="6.2" width="4" height="0.7" rx="0.3"/><rect x="11" y="6.2" width="4" height="0.7" rx="0.3"/><rect x="16" y="6.2" width="4" height="0.7" rx="0.3"/><rect x="21" y="6.2" width="4" height="0.7" rx="0.3"/></g>
+  </g>
+  <g fill="#fff" opacity="0.3"><ellipse cx="2.2" cy="3.6" rx="0.8" ry="0.35"/><ellipse cx="7.2" cy="3.4" rx="0.8" ry="0.35"/><ellipse cx="12.2" cy="3.6" rx="0.8" ry="0.35"/><ellipse cx="17.2" cy="3.4" rx="0.8" ry="0.35"/><ellipse cx="22.2" cy="3.6" rx="0.8" ry="0.35"/></g>
+</svg>

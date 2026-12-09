@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 32"><style>
+    @keyframes ecf_m{0%{transform:translateX(-2px);opacity:0}40%{opacity:.6}100%{transform:translateX(3px);opacity:0}}
+    @keyframes ecf_s{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+    @keyframes ecf_g{0%,100%{opacity:.35}50%{opacity:.8}}
+    .ecf-m{animation:ecf_m 7s ease-in-out infinite}.ecf-m2{animation-delay:3.5s}
+    .ecf-s{transform-box:fill-box;transform-origin:50% 100%;animation:ecf_s 6s ease-in-out infinite}
+    .ecf-g{animation:ecf_g 3s ease-in-out infinite}
+  </style>
+  <!-- 안개나무 (고리 모양): 조각가의 생각대로 자란 나무. 은회색 줄기가 둥근 고리를 그리며 꼬여 오르고, 고리 안쪽엔 매달린 작은 빛망울. 우듬지는 연청록 잎 구름이 겹겹이 흔들리고, 발치엔 옅은 안개가 흘러간다 -->
+  <ellipse cx="13" cy="31" rx="10" ry="1" fill="#3b5a2e" opacity="0.2"/>
+  <g class="ecf-s">
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10.4 31 C10.8 27.4 9 25.4 7.4 22.4 C5.4 18.6 6.6 13.4 11 12.4 C15.6 11.4 19.4 14.4 18.8 18.6 C18.2 22.6 14 23.6 12.4 21.4 L13.8 20.2 C14.8 21.4 17 20.6 17.2 18.4 C17.4 15.4 14.6 13.6 11.4 14.2 C8.2 14.8 7.6 18.4 9.2 21.4 C10.8 24.4 12.8 26.6 12.6 31 Z" fill="#b8c2c8"/>
+    <path d="M12.2 13 C12.6 10.6 12.8 9 13.4 7.6" fill="none" stroke-width="0.9"/>
+    <path d="M12.2 13 C12.6 10.6 12.8 9 13.4 7.6" fill="none" stroke="#b8c2c8" stroke-width="0.5"/>
+    <ellipse cx="13" cy="7" rx="8.6" ry="4.6" fill="#9fd4c0"/>
+    <ellipse cx="8.4" cy="8.4" rx="5" ry="3.4" fill="#b7e2cf"/>
+    <ellipse cx="17.6" cy="8" rx="5" ry="3.2" fill="#a9dcc8"/>
+    <ellipse cx="13" cy="4.4" rx="5.6" ry="3.2" fill="#c8ecdc"/>
+  </g>
+  <g fill="none" stroke="#8e9aa2" stroke-width="0.3" stroke-linecap="round"><path d="M8.6 20 C7.6 18 8 16 9.4 15 M16.4 17 C16.4 15.8 15.6 15 14.6 14.6 M11 28 C10.8 26.6 10 25.6 9.4 24.6"/></g>
+  <path d="M13 16.6 V17.6" stroke="#8e9aa2" stroke-width="0.2"/>
+  <circle cx="13" cy="18.1" r="0.7" fill="#fff6c8" class="ecf-g"/><circle cx="13" cy="18.1" r="1.6" fill="#fff6c8" opacity="0.25" class="ecf-g"/>
+  <g fill="#e6f7ef"><circle cx="9" cy="6.4" r="0.5"/><circle cx="15" cy="3.4" r="0.45"/><circle cx="19" cy="7.4" r="0.4"/><circle cx="12" cy="9.4" r="0.35"/></g>
+  <path d="M6 7.4 Q8 4.6 11.4 3.4" stroke="#fff" stroke-width="0.7" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <path d="M7.2 20.8 C6.4 18 7 15.6 8.8 14" stroke="#fff" stroke-width="0.45" fill="none" opacity="0.4" stroke-linecap="round"/>
+  </g>
+  <g fill="#ffffff"><ellipse cx="8" cy="29.6" rx="5" ry="0.9" class="ecf-m"/><ellipse cx="18" cy="30.2" rx="4.4" ry="0.8" class="ecf-m ecf-m2"/></g>
+  <g fill="#fff6c8" style="opacity: var(--night, 0)"><circle cx="13" cy="18.1" r="2.6" opacity="0.4"/></g>
+</svg>

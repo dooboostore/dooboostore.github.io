@@ -1,0 +1,26 @@
+{
+  "local": {"size": [960, 975], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "alien/vehicle/covenant-lander.svg", "at": [520, 330], "scale": 3.0},
+    {"use": "alien/structure/colony-module.svg", "at": [[330, 400], [400, 380], [340, 470], [420, 480]], "scale": 1.7, "vars": {"--wall": ["#c9d3d6", "#e6e2d6", "#d6dee6"]}},
+    {"use": "alien/structure/embryo-crate.svg", "at": [[548, 380], [572, 388], [548, 402], [574, 410]], "scale": 1.3},
+    {"use": "alien/structure/cryo-pod.svg", "at": [[470, 400], [486, 412], [470, 424], [486, 436]], "scale": 1.3},
+    {"use": "alien/building/log-cabin.svg", "at": [330, 596], "scale": 2.4},
+    {"use": "alien/nature/wheat.svg", "count": 16, "area": [620, 590, 260, 150], "scale": 2.2, "spacing": 24},
+    {"use": "nature/round-tree.svg", "count": 12, "area": [600, 260, 340, 260], "scale": 1.7, "spacing": 40},
+    {"use": "nature/pine.svg", "count": 12, "area": [30, 60, 260, 300], "scale": 1.7, "spacing": 40},
+    {"use": "nature/round-tree.svg", "count": 8, "area": [420, 760, 480, 200], "scale": 1.7, "spacing": 44},
+    {"use": "alien/people/colonist.svg", "count": 12, "area": [290, 340, 300, 180], "scale": 1.3, "spacing": 16, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#c68e64", "#8a5a3e"], "--hair": ["#2a2421", "#6b4a35", "#d9b36a", "#a7a29d"], "--shirt": ["#e9785a", "#8cbfdc", "#f3d38a", "#a8d5b0", "#c9a6f2", "#fbfbf8"]}},
+    {"use": "alien/people/colonist.svg", "count": 5, "area": [620, 570, 260, 160], "scale": 1.3, "spacing": 18, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#c68e64", "#8a5a3e"], "--hair": ["#2a2421", "#6b4a35", "#d9b36a", "#a7a29d"], "--shirt": ["#e9785a", "#8cbfdc", "#f3d38a", "#a8d5b0", "#c9a6f2", "#fbfbf8"]}},
+    {"use": "alien/people/daniels.svg", "count": 1, "area": [250, 560, 170, 60], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "alien/people/tennessee.svg", "count": 1, "area": [480, 340, 120, 100], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 8, "area": [100, 500, 600, 400], "spacing": 40, "vars": {"--wing": ["#ffffff", "#ffd36e", "#a6dcff"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "첫 정착지 (상상)", "en": "First Settlement (imagined)", "zh": "第一个定居点（想象）"}, "at": [420, 290], "size": 15, "color": "#3f464c", "info": {"emoji": "🏕️", "kind": "지명", "title": {"ko": "첫 정착지 (상상)", "en": "First Settlement (imagined)", "zh": "第一个定居点（想象）"}, "desc": {"ko": "커버넌트호가 오리가에-6에 무사히 닿았다면 펼쳐졌을 첫 마을을 상상해 그렸어요. 이주민 2,000명이 깨어나 조립식 집을 세우고, 지구에서 가져온 씨앗을 심어요.", "en": "An imagined first village — what might have been if the Covenant had safely reached Origae-6. Two thousand colonists wake, raise prefab homes and plant seeds brought from Earth.", "zh": "想象契约号平安抵达奥利加-6后会出现的第一个村庄。两千名移民苏醒，搭起预制房屋，种下从地球带来的种子。"}}},
+    {"text": {"ko": "배아 보관함", "en": "Embryo Store", "zh": "胚胎储存箱"}, "at": [560, 440], "size": 11, "color": "#3f464c", "info": {"emoji": "🧬", "kind": "지명", "title": {"ko": "배아 보관함", "en": "Embryo Store", "zh": "胚胎储存箱"}, "desc": {"ko": "커버넌트호에는 이주민 말고도 냉동 인간 배아 1,140개가 실려 있었어요. 새 행성에서 태어날 다음 세대예요.", "en": "Besides its colonists, the Covenant carried 1,140 frozen human embryos — the next generation, to be born on the new world.", "zh": "除了移民，契约号还载着1140个冷冻人类胚胎——将在新星球出生的下一代。"}}},
+    {"text": {"ko": "대니얼스의 호숫가 오두막", "en": "Daniels' Lakeside Cabin", "zh": "丹尼尔斯的湖畔小屋"}, "at": [420, 600], "size": 12, "color": "#3f464c", "info": {"emoji": "🏡", "kind": "지명", "title": {"ko": "대니얼스의 호숫가 오두막", "en": "Daniels' Lakeside Cabin", "zh": "丹尼尔斯的湖畔小屋"}, "desc": {"ko": "대니얼스는 남편 제이콥과 호숫가에 통나무 오두막을 짓자고 약속했어요. 영화에서는 이루지 못한 그 꿈을 여기에 지어 두었어요.", "en": "Daniels and her husband Jacob promised each other a log cabin by a lake. The dream they never got to build in the film stands here.", "zh": "丹尼尔斯和丈夫雅各布约定要在湖边盖一座小木屋。电影里没能实现的梦想，在这里建成了。"}}},
+    {"text": {"ko": "첫 밀밭", "en": "First Wheat Field", "zh": "第一片麦田"}, "at": [760, 790], "size": 12, "color": "#3f464c", "info": {"emoji": "🌾", "kind": "지명", "title": {"ko": "첫 밀밭", "en": "First Wheat Field", "zh": "第一片麦田"}, "desc": {"ko": "정착민들이 처음 일군 밭이에요. 지구에서 가져온 밀 씨앗이 연둣빛 싹을 틔웠어요.", "en": "The settlers' very first field, where wheat seed brought from Earth has sprouted green shoots.", "zh": "定居者们开垦的第一块田。从地球带来的麦种冒出了嫩绿的芽。"}}},
+    {"text": {"ko": "푸른 호수", "en": "Blue Lake", "zh": "蓝湖"}, "at": [210, 960], "size": 12, "color": "#3f464c", "info": {"emoji": "💧", "kind": "지명", "title": {"ko": "푸른 호수", "en": "Blue Lake", "zh": "蓝湖"}, "desc": {"ko": "맑고 푸른 호수예요. 오리가에-6는 영화에 이름만 나와서, 호수와 들판은 모두 상상으로 그렸어요.", "en": "A clear blue lake. Origae-6 is only named in the film, so the lakes and meadows here are all imagined.", "zh": "清澈的蓝色湖泊。奥利加-6在电影里只出现了名字，这里的湖泊和草地都是想象画出来的。"}}}
+  ]
+}

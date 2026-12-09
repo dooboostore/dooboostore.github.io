@@ -1,0 +1,16 @@
+{
+  "local": {"size": [960, 1009], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "avatar/space/pandora.svg", "at": [780, 560], "scale": 9, "z": 36},
+    {"use": "avatar/space/polyphemus-moon.svg", "at": [[180, 520], [620, 170]], "scale": 4, "z": 36},
+    {"use": "avatar/space/lightning.svg", "at": [[300, 360], [640, 700], [140, 700], [790, 230]], "scale": 3.2},
+    {"use": "avatar/space/venture-star.svg", "count": 1, "scale": 2.6, "behavior": {"type": "route", "rotate": "auto", "path": "M-40 980 C200 820 420 760 600 700 C760 650 860 560 1000 420", "dur": 120}},
+    {"use": "avatar/space/valkyrie.svg", "count": 1, "scale": 1.8, "behavior": {"type": "route", "rotate": "auto", "path": "M560 760 C640 720 700 650 760 600", "dur": 30}}
+  ],
+  "labels": [
+    {"text": {"ko": "판도라가 뜨는 하늘", "en": "Pandora Rising", "zh": "潘多拉升起的天空"}, "at": [780, 420], "size": 14, "color": "#3f464c", "info": {"emoji": "🌍", "kind": "지명", "title": {"ko": "판도라가 뜨는 하늘", "en": "Pandora Rising", "zh": "潘多拉升起的天空"}, "desc": {"ko": "폴리페무스의 구름 위로 푸른 위성 판도라가 떠올라요. 판도라에서 올려다보면 반대로 하늘을 가득 채운 이 줄무늬 행성이 보여요.", "en": "The blue moon Pandora rises over Polyphemus's clouds. From Pandora, it's the other way round: this striped giant fills the sky.", "zh": "蓝色卫星潘多拉从波吕斐摩斯的云层上升起。反过来，从潘多拉仰望，这颗条纹巨星会占满整个天空。"}}},
+    {"text": {"ko": "큰 푸른 소용돌이", "en": "Great Blue Vortex", "zh": "巨大蓝色漩涡"}, "at": [460, 670], "size": 13, "color": "#3f464c", "info": {"emoji": "🌀", "kind": "지명", "title": {"ko": "큰 푸른 소용돌이", "en": "Great Blue Vortex", "zh": "巨大蓝色漩涡"}, "desc": {"ko": "짙은 파랑 띠에 자리 잡은 커다란 폭풍이에요. 천천히 돌며 둘레의 하늘색 구름을 빨아들여요.", "en": "A great storm set in the deep-blue belt, slowly turning and drawing in the pale clouds around it.", "zh": "位于深蓝色云带中的巨大风暴，缓缓旋转，把周围的浅蓝色云卷进去。"}}},
+    {"text": {"ko": "번개 구름", "en": "Lightning Clouds", "zh": "闪电云"}, "at": [300, 300], "size": 11, "color": "#3f464c", "info": {"emoji": "⚡", "kind": "지명", "title": {"ko": "번개 구름", "en": "Lightning Clouds", "zh": "闪电云"}, "desc": {"ko": "띠 사이 두툼한 구름 덩어리 속에서 가끔 은은한 번개가 번쩍여요.", "en": "Every now and then, soft lightning flickers deep inside the thick cloud clumps between the bands.", "zh": "云带之间厚厚的云团里，不时闪过柔和的闪电。"}}},
+    {"text": {"ko": "벤처 스타호 항로", "en": "Venture Star's Approach", "zh": "冒险之星号航线"}, "at": [180, 900], "size": 11, "color": "#3f464c", "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "벤처 스타호 항로", "en": "Venture Star's Approach", "zh": "冒险之星号航线"}, "desc": {"ko": "지구에서 6년을 날아온 성간선 벤처 스타호가 폴리페무스 궤도로 들어와 판도라로 향해요.", "en": "The interstellar ship Venture Star, six years out from Earth, swings into Polyphemus orbit on its way to Pandora.", "zh": "从地球飞了六年的星际飞船冒险之星号进入波吕斐摩斯轨道，前往潘多拉。"}}}
+  ]
+}

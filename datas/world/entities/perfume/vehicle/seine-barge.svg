@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 12"><style>
+    @keyframes pfsb_p{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+    .pfsb-p{transform-origin:22px 4px;animation:pfsb_p 3s ease-in-out infinite}
+    @keyframes pfsb_w{0%{transform:translateX(0);opacity:.8}100%{transform:translateX(3px);opacity:0}}
+    .pfsb-w{animation:pfsb_w 2s linear infinite}
+  </style>
+  <g transform="translate(30 0) scale(-1 1)">
+  <!-- 센강 짐배 (오른쪽을 향함 — 왼쪽으로 갈 땐 엔진이 뒤집음): 넓적한 나무 바닥배에 포도주 통·장작·밀 자루를 싣고 사공이 긴 장대로 밀며 내려가요 -->
+  <g stroke="#bfe6f6" stroke-width="0.4" fill="none" stroke-linecap="round"><path class="pfsb-w" d="M26 10.6 Q27.4 10 28.8 10.6"/><path class="pfsb-w" d="M24 11.2 Q25.4 10.6 26.8 11.2" style="animation-delay:1s"/></g>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1 7.4 Q1.6 6.8 3 6.8 L27 6.8 Q28.6 6.8 29 7.6 L27.6 10.4 Q15 11.2 3 10.4 Z" fill="#9a6a42"/>
+    <path d="M3 6.8 L27 6.8 L26.6 7.8 L3.4 7.8 Z" fill="#b8865a"/>
+    <!-- 짐: 통들, 장작, 자루 -->
+    <ellipse cx="6" cy="5.4" rx="1.4" ry="1.6" fill="#a37a4a"/><ellipse cx="9" cy="5.4" rx="1.4" ry="1.6" fill="#a37a4a"/>
+    <path d="M11 6.8 L11 4.6 L17 4.6 L17 6.8 Z" fill="#c4935e"/>
+    <path d="M17.6 6.8 Q17.4 4.8 18.8 4.6 Q20.2 4.8 20 6.8 Z" fill="#efe2c4"/>
+  </g>
+  <g stroke="#6a4428" stroke-width="0.25" fill="none"><path d="M4.8 4.6 V6.2 M7.2 4.6 V6.2 M7.8 4.6 V6.2 M10.2 4.6 V6.2"/></g>
+  <g fill="#8a5a36" stroke="#5b4636" stroke-width="0.2"><circle cx="12" cy="5.1" r="0.5"/><circle cx="13.2" cy="5.1" r="0.5"/><circle cx="14.4" cy="5.1" r="0.5"/><circle cx="15.6" cy="5.1" r="0.5"/><circle cx="12.6" cy="4.3" r="0.5"/><circle cx="13.8" cy="4.3" r="0.5"/><circle cx="15" cy="4.3" r="0.5"/></g>
+  <g fill="#c4935e"><circle cx="12" cy="5.1" r="0.2"/><circle cx="13.2" cy="5.1" r="0.2"/><circle cx="14.4" cy="5.1" r="0.2"/><circle cx="15.6" cy="5.1" r="0.2"/></g>
+  <path d="M18.4 5.2 Q18.8 5 19.2 5.2" stroke="#b8a88a" stroke-width="0.2"/>
+  <path d="M4 9 H26.4" stroke="#7a5236" stroke-width="0.3"/>
+  <!-- 사공 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <rect x="22.4" y="4.2" width="2" height="2.8" rx="0.5" fill="#c96a5a"/>
+    <circle cx="23.4" cy="3" r="1.3" fill="#efc4a2"/>
+    <path d="M21.8 2.6 Q23.4 0.8 25 2.6 Z" fill="#3a4a6a"/>
+  </g>
+  <g class="pfsb-p"><path d="M20 0.6 L25.6 11.4" stroke="#7a5236" stroke-width="0.4" stroke-linecap="round"/></g>
+  <circle cx="22.9" cy="3.1" r="0.15" fill="#2e2220"/>
+  <path d="M5 9.8 Q15 10.6 26 9.8" stroke="#fff" stroke-opacity="0.2" stroke-width="0.3" fill="none"/>
+  </g>
+</svg>

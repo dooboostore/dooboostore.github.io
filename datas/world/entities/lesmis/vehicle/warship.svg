@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 0 86 44"><style>
+    @keyframes scb26kp_0{0%{transform:translate(42px, 38px) rotate(-0.8deg) translate(-42px, -38px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(42px, 38px) rotate(0.8deg) translate(-42px, -38px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(42px, 38px) rotate(-0.8deg) translate(-42px, -38px)}}
+    @keyframes scb26kp_1{0%{transform:skewX(-6deg)}50%{transform:skewX(6deg)}100%{transform:skewX(-6deg)}}
+    @keyframes scb26kp_2{0%{transform:skewX(5deg)}50%{transform:skewX(-5deg)}100%{transform:skewX(5deg)}}
+    @keyframes scb26kp_3{0%{transform:translate(0px, 0px)}50%{transform:translate(1.6px, 0px)}100%{transform:translate(0px, 0px)}}
+    .scb26kpe4{transform-box:view-box;transform-origin:0 0;animation:scb26kp_0 5.4s linear 0s infinite}
+    .scb26kpe5{transform-box:view-box;transform-origin:0 0;animation:scb26kp_1 2.4s linear 0s infinite}
+    .scb26kpe6{transform-box:view-box;transform-origin:0 0;animation:scb26kp_2 2.9s linear 0s infinite}
+    .scb26kpe7{transform-box:view-box;transform-origin:0 0;animation:scb26kp_3 3s linear 0s infinite}
+  </style>
+  <!-- 툴롱 갤리 선거로 끌려 들어오는 돛대 부러진 전열함: 검정·황토 줄무늬 선체에 두 줄 포문(닫힌 덮개), 둥근 선미 회랑 창, 뱃머리 사자 조각과 기울어진 제1사장, 부러진 돛대 둘과 찢어진 돛 조각, 앞쪽으로 팽팽한 견인 밧줄. 물 위에서 천천히 출렁인다 -->
+  <ellipse cx="42" cy="40.4" rx="38" ry="2.2" fill="#2f5a72" opacity="0.35"/>
+  <g class="scb26kpe4">
+    
+    <g stroke="#3e2e28" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 부러진 앞돛대·주돛대 (밑동만), 뒷돛대 -->
+      <path d="M24 22 L24.6 9 L25.6 7.6 L26 9.4 L26.4 8.2 L26.8 22 Z" fill="#a8784e"/>
+      <path d="M44 22 L44.4 5 L45.4 3.4 L46 5.6 L46.6 4.2 L47 22 Z" fill="#a8784e"/>
+      <path d="M62 22 L62.4 10.6 L64.2 10.6 L64.6 22 Z" fill="#a8784e"/>
+      <!-- 돛대 테 (철띠) -->
+      <path d="M24.4 13 L26.6 13 M24.3 17 L26.7 17 M44.2 10 L46.8 10 M44.2 15 L46.8 15 M62.4 15 L64.4 15" stroke="#5a4a42" stroke-width="0.5"/>
+      <!-- 돛 활대 (기울어 매달림) -->
+      <path d="M36 12.6 L54 16" fill="none" stroke="#8a6440" stroke-width="0.9"/>
+      <path d="M57 13 L70 14" fill="none" stroke="#8a6440" stroke-width="0.8"/>
+      <!-- 제1사장 (뱃머리 앞으로) -->
+      <path d="M8 24 L-0.6 17.6" fill="none" stroke="#8a6440" stroke-width="1.2"/>
+    </g>
+    <!-- 찢어진 돛 조각 (펄럭) -->
+    <path d="M38 13 Q41 14.6 43.4 13.8 L42.6 18.4 Q40.6 19.6 39.4 18.6 L38.6 20 Z" fill="#efe6d0" stroke="#3e2e28" stroke-width="0.4" stroke-linejoin="round" class="scb26kpe5">
+      
+    </path>
+    <path d="M58 13.4 Q61 14.6 63 14 L62.4 17.6 L60.2 16.8 L59 18.4 Z" fill="#e6dcc2" stroke="#3e2e28" stroke-width="0.4" stroke-linejoin="round" class="scb26kpe6">
+      
+    </path>
+    <!-- 밧줄 (돛대 지탱 줄) -->
+    <path d="M25.4 9 L14 23 M25.4 9 L34 23 M45.4 5 L36 23 M45.4 5 L56 23 M63.4 11 L70 23 M25.4 9 L1.6 19" stroke="#5a4a3a" stroke-width="0.24" fill="none"/>
+    <g stroke="#3e2e28" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 선체 -->
+      <path d="M6 22.4 Q4.6 30 9.6 36.4 Q16 39.4 42 39.4 Q68 39.4 74.4 36.4 Q79.4 30.6 78.6 22.4 L80.8 16.4 Q76 17.4 72 20.4 L12 21.6 Q8.4 20 4.4 20.4 Z" fill="#3a2e2a"/>
+      <!-- 황토 포열 띠 둘 -->
+      <path d="M6.4 24.4 Q42 25.6 78.4 24.2 L78.2 27 Q42 28.4 6.8 27.2 Z" fill="#d9a84a"/>
+      <path d="M7.6 30.2 Q42 31.6 77.6 30 L77 32.6 Q42 34.2 8.4 32.8 Z" fill="#d9a84a"/>
+      <!-- 선미 누각 (뒤가 높다) -->
+      <path d="M72 20.4 L80.8 16.4 L82 18 Q81.6 26 78.6 29 L74 28 Z" fill="#4a3a32"/>
+      <!-- 뱃머리 사자 조각 -->
+      <path d="M6 22.4 Q2.6 22 2 24.6 Q2.6 27 5.6 26.4 Z" fill="#d9a84a"/>
+    </g>
+    <circle cx="3.4" cy="24" r="0.5" fill="#3e2e28"/>
+    <path d="M2.6 25.6 Q3.4 26.2 4.4 25.8" stroke="#3e2e28" stroke-width="0.3" fill="none"/>
+    <!-- 포문 덮개 (닫힘) -->
+    <g fill="#3a2e2a" stroke="#2a201c" stroke-width="0.3">
+      <rect x="12" y="24.9" width="2.2" height="1.7" rx="0.3"/><rect x="18" y="25" width="2.2" height="1.7" rx="0.3"/><rect x="24" y="25.1" width="2.2" height="1.7" rx="0.3"/><rect x="30" y="25.2" width="2.2" height="1.7" rx="0.3"/><rect x="36" y="25.2" width="2.2" height="1.7" rx="0.3"/><rect x="42" y="25.2" width="2.2" height="1.7" rx="0.3"/><rect x="48" y="25.2" width="2.2" height="1.7" rx="0.3"/><rect x="54" y="25.1" width="2.2" height="1.7" rx="0.3"/><rect x="60" y="25" width="2.2" height="1.7" rx="0.3"/><rect x="66" y="24.9" width="2.2" height="1.7" rx="0.3"/>
+      <rect x="14" y="30.8" width="2.2" height="1.7" rx="0.3"/><rect x="20" y="31" width="2.2" height="1.7" rx="0.3"/><rect x="26" y="31.1" width="2.2" height="1.7" rx="0.3"/><rect x="32" y="31.2" width="2.2" height="1.7" rx="0.3"/><rect x="38" y="31.2" width="2.2" height="1.7" rx="0.3"/><rect x="44" y="31.2" width="2.2" height="1.7" rx="0.3"/><rect x="50" y="31.2" width="2.2" height="1.7" rx="0.3"/><rect x="56" y="31.1" width="2.2" height="1.7" rx="0.3"/><rect x="62" y="31" width="2.2" height="1.7" rx="0.3"/><rect x="68" y="30.8" width="2.2" height="1.7" rx="0.3"/>
+    </g>
+    <!-- 선미 회랑 창 -->
+    <g fill="#f4d98a" stroke="#3e2e28" stroke-width="0.3"><rect x="75.4" y="20.6" width="1.4" height="1.8" rx="0.6"/><rect x="77.6" y="19.8" width="1.4" height="1.8" rx="0.6"/><rect x="75.2" y="23.6" width="1.4" height="1.6" rx="0.6"/><rect x="77.4" y="23" width="1.4" height="1.6" rx="0.6"/></g>
+    <!-- 갑판 난간 -->
+    <path d="M12 21.6 L72 20.4" stroke="#7a5a3e" stroke-width="0.7"/>
+    <path d="M14 21.6 L14 20.6 M20 21.4 L20 20.4 M28 21.3 L28 20.3 M36 21.1 L36 20.1 M50 20.9 L50 19.9 M58 20.7 L58 19.7 M66 20.6 L66 19.6" stroke="#7a5a3e" stroke-width="0.4"/>
+    <!-- 선체 하이라이트·물때 -->
+    <path d="M10 22.8 Q42 23.8 74 22.6" stroke="#fff" stroke-width="0.5" opacity="0.18" fill="none"/>
+    <path d="M10 35.6 Q42 37.6 74 35.6" stroke="#6a8a5a" stroke-width="0.9" opacity="0.55" fill="none"/>
+    <!-- 뱃머리 견인 밧줄 고리 -->
+    <circle cx="6.4" cy="23.2" r="0.8" fill="none" stroke="#8a8580" stroke-width="0.4"/>
+    <!-- 부러진 돛대 위 갈매기 -->
+    <g transform="translate(45.6 2.6)">
+      <path d="M-1.2 0.4 Q0 -0.8 1.2 0.4 Q0 0.8 -1.2 0.4 Z" fill="#f6f6f2" stroke="#3e2e28" stroke-width="0.24"/>
+      <circle cx="0.9" cy="-0.2" r="0.42" fill="#f6f6f2" stroke="#3e2e28" stroke-width="0.2"/>
+      <path d="M1.3 -0.2 L1.8 0" stroke="#e8a83a" stroke-width="0.24" stroke-linecap="round"/>
+      <path d="M-1 0.3 L-0.2 0.1" stroke="#8a929a" stroke-width="0.3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- 물결 (배 앞뒤) -->
+  <path d="M4 39 Q8 38.2 12 39 Q16 39.8 20 39 M64 39.2 Q68 38.4 72 39.2 Q76 40 80 39.2" stroke="#fff" stroke-width="0.5" opacity="0.6" fill="none" stroke-linecap="round" class="scb26kpe7">
+    
+  </path>
+</svg>

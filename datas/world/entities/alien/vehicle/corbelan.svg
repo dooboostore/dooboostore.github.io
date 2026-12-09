@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 24"><style>
+    @keyframes ccb_blink{0%,70%,100%{opacity:0.25}78%,92%{opacity:1}}
+    @keyframes ccb_rain{0%{transform:translate(0px,0px)}100%{transform:translate(-1px,4px)}}
+    .ccbb{animation:ccb_blink 2s linear 0s infinite}
+    .ccbr{animation:ccb_rain 0.8s linear 0s infinite}
+  </style>
+  <!-- 코벨란 IV: 레인 일행이 몰래 몰고 나간 낡은 광석 운반선. 각진 회갈색 선체에 덧댄 철판, 노란 줄무늬 경고 칠, 둥근 조종석 창 둘, 배 밑 착륙 다리, 등에 얹은 화물 컨테이너, 꽁무니 노즐과 깜빡이는 빨간 등, 빗줄기 속 웅크린 모습 -->
+  <ellipse cx="20" cy="23" rx="18" ry="1" fill="#2a2a30" opacity="0.28"/>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 다리 -->
+    <path d="M10 17 L8.4 22.2 M30 17 L31.6 22.2 M20 18 V22.4" fill="none" stroke-width="0.8"/>
+    <path d="M7 22.2 h3 M30.2 22.2 h3 M18.6 22.4 h2.8" fill="none" stroke-width="0.9"/>
+    <!-- 컨테이너 -->
+    <rect x="14" y="3" width="16" height="5.6" rx="0.6" fill="#8a6a4e"/>
+    <!-- 선체 -->
+    <path d="M2 12 L6 7.6 L33 7.6 L38 11 L38 15 L34 18.4 L6 18.4 L2 15 Z" fill="#8a8478"/>
+    <path d="M2 15 L6 18.4 L34 18.4 L38 15 L38 16.4 L34 19.4 L6 19.4 L2 16.4 Z" fill="#6a665e"/>
+    <!-- 덧댄 철판 -->
+    <rect x="12" y="9" width="7" height="4" rx="0.3" fill="#9a9488"/>
+    <rect x="24" y="12.6" width="6" height="4" rx="0.3" fill="#7a756a"/>
+    <!-- 조종석 창 -->
+    <circle cx="6" cy="11.6" r="1.6" fill="#2f3a46"/>
+    <circle cx="9.8" cy="11.2" r="1.4" fill="#2f3a46"/>
+    <!-- 노즐 -->
+    <rect x="37.6" y="11" width="2" height="1.8" rx="0.5" fill="#4a4844"/>
+    <rect x="37.6" y="13.4" width="2" height="1.8" rx="0.5" fill="#4a4844"/>
+  </g>
+  <!-- 노란 경고 칠 -->
+  <g fill="#f2c14e" stroke="#5b4636" stroke-width="0.25"><path d="M20 16 h3.4 v2.3 h-3.4 Z"/></g>
+  <g stroke="#2a2420" stroke-width="0.5"><path d="M20.6 16 l-0.6 2.3 M21.8 16 l-0.6 2.3 M23 16 l-0.6 2.3"/></g>
+  <g fill="#f2c14e" stroke="#5b4636" stroke-width="0.2"><rect x="15" y="3.8" width="2.4" height="1" rx="0.2"/></g>
+  <!-- 컨테이너 골·리벳 -->
+  <g stroke="#6a4e38" stroke-width="0.3"><path d="M17 3.2 v5.2 M20 3.2 v5.2 M23 3.2 v5.2 M26 3.2 v5.2"/></g>
+  <g fill="#6a665e"><circle cx="12.6" cy="9.6" r="0.22"/><circle cx="18.4" cy="9.6" r="0.22"/><circle cx="12.6" cy="12.4" r="0.22"/><circle cx="18.4" cy="12.4" r="0.22"/><circle cx="24.6" cy="13.2" r="0.22"/><circle cx="29.4" cy="13.2" r="0.22"/></g>
+  <!-- 녹 -->
+  <g fill="#b0643a" opacity="0.4"><path d="M31 8 q0.5 3 0 6 q-0.8 -3 0 -6 Z"/><path d="M8 14 q0.5 2 0 4 q-0.7 -2 0 -4 Z"/></g>
+  <g fill="#ffcf7a" style="opacity: calc(0.35 + var(--night, 0) * 0.65)"><circle cx="6" cy="11.6" r="0.9"/><circle cx="9.8" cy="11.2" r="0.8"/></g>
+  <g fill="#fff" opacity="0.5"><circle cx="5.5" cy="11" r="0.35"/><circle cx="9.4" cy="10.7" r="0.3"/></g>
+  <path d="M7 8.2 H32" stroke="#fff" stroke-opacity="0.3" stroke-width="0.5"/>
+  <text x="25.2" y="11.6" font-size="2" font-family="monospace" fill="#3a3630">IV</text>
+  <circle cx="34" cy="8.4" r="0.6" fill="#ff5a4a" class="ccbb"/>
+  <!-- 선체 위 빗방울 -->
+  <g stroke="#9fd0e8" stroke-width="0.25" stroke-linecap="round" opacity="0.7" class="ccbr"><path d="M8 1 l-0.4 1.4 M16 0 l-0.4 1.4 M26 0.6 l-0.4 1.4 M34 2 l-0.4 1.4 M4 4 l-0.4 1.4"/></g>
+</svg>

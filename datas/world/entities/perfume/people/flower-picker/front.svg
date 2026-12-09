@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13 18">
+  <!-- 그라스 꽃 따는 사람: 챙 넓은 밀짚모자에 리본, 소매를 걷은 블라우스, 프로방스 꽃무늬 치마, 허리에 찬 꽃잎 바구니. 꽃 색은 vars -->
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.3 11.2 C3.5 13.2 2.6 15.3 2.4 16.6 Q6.5 17.9 10.6 16.6 C10.4 15.3 9.5 13.2 8.7 11.2 Z" fill="var(--skirt, #e7a75a)"/>
+    <ellipse cx="5.2" cy="17.2" rx="0.85" ry="0.45" fill="#8a6a4a"/><ellipse cx="7.8" cy="17.2" rx="0.85" ry="0.45" fill="#8a6a4a"/>
+    <ellipse cx="3.4" cy="12.3" rx="0.8" ry="1.35" fill="#fbf6ea" transform="rotate(14 3.4 12.3)"/>
+    <ellipse cx="9.6" cy="12.3" rx="0.8" ry="1.35" fill="#fbf6ea" transform="rotate(-14 9.6 12.3)"/>
+    <circle cx="3" cy="13.7" r="0.5" fill="var(--skin, #eec2a0)"/><circle cx="10" cy="13.7" r="0.5" fill="var(--skin, #eec2a0)"/>
+    <path d="M4.2 10.6 Q6.5 9.6 8.8 10.6 L8.5 12.2 Q6.5 12.8 4.5 12.2 Z" fill="#fbf6ea"/>
+    <path d="M4.7 11.4 L8.3 11.4 L8.2 12.3 Q6.5 12.8 4.8 12.3 Z" fill="var(--bodice, #4f7a9a)"/>
+    <!-- 꽃잎 바구니 -->
+    <path d="M7.6 13 L11.4 13 L11 15 Q9.5 15.5 8 15 Z" fill="#d8b070"/>
+    <path d="M7.6 13 Q8.6 12 9.5 12.6 Q10.4 12 11.4 13 Z" fill="var(--petal, #b48ad8)"/>
+    <rect x="5.85" y="9.3" width="1.3" height="1.2" rx="0.4" fill="var(--skin, #eec2a0)"/>
+    <circle cx="6.5" cy="5.8" r="4.2" fill="var(--skin, #eec2a0)"/>
+    <path d="M2.3 7 Q2.2 3 6.5 2.6 Q10.8 3 10.7 7 Q10 4.8 6.5 4.6 Q3 4.8 2.3 7 Z" fill="var(--hair, #5a3a26)"/>
+    <ellipse cx="6.5" cy="3.4" rx="6.2" ry="1.5" fill="#f0d48a"/>
+    <path d="M3.6 3.2 Q3.8 0.8 6.5 0.7 Q9.2 0.8 9.4 3.2 Q6.5 3.9 3.6 3.2 Z" fill="#f0d48a"/>
+  </g>
+  <path d="M3.7 2.6 Q6.5 3.3 9.3 2.6" stroke="var(--ribbon, #6fa8dc)" stroke-width="0.55" fill="none"/>
+  <g stroke="#d4b060" stroke-width="0.15" fill="none"><path d="M1.4 3.6 Q6.5 5 11.6 3.6 M2.4 3 Q6.5 4.2 10.6 3 M4.6 1.6 Q6.5 1.2 8.4 1.6"/></g>
+  <g fill="#fff" opacity="0.55"><circle cx="3.4" cy="14.4" r="0.25"/><circle cx="5" cy="15.8" r="0.25"/><circle cx="6.6" cy="13.4" r="0.25"/><circle cx="8.4" cy="16" r="0.25"/><circle cx="9.6" cy="14.8" r="0.25"/><circle cx="4.4" cy="12.6" r="0.2"/></g>
+  <g fill="#c96a5a" opacity="0.5"><circle cx="4.2" cy="15" r="0.15"/><circle cx="7.4" cy="15.2" r="0.15"/><circle cx="5.8" cy="14.2" r="0.15"/></g>
+  <path d="M8 14 L11.1 14" stroke="#a36a2e" stroke-width="0.18"/>
+  <ellipse cx="4.8" cy="6.8" rx="0.5" ry="0.66" fill="#3d2b22"/><ellipse cx="8.2" cy="6.8" rx="0.5" ry="0.66" fill="#3d2b22"/>
+  <circle cx="4.96" cy="6.58" r="0.18" fill="#fff"/><circle cx="8.36" cy="6.58" r="0.18" fill="#fff"/>
+  <ellipse cx="3.7" cy="8.2" rx="0.8" ry="0.48" fill="#f08a7a" opacity="0.55"/><ellipse cx="9.3" cy="8.2" rx="0.8" ry="0.48" fill="#f08a7a" opacity="0.55"/>
+  <path d="M5.9 8.8 Q6.5 9.3 7.1 8.8" stroke="#c0504a" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 24"><style>
+    @keyframes pftn_h{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+    .pftn-h{transform-box:fill-box;transform-origin:top center;animation:pftn_h 3.6s ease-in-out infinite}
+  </style>
+  <!-- 그리말의 무두질 공방: 비에브르 개울가의 낡은 목조 헛간. 위층은 벽 없이 트인 건조 다락이라 바람에 흔들리는 가죽들이 줄줄이 걸려 있고, 아래층엔 큰 나무 문과 쌓인 나무껍질(무두질 재료) 더미 -->
+  <ellipse cx="15" cy="23.3" rx="14.6" ry="0.7" fill="#3b2e24" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0.8 8 L6 1.6 L24 1.6 L29.2 8 Z" fill="#9a6a4a"/>
+    <rect x="1.6" y="7.6" width="26.8" height="6.4" fill="#5a4030"/>
+    <rect x="1.6" y="14" width="26.8" height="9" fill="#b8916a"/>
+    <path d="M1.4 14 H28.6" stroke-width="0.7"/>
+    <path d="M2 7.8 V14 M10 7.8 V14 M20 7.8 V14 M28 7.8 V14" stroke="#4a3426" stroke-width="0.6"/>
+    <path d="M10.6 23 L10.6 17 L19.4 17 L19.4 23 Z" fill="#7a5236"/>
+    <rect x="3.4" y="16" width="4" height="3.4" rx="0.3" fill="#3a2a20"/><rect x="22.6" y="16" width="4" height="3.4" rx="0.3" fill="#3a2a20"/>
+  </g>
+  <!-- 기와결·판자결 -->
+  <g stroke="#7a4a30" stroke-width="0.25" fill="none"><path d="M4 4 H26 M2.6 6 H27.4"/></g>
+  <g stroke="#9a7450" stroke-width="0.22"><path d="M4 14.4 V23 M7.6 19.6 V23 M22.4 19.6 V23 M26 14.4 V23 M15 17 V23"/></g>
+  <path d="M11.2 17.6 L18.8 22.4 M18.8 17.6 L11.2 22.4" stroke="#5b3a24" stroke-width="0.35"/>
+  <!-- 다락에 걸린 가죽들 -->
+  <path d="M2.4 8.6 H27.6" stroke="#3a2a20" stroke-width="0.3"/>
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+    <g transform="translate(4.4 8.6)"><path class="pftn-h" d="M-1.4 0 L1.4 0 Q1.8 2.4 1.2 4.2 Q0 4.8 -1.2 4.2 Q-1.8 2.4 -1.4 0 Z" fill="#d9a878"/></g>
+    <g transform="translate(8 8.6)"><path class="pftn-h" style="animation-delay:.6s" d="M-1.2 0 L1.2 0 Q1.6 2 1 3.6 Q0 4 -1 3.6 Q-1.6 2 -1.2 0 Z" fill="#c4935e"/></g>
+    <g transform="translate(12.6 8.6)"><path class="pftn-h" style="animation-delay:1.2s" d="M-1.4 0 L1.4 0 Q1.8 2.4 1.2 4.4 Q0 5 -1.2 4.4 Q-1.8 2.4 -1.4 0 Z" fill="#e3bb8e"/></g>
+    <g transform="translate(16.6 8.6)"><path class="pftn-h" style="animation-delay:.3s" d="M-1.2 0 L1.2 0 Q1.6 2 1 3.8 Q0 4.2 -1 3.8 Q-1.6 2 -1.2 0 Z" fill="#b88a56"/></g>
+    <g transform="translate(21.4 8.6)"><path class="pftn-h" style="animation-delay:.9s" d="M-1.4 0 L1.4 0 Q1.8 2.4 1.2 4.2 Q0 4.8 -1.2 4.2 Q-1.8 2.4 -1.4 0 Z" fill="#d9a878"/></g>
+    <g transform="translate(25.4 8.6)"><path class="pftn-h" style="animation-delay:1.5s" d="M-1.2 0 L1.2 0 Q1.6 2 1 3.6 Q0 4 -1 3.6 Q-1.6 2 -1.2 0 Z" fill="#c4935e"/></g>
+  </g>
+  <!-- 나무껍질 더미 -->
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"><path d="M20.2 23 Q20.6 20.6 22.6 20.4 Q24.4 20.4 24.8 23 Z" fill="#8a5a36"/></g>
+  <g stroke="#6a4428" stroke-width="0.2"><path d="M21 22 L22.4 21.4 M22.6 22.6 L24 21.8 M21.6 22.8 L23 22.2"/></g>
+  <text x="6.4" y="15.8" font-size="1.3" fill="#5b3a24" font-family="serif" font-style="italic">Grimal</text>
+</svg>

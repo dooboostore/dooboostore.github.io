@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -8 34 34"><style>
+    @keyframes clc_smoke{0%{transform:translate(0px,0px) scale(0.6);opacity:0}20%{opacity:0.7}100%{transform:translate(4px,-9px) scale(1.4);opacity:0}}
+    .clcs1{transform-box:fill-box;transform-origin:50% 50%;animation:clc_smoke 6s linear 0s infinite}
+    .clcs2{transform-box:fill-box;transform-origin:50% 50%;animation:clc_smoke 6s linear 3s infinite}
+  </style>
+  <!-- 호숫가 통나무 오두막: 대니얼스가 남편 제이콥과 함께 짓기로 약속했던 꿈의 집. 둥근 통나무를 쌓은 벽과 끝마구리 나이테, 이끼 낀 박공지붕, 돌 굴뚝의 따뜻한 연기, 작은 현관 데크와 흔들의자, 창가 꽃상자, 밤엔 창에 노란 불빛 -->
+  <ellipse cx="17" cy="25.4" rx="16" ry="0.8" fill="#2f3a34" opacity="0.22"/>
+  <!-- 굴뚝 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <path d="M24 9 L24 1 L28 1 L28 12 Z" fill="#9a958a"/>
+    <rect x="23.6" y="0" width="4.8" height="1.4" rx="0.4" fill="#7a756a"/>
+  </g>
+  <g fill="#7a756a"><circle cx="25" cy="3.4" r="0.5"/><circle cx="27" cy="5.6" r="0.5"/><circle cx="25.4" cy="7.4" r="0.45"/></g>
+  <g fill="#e8eef2"><circle cx="26" cy="-1" r="1.4" class="clcs1"/><circle cx="26" cy="-1" r="1.2" class="clcs2"/></g>
+  <!-- 벽 -->
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round">
+    <rect x="4" y="12" width="26" height="13" rx="0.8" fill="#b07a4a"/>
+    <!-- 지붕 -->
+    <path d="M1.4 13 L17 3.4 L32.6 13 L30.6 14.4 L17 6 L3.4 14.4 Z" fill="#6f8f5a"/>
+    <path d="M5.2 12 L17 6 L28.8 12 Z" fill="#c9905a"/>
+    <!-- 문 -->
+    <rect x="14.6" y="16.4" width="4.8" height="8.6" rx="0.6" fill="#7a4e2e"/>
+    <!-- 창 -->
+    <rect x="6.6" y="15.4" width="5" height="4.2" rx="0.5" fill="#3a3f48"/>
+    <rect x="22.4" y="15.4" width="5" height="4.2" rx="0.5" fill="#3a3f48"/>
+  </g>
+  <!-- 통나무 줄 -->
+  <g stroke="#8a5a32" stroke-width="0.4" fill="none"><path d="M4.2 14.6 H30 M4.2 17.2 H14.4 M19.6 17.2 H30 M4.2 19.8 H14.4 M19.6 19.8 H30 M4.2 22.4 H14.4 M19.6 22.4 H30"/></g>
+  <!-- 끝마구리 나이테 -->
+  <g stroke="#5b4636" stroke-width="0.3" fill="#d9a870"><circle cx="4" cy="13.3" r="1.1"/><circle cx="4" cy="15.9" r="1.1"/><circle cx="4" cy="18.5" r="1.1"/><circle cx="4" cy="21.1" r="1.1"/><circle cx="4" cy="23.7" r="1.1"/><circle cx="30" cy="13.3" r="1.1"/><circle cx="30" cy="15.9" r="1.1"/><circle cx="30" cy="18.5" r="1.1"/><circle cx="30" cy="21.1" r="1.1"/><circle cx="30" cy="23.7" r="1.1"/></g>
+  <g stroke="#a8784a" stroke-width="0.2" fill="none"><circle cx="4" cy="13.3" r="0.5"/><circle cx="4" cy="15.9" r="0.5"/><circle cx="4" cy="18.5" r="0.5"/><circle cx="4" cy="21.1" r="0.5"/><circle cx="4" cy="23.7" r="0.5"/><circle cx="30" cy="13.3" r="0.5"/><circle cx="30" cy="15.9" r="0.5"/><circle cx="30" cy="18.5" r="0.5"/><circle cx="30" cy="21.1" r="0.5"/><circle cx="30" cy="23.7" r="0.5"/></g>
+  <!-- 박공 판자·둥근 창 -->
+  <g stroke="#a8784a" stroke-width="0.3"><path d="M11 9 V12 M14 7.4 V12 M17 6.4 V12 M20 7.4 V12 M23 9 V12"/></g>
+  <circle cx="17" cy="9.4" r="1.1" fill="#ffd77a" stroke="#5b4636" stroke-width="0.3" style="opacity: calc(0.5 + var(--night, 0) * 0.5)"/>
+  <!-- 창 불빛·창살·꽃상자 -->
+  <g fill="#ffd77a" style="opacity: calc(0.35 + var(--night, 0) * 0.65)"><rect x="7.1" y="15.9" width="4" height="3.2" rx="0.3"/><rect x="22.9" y="15.9" width="4" height="3.2" rx="0.3"/></g>
+  <g stroke="#5b4636" stroke-width="0.3"><path d="M9.1 15.4 V19.6 M6.6 17.5 H11.6 M24.9 15.4 V19.6 M22.4 17.5 H27.4"/></g>
+  <g stroke="#5b4636" stroke-width="0.3"><rect x="6.2" y="19.6" width="5.8" height="1.4" rx="0.3" fill="#8a5a32"/><rect x="22" y="19.6" width="5.8" height="1.4" rx="0.3" fill="#8a5a32"/></g>
+  <g fill="#ff8ab0"><circle cx="7.2" cy="19.4" r="0.55"/><circle cx="9" cy="19.2" r="0.55"/><circle cx="10.8" cy="19.4" r="0.55"/></g>
+  <g fill="#ffd36e"><circle cx="23" cy="19.4" r="0.55"/><circle cx="24.8" cy="19.2" r="0.55"/><circle cx="26.6" cy="19.4" r="0.55"/></g>
+  <circle cx="18.4" cy="21" r="0.35" fill="#e0b24a"/>
+  <!-- 데크 -->
+  <rect x="12" y="24.4" width="10" height="1.2" rx="0.3" fill="#c9905a" stroke="#5b4636" stroke-width="0.35"/>
+  <!-- 지붕 이끼 결·하이라이트 -->
+  <g stroke="#4f6e3a" stroke-width="0.3" fill="none"><path d="M5 12 l2 -1.2 M9 9.6 l2 -1.2 M13 7.2 l2 -1.2 M21 7.2 l-2 -1.2 M25 9.6 l-2 -1.2 M29 12 l-2 -1.2"/></g>
+  <path d="M3.4 12.6 L17 4.4" stroke="#fff" stroke-opacity="0.35" stroke-width="0.6" stroke-linecap="round"/>
+</svg>

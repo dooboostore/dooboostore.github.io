@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes ixe_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.18px)}}
+    @keyframes ixe_k{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+    @keyframes ixe_r{to{transform:rotate(360deg)}}
+    @keyframes ixe_g{0%,100%{opacity:.3}50%{opacity:.9}}
+    .ixe-b{animation:ixe_b 3.4s ease-in-out infinite}
+    .ixe-k{transform-box:fill-box;transform-origin:center;animation:ixe_k 4.6s linear infinite}
+    .ixe-r{transform-box:fill-box;transform-origin:center;animation:ixe_r 3s linear infinite}
+    .ixe-g{animation:ixe_g 2s ease-in-out infinite}
+  </style>
+  <!-- 익스 기술자 (치비): 이마에 올린 놋쇠 확대 고글, 짧은 갈색 머리, 회청색 작업복 위에 주머니 많은 가죽 앞치마(렌치·드라이버가 꽂힘). 두 손에 든 작은 장치의 톱니가 돌고 불빛이 깜빡인다 -->
+  <ellipse cx="6" cy="17.45" rx="3.6" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g class="ixe-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.4 15.4 L4.2 17.2 H5.8 L5.8 15.4 Z M6.2 15.4 L6.2 17.2 H7.8 L7.6 15.4 Z" fill="#4a5262"/>
+    <path d="M4 17.3 Q4 16.7 5 16.7 Q5.9 16.7 5.9 17.3 Z M6.1 17.3 Q6.1 16.7 7 16.7 Q8 16.7 8 17.3 Z" fill="#3a2e28"/>
+    <path d="M3.2 10.6 C2.8 12.6 3 14.6 3.6 15.8 H8.4 C9 14.6 9.2 12.6 8.8 10.6 Q6 9.8 3.2 10.6 Z" fill="#7d93a8"/>
+    <path d="M4.2 11.2 H7.8 L8 15.6 H4 Z" fill="#9a6a44"/>
+    <rect x="4.4" y="13.2" width="1.4" height="1.3" rx="0.3" fill="#8a5c3a"/><rect x="6.2" y="13.2" width="1.4" height="1.3" rx="0.3" fill="#8a5c3a"/>
+    <rect x="5.4" y="9.6" width="1.2" height="1.2" rx="0.4" fill="#f0cfb2"/>
+    <ellipse cx="3.3" cy="12.4" rx="0.75" ry="1.4" fill="#7d93a8" transform="rotate(20 3.3 12.4)"/>
+    <ellipse cx="8.7" cy="12.4" rx="0.75" ry="1.4" fill="#7d93a8" transform="rotate(-20 8.7 12.4)"/>
+    <rect x="4.6" y="12.6" width="2.8" height="1.8" rx="0.5" fill="#c9d2da"/>
+    <circle cx="4.5" cy="13.4" r="0.5" fill="#f0cfb2" stroke-width="0.28"/><circle cx="7.5" cy="13.4" r="0.5" fill="#f0cfb2" stroke-width="0.28"/>
+    <circle cx="6" cy="5.8" r="4.4" fill="#f0cfb2"/>
+    <path d="M1.7 6 C1.4 2.6 3.4 1.2 6 1.2 C8.6 1.2 10.6 2.6 10.3 6 C9.6 4.6 8.8 4 8 4.2 C7 3.4 5 3.4 4 4.2 C3.2 4 2.4 4.6 1.7 6 Z" fill="#6b4a35"/>
+    <rect x="2" y="3.2" width="8" height="1.2" rx="0.5" fill="#4a3a30"/>
+    <circle cx="4.4" cy="3.4" r="1.1" fill="#d9a84a"/><circle cx="7.6" cy="3.4" r="1.1" fill="#d9a84a"/>
+  </g>
+  <circle cx="4.4" cy="3.4" r="0.65" fill="#9fdcf0"/><circle cx="7.6" cy="3.4" r="0.65" fill="#9fdcf0"/>
+  <path d="M4 3.1 l0.4 -0.3 M7.2 3.1 l0.4 -0.3" stroke="#fff" stroke-width="0.25"/>
+  <!-- 앞치마 꽂힌 공구 -->
+  <path d="M4.8 13.2 V11.9 M7.1 13.2 V11.6" stroke="#9aa9b8" stroke-width="0.35" stroke-linecap="round"/><circle cx="7.1" cy="11.5" r="0.28" fill="none" stroke="#9aa9b8" stroke-width="0.22"/>
+  <!-- 손에 든 장치 -->
+  <path d="M6.55 13.50 L6.72 13.69 L6.65 13.88 L6.39 13.89 L6.28 13.98 L6.19 14.22 L6.00 14.25 L5.86 14.03 L5.72 13.98 L5.47 14.03 L5.35 13.88 L5.47 13.64 L5.45 13.50 L5.28 13.31 L5.35 13.12 L5.61 13.11 L5.72 13.02 L5.81 12.78 L6.00 12.75 L6.14 12.97 L6.28 13.02 L6.53 12.97 L6.65 13.12 L6.53 13.36 Z" fill="#d9a84a" stroke="#5b4636" stroke-width="0.18" class="ixe-r"/>
+  <circle cx="7" cy="12.9" r="0.25" fill="#7fe0ff" class="ixe-g"/>
+  <!-- 얼굴 -->
+  <g transform="translate(4.3 6.6)"><g class="ixe-k"><ellipse rx="0.5" ry="0.7" fill="#3d2b22"/><circle cx="0.16" cy="-0.24" r="0.17" fill="#fff"/></g></g>
+  <g transform="translate(7.7 6.6)"><g class="ixe-k"><ellipse rx="0.5" ry="0.7" fill="#3d2b22"/><circle cx="0.16" cy="-0.24" r="0.17" fill="#fff"/></g></g>
+  <path d="M5.4 8.3 Q6 8.7 6.6 8.3" stroke="#a0564a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="3.3" cy="7.7" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.45"/><ellipse cx="8.7" cy="7.7" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.45"/>
+  <path d="M2.6 8.6 Q2.2 8.8 2.4 9.2 M9.4 8.6" stroke="#c99a82" stroke-width="0.2" fill="none"/>
+  <path d="M3.4 15.4 C3.2 13.6 3.4 12 3.8 11" stroke="#fff" stroke-opacity="0.2" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <path d="M2.8 3 Q4 1.8 5.6 1.6" stroke="#fff" stroke-opacity="0.3" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

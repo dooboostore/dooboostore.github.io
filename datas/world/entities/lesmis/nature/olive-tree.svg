@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><style>
+    @keyframes svwk1ts_0{0%{transform:translate(12px, 16px) rotate(-1.5deg) translate(-12px, -16px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(12px, 16px) rotate(1.5deg) translate(-12px, -16px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(12px, 16px) rotate(-1.5deg) translate(-12px, -16px)}}
+    @keyframes svwk1ts_1{0%{opacity:0}15%{opacity:1}30%{opacity:0}100%{opacity:0}}
+    @keyframes svwk1ts_2{0%{opacity:0}40%{opacity:0}55%{opacity:1}70%{opacity:0}100%{opacity:0}}
+    @keyframes svwk1ts_3{0%{opacity:0}60%{opacity:0}75%{opacity:1}90%{opacity:0}100%{opacity:0}}
+    .svwk1tse4{transform-box:view-box;transform-origin:0 0;animation:svwk1ts_0 5.5s linear 0s infinite}
+    .svwk1tse5{animation:svwk1ts_1 4s linear 0s infinite}
+    .svwk1tse6{animation:svwk1ts_2 4s linear 0s infinite}
+    .svwk1tse7{animation:svwk1ts_3 4s linear 0s infinite}
+  </style>
+  <!-- 올리브나무 (프로방스): 비틀려 갈라진 오래된 회갈색 줄기, 은빛이 도는 회녹색 잔잎 덩어리 셋, 잎 뒷면의 은빛 반짝임, 작은 검보라 열매. 바람에 잎 덩어리가 살랑이고 은빛이 번득인다 -->
+  <ellipse cx="12" cy="23" rx="8" ry="1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 비틀린 두 갈래 줄기 -->
+    <path d="M9.4 23 Q10.2 20 9 17.4 Q8 15.4 9 13 L10.4 13.4 Q9.8 15.2 10.8 17 Q11.6 18.4 11.6 20 Q12 18 13.4 16.6 Q14.6 15.2 14.4 13 L15.8 13.2 Q16 15.8 14.6 17.4 Q13.2 19 13.4 23 Z" fill="#9a8a78"/>
+  </g>
+  <path d="M10 22 Q10.6 20 9.8 18 M12.4 22.6 Q12.6 20.4 13.8 18.6" stroke="#6e6052" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="11.6" cy="20" rx="0.5" ry="0.8" fill="#6e6052"/>
+  <!-- 잎 덩어리 셋 -->
+  <g class="svwk1tse4">
+    
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+      <path d="M2 11 Q1.4 6.6 5.4 6 Q7 3.4 10.2 4.4 Q12.6 2 15.4 3.8 Q18.8 2.8 20 6 Q23.2 7.2 22 11 Q22.6 14 19.4 14.6 Q17 16.2 14.6 14.6 Q12 16 9.6 14.8 Q7 16 5 14.4 Q1.6 14.4 2 11 Z" fill="#8fa682"/>
+    </g>
+    <path d="M4 11 Q4.4 8.6 6.8 8.2 Q8 6.4 10.4 7 M12.6 6 Q15 4.8 17 6.2 Q19.4 6.4 20 8.6" stroke="#b8c8aa" stroke-width="0.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+    <path d="M5 13.6 Q8 14.6 10 13.6 M14 13.8 Q17 14.8 19.6 13.4" stroke="#6a8460" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+    <!-- 잔잎 결 -->
+    <g stroke="#6f8a64" stroke-width="0.3" stroke-linecap="round">
+      <path d="M4 10 L5 9.4 M6 12 L7 11.6 M8 9 L9 8.6 M11 11 L12 10.4 M13 8 L14 7.6 M16 11 L17 10.6 M18 8.6 L19 8 M20 11.4 L21 11 M9.6 12.6 L10.6 12.2 M15 12.8 L16 12.4"/>
+    </g>
+    <!-- 은빛 반짝임 -->
+    <g fill="#e6eedc">
+      <ellipse cx="7" cy="8.6" rx="0.5" ry="0.2" class="svwk1tse5"/>
+      <ellipse cx="15.6" cy="6" rx="0.5" ry="0.2" class="svwk1tse6"/>
+      <ellipse cx="19" cy="11" rx="0.5" ry="0.2" class="svwk1tse7"/>
+    </g>
+    <!-- 열매 -->
+    <g fill="#4a3a52"><circle cx="6" cy="13" r="0.32"/><circle cx="11.4" cy="13.6" r="0.32"/><circle cx="17.2" cy="13.4" r="0.32"/><circle cx="14" cy="9.6" r="0.3"/><circle cx="8.6" cy="10.8" r="0.3"/></g>
+  </g>
+</svg>

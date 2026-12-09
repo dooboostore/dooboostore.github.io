@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-22 -22 44 44" data-foot="0.5 0.5"><style>
+    @keyframes juno_spin{to{transform:rotate(360deg)}}
+    @keyframes juno_tw{0%,100%{opacity:0.3}50%{opacity:0.8}}
+    .juno-spin{transform-box:view-box;transform-origin:0px 0px;animation:juno_spin 30s linear infinite}
+    .juno-tw{animation:juno_tw 2.4s ease-in-out infinite}
+  </style>
+  <!-- 주노 목성 탐사선 (위에서 본 모습): 120°씩 벌어진 긴 태양전지 날개 세 장(한 장 끝에는 자력계 상자), 육각 본체 위의 흰 고이득 안테나 접시. 실제처럼 1분에 2바퀴 돌며 안정을 잡는다 (여기선 천천히). 가운데 납 상자(복사 금고)가 접시 밑에 비친다 -->
+  <g class="juno-spin">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 날개 셋: 같은 그림을 120°씩 돌림 -->
+      <g>
+        <path d="M-1.6 -5 L-1.6 -19.4 Q0 -20.6 1.6 -19.4 L1.6 -5 Z" fill="#2f4f8f"/>
+      </g>
+      <g transform="rotate(120)"><path d="M-1.6 -5 L-1.6 -19.4 Q0 -20.6 1.6 -19.4 L1.6 -5 Z" fill="#2f4f8f"/></g>
+      <g transform="rotate(240)"><path d="M-1.6 -5 L-1.6 -15.6 L1.6 -15.6 L1.6 -5 Z" fill="#2f4f8f"/><path d="M0 -15.6 V-18.4" fill="none" stroke-width="0.5"/><rect x="-1.4" y="-20.6" width="2.8" height="2.4" rx="0.6" fill="#c9ccd4"/></g>
+    </g>
+    <!-- 날개 칸 선 · 반짝임 -->
+    <g fill="none" stroke="#7fa2dc" stroke-width="0.25">
+      <path d="M-1.6 -8 H1.6 M-1.6 -11 H1.6 M-1.6 -14 H1.6 M-1.6 -17 H1.6 M0 -5 V-19.4"/>
+      <path transform="rotate(120)" d="M-1.6 -8 H1.6 M-1.6 -11 H1.6 M-1.6 -14 H1.6 M-1.6 -17 H1.6 M0 -5 V-19.4"/>
+      <path transform="rotate(240)" d="M-1.6 -8 H1.6 M-1.6 -11 H1.6 M-1.6 -14 H1.6 M0 -5 V-15.6"/>
+    </g>
+    <g fill="#ffffff" class="juno-tw"><rect x="-1.2" y="-12.6" width="0.7" height="5" rx="0.3"/><rect transform="rotate(120)" x="-1.2" y="-16" width="0.7" height="4" rx="0.3"/></g>
+    <!-- 육각 본체 -->
+    <path d="M-5 0 L-2.5 -4.3 L2.5 -4.3 L5 0 L2.5 4.3 L-2.5 4.3 Z" fill="#d9a441" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
+    <path d="M-3.6 -2.4 L3.6 -2.4 M-3.6 2.4 L3.6 2.4" stroke="#b5832a" stroke-width="0.3" opacity="0.7"/>
+    <!-- 고이득 안테나 접시 -->
+    <circle r="3.8" fill="#f6f4ee" stroke="#5b4636" stroke-width="0.45"/>
+    <circle r="2.4" fill="none" stroke="#d9d4c8" stroke-width="0.35"/>
+    <path d="M0 -3.8 V-1 M3.3 1.9 L0.9 0.5 M-3.3 1.9 L-0.9 0.5" stroke="#b9b4aa" stroke-width="0.3"/>
+    <circle r="0.7" fill="#8a8f98"/>
+    <path d="M-2.6 -2 A3 3 0 0 1 0.4 -3.2" fill="none" stroke="#fff" stroke-width="0.6" stroke-linecap="round" opacity="0.9"/>
+  </g>
+</svg>

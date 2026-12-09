@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes s1jwpzjf_0{0%{transform:translate(0px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(0px, -0.1px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(0px, 0px)}}
+    @keyframes s1jwpzjf_1{0%{transform:translate(8px, 9.4px) rotate(3deg) translate(-8px, -9.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(8px, 9.4px) rotate(5deg) translate(-8px, -9.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(8px, 9.4px) rotate(3deg) translate(-8px, -9.4px)}}
+    .s1jwpzjfe2{transform-box:view-box;transform-origin:0 0;animation:s1jwpzjf_0 5s linear 0s infinite}
+    .s1jwpzjfe3{transform-box:view-box;transform-origin:0 0;animation:s1jwpzjf_1 5s linear 0s infinite}
+  </style>
+  <!-- 프티 픽퓌스 수녀 (영원한 성체 조배회): 어깨까지 덮는 검은 베일, 얼굴을 감싼 흰 두건과 가슴을 덮는 흰 깃(갱프), 땅에 끌리는 검은 수도복, 가슴의 작은 금빛 성체 해 문양, 허리에 늘어뜨린 묵주, 소매 속에 모은 두 손. 고개를 숙이고 조용히 기도한다 -->
+  <ellipse cx="8" cy="23.3" rx="4.8" ry="0.6" fill="#3b2a22" opacity="0.2"/>
+  <g class="s1jwpzjfe2">
+    
+    <!-- 뒤로 떨어지는 베일 -->
+    <path d="M4 5 Q3.2 10 3.6 14.4 Q5 15 6 14 L6 8 Z M12 5 Q12.8 10 12.4 14.4 Q11 15 10 14 L10 8 Z" fill="#1f1d22" stroke="#3e3640" stroke-width="0.32" stroke-linejoin="round"/>
+    <!-- 수도복 -->
+    <path d="M5 11 Q8 10 11 11 Q11.8 14 12 17 L12.8 22.8 Q8 23.6 3.2 22.8 L4 17 Q4.2 14 5 11 Z" fill="#26232a" stroke="#3e3640" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M10.6 11.8 Q11.4 14.6 11.4 17 L12.1 22.7 L12.8 22.8 L12 17 Q11.8 14 11 11 Z" fill="#000" opacity="0.3"/>
+    <path d="M5.4 17 Q5.1 20 4.6 22.6 M7 17.6 Q6.9 20.4 6.8 23 M9 17.6 Q9.1 20.4 9.2 23 M10.6 17 Q10.9 20 11.4 22.6" stroke="#121015" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+    <path d="M5 12.4 Q4.7 15 4.6 17.4" stroke="#fff" stroke-width="0.4" opacity="0.1" fill="none" stroke-linecap="round"/>
+    <!-- 묵주 -->
+    <path d="M9.4 15.6 Q9.6 18 9.2 20.2" stroke="#8a6a4e" stroke-width="0.12" fill="none"/>
+    <g fill="#5a3a2a"><circle cx="9.45" cy="16.2" r="0.14"/><circle cx="9.55" cy="16.8" r="0.14"/><circle cx="9.58" cy="17.4" r="0.14"/><circle cx="9.55" cy="18" r="0.14"/><circle cx="9.48" cy="18.6" r="0.14"/><circle cx="9.36" cy="19.2" r="0.14"/></g>
+    <path d="M9.2 19.8 L9.2 20.8 M8.8 20.2 L9.6 20.2" stroke="#d8b45a" stroke-width="0.18" stroke-linecap="round"/>
+    <!-- 흰 갱프 (가슴 덮개) -->
+    <path d="M5.2 10.6 Q8 9.8 10.8 10.6 Q11.2 12.2 10 13.4 Q8 14.2 6 13.4 Q4.8 12.2 5.2 10.6 Z" fill="#f8f7f2" stroke="#3e3640" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M6 12.6 Q8 13.4 10 12.6" stroke="#d8d4ca" stroke-width="0.2" fill="none"/>
+    <!-- 금빛 성체 해 문양 -->
+    <circle cx="8" cy="12" r="0.42" fill="#e8c46a" stroke="#a8843a" stroke-width="0.1"/>
+    <path d="M8 11.2 L8 10.9 M8 12.8 L8 13.1 M7.2 12 L6.9 12 M8.8 12 L9.1 12 M7.45 11.45 L7.25 11.25 M8.55 12.55 L8.75 12.75 M8.55 11.45 L8.75 11.25 M7.45 12.55 L7.25 12.75" stroke="#d8b45a" stroke-width="0.12" stroke-linecap="round"/>
+    <circle cx="8" cy="12" r="0.18" fill="#fbf6e6"/>
+    <!-- 소매 속에 모은 손 -->
+    <g stroke="#3e3640" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M5 12 Q3.8 13.4 4.4 15.4 Q6 16.2 7.8 15.6 L7.8 14.6 Q6 14.8 5.6 13.6 Z" fill="#26232a"/>
+      <path d="M11 12 Q12.2 13.4 11.6 15.4 Q10 16.2 8.2 15.6 L8.2 14.6 Q10 14.8 10.4 13.6 Z" fill="#26232a"/>
+    </g>
+    <path d="M7.4 14.8 Q8 14.4 8.6 14.8 L8.6 15.4 Q8 15.7 7.4 15.4 Z" fill="#f4d6bc" stroke="#3e3640" stroke-width="0.2"/>
+    <!-- 머리 (숙임 · 기도) -->
+    <g class="s1jwpzjfe3">
+      
+      <!-- 검은 베일 (머리 위) -->
+      <path d="M3.8 7 Q3.4 2 8 1.8 Q12.6 2 12.2 7 Q11.6 4.4 8 4.2 Q4.4 4.4 3.8 7 Z" fill="#1f1d22" stroke="#3e3640" stroke-width="0.34" stroke-linejoin="round"/>
+      <path d="M5.4 2.8 Q6.8 2.2 8.4 2.2" stroke="#fff" stroke-width="0.3" opacity="0.15" fill="none" stroke-linecap="round"/>
+      <!-- 흰 두건 (얼굴 테) -->
+      <path d="M4.4 6.4 Q4.2 3.2 8 3.1 Q11.8 3.2 11.6 6.4 Q11.8 9.4 10 10.2 Q8 11 6 10.2 Q4.2 9.4 4.4 6.4 Z" fill="#f8f7f2" stroke="#3e3640" stroke-width="0.32" stroke-linejoin="round"/>
+      <path d="M5.2 6.4 Q5.1 4 8 3.9 Q10.9 4 10.8 6.4 Q10.9 8.6 9.7 9.3 Q8 10 6.3 9.3 Q5.1 8.6 5.2 6.4 Z" fill="#f6dcc6" stroke="#3e3640" stroke-width="0.28" stroke-linejoin="round"/>
+      <path d="M5.2 4.6 Q8 4.2 10.8 4.6" stroke="#d8d4ca" stroke-width="0.2" fill="none"/>
+      <!-- 감은 눈, 평온한 미소 -->
+      <path d="M6.2 6.7 Q6.7 7.1 7.2 6.7 M8.8 6.7 Q9.3 7.1 9.8 6.7" stroke="#3a2a2a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+      <path d="M6.1 6 Q6.7 5.8 7.2 6 M8.8 6 Q9.3 5.8 9.9 6" stroke="#8a6a52" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+      <path d="M8 7 Q8.3 7.5 8 7.7" stroke="#d6a98c" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+      <path d="M7.5 8.4 Q8 8.7 8.5 8.4" stroke="#b5605a" stroke-width="0.22" fill="none" stroke-linecap="round"/>
+      <ellipse cx="6" cy="7.9" rx="0.55" ry="0.3" fill="#f19a96" opacity="0.45"/><ellipse cx="10" cy="7.9" rx="0.55" ry="0.3" fill="#f19a96" opacity="0.45"/>
+    </g>
+  </g>
+</svg>

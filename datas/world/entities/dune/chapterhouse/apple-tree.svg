@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 26"><style>
+    @keyframes cha_s{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+    @keyframes cha_p{0%{transform:translate(0,0) rotate(0);opacity:0}15%{opacity:1}100%{transform:translate(4px,10px) rotate(220deg);opacity:0}}
+    .cha-s{transform-box:fill-box;transform-origin:50% 100%;animation:cha_s 5s ease-in-out infinite}
+    .cha-p{transform-box:fill-box;transform-origin:center;animation:cha_p 7s ease-in infinite}.cha-p2{animation-delay:3.5s}
+  </style>
+  <!-- 성전의 사과나무: 센트럴 둘레 과수원의 나무. 굽은 갈색 줄기, 둥글게 다듬은 초록 우듬지에 빨간 사과가 점점이 열리고 흰 꽃도 몇 송이. 꽃잎이 하나씩 팔랑 떨어진다 -->
+  <ellipse cx="11" cy="25" rx="8" ry="0.9" fill="#3b5a2e" opacity="0.22"/>
+  <g class="cha-s">
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M9.6 25 C10 21.6 9.2 19 8 16.4 L9.4 15.8 C10.4 17.6 11 18.6 11.4 19 C11.8 17.4 12.6 16 13.8 15 L14.8 15.8 C13.4 17.4 12.6 19.4 12.6 21.6 C12.6 22.8 12.8 24 13 25 Z" fill="#8a5a3a"/>
+    <path d="M11 17.4 C4.6 18 0.8 15 1.2 10.6 C1.6 6.4 5 3 11 3 C17 3 20.4 6.4 20.8 10.6 C21.2 15 17.4 18 11 17.4 Z" fill="#6aa856"/>
+    <path d="M4 9 C4.4 6 7 4.2 11 4.2 C14 4.2 16.4 5.4 17.4 7.4 C14 6.2 9 6.6 4 9 Z" fill="#8cc870"/>
+  </g>
+  <g fill="#4f8a46" opacity="0.6"><circle cx="5" cy="13" r="1.4"/><circle cx="15.6" cy="14" r="1.4"/><circle cx="10" cy="15.4" r="1.2"/></g>
+  <g fill="#d94a3a" stroke="#5b4636" stroke-width="0.25"><circle cx="5.4" cy="11" r="0.9"/><circle cx="9" cy="13.4" r="0.9"/><circle cx="14" cy="11.6" r="0.9"/><circle cx="17" cy="9.4" r="0.85"/><circle cx="11.4" cy="8.4" r="0.85"/><circle cx="7" cy="7" r="0.8"/><circle cx="16.4" cy="14.4" r="0.8"/><circle cx="3.6" cy="14" r="0.75"/></g>
+  <g fill="#fff" opacity="0.7"><circle cx="5.1" cy="10.7" r="0.25"/><circle cx="8.7" cy="13.1" r="0.25"/><circle cx="13.7" cy="11.3" r="0.25"/><circle cx="16.7" cy="9.1" r="0.25"/><circle cx="11.1" cy="8.1" r="0.25"/></g>
+  <g fill="#fff6f0" stroke="#e8a0b0" stroke-width="0.15"><circle cx="13" cy="5.4" r="0.5"/><circle cx="4" cy="9.4" r="0.45"/><circle cx="18.6" cy="12" r="0.45"/></g>
+  <path d="M10.2 22 C10.4 20.4 10 19 9.4 17.8" stroke="#a87a54" stroke-width="0.35" fill="none"/>
+  <path d="M3.2 9.6 Q4.6 5.4 9 4" stroke="#fff" stroke-width="0.6" fill="none" opacity="0.4" stroke-linecap="round"/>
+  </g>
+  <g fill="#fff6f0" stroke="#e8a0b0" stroke-width="0.12"><ellipse cx="13" cy="6" rx="0.4" ry="0.25" class="cha-p"/><ellipse cx="5" cy="9" rx="0.4" ry="0.25" class="cha-p cha-p2"/></g>
+</svg>

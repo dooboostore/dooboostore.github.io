@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 16"><style>
+    @keyframes pffs_a{0%,100%{transform:skewX(0)}50%{transform:skewX(-3deg)}}
+    .pffs-a{transform-origin:11px 5px;animation:pffs_a 3.4s ease-in-out infinite}
+  </style>
+  <!-- 레알 생선 좌판: 나무 받침대 위에 짚을 깔고 은빛 청어·고등어·넙치·홍합 바구니를 늘어놓은 좌판, 바람에 펄럭이는 줄무늬 천막, 구리 저울 -->
+  <ellipse cx="11" cy="15.4" rx="10.6" ry="0.6" fill="#3b2e24" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2.4 15 L2.4 4.6 M19.6 15 L19.6 4.6" fill="none" stroke-width="0.6"/>
+    <g class="pffs-a"><path d="M0.8 5.6 L2.6 2 L19.4 2 L21.2 5.6 Z" fill="var(--awning, #fbf3e2)"/></g>
+    <rect x="1.4" y="9.6" width="19.2" height="1.6" rx="0.3" fill="#b88a56"/>
+    <path d="M2.6 11.2 L2.6 15 M19.4 11.2 L19.4 15 M11 11.2 L11 15" stroke-width="0.6"/>
+    <path d="M1.8 9.8 Q11 8.4 20.2 9.8" fill="#e9d08a"/>
+  </g>
+  <g class="pffs-a" fill="var(--stripe, #5a8ac0)"><path d="M3.6 2 L4.9 2 L4.1 5.6 L2.6 5.6 Z M7.4 2 L8.7 2 L8.3 5.6 L6.8 5.6 Z M11.2 2 L12.5 2 L12.5 5.6 L11 5.6 Z M15 2 L16.3 2 L16.7 5.6 L15.2 5.6 Z"/></g>
+  <path d="M0.8 5.6 Q2 6.4 3.2 5.6 Q4.4 6.4 5.6 5.6 Q6.8 6.4 8 5.6 Q9.2 6.4 10.4 5.6 Q11.6 6.4 12.8 5.6 Q14 6.4 15.2 5.6 Q16.4 6.4 17.6 5.6 Q18.8 6.4 21.2 5.6" fill="none" stroke="#5b4636" stroke-width="0.3"/>
+  <!-- 생선들 -->
+  <g stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round">
+    <path d="M2.8 9.2 Q4.4 8 6 9 L6.8 8.4 L6.6 9.6 Z" fill="#b8cad6"/>
+    <path d="M4.4 9.6 Q6 8.6 7.6 9.4 L8.4 8.8 L8.2 10 Z" fill="#9fb8c8"/>
+    <path d="M7.6 9 Q9.4 7.6 11.2 8.8 L12 8.2 L11.8 9.4 Z" fill="#7a9ab8"/>
+    <path d="M8.8 9.6 Q10.6 8.6 12.2 9.4 L13 8.8 L12.8 10 Z" fill="#c8d6e0"/>
+    <ellipse cx="15" cy="9" rx="1.8" ry="0.9" fill="#d8c0a0"/>
+    <path d="M16.6 8.6 L19 8.6 L18.6 10 L17 10 Z" fill="#c99a5a"/>
+  </g>
+  <g fill="#3a4a6a"><ellipse cx="17.4" cy="8.4" rx="0.4" ry="0.25"/><ellipse cx="18.2" cy="8.3" rx="0.4" ry="0.25"/><ellipse cx="17.8" cy="8" rx="0.4" ry="0.25"/></g>
+  <g fill="#2e2220"><circle cx="3.4" cy="8.9" r="0.15"/><circle cx="5" cy="9.3" r="0.15"/><circle cx="8.2" cy="8.7" r="0.15"/><circle cx="9.4" cy="9.3" r="0.15"/></g>
+  <path d="M8.2 8.4 Q9.6 8 10.8 8.6" stroke="#9fd0e8" stroke-width="0.2" fill="none"/>
+  <g fill="#e6a58a" opacity="0.8"><circle cx="14.4" cy="8.8" r="0.2"/><circle cx="15.6" cy="9.1" r="0.2"/><circle cx="15" cy="8.6" r="0.15"/></g>
+  <!-- 구리 저울 -->
+  <path d="M5 2.4 L5 4.6 M3.8 4.6 L6.2 4.6 M3.8 4.6 L3.4 5.8 L4.2 5.8 Z M6.2 4.6 L5.8 5.8 L6.6 5.8 Z" stroke="#c98a3a" stroke-width="0.25" fill="#e9b060"/>
+  <!-- 받침 아래 바구니 -->
+  <g stroke="#5b4636" stroke-width="0.3"><path d="M4 15 L4.4 12.6 L8.4 12.6 L8.8 15 Z M13.6 15 L14 12.6 L17.6 12.6 L18 15 Z" fill="#c99a5a"/></g>
+  <g stroke="#a36a2e" stroke-width="0.18"><path d="M4.4 13.6 H8.4 M14 13.6 H17.6 M6.4 12.6 V15 M15.8 12.6 V15"/></g>
+  <path d="M14.2 12.6 Q15.8 11.6 17.4 12.6" fill="#b8cad6" stroke="#5b4636" stroke-width="0.2"/>
+</svg>

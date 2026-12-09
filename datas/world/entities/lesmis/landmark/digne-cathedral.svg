@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -7 40 59"><style>
+    @keyframes s1cvko1x_0{0%{transform:translate(9.5px, 5.6px) rotate(-16deg) translate(-9.5px, -5.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(9.5px, 5.6px) rotate(16deg) translate(-9.5px, -5.6px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(9.5px, 5.6px) rotate(-16deg) translate(-9.5px, -5.6px)}}
+    @keyframes s1cvko1x_1{0%{transform:translate(9.5px, -2px) rotate(-24deg)}4.167%{transform:translate(11.68px, -2.78px) rotate(-12.3deg)}8.333%{transform:translate(13.98px, -3.08px) rotate(0.5deg)}12.5%{transform:translate(16.29px, -2.84px) rotate(14.1deg)}16.667%{transform:translate(18.47px, -2.07px) rotate(28deg)}20.833%{transform:translate(20.4px, -0.79px) rotate(42.5deg)}25%{transform:translate(21.92px, 0.95px) rotate(58.7deg)}29.167%{transform:translate(22.86px, 3.06px) rotate(77.9deg)}33.333%{transform:translate(23.01px, 5.37px) rotate(100deg)}37.5%{transform:translate(22.27px, 7.55px) rotate(121.4deg)}41.667%{transform:translate(20.77px, 9.3px) rotate(145.2deg)}45.833%{transform:translate(18.71px, 10.36px) rotate(162.6deg)}50%{transform:translate(16.45px, 10.86px) rotate(174.1deg)}54.167%{transform:translate(14.13px, 10.96px) rotate(-177.5deg)}58.333%{transform:translate(11.82px, 10.75px) rotate(-170.6deg)}62.5%{transform:translate(9.55px, 10.27px) rotate(-164deg)}66.667%{transform:translate(7.36px, 9.52px) rotate(-156.8deg)}70.833%{transform:translate(5.28px, 8.48px) rotate(-147.4deg)}75%{transform:translate(3.45px, 7.06px) rotate(-132.6deg)}79.167%{transform:translate(2.19px, 5.13px) rotate(-105deg)}83.333%{transform:translate(2.13px, 2.84px) rotate(-73.8deg)}87.5%{transform:translate(3.22px, 0.83px) rotate(-43.3deg)}91.667%{transform:translate(5.11px, -0.5px) rotate(-25deg)}95.833%{transform:translate(7.27px, -1.34px) rotate(-17.4deg)}100%{transform:translate(9.5px, -2px) rotate(0deg)}}
+    .s1cvko1xe2{transform-box:view-box;transform-origin:0 0;animation:s1cvko1x_0 2.4s linear 0s infinite}
+    .s1cvko1xe3{transform-box:view-box;transform-origin:0 0;animation:s1cvko1x_1 9s linear 0s infinite}
+  </style>
+  <!-- 디뉴 생제롬 대성당: 언덕 위 고딕 성당, 꿀빛 돌의 높은 사각 종탑 꼭대기에 프로방스식 쇠창살 종집(종이 흔들림), 긴 신랑의 뾰족 창과 장미창, 버팀벽, 붉은 기와. 종이 좌우로 흔들리고 비둘기가 종탑 위를 맴돈다 -->
+  <ellipse cx="20" cy="50.4" rx="19" ry="1.2" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 신랑 지붕 + 벽 -->
+    <path d="M14 28 L27 20 L40 28 Z" fill="#c96a4c"/>
+    <rect x="15" y="27.4" width="24" height="22.4" rx="0.6" fill="#ecd6aa"/>
+    <!-- 버팀벽 -->
+    <path d="M21 49.8 L21 32 L22.6 30.4 L24.2 32 L24.2 49.8 Z M29.4 49.8 L29.4 32 L31 30.4 L32.6 32 L32.6 49.8 Z" fill="#e0c690"/>
+    <!-- 종탑 -->
+    <rect x="3" y="14" width="13" height="35.8" rx="0.6" fill="#e6cc96"/>
+    <path d="M2 14.6 L17 14.6 L17 12.8 L2 12.8 Z" fill="#d8bc84"/>
+    <!-- 쇠창살 종집 (돔 모양) -->
+    <path d="M4.4 12.8 L4.4 7.4 Q4.4 2 9.5 1.6 Q14.6 2 14.6 7.4 L14.6 12.8" fill="none" stroke="#3a3436" stroke-width="0.6"/>
+    <path d="M9.5 1.6 L9.5 -0.6" stroke="#3a3436" stroke-width="0.6"/>
+    <path d="M8.4 -0.2 L10.6 -0.2" stroke="#3a3436" stroke-width="0.5"/>
+  </g>
+  <!-- 종집 쇠 무늬 -->
+  <path d="M6.2 12.8 L6.2 5.4 Q7.6 3 9.5 2.6 Q11.4 3 12.8 5.4 L12.8 12.8 M4.4 7.6 L14.6 7.6 M4.6 10.2 L14.4 10.2" stroke="#3a3436" stroke-width="0.3" fill="none"/>
+  <path d="M5 4.8 Q6 5.6 5 6.6 M14 4.8 Q13 5.6 14 6.6" stroke="#3a3436" stroke-width="0.25" fill="none"/>
+  <!-- 흔들리는 종 -->
+  <g class="s1cvko1xe2">
+    
+    <path d="M7.6 10.4 Q7.6 6.2 9.5 6 Q11.4 6.2 11.4 10.4 L12 11 L7 11 Z" fill="#c9a04a" stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round"/>
+    <circle cx="9.5" cy="11.4" r="0.45" fill="#8a6a2a"/>
+    <path d="M8.4 7 Q8.2 8.6 8.4 10" stroke="#fff" stroke-width="0.3" opacity="0.4" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 종탑 창과 시계 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <path d="M7.4 22 L7.4 18 Q9.5 15.6 11.6 18 L11.6 22 Z" fill="#4a5a6a"/>
+    <circle cx="9.5" cy="27.4" r="2.4" fill="#fbf6e6"/>
+    <path d="M8 36 L8 32.6 Q9.5 30.8 11 32.6 L11 36 Z" fill="#4a5a6a"/>
+    <!-- 정문 -->
+    <path d="M6 49.8 L6 43.4 Q9.5 39 13 43.4 L13 49.8 Z" fill="#6a4a36"/>
+  </g>
+  <path d="M9.5 18 L9.5 22 M8 33 L8.4 35.6 M9.5 32 L9.5 36 M11 33 L10.6 35.6" stroke="#2c3440" stroke-width="0.25"/>
+  <path d="M9.5 27.4 L9.5 25.8 M9.5 27.4 L10.6 27.8" stroke="#3a2e28" stroke-width="0.35" stroke-linecap="round"/>
+  <path d="M7 43.6 Q9.5 40.6 12 43.6 M9.5 41.4 L9.5 49.8" stroke="#4a3426" stroke-width="0.3" fill="none"/>
+  <!-- 신랑 장미창·뾰족창 -->
+  <circle cx="27" cy="31.4" r="2.6" fill="#6a8ab8" stroke="#5b4636" stroke-width="0.4"/>
+  <path d="M27 28.8 L27 34 M24.4 31.4 L29.6 31.4 M25.2 29.6 L28.8 33.2 M28.8 29.6 L25.2 33.2" stroke="#e8c46a" stroke-width="0.24"/>
+  <circle cx="27" cy="31.4" r="0.7" fill="#e8706a"/>
+  <g fill="#6a8ab8" stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <path d="M17 45 L17 38.4 Q18.4 35.8 19.8 38.4 L19.8 45 Z"/>
+    <path d="M25.6 45 L25.6 38.4 Q27 35.8 28.4 38.4 L28.4 45 Z"/>
+    <path d="M34.2 45 L34.2 38.4 Q35.6 35.8 37 38.4 L37 45 Z"/>
+  </g>
+  <path d="M18.4 37.4 L18.4 45 M27 37.4 L27 45 M35.6 37.4 L35.6 45 M17 41.4 L19.8 41.4 M25.6 41.4 L28.4 41.4 M34.2 41.4 L37 41.4" stroke="#e8c46a" stroke-width="0.22"/>
+  <!-- 돌 쌓은 결 -->
+  <path d="M3.4 20 L15.6 20 M3.4 30.6 L15.6 30.6 M3.4 38.6 L15.6 38.6 M15.4 36 L39 36 M15.4 46.4 L39 46.4" stroke="#cdb07a" stroke-width="0.3"/>
+  <path d="M5 16 L5 48 M16 29 L16 48" stroke="#fff" stroke-width="0.6" opacity="0.3"/>
+  <!-- 기와 줄 -->
+  <path d="M18 26 L27 20.6 M22 24 L36 24 M16.4 27 L38 27" stroke="#a8503a" stroke-width="0.25"/>
+  <!-- 밤 불빛 -->
+  <g fill="#ffd27a" style="opacity: calc(var(--night, 0) * 0.75)">
+    <path d="M17 45 L17 38.4 Q18.4 35.8 19.8 38.4 L19.8 45 Z"/><path d="M25.6 45 L25.6 38.4 Q27 35.8 28.4 38.4 L28.4 45 Z"/><path d="M34.2 45 L34.2 38.4 Q35.6 35.8 37 38.4 L37 45 Z"/><circle cx="27" cy="31.4" r="2.4"/>
+  </g>
+  <!-- 맴도는 비둘기 -->
+  <g class="s1cvko1xe3">
+    
+    <path d="M-1.2 0 Q0 -1 1.2 0 M0 0 L0.4 0.4" stroke="#8a929a" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

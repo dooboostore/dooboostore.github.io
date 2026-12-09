@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 7"><style>
+    @keyframes pftv_b{0%{transform:scale(.3);opacity:0}40%{opacity:.8}100%{transform:scale(1.2);opacity:0}}
+    .pftv-b{transform-box:fill-box;transform-origin:center;animation:pftv_b 3s ease-out infinite}
+  </style>
+  <!-- 무두질 통: 나무껍질 우린 물(탄닌)에 가죽을 오래 담가 부드럽고 질기게 만드는 둥근 나무통. 물빛은 진한 적갈색, 가끔 거품이 뽀글 -->
+  <ellipse cx="6" cy="6.6" rx="5.8" ry="0.4" fill="#3b2e24" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <path d="M0.6 2.4 L1 6 Q6 7 11 6 L11.4 2.4 Z" fill="#a37a4a"/>
+    <ellipse cx="6" cy="2.4" rx="5.4" ry="1.4" fill="#8a5a36"/>
+    <ellipse cx="6" cy="2.5" rx="4.7" ry="1.05" fill="var(--liquor, #8a4a2a)"/>
+  </g>
+  <g stroke="#6a4428" stroke-width="0.3" fill="none"><path d="M0.8 4 Q6 5 11.2 4 M0.9 5.2 Q6 6.2 11.1 5.2"/></g>
+  <g stroke="#c4935e" stroke-width="0.15"><path d="M3 3.6 V6.3 M6 3.9 V6.6 M9 3.6 V6.3"/></g>
+  <path d="M3.4 2.2 Q4.4 1.8 5.4 2.2" stroke="#d9a878" stroke-width="0.25" fill="none"/>
+  <g fill="#e8b898"><circle class="pftv-b" cx="7.4" cy="2.6" r="0.3"/><circle class="pftv-b" cx="4.2" cy="2.8" r="0.22" style="animation-delay:1.4s"/></g>
+  <path d="M8.6 2 L10.4 0.2" stroke="#7a5236" stroke-width="0.4" stroke-linecap="round"/>
+</svg>

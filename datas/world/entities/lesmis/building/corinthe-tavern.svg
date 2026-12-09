@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 40 46"><style>
+    @keyframes s23nlt4_0{0%{opacity:0.3}25%{opacity:0.7}50%{opacity:0.4}75%{opacity:0.6}100%{opacity:0.3}}
+    @keyframes s23nlt4_1{0%{opacity:0.5}25%{opacity:0.85}50%{opacity:0.55}75%{opacity:0.8}100%{opacity:0.5}}
+    @keyframes s23nlt4_2{0%{opacity:0.8}25%{opacity:0.5}50%{opacity:0.85}75%{opacity:0.55}100%{opacity:0.8}}
+    @keyframes s23nlt4_3{0%{transform:translate(37.6px, 26px) rotate(-8deg) translate(-37.6px, -26px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(37.6px, 26px) rotate(8deg) translate(-37.6px, -26px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(37.6px, 26px) rotate(-8deg) translate(-37.6px, -26px)}}
+    .s23nlt4e4{animation:s23nlt4_0 2.6s linear 0s infinite}
+    .s23nlt4e5{animation:s23nlt4_1 3s linear 0s infinite}
+    .s23nlt4e6{animation:s23nlt4_2 3.4s linear 0s infinite}
+    .s23nlt4e7{transform-box:view-box;transform-origin:0 0;animation:s23nlt4_3 3s linear 0s infinite}
+  </style>
+  <!-- 코랭트 주점 (샹브르리 거리, ABC의 벗들의 요새): 좁고 높은 낡은 3층 집, 1층 술집 정면의 초록 칠 나무 진열창과 포도송이 간판('CORINTHE'), 이층 창마다 내다 걸린 덧문, 꼭대기 다락창, 문 앞 술통 탁자와 의자, 처마에 매달린 기름 등. 창 안 불빛이 일렁이고 포도 간판이 흔들린다 -->
+  <ellipse cx="20" cy="41" rx="19" ry="1.2" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="26" y="-2" width="3" height="6" rx="0.4" fill="#b8644a"/>
+    <!-- 지붕 + 다락창 -->
+    <path d="M4 6 L9 0.6 L31 0.6 L36 6 Z" fill="#5e6a7a"/>
+    <path d="M16.4 5 L16.4 2.4 L20 0 L23.6 2.4 L23.6 5 Z" fill="#e6d8bc"/>
+    <!-- 벽 -->
+    <rect x="5" y="5.4" width="30" height="35" rx="0.6" fill="#e6d8bc"/>
+    <!-- 1층 술집 정면 (초록 칠 나무) -->
+    <rect x="5" y="27" width="30" height="13.4" rx="0.4" fill="#3f6a4a"/>
+  </g>
+  <rect x="18.2" y="2.6" width="3.6" height="2.4" rx="0.3" fill="#4a5a6e" stroke="#5b4636" stroke-width="0.3"/>
+  <!-- 벗겨진 회벽 -->
+  <path d="M29 12 Q31 11 32 12.6 Q30.6 13.6 29 12 Z M7 20 Q8.6 19.4 9 20.8 Q7.8 21.4 7 20 Z" fill="#c9b494"/>
+  <path d="M29.4 12.2 L31.2 12.2 M7.2 20.2 L8.6 20.2" stroke="#b8a07a" stroke-width="0.2"/>
+  <!-- 2·3층 창 + 덧문 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <rect x="9" y="8.4" width="4" height="5.6" rx="0.4" fill="#4a5a6e"/><rect x="18" y="8.4" width="4" height="5.6" rx="0.4" fill="#4a5a6e"/><rect x="27" y="8.4" width="4" height="5.6" rx="0.4" fill="#4a5a6e"/>
+    <rect x="9" y="17.4" width="4" height="5.6" rx="0.4" fill="#f2c66a"/><rect x="18" y="17.4" width="4" height="5.6" rx="0.4" fill="#4a5a6e"/><rect x="27" y="17.4" width="4" height="5.6" rx="0.4" fill="#f2c66a"/>
+    <g fill="#9aa88a"><rect x="7.6" y="8.2" width="1.3" height="6" rx="0.3"/><rect x="13.1" y="8.2" width="1.3" height="6" rx="0.3"/><rect x="16.6" y="8.2" width="1.3" height="6" rx="0.3"/><rect x="22.1" y="8.2" width="1.3" height="6" rx="0.3"/><rect x="25.6" y="17.2" width="1.3" height="6" rx="0.3"/><rect x="31.1" y="17.2" width="1.3" height="6" rx="0.3"/></g>
+  </g>
+  <path d="M11 8.4 L11 14 M20 8.4 L20 14 M29 8.4 L29 14 M11 17.4 L11 23 M20 17.4 L20 23 M29 17.4 L29 23 M9 11.2 L13 11.2 M18 11.2 L22 11.2 M27 11.2 L31 11.2 M9 20.2 L13 20.2 M18 20.2 L22 20.2 M27 20.2 L31 20.2" stroke="#e6d8bc" stroke-width="0.25"/>
+  <!-- 창 불빛 일렁임 -->
+  <g fill="#ffd98a"><rect x="9" y="17.4" width="4" height="5.6" rx="0.4" class="s23nlt4e4"/></g>
+  <!-- 층 띠 -->
+  <path d="M5 15.8 L35 15.8 M5 24.8 L35 24.8" stroke="#cdb894" stroke-width="0.7"/>
+  <!-- 술집 간판 판 -->
+  <rect x="7" y="27.6" width="26" height="3" rx="0.4" fill="#2c4a36" stroke="#5b4636" stroke-width="0.3"/>
+  <text x="20" y="29.85" font-size="2" font-family="Georgia, serif" font-weight="700" text-anchor="middle" fill="#e8c46a" textLength="18" lengthAdjust="spacingAndGlyphs">CORINTHE</text>
+  <!-- 진열창 둘 + 문 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <rect x="7" y="31.6" width="9" height="6.4" rx="0.4" fill="#f2c66a"/>
+    <rect x="24" y="31.6" width="9" height="6.4" rx="0.4" fill="#f2c66a"/>
+    <rect x="17.4" y="31.4" width="5.2" height="9" rx="0.4" fill="#5a3a2a"/>
+  </g>
+  <g fill="#ffd98a"><rect x="7" y="31.6" width="9" height="6.4" rx="0.4" class="s23nlt4e5"/><rect x="24" y="31.6" width="9" height="6.4" rx="0.4" class="s23nlt4e6"/></g>
+  <path d="M10 31.6 L10 38 M13 31.6 L13 38 M7 34.8 L16 34.8 M27 31.6 L27 38 M30 31.6 L30 38 M24 34.8 L33 34.8" stroke="#2c4a36" stroke-width="0.35"/>
+  <!-- 창 안: 술병과 잔 실루엣 -->
+  <g fill="#6a3a2a" opacity="0.55"><rect x="8" y="36.6" width="0.6" height="1.4"/><rect x="11" y="36.9" width="0.6" height="1.1"/><rect x="25" y="36.6" width="0.6" height="1.4"/><rect x="31" y="36.9" width="0.6" height="1.1"/></g>
+  <path d="M18.4 32.4 L21.6 32.4 L21.6 35.4 L18.4 35.4 Z" fill="none" stroke="#3a2418" stroke-width="0.3"/>
+  <circle cx="21.8" cy="36.4" r="0.28" fill="#e8c46a"/>
+  <!-- 포도송이 간판 (흔들림) -->
+  <path d="M35 26 L38.4 26" stroke="#3a3436" stroke-width="0.4" stroke-linecap="round"/>
+  <g class="s23nlt4e7">
+    
+    <path d="M37.6 26 L37.6 27" stroke="#3a3436" stroke-width="0.25"/>
+    <g fill="#7a4a8a" stroke="#4a2a52" stroke-width="0.16"><circle cx="37" cy="27.6" r="0.55"/><circle cx="38.2" cy="27.6" r="0.55"/><circle cx="36.4" cy="28.6" r="0.55"/><circle cx="37.6" cy="28.6" r="0.55"/><circle cx="38.8" cy="28.6" r="0.55"/><circle cx="37" cy="29.6" r="0.55"/><circle cx="38.2" cy="29.6" r="0.55"/><circle cx="37.6" cy="30.6" r="0.55"/></g>
+    <path d="M37.6 27 Q38.6 26.2 39.4 27 Q38.6 27.6 37.6 27 Z" fill="#6a9a4a" stroke="#3a5a2a" stroke-width="0.14"/>
+  </g>
+  <!-- 처마 기름 등 -->
+  <path d="M5 26.6 L2.4 26.6 L2.4 27.4" stroke="#3a3436" stroke-width="0.35" fill="none"/>
+  <path d="M1.6 27.4 L3.2 27.4 L2.9 29.4 L1.9 29.4 Z" fill="#ffe6a0" stroke="#3a3436" stroke-width="0.25" style="opacity: calc(0.6 + var(--night, 0) * 0.4)"/>
+  <!-- 문 앞 술통 탁자 + 의자 -->
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+    <path d="M24.6 40.6 Q24.4 38.6 24.6 36.8 Q26 36.4 27.4 36.8 Q27.6 38.6 27.4 40.6 Z" fill="#b8885a"/>
+    <ellipse cx="26" cy="36.8" rx="1.4" ry="0.4" fill="#c9a06e"/>
+    <path d="M29.4 40.6 L29.4 38 L31.4 38 L31.4 40.6 M29.4 38 L29.6 35.6" fill="none" stroke-width="0.4"/>
+  </g>
+  <path d="M24.5 38 Q26 38.4 27.5 38 M24.5 39.6 Q26 40 27.5 39.6" stroke="#6e6a66" stroke-width="0.3" fill="none"/>
+  <path d="M25.4 36.6 L25.4 35.6 L26 35.6 L26 36.6" fill="#3e5a3a" stroke="#2a3a2a" stroke-width="0.14"/>
+  <path d="M6 6 L6 26.6" stroke="#fff" stroke-width="0.5" opacity="0.3"/>
+  <g fill="#ffd27a" style="opacity: calc(var(--night, 0) * 0.8)"><rect x="27" y="17.4" width="4" height="5.6" rx="0.4"/><rect x="18" y="8.4" width="4" height="5.6" rx="0.4"/></g>
+</svg>

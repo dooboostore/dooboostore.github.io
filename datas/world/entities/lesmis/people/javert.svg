@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes s1t0fieo_0{0%{transform:translate(0px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(0px, -0.12px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(0px, 0px)}}
+    @keyframes s1t0fieo_1{0%{transform:translate(8px, 9px) rotate(-1deg) translate(-8px, -9px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(8px, 9px) rotate(1deg) translate(-8px, -9px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(8px, 9px) rotate(-1deg) translate(-8px, -9px)}}
+    @keyframes s1t0fieo_2{0%{ry:0.36px}94%{ry:0.36px}97%{ry:0.05px}100%{ry:0.36px}}
+    @keyframes s1t0fieo_3{0%{ry:0.36px}94%{ry:0.36px}97%{ry:0.05px}100%{ry:0.36px}}
+    .s1t0fieoe4{transform-box:view-box;transform-origin:0 0;animation:s1t0fieo_0 4.2s linear 0s infinite}
+    .s1t0fieoe5{transform-box:view-box;transform-origin:0 0;animation:s1t0fieo_1 7.2s linear 0s infinite}
+    .s1t0fieoe6{animation:s1t0fieo_2 5.4s linear 0s infinite}
+    .s1t0fieoe7{animation:s1t0fieo_3 5.4s linear 0s infinite}
+  </style>
+  <!-- 자베르 경감: 가로로 쓴 검은 이각모와 삼색 휘장, 어깨 망토가 겹친 긴 남색 외투, 높게 세운 깃, 짙은 구레나룻과 꾹 다문 입, 회색 장갑에 쥔 손잡이 지팡이, 반짝이는 장화. 꼿꼿이 서서 숨 쉬고 눈을 가늘게 뜬다 -->
+  <ellipse cx="8" cy="23.3" rx="4.6" ry="0.6" fill="#22303a" opacity="0.2"/>
+  <g stroke="#3e3640" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6.2 19 L6.1 22.2 L7.7 22.2 L7.8 19 Z" fill="#26262e"/>
+    <path d="M8.2 19 L8.3 22.2 L9.9 22.2 L9.8 19 Z" fill="#26262e"/>
+    <path d="M5.6 22.9 Q5.6 21.8 6.4 21.8 L7.8 21.9 Q8 22.8 7.7 23.1 L5.9 23.1 Z" fill="#17161b"/>
+    <path d="M10.4 22.9 Q10.4 21.8 9.6 21.8 L8.2 21.9 Q8 22.8 8.3 23.1 L10.1 23.1 Z" fill="#17161b"/>
+  </g>
+  <path d="M6 22.3 Q6.6 22.1 7.2 22.3 M8.8 22.3 Q9.4 22.1 10 22.3" stroke="#fff" stroke-width="0.25" opacity="0.45" stroke-linecap="round"/>
+  <g class="s1t0fieoe4">
+    
+    <!-- 외투: 곧게 떨어지는 긴 자락 -->
+    <path d="M5 11.4 Q8 10.6 11 11.4 L11.8 16 L12.2 20.4 Q8 21 3.8 20.4 L4.2 16 Z" fill="#2f3a4e" stroke="#3e3640" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M8 13.4 L8 20.8" stroke="#1e2533" stroke-width="0.3"/>
+    <g fill="#c9a86a" stroke="#3e3640" stroke-width="0.12"><circle cx="7.4" cy="17.2" r="0.22"/><circle cx="7.4" cy="18.4" r="0.22"/><circle cx="7.4" cy="19.6" r="0.22"/><circle cx="8.6" cy="17.2" r="0.22"/><circle cx="8.6" cy="18.4" r="0.22"/><circle cx="8.6" cy="19.6" r="0.22"/></g>
+    <path d="M10.4 16.4 Q11.4 18.4 11.6 20.4 L12.2 20.4 L11.8 16 Z" fill="#000" opacity="0.18"/>
+    <path d="M4.9 17 Q4.6 18.6 4.4 20.2 M6.1 18 Q6 19.2 6.2 20.6 M9.9 18 Q10 19.2 9.8 20.6" stroke="#1e2533" stroke-width="0.24" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <!-- 어깨 망토 (두 겹) -->
+    <path d="M4.2 11.6 Q8 10 11.8 11.6 Q12.6 14 12.4 15.8 Q8 16.8 3.6 15.8 Q3.4 14 4.2 11.6 Z" fill="#364257" stroke="#3e3640" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M4 12 Q8 10.6 12 12 Q12.5 13.4 12.4 14.2 Q8 15.2 3.6 14.2 Q3.5 13.4 4 12 Z" fill="#3e4b62" stroke="#3e3640" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M5.4 14.4 Q5.6 15.2 5.4 15.9 M8 14.8 L8 16.3 M10.6 14.4 Q10.4 15.2 10.6 15.9" stroke="#26304a" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+    <path d="M4.6 12.6 Q6 11.8 7.4 11.7" stroke="#fff" stroke-width="0.4" opacity="0.18" fill="none" stroke-linecap="round"/>
+    <!-- 팔: 망토 아래로 나온 소매, 회색 장갑 -->
+    <g stroke="#3e3640" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M3.8 15.2 L3.5 17.6 L4.9 17.8 L5.1 15.6 Z" fill="#2f3a4e"/>
+      <path d="M3.4 17.6 Q3.2 18.8 4.1 18.9 Q5 18.8 4.9 17.7 Z" fill="#8a8d94"/>
+      <path d="M12.2 15.2 L12.5 17.6 L11.1 17.8 L10.9 15.6 Z" fill="#2f3a4e"/>
+      <path d="M12.6 17.6 Q12.8 18.8 11.9 18.9 Q11 18.8 11.1 17.7 Z" fill="#8a8d94"/>
+      <!-- 지팡이: 은 손잡이 -->
+      <path d="M12.1 17.6 L13.2 23" fill="none" stroke="#3a2a22" stroke-width="0.5"/>
+      <circle cx="12" cy="17.2" r="0.42" fill="#d8dde2" stroke-width="0.22"/>
+    </g>
+    <path d="M11.3 18.2 Q11.9 18.5 12.5 18.2" stroke="#5e6168" stroke-width="0.18" fill="none" stroke-linecap="round"/>
+    <!-- 높은 깃 + 검은 스톡 -->
+    <path d="M6.2 9.6 L6.4 11.8 Q8 12.4 9.6 11.8 L9.8 9.6 Q8 10.4 6.2 9.6 Z" fill="#2a3446" stroke="#3e3640" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M7.2 10.2 Q8 10.7 8.8 10.2 L8.7 11.2 Q8 11.6 7.3 11.2 Z" fill="#16151a"/>
+    <!-- 목 -->
+    <path d="M7.2 8.9 L7.25 10.3 Q8 10.7 8.75 10.3 L8.8 8.9 Z" fill="#e8c2a2" stroke="#3e3640" stroke-width="0.3"/>
+    <path d="M7.25 9.3 Q8 9.8 8.75 9.3 L8.75 9.8 Q8 10.3 7.25 9.8 Z" fill="#c89c7c" opacity="0.7"/>
+    <!-- 머리 -->
+    <g class="s1t0fieoe5">
+      
+      <path d="M4.7 6 Q4.6 3 8 2.9 Q11.4 3 11.3 6 Q11.4 8.6 10 9.4 Q8 10.2 6 9.4 Q4.6 8.6 4.7 6 Z" fill="#f1cbab" stroke="#3e3640" stroke-width="0.36" stroke-linejoin="round"/>
+      <path d="M4.8 6.3 Q4 6.2 4.1 7 Q4.2 7.7 4.9 7.5 M11.2 6.3 Q12 6.2 11.9 7 Q11.8 7.7 11.1 7.5" fill="#e8c2a2" stroke="#3e3640" stroke-width="0.3"/>
+      <!-- 짙은 구레나룻 -->
+      <path d="M4.8 5 Q4.6 7 5.2 8.4 Q5.6 8.9 6.1 8.6 Q5.6 7.4 5.7 5.4 Z" fill="#2f2622" stroke="#3e3640" stroke-width="0.22"/>
+      <path d="M11.2 5 Q11.4 7 10.8 8.4 Q10.4 8.9 9.9 8.6 Q10.4 7.4 10.3 5.4 Z" fill="#2f2622" stroke="#3e3640" stroke-width="0.22"/>
+      <path d="M5.1 6 L5.2 7.6 M10.9 6 L10.8 7.6" stroke="#5a4a42" stroke-width="0.15" stroke-linecap="round"/>
+      <!-- 눈썹: 안쪽으로 내려 매서운 -->
+      <path d="M6 5.3 L7.4 5.8 M10 5.3 L8.6 5.8" stroke="#2f2622" stroke-width="0.48" stroke-linecap="round"/>
+      <g fill="#2a2228">
+        <ellipse cx="6.75" cy="6.55" rx="0.42" ry="0.36" class="s1t0fieoe6"/>
+        <ellipse cx="9.25" cy="6.55" rx="0.42" ry="0.36" class="s1t0fieoe7"/>
+      </g>
+      <circle cx="6.88" cy="6.42" r="0.12" fill="#fff"/><circle cx="9.38" cy="6.42" r="0.12" fill="#fff"/>
+      <path d="M8 6.3 Q8.5 7.3 8.1 7.7 Q7.8 7.8 7.6 7.6" stroke="#c89c7c" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+      <path d="M7.3 8.55 L8.7 8.55" stroke="#8a4a42" stroke-width="0.26" stroke-linecap="round"/>
+      <path d="M6.4 8.2 Q6.6 8.7 6.9 8.9 M9.6 8.2 Q9.4 8.7 9.1 8.9" stroke="#c89c7c" stroke-width="0.18" fill="none" stroke-linecap="round"/>
+      <!-- 이각모: 가로로 놓인 반달, 앞 테두리, 삼색 휘장 -->
+      <path d="M2.4 4.6 Q3 1 8 0.8 Q13 1 13.6 4.6 Q11.8 3.6 8 3.6 Q4.2 3.6 2.4 4.6 Z" fill="#1d1c22" stroke="#3e3640" stroke-width="0.36" stroke-linejoin="round"/>
+      <path d="M2.6 4.4 Q4.4 3.2 8 3.2 Q11.6 3.2 13.4 4.4" stroke="#c9a86a" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+      <path d="M4.6 2.4 Q6.4 1.4 8.4 1.4" stroke="#fff" stroke-width="0.3" opacity="0.2" fill="none" stroke-linecap="round"/>
+      <circle cx="8" cy="2.2" r="0.75" fill="#3f63b0" stroke="#3e3640" stroke-width="0.18"/>
+      <circle cx="8" cy="2.2" r="0.5" fill="#fbfbf6"/>
+      <circle cx="8" cy="2.2" r="0.25" fill="#d0453c"/>
+      <path d="M8 2.95 L8 3.4" stroke="#c9a86a" stroke-width="0.2"/>
+      <!-- 모자 아래로 보이는 머리 -->
+      <path d="M4.9 4.6 Q6 4.1 7 4.4 M9 4.4 Q10 4.1 11.1 4.6" stroke="#2f2622" stroke-width="0.36" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

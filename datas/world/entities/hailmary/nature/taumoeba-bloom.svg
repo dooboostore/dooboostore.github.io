@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 16.5"><style>
+    @keyframes ctb_drift{0%,100%{transform:translate(0px,0px)}50%{transform:translate(1.6px,-0.4px)}}
+    @keyframes ctb_wink{0%,100%{opacity:0.25}50%{opacity:1}}
+    .ctbd{animation:ctb_drift 9s ease-in-out 0s infinite}
+    .ctbw{animation:ctb_wink 2.2s ease-in-out 0s infinite}
+    .ctbw2{animation:ctb_wink 2.8s ease-in-out 0.7s infinite}
+    .ctbw3{animation:ctb_wink 3.4s ease-in-out 1.5s infinite}
+  </style>
+  <!-- 타우메바 구름: 에이드리언 높은 하늘에 떠 있는 연보라 구름 속, 아스트로파지를 잡아먹는 작은 단세포 생물 타우메바가 모여 연둣빛으로 반짝인다. 확대 동그라미 안에는 아메바 모양 타우메바 하나가 금빛 아스트로파지 알갱이를 감싸 삼키는 모습 -->
+  <g class="ctbd">
+    <path d="M2 12 C0.4 12 0 9.6 1.8 9 C1.6 6.6 4.6 5.4 6.4 6.8 C7.4 4 11.6 3.6 13 6 C14.6 3 19.6 3 20.6 6.2 C22.6 4.8 26 5.8 25.8 8.4 C28.6 8.2 29.6 11.4 27.4 12.4 Q15 14 2 12 Z" fill="#efe6f8" stroke="#a796c4" stroke-width="0.45" stroke-linejoin="round"/>
+    <path d="M3 11.4 Q15 12.8 27 11.6" stroke="#d6c8ea" stroke-width="0.8" fill="none"/>
+    <path d="M4 8.6 Q5.6 7 7.6 7.8 M13.4 6.6 Q15.6 5 18.4 6" stroke="#fff" stroke-width="0.6" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <!-- 반짝이는 타우메바 무리 -->
+    <g fill="#9ae07a"><circle cx="5" cy="10" r="0.4" class="ctbw"/><circle cx="8.4" cy="9.2" r="0.35" class="ctbw2"/><circle cx="11" cy="10.6" r="0.4" class="ctbw3"/><circle cx="16" cy="8.6" r="0.35" class="ctbw"/><circle cx="19" cy="10.2" r="0.4" class="ctbw2"/><circle cx="23" cy="9" r="0.35" class="ctbw3"/><circle cx="25.4" cy="10.8" r="0.3" class="ctbw"/><circle cx="13.6" cy="9.4" r="0.3" class="ctbw2"/></g>
+    <!-- 확대 동그라미 -->
+    <circle cx="21.6" cy="4" r="3.6" fill="#fbf8ff" stroke="#5b4636" stroke-width="0.45"/>
+    <path d="M19.2 6.8 L17.4 8.4" stroke="#5b4636" stroke-width="0.4"/>
+    <path d="M19.6 4.4 C19 2.8 20.4 1.6 21.6 2.2 C22.6 1.4 24.2 2.4 23.6 3.8 C24.4 4.8 23.4 6.2 22.2 5.8 C21.2 6.6 19.6 5.8 19.6 4.4 Z" fill="#b6f09a" stroke="#4f8a3a" stroke-width="0.3"/>
+    <circle cx="21.4" cy="3.8" r="0.7" fill="#7cc46a"/>
+    <circle cx="22.6" cy="4.4" r="0.45" fill="#2a2220" stroke="#f2c14e" stroke-width="0.2"/>
+  </g>
+</svg>

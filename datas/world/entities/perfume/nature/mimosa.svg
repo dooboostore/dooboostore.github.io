@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 26"><style>
+    @keyframes pfmi_p{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(-3px,9px);opacity:0}}
+    .pfmi-p{animation:pfmi_p 6s linear infinite}
+  </style>
+  <!-- 미모사 나무: 2월 그라스 언덕을 노랗게 물들이는 나무. 은빛 도는 깃털 잎 사이로 솜방울 같은 노란 꽃송이가 몽글몽글, 바람이 불면 꽃가루가 흩날려요 -->
+  <ellipse cx="11" cy="25.4" rx="6" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10 25.4 L10.4 16 Q8 13 6 12 M10.6 17 Q13 14 15.6 13 M10.4 16 L11.2 11" fill="none" stroke="#7a5a44" stroke-width="1"/>
+    <path d="M2 13 Q0.4 9 3 6.6 Q3.4 2.6 7.6 2.4 Q10 0.4 13.2 1.8 Q17.4 1.6 18.6 5.4 Q21.8 7.4 20.4 11.6 Q20.6 15.4 16.4 15.6 Q13 17.4 10 15.8 Q6.4 17.2 4.4 15.4 Q1.6 15.6 2 13 Z" fill="#b8c79a"/>
+  </g>
+  <g fill="#f6d43a" stroke="#d9a820" stroke-width="0.12">
+    <circle cx="4" cy="8" r="1"/><circle cx="6.6" cy="5.2" r="1.1"/><circle cx="9.6" cy="3.4" r="1"/><circle cx="12.8" cy="3.4" r="1.1"/><circle cx="16" cy="4.6" r="1"/><circle cx="18.4" cy="7.6" r="1.1"/><circle cx="19" cy="11" r="1"/><circle cx="16.4" cy="13.4" r="1.1"/><circle cx="13" cy="14.4" r="1"/><circle cx="9.6" cy="14.2" r="1.1"/><circle cx="6.2" cy="13.8" r="1"/><circle cx="3.4" cy="12" r="1.1"/>
+    <circle cx="6.4" cy="9" r="1.2"/><circle cx="9.4" cy="7" r="1.2"/><circle cx="12.6" cy="6.8" r="1.2"/><circle cx="15.6" cy="8.4" r="1.2"/><circle cx="13.6" cy="11" r="1.2"/><circle cx="10.2" cy="10.6" r="1.2"/><circle cx="7.4" cy="11.8" r="1"/><circle cx="16.6" cy="10.8" r="0.9"/>
+  </g>
+  <g fill="#fff6b8"><circle cx="6.1" cy="8.6" r="0.35"/><circle cx="9.1" cy="6.6" r="0.35"/><circle cx="12.3" cy="6.4" r="0.35"/><circle cx="15.3" cy="8" r="0.35"/><circle cx="9.9" cy="10.2" r="0.35"/><circle cx="6.3" cy="4.8" r="0.3"/><circle cx="12.5" cy="3" r="0.3"/><circle cx="18.1" cy="7.2" r="0.3"/></g>
+  <g fill="#f6d43a"><circle class="pfmi-p" cx="15" cy="15" r="0.3"/><circle class="pfmi-p" cx="7" cy="15" r="0.25" style="animation-delay:3s"/></g>
+</svg>

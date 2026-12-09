@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -2 22 40"><style>
+    @keyframes cmr_wheel{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+    @keyframes cmr_blink{0%,60%,100%{opacity:0.3}70%,90%{opacity:1}}
+    @keyframes cmr_cart{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,9px)}}
+    .cmrw{transform-box:fill-box;transform-origin:50% 50%;animation:cmr_wheel 6s linear 0s infinite}
+    .cmrb{animation:cmr_blink 1.8s linear 0s infinite}
+    .cmrc{animation:cmr_cart 8s ease-in-out 0s infinite}
+  </style>
+  <!-- 광산 권양탑: 잭슨스 스타 광산 입구에 선 철골 탑. 삼각 철골 다리, 꼭대기에서 천천히 도는 큰 도르래 바퀴와 케이블, 오르내리는 광석 수레, 탑 끝 빨간 항공등, 발치의 광석 더미와 노란 경고 난간, 밤엔 작업등 불빛 -->
+  <ellipse cx="11" cy="37.3" rx="10" ry="0.7" fill="#2a2a30" opacity="0.28"/>
+  <!-- 광석 더미 -->
+  <path d="M0.6 37 C2 33.6 5 33 7 35 C8 33.4 10 33.6 10.6 37 Z" fill="#5a524a" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
+  <g fill="#8a7a6a"><circle cx="3" cy="35.6" r="0.5"/><circle cx="5.4" cy="34.8" r="0.4"/><circle cx="8.4" cy="35.8" r="0.45"/></g>
+  <!-- 철골 다리 -->
+  <g stroke="#5b4636" stroke-width="0.7" stroke-linecap="round" fill="none">
+    <path d="M4 37 L10 6 M18 37 L12 6"/>
+  </g>
+  <g stroke="#8a8478" stroke-width="0.45" stroke-linecap="round" fill="none">
+    <path d="M4 37 L10 6 M18 37 L12 6"/>
+    <path d="M5.4 30 L16.6 30 M6.6 24 L15.4 24 M7.8 18 L14.2 18 M9 12 L13 12"/>
+    <path d="M5.4 30 L15.4 24 M16.6 30 L6.6 24 M6.6 24 L14.2 18 M15.4 24 L7.8 18 M7.8 18 L13 12 M14.2 18 L9 12"/>
+  </g>
+  <!-- 케이블·수레 -->
+  <path d="M14.6 6 V30" stroke="#3a3630" stroke-width="0.25"/>
+  <g class="cmrc"><rect x="13.2" y="18" width="2.8" height="2.2" rx="0.3" fill="#c9784a" stroke="#5b4636" stroke-width="0.3"/><path d="M13.4 18.4 h2.4" stroke="#5a524a" stroke-width="0.6"/></g>
+  <!-- 도르래 -->
+  <rect x="8" y="5.2" width="6" height="1.4" rx="0.3" fill="#6a665e" stroke="#5b4636" stroke-width="0.35"/>
+  <g class="cmrw">
+    <circle cx="11" cy="4" r="3.6" fill="none" stroke="#5b4636" stroke-width="0.9"/>
+    <circle cx="11" cy="4" r="3.6" fill="none" stroke="#9a9488" stroke-width="0.5"/>
+    <path d="M11 0.4 V7.6 M7.4 4 H14.6 M8.5 1.5 L13.5 6.5 M13.5 1.5 L8.5 6.5" stroke="#5b4636" stroke-width="0.3"/>
+    <circle cx="11" cy="4" r="0.7" fill="#6a665e" stroke="#5b4636" stroke-width="0.3"/>
+  </g>
+  <!-- 항공등·작업등 -->
+  <circle cx="11" cy="-0.6" r="0.7" fill="#ff5a4a" class="cmrb"/>
+  <path d="M11 0 V0.4" stroke="#5b4636" stroke-width="0.3"/>
+  <g fill="#ffe6a0" style="opacity: calc(0.4 + var(--night, 0) * 0.6)"><circle cx="7.2" cy="22" r="0.6"/><circle cx="14.8" cy="22" r="0.6"/></g>
+  <path d="M7.2 22 L3 30 L11 30 Z" fill="#ffe6a0" style="opacity: calc(0.05 + var(--night, 0) * 0.2)"/>
+  <!-- 경고 난간 -->
+  <g stroke="#5b4636" stroke-width="0.3"><path d="M12 35 H21.4 M12.4 35 V37 M16.6 35 V37 M21 35 V37" fill="none"/></g>
+  <path d="M12 35 H21.4" stroke="#f2c14e" stroke-width="0.6" stroke-dasharray="1 0.8"/>
+</svg>

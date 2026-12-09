@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 30"><style>
+    @keyframes tla_u{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-2.6px);opacity:0}}
+    @keyframes tla_g{0%,100%{opacity:.55}50%{opacity:.95}}
+    .tla-u{animation:tla_u 3s ease-in infinite}
+    .tla-u2{animation-delay:1s}.tla-u3{animation-delay:2s}
+    .tla-g{animation:tla_g 4s ease-in-out infinite}
+  </style>
+  <!-- 액슬로틀 탱크 전당: 낮고 넓은 모래빛 돔 건물. 둘레 둥근 창 너머로 호박빛 탱크가 은은하게 빛나고 작은 거품이 오른다. 무거운 둥근 문에 틀레이락스의 원 무늬, 양옆에 문지기 오벨리스크, 지붕 꼭대기 환기 고리 -->
+  <ellipse cx="22" cy="28.6" rx="21" ry="1.3" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2.4 28.4 V22.6 C2.4 11 11 4.6 22 4.6 C33 4.6 41.6 11 41.6 22.6 V28.4 Z" fill="#e2c79a"/>
+    <path d="M30 6.2 C36.6 8.8 41.6 14.4 41.6 22.6 V28.4 H34.4 C35.4 20 34 11.4 30 6.2 Z" fill="#cdaf80"/>
+    <rect x="1.4" y="24.8" width="41.2" height="3.8" rx="1.2" fill="#c29966"/>
+    <path d="M19.4 4.8 C19.4 2.6 24.6 2.6 24.6 4.8" fill="#b98f5e"/>
+    <path d="M17.4 28.4 V21.4 C17.4 18.4 19.4 16.6 22 16.6 C24.6 16.6 26.6 18.4 26.6 21.4 V28.4 Z" fill="#8a6446"/>
+    <circle cx="8.4" cy="18.8" r="2.4" fill="#4a3a2e"/><circle cx="13.4" cy="12.4" r="2.2" fill="#4a3a2e"/><circle cx="22" cy="9.6" r="2.2" fill="#4a3a2e"/><circle cx="30.6" cy="12.4" r="2.2" fill="#4a3a2e"/><circle cx="35.6" cy="18.8" r="2.4" fill="#4a3a2e"/>
+    <path d="M0.6 28.4 L1.4 17.6 L2.6 16.4 L3.8 17.6 L4.4 28.4 Z" fill="#b48a5a"/>
+    <path d="M39.6 28.4 L40.2 17.6 L41.4 16.4 L42.6 17.6 L43.4 28.4 Z" fill="#b48a5a"/>
+  </g>
+  <!-- 창 너머 탱크 빛 -->
+  <g fill="#ffbf5a" class="tla-g"><circle cx="8.4" cy="18.8" r="1.7"/><circle cx="13.4" cy="12.4" r="1.5"/><circle cx="22" cy="9.6" r="1.5"/><circle cx="30.6" cy="12.4" r="1.5"/><circle cx="35.6" cy="18.8" r="1.7"/></g>
+  <g fill="#fff3d0"><circle cx="8" cy="19.8" r="0.3" class="tla-u"/><circle cx="9" cy="19.6" r="0.25" class="tla-u tla-u2"/><circle cx="13.6" cy="13.2" r="0.25" class="tla-u tla-u3"/><circle cx="22.4" cy="10.4" r="0.25" class="tla-u"/><circle cx="30.2" cy="13.2" r="0.25" class="tla-u tla-u2"/><circle cx="35.4" cy="19.8" r="0.3" class="tla-u tla-u3"/></g>
+  <g fill="none" stroke="#5b4636" stroke-width="0.3"><path d="M6 18.8 H10.8 M11.2 12.4 H15.6 M19.8 9.6 H24.2 M28.4 12.4 H32.8 M33.2 18.8 H38"/></g>
+  <g style="opacity: var(--night, 0)" fill="#ffbf5a" opacity="0.4"><circle cx="8.4" cy="18.8" r="3.6"/><circle cx="35.6" cy="18.8" r="3.6"/><circle cx="22" cy="9.6" r="3.4"/></g>
+  <!-- 문 무늬: 원 안 점 셋 -->
+  <circle cx="22" cy="22.4" r="2.2" fill="none" stroke="#e2c79a" stroke-width="0.4"/>
+  <g fill="#e2c79a"><circle cx="22" cy="21.4" r="0.35"/><circle cx="21.1" cy="23" r="0.35"/><circle cx="22.9" cy="23" r="0.35"/></g>
+  <path d="M22 16.8 V28.2" stroke="#6a4a32" stroke-width="0.3"/>
+  <!-- 띠 무늬 -->
+  <path d="M3 23.4 Q22 21 41 23.4" stroke="#b48a5a" stroke-width="0.5" fill="none"/>
+  <path d="M7 12.6 C10 8.4 15 6 20 5.4" stroke="#fff" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <path d="M2.6 21.4 L2.6 20.6 M41.4 21.4" stroke="#fff" stroke-width="0.3"/>
+  <path d="M1.8 27.6 L2.1 18.6" stroke="#fff" stroke-width="0.4" opacity="0.35"/>
+</svg>

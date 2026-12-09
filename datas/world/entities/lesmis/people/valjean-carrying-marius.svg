@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 19 25"><style>
+    @keyframes sz4397z_0{0%{transform:translate(9px, 23px) rotate(-3deg) translate(-9px, -23px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(9px, 23px) rotate(3deg) translate(-9px, -23px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(9px, 23px) rotate(-3deg) translate(-9px, -23px)}}
+    @keyframes sz4397z_1{0%{ry:0.4px}90%{ry:0.4px}94%{ry:0.05px}100%{ry:0.4px}}
+    @keyframes sz4397z_2{0%{ry:0.4px}90%{ry:0.4px}94%{ry:0.05px}100%{ry:0.4px}}
+    @keyframes sz4397z_3{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes sz4397z_4{0%{rx:2.4px}50%{rx:5px}100%{rx:2.4px}}
+    @keyframes sz4397z_5{0%{opacity:0.9}50%{opacity:0}100%{opacity:0.9}}
+    .sz4397ze6{transform-box:view-box;transform-origin:0 0;animation:sz4397z_0 1.8s linear 0s infinite}
+    .sz4397ze7{animation:sz4397z_1 3.2s linear 0s infinite}
+    .sz4397ze8{animation:sz4397z_2 3.2s linear 0s infinite}
+    .sz4397ze9{animation:sz4397z_3 1.8s linear 0s infinite}
+    .sz4397ze10{animation:sz4397z_4 1.8s linear 0s infinite,sz4397z_5 1.8s linear 0s infinite}
+  </style>
+  <!-- 하수도의 장 발장 (1832년 6월 6일 밤): 바리케이드에서 정신 잃은 마리우스를 등에 들쳐 업고 무릎까지 차는 더러운 물을 헤치며 걷는다. 흙탕물에 젖은 갈색 외투, 땀 젖은 흰 머리, 앞을 비추는 듯 꼭 다문 입, 등 위로 늘어진 마리우스의 팔과 녹색 연미복. 한 걸음씩 무겁게 흔들리고 물결이 발 앞에서 퍼진다 -->
+  <ellipse cx="9" cy="23.2" rx="5.6" ry="0.7" fill="#2a3a3a" opacity="0.25"/>
+  <g class="sz4397ze6">
+    
+    <g stroke="#3a3436" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 다리 (물에 잠김) -->
+      <path d="M7 18 L6.8 22.6 L8.4 22.6 L8.6 18 Z" fill="#4b4452"/>
+      <path d="M9.4 18 L9.6 22.6 L11.2 22.6 L11 18 Z" fill="#4b4452"/>
+      <!-- 외투 -->
+      <path d="M5.4 11.6 Q9 10.4 12.6 11.6 Q13.2 14 13 16 L13.6 20.4 Q9 21.2 4.4 20.4 L5 16 Q4.8 14 5.4 11.6 Z" fill="#6e5038"/>
+    </g>
+    <!-- 흙탕물 얼룩 -->
+    <path d="M4.6 19 Q6 18.4 7.4 19.4 Q9 18.6 10.6 19.4 Q12 18.6 13.4 19.2 L13.6 20.4 Q9 21.2 4.4 20.4 Z" fill="#5a5a42" opacity="0.6"/>
+    <path d="M11.8 12.4 Q12.6 14.4 12.4 16.2 L13 20.2 L13.6 20.4 L13 16 Q13.2 14 12.6 11.6 Z" fill="#000" opacity="0.18"/>
+    <path d="M6.6 16 Q6.4 18 6.6 19.6 M9 15.6 L9 19.8" stroke="#4a3426" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+    <!-- 등에 업힌 마리우스 (어깨 위로 가로로) -->
+    <g stroke="#3a3436" stroke-width="0.34" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 마리우스 다리 (등 뒤 오른쪽으로 축 늘어짐) -->
+      <path d="M12 8.6 Q14.6 9.6 16.2 13.4 L15 14.2 Q13.6 11.4 11.6 11 Z" fill="#cfc6b4"/>
+      <path d="M14.8 14 L16.4 13.2 L17.2 14.4 L15.6 15 Z" fill="#2a2426"/>
+      <!-- 마리우스 몸통 (녹색 연미복, 어깨에 가로로 걸침) -->
+      <path d="M3.2 8.4 Q8 6 13.2 8 Q13.6 10 12.8 11.6 Q8 10.4 3.8 12 Q2.8 10.2 3.2 8.4 Z" fill="#355443"/>
+      <path d="M5 8.6 Q8 7.4 11.6 8.4" stroke="#fff" stroke-width="0.3" opacity="0.2" fill="none"/>
+      <!-- 늘어진 팔 -->
+      <path d="M4.4 11 L3.2 15.8 L4.4 16 L5.6 11.2 Z" fill="#355443"/>
+      <path d="M3.1 15.6 L4.5 15.8 L4.4 16.3 L3 16.1 Z" fill="#fbf8f0"/>
+      <ellipse cx="3.7" cy="16.7" rx="0.55" ry="0.6" fill="#f4d4b8"/>
+      <!-- 마리우스 머리 (축 늘어짐, 검은 물결 머리) -->
+      <circle cx="2.4" cy="10.6" r="2" fill="#f4d4b8"/>
+      <path d="M0.4 10.4 Q0.2 8.4 2.2 8.2 Q4.2 8.2 4.4 9.8 Q3.4 9.4 2.4 9.8 Q1.6 10.6 1.4 11.8 Q0.6 11.4 0.4 10.4 Z" fill="#2a2228"/>
+    </g>
+    <path d="M1.8 11 Q2.2 11.3 2.6 11" stroke="#3a2a2a" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+    <path d="M3 11.2 Q3.3 11.5 3.6 11.2" stroke="#3a2a2a" stroke-width="0.18" fill="none" stroke-linecap="round"/>
+    <path d="M2.4 12 Q2.8 12.2 3.2 12" stroke="#a5584a" stroke-width="0.18" fill="none" stroke-linecap="round"/>
+    <ellipse cx="3.6" cy="12" rx="0.45" ry="0.22" fill="#c84a4a" opacity="0.5"/>
+    <!-- 장 발장의 두 팔 (마리우스를 붙잡음) -->
+    <g stroke="#3a3436" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M12.4 11.8 Q13.8 11.4 13.6 9.8 L12.6 9.4 Q12.6 10.6 11.6 11 Z" fill="#6e5038"/>
+      <ellipse cx="13" cy="9.4" rx="0.55" ry="0.5" fill="#e6bf9e"/>
+      <path d="M5.4 11.8 Q4 12 4.2 10.4 L5.2 10 Q5.2 11 6.2 11.2 Z" fill="#6e5038"/>
+      <ellipse cx="4.8" cy="10" rx="0.55" ry="0.5" fill="#e6bf9e"/>
+    </g>
+    <!-- 장 발장 목 + 머리 (앞으로 숙임) -->
+    <path d="M8.3 7.4 L8.4 9 Q9 9.3 9.6 9 L9.7 7.4 Z" fill="#e6bf9e" stroke="#3a3436" stroke-width="0.3"/>
+    <g transform="translate(0.6 0.6)">
+      <path d="M6 4.4 Q5.9 1.6 9 1.5 Q12.1 1.6 12 4.4 Q12.1 6.8 10.8 7.6 Q9 8.4 7.2 7.6 Q5.9 6.8 6 4.4 Z" fill="#ecc6a6" stroke="#3a3436" stroke-width="0.36" stroke-linejoin="round"/>
+      <path d="M5.9 4.6 Q5.6 1.4 8.4 0.8 Q11 0.4 12 2 Q12.6 3 12.2 4.6 Q11.6 3 10.6 2.8 Q9 3.2 7.6 2.8 Q6.4 3.2 5.9 4.6 Z" fill="#d6d2cc" stroke="#3a3436" stroke-width="0.3" stroke-linejoin="round"/>
+      <path d="M6.4 5.4 Q6.4 7.4 7.6 8 Q9 8.6 10.4 8 Q11.6 7.4 11.6 5.4 Q11 6.6 9 6.6 Q7 6.6 6.4 5.4 Z" fill="#e4e1dc" stroke="#3a3436" stroke-width="0.26" stroke-linejoin="round"/>
+      <path d="M7 4 L8.4 4.3 M11 4 L9.6 4.3" stroke="#a8a29a" stroke-width="0.38" stroke-linecap="round"/>
+      <g fill="#2c2228">
+        <ellipse cx="7.8" cy="4.9" rx="0.36" ry="0.4" class="sz4397ze7"/>
+        <ellipse cx="10.2" cy="4.9" rx="0.36" ry="0.4" class="sz4397ze8"/>
+      </g>
+      <path d="M8.4 6.6 L9.6 6.6" stroke="#8a4a42" stroke-width="0.24" stroke-linecap="round"/>
+      <!-- 땀방울 -->
+      <path d="M12.3 3 Q12.6 3.6 12.4 4 Q12 4 12.1 3.6 Z" fill="#bfe4f6" stroke="#3a3436" stroke-width="0.08" class="sz4397ze9">
+        
+      </path>
+    </g>
+  </g>
+  <!-- 발 앞 물결 -->
+  <ellipse cx="9" cy="22" rx="3" ry="0.6" fill="none" stroke="#a8c0b0" stroke-width="0.3" class="sz4397ze10">
+    
+    
+  </ellipse>
+  <path d="M5.6 21.6 Q9 22.4 12.4 21.6" stroke="#6a7a62" stroke-width="0.5" fill="none" opacity="0.8"/>
+</svg>

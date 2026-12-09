@@ -1,0 +1,118 @@
+{
+  "radiusKm": 6800,
+  "surface": [
+    "#f2d2a0",
+    "#b0703a"
+  ],
+  "glow": "#ffe2b0",
+  "features": "features.json",
+  "styles": {
+    "desert": {
+      "fill": "#e8b878",
+      "opacity": 0.9
+    },
+    "cracked": {
+      "fill": "#c99a5a",
+      "opacity": 0.75
+    },
+    "green": {
+      "fill": "#b8dc8a",
+      "opacity": 0.9
+    },
+    "lake": {
+      "fill": "#8fd0ea",
+      "stroke": "#ffffff",
+      "opacity": 0.95
+    },
+    "village": {
+      "fill": "#f6e6c8",
+      "stroke": "#c98a5a",
+      "opacity": 0.95
+    },
+    "ice": {
+      "fill": "#f4fbff",
+      "opacity": 0.92
+    },
+    "scorch": {
+      "fill": "#d8703a",
+      "opacity": 0.5
+    },
+    "cloud": {
+      "stroke": "#ffffff",
+      "opacity": 0.5
+    }
+  },
+  "spin": 1.6,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false,
+  "traffic": [
+    {
+      "use": "three-body/vehicle/trisolaran-ship.svg",
+      "kind": "space",
+      "z": 816,
+      "name": {
+        "ko": "삼체 함대 전함",
+        "en": "Trisolaran fleet ship",
+        "zh": "三体舰队战舰"
+      },
+      "dur": 120,
+      "count": 3,
+      "size": 26,
+      "path": [
+        [
+          20.0,
+          0.0
+        ],
+        [
+          50.0,
+          15.0
+        ],
+        [
+          80.0,
+          26.0
+        ],
+        [
+          110.0,
+          30.0
+        ],
+        [
+          140.0,
+          26.0
+        ],
+        [
+          170.0,
+          15.0
+        ],
+        [
+          -160.0,
+          0.0
+        ],
+        [
+          -130.0,
+          -15.0
+        ],
+        [
+          -100.0,
+          -26.0
+        ],
+        [
+          -70.0,
+          -30.0
+        ],
+        [
+          -40.0,
+          -26.0
+        ],
+        [
+          -10.0,
+          -15.0
+        ],
+        [
+          20.0,
+          -0.0
+        ]
+      ]
+    }
+  ]
+}

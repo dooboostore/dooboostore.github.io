@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 16"><style>
+    @keyframes s1tptyp7_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.6px)}100%{transform:translate(0px, 0px)}}
+    @keyframes s1tptyp7_1{0%{transform:skewY(0deg)}50%{transform:skewY(-2deg)}100%{transform:skewY(0deg)}}
+    @keyframes s1tptyp7_2{0%{transform:scale(1, 1)}25%{transform:scale(1, 0.15)}50%{transform:scale(1, -1)}75%{transform:scale(1, 0.15)}100%{transform:scale(1, 1)}}
+    @keyframes s1tptyp7_3{0%{transform:translate(14.2px, 12.4px) rotate(0deg) translate(-14.2px, -12.4px)}100%{transform:translate(14.2px, 12.4px) rotate(360deg) translate(-14.2px, -12.4px)}}
+    @keyframes s1tptyp7_4{0%{transform:skewY(0deg)}50%{transform:skewY(2deg)}100%{transform:skewY(0deg)}}
+    .s1tptyp7e5{transform-box:view-box;transform-origin:0 0;animation:s1tptyp7_0 2s linear 0s infinite}
+    .s1tptyp7e6{transform-box:view-box;transform-origin:0 0;animation:s1tptyp7_1 0.9s linear 0s infinite}
+    .s1tptyp7e7{transform-box:view-box;transform-origin:0 0;animation:s1tptyp7_2 0.35s linear 0s infinite}
+    .s1tptyp7e8{transform-box:view-box;transform-origin:0 0;animation:s1tptyp7_3 0.8s linear 0s infinite}
+    .s1tptyp7e9{transform-box:view-box;transform-origin:0 0;animation:s1tptyp7_4 0.9s linear 0s infinite}
+  </style>
+  <!-- 하늘 자전거 '잠자리': 지미 박이 페달을 밟아 나는 사람 힘 비행기. 라마 안은 축 가까이 갈수록 중력이 약해 이 가벼운 날개로도 날 수 있어요. 비눗방울처럼 비치는 기다란 날개 두 쌍(가는 날개살, 무지갯빛), 은빛 가느다란 몸통 뼈대, 뒤쪽 프로펠러가 빙글빙글, 꼬리 날개. 가운데 안장에서 고글 쓴 지미가 열심히 페달을 굴려요 -->
+  <g class="s1tptyp7e5">
+    
+    <!-- 뒤 날개 -->
+    <g class="s1tptyp7e6">
+      
+      <path d="M13 6.6 C10 2.6 3.6 0.8 0.8 1.8 C1.6 3.4 7 5.6 12.6 7.2 Z" fill="#d8f0ff" fill-opacity="0.55" stroke="#6a8aa8" stroke-width="0.3" stroke-linejoin="round"/>
+      <path d="M12.6 6.9 C9 4.4 5 2.8 1.6 2.2 M10 5 L8.6 2.4 M7 4 L5.6 2 M4.4 3 L3.6 1.6" fill="none" stroke="#8aa8c4" stroke-width="0.18"/>
+    </g>
+    <!-- 몸통 뼈대 -->
+    <g stroke="#4a5462" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M4.6 8.6 L25.4 8" stroke-width="0.7"/>
+      <path d="M4.6 8.6 L25.4 8" stroke="#d0d8e2" stroke-width="0.3"/>
+      <path d="M12.6 8.4 L14.2 12.4 L17 8.2 M14.2 12.4 L19.2 8.1" stroke-width="0.4"/>
+    </g>
+    <!-- 꼬리 날개 -->
+    <path d="M4.6 8.6 L1.8 6.2 L2.6 8.6 L1.8 10.6 Z" fill="#e6f4ff" fill-opacity="0.7" stroke="#6a8aa8" stroke-width="0.3" stroke-linejoin="round"/>
+    <!-- 프로펠러 (뒤) -->
+    <g transform="translate(25.6 8)">
+      <ellipse cx="0" cy="0" rx="0.5" ry="0.8" fill="#e05a3a" stroke="#4a5462" stroke-width="0.25"/>
+      <g class="s1tptyp7e7">
+        
+        <path d="M0.3 0 L1.1 -3.4 Q1.6 -3.6 1.4 -2.6 L0.6 0 Z M0.3 0 L1.1 3.4 Q1.6 3.6 1.4 2.6 L0.6 0 Z" fill="#f2c14e" stroke="#4a5462" stroke-width="0.2"/>
+      </g>
+    </g>
+    <!-- 페달·바퀴 -->
+    <circle cx="14.2" cy="12.4" r="1" fill="none" stroke="#4a5462" stroke-width="0.35"/>
+    <g class="s1tptyp7e8">
+      
+      <path d="M13.4 12.4 L15 12.4" stroke="#4a5462" stroke-width="0.35" stroke-linecap="round"/>
+    </g>
+    <!-- 조종사 지미 -->
+    <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M14.2 9.4 L13.8 11.4 L14.6 12.2" fill="none" stroke="#5d86b4" stroke-width="0.7"/>
+      <path d="M13.2 9.8 C13 8.2 13.4 6.8 14.6 6.8 C15.6 6.8 15.9 8.2 15.6 9.8 Z" fill="#8cc4ea"/>
+      <path d="M15.2 7.6 L17.2 8.2" fill="none" stroke="#8cc4ea" stroke-width="0.6"/>
+      <circle cx="14.6" cy="5.2" r="1.7" fill="#f2d2b0"/>
+      <path d="M12.9 5.2 C12.9 3.8 13.8 3.3 14.6 3.3 C15.6 3.3 16.3 3.9 16.3 5 L15.6 4.4 L15 4.9 L14.4 4.3 L13.8 4.9 Z" fill="#232025"/>
+      <ellipse cx="15.3" cy="4.3" rx="0.6" ry="0.42" fill="#9fd4f2" stroke-width="0.2"/>
+      <path d="M13.6 6.4 Q12.2 6.6 11.6 7.4 Q12.6 7.2 13.4 7" fill="#f08a3c"/>
+    </g>
+    <circle cx="15.3" cy="5.5" r="0.18" fill="#2a2421"/>
+    <path d="M15.4 6.2 Q15.8 6.4 16 6.1" stroke="#8a4f3f" stroke-width="0.15" fill="none"/>
+    <!-- 앞 날개 -->
+    <g class="s1tptyp7e9">
+      
+      <path d="M16.6 7.4 C19.6 3 26 1 29.2 2 C28.4 3.8 23 6 17 8 Z" fill="#e8f6ff" fill-opacity="0.6" stroke="#6a8aa8" stroke-width="0.3" stroke-linejoin="round"/>
+      <path d="M17 7.6 C20.6 5 24.6 3.2 28.4 2.4 M19.6 5.8 L20.8 3 M22.6 4.6 L23.8 2.2 M25.4 3.4 L26.2 1.8" fill="none" stroke="#8aa8c4" stroke-width="0.18"/>
+      <path d="M20 5 Q23 3 26.6 2.4" fill="none" stroke="#f0a8e0" stroke-width="0.3" opacity="0.55"/>
+      <path d="M20.6 5.6 Q23.6 3.8 27 3" fill="none" stroke="#a8f0d0" stroke-width="0.3" opacity="0.55"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/building/luoji-house.svg", "at": [790, 570], "scale": 2.4},
+    {"use": "switzerland/nature/spruce.svg", "count": 60, "area": [30, 360, 900, 600], "scale": 1.3, "spacing": 32, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 30, "area": [30, 360, 900, 600], "scale": 0.9, "spacing": 22, "avoid": ["water", "road"]},
+    {"use": "polar/nature/snow-rock.svg", "count": 6, "area": [40, 340, 880, 120], "scale": 1, "spacing": 80, "avoid": ["water", "road"]},
+    {"use": "france/animal/swan.svg", "at": [[360, 640], [400, 660], [500, 600]], "scale": 0.7, "layer": "water"},
+    {"use": "uk/animal/deer", "count": 3, "area": [100, 820, 300, 100], "scale": 0.6, "vars": {"--coat": ["#c48a5a", "#b07a4a"]}},
+    {"use": "three-body/people/luo-ji.svg", "count": 1, "area": [720, 610, 140, 80], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/zhuang-yan.svg", "count": 1, "area": [720, 610, 140, 80], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 6, "area": [200, 760, 600, 180], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#a6dcff"]}},
+    {"use": "animal/birds.svg", "count": 1, "z": 50, "behavior": {"type": "route", "path": "M-60 420 C240 360 620 460 1020 380", "dur": 80}}
+  ],
+  "labels": [
+    {"text": {"ko": "뤄지의 에덴", "en": "Luo Ji's Eden", "zh": "罗辑的伊甸园"}, "at": [790, 470], "size": 15, "info": {"emoji": "🏡", "kind": "지명", "title": {"ko": "뤄지의 에덴", "en": "Luo Ji's Eden", "zh": "罗辑的伊甸园"}, "desc": {"ko": "면벽자가 된 뤄지가 \"세상에서 가장 아름다운 곳\" 을 바라자 받게 된 설산 아래 호숫가 집이에요. 그는 이곳에서 꿈에 그리던 좡옌을 만나 조용하고 행복한 날들을 보냈어요. 위치는 비밀로 남겨졌어요.", "en": "The lakeside house beneath snowy peaks that Luo Ji received after asking, as a Wallfacer, for \"the most beautiful place in the world.\" Here he met Zhuang Yan, the girl of his dreams, and spent quiet, happy days. Its location stayed secret.", "zh": "成为面壁者的罗辑想要“世界上最美的地方”，于是得到了这座雪山下的湖边小屋。他在这里遇见了梦中的庄颜，度过了安静幸福的日子。地点一直是个秘密。"}}},
+    {"text": {"ko": "거울 호수", "en": "Mirror Lake", "zh": "镜湖"}, "at": [420, 520], "size": 12, "color": "#3f6fb8", "info": {"emoji": "🦢", "kind": "지명", "title": {"ko": "거울 호수", "en": "Mirror Lake", "zh": "镜湖"}, "desc": {"ko": "바람이 멎으면 설산이 그대로 비치는 맑은 호수예요. 백조가 느긋하게 떠다녀요.", "en": "A clear lake that mirrors the snowy peaks when the wind stills. Swans drift lazily across it.", "zh": "风停时会倒映出雪山的清澈湖泊，天鹅悠闲地漂着。"}}},
+    {"text": {"ko": "설산", "en": "Snow Peaks", "zh": "雪山"}, "at": [440, 70], "size": 12, "info": {"emoji": "🏔️", "kind": "지명", "title": {"ko": "설산", "en": "Snow Peaks", "zh": "雪山"}, "desc": {"ko": "호수를 병풍처럼 둘러싼 눈 덮인 봉우리들이에요.", "en": "Snow-capped peaks that wrap around the lake like a folding screen.", "zh": "像屏风一样环绕湖泊的雪峰。"}}}
+  ]
+}

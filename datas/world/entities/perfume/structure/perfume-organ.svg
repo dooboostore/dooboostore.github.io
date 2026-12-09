@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 16"><style>
+    @keyframes pfor_w{0%{transform:translate(0,0);opacity:0}30%{opacity:.8}100%{transform:translate(1px,-5px);opacity:0}}
+    .pfor-w{animation:pfor_w 3.6s ease-out infinite}
+  </style>
+  <!-- 조향사의 오르간 (조향대): 반원형 계단식 선반에 수십 개의 향료병이 오르간 건반처럼 늘어선 작업대. 가운데엔 저울·비커·깃펜과 향 처방 노트, 시향지에서 향기가 피어올라요 -->
+  <ellipse cx="13" cy="15.5" rx="12.6" ry="0.5" fill="#3b2e24" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <path d="M1 15.4 L1 9 L25 9 L25 15.4 Z" fill="#7a5238"/>
+    <path d="M0.4 9 L25.6 9 L25.6 10 L0.4 10 Z" fill="#9a6a48"/>
+    <path d="M2 9 L2 5.4 Q13 3.4 24 5.4 L24 9 Z" fill="#6a4630"/>
+    <path d="M3.2 5.2 L3.2 2.4 Q13 0.6 22.8 2.4 L22.8 5.2 Q13 3.4 3.2 5.2 Z" fill="#5a3a28"/>
+  </g>
+  <g stroke="#8a6244" stroke-width="0.35" fill="none"><path d="M2 7.2 Q13 5.4 24 7.2"/></g>
+  <!-- 작은 병 줄 (건반) -->
+  <g stroke="#5b4636" stroke-width="0.15">
+    <g fill="#cfe6ef"><rect x="3.4" y="3.2" width="0.8" height="1.6" rx="0.2"/><rect x="5.4" y="2.9" width="0.8" height="1.6" rx="0.2"/><rect x="7.4" y="2.6" width="0.8" height="1.6" rx="0.2"/><rect x="9.4" y="2.4" width="0.8" height="1.6" rx="0.2"/><rect x="11.4" y="2.3" width="0.8" height="1.6" rx="0.2"/><rect x="13.4" y="2.3" width="0.8" height="1.6" rx="0.2"/><rect x="15.4" y="2.4" width="0.8" height="1.6" rx="0.2"/><rect x="17.4" y="2.6" width="0.8" height="1.6" rx="0.2"/><rect x="19.4" y="2.9" width="0.8" height="1.6" rx="0.2"/><rect x="21.4" y="3.2" width="0.8" height="1.6" rx="0.2"/></g>
+    <g fill="#b8865a"><rect x="4.4" y="3" width="0.8" height="1.6" rx="0.2"/><rect x="8.4" y="2.5" width="0.8" height="1.6" rx="0.2"/><rect x="12.4" y="2.3" width="0.8" height="1.6" rx="0.2"/><rect x="16.4" y="2.5" width="0.8" height="1.6" rx="0.2"/><rect x="20.4" y="3" width="0.8" height="1.6" rx="0.2"/></g>
+    <g fill="#6a9a5a"><rect x="6.4" y="2.7" width="0.8" height="1.6" rx="0.2"/><rect x="10.4" y="2.3" width="0.8" height="1.6" rx="0.2"/><rect x="14.4" y="2.3" width="0.8" height="1.6" rx="0.2"/><rect x="18.4" y="2.7" width="0.8" height="1.6" rx="0.2"/></g>
+    <g fill="#e9a8c8"><rect x="2.6" y="6.4" width="1" height="2" rx="0.2"/><rect x="7" y="5.8" width="1" height="2" rx="0.2"/><rect x="11.6" y="5.4" width="1" height="2" rx="0.2"/><rect x="16.2" y="5.6" width="1" height="2" rx="0.2"/><rect x="20.8" y="6.2" width="1" height="2" rx="0.2"/></g>
+    <g fill="#f4d878"><rect x="4.2" y="6.1" width="1" height="2" rx="0.2"/><rect x="9.2" y="5.6" width="1" height="2" rx="0.2"/><rect x="13.8" y="5.4" width="1" height="2" rx="0.2"/><rect x="18.4" y="5.8" width="1" height="2" rx="0.2"/><rect x="22.4" y="6.6" width="1" height="2" rx="0.2"/></g>
+  </g>
+  <!-- 작업대 위: 저울, 비커, 노트와 깃펜, 시향지 -->
+  <g stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round">
+    <path d="M4 9 L4 7.2 M2.8 7.2 L5.2 7.2" stroke="#c98a3a" stroke-width="0.3"/>
+    <path d="M2.6 7.2 L3 8.2 L2.2 8.2 Z M5.4 7.2 L5.8 8.2 L5 8.2 Z" fill="#e9b060"/>
+    <rect x="10" y="7.4" width="5" height="1.6" rx="0.1" fill="#fbf3e0" transform="rotate(-4 12.5 8.2)"/>
+    <path d="M17.6 9 L17.8 6.6 L19.2 6.6 L19.4 9 Z" fill="#e8f4f6" fill-opacity="0.8"/>
+    <path d="M21 9 L22.2 6.2" stroke="#fbf3e0" stroke-width="0.5"/>
+  </g>
+  <path d="M17.7 8 L19.3 8 L19.4 9 L17.6 9 Z" fill="#f4c8e0"/>
+  <path d="M10.6 8 H14.2 M10.8 8.5 H13.6" stroke="#8a7a6a" stroke-width="0.12"/>
+  <path d="M14 7 Q15 5.4 16.2 5.2 Q15.4 6.4 14.4 7.4" fill="#fffdf6" stroke="#5b4636" stroke-width="0.15"/>
+  <g fill="none" stroke-width="0.25" stroke-linecap="round"><path class="pfor-w" d="M22.2 6 q.4 -.4 .8 0 t.8 0" stroke="#b48ad8"/><path class="pfor-w" d="M22 6.4 q.4 -.4 .8 0 t.8 0" stroke="#e8b84a" style="animation-delay:1.8s"/></g>
+  <!-- 서랍 -->
+  <g stroke="#5b4636" stroke-width="0.25"><rect x="2.4" y="11" width="6" height="3.6" rx="0.2" fill="#8a6244"/><rect x="10" y="11" width="6" height="3.6" rx="0.2" fill="#8a6244"/><rect x="17.6" y="11" width="6" height="3.6" rx="0.2" fill="#8a6244"/></g>
+  <g fill="#e9c45a"><circle cx="5.4" cy="12.8" r="0.3"/><circle cx="13" cy="12.8" r="0.3"/><circle cx="20.6" cy="12.8" r="0.3"/></g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 22"><style>
+    @keyframes s4ccj44_0{0%{opacity:0.22}50%{opacity:0.34}100%{opacity:0.22}}
+    @keyframes s4ccj44_1{0%{opacity:1}50%{opacity:0.2}100%{opacity:1}}
+    .s4ccj44e2{animation:s4ccj44_0 3s linear 0s infinite}
+    .s4ccj44e3{animation:s4ccj44_1 1.6s linear 0s infinite}
+  </style>
+  <!-- 캠프 알파의 조명탑: 라마의 '긴 밤' 동안 탐사대가 세운 휴대용 투광등. 접이식 세 다리(무릎 이음쇠), 길게 뽑은 기둥, 위쪽 사각 등 머리(냉각 홈)에서 부드러운 빛 고깔이 아래로 내려와요. 기둥에 감긴 전선과 아래 작은 배터리 상자, 초록 전원 불빛 -->
+  <ellipse cx="6" cy="21.2" rx="4.6" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 빛 고깔 -->
+  <path d="M5 4.4 L0.4 20.4 L11.6 20.4 L7 4.4 Z" fill="#fff6c8" opacity="0.28" class="s4ccj44e2">
+    
+  </path>
+  <g stroke="#3e4450" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M6 14 L2.4 20.8 M6 14 L9.6 20.8 M6 14 L6 21" stroke-width="0.7"/>
+    <path d="M6 14 L2.4 20.8 M6 14 L9.6 20.8 M6 14 L6 21" stroke="#b8c0cc" stroke-width="0.3"/>
+    <path d="M6 14 L6 4.6" stroke-width="0.9"/>
+    <path d="M6 14 L6 4.6" stroke="#d6dce4" stroke-width="0.45"/>
+    <path d="M6 12.6 Q7 11.6 6 10.6 Q5 9.6 6 8.6 Q7 7.6 6 6.6" stroke="#2a2a30" stroke-width="0.25"/>
+  </g>
+  <g fill="#8a94a4" stroke="#3e4450" stroke-width="0.2"><circle cx="4.2" cy="17.4" r="0.3"/><circle cx="7.8" cy="17.4" r="0.3"/></g>
+  <!-- 배터리 상자 -->
+  <rect x="7.4" y="19" width="3" height="1.8" rx="0.3" fill="#e2c15e" stroke="#3e4450" stroke-width="0.3"/>
+  <path d="M8 19.9 L9.8 19.9" stroke="#8a6a2a" stroke-width="0.2"/>
+  <circle cx="9.8" cy="19.4" r="0.18" fill="#6aff9a" class="s4ccj44e3"/>
+  <!-- 등 머리 -->
+  <rect x="3.6" y="1.8" width="4.8" height="2.8" rx="0.5" fill="#5a6270" stroke="#3e4450" stroke-width="0.35"/>
+  <path d="M4.4 2.4 L4.4 3.4 M5.2 2.4 L5.2 3.4 M6 2.4 L6 3.4 M6.8 2.4 L6.8 3.4 M7.6 2.4 L7.6 3.4" stroke="#3e4450" stroke-width="0.2"/>
+  <rect x="3.9" y="4.2" width="4.2" height="0.7" rx="0.3" fill="#fffbe0" stroke="#3e4450" stroke-width="0.25"/>
+  <ellipse cx="6" cy="5" rx="2.6" ry="0.6" fill="#ffffff" opacity="0.6"/>
+</svg>

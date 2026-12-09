@@ -1,0 +1,15 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "venus/landmark/venera-13.svg", "at": [480, 520], "scale": 3.4},
+    {"use": "venus/structure/lens-cap.svg", "at": [[384, 550], [550, 576]], "scale": 2.2},
+    {"use": "venus/nature/venus-rock.svg", "count": 26, "area": [50, 50, 860, 860], "scale": 1.8, "spacing": 70, "vars": {"--rock": ["#8a6a4e", "#7a5a40", "#9a7454", "#6e5038"]}},
+    {"use": "venus/nature/drift-dust.svg", "count": 7, "area": [60, 60, 840, 840], "scale": 3, "spacing": 120, "behavior": {"type": "wander", "speed": 3, "pause": [2, 8], "avoid": []}}
+  ],
+  "labels": [
+    {"text": {"ko": "베네라 13호 착륙지", "en": "Venera 13 Landing Site", "zh": "金星13号着陆点"}, "at": [480, 410], "size": 14, "info": {"emoji": "🛬", "kind": "지명", "title": {"ko": "베네라 13호 착륙지", "en": "Venera 13 Landing Site", "zh": "金星13号着陆点"}, "desc": {"ko": "1982년 3월 1일 소련의 베네라 13호가 내려앉은 곳이에요. 457°C, 지구의 89배 기압 속에서 계획한 32분을 훌쩍 넘겨 127분 동안 버티며, 금성 땅의 첫 컬러 사진을 보내왔어요.", "en": "Where the Soviet Venera 13 landed on March 1, 1982. In 457°C heat and 89 times Earth's air pressure, it held out for 127 minutes, far past its planned 32, and sent back the first color pictures of the Venusian ground.", "zh": "1982年3月1日苏联金星13号降落的地方。在457°C高温和地球89倍的气压下，它坚持了127分钟，远超计划的32分钟，传回了金星地面的第一批彩色照片。"}}},
+    {"text": {"ko": "포이베 지역", "en": "Phoebe Regio", "zh": "福柏区"}, "at": [480, 70], "size": 15, "info": {"emoji": "🟠", "kind": "지명", "title": {"ko": "포이베 지역", "en": "Phoebe Regio", "zh": "福柏区"}, "desc": {"ko": "금성 적도 남쪽의 높은 고원 지대예요. 두꺼운 황산 구름이 햇빛을 걸러서 한낮에도 해 질 녘처럼 어둑한 주황빛이에요.", "en": "A high plateau south of Venus's equator. The thick sulfuric acid clouds filter the sunlight, so even at midday it's a dim orange like sunset.", "zh": "金星赤道以南的高原。厚厚的硫酸云层过滤了阳光，所以即使在正午，这里也像黄昏一样是昏暗的橙色。"}}},
+    {"text": {"ko": "판돌 땅", "en": "Layered Slabs", "zh": "层状石板"}, "at": [170, 760], "size": 10, "info": {"emoji": "🧱", "kind": "지명", "title": {"ko": "판돌 땅", "en": "Layered Slabs", "zh": "层状石板"}, "desc": {"ko": "베네라 13호 사진에 찍힌 것처럼 얇은 현무암 판이 겹겹이 깔린 땅이에요. 판 사이에는 고운 흙이 고여 있어요. 흙을 분석했더니 지구의 현무암과 비슷했어요.", "en": "Ground paved with thin layers of basalt slabs, just like in Venera 13's photos, with fine soil collected between them. When the soil was analyzed, it turned out to be similar to basalt on Earth.", "zh": "就像金星13号照片里拍到的那样，地面铺着一层层薄薄的玄武岩石板，板间积着细土。分析土壤后发现它和地球上的玄武岩很相似。"}}},
+    {"text": {"ko": "카메라 덮개", "en": "Camera Covers", "zh": "相机镜头盖"}, "at": [384, 590], "size": 9, "info": {"emoji": "🧢", "kind": "지명", "title": {"ko": "카메라 덮개", "en": "Camera Covers", "zh": "相机镜头盖"}, "desc": {"ko": "착륙한 뒤 카메라 창을 가렸던 덮개를 떨어뜨린 거예요. 이 덮개는 베네라 13호가 보낸 사진에도 그대로 찍혀 있어요.", "en": "The covers that protected the camera windows were dropped after landing, and they show up right there in the photos Venera 13 sent home.", "zh": "着陆后，保护相机窗口的盖子被抛落下来。金星13号传回的照片里就拍到了它们。"}}}
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 로르 뒤: 허리까지 늘어진 붉은 곱슬머리, 하늘빛 리본, 등의 리본 매듭 -->
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.9 11.2 C3 13.2 2.1 15.3 1.9 16.6 Q6 17.9 10.1 16.6 C9.9 15.3 9 13.2 8.1 11.2 Z" fill="var(--gown, #9cc3e6)"/>
+    <ellipse cx="2.9" cy="12.3" rx="0.85" ry="1.45" fill="var(--gown, #9cc3e6)" transform="rotate(14 2.9 12.3)"/>
+    <ellipse cx="9.1" cy="12.3" rx="0.85" ry="1.45" fill="var(--gown, #9cc3e6)" transform="rotate(-14 9.1 12.3)"/>
+    <path d="M3.6 10.6 Q6 9.6 8.4 10.6 L8.2 12.2 Q6 13 3.8 12.2 Z" fill="var(--gown, #9cc3e6)"/>
+    <circle cx="6" cy="5.6" r="4.2" fill="var(--hair, #b8452c)"/>
+    <path d="M2 7 Q1.4 10.4 3 12.6 Q4.4 13.4 6 12.8 Q7.6 13.4 9 12.6 Q10.6 10.4 10 7 Z" fill="var(--hair, #b8452c)"/>
+  </g>
+  <g fill="none" stroke="#8a3020" stroke-width="0.25" stroke-linecap="round">
+    <path d="M3.2 8 Q3.8 8.6 3.3 9.4 Q2.8 10.2 3.5 11 M6 8.4 Q6.6 9.2 6 10 Q5.4 10.8 6 11.8 M8.8 8 Q8.2 8.6 8.7 9.4 Q9.2 10.2 8.5 11"/>
+    <path d="M3.6 3 Q5 2.2 6.6 2.4"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.22" stroke-linejoin="round"><path d="M6 4.8 L7.4 4.2 L7.3 5.6 Z M6 4.8 L4.6 4.2 L4.7 5.6 Z" fill="#7fb3e0"/><circle cx="6" cy="4.9" r="0.4" fill="#5f97c9"/></g>
+  <g stroke="#5b4636" stroke-width="0.18" stroke-linejoin="round"><path d="M6 13.6 L7.2 13.1 L7.1 14.2 Z M6 13.6 L4.8 13.1 L4.9 14.2 Z" fill="#f2a0b6"/></g>
+  <path d="M2.4 16.6 Q6 17.3 9.6 16.6" stroke="#000" stroke-opacity="0.1" stroke-width="0.5" fill="none"/>
+  <ellipse cx="4.4" cy="2.6" rx="1.4" ry="0.45" fill="#fff" opacity="0.2" transform="rotate(-20 4.4 2.6)"/>
+</svg>

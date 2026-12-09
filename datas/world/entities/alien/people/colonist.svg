@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 이주민: 커버넌트호에서 깨어나 새 땅에 첫발을 디딘 개척민. 소매 걷은 셔츠와 작업 바지, 허리에 묶은 바람막이, 두 손에 소중히 든 지구에서 가져온 묘목 화분. 피부·머리·셔츠 색은 사람마다 다르게 (skin·hair·shirt 변수) -->
+  <ellipse cx="6" cy="17.55" rx="3.4" ry="0.55" fill="#2f3a34" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="4.2" y="14.2" width="1.6" height="2.7" rx="0.6" fill="#6a7458"/>
+    <rect x="6.2" y="14.2" width="1.6" height="2.7" rx="0.6" fill="#6a7458"/>
+    <path d="M3.9 16.5 h2.1 v0.6 q0 0.55 -0.55 0.55 h-1.2 q-0.55 0 -0.55 -0.55 Z" fill="#5a4030"/>
+    <path d="M6.0 16.5 h2.1 v0.6 q0 0.55 -0.55 0.55 h-1.2 q-0.55 0 -0.55 -0.55 Z" fill="#5a4030"/>
+    <path d="M3.4 14.6 C3.0 12.2 3.5 10.3 6 10.2 C8.5 10.3 9.0 12.2 8.6 14.6 Q6 15.1 3.4 14.6 Z" style="fill: var(--shirt, #8cbfdc)"/>
+    <!-- 허리에 묶은 바람막이 -->
+    <path d="M3.3 13.8 Q6 14.8 8.7 13.8 L8.8 14.8 Q6 15.6 3.2 14.8 Z" fill="#e8743a"/>
+    <path d="M5.4 14.6 L5 16 L6 15.8 Z" fill="#e8743a"/>
+    <path d="M5.2 10.3 L6 11.1 L6.8 10.3" fill="#fbfbf8"/>
+    <path d="M3.4 11 C2.9 12.4 3.4 13.6 4.6 13.9" fill="none" style="stroke: var(--shirt, #8cbfdc)" stroke-width="1.05"/>
+    <path d="M8.6 11 C9.1 12.4 8.6 13.6 7.4 13.9" fill="none" style="stroke: var(--shirt, #8cbfdc)" stroke-width="1.05"/>
+  </g>
+  <!-- 머리 -->
+  <circle cx="6" cy="6.3" r="4.1" style="fill: var(--skin, #eac3a2)" stroke="#5b4636" stroke-width="0.42"/>
+  <path d="M2.0 6.2 C1.6 2.8 3.6 1.7 6 1.7 C8.4 1.7 10.4 2.8 10 6.2 C9.6 4.8 8.6 3.9 7.4 3.7 C6.4 4.4 4.8 4.6 3.4 4.3 C2.8 4.8 2.3 5.4 2.0 6.2 Z" style="fill: var(--hair, #6b4a35)" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round"/>
+  <path d="M3.6 3.0 Q5 2.2 6.6 2.3" stroke="#fff" stroke-opacity="0.3" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  <g fill="#3d2b22"><ellipse cx="4.5" cy="7.0" rx="0.42" ry="0.55"/><ellipse cx="7.5" cy="7.0" rx="0.42" ry="0.55"/></g>
+  <g fill="#fff"><circle cx="4.64" cy="6.8" r="0.15"/><circle cx="7.64" cy="6.8" r="0.15"/></g>
+  <g fill="#ff9e9e" opacity="0.5"><ellipse cx="3.4" cy="8.2" rx="0.72" ry="0.4"/><ellipse cx="8.6" cy="8.2" rx="0.72" ry="0.4"/></g>
+  <path d="M5.3 8.5 Q6 9.2 6.7 8.5" stroke="#a8503f" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+  <g transform="translate(0 1.3)">
+  <!-- 묘목 화분 -->
+  <path d="M4.6 12.2 L7.4 12.2 L7.0 14.0 L5.0 14.0 Z" fill="#c9784a" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+  <path d="M4.5 12.2 h3" stroke="#a85a32" stroke-width="0.35"/>
+  <path d="M6 12.1 C6 10.8 6.1 10 6.2 9.6" stroke="#5a7a3a" stroke-width="0.3" fill="none"/>
+  <path d="M6.1 10.6 C5.2 10.6 4.7 10.1 4.6 9.6 C5.4 9.5 5.9 9.9 6.1 10.6 Z M6.2 10 C7.0 9.8 7.5 9.2 7.5 8.7 C6.8 8.8 6.3 9.3 6.2 10 Z" fill="#7cc46a" stroke="#4f7a3a" stroke-width="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.3"><circle cx="4.6" cy="12.7" r="0.45" style="fill: var(--skin, #eac3a2)"/><circle cx="7.4" cy="12.7" r="0.45" style="fill: var(--skin, #eac3a2)"/></g>
+  </g>
+</svg>

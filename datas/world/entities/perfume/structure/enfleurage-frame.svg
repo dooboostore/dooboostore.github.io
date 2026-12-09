@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14">
+  <!-- 냉침틀 (앙플뢰라주 샤시): 나무 틀에 끼운 유리판에 맑은 기름(동물성 지방)을 얇게 바르고 재스민·튜베로즈 꽃을 한 송이씩 얹어요. 며칠마다 꽃을 갈면 향기가 기름에 스며 '포마드'가 돼요. 틀을 층층이 쌓아 두는 모습 -->
+  <ellipse cx="7" cy="13.5" rx="6.6" ry="0.5" fill="#3b2e24" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <path d="M1 12.4 L13 12.4 L13 13.4 L1 13.4 Z" fill="#b88a56"/>
+    <path d="M1 10.4 L13 10.4 L13 11.4 L1 11.4 Z" fill="#c4935e"/>
+    <path d="M1 8.4 L13 8.4 L13 9.4 L1 9.4 Z" fill="#b88a56"/>
+    <path d="M1 6.4 L13 6.4 L13 7.4 L1 7.4 Z" fill="#c4935e"/>
+    <!-- 맨 위 틀: 위에서 내려다본 유리판 -->
+    <path d="M1.6 2.2 L12.4 2.2 L13.2 6.4 L0.8 6.4 Z" fill="#a37a4a"/>
+    <path d="M2.4 2.8 L11.6 2.8 L12.2 5.8 L1.8 5.8 Z" fill="#eef6f0"/>
+  </g>
+  <g fill="#e3f0f4" stroke="#8aa0a8" stroke-width="0.1"><rect x="1.4" y="11.5" width="11.2" height="0.8"/><rect x="1.4" y="9.5" width="11.2" height="0.8"/><rect x="1.4" y="7.5" width="11.2" height="0.8"/></g>
+  <g fill="#fffdf4" opacity="0.9"><circle cx="2.4" cy="11.9" r="0.25"/><circle cx="4.6" cy="11.9" r="0.25"/><circle cx="7" cy="11.9" r="0.25"/><circle cx="9.4" cy="11.9" r="0.25"/><circle cx="11.6" cy="11.9" r="0.25"/><circle cx="3.4" cy="9.9" r="0.25"/><circle cx="6" cy="9.9" r="0.25"/><circle cx="8.6" cy="9.9" r="0.25"/><circle cx="11" cy="9.9" r="0.25"/></g>
+  <!-- 기름 위 재스민 꽃들 -->
+  <g stroke="#5b4636" stroke-width="0.1">
+    <g fill="#fffdf4"><circle cx="3.2" cy="3.6" r="0.45"/><circle cx="5.2" cy="3.5" r="0.45"/><circle cx="7.2" cy="3.6" r="0.45"/><circle cx="9.2" cy="3.5" r="0.45"/><circle cx="11" cy="3.7" r="0.42"/><circle cx="2.8" cy="5" r="0.45"/><circle cx="4.8" cy="4.9" r="0.45"/><circle cx="6.8" cy="5" r="0.45"/><circle cx="8.8" cy="4.9" r="0.45"/><circle cx="10.9" cy="5" r="0.45"/><circle cx="6.2" cy="4.3" r="0.35"/><circle cx="8.2" cy="4.2" r="0.35"/><circle cx="4" cy="4.3" r="0.35"/><circle cx="10.2" cy="4.3" r="0.35"/></g>
+  </g>
+  <g fill="#f4d87a"><circle cx="3.2" cy="3.6" r="0.13"/><circle cx="5.2" cy="3.5" r="0.13"/><circle cx="7.2" cy="3.6" r="0.13"/><circle cx="9.2" cy="3.5" r="0.13"/><circle cx="11" cy="3.7" r="0.13"/><circle cx="2.8" cy="5" r="0.13"/><circle cx="4.8" cy="4.9" r="0.13"/><circle cx="6.8" cy="5" r="0.13"/><circle cx="8.8" cy="4.9" r="0.13"/><circle cx="10.9" cy="5" r="0.13"/></g>
+  <path d="M2.6 3 L11.4 3" stroke="#fff" stroke-width="0.25" opacity="0.8"/>
+</svg>

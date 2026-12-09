@@ -1,0 +1,16 @@
+{
+  "local": {"size": [960, 975], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "hailmary/nature/taumoeba-bloom.svg", "at": [[150, 520], [380, 620], [620, 820], [680, 800], [120, 300], [700, 200], [480, 890], [820, 300]], "scale": 3.2},
+    {"use": "hailmary/space/astrophage-glint.svg", "count": 6, "scale": 2.2, "behavior": {"type": "route", "path": "M-20 -20 C140 120 300 260 420 380", "dur": 18}},
+    {"use": "hailmary/space/sample-collector.svg", "count": 1, "scale": 2.6, "behavior": {"type": "route", "path": "M1000 160 C800 200 620 300 560 420 C500 540 600 640 760 640 C880 640 960 560 1000 520", "dur": 90}},
+    {"use": "hailmary/vehicle/hail-mary.svg", "count": 1, "scale": 3.0, "behavior": {"type": "route", "path": "M1000 160 C800 200 620 300 560 420 C500 540 600 640 760 640 C880 640 960 560 1000 520", "dur": 90}, "z": 40},
+    {"use": "hailmary/vehicle/blip-a.svg", "count": 1, "scale": 2.6, "behavior": {"type": "route", "rotate": "auto", "path": "M-40 760 C200 700 300 560 260 420 C220 300 100 260 -40 280", "dur": 100}}
+  ],
+  "labels": [
+    {"text": {"ko": "타우메바 구름층", "en": "Taumoeba Cloud Layer", "zh": "陶变虫云层"}, "at": [480, 80], "size": 14, "color": "#3f464c", "info": {"emoji": "🦠", "kind": "지명", "title": {"ko": "타우메바 구름층", "en": "Taumoeba Cloud Layer", "zh": "陶变虫云层"}, "desc": {"ko": "에이드리언의 높은 하늘, 연보라 구름 속에 아스트로파지를 잡아먹는 작은 생물 타우메바가 살아요. 그레이스와 로키는 이걸 건져 올려 두 별을 구하기로 해요.", "en": "High in Adrian's sky, among lavender clouds, lives the taumoeba — a tiny creature that eats Astrophage. Grace and Rocky set out to fish it up and save two stars.", "zh": "在阿德里安高空的淡紫色云层里，生活着以噬星体为食的微小生物陶变虫。格蕾丝和洛基决定把它捞上来，拯救两颗恒星。"}}},
+    {"text": {"ko": "페트로바 선이 닿는 곳", "en": "Where the Petrova Line Lands", "zh": "佩特洛娃线的落点"}, "at": [420, 460], "size": 12, "color": "#3f464c", "info": {"emoji": "🌈", "kind": "지명", "title": {"ko": "페트로바 선이 닿는 곳", "en": "Where the Petrova Line Lands", "zh": "佩特洛娃线的落点"}, "desc": {"ko": "타우 세티에서 날아온 아스트로파지가 짝짓기를 하러 내려오는 곳이에요. 그래서 이곳에 그들을 먹는 타우메바가 모여 살아요.", "en": "Where Astrophage from Tau Ceti come down to breed — which is why the taumoeba that eat them gather here.", "zh": "从鲸鱼座τ飞来的噬星体降下来繁殖的地方，所以以它们为食的陶变虫也聚集在这里。"}}},
+    {"text": {"ko": "채집기 사슬", "en": "The Collector Chain", "zh": "采集链"}, "at": [700, 720], "size": 12, "color": "#3f464c", "info": {"emoji": "🪝", "kind": "지명", "title": {"ko": "채집기 사슬", "en": "The Collector Chain", "zh": "采集链"}, "desc": {"ko": "헤일메리호가 구름 위를 낮게 돌며 로키가 만든 제넌라이트 사슬 끝 채집통을 구름 속에 담가요. 사슬 길이는 무려 10킬로미터예요.", "en": "The Hail Mary circles low over the clouds, dipping a scoop on the end of Rocky's xenonite chain into them — a chain fully 10 kilometres long.", "zh": "万福玛丽号在云层上方低空盘旋，把洛基用氙晶石做的链子末端的采集筒浸入云中——链子足足有10公里长。"}}},
+    {"text": {"ko": "구름 골짜기", "en": "Cloud Canyons", "zh": "云谷"}, "at": [760, 520], "size": 11, "color": "#3f464c", "info": {"emoji": "🌀", "kind": "지명", "title": {"ko": "구름 골짜기", "en": "Cloud Canyons", "zh": "云谷"}, "desc": {"ko": "구름층 사이로 깊게 패인 보랏빛 골짜기예요. 아래로 내려갈수록 공기가 짙고 뜨거워져요.", "en": "Deep violet gaps between the cloud layers. The deeper you go, the thicker and hotter the air.", "zh": "云层间深深凹陷的紫色峡谷。越往下空气越浓越热。"}}}
+  ]
+}

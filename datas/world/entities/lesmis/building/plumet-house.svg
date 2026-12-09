@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 36"><style>
+    @keyframes sbtu5cp_0{0%{transform:translate(14px, 22px) rotate(-1deg) translate(-14px, -22px)}50%{transform:translate(14px, 22px) rotate(1deg) translate(-14px, -22px)}100%{transform:translate(14px, 22px) rotate(-1deg) translate(-14px, -22px)}}
+    @keyframes sbtu5cp_1{0%{transform:translate(10px, 16px)}4.167%{transform:translate(10.76px, 15.01px)}8.333%{transform:translate(11.65px, 14.12px)}12.5%{transform:translate(12.67px, 13.39px)}16.667%{transform:translate(13.79px, 12.83px)}20.833%{transform:translate(14.99px, 12.48px)}25%{transform:translate(16.23px, 12.38px)}29.167%{transform:translate(17.47px, 12.56px)}33.333%{transform:translate(18.62px, 13.05px)}37.5%{transform:translate(19.55px, 13.88px)}41.667%{transform:translate(20.13px, 14.98px)}45.833%{transform:translate(20.32px, 16.22px)}50%{transform:translate(20.16px, 17.46px)}54.167%{transform:translate(19.63px, 18.58px)}58.333%{transform:translate(18.73px, 19.45px)}62.5%{transform:translate(17.65px, 20.07px)}66.667%{transform:translate(16.47px, 20.5px)}70.833%{transform:translate(15.24px, 20.73px)}75%{transform:translate(13.99px, 20.78px)}79.167%{transform:translate(12.75px, 20.63px)}83.333%{transform:translate(11.56px, 20.24px)}87.5%{transform:translate(10.54px, 19.52px)}91.667%{transform:translate(9.89px, 18.46px)}95.833%{transform:translate(9.75px, 17.22px)}100%{transform:translate(10px, 16px)}}
+    @keyframes sbtu5cp_2{0%{transform:scale(1, 1)}50%{transform:scale(0.3, 1)}100%{transform:scale(1, 1)}}
+    .sbtu5cpe3{transform-box:view-box;transform-origin:0 0;animation:sbtu5cp_0 4.4s linear 0s infinite}
+    .sbtu5cpe4{transform-box:view-box;transform-origin:0 0;animation:sbtu5cp_1 7s linear 0s infinite}
+    .sbtu5cpe5{transform-box:view-box;transform-origin:0 0;animation:sbtu5cp_2 0.3s linear 0s infinite}
+  </style>
+  <!-- 플뤼메 거리의 집 (장 발장과 코제트가 숨어 살던 곳): 담쟁이로 덮인 높은 돌담, 녹슨 쇠창살 대문(자물쇠·가시 장식), 담 너머 덧문 닫힌 아담한 2층 별채, 들장미와 라일락으로 우거진 정원, 정원 안쪽 돌 벤치와 마리우스가 편지를 숨긴 돌. 장미 덤불과 라일락이 흔들리고 나비가 정원을 맴돈다 -->
+  <ellipse cx="25" cy="34.8" rx="24" ry="1.2" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 별채 -->
+    <path d="M25 13 L28 8 L44 8 L47 13 Z" fill="#5e6a7a"/>
+    <rect x="26" y="12.6" width="20" height="14" rx="0.4" fill="#f2e8d4"/>
+    <!-- 돌담 -->
+    <path d="M1 34.4 L1 22 Q1 21 2 21 L48 21 Q49 21 49 22 L49 34.4 Z" fill="#cfc4ae"/>
+  </g>
+  <!-- 별채 창 (덧문 닫힘) -->
+  <g stroke="#5b4636" stroke-width="0.3" fill="#9aa88a"><rect x="28.4" y="14.6" width="3.2" height="4" rx="0.3"/><rect x="34.4" y="14.6" width="3.2" height="4" rx="0.3"/><rect x="40.4" y="14.6" width="3.2" height="4" rx="0.3"/></g>
+  <path d="M30 14.6 L30 18.6 M36 14.6 L36 18.6 M42 14.6 L42 18.6 M28.6 15.6 L31.4 15.6 M28.6 16.6 L31.4 16.6 M28.6 17.6 L31.4 17.6 M34.6 15.6 L37.4 15.6 M34.6 16.6 L37.4 16.6 M34.6 17.6 L37.4 17.6" stroke="#6a7a5a" stroke-width="0.18"/>
+  <!-- 한 창만 살짝 열린 덧문 (코제트의 방) -->
+  <rect x="40.4" y="14.6" width="3.2" height="4" rx="0.3" fill="#ffd98a" stroke="#5b4636" stroke-width="0.3" style="opacity: calc(0.5 + var(--night, 0) * 0.5)"/>
+  <path d="M40.4 14.4 L39.4 14.8 L39.4 18.8 L40.4 18.6 Z" fill="#9aa88a" stroke="#5b4636" stroke-width="0.2"/>
+  <!-- 담 돌 결 -->
+  <path d="M1 24.4 L49 24.4 M1 28 L49 28 M1 31.4 L49 31.4 M6 21 L6 24.4 M14 21 L14 24.4 M38 21 L38 24.4 M46 21 L46 24.4 M10 24.4 L10 28 M42 24.4 L42 28 M4 28 L4 31.4 M44 28 L44 31.4 M8 31.4 L8 34.4 M40 31.4 L40 34.4" stroke="#b0a48a" stroke-width="0.3"/>
+  <!-- 담쟁이 -->
+  <g fill="#5f9a5a" stroke="#3a6a3a" stroke-width="0.16">
+    <circle cx="2.6" cy="22.6" r="1"/><circle cx="4.2" cy="24.4" r="0.9"/><circle cx="3" cy="26.4" r="1"/><circle cx="5" cy="28" r="0.8"/><circle cx="2.4" cy="29.6" r="0.9"/><circle cx="6.4" cy="22.4" r="0.8"/><circle cx="8.4" cy="21.8" r="0.9"/>
+    <circle cx="45.6" cy="22.4" r="0.9"/><circle cx="47.4" cy="24" r="1"/><circle cx="46" cy="26.2" r="0.9"/><circle cx="47.6" cy="28.6" r="0.8"/><circle cx="42.6" cy="21.8" r="0.8"/>
+  </g>
+  <!-- 담 너머 우거진 정원 (흔들림) -->
+  <g class="sbtu5cpe3">
+    
+    <g stroke="#3a6a3a" stroke-width="0.4" stroke-linejoin="round">
+      <path d="M2 21.4 Q1 16 5 15 Q6.4 11.6 10 12.6 Q13 10.4 15.6 13 Q19 12 20 15.6 Q23.4 16.6 22.6 21.4 Z" fill="#6aa060"/>
+    </g>
+    <!-- 들장미 -->
+    <g fill="#f4a8be" stroke="#b05a72" stroke-width="0.14"><circle cx="5" cy="17" r="0.6"/><circle cx="8.6" cy="14.8" r="0.6"/><circle cx="12" cy="17.4" r="0.6"/><circle cx="16.4" cy="15" r="0.6"/><circle cx="19.6" cy="18" r="0.6"/><circle cx="10.4" cy="19.6" r="0.5"/></g>
+    <g fill="#fff1a8"><circle cx="5" cy="17" r="0.18"/><circle cx="8.6" cy="14.8" r="0.18"/><circle cx="12" cy="17.4" r="0.18"/><circle cx="16.4" cy="15" r="0.18"/><circle cx="19.6" cy="18" r="0.18"/></g>
+    <!-- 라일락 송이 -->
+    <g fill="#c7a6e2" stroke="#8a6aa8" stroke-width="0.14"><ellipse cx="14" cy="13.4" rx="0.7" ry="1.2"/><ellipse cx="7" cy="13.6" rx="0.6" ry="1"/><ellipse cx="21" cy="16.2" rx="0.6" ry="1"/></g>
+  </g>
+  <!-- 녹슨 쇠창살 대문 (가운데) -->
+  <g stroke="#3a3436" stroke-width="0.4" stroke-linecap="round">
+    <rect x="22" y="20" width="1.6" height="14.4" rx="0.3" fill="#cfc4ae" stroke="#5b4636"/>
+    <rect x="30.4" y="20" width="1.6" height="14.4" rx="0.3" fill="#cfc4ae" stroke="#5b4636"/>
+    <path d="M23.6 34.4 L23.6 22.6 Q27 20.6 30.4 22.6 L30.4 34.4" fill="none" stroke-width="0.5"/>
+    <path d="M24.8 34.4 L24.8 21.8 M26 34.4 L26 21.4 M27 34.4 L27 21.2 M28 34.4 L28 21.4 M29.2 34.4 L29.2 21.8 M23.6 27.6 L30.4 27.6 M23.6 33 L30.4 33" stroke-width="0.3"/>
+    <path d="M24.8 21.8 L24.8 21 M26 21.4 L26 20.4 M27 21.2 L27 20 M28 21.4 L28 20.4 M29.2 21.8 L29.2 21" stroke-width="0.4"/>
+  </g>
+  <path d="M24.4 26 Q25 25 26 26 M28 26 Q29 25 29.6 26" stroke="#a8603a" stroke-width="0.24" fill="none" opacity="0.8"/>
+  <rect x="26.4" y="28.6" width="1.2" height="1.4" rx="0.3" fill="#8a6a3a" stroke="#3a3436" stroke-width="0.2"/>
+  <circle cx="22.8" cy="19.6" r="0.6" fill="#cfc4ae" stroke="#5b4636" stroke-width="0.3"/>
+  <circle cx="31.2" cy="19.6" r="0.6" fill="#cfc4ae" stroke="#5b4636" stroke-width="0.3"/>
+  <!-- 대문 너머 정원의 돌 벤치 + 편지 숨긴 돌 -->
+  <g stroke="#5b4636" stroke-width="0.24">
+    <rect x="24.6" y="29.6" width="4.4" height="0.7" rx="0.2" fill="#d8ccb6"/>
+    <ellipse cx="27" cy="32.6" rx="0.9" ry="0.5" fill="#a8a29a"/>
+  </g>
+  <path d="M26.4 32.4 L27.2 32.2" stroke="#fbf6e8" stroke-width="0.3" stroke-linecap="round"/>
+  <!-- 나비 -->
+  <g class="sbtu5cpe4">
+    
+    <path d="M0 0 Q-0.8 -0.9 -0.9 0 Q-0.8 0.6 0 0 Q0.8 -0.9 0.9 0 Q0.8 0.6 0 0 Z" fill="#fff1a8" stroke="#8a6a2a" stroke-width="0.1" class="sbtu5cpe5">
+      
+    </path>
+  </g>
+  <path d="M2 22 L2 34" stroke="#fff" stroke-width="0.4" opacity="0.3"/>
+</svg>

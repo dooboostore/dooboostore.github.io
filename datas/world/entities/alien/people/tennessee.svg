@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13 18">
+  <!-- 테네시: 커버넌트호의 수석 조종사. 챙 넓은 갈색 카우보이모자, 덥수룩한 턱수염과 콧수염, 너털웃음 짓는 눈, 체크무늬 셔츠 위 가죽 조끼, 큼직한 버클 벨트, 청바지와 부츠 -->
+  <ellipse cx="6.5" cy="17.55" rx="3.6" ry="0.55" fill="#2f3a34" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="4.6" y="14.2" width="1.7" height="2.6" rx="0.6" fill="#4a6a96"/>
+    <rect x="6.7" y="14.2" width="1.7" height="2.6" rx="0.6" fill="#4a6a96"/>
+    <path d="M4.3 16.3 h2.2 v0.8 q0 0.55 -0.55 0.55 h-1.3 q-0.55 0 -0.55 -0.55 Z" fill="#7a4a2a"/>
+    <path d="M6.5 16.3 h2.2 v0.8 q0 0.55 -0.55 0.55 h-1.3 q-0.55 0 -0.55 -0.55 Z" fill="#7a4a2a"/>
+    <!-- 셔츠 -->
+    <path d="M3.5 14.8 C3.1 12.2 3.6 10.3 6.5 10.2 C9.4 10.3 9.9 12.2 9.5 14.8 Q6.5 15.4 3.5 14.8 Z" fill="#c9584a"/>
+    <!-- 조끼 -->
+    <path d="M3.8 14.5 C3.5 12.4 3.9 10.8 5.4 10.4 L5.7 14.8 Z M9.2 14.5 C9.5 12.4 9.1 10.8 7.6 10.4 L7.3 14.8 Z" fill="#8a5a36"/>
+    <rect x="3.6" y="14.0" width="5.8" height="0.8" rx="0.3" fill="#4a3226"/>
+    <path d="M3.6 11 C2.8 11.8 2.8 12.9 3.4 13.5" fill="none" stroke="#c9584a" stroke-width="1.1"/>
+    <path d="M9.4 11 C10.2 11.8 10.2 12.9 9.6 13.5" fill="none" stroke="#c9584a" stroke-width="1.1"/>
+  </g>
+  <!-- 체크무늬 -->
+  <g stroke="#f4e6d0" stroke-width="0.2" opacity="0.7"><path d="M5.8 10.6 v3.4 M6.5 10.6 v3.4 M7.2 10.6 v3.4 M5.7 11.4 h1.6 M5.7 12.4 h1.6 M5.7 13.4 h1.6 M3 11.8 l0.8 0.3 M9.2 12.1 l0.8 -0.3"/></g>
+  <rect x="5.9" y="13.9" width="1.2" height="1" rx="0.2" fill="#e0b24a" stroke="#5b4636" stroke-width="0.18"/>
+  <g stroke="#5b4636" stroke-width="0.3"><circle cx="3.4" cy="13.6" r="0.45" fill="#efc2a0"/><circle cx="9.6" cy="13.6" r="0.45" fill="#efc2a0"/></g>
+  <!-- 머리 -->
+  <circle cx="6.5" cy="6.5" r="4.1" fill="#efc2a0" stroke="#5b4636" stroke-width="0.42"/>
+  <!-- 턱수염 -->
+  <path d="M2.6 7 Q2.8 10.8 6.5 10.9 Q10.2 10.8 10.4 7 Q9.6 9.0 8.2 8.8 Q7.4 9.6 6.5 9.6 Q5.6 9.6 4.8 8.8 Q3.4 9.0 2.6 7 Z" fill="#8a5a3a" stroke="#5b4636" stroke-width="0.3"/>
+  <g stroke="#6a4228" stroke-width="0.2" fill="none" opacity="0.8"><path d="M4 9.4 l0.3 0.8 M5.2 9.8 l0.1 0.8 M6.5 9.9 v0.8 M7.8 9.8 l-0.1 0.8 M9 9.4 l-0.3 0.8"/></g>
+  <path d="M5 8.4 Q6.5 7.8 8 8.4 Q7.2 8.9 6.5 8.6 Q5.8 8.9 5 8.4 Z" fill="#8a5a3a"/>
+  <path d="M6 9.1 Q6.5 9.4 7 9.1" stroke="#a8503f" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+  <!-- 웃는 눈 -->
+  <path d="M4.4 6.9 Q5 6.3 5.6 6.9 M7.4 6.9 Q8 6.3 8.6 6.9" stroke="#3d2b22" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <g fill="#ff9e9e" opacity="0.4"><ellipse cx="3.8" cy="7.8" rx="0.6" ry="0.35"/><ellipse cx="9.2" cy="7.8" rx="0.6" ry="0.35"/></g>
+  <!-- 카우보이모자 -->
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round">
+    <path d="M0.6 5.0 C1.6 5.8 4 5.9 6.5 5.9 C9 5.9 11.4 5.8 12.4 5.0 C12.6 5.8 11.6 6.4 10.2 6.4 L2.8 6.4 C1.4 6.4 0.4 5.8 0.6 5.0 Z" fill="#9a6a3e"/>
+    <path d="M3.4 5.8 C3.2 3.6 3.6 1.4 5.4 1.2 Q6.5 1.9 7.6 1.2 C9.4 1.4 9.8 3.6 9.6 5.8 Z" fill="#a8764a"/>
+  </g>
+  <path d="M3.5 4.8 Q6.5 5.4 9.5 4.8 L9.5 5.6 Q6.5 6.1 3.5 5.6 Z" fill="#4a3226"/>
+  <path d="M4.2 3.6 Q4.6 2 5.6 1.8" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes chv_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.18px)}}
+    @keyframes chv_k{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+    @keyframes chv_t{0%,100%{transform:rotate(0)}50%{transform:rotate(25deg)}}
+    @keyframes chv_n{0%{transform:translate(0,0);opacity:0}20%{opacity:1}100%{transform:translate(1px,-3.4px);opacity:0}}
+    .chv-b{animation:chv_b 4s ease-in-out infinite}
+    .chv-k{transform-box:fill-box;transform-origin:center;animation:chv_k 5.4s linear infinite}
+    .chv-t{transform-box:fill-box;transform-origin:center;animation:chv_t 2.4s ease-in-out infinite}
+    .chv-n{animation:chv_n 3.6s ease-out infinite}
+  </style>
+  <!-- 바로타 (치비): 츄숙의 이름난 발리셋 장인. 하얀 둥근 턱수염과 덥수룩한 눈썹, 머리 뒤로 묶은 흰 머리, 코끝의 작은 안경. 나뭇결 무늬 가죽 앞치마에 꽂은 연필. 품에 안은 발리셋의 줄감개를 손끝으로 천천히 돌려 음을 맞추면 작은 음표가 떠오른다 -->
+  <ellipse cx="6" cy="17.45" rx="3.6" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g class="chv-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.4 15.4 L4.3 17.2 H5.8 L5.8 15.4 Z M6.2 15.4 L6.2 17.2 H7.7 L7.6 15.4 Z" fill="#5f4a3a"/>
+    <path d="M4.1 17.3 Q4.1 16.7 5 16.7 Q5.9 16.7 5.9 17.3 Z M6.1 17.3 Q6.1 16.7 7 16.7 Q7.9 16.7 7.9 17.3 Z" fill="#3a2a20"/>
+    <path d="M3.2 10.4 C2.8 12.6 2.8 14.6 3.2 15.8 H8.8 C9.2 14.6 9.2 12.6 8.8 10.4 Q6 9.6 3.2 10.4 Z" fill="#7a8a5a"/>
+    <path d="M4 11 H8 L8.2 15.8 H3.8 Z" fill="#b8834e"/>
+    <rect x="5.4" y="9.4" width="1.2" height="1.2" rx="0.4" fill="#eac3a2"/>
+    <!-- 발리셋 (비스듬히 안음) -->
+    <path d="M8.6 9.4 L5.6 13" fill="none" stroke-width="0.7"/>
+    <path d="M8.6 9.4 L5.6 13" fill="none" stroke="#8a5a3a" stroke-width="0.35"/>
+    <path d="M5.8 12.6 C3.6 12 2.6 14.8 4 15.8 C5.4 16.6 7.4 15 6.8 13.2 Z" fill="#d98a4a"/>
+    <circle cx="5" cy="14.4" r="0.55" fill="#3a2a20"/>
+    <ellipse cx="3.3" cy="12.4" rx="0.75" ry="1.4" fill="#7a8a5a" transform="rotate(20 3.3 12.4)"/>
+    <ellipse cx="8.7" cy="11.4" rx="0.75" ry="1.4" fill="#7a8a5a" transform="rotate(-40 8.7 11.4)"/>
+    <circle cx="3.6" cy="13.8" r="0.45" fill="#eac3a2" stroke-width="0.28"/>
+    <circle cx="6" cy="5.8" r="4.4" fill="#eac3a2"/>
+    <path d="M1.6 7.2 C0.8 5 1.2 3 2.8 2.2 C2.6 3.4 2.8 4.4 3.4 5.2 C2.6 5.6 2 6.2 1.6 7.2 Z" fill="#eeeae4"/>
+    <path d="M10.4 7.2 C11.2 5 10.8 3 9.2 2.2 C9.4 3.4 9.2 4.4 8.6 5.2 C9.4 5.6 10 6.2 10.4 7.2 Z" fill="#eeeae4"/>
+    <path d="M2.6 7.6 C2.6 10.4 4.2 11.4 6 11.4 C7.8 11.4 9.4 10.4 9.4 7.6 C8.6 8.6 7.4 8.8 6 8.8 C4.6 8.8 3.4 8.6 2.6 7.6 Z" fill="#f6f3ee"/>
+  </g>
+  <path d="M5.4 13.2 L6.6 15.6 M5.1 13.4 L6.1 15.8" stroke="#f6efe2" stroke-width="0.1"/>
+  <g class="chv-t"><path d="M8.6 9 l0.5 -0.5 M8.6 9 l-0.4 -0.6" stroke="#5b4636" stroke-width="0.3" stroke-linecap="round"/></g>
+  <circle cx="8.9" cy="9.6" r="0.45" fill="#eac3a2" stroke="#5b4636" stroke-width="0.28"/>
+  <path d="M7.6 11.6 V13.2" stroke="#e0c050" stroke-width="0.35" stroke-linecap="round"/>
+  <g transform="translate(4.4 6.2)"><g class="chv-k"><path d="M-0.4 0 Q0 -0.5 0.4 0" stroke="#3d2b22" stroke-width="0.35" fill="none" stroke-linecap="round"/></g></g>
+  <g transform="translate(7.6 6.2)"><g class="chv-k"><path d="M-0.4 0 Q0 -0.5 0.4 0" stroke="#3d2b22" stroke-width="0.35" fill="none" stroke-linecap="round"/></g></g>
+  <path d="M4.6 1.8 Q5.6 1 6.4 1.6 Q7 1.2 7.6 1.6" stroke="#eeeae4" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="4.8" cy="2.6" rx="1.2" ry="0.5" fill="#fff" opacity="0.35"/>
+  <path d="M3.6 5 Q4.4 4.4 5.2 5 M6.8 5 Q7.6 4.4 8.4 5" stroke="#e6e2dc" stroke-width="0.55" fill="none" stroke-linecap="round"/>
+  <g fill="none" stroke="#8a6428" stroke-width="0.25"><circle cx="4.6" cy="7" r="0.65"/><circle cx="7.4" cy="7" r="0.65"/><path d="M5.25 7 H6.75"/></g>
+  <ellipse cx="6" cy="7.6" rx="0.5" ry="0.4" fill="#e0a890"/>
+  <path d="M5.4 9 Q6 9.4 6.6 9" stroke="#a0564a" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+  <g fill="none" stroke="#d8d4cc" stroke-width="0.2"><path d="M4 9.4 q0.4 0.6 0.8 0.2 M7.2 9.6 q0.4 0.4 0.8 -0.2 M5.6 10.4 q0.4 0.4 0.8 0"/></g>
+  <text x="9" y="8.4" font-size="1.8" font-family="serif" fill="#5b4636" class="chv-n">♪</text>
+  </g>
+</svg>

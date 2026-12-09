@@ -1,0 +1,41 @@
+{
+  "radiusKm": 3000,
+  "surface": [
+    "#8fc8ee",
+    "#3a6aa8"
+  ],
+  "glow": "#fff0f8",
+  "features": "features.json",
+  "styles": {
+    "isle": {
+      "fill": "#bfe3a0",
+      "stroke": "#f3e4bf",
+      "opacity": 1
+    },
+    "flower": {
+      "fill": "#ffb3c8",
+      "opacity": 0.9
+    },
+    "castle": {
+      "fill": "#ece0f4",
+      "stroke": "#7a6ac8",
+      "opacity": 1
+    },
+    "whirl": {
+      "stroke": "#e8f6ff",
+      "opacity": 0.7
+    },
+    "fish": {
+      "fill": "#8a6ad8",
+      "opacity": 0.9
+    },
+    "cloud": {
+      "stroke": "#ffffff",
+      "opacity": 0.6
+    }
+  },
+  "spin": 1.6,
+  "graticule": false,
+  "radio": false,
+  "atmosphere": false
+}

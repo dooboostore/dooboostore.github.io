@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/landmark/un-hq.svg", "at": [580, 560], "scale": 3.4},
+    {"use": "three-body/structure/un-flags.svg", "at": [[330, 300], [330, 460], [330, 660]], "scale": 2.4},
+    {"use": "nature/round-tree.svg", "count": 14, "area": [60, 40, 160, 900], "scale": 1.4, "spacing": 40, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 8, "area": [400, 20, 340, 110], "scale": 1.3, "spacing": 40, "avoid": ["water", "road"]},
+    {"use": "three-body/people/tyler.svg", "count": 1, "area": [420, 640, 280, 100], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/rey-diaz.svg", "count": 1, "area": [420, 640, 280, 100], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/hines.svg", "count": 1, "area": [420, 640, 280, 100], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/keiko.svg", "count": 1, "area": [420, 640, 280, 100], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/say.svg", "count": 1, "area": [440, 600, 200, 60], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/luo-ji.svg", "count": 1, "area": [420, 640, 280, 100], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 14, "area": [400, 700, 320, 180], "scale": 0.75, "spacing": 10, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--shirt": ["#2c3a5a", "#3a3a40", "#5a4a3a", "#e8e4d6"], "--pants": ["#2a2c34", "#3a3f48"], "--hair": ["#2a2421", "#8a6a4a", "#c8c8c4", "#e8c45a"], "--skin": ["#ffe0c7", "#d9a77e", "#a8754e", "#f1cfae"]}},
+    {"use": "france/animal/swan.svg", "at": [[860, 300], [880, 700]], "scale": 0.6, "layer": "water"},
+    {"use": "animal/birds.svg", "count": 1, "z": 50, "behavior": {"type": "route", "path": "M-60 200 C240 140 620 240 1020 160", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "유엔 본부 · 면벽 계획", "en": "UN Headquarters · The Wallfacer Project", "zh": "联合国总部 · 面壁计划"}, "at": [580, 300], "size": 15, "info": {"emoji": "🇺🇳", "kind": "지명", "title": {"ko": "유엔 본부 · 면벽 계획", "en": "UN Headquarters · The Wallfacer Project", "zh": "联合国总部 · 面壁计划"}, "desc": {"ko": "지자가 지구의 모든 말과 글을 엿듣자, 유엔은 속마음을 아무에게도 말하지 않는 네 사람 '면벽자' 를 뽑아 삼체 세계와 맞서게 했어요. 사이 사무총장이 총회장에서 타일러·레이디아즈·하인즈, 그리고 뜻밖에도 평범한 학자 뤄지의 이름을 불렀어요.", "en": "With sophons overhearing every word on Earth, the UN chose four \"Wallfacers\" who would reveal their thoughts to no one. In the General Assembly hall, Secretary-General Say named Tyler, Rey Diaz, Hines — and, unexpectedly, the ordinary scholar Luo Ji.", "zh": "智子窃听着地球上的一切言语和文字，联合国便选出四位不向任何人吐露心思的“面壁者”来对抗三体世界。萨伊秘书长在联大会场念出了泰勒、雷迪亚兹、希恩斯，以及出人意料的普通学者罗辑的名字。"}}},
+    {"text": {"ko": "이스트강", "en": "East River", "zh": "东河"}, "at": [880, 520], "size": 12, "color": "#3f6fb8", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "이스트강", "en": "East River", "zh": "东河"}, "desc": {"ko": "유엔 본부 동쪽을 흐르는 강이에요.", "en": "The river flowing past the east side of UN Headquarters.", "zh": "流经联合国总部东侧的河。"}}},
+    {"text": {"ko": "깃대 줄", "en": "Row of Flags", "zh": "旗帜长廊"}, "at": [330, 230], "size": 11, "info": {"emoji": "🚩", "kind": "지명", "title": {"ko": "깃대 줄", "en": "Row of Flags", "zh": "旗帜长廊"}, "desc": {"ko": "1번가를 따라 회원국 깃발들이 줄지어 펄럭여요.", "en": "Member nations' flags flutter in a row along First Avenue.", "zh": "会员国旗帜沿着第一大道成排飘扬。"}}}
+  ]
+}

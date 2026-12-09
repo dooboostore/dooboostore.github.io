@@ -1,0 +1,20 @@
+{
+  "local": {"size": [960, 994], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/junction/guild-spire.svg", "at": [[400, 400], [560, 400], [480, 330]], "scale": 2.6},
+    {"use": "dune/nature/spice-mist.svg", "at": [[160, 190], [820, 190], [140, 510], [830, 530]], "z": 5, "scale": 1.8, "layer": "water"},
+    {"use": "dune/vehicle/ornithopter.svg", "at": [[240, 790], [720, 790]], "scale": 2.0},
+    {"use": "dune/tupile/guild-marker.svg", "at": [[665, 400], [611, 495], [480, 535], [349, 495], [295, 400], [349, 305], [480, 265], [611, 305]], "scale": 1.7},
+    {"use": "dune/vehicle/ornithopter.svg", "count": 1, "z": 60, "scale": 1.0, "behavior": {"type": "route", "path": "M-60 120 C300 60 640 160 1020 90", "dur": 50}},
+    {"use": "dune/people/navigator.svg", "count": 2, "area": [360, 440, 240, 70], "scale": 1.0, "spacing": 40, "behavior": {"type": "wander", "speed": 1.5, "pause": [2, 9]}},
+    {"use": "dune/people/navigator.svg", "count": 1, "area": [430, 800, 100, 40], "scale": 1.0, "spacing": 10, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "dune/people/edric.svg", "count": 1, "area": [520, 450, 100, 60], "scale": 1.0, "spacing": 10, "behavior": {"type": "wander", "speed": 1.4, "pause": [2, 9]}},
+    {"use": "dune/junction/guild-agent.svg", "count": 8, "area": [320, 300, 320, 200], "scale": 0.85, "spacing": 30, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 16, "area": [180, 600, 600, 120], "scale": 0.7, "spacing": 12, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#ecd8cc", "#e4c8bc", "#d9c0b0"], "--hair": ["#b9b6c8", "#6a6070", "#2a2421"], "--shirt": ["#8a84a8", "#9e98bc", "#6e679a"], "--pants": ["#3a3460", "#4e4780"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "정션의 길드 광장", "en": "Guild Plaza of Junction", "zh": "交汇星公会广场"}, "at": [480, 250], "size": 14, "info": {"emoji": "🌀", "kind": "지명", "title": {"ko": "정션의 길드 광장", "en": "Guild Plaza of Junction", "zh": "交汇星公会广场"}, "desc": {"ko": "이단자와 성전에 나오는 우주 길드의 행성 정션이에요. 스파이스 가스 속에서 사는 항해사들이 오가고, 길드의 첨탑에선 주황빛 가스가 피어올라요. 성전에서는 존경받는 어머니들이 이 행성을 차지하기도 해요. 생김새는 상상으로 그렸어요.", "en": "Junction, the Spacing Guild's planet in Heretics and Chapterhouse. Navigators who live in spice gas come and go, and orange gas drifts from the Guild spires. In Chapterhouse the Honored Matres seize it. Its look is imagined.", "zh": "《异端》《圣殿》中宇航公会的行星交汇星。生活在香料气体中的领航员来来往往，公会尖塔上飘出橙色气体。在《圣殿》中，尊母们一度占领了这里。外观是想象画的。"}}},
+    {"text": {"ko": "셔틀 착륙장", "en": "Shuttle Field", "zh": "穿梭机起降场"}, "at": [480, 720], "size": 10, "info": {"emoji": "🛬", "kind": "지명", "title": {"ko": "셔틀 착륙장", "en": "Shuttle Field", "zh": "穿梭机起降场"}, "desc": {"ko": "궤도에 떠 있는 하이라이너와 땅을 오가는 작은 배들이 내리는 곳이에요. 하이라이너는 너무 커서 땅에 내려앉지 않아요.", "en": "Where the small craft that ferry between the ground and the Heighliners in orbit come down. A Heighliner is far too big to land.", "zh": "往返于地面和轨道上巨型运输舰之间的小船降落的地方。巨型运输舰太大，从不降落地面。"}}},
+    {"text": {"ko": "스파이스 가스 웅덩이", "en": "Spice-gas Pools", "zh": "香料气池"}, "at": [150, 140], "size": 9, "info": {"emoji": "🟠", "kind": "지명", "title": {"ko": "스파이스 가스 웅덩이", "en": "Spice-gas Pools", "zh": "香料气池"}, "desc": {"ko": "항해사들의 탱크를 채우는 진한 스파이스 가스가 고여 있는 웅덩이예요. 계피 같은 향이 은은하게 퍼져요.", "en": "Pools of thick spice gas that fill the Navigators' tanks, softly giving off a cinnamon-like scent.", "zh": "积着浓郁香料气体的水洼，用来灌满领航员的箱舱，淡淡飘着肉桂般的香气。"}}}
+  ]
+}

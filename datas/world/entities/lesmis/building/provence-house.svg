@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 30"><style>
+    @keyframes s1ewv9u2_0{0%{transform:scale(1, 1)}20%{transform:scale(0.45, 1)}40%{transform:scale(1, 1)}100%{transform:scale(1, 1)}}
+    .s1ewv9u2e1{transform-box:view-box;transform-origin:0 0;animation:s1ewv9u2_0 5s linear 0s infinite}
+  </style>
+  <!-- 디뉴 마을 집 (프로방스 마을가옥): 빛바랜 회반죽 벽(색은 집마다), 낮은 붉은 기와 지붕과 처마 밑 두 줄 기와 띠(제누아즈), 색 덧창, 아치 나무 문, 창가 화분의 제라늄, 벽에 기댄 빗자루. 덧창 하나가 바람에 살짝 흔들린다 -->
+  <ellipse cx="16" cy="28.8" rx="15" ry="1" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1.6 11 Q2.4 7.6 5 7.4 L27 7.4 Q29.6 7.6 30.4 11 Z" fill="var(--roof, #cf7454)"/>
+    <rect x="3" y="10.4" width="26" height="17.6" rx="0.8" fill="var(--wall, #f0d9b0)"/>
+  </g>
+  <!-- 제누아즈 처마 (두 줄 기와 끝) -->
+  <g fill="#b85a3e" stroke="#5b4636" stroke-width="0.2">
+    <path d="M3.4 10.6 Q4 11.6 4.6 10.6 Q5.2 11.6 5.8 10.6 Q6.4 11.6 7 10.6 Q7.6 11.6 8.2 10.6 Q8.8 11.6 9.4 10.6 Q10 11.6 10.6 10.6 Q11.2 11.6 11.8 10.6 Q12.4 11.6 13 10.6 Q13.6 11.6 14.2 10.6 Q14.8 11.6 15.4 10.6 Q16 11.6 16.6 10.6 Q17.2 11.6 17.8 10.6 Q18.4 11.6 19 10.6 Q19.6 11.6 20.2 10.6 Q20.8 11.6 21.4 10.6 Q22 11.6 22.6 10.6 Q23.2 11.6 23.8 10.6 Q24.4 11.6 25 10.6 Q25.6 11.6 26.2 10.6 Q26.8 11.6 27.4 10.6 Q28 11.6 28.6 10.6 Z"/>
+  </g>
+  <path d="M3.2 11.8 L28.8 11.8" stroke="#e8c8a0" stroke-width="0.5"/>
+  <path d="M4 8.6 L28 8.6 M3.2 9.8 L28.8 9.8" stroke="#a8503a" stroke-width="0.24"/>
+  <path d="M7 7.6 L6.8 10.4 M11 7.6 L10.9 10.4 M15 7.6 L15 10.4 M19 7.6 L19.1 10.4 M23 7.6 L23.1 10.4 M27 7.6 L27.2 10.4" stroke="#a8503a" stroke-width="0.2"/>
+  <!-- 창 둘 + 덧창 (하나는 흔들림) -->
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round">
+    <rect x="6" y="13.6" width="3.4" height="4.4" rx="0.5" fill="#5a7894"/>
+    <rect x="22.6" y="13.6" width="3.4" height="4.4" rx="0.5" fill="#5a7894"/>
+    <rect x="4.6" y="13.4" width="1.3" height="4.8" rx="0.3" fill="var(--shutter, #7fa6c4)"/>
+    <rect x="9.5" y="13.4" width="1.3" height="4.8" rx="0.3" fill="var(--shutter, #7fa6c4)"/>
+    <rect x="21.2" y="13.4" width="1.3" height="4.8" rx="0.3" fill="var(--shutter, #7fa6c4)"/>
+  </g>
+  <g transform="translate(26.1 0)"><g class="s1ewv9u2e1">
+    
+    <rect x="0" y="13.4" width="1.3" height="4.8" rx="0.3" fill="var(--shutter, #7fa6c4)" stroke="#5b4636" stroke-width="0.36"/>
+  </g></g>
+  <path d="M7.7 13.6 L7.7 18 M6 15.8 L9.4 15.8 M24.3 13.6 L24.3 18 M22.6 15.8 L26 15.8" stroke="var(--wall, #f0d9b0)" stroke-width="0.3"/>
+  <path d="M4.8 14.2 L5.7 14.2 M4.8 15.2 L5.7 15.2 M4.8 16.2 L5.7 16.2 M4.8 17.2 L5.7 17.2 M9.7 14.2 L10.6 14.2 M9.7 15.2 L10.6 15.2 M9.7 16.2 L10.6 16.2 M9.7 17.2 L10.6 17.2 M21.4 14.2 L22.3 14.2 M21.4 15.2 L22.3 15.2 M21.4 16.2 L22.3 16.2 M21.4 17.2 L22.3 17.2" stroke="#000" stroke-opacity="0.18" stroke-width="0.16"/>
+  <!-- 창가 화분 + 제라늄 -->
+  <rect x="5.6" y="18" width="4.2" height="1" rx="0.3" fill="#c9764a" stroke="#5b4636" stroke-width="0.24"/>
+  <g fill="#e8504a" stroke="#5b4636" stroke-width="0.14"><circle cx="6.4" cy="17.6" r="0.5"/><circle cx="7.7" cy="17.4" r="0.55"/><circle cx="9" cy="17.6" r="0.5"/></g>
+  <g fill="#6a9a4a"><circle cx="7" cy="17.9" r="0.35"/><circle cx="8.4" cy="17.9" r="0.35"/></g>
+  <!-- 아치 문 -->
+  <path d="M13.6 28 L13.6 21.4 Q16 18.6 18.4 21.4 L18.4 28 Z" fill="var(--door, #6a8a5a)" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M16 19.8 L16 28 M14.2 23.6 L15.6 23.6 M16.4 23.6 L17.8 23.6" stroke="#000" stroke-opacity="0.2" stroke-width="0.24"/>
+  <circle cx="17.4" cy="24.8" r="0.24" fill="#e8c46a"/>
+  <path d="M13 28 L19 28" stroke="#c9b48e" stroke-width="0.6"/>
+  <!-- 문 위 작은 등 -->
+  <path d="M16 18.2 L16 17.4" stroke="#3a3436" stroke-width="0.25"/>
+  <rect x="15.5" y="17.4" width="1" height="1" rx="0.2" fill="#ffd98a" stroke="#3a3436" stroke-width="0.2" style="opacity: calc(0.5 + var(--night, 0) * 0.5)"/>
+  <!-- 벽에 기댄 빗자루 -->
+  <path d="M21 27.8 L22.2 20.6" stroke="#8a6440" stroke-width="0.34" stroke-linecap="round"/>
+  <path d="M20.2 28 Q20.4 26.2 21.2 25.8 Q22 26.4 21.8 28 Z" fill="#d6b27a" stroke="#5b4636" stroke-width="0.2" stroke-linejoin="round"/>
+  <!-- 벽 얼룩·하이라이트 -->
+  <path d="M25 23 Q26.6 22.2 27.4 23.6 Q26.2 24.6 25 23 Z" fill="#000" opacity="0.06"/>
+  <path d="M4 12 L4 27.4" stroke="#fff" stroke-width="0.5" opacity="0.35"/>
+  <path d="M3.2 27.6 L28.8 27.6" stroke="#000" stroke-width="0.6" opacity="0.1"/>
+  <g fill="#ffd27a" style="opacity: calc(var(--night, 0) * 0.8)"><rect x="6" y="13.6" width="3.4" height="4.4" rx="0.5"/><rect x="22.6" y="13.6" width="3.4" height="4.4" rx="0.5"/></g>
+</svg>

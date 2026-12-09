@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 26">
+  <!-- 그라스 언덕 마을 집: 햇볕에 바랜 황토·장밋빛 회벽, 둥근 테라코타 기와를 얹은 낮은 지붕, 초록 덧창, 창가에 말리는 라벤더 다발과 제라늄 화분. 벽·덧창 색은 vars -->
+  <ellipse cx="10" cy="25.3" rx="9.6" ry="0.7" fill="#3b2e24" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0.6 6.6 L3 3 L17 3 L19.4 6.6 Z" fill="#d9774a"/>
+    <rect x="1.4" y="6.2" width="17.2" height="18.8" rx="0.4" fill="var(--wall, #f2c98e)"/>
+    <rect x="3.6" y="8.2" width="3.2" height="4" rx="0.3" fill="#9cc0d6"/><rect x="13.2" y="8.2" width="3.2" height="4" rx="0.3" fill="#9cc0d6"/>
+    <rect x="3.6" y="15" width="3.2" height="4" rx="0.3" fill="#9cc0d6"/>
+    <path d="M11.4 25 L11.4 18 Q11.4 15.4 14 15.4 Q16.6 15.4 16.6 18 L16.6 25 Z" fill="#8a6244"/>
+  </g>
+  <!-- 둥근 기와 줄 -->
+  <g stroke="#a8502e" stroke-width="0.3" fill="none"><path d="M2.6 4.4 Q3.2 3.8 3.8 4.4 Q4.4 3.8 5 4.4 Q5.6 3.8 6.2 4.4 Q6.8 3.8 7.4 4.4 Q8 3.8 8.6 4.4 Q9.2 3.8 9.8 4.4 Q10.4 3.8 11 4.4 Q11.6 3.8 12.2 4.4 Q12.8 3.8 13.4 4.4 Q14 3.8 14.6 4.4 Q15.2 3.8 15.8 4.4 Q16.4 3.8 17.2 4.4"/><path d="M1.6 6 Q2.2 5.4 2.8 6 Q3.4 5.4 4 6 Q4.6 5.4 5.2 6 Q5.8 5.4 6.4 6 Q7 5.4 7.6 6 Q8.2 5.4 8.8 6 Q9.4 5.4 10 6 Q10.6 5.4 11.2 6 Q11.8 5.4 12.4 6 Q13 5.4 13.6 6 Q14.2 5.4 14.8 6 Q15.4 5.4 16 6 Q16.6 5.4 17.2 6 Q17.8 5.4 18.4 6"/></g>
+  <!-- 덧창 -->
+  <g stroke="#5b4636" stroke-width="0.3"><rect x="2.2" y="8.2" width="1.4" height="4" rx="0.2" fill="var(--shutter, #6fa08a)"/><rect x="6.8" y="8.2" width="1.4" height="4" rx="0.2" fill="var(--shutter, #6fa08a)"/><rect x="16.4" y="8.2" width="1.4" height="4" rx="0.2" fill="var(--shutter, #6fa08a)"/><rect x="2.2" y="15" width="1.4" height="4" rx="0.2" fill="var(--shutter, #6fa08a)"/><rect x="6.8" y="15" width="1.4" height="4" rx="0.2" fill="var(--shutter, #6fa08a)"/></g>
+  <g stroke="#4a7a64" stroke-width="0.15"><path d="M2.4 9 H3.4 M2.4 10 H3.4 M2.4 11 H3.4 M7 9 H8 M7 10 H8 M7 11 H8 M16.6 9 H17.6 M16.6 10 H17.6 M16.6 11 H17.6 M2.4 15.8 H3.4 M2.4 16.8 H3.4 M2.4 17.8 H3.4 M7 15.8 H8 M7 16.8 H8 M7 17.8 H8"/></g>
+  <g stroke="#5b4636" stroke-width="0.18"><path d="M5.2 8.2 V12.2 M3.6 10.2 H6.8 M14.8 8.2 V12.2 M13.2 10.2 H16.4 M5.2 15 V19 M3.6 17 H6.8"/></g>
+  <!-- 처마에 매단 라벤더 다발 -->
+  <path d="M9.4 6.4 L9.4 7.6 M11 6.4 L11 7.4" stroke="#5b4636" stroke-width="0.15"/>
+  <g stroke="#5b4636" stroke-width="0.15"><path d="M8.8 7.6 L10 7.6 L9.6 10.2 L9.2 10.2 Z M10.4 7.4 L11.6 7.4 L11.2 9.8 L10.8 9.8 Z" fill="#9a7ac8"/></g>
+  <path d="M9 7.9 H9.8 M10.6 7.7 H11.4" stroke="#6aa84f" stroke-width="0.3"/>
+  <!-- 제라늄 화분 -->
+  <g stroke="#5b4636" stroke-width="0.25"><rect x="3.4" y="12.2" width="3.6" height="0.8" rx="0.2" fill="#c27a4a"/><rect x="13" y="12.2" width="3.6" height="0.8" rx="0.2" fill="#c27a4a"/><path d="M8.6 25 L8.9 23.2 L10.3 23.2 L10.6 25 Z" fill="#c27a4a"/></g>
+  <g fill="var(--flower, #e8504e)"><circle cx="4" cy="11.9" r="0.4"/><circle cx="5.2" cy="11.7" r="0.45"/><circle cx="6.4" cy="11.9" r="0.4"/><circle cx="13.6" cy="11.9" r="0.4"/><circle cx="14.8" cy="11.7" r="0.45"/><circle cx="16" cy="11.9" r="0.4"/><circle cx="9.2" cy="22.6" r="0.45"/><circle cx="10" cy="22.3" r="0.5"/></g>
+  <g fill="#6aa84f"><circle cx="4.6" cy="12.1" r="0.3"/><circle cx="5.8" cy="12.1" r="0.3"/><circle cx="14.2" cy="12.1" r="0.3"/><circle cx="15.4" cy="12.1" r="0.3"/><circle cx="9.6" cy="22.9" r="0.35"/></g>
+  <!-- 벗겨진 회벽 사이 돌, 문고리 -->
+  <g fill="none" stroke="#c99a6a" stroke-width="0.25"><path d="M8.6 13.4 h1.2 v.7 h-1.2 z M9.2 14.1 h1.2 v.7 h-1.2 z M15.8 20.6 h1 v.6 h-1 z"/></g>
+  <circle cx="15.4" cy="20.4" r="0.25" fill="#e9c45a"/><path d="M14 15.4 V25" stroke="#5b4636" stroke-width="0.2"/>
+  <g fill="#fff" opacity="0.45"><rect x="4" y="8.6" width="0.45" height="3.2" rx="0.2"/><rect x="13.6" y="8.6" width="0.45" height="3.2" rx="0.2"/><rect x="4" y="15.4" width="0.45" height="3.2" rx="0.2"/></g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="3.8" y="8.4" width="2.8" height="3.6" rx="0.3"/><rect x="3.8" y="15.2" width="2.8" height="3.6" rx="0.3"/></g>
+</svg>

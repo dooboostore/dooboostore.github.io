@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 8" data-foot="0.5 0.9"><style>
+    @keyframes vdd_puff{0%,100%{transform:scale(0.85);opacity:0.5}50%{transform:scale(1.1);opacity:0.85}}
+    @keyframes vdd_puff2{0%,100%{transform:scale(1.05);opacity:0.7}50%{transform:scale(0.8);opacity:0.4}}
+    .vdd-a{transform-box:fill-box;transform-origin:50% 100%;animation:vdd_puff 3.6s ease-in-out infinite}
+    .vdd-b{transform-box:fill-box;transform-origin:50% 100%;animation:vdd_puff2 4.4s ease-in-out infinite}
+  </style>
+  <!-- 금성 흙먼지: 금성 바닥 바람은 초속 1m 남짓으로 느리지만 공기가 지구의 90배로 짙어 고운 흙을 살살 밀어 굴린다. 베네라 13호도 사진 사이에 흙이 옮겨진 것을 보았다. 낮게 깔린 주황 흙 구름이 뭉게뭉게 -->
+  <g class="vdd-a" fill="#d99a5a"><ellipse cx="6" cy="6" rx="4.4" ry="1.8"/><ellipse cx="4" cy="5" rx="2.2" ry="1.6"/></g>
+  <g class="vdd-b" fill="#ecb878"><ellipse cx="10" cy="5.8" rx="4" ry="1.6"/><ellipse cx="11.6" cy="4.8" rx="2" ry="1.4"/></g>
+  <g fill="#8a5a32" opacity="0.6"><circle cx="2" cy="6.8" r="0.35"/><circle cx="14.2" cy="6.4" r="0.3"/><circle cx="8" cy="7.2" r="0.3"/></g>
+</svg>

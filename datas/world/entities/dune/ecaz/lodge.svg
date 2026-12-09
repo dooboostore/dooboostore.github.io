@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 28"><style>
+    @keyframes ecl_s{0%{transform:translate(0,0) scale(.5);opacity:0}25%{opacity:.8}100%{transform:translate(2px,-6px) scale(1.5);opacity:0}}
+    .ecl-s{transform-box:fill-box;transform-origin:center;animation:ecl_s 5s ease-out infinite}.ecl-s2{animation-delay:2.5s}
+  </style>
+  <!-- 에카즈 숲집: 살아 있는 나무 기둥 두 그루가 그대로 집의 기둥이 되고, 지붕은 둥글게 엮어 자라게 한 가지 위에 이끼가 덮였다. 통나무 벽, 둥근 창, 잎 모양 문, 작은 굴뚝 연기, 처마에 매단 씨앗 풍경 -->
+  <ellipse cx="15" cy="26.8" rx="14" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
+  <g fill="#f4f4f0"><circle cx="22.4" cy="4.4" r="0.9" class="ecl-s"/><circle cx="22.4" cy="4.4" r="0.9" class="ecl-s ecl-s2"/></g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="21.4" y="4.6" width="2" height="5" rx="0.6" fill="#9a8a7a"/>
+    <rect x="5" y="13" width="20" height="13.4" rx="1" fill="#c9965e"/>
+    <path d="M2.6 26.6 C3.2 22 3.4 16 3 11 L5.6 11 C5.4 16 5.6 22 6.2 26.6 Z" fill="#b8c2c8"/>
+    <path d="M23.8 26.6 C24.4 22 24.6 16 24.2 11 L26.8 11 C26.4 16 26.6 22 27.4 26.6 Z" fill="#b8c2c8"/>
+    <path d="M1 13.4 C2 6 8 3.6 15 3.6 C22 3.6 28 6 29 13.4 C24 12 20 12.4 15 12.4 C10 12.4 6 12 1 13.4 Z" fill="#6f9a4e"/>
+    <path d="M13 26.4 V20.6 C13 18.8 14 17.8 15 17.4 C16 17.8 17 18.8 17 20.6 V26.4 Z" fill="#7a9a4e"/>
+    <circle cx="9" cy="18.4" r="2" fill="#5f4430"/><circle cx="21" cy="18.4" r="2" fill="#5f4430"/>
+  </g>
+  <g stroke="#a57a48" stroke-width="0.35" fill="none"><path d="M6 16 H12 M6 21 H12.6 M18 16 H24 M17.4 21 H24 M6 24 H12.6 M17.4 24 H24"/></g>
+  <path d="M15 18 V26" stroke="#5b4636" stroke-width="0.3"/>
+  <g stroke="#5b4636" stroke-width="0.3"><path d="M7 18.4 H11 M9 16.4 V20.4 M19 18.4 H23 M21 16.4 V20.4"/></g>
+  <g fill="#ffd98a" style="opacity: var(--night, 0)"><circle cx="9" cy="18.4" r="1.6"/><circle cx="21" cy="18.4" r="1.6"/></g>
+  <g fill="#8cbf6a" stroke="#4f7a46" stroke-width="0.3"><ellipse cx="6" cy="8" rx="1.6" ry="0.9"/><ellipse cx="12" cy="5.6" rx="1.8" ry="1"/><ellipse cx="19" cy="6" rx="1.6" ry="0.9"/><ellipse cx="25" cy="9" rx="1.4" ry="0.8"/></g>
+  <g fill="#e8d4a8" stroke="#5b4636" stroke-width="0.2"><circle cx="8" cy="13.6" r="0.4"/><circle cx="15" cy="13.4" r="0.4"/><circle cx="22" cy="13.6" r="0.4"/></g>
+  <path d="M8 12.6 V13.2 M15 12.4 V13 M22 12.6 V13.2" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M4 10 C6 7 9 5.4 13 4.8" stroke="#fff" stroke-width="0.6" opacity="0.35" fill="none" stroke-linecap="round"/>
+  <path d="M3.6 24 C4 20 4.2 16 4 12" stroke="#fff" stroke-width="0.4" opacity="0.35" fill="none"/>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/building/tree-building.svg", "at": [[200, 280], [480, 220], [770, 290], [300, 600], [660, 600], [240, 830], [480, 840], [730, 830]], "scale": 2.4},
+    {"use": "nature/round-tree.svg", "count": 30, "area": [30, 30, 900, 900], "scale": 1.3, "spacing": 40, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 30, "area": [30, 30, 900, 900], "scale": 0.9, "spacing": 24, "avoid": ["water", "road"]},
+    {"use": "three-body/vehicle/flying-car.svg", "count": 3, "scale": 2, "z": 120, "vars": {"--body": ["#f4f6fa", "#ffe0ec", "#e0f4ff"], "--stripe": ["#7ae0ff", "#ff8fd0", "#ffd36e"]}, "behavior": {"type": "route", "path": "M-60 300 C240 200 620 420 1020 260", "dur": 30, "rotate": "auto"}},
+    {"use": "three-body/vehicle/flying-car.svg", "count": 3, "scale": 2, "z": 160, "vars": {"--body": ["#f4f6fa", "#fff4cc"], "--stripe": ["#7ae0ff", "#b6ff8a"]}, "behavior": {"type": "route", "path": "M1020 700 C700 600 300 760 -60 640", "dur": 34, "rotate": "auto"}},
+    {"use": "three-body/vehicle/flying-car.svg", "count": 2, "scale": 2, "z": 140, "vars": {"--body": ["#e0f4ff", "#ffe0ec"], "--stripe": ["#ff8fd0", "#7ae0ff"]}, "behavior": {"type": "route", "path": "M480 1020 C560 700 380 300 520 -60", "dur": 32, "rotate": "auto"}},
+    {"use": "three-body/people/future-citizen.svg", "count": 22, "area": [120, 120, 720, 720], "scale": 0.8, "spacing": 12, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--skin": ["#f2d3b6", "#e0b48a", "#c98a5a", "#f6dcc4"], "--hair": ["#b06ae0", "#4ab8e0", "#e05a8a", "#2a2421", "#e8c45a", "#6ad08a"], "--screen": ["#6ad0ff", "#ff9ab8", "#9ce07a", "#ffd36e", "#c9a6f2"], "--glow": ["#7ae0ff", "#ff8fd0", "#b6ff8a"]}},
+    {"use": "three-body/people/ding-yi.svg", "count": 1, "area": [380, 440, 200, 120], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/zhang-beihai.svg", "count": 1, "area": [380, 440, 200, 120], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/shi-qiang.svg", "count": 1, "area": [380, 440, 200, 120], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/luo-ji.svg", "count": 1, "area": [380, 440, 200, 120], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/dongfang-yanxu.svg", "count": 1, "area": [380, 440, 200, 120], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 6, "area": [100, 100, 760, 760], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#a6dcff"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "2208년 나무 도시", "en": "The Tree City of 2208", "zh": "2208年的树城"}, "at": [480, 300], "size": 15, "info": {"emoji": "🌳", "kind": "지명", "title": {"ko": "2208년 나무 도시", "en": "The Tree City of 2208", "zh": "2208年的树城"}, "desc": {"ko": "동면에서 깨어난 뤄지와 스창, 딩이, 장베이하이가 처음 마주한 미래의 도시예요. 건물은 거대한 나무처럼 자라 잎마다 집이 매달리고, 차는 하늘을 날며, 옷은 화면이 되어 그림이 흘러가요.", "en": "The future city first seen by Luo Ji, Shi Qiang, Ding Yi and Zhang Beihai after waking from hibernation. Buildings grow like giant trees with homes hanging like leaves, cars fly through the sky, and clothes are screens with pictures flowing across them.", "zh": "从冬眠中醒来的罗辑、史强、丁仪和章北海第一次看到的未来城市。建筑像巨树一样生长，每片“叶子”都是一户人家；汽车在天上飞，衣服变成了流动着画面的屏幕。"}}},
+    {"text": {"ko": "빛의 길", "en": "Paths of Light", "zh": "光之路"}, "at": [300, 410], "size": 11, "info": {"emoji": "✨", "kind": "지명", "title": {"ko": "빛의 길", "en": "Paths of Light", "zh": "光之路"}, "desc": {"ko": "땅에 깔린 빛의 길이 사람들을 나무 건물 사이로 안내해요.", "en": "Glowing paths in the ground guide people between the tree buildings.", "zh": "铺在地上的光之路引导人们穿行于树形建筑之间。"}}}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "local": {"size": [960, 640], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "rama/building/london-block.svg", "at": [[380, 226], [860, 226], [740, 336], [620, 446], [500, 556]], "scale": 4.4, "flip": false, "vars": {"--wall": ["#c6ccd6", "#d4d0c4", "#bcc6d2", "#cfd6dc", "#c9c2d4", "#d8cfc0"]}},
+    {"use": "rama/building/london-block.svg", "at": [[500, 226], [380, 336], [860, 336], [860, 446], [740, 556]], "scale": 3.7, "flip": true, "vars": {"--wall": ["#c6ccd6", "#d4d0c4", "#bcc6d2", "#cfd6dc", "#c9c2d4", "#d8cfc0"]}},
+    {"use": "rama/building/london-block.svg", "at": [[740, 226], [620, 336], [380, 446], [380, 556]], "scale": 4.0, "flip": false, "vars": {"--wall": ["#c6ccd6", "#d4d0c4", "#bcc6d2", "#cfd6dc", "#c9c2d4", "#d8cfc0"]}},
+    {"use": "rama/building/london-spire.svg", "at": [[500, 336], [740, 446], [620, 556]], "scale": 4.2, "vars": {"--wall": ["#d2d6de", "#dcd6c8"]}},
+    {"use": "rama/building/london-spire.svg", "at": [[470, 326], [710, 436]], "scale": 2.8, "vars": {"--wall": ["#c9cfd9", "#d6d0c2"]}},
+    {"use": "rama/people/laura-ernst.svg", "count": 1, "area": [230, 180, 80, 360], "scale": 2.3, "spacing": 20, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}},
+    {"use": "rama/people/joe-calvert.svg", "count": 1, "area": [230, 180, 80, 360], "scale": 2.3, "spacing": 20, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}},
+    {"use": "rama/animal/crab-biot.svg", "count": 1, "area": [310, 130, 640, 450], "scale": 2.4, "spacing": 20, "behavior": {"type": "wander", "speed": 6, "pause": [2, 9]}},
+    {"use": "rama/animal/scavenger-biot.svg", "count": 2, "area": [230, 100, 700, 480], "scale": 2.1, "spacing": 120, "behavior": {"type": "wander", "speed": 7, "pause": [2, 9]}},
+    {"use": "rama/animal/spider-biot.svg", "count": 1, "area": [230, 60, 700, 520], "scale": 2, "spacing": 20, "behavior": {"type": "wander", "speed": 10, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "런던", "en": "London", "zh": "伦敦"}, "at": [640, 100], "size": 14, "info": {"emoji": "🏙️", "kind": "지명", "title": {"ko": "런던", "en": "London", "zh": "伦敦"}, "desc": {"ko": "문도 창도 없는 봉인된 건물들이 바둑판 길을 따라 늘어선 도시예요. 탐사대는 건물 하나를 레이저로 열어 볼지 오래 고민하다가, 결국 그냥 두기로 했어요. 낯선 집의 문을 함부로 열지 않는 것도 예의니까요.", "en": "A city of sealed buildings without doors or windows, lined along a grid of streets. The explorers debated cutting one open with a laser, and in the end left it alone — not forcing a stranger's door is good manners too.", "zh": "没有门也没有窗的封闭建筑沿着棋盘街道排列的城市。探险队犹豫了很久要不要用激光切开一栋，最终还是放弃了——不随便打开陌生人的门，也是一种礼貌。"}}},
+    {"text": {"ko": "곧은 계곡", "en": "Straight Valley", "zh": "笔直峡谷"}, "at": [130, 60], "size": 12, "color": "#7a5a1a", "info": {"emoji": "☀️", "kind": "지명", "title": {"ko": "곧은 계곡", "en": "Straight Valley", "zh": "笔直峡谷"}, "desc": {"ko": "바닥이 빛나는 판으로 덮인 긴 골짜기예요. 라마의 해는 동그란 해가 아니라 이런 빛 골짜기 여섯 줄이에요. 가까이 서면 따뜻한 햇살 같은 빛이 얼굴을 비춰요.", "en": "A long valley floored with glowing panels. Rama's sun is not a disc but six valleys of light like this one. Stand close and a warm, sunny glow lights your face.", "zh": "谷底铺满发光板的长谷。拉玛的太阳不是圆圆的太阳，而是六道这样的光之峡谷。站近一点，暖阳般的光就会照在脸上。"}}},
+    {"text": {"ko": "세모 빛 광장", "en": "Triangle Light Square", "zh": "三角光广场"}, "at": [620, 160], "size": 10, "info": {"emoji": "🔺", "kind": "지명", "title": {"ko": "세모 빛 광장", "en": "Triangle Light Square", "zh": "三角光广场"}, "desc": {"ko": "건물 사이 빈터마다 바닥에 빛나는 세모 판이 깔려 있어요. 다가가면 발밑이 은은하게 따뜻해져요. 탐사대는 여기서 자주 쉬어 갔어요.", "en": "Empty squares between the buildings are paved with a glowing triangle. Step closer and the floor grows gently warm underfoot — the explorers often rested here.", "zh": "建筑之间的空地上铺着发光的三角板。走近时脚下会微微变暖，探险队常在这里歇脚。"}}},
+    {"text": {"ko": "세 갈래 맨홀", "en": "Three-way Covers", "zh": "三叉井盖"}, "at": [560, 615], "size": 10, "info": {"emoji": "🌀", "kind": "지명", "title": {"ko": "세 갈래 맨홀", "en": "Three-way Covers", "zh": "三叉井盖"}, "desc": {"ko": "길이 만나는 곳마다 세 갈래 무늬가 새겨진 둥근 덮개가 있어요. 무엇이든 셋으로 짓는 라마다운 무늬예요.", "en": "Round covers carved with a three-way mark sit at every crossing — a very Raman pattern, since everything here comes in threes.", "zh": "每个路口都有刻着三叉纹的圆盖——拉玛凡事都成三，这花纹也很有拉玛风格。"}}}
+  ]
+}

@@ -1,0 +1,234 @@
+{
+ "radiusKm": 10,
+ "surface": [
+  "#b9c6ad",
+  "#4f5c4c"
+ ],
+ "glow": "#cdeeff",
+ "features": "features.json",
+ "styles": {
+  "field-a": {
+   "stroke": "#a3b98c",
+   "opacity": 0.6
+  },
+  "field-b": {
+   "stroke": "#cdbd90",
+   "opacity": 0.5
+  },
+  "field-c": {
+   "stroke": "#a8b0bc",
+   "opacity": 0.55
+  },
+  "sea": {
+   "stroke": "#3f8fae",
+   "opacity": 0.95
+  },
+  "sea-light": {
+   "stroke": "#a6e0f0",
+   "opacity": 0.6
+  },
+  "sea-wave": {
+   "stroke": "#ffffff",
+   "opacity": 0.55
+  },
+  "shore-n": {
+   "stroke": "#e4d9ae",
+   "opacity": 0.9
+  },
+  "cliff-s": {
+   "stroke": "#5e5a50",
+   "opacity": 0.95
+  },
+  "island": {
+   "fill": "#9aa3b2",
+   "stroke": "#5e6676"
+  },
+  "island-ring": {
+   "fill": "#b9c2d0",
+   "opacity": 0.9
+  },
+  "island-tower": {
+   "fill": "#f1f4f8",
+   "opacity": 0.95
+  },
+  "bowl": {
+   "fill": "#8e97a5",
+   "opacity": 0.92
+  },
+  "bowl-s": {
+   "fill": "#8a8e9c",
+   "opacity": 0.92
+  },
+  "terrace": {
+   "stroke": "#c3cad6",
+   "opacity": 0.75
+  },
+  "hub": {
+   "fill": "#e6eaf0",
+   "stroke": "#7a8494"
+  },
+  "ladder": {
+   "stroke": "#e6eaf0",
+   "opacity": 0.9
+  },
+  "stair": {
+   "stroke": "#dfe4ec",
+   "opacity": 0.95
+  },
+  "stair-step": {
+   "stroke": "#9aa4b4",
+   "opacity": 0.6
+  },
+  "valley-glow": {
+   "stroke": "#fff6c8",
+   "opacity": 0.3
+  },
+  "valley": {
+   "stroke": "#fff2b0",
+   "opacity": 0.95
+  },
+  "city": {
+   "fill": "#dfe3ea",
+   "stroke": "#8a94a4",
+   "opacity": 0.95
+  },
+  "city-block": {
+   "fill": "#aab2c0",
+   "opacity": 0.9
+  },
+  "small-horn": {
+   "fill": "#d6dce6",
+   "stroke": "#7a8494"
+  },
+  "buttress": {
+   "stroke": "#c3cad6",
+   "opacity": 0.85
+  },
+  "horn": {
+   "fill": "#eef1f6",
+   "stroke": "#7a8494"
+  }
+ },
+ "spin": 1.4,
+ "radio": false,
+ "atmosphere": false,
+ "graticule": false,
+ "traffic": [
+  {
+   "use": "rama/vehicle/endeavour.svg",
+   "kind": "space",
+   "z": 3000000,
+   "orbitR": 1.35,
+   "name": {
+    "ko": "인데버호",
+    "en": "Endeavour",
+    "zh": "奋进号"
+   },
+   "dur": 120,
+   "count": 1,
+   "size": 36,
+   "path": [
+    [
+     -180,
+     22
+    ],
+    [
+     -165,
+     22
+    ],
+    [
+     -150,
+     22
+    ],
+    [
+     -135,
+     22
+    ],
+    [
+     -120,
+     22
+    ],
+    [
+     -105,
+     22
+    ],
+    [
+     -90,
+     22
+    ],
+    [
+     -75,
+     22
+    ],
+    [
+     -60,
+     22
+    ],
+    [
+     -45,
+     22
+    ],
+    [
+     -30,
+     22
+    ],
+    [
+     -15,
+     22
+    ],
+    [
+     0,
+     22
+    ],
+    [
+     15,
+     22
+    ],
+    [
+     30,
+     22
+    ],
+    [
+     45,
+     22
+    ],
+    [
+     60,
+     22
+    ],
+    [
+     75,
+     22
+    ],
+    [
+     90,
+     22
+    ],
+    [
+     105,
+     22
+    ],
+    [
+     120,
+     22
+    ],
+    [
+     135,
+     22
+    ],
+    [
+     150,
+     22
+    ],
+    [
+     165,
+     22
+    ],
+    [
+     180,
+     22
+    ]
+   ]
+  }
+ ]
+}

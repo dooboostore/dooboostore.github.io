@@ -1,0 +1,26 @@
+{
+  "local": {"size": [960, 720], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "lesmis/landmark/digne-cathedral.svg", "at": [210, 262], "scale": 2.3},
+    {"use": "lesmis/building/bishop-house.svg", "at": [520, 372], "scale": 2.4},
+    {"use": "lesmis/building/provence-house.svg", "at": [[330, 380], [360, 470], [600, 470], [650, 420], [380, 300], [470, 300], [560, 300], [700, 560]], "scale": 2, "vars": {"--wall": ["#f0d9b0", "#f2e2c2", "#ecc8a0", "#f4dcc0", "#e8d0a8"], "--shutter": ["#7fa6c4", "#8ab08a", "#c4a46a", "#a88ab8"], "--roof": ["#cf7454", "#c8664a", "#d6845e"], "--door": ["#6a8a5a", "#7a5a3e", "#5a7a9a"]}},
+    {"use": "lesmis/nature/olive-tree.svg", "avoid": ["water"], "count": 11, "area": [30, 400, 290, 140], "scale": 2, "spacing": 50},
+    {"use": "lesmis/nature/cypress.svg", "at": [[292, 330], [312, 336], [600, 360], [616, 352], [720, 312], [730, 518], [758, 530], [100, 330], [120, 334], [850, 530]], "scale": 1.9},
+    {"use": "lesmis/nature/olive-tree.svg", "at": [[520, 520], [560, 140], [120, 150], [330, 200]], "scale": 1.8},
+    {"use": "nature/flowers.svg", "avoid": ["water"], "count": 14, "area": [380, 470, 220, 80], "scale": 0.8, "spacing": 18},
+    {"use": "animal/butterfly", "count": 10, "area": [620, 140, 320, 360], "spacing": 40, "vars": {"--wing": ["#ffffff", "#ffd36e", "#c7a6e2"]}},
+    {"use": "animal/pigeon", "count": 5, "area": [400, 380, 150, 50], "spacing": 14},
+    {"use": "lesmis/people/bishop-myriel.svg", "count": 1, "area": [470, 380, 110, 50], "scale": 0.9, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "lesmis/people/valjean-24601.svg", "count": 1, "area": [300, 430, 140, 120], "scale": 0.9, "spacing": 8, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}},
+    {"use": "lesmis/people/petit-gervais.svg", "count": 1, "area": [180, 540, 100, 30], "scale": 1, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "lesmis/people/townswoman.svg", "count": 4, "area": [360, 360, 260, 120], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--shawl": ["#c9604a", "#a88ab8", "#c9a04a", "#6a9a8a"], "--skirt": ["#6a7fa8", "#8a5a3e", "#5a7a5a", "#a86a5a"], "--ribbon": ["#6a9a6a", "#c9604a"]}},
+    {"use": "lesmis/people/worker.svg", "count": 2, "area": [620, 520, 200, 60], "scale": 0.9, "spacing": 30, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--blouse": ["#5f86b8", "#8a8270"], "--cap": ["#6a4a32", "#3a4a5e"]}},
+    {"use": "lesmis/people/worker.svg", "count": 3, "area": [660, 200, 220, 260], "scale": 0.9, "spacing": 30, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--blouse": ["#7a96b4", "#c9b48a", "#5f86b8"], "--cap": ["#e6cc84", "#6a4a32"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "디뉴레뱅", "en": "Digne-les-Bains", "zh": "迪涅莱班"}, "at": [470, 470], "size": 14, "info": {"emoji": "⛪", "kind": "지명", "title": {"ko": "디뉴레뱅", "en": "Digne-les-Bains", "zh": "迪涅莱班"}, "desc": {"ko": "알프스 기슭의 작은 주교 도시예요. 1815년 10월, 감옥에서 막 풀려난 장 발장은 노란 통행증 때문에 어느 여관에서도 쫓겨나다, 문을 잠그지 않는 미리엘 주교의 집에서 처음으로 따뜻한 대접을 받아요.", "en": "A small cathedral town at the foot of the Alps. In October 1815, newly released Jean Valjean is turned away from every inn because of his yellow passport — until Bishop Myriel, who never locks his door, welcomes him in.", "zh": "阿尔卑斯山脚下的小主教城。1815年10月，刚出狱的冉阿让因为黄色通行证被每家旅店赶出来，直到从不锁门的卞福汝主教家第一次给了他温暖的款待。"}}},
+    {"text": {"ko": "생제롬 대성당", "en": "Saint-Jérôme Cathedral", "zh": "圣热罗姆大教堂"}, "at": [210, 120], "size": 11, "info": {"emoji": "🔔", "kind": "지명", "title": {"ko": "생제롬 대성당", "en": "Saint-Jérôme Cathedral", "zh": "圣热罗姆大教堂"}, "desc": {"ko": "언덕 꼭대기의 고딕 대성당이에요. 프로방스식으로 종탑 위에 쇠창살 종집을 얹어, 미스트랄 바람이 세게 불어도 종이 바람을 흘려보내요.", "en": "The Gothic cathedral at the top of the hill. In the Provençal way its bell hangs in a wrought-iron cage atop the tower, letting the fierce mistral wind blow straight through.", "zh": "山顶上的哥特式大教堂。按普罗旺斯的做法，钟楼顶上装着铁栅钟笼，强劲的密史脱拉风吹来时风能直接穿过。"}}},
+    {"text": {"ko": "라벤더 밭", "en": "Lavender Fields", "zh": "薰衣草田"}, "at": [780, 120], "size": 11, "color": "#6a4a9a", "info": {"emoji": "💜", "kind": "지명", "title": {"ko": "라벤더 밭", "en": "Lavender Fields", "zh": "薰衣草田"}, "desc": {"ko": "디뉴는 프로방스 라벤더의 고장이에요. 여름이면 언덕마다 보랏빛 줄이 끝없이 이어지고, 벌과 나비가 향기를 따라 모여들어요.", "en": "Digne is lavender country. In summer purple rows stretch across every hillside, and bees and butterflies gather to the scent.", "zh": "迪涅是普罗旺斯的薰衣草之乡。夏天每座山坡上都铺满了一行行紫色，蜜蜂和蝴蝶循着香气聚来。"}}},
+    {"text": {"ko": "블레온강", "en": "The Bléone", "zh": "布莱奥讷河"}, "at": [760, 660], "size": 11, "color": "#3f6fb8", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "블레온강", "en": "The Bléone", "zh": "布莱奥讷河"}, "desc": {"ko": "알프스 눈 녹은 물이 흘러내리는 자갈 강이에요. 옛 돌다리를 건너면 마을 광장으로 이어져요.", "en": "A pebbly river of Alpine snowmelt. Cross the old stone bridge and the lane leads up to the village square.", "zh": "流淌着阿尔卑斯融雪的卵石河。走过古老的石桥，小路便通向村子的广场。"}}}
+  ]
+}

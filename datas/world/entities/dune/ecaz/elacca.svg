@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 30"><style>
+    @keyframes ece_s{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+    .ece-s{transform-box:fill-box;transform-origin:50% 100%;animation:ece_s 5.6s ease-in-out infinite}
+  </style>
+  <!-- 엘라카 나무: 에카즈의 숲에 자라는 나무. 붉은 결이 핏줄처럼 흐르는 적갈색 줄기, 뿌리가 땅 위로 둥글게 드러나고, 우듬지는 짙은 초록·적동색 잎이 층층이 우거졌다. 바람에 천천히 흔들린다 -->
+  <ellipse cx="11" cy="29" rx="9" ry="1" fill="#3b5a2e" opacity="0.22"/>
+  <g class="ece-s">
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8.6 29 C8.2 27.6 6.4 27.8 5.6 28.8 C6.4 26.8 8.4 26.6 9 25 C9.4 21 9 17 8.6 13 L13.4 13 C13 17 12.6 21 13 25 C13.6 26.6 15.6 26.8 16.4 28.8 C15.6 27.8 13.8 27.6 13.4 29 Z" fill="#8a3e32"/>
+    <path d="M11.4 13 C11.6 17 11.4 21 12 25.4 C12.4 27 13 28 13.4 29 L13.4 29 C13.8 27.6 15.6 27.8 16.4 28.8 C15.6 26.8 13.6 26.6 13 25 C12.6 21 13 17 13.4 13 Z" fill="#6e2e26"/>
+    <ellipse cx="11" cy="11" rx="9.4" ry="5.4" fill="#4f7a46"/>
+    <ellipse cx="6.4" cy="9" rx="5" ry="3.8" fill="#5f8a4e"/>
+    <ellipse cx="15.6" cy="8.6" rx="5" ry="3.6" fill="#8a5a3a"/>
+    <ellipse cx="11" cy="5.6" rx="6" ry="3.8" fill="#6a9a56"/>
+    <ellipse cx="14.4" cy="4.4" rx="3" ry="2" fill="#a0644a"/>
+  </g>
+  <g fill="none" stroke="#c45a4a" stroke-width="0.4" stroke-linecap="round"><path d="M9.6 26 C9.8 22 9.4 18 10 14.4"/><path d="M10.8 24 C10.6 21 11 18 10.8 15.6"/><path d="M9.8 20 L10.6 18.8"/></g>
+  <g fill="#8cbf6a" opacity="0.8"><circle cx="5" cy="7.6" r="0.6"/><circle cx="9" cy="4" r="0.6"/><circle cx="12.4" cy="3.6" r="0.5"/></g>
+  <g fill="#c9805a" opacity="0.9"><circle cx="16.6" cy="7.4" r="0.5"/><circle cx="14.2" cy="3.6" r="0.4"/></g>
+  <path d="M3.6 9 Q5 5.6 9 4.2" stroke="#fff" stroke-width="0.6" fill="none" opacity="0.35" stroke-linecap="round"/>
+  <path d="M3 13.6 Q11 17.4 19 13.6" stroke="#000" stroke-width="1.2" fill="none" opacity="0.08"/>
+  </g>
+</svg>

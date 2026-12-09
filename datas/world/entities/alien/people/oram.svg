@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 오람 선장: 커버넌트호의 새 선장. 단정히 빗어 넘긴 갈색 머리, 짧은 턱수염, 진지한 눈썹, 어깨에 파란 견장이 달린 남색 승무원 재킷과 가슴의 커버넌트 배지, 손에 든 항해 태블릿 -->
+  <ellipse cx="6" cy="17.55" rx="3.4" ry="0.55" fill="#2f3a34" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="4.2" y="14.2" width="1.6" height="2.7" rx="0.6" fill="#3a4152"/>
+    <rect x="6.2" y="14.2" width="1.6" height="2.7" rx="0.6" fill="#3a4152"/>
+    <path d="M3.9 16.5 h2.1 v0.6 q0 0.55 -0.55 0.55 h-1.2 q-0.55 0 -0.55 -0.55 Z" fill="#2a2420"/>
+    <path d="M6.0 16.5 h2.1 v0.6 q0 0.55 -0.55 0.55 h-1.2 q-0.55 0 -0.55 -0.55 Z" fill="#2a2420"/>
+    <path d="M3.3 14.8 C2.9 12.2 3.4 10.3 6 10.2 C8.6 10.3 9.1 12.2 8.7 14.8 Q6 15.3 3.3 14.8 Z" fill="#33405a"/>
+    <path d="M6 10.3 L6 14.9" fill="none" stroke-width="0.3"/>
+    <path d="M5.1 10.3 L6 11.2 L6.9 10.3" fill="#c9ccd2"/>
+    <path d="M3.4 11 C2.7 11.8 2.7 12.9 3.3 13.5" fill="none" stroke="#33405a" stroke-width="1.05"/>
+    <path d="M8.6 11 C9.3 11.8 9.3 12.6 8.8 13.2" fill="none" stroke="#33405a" stroke-width="1.05"/>
+  </g>
+  <g fill="#5a8ad6"><rect x="3.4" y="10.5" width="1.2" height="0.4" rx="0.15"/><rect x="7.4" y="10.5" width="1.2" height="0.4" rx="0.15"/></g>
+  <circle cx="7.4" cy="12" r="0.42" fill="#f2c14e" stroke="#5b4636" stroke-width="0.18"/>
+  <!-- 태블릿 -->
+  <rect x="8.3" y="12.2" width="2.1" height="2.7" rx="0.3" fill="#2f3a46" stroke="#5b4636" stroke-width="0.25" transform="rotate(-10 9.3 13.5)"/>
+  <rect x="8.6" y="12.6" width="1.5" height="1.9" rx="0.15" fill="#8fd6e8" opacity="0.8" transform="rotate(-10 9.3 13.5)"/>
+  <g stroke="#5b4636" stroke-width="0.3"><circle cx="3.3" cy="13.6" r="0.45" fill="#eac3a2"/><circle cx="8.9" cy="13.3" r="0.45" fill="#eac3a2"/></g>
+  <!-- 머리 -->
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round">
+    <circle cx="6" cy="6.3" r="4.1" fill="#eac3a2"/>
+    <path d="M2.0 5.8 C1.8 2.8 3.8 1.8 6.2 1.8 C8.6 1.8 10.2 3.0 10 5.6 C9.4 4.4 8.4 3.6 6.8 3.6 C5.4 3.6 4.4 4.0 3.6 4.6 C3 4.9 2.4 5.3 2.0 5.8 Z" fill="#6a4a32"/>
+  </g>
+  <g stroke="#4a3222" stroke-width="0.2" fill="none" opacity="0.7"><path d="M4.6 2.4 Q6.6 2.4 8.6 3.4 M3.6 3.2 Q5.6 2.8 7.6 3.6"/></g>
+  <!-- 턱수염 -->
+  <path d="M3.2 7.8 Q3.6 10.4 6 10.5 Q8.4 10.4 8.8 7.8 Q8 9.4 6 9.4 Q4 9.4 3.2 7.8 Z" fill="#6a4a32" opacity="0.85"/>
+  <path d="M5.0 8.4 Q6 8.1 7.0 8.4" stroke="#6a4a32" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  <path d="M3.8 5.8 L5.2 6.0 M6.8 6.0 L8.2 5.8" stroke="#5a3a26" stroke-width="0.38" stroke-linecap="round"/>
+  <g fill="#3d2b22"><ellipse cx="4.5" cy="6.9" rx="0.42" ry="0.52"/><ellipse cx="7.5" cy="6.9" rx="0.42" ry="0.52"/></g>
+  <g fill="#fff"><circle cx="4.64" cy="6.72" r="0.15"/><circle cx="7.64" cy="6.72" r="0.15"/></g>
+  <path d="M5.5 8.95 Q6 9.15 6.5 8.95" stroke="#a8503f" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+</svg>

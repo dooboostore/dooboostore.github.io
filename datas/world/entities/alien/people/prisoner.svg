@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 퓨리 161 수감자: 이(벌레) 때문에 모두 빡빡 민 머리, 낡은 갈색 작업복 위에 누빈 조끼, 목에 감은 털실 목도리, 손에 든 작은 등불(정전 잦은 교도소의 필수품). skin·coat·scarf 변수로 사람마다 다르게 -->
+  <ellipse cx="6" cy="17.55" rx="3.4" ry="0.55" fill="#3b3a3e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="4.2" y="14.2" width="1.6" height="2.7" rx="0.6" style="fill: var(--coat, #6a5a48)"/>
+    <rect x="6.2" y="14.2" width="1.6" height="2.7" rx="0.6" style="fill: var(--coat, #6a5a48)"/>
+    <path d="M3.9 16.5 h2.1 v0.6 q0 0.55 -0.55 0.55 h-1.2 q-0.55 0 -0.55 -0.55 Z" fill="#2e2622"/>
+    <path d="M6.0 16.5 h2.1 v0.6 q0 0.55 -0.55 0.55 h-1.2 q-0.55 0 -0.55 -0.55 Z" fill="#2e2622"/>
+    <path d="M3.4 14.8 C3.0 12.2 3.5 10.3 6 10.2 C8.5 10.3 9.0 12.2 8.6 14.8 Q6 15.3 3.4 14.8 Z" style="fill: var(--coat, #6a5a48)"/>
+    <!-- 누빈 조끼 -->
+    <path d="M3.8 14.4 C3.5 12.4 3.9 10.8 5.2 10.4 L5.4 14.7 Z M8.2 14.4 C8.5 12.4 8.1 10.8 6.8 10.4 L6.6 14.7 Z" fill="#4e463e"/>
+    <path d="M3.4 11 C2.7 11.8 2.7 12.9 3.3 13.5" fill="none" style="stroke: var(--coat, #6a5a48)" stroke-width="1.05"/>
+    <path d="M8.6 11 C9.3 11.8 9.3 12.6 8.8 13.2" fill="none" style="stroke: var(--coat, #6a5a48)" stroke-width="1.05"/>
+  </g>
+  <g stroke="#3a332c" stroke-width="0.18" fill="none" opacity="0.8"><path d="M3.8 11.6 h1.4 M3.7 12.6 h1.6 M3.7 13.6 h1.6 M6.8 11.6 h1.4 M6.7 12.6 h1.6 M6.7 13.6 h1.6"/></g>
+  <!-- 목도리 -->
+  <path d="M4.2 10.2 Q6 11.2 7.8 10.2 L7.8 11 Q6 12 4.2 11 Z" style="fill: var(--scarf, #8a3a32)" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M7 10.9 L7.4 12.6 L6.6 12.6 Z" style="fill: var(--scarf, #8a3a32)" stroke="#5b4636" stroke-width="0.25"/>
+  <!-- 등불 -->
+  <path d="M9.0 12.6 v-0.6" stroke="#5b4636" stroke-width="0.25"/>
+  <rect x="8.4" y="13.0" width="1.4" height="1.9" rx="0.3" fill="#ffcf7a" stroke="#5b4636" stroke-width="0.28"/>
+  <path d="M8.3 13.0 h1.6 M8.3 14.9 h1.6" stroke="#5b4636" stroke-width="0.35"/>
+  <circle cx="9.1" cy="13.95" r="1.6" fill="#ffd27a" style="opacity: calc(0.15 + var(--night, 0) * 0.45)"/>
+  <g stroke="#5b4636" stroke-width="0.3"><circle cx="3.3" cy="13.6" r="0.45" style="fill: var(--skin, #e8c4a2)"/><circle cx="8.9" cy="12.6" r="0.45" style="fill: var(--skin, #e8c4a2)"/></g>
+  <!-- 머리 (빡빡) -->
+  <circle cx="6" cy="6.3" r="4.1" style="fill: var(--skin, #e8c4a2)" stroke="#5b4636" stroke-width="0.42"/>
+  <path d="M2.6 4.6 C3.6 2.6 8.4 2.6 9.4 4.6" stroke="#000" stroke-opacity="0.12" stroke-width="0.9" fill="none"/>
+  <path d="M3.4 4.1 Q4.6 3 6.4 2.9" stroke="#fff" stroke-opacity="0.35" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  <path d="M3.9 5.8 Q4.5 5.4 5.2 5.7 M6.8 5.7 Q7.5 5.4 8.1 5.8" stroke="#5b4636" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+  <g fill="#2a1e18"><ellipse cx="4.5" cy="7.0" rx="0.42" ry="0.55"/><ellipse cx="7.5" cy="7.0" rx="0.42" ry="0.55"/></g>
+  <g fill="#fff"><circle cx="4.64" cy="6.8" r="0.15"/><circle cx="7.64" cy="6.8" r="0.15"/></g>
+  <g fill="#ff9e9e" opacity="0.38"><ellipse cx="3.4" cy="8.2" rx="0.7" ry="0.4"/><ellipse cx="8.6" cy="8.2" rx="0.7" ry="0.4"/></g>
+  <path d="M3.6 8.6 Q6 10.0 8.4 8.6" stroke="#000" stroke-opacity="0.1" stroke-width="0.8" fill="none"/>
+  <path d="M5.4 8.6 Q6 9.0 6.6 8.6" stroke="#a8503f" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/building/oxford-college.svg", "at": [[200, 260], [760, 260]], "scale": 3.2},
+    {"use": "three-body/vehicle/punt.svg", "count": 2, "scale": 1.8, "layer": "water", "behavior": {"type": "route", "path": "M940 662 C800 690 680 630 520 664 C360 698 200 610 20 640", "dur": 90}},
+    {"use": "nature/round-tree.svg", "count": 24, "area": [30, 740, 900, 220], "scale": 1.5, "spacing": 40, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 10, "area": [30, 330, 900, 200], "scale": 1.4, "spacing": 40, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 24, "area": [30, 330, 900, 620], "scale": 0.9, "spacing": 22, "avoid": ["water", "road"]},
+    {"use": "france/animal/swan.svg", "at": [[300, 650], [700, 660]], "scale": 0.6, "layer": "water"},
+    {"use": "three-body/people/saul.svg", "count": 1, "area": [360, 330, 260, 200], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "three-body/people/will.svg", "count": 1, "area": [360, 330, 260, 200], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/jin-cheng.svg", "count": 1, "area": [360, 330, 260, 200], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "three-body/people/jack-rooney.svg", "count": 1, "area": [360, 330, 260, 200], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "three-body/people/auggie.svg", "count": 1, "area": [360, 330, 260, 200], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "three-body/people/clarence.svg", "count": 1, "area": [560, 760, 200, 120], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/tatiana.svg", "count": 1, "area": [100, 760, 200, 120], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 10, "area": [60, 330, 860, 200], "scale": 0.75, "spacing": 10, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--shirt": ["#8c3a4a", "#3e6a8a", "#e8d6a8", "#4e7a5a", "#f2f0ea"], "--pants": ["#2a2c34", "#3a4458", "#6a5a4a"], "--hair": ["#2a2421", "#8a5a3a", "#e8c45a", "#5c4033"], "--skin": ["#ffe0c7", "#f1cfae", "#d9a77e", "#a8754e"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "옥스퍼드 · 다섯 친구", "en": "Oxford · The Five Friends", "zh": "牛津 · 五个朋友"}, "at": [490, 410], "size": 15, "info": {"emoji": "🎓", "kind": "지명", "title": {"ko": "옥스퍼드 · 다섯 친구", "en": "Oxford · The Five Friends", "zh": "牛津 · 五个朋友"}, "desc": {"ko": "넷플릭스 드라마 속 진 청·오기·잭·솔·윌은 옥스퍼드에서 함께 물리학을 공부한 친구들이에요. 세계 곳곳에서 과학자들이 이상한 일을 겪기 시작하자, 다섯은 이곳 강가 펍에 다시 모여 삼체의 비밀을 하나씩 마주해요.", "en": "In the Netflix drama, Jin, Auggie, Jack, Saul and Will studied physics together at Oxford. When scientists around the world begin to meet strange fates, the five gather again by this river and face the secrets of Three-Body one by one.", "zh": "网飞剧集中，程慧津、奥吉、杰克、索尔和威尔是在牛津一起学物理的朋友。当世界各地的科学家开始遭遇怪事，五人重新聚到这条河边，一一面对三体的秘密。"}}},
+    {"text": {"ko": "처웰강의 펀트", "en": "Punts on the Cherwell", "zh": "查韦尔河上的平底船"}, "at": [260, 560], "size": 11, "color": "#3f6fb8", "info": {"emoji": "🛶", "kind": "지명", "title": {"ko": "처웰강의 펀트", "en": "Punts on the Cherwell", "zh": "查韦尔河上的平底船"}, "desc": {"ko": "긴 장대로 강바닥을 밀며 나아가는 옥스퍼드의 납작한 나무배예요.", "en": "Oxford's flat wooden boats, pushed along by a long pole against the riverbed.", "zh": "用长篙撑着河底前行的牛津平底木船。"}}}
+  ]
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20"><style>
+    @keyframes s1n33zxl_0{0%{rx:0.4px}50%{rx:5px}100%{rx:0.4px}}
+    @keyframes s1n33zxl_1{0%{ry:0.16px}50%{ry:1.6px}100%{ry:0.16px}}
+    @keyframes s1n33zxl_2{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+    @keyframes s1n33zxl_3{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-2.8}}
+    .s1n33zxle4{animation:s1n33zxl_0 2.4s linear 0s infinite,s1n33zxl_1 2.4s linear 0s infinite,s1n33zxl_2 2.4s linear 0s infinite}
+    .s1n33zxle5{animation:s1n33zxl_3 0.6s linear 0s infinite}
+  </style>
+  <!-- 몽페르메유 숲속 샘 (셸 길가의 샘): 이끼 낀 둥근 돌로 둘러싼 작은 샘물 웅덩이, 바위틈에서 졸졸 흐르는 물줄기, 언저리의 살얼음과 눈, 고드름, 옆에 놓인 나무 물통. 물줄기가 흐르고 수면에 동심원이 퍼진다 -->
+  <ellipse cx="15" cy="18.6" rx="14" ry="1.1" fill="#3b2a22" opacity="0.18"/>
+  <g stroke="#4a4a52" stroke-width="0.4" stroke-linejoin="round">
+    <!-- 뒤쪽 큰 바위 (물이 나오는 곳) -->
+    <path d="M9 10.4 Q8.4 5.4 12 4.6 Q15.6 3.6 18.6 5 Q21.6 6.4 21 10.6 Z" fill="#9aa0a8"/>
+    <!-- 둘레 돌 -->
+    <ellipse cx="15" cy="13.6" rx="11" ry="4.4" fill="#8a9098"/>
+  </g>
+  <path d="M11 7 Q13 5.6 15.4 6 M17.4 6.6 Q19.4 7.4 19.6 9" stroke="#c4c8ce" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <!-- 이끼 -->
+  <path d="M9.4 9.6 Q11 8.4 12.6 9.4 M17.6 9.6 Q19 8.6 20.6 9.8" stroke="#6a8a5a" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <!-- 둘레 돌 하나하나 -->
+  <g stroke="#4a4a52" stroke-width="0.3" fill="#a4aab2">
+    <ellipse cx="5.4" cy="13.4" rx="1.8" ry="1.2"/><ellipse cx="8" cy="16" rx="1.9" ry="1.1"/><ellipse cx="12" cy="17.2" rx="2" ry="1"/><ellipse cx="16.4" cy="17.4" rx="2" ry="1"/><ellipse cx="20.6" cy="16.4" rx="1.9" ry="1.1"/><ellipse cx="24.4" cy="14" rx="1.8" ry="1.2"/><ellipse cx="7" cy="11" rx="1.6" ry="1"/><ellipse cx="23" cy="11.2" rx="1.6" ry="1"/>
+  </g>
+  <!-- 샘물 -->
+  <ellipse cx="15" cy="13.4" rx="8.2" ry="2.9" fill="#4a7fa8" stroke="#3a5a7a" stroke-width="0.3"/>
+  <ellipse cx="15" cy="13.2" rx="7" ry="2.3" fill="#6aa8d0"/>
+  <!-- 살얼음 -->
+  <path d="M8 13.6 Q9.6 11.4 12 11.2 L10.6 13.8 Z M21.4 12 Q22.6 12.8 22.2 14.4 L19.8 13.4 Z" fill="#dff0fa" opacity="0.9"/>
+  <!-- 동심원 -->
+  <ellipse cx="15" cy="12.4" rx="0.6" ry="0.24" fill="none" stroke="#e6f4fc" stroke-width="0.24" class="s1n33zxle4">
+    
+    
+    
+  </ellipse>
+  <!-- 졸졸 물줄기 -->
+  <path d="M15 8.2 Q15.4 10 15 12.2" stroke="#bfe2f6" stroke-width="0.6" fill="none" stroke-linecap="round" stroke-dasharray="0.8 0.6" class="s1n33zxle5">
+    
+  </path>
+  <path d="M14 8.2 Q15 7.4 16 8.2" stroke="#4a4a52" stroke-width="0.4" fill="#7a8088"/>
+  <!-- 고드름 -->
+  <path d="M12 10.4 L12.3 11.8 L12.6 10.4 M17.6 10.4 L17.8 11.4 L18 10.4 M18.4 10.6 L18.6 12 L18.8 10.6" fill="#e6f4fc" stroke="#9ab0c4" stroke-width="0.14" stroke-linejoin="round"/>
+  <!-- 눈 -->
+  <g fill="#fbfdff" stroke="#9ab0c4" stroke-width="0.25" stroke-linejoin="round">
+    <path d="M8.8 6.6 Q11 3.8 14 4.2 Q17 3.4 19.4 4.8 Q21.6 6 21.2 8 Q19.6 6.4 17.6 6.8 Q15 5.4 12.4 6.6 Q10.4 6 8.8 6.6 Z"/>
+    <path d="M3.6 12.6 Q5.4 11.6 7.2 12.6 Q5.4 12.4 3.6 12.6 Z M22.6 13.2 Q24.4 12.2 26.2 13.2 Q24.4 13 22.6 13.2 Z M6.4 10.4 Q7.6 9.6 8.6 10.4 Z M21.8 10.6 Q23 9.8 24.2 10.6 Z"/>
+  </g>
+  <!-- 나무 물통 -->
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+    <path d="M25.6 15.6 L29.2 15.6 L28.8 19 Q27.4 19.4 26 19 Z" fill="#b88a5c"/>
+    <ellipse cx="27.4" cy="15.6" rx="1.8" ry="0.45" fill="#7a5a3e"/>
+    <path d="M25.6 15.6 Q27.4 13.2 29.2 15.6" fill="none"/>
+  </g>
+  <path d="M25.8 16.6 L29 16.6 M26 18 L28.8 18" stroke="#6e6a66" stroke-width="0.26"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 22">
+  <!-- 엔지니어: 인류를 만든 창조자 종족. 다른 사람보다 머리 하나 큰 키, 대리석처럼 희고 매끈한 피부에 털 없는 둥근 머리, 짙은 눈, 가슴 근육 결이 비치는 어깨, 바닥까지 끌리는 짙은 갈색 두건 망토와 가슴의 둥근 금속 고리. 고요하고 점잖은 표정 -->
+  <ellipse cx="7" cy="21.5" rx="4" ry="0.6" fill="#2f3a34" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 망토 -->
+    <path d="M2.2 21 C1.8 16 2.4 12 4 10.6 L10 10.6 C11.6 12 12.2 16 11.8 21 Z" fill="#5a4636"/>
+    <path d="M4 10.6 C3 11.4 2.6 13 2.6 15 L4.4 14.2 Z M10 10.6 C11 11.4 11.4 13 11.4 15 L9.6 14.2 Z" fill="#4a3a2c"/>
+    <!-- 몸 (앞이 트인 망토 사이) -->
+    <path d="M4.8 21 L4.6 11.4 L9.4 11.4 L9.2 21 Z" fill="#dfe3df"/>
+    <!-- 발 -->
+    <path d="M4.6 20.6 h2.1 v0.4 q0 0.4 -0.4 0.4 h-1.3 q-0.4 0 -0.4 -0.4 Z M7.3 20.6 h2.1 v0.4 q0 0.4 -0.4 0.4 h-1.3 q-0.4 0 -0.4 -0.4 Z" fill="#c9cdc9"/>
+    <!-- 팔 -->
+    <path d="M4.2 11.6 C3.4 13 3.2 14.8 3.8 16" fill="none" stroke="#dfe3df" stroke-width="1.1"/>
+    <path d="M9.8 11.6 C10.6 13 10.8 14.8 10.2 16" fill="none" stroke="#dfe3df" stroke-width="1.1"/>
+    <circle cx="3.9" cy="16.2" r="0.55" fill="#dfe3df"/><circle cx="10.1" cy="16.2" r="0.55" fill="#dfe3df"/>
+  </g>
+  <!-- 근육 결 (가슴·배 가운데 선만 은은하게) -->
+  <path d="M5 13.6 Q5.4 17 5.2 20.4 M9 13.6 Q8.6 17 8.8 20.4" stroke="#c4c9c4" stroke-width="0.6" fill="none" opacity="0.6"/>
+  <g stroke="#b9beb9" stroke-width="0.25" fill="none" stroke-linecap="round"><path d="M5.0 12.4 Q5.9 13.4 6.8 12.8 M7.2 12.8 Q8.1 13.4 9.0 12.4 M7 13.6 Q7.1 15.4 7 17"/></g>
+  <!-- 가슴 고리 -->
+  <circle cx="7" cy="11.4" r="0.8" fill="none" stroke="#b9a46a" stroke-width="0.35"/>
+  <path d="M4 10.6 Q7 12.6 10 10.6" fill="none" stroke="#3a2c22" stroke-width="0.3"/>
+  <!-- 두건 (머리 뒤로 젖힌) -->
+  <path d="M2.6 10.8 C1.8 6 3.4 2.6 7 2.6 C10.6 2.6 12.2 6 11.4 10.8 Q7 12 2.6 10.8 Z" fill="#4a3a2c" stroke="#5b4636" stroke-width="0.45"/>
+  <!-- 목 -->
+  <path d="M5.8 10.4 L5.8 11.6 L8.2 11.6 L8.2 10.4 Z" fill="#d3d8d3" stroke="#5b4636" stroke-width="0.35"/>
+  <!-- 머리 -->
+  <ellipse cx="7" cy="6.8" rx="3.7" ry="4.1" fill="#e6eae6" stroke="#5b4636" stroke-width="0.45"/>
+  <path d="M9.6 4 C10.6 5.4 10.8 7.4 10.2 9 C9.4 10.4 8.2 10.9 7 10.9 C8.6 10.2 9.6 8.6 9.8 6.6 C9.9 5.6 9.8 4.8 9.6 4 Z" fill="#cfd4cf"/>
+  <path d="M4.6 4.2 Q5.6 3 7.4 3" stroke="#fff" stroke-width="0.55" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <!-- 눈썹뼈·눈 -->
+  <path d="M4.4 6.4 Q5.3 5.8 6.2 6.3 M7.8 6.3 Q8.7 5.8 9.6 6.4" stroke="#aeb3ae" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <g fill="#1e2428"><ellipse cx="5.4" cy="7.2" rx="0.48" ry="0.55"/><ellipse cx="8.6" cy="7.2" rx="0.48" ry="0.55"/></g>
+  <g fill="#fff"><circle cx="5.55" cy="7.02" r="0.15"/><circle cx="8.75" cy="7.02" r="0.15"/></g>
+  <path d="M7 7.4 L6.8 8.6 Q7 8.8 7.3 8.6" stroke="#b9beb9" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <path d="M6.3 9.5 Q7 9.8 7.7 9.5" stroke="#8a8f8a" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+</svg>

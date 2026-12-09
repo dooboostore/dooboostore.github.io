@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 28"><style>
+    @keyframes s1ajb90d_0{0%{transform:translate(27px, 10px) rotate(-8deg) translate(-27px, -10px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(27px, 10px) rotate(8deg) translate(-27px, -10px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(27px, 10px) rotate(-8deg) translate(-27px, -10px)}}
+    @keyframes s1ajb90d_1{0%{opacity:0.2}50%{opacity:0.5}100%{opacity:0.2}}
+    @keyframes s1ajb90d_2{0%{transform:translate(15px, 18.4px) rotate(-1.5deg) translate(-15px, -18.4px)}50%{transform:translate(15px, 18.4px) rotate(1.5deg) translate(-15px, -18.4px)}100%{transform:translate(15px, 18.4px) rotate(-1.5deg) translate(-15px, -18.4px)}}
+    @keyframes s1ajb90d_3{0%{transform:translate(16.2px, 10.8px) rotate(-10deg) translate(-16.2px, -10.8px)}50%{transform:translate(16.2px, 10.8px) rotate(10deg) translate(-16.2px, -10.8px)}100%{transform:translate(16.2px, 10.8px) rotate(-10deg) translate(-16.2px, -10.8px)}}
+    .s1ajb90de4{transform-box:view-box;transform-origin:0 0;animation:s1ajb90d_0 2.6s linear 0s infinite}
+    .s1ajb90de5{animation:s1ajb90d_1 1.6s linear 0s infinite}
+    .s1ajb90de6{transform-box:view-box;transform-origin:0 0;animation:s1ajb90d_2 4s linear 0s infinite}
+    .s1ajb90de7{transform-box:view-box;transform-origin:0 0;animation:s1ajb90d_3 1.8s linear 0s infinite}
+  </style>
+  <!-- 성탄 장터의 장난감 노점: 줄무늬 차양 위로 쌓인 눈, 초록 가지와 빨간 리본 장식, 진열대 한가운데 분홍 드레스를 입은 커다란 인형 '카트린'(코제트가 넋을 잃고 바라본, 장 발장이 사 준), 그 옆 나무 말·북·팽이, 처마에 걸린 작은 등불. 등불이 흔들리며 반짝이고 인형의 리본이 나부낀다 -->
+  <ellipse cx="15" cy="27" rx="14" ry="0.9" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 기둥 -->
+    <path d="M3 26.6 L3 8 M27 26.6 L27 8" fill="none" stroke="#7a5236" stroke-width="0.8"/>
+    <!-- 진열대 -->
+    <rect x="2" y="18.4" width="26" height="2.2" rx="0.4" fill="#a8784e"/>
+    <path d="M3 20.6 L27 20.6 L26.4 26.6 L3.6 26.6 Z" fill="#8a5f3e"/>
+    <!-- 차양 (빨강·흰 줄무늬, 물결 끝) -->
+    <path d="M1 8.6 L15 4 L29 8.6 L29 10 Q27.2 11.4 25.6 10 Q24 11.4 22.4 10 Q20.8 11.4 19.2 10 Q17.6 11.4 16 10 Q14.4 11.4 12.8 10 Q11.2 11.4 9.6 10 Q8 11.4 6.4 10 Q4.8 11.4 3.2 10 Q2 11 1 10 Z" fill="#f6efe4"/>
+  </g>
+  <path d="M4.2 8.2 L5.8 10.6 M8.6 6.8 L10.6 10.8 M13 5.4 L14.6 10.6 M17 5.4 L17.6 10.6 M21.4 6.8 L21 10.8 M25.8 8.2 L24.8 10.6" stroke="#d0453c" stroke-width="1.3" stroke-linecap="round"/>
+  <!-- 차양 위 눈 -->
+  <path d="M0.6 8.8 L15 3.6 L29.4 8.8 Q28 9.4 26.6 8.6 Q25 9.4 23.6 8.2 Q19 6 15 6 Q11 6 6.4 8.2 Q5 9.4 3.4 8.6 Q2 9.4 0.6 8.8 Z" fill="#fbfdff" stroke="#9ab0c4" stroke-width="0.3" stroke-linejoin="round"/>
+  <!-- 초록 가지 장식 + 리본 -->
+  <path d="M3 11.6 Q9 14 15 12 Q21 14 27 11.6" stroke="#3f7a44" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+  <path d="M4 11.8 L4.6 12.6 M6.4 12.8 L7 13.4 M9.4 13.4 L9.8 14 M20.6 13.4 L20.2 14 M23.6 12.8 L23 13.4 M26 11.8 L25.4 12.6" stroke="#5f9a5a" stroke-width="0.4" stroke-linecap="round"/>
+  <g fill="#d0453c" stroke="#5b4636" stroke-width="0.18"><path d="M15 12 Q13.6 11 13.6 12.4 Q14.4 13 15 12 Q16.4 11 16.4 12.4 Q15.6 13 15 12 Z"/><circle cx="8" cy="13.2" r="0.45"/><circle cx="22" cy="13.2" r="0.45"/><circle cx="11.6" cy="13.4" r="0.4" fill="#e8c46a"/><circle cx="18.4" cy="13.4" r="0.4" fill="#e8c46a"/></g>
+  <!-- 처마 등불 (흔들림) -->
+  <g class="s1ajb90de4">
+    
+    <path d="M27 10 L27 11.6" stroke="#3a3436" stroke-width="0.25"/>
+    <path d="M26 11.6 L28 11.6 L27.6 14 L26.4 14 Z" fill="#ffd98a" stroke="#3a3436" stroke-width="0.25" stroke-linejoin="round"/>
+    <circle cx="27" cy="12.8" r="1.6" fill="#ffe6a0" opacity="0.35" class="s1ajb90de5"/>
+  </g>
+  <!-- 인형 카트린 (가운데, 크게) -->
+  <g class="s1ajb90de6">
+    
+    <path d="M12.2 18.4 Q12.6 15.4 13.6 14.6 L16.4 14.6 Q17.4 15.4 17.8 18.4 Z" fill="#f4a8be" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M12.6 17.6 Q15 18.2 17.4 17.6" stroke="#fbf6ee" stroke-width="0.4" fill="none"/>
+    <path d="M13 17.9 Q13.3 18.3 13.6 17.95 Q13.9 18.35 14.2 18 Q14.5 18.4 14.8 18.05" stroke="#fbf6ee" stroke-width="0.16" fill="none"/>
+    <rect x="14.6" y="13.9" width="0.8" height="0.8" fill="#f8dcc8" stroke="#5b4636" stroke-width="0.2"/>
+    <circle cx="15" cy="12.6" r="1.5" fill="#f8dcc8" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M13.4 12.8 Q13.2 10.6 15 10.6 Q16.8 10.6 16.6 12.8 Q16.2 11.6 15 11.6 Q13.8 11.6 13.4 12.8 Z" fill="#e8c06a" stroke="#5b4636" stroke-width="0.24"/>
+    <circle cx="13.5" cy="13.4" r="0.45" fill="#e8c06a" stroke="#5b4636" stroke-width="0.16"/><circle cx="16.5" cy="13.4" r="0.45" fill="#e8c06a" stroke="#5b4636" stroke-width="0.16"/>
+    <circle cx="14.5" cy="12.7" r="0.2" fill="#3a4a7a"/><circle cx="15.5" cy="12.7" r="0.2" fill="#3a4a7a"/>
+    <path d="M14.7 13.4 Q15 13.6 15.3 13.4" stroke="#d0606a" stroke-width="0.14" fill="none" stroke-linecap="round"/>
+    <ellipse cx="14.1" cy="13.2" rx="0.3" ry="0.16" fill="#f69aa6" opacity="0.7"/><ellipse cx="15.9" cy="13.2" rx="0.3" ry="0.16" fill="#f69aa6" opacity="0.7"/>
+    <!-- 머리 리본 (나부낌) -->
+    <path d="M16.2 10.8 Q17.4 10 17.6 11 Q16.8 11.6 16.2 10.8 Z" fill="#f06a8a" stroke="#5b4636" stroke-width="0.14" class="s1ajb90de7">
+      
+    </path>
+    <path d="M13.4 15 Q12.6 16 12.8 17 M16.6 15 Q17.4 16 17.2 17" stroke="#f8dcc8" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 나무 말 -->
+  <g stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round">
+    <path d="M4.6 18.4 L4.8 16.6 L8 16.6 L8.2 18.4 M5 16.6 Q5 15.2 6.4 15.6 L8.4 15.8 Q9 15.6 9 16.4 L8.2 16.6 Z" fill="#e0a65e"/>
+    <path d="M4.2 18.4 Q6.4 19 8.6 18.4" fill="none" stroke="#8a5f3e" stroke-width="0.4"/>
+  </g>
+  <circle cx="8.6" cy="15.8" r="0.12" fill="#3a2a2a"/>
+  <path d="M4.6 15.8 Q4 16.6 4.6 17" stroke="#8a5f3e" stroke-width="0.3" fill="none"/>
+  <!-- 북 + 팽이 -->
+  <g stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round">
+    <rect x="20" y="16" width="3.2" height="2.4" rx="0.3" fill="#3f63b0"/>
+    <ellipse cx="21.6" cy="16" rx="1.6" ry="0.4" fill="#f6efe4"/>
+    <path d="M24.6 16.4 L26.4 16.4 L25.5 18.4 Z" fill="#e8c46a"/>
+  </g>
+  <path d="M20 16.6 L21.6 18.2 L23.2 16.6" stroke="#e8c46a" stroke-width="0.2" fill="none"/>
+  <path d="M25.5 16.4 L25.5 15.6" stroke="#5b4636" stroke-width="0.25"/>
+  <!-- 진열대 앞 판자 결 -->
+  <path d="M3.4 22.6 L26.6 22.6 M3.5 24.6 L26.5 24.6" stroke="#6a4428" stroke-width="0.25"/>
+  <path d="M3.2 26.6 Q8 25.2 12 26.4 Q18 25 27 26.6 Z" fill="#fbfdff" stroke="#9ab0c4" stroke-width="0.25"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 34"><style>
+    @keyframes pfph_s{0%{transform:translate(0,0) scale(.5);opacity:.7}100%{transform:translate(1.6px,-5px) scale(1.4);opacity:0}}
+    .pfph-s{animation:pfph_s 4s ease-out infinite}.pfph-s2{animation:pfph_s 4s ease-out 2s infinite}
+  </style>
+  <!-- 18세기 파리 골목집: 좁고 높은 4층, 위층으로 갈수록 살짝 내민 나무 뼈대(콜롱바주) 회벽, 가파른 슬레이트 지붕과 지붕창, 굴뚝 연기, 1층은 돌로 쌓은 가게와 아치 문. 벽·지붕·덧창 색은 vars, 밤엔 창 불빛 -->
+  <ellipse cx="10" cy="33.2" rx="9.6" ry="0.8" fill="#3b2e24" opacity="0.22"/>
+  <g fill="#f4efe6"><circle class="pfph-s" cx="14.6" cy="2.4" r="0.9"/><circle class="pfph-s2" cx="14.6" cy="2.4" r="0.9"/></g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="13.6" y="2.6" width="2" height="4.2" rx="0.4" fill="#b9805e"/>
+    <path d="M1.6 9.4 L4.4 3.6 L15.6 3.6 L18.4 9.4 Z" fill="var(--roof, #6f7f8e)"/>
+    <path d="M8 8.6 L8 6.6 L10 5.2 L12 6.6 L12 8.6 Z" fill="var(--wall, #f1e3c4)"/>
+    <rect x="9" y="6.6" width="2" height="1.9" rx="0.3" fill="#9cc0d6"/>
+    <rect x="1.4" y="9" width="17.2" height="7" rx="0.4" fill="var(--wall, #f1e3c4)"/>
+    <rect x="1.8" y="15.6" width="16.4" height="7" rx="0.4" fill="var(--wall, #f1e3c4)"/>
+    <rect x="2.2" y="22.2" width="15.6" height="11" rx="0.4" fill="#d9ccb4"/>
+  </g>
+  <!-- 콜롱바주 뼈대 -->
+  <g stroke="var(--timber, #7a5236)" stroke-width="0.55" stroke-linecap="round" fill="none">
+    <path d="M1.6 9.3 L18.4 9.3 M1.6 15.8 L18.4 15.8 M2 22.3 L18 22.3"/>
+    <path d="M1.8 9.3 L1.8 15.8 M18.2 9.3 L18.2 15.8 M2.1 15.8 L2.1 22.3 M17.9 15.8 L17.9 22.3 M10 9.3 L10 22.3"/>
+    <path d="M2 15.6 L5 12.6 M18 15.6 L15 12.6 M2.3 22 L5 19.4 M17.7 22 L15 19.4"/>
+  </g>
+  <!-- 창: 작은 유리칸 + 덧창 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <rect x="5" y="10.4" width="3" height="4" rx="0.3" fill="#9cc0d6"/><rect x="12" y="10.4" width="3" height="4" rx="0.3" fill="#9cc0d6"/>
+    <rect x="5" y="17" width="3" height="4" rx="0.3" fill="#9cc0d6"/><rect x="12" y="17" width="3" height="4" rx="0.3" fill="#9cc0d6"/>
+    <rect x="3.7" y="10.4" width="1.3" height="4" rx="0.2" fill="var(--shutter, #6f9a7a)"/><rect x="8" y="10.4" width="1.3" height="4" rx="0.2" fill="var(--shutter, #6f9a7a)"/>
+    <rect x="10.7" y="17" width="1.3" height="4" rx="0.2" fill="var(--shutter, #6f9a7a)"/><rect x="15" y="17" width="1.3" height="4" rx="0.2" fill="var(--shutter, #6f9a7a)"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.2"><path d="M6.5 10.4 V14.4 M5 12.4 H8 M13.5 10.4 V14.4 M12 12.4 H15 M6.5 17 V21 M5 19 H8 M13.5 17 V21 M12 19 H15"/></g>
+  <g stroke="#4a6a52" stroke-width="0.15"><path d="M4 11 H4.8 M4 12 H4.8 M4 13 H4.8 M8.3 11 H9.1 M8.3 12 H9.1 M8.3 13 H9.1 M11 17.6 H11.8 M11 18.6 H11.8 M11 19.6 H11.8 M15.3 17.6 H16.1 M15.3 18.6 H16.1 M15.3 19.6 H16.1"/></g>
+  <!-- 창가 화분 -->
+  <g stroke="#5b4636" stroke-width="0.25"><rect x="4.8" y="14.4" width="3.4" height="0.8" rx="0.2" fill="#c27a4a"/></g>
+  <g fill="var(--flower, #e8607e)"><circle cx="5.4" cy="14.1" r="0.35"/><circle cx="6.5" cy="13.9" r="0.4"/><circle cx="7.6" cy="14.1" r="0.35"/></g>
+  <g fill="#6aa84f"><circle cx="6" cy="14.3" r="0.25"/><circle cx="7.1" cy="14.3" r="0.25"/></g>
+  <!-- 슬레이트 비늘 -->
+  <g stroke="#56636f" stroke-width="0.2" fill="none"><path d="M3.6 5.6 H7.6 M12.4 5.6 H16.4 M2.6 7.6 H7.8 M12.2 7.6 H17.4"/></g>
+  <!-- 1층 돌 가게: 아치 문, 진열창, 돌 결 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <path d="M3.4 33.2 L3.4 27 Q3.4 24.4 6 24.4 Q8.6 24.4 8.6 27 L8.6 33.2 Z" fill="#8a6244"/>
+    <rect x="10.6" y="25" width="6" height="5.4" rx="0.4" fill="#a9c8da"/>
+    <path d="M10.2 25 L17 25 L16.4 23.6 L10.8 23.6 Z" fill="var(--awning, #c9584a)"/>
+  </g>
+  <path d="M6 24.6 L6 33.2" stroke="#5b4636" stroke-width="0.25"/>
+  <circle cx="5.4" cy="29" r="0.22" fill="#e9cf6a"/><circle cx="6.6" cy="29" r="0.22" fill="#e9cf6a"/>
+  <g stroke="#b7a88e" stroke-width="0.25" fill="none"><path d="M2.4 26 H3.2 M8.8 27.4 H10.4 M2.4 29.6 H3.2 M8.8 31.2 H10.4 M17 31.6 H17.6 M11 31.6 H16.4"/></g>
+  <path d="M13.6 25 V30.4 M10.6 27.6 H16.6" stroke="#5b4636" stroke-width="0.2"/>
+  <g fill="#fff" opacity="0.45"><rect x="5.4" y="10.8" width="0.5" height="3.2" rx="0.25"/><rect x="12.4" y="10.8" width="0.5" height="3.2" rx="0.25"/><rect x="5.4" y="17.4" width="0.5" height="3.2" rx="0.25"/><rect x="12.4" y="17.4" width="0.5" height="3.2" rx="0.25"/><rect x="11" y="25.4" width="0.6" height="4.6" rx="0.3"/></g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="5.2" y="10.6" width="2.6" height="3.6" rx="0.3"/><rect x="12.2" y="17.2" width="2.6" height="3.6" rx="0.3"/><rect x="10.8" y="25.2" width="5.6" height="5" rx="0.3" opacity="0.85"/><rect x="9.2" y="6.8" width="1.6" height="1.5" rx="0.3"/></g>
+</svg>

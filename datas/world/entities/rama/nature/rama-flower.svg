@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes s3d85ln_0{0%{transform:translate(6px, 17px) rotate(-2deg) translate(-6px, -17px)}50%{transform:translate(6px, 17px) rotate(2deg) translate(-6px, -17px)}100%{transform:translate(6px, 17px) rotate(-2deg) translate(-6px, -17px)}}
+    @keyframes s3d85ln_1{0%{opacity:0.1}50%{opacity:0.45}100%{opacity:0.1}}
+    .s3d85lne2{transform-box:view-box;transform-origin:0 0;animation:s3d85ln_0 3.4s linear 0s infinite}
+    .s3d85lne3{animation:s3d85ln_1 3s linear 0s infinite}
+  </style>
+  <!-- 라마의 꽃: 지미 박이 남쪽 평원 금속 바닥 틈에서 찾아낸, 라마에서 단 하나뿐인 꽃. 은빛 줄기에 마디가 셋, 넓은 청록 잎 셋이 3의 대칭으로 돌아 나고, 꽃은 꽃잎 세 장이 파랑·보라·금빛 무지개로 물들어 숨 쉬듯 천천히 빛나요. 가운데 꽃술 셋. 뿌리 둘레엔 깨진 금속 틈 -->
+  <!-- 금속 바닥 틈 -->
+  <path d="M2 17.2 L4.6 16.6 L6 17.4 L7.4 16.6 L10 17.2" fill="none" stroke="#5a6068" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="6" cy="17.1" rx="3.6" ry="0.55" fill="#3b5a2e" opacity="0.18"/>
+  <g class="s3d85lne2">
+    
+    <g stroke="#3e4a4a" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 줄기 -->
+      <path d="M6 17 C5.8 14 6.2 11 6 7.4" fill="none" stroke-width="0.9"/>
+      <path d="M6 17 C5.8 14 6.2 11 6 7.4" fill="none" stroke="#c4ccd2" stroke-width="0.45"/>
+      <!-- 잎 셋 -->
+      <path d="M6 14.4 C4.4 14.6 2.2 13.6 1.4 11.8 C3.2 11.6 5 12.4 6 14.4 Z" fill="#3aa89a"/>
+      <path d="M6 12.4 C7.6 12.6 9.8 11.6 10.6 9.8 C8.8 9.6 7 10.4 6 12.4 Z" fill="#3aa89a"/>
+      <path d="M6.1 10.4 C5 9.8 4 8.6 4 7.2 C5.2 7.8 6 9 6.1 10.4 Z" fill="#46b8a8"/>
+    </g>
+    <g fill="none" stroke="#a8f0e0" stroke-width="0.2" stroke-linecap="round" opacity="0.8">
+      <path d="M5.6 14 Q3.8 13.2 2.2 12.1 M6.4 12 Q8.2 11.2 9.8 10.1 M5.9 9.9 Q4.9 8.9 4.3 7.7"/>
+    </g>
+    <g fill="#eef2f4" stroke="#5a6068" stroke-width="0.18"><circle cx="6" cy="14.4" r="0.28"/><circle cx="6" cy="12.4" r="0.28"/><circle cx="6.05" cy="10.4" r="0.26"/></g>
+    <!-- 꽃잎 셋 -->
+    <g stroke="#3a3060" stroke-width="0.3" stroke-linejoin="round">
+      <path d="M6 6.6 C4.2 6.8 2.4 5.6 2.4 3.8 C4 3.4 5.6 4.6 6 6.6 Z" fill="#5a8af0"/>
+      <path d="M6 6.6 C7.8 6.8 9.6 5.6 9.6 3.8 C8 3.4 6.4 4.6 6 6.6 Z" fill="#a070e0"/>
+      <path d="M6 6.4 C4.8 5 4.8 2.6 6 1.2 C7.2 2.6 7.2 5 6 6.4 Z" fill="#f2c14e"/>
+    </g>
+    <!-- 무지갯빛 결 -->
+    <g fill="none" stroke-width="0.25" stroke-linecap="round" opacity="0.8">
+      <path d="M5.4 6 Q4 5.4 3.2 4.2" stroke="#a8e8ff"/>
+      <path d="M6.6 6 Q8 5.4 8.8 4.2" stroke="#f0c8ff"/>
+      <path d="M6 5.6 L6 2.2" stroke="#fff4c0"/>
+    </g>
+    <circle cx="6" cy="6.2" r="1.6" fill="#ffffff" opacity="0.25" class="s3d85lne3">
+      
+    </circle>
+    <!-- 꽃술 -->
+    <g fill="#fff6c8" stroke="#8a6a2a" stroke-width="0.12"><circle cx="5.4" cy="5.8" r="0.28"/><circle cx="6.6" cy="5.8" r="0.28"/><circle cx="6" cy="5" r="0.28"/></g>
+  </g>
+</svg>

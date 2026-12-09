@@ -1,0 +1,15 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/structure/stone-tablet.svg", "at": [[340, 360], [620, 360]], "scale": 2.4},
+    {"use": "switzerland/nature/spruce.svg", "count": 40, "area": [40, 380, 880, 560], "scale": 1.3, "spacing": 34, "avoid": ["water", "road"]},
+    {"use": "polar/nature/snow-rock.svg", "count": 6, "area": [60, 60, 840, 300], "scale": 1.1, "spacing": 80, "avoid": ["water", "road"]},
+    {"use": "three-body/people/yun-tianming.svg", "count": 1, "area": [400, 360, 160, 120], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/ai-aa.svg", "count": 1, "area": [400, 360, 160, 120], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 6, "area": [100, 200, 760, 600], "spacing": 30, "vars": {"--wing": ["#ffffff", "#a6dcff", "#c9a6f2"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "블루 행성", "en": "Planet Blue", "zh": "蓝星"}, "at": [480, 170], "size": 15, "info": {"emoji": "💙", "kind": "지명", "title": {"ko": "블루 행성", "en": "Planet Blue", "zh": "蓝星"}, "desc": {"ko": "윈톈밍이 청신에게 선물한 별 DX3906 을 도는 행성이에요. 푸른 풀과 흰 눈밭이 덮인 이곳에서 윈톈밍과 AA 가 함께 살았고, 청신이 뒤늦게 찾아왔을 때 둘은 이미 떠난 뒤였어요.", "en": "A planet orbiting DX3906, the star Yun Tianming gave Cheng Xin. Covered in blue grass and white snowfields, it was where Yun Tianming and AA lived together — and by the time Cheng Xin arrived, they had already gone.", "zh": "环绕云天明送给程心的那颗星DX3906运行的行星。蓝色的草和白色的雪原覆盖大地，云天明和AA曾在这里一起生活；当程心终于赶到时，他们已经离开了。"}}},
+    {"text": {"ko": "꽃으로 남긴 별", "en": "A Star of Flowers", "zh": "花朵拼成的星"}, "at": [480, 380], "size": 11, "info": {"emoji": "⭐", "kind": "지명", "title": {"ko": "꽃으로 남긴 별", "en": "A Star of Flowers", "zh": "花朵拼成的星"}, "desc": {"ko": "풀밭 위에 노란 꽃으로 그린 커다란 별이에요. 누군가를 기다리는 마음이 담겨 있어요.", "en": "A big star drawn in yellow flowers on the meadow — a sign of waiting for someone.", "zh": "草地上用黄花拼出的一颗大星星，寄托着等待某人的心意。"}}}
+  ]
+}

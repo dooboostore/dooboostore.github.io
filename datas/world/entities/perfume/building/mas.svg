@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 22"><style>
+    @keyframes pfms_s{0%{transform:translate(0,0) scale(.5);opacity:.7}100%{transform:translate(1.4px,-4.6px) scale(1.4);opacity:0}}
+    .pfms-s{animation:pfms_s 4.4s ease-out infinite}
+  </style>
+  <!-- 프로방스 농가 (마스): 꽃밭 한가운데 낮고 길쭉한 돌집. 테라코타 기와 지붕이 한쪽으로 낮게 흘러내리고, 덩굴 그늘 아래 꽃잎 말리는 채반, 문간의 벤치. 남쪽 벽엔 북풍(미스트랄)을 막는 사이프러스 -->
+  <ellipse cx="17" cy="21.4" rx="16.6" ry="0.6" fill="#3b2e24" opacity="0.2"/>
+  <g fill="#f4efe6"><circle class="pfms-s" cx="8.6" cy="1.4" r="0.8"/></g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="7.6" y="1.6" width="2" height="3.4" rx="0.3" fill="#d9c4a0"/>
+    <path d="M1 7.6 L5 3 L19 3 L23 7.6 Z" fill="#d9774a"/>
+    <path d="M22.6 9.6 L23 6.6 L33 9 L33 9.6 Z" fill="#d9774a"/>
+    <rect x="1.8" y="7.2" width="20.6" height="14" rx="0.3" fill="#efe2c8"/>
+    <rect x="22.4" y="9.4" width="10.4" height="11.8" rx="0.3" fill="#e6d6b6"/>
+    <path d="M9.6 21.2 L9.6 15.6 Q9.6 13.6 12 13.6 Q14.4 13.6 14.4 15.6 L14.4 21.2 Z" fill="#7a9a8a"/>
+    <rect x="3.6" y="9.2" width="3" height="3.2" rx="0.3" fill="#9cc0d6"/><rect x="17.2" y="9.2" width="3" height="3.2" rx="0.3" fill="#9cc0d6"/><rect x="3.6" y="15" width="3" height="3.2" rx="0.3" fill="#9cc0d6"/>
+    <path d="M24.2 21.2 L24.2 14.6 L31 14.6 L31 21.2 Z" fill="#8a6a4e"/>
+  </g>
+  <g stroke="#a8502e" stroke-width="0.3" fill="none"><path d="M2.4 5.4 Q3 4.8 3.6 5.4 Q4.2 4.8 4.8 5.4 Q5.4 4.8 6 5.4 Q6.6 4.8 7.2 5.4 Q7.8 4.8 8.4 5.4 Q9 4.8 9.6 5.4 Q10.2 4.8 10.8 5.4 Q11.4 4.8 12 5.4 Q12.6 4.8 13.2 5.4 Q13.8 4.8 14.4 5.4 Q15 4.8 15.6 5.4 Q16.2 4.8 16.8 5.4 Q17.4 4.8 18 5.4 Q18.6 4.8 19.2 5.4 Q19.8 4.8 20.4 5.4 Q21 4.8 21.8 5.4"/><path d="M23.6 7.6 Q24.2 7 24.8 7.8 Q25.4 7.2 26 8 Q26.6 7.4 27.2 8.2 Q27.8 7.6 28.4 8.4 Q29 7.8 29.6 8.6 Q30.2 8 30.8 8.8 Q31.4 8.2 32.4 9"/></g>
+  <g stroke="#5b4636" stroke-width="0.3"><rect x="2.4" y="9.2" width="1.2" height="3.2" fill="#7aa0b8"/><rect x="6.6" y="9.2" width="1.2" height="3.2" fill="#7aa0b8"/><rect x="16" y="9.2" width="1.2" height="3.2" fill="#7aa0b8"/><rect x="20.2" y="9.2" width="1.2" height="3.2" fill="#7aa0b8"/></g>
+  <g stroke="#5b4636" stroke-width="0.18"><path d="M5.1 9.2 V12.4 M18.7 9.2 V12.4 M5.1 15 V18.2 M12 13.6 V21.2 M27.6 14.6 V21.2"/></g>
+  <!-- 덩굴 그늘 시렁 -->
+  <path d="M8 13 L16 13 M8.4 13 L8.4 21.2 M15.6 13 L15.6 21.2" stroke="#7a5236" stroke-width="0.4"/>
+  <path d="M7.6 13 Q9 11.8 10.4 12.8 Q11.8 11.6 13.2 12.8 Q14.6 11.8 16.4 13 Q14 13.8 12 13.4 Q10 13.8 7.6 13 Z" fill="#6aa84f" stroke="#5b4636" stroke-width="0.25"/>
+  <g fill="#8a4a8a"><circle cx="9.4" cy="13.6" r="0.3"/><circle cx="9.8" cy="13.9" r="0.3"/><circle cx="14.4" cy="13.6" r="0.3"/><circle cx="14.1" cy="13.9" r="0.3"/></g>
+  <!-- 꽃잎 채반, 벤치 -->
+  <g stroke="#5b4636" stroke-width="0.3"><ellipse cx="4.6" cy="20.2" rx="2.4" ry="0.7" fill="#d8b070"/><rect x="16.6" y="19.4" width="4.6" height="0.7" rx="0.2" fill="#a37a4a"/></g>
+  <g fill="#f29ab4"><circle cx="3.8" cy="19.9" r="0.3"/><circle cx="4.6" cy="20.1" r="0.3"/><circle cx="5.4" cy="19.9" r="0.3"/></g>
+  <g fill="#b48ad8"><circle cx="4.2" cy="20.4" r="0.25"/><circle cx="5" cy="20.4" r="0.25"/></g>
+  <path d="M17 20.1 V21.2 M20.8 20.1 V21.2" stroke="#5b4636" stroke-width="0.3"/>
+  <g fill="#fff" opacity="0.45"><rect x="3.9" y="9.6" width="0.4" height="2.4" rx="0.2"/><rect x="17.5" y="9.6" width="0.4" height="2.4" rx="0.2"/></g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="3.7" y="9.3" width="2.8" height="3" rx="0.3"/><rect x="17.3" y="9.3" width="2.8" height="3" rx="0.3"/></g>
+</svg>

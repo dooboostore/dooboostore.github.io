@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -17 16 38" data-foot="0.5 0.45"><style>
+    @keyframes pfts_w{0%,100%{opacity:.9}50%{opacity:.2}}
+    .pfts-w{animation:pfts_w 1.8s linear infinite}.pfts-w2{animation:pfts_w 1.8s linear .9s infinite}
+    @keyframes pfts_f{0%,100%{transform:skewX(-6deg)}50%{transform:skewX(6deg)}}
+    .pfts-f{transform-box:fill-box;transform-origin:left center;animation:pfts_f 1.4s ease-in-out infinite}
+  </style>
+  <!-- 18세기 상선 (위에서 본 모습, 뱃머리가 위쪽): 그라스의 향수·올리브유와 프로방스 비누를 싣고 지중해를 오가던 세 돛대 범선. 부푼 흰 돛, 갑판의 짐 상자, 고물의 백합 깃발, 뒤로 흰 물결 -->
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-width="0.9">
+    <path class="pfts-w" d="M-2 15 Q-4 18 -5 21"/><path class="pfts-w2" d="M2 15 Q4 18 5 21"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 -16 Q3.6 -10 3.6 2 Q3.6 12 1.8 15 L-1.8 15 Q-3.6 12 -3.6 2 Q-3.6 -10 0 -16 Z" fill="#9a6a42"/>
+    <path d="M0 -13.6 Q2.6 -9 2.6 2 Q2.6 11 1.2 13.6 L-1.2 13.6 Q-2.6 11 -2.6 2 Q-2.6 -9 0 -13.6 Z" fill="#d9b88a"/>
+    <path d="M0 -16 L0 -19" stroke="#7a5236" stroke-width="0.6"/>
+  </g>
+  <g stroke="#b8946a" stroke-width="0.2"><path d="M-2.4 -6 H2.4 M-2.6 -2 H2.6 M-2.6 2 H2.6 M-2.6 6 H2.6 M-2.2 10 H2.2"/></g>
+  <!-- 짐 상자 -->
+  <g stroke="#5b4636" stroke-width="0.25" fill="#a37a4a"><rect x="-1.6" y="3.4" width="1.4" height="1.4"/><rect x="0.2" y="3.4" width="1.4" height="1.4"/><rect x="-0.7" y="-0.6" width="1.4" height="1.4"/></g>
+  <!-- 돛 (위에서 본 부푼 활꼴) -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <path d="M-6.4 -7.2 L-5.8 -9.4 Q0 -12.6 5.8 -9.4 L6.4 -7.2 Q0 -9.4 -6.4 -7.2 Z" fill="#fbf8ee"/>
+    <path d="M-7.4 -0.2 L-6.8 -2.6 Q0 -6 6.8 -2.6 L7.4 -0.2 Q0 -2.6 -7.4 -0.2 Z" fill="#fbf8ee"/>
+    <path d="M-5.8 7 L-5.2 5 Q0 2.2 5.2 5 L5.8 7 Q0 5 -5.8 7 Z" fill="#fbf8ee"/>
+  </g>
+  <g fill="#7a5236"><circle cx="0" cy="-9" r="0.5"/><circle cx="0" cy="-2" r="0.55"/><circle cx="0" cy="5.4" r="0.5"/></g>
+  <!-- 고물 깃발 -->
+  <path d="M0 14 L0 17" stroke="#5b4636" stroke-width="0.3"/>
+  <path class="pfts-f" d="M0 15.2 L3 15.6 L0 16.6 Z" fill="#fbf8ee" stroke="#5b4636" stroke-width="0.2"/>
+</svg>

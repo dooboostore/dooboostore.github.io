@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes s1jf78wl_0{0%{transform:translate(0px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(0px, -0.18px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(0px, 0px)}}
+    @keyframes s1jf78wl_1{0%{transform:translate(8px, 9px) rotate(-2deg) translate(-8px, -9px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(8px, 9px) rotate(1deg) translate(-8px, -9px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(8px, 9px) rotate(-2deg) translate(-8px, -9px)}}
+    @keyframes s1jf78wl_2{0%{ry:0.44px}90%{ry:0.44px}94%{ry:0.05px}100%{ry:0.44px}}
+    @keyframes s1jf78wl_3{0%{ry:0.44px}90%{ry:0.44px}94%{ry:0.05px}100%{ry:0.44px}}
+    .s1jf78wle4{transform-box:view-box;transform-origin:0 0;animation:s1jf78wl_0 3.2s linear 0s infinite}
+    .s1jf78wle5{transform-box:view-box;transform-origin:0 0;animation:s1jf78wl_1 5.6s linear 0s infinite}
+    .s1jf78wle6{animation:s1jf78wl_2 3.9s linear 0s infinite}
+    .s1jf78wle7{animation:s1jf78wl_3 3.9s linear 0s infinite}
+  </style>
+  <!-- 죄수 24601 (툴롱 시절 장 발장): 정해진 형기의 죄수가 쓰는 빨간 모자, 가슴에 번호 천을 단 빨간 죄수복, 해진 누런 바지, 발목 쇠고랑과 끌리는 사슬, 덥수룩한 검은 수염, 어깨에 멘 굵은 밧줄 타래, 맨발. 무겁게 숨 쉰다 -->
+  <ellipse cx="8" cy="23.3" rx="5" ry="0.62" fill="#3b2a22" opacity="0.2"/>
+  <!-- 사슬 (땅에 끌림) -->
+  <path d="M9.6 22.3 Q11 23.2 12.6 22.9 Q13.6 22.7 14.4 23.1" stroke="#6e6a66" stroke-width="0.5" fill="none" stroke-dasharray="0.55 0.3" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 다리: 해진 바지 -->
+    <path d="M5.8 18.2 L5.6 21.8 L7.5 21.9 L7.8 18.2 Z" fill="#b8a67a"/>
+    <path d="M8.2 18.2 L8.5 21.9 L10.4 21.8 L10.2 18.2 Z" fill="#b8a67a"/>
+    <path d="M5.6 21.6 L5.9 22 L6.2 21.6 L6.6 22 L7 21.6 L7.5 21.9 M8.5 21.6 L8.9 22 L9.3 21.6 L9.7 22 L10.1 21.6" fill="none" stroke-width="0.2"/>
+    <!-- 맨발 -->
+    <path d="M5.4 22.9 Q5.5 22 6.5 22 Q7.4 22.1 7.5 22.9 Q6.4 23.2 5.4 22.9 Z" fill="#d9a882"/>
+    <path d="M10.6 22.9 Q10.5 22 9.5 22 Q8.6 22.1 8.5 22.9 Q9.6 23.2 10.6 22.9 Z" fill="#d9a882"/>
+    <!-- 발목 쇠고랑 -->
+    <rect x="8.4" y="21.3" width="2.1" height="0.8" rx="0.35" fill="#8a8580"/>
+  </g>
+  <path d="M8.7 21.5 L10.2 21.5" stroke="#c9c4be" stroke-width="0.2" stroke-linecap="round"/>
+  <path d="M6.2 19.4 L6.4 20.6 M9.4 19.2 L9.6 20.4" stroke="#8f7f58" stroke-width="0.22" stroke-linecap="round"/>
+  <g class="s1jf78wle4">
+    
+    <!-- 빨간 죄수복 (헐렁한 웃옷, 허리 끈) -->
+    <path d="M4.4 11.2 Q8 10 11.6 11.2 Q12.2 13.6 11.8 16 L12 18.8 Q8 19.6 4 18.8 L4.2 16 Q3.8 13.6 4.4 11.2 Z" fill="#c4463a" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M10.6 11.6 Q11.4 13.6 11.1 16 L11.4 18.8 L12 18.8 L11.8 16 Q12.2 13.6 11.6 11.2 Z" fill="#000" opacity="0.15"/>
+    <path d="M4.2 16.6 Q8 17.4 11.8 16.6" stroke="#6e4a32" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+    <path d="M5 12.6 Q5.5 14.4 5 16 M7 13 Q7.4 14.2 7.1 15.6 M9.4 12.4 Q9.1 14 9.5 15.6 M6 17.4 Q6.2 18.2 5.9 18.9 M10 17.4 Q9.8 18.2 10.1 18.9" stroke="#8e2c24" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+    <!-- 해진 소매 끝·기운 자국 -->
+    <path d="M9.6 17.6 L10.6 17.7 L10.5 18.4 L9.6 18.3 Z" fill="#a83a30" stroke="#5b4636" stroke-width="0.18"/>
+    <path d="M9.8 17.8 L10.4 18.2 M10.4 17.8 L9.8 18.2" stroke="#f0d8a0" stroke-width="0.12"/>
+    <!-- 가슴 번호 천 -->
+    <rect x="6" y="12.6" width="2.6" height="1.3" rx="0.2" fill="#efe4c8" stroke="#5b4636" stroke-width="0.2"/>
+    <text x="7.3" y="13.62" font-size="0.95" font-family="Georgia, serif" font-weight="700" text-anchor="middle" textLength="2.1" lengthAdjust="spacingAndGlyphs" fill="#3a2a22">24601</text>
+    <!-- 밧줄 타래 (왼어깨에서 오른허리로) -->
+    <path d="M10.8 11 Q12.6 13 11.6 16.4 Q10.6 15.6 9.6 13 Q9.8 11.6 10.8 11 Z" fill="none" stroke="#5b4636" stroke-width="1.25"/>
+    <path d="M10.8 11 Q12.6 13 11.6 16.4 Q10.6 15.6 9.6 13 Q9.8 11.6 10.8 11 Z" fill="none" stroke="#c9a46a" stroke-width="0.8"/>
+    <path d="M11.4 12 L11.9 12.3 M11.9 13.4 L12.4 13.5 M11.9 14.8 L12.3 14.6 M10 12.4 L10.4 12.7 M10.2 14 L10.6 14" stroke="#8f6e3e" stroke-width="0.18" stroke-linecap="round"/>
+    <!-- 팔: 걷어 올린 소매, 굵은 팔뚝 -->
+    <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.5 11.4 Q3.2 12 3 14 L3.4 14.4 L4.7 14.2 L5.2 12.4 Z" fill="#c4463a"/>
+      <path d="M3.1 14 Q2.6 15.6 3 17.2 L4.3 17.2 Q4.5 15.6 4.6 14.2 Z" fill="#dcaa86"/>
+      <path d="M2.9 17 Q2.6 18.2 3.6 18.3 Q4.5 18.2 4.4 17.1 Z" fill="#dcaa86"/>
+      <path d="M11.5 11.4 Q12.8 12 13 14 L12.6 14.4 L11.3 14.2 L10.8 12.4 Z" fill="#c4463a"/>
+      <path d="M12.9 14 Q13.4 15.6 13 17.2 L11.7 17.2 Q11.5 15.6 11.4 14.2 Z" fill="#dcaa86"/>
+      <path d="M13.1 17 Q13.4 18.2 12.4 18.3 Q11.5 18.2 11.6 17.1 Z" fill="#dcaa86"/>
+    </g>
+    <path d="M3.2 14.1 Q3.9 14.5 4.6 14.2 M12.8 14.1 Q12.1 14.5 11.4 14.2" stroke="#8e2c24" stroke-width="0.25" fill="none"/>
+    <path d="M3.5 15.2 Q3.4 16 3.6 16.6 M12.5 15.2 Q12.6 16 12.4 16.6" stroke="#b5835f" stroke-width="0.22" fill="none" stroke-linecap="round"/>
+    <path d="M3.2 17.6 Q3.1 18 3.4 18.1 M12.8 17.6 Q12.9 18 12.6 18.1" stroke="#5b4636" stroke-width="0.18" fill="none"/>
+    <!-- 목 (굵음) -->
+    <path d="M6.9 8.9 L7 10.9 Q8 11.4 9 10.9 L9.1 8.9 Z" fill="#dcaa86" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M7 9.5 Q8 10.1 9 9.5 L9 10 Q8 10.6 7 10" fill="#b5835f" opacity="0.7"/>
+    <!-- 머리 -->
+    <g class="s1jf78wle5">
+      
+      <path d="M4.6 6 Q4.5 2.8 8 2.7 Q11.5 2.8 11.4 6 Q11.5 8.6 10 9.4 Q8 10.3 6 9.4 Q4.5 8.6 4.6 6 Z" fill="#e2b48e" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+      <path d="M4.7 6.2 Q3.9 6.1 4 6.9 Q4.1 7.6 4.8 7.4 M11.3 6.2 Q12.1 6.1 12 6.9 Q11.9 7.6 11.2 7.4" fill="#dcaa86" stroke="#5b4636" stroke-width="0.3"/>
+      <!-- 덥수룩한 수염 -->
+      <path d="M4.8 6.6 Q4.6 9.4 6 10.2 Q7 10.9 8 10.8 Q9 10.9 10 10.2 Q11.4 9.4 11.2 6.6 Q10.8 8.2 9.8 8.4 Q8 8 6.2 8.4 Q5.2 8.2 4.8 6.6 Z" fill="#3a2c26" stroke="#5b4636" stroke-width="0.28" stroke-linejoin="round"/>
+      <path d="M5.6 8.8 L5.9 9.6 M6.8 9.2 L6.9 10.1 M8 9.3 L8 10.3 M9.2 9.2 L9.1 10.1 M10.4 8.8 L10.1 9.6" stroke="#5e4a40" stroke-width="0.18" stroke-linecap="round"/>
+      <path d="M6.8 7.9 Q8 7.4 9.2 7.9 L9 8.3 Q8 8 7 8.3 Z" fill="#3a2c26"/>
+      <path d="M7.6 8.7 Q8 8.85 8.4 8.7" stroke="#8a4a42" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+      <!-- 지친 눈 -->
+      <path d="M5.8 5.4 Q6.6 5.1 7.4 5.5 M8.6 5.5 Q9.4 5.1 10.2 5.4" stroke="#2c221e" stroke-width="0.46" fill="none" stroke-linecap="round"/>
+      <g fill="#2c221e">
+        <ellipse cx="6.65" cy="6.4" rx="0.4" ry="0.44" class="s1jf78wle6"/>
+        <ellipse cx="9.35" cy="6.4" rx="0.4" ry="0.44" class="s1jf78wle7"/>
+      </g>
+      <circle cx="6.78" cy="6.24" r="0.13" fill="#fff"/><circle cx="9.48" cy="6.24" r="0.13" fill="#fff"/>
+      <path d="M6 7 Q6.6 7.2 7.2 7 M8.8 7 Q9.4 7.2 10 7" stroke="#b5835f" stroke-width="0.18" fill="none" stroke-linecap="round"/>
+      <path d="M8 6.2 Q8.5 7.1 8.1 7.5" stroke="#b5835f" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+      <path d="M9.6 4.4 Q10 4.9 10.6 4.8" stroke="#b5835f" stroke-width="0.18" fill="none" stroke-linecap="round"/>
+      <!-- 짧게 깎은 검은 머리가 빨간 모자 밖으로 -->
+      <path d="M4.6 5.4 Q4.7 4.4 5.4 4.2 M11.4 5.4 Q11.3 4.4 10.6 4.2" stroke="#2c221e" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+      <!-- 빨간 죄수 모자 (테 접힘) -->
+      <path d="M4.5 4.6 Q4.4 1.6 8 1.4 Q11.6 1.6 11.5 4.6 Q8 3.8 4.5 4.6 Z" fill="#b83a30" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+      <path d="M4.3 4.4 Q8 3.4 11.7 4.4 L11.6 5.1 Q8 4.2 4.4 5.1 Z" fill="#9a2e26" stroke="#5b4636" stroke-width="0.28" stroke-linejoin="round"/>
+      <path d="M5.6 2.6 Q7 1.8 8.6 1.9" stroke="#fff" stroke-width="0.32" opacity="0.25" fill="none" stroke-linecap="round"/>
+      <path d="M7 2.4 Q7.2 3.2 7 3.9 M9.4 2.4 Q9.2 3.2 9.4 3.9" stroke="#8e2c24" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

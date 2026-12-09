@@ -1,0 +1,26 @@
+{
+  "local": {"size": [960, 720], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "lesmis/building/thenardier-inn.svg", "at": [340, 330], "scale": 2.2},
+    {"use": "lesmis/structure/toy-stall.svg", "at": [470, 420], "scale": 2.2},
+    {"use": "lesmis/structure/forest-spring.svg", "at": [776, 580], "scale": 2.6},
+    {"use": "lesmis/building/town-house.svg", "at": [[180, 200], [170, 380], [180, 620], [420, 180], [400, 560], [130, 470]], "scale": 2, "vars": {"--snow": "1", "--wall": ["#f2efe6", "#e8e0d0", "#c46a50", "#f0e6d2"], "--roof": ["#5e6a7a", "#6a7480", "#7a5a4a"], "--shutter": ["#8a6a4a", "#5f7a5a", "#6a7a9a"]}},
+    {"use": "lesmis/nature/winter-oak.svg", "avoid": ["water"], "count": 12, "area": [500, 60, 440, 640], "scale": 2.6, "spacing": 70},
+    {"use": "lesmis/nature/snowy-fir.svg", "avoid": ["water"], "count": 22, "area": [520, 40, 440, 680], "scale": 2.4, "spacing": 46},
+    {"use": "lesmis/nature/snowy-fir.svg", "at": [[180, 180], [190, 610], [440, 620], [110, 300]], "scale": 2.2},
+    {"use": "lesmis/people/young-cosette.svg", "count": 1, "scale": 1.1, "behavior": {"type": "route", "path": "M352 336 C430 380 520 420 600 470 C660 508 712 540 742 560", "dur": 50}},
+    {"use": "lesmis/people/jean-valjean.svg", "at": [690, 520], "scale": 0.95},
+    {"use": "lesmis/people/thenardier.svg", "count": 1, "area": [300, 340, 90, 50], "scale": 0.9, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "lesmis/people/madame-thenardier.svg", "count": 1, "area": [270, 340, 80, 40], "scale": 0.9, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "lesmis/people/townswoman.svg", "count": 3, "area": [380, 420, 160, 90], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--shawl": ["#c9604a", "#6a8aa8", "#a84a5a"], "--skirt": ["#5a5a7a", "#7a4a3e", "#4a6a5a"]}},
+    {"use": "lesmis/people/worker.svg", "count": 3, "area": [200, 400, 160, 200], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--blouse": ["#5f86b8", "#6a7a8a", "#8a5a4a"], "--cap": ["#3a4a5e", "#6a4a32"], "--scarf": ["#c8443c", "#e8c46a"]}},
+    {"use": "lesmis/nature/snowfall.svg", "count": 30, "area": [20, 20, 920, 680], "scale": 3.4, "spacing": 100}
+  ],
+  "labels": [
+    {"text": {"ko": "몽페르메유", "en": "Montfermeil", "zh": "孟费郿"}, "at": [200, 300], "size": 14, "info": {"emoji": "❄️", "kind": "지명", "title": {"ko": "몽페르메유", "en": "Montfermeil", "zh": "孟费郿"}, "desc": {"ko": "파리 동쪽 숲가의 작은 마을이에요. 팡틴은 딸 코제트를 이곳 테나르디에 부부에게 맡겼지만, 부부는 어린 코제트를 하녀처럼 부려먹었어요. 1823년 성탄 전야, 장 발장이 이 마을로 코제트를 찾아와요.", "en": "A small village on the edge of the woods east of Paris. Fantine left her daughter Cosette with the Thénardiers here, but they worked the little girl like a servant. On Christmas Eve 1823, Jean Valjean comes to the village to find her.", "zh": "巴黎东边林边的小村庄。芳汀把女儿珂赛特托付给这里的德纳第夫妇，夫妇俩却把小珂赛特当女佣使唤。1823年圣诞夜，冉阿让来到这个村子寻找珂赛特。"}}},
+    {"text": {"ko": "테나르디에 여관", "en": "The Thénardier Inn", "zh": "德纳第客店"}, "at": [340, 210], "size": 11, "info": {"emoji": "🍺", "kind": "지명", "title": {"ko": "테나르디에 여관", "en": "The Thénardier Inn", "zh": "德纳第客店"}, "desc": {"ko": "간판엔 \"워털루의 하사관에게\"라고 적혀 있어요. 테나르디에는 워털루 전장에서 쓰러진 장교의 주머니를 털던 사람이었지요. 손님 몰래 술값을 부풀리는 데는 선수예요.", "en": "The sign reads \"At the Sergeant of Waterloo\" — Thénardier was the man who went through a fallen officer's pockets on the field of Waterloo. He is a master at padding his guests' bills.", "zh": "招牌上写着“滑铁卢中士”。德纳第当年就是在滑铁卢战场上翻倒下军官口袋的人。他最擅长偷偷给客人多算酒钱。"}}},
+    {"text": {"ko": "장난감 노점과 인형", "en": "The Toy Stall and the Doll", "zh": "玩具摊和洋娃娃"}, "at": [470, 300], "size": 10, "info": {"emoji": "🎎", "kind": "지명", "title": {"ko": "장난감 노점과 인형", "en": "The Toy Stall and the Doll", "zh": "玩具摊和洋娃娃"}, "desc": {"ko": "성탄 장터 노점 한가운데 분홍 드레스를 입은 커다란 인형이 있어요. 코제트가 물을 길으러 가다 넋을 잃고 바라보던 바로 그 인형을, 장 발장이 사서 코제트에게 안겨 줘요.", "en": "In the middle of the Christmas stall sits a big doll in a pink dress. It's the very doll Cosette stared at on her way to fetch water — and Jean Valjean buys it and places it in her arms.", "zh": "圣诞集市摊子正中摆着一个穿粉色裙子的大洋娃娃。珂赛特去打水时看得出神的正是它——冉阿让把它买下来，放进了珂赛特怀里。"}}},
+    {"text": {"ko": "숲속 샘", "en": "The Spring in the Woods", "zh": "林中泉水"}, "at": [776, 470], "size": 11, "info": {"emoji": "🪣", "kind": "지명", "title": {"ko": "숲속 샘", "en": "The Spring in the Woods", "zh": "林中泉水"}, "desc": {"ko": "마을 사람들이 물을 길어 가는 숲속 샘이에요. 어두운 성탄 전야, 여덟 살 코제트가 자기 몸만 한 물통을 들고 이 샘까지 혼자 걸어왔고, 무거운 물통을 말없이 들어 준 사람이 장 발장이었어요.", "en": "The spring in the woods where villagers draw water. On that dark Christmas Eve, eight-year-old Cosette walked here alone with a bucket as big as herself — and the stranger who silently took the heavy bucket from her was Jean Valjean.", "zh": "村民们来打水的林中泉水。那个漆黑的圣诞夜，八岁的珂赛特独自提着和她一样大的水桶走到这里，默默替她提起沉重水桶的人，正是冉阿让。"}}},
+    {"text": {"ko": "얼어붙은 연못", "en": "Frozen Pond", "zh": "结冰的池塘"}, "at": [870, 60], "size": 10, "color": "#3f6fb8", "info": {"emoji": "🧊", "kind": "지명", "title": {"ko": "얼어붙은 연못", "en": "Frozen Pond", "zh": "结冰的池塘"}, "desc": {"ko": "숲 가장자리의 얼어붙은 연못이에요. 성탄 무렵이면 얼음 위로 눈이 소복이 쌓여요.", "en": "A frozen pond at the edge of the woods. Around Christmas the ice is covered in soft snow.", "zh": "林边结了冰的池塘。圣诞前后，冰面上积满了松软的雪。"}}}
+  ]
+}

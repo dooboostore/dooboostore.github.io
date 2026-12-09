@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 34"><style>
+    @keyframes ixp_l{0%,100%{opacity:.55}50%{opacity:.9}}
+    .ixp-l{animation:ixp_l 3.6s ease-in-out infinite}
+    .ixp-l2{animation-delay:1.8s}
+  </style>
+  <!-- 동굴 기둥: 땅속 도시의 천장을 떠받치는 울퉁불퉁한 바위 기둥. 위로 갈수록 넓어지고, 놋쇠 띠 두 줄로 감쌌다. 띠마다 작은 등이 달려 은은하게 숨쉬듯 밝아진다. 밑동엔 바위 부스러기 -->
+  <ellipse cx="8" cy="32.8" rx="7" ry="1" fill="#3b5a2e" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.4 32.6 C4.8 26 3.8 20 4.6 14 C5 10 2 6 1 1 L15 1 C14 6 11 10 11.4 14 C12.2 20 11.2 26 11.6 32.6 Z" fill="#8a8f9a"/>
+    <path d="M9.4 32.6 C9.6 26 8.8 20 9.6 14 C10 10 12 5 13.4 1 L15 1 C14 6 11 10 11.4 14 C12.2 20 11.2 26 11.6 32.6 Z" fill="#6e7380"/>
+    <path d="M3.6 10 Q8 11.4 12.4 10 L12.2 11.6 Q8 13 3.8 11.6 Z" fill="#c4913a"/>
+    <path d="M4.2 23 Q8 24.2 11.8 23 L11.8 24.6 Q8 25.8 4.2 24.6 Z" fill="#c4913a"/>
+    <path d="M2.6 32.8 Q3 31.2 4.6 31.4 Q5 32.4 4.8 32.8 Z M11.4 32.8 Q11.6 31 13 31.4 Q13.6 32.2 13.4 32.8 Z" fill="#7a7f8a"/>
+  </g>
+  <g fill="none" stroke="#5f6470" stroke-width="0.3" stroke-linecap="round"><path d="M6 16 l1.2 1.6 M7 19 l-0.8 1.4 M6.4 28 l1 1.2 M5.4 5 l1.4 1.6 M8 3.4 l-1 1.4"/></g>
+  <g fill="#e6edf3"><circle cx="5" cy="11" r="0.22"/><circle cx="8" cy="11.9" r="0.22"/><circle cx="11" cy="11" r="0.22"/><circle cx="5.4" cy="24" r="0.22"/><circle cx="8" cy="24.9" r="0.22"/><circle cx="10.6" cy="24" r="0.22"/></g>
+  <circle cx="8" cy="13.6" r="2.2" fill="#ffcf7a" opacity="0.25" class="ixp-l"/>
+  <circle cx="8" cy="13.4" r="0.9" fill="#ffe3a6" stroke="#5b4636" stroke-width="0.3" class="ixp-l"/>
+  <circle cx="8" cy="26.6" r="2.2" fill="#ffcf7a" opacity="0.25" class="ixp-l ixp-l2"/>
+  <circle cx="8" cy="26.4" r="0.9" fill="#ffe3a6" stroke="#5b4636" stroke-width="0.3" class="ixp-l ixp-l2"/>
+  <g style="opacity: var(--night, 0)" fill="#ffd77a"><circle cx="8" cy="13.6" r="3.4" opacity="0.35"/><circle cx="8" cy="26.6" r="3.4" opacity="0.35"/></g>
+  <path d="M5.2 30 C4.8 24 5 18 5.8 14.4" stroke="#fff" stroke-opacity="0.2" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+</svg>

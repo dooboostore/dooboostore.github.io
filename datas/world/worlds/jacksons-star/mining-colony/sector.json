@@ -1,0 +1,25 @@
+{
+  "local": {"size": [960, 964], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "alien/building/colony-hab.svg", "at": [[260, 200], [320, 200], [380, 200], [560, 200], [620, 200], [780, 200], [60, 440], [260, 440], [320, 440], [620, 440], [260, 660], [380, 660], [560, 660], [620, 660]], "scale": 2.2, "vars": {"--wall": ["#6e7278", "#7a7068", "#5e6670", "#74706a"]}},
+    {"use": "alien/building/colony-hab.svg", "at": [[360, 860], [410, 860], [540, 860], [600, 860]], "scale": 2.2, "vars": {"--wall": ["#6e7278", "#7a7068"]}},
+    {"use": "alien/structure/mining-rig.svg", "at": [[780, 320], [880, 570]], "scale": 2.6},
+    {"use": "alien/vehicle/corbelan.svg", "at": [250, 836], "scale": 3.2},
+    {"use": "alien/structure/wy-crate.svg", "at": [[360, 800], [376, 812], [354, 820], [780, 560], [800, 570]], "scale": 1.4},
+    {"use": "alien/structure/warning-light.svg", "at": [[150, 760], [350, 760], [770, 290], [800, 640]], "scale": 1.4},
+    {"use": "alien/people/miner.svg", "count": 6, "area": [0, 230, 960, 60], "scale": 1.3, "spacing": 30, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--skin": ["#f0c9a8", "#e0b08a", "#c68e64", "#8a5a3e", "#6a4430"]}, "avoid": ["water"]},
+    {"use": "alien/people/miner.svg", "count": 5, "area": [740, 470, 220, 50], "scale": 1.3, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--skin": ["#f0c9a8", "#e0b08a", "#c68e64", "#8a5a3e", "#6a4430"]}},
+    {"use": "alien/people/miner.svg", "count": 4, "area": [440, 0, 60, 960], "scale": 1.3, "spacing": 30, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--skin": ["#f0c9a8", "#e0b08a", "#c68e64", "#8a5a3e", "#6a4430"]}},
+    {"use": "alien/people/rain.svg", "count": 1, "area": [150, 740, 220, 50], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "alien/people/andy.svg", "count": 1, "area": [150, 740, 220, 50], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "alien/people/tyler.svg", "count": 1, "area": [150, 740, 220, 50], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "alien/people/kay.svg", "count": 1, "area": [150, 740, 220, 50], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "잭슨스 스타 광산 식민지", "en": "Jackson's Star Mining Colony", "zh": "杰克逊之星采矿殖民地"}, "at": [470, 30], "size": 15, "color": "#3f464c", "info": {"emoji": "⛏️", "kind": "지명", "title": {"ko": "잭슨스 스타 광산 식민지", "en": "Jackson's Star Mining Colony", "zh": "杰克逊之星采矿殖民地"}, "desc": {"ko": "웨이랜드-유타니의 광산 식민지예요. 두꺼운 구름에 가려 해가 한 번도 뜨지 않고, 비가 그치지 않는 거리에서 사람들이 교대로 광산에 내려가요.", "en": "A Weyland-Yutani mining colony. Thick cloud hides the sun so it never rises, and on streets where the rain never stops, workers go down the mines in shifts.", "zh": "维兰德-汤谷公司的采矿殖民地。厚厚的云层遮住了太阳，这里从未日出；在雨下个不停的街道上，人们轮班下井。"}}},
+    {"text": {"ko": "웨이랜드-유타니 사무소", "en": "Weyland-Yutani Office", "zh": "维兰德-汤谷办事处"}, "at": [470, 290], "size": 12, "color": "#3f464c", "info": {"emoji": "🏢", "kind": "지명", "title": {"ko": "웨이랜드-유타니 사무소", "en": "Weyland-Yutani Office", "zh": "维兰德-汤谷办事处"}, "desc": {"ko": "식민지를 다스리는 회사 사무소예요. 레인은 계약을 다 채웠는데도 여기서 근무 시간을 또 늘려 받아, 해 뜨는 행성 이바가로 가는 꿈을 미뤄야 했어요.", "en": "The company office that runs the colony. Rain had finished her contract, yet here her hours were extended again — postponing her dream of Yvaga, a world where the sun shines.", "zh": "管理殖民地的公司办事处。蕾恩明明已经干满了合同，却又在这里被延长了工时，只能推迟去有阳光的星球伊瓦加的梦想。"}}},
+    {"text": {"ko": "광산 갱도", "en": "Mine Shaft", "zh": "矿井"}, "at": [860, 270], "size": 12, "color": "#3f464c", "info": {"emoji": "⛏️", "kind": "지명", "title": {"ko": "광산 갱도", "en": "Mine Shaft", "zh": "矿井"}, "desc": {"ko": "식민지 사람들이 날마다 내려가는 깊은 갱도예요. 권양탑 바퀴가 쉬지 않고 돌며 광석 수레를 끌어 올려요.", "en": "The deep shaft the colonists go down every day. The headframe wheels turn without rest, hauling up carts of ore.", "zh": "殖民地居民每天下去的深矿井。井架的轮子不停转动，把矿车拉上来。"}}},
+    {"text": {"ko": "이착륙장", "en": "Landing Pad", "zh": "起降场"}, "at": [250, 930], "size": 12, "color": "#3f464c", "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "이착륙장", "en": "Landing Pad", "zh": "起降场"}, "desc": {"ko": "낡은 광석 운반선 코벨란 IV가 서 있는 이착륙장이에요. 레인과 친구들은 이 배를 몰고 궤도의 버려진 정거장 르네상스로 떠나요.", "en": "The pad where the old ore hauler Corbelan IV waits. Rain and her friends fly it up to the abandoned Renaissance station in orbit.", "zh": "旧矿石运输船科贝兰四号停靠的起降场。蕾恩和朋友们驾驶它飞向轨道上废弃的复兴号空间站。"}}},
+    {"text": {"ko": "레인과 앤디의 집", "en": "Rain & Andy's Home", "zh": "蕾恩和安迪的家"}, "at": [320, 145], "size": 11, "color": "#3f464c", "info": {"emoji": "🏠", "kind": "지명", "title": {"ko": "레인과 앤디의 집", "en": "Rain & Andy's Home", "zh": "蕾恩和安迪的家"}, "desc": {"ko": "레인과 합성인간 동생 앤디가 사는 숙소예요. 앤디는 레인을 웃기려고 아빠가 가르쳐 준 썰렁한 농담을 매일 들려줘요.", "en": "The housing block where Rain lives with Andy, her synthetic brother. Every day Andy tells the corny jokes their father taught him, just to make Rain smile.", "zh": "蕾恩和合成人弟弟安迪住的宿舍。安迪每天都讲爸爸教他的冷笑话，只为逗蕾恩一笑。"}}}
+  ]
+}

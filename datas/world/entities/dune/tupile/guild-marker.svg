@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 22"><style>
+    @keyframes tpg_r{to{transform:rotate(360deg)}}
+    @keyframes tpg_g{0%,100%{opacity:.4}50%{opacity:.9}}
+    .tpg-r{transform-box:fill-box;transform-origin:center;animation:tpg_r 12s linear infinite}
+    .tpg-g{animation:tpg_g 3s ease-in-out infinite}
+  </style>
+  <!-- 길드 평화의 표석: 투필레가 우주 길드의 보호 아래 있다는 표시. 보랏빛 돌기둥 위에 떠 있는 고리가 천천히 돌고, 가운데 주황빛 등이 은은하게 숨쉰다. 기둥엔 길드의 둥근 문양, 밑동엔 이끼와 들꽃 -->
+  <ellipse cx="6" cy="21" rx="4.6" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <circle cx="6" cy="5" r="4" fill="#ffb86a" opacity="0.25" class="tpg-g"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.4 21 L4 10 H8 L8.6 21 Z" fill="#a49dcc"/>
+    <path d="M6.8 10 H8 L8.6 21 H7.2 Z" fill="#8a83b4"/>
+    <rect x="3" y="9" width="6" height="1.4" rx="0.5" fill="#8f88b8"/>
+    <rect x="2.6" y="19.8" width="6.8" height="1.4" rx="0.5" fill="#8f88b8"/>
+    <circle cx="6" cy="14.6" r="1.4" fill="#c9c3ee"/>
+  </g>
+  <g class="tpg-r"><ellipse cx="6" cy="5" rx="3.4" ry="3.4" fill="none" stroke="#5b4636" stroke-width="0.9"/><ellipse cx="6" cy="5" rx="3.4" ry="3.4" fill="none" stroke="#c9c3ee" stroke-width="0.45"/><circle cx="6" cy="1.6" r="0.4" fill="#ffb86a"/><circle cx="6" cy="8.4" r="0.4" fill="#ffb86a"/></g>
+  <circle cx="6" cy="5" r="1.3" fill="#ffb86a" stroke="#5b4636" stroke-width="0.3" class="tpg-g"/><circle cx="5.6" cy="4.6" r="0.35" fill="#fff"/>
+  <path d="M5 14.6 H7 M6 13.6 V15.6" stroke="#6e679a" stroke-width="0.3"/>
+  <g fill="#7db866" stroke="#4f7a46" stroke-width="0.2"><ellipse cx="3.4" cy="20.4" rx="1" ry="0.5"/><ellipse cx="8.8" cy="20.5" rx="0.8" ry="0.4"/></g>
+  <circle cx="2.4" cy="19.8" r="0.4" fill="#fff2b0" stroke="#5b4636" stroke-width="0.15"/><circle cx="9.8" cy="19.9" r="0.35" fill="#ff9eb8" stroke="#5b4636" stroke-width="0.15"/>
+  <path d="M4.6 19 L5 11" stroke="#fff" stroke-width="0.35" opacity="0.4"/>
+  <circle cx="6" cy="5" r="3" fill="#ffd77a" style="opacity: calc(var(--night, 0) * 0.4)"/>
+</svg>

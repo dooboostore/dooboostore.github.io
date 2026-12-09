@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16"><style>
+    @keyframes cel_sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes cel_glow{0%,100%{opacity:0.3}50%{opacity:0.85}}
+    .cel1{transform-box:fill-box;transform-origin:50% 100%;animation:cel_sway 5s ease-in-out 0s infinite}
+    .cel2{transform-box:fill-box;transform-origin:50% 100%;animation:cel_sway 5s ease-in-out 1.4s infinite}
+    .cel3{transform-box:fill-box;transform-origin:50% 100%;animation:cel_sway 5s ease-in-out 2.6s infinite}
+    .celg{animation:cel_glow 3.4s ease-in-out 0s infinite}
+  </style>
+  <!-- 유로파의 생명: 『2010』이 그린 얼음 아래 바다의 새싹. 따뜻한 틈 가장자리 녹은 물웅덩이에 초록 해초 같은 잎이 너울거리고, 끝마다 반딧불 같은 빛 알갱이가 숨 쉬듯 깜빡인다. 둘레엔 얇게 녹은 푸른 얼음 -->
+  <ellipse cx="12" cy="13.4" rx="11" ry="2.4" fill="#cfe6f6" stroke="#9ac4e0" stroke-width="0.4"/>
+  <ellipse cx="12" cy="13.4" rx="8.6" ry="1.7" fill="#4a8ab0" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M5 13.2 Q12 12 19 13.2" stroke="#9fe0f0" stroke-width="0.35" fill="none" opacity="0.8"/>
+  <g stroke="#3f6a3a" stroke-width="0.3" stroke-linejoin="round">
+    <path class="cel1" d="M7 13.4 C6 10 6.6 6.6 5.4 4 C7.6 5.6 8.4 9.4 8.2 13.4 Z" fill="#6ab45a"/>
+    <path class="cel2" d="M10.6 13.4 C10 9 11.4 5 10.6 1.4 C13 3.6 12.8 8.6 12 13.4 Z" fill="#7cc46a"/>
+    <path class="cel3" d="M14 13.4 C14.6 10 16.6 7.4 18.4 6 C17.4 8.6 15.8 10.6 15.4 13.4 Z" fill="#5aa452"/>
+    <path class="cel1" d="M16.6 13.4 C17.4 11.4 19 10.4 20.4 10 C19.6 11.4 18.4 12.4 17.8 13.4 Z" fill="#8ad07a"/>
+    <path class="cel2" d="M8.6 13.4 C8.2 11.6 7.4 10.4 5.8 9.6 C7.6 9.8 9 11 9.6 13.4 Z" fill="#8ad07a"/>
+  </g>
+  <g stroke="#2f5a2e" stroke-width="0.2" fill="none" opacity="0.6"><path d="M7.4 12.6 Q7 8.6 6 5 M11.4 12.6 Q11.4 7 10.9 2.4 M14.8 12.8 Q16 9.6 17.8 6.8"/></g>
+  <g fill="#e8ff9a" class="celg"><circle cx="5.6" cy="4.2" r="0.5"/><circle cx="10.7" cy="1.6" r="0.55"/><circle cx="18.2" cy="6.2" r="0.5"/><circle cx="20.2" cy="10.1" r="0.4"/><circle cx="6" cy="9.7" r="0.4"/></g>
+  <g fill="#ffffff" opacity="0.7"><circle cx="9" cy="12.8" r="0.25"/><circle cx="13.4" cy="13.6" r="0.2"/><circle cx="16" cy="13.2" r="0.2"/></g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 30"><style>
+    @keyframes cig_rise{0%{transform:translate(0px,0px) scale(0.5);opacity:0}15%{opacity:0.85}100%{transform:translate(var(--dx,1px),-20px) scale(1.6);opacity:0}}
+    @keyframes cig_glit{0%,100%{opacity:0.2}50%{opacity:1}}
+    .cig1{transform-box:fill-box;transform-origin:50% 50%;animation:cig_rise 4.5s linear 0s infinite}
+    .cig2{transform-box:fill-box;transform-origin:50% 50%;animation:cig_rise 4.5s linear 1.1s infinite;--dx:-2px}
+    .cig3{transform-box:fill-box;transform-origin:50% 50%;animation:cig_rise 4.5s linear 2.3s infinite;--dx:2.5px}
+    .cig4{transform-box:fill-box;transform-origin:50% 50%;animation:cig_rise 4.5s linear 3.4s infinite;--dx:-1px}
+    .cigg{animation:cig_glit 2s ease-in-out 0s infinite}
+    .cigg2{animation:cig_glit 2.6s ease-in-out 1s infinite}
+  </style>
+  <!-- 유로파 얼음 분수: 얼음 껍질의 갈라진 틈에서 아래 바다의 물이 하얀 김 기둥으로 솟구친다. 틈 둘레 푸른 얼음 덩이, 기둥 속 반짝이는 얼음 알갱이, 바닥에 쌓인 서리 고리 -->
+  <ellipse cx="10" cy="29" rx="8" ry="0.8" fill="#5a6a8a" opacity="0.2"/>
+  <!-- 서리 고리 -->
+  <ellipse cx="10" cy="28" rx="7.4" ry="1.8" fill="#f6fbff" stroke="#b9d4e8" stroke-width="0.4"/>
+  <!-- 틈 -->
+  <path d="M5.6 28 Q8 26.6 10 27.4 Q12 26.4 14.4 28 Q12 28.8 10 28.4 Q8 28.9 5.6 28 Z" fill="#3a6a9a" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M7 27.9 Q10 27.4 13 27.9" stroke="#8fd0f0" stroke-width="0.4" fill="none"/>
+  <!-- 얼음 덩이 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <path d="M3 28.4 L3.6 26.4 L5.4 26 L6 27.8 Z" fill="#cfe6f6"/>
+    <path d="M14.2 27.8 L15 25.8 L16.8 26.2 L17 28.4 Z" fill="#bcdcf0"/>
+  </g>
+  <g fill="#fff" opacity="0.8"><path d="M3.8 26.6 L5 26.3 L4.6 27 Z M15.2 26.1 L16.2 26.4 L15.6 27 Z"/></g>
+  <!-- 김 기둥 -->
+  <path d="M8.4 27.6 C8 22 7 16 8 8 C8.6 4 11.4 4 12 8 C13 16 12 22 11.6 27.6 Z" fill="#eef6fc" opacity="0.55"/>
+  <path d="M9.4 27.4 C9.2 22 8.8 16 9.4 10 C9.8 8 10.4 8 10.6 10 C11.2 16 10.8 22 10.6 27.4 Z" fill="#ffffff" opacity="0.7"/>
+  <g fill="#ffffff">
+    <circle cx="10" cy="24" r="2.4" class="cig1"/><circle cx="10" cy="24" r="2.2" class="cig2"/><circle cx="10" cy="24" r="2.6" class="cig3"/><circle cx="10" cy="24" r="2" class="cig4"/>
+  </g>
+  <!-- 얼음 알갱이 -->
+  <g fill="#bfe8ff"><circle cx="8.6" cy="14" r="0.3" class="cigg"/><circle cx="11.4" cy="10" r="0.25" class="cigg2"/><circle cx="9.6" cy="6.4" r="0.3" class="cigg"/><circle cx="12" cy="18" r="0.28" class="cigg2"/><circle cx="7.8" cy="20" r="0.25" class="cigg"/></g>
+</svg>

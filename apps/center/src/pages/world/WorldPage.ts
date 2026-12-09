@@ -1719,7 +1719,7 @@ export default (win: Window) => {
     }
 
     // 줌: 휠(트랙패드 핀치 포함) · 두 손가락 핀치 · ＋/－ 버튼. 누른 곳이 제자리에 있게 크기를 바꾸고 스크롤을 맞춘다.
-    // 한 손가락 이동은 브라우저 스크롤 그대로 (touch-action: pan-x pan-y), 마우스는 끌어서 옮긴다
+    // 끌기는 손가락·마우스 모두 직접 옮긴다 (touch-action: none — 모바일 페이지 스크롤과 다투지 않게, 월드와 같은 손맛)
     private metroBox?: LineBox;
     private metroZ = 1;
     private metroPointers = new Map<number, { x: number; y: number }>();
@@ -1767,7 +1767,7 @@ export default (win: Window) => {
         if (before > 0) this.metroZoomAt((c.x + d.x) / 2, (c.y + d.y) / 2, Math.hypot(c.x - d.x, c.y - d.y) / before);
         return;
       }
-      if (e.pointerType === 'mouse' && e.buttons) {
+      if (e.pointerType !== 'mouse' || e.buttons) {
         this.metroBodyEl.scrollLeft -= e.clientX - prev.x;
         this.metroBodyEl.scrollTop -= e.clientY - prev.y;
       }
@@ -2003,7 +2003,7 @@ export default (win: Window) => {
         if (before > 0) this.insideZoomAt((c.x + d.x) / 2, (c.y + d.y) / 2, Math.hypot(c.x - d.x, c.y - d.y) / before);
         return;
       }
-      if (e.pointerType === 'mouse' && e.buttons) {
+      if (e.pointerType !== 'mouse' || e.buttons) {
         this.insideBodyEl.scrollLeft -= e.clientX - prev.x;
         this.insideBodyEl.scrollTop -= e.clientY - prev.y;
       }
@@ -2091,24 +2091,29 @@ export default (win: Window) => {
     //   지역마다 크기가 달라(독도 ↔ 도쿄) 줌 숫자 대신 '지역 전체가 꼭 차는 줌'에 대한 배율로 옮긴다. 지구본에서 출발하면 기본(지역 전체)
     private async goRegion(worldId: string, sectorId: string, keepZoom = false) {
       const ratio = keepZoom ? this.zoomRatio() : 1;
-      if (worldId !== this.worldId) await this.travelToWorld(worldId);
+      const moved = worldId !== this.worldId;
+      if (moved) await this.travelToWorld(worldId);
       const s = this.sectors.find((it) => it.id === sectorId);
       if (s) this.flyTo(s, ratio);
+      if (moved && this.flight) this.flight.dur = Math.min(this.flight.dur, 1800); // 세계를 건너왔으면 내려앉기는 짧게
     }
 
     // 다른 세계(달·화성)로: 지금 세계를 끝까지 줌 아웃 → 화면이 스르륵 바뀜 → 새 세계 전체 모습에서 시작
     private async travelToWorld(worldId: string) {
       if (this.k > K_MIN * 1.05) {
         this.target = { lon: this.lon, lat: this.lat, k: K_MIN };
-        await new Promise<void>((r) => this.startFlight(r));
+        await new Promise<void>((r) => {
+          this.startFlight(r);
+          if (this.flight) this.flight.dur = Math.min(this.flight.dur, 900); // 떠나는 줌 아웃은 짧게
+        });
       }
       const st = this.stageEl;
-      st.style.transition = 'opacity .45s ease';
+      st.style.transition = 'opacity .25s ease';
       st.style.opacity = '0';
-      await new Promise((r) => w.setTimeout(r, 450));
+      await new Promise((r) => w.setTimeout(r, 250));
       await this.loadWorld(worldId, { lon: this.lon, lat: 15, k: K_MIN });
       st.style.opacity = '1';
-      await new Promise((r) => w.setTimeout(r, 300));
+      await new Promise((r) => w.setTimeout(r, 150));
     }
 
     // 지금 보고 있는 지역 기준 확대 배율 (지역 밖이면 1)
@@ -2881,7 +2886,7 @@ export default (win: Window) => {
           .m-tab:hover { background: var(--c); opacity: 0.85; } /* 전역 button:hover(흰 배경)가 노선색을 덮지 않게 */
           .m-tab.on { opacity: 1; transform: scale(1.12); box-shadow: 0 0 0 2px var(--c), 0 3px 0 rgba(91,70,54,0.3); }
           .m-body { flex: 1; min-height: 0; overflow: auto; border-radius: 18px; background: #fffdf6 radial-gradient(#efe2c8 1px, transparent 1.2px) 0 0 / 18px 18px; border: 2px solid #ead7b8;
-            -webkit-overflow-scrolling: touch; overscroll-behavior: contain; display: grid; touch-action: pan-x pan-y; cursor: grab; }
+            -webkit-overflow-scrolling: touch; overscroll-behavior: contain; display: grid; touch-action: none; cursor: grab; scrollbar-width: none; }
           .m-body:active { cursor: grabbing; }
           .m-zoom, .i-zoom { width: 32px; height: 32px; font-size: 16px; font-weight: 900; border-radius: 10px; box-shadow: 0 2px 0 #dcc29b; flex: none; }
           #metro-svg { margin: auto; display: block; font-family: inherit; }

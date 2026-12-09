@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 22"><style>
+    @keyframes lkw_b{0%,100%{transform:translateY(0)}50%{transform:translateY(0.8px)}}
+    @keyframes lkw_t{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(10deg)}}
+    @keyframes lkw_s{0%,60%{transform:translateY(0) scale(.3);opacity:0}70%{opacity:.9}100%{transform:translateY(-5px) scale(1.3);opacity:0}}
+    @keyframes lkw_k{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+    @keyframes lkw_r{0%{transform:scale(.6);opacity:.7}100%{transform:scale(1.4);opacity:0}}
+    .lkw-b{animation:lkw_b 4s ease-in-out infinite}
+    .lkw-t{transform-box:fill-box;transform-origin:100% 50%;animation:lkw_t 4s ease-in-out infinite}
+    .lkw-s{transform-box:fill-box;transform-origin:50% 100%;animation:lkw_s 6s ease-out infinite}
+    .lkw-k{transform-box:fill-box;transform-origin:center;animation:lkw_k 5s linear infinite}
+    .lkw-r{transform-box:fill-box;transform-origin:center;animation:lkw_r 4s ease-out infinite}
+  </style>
+  <!-- 랑키벨 털고래 (오른쪽을 보고 헤엄침): 차가운 바다에 사는 커다란 고래. 등은 북슬북슬한 회갈색 털로 덮였고 배는 연한 크림색 주름. 꼬리지느러미를 천천히 흔들고, 등 숨구멍에서 가끔 물줄기를 뿜는다. 순한 작은 눈, 몸 둘레 잔물결 -->
+  <ellipse cx="24" cy="15.6" rx="22" ry="3" fill="#ffffff" opacity="0.35" class="lkw-r"/>
+  <g class="lkw-b">
+  <g fill="#e6f4ff"><path d="M30 5 Q29.4 2.4 28.4 1.2 M30 5 Q30.6 2.2 31.8 1" stroke="#e6f4ff" stroke-width="0.7" fill="none" stroke-linecap="round" class="lkw-s"/></g>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <g class="lkw-t"><path d="M7.6 12.6 C5.4 12 3.4 9.6 1.4 8.2 C2.4 10.6 2.8 12.4 2.4 14.4 C3.8 14 5.6 14.4 7.8 15.2 Z" fill="#6a6058"/></g>
+    <path d="M7 13.4 C9 9 16 6 26 5.6 C36 5.2 44.6 7.8 46.4 12.2 C47.4 14.8 45 17.4 40 17.8 C30 18.6 16 18.2 10 16.4 C8.4 15.8 7.4 14.8 7 13.4 Z" fill="#7a6e64"/>
+    <path d="M12 16.4 C20 18.4 34 18.6 42.6 17.4 C45 16.8 46.4 15.6 46.6 14 C42 15.6 30 16.2 18 15.6 C15 15.4 13 15.8 12 16.4 Z" fill="#efe2c8"/>
+    <path d="M30 16.6 C31.4 18.4 33.6 19.4 35.6 19.2 C34.8 18 34.4 17.2 34.4 16.4 Z" fill="#6a6058"/>
+  </g>
+  <!-- 털 결: 짧은 털 다발 -->
+  <g fill="none" stroke="#a09486" stroke-width="0.35" stroke-linecap="round"><path d="M12 10.4 l0.5 -1 M12.6 10.6 l0.4 -1.1 M13.2 10.4 l0.3 -0.9 M15.4 8.8 l0.5 -1 M16.0 9.0 l0.4 -1.1 M16.6 8.8 l0.3 -0.9 M19 7.6 l0.5 -1 M19.6 7.8 l0.4 -1.1 M20.2 7.6 l0.3 -0.9 M23 6.9 l0.5 -1 M23.6 7.1000000000000005 l0.4 -1.1 M24.2 6.9 l0.3 -0.9 M27 6.8 l0.5 -1 M27.6 7.0 l0.4 -1.1 M28.2 6.8 l0.3 -0.9 M31.4 7.0 l0.5 -1 M32.0 7.2 l0.4 -1.1 M32.6 7.0 l0.3 -0.9 M35.4 7.6 l0.5 -1 M36.0 7.8 l0.4 -1.1 M36.6 7.6 l0.3 -0.9 M38.6 8.8 l0.5 -1 M39.2 9.0 l0.4 -1.1 M39.800000000000004 8.8 l0.3 -0.9 M13.6 13 l0.5 -1 M14.2 13.2 l0.4 -1.1 M14.799999999999999 13 l0.3 -0.9 M17.6 11.6 l0.5 -1 M18.200000000000003 11.799999999999999 l0.4 -1.1 M18.8 11.6 l0.3 -0.9 M21.6 10.4 l0.5 -1 M22.200000000000003 10.6 l0.4 -1.1 M22.8 10.4 l0.3 -0.9 M25.8 10 l0.5 -1 M26.400000000000002 10.2 l0.4 -1.1 M27.0 10 l0.3 -0.9 M30 9.8 l0.5 -1 M30.6 10.0 l0.4 -1.1 M31.2 9.8 l0.3 -0.9 M34 10.4 l0.5 -1 M34.6 10.6 l0.4 -1.1 M35.2 10.4 l0.3 -0.9 M37.6 11.4 l0.5 -1 M38.2 11.6 l0.4 -1.1 M38.800000000000004 11.4 l0.3 -0.9 M16 14.6 l0.5 -1 M16.6 14.799999999999999 l0.4 -1.1 M17.2 14.6 l0.3 -0.9 M20.4 13.4 l0.5 -1 M21.0 13.6 l0.4 -1.1 M21.599999999999998 13.4 l0.3 -0.9 M25 12.8 l0.5 -1 M25.6 13.0 l0.4 -1.1 M26.2 12.8 l0.3 -0.9 M29.6 12.8 l0.5 -1 M30.200000000000003 13.0 l0.4 -1.1 M30.8 12.8 l0.3 -0.9 M33.6 13.4 l0.5 -1 M34.2 13.6 l0.4 -1.1 M34.800000000000004 13.4 l0.3 -0.9"/></g>
+  <g stroke="#d8c8aa" stroke-width="0.35" fill="none"><path d="M18 16.4 Q30 17.4 42 16.4 M22 17.4 Q31 18 40 17.2"/></g>
+  <ellipse cx="30" cy="5.6" rx="0.8" ry="0.35" fill="#4a3f38"/>
+  <g transform="translate(41 12.2)"><g class="lkw-k"><ellipse rx="0.7" ry="0.8" fill="#2a2421"/><circle cx="0.22" cy="-0.28" r="0.22" fill="#fff"/></g></g>
+  <path d="M41.6 14.6 Q43.4 15.4 45.4 14.6" stroke="#5b4636" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="42.6" cy="13.8" rx="0.8" ry="0.4" fill="#ff9e9e" opacity="0.35"/>
+  <path d="M14 9.4 C18 7 24 6.2 30 6.2" stroke="#fff" stroke-width="0.8" fill="none" stroke-linecap="round" opacity="0.3"/>
+  </g>
+</svg>

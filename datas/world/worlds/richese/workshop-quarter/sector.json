@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 975], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/richese/workshop.svg", "at": [[290, 190], [420, 190], [540, 190], [670, 190], [790, 190], [290, 440], [670, 440], [800, 440], [290, 690], [670, 690], [800, 690], [420, 690], [540, 690], [290, 900], [420, 900], [540, 900], [670, 900], [800, 300]], "scale": 1.7},
+    {"use": "nature/round-tree.svg", "count": 6, "area": [290, 300, 130, 130], "scale": 1.1, "spacing": 30},
+    {"use": "nature/round-tree.svg", "count": 6, "area": [540, 300, 130, 130], "scale": 1.1, "spacing": 30},
+    {"use": "nature/round-tree.svg", "count": 6, "area": [290, 550, 130, 130], "scale": 1.1, "spacing": 30},
+    {"use": "nature/round-tree.svg", "count": 6, "area": [540, 550, 130, 130], "scale": 1.1, "spacing": 30},
+    {"use": "nature/flowers.svg", "count": 20, "area": [280, 300, 400, 380], "scale": 0.7, "spacing": 16, "avoid": ["water", "road"]},
+    {"use": "structure/street-lamp.svg", "at": [[255, 260], [455, 260], [505, 260], [705, 260], [255, 760], [455, 760], [505, 760], [705, 760], [360, 510], [600, 510]], "scale": 1.0},
+    {"use": "dune/richese/korona.svg", "count": 1, "z": 90, "scale": 2.4, "behavior": {"type": "route", "path": "M-100 120 C300 60 660 180 1060 100", "dur": 120}},
+    {"use": "dune/richese/tinker.svg", "count": 4, "area": [380, 400, 200, 180], "scale": 0.85, "spacing": 30, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}},
+    {"use": "dune/richese/tinker.svg", "count": 3, "area": [250, 210, 560, 50], "scale": 0.85, "spacing": 30, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 14, "area": [360, 380, 240, 220], "scale": 0.72, "spacing": 10, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#f2d6c0", "#eac3a2", "#f4dccb", "#d9a88a"], "--hair": ["#c9ced8", "#2a2421", "#6b4a35", "#a7a29d"], "--shirt": ["#3a4a78", "#f6f7fa", "#9fb8d8", "#7d8796"], "--pants": ["#3e4656", "#56627e"]}},
+    {"use": "people/walker", "count": 8, "area": [200, 720, 600, 40], "scale": 0.72, "spacing": 10, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#f2d6c0", "#eac3a2", "#f4dccb", "#d9a88a"], "--hair": ["#c9ced8", "#2a2421", "#6b4a35", "#a7a29d"], "--shirt": ["#3a4a78", "#f6f7fa", "#9fb8d8", "#7d8796"], "--pants": ["#3e4656", "#56627e"]}},
+    {"use": "people/walker", "count": 6, "area": [200, 470, 600, 40], "scale": 0.72, "spacing": 10, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#f2d6c0", "#eac3a2", "#f4dccb", "#d9a88a"], "--hair": ["#c9ced8", "#2a2421", "#6b4a35", "#a7a29d"], "--shirt": ["#3a4a78", "#f6f7fa", "#9fb8d8", "#7d8796"], "--pants": ["#3e4656", "#56627e"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "리체스 공방 거리", "en": "Richesian Workshop Quarter", "zh": "里奇斯工坊街"}, "at": [480, 330], "size": 14, "info": {"emoji": "🔬", "kind": "지명", "title": {"ko": "리체스 공방 거리", "en": "Richesian Workshop Quarter", "zh": "里奇斯工坊街"}, "desc": {"ko": "리체스는 익스와 함께 제국 최고의 기계 장인 행성으로 꼽혀요. 원작 용어집에는 특히 물건을 아주 작게 만드는 기술로 이름났다고 적혀 있어요. 생김새는 상상으로 그렸어요.", "en": "Richese ranks with Ix as the Imperium's finest machine-makers. The original glossary notes it is especially famed for miniaturization. Its look is imagined.", "zh": "里奇斯与伊克斯并列为帝国最出色的机器工匠星球。原著术语表特别提到它以微型化技术闻名。外观是想象画的。"}}},
+    {"text": {"ko": "거울 광장", "en": "Mirror Plaza", "zh": "镜面广场"}, "at": [480, 630], "size": 10, "info": {"emoji": "🪞", "kind": "지명", "title": {"ko": "거울 광장", "en": "Mirror Plaza", "zh": "镜面广场"}, "desc": {"ko": "하늘을 그대로 비추는 둥근 거울 바닥 광장이에요. 리체스 장인들이 만든 거울은 제국 곳곳에서 귀하게 쓰여요.", "en": "A round plaza paved with mirrors that reflect the sky. Mirrors made by Richesian artisans are prized all over the Imperium.", "zh": "铺着镜面、倒映天空的圆形广场。里奇斯工匠制作的镜子在帝国各地都很珍贵。"}}},
+    {"text": {"ko": "코로나 궤도 연구소", "en": "Korona Orbital Lab", "zh": "科罗纳轨道实验室"}, "at": [760, 90], "size": 9, "info": {"emoji": "🛰️", "kind": "지명", "title": {"ko": "코로나 궤도 연구소", "en": "Korona Orbital Lab", "zh": "科罗纳轨道实验室"}, "desc": {"ko": "후속 프리퀄 소설에 나오는 리체스의 인공위성 연구소 ‘코로나’예요. 리체스 하늘을 천천히 돌며, 장인들이 새 기계를 시험해요.", "en": "\"Korona,\" the Richesian orbital laboratory from the later prequel novels. It slowly circles Richese's sky while artisans test new machines aboard.", "zh": "后来的前传小说中里奇斯的人造卫星实验室“科罗纳”。它在里奇斯的天空缓缓绕行，工匠们在上面测试新机器。"}}}
+  ]
+}

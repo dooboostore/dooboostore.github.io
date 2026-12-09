@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 로르 리시 (앞): 그라스 영사의 딸. 어깨까지 물결치는 붉은 곱슬머리에 하늘빛 리본, 흰 피슈(어깨 숄)를 두른 연청색 드레스, 꽃잎 한 송이 -->
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.9 11.2 C3 13.2 2.1 15.3 1.9 16.6 Q6 17.9 10.1 16.6 C9.9 15.3 9 13.2 8.1 11.2 Z" fill="var(--gown, #9cc3e6)"/>
+    <ellipse cx="4.7" cy="17.2" rx="0.85" ry="0.45" fill="#f0e4cf"/><ellipse cx="7.3" cy="17.2" rx="0.85" ry="0.45" fill="#f0e4cf"/>
+    <path d="M4.6 11.4 L7.4 11.4 L8.6 16.9 Q6 17.4 3.4 16.9 Z" fill="#dcebf7"/>
+    <ellipse cx="2.9" cy="12.3" rx="0.85" ry="1.45" fill="var(--gown, #9cc3e6)" transform="rotate(14 2.9 12.3)"/>
+    <ellipse cx="9.1" cy="12.3" rx="0.85" ry="1.45" fill="var(--gown, #9cc3e6)" transform="rotate(-14 9.1 12.3)"/>
+    <circle cx="2.4" cy="13.8" r="0.5" fill="#fbe3d2"/><circle cx="9.6" cy="13.8" r="0.5" fill="#fbe3d2"/>
+    <path d="M3.6 10.6 Q6 9.6 8.4 10.6 L8.2 12.2 Q6 13 3.8 12.2 Z" fill="var(--gown, #9cc3e6)"/>
+    <path d="M3.8 10.5 Q6 12.2 8.2 10.5 L7.6 11.4 Q6 12.6 4.4 11.4 Z" fill="#fffaf2"/>
+    <rect x="5.35" y="9.3" width="1.3" height="1.2" rx="0.4" fill="#f6d9c4"/>
+    <path d="M1.6 9.6 Q0.6 6.4 1.6 3.6 Q3.4 0.6 6 0.8 Q8.6 0.6 10.4 3.6 Q11.4 6.4 10.4 9.6 Q9.6 10.4 8.8 9.8 L3.2 9.8 Q2.4 10.4 1.6 9.6 Z" fill="var(--hair, #b8452c)"/>
+    <circle cx="6" cy="5.6" r="4.2" fill="#fbe3d2"/>
+    <path d="M1.8 6.4 Q1.8 2 6 1.4 Q10.2 2 10.2 6.4 Q9.4 4 7.4 3.2 Q6.6 4.2 5.4 4 Q4.6 3.4 4.2 3.4 Q2.6 4.2 1.8 6.4 Z" fill="var(--hair, #b8452c)"/>
+  </g>
+  <!-- 곱슬 결, 리본 -->
+  <g fill="none" stroke="#8a3020" stroke-width="0.25" stroke-linecap="round">
+    <path d="M1.4 7 Q1.9 7.4 1.5 7.9 Q1.1 8.4 1.7 8.8 M10.6 7 Q10.1 7.4 10.5 7.9 Q10.9 8.4 10.3 8.8"/>
+    <path d="M3.4 2.4 Q4.2 2.8 4.6 3.4 M8.6 2.4 Q7.8 2.8 7.4 3.2"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.22" stroke-linejoin="round"><path d="M8.6 1.6 L9.8 1 L9.7 2.3 Z M8.6 1.6 L7.6 0.8 L7.5 2.1 Z" fill="#7fb3e0"/><circle cx="8.6" cy="1.6" r="0.35" fill="#5f97c9"/></g>
+  <!-- 드레스: 앞판 리본 줄, 허리선, 치마 주름·빛 -->
+  <g fill="#f2a0b6" stroke="#5b4636" stroke-width="0.15"><path d="M5.5 12.8 L6.5 12.8 L6 13.3 Z"/><path d="M5.6 14 L6.4 14 L6 14.4 Z"/><path d="M5.7 15.1 L6.3 15.1 L6 15.4 Z"/></g>
+  <path d="M4.4 12.4 Q6 12.9 7.6 12.4" stroke="#7aa6cf" stroke-width="0.3" fill="none"/>
+  <path d="M3.4 14.4 Q3.1 15.6 3 16.6 M8.6 14.4 Q8.9 15.6 9 16.6" stroke="#7aa6cf" stroke-width="0.25" fill="none"/>
+  <path d="M2.6 15.8 C3.3 14.2 3.6 13 3.9 12" stroke="#fff" stroke-opacity="0.35" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <path d="M2.4 16.6 Q6 17.3 9.6 16.6" stroke="#000" stroke-opacity="0.1" stroke-width="0.5" fill="none"/>
+  <!-- 손에 든 노란 수선화 한 송이 -->
+  <path d="M9.6 13.6 L10.2 11.6" stroke="#6aa84f" stroke-width="0.25"/>
+  <g transform="translate(10.25 11.4)"><circle r="0.55" fill="#fff3a8" stroke="#5b4636" stroke-width="0.15"/><circle r="0.22" fill="#f0b43a"/></g>
+  <!-- 얼굴 -->
+  <ellipse cx="4.3" cy="6.6" rx="0.55" ry="0.72" fill="#3d2b22"/><ellipse cx="7.7" cy="6.6" rx="0.55" ry="0.72" fill="#3d2b22"/>
+  <circle cx="4.48" cy="6.35" r="0.2" fill="#fff"/><circle cx="7.88" cy="6.35" r="0.2" fill="#fff"/>
+  <path d="M3.7 5.9 L3.4 5.6 M8.3 5.9 L8.6 5.6" stroke="#3d2b22" stroke-width="0.2" stroke-linecap="round"/>
+  <g fill="#d9926a" opacity="0.6"><circle cx="3.6" cy="7.6" r="0.12"/><circle cx="3.95" cy="7.85" r="0.1"/><circle cx="8.4" cy="7.6" r="0.12"/><circle cx="8.05" cy="7.85" r="0.1"/></g>
+  <ellipse cx="3.2" cy="8.1" rx="0.75" ry="0.45" fill="#ff9e9e" opacity="0.55"/><ellipse cx="8.8" cy="8.1" rx="0.75" ry="0.45" fill="#ff9e9e" opacity="0.55"/>
+  <path d="M5.5 8.6 Q6 9.05 6.5 8.6" stroke="#c0504a" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+  <ellipse cx="4.2" cy="2.6" rx="1.4" ry="0.45" fill="#fff" opacity="0.28" transform="rotate(-22 4.2 2.6)"/>
+</svg>

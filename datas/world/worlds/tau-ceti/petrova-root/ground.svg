@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 965"><style>
+    @keyframes fl{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-60}}.fl{animation:fl 4s linear 0s infinite}.fl2{animation:fl 6s linear -2s infinite}
+    @keyframes bo{0%,100%{opacity:0.25}50%{opacity:0.6}}.bo{animation:bo 3s ease-in-out 0s infinite}.bo2{animation:bo 4s ease-in-out -1.6s infinite}
+  </style>
+
+  <!-- 타우 세티 표면 — 끓어오르는 쌀알 무늬 광구, 검붉은 흑점 짝과 둘레 반암부 실, 밝은 백반, 왼쪽 아래에서 오른쪽 위로 뻗어 에이드리언으로 향하는 페트로바 선(아스트로파지가 내는 적외선 빛을 장밋빛으로)과 그 안을 흘러가는 빛 알갱이 -->
+  <defs>
+    <pattern id="gran" width="36" height="32" patternUnits="userSpaceOnUse">
+      <rect width="36" height="32" fill="#ffb35a"/>
+      <path d="M2 2 q8 -2 14 2 q2 8 -2 12 q-8 2 -12 -2 q-2 -6 0 -12 Z M20 4 q8 -2 13 3 q1 7 -3 10 q-7 1 -10 -3 q-2 -5 0 -10 Z M8 18 q8 -2 14 3 q1 7 -4 10 q-7 1 -10 -3 q-2 -5 0 -10 Z M26 18 q6 -1 9 3 q1 6 -3 9 q-6 1 -8 -3 q-1 -5 2 -9 Z" fill="#ffd27a" stroke="#f08a3a" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="spot" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5a2a1a"/><stop offset="0.45" stop-color="#7a3a1e"/><stop offset="0.5" stop-color="#c9622e"/><stop offset="1" stop-color="#e88a3a"/></radialGradient></defs>
+  <rect x="-20" y="-20" width="1000" height="1005" fill="#ffb35a"/>
+  <rect x="-20" y="-20" width="1000" height="1005" fill="url(#gran)"/>
+  <ellipse class="bo2" cx="200" cy="220" rx="160" ry="90" fill="#fff0b0"/>
+  <ellipse class="bo" cx="760" cy="760" rx="180" ry="110" fill="#fff0b0"/>
+  <ellipse class="bo2" cx="520" cy="880" rx="120" ry="60" fill="#fff0b0"/>
+  <circle cx="300" cy="520" r="88" fill="#e88a3a" opacity="0.7"/>
+  <g stroke="#b85a2a" stroke-width="2" opacity="0.8"><path d="M335 520 L380 520"/><path d="M334 528 L378 538"/><path d="M332 535 L373 555"/><path d="M327 542 L363 570"/><path d="M322 547 L350 583"/><path d="M315 552 L335 593"/><path d="M308 554 L318 598"/><path d="M300 555 L300 600"/><path d="M292 554 L282 598"/><path d="M285 552 L265 593"/><path d="M278 547 L250 583"/><path d="M273 542 L237 570"/><path d="M268 535 L227 555"/><path d="M266 528 L222 538"/><path d="M265 520 L220 520"/><path d="M266 512 L222 502"/><path d="M268 505 L227 485"/><path d="M273 498 L237 470"/><path d="M278 493 L250 457"/><path d="M285 488 L265 447"/><path d="M292 486 L282 442"/><path d="M300 485 L300 440"/><path d="M308 486 L318 442"/><path d="M315 488 L335 447"/><path d="M322 493 L350 457"/><path d="M327 498 L363 470"/><path d="M332 505 L373 485"/><path d="M334 512 L378 502"/></g>
+  <circle cx="300" cy="520" r="70" fill="url(#spot)" stroke="#5b4636" stroke-width="2"/>
+  <circle cx="400" cy="470" r="55" fill="#e88a3a" opacity="0.7"/>
+  <g stroke="#b85a2a" stroke-width="2" opacity="0.8"><path d="M422 470 L451 470"/><path d="M421 475 L449 481"/><path d="M420 480 L446 492"/><path d="M417 484 L440 502"/><path d="M414 487 L432 510"/><path d="M410 490 L422 516"/><path d="M405 491 L411 519"/><path d="M400 492 L400 521"/><path d="M395 491 L389 519"/><path d="M390 490 L378 516"/><path d="M386 487 L368 510"/><path d="M383 484 L360 502"/><path d="M380 480 L354 492"/><path d="M379 475 L351 481"/><path d="M378 470 L349 470"/><path d="M379 465 L351 459"/><path d="M380 460 L354 448"/><path d="M383 456 L360 438"/><path d="M386 453 L368 430"/><path d="M390 450 L378 424"/><path d="M395 449 L389 421"/><path d="M400 448 L400 419"/><path d="M405 449 L411 421"/><path d="M410 450 L422 424"/><path d="M414 453 L432 430"/><path d="M417 456 L440 438"/><path d="M420 460 L446 448"/><path d="M421 465 L449 459"/></g>
+  <circle cx="400" cy="470" r="44" fill="url(#spot)" stroke="#5b4636" stroke-width="2"/>
+  <path d="M120 990 C240 820 380 660 520 520 C640 400 780 250 980 60" fill="none" stroke="#ff7ab0" stroke-width="90" opacity="0.18" stroke-linecap="round"/>
+  <path d="M120 990 C240 820 380 660 520 520 C640 400 780 250 980 60" fill="none" stroke="#ff9ac4" stroke-width="44" opacity="0.3" stroke-linecap="round"/>
+  <path d="M120 990 C240 820 380 660 520 520 C640 400 780 250 980 60" fill="none" stroke="#ffe0ec" stroke-width="3" stroke-dasharray="8 22" class="fl" stroke-linecap="round"/>
+  <path d="M120 990 C240 820 380 660 520 520 C640 400 780 250 980 60" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 30" class="fl2" stroke-linecap="round" transform="translate(14 6)"/>
+</svg>

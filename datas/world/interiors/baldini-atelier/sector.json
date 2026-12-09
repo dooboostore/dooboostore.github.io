@@ -1,0 +1,19 @@
+{
+  "local": {"size": [960, 600], "ground": "ground.svg"},
+  "placements": [
+    {"use": "perfume/structure/perfume-shelf.svg", "at": [[120, 196], [270, 196], [690, 196], [840, 196]], "scale": 5.4},
+    {"use": "perfume/structure/perfume-organ.svg", "at": [480, 392], "scale": 6.4},
+    {"use": "perfume/structure/alembic.svg", "at": [[800, 470]], "scale": 5.6},
+    {"use": "perfume/structure/enfleurage-frame.svg", "at": [[130, 560]], "scale": 4.0},
+    {"use": "perfume/people/baldini.svg", "count": 1, "area": [380, 400, 200, 70], "scale": 2.4, "behavior": {"type": "wander", "speed": 3, "pause": [4, 12], "avoid": ["water"], "allow": ["bridge"]}},
+    {"use": "perfume/people/grenouille", "count": 1, "area": [600, 440, 160, 90], "scale": 2.4},
+    {"use": "perfume/people/chenier.svg", "count": 1, "area": [180, 420, 160, 120], "scale": 2.4, "behavior": {"type": "wander", "speed": 3, "pause": [3, 10], "avoid": ["water"], "allow": ["bridge"]}},
+    {"use": "turkey/animal/cat", "count": 1, "area": [300, 500, 360, 70], "scale": 2.6}
+  ],
+  "labels": [
+    {"text": {"ko": "발디니의 작업실", "en": "Baldini's Workshop", "zh": "巴尔迪尼的工作室"}, "at": [480, 236], "size": 15, "color": "#5b4636", "info": {"emoji": "⚗️", "kind": "지명", "title": {"ko": "발디니의 작업실", "en": "Baldini's Workshop", "zh": "巴尔迪尼的工作室"}, "desc": {"ko": "퐁토샹주 다리 위 발디니 가게의 안쪽 작업실이에요. 한때 파리 최고의 조향사였지만 유행에 밀려 손님이 줄던 발디니는, 어느 날 찾아온 소년 그르누이가 눈앞에서 '아모르와 프시케'를 똑같이 — 아니, 더 낫게 — 만들어 내자 그를 제자로 들여요.", "en": "The workroom behind Baldini's shop on the Pont au Change. Once the finest perfumer in Paris but fading out of fashion, Baldini took the boy Grenouille as his apprentice after he recreated \"Amor and Psyche\" before his eyes — and made it even better.", "zh": "兑换桥上巴尔迪尼店铺里间的工作室。巴尔迪尼曾是巴黎最好的调香师，却渐渐跟不上潮流。一天，来访的少年格雷诺耶当着他的面调出了一模一样——不，更好的\"爱神与普绪喀\"，他便收了这个徒弟。"}}},
+    {"text": {"ko": "향료 선반", "en": "The Essence Shelves", "zh": "香料架"}, "at": [195, 44], "size": 11, "info": {"emoji": "🧪", "kind": "지명", "title": {"ko": "향료 선반", "en": "The Essence Shelves", "zh": "香料架"}, "desc": {"ko": "벽을 가득 채운 향료병들이에요. 베르가모트, 네롤리, 사향, 용연향, 장미유, 라벤더… 그르누이는 병마개를 열지 않고도 무엇이 담겼는지 맞혔다고 해요.", "en": "Bottles of essences cover the walls: bergamot, neroli, musk, ambergris, rose oil, lavender… Grenouille could name each one without even opening it.", "zh": "摆满墙壁的香料瓶：佛手柑、橙花、麝香、龙涎香、玫瑰油、薰衣草……据说格雷诺耶不用打开瓶塞就能说出里面装的是什么。"}}},
+    {"text": {"ko": "조향대 (향수 오르간)", "en": "The Perfumer's Organ", "zh": "调香台"}, "at": [480, 300], "size": 11, "info": {"emoji": "🎹", "kind": "지명", "title": {"ko": "조향대 (향수 오르간)", "en": "The Perfumer's Organ", "zh": "调香台"}, "desc": {"ko": "향료병이 오르간 건반처럼 층층이 놓인 작업대예요. 조향사는 이 앞에 앉아 음악을 짓듯 향을 섞어요. 발디니는 저울로 한 방울씩 재며 적었지만, 그르누이는 코로만 순식간에 섞었어요.", "en": "A workbench with essence bottles tiered like organ keys. Perfumers sit here and blend scents as if composing music. Baldini weighed and wrote down every drop; Grenouille mixed in an instant, by nose alone.", "zh": "香料瓶像管风琴琴键一样层层排列的工作台。调香师坐在这里像作曲一样调配香气。巴尔迪尼用秤一滴一滴称量记录，格雷诺耶却只凭鼻子一下子就调好了。"}}},
+    {"text": {"ko": "구리 증류기", "en": "The Copper Still", "zh": "铜蒸馏器"}, "at": [800, 344], "size": 11, "info": {"emoji": "⚗️", "kind": "지명", "title": {"ko": "구리 증류기", "en": "The Copper Still", "zh": "铜蒸馏器"}, "desc": {"ko": "꽃잎을 물과 함께 끓여 향을 뽑는 증류기예요. 그르누이는 이걸로 장미·라벤더는 물론 유리·쇠·돌 냄새까지 뽑아 보려 했지만, 어떤 냄새는 끓여도 나오지 않는다는 걸 알게 돼요.", "en": "The still that draws scent from petals boiled in water. Grenouille tried to distill not just roses and lavender but glass, iron and stone — and learned that some smells cannot be boiled out.", "zh": "把花瓣和水一起煮沸、提取香气的蒸馏器。格雷诺耶不仅用它蒸馏玫瑰和薰衣草，还试图蒸出玻璃、铁和石头的气味——结果发现有些气味是怎么煮也煮不出来的。"}}}
+  ]
+}

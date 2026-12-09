@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 32"><style>
+    @keyframes chl_n{0%{transform:translate(0,0);opacity:0}20%{opacity:1}100%{transform:translate(2px,-6px);opacity:0}}
+    @keyframes chl_s{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+    .chl-n{animation:chl_n 4s ease-out infinite}.chl-n2{animation-delay:2s}
+    .chl-s{transform-box:fill-box;transform-origin:50% 0;animation:chl_s 3s ease-in-out infinite}
+  </style>
+  <!-- 츄숙의 악기 공방: 따뜻한 살구빛 벽과 붉은 기와 2층 집. 1층은 활짝 연 진열창에 발리셋 세 대가 걸려 있고, 작업대 위 대패와 나무 조각. 2층 둥근 창 화분, 처마에 발리셋 모양 나무 간판이 흔들리고, 창가에서 음표가 피어오른다 -->
+  <ellipse cx="15" cy="30.8" rx="14" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="3" y="10" width="24" height="20.6" rx="1" fill="var(--wall, #f0cfa0)"/>
+    <path d="M1.6 10.8 C4 10.6 6 8 8 4.4 H22 C24 8 26 10.6 28.4 10.8 Z" fill="var(--roof, #c45a3a)"/>
+    <rect x="12" y="1.6" width="6" height="3.2" rx="0.6" fill="#d9b07a"/>
+    <path d="M11.4 2 L15 0.2 L18.6 2 Z" fill="var(--roof, #c45a3a)"/>
+    <circle cx="15" cy="14" r="2.4" fill="#5f4430"/>
+    <rect x="4.6" y="18.6" width="15.4" height="10.4" rx="0.8" fill="#fff4dc"/>
+    <path d="M21.4 30.6 V22.4 C21.4 21 22.4 20 23.6 20 C24.8 20 25.8 21 25.8 22.4 V30.6 Z" fill="#8a5a3a"/>
+    <rect x="4.2" y="27.4" width="16.2" height="1.8" rx="0.4" fill="#b88a5a"/>
+    <rect x="13.4" y="17" width="3" height="2" rx="0.4" fill="#d9b07a"/>
+  </g>
+  <!-- 진열창 속 발리셋 셋 -->
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+    <path d="M7.4 20.4 V22.4 M7.4 22.4 C6 22.4 5.8 25.6 7.4 25.8 C9 25.6 8.8 22.4 7.4 22.4 Z" fill="#d98a4a"/>
+    <path d="M11.4 19.8 V22 M11.4 22 C9.8 22 9.6 25.6 11.4 25.8 C13.2 25.6 13 22 11.4 22 Z" fill="#b86a3a"/>
+    <path d="M15.6 20.4 V22.4 M15.6 22.4 C14.2 22.4 14 25.6 15.6 25.8 C17.2 25.6 17 22.4 15.6 22.4 Z" fill="#e0a65a"/>
+  </g>
+  <g fill="#3a2a20"><circle cx="7.4" cy="24" r="0.4"/><circle cx="11.4" cy="23.8" r="0.45"/><circle cx="15.6" cy="24" r="0.4"/></g>
+  <path d="M7.4 21 V25.6 M11.4 20.4 V25.6 M15.6 21 V25.6" stroke="#f6efe2" stroke-width="0.12"/>
+  <path d="M4.6 19.8 H20" stroke="#b88a5a" stroke-width="0.4"/>
+  <!-- 작업대 위 -->
+  <rect x="17.4" y="26.4" width="1.8" height="1" rx="0.3" fill="#8a6446"/><path d="M5.6 27.4 l1 -0.6 l0.8 0.6" stroke="#c4913a" stroke-width="0.3" fill="none"/>
+  <!-- 2층 창, 화분 -->
+  <g stroke="#5b4636" stroke-width="0.3"><path d="M12.6 14 H17.4 M15 11.6 V16.4"/></g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><circle cx="15" cy="14" r="2" opacity="0.8"/><rect x="5" y="19" width="14.6" height="8.2" rx="0.6" opacity="0.4"/></g>
+  <g stroke="#5b4636" stroke-width="0.35"><rect x="5" y="14.6" width="3" height="1.6" rx="0.4" fill="#c98a5a"/><rect x="22" y="14.6" width="3" height="1.6" rx="0.4" fill="#c98a5a"/></g>
+  <g fill="#ff8eb0"><circle cx="5.8" cy="14" r="0.6"/><circle cx="7.2" cy="13.8" r="0.6"/><circle cx="22.8" cy="14" r="0.6"/><circle cx="24.2" cy="13.8" r="0.6"/></g>
+  <g fill="#7cb366"><circle cx="6.5" cy="14.4" r="0.45"/><circle cx="23.5" cy="14.4" r="0.45"/></g>
+  <!-- 처마 간판 (발리셋 모양) -->
+  <path d="M26.2 11 H28.6 M27.4 11 V12" stroke="#5b4636" stroke-width="0.3"/>
+  <g class="chl-s"><path d="M27.4 12 V13.2 M27.4 13.2 C26.2 13.2 26 16 27.4 16.2 C28.8 16 28.6 13.2 27.4 13.2 Z" fill="#d98a4a" stroke="#5b4636" stroke-width="0.3"/></g>
+  <g fill="#5b4636" font-size="2.4" font-family="serif"><text x="18.6" y="20.6" class="chl-n">♪</text><text x="9" y="18.4" class="chl-n chl-n2">♫</text></g>
+  <path d="M10 4.8 H20" stroke="#fff" stroke-width="0.5" opacity="0.35" stroke-linecap="round"/>
+  <path d="M3.8 28 V11.4" stroke="#fff" stroke-width="0.5" opacity="0.3" stroke-linecap="round"/>
+</svg>

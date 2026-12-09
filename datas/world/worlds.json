@@ -165,6 +165,10 @@
             {
               "use": "dune/people/shishakli.svg",
               "world": "arrakis"
+            },
+            {
+              "use": "dune/chusuk/varota.svg",
+              "world": "chusuk"
             }
           ]
         },
@@ -616,6 +620,31 @@
         },
         {
           "book": {
+            "ko": "에이리언 3 (1992)",
+            "en": "Alien 3 (1992)",
+            "zh": "异形3（1992）"
+          },
+          "list": [
+            {
+              "use": "alien/people/dillon.svg",
+              "world": "fiorina-161"
+            },
+            {
+              "use": "alien/people/clemens.svg",
+              "world": "fiorina-161"
+            },
+            {
+              "use": "alien/people/prisoner.svg",
+              "world": "fiorina-161"
+            },
+            {
+              "use": "alien/animal/ox.svg",
+              "world": "fiorina-161"
+            }
+          ]
+        },
+        {
+          "book": {
             "ko": "프로메테우스 (2012)",
             "en": "Prometheus (2012)",
             "zh": "普罗米修斯（2012）"
@@ -645,6 +674,22 @@
             {
               "use": "alien/people/daniels.svg",
               "world": "engineer-world"
+            },
+            {
+              "use": "alien/people/oram.svg",
+              "world": "engineer-world"
+            },
+            {
+              "use": "alien/people/tennessee.svg",
+              "world": "engineer-world"
+            },
+            {
+              "use": "alien/people/engineer.svg",
+              "world": "engineer-world"
+            },
+            {
+              "use": "alien/people/colonist.svg",
+              "world": "origae-6"
             }
           ]
         },
@@ -661,6 +706,18 @@
             },
             {
               "use": "alien/people/andy.svg",
+              "world": "jacksons-star"
+            },
+            {
+              "use": "alien/people/tyler.svg",
+              "world": "jacksons-star"
+            },
+            {
+              "use": "alien/people/kay.svg",
+              "world": "jacksons-star"
+            },
+            {
+              "use": "alien/people/miner.svg",
               "world": "jacksons-star"
             }
           ]
@@ -1946,6 +2003,1273 @@
           ]
         }
       ]
+    },
+    "rama": {
+      "name": {
+        "ko": "라마와의 랑데부",
+        "en": "Rendezvous with Rama",
+        "zh": "与拉玛相会"
+      },
+      "icon": "🛸",
+      "desc": {
+        "ko": "아서 C. 클라크의 소설 『라마와의 랑데부』(1973)와 젠트리 리와 함께 쓴 속편들 속 우주예요. 2130년, 태양계로 날아든 길이 50킬로미터의 원통 '라마' 안으로 탐사대가 조심스럽게 들어가요. 안에는 바다와 도시와 빛의 골짜기가 고요히 잠들어 있어요.",
+        "en": "The universe of Arthur C. Clarke's novel Rendezvous with Rama (1973) and the sequels he wrote with Gentry Lee. In 2130 a 50-kilometre cylinder called Rama sweeps into the Solar System, and a team of explorers carefully steps inside — where a sea, cities and valleys of light lie quietly asleep.",
+        "zh": "阿瑟·克拉克的小说《与拉玛相会》（1973）及其与金特里·李合著的续集中的宇宙。2130年，一个长50公里、名为“拉玛”的圆柱体飞入太阳系，探险队小心翼翼地走了进去——里面静静沉睡着大海、城市和光之峡谷。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 『라마와의 랑데부』 © Arthur C. Clarke · 속편 © Arthur C. Clarke & Gentry Lee · 아직 영화는 나오지 않아서 소설을 바탕으로 그렸어요 · 그림은 이 세계 그림체로 새로 그렸어요 · 이 지구본은 원통 안쪽을 펼쳐 감싼 지도예요",
+        "en": "Unofficial fan guide · Rendezvous with Rama © Arthur C. Clarke · sequels © Arthur C. Clarke & Gentry Lee · There is no film yet, so this is drawn from the novels · All art is newly drawn in this world's style · This globe is the inside of the cylinder unrolled and wrapped into a ball",
+        "zh": "非官方粉丝导览 · 《与拉玛相会》© 阿瑟·克拉克 · 续集 © 阿瑟·克拉克 & 金特里·李 · 尚无电影，依据小说绘制 · 所有图画均以本世界画风重新绘制 · 这个地球仪是把圆柱内部展开后包成的球形地图"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "라마와의 랑데부 (1973)",
+                "en": "Rendezvous with Rama (1973)",
+                "zh": "与拉玛相会（1973）"
+              },
+              "desc": {
+                "ko": "태양계 밖에서 날아온 거대한 원통을 인데버호가 맞으러 가요. 노턴 함장과 대원들은 불 꺼진 안으로 내려가, 빛이 켜지고 바다가 녹고 바이오트들이 깨어나는 모습을 지켜봐요. 라마는 아무 말 없이 왔다가 떠나요.",
+                "en": "The Endeavour races out to meet a giant cylinder from beyond the Solar System. Commander Norton and his crew descend into its dark interior and watch the lights come on, the sea thaw and the biots awaken. Rama comes, and goes, without a word.",
+                "zh": "“奋进号”前去迎接一个来自太阳系外的巨大圆柱。诺顿舰长和队员们下到漆黑的内部，看着灯光亮起、大海融化、生物机器人苏醒。拉玛一言不发地来了，又走了。"
+              }
+            },
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "라마 2 (1989)",
+                "en": "Rama II (1989)",
+                "zh": "拉玛2（1989）"
+              },
+              "desc": {
+                "ko": "70년 뒤 두 번째 라마가 와요. 의사 니콜과 기술자 리처드는 뉴욕 섬에서 새 같은 에이비언과 옥토스파이더의 흔적을 만나요.",
+                "en": "Seventy years later a second Rama arrives. Doctor Nicole and engineer Richard meet the bird-like avians and the traces of the octospiders on New York island.",
+                "zh": "七十年后，第二艘拉玛来了。医生妮可和工程师理查德在纽约岛上遇见了鸟一样的飞鸟族和八爪蛛的踪迹。"
+              }
+            },
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "라마의 정원 (1991)",
+                "en": "The Garden of Rama (1991)",
+                "zh": "拉玛花园（1991）"
+              },
+              "desc": {
+                "ko": "라마 안에서 가족을 이룬 니콜 일행이 먼 '노드'에 다녀온 뒤, 사람들이 사는 마을 '뉴 에덴'이 라마 안에 만들어져요.",
+                "en": "Nicole's group, now a family living inside Rama, travels to the distant Node; afterwards a human settlement called New Eden is built within Rama.",
+                "zh": "在拉玛中组成家庭的妮可一行人去过遥远的“节点”之后，拉玛里建起了人类居住的村庄“新伊甸”。"
+              }
+            },
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "라마의 비밀 (1993)",
+                "en": "Rama Revealed (1993)",
+                "zh": "拉玛揭秘（1993）"
+              },
+              "desc": {
+                "ko": "옥토스파이더의 도시에서 니콜은 색 띠로 말하는 그들과 친구가 돼요. 라마를 만든 이들의 뜻이 마침내 드러나는 마지막 이야기예요.",
+                "en": "In the octospiders' city Nicole befriends the beings who speak in bands of colour. The final story, in which the purpose of Rama's builders is at last revealed.",
+                "zh": "在八爪蛛的城市里，妮可和这些用色带说话的生命成了朋友。拉玛建造者的用意终于揭晓的最终篇。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "라마 안 둘러보기",
+            "en": "Inside Rama",
+            "zh": "拉玛内部"
+          },
+          "items": [
+            {
+              "icon": "🌀",
+              "name": {
+                "ko": "3의 대칭",
+                "en": "Everything in Threes",
+                "zh": "三的对称"
+              },
+              "desc": {
+                "ko": "계단도 셋, 곧은 계곡도 북쪽에 셋·남쪽에 셋, 바이오트의 다리와 눈도 셋 — 라마를 만든 이들은 모든 것을 셋으로 짝지었어요. \"라마 사람들은 무엇이든 세 번 한다\"는 말이 나왔을 정도예요.",
+                "en": "Three stairways, three straight valleys north and three south, biots with three legs and three eyes — Rama's builders did everything in threes. \"The Ramans do everything in threes,\" the explorers said.",
+                "zh": "三道阶梯，北边三道、南边三道笔直峡谷，生物机器人有三条腿三只眼——拉玛的建造者凡事都成三。探险队甚至说：“拉玛人做什么都要做三遍。”"
+              }
+            },
+            {
+              "icon": "🗺️",
+              "name": {
+                "ko": "펼친 원통 지도",
+                "en": "The Unrolled Map",
+                "zh": "展开的圆柱地图"
+              },
+              "desc": {
+                "ko": "이 지구본은 라마의 안쪽 벽을 그대로 공에 감싼 지도예요. 북극이 허브와 세 계단, 적도를 두른 띠가 원통해, 남극이 빅혼이에요. 경도를 따라 돌면 원통 안을 한 바퀴 도는 셈이에요.",
+                "en": "This globe is Rama's inner wall wrapped onto a ball: the north pole is the Hub and its three stairways, the band around the equator is the Cylindrical Sea, and the south pole is the Big Horn. Travelling along a line of latitude goes once around the inside of the cylinder.",
+                "zh": "这个地球仪是把拉玛的内壁直接包在球上的地图：北极是枢纽和三道阶梯，赤道一圈是柱状海，南极是大角。沿着纬线绕一圈，就等于在圆柱里转了一圈。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "라마와의 랑데부 (1973)",
+            "en": "Rendezvous with Rama (1973)",
+            "zh": "与拉玛相会（1973）"
+          },
+          "list": [
+            {
+              "use": "rama/people/norton.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/people/jimmy-pak.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/people/laura-ernst.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/people/karl-mercer.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/people/joe-calvert.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/people/boris-rodrigo.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/people/ruby-barnes.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/animal/spider-biot.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/animal/crab-biot.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/animal/scavenger-biot.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/animal/sea-shark.svg",
+              "world": "rama"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "라마 2 (1989)",
+            "en": "Rama II (1989)",
+            "zh": "拉玛2（1989）"
+          },
+          "list": [
+            {
+              "use": "rama/people/nicole.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/people/richard-wakefield.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/people/michael-otoole.svg",
+              "world": "rama"
+            },
+            {
+              "use": "rama/animal/avian.svg",
+              "world": "rama"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "라마의 비밀 (1993)",
+            "en": "Rama Revealed (1993)",
+            "zh": "拉玛揭秘（1993）"
+          },
+          "list": [
+            {
+              "use": "rama/animal/octospider.svg",
+              "world": "rama"
+            }
+          ]
+        }
+      ]
+    },
+    "perfume": {
+      "name": {
+        "ko": "향수: 어느 살인자의 이야기",
+        "en": "Perfume: The Story of a Murderer",
+        "zh": "香水：一个谋杀犯的故事"
+      },
+      "icon": "🧴",
+      "desc": {
+        "ko": "파트리크 쥐스킨트의 소설 『향수』(1985)와 톰 티크베어 감독의 영화(2006) 속 18세기 프랑스예요. 세상 모든 냄새를 맡을 수 있지만 자신에게는 아무 냄새도 없는 남자 그르누이가, 냄새로 가득한 파리에서 꽃의 도시 그라스까지 걸어가는 이야기랍니다.",
+        "en": "The 18th-century France of Patrick Süskind's novel Perfume (1985) and Tom Tykwer's film (2006). Grenouille can smell everything in the world yet has no scent of his own — this is the story of his journey from reeking Paris to Grasse, the city of flowers.",
+        "zh": "帕特里克·聚斯金德小说《香水》（1985）和汤姆·提克威执导的电影（2006）中的18世纪法国。能闻出世间一切气味、自己却没有任何气味的格雷诺耶，从气味弥漫的巴黎一路走到花之城格拉斯的故事。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 『향수』 © Patrick Süskind / Diogenes Verlag (원작 소설) · 영화 © Constantin Film · 그림은 이 세계 그림체로 새로 그렸어요 · 원작의 잔혹한 장면은 그리지 않고 이야기로만 순하게 적었어요",
+        "en": "Unofficial fan guide · Perfume © Patrick Süskind / Diogenes Verlag (novel) · film © Constantin Film · All art is newly drawn in this world's style · The story's violent scenes are not depicted, only gently described",
+        "zh": "非官方粉丝导览 · 《香水》© 帕特里克·聚斯金德 / Diogenes出版社（原著小说）· 电影 © Constantin Film · 所有图画均以本世界画风重新绘制 · 原著中的残酷情节不作描绘，只以温和的文字带过"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "향수 (소설, 1985)",
+                "en": "Perfume (novel, 1985)",
+                "zh": "香水（小说，1985）"
+              },
+              "desc": {
+                "ko": "독일 작가 파트리크 쥐스킨트의 소설이에요. 48개 언어로 옮겨져 2천만 부 넘게 팔렸어요. 냄새라는, 눈에 보이지 않는 세계를 글로 그려 낸 작품으로 유명해요.",
+                "en": "A novel by German author Patrick Süskind, translated into 48 languages with over 20 million copies sold — famous for painting the invisible world of smell in words.",
+                "zh": "德国作家帕特里克·聚斯金德的小说，被译成48种语言，销量超过2000万册，以用文字描绘看不见的气味世界而闻名。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "향수: 어느 살인자의 이야기 (영화, 2006)",
+                "en": "Perfume: The Story of a Murderer (film, 2006)",
+                "zh": "香水（电影，2006）"
+              },
+              "desc": {
+                "ko": "톰 티크베어 감독의 영화예요. 벤 위쇼가 그르누이를, 더스틴 호프먼이 발디니를, 앨런 릭먼이 리시를 연기했어요. 냄새를 화면으로 느끼게 한 연출로 사랑받았어요.",
+                "en": "Directed by Tom Tykwer, with Ben Whishaw as Grenouille, Dustin Hoffman as Baldini and Alan Rickman as Richis — loved for making smell something you could feel on screen.",
+                "zh": "汤姆·提克威执导，本·威士肖饰演格雷诺耶，达斯汀·霍夫曼饰演巴尔迪尼，艾伦·里克曼饰演里希。以让观众在银幕上\"闻到\"气味的手法广受喜爱。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "향수 만드는 법",
+            "en": "How Perfume Is Made",
+            "zh": "香水的制作"
+          },
+          "items": [
+            {
+              "icon": "⚗️",
+              "name": {
+                "ko": "증류법",
+                "en": "Distillation",
+                "zh": "蒸馏法"
+              },
+              "desc": {
+                "ko": "꽃잎과 물을 구리 솥에 끓이면 향기가 김에 실려 올라가요. 김을 식히면 물 위에 향유 몇 방울이 떠올라요. 발디니가 그르누이에게 처음 가르친 방법이에요.",
+                "en": "Boil petals and water in a copper still and the scent rises with the steam; cool it, and a few drops of oil float on the water. The first method Baldini taught Grenouille.",
+                "zh": "把花瓣和水放进铜锅煮沸，香气随蒸汽升起；冷却后，水面会浮起几滴香油。这是巴尔迪尼教给格雷诺耶的第一种方法。"
+              }
+            },
+            {
+              "icon": "🌼",
+              "name": {
+                "ko": "냉침법 (앙플뢰라주)",
+                "en": "Enfleurage",
+                "zh": "冷吸法"
+              },
+              "desc": {
+                "ko": "재스민처럼 열에 약한 꽃은 유리판에 바른 기름 위에 꽃을 얹어 며칠씩 향을 옮겨요. 그라스의 아르뉠피 공방에서 그르누이가 배운 섬세한 방법이에요.",
+                "en": "Delicate flowers like jasmine are laid on fat spread over glass plates, passing on their scent over days. The subtle craft Grenouille learned at the Arnulfi workshop in Grasse.",
+                "zh": "茉莉这类怕热的花，要铺在涂了油脂的玻璃板上，花几天时间把香气转移到油脂里。这是格雷诺耶在格拉斯的阿尔努尔菲工坊学到的细腻技艺。"
+              }
+            },
+            {
+              "icon": "🎹",
+              "name": {
+                "ko": "향의 노트",
+                "en": "Notes of a Perfume",
+                "zh": "香调"
+              },
+              "desc": {
+                "ko": "향수는 음악처럼 세 겹의 노트로 이루어져요. 처음 퍼지는 톱 노트, 가운데 하트 노트, 오래 남는 베이스 노트.",
+                "en": "A perfume is built like music, in three layers of notes: the top that greets you, the heart, and the lingering base.",
+                "zh": "香水像音乐一样由三层香调组成：最先散开的前调、中间的中调和久久留存的后调。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "장소",
+            "en": "Places",
+            "zh": "地点"
+          },
+          "items": [
+            {
+              "icon": "⚜️",
+              "name": {
+                "ko": "파리",
+                "en": "Paris",
+                "zh": "巴黎"
+              },
+              "desc": {
+                "ko": "그르누이가 태어난 냄새의 도시.",
+                "en": "The city of smells where Grenouille was born.",
+                "zh": "格雷诺耶出生的气味之城。"
+              }
+            },
+            {
+              "icon": "⛰️",
+              "name": {
+                "ko": "플롱 뒤 캉탈",
+                "en": "Plomb du Cantal",
+                "zh": "康塔尔峰"
+              },
+              "desc": {
+                "ko": "7년 동안 홀로 머문 산꼭대기 동굴.",
+                "en": "The mountaintop cave where he stayed alone for seven years.",
+                "zh": "他独自待了七年的山顶洞穴。"
+              }
+            },
+            {
+              "icon": "🌸",
+              "name": {
+                "ko": "그라스",
+                "en": "Grasse",
+                "zh": "格拉斯"
+              },
+              "desc": {
+                "ko": "꽃밭에 둘러싸인 향수의 수도.",
+                "en": "The perfume capital, surrounded by flower fields.",
+                "zh": "被花田环绕的香水之都。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "파리",
+            "en": "Paris",
+            "zh": "巴黎"
+          },
+          "list": [
+            {
+              "use": "perfume/people/grenouille",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/madame-gaillard.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/terrier.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/grimal.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/baldini.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/chenier.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/pelissier.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/fishwife.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/water-carrier.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/paris-man",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/paris-woman",
+              "world": "france-1700s"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "여행길",
+            "en": "The Road South",
+            "zh": "南行之路"
+          },
+          "list": [
+            {
+              "use": "perfume/people/grenouille-cave.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/marquis.svg",
+              "world": "france-1700s"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "그라스",
+            "en": "Grasse",
+            "zh": "格拉斯"
+          },
+          "list": [
+            {
+              "use": "perfume/people/madame-arnulfi.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/druot.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/antoine-richis.svg",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/laure",
+              "world": "france-1700s"
+            },
+            {
+              "use": "perfume/people/flower-picker",
+              "world": "france-1700s"
+            }
+          ]
+        }
+      ]
+    },
+    "three-body": {
+      "name": {
+        "ko": "삼체",
+        "en": "The Three-Body Problem",
+        "zh": "三体"
+      },
+      "icon": "🔺",
+      "desc": {
+        "ko": "류츠신의 SF 소설 3부작 『지구의 과거』(삼체·암흑의 숲·사신의 영생) 속 우주예요. 세 개의 해 때문에 늘 멸망과 부활을 되풀이하는 삼체 세계와, 그들과 처음 연락이 닿은 지구의 수백 년에 걸친 이야기랍니다. 텐센트(2023)·넷플릭스(2024) 드라마로도 만들어졌어요.",
+        "en": "The universe of Liu Cixin's science-fiction trilogy Remembrance of Earth's Past (The Three-Body Problem, The Dark Forest, Death's End): centuries of story between Trisolaris, a world forever dying and reviving under three suns, and the Earth that first made contact with it. It was also adapted as dramas by Tencent (2023) and Netflix (2024).",
+        "zh": "刘慈欣科幻三部曲《地球往事》（三体、黑暗森林、死神永生）中的宇宙。讲述了在三颗太阳下不断毁灭又重生的三体世界，与第一次和它取得联系的地球之间跨越数百年的故事。也被腾讯（2023）和网飞（2024）改编成了剧集。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 『삼체』 © 류츠신 (刘慈欣) · 드라마 © Tencent Video / Netflix · 그림은 이 세계 그림체로 새로 그렸어요",
+        "en": "Unofficial fan guide · The Three-Body Problem © Liu Cixin · Dramas © Tencent Video / Netflix · All art is newly drawn in this world's style",
+        "zh": "非官方粉丝导览 · 《三体》© 刘慈欣 · 剧集 © 腾讯视频 / Netflix · 所有图画均以本世界画风重新绘制"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "📕",
+              "name": {
+                "ko": "삼체 (2006)",
+                "en": "The Three-Body Problem (2006)",
+                "zh": "三体（2006）"
+              },
+              "desc": {
+                "ko": "나노 학자 왕먀오의 사진에 정체 모를 카운트다운이 나타나고, 그는 형사 스창과 함께 가상현실 게임 '삼체' 와 수십 년 전 홍안 기지의 비밀을 쫓아요. 그 끝에는 4광년 밖에서 지구로 오고 있는 삼체 함대가 있었어요.",
+                "en": "Mysterious countdowns appear in nanoscientist Wang Miao's photos. With detective Shi Qiang he chases the VR game \"Three Body\" and the decades-old secret of Red Coast Base — at the end of which is a Trisolaran fleet heading for Earth from four light-years away.",
+                "zh": "纳米科学家汪淼的照片里出现了神秘的倒计时。他和警官史强一起追查虚拟现实游戏《三体》和几十年前红岸基地的秘密——尽头是从四光年外驶向地球的三体舰队。"
+              }
+            },
+            {
+              "icon": "📗",
+              "name": {
+                "ko": "암흑의 숲 (2008)",
+                "en": "The Dark Forest (2008)",
+                "zh": "黑暗森林（2008）"
+              },
+              "desc": {
+                "ko": "지자 때문에 모든 생각이 들키는 인류는 속마음을 아무에게도 말하지 않는 '면벽자' 넷을 뽑아요. 평범한 학자 뤄지는 우주가 '어두운 숲' 같다는 비밀을 깨닫고, 그 깨달음 하나로 지구를 지켜 내요.",
+                "en": "With sophons exposing every plan, humanity chooses four \"Wallfacers\" who reveal their thoughts to no one. Ordinary scholar Luo Ji discovers that the universe is a \"dark forest\" — and with that one insight saves Earth.",
+                "zh": "在智子面前一切计划都无所遁形，人类选出了四位不向任何人吐露心思的“面壁者”。平凡的学者罗辑领悟到宇宙是一片“黑暗森林”，仅凭这一洞见守护了地球。"
+              }
+            },
+            {
+              "icon": "📘",
+              "name": {
+                "ko": "사신의 영생 (2010)",
+                "en": "Death's End (2010)",
+                "zh": "死神永生（2010）"
+              },
+              "desc": {
+                "ko": "공학자 청신은 수백 년을 건너뛰며 인류의 가장 무거운 선택들 앞에 서요. 태양계가 2차원 그림으로 무너지는 날을 지나, 이야기는 우주의 끝과 다시 태어남까지 이어져요.",
+                "en": "Engineer Cheng Xin leaps across centuries to face humanity's heaviest choices. Past the day the Solar System collapses into a two-dimensional painting, the story runs to the end of the universe — and its rebirth.",
+                "zh": "工程师程心跨越数百年，站在人类最沉重的抉择面前。经过太阳系跌落为二维画卷的那一天，故事一直延续到宇宙的终结与重生。"
+              }
+            },
+            {
+              "icon": "📺",
+              "name": {
+                "ko": "드라마",
+                "en": "Dramas",
+                "zh": "剧集"
+              },
+              "desc": {
+                "ko": "텐센트 드라마 『삼체』(2023)는 1권을 충실히 옮겼고, 넷플릭스 『삼체』(2024)는 옥스퍼드 친구 다섯(진 청·오기·잭·솔·윌)을 중심으로 3부작의 이야기를 새로 엮었어요.",
+                "en": "Tencent's Three-Body (2023) faithfully adapts the first book; Netflix's 3 Body Problem (2024) reweaves the trilogy around five Oxford friends (Jin, Auggie, Jack, Saul and Will).",
+                "zh": "腾讯剧集《三体》（2023）忠实改编了第一部；网飞《三体》（2024）则以五位牛津好友（程慧津、奥吉、杰克、索尔、威尔）为中心重新编织了三部曲的故事。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to Know",
+            "zh": "小知识"
+          },
+          "items": [
+            {
+              "icon": "☀️",
+              "name": {
+                "ko": "삼체 문제",
+                "en": "The Three-Body Problem",
+                "zh": "三体问题"
+              },
+              "desc": {
+                "ko": "세 천체가 서로 끌어당기면 움직임을 미리 계산할 수 없다는 물리학 문제예요. 삼체 세계의 세 해가 바로 그래서 항세기와 난세기가 예고 없이 찾아와요.",
+                "en": "A physics problem: when three bodies pull on each other, their motion can't be predicted in general. That is why Trisolaris's three suns bring Stable and Chaotic Eras without warning.",
+                "zh": "三个天体相互吸引时，其运动一般无法预先求解的物理问题。三体世界的三颗太阳正因如此，恒纪元和乱纪元才会毫无预兆地到来。"
+              }
+            },
+            {
+              "icon": "⚛️",
+              "name": {
+                "ko": "지자",
+                "en": "Sophon",
+                "zh": "智子"
+              },
+              "desc": {
+                "ko": "양성자 하나를 펼쳐 만든 초소형 컴퓨터예요. 지구의 실험을 방해하고 모든 것을 엿들었지만, 훗날에는 기모노를 입은 사람 모습으로 차를 내기도 했어요.",
+                "en": "A supercomputer made by unfolding a single proton. It sabotaged Earth's experiments and overheard everything — and later appeared as a woman in kimono serving tea.",
+                "zh": "把一个质子展开制成的超微型计算机。它干扰地球的实验、窃听一切，后来却以身着和服的女子形象为人奉茶。"
+              }
+            },
+            {
+              "icon": "🌲",
+              "name": {
+                "ko": "암흑의 숲",
+                "en": "The Dark Forest",
+                "zh": "黑暗森林"
+              },
+              "desc": {
+                "ko": "우주는 사냥꾼들이 숨죽인 어두운 숲 같아서, 자기 위치를 드러내면 위험하다는 생각이에요. 뤄지는 이 비밀로 삼체 세계와 균형을 이뤘어요.",
+                "en": "The idea that the universe is a dark forest full of silent hunters, where revealing your position is dangerous. With this secret Luo Ji struck a balance with Trisolaris.",
+                "zh": "宇宙就像一片藏满沉默猎手的黑暗森林，暴露自己的位置就会招来危险。罗辑凭这个秘密与三体世界达成了平衡。"
+              }
+            },
+            {
+              "icon": "🖼️",
+              "name": {
+                "ko": "차원 쐐기 (이향박)",
+                "en": "Dual-Vector Foil",
+                "zh": "二向箔"
+              },
+              "desc": {
+                "ko": "3차원 공간을 2차원으로 무너뜨리는 작은 종이 같은 물건이에요. 태양계는 이것 하나로 거대한 그림이 됐어요.",
+                "en": "A small paper-like strip that collapses 3D space into 2D. With a single one, the Solar System became a giant painting.",
+                "zh": "能把三维空间跌落为二维的小纸片般的东西。太阳系就因它化作了一幅巨画。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "삼체 (2006)",
+            "en": "The Three-Body Problem (2006)",
+            "zh": "三体（2006）"
+          },
+          "list": [
+            {
+              "use": "three-body/people/ye-wenjie.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/yang-weining.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/lei-zhicheng.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/red-coast-guard.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/wang-miao.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/shi-qiang.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/chang-weisi.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/mike-evans.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/trisolaran.svg",
+              "world": "trisolaris"
+            },
+            {
+              "use": "three-body/people/listener-1379.svg",
+              "world": "trisolaris"
+            },
+            {
+              "use": "three-body/people/qin-shi-huang.svg",
+              "world": "tb-game"
+            },
+            {
+              "use": "three-body/people/qin-soldier.svg",
+              "world": "tb-game"
+            },
+            {
+              "use": "three-body/people/von-neumann.svg",
+              "world": "tb-game"
+            },
+            {
+              "use": "three-body/people/newton.svg",
+              "world": "tb-game"
+            },
+            {
+              "use": "three-body/people/mozi.svg",
+              "world": "tb-game"
+            },
+            {
+              "use": "three-body/people/king-wen.svg",
+              "world": "tb-game"
+            },
+            {
+              "use": "three-body/people/copernicus.svg",
+              "world": "tb-game"
+            },
+            {
+              "use": "three-body/people/yang-dong.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/wei-cheng.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/shen-yufei.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/bai-mulin.svg",
+              "world": "tb-earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "암흑의 숲 (2008)",
+            "en": "The Dark Forest (2008)",
+            "zh": "黑暗森林（2008）"
+          },
+          "list": [
+            {
+              "use": "three-body/people/luo-ji.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/zhuang-yan.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/ding-yi.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/zhang-beihai.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/future-citizen.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/say.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/tyler.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/rey-diaz.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/hines.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/keiko.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/dongfang-yanxu.svg",
+              "world": "tb-earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "사신의 영생 (2010)",
+            "en": "Death's End (2010)",
+            "zh": "死神永生（2010）"
+          },
+          "list": [
+            {
+              "use": "three-body/people/cheng-xin.svg",
+              "world": "universe-647"
+            },
+            {
+              "use": "three-body/people/ai-aa.svg",
+              "world": "tb-flat-solar"
+            },
+            {
+              "use": "three-body/people/yun-tianming.svg",
+              "world": "planet-blue"
+            },
+            {
+              "use": "three-body/people/thomas-wade.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/guan-yifan.svg",
+              "world": "universe-647"
+            },
+            {
+              "use": "three-body/people/sophon.svg",
+              "world": "universe-647"
+            },
+            {
+              "use": "three-body/people/luo-ji-old.svg",
+              "world": "tb-flat-solar"
+            },
+            {
+              "use": "three-body/people/princess-dewdrop.svg",
+              "world": "tb-fairy-tale"
+            },
+            {
+              "use": "three-body/people/prince-deep-water.svg",
+              "world": "tb-fairy-tale"
+            },
+            {
+              "use": "three-body/people/needle-eye-painter.svg",
+              "world": "tb-fairy-tale"
+            },
+            {
+              "use": "three-body/people/long-sail.svg",
+              "world": "tb-fairy-tale"
+            },
+            {
+              "use": "three-body/people/ice-sand.svg",
+              "world": "tb-fairy-tale"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "넷플릭스 드라마 삼체 (2024)",
+            "en": "Netflix 3 Body Problem (2024)",
+            "zh": "网飞剧集《三体》（2024）"
+          },
+          "list": [
+            {
+              "use": "three-body/people/jin-cheng.svg",
+              "world": "tb-game"
+            },
+            {
+              "use": "three-body/people/auggie.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/jack-rooney.svg",
+              "world": "tb-game"
+            },
+            {
+              "use": "three-body/people/saul.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/will.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/clarence.svg",
+              "world": "tb-earth"
+            },
+            {
+              "use": "three-body/people/tatiana.svg",
+              "world": "tb-earth"
+            }
+          ]
+        }
+      ]
+    },
+    "les-miserables": {
+      "name": {
+        "ko": "레 미제라블",
+        "en": "Les Misérables",
+        "zh": "悲惨世界"
+      },
+      "icon": "🚩",
+      "desc": {
+        "ko": "빅토르 위고의 소설(1862)과 톰 후퍼 감독의 뮤지컬 영화 『레 미제라블』(2012) 속 1815~1832년 프랑스예요. 빵 한 덩이를 훔쳐 19년을 갇혔던 장 발장이 한 주교의 자비로 새 사람이 되어, 코제트를 사랑으로 키우는 이야기랍니다.",
+        "en": "The France of 1815–1832 in Victor Hugo's novel (1862) and Tom Hooper's musical film Les Misérables (2012) — the story of Jean Valjean, jailed nineteen years for a loaf of bread, remade by a bishop's mercy, who raises Cosette with love.",
+        "zh": "维克多·雨果的小说（1862）和汤姆·霍珀执导的音乐电影《悲惨世界》（2012）中1815～1832年的法国。因偷一块面包坐了十九年牢的冉阿让，被一位主教的仁慈改变，用爱抚养珂赛特长大的故事。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · Les Misérables (2012) © Universal Pictures / Working Title · 원작 빅토르 위고 『레 미제라블』(1862) · 그림은 이 세계 그림체로 새로 그렸고, 영화 음악과 가사는 싣지 않았어요",
+        "en": "Unofficial fan guide · Les Misérables (2012) © Universal Pictures / Working Title · Based on Victor Hugo's novel (1862) · All art is newly drawn in this world's style; no film music or lyrics are included",
+        "zh": "非官方粉丝导览 · 悲惨世界（2012）© 环球影业 / Working Title · 原著维克多·雨果《悲惨世界》（1862）· 所有图画均以本世界画风重新绘制，不含电影音乐和歌词"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "🕯️",
+              "name": {
+                "ko": "1부 팡틴",
+                "en": "Part I · Fantine",
+                "zh": "第一部 芳汀"
+              },
+              "desc": {
+                "ko": "1815년, 툴롱에서 풀려난 장 발장은 미리엘 주교의 은촛대로 새 삶을 얻어요. 8년 뒤 마들렌 시장이 된 그는, 공장에서 쫓겨나 모든 걸 잃은 팡틴에게 딸 코제트를 꼭 찾아 주겠다고 약속해요.",
+                "en": "1815: freed from Toulon, Valjean is given a new life by Bishop Myriel's candlesticks. Eight years later, as Mayor Madeleine, he promises the ruined Fantine that he will find her daughter Cosette.",
+                "zh": "1815年，冉阿让从土伦获释，靠卞福汝主教的银烛台重获新生。八年后他成了马德兰市长，向被工厂赶走、失去一切的芳汀承诺一定找回她的女儿珂赛特。"
+              }
+            },
+            {
+              "icon": "🎎",
+              "name": {
+                "ko": "2부 코제트",
+                "en": "Part II · Cosette",
+                "zh": "第二部 珂赛特"
+              },
+              "desc": {
+                "ko": "성탄 전야 몽페르메유의 숲속 샘에서 장 발장은 물통을 든 어린 코제트를 만나 테나르디에 부부에게서 데려와요. 자베르에게 쫓기던 둘은 프티 픽퓌스 수도원에 숨어 조용히 자라요.",
+                "en": "On Christmas Eve at the spring in the Montfermeil woods, Valjean meets little Cosette with her bucket and takes her from the Thénardiers. Hunted by Javert, they hide and grow up quietly in the Petit-Picpus convent.",
+                "zh": "圣诞夜，冉阿让在孟费郿林中泉边遇见提着水桶的小珂赛特，把她从德纳第夫妇手里带走。被沙威追捕的两人躲进小比克布斯修道院，安静地过日子。"
+              }
+            },
+            {
+              "icon": "🌹",
+              "name": {
+                "ko": "3부 마리우스",
+                "en": "Part III · Marius",
+                "zh": "第三部 马吕斯"
+              },
+              "desc": {
+                "ko": "가난한 법학도 마리우스는 뤽상부르 정원에서 코제트를 보고 사랑에 빠져요. 그를 몰래 사랑하는 에포닌은 그 마음을 숨긴 채 마리우스를 코제트의 집으로 데려다줘요.",
+                "en": "Penniless law student Marius falls in love with Cosette in the Luxembourg Garden. Éponine, who secretly loves him, hides her heart and leads him to Cosette's house.",
+                "zh": "穷学生马吕斯在卢森堡公园看见珂赛特，坠入爱河。暗恋他的爱潘妮把心意藏起来，把他带到了珂赛特的家。"
+              }
+            },
+            {
+              "icon": "🚩",
+              "name": {
+                "ko": "4부 플뤼메 거리와 생드니 거리",
+                "en": "Part IV · Rue Plumet and Rue Saint-Denis",
+                "zh": "第四部 卜吕梅街与圣德尼街"
+              },
+              "desc": {
+                "ko": "1832년 6월, 라마르크 장군의 장례식 날 학생들이 바리케이드를 세워요. 앙졸라와 ABC의 벗들, 꼬마 가브로슈, 그리고 마리우스를 지키려 총알을 막아선 에포닌의 이야기예요.",
+                "en": "June 1832: on the day of General Lamarque's funeral, students raise the barricades — Enjolras and the Friends of the ABC, little Gavroche, and Éponine, who takes a bullet meant for Marius.",
+                "zh": "1832年6月，拉马克将军葬礼那天学生们筑起街垒——安灼拉和ABC之友、小伽弗洛什，还有替马吕斯挡下子弹的爱潘妮。"
+              }
+            },
+            {
+              "icon": "🕊️",
+              "name": {
+                "ko": "5부 장 발장",
+                "en": "Part V · Jean Valjean",
+                "zh": "第五部 冉阿让"
+              },
+              "desc": {
+                "ko": "장 발장은 쓰러진 마리우스를 업고 하수도를 건너 그를 살려 내고, 자베르를 놓아줘요. 마리우스와 코제트의 결혼을 지켜본 그는 마지막에 주교의 은촛대 불빛 아래 평안히 눈을 감아요.",
+                "en": "Valjean carries the wounded Marius through the sewers to safety and sets Javert free. Having seen Marius and Cosette married, he dies in peace by the light of the bishop's candlesticks.",
+                "zh": "冉阿让背着受伤的马吕斯穿过下水道救了他，又放走了沙威。看着马吕斯和珂赛特成婚后，他在主教银烛台的烛光下安详地闭上了眼睛。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "영화 속 노래",
+            "en": "Songs of the Film",
+            "zh": "电影里的歌"
+          },
+          "items": [
+            {
+              "icon": "⛓️",
+              "name": {
+                "ko": "Look Down · 고개 숙여",
+                "en": "Look Down",
+                "zh": "低下头"
+              },
+              "desc": {
+                "ko": "툴롱 조선소에서 죄수들이 배를 끌며 부르는 첫 노래예요.",
+                "en": "The opening number, sung by convicts hauling a ship at Toulon.",
+                "zh": "开场曲，囚犯们在土伦船坞拉船时唱的歌。"
+              }
+            },
+            {
+              "icon": "🕯️",
+              "name": {
+                "ko": "What Have I Done? · 내가 무슨 짓을",
+                "en": "What Have I Done?",
+                "zh": "我做了什么"
+              },
+              "desc": {
+                "ko": "은촛대를 받은 장 발장이 지난 삶을 돌아보며 새 사람이 되기로 결심하는 노래예요.",
+                "en": "Given the candlesticks, Valjean looks back on his life and resolves to become a new man.",
+                "zh": "得到银烛台的冉阿让回顾过去，决心重新做人。"
+              }
+            },
+            {
+              "icon": "💭",
+              "name": {
+                "ko": "I Dreamed a Dream · 꿈을 꾸었죠",
+                "en": "I Dreamed a Dream",
+                "zh": "我曾有梦"
+              },
+              "desc": {
+                "ko": "모든 걸 잃은 팡틴이 젊은 날의 꿈을 노래해요. 앤 해서웨이가 이 장면으로 아카데미 여우조연상을 받았어요.",
+                "en": "Fantine, having lost everything, sings of the dreams of her youth — the scene that won Anne Hathaway an Academy Award.",
+                "zh": "失去一切的芳汀唱起年轻时的梦想。安妮·海瑟薇凭这一幕获得奥斯卡最佳女配角。"
+              }
+            },
+            {
+              "icon": "☁️",
+              "name": {
+                "ko": "Castle on a Cloud · 구름 위의 성",
+                "en": "Castle on a Cloud",
+                "zh": "云端城堡"
+              },
+              "desc": {
+                "ko": "어린 코제트가 비질을 하며 상상 속 구름 위의 성을 노래해요.",
+                "en": "Little Cosette, sweeping the floor, sings of a castle on a cloud.",
+                "zh": "小珂赛特一边扫地一边唱着想象中的云端城堡。"
+              }
+            },
+            {
+              "icon": "🍺",
+              "name": {
+                "ko": "Master of the House · 여관 주인",
+                "en": "Master of the House",
+                "zh": "客店老板"
+              },
+              "desc": {
+                "ko": "테나르디에 부부가 손님을 속이는 솜씨를 신나게 자랑하는 노래예요.",
+                "en": "The Thénardiers cheerfully boast of how they swindle their guests.",
+                "zh": "德纳第夫妇得意洋洋地炫耀坑骗客人的本事。"
+              }
+            },
+            {
+              "icon": "⭐",
+              "name": {
+                "ko": "Stars · 별",
+                "en": "Stars",
+                "zh": "星辰"
+              },
+              "desc": {
+                "ko": "자베르가 밤하늘의 별처럼 흔들림 없는 질서를 믿으며 부르는 노래예요.",
+                "en": "Javert sings of his faith in an order as unchanging as the stars.",
+                "zh": "沙威唱出他对如星辰般永恒秩序的信念。"
+              }
+            },
+            {
+              "icon": "🌧️",
+              "name": {
+                "ko": "On My Own · 나 혼자서",
+                "en": "On My Own",
+                "zh": "独自一人"
+              },
+              "desc": {
+                "ko": "비 내리는 밤거리를 걸으며 에포닌이 마리우스를 향한 마음을 노래해요.",
+                "en": "Walking the rainy streets at night, Éponine sings of her love for Marius.",
+                "zh": "雨夜里爱潘妮走在街上，唱出对马吕斯的心意。"
+              }
+            },
+            {
+              "icon": "🌅",
+              "name": {
+                "ko": "One Day More · 내일로",
+                "en": "One Day More",
+                "zh": "再一天"
+              },
+              "desc": {
+                "ko": "봉기 전날 밤, 모든 인물이 저마다의 내일을 한 목소리로 노래하는 장면이에요.",
+                "en": "On the eve of the uprising, every character sings of tomorrow together.",
+                "zh": "起义前夜，所有角色齐声唱出各自的明天。"
+              }
+            },
+            {
+              "icon": "✊",
+              "name": {
+                "ko": "Do You Hear the People Sing? · 민중의 노래",
+                "en": "Do You Hear the People Sing?",
+                "zh": "人民之歌"
+              },
+              "desc": {
+                "ko": "학생들과 파리 시민들이 자유를 꿈꾸며 부르는 노래예요. 지금도 세계 곳곳에서 불려요.",
+                "en": "The students and people of Paris sing of freedom — still sung around the world today.",
+                "zh": "学生和巴黎市民唱着对自由的向往，至今仍在世界各地传唱。"
+              }
+            },
+            {
+              "icon": "🙏",
+              "name": {
+                "ko": "Bring Him Home · 그를 집으로",
+                "en": "Bring Him Home",
+                "zh": "带他回家"
+              },
+              "desc": {
+                "ko": "바리케이드의 밤, 장 발장이 잠든 마리우스를 지켜 달라고 기도하는 노래예요.",
+                "en": "On the night of the barricade, Valjean prays for the sleeping Marius to be spared.",
+                "zh": "街垒之夜，冉阿让为熟睡的马吕斯祈祷。"
+              }
+            },
+            {
+              "icon": "🪑",
+              "name": {
+                "ko": "Empty Chairs at Empty Tables · 빈 의자 빈 탁자",
+                "en": "Empty Chairs at Empty Tables",
+                "zh": "空椅空桌"
+              },
+              "desc": {
+                "ko": "홀로 살아남은 마리우스가 친구들이 앉던 코랭트 주점에서 부르는 노래예요.",
+                "en": "Marius, the lone survivor, sings in the Café Corinthe where his friends once sat.",
+                "zh": "唯一幸存的马吕斯在朋友们曾经坐过的科林斯酒店里唱起这首歌。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "이야기 속 역사",
+            "en": "The History Behind It",
+            "zh": "故事背后的历史"
+          },
+          "items": [
+            {
+              "icon": "⚔️",
+              "name": {
+                "ko": "워털루 전투 (1815)",
+                "en": "Battle of Waterloo (1815)",
+                "zh": "滑铁卢战役（1815）"
+              },
+              "desc": {
+                "ko": "나폴레옹이 마지막으로 패한 전투예요. 장 발장이 풀려난 해이기도 해요.",
+                "en": "Napoleon's final defeat — the same year Valjean was released.",
+                "zh": "拿破仑最后战败的战役，也是冉阿让获释的那一年。"
+              }
+            },
+            {
+              "icon": "👑",
+              "name": {
+                "ko": "왕정복고와 7월 혁명",
+                "en": "The Restoration and the July Revolution",
+                "zh": "复辟与七月革命"
+              },
+              "desc": {
+                "ko": "1815년 부르봉 왕가가 돌아왔고(흰 백합기), 1830년 7월 혁명으로 루이 필리프의 7월 왕정이 들어서며 삼색기가 다시 걸렸어요.",
+                "en": "The Bourbons returned in 1815 under the white lily flag; the July Revolution of 1830 brought Louis-Philippe and the tricolour back.",
+                "zh": "1815年波旁王朝复辟（白百合旗），1830年七月革命后路易·菲利普的七月王朝建立，三色旗重新飘扬。"
+              }
+            },
+            {
+              "icon": "🚩",
+              "name": {
+                "ko": "1832년 6월 봉기",
+                "en": "The June Rebellion of 1832",
+                "zh": "1832年六月起义"
+              },
+              "desc": {
+                "ko": "콜레라가 휩쓴 파리에서 민중의 편이던 라마르크 장군이 죽자, 장례식 날 공화파 학생과 노동자들이 일어났어요. 봉기는 이틀 만에 진압되었지만 위고는 이 날을 소설의 심장으로 삼았어요.",
+                "en": "When General Lamarque, a friend of the people, died in cholera-stricken Paris, republican students and workers rose up on the day of his funeral. Crushed within two days, the rising became the heart of Hugo's novel.",
+                "zh": "霍乱肆虐的巴黎，站在民众一边的拉马克将军去世，葬礼当天共和派学生和工人起义。起义两天内被镇压，雨果却把这一天作为小说的心脏。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "영화 레 미제라블 (2012)",
+            "en": "Les Misérables (2012 film)",
+            "zh": "电影《悲惨世界》（2012）"
+          },
+          "list": [
+            {
+              "use": "lesmis/people/valjean-24601.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/jean-valjean.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/javert.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/bishop-myriel.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/fantine.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/young-cosette.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/cosette.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/marius.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/eponine.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/enjolras.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/gavroche.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/thenardier.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/madame-thenardier.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/grantaire.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/fauchelevent.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/gillenormand.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/student.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/valjean-carrying-marius.svg",
+              "world": "lesmis"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "원작 소설 (1862)",
+            "en": "The novel (1862)",
+            "zh": "原著小说（1862）"
+          },
+          "list": [
+            {
+              "use": "lesmis/people/baptistine.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/magloire.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/petit-gervais.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/nun.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/convict.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/prison-guard.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/national-guard.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/townswoman.svg",
+              "world": "lesmis"
+            },
+            {
+              "use": "lesmis/people/worker.svg",
+              "world": "lesmis"
+            }
+          ]
+        }
+      ]
     }
   },
   "worlds": [
@@ -1957,7 +3281,35 @@
         "zh": "太阳"
       },
       "icon": "☀️",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "active-region",
+          "name": {
+            "ko": "흑점과 홍염 · 활동 영역",
+            "en": "Sunspots & Prominences · Active Region",
+            "zh": "黑子与日珥 · 活动区"
+          },
+          "geo": {
+            "lat": 12,
+            "lon": 20
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              18.77319,
+              10.8
+            ],
+            [
+              21.22681,
+              13.2
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "solar",
       "desc": {
         "ko": "태양계 한가운데에서 빛과 열을 보내 주는 별이에요. 지구를 109개 늘어놓아야 지름이 될 만큼 크고, 표면 흑점은 실시간 관측 데이터로 그려져요.",
@@ -1973,7 +3325,35 @@
         "zh": "水星"
       },
       "icon": "⚫",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "caloris",
+          "name": {
+            "ko": "메신저 · 칼로리스 분지",
+            "en": "MESSENGER · Caloris Basin",
+            "zh": "信使号 · 卡路里盆地"
+          },
+          "geo": {
+            "lat": 30.0,
+            "lon": 163.0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              161.15248,
+              28.4
+            ],
+            [
+              164.84752,
+              31.6
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "solar",
       "desc": {
         "ko": "태양에 가장 가까운 작은 행성이에요. 공기가 거의 없어서 낮엔 430℃, 밤엔 영하 180℃까지 내려가고, 얼굴이 크레이터로 가득해요.",
@@ -1989,7 +3369,35 @@
         "zh": "金星"
       },
       "icon": "🟡",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "venera-13",
+          "name": {
+            "ko": "베네라 13호 · 포이베 지역",
+            "en": "Venera 13 · Phoebe Regio",
+            "zh": "金星13号 · 福柏区"
+          },
+          "geo": {
+            "lat": -7.5,
+            "lon": -57.0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -57.06052,
+              -7.56
+            ],
+            [
+              -56.93948,
+              -7.44
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "solar",
       "desc": {
         "ko": "두꺼운 노란 구름에 싸인 지구의 쌍둥이 같은 행성이에요. 구름은 4일 만에 행성을 한 바퀴 돌 만큼 빠르지만, 행성 자체는 243일에 한 번 거꾸로 천천히 돌아요.",
@@ -12153,7 +13561,35 @@
         "zh": "木星"
       },
       "icon": "🟠",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "hot-spot",
+          "name": {
+            "ko": "주노 · 북적도띠 열점",
+            "en": "Juno · North Equatorial Belt Hot Spot",
+            "zh": "朱诺号 · 北赤道带热斑"
+          },
+          "geo": {
+            "lat": 7.0,
+            "lon": 30.0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              28.38798,
+              5.4
+            ],
+            [
+              31.61202,
+              8.6
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "solar",
       "desc": {
         "ko": "태양계에서 가장 큰 가스 행성이에요. 줄무늬 구름 띠가 서로 반대로 흐르고, 지구보다 큰 소용돌이 폭풍 '대적점'이 수백 년째 불고 있어요.",
@@ -12169,7 +13605,35 @@
         "zh": "土星"
       },
       "icon": "🪐",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "hexagon",
+          "name": {
+            "ko": "카시니 · 북극 육각형",
+            "en": "Cassini · North Polar Hexagon",
+            "zh": "卡西尼号 · 北极六边形"
+          },
+          "geo": {
+            "lat": 76.0,
+            "lon": 150.0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              143.79965,
+              74.5
+            ],
+            [
+              156.20035,
+              77.5
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "solar",
       "desc": {
         "ko": "아름다운 고리를 두른 행성이에요. 고리는 얼음과 바위 조각이 모인 것이고, 북극에는 신기한 육각형 소용돌이가 있어요.",
@@ -12185,7 +13649,35 @@
         "zh": "天王星"
       },
       "icon": "🩵",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "dark-spot",
+          "name": {
+            "ko": "보이저 2호 · 천왕성 흑점",
+            "en": "Voyager 2 · Uranus Dark Spot",
+            "zh": "旅行者2号 · 天王星暗斑"
+          },
+          "geo": {
+            "lat": 20.0,
+            "lon": 50.0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              48.29732,
+              18.4
+            ],
+            [
+              51.70268,
+              21.6
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "solar",
       "desc": {
         "ko": "옆으로 누운 채 굴러가듯 도는 청록빛 행성이에요. 자전축이 98°나 기울어 있어서 고리도 세로로 서 있고, 극지방은 42년 동안 낮이 이어져요.",
@@ -12201,7 +13693,35 @@
         "zh": "海王星"
       },
       "icon": "🔵",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "great-dark-spot",
+          "name": {
+            "ko": "보이저 2호 · 대흑점",
+            "en": "Voyager 2 · Great Dark Spot",
+            "zh": "旅行者2号 · 大暗斑"
+          },
+          "geo": {
+            "lat": -22.0,
+            "lon": -36.5
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -38.22566,
+              -23.6
+            ],
+            [
+              -34.77434,
+              -20.4
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "solar",
       "desc": {
         "ko": "태양에서 가장 먼 짙은 파란 행성이에요. 태양계에서 바람이 가장 세게 부는 곳이라 흰 메탄 구름이 쌩쌩 흐르고, 위성 트리톤은 거꾸로 돌아요.",
@@ -12217,7 +13737,35 @@
         "zh": "冥王星"
       },
       "icon": "🤎",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "sputnik",
+          "name": {
+            "ko": "뉴호라이즌스 · 스푸트니크 평원",
+            "en": "New Horizons · Sputnik Planitia",
+            "zh": "新视野号 · 斯普特尼克平原"
+          },
+          "geo": {
+            "lat": 17.0,
+            "lon": 175.0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              173.32689,
+              15.4
+            ],
+            [
+              176.67311,
+              18.6
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "solar",
       "desc": {
         "ko": "한때 아홉 번째 행성이었던 작은 왜행성이에요. 2015년 뉴허라이즌스호가 찍은 사진 속 커다란 하트 무늬(톰보 지역)로 사랑받게 됐어요.",
@@ -13087,7 +14635,35 @@
         "zh": "伊克斯"
       },
       "icon": "⚙️",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "underground-city",
+          "name": {
+            "ko": "익스 지하 도시",
+            "en": "Underground City of Ix",
+            "zh": "伊克斯地下城"
+          },
+          "geo": {
+            "lat": 10,
+            "lon": -20
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -20.06,
+              9.94
+            ],
+            [
+              -19.94,
+              10.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "dune",
       "desc": {
         "ko": "기계 문명으로 이름난 행성이에요. 원작 용어집에는 리체스와 함께 기계 문화의 으뜸으로 적혀 있고, 신황제의 하위 노리와 이단자·성전의 ‘무의 함선’이 여기서 나와요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
@@ -13104,7 +14680,35 @@
         "zh": "特莱拉克斯"
       },
       "icon": "🧬",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "bandalong",
+          "name": {
+            "ko": "반달롱",
+            "en": "Bandalong",
+            "zh": "班达隆"
+          },
+          "geo": {
+            "lat": 12,
+            "lon": 35
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              34.94,
+              11.94
+            ],
+            [
+              35.06,
+              12.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "dune",
       "desc": {
         "ko": "탈림 별의 하나뿐인 행성으로, 베네 틀레이락스의 고향이에요. 듄 용어집에는 비뚤어진 멘타트를 길러 내는 곳으로, 듄 메시아와 이단자에는 골라·얼굴 춤꾼을 만드는 이들의 고향으로 나와요.",
@@ -13121,7 +14725,35 @@
         "zh": "瓦拉赫九号"
       },
       "icon": "🕯️",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "mother-school",
+          "name": {
+            "ko": "어머니 학교",
+            "en": "The Mother School",
+            "zh": "母校"
+          },
+          "geo": {
+            "lat": 25,
+            "lon": -60
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -60.06,
+              24.94
+            ],
+            [
+              -59.94,
+              25.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "dune",
       "desc": {
         "ko": "라오우진 별의 아홉째 행성으로, 베네 게세리트 어머니 학교가 있는 곳이에요. 듄의 제시카 부인이 바로 이곳에서 자매회의 가르침을 받았어요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
@@ -13138,7 +14770,35 @@
         "zh": "埃卡兹"
       },
       "icon": "🌫️",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "fogwood-grove",
+          "name": {
+            "ko": "안개나무 숲",
+            "en": "Fogwood Grove",
+            "zh": "雾木林"
+          },
+          "geo": {
+            "lat": -5,
+            "lon": 40
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              39.94,
+              -5.06
+            ],
+            [
+              40.06,
+              -4.94
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "dune",
       "desc": {
         "ko": "알파 켄타우리 B의 넷째 행성으로 ‘조각가의 낙원’이라 불려요. 사람의 생각만으로 자라는 모양을 바꿀 수 있는 안개나무가 자라는 곳이에요.",
@@ -13155,7 +14815,35 @@
         "zh": "里奇斯"
       },
       "icon": "🔧",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "workshop-quarter",
+          "name": {
+            "ko": "리체스 공방 거리",
+            "en": "Richesian Workshop Quarter",
+            "zh": "里奇斯工坊街"
+          },
+          "geo": {
+            "lat": -10,
+            "lon": 60
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              59.94,
+              -10.06
+            ],
+            [
+              60.06,
+              -9.94
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "dune",
       "desc": {
         "ko": "에리다니 A의 넷째 행성이에요. 원작 용어집에는 익스와 함께 기계 문화의 으뜸이고, 특히 물건을 아주 작게 만드는 기술로 이름났다고 적혀 있어요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
@@ -13172,7 +14860,35 @@
         "zh": "吉纳兹"
       },
       "icon": "⚔️",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "swordmaster-isles",
+          "name": {
+            "ko": "지나즈 검술 학교",
+            "en": "Swordmaster School of Ginaz",
+            "zh": "吉纳兹剑术学校"
+          },
+          "geo": {
+            "lat": 5,
+            "lon": -30
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -30.06,
+              4.94
+            ],
+            [
+              -29.94,
+              5.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "dune",
       "desc": {
         "ko": "뛰어난 검술사를 길러 낸 지나즈 가문의 이름이에요. 듄에서 던컨 아이다호는 ‘지나즈의 검술사’로 소개되고, 지나즈 가문은 레토 공작의 옛 동맹으로 그루만 가문과 암살자 전쟁을 치렀다고 나와요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
@@ -13189,7 +14905,35 @@
         "zh": "兰基维尔"
       },
       "icon": "🐋",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "harbour",
+          "name": {
+            "ko": "랑키벨 포구",
+            "en": "Lankiveil Harbour",
+            "zh": "兰基维尔港"
+          },
+          "geo": {
+            "lat": 20,
+            "lon": 100
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              99.94,
+              19.94
+            ],
+            [
+              100.06,
+              20.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "dune",
       "desc": {
         "ko": "하코넨 가문의 영지 중 하나예요. 듄에서 글로수 라반은 ‘랑키벨 백작’이라는 작위로 불려요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
@@ -13206,7 +14950,35 @@
         "zh": "丘苏克"
       },
       "icon": "🎵",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "luthier-street",
+          "name": {
+            "ko": "츄숙 악기 장인 거리",
+            "en": "Instrument Makers' Street",
+            "zh": "丘苏克乐器街"
+          },
+          "geo": {
+            "lat": 10,
+            "lon": -45
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -45.06,
+              9.94
+            ],
+            [
+              -44.94,
+              10.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "dune",
       "desc": {
         "ko": "세타 샤오웨이 별의 넷째 행성으로 ‘음악의 행성’이라 불려요. 질 좋은 악기로 이름났고, 듄에서 거니 할렉이 아끼는 아홉 줄 발리셋도 츄숙의 장인 바로타가 만든 거예요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
@@ -13223,7 +14995,35 @@
         "zh": "图皮勒"
       },
       "icon": "🌀",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "sanctuary-valley",
+          "name": {
+            "ko": "투필레 피난처",
+            "en": "Tupile Sanctuary",
+            "zh": "图皮勒避难所"
+          },
+          "geo": {
+            "lat": -5,
+            "lon": 20
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              19.94,
+              -5.06
+            ],
+            [
+              20.06,
+              -4.94
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "dune",
       "desc": {
         "ko": "싸움에서 진 제국의 가문들이 숨어 사는 피난처 행성이에요. 원작 용어집에는 아마 여러 행성일 것이고, 그 위치는 우주 길드만 안다고 적혀 있어요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
@@ -13240,7 +15040,35 @@
         "zh": "圣殿星（总部星）"
       },
       "icon": "🍎",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "central",
+          "name": {
+            "ko": "센트럴과 과수원",
+            "en": "Central and the Orchards",
+            "zh": "中枢与果园"
+          },
+          "geo": {
+            "lat": 39,
+            "lon": -68
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -68.06,
+              38.94
+            ],
+            [
+              -67.94,
+              39.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "dune",
       "desc": {
         "ko": "이단자와 성전에 나오는 베네 게세리트의 숨은 본거지 행성이에요. 자매회는 모래송어를 풀어 이 초록 행성을 일부러 사막으로 바꿔, 모래벌레가 살 수 있게 만들어요.",
@@ -13257,7 +15085,35 @@
         "zh": "交汇星"
       },
       "icon": "🛸",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "guild-plaza",
+          "name": {
+            "ko": "정션의 길드 광장",
+            "en": "Guild Plaza of Junction",
+            "zh": "交汇星公会广场"
+          },
+          "geo": {
+            "lat": 15,
+            "lon": 6
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              5.94,
+              14.94
+            ],
+            [
+              6.06,
+              15.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "dune",
       "desc": {
         "ko": "이단자와 성전에 나오는 우주 길드의 행성이에요. 길드 항해사들과 관계된 곳으로 나오고, 성전에서는 존경받는 어머니들이 이곳을 차지해요. (원작에 겉모습 묘사가 거의 없어서, 그림은 상상으로 그렸어요.)",
@@ -13389,7 +15245,35 @@
         "zh": "菲奥里纳161（愤怒）"
       },
       "icon": "🏭",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "fury-161",
+          "name": {
+            "ko": "퓨리 161 교도소",
+            "en": "Fury 161 Prison",
+            "zh": "愤怒161监狱"
+          },
+          "geo": {
+            "lat": 20,
+            "lon": -87
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -87.06,
+              19.94
+            ],
+            [
+              -86.94,
+              20.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "alien",
       "source": "film",
       "desc": {
@@ -13521,7 +15405,35 @@
         "zh": "工程师母星"
       },
       "icon": "🌾",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "necropolis",
+          "name": {
+            "ko": "네크로폴리스",
+            "en": "The Necropolis",
+            "zh": "亡者之城"
+          },
+          "geo": {
+            "lat": -8,
+            "lon": 40
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              39.94,
+              -8.06
+            ],
+            [
+              40.06,
+              -7.94
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "alien",
       "source": "film",
       "desc": {
@@ -13538,7 +15450,35 @@
         "zh": "奥利加-6"
       },
       "icon": "🌍",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "first-settlement",
+          "name": {
+            "ko": "첫 정착지 (상상)",
+            "en": "First Settlement (imagined)",
+            "zh": "第一个定居点（想象）"
+          },
+          "geo": {
+            "lat": 10,
+            "lon": -80
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -80.06,
+              9.94
+            ],
+            [
+              -79.94,
+              10.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "alien",
       "source": "film",
       "desc": {
@@ -13555,7 +15495,35 @@
         "zh": "杰克逊之星"
       },
       "icon": "⛏️",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "mining-colony",
+          "name": {
+            "ko": "잭슨스 스타 광산 식민지",
+            "en": "Jackson's Star Mining Colony",
+            "zh": "杰克逊之星采矿殖民地"
+          },
+          "geo": {
+            "lat": 5,
+            "lon": 10
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              9.94,
+              4.94
+            ],
+            [
+              10.06,
+              5.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "alien",
       "source": "film",
       "desc": {
@@ -13687,7 +15655,35 @@
         "zh": "木星（2001·2010）"
       },
       "icon": "🟠",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "big-brother",
+          "name": {
+            "ko": "빅 브라더와 스타게이트",
+            "en": "Big Brother & the Star Gate",
+            "zh": "老大哥与星门"
+          },
+          "geo": {
+            "lat": -5,
+            "lon": 20
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              19.94,
+              -5.06
+            ],
+            [
+              20.06,
+              -4.94
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "odyssey",
       "source": "film",
       "desc": {
@@ -13704,7 +15700,35 @@
         "zh": "木卫二（2010）"
       },
       "icon": "🧊",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "conamara",
+          "name": {
+            "ko": "코나마라 혼돈 지형",
+            "en": "Conamara Chaos",
+            "zh": "科纳马拉混沌区"
+          },
+          "geo": {
+            "lat": 9,
+            "lon": -86
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -86.06,
+              8.94
+            ],
+            [
+              -85.94,
+              9.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "odyssey",
       "source": "film",
       "desc": {
@@ -13721,7 +15745,35 @@
         "zh": "土卫八（小说2001）"
       },
       "icon": "🌗",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "the-eye",
+          "name": {
+            "ko": "야페투스의 눈 (소설)",
+            "en": "The Eye of Japetus (novel)",
+            "zh": "伊阿珀托斯之眼（小说）"
+          },
+          "geo": {
+            "lat": 2,
+            "lon": -90
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -90.06,
+              1.94
+            ],
+            [
+              -89.94,
+              2.06
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "odyssey",
       "source": "book",
       "desc": {
@@ -13745,7 +15797,35 @@
         "en": "A Sun-like star about 12 light-years from Earth. Astrophage live here too, yet this star alone stays healthy — so the Hail Mary flew here looking for a way to save humanity.",
         "zh": "距地球约12光年、与太阳相似的恒星。这里也有噬星体，却只有它安然无恙，于是“万福玛丽号”飞来寻找拯救人类的线索。"
       },
-      "sectors": []
+      "sectors": [
+        {
+          "id": "petrova-root",
+          "name": {
+            "ko": "페트로바 선의 뿌리",
+            "en": "Root of the Petrova Line",
+            "zh": "佩特洛娃线的源头"
+          },
+          "geo": {
+            "lat": -6,
+            "lon": -40
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -40.06,
+              -6.06
+            ],
+            [
+              -39.94,
+              -5.94
+            ]
+          ],
+          "local": true
+        }
+      ]
     },
     {
       "id": "adrian",
@@ -13762,7 +15842,35 @@
         "en": "A planet orbiting Tau Ceti. In the skies where the Petrova Line ends lies the clue to the answer, and the Hail Mary and Rocky's ship Blip-A orbit side by side.",
         "zh": "环绕鲸鱼座τ运行的行星。在佩特洛娃线抵达的这片天空中藏着答案的线索，“万福玛丽号”和洛基的飞船“布利普-A”并排绕轨道飞行。"
       },
-      "sectors": []
+      "sectors": [
+        {
+          "id": "taumoeba-sky",
+          "name": {
+            "ko": "타우메바 구름층",
+            "en": "Taumoeba Cloud Layer",
+            "zh": "陶变虫云层"
+          },
+          "geo": {
+            "lat": -10,
+            "lon": -30
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -30.06,
+              -10.06
+            ],
+            [
+              -29.94,
+              -9.94
+            ]
+          ],
+          "local": true
+        }
+      ]
     },
     {
       "id": "erid",
@@ -13879,7 +15987,35 @@
         "zh": "波吕斐摩斯"
       },
       "icon": "🔵",
-      "sectors": [],
+      "sectors": [
+        {
+          "id": "pandora-rising",
+          "name": {
+            "ko": "판도라가 뜨는 하늘",
+            "en": "Pandora Rising",
+            "zh": "潘多拉升起的天空"
+          },
+          "geo": {
+            "lat": -18,
+            "lon": 29
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              28.94,
+              -18.06
+            ],
+            [
+              29.06,
+              -17.94
+            ]
+          ],
+          "local": true
+        }
+      ],
       "system": "avatar",
       "source": "film",
       "desc": {
@@ -14413,6 +16549,915 @@
       ],
       "system": "gotg",
       "source": "film"
+    },
+    {
+      "id": "rama",
+      "name": {
+        "ko": "라마",
+        "en": "Rama",
+        "zh": "拉玛"
+      },
+      "icon": "🛸",
+      "system": "rama",
+      "source": "book",
+      "desc": {
+        "ko": "길이 50킬로미터, 지름 20킬로미터의 거대한 원통 우주선이에요. 빙글빙글 돌며 안쪽 벽에 중력을 만들어, 그 벽 위에 평원과 도시와 바다가 펼쳐져 있어요. 이 지구본은 그 안쪽을 펼쳐 감싼 지도예요.",
+        "en": "A giant cylindrical spaceship 50 kilometres long and 20 across. It spins to make gravity on its inner wall, where plains, cities and a sea are laid out. This globe is that interior unrolled and wrapped into a ball.",
+        "zh": "长50公里、直径20公里的巨大圆柱飞船。它不停旋转，在内壁上产生重力，那面墙上铺展着平原、城市和大海。这个地球仪就是把内部展开后包成的地图。"
+      },
+      "sectors": [
+        {
+          "id": "alpha-camp",
+          "name": {
+            "ko": "캠프 알파",
+            "en": "Camp Alpha",
+            "zh": "阿尔法营地"
+          },
+          "geo": {
+            "lat": 70.5,
+            "lon": 0
+          },
+          "zoom": [
+            1.3,
+            400
+          ],
+          "bounds": [
+            [
+              -0.269617,
+              70.44
+            ],
+            [
+              0.269617,
+              70.56
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "london",
+          "name": {
+            "ko": "런던",
+            "en": "London",
+            "zh": "伦敦"
+          },
+          "geo": {
+            "lat": 40,
+            "lon": 30
+          },
+          "zoom": [
+            1.3,
+            400
+          ],
+          "bounds": [
+            [
+              29.882513,
+              39.94
+            ],
+            [
+              30.117487,
+              40.06
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "new-york",
+          "name": {
+            "ko": "뉴욕 섬",
+            "en": "New York Island",
+            "zh": "纽约岛"
+          },
+          "geo": {
+            "lat": 0,
+            "lon": 0
+          },
+          "zoom": [
+            1.3,
+            400
+          ],
+          "bounds": [
+            [
+              -0.09,
+              -0.06
+            ],
+            [
+              0.09,
+              0.06
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "south-plain",
+          "name": {
+            "ko": "남쪽 평원",
+            "en": "Southern Plain",
+            "zh": "南方平原"
+          },
+          "geo": {
+            "lat": -8.6,
+            "lon": 150
+          },
+          "zoom": [
+            1.3,
+            400
+          ],
+          "bounds": [
+            [
+              149.908977,
+              -8.66
+            ],
+            [
+              150.091023,
+              -8.54
+            ]
+          ],
+          "local": true
+        }
+      ]
+    },
+    {
+      "id": "france-1700s",
+      "name": {
+        "ko": "18세기 프랑스",
+        "en": "18th-Century France",
+        "zh": "18世纪法国"
+      },
+      "icon": "⚜️",
+      "system": "perfume",
+      "source": "film",
+      "desc": {
+        "ko": "그르누이가 걸었던 1738~1766년 무렵의 프랑스예요. 냄새 가득한 파리, 사람 없는 캉탈 산, 꽃의 도시 그라스까지 이어진 여정을 따라가 보세요.",
+        "en": "The France of about 1738–1766 that Grenouille walked — from smell-filled Paris to the empty Cantal mountains and Grasse, the city of flowers.",
+        "zh": "格雷诺耶走过的约1738—1766年的法国。沿着他的旅程，从气味弥漫的巴黎，到无人的康塔尔山，再到花之城格拉斯。"
+      },
+      "sectors": [
+        {
+          "id": "paris",
+          "name": {
+            "ko": "파리",
+            "en": "Paris",
+            "zh": "巴黎"
+          },
+          "geo": {
+            "lat": 48.857,
+            "lon": 2.347
+          },
+          "zoom": [
+            3,
+            400
+          ],
+          "bounds": [
+            [
+              2.332,
+              48.848
+            ],
+            [
+              2.362,
+              48.866
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "grasse",
+          "name": {
+            "ko": "그라스",
+            "en": "Grasse",
+            "zh": "格拉斯"
+          },
+          "geo": {
+            "lat": 43.658,
+            "lon": 6.924
+          },
+          "zoom": [
+            3,
+            400
+          ],
+          "bounds": [
+            [
+              6.909,
+              43.649
+            ],
+            [
+              6.939,
+              43.667
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "grasse-fields",
+          "name": {
+            "ko": "그라스 꽃밭",
+            "en": "Flower Fields of Grasse",
+            "zh": "格拉斯花田"
+          },
+          "geo": {
+            "lat": 43.64,
+            "lon": 6.875
+          },
+          "zoom": [
+            3,
+            400
+          ],
+          "bounds": [
+            [
+              6.855,
+              43.629
+            ],
+            [
+              6.895,
+              43.651
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "plomb-du-cantal",
+          "name": {
+            "ko": "플롱 뒤 캉탈",
+            "en": "Plomb du Cantal",
+            "zh": "康塔尔峰"
+          },
+          "geo": {
+            "lat": 45.06,
+            "lon": 2.76
+          },
+          "zoom": [
+            3,
+            400
+          ],
+          "bounds": [
+            [
+              2.74,
+              45.0475
+            ],
+            [
+              2.78,
+              45.0725
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "montpellier",
+          "name": {
+            "ko": "몽펠리에",
+            "en": "Montpellier",
+            "zh": "蒙彼利埃"
+          },
+          "geo": {
+            "lat": 43.611,
+            "lon": 3.87
+          },
+          "zoom": [
+            3,
+            400
+          ],
+          "bounds": [
+            [
+              3.86,
+              43.605
+            ],
+            [
+              3.88,
+              43.617
+            ]
+          ],
+          "local": true
+        }
+      ]
+    },
+    {
+      "id": "trisolaris",
+      "name": {
+        "ko": "삼체 세계",
+        "en": "Trisolaris",
+        "zh": "三体世界"
+      },
+      "icon": "🔺",
+      "desc": {
+        "ko": "세 개의 해 아래 멸망과 부활을 되풀이하는 행성 (1권~)",
+        "en": "A planet that dies and revives again and again under three suns (Book 1–)",
+        "zh": "在三颗太阳下不断毁灭又重生的行星（第一部起）"
+      },
+      "sectors": [
+        {
+          "id": "rehydration",
+          "name": {
+            "ko": "재수화 호수",
+            "en": "Rehydration Lake",
+            "zh": "浸泡湖"
+          },
+          "geo": {
+            "lat": 18,
+            "lon": 30
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              29.93691,
+              17.94
+            ],
+            [
+              30.06309,
+              18.06
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "three-body",
+      "source": "book"
+    },
+    {
+      "id": "tb-earth",
+      "name": {
+        "ko": "삼체의 지구",
+        "en": "Earth of Three-Body",
+        "zh": "三体中的地球"
+      },
+      "icon": "🌏",
+      "desc": {
+        "ko": "홍안 기지에서 2208년 나무 도시까지, 수백 년에 걸친 지구 (1~3권)",
+        "en": "Earth across centuries, from Red Coast Base to the Tree City of 2208 (Books 1–3)",
+        "zh": "从红岸基地到2208年的树城，跨越数百年的地球（第一至三部）"
+      },
+      "sectors": [
+        {
+          "id": "red-coast",
+          "name": {
+            "ko": "홍안 기지 · 다싱안링",
+            "en": "Red Coast Base · Greater Khingan",
+            "zh": "红岸基地 · 大兴安岭"
+          },
+          "geo": {
+            "lat": 50.2,
+            "lon": 122.3
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              122.20627,
+              50.14
+            ],
+            [
+              122.39373,
+              50.260000000000005
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "panama",
+          "name": {
+            "ko": "파나마 운하 · 고쟁 작전",
+            "en": "Panama Canal · Operation Guzheng",
+            "zh": "巴拿马运河 · 古筝行动"
+          },
+          "geo": {
+            "lat": 9.27,
+            "lon": -79.92
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -79.98079,
+              9.209999999999999
+            ],
+            [
+              -79.85921,
+              9.33
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "luoji-eden",
+          "name": {
+            "ko": "뤄지의 에덴",
+            "en": "Luo Ji's Eden",
+            "zh": "罗辑的伊甸园"
+          },
+          "geo": {
+            "lat": 61.6,
+            "lon": 7.4
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              7.27385,
+              61.54
+            ],
+            [
+              7.52615,
+              61.660000000000004
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "tree-city",
+          "name": {
+            "ko": "2208년 나무 도시",
+            "en": "Tree City of 2208",
+            "zh": "2208年的树城"
+          },
+          "geo": {
+            "lat": 39.9,
+            "lon": 116.4
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              116.32179,
+              39.839999999999996
+            ],
+            [
+              116.47821,
+              39.96
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "un-hq",
+          "name": {
+            "ko": "유엔 본부 · 면벽 계획",
+            "en": "UN Headquarters · Wallfacer Project",
+            "zh": "联合国总部 · 面壁计划"
+          },
+          "geo": {
+            "lat": 40.749,
+            "lon": -73.968
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -74.0472,
+              40.689
+            ],
+            [
+              -73.8888,
+              40.809000000000005
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "science-frontiers",
+          "name": {
+            "ko": "과학 경계 · 웨이청의 별장",
+            "en": "Frontiers of Science · Wei Cheng's House",
+            "zh": "科学边界 · 魏成的别墅"
+          },
+          "geo": {
+            "lat": 40.06,
+            "lon": 116.24
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              116.16161,
+              40.0
+            ],
+            [
+              116.31839,
+              40.120000000000005
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "oxford",
+          "name": {
+            "ko": "옥스퍼드 · 다섯 친구",
+            "en": "Oxford · The Five Friends",
+            "zh": "牛津 · 五个朋友"
+          },
+          "geo": {
+            "lat": 51.752,
+            "lon": -1.252
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -1.34892,
+              51.692
+            ],
+            [
+              -1.15508,
+              51.812000000000005
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "three-body",
+      "source": "book"
+    },
+    {
+      "id": "tb-game",
+      "name": {
+        "ko": "게임 삼체",
+        "en": "The Three Body Game",
+        "zh": "三体游戏"
+      },
+      "icon": "🎮",
+      "desc": {
+        "ko": "삼체 세계를 본뜬 가상현실 게임 속 세계 (1권)",
+        "en": "The world inside the VR game modeled on Trisolaris (Book 1)",
+        "zh": "模拟三体世界的虚拟现实游戏中的世界（第一部）"
+      },
+      "sectors": [
+        {
+          "id": "human-computer",
+          "name": {
+            "ko": "인간 컴퓨터 진법",
+            "en": "The Human Computer",
+            "zh": "人列计算机"
+          },
+          "geo": {
+            "lat": 34.3,
+            "lon": 108.9
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              108.82737,
+              34.239999999999995
+            ],
+            [
+              108.97263,
+              34.36
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "three-body",
+      "source": "book"
+    },
+    {
+      "id": "tb-flat-solar",
+      "name": {
+        "ko": "2차원 태양계",
+        "en": "The Flattened Solar System",
+        "zh": "二维太阳系"
+      },
+      "icon": "🖼️",
+      "desc": {
+        "ko": "차원 쐐기에 납작한 그림이 된 태양계와 마지막 명왕성 (3권)",
+        "en": "The Solar System flattened into a painting by the dual-vector foil, and Pluto at its edge (Book 3)",
+        "zh": "被二向箔压成画卷的太阳系与边缘的冥王星（第三部）"
+      },
+      "sectors": [
+        {
+          "id": "pluto-museum",
+          "name": {
+            "ko": "명왕성 · 지구 문명 박물관",
+            "en": "Pluto · Museum of Earth Civilization",
+            "zh": "冥王星 · 地球文明博物馆"
+          },
+          "geo": {
+            "lat": -10,
+            "lon": 60
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              59.93907,
+              -10.06
+            ],
+            [
+              60.06093,
+              -9.94
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "three-body",
+      "source": "book"
+    },
+    {
+      "id": "planet-blue",
+      "name": {
+        "ko": "블루 행성",
+        "en": "Planet Blue",
+        "zh": "蓝星"
+      },
+      "icon": "💙",
+      "desc": {
+        "ko": "별 DX3906 을 도는 푸른 풀의 행성 (3권)",
+        "en": "A planet of blue grass orbiting the star DX3906 (Book 3)",
+        "zh": "环绕DX3906恒星的蓝草行星（第三部）"
+      },
+      "sectors": [
+        {
+          "id": "blue-meadow",
+          "name": {
+            "ko": "푸른 풀밭",
+            "en": "Blue Meadow",
+            "zh": "蓝色草原"
+          },
+          "geo": {
+            "lat": -20,
+            "lon": 40
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              39.93615,
+              -20.06
+            ],
+            [
+              40.06385,
+              -19.94
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "three-body",
+      "source": "book"
+    },
+    {
+      "id": "tb-fairy-tale",
+      "name": {
+        "ko": "윈톈밍의 동화",
+        "en": "Yun Tianming's Fairy Tales",
+        "zh": "云天明的童话"
+      },
+      "icon": "📖",
+      "desc": {
+        "ko": "이슬 공주·바늘구멍 화가·깊은 물 왕자가 사는 동화 세 편의 세계 (3권)",
+        "en": "The world of three fairy tales — Princess Dewdrop, the Needle-Eye Painter and Prince Deep Water (Book 3)",
+        "zh": "露珠公主、针眼画师和深水王子生活的三个童话世界（第三部）"
+      },
+      "sectors": [
+        {
+          "id": "kingdom",
+          "name": {
+            "ko": "이야기 없는 왕국",
+            "en": "The Kingdom Without Stories",
+            "zh": "无故事王国"
+          },
+          "geo": {
+            "lat": 10,
+            "lon": 0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -0.06093,
+              9.94
+            ],
+            [
+              0.06093,
+              10.06
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "three-body",
+      "source": "book"
+    },
+    {
+      "id": "universe-647",
+      "name": {
+        "ko": "소우주 647호",
+        "en": "Mini-Universe 647",
+        "zh": "647号小宇宙"
+      },
+      "icon": "🌱",
+      "desc": {
+        "ko": "사방 1킬로미터의 작은 우주 속 농장 (3권 마지막)",
+        "en": "A farm inside a tiny universe one kilometer across (end of Book 3)",
+        "zh": "每边一公里的小宇宙里的农场（第三部结尾）"
+      },
+      "sectors": [
+        {
+          "id": "farm",
+          "name": {
+            "ko": "작은 농장",
+            "en": "The Little Farm",
+            "zh": "小农场"
+          },
+          "geo": {
+            "lat": 20,
+            "lon": -30
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -30.06385,
+              19.94
+            ],
+            [
+              -29.93615,
+              20.06
+            ]
+          ],
+          "local": true
+        }
+      ],
+      "system": "three-body",
+      "source": "book"
+    },
+    {
+      "id": "lesmis",
+      "name": {
+        "ko": "1815~1832년 프랑스",
+        "en": "France, 1815–1832",
+        "zh": "1815～1832年的法国"
+      },
+      "icon": "🕯️",
+      "desc": {
+        "ko": "워털루에서 6월 봉기까지 — 장 발장이 걸어간 프랑스 (툴롱·디뉴·몽트뢰유·몽페르메유·파리)",
+        "en": "From Waterloo to the June Rebellion — the France Jean Valjean walked (Toulon, Digne, Montreuil, Montfermeil, Paris)",
+        "zh": "从滑铁卢到六月起义——冉阿让走过的法国（土伦、迪涅、蒙特勒伊、孟费郿、巴黎）"
+      },
+      "system": "les-miserables",
+      "source": "film",
+      "sectors": [
+        {
+          "id": "toulon",
+          "name": {
+            "ko": "툴롱 조선소 (1815)",
+            "en": "Toulon Dockyard (1815)",
+            "zh": "土伦船坞（1815）"
+          },
+          "geo": {
+            "lat": 43.118,
+            "lon": 5.918
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              5.84494,
+              43.078
+            ],
+            [
+              5.99106,
+              43.158
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "digne",
+          "name": {
+            "ko": "디뉴 (1815)",
+            "en": "Digne (1815)",
+            "zh": "迪涅（1815）"
+          },
+          "geo": {
+            "lat": 44.093,
+            "lon": 6.236
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              6.16174,
+              44.053
+            ],
+            [
+              6.31026,
+              44.133
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "montreuil",
+          "name": {
+            "ko": "몽트뢰유쉬르메르 (1823)",
+            "en": "Montreuil-sur-Mer (1823)",
+            "zh": "滨海蒙特勒伊（1823）"
+          },
+          "geo": {
+            "lat": 50.464,
+            "lon": 1.764
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              1.68022,
+              50.424
+            ],
+            [
+              1.84778,
+              50.504
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "montfermeil",
+          "name": {
+            "ko": "몽페르메유 (1823 성탄 전야)",
+            "en": "Montfermeil (Christmas Eve 1823)",
+            "zh": "孟费郿（1823年圣诞夜）"
+          },
+          "geo": {
+            "lat": 48.898,
+            "lon": 2.567
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              2.48587,
+              48.858
+            ],
+            [
+              2.64813,
+              48.938
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "paris",
+          "name": {
+            "ko": "파리 (1832)",
+            "en": "Paris (1832)",
+            "zh": "巴黎（1832）"
+          },
+          "geo": {
+            "lat": 48.856,
+            "lon": 2.352
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              2.26993,
+              48.811
+            ],
+            [
+              2.43407,
+              48.901
+            ]
+          ],
+          "local": true
+        }
+      ]
     }
   ]
 }

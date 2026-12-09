@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><style>
+    @keyframes wls_s{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+    .wls-s{transform-box:fill-box;transform-origin:50% 100%;animation:wls_s 4s ease-in-out infinite}
+  </style>
+  <!-- 기도문 돌: 정원 한쪽에 세운 둥근 머리 돌판. ‘두려움에 맞서는 기도문’이 새겨진 줄, 위쪽에 자매회의 둥근 문양, 한쪽 어깨에 이끼. 밑동엔 작은 보랏빛 꽃이 바람에 살랑인다 -->
+  <ellipse cx="8" cy="15.2" rx="6.6" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.2 15 V5.6 C3.2 2.8 5.4 1.2 8 1.2 C10.6 1.2 12.8 2.8 12.8 5.6 V15 Z" fill="#c9c5d8"/>
+    <path d="M10.6 1.8 C12 2.6 12.8 4 12.8 5.6 V15 H11 V5.4 C11 3.8 10.8 2.6 10.6 1.8 Z" fill="#aca7c0"/>
+    <rect x="2.4" y="14" width="11.2" height="1.4" rx="0.6" fill="#a8a3ba"/>
+    <circle cx="8" cy="4.4" r="1.5" fill="#bdb8cf"/>
+  </g>
+  <g stroke="#7e7896" stroke-width="0.35" stroke-linecap="round"><path d="M4.8 7.4 H11.2 M4.8 8.7 H10.6 M4.8 10 H11.2 M4.8 11.3 H9.8 M4.8 12.6 H10.8"/></g>
+  <path d="M8 3.4 L8.9 4.9 H7.1 Z" fill="none" stroke="#7e7896" stroke-width="0.3" stroke-linejoin="round"/>
+  <path d="M3.2 6 C3.4 4 4.4 2.8 5.8 2.2 C5.4 3.4 4.6 4 4.4 5.2 C4 5.6 3.6 5.8 3.2 6 Z" fill="#8cbf6a" opacity="0.85"/>
+  <circle cx="4.2" cy="3.6" r="0.35" fill="#a6d68a"/>
+  <g class="wls-s"><path d="M1.6 15 Q1.4 13.4 1.8 12.4" stroke="#6aa05a" stroke-width="0.35" fill="none"/><circle cx="1.8" cy="12.2" r="0.6" fill="#b9a6ff" stroke="#5b4636" stroke-width="0.2"/></g>
+  <g class="wls-s" style="animation-delay:1.3s"><path d="M14.2 15 Q14.4 13.6 14 12.8" stroke="#6aa05a" stroke-width="0.35" fill="none"/><circle cx="14" cy="12.6" r="0.55" fill="#d6c8ff" stroke="#5b4636" stroke-width="0.2"/></g>
+  <g class="wls-s" style="animation-delay:2.2s"><path d="M13 15 Q13.2 14 12.9 13.6" stroke="#6aa05a" stroke-width="0.3" fill="none"/><circle cx="12.9" cy="13.4" r="0.45" fill="#fff2b0" stroke="#5b4636" stroke-width="0.2"/></g>
+  <path d="M4.2 12 V6" stroke="#fff" stroke-width="0.5" opacity="0.35" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -5 28 10" data-foot="0.5 0.5"><style>
+    @keyframes ncc_sh{0%,100%{opacity:0.6}50%{opacity:1}}
+    @keyframes ncc_str{0%,100%{transform:scaleX(0.92)}50%{transform:scaleX(1.08)}}
+    .ncc-sh{animation:ncc_sh 3.4s ease-in-out infinite}
+    .ncc-str{transform-box:fill-box;transform-origin:50% 50%;animation:ncc_str 5s ease-in-out infinite}
+  </style>
+  <!-- 동반 구름: 해왕성 대흑점 가장자리에 붙어 다니는 밝은 새털구름. 소용돌이에 밀려 올라간 공기가 식으며 메탄이 얼어붙어, 지구의 산 위 구름처럼 흑점 옆에 늘 떠 있다. 하얗고 길쭉한 비단 구름 -->
+  <g class="ncc-str">
+    <path d="M-12 0.6 C-8 -2.6 -2 -3.4 4 -2.6 C9 -2 13 -0.6 12.4 0.8 C11.6 2.4 6 2.6 0 2.4 C-6 2.2 -11 2.6 -12 0.6 Z" fill="#f6f9ff" stroke="#3a4f9a" stroke-width="0.4" stroke-opacity="0.6"/>
+    <path d="M-8 0 C-3 -2 4 -2 10 -0.4" fill="none" stroke="#ffffff" stroke-width="1" stroke-linecap="round" class="ncc-sh"/>
+    <path d="M-9 1.6 C-3 1.2 3 1.4 9 1" fill="none" stroke="#c9d6f4" stroke-width="0.5" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 14"><style>
+    @keyframes s18opx6g_0{0%{opacity:0.7}50%{opacity:0.25}100%{opacity:0.7}}
+    @keyframes s18opx6g_1{0%{opacity:1}50%{opacity:0.1}100%{opacity:1}}
+    @keyframes s18opx6g_2{0%{opacity:0.1}50%{opacity:1}100%{opacity:0.1}}
+    .s18opx6ge3{animation:s18opx6g_0 0.9s linear 0s infinite}
+    .s18opx6ge4{animation:s18opx6g_1 1.5s linear 0s infinite}
+    .s18opx6ge5{animation:s18opx6g_2 1.5s linear 0s infinite}
+  </style>
+  <!-- 우주 탐사선 인데버호: 태양계 순찰 임무 중 라마를 만나러 가장 먼저 달려간 배. 둥근 유리창이 줄지은 흰 조종 선실, 가운데 길쭉한 화물칸(태양 감시국 파란 띠·번호), 위아래로 펼친 금빛 태양 전지판 두 쌍, 안테나 접시, 꼬리의 핵융합 엔진이 푸른빛을 깜빡여요 -->
+  <!-- 엔진 빛 -->
+  <ellipse cx="2" cy="7" rx="2" ry="1.4" fill="#8ad8ff" opacity="0.6" class="s18opx6ge3">
+    
+  </ellipse>
+  <g stroke="#3a4a5a" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 전지판 -->
+    <g fill="#d9b45a">
+      <rect x="11" y="0.6" width="3.4" height="4" rx="0.2"/><rect x="15.4" y="0.6" width="3.4" height="4" rx="0.2"/>
+      <rect x="11" y="9.4" width="3.4" height="4" rx="0.2"/><rect x="15.4" y="9.4" width="3.4" height="4" rx="0.2"/>
+    </g>
+    <path d="M14.9 4.6 L14.9 5.6 M14.9 8.4 L14.9 9.4" stroke-width="0.4"/>
+    <!-- 엔진 -->
+    <path d="M3.4 5.2 L6.4 5.6 L6.4 8.4 L3.4 8.8 Z" fill="#8a96a4"/>
+    <!-- 화물칸 -->
+    <rect x="6.2" y="5" width="16" height="4" rx="0.8" fill="#e8edf2"/>
+    <!-- 선실 -->
+    <path d="M22 4.4 L28.4 4.6 C31.6 4.8 33.4 6 33.4 7 C33.4 8 31.6 9.2 28.4 9.4 L22 9.6 Z" fill="#f8fafc"/>
+    <!-- 안테나 -->
+    <path d="M24.6 4.5 L24.6 2.6" stroke-width="0.3"/>
+    <path d="M23.4 2.6 Q24.6 1.2 25.8 2.6 Z" fill="#c8d0d8"/>
+  </g>
+  <!-- 전지판 칸 -->
+  <g stroke="#a8862e" stroke-width="0.15">
+    <path d="M11 1.9 L14.4 1.9 M11 3.2 L14.4 3.2 M12.7 0.6 L12.7 4.6 M15.4 1.9 L18.8 1.9 M15.4 3.2 L18.8 3.2 M17.1 0.6 L17.1 4.6"/>
+    <path d="M11 10.7 L14.4 10.7 M11 12 L14.4 12 M12.7 9.4 L12.7 13.4 M15.4 10.7 L18.8 10.7 M15.4 12 L18.8 12 M17.1 9.4 L17.1 13.4"/>
+  </g>
+  <path d="M11.6 1.2 L13.4 1.2" stroke="#fff6d0" stroke-width="0.3" opacity="0.8"/>
+  <!-- 파란 띠·번호 -->
+  <rect x="7.4" y="6.6" width="13.4" height="0.8" fill="#3c6fb8"/>
+  <path d="M8.4 5.8 L9.4 5.8 M10 5.8 L10.6 5.8" stroke="#3a4a5a" stroke-width="0.25"/>
+  <g stroke="#c0c8d2" stroke-width="0.15"><path d="M10 5 L10 9 M14 5 L14 9 M18 5 L18 9"/></g>
+  <!-- 창 -->
+  <g fill="#7fc8f0" stroke="#3a4a5a" stroke-width="0.18"><circle cx="24.4" cy="7" r="0.55"/><circle cx="26" cy="7" r="0.55"/><circle cx="27.6" cy="7" r="0.55"/></g>
+  <path d="M30.4 5.6 Q32.4 6.2 32.8 7 Q32.4 7.8 30.4 8.4 Z" fill="#5aa8e0" stroke="#3a4a5a" stroke-width="0.2"/>
+  <path d="M30.8 6 Q31.8 6.4 32.2 6.9" stroke="#fff" stroke-width="0.2" fill="none"/>
+  <!-- 깜빡등 -->
+  <circle cx="22.2" cy="4.6" r="0.28" fill="#ff6a5a" class="s18opx6ge4"/>
+  <circle cx="22.2" cy="9.4" r="0.28" fill="#6aff9a" class="s18opx6ge5"/>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "local": {"size": [960, 981], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/tleilax/axlotl-hall.svg", "at": [480, 520], "scale": 3.4},
+    {"use": "dune/tleilax/bandalong-house.svg", "at": [[250, 240], [400, 240], [560, 240], [710, 240], [240, 400], [720, 400], [240, 560], [720, 560], [250, 720], [400, 720], [560, 720], [710, 720], [120, 300], [840, 300], [120, 660], [840, 660], [330, 120], [630, 120], [330, 870], [630, 870]], "scale": 1.6},
+    {"use": "saudi/nature/date-palm.svg", "at": [[245, 285], [395, 285], [245, 365], [395, 365], [565, 285], [715, 285], [565, 365], [715, 365], [245, 585], [395, 585], [245, 665], [395, 665], [565, 585], [715, 665], [565, 665], [715, 585]], "scale": 0.95},
+    {"use": "nature/flowers.svg", "count": 24, "area": [230, 245, 500, 450], "scale": 0.7, "spacing": 16, "avoid": ["water", "road"]},
+    {"use": "dune/structure/water-jars.svg", "at": [[300, 410], [660, 540]], "scale": 1.2},
+    {"use": "dune/people/waff.svg", "count": 1, "area": [410, 360, 140, 60], "scale": 0.9, "spacing": 10, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "dune/people/scytale.svg", "count": 1, "area": [560, 560, 120, 80], "scale": 0.9, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "dune/people/bijaz.svg", "count": 1, "area": [380, 560, 120, 60], "scale": 0.9, "spacing": 10, "behavior": {"type": "wander", "speed": 2.2, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 14, "area": [360, 340, 240, 260], "scale": 0.7, "spacing": 10, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#c9c0b4", "#bdb3a6", "#d6cabb"], "--hair": ["#3a3030", "#6b5a4a", "#8a8070"], "--shirt": ["#e8cfa4", "#c9a06a", "#f4efe2", "#9a8a6a"], "--pants": ["#6a5a44", "#8a7a5a", "#4a3f30"]}},
+    {"use": "people/walker", "count": 8, "area": [200, 440, 560, 60], "scale": 0.7, "spacing": 10, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#c9c0b4", "#bdb3a6", "#d6cabb"], "--hair": ["#3a3030", "#6b5a4a", "#8a8070"], "--shirt": ["#e8cfa4", "#c9a06a", "#f4efe2", "#9a8a6a"], "--pants": ["#6a5a44", "#8a7a5a", "#4a3f30"]}},
+    {"use": "people/walker", "count": 6, "area": [450, 140, 60, 680], "scale": 0.7, "spacing": 10, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#c9c0b4", "#bdb3a6", "#d6cabb"], "--hair": ["#3a3030", "#6b5a4a", "#8a8070"], "--shirt": ["#e8cfa4", "#c9a06a", "#f4efe2", "#9a8a6a"], "--pants": ["#6a5a44", "#8a7a5a", "#4a3f30"]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 380 C240 300 600 420 1020 320", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "반달롱", "en": "Bandalong", "zh": "班达隆"}, "at": [480, 300], "size": 14, "info": {"emoji": "🕌", "kind": "지명", "title": {"ko": "반달롱", "en": "Bandalong", "zh": "班达隆"}, "desc": {"ko": "이단자에 나오는 틀레이락스의 성스러운 도시예요. 틀레이락스의 주인들은 다른 이들을 이 도시 깊은 곳에 들이지 않고, 수천 년 동안 감춰 온 계획을 이곳에서 꾸며요. 원작에 생김새 묘사가 적어서 그림은 상상으로 그렸어요.", "en": "The holy city of the Tleilaxu in Heretics. The Tleilaxu Masters let no outsider into its heart, and here they shape plans hidden for thousands of years. The books say little about how it looks, so this is imagined.", "zh": "《异端》中特莱拉克斯人的圣城。特莱拉克斯大师从不让外人进入城市深处，他们在这里谋划着隐藏了数千年的计划。原著对外观着墨不多，所以这是想象画。"}}},
+    {"text": {"ko": "액슬로틀 탱크 전당", "en": "Hall of the Axlotl Tanks", "zh": "阿索罗特槽殿堂"}, "at": [480, 380], "size": 10, "info": {"emoji": "🧪", "kind": "지명", "title": {"ko": "액슬로틀 탱크 전당", "en": "Hall of the Axlotl Tanks", "zh": "阿索罗特槽殿堂"}, "desc": {"ko": "틀레이락스가 골라(되살려 낸 사람)와 얼굴 춤꾼을 길러 내는 액슬로틀 탱크가 있는 곳이에요. 듄 메시아의 던컨 골라 ‘헤이트’도 이런 탱크에서 태어났어요. 안쪽은 틀레이락스의 주인들만 들어갈 수 있어요.", "en": "Home of the axlotl tanks where the Tleilaxu grow gholas (people brought back) and Face Dancers. Duncan's ghola \"Hayt\" in Dune Messiah was born in such a tank. Only Tleilaxu Masters may enter.", "zh": "特莱拉克斯人培育死灵（复活之人）和变脸者的阿索罗特槽所在之处。《沙丘救世主》中邓肯的死灵“海特”就诞生于这样的槽中。只有特莱拉克斯大师才能进入。"}}},
+    {"text": {"ko": "정원 연못", "en": "Garden Pools", "zh": "庭院水池"}, "at": [320, 230], "size": 9, "info": {"emoji": "🌴", "kind": "지명", "title": {"ko": "정원 연못", "en": "Garden Pools", "zh": "庭院水池"}, "desc": {"ko": "성벽 안 네 귀퉁이에 꾸민 정원이에요. 네모난 연못 둘레에 대추야자가 서 있어, 모래빛 도시에 시원한 그늘을 드리워요.", "en": "Gardens in the four corners inside the walls, where date palms stand around square pools and cast cool shade over the sand-coloured city.", "zh": "城墙内四个角落的庭院。方形水池边种着椰枣树，为沙色的城市投下清凉的树荫。"}}}
+  ]
+}

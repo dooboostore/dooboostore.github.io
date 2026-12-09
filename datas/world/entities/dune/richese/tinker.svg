@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes rct_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.18px)}}
+    @keyframes rct_k{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+    @keyframes rct_f{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.8px)}}
+    @keyframes rct_w{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.3)}}
+    .rct-b{animation:rct_b 3.4s ease-in-out infinite}
+    .rct-k{transform-box:fill-box;transform-origin:center;animation:rct_k 5s linear infinite}
+    .rct-f{animation:rct_f 2s ease-in-out infinite}
+    .rct-w{transform-box:fill-box;transform-origin:center;animation:rct_w .3s linear infinite}
+  </style>
+  <!-- 리체스 장인 (치비): 한쪽 눈에 낀 둥근 외알 확대경, 은빛 빗어 넘긴 머리, 남색 조끼와 흰 셔츠, 소매를 걷은 팔. 손바닥 위에서 엄지만 한 날개 달린 기계 벌레가 위아래로 날갯짓하며 떠 있다 -->
+  <ellipse cx="6" cy="17.45" rx="3.6" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g class="rct-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.4 15.4 L4.3 17.2 H5.8 L5.8 15.4 Z M6.2 15.4 L6.2 17.2 H7.7 L7.6 15.4 Z" fill="#3e4656"/>
+    <path d="M4.1 17.3 Q4.1 16.7 5 16.7 Q5.9 16.7 5.9 17.3 Z M6.1 17.3 Q6.1 16.7 7 16.7 Q7.9 16.7 7.9 17.3 Z" fill="#2a2421"/>
+    <path d="M3.4 10.4 C3 12.6 3 14.6 3.4 15.8 H8.6 C9 14.6 9 12.6 8.6 10.4 Q6 9.6 3.4 10.4 Z" fill="#f6f7fa"/>
+    <path d="M3.6 10.6 C3.2 12.8 3.2 14.8 3.6 16 H8.4 C8.8 14.8 8.8 12.8 8.4 10.6 L7 10.2 L6 13 L5 10.2 Z" fill="#3a4a78"/>
+    <rect x="5.4" y="9.4" width="1.2" height="1.3" rx="0.4" fill="#f2d6c0"/>
+    <ellipse cx="3.3" cy="12.2" rx="0.7" ry="1.4" fill="#f6f7fa" transform="rotate(15 3.3 12.2)"/>
+    <path d="M8.6 11 C9.4 11.4 9.8 12 9.6 12.8" fill="none" stroke-width="1.4"/><path d="M8.6 11 C9.4 11.4 9.8 12 9.6 12.8" fill="none" stroke="#f2d6c0" stroke-width="0.7"/>
+    <circle cx="3.4" cy="13.6" r="0.45" fill="#f2d6c0" stroke-width="0.28"/>
+    <ellipse cx="9.5" cy="13" rx="0.7" ry="0.35" fill="#f2d6c0" stroke-width="0.28"/>
+    <circle cx="6" cy="5.8" r="4.4" fill="#f2d6c0"/>
+    <path d="M1.7 5.8 C1.4 2.6 3.4 1.2 6 1.2 C8.6 1.2 10.6 2.6 10.3 5.8 C9.6 3.8 8.2 3 6.4 3.2 C5.8 3.8 5 4 4 3.8 C3 4 2.2 4.6 1.7 5.8 Z" fill="#c9ced8"/>
+  </g>
+  <g fill="#e6e9ef"><circle cx="5" cy="11.4" r="0.18"/><circle cx="5.3" cy="12.4" r="0.18"/></g>
+  <path d="M3 2.8 Q4.4 1.6 6 1.6" stroke="#fff" stroke-opacity="0.5" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <g transform="translate(4.3 6.6)"><g class="rct-k"><ellipse rx="0.48" ry="0.66" fill="#3d2b22"/><circle cx="0.15" cy="-0.22" r="0.16" fill="#fff"/></g></g>
+  <!-- 외알 확대경 -->
+  <circle cx="7.7" cy="6.6" r="1.25" fill="#cfe9ff" fill-opacity="0.55" stroke="#c4913a" stroke-width="0.4"/>
+  <g transform="translate(7.7 6.6)"><g class="rct-k"><ellipse rx="0.62" ry="0.84" fill="#3d2b22"/><circle cx="0.2" cy="-0.3" r="0.2" fill="#fff"/></g></g>
+  <path d="M8.9 7.2 Q9.6 8.6 9.2 10" stroke="#c4913a" stroke-width="0.22" fill="none"/>
+  <path d="M5.5 8.4 Q6 8.7 6.5 8.4" stroke="#a0564a" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+  <ellipse cx="3.4" cy="7.8" rx="0.55" ry="0.3" fill="#ff9e9e" opacity="0.4"/>
+  <!-- 손바닥 위 기계 벌레 -->
+  <g class="rct-f">
+    <g class="rct-w"><ellipse cx="9.1" cy="11.3" rx="0.7" ry="0.32" fill="#e8f6ff" stroke="#5b4636" stroke-width="0.15" opacity="0.9"/></g>
+    <g class="rct-w"><ellipse cx="10.3" cy="11.3" rx="0.7" ry="0.32" fill="#e8f6ff" stroke="#5b4636" stroke-width="0.15" opacity="0.9"/></g>
+    <ellipse cx="9.7" cy="11.8" rx="0.55" ry="0.4" fill="#d9a84a" stroke="#5b4636" stroke-width="0.18"/>
+    <circle cx="10.1" cy="11.7" r="0.12" fill="#7fe0ff"/>
+  </g>
+  </g>
+</svg>

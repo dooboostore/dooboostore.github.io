@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 13">
+  <!-- 떠다니는 물얼음 언덕: 스푸트니크 평원의 질소 얼음은 물얼음보다 무거워서, 산에서 떨어져 나온 물얼음 덩이가 빙하 위에 둥둥 떠서 천천히 흘러간다. 각진 회백색 얼음 덩이(변수 ice), 위에 내려앉은 붉은 톨린 먼지, 둘레로 밀려난 질소 얼음의 얕은 골 -->
+  <ellipse cx="10" cy="11.6" rx="9.4" ry="1.3" fill="#c9d8e8" stroke="#8ea4bc" stroke-width="0.35" opacity="0.8"/>
+  <ellipse cx="10" cy="11.8" rx="8.4" ry="0.8" fill="#6a7a8e" opacity="0.25"/>
+  <path d="M2.4 11.2 L3.4 7.4 L6 4.2 L9 2.6 L12.6 3 L15.6 5.4 L17.4 8.6 L17.6 11.2 Q10 12.4 2.4 11.2 Z" fill="var(--ice, #e6e2dc)" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M6 4.2 L9 2.6 L12.6 3 L11.4 5.8 L7.4 6.4 Z" fill="#fff" opacity="0.45"/>
+  <path d="M12.6 3 L15.6 5.4 L17.4 8.6 L17.6 11.2 L13.6 11.6 L11.4 5.8 Z" fill="#5a6e8a" opacity="0.2"/>
+  <path d="M7.4 6.4 L8 9 L6.8 11.4 M11.4 5.8 L12.4 8.4 L13.6 11.6" fill="none" stroke="#7a8aa0" stroke-width="0.3" stroke-linecap="round" opacity="0.8"/>
+  <g fill="#b8644a" opacity="0.55"><ellipse cx="9.6" cy="3.4" rx="1.6" ry="0.5"/><ellipse cx="5.4" cy="5.6" rx="0.8" ry="0.35"/><ellipse cx="14.6" cy="5.4" rx="0.9" ry="0.3"/></g>
+  <path d="M6.6 4.6 L9.2 3.2 L12 3.4" fill="none" stroke="#fff" stroke-width="0.5" stroke-linecap="round" opacity="0.7"/>
+</svg>

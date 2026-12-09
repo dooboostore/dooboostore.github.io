@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960">
+  <!-- 토성 북극 육각형의 한 꼭짓점 — 위(북극 쪽)는 푸르스름한 회녹색, 아래는 금빛 띠. 두 변이 120°로 꺾이는 제트 기류 띠, 띠 가장자리의 작은 소용돌이 자리 -->
+  <defs>
+    <linearGradient id="spole" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a8a92"/><stop offset="1" stop-color="#a6b0a0"/></linearGradient>
+    <linearGradient id="sout" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9d6a4"/><stop offset="1" stop-color="#d4b67a"/></linearGradient></defs>
+  <rect x="-20" y="-20" width="1000" height="1000" fill="url(#sout)"/>
+  <path d="M-299 134 L480 584 L1259 134" fill="none" stroke="#f3e4bc" stroke-width="8" stroke-linejoin="round" opacity="0.56"/>
+  <path d="M-299 165 L480 615 L1259 165" fill="none" stroke="#c9a86a" stroke-width="10" stroke-linejoin="round" opacity="0.67"/>
+  <path d="M-299 189 L480 639 L1259 189" fill="none" stroke="#f3e4bc" stroke-width="6" stroke-linejoin="round" opacity="0.60"/>
+  <path d="M-299 216 L480 666 L1259 216" fill="none" stroke="#b89656" stroke-width="8" stroke-linejoin="round" opacity="0.65"/>
+  <path d="M-299 238 L480 688 L1259 238" fill="none" stroke="#f3e4bc" stroke-width="13" stroke-linejoin="round" opacity="0.53"/>
+  <path d="M-299 270 L480 720 L1259 270" fill="none" stroke="#c9a86a" stroke-width="6" stroke-linejoin="round" opacity="0.69"/>
+  <path d="M-299 288 L480 738 L1259 288" fill="none" stroke="#c9a86a" stroke-width="12" stroke-linejoin="round" opacity="0.44"/>
+  <path d="M-299 321 L480 771 L1259 321" fill="none" stroke="#b89656" stroke-width="11" stroke-linejoin="round" opacity="0.67"/>
+  <path d="M-299 344 L480 794 L1259 344" fill="none" stroke="#b89656" stroke-width="14" stroke-linejoin="round" opacity="0.40"/>
+  <path d="M-299 370 L480 820 L1259 370" fill="none" stroke="#c9a86a" stroke-width="5" stroke-linejoin="round" opacity="0.43"/>
+  <path d="M-299 403 L480 853 L1259 403" fill="none" stroke="#b89656" stroke-width="12" stroke-linejoin="round" opacity="0.65"/>
+  <path d="M-299 423 L480 873 L1259 423" fill="none" stroke="#b89656" stroke-width="10" stroke-linejoin="round" opacity="0.54"/>
+  <path d="M-299 448 L480 898 L1259 448" fill="none" stroke="#f3e4bc" stroke-width="13" stroke-linejoin="round" opacity="0.59"/>
+  <path d="M-299 481 L480 931 L1259 481" fill="none" stroke="#dcc28a" stroke-width="14" stroke-linejoin="round" opacity="0.58"/>
+  <path d="M-299 498 L480 948 L1259 498" fill="none" stroke="#dcc28a" stroke-width="14" stroke-linejoin="round" opacity="0.67"/>
+  <path d="M-299 528 L480 978 L1259 528" fill="none" stroke="#f3e4bc" stroke-width="10" stroke-linejoin="round" opacity="0.70"/>
+  <path d="M-299 551 L480 1001 L1259 551" fill="none" stroke="#c9a86a" stroke-width="5" stroke-linejoin="round" opacity="0.65"/>
+  <path d="M-299 585 L480 1035 L1259 585" fill="none" stroke="#c9a86a" stroke-width="7" stroke-linejoin="round" opacity="0.37"/>
+  <path d="M-299 66 L480 516 L1259 66 L1000 -40 L-40 -40 Z" fill="url(#spole)"/>
+  <path d="M-299 32 L480 482 L1259 32" fill="none" stroke="#8c9c9e" stroke-width="6" stroke-linejoin="round" opacity="0.53"/>
+  <path d="M-299 2 L480 452 L1259 2" fill="none" stroke="#8c9c9e" stroke-width="9" stroke-linejoin="round" opacity="0.53"/>
+  <path d="M-299 -34 L480 416 L1259 -34" fill="none" stroke="#6e7e88" stroke-width="7" stroke-linejoin="round" opacity="0.56"/>
+  <path d="M-299 -57 L480 393 L1259 -57" fill="none" stroke="#6e7e88" stroke-width="6" stroke-linejoin="round" opacity="0.31"/>
+  <path d="M-299 -98 L480 352 L1259 -98" fill="none" stroke="#8c9c9e" stroke-width="9" stroke-linejoin="round" opacity="0.31"/>
+  <path d="M-299 -126 L480 324 L1259 -126" fill="none" stroke="#b4beb0" stroke-width="6" stroke-linejoin="round" opacity="0.38"/>
+  <path d="M-299 -150 L480 300 L1259 -150" fill="none" stroke="#b4beb0" stroke-width="7" stroke-linejoin="round" opacity="0.59"/>
+  <path d="M-299 -178 L480 272 L1259 -178" fill="none" stroke="#b4beb0" stroke-width="7" stroke-linejoin="round" opacity="0.56"/>
+  <path d="M-299 -214 L480 236 L1259 -214" fill="none" stroke="#6e7e88" stroke-width="9" stroke-linejoin="round" opacity="0.33"/>
+  <path d="M-299 -237 L480 213 L1259 -237" fill="none" stroke="#6e7e88" stroke-width="6" stroke-linejoin="round" opacity="0.49"/>
+  <path d="M-299 88 L480 538 L1259 88" fill="none" stroke="#5e6a66" stroke-width="52" stroke-linejoin="round" opacity="0.35"/>
+  <path d="M-299 88 L480 538 L1259 88" fill="none" stroke="#efe6c8" stroke-width="38" stroke-linejoin="round"/>
+  <path d="M-299 80 L480 530 L1259 80" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M-299 98 L480 548 L1259 98" fill="none" stroke="#c9b484" stroke-width="3" stroke-linejoin="round" stroke-dasharray="30 18" opacity="0.7"/>
+</svg>

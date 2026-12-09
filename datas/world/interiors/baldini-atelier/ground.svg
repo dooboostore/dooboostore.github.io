@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <!-- 발디니의 작업실 — 퐁토샹주 다리 위 가게 안쪽. 뒷벽 향료 선반, 가운데 조향대, 구리 증류기, 센강이 보이는 창, 바닥의 양탄자 -->
+  <defs>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="plank" width="60" height="24" patternUnits="userSpaceOnUse">
+      <rect width="60" height="24" fill="#c49a6a"/><path d="M0 12 H60 M0 0 H60" stroke="#a87c50" stroke-width="1.6"/><path d="M22 0 V12 M48 12 V24" stroke="#a87c50" stroke-width="1.4"/>
+      <path d="M6 5 q6 -2 12 0 M30 17 q6 -2 12 0" stroke="#b88c5c" stroke-width="0.8" fill="none"/>
+    </pattern>
+    <pattern id="paper" width="28" height="28" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="#efe0c4"/><path d="M14 4 q3 4 0 8 q-3 4 0 8" stroke="#d9c4a0" stroke-width="1.2" fill="none"/><circle cx="4" cy="22" r="1.4" fill="#e3caa8"/><circle cx="24" cy="8" r="1.4" fill="#e3caa8"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="640" fill="#c49a6a"/>
+  <rect x="-20" y="-20" width="1000" height="640" fill="url(#plank)"/>
+  <rect x="-20" y="-20" width="1000" height="210" fill="url(#paper)"/>
+  <rect x="-20" y="182" width="1000" height="16" fill="#8a6244" stroke="#5b4636" stroke-width="2"/>
+  <g stroke="#5b4636" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="420" y="36" width="70" height="104" rx="6" fill="#bfe0ee"/>
+    <path d="M420 104 Q455 96 490 104 L490 140 L420 140 Z" fill="#8cc4dc" stroke="none"/>
+    <path d="M426 96 L438 80 L450 96 Z M458 96 L472 76 L486 96 Z" fill="#6f7f8e" stroke-width="1.2"/>
+    <rect x="420" y="36" width="70" height="104" rx="6" fill="none"/>
+    <path d="M455 36 V140 M420 88 H490" stroke-width="2"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.4" fill="none"><path d="M428 112 q6 -3 12 0 M460 124 q6 -3 12 0"/></g>
+  <g stroke="#5b4636" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="520" y="36" width="70" height="104" rx="6" fill="#bfe0ee"/>
+    <path d="M520 104 Q555 96 590 104 L590 140 L520 140 Z" fill="#8cc4dc" stroke="none"/>
+    <path d="M526 96 L538 80 L550 96 Z M558 96 L572 76 L586 96 Z" fill="#6f7f8e" stroke-width="1.2"/>
+    <rect x="520" y="36" width="70" height="104" rx="6" fill="none"/>
+    <path d="M555 36 V140 M520 88 H590" stroke-width="2"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.4" fill="none"><path d="M528 112 q6 -3 12 0 M560 124 q6 -3 12 0"/></g>
+  <path d="M406 28 Q394 90 412 150 M604 28 Q616 90 598 150" stroke="#b84a5a" stroke-width="12" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <path d="M420 198 L590 198 L700 470 L330 470 Z" fill="#fff6d0" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="2.4"><rect x="300" y="390" width="360" height="150" rx="10" fill="#9a4a5a"/></g>
+  <rect x="316" y="404" width="328" height="122" rx="6" fill="none" stroke="#e9c45a" stroke-width="3" stroke-dasharray="10 6"/>
+  <path d="M480 420 L540 465 L480 510 L420 465 Z" fill="#c96a6a" stroke="#e9c45a" stroke-width="2"/>
+  <g fill="#f3a3b8" opacity="0.8"><circle cx="700" cy="560" r="3"/><circle cx="712" cy="566" r="2.4"/><circle cx="240" cy="520" r="2.6"/></g>
+</svg>

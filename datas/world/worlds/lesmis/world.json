@@ -1,0 +1,110 @@
+{
+ "radiusKm": 6371,
+ "surface": [
+  "#c6dbd4",
+  "#8fb2ae"
+ ],
+ "glow": "#f2e6c8",
+ "countries": "../earth/countries.json",
+ "land": [
+  "#efe2c2"
+ ],
+ "border": "#efe2c2",
+ "features": "features.json",
+ "styles": {
+  "river": {
+   "stroke": "#6fa8c4",
+   "opacity": 0.95
+  },
+  "border1815": {
+   "stroke": "#b8524a",
+   "opacity": 0.75
+  },
+  "city": {
+   "fill": "#b8524a",
+   "stroke": "#fbf6e6",
+   "opacity": 0.95
+  },
+  "battle": {
+   "fill": "#5a5a62",
+   "stroke": "#fbf6e6",
+   "opacity": 0.9
+  },
+  "forest": {
+   "fill": "#a8c08a",
+   "opacity": 0.7
+  }
+ },
+ "spin": 1.8,
+ "radio": false,
+ "traffic": [
+  {
+   "use": "lesmis/vehicle/frigate.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "툴롱 → 알제 프리깃함",
+    "en": "Frigate, Toulon → Algiers",
+    "zh": "土伦→阿尔及尔护卫舰"
+   },
+   "dur": 220,
+   "count": 1,
+   "pingpong": true,
+   "size": 26,
+   "path": [
+    [
+     5.93,
+     42.95
+    ],
+    [
+     5.7,
+     41.6
+    ],
+    [
+     5.3,
+     40.2
+    ],
+    [
+     4.8,
+     38.6
+    ],
+    [
+     4.0,
+     37.6
+    ],
+    [
+     3.1,
+     36.9
+    ]
+   ]
+  },
+  {
+   "use": "lesmis/vehicle/frigate.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "르아브르 → 포츠머스 범선",
+    "en": "Sailing ship, Le Havre → Portsmouth",
+    "zh": "勒阿弗尔→朴茨茅斯帆船"
+   },
+   "dur": 160,
+   "count": 1,
+   "pingpong": true,
+   "size": 22,
+   "path": [
+    [
+     -0.2,
+     49.75
+    ],
+    [
+     -0.6,
+     50.1
+    ],
+    [
+     -1.05,
+     50.55
+    ]
+   ]
+  }
+ ]
+}

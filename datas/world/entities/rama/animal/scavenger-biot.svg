@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 15"><style>
+    @keyframes s4roud0_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.3px)}100%{transform:translate(0px, 0px)}}
+    @keyframes s4roud0_1{0%{transform:translate(4.8px, 9.6px) rotate(-6deg) translate(-4.8px, -9.6px)}50%{transform:translate(4.8px, 9.6px) rotate(8deg) translate(-4.8px, -9.6px)}100%{transform:translate(4.8px, 9.6px) rotate(-6deg) translate(-4.8px, -9.6px)}}
+    .s4roud0e2{transform-box:view-box;transform-origin:0 0;animation:s4roud0_0 0.6s linear 0s infinite}
+    .s4roud0e3{transform-box:view-box;transform-origin:0 0;animation:s4roud0_1 1.6s linear 0s infinite}
+  </style>
+  <!-- 청소부 바이오트: 떨어진 부스러기를 주워 원통해에 던져 넣는 부지런한 일꾼. 둥근 초록빛 몸 위에 그물 바구니(안에 주운 조각들), 앞쪽 긴 코 호스가 땅을 훑으며 좌우로 흔들려요. 몸 둘레 작은 다리 여섯이 종종걸음, 옆구리엔 셋 무늬 -->
+  <ellipse cx="10" cy="14.4" rx="7" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g class="s4roud0e2">
+    
+    <g stroke="#2f4a3e" stroke-width="0.35" stroke-linecap="round" fill="none">
+      <path d="M5.6 11.6 L4.8 14 M7.4 12.2 L7 14.2 M9.2 12.4 L9.2 14.3 M11 12.4 L11.2 14.3 M12.8 12.2 L13.4 14.2 M14.6 11.6 L15.6 14" stroke-width="0.8"/>
+      <path d="M5.6 11.6 L4.8 14 M7.4 12.2 L7 14.2 M9.2 12.4 L9.2 14.3 M11 12.4 L11.2 14.3 M12.8 12.2 L13.4 14.2 M14.6 11.6 L15.6 14" stroke="#7fb89a" stroke-width="0.35"/>
+    </g>
+    <!-- 바구니 -->
+    <g stroke="#2f4a3e" stroke-width="0.3" stroke-linejoin="round">
+      <path d="M6.6 6.6 L7.2 2.8 L14.4 2.8 L15 6.6 Z" fill="#e8efe6" fill-opacity="0.6"/>
+      <path d="M7.4 3.2 L8.6 2.2 L9.4 3 Z" fill="#c0504a"/>
+      <rect x="9.8" y="2" width="1.4" height="1" rx="0.2" fill="#a8b0b8" transform="rotate(-12 10.5 2.5)"/>
+      <path d="M11.8 2.6 Q12.6 1.6 13.4 2.6 Z" fill="#f2c14e"/>
+      <circle cx="13.8" cy="2.7" r="0.45" fill="#7fb8e0"/>
+    </g>
+    <path d="M7.4 4 L14.6 4 M7.1 5.2 L14.8 5.2 M8.8 2.8 L8.6 6.6 M10.8 2.8 L10.8 6.6 M12.8 2.8 L13 6.6" stroke="#5a8a70" stroke-width="0.2"/>
+    <!-- 몸 -->
+    <path d="M4.6 11.2 C4.2 8 6.2 6.2 10 6.2 C13.8 6.2 15.8 8 15.4 11.2 Q10 13 4.6 11.2 Z" fill="#6aa888" stroke="#2f4a3e" stroke-width="0.45" stroke-linejoin="round"/>
+    <path d="M5.4 7.8 Q7.4 6.8 10 6.8" fill="none" stroke="#a8dcc0" stroke-width="0.5" stroke-linecap="round"/>
+    <path d="M4.9 10.4 Q10 11.8 15.1 10.4" fill="none" stroke="#4a8a6a" stroke-width="0.4"/>
+    <g fill="#d6f0e2"><circle cx="8.6" cy="9.2" r="0.32"/><circle cx="10" cy="9.4" r="0.32"/><circle cx="11.4" cy="9.2" r="0.32"/></g>
+    <!-- 눈 -->
+    <g stroke="#2f4a3e" stroke-width="0.22"><circle cx="5.8" cy="8.4" r="0.6" fill="#fff8d0"/></g>
+    <circle cx="5.65" cy="8.45" r="0.3" fill="#1e2a26"/><circle cx="5.55" cy="8.3" r="0.1" fill="#fff"/>
+    <!-- 코 호스: 흔들 -->
+    <g class="s4roud0e3">
+      
+      <path d="M4.8 9.6 C3 9.8 1.8 11 1.6 13.4" fill="none" stroke="#2f4a3e" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M4.8 9.6 C3 9.8 1.8 11 1.6 13.4" fill="none" stroke="#7fb89a" stroke-width="0.6" stroke-linecap="round"/>
+      <path d="M3.6 9.9 L3.8 10.5 M2.7 10.5 L3.1 10.9 M2.1 11.6 L2.6 11.8" stroke="#2f4a3e" stroke-width="0.2"/>
+      <ellipse cx="1.6" cy="13.6" rx="0.8" ry="0.4" fill="#4a8a6a" stroke="#2f4a3e" stroke-width="0.25"/>
+    </g>
+  </g>
+</svg>

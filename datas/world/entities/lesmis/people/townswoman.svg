@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes s11c2o3t_0{0%{transform:translate(0px, 0px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(0px, -0.13px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(0px, 0px)}}
+    @keyframes s11c2o3t_1{0%{transform:translate(12px, 13.4px) rotate(-6deg) translate(-12px, -13.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(12px, 13.4px) rotate(6deg) translate(-12px, -13.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(12px, 13.4px) rotate(-6deg) translate(-12px, -13.4px)}}
+    @keyframes s11c2o3t_2{0%{transform:translate(8px, 9px) rotate(-2deg) translate(-8px, -9px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(8px, 9px) rotate(2deg) translate(-8px, -9px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(8px, 9px) rotate(-2deg) translate(-8px, -9px)}}
+    @keyframes s11c2o3t_3{0%{ry:0.5px}91%{ry:0.5px}94%{ry:0.06px}100%{ry:0.5px}}
+    @keyframes s11c2o3t_4{0%{ry:0.5px}91%{ry:0.5px}94%{ry:0.06px}100%{ry:0.5px}}
+    .s11c2o3te5{transform-box:view-box;transform-origin:0 0;animation:s11c2o3t_0 3.2s linear 0s infinite}
+    .s11c2o3te6{transform-box:view-box;transform-origin:0 0;animation:s11c2o3t_1 3.2s linear 0s infinite}
+    .s11c2o3te7{transform-box:view-box;transform-origin:0 0;animation:s11c2o3t_2 4.8s linear 0s infinite}
+    .s11c2o3te8{animation:s11c2o3t_3 4.2s linear 0s infinite}
+    .s11c2o3te9{animation:s11c2o3t_4 4.2s linear 0s infinite}
+  </style>
+  <!-- 1830년대 마을 여인 (빨래꾼·장사꾼·여공): 주름 장식 흰 모브 모자, 어깨에 두른 체크 숄, 소매 걷은 블라우스, 긴 치마와 앞치마, 팔에 건 버들 바구니(빵·사과). 걸음마다 바구니가 흔들린다. 숄·치마 색은 사람마다 다르다 -->
+  <ellipse cx="8" cy="23.3" rx="4.8" ry="0.6" fill="#3b2a22" opacity="0.2"/>
+  <g class="s11c2o3te5">
+    
+    <g stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="6.6" cy="22.9" rx="0.95" ry="0.4" fill="#5a4436"/>
+      <ellipse cx="9.4" cy="22.9" rx="0.95" ry="0.4" fill="#5a4436"/>
+      <path d="M5.4 14.6 Q8 14 10.6 14.6 Q11.8 18.2 12.4 22.4 Q8 23.3 3.6 22.4 Q4.2 18.2 5.4 14.6 Z" fill="var(--skirt, #6a7fa8)"/>
+      <path d="M6 15 Q8 14.6 10 15 L10.6 21.6 Q8 22.1 5.4 21.6 Z" fill="var(--apron, #efe8d6)"/>
+    </g>
+    <path d="M10.2 15.2 Q11.2 18.4 11.8 22.3 L12.4 22.4 Q11.8 18.2 10.6 14.6 Z" fill="#000" opacity="0.15"/>
+    <path d="M4.8 18 Q4.4 20 4.2 22 M11.2 18 Q11.6 20 11.8 22 M7 16 Q6.9 18.6 6.7 21.6 M9 16 Q9.1 18.6 9.3 21.6" stroke="#000" stroke-opacity="0.13" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+    <!-- 블라우스 몸통 -->
+    <path d="M5.4 11.2 Q8 10.4 10.6 11.2 Q10.9 13.2 10.6 15 Q8 15.6 5.4 15 Q5.1 13.2 5.4 11.2 Z" fill="#f4efe4" stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M5.4 14.4 Q8 15 10.6 14.4 L10.6 15.1 Q8 15.7 5.4 15.1 Z" fill="var(--skirt, #6a7fa8)" stroke="#4a3a36" stroke-width="0.24"/>
+    <!-- 체크 숄 -->
+    <path d="M4.8 11.4 Q8 9.8 11.2 11.4 Q11.4 12.8 10.6 13.4 L8 14.6 L5.4 13.4 Q4.6 12.8 4.8 11.4 Z" fill="var(--shawl, #c9604a)" stroke="#4a3a36" stroke-width="0.34" stroke-linejoin="round"/>
+    <path d="M5.6 11.2 L6.6 13.8 M7.2 10.8 L8 14.4 M8.8 10.8 L8.6 14.2 M10.4 11.2 L9.6 13.8 M5 12.2 Q8 11.2 11 12.2 M5.4 13.2 Q8 12.4 10.6 13.2" stroke="#fff" stroke-opacity="0.3" stroke-width="0.18" fill="none"/>
+    <path d="M7.6 14.4 L7.4 15.2 M8 14.6 L8 15.4 M8.4 14.4 L8.6 15.2" stroke="var(--shawl, #c9604a)" stroke-width="0.24" stroke-linecap="round"/>
+    <!-- 팔: 한쪽 팔에 바구니 -->
+    <g stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M5 11.6 Q3.8 12.4 3.8 14.4 L4 15.8 L5.2 15.7 L5.2 14.2 Q5.2 13 5.8 12.4 Z" fill="#f4efe4"/>
+      <ellipse cx="4.6" cy="16.2" rx="0.58" ry="0.5" fill="var(--skin, #f0cdb0)"/>
+      <path d="M11 11.6 Q12.4 12.4 12.4 14 L11.4 14.8 L10.8 14.2 L11.4 13.6 Q11.2 12.8 10.4 12.4 Z" fill="#f4efe4"/>
+      <ellipse cx="11" cy="14.6" rx="0.55" ry="0.48" fill="var(--skin, #f0cdb0)"/>
+    </g>
+    <g class="s11c2o3te6">
+      
+      <path d="M10.6 15.2 Q12 12.2 13.6 15.2" fill="none" stroke="#4a3a36" stroke-width="0.6" stroke-linecap="round"/>
+      <path d="M10.6 15.2 Q12 12.2 13.6 15.2" fill="none" stroke="#c9a46a" stroke-width="0.34" stroke-linecap="round"/>
+      <circle cx="11.6" cy="14.9" r="0.55" fill="#d8504a" stroke="#4a3a36" stroke-width="0.16"/>
+      <ellipse cx="12.7" cy="14.8" rx="0.8" ry="0.45" fill="#e0a65e" stroke="#4a3a36" stroke-width="0.16"/>
+      <path d="M10.2 15 L14 15 L13.4 17.2 Q12.1 17.6 10.8 17.2 Z" fill="#c9a46a" stroke="#4a3a36" stroke-width="0.3" stroke-linejoin="round"/>
+      <path d="M10.5 15.8 L13.7 15.8 M10.7 16.6 L13.5 16.6 M11.2 15 L11.4 17.3 M12.1 15 L12.1 17.4 M13 15 L12.8 17.3" stroke="#9a7a48" stroke-width="0.14"/>
+    </g>
+    <!-- 목 -->
+    <path d="M7.4 8.9 L7.45 10.7 Q8 11 8.55 10.7 L8.6 8.9 Z" fill="var(--skin, #f0cdb0)" stroke="#4a3a36" stroke-width="0.3"/>
+    <path d="M7.45 9.4 Q8 9.8 8.55 9.4 L8.55 9.8 Q8 10.2 7.45 9.8 Z" fill="#000" opacity="0.1"/>
+    <!-- 머리 -->
+    <g class="s11c2o3te7">
+      
+      <path d="M4.8 6 Q4.7 2.9 8 2.8 Q11.3 2.9 11.2 6 Q11.3 8.4 9.9 9.2 Q8 10 6.1 9.2 Q4.7 8.4 4.8 6 Z" fill="var(--skin, #f0cdb0)" stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round"/>
+      <path d="M4.8 7 Q4.4 5 5.2 4.2 L6 4.8 Q5.2 5.6 4.8 7 Z M11.2 7 Q11.6 5 10.8 4.2 L10 4.8 Q10.8 5.6 11.2 7 Z" fill="var(--hair, #7a4e32)" stroke="#4a3a36" stroke-width="0.24" stroke-linejoin="round"/>
+      <path d="M5.2 4.6 Q8 3.6 10.8 4.6 Q9.6 5 8 4.8 Q6.4 5 5.2 4.6 Z" fill="var(--hair, #7a4e32)" stroke="#4a3a36" stroke-width="0.22"/>
+      <!-- 모브 모자: 둥근 천 + 주름 테 -->
+      <path d="M4.4 4.8 Q4 1.2 8 1.1 Q12 1.2 11.6 4.8 Q8 3.6 4.4 4.8 Z" fill="#fbf9f2" stroke="#4a3a36" stroke-width="0.32" stroke-linejoin="round"/>
+      <path d="M4.1 4.8 Q4.5 4.2 5 4.6 Q5.5 4 6.1 4.4 Q6.7 3.8 7.4 4.2 Q8 3.7 8.6 4.2 Q9.3 3.8 9.9 4.4 Q10.5 4 11 4.6 Q11.5 4.2 11.9 4.8" fill="none" stroke="#4a3a36" stroke-width="0.26" stroke-linejoin="round"/>
+      <path d="M4.6 3.2 Q8 2.4 11.4 3.2" stroke="var(--ribbon, #6a9a6a)" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+      <path d="M6 1.8 Q7 1.4 8 1.5" stroke="#d8d4ca" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+      <!-- 얼굴 -->
+      <path d="M6 5.7 Q6.7 5.4 7.3 5.7 M8.7 5.7 Q9.3 5.4 10 5.7" stroke="var(--hair, #7a4e32)" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+      <g fill="#3a2a2a">
+        <ellipse cx="6.7" cy="6.6" rx="0.42" ry="0.5" class="s11c2o3te8"/>
+        <ellipse cx="9.3" cy="6.6" rx="0.42" ry="0.5" class="s11c2o3te9"/>
+      </g>
+      <circle cx="6.85" cy="6.38" r="0.15" fill="#fff"/><circle cx="9.45" cy="6.38" r="0.15" fill="#fff"/>
+      <path d="M8 6.9 Q8.3 7.4 8 7.6" stroke="#000" stroke-opacity="0.15" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+      <path d="M7.3 8.2 Q8 8.8 8.7 8.2" stroke="#c0605a" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+      <ellipse cx="5.8" cy="7.7" rx="0.65" ry="0.36" fill="#f19a96" opacity="0.5"/><ellipse cx="10.2" cy="7.7" rx="0.65" ry="0.36" fill="#f19a96" opacity="0.5"/>
+    </g>
+  </g>
+</svg>

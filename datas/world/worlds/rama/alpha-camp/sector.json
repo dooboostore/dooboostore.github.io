@@ -1,0 +1,16 @@
+{
+  "local": {"size": [960, 640], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "rama/structure/camp-light.svg", "at": [[300, 410], [660, 420], [300, 520], [660, 530]], "scale": 3.2},
+    {"use": "rama/structure/supply-sled.svg", "at": [[548, 384], [418, 524]], "scale": 3.2},
+    {"use": "rama/people/norton.svg", "count": 1, "area": [400, 400, 160, 100], "scale": 2.3, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "rama/people/karl-mercer.svg", "count": 1, "area": [360, 330, 240, 80], "scale": 2.3, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "rama/people/boris-rodrigo.svg", "count": 1, "area": [430, 505, 130, 50], "scale": 2.3, "spacing": 20, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}},
+    {"use": "rama/animal/spider-biot.svg", "count": 2, "area": [140, 380, 680, 200], "scale": 2.2, "spacing": 80, "behavior": {"type": "wander", "speed": 9, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "알파 계단", "en": "Stairway Alpha", "zh": "阿尔法阶梯"}, "at": [640, 150], "size": 13, "info": {"emoji": "🪜", "kind": "지명", "title": {"ko": "알파 계단", "en": "Stairway Alpha", "zh": "阿尔法阶梯"}, "desc": {"ko": "허브에서 평원까지 이어진 세 계단 가운데 하나예요. 위쪽은 사다리처럼 가파르고, 내려올수록 중력이 세지며 계단이 넓고 완만해져요. 탐사대가 가장 먼저 걸어 내려온 길이에요.", "en": "One of the three stairways from the Hub to the plain. Steep as a ladder at the top, it widens and flattens as gravity grows on the way down. The first path the explorers walked.", "zh": "从枢纽通往平原的三道阶梯之一。上段陡得像梯子，越往下重力越强，台阶也越宽越缓。这是探险队最先走下来的路。"}}},
+    {"text": {"ko": "캠프 알파", "en": "Camp Alpha", "zh": "阿尔法营地"}, "at": [480, 600], "size": 12, "info": {"emoji": "⛺", "kind": "지명", "title": {"ko": "캠프 알파", "en": "Camp Alpha", "zh": "阿尔法营地"}, "desc": {"ko": "알파 계단 아래 탐사대의 첫 기지예요. 텐트 두 동과 조명탑 넷, 짐 썰매가 있어요. 라마의 '해'가 켜지기 전까지 이곳 불빛만이 어둠 속에서 반짝였어요.", "en": "The explorers' first base, at the foot of Stairway Alpha: two tents, four floodlights and the supply sleds. Until Rama's suns came on, these lights were the only glow in the dark.", "zh": "阿尔法阶梯脚下探险队的第一个基地，有两顶帐篷、四座照明塔和物资雪橇。在拉玛的“太阳”亮起之前，只有这里的灯光在黑暗中闪烁。"}}},
+    {"text": {"ko": "북쪽 그릇 테라스", "en": "Northern Bowl Terraces", "zh": "北碗平台"}, "at": [180, 120], "size": 11, "info": {"emoji": "🥣", "kind": "지명", "title": {"ko": "북쪽 그릇 테라스", "en": "Northern Bowl Terraces", "zh": "北碗平台"}, "desc": {"ko": "북쪽 그릇 벽을 고리처럼 두른 넓은 턱이에요. 계단을 내려가다 이 턱마다 쉬어 갈 수 있어요.", "en": "Broad ledges that ring the wall of the Northern Bowl. Coming down the stairway, you can rest on each one.", "zh": "像圆环一样环绕北碗壁的宽阔平台。走下阶梯时，可以在每一层平台上歇歇脚。"}}}
+  ]
+}

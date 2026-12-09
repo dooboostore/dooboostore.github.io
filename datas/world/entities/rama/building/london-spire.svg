@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 26"><style>
+    @keyframes s902wab_0{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-24}}
+    @keyframes s902wab_1{0%{opacity:0.1}50%{opacity:0.6}100%{opacity:0.1}}
+    .s902wabe2{animation:s902wab_0 3.2s linear 0s infinite}
+    .s902wabe3{animation:s902wab_1 3s linear 0s infinite}
+  </style>
+  <!-- 라마 도시의 세모 탑: 밑면이 정삼각형인 가느다란 기둥이 위로 갈수록 좁아지다 뾰족하게 끝나요. 두 면이 보이고(밝은 면·그늘진 면), 층마다 가는 띠 홈, 가운데 모서리를 따라 빛이 아래에서 위로 천천히 타고 올라가요. 꼭대기 작은 수정 -->
+  <ellipse cx="6" cy="25.2" rx="4.6" ry="0.7" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#4a4e58" stroke-width="0.4" stroke-linejoin="round">
+    <path d="M1.4 24.4 L6 25 L6 3.6 Z" fill="var(--wall, #d2d6de)"/>
+    <path d="M6 25 L10.6 24.4 L6 3.6 Z" fill="var(--wall, #d2d6de)"/>
+    <path d="M6 25 L10.6 24.4 L6 3.6 Z" fill="#2a3040" opacity="0.3"/>
+  </g>
+  <g stroke="#5a6070" stroke-width="0.22" opacity="0.6" fill="none">
+    <path d="M2.4 20 L6 20.4 L9.6 20 M3.3 15.8 L6 16.1 L8.7 15.8 M4.1 11.8 L6 12 L7.9 11.8 M4.9 7.8 L6 7.9 L7.1 7.8"/>
+  </g>
+  <path d="M6 25 L6 3.6" stroke="#bff4ff" stroke-width="0.4" stroke-linecap="round" stroke-dasharray="2 22" class="s902wabe2">
+    
+  </path>
+  <path d="M2.6 23.4 L5.4 6" stroke="#ffffff" stroke-width="0.35" opacity="0.4" stroke-linecap="round"/>
+  <path d="M6 1 L6.9 3 L6 4.4 L5.1 3 Z" fill="#bfefff" stroke="#4a6a8a" stroke-width="0.25" stroke-linejoin="round"/>
+  <circle cx="6" cy="2.6" r="1.2" fill="#dff8ff" opacity="0.4" class="s902wabe3"/>
+</svg>

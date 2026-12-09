@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 16"><style>
+    @keyframes pffl_a{0%,100%{transform:skewX(0)}50%{transform:skewX(-3deg)}}
+    .pffl-a{transform-origin:11px 5px;animation:pffl_a 3.6s ease-in-out infinite}
+  </style>
+  <!-- 그라스 꽃 시장 좌판: 플라스 오 제르의 아침 꽃시장. 줄무늬 천막 아래 양동이마다 장미·재스민·튜베로즈·미모사·라벤더 다발, 나무 상자엔 말린 꽃잎 봉지. 천막과 꽃 색은 vars -->
+  <ellipse cx="11" cy="15.4" rx="10.6" ry="0.6" fill="#3b2e24" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2.4 15 L2.4 4.6 M19.6 15 L19.6 4.6" fill="none" stroke-width="0.6"/>
+    <g class="pffl-a"><path d="M0.8 5.6 L2.6 2 L19.4 2 L21.2 5.6 Z" fill="#fbf3e2"/></g>
+    <rect x="1.4" y="10.4" width="19.2" height="1.4" rx="0.3" fill="#b88a56"/>
+    <path d="M2.6 11.8 L2.6 15 M19.4 11.8 L19.4 15 M11 11.8 L11 15" stroke-width="0.6"/>
+    <!-- 꽃 양동이 -->
+    <path d="M2.8 10.4 L3.1 8.4 L5.5 8.4 L5.8 10.4 Z M6.6 10.4 L6.9 8.4 L9.3 8.4 L9.6 10.4 Z M10.4 10.4 L10.7 8.4 L13.1 8.4 L13.4 10.4 Z M14.2 10.4 L14.5 8.4 L16.9 8.4 L17.2 10.4 Z" fill="#a8b4bc"/>
+    <path d="M17.8 10.4 L17.8 8.6 L20.2 8.6 L20.2 10.4 Z" fill="#c99a5a"/>
+  </g>
+  <g class="pffl-a" fill="var(--stripe, #e8607e)"><path d="M3.6 2 L4.9 2 L4.1 5.6 L2.6 5.6 Z M7.4 2 L8.7 2 L8.3 5.6 L6.8 5.6 Z M11.2 2 L12.5 2 L12.5 5.6 L11 5.6 Z M15 2 L16.3 2 L16.7 5.6 L15.2 5.6 Z"/></g>
+  <path d="M0.8 5.6 Q2 6.4 3.2 5.6 Q4.4 6.4 5.6 5.6 Q6.8 6.4 8 5.6 Q9.2 6.4 10.4 5.6 Q11.6 6.4 12.8 5.6 Q14 6.4 15.2 5.6 Q16.4 6.4 17.6 5.6 Q18.8 6.4 21.2 5.6" fill="none" stroke="#5b4636" stroke-width="0.3"/>
+  <!-- 꽃다발: 장미, 재스민, 미모사, 라벤더 -->
+  <g stroke="#5b4636" stroke-width="0.15">
+    <g fill="#e8607e"><circle cx="3.6" cy="7.4" r="0.6"/><circle cx="4.6" cy="7" r="0.6"/><circle cx="4.2" cy="7.9" r="0.55"/><circle cx="5.2" cy="7.8" r="0.5"/></g>
+    <g fill="#fffdf4"><circle cx="7.4" cy="7.4" r="0.45"/><circle cx="8.2" cy="7" r="0.45"/><circle cx="8.8" cy="7.6" r="0.45"/><circle cx="7.9" cy="7.9" r="0.45"/></g>
+    <g fill="#f6d43a"><circle cx="11.2" cy="7.2" r="0.5"/><circle cx="12" cy="6.8" r="0.5"/><circle cx="12.6" cy="7.5" r="0.5"/><circle cx="11.7" cy="7.9" r="0.45"/></g>
+  </g>
+  <g stroke="#9a7ac8" stroke-width="0.4" stroke-linecap="round"><path d="M14.8 8.4 L14.6 6.4 M15.4 8.4 L15.4 6 M16 8.4 L16.2 6.2 M16.5 8.4 L16.9 6.6"/></g>
+  <g stroke="#6aa84f" stroke-width="0.2"><path d="M4 8.4 L4 7.8 M8 8.4 L8 7.8 M12 8.4 L12 7.8"/></g>
+  <g fill="#fbf3e0" stroke="#5b4636" stroke-width="0.15"><rect x="18.1" y="7.6" width="0.9" height="1.1" rx="0.2"/><rect x="19.1" y="7.8" width="0.9" height="1" rx="0.2"/></g>
+  <g fill="#f3a3b8"><circle cx="18.55" cy="8.2" r="0.2"/></g><g fill="#b48ad8"><circle cx="19.55" cy="8.3" r="0.2"/></g>
+  <!-- 받침 아래 꽃잎 바구니 -->
+  <g stroke="#5b4636" stroke-width="0.3"><path d="M4 15 L4.4 12.8 L8.4 12.8 L8.8 15 Z M13.6 15 L14 12.8 L17.6 12.8 L18 15 Z" fill="#d8b070"/></g>
+  <path d="M4.2 12.8 Q6.4 11.8 8.6 12.8 Z" fill="#f3a3b8" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M13.8 12.8 Q15.8 11.8 17.8 12.8 Z" fill="#b48ad8" stroke="#5b4636" stroke-width="0.2"/>
+  <g stroke="#a36a2e" stroke-width="0.18"><path d="M4.4 13.8 H8.4 M14 13.8 H17.6"/></g>
+</svg>

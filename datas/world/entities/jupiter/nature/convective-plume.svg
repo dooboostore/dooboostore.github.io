@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -8 20 16" data-foot="0.5 0.5"><style>
+    @keyframes jcp_boil{0%,100%{transform:scale(0.94)}50%{transform:scale(1.06)}}
+    @keyframes jcp_boil2{0%,100%{transform:scale(1.05)}50%{transform:scale(0.92)}}
+    .jcp-a{transform-box:fill-box;transform-origin:50% 50%;animation:jcp_boil 4.6s ease-in-out infinite}
+    .jcp-b{transform-box:fill-box;transform-origin:50% 50%;animation:jcp_boil2 3.8s ease-in-out infinite}
+  </style>
+  <!-- 목성 암모니아 구름 기둥 (위에서 본 모습): 따뜻한 아래 공기가 솟구쳐 올라 꼭대기에서 얼어붙은 하얀 암모니아 얼음 구름. 몽글몽글 끓어오르며, 바람에 한쪽으로 꼬리가 끌린다 -->
+  <path d="M-2 2.6 C2 4.6 7 4.4 9.6 2.4" fill="none" stroke="#f3e6cc" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="0.6" cy="1.6" rx="6.6" ry="3.6" fill="#7a5a40" opacity="0.18"/>
+  <g class="jcp-a" stroke="#a88a6a" stroke-width="0.45">
+    <circle cx="-3" cy="0.2" r="3" fill="#f6efe2"/><circle cx="1" cy="-1.4" r="3.6" fill="#fbf6ec"/><circle cx="4" cy="0.8" r="2.6" fill="#f6efe2"/>
+  </g>
+  <g class="jcp-b"><circle cx="0.6" cy="-2" r="2" fill="#ffffff"/><circle cx="-3.4" cy="-0.6" r="1.2" fill="#ffffff"/></g>
+  <path d="M-2 -3.4 A3.4 3.4 0 0 1 1.6 -4.6" fill="none" stroke="#fff" stroke-width="0.6" stroke-linecap="round"/>
+</svg>

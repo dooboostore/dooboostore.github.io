@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 0 18 24"><style>
+    @keyframes s1wqj5l6_0{0%{transform:translate(8px, 18px) rotate(-6deg) translate(-8px, -18px);animation-timing-function:cubic-bezier(0.5, 0, 0.3, 1)}50%{transform:translate(8px, 18px) rotate(-13deg) translate(-8px, -18px);animation-timing-function:cubic-bezier(0.5, 0, 0.5, 1)}100%{transform:translate(8px, 18px) rotate(-6deg) translate(-8px, -18px)}}
+    @keyframes s1wqj5l6_1{0%{opacity:0}20%{opacity:1}80%{opacity:1}100%{opacity:0}}
+    .s1wqj5l6e2{transform-box:view-box;transform-origin:0 0;animation:s1wqj5l6_0 2.4s linear 0s infinite}
+    .s1wqj5l6e3{animation:s1wqj5l6_1 2.4s linear 0s infinite}
+  </style>
+  <!-- 툴롱 갤리선 죄수: 무기수는 초록·유기수는 빨간 모자, 빨간 죄수복, 앞으로 몸을 기울여 어깨에 걸친 밧줄을 당기는 자세, 발목 쇠고랑. 밧줄을 당길 때마다 몸이 앞뒤로 움직인다 -->
+  <ellipse cx="8" cy="23.3" rx="4.8" ry="0.6" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 버티는 다리 (앞뒤로 벌림) -->
+    <path d="M6.6 17.8 L4.6 21.9 L6.1 22.3 L7.9 18.4 Z" fill="var(--pants, #b8a67a)"/>
+    <path d="M8.6 17.8 L10.6 21.9 L12.1 21.7 L10.2 17.6 Z" fill="var(--pants, #b8a67a)"/>
+    <path d="M3.9 22.8 Q4.1 22 5 21.9 Q6 21.9 6.2 22.6 Q5 23.2 3.9 22.8 Z" fill="#d9a882"/>
+    <path d="M10.4 22.6 Q10.6 21.7 11.6 21.6 Q12.6 21.7 12.7 22.4 Q11.6 23 10.4 22.6 Z" fill="#d9a882"/>
+    <rect x="10.4" y="20.8" width="1.8" height="0.7" rx="0.3" fill="#8a8580" transform="rotate(-24 11.3 21.1)"/>
+  </g>
+  <path d="M11.8 21.4 Q13 22.4 14.6 22.6" stroke="#6e6a66" stroke-width="0.44" fill="none" stroke-dasharray="0.5 0.28" stroke-linecap="round"/>
+  <g class="s1wqj5l6e2">
+    
+    <!-- 밧줄 (어깨에서 뒤로 팽팽하게) -->
+    <path d="M10.6 11.8 L16.8 17.6" stroke="#5b4636" stroke-width="0.95" stroke-linecap="round"/>
+    <path d="M10.6 11.8 L16.8 17.6" stroke="#c9a46a" stroke-width="0.6" stroke-linecap="round"/>
+    <path d="M12 13.4 L12.4 13.7 M13.4 14.7 L13.8 15 M14.8 16 L15.2 16.3" stroke="#8f6e3e" stroke-width="0.16"/>
+    <!-- 죄수복 -->
+    <path d="M4.6 11.4 Q8 10.2 11.4 11.4 Q12 13.6 11.6 16 L11.8 18.4 Q8 19.2 4.2 18.4 L4.4 16 Q4 13.6 4.6 11.4 Z" fill="var(--smock, #c4463a)" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M10.6 11.8 Q11.4 13.6 11 16 L11.2 18.4 L11.8 18.4 L11.6 16 Q12 13.6 11.4 11.4 Z" fill="#000" opacity="0.15"/>
+    <path d="M4.4 16.4 Q8 17.2 11.6 16.4" stroke="#6e4a32" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+    <path d="M5.4 12.6 Q5.8 14.2 5.3 15.8 M8 12.4 Q8.3 14 8 15.8 M6.2 17.2 L6 18.6 M9.8 17.2 L10 18.6" stroke="#000" stroke-opacity="0.2" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+    <rect x="6" y="12.6" width="2.2" height="1.1" rx="0.2" fill="#efe4c8" stroke="#5b4636" stroke-width="0.18"/>
+    <path d="M6.3 13.15 L7.9 13.15" stroke="#3a2a22" stroke-width="0.26" stroke-dasharray="0.2 0.14"/>
+    <!-- 두 팔: 밧줄을 움켜쥠 -->
+    <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M11.2 11.6 Q12.6 11.4 13.2 12.8 L12.6 13.8 L11.6 13.2 Q11.4 12.6 10.8 12.6 Z" fill="var(--smock, #c4463a)"/>
+      <ellipse cx="13.1" cy="13.4" rx="0.62" ry="0.55" fill="#dcaa86"/>
+      <path d="M4.8 11.6 Q4.4 13.4 6 14.6 Q8.6 15.2 11.4 13.6 L11 12.8 Q8.6 13.8 6.6 13.4 Q5.8 12.8 5.8 12 Z" fill="#dcaa86"/>
+      <ellipse cx="11.4" cy="12.9" rx="0.62" ry="0.55" fill="#dcaa86"/>
+    </g>
+    <path d="M7 13.9 Q8.4 14.2 9.8 13.8" stroke="#b5835f" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+    <!-- 목 -->
+    <path d="M6.9 8.9 L7 10.9 Q8 11.4 9 10.9 L9.1 8.9 Z" fill="#dcaa86" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 머리 -->
+    <g>
+      <path d="M4.6 6 Q4.5 2.8 8 2.7 Q11.5 2.8 11.4 6 Q11.5 8.6 10 9.4 Q8 10.3 6 9.4 Q4.5 8.6 4.6 6 Z" fill="#e2b48e" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+      <path d="M5 7.4 Q5.4 9.4 6.6 9.9 Q8 10.4 9.4 9.9 Q10.6 9.4 11 7.4 Q10.2 8.6 8 8.6 Q5.8 8.6 5 7.4 Z" fill="var(--beard, #4a3a30)" opacity="0.55"/>
+      <!-- 힘주는 표정: 질끈 감은 눈, 이 악문 입 -->
+      <path d="M5.8 5.5 L7.2 5.9 M10.2 5.5 L8.8 5.9" stroke="#3a2a22" stroke-width="0.42" stroke-linecap="round"/>
+      <path d="M6.1 6.6 Q6.6 6.9 7.2 6.6 M8.8 6.6 Q9.4 6.9 9.9 6.6" stroke="#3a2a22" stroke-width="0.34" fill="none" stroke-linecap="round"/>
+      <path d="M8 6.4 Q8.5 7.2 8.1 7.6" stroke="#b5835f" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+      <rect x="7.2" y="8.1" width="1.6" height="0.55" rx="0.2" fill="#f4ecd8" stroke="#5b4636" stroke-width="0.18"/>
+      <path d="M7.6 8.1 L7.6 8.65 M8 8.1 L8 8.65 M8.4 8.1 L8.4 8.65" stroke="#5b4636" stroke-width="0.08"/>
+      <!-- 땀방울 -->
+      <path d="M11.3 4.8 Q11.7 5.4 11.5 5.8 Q11.1 5.8 11.1 5.4 Z" fill="#bfe4f6" stroke="#5b4636" stroke-width="0.1" class="s1wqj5l6e3">
+        
+      </path>
+      <!-- 모자 -->
+      <path d="M4.5 4.6 Q4.4 1.6 8 1.4 Q11.6 1.6 11.5 4.6 Q8 3.8 4.5 4.6 Z" fill="var(--cap, #b83a30)" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+      <path d="M4.3 4.4 Q8 3.4 11.7 4.4 L11.6 5.1 Q8 4.2 4.4 5.1 Z" fill="var(--cap, #b83a30)" stroke="#5b4636" stroke-width="0.28" stroke-linejoin="round"/>
+      <path d="M4.4 4.6 Q8 3.8 11.6 4.6" stroke="#000" stroke-opacity="0.2" stroke-width="0.5" fill="none"/>
+      <path d="M5.6 2.6 Q7 1.8 8.6 1.9" stroke="#fff" stroke-width="0.3" opacity="0.25" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

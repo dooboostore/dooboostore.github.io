@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -3 26 45"><style>
+    @keyframes sj32k9z_0{0%{cy:0.4px}50%{cy:-3px}100%{cy:0.4px}}
+    @keyframes sj32k9z_1{0%{opacity:0.8}50%{opacity:0}100%{opacity:0.8}}
+    @keyframes sj32k9z_2{0%{transform:translate(19.4px, 21.2px) rotate(-6deg) translate(-19.4px, -21.2px)}50%{transform:translate(19.4px, 21.2px) rotate(6deg) translate(-19.4px, -21.2px)}100%{transform:translate(19.4px, 21.2px) rotate(-6deg) translate(-19.4px, -21.2px)}}
+    @keyframes sj32k9z_3{0%{transform:translate(21.2px, 21.2px) rotate(5deg) translate(-21.2px, -21.2px)}50%{transform:translate(21.2px, 21.2px) rotate(-5deg) translate(-21.2px, -21.2px)}100%{transform:translate(21.2px, 21.2px) rotate(5deg) translate(-21.2px, -21.2px)}}
+    @keyframes sj32k9z_4{0%{transform:skewX(-3deg)}50%{transform:skewX(3deg)}100%{transform:skewX(-3deg)}}
+    .sj32k9ze5{animation:sj32k9z_0 5s linear 0s infinite,sj32k9z_1 5s linear 0s infinite}
+    .sj32k9ze6{transform-box:view-box;transform-origin:0 0;animation:sj32k9z_2 2.4s linear 0s infinite}
+    .sj32k9ze7{transform-box:view-box;transform-origin:0 0;animation:sj32k9z_3 2.8s linear 0s infinite}
+    .sj32k9ze8{transform-box:view-box;transform-origin:0 0;animation:sj32k9z_4 3s linear 0s infinite}
+  </style>
+  <!-- 1830년대 파리 옛 동네 집 (오스만 이전): 좁고 높은 5층 회반죽 집(벽 색은 집마다), 층마다 다른 창 크기, 나무 덧문, 슬레이트 망사르드 지붕과 지붕창, 흙빛 굴뚝 여럿, 1층 가게(색 진열창·차양·간판), 2층 쇠 난간 발코니의 화분, 창가에 널린 빨래. 빨래와 차양이 바람에 살랑이고 굴뚝 연기가 오른다 -->
+  <ellipse cx="13" cy="41" rx="12.6" ry="1" fill="#3b2a22" opacity="0.2"/>
+  <g fill="#e6e4de">
+    <circle cx="7" cy="-0.6" r="0.9" class="sj32k9ze5"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.6 4.6 L5.6 0.8 L8.4 0.8 L8.4 4.6 M17.6 4.6 L17.6 1.6 L20 1.6 L20 4.6" fill="#c08a6a"/>
+    <!-- 망사르드 지붕 -->
+    <path d="M1.4 9.6 L3.6 4.2 L22.4 4.2 L24.6 9.6 Z" fill="var(--roof, #5e6a7a)"/>
+    <path d="M7.4 8.8 L7.4 6.6 Q9 5.2 10.6 6.6 L10.6 8.8 Z M15.4 8.8 L15.4 6.6 Q17 5.2 18.6 6.6 L18.6 8.8 Z" fill="var(--wall, #ede0c6)"/>
+    <!-- 벽 -->
+    <rect x="2" y="9" width="22" height="31.4" rx="0.4" fill="var(--wall, #ede0c6)"/>
+    <!-- 1층 가게 정면 -->
+    <rect x="2" y="32.6" width="22" height="7.8" rx="0.3" fill="var(--shop, #7a3a3a)"/>
+  </g>
+  <rect x="8.2" y="6.8" width="1.6" height="1.8" rx="0.2" fill="#4a5a6e"/><rect x="16.2" y="6.8" width="1.6" height="1.8" rx="0.2" fill="#4a5a6e"/>
+  <!-- 층마다 창 셋 (위로 갈수록 작다) + 덧문 -->
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+    <g fill="#4a5a6e"><rect x="4.4" y="11" width="2.6" height="3.2" rx="0.3"/><rect x="11.7" y="11" width="2.6" height="3.2" rx="0.3"/><rect x="19" y="11" width="2.6" height="3.2" rx="0.3"/>
+    <rect x="4.4" y="16" width="2.6" height="3.8" rx="0.3"/><rect x="11.7" y="16" width="2.6" height="3.8" rx="0.3"/><rect x="19" y="16" width="2.6" height="3.8" rx="0.3"/>
+    <rect x="4.4" y="21.6" width="2.6" height="4.2" rx="0.3"/><rect x="11.7" y="21.6" width="2.6" height="4.2" rx="0.3"/><rect x="19" y="21.6" width="2.6" height="4.2" rx="0.3"/>
+    <rect x="4.4" y="27.4" width="2.6" height="4.4" rx="0.3"/><rect x="11.7" y="27.4" width="2.6" height="4.4" rx="0.3"/><rect x="19" y="27.4" width="2.6" height="4.4" rx="0.3"/></g>
+    <g fill="var(--shutter, #8aa08a)"><rect x="3.3" y="10.9" width="1" height="3.4" rx="0.2"/><rect x="7.1" y="10.9" width="1" height="3.4" rx="0.2"/><rect x="17.9" y="15.9" width="1" height="4" rx="0.2"/><rect x="21.7" y="15.9" width="1" height="4" rx="0.2"/><rect x="10.6" y="21.5" width="1" height="4.4" rx="0.2"/><rect x="14.4" y="21.5" width="1" height="4.4" rx="0.2"/><rect x="3.3" y="27.3" width="1" height="4.6" rx="0.2"/><rect x="7.1" y="27.3" width="1" height="4.6" rx="0.2"/></g>
+  </g>
+  <path d="M5.7 11 L5.7 14.2 M13 11 L13 14.2 M20.3 11 L20.3 14.2 M5.7 16 L5.7 19.8 M13 16 L13 19.8 M20.3 16 L20.3 19.8 M5.7 21.6 L5.7 25.8 M13 21.6 L13 25.8 M20.3 21.6 L20.3 25.8 M5.7 27.4 L5.7 31.8 M13 27.4 L13 31.8 M20.3 27.4 L20.3 31.8" stroke="var(--wall, #ede0c6)" stroke-width="0.22"/>
+  <!-- 2층 발코니 쇠 난간 + 화분 -->
+  <path d="M10.8 31.8 L15.2 31.8 L15.2 30.4 L10.8 30.4 Z" fill="none" stroke="#2c2a30" stroke-width="0.3"/>
+  <path d="M11.6 30.4 L11.6 31.8 M12.4 30.4 L12.4 31.8 M13.2 30.4 L13.2 31.8 M14 30.4 L14 31.8" stroke="#2c2a30" stroke-width="0.2"/>
+  <g fill="#e8504a" stroke="#5b4636" stroke-width="0.12"><circle cx="11.6" cy="29.9" r="0.4"/><circle cx="14.4" cy="29.9" r="0.4"/></g>
+  <circle cx="13" cy="29.9" r="0.4" fill="#6a9a4a" stroke="#5b4636" stroke-width="0.12"/>
+  <!-- 창가 빨래 (살랑) -->
+  <path d="M18.6 21.2 L22.4 21.2" stroke="#6a6a6a" stroke-width="0.14"/>
+  <g class="sj32k9ze6">
+    
+    <path d="M18.8 21.2 L20 21.2 L20.1 23 L18.7 23 Z" fill="var(--laundry, #a8c8e8)" stroke="#5b4636" stroke-width="0.12"/>
+  </g>
+  <g class="sj32k9ze7">
+    
+    <path d="M20.6 21.2 L22 21.2 L21.9 22.6 L20.7 22.6 Z" fill="#fbf8f0" stroke="#5b4636" stroke-width="0.12"/>
+  </g>
+  <!-- 층 띠 -->
+  <path d="M2 15.2 L24 15.2 M2 20.8 L24 20.8 M2 26.6 L24 26.6" stroke="#000" stroke-opacity="0.08" stroke-width="0.5"/>
+  <!-- 가게: 간판·진열창·문·차양 -->
+  <rect x="3" y="33.2" width="20" height="1.6" rx="0.3" fill="#2c2a30" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M4.4 34 L21.6 34" stroke="#e8c46a" stroke-width="0.45" stroke-dasharray="0.7 0.35"/>
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+    <rect x="3.6" y="35.6" width="9" height="4.6" rx="0.3" fill="#f2d48a"/>
+    <rect x="16.4" y="35.4" width="3.6" height="5" rx="0.3" fill="#4a3426"/>
+  </g>
+  <path d="M6.6 35.6 L6.6 40.2 M9.6 35.6 L9.6 40.2" stroke="var(--shop, #7a3a3a)" stroke-width="0.3"/>
+  <g fill="#c9844a" opacity="0.7"><circle cx="5" cy="39.2" r="0.6"/><circle cx="8" cy="39.4" r="0.5"/><circle cx="11" cy="39.2" r="0.6"/></g>
+  <circle cx="19.6" cy="38" r="0.2" fill="#e8c46a"/>
+  <g transform="translate(3 35)"><g class="sj32k9ze8">
+    
+    <path d="M0 0 L10 0 L10.6 1.6 Q9.6 2.2 8.8 1.6 Q7.8 2.2 6.8 1.6 Q5.8 2.2 4.8 1.6 Q3.8 2.2 2.8 1.6 Q1.8 2.2 0.8 1.6 Q-0.2 2.2 -0.6 1.6 Z" fill="var(--awning, #d0453c)" stroke="#5b4636" stroke-width="0.24" stroke-linejoin="round"/>
+    <path d="M2 0 L1.8 1.8 M4 0 L3.8 1.8 M6 0 L5.8 1.8 M8 0 L7.8 1.8" stroke="#fff" stroke-width="0.5" opacity="0.6"/>
+  </g></g>
+  <path d="M2.6 10 L2.6 32" stroke="#fff" stroke-width="0.4" opacity="0.35"/>
+  <g fill="#ffd27a" style="opacity: calc(var(--night, 0) * 0.85)"><rect x="4.4" y="16" width="2.6" height="3.8" rx="0.3"/><rect x="19" y="11" width="2.6" height="3.2" rx="0.3"/><rect x="11.7" y="27.4" width="2.6" height="4.4" rx="0.3"/><rect x="3.6" y="35.6" width="9" height="4.6" rx="0.3"/></g>
+</svg>

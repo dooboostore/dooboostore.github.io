@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><style>
+    @keyframes s1ovtaho_0{0%{transform:translate(22px, 8.6px) rotate(0deg) translate(-22px, -8.6px)}100%{transform:translate(22px, 8.6px) rotate(360deg) translate(-22px, -8.6px)}}
+    @keyframes s1ovtaho_1{0%{transform:skewY(-10deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:skewY(8deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewY(-10deg)}}
+    .s1ovtahoe2{transform-box:view-box;transform-origin:0 0;animation:s1ovtaho_0 40s linear 0s infinite}
+    .s1ovtahoe3{transform-box:view-box;transform-origin:0 0;animation:s1ovtaho_1 1.8s linear 0s infinite}
+  </style>
+  <!-- 몽트뢰유쉬르메르 시청 (1823, 마들렌 시장의 집무처): 크림색 돌의 2층 대칭 건물, 가운데 작은 시계탑과 종, 높은 프랑스식 망사르드 지붕과 지붕창, 정문 앞 넓은 돌계단과 두 개의 가로등, 발코니 위에 걸린 왕정복고 시대의 흰 백합기. 깃발이 펄럭이고 시계 바늘이 돈다 -->
+  <ellipse cx="22" cy="42.6" rx="21" ry="1.2" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 시계탑 -->
+    <rect x="18" y="4.6" width="8" height="10" rx="0.4" fill="#f2e6cc"/>
+    <path d="M17 5 L22 0.6 L27 5 Z" fill="#4e5a6a"/>
+    <!-- 망사르드 지붕 -->
+    <path d="M3 18 L5.4 11.4 Q6 10.6 7 10.6 L37 10.6 Q38 10.6 38.6 11.4 L41 18 Z" fill="#5e6a7a"/>
+    <!-- 지붕창 셋 -->
+    <path d="M9 16 L9 13.4 Q10.6 11.8 12.2 13.4 L12.2 16 Z M20.4 16 L20.4 13.4 Q22 11.8 23.6 13.4 L23.6 16 Z M31.8 16 L31.8 13.4 Q33.4 11.8 35 13.4 L35 16 Z" fill="#f2e6cc"/>
+    <!-- 벽 -->
+    <rect x="4" y="17.4" width="36" height="24.6" rx="0.6" fill="#f0e2c4"/>
+    <!-- 가운데 돌출 -->
+    <rect x="16" y="17" width="12" height="25" rx="0.4" fill="#f6ead0"/>
+  </g>
+  <path d="M10.6 13.4 L10.6 16 M22 13.4 L22 16 M33.4 13.4 L33.4 16" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M5 13.4 L39 13.4 M4.2 15.6 L39.8 15.6" stroke="#4a5462" stroke-width="0.25"/>
+  <!-- 시계 + 바늘 -->
+  <circle cx="22" cy="8.6" r="2.4" fill="#fbf8ef" stroke="#5b4636" stroke-width="0.4"/>
+  <path d="M22 8.6 L22 7" stroke="#3a2e28" stroke-width="0.35" stroke-linecap="round" class="s1ovtahoe2"/>
+  <path d="M22 8.6 L23.2 8.8" stroke="#3a2e28" stroke-width="0.45" stroke-linecap="round"/>
+  <path d="M19.6 12.6 L24.4 12.6" stroke="#d8c6a0" stroke-width="0.5"/>
+  <!-- 창 (2층 넷 · 1층 넷) -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" fill="#5a7894">
+    <rect x="6.4" y="20" width="3.4" height="6" rx="0.5"/><rect x="11.4" y="20" width="3.4" height="6" rx="0.5"/><rect x="29.2" y="20" width="3.4" height="6" rx="0.5"/><rect x="34.2" y="20" width="3.4" height="6" rx="0.5"/>
+    <rect x="6.4" y="31" width="3.4" height="6" rx="0.5"/><rect x="11.4" y="31" width="3.4" height="6" rx="0.5"/><rect x="29.2" y="31" width="3.4" height="6" rx="0.5"/><rect x="34.2" y="31" width="3.4" height="6" rx="0.5"/>
+    <!-- 가운데 발코니 문 -->
+    <path d="M19.4 27 L19.4 21.4 Q22 18.6 24.6 21.4 L24.6 27 Z"/>
+    <!-- 정문 -->
+    <path d="M18.8 40 L18.8 33 Q22 29.4 25.2 33 L25.2 40 Z" fill="#6a4a36"/>
+  </g>
+  <path d="M8.1 20 L8.1 26 M13.1 20 L13.1 26 M30.9 20 L30.9 26 M35.9 20 L35.9 26 M6.4 23 L9.8 23 M11.4 23 L14.8 23 M29.2 23 L32.6 23 M34.2 23 L37.6 23 M8.1 31 L8.1 37 M13.1 31 L13.1 37 M30.9 31 L30.9 37 M35.9 31 L35.9 37 M6.4 34 L9.8 34 M11.4 34 L14.8 34 M29.2 34 L32.6 34 M34.2 34 L37.6 34 M22 19.8 L22 27" stroke="#f0e2c4" stroke-width="0.25"/>
+  <path d="M22 30.8 L22 40" stroke="#4a3426" stroke-width="0.3"/>
+  <!-- 발코니 난간 -->
+  <path d="M18.4 27 L25.6 27 L25.6 28.4 L18.4 28.4 Z" fill="none" stroke="#3a3436" stroke-width="0.35"/>
+  <path d="M19.4 27 L19.4 28.4 M20.6 27 L20.6 28.4 M21.8 27 L21.8 28.4 M23 27 L23 28.4 M24.2 27 L24.2 28.4" stroke="#3a3436" stroke-width="0.24"/>
+  <!-- 흰 백합기 (펄럭) -->
+  <path d="M24.6 21 L28.4 17.4" stroke="#6a4a32" stroke-width="0.36" stroke-linecap="round"/>
+  <g transform="translate(28.4 17.4)"><g class="s1ovtahoe3">
+    
+    <path d="M0 0 L5 0.4 Q4.6 1.8 5 3.2 L0 3 Z" fill="#fbfbf6" stroke="#5b4636" stroke-width="0.24" stroke-linejoin="round"/>
+    <path d="M2.4 1 L2.4 2.4 M1.9 1.7 L2.9 1.7" stroke="#d8b45a" stroke-width="0.24" stroke-linecap="round"/>
+  </g></g>
+  <!-- 층 띠·코너석 -->
+  <path d="M4 28.8 L40 28.8" stroke="#d8c6a0" stroke-width="0.8"/>
+  <path d="M4.6 19 L5.8 19 M4.6 22 L5.8 22 M4.6 25 L5.8 25 M4.6 31 L5.8 31 M4.6 34 L5.8 34 M4.6 37 L5.8 37 M38.2 19 L39.4 19 M38.2 22 L39.4 22 M38.2 25 L39.4 25 M38.2 31 L39.4 31 M38.2 34 L39.4 34 M38.2 37 L39.4 37" stroke="#d8c6a0" stroke-width="0.6"/>
+  <!-- 돌계단 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <rect x="16.4" y="40" width="11.2" height="1" rx="0.3" fill="#e6dcc6"/>
+    <rect x="15.4" y="41" width="13.2" height="1.1" rx="0.3" fill="#ddd2ba"/>
+  </g>
+  <!-- 가로등 둘 -->
+  <g stroke="#3a3436" stroke-width="0.4" stroke-linecap="round">
+    <path d="M14.4 42 L14.4 36.4 M29.6 42 L29.6 36.4"/>
+  </g>
+  <g stroke="#3a3436" stroke-width="0.3" stroke-linejoin="round">
+    <path d="M13.6 36.4 L15.2 36.4 L14.8 34.6 L14 34.6 Z M28.8 36.4 L30.4 36.4 L30 34.6 L29.2 34.6 Z" fill="#ffe6a0" style="opacity: calc(0.6 + var(--night, 0) * 0.4)"/>
+  </g>
+  <path d="M5 18.4 L5 41.4" stroke="#fff" stroke-width="0.6" opacity="0.3"/>
+  <g fill="#ffd27a" style="opacity: calc(var(--night, 0) * 0.8)"><rect x="6.4" y="31" width="3.4" height="6" rx="0.5"/><rect x="34.2" y="20" width="3.4" height="6" rx="0.5"/><path d="M19.4 27 L19.4 21.4 Q22 18.6 24.6 21.4 L24.6 27 Z"/></g>
+</svg>

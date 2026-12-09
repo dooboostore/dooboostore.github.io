@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes spf8tn2_0{0%{transform:translate(8px, 23px) rotate(-2deg) translate(-8px, -23px)}50%{transform:translate(8px, 23px) rotate(2deg) translate(-8px, -23px)}100%{transform:translate(8px, 23px) rotate(-2deg) translate(-8px, -23px)}}
+    @keyframes spf8tn2_1{0%{transform:translate(5px, 15.6px) rotate(-12deg) translate(-5px, -15.6px)}50%{transform:translate(5px, 15.6px) rotate(12deg) translate(-5px, -15.6px)}100%{transform:translate(5px, 15.6px) rotate(-12deg) translate(-5px, -15.6px)}}
+    @keyframes spf8tn2_2{0%{ry:0.46px}88%{ry:0.46px}92%{ry:0.05px}100%{ry:0.46px}}
+    @keyframes spf8tn2_3{0%{ry:0.46px}88%{ry:0.46px}92%{ry:0.05px}100%{ry:0.46px}}
+    .spf8tn2e4{transform-box:view-box;transform-origin:0 0;animation:spf8tn2_0 1.4s linear 0s infinite}
+    .spf8tn2e5{transform-box:view-box;transform-origin:0 0;animation:spf8tn2_1 0.7s linear 0s infinite}
+    .spf8tn2e6{animation:spf8tn2_2 3s linear 0s infinite}
+    .spf8tn2e7{animation:spf8tn2_3 3s linear 0s infinite}
+  </style>
+  <!-- 마글루아르 부인 (주교관 살림꾼): 통통하고 부지런한 할머니, 귀를 덮는 흰 리넨 보닛과 턱끈, 소매를 걷은 갈색 드레스, 허리에 묶은 줄무늬 앞치마와 열쇠 꾸러미, 두 손에 받쳐 든 은 식기 바구니(은촛대를 잃어버릴까 늘 걱정). 바구니를 꼭 안고 종종걸음으로 몸을 흔든다 -->
+  <ellipse cx="8" cy="23.3" rx="5" ry="0.6" fill="#3b2a22" opacity="0.2"/>
+  <g class="spf8tn2e4">
+    
+    <g stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="6.4" cy="22.9" rx="0.95" ry="0.4" fill="#4a3428"/>
+      <ellipse cx="9.6" cy="22.9" rx="0.95" ry="0.4" fill="#4a3428"/>
+      <path d="M5 14.4 Q8 13.6 11 14.4 Q12.4 18 12.8 22.4 Q8 23.3 3.2 22.4 Q3.6 18 5 14.4 Z" fill="#8a5a3e"/>
+      <!-- 줄무늬 앞치마 -->
+      <path d="M5.8 14.8 Q8 14.4 10.2 14.8 L10.8 21.4 Q8 22 5.2 21.4 Z" fill="#e8e0cc"/>
+    </g>
+    <path d="M6.6 15 L6.2 21.6 M7.6 14.8 L7.5 21.8 M8.6 14.8 L8.7 21.8 M9.6 15 L10 21.6" stroke="#9ab0c8" stroke-width="0.3"/>
+    <path d="M10.4 15 Q11.6 18.4 12.2 22.3 L12.8 22.4 Q12.4 18 11 14.4 Z" fill="#000" opacity="0.15"/>
+    <!-- 열쇠 꾸러미 -->
+    <path d="M5 15.6 Q4.6 16.6 5 17.2" stroke="#8a8580" stroke-width="0.2" fill="none"/>
+    <path d="M4.8 17.2 L4.8 18.4 M4.8 18 L5.2 18 M5.2 17 L5.4 18.2 M5.4 17.8 L5.7 17.8" stroke="#c9a04a" stroke-width="0.22" stroke-linecap="round" class="spf8tn2e5">
+      
+    </path>
+    <!-- 몸통 (통통) -->
+    <path d="M4.8 11.2 Q8 10.2 11.2 11.2 Q11.8 13 11.2 15 Q8 15.8 4.8 15 Q4.2 13 4.8 11.2 Z" fill="#8a5a3e" stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M5 14.6 Q8 15.4 11 14.6" stroke="#e8e0cc" stroke-width="0.5" fill="none"/>
+    <!-- 팔 + 은 식기 바구니 -->
+    <g stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.8 11.6 Q3.4 12.6 3.8 14 L5 14 Q5 13 5.6 12.4 Z" fill="#8a5a3e"/>
+      <path d="M11.2 11.6 Q12.6 12.6 12.2 14 L11 14 Q11 13 10.4 12.4 Z" fill="#8a5a3e"/>
+      <path d="M3.8 13.8 L5 13.8 L5.4 14.6 L4 14.8 Z M12.2 13.8 L11 13.8 L10.6 14.6 L12 14.8 Z" fill="#f0c8a6"/>
+      <!-- 바구니 -->
+      <path d="M4 13.4 L12 13.4 L11.4 16 Q8 16.6 4.6 16 Z" fill="#c9a46a"/>
+    </g>
+    <path d="M4.4 14.4 L11.6 14.4 M4.6 15.3 L11.4 15.3 M6 13.4 L6.1 16.2 M8 13.4 L8 16.4 M10 13.4 L9.9 16.2" stroke="#9a7a48" stroke-width="0.14"/>
+    <!-- 바구니 속 은 숟가락·포크 -->
+    <g stroke="#7a828a" stroke-width="0.14" fill="#e2e7ec">
+      <path d="M6 13.4 L6.6 11.6"/><ellipse cx="6.7" cy="11.4" rx="0.3" ry="0.4"/>
+      <path d="M8.4 13.4 L8.2 11.4"/><path d="M7.9 11.4 L7.9 10.8 M8.2 11.4 L8.2 10.8 M8.5 11.4 L8.5 10.8" stroke-width="0.12"/>
+      <path d="M9.8 13.4 L10.4 11.8"/><ellipse cx="10.5" cy="11.6" rx="0.3" ry="0.4"/>
+    </g>
+    <circle cx="7.2" cy="11.2" r="0.16" fill="#fff"/>
+    <!-- 목 -->
+    <path d="M7.3 8.9 L7.35 10.6 Q8 11 8.65 10.6 L8.7 8.9 Z" fill="#f0c8a6" stroke="#4a3a36" stroke-width="0.3"/>
+    <path d="M6.8 10.4 Q8 11.1 9.2 10.4" stroke="#e8e0cc" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+    <!-- 머리 -->
+    <g>
+      <path d="M4.6 6.2 Q4.5 3 8 2.9 Q11.5 3 11.4 6.2 Q11.5 8.8 10 9.6 Q8 10.4 6 9.6 Q4.5 8.8 4.6 6.2 Z" fill="#f4d0b0" stroke="#4a3a36" stroke-width="0.36" stroke-linejoin="round"/>
+      <!-- 흰 리넨 보닛 (귀 덮음, 턱끈) -->
+      <path d="M3.8 7.6 Q3 1.6 8 1.4 Q13 1.6 12.2 7.6 Q11.6 5.4 10.8 4.6 Q8 3.6 5.2 4.6 Q4.4 5.4 3.8 7.6 Z" fill="#fbfaf4" stroke="#4a3a36" stroke-width="0.34" stroke-linejoin="round"/>
+      <path d="M4.6 4.4 Q8 2.8 11.4 4.4" stroke="#d8d4ca" stroke-width="0.24" fill="none"/>
+      <path d="M4 7.4 Q4.6 9.6 6.6 10.2 M12 7.4 Q11.4 9.6 9.4 10.2" stroke="#fbfaf4" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+      <path d="M5.4 4.8 Q6.4 4.4 7.4 4.8" stroke="#a8a29a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+      <!-- 걱정 많은 눈썹, 동그란 눈 -->
+      <path d="M5.8 5.8 Q6.6 5.4 7.2 5.9 M8.8 5.9 Q9.4 5.4 10.2 5.8" stroke="#a8a29a" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+      <g fill="#3a2a2a">
+        <ellipse cx="6.7" cy="6.8" rx="0.4" ry="0.46" class="spf8tn2e6"/>
+        <ellipse cx="9.3" cy="6.8" rx="0.4" ry="0.46" class="spf8tn2e7"/>
+      </g>
+      <circle cx="6.84" cy="6.6" r="0.14" fill="#fff"/><circle cx="9.44" cy="6.6" r="0.14" fill="#fff"/>
+      <path d="M8 7 Q8.5 7.8 8.1 8.1" stroke="#d0a080" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+      <path d="M7.4 8.8 Q8 8.6 8.6 8.8" stroke="#a5584a" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+      <ellipse cx="5.6" cy="8" rx="0.75" ry="0.42" fill="#ef8a86" opacity="0.6"/><ellipse cx="10.4" cy="8" rx="0.75" ry="0.42" fill="#ef8a86" opacity="0.6"/>
+    </g>
+  </g>
+</svg>

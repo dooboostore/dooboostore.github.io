@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 50"><style>
+    @keyframes siu0sun_0{0%{ry:0.55px}94%{ry:0.55px}97%{ry:0.06px}100%{ry:0.55px}}
+    @keyframes siu0sun_1{0%{transform:translate(0px, -1px)}55%{transform:translate(0px, -1px)}60%{transform:translate(0px, 0px)}82%{transform:translate(0px, 0px)}87%{transform:translate(0px, -1px)}100%{transform:translate(0px, -1px)}}
+    @keyframes siu0sun_2{0%{opacity:0}55%{opacity:0}60%{opacity:1}82%{opacity:1}87%{opacity:0}100%{opacity:0}}
+    @keyframes siu0sun_3{0%{transform:translate(0px, 0px)}60%{transform:translate(0px, 0px)}70%{transform:translate(6px, -6px)}90%{transform:translate(6px, -6px)}100%{transform:translate(0px, 0px)}}
+    .siu0sune4{animation:siu0sun_0 7s linear 0s infinite}
+    .siu0sune5{transform-box:view-box;transform-origin:0 0;animation:siu0sun_1 9s linear 0s infinite,siu0sun_2 9s linear 0s infinite}
+    .siu0sune6{transform-box:view-box;transform-origin:0 0;animation:siu0sun_3 10s linear 0s infinite}
+  </style>
+  <!-- 바스티유 광장의 코끼리 (나폴레옹이 세우려던 분수의 석고 모형, 가브로슈의 집): 비바람에 금 가고 얼룩진 거대한 회색 코끼리, 등 위의 둥근 탑 모양 가마, 말려 올라간 코와 상아, 이끼 낀 네모 받침대와 금 간 계단, 앞다리 사이 배 밑 구멍에 걸친 사다리. 가끔 구멍에서 가브로슈가 빼꼼 얼굴을 내밀고, 탑 위에 참새가 앉았다 날아오른다 -->
+  <ellipse cx="24" cy="48.6" rx="23" ry="1.3" fill="#3b2a22" opacity="0.22"/>
+  <g stroke="#4a4648" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 받침대 -->
+    <path d="M3 48.4 L3 38.4 L45 38.4 L45 48.4 Z" fill="#cfc6b2"/>
+    <path d="M1.6 38.6 L46.4 38.6 L46.4 36.8 L1.6 36.8 Z" fill="#ddd4c0"/>
+    <!-- 뒷다리 (먼 쪽) -->
+    <path d="M31 30 L31.4 36.8 L35.6 36.8 L35.4 29 Z" fill="#8a8a8c"/>
+    <path d="M12.6 30 L12.6 36.8 L16.6 36.8 L16.8 29.4 Z" fill="#8a8a8c"/>
+    <!-- 몸통 -->
+    <path d="M9 22 Q8.6 13 17 11.6 Q26 10.4 34 12.4 Q41.4 14.6 41 22.6 Q40.8 29.6 35 31.4 L14 31.6 Q9.2 30 9 22 Z" fill="#a8a6a6"/>
+    <!-- 가까운 다리 -->
+    <path d="M15.6 29 Q15 33 15.4 36.8 L20.2 36.8 Q20.6 33 20.2 29.6 Z" fill="#a8a6a6"/>
+    <path d="M28.4 29.4 Q28 33 28.4 36.8 L33.2 36.8 Q33.6 33 33 29.2 Z" fill="#a8a6a6"/>
+    <!-- 머리 + 귀 -->
+    <path d="M10.6 14.6 Q4 13.4 3.4 19.6 Q3.2 24 6.4 25.4 L10 24 Z" fill="#a8a6a6"/>
+    <path d="M9.4 14.8 Q14.6 13.6 15 19.6 Q15.2 25.6 10.2 26.6 Q7.4 23 9.4 14.8 Z" fill="#9a9898"/>
+    <!-- 코 (말려 올라감) -->
+    <path d="M4.4 23.6 Q2.4 28 3.2 32 Q3.6 34.6 1.6 35.8 Q0.6 35 1.4 33.4 Q1.8 29.6 2 25 Z" fill="#a8a6a6"/>
+    <!-- 상아 -->
+    <path d="M6.4 25 Q5.8 28 3.6 29.6 Q5.4 30 7.6 26.4 Z" fill="#f2ead6"/>
+    <!-- 등 위 탑 가마 -->
+    <path d="M18 12 L18.6 5 L31.4 5 L32 12 Z" fill="#bdb6a8"/>
+    <path d="M17 5.4 L33 5.4 L33 3.6 L17 3.6 Z" fill="#cfc6b2"/>
+    <path d="M18.4 3.6 L18.4 1.6 L20.4 1.6 L20.4 3.6 M22.6 3.6 L22.6 1.6 L24.6 1.6 L24.6 3.6 M26.8 3.6 L26.8 1.6 L28.8 1.6 L28.8 3.6" fill="#cfc6b2"/>
+    <!-- 배 밑 구멍 -->
+    <ellipse cx="24" cy="30.6" rx="2.6" ry="1.2" fill="#2a2426"/>
+  </g>
+  <!-- 받침대 돌 결·이끼·계단 -->
+  <path d="M3 41.6 L45 41.6 M3 45 L45 45 M12 38.6 L12 41.6 M24 38.6 L24 41.6 M36 38.6 L36 41.6 M8 41.6 L8 45 M20 41.6 L20 45 M32 41.6 L32 45 M42 41.6 L42 45 M14 45 L14 48.4 M28 45 L28 48.4 M38 45 L38 48.4" stroke="#b0a690" stroke-width="0.3"/>
+  <path d="M3 47.4 Q8 45.6 12 47 M36 46.6 Q41 45 45 46.4 M2 37 Q6 36 9 37" stroke="#7a9a5a" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+  <!-- 금·얼룩 (석고 모형이 낡음) -->
+  <path d="M20 14 L21.4 17 L20.6 19 M33 15 L31.8 18 L33 20.4 M12.6 26 L13.6 28.4 M37 24 L36 27" stroke="#6e6a6c" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <g fill="#8a8a7a" opacity="0.35"><ellipse cx="26" cy="22" rx="3" ry="1.6"/><ellipse cx="36" cy="18" rx="2" ry="1.2"/><ellipse cx="17" cy="24" rx="1.6" ry="1"/></g>
+  <path d="M14 13 Q24 11 34 13.4" stroke="#fff" stroke-width="0.6" opacity="0.3" fill="none" stroke-linecap="round"/>
+  <path d="M12 29.6 Q24 32 38 29.4" stroke="#000" stroke-width="0.8" opacity="0.1" fill="none"/>
+  <!-- 탑 가마 창 + 장식 띠 -->
+  <path d="M22 11 L22 7.6 Q23 6.6 24 7.6 L24 11 Z M26 11 L26 7.6 Q27 6.6 28 7.6 L28 11 Z" fill="#6a6268" stroke="#4a4648" stroke-width="0.3"/>
+  <path d="M18.2 9 L31.8 9" stroke="#d8b45a" stroke-width="0.35" opacity="0.7"/>
+  <!-- 눈·코 주름·꼬리 -->
+  <ellipse cx="7.4" cy="18.6" rx="0.45" ry="0.55" fill="#2a2426" class="siu0sune4"/>
+  <path d="M3 27 L2.2 27.2 M2.8 29.4 L2 29.6 M2.8 31.6 L2 31.8" stroke="#6e6a6c" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M41 20 Q43.6 22 42.6 26" stroke="#4a4648" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <!-- 발톱 -->
+  <path d="M15.8 36.6 Q16.4 36 17 36.6 M17.8 36.6 Q18.4 36 19 36.6 M28.8 36.6 Q29.4 36 30 36.6 M30.8 36.6 Q31.4 36 32 36.6" stroke="#f2ead6" stroke-width="0.4" fill="none"/>
+  <!-- 사다리 (구멍에 걸침) -->
+  <path d="M22.6 31.4 L21 36.8 M25.4 31.4 L27 36.8" stroke="#8a6440" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M22.3 32.8 L25.7 32.8 M21.9 34.2 L26.1 34.2 M21.5 35.6 L26.5 35.6" stroke="#8a6440" stroke-width="0.35" stroke-linecap="round"/>
+  <!-- 빼꼼 가브로슈 -->
+  <g class="siu0sune5">
+    
+    
+    <circle cx="24" cy="31.6" r="1" fill="#f2cdae" stroke="#4a3a36" stroke-width="0.22"/>
+    <path d="M22.8 31.4 Q23 30 24.2 30.1 Q25.4 30.2 25.2 31.2 Q24 30.8 22.8 31.4 Z" fill="#4a5262" stroke="#4a3a36" stroke-width="0.18"/>
+    <circle cx="23.7" cy="31.7" r="0.14" fill="#3a2a2a"/><circle cx="24.4" cy="31.7" r="0.14" fill="#3a2a2a"/>
+    <path d="M23.7 32.1 Q24 32.4 24.4 32.1" stroke="#9a4a42" stroke-width="0.12" fill="none"/>
+  </g>
+  <!-- 탑 위 참새 -->
+  <g class="siu0sune6">
+    
+    <ellipse cx="30" cy="1.2" rx="0.8" ry="0.55" fill="#9a7a5a" stroke="#4a3a30" stroke-width="0.18"/>
+    <circle cx="30.7" cy="0.7" r="0.4" fill="#9a7a5a" stroke="#4a3a30" stroke-width="0.16"/>
+    <path d="M31.1 0.7 L31.5 0.8" stroke="#3a2a2a" stroke-width="0.16" stroke-linecap="round"/>
+  </g>
+</svg>

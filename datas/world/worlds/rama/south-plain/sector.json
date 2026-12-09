@@ -1,0 +1,17 @@
+{
+  "local": {"size": [960, 640], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "rama/nature/rama-flower.svg", "at": [430, 452], "scale": 3.4},
+    {"use": "rama/people/jimmy-pak.svg", "count": 1, "area": [380, 470, 200, 80], "scale": 2.3, "spacing": 20, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}},
+    {"use": "rama/animal/crab-biot.svg", "count": 2, "area": [620, 230, 300, 300], "scale": 2.3, "spacing": 120, "behavior": {"type": "wander", "speed": 5, "pause": [2, 9]}},
+    {"use": "rama/animal/spider-biot.svg", "count": 2, "area": [80, 240, 800, 340], "scale": 2, "spacing": 150, "behavior": {"type": "wander", "speed": 9, "pause": [2, 9]}},
+    {"use": "rama/animal/scavenger-biot.svg", "count": 1, "area": [80, 260, 400, 300], "scale": 2, "spacing": 20, "behavior": {"type": "wander", "speed": 6, "pause": [2, 9]}},
+    {"use": "rama/animal/sea-shark.svg", "count": 1, "scale": 2.4, "layer": "water", "behavior": {"type": "route", "path": "M300 74 C400 62 540 86 660 70", "dur": 26}}
+  ],
+  "labels": [
+    {"text": {"ko": "지미의 꽃", "en": "Jimmy's Flower", "zh": "吉米的花"}, "at": [430, 540], "size": 12, "info": {"emoji": "🌸", "kind": "지명", "title": {"ko": "지미의 꽃", "en": "Jimmy's Flower", "zh": "吉米的花"}, "desc": {"ko": "하늘 자전거가 떨어진 뒤 지미가 금속 바닥 틈에서 발견한, 라마에서 단 하나뿐인 꽃이에요. 지미는 이 꽃을 조심스럽게 꺾어 가져갔어요 — 라마가 생명을 품을 수 있다는 첫 증거였어요.", "en": "After his sky-bike came down, Jimmy found Rama's only flower growing from a crack in the metal floor. He carefully picked it to take home — the first proof that Rama could hold life.", "zh": "天空自行车坠落后，吉米在金属地面的裂缝里发现了拉玛唯一的一朵花。他小心翼翼地摘下带走——这是拉玛能孕育生命的第一个证据。"}}},
+    {"text": {"ko": "잠자리 불시착 자리", "en": "Dragonfly Crash Site", "zh": "蜻蜓坠落处"}, "at": [740, 490], "size": 10, "info": {"emoji": "🛩️", "kind": "지명", "title": {"ko": "잠자리 불시착 자리", "en": "Dragonfly Crash Site", "zh": "蜻蜓坠落处"}, "desc": {"ko": "라마의 '해'가 번쩍이던 순간 거센 바람에 휘말려 지미의 하늘 자전거가 떨어진 곳이에요. 다친 데 없이 일어난 지미 곁으로 게 바이오트들이 부서진 날개를 치우러 다가와요.", "en": "Where Jimmy's sky-bike went down when a sudden gust struck as Rama's suns flared. Jimmy got up unhurt, while crab biots trundled over to clear away the broken wings.", "zh": "拉玛的“太阳”闪耀的那一刻，一阵狂风卷来，吉米的天空自行车就坠落在这里。吉米毫发无伤地站起来，螃蟹生物机器人们则过来清理碎掉的翅膀。"}}},
+    {"text": {"ko": "남쪽 절벽", "en": "Southern Cliff", "zh": "南方悬崖"}, "at": [300, 160], "size": 12, "info": {"emoji": "🧗", "kind": "지명", "title": {"ko": "남쪽 절벽", "en": "Southern Cliff", "zh": "南方悬崖"}, "desc": {"ko": "원통해 남쪽 기슭에 깎아지른 500미터 절벽이에요. 바다에서는 오를 수 없어서, 지미는 하늘을 날아서야 이 너머 남쪽 평원에 닿을 수 있었어요.", "en": "A sheer 500-metre cliff on the southern shore of the Cylindrical Sea. It cannot be climbed from the water — Jimmy could only reach the southern plain beyond it by air.", "zh": "柱状海南岸陡峭的500米悬崖。从海上无法攀登，吉米只有飞过去才能到达崖后的南方平原。"}}},
+    {"text": {"ko": "남쪽 평원", "en": "Southern Plain", "zh": "南方平原"}, "at": [180, 600], "size": 12, "info": {"emoji": "🟫", "kind": "지명", "title": {"ko": "남쪽 평원", "en": "Southern Plain", "zh": "南方平原"}, "desc": {"ko": "원통해 남쪽에 펼쳐진 평원이에요. 북쪽보다 더 낯설고 조용해서, 탐사대 가운데 지미만 이곳 땅을 밟아 보았어요.", "en": "The plain stretching south of the Cylindrical Sea — stranger and quieter than the north. Of all the explorers, only Jimmy set foot here.", "zh": "柱状海南边铺展的平原，比北边更陌生、更安静。探险队里只有吉米踏上过这片土地。"}}}
+  ]
+}

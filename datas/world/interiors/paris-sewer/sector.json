@@ -1,0 +1,13 @@
+{
+  "local": {"size": [960, 560], "ground": "ground.svg"},
+  "placements": [
+    {"use": "lesmis/people/valjean-carrying-marius.svg", "count": 1, "scale": 3, "behavior": {"type": "route", "path": "M-20 318 C200 304 420 330 600 322 C700 318 760 306 790 300", "dur": 60}},
+    {"use": "lesmis/animal/rat.svg", "count": 6, "area": [40, 360, 880, 160], "scale": 2.4, "spacing": 60, "behavior": {"type": "wander", "speed": 16, "pause": [2, 9]}},
+    {"use": "lesmis/animal/rat.svg", "count": 3, "area": [40, 190, 840, 60], "scale": 2.4, "spacing": 80, "behavior": {"type": "wander", "speed": 16, "pause": [2, 9]}},
+    {"use": "lesmis/people/thenardier.svg", "at": [840, 222], "scale": 3}
+  ],
+  "labels": [
+    {"text": {"ko": "파리의 하수도", "en": "The Sewers of Paris", "zh": "巴黎的下水道"}, "at": [300, 60], "size": 12, "info": {"emoji": "🕳️", "kind": "지명", "title": {"ko": "파리의 하수도", "en": "The Sewers of Paris", "zh": "巴黎的下水道"}, "desc": {"ko": "도시 아래로 수백 킬로미터를 뻗은 어두운 미로예요. 바리케이드가 무너진 밤, 장 발장은 마리우스를 업고 무릎까지 차오르는 물과 진흙 속을 몇 시간이나 헤치며 걸었어요.", "en": "A dark labyrinth stretching for hundreds of kilometres under the city. The night the barricade fell, Jean Valjean waded for hours through knee-deep water and mud with Marius on his back.", "zh": "在城市底下延伸数百公里的黑暗迷宫。街垒陷落的那个夜晚，冉阿让背着马吕斯，在没过膝盖的水和淤泥中跋涉了好几个小时。"}}},
+    {"text": {"ko": "센강 쪽 출구", "en": "Exit to the Seine", "zh": "通往塞纳河的出口"}, "at": [800, 30], "size": 10, "info": {"emoji": "🔑", "kind": "지명", "title": {"ko": "센강 쪽 출구", "en": "Exit to the Seine", "zh": "通往塞纳河的出口"}, "desc": {"ko": "굳게 잠긴 출구 쇠창살이에요. 하수도에 숨어 있던 테나르디에가 열쇠를 내주며 마리우스의 주머니를 뒤졌고, 밖에서는 자베르가 기다리고 있었어요.", "en": "The locked iron gate at the exit. Thénardier, hiding in the sewer, handed over the key while rifling Marius's pockets — and outside, Javert was waiting.", "zh": "紧锁着的出口铁栅。躲在下水道里的德纳第一边交出钥匙一边翻马吕斯的口袋，而外面，沙威正等着。"}}}
+  ]
+}

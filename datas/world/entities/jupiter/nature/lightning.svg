@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -10 24 20" data-foot="0.5 0.5"><style>
+    @keyframes jl_flash{0%,86%,100%{opacity:0}88%{opacity:1}90%{opacity:0.2}92%{opacity:0.9}95%{opacity:0}}
+    @keyframes jl_flash2{0%,40%,100%{opacity:0}42%{opacity:0.9}45%{opacity:0}}
+    .jl-f{animation:jl_flash 5.2s linear infinite}
+    .jl-f2{animation:jl_flash2 7.4s linear infinite}
+  </style>
+  <!-- 목성 번개 (위에서 본 뇌운): 물·암모니아가 섞인 높은 뇌운 덩이. 주노가 처음 찾아낸 '얕은 번개'처럼 구름 꼭대기 가까이에서 번쩍 — 가끔 두 번 연달아. 번쩍일 때 구름 속이 하얗게 비친다 -->
+  <g stroke="#8a6a4e" stroke-width="0.45" stroke-linejoin="round">
+    <path d="M-9.6 3 C-11 0 -8.6 -3.4 -5.6 -3.2 C-5 -6.4 -0.6 -7.6 1.8 -5.4 C4.2 -7.2 8.4 -5.6 8.2 -2.2 C11 -1.4 11 3.4 8 4 C7 6.4 3 6.8 1.2 5.2 C-1 7 -5 6.8 -6 4.8 C-8 5.4 -9.6 4.6 -9.6 3 Z" fill="#efe2c8"/>
+    <path d="M-5 1.6 C-5.6 -0.6 -3.6 -2.2 -1.6 -1.6 C-1 -3.6 2 -4 3.4 -2.4 C5.4 -3 6.8 -1 6 0.6 C7 2.4 5 3.8 3.4 3 C2 4.4 -0.8 4.2 -1.4 2.8 C-3 3.6 -4.8 3 -5 1.6 Z" fill="#fff8ea" stroke="none"/>
+  </g>
+  <path d="M-7 4.2 Q0 7 7.4 3.6" fill="none" stroke="#000" stroke-opacity="0.1" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- 번쩍: 구름 속 빛 + 갈래 번개 -->
+  <g class="jl-f">
+    <ellipse cx="0.4" cy="0" rx="7.4" ry="4.8" fill="#dff2ff" opacity="0.8"/>
+    <path d="M-1 -4.6 L0.6 -1.6 L-1 -0.6 L1.6 3.4 M0.6 -1.6 L3.4 -2 M-1 -0.6 L-3.6 1.4" fill="none" stroke="#ffffff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g class="jl-f2">
+    <ellipse cx="-4.4" cy="1.4" rx="4" ry="2.6" fill="#dff2ff" opacity="0.7"/>
+    <path d="M-5.6 -0.6 L-4.2 1.2 L-5.2 2.8" fill="none" stroke="#fff" stroke-width="0.6" stroke-linecap="round"/>
+  </g>
+</svg>

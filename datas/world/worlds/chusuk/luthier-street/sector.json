@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 975], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/chusuk/luthier-shop.svg", "at": [[340, 110], [560, 190], [400, 290], [620, 330], [330, 400], [640, 600], [300, 600], [580, 720], [320, 760], [610, 900], [200, 210], [760, 540], [190, 470]], "scale": 1.9, "vars": {"--wall": ["#f0cfa0", "#f6e0b8", "#ecc4a8", "#f4dcc8"], "--roof": ["#c45a3a", "#b86a4a", "#8a5a7a", "#5a7a8a"]}},
+    {"use": "dune/structure/imperial-fountain.svg", "at": [480, 485], "scale": 2.4},
+    {"use": "nature/round-tree.svg", "count": 10, "area": [60, 80, 200, 300], "scale": 1.2, "spacing": 40, "avoid": ["water", "road"], "vars": {"--leaf": ["#ffb8d0", "#ffd0e0"]}},
+    {"use": "nature/round-tree.svg", "count": 10, "area": [700, 80, 200, 340], "scale": 1.2, "spacing": 40, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 10, "area": [60, 620, 200, 300], "scale": 1.2, "spacing": 40, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 10, "area": [700, 620, 200, 300], "scale": 1.2, "spacing": 40, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 26, "area": [80, 80, 800, 820], "scale": 0.7, "spacing": 20},
+    {"use": "dune/chusuk/varota.svg", "at": [372, 330], "scale": 1.0},
+    {"use": "dune/caladan/gurney.svg", "count": 1, "area": [360, 330, 70, 40], "scale": 1.0, "spacing": 10, "behavior": {"type": "wander", "speed": 1.5, "pause": [2, 9]}},
+    {"use": "dune/chusuk/baliset-player.svg", "count": 3, "area": [420, 420, 120, 100], "scale": 0.95, "spacing": 40, "behavior": {"type": "wander", "speed": 1, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 12, "area": [380, 390, 200, 160], "scale": 0.72, "spacing": 10, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#f2d6c0", "#eac3a2", "#d9a88a", "#c98a6a"], "--hair": ["#2a2421", "#6b4a35", "#c9803a", "#a7a29d"], "--shirt": ["#c45a4a", "#e0b04a", "#5a7a4a", "#7a5aa8", "#f6efe2"], "--pants": ["#4a3a5a", "#5f4a3a", "#3e4656"]}},
+    {"use": "people/walker", "count": 10, "area": [420, 80, 120, 840], "scale": 0.72, "spacing": 12, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#f2d6c0", "#eac3a2", "#d9a88a", "#c98a6a"], "--hair": ["#2a2421", "#6b4a35", "#c9803a", "#a7a29d"], "--shirt": ["#c45a4a", "#e0b04a", "#5a7a4a", "#7a5aa8", "#f6efe2"], "--pants": ["#4a3a5a", "#5f4a3a", "#3e4656"]}},
+    {"use": "animal/butterfly", "count": 10, "area": [80, 100, 800, 760], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#ffc4e0"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "츄숙 악기 장인 거리", "en": "Instrument Makers' Street of Chusuk", "zh": "丘苏克乐器街"}, "at": [480, 40], "size": 14, "info": {"emoji": "🎵", "kind": "지명", "title": {"ko": "츄숙 악기 장인 거리", "en": "Instrument Makers' Street of Chusuk", "zh": "丘苏克乐器街"}, "desc": {"ko": "츄숙은 ‘음악의 행성’이라 불리고, 질 좋은 악기로 이름났어요. 듄에서 거니 할렉이 아끼는 아홉 줄 발리셋도 츄숙의 장인 바로타가 만든 거예요. 거리 생김새는 상상으로 그렸어요.", "en": "Chusuk is called \"the music planet\" and is famed for fine instruments. Gurney Halleck's beloved nine-string baliset in Dune was made by Varota of Chusuk. The street itself is imagined.", "zh": "丘苏克被称为“音乐星球”，以精良的乐器闻名。《沙丘》中格尼·哈莱克心爱的九弦巴厘琴就是丘苏克的工匠瓦罗塔制作的。街道样子是想象画的。"}}},
+    {"text": {"ko": "바로타의 공방", "en": "Varota's Workshop", "zh": "瓦罗塔的工坊"}, "at": [400, 250], "size": 10, "info": {"emoji": "🪕", "kind": "지명", "title": {"ko": "바로타의 공방", "en": "Varota's Workshop", "zh": "瓦罗塔的工坊"}, "desc": {"ko": "이름난 발리셋 장인 바로타의 공방이에요. 거니 할렉이 오랜만에 찾아와 바로타가 줄감개를 돌려 음을 맞추는 걸 지켜보는 모습을 상상해 봤어요.", "en": "The workshop of Varota, the famed baliset maker. We imagined Gurney Halleck dropping by to watch Varota turn the pegs and tune a new instrument.", "zh": "著名巴厘琴工匠瓦罗塔的工坊。我们想象格尼·哈莱克久违地来访，看着瓦罗塔转动弦轴调音。"}}},
+    {"text": {"ko": "음악 광장", "en": "Music Plaza", "zh": "音乐广场"}, "at": [480, 600], "size": 10, "info": {"emoji": "🎶", "kind": "지명", "title": {"ko": "음악 광장", "en": "Music Plaza", "zh": "音乐广场"}, "desc": {"ko": "바닥에 악보 무늬를 새긴 둥근 광장이에요. 거리 악사들이 분수 둘레에서 발리셋을 퉁기면 음표가 둥실둥실 떠올라요.", "en": "A round plaza with a musical staff carved into its paving. When street musicians strum their balisets by the fountain, notes float up into the air.", "zh": "地面刻着五线谱花纹的圆形广场。街头乐手在喷泉边拨响巴厘琴，音符便轻轻飘了起来。"}}}
+  ]
+}

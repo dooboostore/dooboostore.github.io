@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 딜런: 퓨리 161 죄수들의 정신적 지도자. 짙은 갈색 피부, 빡빡 깎은 머리, 작고 둥근 철테 안경, 짧은 턱수염, 무릎까지 오는 해진 회갈색 코트를 겹쳐 입고 손에 낡은 성경책 -->
+  <ellipse cx="6" cy="17.55" rx="3.4" ry="0.55" fill="#3b3a3e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="4.2" y="14.4" width="1.6" height="2.5" rx="0.6" fill="#4a4440"/>
+    <rect x="6.2" y="14.4" width="1.6" height="2.5" rx="0.6" fill="#4a4440"/>
+    <path d="M3.9 16.5 h2.1 v0.6 q0 0.55 -0.55 0.55 h-1.2 q-0.55 0 -0.55 -0.55 Z" fill="#2e2622"/>
+    <path d="M6.0 16.5 h2.1 v0.6 q0 0.55 -0.55 0.55 h-1.2 q-0.55 0 -0.55 -0.55 Z" fill="#2e2622"/>
+    <!-- 코트 -->
+    <path d="M3.0 15.4 C2.6 12.4 3.0 10.2 6 10.1 C9 10.2 9.4 12.4 9.0 15.4 L6.6 15.6 L6 11.4 L5.4 15.6 Z" fill="#6e655a"/>
+    <path d="M5.4 15.6 L6 11.4 L6.6 15.6 Z" fill="#8a7f70"/>
+    <path d="M3.4 14.6 L4.6 14.8 M7.4 14.8 L8.6 14.6" fill="none" stroke-width="0.3"/>
+    <path d="M4.6 10.3 L6 11.6 L7.4 10.3" fill="#9a8f7c"/>
+    <!-- 팔 -->
+    <path d="M3.3 11 C2.6 12 2.6 13 3.4 13.6" fill="none" stroke="#6e655a" stroke-width="1.05"/>
+    <path d="M8.7 11 C9.5 11.8 9.6 12.6 9.0 13.2" fill="none" stroke="#6e655a" stroke-width="1.05"/>
+  </g>
+  <!-- 성경책 -->
+  <rect x="7.9" y="12.4" width="2.2" height="2.7" rx="0.25" fill="#3a2a22" stroke="#5b4636" stroke-width="0.25"/>
+  <path d="M8.3 12.6 v2.3" stroke="#d9c9a0" stroke-width="0.2"/><path d="M8.9 13.4 h0.8 M9.3 13 v1" stroke="#d9a84a" stroke-width="0.18"/>
+  <g stroke="#5b4636" stroke-width="0.3"><circle cx="9" cy="13.3" r="0.45" fill="#7a4e36"/><circle cx="3.5" cy="13.7" r="0.45" fill="#7a4e36"/></g>
+  <g stroke="#5e5548" stroke-width="0.2" fill="none" opacity="0.8"><path d="M3.6 12 q0.6 0.4 0.4 1.2 M8.4 12.2 q-0.5 0.4 -0.3 1.1"/></g>
+  <!-- 머리 -->
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round">
+    <circle cx="6" cy="6.3" r="4.1" fill="#7a4e36"/>
+  </g>
+  <path d="M3.0 4.4 C4 2.6 8 2.6 9 4.4" stroke="#5e3a28" stroke-width="0.5" fill="none" opacity="0.5"/>
+  <path d="M3.4 4 Q4.6 2.8 6.4 2.7" stroke="#fff" stroke-opacity="0.3" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <!-- 턱수염 -->
+  <path d="M3.4 8.4 Q4 10.4 6 10.5 Q8 10.4 8.6 8.4 Q7.4 9.6 6 9.6 Q4.6 9.6 3.4 8.4 Z" fill="#2a1e18" opacity="0.85"/>
+  <path d="M5.1 8.4 Q6 8.0 6.9 8.4" stroke="#2a1e18" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <!-- 안경 -->
+  <g fill="#fff" fill-opacity="0.25" stroke="#c9c0a8" stroke-width="0.28"><circle cx="4.5" cy="6.7" r="0.95"/><circle cx="7.5" cy="6.7" r="0.95"/></g>
+  <path d="M5.45 6.6 Q6 6.3 6.55 6.6 M3.55 6.5 L2.2 6.2 M8.45 6.5 L9.8 6.2" stroke="#c9c0a8" stroke-width="0.25" fill="none"/>
+  <g fill="#1e1612"><ellipse cx="4.5" cy="6.8" rx="0.38" ry="0.48"/><ellipse cx="7.5" cy="6.8" rx="0.38" ry="0.48"/></g>
+  <g fill="#fff"><circle cx="4.62" cy="6.62" r="0.14"/><circle cx="7.62" cy="6.62" r="0.14"/></g>
+  <path d="M5.4 8.9 Q6 9.2 6.6 8.9" stroke="#e0a08a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -14 10 28" data-foot="0.5 0.5"><style>
+    @keyframes sjc_sh{0%,100%{opacity:0.45}50%{opacity:0.85}}
+    .sjc-sh{animation:sjc_sh 2.6s ease-in-out infinite}
+  </style>
+  <!-- 육각형 제트 구름: 초속 100m로 육각형 둘레를 도는 제트 기류에 실린 밝은 구름 줄기. 앞(위쪽)이 둥글고 뒤로 가닥가닥 끌린다. 위에서 본 그림이라 길을 따라 방향을 튼다 -->
+  <g transform="rotate(-90)">
+  <g fill="none" stroke-linecap="round">
+    <path d="M-13 1.4 C-8 1.8 -2 1.2 4 0.6" stroke="#f6ecd0" stroke-width="1" opacity="0.6"/>
+    <path d="M-12 -1.4 C-7 -1.8 -1 -1.4 4 -1.2" stroke="#f6ecd0" stroke-width="0.8" opacity="0.5"/>
+  </g>
+  <path d="M-6 -2.2 C-2 -3.2 6 -3.4 9.6 -1.6 C11.6 -0.4 11.4 1.4 9.4 2.2 C6 3.4 -2 3 -6 2 C-8 1.4 -8 -1.6 -6 -2.2 Z" fill="#fbf4e0" stroke="#a88a5a" stroke-width="0.4" stroke-opacity="0.7"/>
+  <path d="M-2 -1 C2 -1.8 6 -1.6 8.4 -0.6" fill="none" stroke="#ffffff" stroke-width="0.9" stroke-linecap="round" class="sjc-sh"/>
+  <path d="M-4 1.4 C0 2 5 1.8 8 1.2" fill="none" stroke="#d9c49a" stroke-width="0.5" stroke-linecap="round"/>
+  </g>
+</svg>

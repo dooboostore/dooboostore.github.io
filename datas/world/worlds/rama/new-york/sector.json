@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 640], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "rama/building/nyc-tower.svg", "at": [[236, 301], [296, 268], [356, 301], [420, 301], [480, 268], [540, 301], [604, 301], [664, 268], [724, 301]], "scale": 3.2, "vars": {"--wall": ["#aeb6c4", "#b8b4c8", "#a4b4c4", "#bcc2cc"]}},
+    {"use": "rama/building/nyc-tower.svg", "at": [[353, 356], [239, 356], [537, 356], [423, 356], [721, 356], [607, 356]], "scale": 2.2, "flip": true, "vars": {"--wall": ["#c4cad4", "#c2bcd0", "#b4c4d2"]}},
+    {"use": "rama/building/nyc-lattice.svg", "at": [[296, 350], [480, 350], [664, 350]], "scale": 2.6},
+    {"use": "rama/vehicle/resolution.svg", "count": 1, "scale": 3, "layer": "water", "behavior": {"type": "route", "path": "M480 525 C700 525 855 440 855 320 C855 200 700 115 480 115 C260 115 105 200 105 320 C105 440 260 525 480 525", "dur": 110}},
+    {"use": "rama/animal/sea-shark.svg", "count": 2, "scale": 2.6, "layer": "water", "behavior": {"type": "route", "path": "M210 560 C340 540 460 575 600 552 C680 540 730 556 760 550", "dur": 30}},
+    {"use": "rama/animal/sea-shark.svg", "count": 1, "scale": 2.4, "layer": "water", "behavior": {"type": "route", "path": "M760 92 C640 110 520 76 400 98 C300 114 240 94 200 100", "dur": 30}},
+    {"use": "rama/vehicle/dragonfly.svg", "count": 1, "scale": 3, "z": 70, "behavior": {"type": "route", "path": "M-80 120 C200 40 420 220 620 140 C780 80 900 160 1040 100", "dur": 40}},
+    {"use": "rama/people/nicole.svg", "count": 1, "area": [200, 230, 560, 180], "scale": 2.3, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "rama/people/richard-wakefield.svg", "count": 1, "area": [200, 230, 560, 180], "scale": 2.3, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "rama/people/michael-otoole.svg", "count": 1, "area": [200, 230, 560, 180], "scale": 2.3, "spacing": 20, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "rama/people/ruby-barnes.svg", "count": 1, "area": [170, 280, 90, 80], "scale": 2.3, "spacing": 20, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}},
+    {"use": "rama/animal/octospider.svg", "count": 2, "area": [540, 240, 240, 160], "scale": 2.1, "spacing": 90, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "rama/animal/avian.svg", "count": 2, "area": [200, 220, 360, 200], "scale": 2.2, "spacing": 120, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "뉴욕", "en": "New York", "zh": "纽约"}, "at": [480, 150], "size": 14, "info": {"emoji": "🏙️", "kind": "지명", "title": {"ko": "뉴욕", "en": "New York", "zh": "纽约"}, "desc": {"ko": "원통해 한가운데 떠 있는 섬 도시예요. 금속 탑들이 빽빽해서 탐사대가 맨해튼을 떠올리고 '뉴욕'이라 불렀어요. 섬은 똑같이 생긴 둥근 구역 셋으로 나뉘어 있어요 — 라마는 늘 셋이죠. 두 번째 라마에선 에이비언과 옥토스파이더가 이곳에 살았어요.", "en": "An island city floating in the middle of the Cylindrical Sea. Its crowd of metal towers reminded the explorers of Manhattan, so they called it 'New York'. It is split into three identical round districts — Rama always comes in threes. In the second Rama, avians and octospiders lived here.", "zh": "漂浮在柱状海中央的岛上城市。金属高塔密密麻麻，让探险队想起了曼哈顿，便叫它“纽约”。岛分成三个一模一样的圆形区——拉玛总是成三。在第二艘拉玛里，飞鸟族和八爪蛛就住在这里。"}}},
+    {"text": {"ko": "원통해", "en": "Cylindrical Sea", "zh": "柱状海"}, "at": [700, 568], "size": 13, "color": "#3f6a90", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "원통해", "en": "Cylindrical Sea", "zh": "柱状海"}, "desc": {"ko": "라마의 허리를 한 바퀴 두른 바다예요. 바다 너머를 보면 물이 하늘로 휘어 올라가 머리 위를 지나 다시 반대편으로 내려와요 — 원통 안이니까요.", "en": "The sea that wraps around Rama's waist. Look across it and the water curves up into the sky, passes overhead and comes down the other side — you are inside a cylinder, after all.", "zh": "环绕拉玛腰部一圈的大海。往远处看，海水向上弯进天空，从头顶越过，再从另一边落下——毕竟这是在圆柱里面。"}}},
+    {"text": {"ko": "섬 선착장", "en": "Island Landing", "zh": "岛屿码头"}, "at": [150, 470], "size": 10, "info": {"emoji": "⚓", "kind": "지명", "title": {"ko": "섬 선착장", "en": "Island Landing", "zh": "岛屿码头"}, "desc": {"ko": "섬 양쪽 끝의 계단식 선착장이에요. 루비의 뗏목 레졸루션호가 처음으로 닿은 곳이에요.", "en": "Stepped landings at either end of the island — where Ruby's raft Resolution first touched shore.", "zh": "岛两端的阶梯式码头，鲁比的木筏“决心号”第一次靠岸的地方。"}}}
+  ]
+}

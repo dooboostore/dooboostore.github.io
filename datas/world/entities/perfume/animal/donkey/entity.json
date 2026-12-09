@@ -1,0 +1,11 @@
+{
+  "foot": [0.5, 1],
+  "views": {
+    "left": { "svg": "left.svg" },
+    "right": { "mirror": "left" }
+  },
+  "parts": [
+    { "use": "parts/shadow.svg", "at": [9, 13.5], "scale": 0.9, "under": true }
+  ],
+  "behavior": { "type": "wander", "speed": 3, "pause": [3, 12], "avoid": ["water", "road"] }
+}

@@ -1,0 +1,20 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/building/wei-villa.svg", "at": [660, 400], "scale": 3.2},
+    {"use": "nature/round-tree.svg", "count": 14, "area": [150, 180, 660, 640], "scale": 1.4, "spacing": 50, "avoid": ["water", "road"]},
+    {"use": "nature/pine.svg", "count": 10, "area": [20, 20, 920, 120], "scale": 1.4, "spacing": 50, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 20, "area": [150, 180, 660, 640], "scale": 0.9, "spacing": 24, "avoid": ["water", "road"]},
+    {"use": "usa/animal/ducks.svg", "at": [[320, 600]], "scale": 0.6, "layer": "water"},
+    {"use": "three-body/people/wei-cheng.svg", "count": 1, "area": [560, 440, 180, 80], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 1.5, "pause": [2, 9]}},
+    {"use": "three-body/people/shen-yufei.svg", "count": 1, "area": [560, 440, 180, 80], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/yang-dong.svg", "count": 1, "area": [200, 680, 200, 100], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/wang-miao.svg", "count": 1, "area": [460, 520, 200, 160], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/shi-qiang.svg", "count": 1, "area": [440, 860, 100, 60], "scale": 0.8, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 6, "area": [200, 200, 560, 560], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#a6dcff"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "웨이청의 별장 · 과학 경계", "en": "Wei Cheng's House · The Frontiers of Science", "zh": "魏成的别墅 · 科学边界"}, "at": [660, 220], "size": 15, "info": {"emoji": "🔬", "kind": "지명", "title": {"ko": "웨이청의 별장 · 과학 경계", "en": "Wei Cheng's House · The Frontiers of Science", "zh": "魏成的别墅 · 科学边界"}, "desc": {"ko": "'과학 경계' 는 세계의 이름난 과학자들이 모인 학술 모임이에요. 그 회원인 선위페이와 남편 웨이청이 사는 이 별장에서, 왕먀오는 게임 '삼체' 와 모임의 수상한 비밀에 한 걸음 다가갔어요. 웨이청은 이 방에서 날마다 삼체 문제를 풀었어요.", "en": "The Frontiers of Science was a society of renowned scientists. At this house, home of member Shen Yufei and her husband Wei Cheng, Wang Miao drew a step closer to the game \"Three Body\" and the society's strange secret. Wei Cheng worked on the three-body problem here every day.", "zh": "“科学边界”是世界知名科学家组成的学术组织。在其成员申玉菲和丈夫魏成的这座别墅里，汪淼向游戏《三体》和组织的可疑秘密又走近了一步。魏成每天都在这间屋里演算三体问题。"}}},
+    {"text": {"ko": "정원 연못", "en": "Garden Pond", "zh": "庭院池塘"}, "at": [330, 500], "size": 11, "color": "#3f6fb8", "info": {"emoji": "🪷", "kind": "지명", "title": {"ko": "정원 연못", "en": "Garden Pond", "zh": "庭院池塘"}, "desc": {"ko": "양둥이 생각에 잠겨 거닐던 연못이에요. 그녀는 '물리학이 존재하지 않는다' 는 절망 속에서 너무 일찍 떠났어요.", "en": "The pond where Yang Dong walked lost in thought. She left far too soon, in despair that \"physics doesn't exist.\"", "zh": "杨冬曾在此沉思漫步的池塘。她在“物理学不存在”的绝望中过早地离开了。"}}}
+  ]
+}

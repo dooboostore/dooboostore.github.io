@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 14"><style>
+    @keyframes pfbl_s{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+    .pfbl-s{animation:pfbl_s 1.2s ease-in-out infinite}
+    @keyframes pfbl_c{0%,100%{transform:skewX(0)}50%{transform:skewX(4deg)}}
+    .pfbl-c{transform-origin:15px 2px;animation:pfbl_c 3s ease-in-out infinite}
+  </style>
+  <!-- 빨래배 (바토 라부아르): 센강에 매어 둔 지붕 덮인 빨래터 배. 빨래꾼들이 강물에 빨랫감을 두드려 빨고, 지붕 위 줄엔 하얀 빨래가 펄럭여요 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1 9.6 L29 9.6 L27.6 12.6 Q15 13.4 2.4 12.6 Z" fill="#8a5e3c"/>
+    <path d="M2 9.6 L2 5 M28 9.6 L28 5 M10 9.6 L10 5 M20 9.6 L20 5" stroke="#6a4428" stroke-width="0.5"/>
+    <path d="M0.6 5.4 L4 2 L26 2 L29.4 5.4 Z" fill="#b89a74"/>
+    <rect x="1.4" y="8.8" width="27.2" height="1" rx="0.3" fill="#c4935e"/>
+  </g>
+  <g stroke="#9a7450" stroke-width="0.22"><path d="M4 3.2 H26 M2.6 4.4 H27.4"/></g>
+  <!-- 지붕 위 빨래 -->
+  <path d="M4 0.6 Q15 1.6 26 0.6" stroke="#5b4636" stroke-width="0.2" fill="none"/>
+  <g class="pfbl-c" stroke="#5b4636" stroke-width="0.2" stroke-linejoin="round">
+    <rect x="6" y="0.9" width="2.2" height="1.6" fill="#fbfbf6"/><rect x="10" y="1.1" width="1.8" height="2" fill="#dcebf7"/><rect x="14" y="1.2" width="2.4" height="1.4" fill="#fbfbf6"/><rect x="18.4" y="1.1" width="1.8" height="1.8" fill="#f6d6e0"/><rect x="22" y="0.9" width="2" height="1.6" fill="#fbfbf6"/>
+  </g>
+  <!-- 빨래꾼 셋 -->
+  <g stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round">
+    <path d="M4.6 8.8 Q5.6 6.4 6.6 8.8 Z" fill="#7a9ab8"/><circle cx="5.6" cy="6.2" r="1" fill="#efc4a2"/><path d="M4.6 6 Q5.6 4.8 6.6 6 Z" fill="#fbfbf6"/>
+    <path d="M13.6 8.8 Q14.6 6.4 15.6 8.8 Z" fill="#c96a5a"/><circle cx="14.6" cy="6.2" r="1" fill="#e9bf9e"/><path d="M13.6 6 Q14.6 4.8 15.6 6 Z" fill="#e8b04a"/>
+    <path d="M22.6 8.8 Q23.6 6.4 24.6 8.8 Z" fill="#7aa06a"/><circle cx="23.6" cy="6.2" r="1" fill="#efc4a2"/><path d="M22.6 6 Q23.6 4.8 24.6 6 Z" fill="#fbfbf6"/>
+  </g>
+  <g transform="translate(7 8.4)"><path class="pfbl-s" d="M0 0 L1.4 -0.8" stroke="#a37a4a" stroke-width="0.4" stroke-linecap="round"/></g>
+  <g transform="translate(16 8.4)"><path class="pfbl-s" d="M0 0 L1.4 -0.8" stroke="#a37a4a" stroke-width="0.4" stroke-linecap="round" style="animation-delay:.4s"/></g>
+  <g transform="translate(25 8.4)"><path class="pfbl-s" d="M0 0 L1.4 -0.8" stroke="#a37a4a" stroke-width="0.4" stroke-linecap="round" style="animation-delay:.8s"/></g>
+  <g fill="#fff" opacity="0.8"><circle cx="8.8" cy="12.4" r="0.35"/><circle cx="17.6" cy="12.6" r="0.4"/><circle cx="26.4" cy="12.3" r="0.3"/><circle cx="9.6" cy="12.8" r="0.25"/></g>
+  <path d="M3 11.2 H27" stroke="#6a4428" stroke-width="0.25"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -1 26 31"><style>
+    @keyframes cts_blink{0%,70%,100%{opacity:0.3}78%,92%{opacity:1}}
+    @keyframes cts_pump{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,1.2px)}}
+    .ctsb{animation:cts_blink 2.2s linear 0s infinite}
+    .ctsp{animation:cts_pump 2.8s ease-in-out 0s infinite}
+  </style>
+  <!-- 첸호 (원작 소설 『2010』): 중국의 우주선. 레오노프호보다 먼저 유로파 얼음 위에 내려앉아 물을 길어 연료로 삼으려 했다. 원통형 동체에 붉은 띠와 별 표지, 활짝 편 착륙 다리 넷, 얼음에 꽂은 물 흡입관과 오르내리는 펌프, 꼭대기 접시 안테나와 투광등 -->
+  <ellipse cx="13" cy="29.2" rx="11" ry="0.8" fill="#5a6a8a" opacity="0.25"/>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 착륙 다리 -->
+    <path d="M7 20 L2.6 28.6 M19 20 L23.4 28.6 M10 21 L8.6 28.8 M16 21 L17.4 28.8" fill="none" stroke-width="0.8"/>
+    <path d="M1.2 28.6 h2.8 M22 28.6 h2.8 M7.4 28.8 h2.4 M16.2 28.8 h2.4" fill="none" stroke-width="0.9"/>
+    <!-- 엔진 -->
+    <path d="M9 21 L8 24 L18 24 L17 21 Z" fill="#6b6f76"/>
+    <!-- 동체 -->
+    <rect x="7" y="6" width="12" height="15.4" rx="2" fill="#e9e6de"/>
+    <path d="M8 4.4 Q13 1.4 18 4.4 L19 6.4 L7 6.4 Z" fill="#d6d2c8"/>
+    <!-- 접시 안테나 -->
+    <path d="M13 2.6 V0.8" fill="none"/>
+    <path d="M10.4 1.4 Q13 3 15.6 1.4 Q13 -0.6 10.4 1.4 Z" fill="#f4f2ec"/>
+    <!-- 창 -->
+    <circle cx="13" cy="9" r="1.6" fill="#2f3a46"/>
+  </g>
+  <!-- 붉은 띠·별 -->
+  <rect x="7.1" y="12.6" width="11.8" height="2.4" fill="#c9443a"/>
+  <path d="M13 12.9 L13.45 13.75 L14.4 13.8 L13.7 14.35 L13.95 15.2 L13 14.7 L12.05 15.2 L12.3 14.35 L11.6 13.8 L12.55 13.75 Z" fill="#f2c14e" transform="translate(0 -0.15) scale(1 0.98)"/>
+  <!-- 패널·리벳 -->
+  <g stroke="#b9b4a8" stroke-width="0.25" fill="none"><path d="M7.2 11 H18.8 M7.2 17.4 H18.8 M10 15 V21.2 M16 15 V21.2"/></g>
+  <g fill="#9a958a"><circle cx="8.2" cy="7.4" r="0.22"/><circle cx="17.8" cy="7.4" r="0.22"/><circle cx="8.2" cy="20.2" r="0.22"/><circle cx="17.8" cy="20.2" r="0.22"/></g>
+  <path d="M8.2 7 V20" stroke="#fff" stroke-opacity="0.5" stroke-width="0.5" stroke-linecap="round"/>
+  <circle cx="12.5" cy="8.4" r="0.45" fill="#9fd0e8" opacity="0.8"/>
+  <!-- 물 흡입관 -->
+  <g fill="none" stroke-linecap="round"><path d="M19 18 Q22 19 22 23 V27.6" stroke="#5b4636" stroke-width="1.3"/><path d="M19 18 Q22 19 22 23 V27.6" stroke="#9aa4ae" stroke-width="0.8"/></g>
+  <g class="ctsp"><rect x="20.8" y="21" width="2.4" height="1.6" rx="0.4" fill="#f2c14e" stroke="#5b4636" stroke-width="0.3"/></g>
+  <ellipse cx="22" cy="28.2" rx="1.6" ry="0.5" fill="#3a6a9a" stroke="#5b4636" stroke-width="0.25"/>
+  <!-- 투광등 -->
+  <circle cx="7.6" cy="5.2" r="0.6" fill="#fff6c9" stroke="#5b4636" stroke-width="0.25"/>
+  <path d="M7.4 5.4 L1 13 L5 14 Z" fill="#fff6c9" style="opacity: calc(0.08 + var(--night, 0) * 0.25)"/>
+  <circle cx="18.6" cy="5" r="0.55" fill="#ff5a4a" class="ctsb"/>
+</svg>

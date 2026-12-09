@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 16"><style>
+    @keyframes cec_frost{0%{transform:translate(0px,0px);opacity:0}25%{opacity:0.7}100%{transform:translate(1.5px,-4px);opacity:0}}
+    @keyframes cec_led{0%,100%{opacity:1}50%{opacity:0.4}}
+    .cecf{transform-box:fill-box;animation:cec_frost 3.6s linear 0s infinite}
+    .cecf2{transform-box:fill-box;animation:cec_frost 3.6s linear 1.8s infinite}
+    .cecl{animation:cec_led 1.6s ease-in-out 0s infinite}
+  </style>
+  <!-- 배아 냉동 보관함: 커버넌트호가 실어 온 인간 배아 1,140개를 지키는 하얀 냉동 상자. 둥근 모서리와 두꺼운 단열 뚜껑, 앞면 작은 창 너머 줄지어 선 파란 시험관, 초록 상태등, 손잡이, 틈새로 새어 나오는 찬 김 -->
+  <ellipse cx="10" cy="15.4" rx="8.6" ry="0.6" fill="#2f3a34" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <rect x="2" y="5" width="16" height="10" rx="1.4" fill="#eef1f3"/>
+    <rect x="1.4" y="3.4" width="17.2" height="2.6" rx="1" fill="#d6dde2"/>
+    <rect x="4" y="7.2" width="7.6" height="5.2" rx="0.6" fill="#2f3a46"/>
+    <rect x="13" y="7.4" width="3.4" height="2" rx="0.4" fill="#c9d2d8"/>
+  </g>
+  <!-- 시험관 -->
+  <g stroke="#5b4636" stroke-width="0.15"><rect x="4.6" y="8" width="0.8" height="3.6" rx="0.4" fill="#8fd0f0"/><rect x="5.9" y="8" width="0.8" height="3.6" rx="0.4" fill="#8fd0f0"/><rect x="7.2" y="8" width="0.8" height="3.6" rx="0.4" fill="#8fd0f0"/><rect x="8.5" y="8" width="0.8" height="3.6" rx="0.4" fill="#8fd0f0"/><rect x="9.8" y="8" width="0.8" height="3.6" rx="0.4" fill="#8fd0f0"/></g>
+  <g fill="#fff" opacity="0.8"><circle cx="5" cy="10.6" r="0.2"/><circle cx="6.3" cy="10.6" r="0.2"/><circle cx="7.6" cy="10.6" r="0.2"/><circle cx="8.9" cy="10.6" r="0.2"/><circle cx="10.2" cy="10.6" r="0.2"/></g>
+  <path d="M4.4 7.6 L6 7.6" stroke="#fff" stroke-opacity="0.5" stroke-width="0.4"/>
+  <!-- 상태등·손잡이·라벨 -->
+  <circle cx="13.8" cy="11.2" r="0.5" fill="#5ae07a" stroke="#5b4636" stroke-width="0.2" class="cecl"/>
+  <circle cx="15.4" cy="11.2" r="0.5" fill="#f2c14e" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M13.4 8.4 h2.6" stroke="#3f6fb8" stroke-width="0.5"/>
+  <path d="M7 4.6 h6" stroke="#9aa4ae" stroke-width="0.7" stroke-linecap="round"/>
+  <g fill="#c9d2d8" stroke="#5b4636" stroke-width="0.25"><rect x="0.8" y="8" width="1.2" height="3" rx="0.4"/><rect x="18" y="8" width="1.2" height="3" rx="0.4"/></g>
+  <path d="M3 4 H17" stroke="#fff" stroke-opacity="0.6" stroke-width="0.4" stroke-linecap="round"/>
+  <g fill="#bfe8f6" opacity="0.8"><path d="M2.4 6 h3 l-0.6 0.6 h-1.8 Z M14 6 h3 l-0.6 0.5 h-1.8 Z"/></g>
+  <g fill="#ffffff"><circle cx="5" cy="3.2" r="0.8" class="cecf"/><circle cx="15" cy="3.2" r="0.7" class="cecf2"/></g>
+</svg>

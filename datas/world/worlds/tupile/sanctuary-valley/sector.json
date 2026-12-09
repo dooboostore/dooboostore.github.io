@@ -1,0 +1,22 @@
+{
+  "local": {"size": [960, 964], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/tupile/refuge-manor.svg", "at": [[290, 330], [480, 300], [670, 330], [240, 650], [720, 650], [330, 760], [630, 760]], "scale": 2.0, "vars": {"--roof": ["#8a7aa8", "#6a8a9a", "#a87a7a", "#7a8a6a"], "--wall": ["#f2e8d4", "#ece4dc", "#f4eee0"]}},
+    {"use": "dune/tupile/guild-marker.svg", "at": [[430, 870], [530, 870]], "scale": 2.2},
+    {"use": "canada/nature/douglas-fir.svg", "count": 18, "area": [150, 170, 660, 110], "scale": 1.0, "spacing": 34, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 12, "area": [170, 380, 120, 260], "scale": 1.1, "spacing": 34, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 12, "area": [680, 380, 120, 260], "scale": 1.1, "spacing": 34, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 24, "area": [200, 560, 560, 260], "scale": 0.7, "spacing": 16, "avoid": ["water", "road"]},
+    {"use": "dune/caladan/fishing-boat.svg", "count": 1, "scale": 0.9, "layer": "water", "behavior": {"type": "route", "path": "M380 500 C420 450 560 450 590 500 C560 560 420 560 380 500", "dur": 90}},
+    {"use": "dune/tupile/exile-noble.svg", "count": 3, "area": [250, 360, 460, 90], "scale": 0.9, "spacing": 40, "behavior": {"type": "wander", "speed": 1.8, "pause": [2, 9]}},
+    {"use": "dune/tupile/exile-noble.svg", "count": 3, "area": [250, 640, 460, 120], "scale": 0.9, "spacing": 40, "behavior": {"type": "wander", "speed": 1.8, "pause": [2, 9]}},
+    {"use": "dune/junction/guild-agent.svg", "count": 1, "area": [420, 820, 120, 60], "scale": 0.85, "spacing": 10, "behavior": {"type": "wander", "speed": 1.5, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 8, "area": [230, 620, 500, 150], "scale": 0.72, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#eccfb6", "#f2d6c0", "#d9a88a"], "--hair": ["#6a6070", "#2a2421", "#a7a29d", "#8a5a3a"], "--shirt": ["#7a4a6a", "#8a7aa8", "#c9b8d8", "#6a8a6a"], "--pants": ["#3a3448", "#4a3a3a"]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 420 C240 360 600 460 1020 380", "dur": 80}}
+  ],
+  "labels": [
+    {"text": {"ko": "투필레 피난처", "en": "Tupile Sanctuary", "zh": "图皮勒避难所"}, "at": [480, 210], "size": 14, "info": {"emoji": "🏞️", "kind": "지명", "title": {"ko": "투필레 피난처", "en": "Tupile Sanctuary", "zh": "图皮勒避难所"}, "desc": {"ko": "대가문 사이 싸움에서 진 가문들이 몸을 피하는 피난처 행성이에요. 원작 용어집에는 아마 여러 행성일 것이고, 위치는 우주 길드만 알고 길드의 평화로 지켜진다고 적혀 있어요. 산으로 둘러싸인 골짜기는 상상으로 그렸어요.", "en": "A sanctuary world where Houses defeated in the wars of the Great Houses take refuge. The original glossary says it is probably several planets, whose location only the Spacing Guild knows, kept inviolate under Guild Peace. The mountain-ringed valley is imagined.", "zh": "在大家族之间的战争中落败的家族藏身的避难星球。原著术语表说它可能是好几颗行星，位置只有宇航公会知道，并受公会和平保护。群山环绕的山谷是想象画的。"}}},
+    {"text": {"ko": "길드 평화의 표석", "en": "Guild Peace Markers", "zh": "公会和平界石"}, "at": [480, 930], "size": 10, "info": {"emoji": "🔆", "kind": "지명", "title": {"ko": "길드 평화의 표석", "en": "Guild Peace Markers", "zh": "公会和平界石"}, "desc": {"ko": "골짜기 어귀에 선 표석이에요. 이곳이 우주 길드의 보호 아래 있다는 표시라서, 누구도 이 안으로 쫓아 들어올 수 없어요.", "en": "Markers at the mouth of the valley showing that this place is under the Spacing Guild's protection — no pursuer may follow anyone inside.", "zh": "立在山谷入口的界石，表明这里受宇航公会保护，任何追兵都不能跟进来。"}}},
+    {"text": {"ko": "고요한 호수", "en": "Still Lake", "zh": "静湖"}, "at": [480, 640], "size": 10, "info": {"emoji": "🛶", "kind": "지명", "title": {"ko": "고요한 호수", "en": "Still Lake", "zh": "静湖"}, "desc": {"ko": "망명한 가문 사람들이 산책하며 옛 고향을 그리워하는 호수예요. 작은 배 한 척이 천천히 호수를 돌아요.", "en": "A lake where exiled nobles stroll and long for their old homes. A little boat drifts slowly around it.", "zh": "流亡的家族成员散步、思念故乡的湖。一只小船在湖上慢慢绕行。"}}}
+  ]
+}

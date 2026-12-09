@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 18"><style>
+    @keyframes s1794qu4_0{0%{r:3.2px}50%{r:3.8px}100%{r:3.2px}}
+    @keyframes s1794qu4_1{0%{r:3.6px}50%{r:3.1px}100%{r:3.6px}}
+    @keyframes s1794qu4_2{0%{transform:translate(4.4px, 4.9px) rotate(-7deg) translate(-4.4px, -4.9px)}50%{transform:translate(4.4px, 4.9px) rotate(7deg) translate(-4.4px, -4.9px)}100%{transform:translate(4.4px, 4.9px) rotate(-7deg) translate(-4.4px, -4.9px)}}
+    @keyframes s1794qu4_3{0%{transform:translate(11.6px, 4.9px) rotate(6deg) translate(-11.6px, -4.9px)}50%{transform:translate(11.6px, 4.9px) rotate(-8deg) translate(-11.6px, -4.9px)}100%{transform:translate(11.6px, 4.9px) rotate(6deg) translate(-11.6px, -4.9px)}}
+    .s1794qu4e4{animation:s1794qu4_0 2.2s linear 0s infinite}
+    .s1794qu4e5{animation:s1794qu4_1 2.6s linear 0s infinite}
+    .s1794qu4e6{transform-box:view-box;transform-origin:0 0;animation:s1794qu4_2 1.3s linear 0s infinite}
+    .s1794qu4e7{transform-box:view-box;transform-origin:0 0;animation:s1794qu4_3 1.7s linear 0s infinite}
+  </style>
+  <!-- 주교의 은촛대 한 쌍: 둥근 받침에서 볼록볼록 마디진 기둥, 꽃잎 모양 초받이, 흰 밀랍 초와 흘러내린 촛농, 은의 차가운 하이라이트와 따뜻한 불빛 반사. 두 불꽃이 따로 일렁이고 둘레가 은은히 빛난다 -->
+  <ellipse cx="8" cy="17.2" rx="7" ry="0.7" fill="#3b2a22" opacity="0.2"/>
+  <!-- 불빛 후광 -->
+  <circle cx="4.4" cy="4.6" r="3.4" fill="#ffe08a" opacity="0.18" class="s1794qu4e4"/>
+  <circle cx="11.6" cy="4.6" r="3.4" fill="#ffe08a" opacity="0.18" class="s1794qu4e5"/>
+  <g stroke="#5b4e4a" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 왼쪽 촛대 -->
+    <path d="M1.6 16.8 Q1.8 15.4 4.4 15.2 Q7 15.4 7.2 16.8 Z" fill="#d6dce2"/>
+    <ellipse cx="4.4" cy="15.1" rx="1.6" ry="0.5" fill="#e6eaee"/>
+    <path d="M3.9 15 L3.7 13.6 Q3.2 13.2 3.7 12.6 L3.9 10.8 Q3.4 10.3 3.9 9.8 L4 8.2 L4.8 8.2 L4.9 9.8 Q5.4 10.3 4.9 10.8 L5.1 12.6 Q5.6 13.2 5.1 13.6 L4.9 15 Z" fill="#e2e7ec"/>
+    <path d="M2.6 8.2 Q4.4 7.2 6.2 8.2 Q5.6 8.8 4.4 8.8 Q3.2 8.8 2.6 8.2 Z" fill="#d6dce2"/>
+    <rect x="3.8" y="5.2" width="1.2" height="3" rx="0.3" fill="#fbf7ea"/>
+    <!-- 오른쪽 촛대 -->
+    <path d="M8.8 16.8 Q9 15.4 11.6 15.2 Q14.2 15.4 14.4 16.8 Z" fill="#d6dce2"/>
+    <ellipse cx="11.6" cy="15.1" rx="1.6" ry="0.5" fill="#e6eaee"/>
+    <path d="M11.1 15 L10.9 13.6 Q10.4 13.2 10.9 12.6 L11.1 10.8 Q10.6 10.3 11.1 9.8 L11.2 8.2 L12 8.2 L12.1 9.8 Q12.6 10.3 12.1 10.8 L12.3 12.6 Q12.8 13.2 12.3 13.6 L12.1 15 Z" fill="#e2e7ec"/>
+    <path d="M9.8 8.2 Q11.6 7.2 13.4 8.2 Q12.8 8.8 11.6 8.8 Q10.4 8.8 9.8 8.2 Z" fill="#d6dce2"/>
+    <rect x="11" y="5.2" width="1.2" height="3" rx="0.3" fill="#fbf7ea"/>
+  </g>
+  <!-- 촛농 -->
+  <path d="M3.9 5.4 Q3.7 6.4 3.9 7 M12.1 5.4 Q12.3 6.6 12.1 7.4" stroke="#f0e8d0" stroke-width="0.34" stroke-linecap="round" fill="none"/>
+  <!-- 은 하이라이트·따뜻한 반사 -->
+  <path d="M4.1 9 L4 14.6 M11.3 9 L11.2 14.6 M2.6 16.2 Q3.4 15.7 4.4 15.6 M9.8 16.2 Q10.6 15.7 11.6 15.6" stroke="#fff" stroke-width="0.3" opacity="0.85" stroke-linecap="round" fill="none"/>
+  <path d="M4.8 10 L4.9 14.4 M12 10 L12.1 14.4" stroke="#e8c07a" stroke-width="0.24" opacity="0.6" stroke-linecap="round"/>
+  <!-- 심지 + 불꽃 -->
+  <path d="M4.4 5.2 L4.4 4.7 M11.6 5.2 L11.6 4.7" stroke="#3a2e28" stroke-width="0.2"/>
+  <path d="M4.4 2.6 Q3.6 3.8 4.4 4.9 Q5.2 3.8 4.4 2.6 Z" fill="#ffc94a" stroke="#e0832e" stroke-width="0.14" class="s1794qu4e6">
+    
+  </path>
+  <path d="M11.6 2.6 Q10.8 3.8 11.6 4.9 Q12.4 3.8 11.6 2.6 Z" fill="#ffc94a" stroke="#e0832e" stroke-width="0.14" class="s1794qu4e7">
+    
+  </path>
+  <ellipse cx="4.4" cy="4.2" rx="0.22" ry="0.4" fill="#fff6d0"/>
+  <ellipse cx="11.6" cy="4.2" rx="0.22" ry="0.4" fill="#fff6d0"/>
+</svg>

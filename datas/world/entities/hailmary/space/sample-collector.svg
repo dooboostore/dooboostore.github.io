@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 32"><style>
+    @keyframes csc_swing{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+    @keyframes csc_spark{0%,100%{opacity:0.2}50%{opacity:1}}
+    .cscs{transform-box:view-box;transform-origin:8px 0px;animation:csc_swing 6s ease-in-out 0s infinite}
+    .cscg{animation:csc_spark 1.8s ease-in-out 0s infinite}
+    .cscg2{animation:csc_spark 2.4s ease-in-out 0.9s infinite}
+  </style>
+  <!-- 채집기 (원작): 그레이스와 로키가 에이드리언 하늘에서 타우메바를 건지려고 만든 도구. 로키가 제넌라이트로 엮은 수 킬로미터 쇠사슬 끝에 깔때기 모양 채집통을 매달아 구름 속으로 내렸다. 갈색 제넌라이트 고리, 그물망 입구, 통 안에 반짝이는 초록 타우메바 -->
+  <g class="cscs">
+    <!-- 사슬 -->
+    <g fill="none" stroke="#5b4636" stroke-width="0.9">
+      <ellipse cx="8" cy="1.6" rx="0.9" ry="1.5"/><ellipse cx="8" cy="7.2" rx="0.9" ry="1.5"/><ellipse cx="8" cy="12.8" rx="0.9" ry="1.5"/>
+    </g>
+    <g fill="none" stroke="#7a6248" stroke-width="0.5">
+      <ellipse cx="8" cy="1.6" rx="0.9" ry="1.5"/><ellipse cx="8" cy="7.2" rx="0.9" ry="1.5"/><ellipse cx="8" cy="12.8" rx="0.9" ry="1.5"/>
+    </g>
+    <g fill="none" stroke="#5b4636" stroke-width="0.9"><ellipse cx="8" cy="4.4" rx="0.35" ry="1.5"/><ellipse cx="8" cy="10" rx="0.35" ry="1.5"/><ellipse cx="8" cy="15.6" rx="0.35" ry="1.5"/></g>
+    <g fill="none" stroke="#9a8060" stroke-width="0.4"><ellipse cx="8" cy="4.4" rx="0.35" ry="1.5"/><ellipse cx="8" cy="10" rx="0.35" ry="1.5"/><ellipse cx="8" cy="15.6" rx="0.35" ry="1.5"/></g>
+    <!-- 매다는 줄 셋 -->
+    <path d="M8 17 L3.6 22 M8 17 L12.4 22 M8 17 L8 21.6" stroke="#7a6248" stroke-width="0.35" fill="none"/>
+    <!-- 깔때기 채집통 -->
+    <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+      <ellipse cx="8" cy="22.4" rx="5.2" ry="1.4" fill="#4a3a2c"/>
+      <path d="M2.8 22.4 L5.6 29.4 Q8 30.6 10.4 29.4 L13.2 22.4 Q8 24.4 2.8 22.4 Z" fill="#8a6e50"/>
+      <rect x="6.4" y="29.2" width="3.2" height="1.6" rx="0.5" fill="#6a5440"/>
+    </g>
+    <!-- 그물망 -->
+    <g stroke="#c9b48a" stroke-width="0.2" fill="none" opacity="0.8"><path d="M3.6 22.2 L12.4 22.8 M4 22.8 L12 22 M5.4 21.4 L6.6 23.6 M8 21.2 V23.8 M10.6 21.4 L9.4 23.6"/></g>
+    <!-- 결·하이라이트 -->
+    <g stroke="#6a5440" stroke-width="0.3" fill="none"><path d="M4.4 24 Q8 25.4 11.6 24 M5.2 26.2 Q8 27.2 10.8 26.2"/></g>
+    <path d="M4 23.4 L6 28.6" stroke="#fff" stroke-opacity="0.35" stroke-width="0.5" stroke-linecap="round"/>
+    <!-- 타우메바 -->
+    <g fill="#9aff8a"><circle cx="6.6" cy="22.2" r="0.35" class="cscg"/><circle cx="9.2" cy="22.5" r="0.3" class="cscg2"/><circle cx="8" cy="22" r="0.25" class="cscg"/></g>
+  </g>
+</svg>

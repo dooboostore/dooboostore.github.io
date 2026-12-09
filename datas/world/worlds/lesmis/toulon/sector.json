@@ -1,0 +1,28 @@
+{
+  "local": {"size": [960, 720], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "lesmis/vehicle/warship.svg", "at": [510, 372], "scale": 3, "layer": "water"},
+    {"use": "lesmis/building/bagne.svg", "at": [250, 200], "scale": 2.2},
+    {"use": "lesmis/people/valjean-24601.svg", "at": [130, 326], "scale": 0.95},
+    {"use": "lesmis/people/convict.svg", "at": [[160, 322], [194, 326], [228, 330], [262, 334], [296, 338], [172, 366], [206, 370], [240, 374], [274, 378]], "scale": 0.95, "vars": {"--cap": ["#b83a30", "#b83a30", "#3f7a4a"], "--beard": ["#4a3a30", "#2c2420", "#7a5a42"], "--pants": ["#b8a67a", "#a89a70"]}},
+    {"use": "lesmis/structure/capstan.svg", "at": [[220, 470], [560, 470]], "scale": 2.2},
+    {"use": "lesmis/structure/dock-cargo.svg", "at": [[420, 478], [680, 470], [140, 470]], "scale": 2},
+    {"use": "lesmis/vehicle/frigate.svg", "count": 1, "scale": 2.4, "layer": "water", "behavior": {"type": "route", "path": "M900 210 C870 170 830 130 790 100", "dur": 70}},
+    {"use": "lesmis/vehicle/frigate.svg", "count": 1, "scale": 1.8, "layer": "water", "flip": true, "behavior": {"type": "route", "path": "M830 130 C870 210 890 320 900 440", "dur": 90}},
+    {"use": "lesmis/people/javert.svg", "at": [300, 468], "scale": 0.95},
+    {"use": "lesmis/people/prison-guard.svg", "count": 3, "area": [120, 400, 220, 60], "scale": 0.95, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "lesmis/people/prison-guard.svg", "count": 2, "area": [440, 480, 220, 60], "scale": 0.95, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "lesmis/people/worker.svg", "count": 5, "area": [300, 520, 400, 120], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--blouse": ["#5f86b8", "#7a96b4", "#8a8270"], "--cap": ["#3a4a5e", "#6a4a32", "#8a3a32"], "--scarf": ["#c8443c", "#3f63b0", "#e8c46a"]}},
+    {"use": "lesmis/people/townswoman.svg", "count": 3, "area": [60, 560, 300, 120], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--shawl": ["#c9604a", "#6a8aa8", "#c9a04a"], "--skirt": ["#6a7fa8", "#8a5a3e", "#5a7a5a"]}},
+    {"use": "animal/birds.svg", "count": 3, "area": [600, 40, 340, 300], "spacing": 60},
+    {"use": "lesmis/structure/dock-cargo.svg", "at": [[460, 650], [620, 600]], "scale": 1.8},
+    {"use": "lesmis/people/worker.svg", "count": 4, "area": [80, 560, 300, 90], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--blouse": ["#8a8270", "#7a96b4"], "--cap": ["#6a4a32", "#3a4a5e"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "툴롱 해군 조선소", "en": "Toulon Naval Dockyard", "zh": "土伦海军船坞"}, "at": [470, 250], "size": 14, "info": {"emoji": "⚓", "kind": "지명", "title": {"ko": "툴롱 해군 조선소", "en": "Toulon Naval Dockyard", "zh": "土伦海军船坞"}, "desc": {"ko": "남프랑스 지중해 군항 툴롱의 조선소예요. 1815년, 장 발장은 빵 한 덩이를 훔친 죄로 이곳 도형장에서 19년을 보냈어요. 영화는 죄수들이 거센 비바람 속에 배를 끌어 들이는 장면으로 시작해요.", "en": "The naval dockyard of Toulon, France's Mediterranean port. In 1815 Jean Valjean had spent nineteen years in its prison hulks for stealing a loaf of bread. The film opens with convicts hauling a ship into dock through a storm.", "zh": "法国南部地中海军港土伦的船坞。1815年，冉阿让因偷了一块面包，在这里的苦役场度过了十九年。电影以囚犯们在狂风暴雨中把船拖进船坞的场面开场。"}}},
+    {"text": {"ko": "갤리 선거", "en": "The Dry Dock", "zh": "干船坞"}, "at": [520, 440], "size": 11, "info": {"emoji": "🚢", "kind": "지명", "title": {"ko": "갤리 선거", "en": "The Dry Dock", "zh": "干船坞"}, "desc": {"ko": "바다에서 길게 파 들어온 선거예요. 부서진 배를 끌어 들여 물을 빼고 고쳐요. 수십 명의 죄수가 밧줄을 어깨에 걸고 한 걸음씩 당겨 거대한 전열함을 옮겨요.", "en": "A long dock cut in from the sea. Damaged ships are hauled in, drained and repaired — dozens of convicts with ropes over their shoulders drag the great ship of the line step by step.", "zh": "从海里一直挖进来的船坞。把损坏的船拖进来、抽干水后修理。几十名囚犯把绳子搭在肩上，一步一步拖动巨大的战列舰。"}}},
+    {"text": {"ko": "도형장 (바뉴)", "en": "The Bagne (Prison)", "zh": "苦役场"}, "at": [250, 94], "size": 11, "info": {"emoji": "⛓️", "kind": "지명", "title": {"ko": "도형장 (바뉴)", "en": "The Bagne (Prison)", "zh": "苦役场"}, "desc": {"ko": "조선소 안의 감옥이에요. 죄수들은 발목에 쇠고랑을 차고 둘씩 사슬로 묶여 일했어요. 형기가 정해진 죄수는 빨간 모자를, 무기수는 초록 모자를 썼답니다. 장 발장의 죄수 번호는 24601이었어요.", "en": "The prison within the dockyard. Convicts worked with iron rings on their ankles, chained in pairs. Those serving a fixed term wore red caps, those serving life wore green. Jean Valjean was prisoner 24601.", "zh": "船坞里的监狱。囚犯们脚踝戴着铁镣，两人一组锁在一起干活。有期徒刑的囚犯戴红帽子，无期徒刑的戴绿帽子。冉阿让的囚犯编号是24601。"}}},
+    {"text": {"ko": "툴롱 항구", "en": "Toulon Harbour", "zh": "土伦港"}, "at": [860, 300], "size": 11, "color": "#3f6fb8", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "툴롱 항구", "en": "Toulon Harbour", "zh": "土伦港"}, "desc": {"ko": "프랑스 해군 지중해 함대의 모항이에요. 맑은 날엔 돛을 활짝 편 프리깃함이 드나들고, 방파제 끝 등대가 밤바다를 비춰요.", "en": "Home port of the French Navy's Mediterranean fleet. On clear days frigates come and go under full sail, and the lighthouse at the end of the breakwater lights the night sea.", "zh": "法国海军地中海舰队的母港。晴天里满帆的护卫舰进进出出，防波堤尽头的灯塔照亮夜晚的海面。"}}},
+    {"text": {"ko": "밧줄 당기는 죄수들", "en": "Convicts at the Ropes", "zh": "拉绳的囚犯"}, "at": [230, 296], "size": 10, "info": {"emoji": "🪢", "kind": "지명", "title": {"ko": "밧줄 당기는 죄수들", "en": "Convicts at the Ropes", "zh": "拉绳的囚犯"}, "desc": {"ko": "\"고개 숙여 (Look Down)\"를 부르며 밧줄을 당기는 죄수들이에요. 맨 앞, 가석방을 앞둔 24601이 자베르에게 깃발 달린 돛대를 혼자 들어 올려 보라는 명령을 받는 장면이 영화 첫머리예요.", "en": "Convicts singing \"Look Down\" as they haul on the ropes. In the film's opening, 24601 — about to be paroled — is ordered by Javert to lift a fallen mast carrying the flag all by himself.", "zh": "一边唱着《低下头》一边拉绳的囚犯们。电影开头，即将假释的24601被沙威命令独自扛起挂着旗帜的桅杆。"}}}
+  ]
+}

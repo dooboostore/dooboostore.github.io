@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 20"><style>
+    @keyframes srnbott_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.25px)}100%{transform:translate(0px, 0px)}}
+    @keyframes srnbott_1{0%{opacity:1}50%{opacity:0.35}100%{opacity:1}}
+    .srnbotte2{transform-box:view-box;transform-origin:0 0;animation:srnbott_0 1.3s linear 0s infinite}
+    .srnbotte3{animation:srnbott_1 1.6s linear 0s infinite}
+  </style>
+  <!-- 칼 머서 소령(생명 유지·안전 담당): 짧게 깎은 갈색 머리와 짧은 턱수염, 조심스러운 눈썹. 이마에 머리 등(빛이 깜빡), 주황 안전 조끼(반사 띠 두 줄)를 회갈색 작업복 위에, 어깨에 둘둘 감은 등반 밧줄과 허리의 카라비너 둘 -->
+  <ellipse cx="7" cy="19.4" rx="4.1" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g class="srnbotte2">
+    
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.6 15.3 L4.6 18.4 L6.6 18.4 L6.7 15.3 Z M7.3 15.3 L7.4 18.4 L9.4 18.4 L9.4 15.3 Z" fill="#7a7062"/>
+      <path d="M4.2 19.3 Q4.1 18.1 5.5 18.1 Q6.9 18.1 6.9 19.3 Z M7.1 19.3 Q7.1 18.1 8.5 18.1 Q9.9 18.1 9.8 19.3 Z" fill="#4a3a2e"/>
+      <path d="M4.2 18.7 L6.9 18.7 M7.1 18.7 L9.8 18.7" stroke="#2e241c" stroke-width="0.3"/>
+      <path d="M3.8 15.5 C3.5 13 4.1 11.2 7 11.1 C9.9 11.2 10.5 13 10.2 15.5 Q7 16.1 3.8 15.5 Z" fill="#8a8072"/>
+      <!-- 안전 조끼 -->
+      <path d="M4.2 11.8 Q5.4 11.2 6.2 11.3 L6.4 15.7 Q5 15.7 3.9 15.4 C3.7 13.6 3.8 12.6 4.2 11.8 Z M9.8 11.8 Q8.6 11.2 7.8 11.3 L7.6 15.7 Q9 15.7 10.1 15.4 C10.3 13.6 10.2 12.6 9.8 11.8 Z" fill="#f08a3a"/>
+      <rect x="3.7" y="14.4" width="6.6" height="0.75" rx="0.3" fill="#4a3a30"/>
+      <!-- 팔 -->
+      <path d="M4.2 12 Q3 13.2 3.2 14.9" fill="none" stroke-width="1.65"/><path d="M4.2 12 Q3 13.2 3.2 14.9" fill="none" stroke="#8a8072" stroke-width="0.95"/>
+      <path d="M9.8 12 Q11 13.2 10.8 14.9" fill="none" stroke-width="1.65"/><path d="M9.8 12 Q11 13.2 10.8 14.9" fill="none" stroke="#8a8072" stroke-width="0.95"/>
+      <circle cx="3.2" cy="15.1" r="0.62" fill="#e8c3a0"/><circle cx="10.8" cy="15.1" r="0.62" fill="#e8c3a0"/>
+      <!-- 밧줄 사리 (어깨에서 허리로) -->
+      <path d="M4.4 11.6 C6.4 12.6 8.6 14.4 9.6 15.8" fill="none" stroke="#c9a14e" stroke-width="1.1"/>
+      <path d="M4.4 11.6 C6.4 12.6 8.6 14.4 9.6 15.8" fill="none" stroke="#e8c879" stroke-width="0.5" stroke-dasharray="0.5 0.45"/>
+      <!-- 카라비너 -->
+      <path d="M5 15.1 a0.35 0.5 0 1 0 0.7 0 L5.7 14.9" fill="none" stroke="#a8b0b8" stroke-width="0.3"/>
+      <path d="M8.4 15.1 a0.35 0.5 0 1 0 0.7 0 L9.1 14.9" fill="none" stroke="#a8b0b8" stroke-width="0.3"/>
+      <rect x="6.1" y="10.2" width="1.8" height="1.3" rx="0.4" fill="#ddb896"/>
+      <circle cx="7" cy="6.5" r="4.5" fill="#e8c3a0"/>
+      <!-- 짧은 머리 -->
+      <path d="M2.5 6.6 A4.75 4.75 0 1 1 11.5 6.6 C11.2 5.1 10.4 4.3 9.2 4.2 Q7 4.7 4.8 4.2 C3.6 4.3 2.8 5.1 2.5 6.6 Z" fill="#6a4a32"/>
+      <!-- 턱수염 -->
+      <path d="M3.4 8.6 Q3.8 11 7 11.1 Q10.2 11 10.6 8.6 Q10 9.6 9 9.6 Q8 9.3 7 9.6 Q6 9.3 5 9.6 Q4 9.6 3.4 8.6 Z" fill="#7a5638"/>
+      <!-- 머리 등 -->
+      <path d="M2.7 4.9 Q7 3.4 11.3 4.9" fill="none" stroke="#3a3a40" stroke-width="0.6"/>
+      <rect x="6" y="3.1" width="2" height="1.25" rx="0.4" fill="#dfe3e8"/>
+    </g>
+    <circle cx="7" cy="3.72" r="0.45" fill="#fff6c0" class="srnbotte3"/>
+    <!-- 조끼 반사 띠 -->
+    <path d="M4 13 L6.3 13 M7.7 13 L10 13 M3.95 13.8 L6.35 13.8 M7.65 13.8 L10.05 13.8" stroke="#f6f3d8" stroke-width="0.28"/>
+    <path d="M4 6 Q4.8 5.4 5.6 5.7 M8.4 5.7 Q9.2 5.4 10 6" stroke="#4a3220" stroke-width="0.42" fill="none" stroke-linecap="round"/>
+    <g fill="#2a2421"><ellipse cx="5" cy="7.25" rx="0.4" ry="0.56"/><ellipse cx="9" cy="7.25" rx="0.4" ry="0.56"/></g>
+    <g fill="#fff"><circle cx="5.12" cy="7.05" r="0.15"/><circle cx="9.12" cy="7.05" r="0.15"/></g>
+    <path d="M6.9 7.9 Q7.2 8.3 6.9 8.5" stroke="#b98a68" stroke-width="0.22" fill="none" stroke-linecap="round"/>
+    <path d="M6.3 10.1 Q7 10.45 7.7 10.1" stroke="#5a3a28" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <path d="M5.4 9.7 Q7 9.2 8.6 9.7" stroke="#5a3e28" stroke-width="0.22" fill="none" opacity="0.6"/>
+  </g>
+</svg>
