@@ -1,0 +1,19 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "alien/structure/mining-rig.svg", "at": [[160, 160], [820, 220]], "scale": 2.6},
+    {"use": "alien/vehicle/haul-truck.svg", "count": 1, "scale": 2.2, "behavior": {"type": "route", "path": "M870 520 L859 578 L835 632 L799 680 L753 721 L699 753 L640 775 L577 787 L513 788 L452 778 L395 758 L344 729 L302 693 L269 652 L247 606 L237 558 L237 510 L249 464 L272 421 L303 384 L342 353 L387 329 L435 314 L486 308 L536 310 L583 320 L627 338 L665 362 L696 392 L719 425 L733 461 L738 499 L735 535 L723 570 L704 601 L678 628 L647 650 L612 665 L575 674 L538 677 L501 673 L467 663 L436 649 L411 629 L391 607 L377 582 L369 556 L368 529 L373 504 L383 481 L399 461 L418 444 L440 431 L465 423 L489 419 L514 419 L537 424 L557 432 L575 443 L589 456 L599 471", "dur": 90}},
+    {"use": "alien/vehicle/haul-truck.svg", "at": [[700, 110]], "scale": 2.2},
+    {"use": "alien/structure/warning-light.svg", "at": [[300, 150], [740, 150], [140, 640], [860, 600]], "scale": 1.4},
+    {"use": "alien/structure/wy-crate.svg", "at": [[240, 180], [256, 190], [232, 198]], "scale": 1.4},
+    {"use": "alien/people/miner.svg", "count": 5, "area": [40, 100, 900, 60], "scale": 1.3, "spacing": 40, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--skin": ["#f0c9a8", "#e0b08a", "#c68e64", "#8a5a3e", "#6a4430"]}, "avoid": ["water", "wall"]},
+    {"use": "alien/people/rain.svg", "count": 1, "area": [380, 100, 200, 60], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "alien/people/andy.svg", "count": 1, "area": [380, 100, 200, 60], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "노천 광산", "en": "Open-Pit Mine", "zh": "露天矿"}, "at": [520, 60], "size": 15, "color": "#3f464c", "info": {"emoji": "⛏️", "kind": "지명", "title": {"ko": "노천 광산", "en": "Open-Pit Mine", "zh": "露天矿"}, "desc": {"ko": "웨이랜드-유타니가 잭슨스 스타의 땅을 계단처럼 깊이 파 내려간 거대한 광산이에요. 해가 뜨지 않는 하늘 아래 투광등이 밤낮없이 켜져 있어요.", "en": "A vast Weyland-Yutani mine dug in steps deep into Jackson's Star. Under a sky the sun never reaches, the floodlights burn day and night.", "zh": "维兰德-汤谷公司在杰克逊之星上一层层挖下去的巨型矿坑。在永远见不到太阳的天空下，探照灯日夜通明。"}}},
+    {"text": {"ko": "나선 운반로", "en": "Spiral Haul Road", "zh": "螺旋运输路"}, "at": [880, 520], "size": 11, "color": "#3f464c", "info": {"emoji": "🚛", "kind": "지명", "title": {"ko": "나선 운반로", "en": "Spiral Haul Road", "zh": "螺旋运输路"}, "desc": {"ko": "구덩이 비탈을 빙글빙글 감아 내려가는 길이에요. 커다란 운반 트럭이 광석을 싣고 쉬지 않고 오르내려요.", "en": "A road that spirals down the pit walls. Huge haul trucks climb up and down it all day long, loaded with ore.", "zh": "沿着矿坑坡壁一圈圈盘旋而下的道路，巨大的运输卡车满载矿石不停上下。"}}},
+    {"text": {"ko": "구덩이 바닥 웅덩이", "en": "Pit-Floor Pool", "zh": "坑底水洼"}, "at": [520, 600], "size": 10, "color": "#3f464c", "info": {"emoji": "💧", "kind": "지명", "title": {"ko": "구덩이 바닥 웅덩이", "en": "Pit-Floor Pool", "zh": "坑底水洼"}, "desc": {"ko": "쉬지 않고 내리는 비가 구덩이 바닥에 고인 웅덩이예요. 펌프가 물을 퍼내도 금세 다시 차올라요.", "en": "Endless rain collects in a pool at the bottom of the pit. The pumps empty it, and it fills right back up.", "zh": "下个不停的雨积在坑底形成的水洼，水泵刚抽干，很快又积满了。"}}},
+    {"text": {"ko": "레인과 앤디", "en": "Rain & Andy", "zh": "蕾恩与安迪"}, "at": [480, 170], "size": 11, "color": "#3f464c", "info": {"emoji": "🌅", "kind": "지명", "title": {"ko": "레인과 앤디", "en": "Rain & Andy", "zh": "蕾恩与安迪"}, "desc": {"ko": "광산에서 일하는 레인과 그를 오빠처럼 지키는 합성인간 앤디예요. 둘은 해가 뜨는 행성 이바가로 떠나는 날을 꿈꿔요.", "en": "Rain, who works the mine, and Andy, the synthetic who looks after her like a brother. They dream of leaving for Yvaga, a world where the sun rises.", "zh": "在矿上干活的蕾恩，和像哥哥一样守护她的合成人安迪。他们梦想着离开这里，去有日出的星球伊瓦加。"}}}
+  ]
+}

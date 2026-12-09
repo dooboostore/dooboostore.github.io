@@ -1,31 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 18" data-foot="0.5 0.94"><style>
-    @keyframes spc_up{0%,100%{transform:scaleY(0.72)}45%{transform:scaleY(1.06)}}
-    @keyframes spc_up2{0%,100%{transform:scaleY(1)}55%{transform:scaleY(0.7)}}
-    @keyframes spc_tw{0%,100%{opacity:0.55}50%{opacity:0.95}}
-    .spc-a{transform-box:fill-box;transform-origin:50% 100%;animation:spc_up 4.2s ease-in-out infinite}
-    .spc-b{transform-box:fill-box;transform-origin:50% 100%;animation:spc_up2 3.4s ease-in-out infinite}
-    .spc-c{transform-box:fill-box;transform-origin:50% 100%;animation:spc_up 5s ease-in-out -2s infinite}
-    .spc-tw{animation:spc_tw 2.2s ease-in-out infinite}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 22" data-foot="0.5 0.92"><style>
+    @keyframes spc_rise{0%{transform:scaleY(0.15);opacity:0}18%{opacity:1}55%{transform:scaleY(1);opacity:0.95}80%{opacity:0.6}100%{transform:scaleY(0.3);opacity:0}}
+    @keyframes spc_sway{0%,100%{transform:skewX(-5deg)}50%{transform:skewX(6deg)}}
+    @keyframes spc_pt{0%,100%{opacity:0.55}50%{opacity:1}}
+    .spc-sway{transform-box:view-box;transform-origin:8px 20px;animation:spc_sway 6s ease-in-out infinite}
+    .spc-j{transform-box:fill-box;transform-origin:50% 100%;animation:spc_rise 5.4s ease-in-out infinite}
+    .spc-j2{animation-duration:4.2s;animation-delay:-1.6s}
+    .spc-j3{animation-duration:6.6s;animation-delay:-3.1s}
+    .spc-j4{animation-duration:4.8s;animation-delay:-2.4s}
+    .spc-j5{animation-duration:5.9s;animation-delay:-4.4s}
+    .spc-pt{animation:spc_pt 2.4s ease-in-out infinite}
   </style>
-  <!-- 스피큘 (태양 채층에서 솟는 가는 플라스마 분출 무리): 광구 쌀알 무늬 가장자리에서 풀처럼 솟아오르는 뜨거운 가스 줄기들. 줄기마다 다른 박자로 솟았다 가라앉고, 끝이 하얗게 달아 있다 -->
-  <ellipse cx="8" cy="16.8" rx="6.4" ry="1.3" fill="#fff0a8" opacity="0.6"/>
-  <g fill="none" stroke-linecap="round">
-    <g class="spc-a">
-      <path d="M5 16.6 C4.6 12 3.6 8 3 3.6" stroke="#b8401a" stroke-width="1.8" opacity="0.5"/>
-      <path d="M5 16.6 C4.6 12 3.6 8 3 3.6" stroke="#ff7a30" stroke-width="1.1"/>
-      <path d="M3.4 6 L3 3.6" stroke="#fff3c4" stroke-width="0.8" class="spc-tw"/>
-    </g>
-    <g class="spc-b">
-      <path d="M8 16.8 C8.2 11 8 6 8.6 1.4" stroke="#b8401a" stroke-width="2" opacity="0.5"/>
-      <path d="M8 16.8 C8.2 11 8 6 8.6 1.4" stroke="#ff9a3c" stroke-width="1.2"/>
-      <path d="M8.5 4 L8.6 1.4" stroke="#fff8dc" stroke-width="0.9" class="spc-tw"/>
-    </g>
-    <g class="spc-c">
-      <path d="M11 16.6 C11.6 12.6 12.6 9 13.6 5.4" stroke="#b8401a" stroke-width="1.6" opacity="0.5"/>
-      <path d="M11 16.6 C11.6 12.6 12.6 9 13.6 5.4" stroke="#ff6a2a" stroke-width="1"/>
-      <path d="M13.2 7.4 L13.6 5.4" stroke="#fff3c4" stroke-width="0.7" class="spc-tw"/>
-    </g>
-    <path d="M6.6 16.8 C6.4 14 6 12 5.6 10" stroke="#ffb44a" stroke-width="0.7" opacity="0.8"/>
-    <path d="M9.6 16.8 C9.8 14.6 10.2 12.8 10.6 11" stroke="#ffb44a" stroke-width="0.7" opacity="0.8"/>
+  <!-- 스피큘 (태양 채층에서 솟는 가는 플라스마 분수): 쌀알 무늬 가장자리의 밝은 점에서 지름 수백 km, 높이 1만 km 남짓의
+       머리카락 같은 가는 빛줄기가 초속 20~100km로 솟았다 5~10분 만에 스러진다. 한 다발이 동시에 오르내리지 않고 하나씩 엇갈려 솟으며
+       위로 갈수록 가늘고 투명해진다. 다발 전체가 자기장을 따라 천천히 흔들린다 -->
+  <defs>
+    <linearGradient id="j" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#fffbe0"/>
+      <stop offset="0.35" stop-color="#ffd36e"/>
+      <stop offset="0.7" stop-color="#ff9a4a" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#ff5a2a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="h" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#fff6c8" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#ffc060" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ff6a2a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="b">
+      <stop offset="0" stop-color="#fffbe8"/>
+      <stop offset="0.5" stop-color="#ffe08a" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- 발밑의 밝은 점 (자기장 다발이 모인 곳) -->
+  <ellipse cx="8" cy="20" rx="5.4" ry="1.8" fill="url(#b)" class="spc-pt"/>
+  <g class="spc-sway">
+    <!-- 바깥 빛무리 (넓고 흐린) -->
+    <path d="M4.4 20 Q6.2 10 7.8 0.6 Q9.4 10 11.8 20 Z" fill="url(#h)"/>
+    <!-- 가는 빛줄기 다섯 (엇갈려 솟는다) -->
+    <path class="spc-j" d="M7.3 20 Q7.6 11 8 1 Q8.4 11 8.7 20 Z" fill="url(#j)"/>
+    <path class="spc-j" d="M7.85 19.6 Q7.95 11 8 3 Q8.05 11 8.15 19.6 Z" fill="#fffef4" opacity="0.9"/>
+    <path class="spc-j spc-j2" d="M5 20 Q5.2 13 4.4 5.2 Q5.6 12.6 6.1 20 Z" fill="url(#j)"/>
+    <path class="spc-j spc-j3" d="M9.9 20 Q10.6 13.4 12 4 Q11.2 13.4 10.9 20 Z" fill="url(#j)"/>
+    <path class="spc-j spc-j4" d="M6.4 20 Q6.6 15 6.2 9.2 Q7.1 15 7.2 20 Z" fill="url(#j)"/>
+    <path class="spc-j spc-j5" d="M9 20 Q9.4 15.4 10.2 10.6 Q9.9 15.6 9.8 20 Z" fill="url(#j)"/>
   </g>
 </svg>

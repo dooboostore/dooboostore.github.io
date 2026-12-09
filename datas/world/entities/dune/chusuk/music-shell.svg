@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 24"><style>
+    @keyframes chm_n{0%{transform:translate(0,0);opacity:0}20%{opacity:1}100%{transform:translate(-4px,-8px);opacity:0}}
+    @keyframes chm_l{0%,100%{opacity:.5}50%{opacity:1}}
+    .chm-n{animation:chm_n 4s ease-out infinite}.chm-n2{animation-delay:1.3s}.chm-n3{animation-delay:2.6s}
+    .chm-l{animation:chm_l 2s ease-in-out infinite}.chm-l2{animation-delay:1s}
+  </style>
+  <!-- 츄숙 야외 음악당: 조개껍데기처럼 둥글게 열린 살구빛 무대 지붕에 안쪽으로 겹겹 울림 띠, 처마엔 등 줄이 번갈아 깜빡인다. 무대 위엔 빈 의자 셋과 보면대, 받침대 위 큰 발리셋, 무대에서 음표가 끊임없이 피어오른다 -->
+  <ellipse cx="17" cy="23" rx="16" ry="1.1" fill="#2e4a3a" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1.6 22.4 H32.4 V19.6 H1.6 Z" fill="#d8c4a0"/>
+    <path d="M2.6 19.6 C2.6 8 10 2 17 2 C24 2 31.4 8 31.4 19.6 Z" fill="#f4c49a"/>
+    <path d="M6 19.6 C6 10.6 11 5.4 17 5.4 C23 5.4 28 10.6 28 19.6 Z" fill="#fbe2c4"/>
+    <path d="M9.4 19.6 C9.4 13 13 8.8 17 8.8 C21 8.8 24.6 13 24.6 19.6 Z" fill="#fff4e2"/>
+  </g>
+  <path d="M4.4 19.6 C4.6 9.6 10.6 3.8 17 3.8 M7.8 19.6 C7.8 12 12 7.2 17 7.2" stroke="#e0a070" stroke-width="0.3" fill="none"/>
+  <path d="M2.8 19.4 C4 12 8 6 13 3.6" stroke="#5b4636" stroke-width="0.25" stroke-dasharray="0.3 1.4" fill="none"/>
+  <g><circle cx="4.4" cy="13.4" r="0.45" fill="#ffd77a" class="chm-l"/><circle cx="6.8" cy="8.6" r="0.45" fill="#ff9a7a" class="chm-l chm-l2"/><circle cx="10.6" cy="4.8" r="0.45" fill="#ffd77a" class="chm-l"/><circle cx="17" cy="3.2" r="0.45" fill="#ff9a7a" class="chm-l chm-l2"/><circle cx="23.4" cy="4.8" r="0.45" fill="#ffd77a" class="chm-l"/><circle cx="27.2" cy="8.6" r="0.45" fill="#ff9a7a" class="chm-l chm-l2"/><circle cx="29.6" cy="13.4" r="0.45" fill="#ffd77a" class="chm-l"/></g>
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+    <path d="M11.4 19.6 V17.6 H13 V19.6 M11.4 17.6 V16 H13 V17.6" fill="#a8784e"/>
+    <path d="M15.6 19.6 V17.6 H17.2 V19.6 M15.6 17.6 V16 H17.2 V17.6" fill="#a8784e"/>
+    <path d="M19.8 19.6 V17.6 H21.4 V19.6 M19.8 17.6 V16 H21.4 V17.6" fill="#a8784e"/>
+    <path d="M23.4 19.6 V14.8 M22.2 14.8 L24.6 14.2" fill="none" stroke-width="0.4"/>
+    <path d="M8.8 19.6 L9.4 17 M10.4 19.6 L9.6 17" fill="none"/>
+    <path d="M9.6 17 C8 16.6 7.6 14.6 8.6 13.8 C9.2 13.2 10.2 13.4 10.6 14 C11.2 15 10.8 16.6 9.6 17 Z" fill="#e0a860"/>
+    <path d="M9.4 13.8 L8.8 10.2" fill="none" stroke-width="0.45"/>
+  </g>
+  <circle cx="9.6" cy="15.2" r="0.4" fill="#5a3e2e"/>
+  <g fill="#5b4636">
+    <g class="chm-n"><ellipse cx="17" cy="14" rx="0.6" ry="0.45"/><path d="M17.55 14 V11.8 L18.6 12.2" stroke="#5b4636" stroke-width="0.25" fill="none"/></g>
+    <g class="chm-n chm-n2"><ellipse cx="13" cy="13.6" rx="0.6" ry="0.45"/><ellipse cx="14.4" cy="13.2" rx="0.6" ry="0.45"/><path d="M13.55 13.6 V11.6 L14.95 11.2 V13.2" stroke="#5b4636" stroke-width="0.25" fill="none"/></g>
+    <g class="chm-n chm-n3"><ellipse cx="21" cy="13.4" rx="0.6" ry="0.45"/><path d="M21.55 13.4 V11.2" stroke="#5b4636" stroke-width="0.25" fill="none"/></g>
+  </g>
+  <path d="M3 22 H31" stroke="#b8a07a" stroke-width="0.3"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "local": {"size": [960, 994], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gotg/structure/sovereign-console.svg", "at": [[130, 330], [220, 330], [310, 330], [650, 330], [740, 330], [830, 330], [130, 660], [220, 660], [310, 660], [650, 660], [740, 660], [830, 660], [210, 820], [300, 820], [380, 820], [580, 820], [660, 820], [750, 820]], "scale": 2.2},
+    {"use": "gotg/structure/golden-cocoon.svg", "at": [[300, 170], [660, 170]], "scale": 1.8},
+    {"use": "gotg/people/ayesha.svg", "at": [480, 170], "scale": 0.95},
+    {"use": "gotg/people/sovereign-attendant.svg", "count": 6, "area": [380, 260, 200, 520], "scale": 0.75, "spacing": 16, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "gotg/people/sovereign-attendant.svg", "count": 4, "area": [100, 480, 760, 40], "scale": 0.75, "spacing": 20, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "gotg/vehicle/sovereign-pod.svg", "count": 4, "scale": 0.9, "behavior": {"type": "route", "rotate": "auto", "path": "M410 500 A70 40 0 1 0 550 500 A70 40 0 1 0 410 500", "dur": 9}}
+  ],
+  "labels": [
+    {"text": {"ko": "원격 조종 홀", "en": "Remote Piloting Hall", "zh": "远程驾驶大厅"}, "at": [480, 900], "size": 13, "info": {"emoji": "🕹️", "kind": "지명", "title": {"ko": "원격 조종 홀", "en": "Remote Piloting Hall", "zh": "远程驾驶大厅"}, "desc": {"ko": "금빛 조종석이 줄지어 선 소버린의 조종 홀이에요. 조종사들은 우주에 나가지 않고 여기 앉아 오락실 게임하듯 비행정을 몰아요.", "en": "The Sovereign's hall of golden pilot booths. The pilots never leave — they sit here and fly their ships like an arcade game.", "zh": "金色驾驶舱成排的君主族驾驶大厅。驾驶员从不出门，坐在这里像玩街机一样驾驶飞行器。"}}},
+    {"text": {"ko": "아이샤의 단", "en": "Ayesha's Dais", "zh": "艾莎的高台"}, "at": [480, 280], "size": 12, "info": {"emoji": "👑", "kind": "지명", "title": {"ko": "아이샤의 단", "en": "Ayesha's Dais", "zh": "艾莎的高台"}, "desc": {"ko": "소버린의 대사제 아이샤가 서서 작전을 지켜보는 둥근 단이에요. 양옆 황금 고치에서는 새로운 소버린이 태어나요.", "en": "The round dais where Ayesha, high priestess of the Sovereign, oversees every mission. New Sovereign are born from the golden pods on either side.", "zh": "君主族大祭司艾莎站着督战的圆形高台。两侧的金色茧中会诞生新的君主族。"}}},
+    {"text": {"ko": "작전 지도", "en": "Mission Map", "zh": "作战地图"}, "at": [480, 620], "size": 10, "info": {"emoji": "🗺️", "kind": "지명", "title": {"ko": "작전 지도", "en": "Mission Map", "zh": "作战地图"}, "desc": {"ko": "바닥에 펼쳐진 둥근 별 지도예요. 작은 비행정 불빛들이 궤도를 따라 빙글빙글 돌아요.", "en": "A round star map set into the floor, with tiny ship lights circling along their orbits.", "zh": "铺在地上的圆形星图，小小的飞行器光点沿着轨道转个不停。"}}}
+  ]
+}

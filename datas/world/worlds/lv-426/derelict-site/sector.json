@@ -1,0 +1,21 @@
+{
+  "local": {"size": [960, 962], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "alien/landmark/derelict.svg", "at": [520, 300], "scale": 4.2},
+    {"use": "alien/vehicle/nostromo.svg", "at": [220, 740], "scale": 3.6},
+    {"use": "alien/nature/basalt-spire.svg", "at": [[60, 380], [110, 420], [380, 280], [830, 300], [900, 340], [760, 520], [130, 560], [600, 760], [340, 860]], "scale": 2.6},
+    {"use": "alien/structure/warning-light.svg", "at": [[120, 640], [330, 640]], "scale": 1.4},
+    {"use": "alien/people/dallas.svg", "count": 1, "area": [300, 360, 160, 220], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "alien/people/kane.svg", "count": 1, "area": [380, 300, 120, 160], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "alien/people/lambert.svg", "count": 1, "area": [260, 440, 160, 200], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "alien/people/parker.svg", "count": 1, "area": [140, 760, 180, 100], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "alien/people/brett.svg", "count": 1, "area": [140, 760, 180, 100], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "버려진 우주선", "en": "The Derelict", "zh": "遗弃飞船"}, "at": [520, 170], "size": 15, "color": "#3f464c", "info": {"emoji": "🛸", "kind": "지명", "title": {"ko": "버려진 우주선", "en": "The Derelict", "zh": "遗弃飞船"}, "desc": {"ko": "노스트로모호가 받은 신호를 따라 찾아낸 말굽 모양의 거대한 외계 우주선이에요. 아무도 모르는 오랜 옛날 이 땅에 내려앉아 그대로 화석처럼 굳었어요.", "en": "The colossal horseshoe-shaped alien ship the Nostromo crew found by following a signal. It came down here in some unknown age and has lain there ever since, like a fossil.", "zh": "诺斯特罗莫号船员循着信号找到的巨大马蹄形外星飞船。它在不可知的远古降落在这里，像化石一样一直躺着。"}}},
+    {"text": {"ko": "노스트로모 착륙지", "en": "Nostromo Landing Site", "zh": "诺斯特罗莫号着陆点"}, "at": [220, 860], "size": 13, "color": "#3f464c", "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "노스트로모 착륙지", "en": "Nostromo Landing Site", "zh": "诺斯特罗莫号着陆点"}, "desc": {"ko": "노스트로모호가 거친 폭풍 속에 내려앉은 자리예요. 착륙하다 선체가 조금 부서져 파커와 브렛이 수리하는 동안, 세 사람이 신호의 근원을 찾아 떠났어요.", "en": "Where the Nostromo set down in a raging storm. The landing damaged the hull, so while Parker and Brett made repairs, three crew walked out to find the signal's source.", "zh": "诺斯特罗莫号在狂风中降落的地方。着陆时船体受了点损，帕克和布雷特修理时，三名船员出发去寻找信号的来源。"}}},
+    {"text": {"ko": "탐사대 발자국 길", "en": "The Away Team's Trail", "zh": "探险队的足迹"}, "at": [430, 470], "size": 11, "color": "#3f464c", "info": {"emoji": "👣", "kind": "지명", "title": {"ko": "탐사대 발자국 길", "en": "The Away Team's Trail", "zh": "探险队的足迹"}, "desc": {"ko": "댈러스, 케인, 램버트가 헬멧 등불을 켜고 바람을 거슬러 걸어간 길이에요. 화산재 위에 발자국이 남아 있어요.", "en": "The path Dallas, Kane and Lambert walked into the wind with their helmet lamps lit. Their footprints remain in the ash.", "zh": "达拉斯、凯恩和兰伯特打着头盔灯逆风走过的路，火山灰上留着他们的脚印。"}}},
+    {"text": {"ko": "현무암 첨탑", "en": "Basalt Spires", "zh": "玄武岩尖塔"}, "at": [860, 250], "size": 11, "color": "#3f464c", "info": {"emoji": "🪨", "kind": "지명", "title": {"ko": "현무암 첨탑", "en": "Basalt Spires", "zh": "玄武岩尖塔"}, "desc": {"ko": "끝없는 폭풍이 깎아 낸 검은 바위 기둥들이에요. 갈비뼈처럼 휘어 오른 모양이 꼭 커다란 생물의 뼈 같아요.", "en": "Black pillars of rock carved by endless storms. Their rib-like curves look like the bones of some enormous creature.", "zh": "被无尽风暴雕刻出的黑色石柱，像肋骨一样弯曲向上，仿佛巨大生物的骨骼。"}}},
+    {"text": {"ko": "갈라진 골짜기", "en": "Lava Rift", "zh": "熔岩裂谷"}, "at": [700, 560], "size": 11, "color": "#3f464c", "info": {"emoji": "🌋", "kind": "지명", "title": {"ko": "갈라진 골짜기", "en": "Lava Rift", "zh": "熔岩裂谷"}, "desc": {"ko": "식은 용암이 갈라진 깊은 틈이에요. 바닥에선 아직 희미한 주황빛이 깜빡여요. LV-426은 숨 쉴 수 없는 공기에 늘 폭풍이 부는 작은 위성이에요.", "en": "A deep crack in cooled lava, where a faint orange glow still flickers. LV-426 is a small moon with unbreathable air and constant storms.", "zh": "冷却熔岩中的深裂缝，底部仍闪着微弱的橙光。LV-426是一颗空气无法呼吸、终年刮着风暴的小卫星。"}}}
+  ]
+}

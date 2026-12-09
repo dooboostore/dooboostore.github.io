@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 26"><style>
+    @keyframes rmf_s{0%,70%,100%{opacity:0;transform:translateX(0)}80%{opacity:.9}95%{opacity:0;transform:translateX(12px)}}
+    @keyframes rmf_m{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+    @keyframes rmf_g{0%,100%{opacity:.4}50%{opacity:1}}
+    .rmf-s{animation:rmf_s 5s ease-in-out infinite}
+    .rmf-m{transform-box:fill-box;transform-origin:50% 100%;animation:rmf_m 6s ease-in-out infinite}
+    .rmf-g{animation:rmf_g 2s ease-in-out infinite}
+  </style>
+  <!-- 리체스 거울 공장: 은빛 금속판 벽에 유리 톱니 지붕(빛이 스르륵 미끄러진다), 앞마당엔 갓 만든 큰 둥근 거울이 받침대 위에서 해를 따라 천천히 돈다. 벽엔 리체스 가문의 푸른 네모 문장, 반입구엔 컨베이어와 작은 상자 -->
+  <ellipse cx="17" cy="25" rx="16" ry="1.1" fill="#2e4a3a" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="1.6" y="10" width="22" height="14.6" rx="0.5" fill="#c9d0d8"/>
+    <path d="M1.6 10 L6 5.4 L6 10 L10.4 5.4 L10.4 10 L14.8 5.4 L14.8 10 L19.2 5.4 L19.2 10 L23.6 5.4 L23.6 10 Z" fill="#a8d0ec"/>
+    <rect x="9.6" y="17.6" width="6" height="7" rx="0.3" fill="#56627e"/>
+    <rect x="3.2" y="13" width="3.6" height="2.6" rx="0.3" fill="#3e4656"/><rect x="18.4" y="13" width="3.6" height="2.6" rx="0.3" fill="#3e4656"/>
+    <rect x="11" y="11.6" width="3.2" height="3.2" rx="0.4" fill="#3a5aa8"/>
+    <rect x="25" y="23.2" width="2.4" height="1.4" fill="#7d8796"/>
+    <path d="M26.2 23.2 V18" fill="none" stroke="#7d8796" stroke-width="0.8"/>
+  </g>
+  <g fill="#ffffff" class="rmf-s"><path d="M3 9.6 L5.4 6.4 L6 6.4 L3.6 9.6 Z M7.4 9.6 L9.8 6.4 L10.4 6.4 L8 9.6 Z"/></g>
+  <path d="M11.6 13.2 L12.6 12.2 L13.6 13.2 L12.6 14.2 Z" fill="#e8ecf4"/>
+  <path d="M3 16.4 H8 M3 19.6 H8 M17.6 16.4 H22.4 M17.6 19.6 H22.4" stroke="#a8b0ba" stroke-width="0.35"/>
+  <g fill="#ffd77a" style="opacity:calc(0.3 + var(--night,0) * 0.7)"><rect x="3.4" y="13.2" width="3.2" height="2.2" rx="0.2"/><rect x="18.6" y="13.2" width="3.2" height="2.2" rx="0.2"/></g>
+  <g class="rmf-m"><g stroke="#5b4636" stroke-width="0.45"><circle cx="26.2" cy="13" r="5.2" fill="#d8e8f8"/><circle cx="26.2" cy="13" r="4.4" fill="#b8d4f0"/></g>
+    <path d="M23.6 11 L26.6 9.4 M24 13.4 L28.4 10.6" stroke="#fff" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/></g>
+  <circle cx="28.6" cy="10.4" r="0.6" fill="#fff" class="rmf-g"/>
+  <g stroke="#5b4636" stroke-width="0.3"><rect x="15.6" y="23" width="8" height="1.2" rx="0.6" fill="#5a5a62"/><rect x="16.6" y="21.4" width="1.8" height="1.6" fill="#c9a46a"/><rect x="20" y="21.6" width="1.6" height="1.4" fill="#e8dcc0"/></g>
+  <g fill="#5a5a62"><circle cx="16.4" cy="23.6" r="0.3"/><circle cx="19.6" cy="23.6" r="0.3"/><circle cx="22.8" cy="23.6" r="0.3"/></g>
+</svg>

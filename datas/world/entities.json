@@ -13079,6 +13079,36 @@
       }
     },
     {
+      "id": "rama/building/nyc-prism.svg",
+      "name": {
+        "ko": "육각 기둥 탑",
+        "en": "Hexagonal Prism Tower",
+        "zh": "六棱柱塔"
+      },
+      "emoji": "💠",
+      "kind": "건물",
+      "desc": {
+        "ko": "뉴욕 섬의 매끈한 육각 기둥 탑이에요. 뾰족한 여섯 면 지붕을 이고, 모서리를 따라 빛 방울이 아래에서 위로 흘러 올라가요. 창도 문도 없어요.",
+        "en": "A smooth hexagonal tower on New York island, capped with a sharp six-sided roof. Beads of light flow up its edges from bottom to top. It has no windows and no doors.",
+        "zh": "纽约岛上光滑的六棱柱塔，顶着尖尖的六面屋顶，光珠沿着棱边从下往上流动。没有窗也没有门。"
+      }
+    },
+    {
+      "id": "rama/building/nyc-cone.svg",
+      "name": {
+        "ko": "층층 원뿔 탑",
+        "en": "Stepped Cone Tower",
+        "zh": "阶梯圆锥塔"
+      },
+      "emoji": "🗼",
+      "kind": "건물",
+      "desc": {
+        "ko": "둥근 단 넷을 쌓아 좁혀 올린 뉴욕 섬의 탑이에요. 단마다 빛 띠가 차례로 밝아지고, 꼭대기엔 은빛 공이 살짝 떠 있어요. 섬의 세 구역엔 이 탑들이 똑같은 자리에 똑같이 서 있어요 — 라마는 모든 걸 셋씩 만들어 두니까요.",
+        "en": "A New York tower of four round tiers stacked ever narrower. Bands of light brighten tier by tier, and a silver ball floats just above the top. In each of the island's three districts these towers stand in exactly the same places — Rama builds everything in threes.",
+        "zh": "由四层圆台层层收窄叠成的纽约塔，每层的光带依次亮起，塔顶上方微微浮着一颗银球。岛上三个区里，这些塔都立在完全相同的位置——拉玛什么都造三份。"
+      }
+    },
+    {
       "id": "rama/structure/camp-light.svg",
       "name": {
         "ko": "캠프 알파 조명탑",
@@ -16142,16 +16172,16 @@
     {
       "id": "three-body/landmark/story-castle.svg",
       "name": {
-        "ko": "이야기 없는 왕국의 성",
-        "en": "Castle of the Kingdom Without Stories",
-        "zh": "无故事王国的城堡"
+        "ko": "이야기 없는 왕국의 궁전",
+        "en": "Palace of the Kingdom Without Stories",
+        "zh": "无故事王国的王宫"
       },
-      "emoji": "🏰",
+      "emoji": "🏯",
       "kind": "랜드마크",
       "desc": {
-        "ko": "윈톈밍의 동화 속 왕국의 성이에요.",
-        "en": "The castle of the kingdom in Yun Tianming's fairy tales.",
-        "zh": "云天明童话里王国的城堡。"
+        "ko": "윈톈밍의 동화 속 왕국의 궁전이에요. 흰 돌 기단 위에 청록 기와지붕이 두 겹으로 올라앉았고, 기단엔 먹보 바다의 물결이 새겨져 있어요. 현판에 아무 글자도 없는 건, 이곳이 '이야기 없는 왕국'이라서예요.",
+        "en": "The palace of the kingdom in Yun Tianming's fairy tales: two tiers of teal-tiled roofs on a white stone terrace carved with the waves of the Glutton's Sea. The name board above the door is blank — this is, after all, the Kingdom Without Stories.",
+        "zh": "云天明童话中王国的王宫。白石台基上叠着两重青绿琉璃瓦顶，台基上刻着饕餮海的波浪。门上的匾额一个字也没有——因为这里是“无故事王国”。"
       }
     },
     {
@@ -16164,9 +16194,9 @@
       "emoji": "🐟",
       "kind": "동물",
       "desc": {
-        "ko": "뭐든 꿀꺽 삼키는 동화 속 보랏빛 물고기예요.",
-        "en": "The purple fairy-tale fish that swallows anything.",
-        "zh": "童话里什么都吞的紫色大鱼。"
+        "ko": "윈톈밍의 동화 『먹보 바다』에 사는 보랏빛 물고기예요. 몸보다 큰 입으로 눈에 띄는 건 뭐든 꿀꺽 삼켜요.",
+        "en": "The purple fish of Yun Tianming's tale \"The Glutton's Sea.\" With a mouth bigger than its body, it gulps down anything it sees.",
+        "zh": "云天明童话《饕餮海》里的紫色鱼，嘴比身子还大，看到什么都一口吞下。"
       }
     },
     {
@@ -17129,6 +17159,1161 @@
         "ko": "파리 하수도와 바스티유 코끼리 속에 사는 쥐예요. 가브로슈는 코끼리 속 쥐들을 철망으로 막아 두고 잤대요.",
         "en": "A rat of the Paris sewers and the Bastille elephant. Gavroche kept the elephant's rats out with a wire screen while he slept.",
         "zh": "住在巴黎下水道和巴士底大象肚子里的老鼠。伽弗洛什睡觉时用铁丝网把大象里的老鼠挡在外面。"
+      }
+    },
+    {
+      "id": "three-body/structure/painted-scrolls.svg",
+      "name": {
+        "ko": "그림이 된 사람들",
+        "en": "The Painted People",
+        "zh": "被画进画里的人"
+      },
+      "emoji": "🖼️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "바늘구멍 화가에게 그려져 그림 속으로 사라진 왕·왕비·대신·병사의 족자예요. 그림에 그려지면 세상에선 사라지지만, 그림 속에서는 여전히 살아 있어요.",
+        "en": "Scrolls of the king, queen, minister and soldier who vanished into Needle-Eye's paintings. Once painted they disappear from the world, yet inside the pictures they are still alive.",
+        "zh": "被针眼画师画进画里而消失的国王、王后、大臣和士兵的卷轴。一旦被画下，人就从世上消失，但在画里依然活着。"
+      }
+    },
+    {
+      "id": "three-body/structure/snow-wave-easel.svg",
+      "name": {
+        "ko": "바늘구멍 화가의 화판",
+        "en": "Needle-Eye's Easel",
+        "zh": "针眼画师的画架"
+      },
+      "emoji": "🎨",
+      "kind": "구조물",
+      "desc": {
+        "ko": "눈처럼 희고 물결 결이 비치는 설랑지(雪浪紙)를 건 화가예요. 옆 탁자엔 벼루와 먹, 붓통이 있고 빨랫줄엔 새 종이가 말라 가요.",
+        "en": "An easel holding snow-wave paper, snow-white with a ripple grain. Beside it sit an inkstone, ink stick and brush pot, and fresh sheets dry on the line.",
+        "zh": "架着雪浪纸的画架，纸白如雪，透着水波纹理。旁边桌上放着砚台、墨锭和笔筒，晾绳上晾着新纸。"
+      }
+    },
+    {
+      "id": "three-body/vehicle/soap-boat.svg",
+      "name": {
+        "ko": "비누 배",
+        "en": "The Soap Boat",
+        "zh": "肥皂船"
+      },
+      "emoji": "🫧",
+      "kind": "탈것",
+      "desc": {
+        "ko": "돛도 노도 없이 고물의 비누가 녹으며 앞으로 미끄러지는 작은 배예요. 비누가 뒤쪽 물의 표면 장력을 낮추면 앞쪽 물이 배를 끌어당기거든요. 지구 과학자들은 이 장면에서 '공간을 당겨 나아가는' 곡률 추진의 힌트를 읽어 냈어요.",
+        "en": "A little boat with no sail or oars that glides forward as the soap at its stern melts: the soap lowers the surface tension behind it, so the water in front pulls the boat along. Earth's scientists read in this scene a hint of curvature propulsion — moving by pulling on space itself.",
+        "zh": "一条没有帆也没有桨的小船，船尾的肥皂一融化，船就向前滑去：肥皂降低了船后水面的表面张力，前方的水便把船拉向前。地球科学家从这个情节里读出了“拉动空间前进”的曲率驱动的暗示。"
+      }
+    },
+    {
+      "id": "dune/caladan/lighthouse.svg",
+      "name": {
+        "ko": "곶의 등대",
+        "en": "Headland Lighthouse",
+        "zh": "岬角灯塔"
+      },
+      "emoji": "🗼",
+      "kind": "건물",
+      "desc": {
+        "ko": "칼라단 절벽 끝에 선 흰 돌 등대예요. 아트레이데스의 초록 띠를 두르고, 꼭대기 등불이 숨쉬듯 밝아지며 빛줄기로 거친 바다를 쓸어요.",
+        "en": "A white stone lighthouse at the edge of Caladan's cliffs, banded in Atreides green. Its lamp brightens like breathing and its beam sweeps the rough sea.",
+        "zh": "立在卡拉丹悬崖尽头的白石灯塔，缠着厄崔迪的绿色条纹。顶上的灯像呼吸一样明灭，光束扫过汹涌的海面。"
+      }
+    },
+    {
+      "id": "dune/caladan/pundi-farmer.svg",
+      "name": {
+        "ko": "판디 쌀 농부",
+        "en": "Pundi Rice Farmer",
+        "zh": "潘迪稻农"
+      },
+      "emoji": "🌾",
+      "kind": "사람",
+      "desc": {
+        "ko": "넓은 밀짚 삿갓을 쓰고 논에 들어선 칼라단 농부예요. 등엔 볏모 바구니를 메고 한 포기씩 판디 쌀 모를 꽂아요. 칼라단 사람들의 밥상을 책임지는 손이에요.",
+        "en": "A Caladan farmer in a wide straw hat, wading into the paddy with a basket of seedlings on their back and setting out pundi rice one plant at a time.",
+        "zh": "戴着宽大草笠走进稻田的卡拉丹农夫，背着秧苗筐，一株一株插下潘迪稻秧。"
+      }
+    },
+    {
+      "id": "dune/giedi/pump-jack.svg",
+      "name": {
+        "ko": "하코넨 석유 펌프",
+        "en": "Harkonnen Pump Jack",
+        "zh": "哈克南抽油机"
+      },
+      "emoji": "🛢️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "기에디 프라임의 석유를 퍼 올리는 검은 펌프예요. 말머리 같은 빔이 쉬지 않고 끄덕이고, 뒤쪽 평형추가 빙글 돌아요. 주황 줄무늬는 하코넨의 경고 표시예요.",
+        "en": "A black pump drawing oil from Giedi Prime. Its horse-head beam nods without rest while the counterweight spins behind; the orange stripes are Harkonnen warning marks.",
+        "zh": "从吉迪主星抽取石油的黑色抽油机。马头般的横梁不停点头，后面的平衡锤转个不停，橙色条纹是哈克南的警示标记。"
+      }
+    },
+    {
+      "id": "dune/giedi/laborer.svg",
+      "name": {
+        "ko": "기에디 노역자",
+        "en": "Giedi Labourer",
+        "zh": "吉迪劳工"
+      },
+      "emoji": "🔧",
+      "kind": "사람",
+      "desc": {
+        "ko": "기름 얼룩 묻은 작업복을 입은 기에디 프라임의 노역자예요. 햇빛이 흐린 행성이라 얼굴이 창백하고, 한 손엔 작은 등, 다른 손엔 렌치를 들고 펌프 사이를 오가요.",
+        "en": "A Giedi Prime labourer in oil-stained coveralls, pale from a world of dim sun, walking between the pumps with a small lamp in one hand and a wrench in the other.",
+        "zh": "穿着沾满油污工作服的吉迪主星劳工。这颗星球阳光昏暗，所以脸色苍白，一手提小灯，一手拿扳手，在抽油机间来回。"
+      }
+    },
+    {
+      "id": "dune/kaitain/topiary.svg",
+      "name": {
+        "ko": "사자 정원수",
+        "en": "Lion Topiary",
+        "zh": "狮子造型树"
+      },
+      "emoji": "🦁",
+      "kind": "자연",
+      "desc": {
+        "ko": "카이테인 황궁 정원의 회양목을 앉은 사자 모양으로 다듬었어요. 사자는 코리노 황가의 문장이에요. 금테 두른 대리석 화분 둘레에 붉은 꽃이 살랑여요.",
+        "en": "Boxwood in the Kaitain palace gardens clipped into a seated lion, the crest of House Corrino. Red flowers sway around its gold-rimmed marble planter.",
+        "zh": "卡伊坦皇宫花园里修剪成坐狮形状的黄杨。狮子是柯林诺皇族的纹章，镶金边的大理石花盆周围红花摇曳。"
+      }
+    },
+    {
+      "id": "dune/kaitain/courtier.svg",
+      "name": {
+        "ko": "궁정 귀부인",
+        "en": "Court Lady",
+        "zh": "宫廷贵妇"
+      },
+      "emoji": "🪭",
+      "kind": "사람",
+      "desc": {
+        "ko": "카이테인 궁정의 귀부인이에요. 코리노 붉은빛 드레스에 금실 자수, 높이 올린 머리에 보석 핀을 꽂고 금빛 부채를 살랑 부치며 정원을 거닐어요.",
+        "en": "A lady of the Kaitain court in a Corrino-red gown with gold embroidery and jewelled pins in her piled-up hair, strolling the gardens with a golden fan.",
+        "zh": "卡伊坦宫廷的贵妇，身穿柯林诺红色金线刺绣长裙，高髻上插着宝石发簪，摇着金扇在花园里散步。"
+      }
+    },
+    {
+      "id": "dune/salusa/prison-block.svg",
+      "name": {
+        "ko": "제국 감옥",
+        "en": "Imperial Prison",
+        "zh": "帝国监狱"
+      },
+      "emoji": "⛓️",
+      "kind": "건물",
+      "desc": {
+        "ko": "살루사 세쿤더스의 육중한 돌 감방동이에요. 쇠창살 창이 줄지어 있고, 감시탑 꼭대기 탐조등이 천천히 황무지를 쓸어요. 정문 위엔 코리노 사자 문장이 있어요.",
+        "en": "A massive stone cell block on Salusa Secundus, its barred windows in rows, a watchtower searchlight slowly sweeping the wastes and the Corrino lion above the gate.",
+        "zh": "萨鲁撒·塞康达斯沉重的石砌牢房，一排排铁栅窗，瞭望塔顶的探照灯缓缓扫过荒原，大门上方是柯林诺狮子纹章。"
+      }
+    },
+    {
+      "id": "dune/salusa/prisoner.svg",
+      "name": {
+        "ko": "살루사의 수감자",
+        "en": "Salusan Prisoner",
+        "zh": "萨鲁撒囚犯"
+      },
+      "emoji": "🌱",
+      "kind": "사람",
+      "desc": {
+        "ko": "바랜 수감복을 입은 살루사 세쿤더스의 수감자예요. 혹독한 땅이지만 깡통으로 물을 길어 작은 새싹을 키워요. 이 행성에서 살아남는 사람은 누구보다 강해져요.",
+        "en": "A prisoner of Salusa Secundus in a faded uniform, watering a tiny sprout from a tin can in this harsh land. Those who survive this world grow stronger than anyone.",
+        "zh": "穿着褪色囚服的萨鲁撒·塞康达斯囚犯。在这片严酷的土地上，用铁罐打水浇灌一株小苗。能在这颗星球活下来的人比谁都坚强。"
+      }
+    },
+    {
+      "id": "dune/ix/vent.svg",
+      "name": {
+        "ko": "익스 위장 환기구",
+        "en": "Ixian Disguised Vent",
+        "zh": "伊克斯伪装通风口"
+      },
+      "emoji": "♨️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "숲 바닥의 늙은 그루터기처럼 꾸민 환기구예요. 위가 쇠 그물로 덮여 땅속 도시의 따뜻한 공기가 김으로 피어오르고, 뿌리 틈으로 금빛이 새어요.",
+        "en": "A vent disguised as an old stump on the forest floor. Mesh covers its top, warm air from the city below rises as steam, and golden light leaks between its roots.",
+        "zh": "伪装成林地老树桩的通风口。顶上盖着铁网，地下城的暖空气化作白汽冒出，树根缝里透出金光。"
+      }
+    },
+    {
+      "id": "dune/ix/lift-hatch.svg",
+      "name": {
+        "ko": "익스 승강 해치",
+        "en": "Ixian Lift Hatch",
+        "zh": "伊克斯升降舱口"
+      },
+      "emoji": "🕳️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "풀과 낙엽에 반쯤 덮인 둥근 쇠 뚜껑이에요. 가끔 살짝 떠올라 틈으로 땅속 도시의 금빛이 새어 나왔다가 다시 닫혀요.",
+        "en": "A round iron lid half-hidden by grass and leaves. Now and then it lifts a little, golden light from the city below spills out, and it closes again.",
+        "zh": "半掩在草叶落叶下的圆形铁盖。偶尔微微升起，缝里透出地下城的金光，又重新合上。"
+      }
+    },
+    {
+      "id": "dune/tleilax/face-dancer.svg",
+      "name": {
+        "ko": "얼굴춤꾼",
+        "en": "Face Dancer",
+        "zh": "变脸舞者"
+      },
+      "emoji": "🎭",
+      "kind": "사람",
+      "desc": {
+        "ko": "틀레이락스가 만든 변신 인간이에요. 원작에서 얼굴춤꾼은 누구의 얼굴과 몸으로든 바뀔 수 있어요. 춤을 추다가 반짝이는 안개와 함께 얼굴이 통째로 바뀌어요.",
+        "en": "Shape-shifters bred by the Tleilaxu. In the novels Face Dancers can take on anyone's face and body; this one dances and, in a shimmer of mist, its whole face changes.",
+        "zh": "特莱拉克斯人培育的变形人。原著中变脸舞者能变成任何人的面孔和身体。它跳着舞，在闪光的雾气中整张脸都变了。"
+      }
+    },
+    {
+      "id": "dune/tleilax/dome-stall.svg",
+      "name": {
+        "ko": "틀레이락스 노점",
+        "en": "Tleilaxu Stall",
+        "zh": "特莱拉克斯摊铺"
+      },
+      "emoji": "🧪",
+      "kind": "건물",
+      "desc": {
+        "ko": "반구 지붕을 얹은 틀레이락스 시장의 노점이에요. 진열대 유리병 속 배양액이 초록·분홍·노랑으로 은은히 빛나며 살짝 출렁여요. 무엇을 키우는 액인지는 비밀이에요.",
+        "en": "A domed stall in a Tleilaxu market. Jars of culture fluid glow softly green, pink and yellow on its counter, gently sloshing — what they grow is a secret.",
+        "zh": "特莱拉克斯市场上的圆顶摊铺。柜台上的玻璃瓶里培养液泛着绿、粉、黄的微光，轻轻晃动——里面培养的是什么是个秘密。"
+      }
+    },
+    {
+      "id": "dune/wallach/archive.svg",
+      "name": {
+        "ko": "자매회 기록 보관소",
+        "en": "Sisterhood Archives",
+        "zh": "姐妹会档案馆"
+      },
+      "emoji": "📚",
+      "kind": "건물",
+      "desc": {
+        "ko": "왈라크 IX 어머니 학교의 기록 보관소예요. 베네 게세리트는 수천 년의 혈통 기록을 모아요. 높은 창마다 불빛이 차례로 숨쉬고, 돔 꼭대기엔 큰 눈 문양이 있어요.",
+        "en": "The archives of the Mother School on Wallach IX, where the Bene Gesserit keep millennia of bloodline records. Light breathes in each tall window in turn beneath a great eye on the dome.",
+        "zh": "瓦拉赫九号母校的档案馆，贝尼·杰瑟里特在这里收藏数千年的血统记录。高窗里的灯光依次明灭，圆顶上有一只大眼睛纹章。"
+      }
+    },
+    {
+      "id": "dune/wallach/proctor.svg",
+      "name": {
+        "ko": "감독관 대모",
+        "en": "Proctor Reverend Mother",
+        "zh": "督学圣母"
+      },
+      "emoji": "👁️",
+      "kind": "사람",
+      "desc": {
+        "ko": "어머니 학교의 수련생들을 지켜보는 대모예요. 검은 아바 망토에 은빛 눈 브로치를 달고, 상아빛 지팡이로 가끔 가리켜요. 원작에서 폴에게 곰 자바 시험을 낸 모히암도 이런 감독관이었어요.",
+        "en": "A Reverend Mother watching over the Mother School's acolytes, in a black aba with a silver eye brooch, now and then pointing with an ivory staff. Mohiam, who tested Paul with the gom jabbar, was such a proctor.",
+        "zh": "照看母校修习生的圣母，身穿黑色阿巴斗篷，别着银眼胸针，偶尔用象牙色手杖指点。原著中用戈姆刺试探保罗的莫希阿姆就是这样的督学。"
+      }
+    },
+    {
+      "id": "dune/ecaz/lumber-mill.svg",
+      "name": {
+        "ko": "엘라카 목재소",
+        "en": "Elacca Lumber Mill",
+        "zh": "埃拉卡木材坊"
+      },
+      "emoji": "🪵",
+      "kind": "건물",
+      "desc": {
+        "ko": "시냇가 이끼 지붕 방앗간이에요. 큰 물레방아가 천천히 돌며 톱을 움직이고, 앞엔 붉은 결의 엘라카 통나무가 쌓여 있어요.",
+        "en": "A moss-roofed mill on the river. A great waterwheel turns slowly to drive the saws, and red-grained elacca logs are stacked out front.",
+        "zh": "河边长满青苔屋顶的磨坊。大水车慢慢转动带动锯子，门前堆着红纹的埃拉卡原木。"
+      }
+    },
+    {
+      "id": "dune/ecaz/log-raft.svg",
+      "name": {
+        "ko": "통나무 뗏목",
+        "en": "Log Raft",
+        "zh": "原木筏"
+      },
+      "emoji": "🛶",
+      "kind": "탈것",
+      "desc": {
+        "ko": "엘라카 통나무를 밧줄로 묶은 뗏목이에요. 뗏목꾼이 긴 장대로 밀며 강을 따라 목재를 날라요. 앞엔 짐 꾸러미와 작은 초롱.",
+        "en": "Elacca logs lashed into a raft. The raftsman poles it down the river carrying timber, with a bundle and a little lantern at the front.",
+        "zh": "用绳子捆起埃拉卡原木的木筏。筏夫撑着长篙顺河运送木材，前面放着包袱和小灯笼。"
+      }
+    },
+    {
+      "id": "dune/richese/mirror-factory.svg",
+      "name": {
+        "ko": "리체스 거울 공장",
+        "en": "Richesian Mirror Works",
+        "zh": "里奇斯镜子工厂"
+      },
+      "emoji": "🪞",
+      "kind": "건물",
+      "desc": {
+        "ko": "유리 톱니 지붕의 리체스 공장이에요. 리체스는 익스와 겨루는 기계 행성이고, 그들의 거울과 정밀 부품은 제국 곳곳으로 팔려요. 앞마당의 큰 거울이 해를 따라 돌아요.",
+        "en": "A Richesian factory with a sawtooth glass roof. Richese is Ix's rival machine world, its mirrors and fine parts sold across the Imperium. The great mirror out front turns to follow the sun.",
+        "zh": "玻璃锯齿屋顶的里奇斯工厂。里奇斯是与伊克斯竞争的机器星球，它的镜子和精密零件销往帝国各地。前院的大镜子随着太阳转动。"
+      }
+    },
+    {
+      "id": "dune/richese/lighter.svg",
+      "name": {
+        "ko": "리체스 화물 셔틀",
+        "en": "Richesian Lighter",
+        "zh": "里奇斯货运驳船"
+      },
+      "emoji": "🚀",
+      "kind": "탈것",
+      "desc": {
+        "ko": "행성 표면과 하이라이너 사이를 오가는 화물 셔틀이에요. 원작에서 이런 작은 배를 ‘라이터’라 불러요. 뒤 엔진에서 파란 불꽃이 떨려요.",
+        "en": "A cargo shuttle running between the surface and the Heighliners — in the novels such small craft are called lighters. Blue flames flicker from its engines.",
+        "zh": "往返于星球表面和大型宇航船之间的货运驳船，原著里把这种小船称作“驳船”。尾部引擎喷着蓝色火焰。"
+      }
+    },
+    {
+      "id": "dune/ginaz/training-dummy.svg",
+      "name": {
+        "ko": "검술 허수아비",
+        "en": "Training Dummy",
+        "zh": "剑术木人"
+      },
+      "emoji": "🎯",
+      "kind": "구조물",
+      "desc": {
+        "ko": "지나즈 검술 학교 해변의 수련 허수아비예요. 짚 몸통에 칼자국과 과녁, 나무 팔이 칼을 막는 자세로 흔들려요. 던컨 아이다호도 이곳에서 8년을 수련했어요.",
+        "en": "A practice dummy on the Ginaz school's beach — straw body marked with cuts and a target, wooden arms swinging in a parrying stance. Duncan Idaho trained here for eight years.",
+        "zh": "吉纳兹剑术学校海滩上的练习木人，草扎身体上有刀痕和靶心，木臂摆成格挡姿势。邓肯·艾达荷曾在这里修炼八年。"
+      }
+    },
+    {
+      "id": "dune/ginaz/outrigger.svg",
+      "name": {
+        "ko": "지나즈 아웃리거",
+        "en": "Ginaz Outrigger",
+        "zh": "吉纳兹舷外浮杆舟"
+      },
+      "emoji": "⛵",
+      "kind": "탈것",
+      "desc": {
+        "ko": "군도의 섬 사이를 오가는 길쭉한 카누예요. 옆 부낭이 균형을 잡고, 돛엔 지나즈의 교차한 두 칼 문양이 있어요. 검술사가 노를 저어요.",
+        "en": "A long canoe plying between the islands, steadied by its float, its sail marked with Ginaz's crossed swords. A swordmaster paddles.",
+        "zh": "往来于群岛之间的长独木舟，侧边浮杆保持平衡，帆上有吉纳兹的交叉双剑纹章，剑术大师在划桨。"
+      }
+    },
+    {
+      "id": "dune/lankiveil/monastery.svg",
+      "name": {
+        "ko": "랑키벨 산사",
+        "en": "Lankiveil Monastery",
+        "zh": "兰基维尔山寺"
+      },
+      "emoji": "🛕",
+      "kind": "건물",
+      "desc": {
+        "ko": "랑키벨 산속 불교이슬람 수도원이에요. 『듄』 프리퀄 소설에서 아트레이데스 가문의 아들 하나가 이곳 수도원에 몸을 의탁해요. 처마 종이 흔들리고 오색 깃발이 펄럭여요.",
+        "en": "A Buddislamic monastery in Lankiveil's mountains. In the Dune prequel novels one son of House Atreides takes refuge here. Bells sway under its eaves and five-coloured flags flutter.",
+        "zh": "兰基维尔山中的佛伊斯兰修道院。在《沙丘》前传小说中，厄崔迪家族的一个儿子曾在此寄身。檐下铃铛摇晃，五色经幡飘扬。"
+      }
+    },
+    {
+      "id": "dune/lankiveil/monk.svg",
+      "name": {
+        "ko": "랑키벨 수도승",
+        "en": "Lankiveil Monk",
+        "zh": "兰基维尔僧人"
+      },
+      "emoji": "📿",
+      "kind": "사람",
+      "desc": {
+        "ko": "진홍 겉옷에 털 조끼를 덧입은 수도승이에요. 손잡이 기도 바퀴를 천천히 돌리고, 추운 산 공기에 하얀 입김이 피어올라요.",
+        "en": "A monk in crimson robes with a fur vest, slowly turning a hand prayer wheel as white breath rises in the cold mountain air.",
+        "zh": "身披深红僧袍、外套毛背心的僧人，慢慢转着手摇经筒，在寒冷的山间呵出白气。"
+      }
+    },
+    {
+      "id": "dune/chusuk/tonewood-rack.svg",
+      "name": {
+        "ko": "울림나무 건조대",
+        "en": "Tonewood Rack",
+        "zh": "音木晾架"
+      },
+      "emoji": "🪵",
+      "kind": "구조물",
+      "desc": {
+        "ko": "악기를 만들 판재를 바람에 말리는 건조대예요. 츄숙 장인들은 몇 해씩 말린 나무로 발리셋을 깎아요. 처마엔 깎다 만 발리셋 몸통이 흔들려요.",
+        "en": "A rack where instrument boards dry in the wind. Chusuk's craftsmen carve balisets from wood seasoned for years, and half-carved baliset bodies sway under the eaves.",
+        "zh": "在风中晾干乐器板材的木架。丘苏克工匠用晾了好几年的木头雕巴厘琴，檐下摇晃着雕了一半的琴身。"
+      }
+    },
+    {
+      "id": "dune/chusuk/music-shell.svg",
+      "name": {
+        "ko": "츄숙 야외 음악당",
+        "en": "Chusuk Music Shell",
+        "zh": "丘苏克露天音乐台"
+      },
+      "emoji": "🎼",
+      "kind": "건물",
+      "desc": {
+        "ko": "조개껍데기처럼 둥글게 열린 숲속 음악당이에요. 츄숙은 ‘음악 행성’이라 불릴 만큼 악기와 음악으로 이름났어요. 처마 등불이 깜빡이고 음표가 피어올라요.",
+        "en": "A shell-shaped open-air stage in the woods. Chusuk is famed enough for its instruments to be called the music planet; lanterns blink along the rim and notes drift up.",
+        "zh": "像贝壳一样张开的林中音乐台。丘苏克以乐器闻名，堪称“音乐星球”。檐边灯火闪烁，音符袅袅升起。"
+      }
+    },
+    {
+      "id": "dune/tupile/winery.svg",
+      "name": {
+        "ko": "투필레 양조장",
+        "en": "Tupile Winery",
+        "zh": "图皮勒酒庄"
+      },
+      "emoji": "🍷",
+      "kind": "건물",
+      "desc": {
+        "ko": "꿀빛 돌벽의 포도주 양조장이에요. 투필레로 숨어든 망명 가문들이 조용히 포도를 길러 살아가요. 처마엔 포도 덩굴, 문 앞엔 오크통.",
+        "en": "A honey-stone winery. Exiled Houses hidden on Tupile live quietly by growing grapes, with vines on the eaves and oak barrels by the door.",
+        "zh": "蜜色石墙的葡萄酒庄。躲到图皮勒的流亡家族静静地种葡萄过日子，屋檐垂着葡萄藤，门前摆着橡木桶。"
+      }
+    },
+    {
+      "id": "dune/tupile/grape-picker.svg",
+      "name": {
+        "ko": "포도 따는 사람",
+        "en": "Grape Picker",
+        "zh": "摘葡萄的人"
+      },
+      "emoji": "🍇",
+      "kind": "사람",
+      "desc": {
+        "ko": "꽃 리본 밀짚모자를 쓰고 포도를 따는 투필레 사람이에요. 허리 바구니엔 보랏빛 포도가 가득해요.",
+        "en": "A Tupile grape picker in a ribboned straw hat, a basket at the hip brimming with purple grapes.",
+        "zh": "戴着花丝带草帽摘葡萄的图皮勒人，腰间篮子里装满紫葡萄。"
+      }
+    },
+    {
+      "id": "dune/chapterhouse/weather-tower.svg",
+      "name": {
+        "ko": "기상 관측탑",
+        "en": "Weather Tower",
+        "zh": "气象观测塔"
+      },
+      "emoji": "🌬️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "성전 행성이 사막으로 바뀌는 것을 지켜보는 자매회의 관측탑이에요. 『성전』에서 자매회는 모래벌레를 위해 일부러 행성을 사막으로 만들어요. 풍속계가 빙글 돌아요.",
+        "en": "A Sisterhood tower watching Chapterhouse turn to desert. In Chapterhouse: Dune the Sisters deliberately desertify the planet for the sandworms. Its anemometer spins.",
+        "zh": "姐妹会观测圣殿星沙漠化的塔。在《圣殿》中，姐妹会为了沙虫有意把星球变成沙漠。风速计不停旋转。"
+      }
+    },
+    {
+      "id": "dune/chapterhouse/sandtrout.svg",
+      "name": {
+        "ko": "모래송어",
+        "en": "Sandtrout",
+        "zh": "沙鳟"
+      },
+      "emoji": "🪱",
+      "kind": "동물",
+      "desc": {
+        "ko": "모래벌레의 어린 단계예요. 원작에서 모래송어는 물을 감싸 가둬 행성을 사막으로 만들고, 자라서 거대한 모래벌레가 돼요. 마디마디 물결치며 기어가요.",
+        "en": "The larval stage of the sandworm. In the novels sandtrout encyst water, turning a planet to desert, and grow into the great worms. It crawls in rippling segments.",
+        "zh": "沙虫的幼年阶段。原著中沙鳟会把水包裹起来，使星球变成沙漠，长大后成为巨大的沙虫。它一节一节波浪般爬行。"
+      }
+    },
+    {
+      "id": "dune/junction/spice-tank.svg",
+      "name": {
+        "ko": "스파이스 탱크",
+        "en": "Spice Tank",
+        "zh": "香料舱"
+      },
+      "emoji": "🫙",
+      "kind": "구조물",
+      "desc": {
+        "ko": "항해사 후보생이 들어가 스파이스 가스를 마시는 유리 원통이에요. 주황 가스가 소용돌이치고 거품이 오르며, 그 안에서 사람은 조금씩 항해사로 바뀌어요.",
+        "en": "The glass tank where Navigator candidates breathe spice gas. Orange gas swirls and bubbles rise, and inside a person slowly becomes a Navigator.",
+        "zh": "领航员候选人进入吸入香料气体的玻璃舱。橙色气体翻涌、气泡上升，人在里面慢慢变成领航员。"
+      }
+    },
+    {
+      "id": "dune/junction/guild-cadet.svg",
+      "name": {
+        "ko": "길드 후보생",
+        "en": "Guild Cadet",
+        "zh": "公会候选生"
+      },
+      "emoji": "🔮",
+      "kind": "사람",
+      "desc": {
+        "ko": "아직 항해사가 되기 전의 어린 후보생이에요. 스파이스에 물든 파란 눈으로, 두 손 위에 작은 별자리 구슬을 띄워 앞길을 내다보는 연습을 해요.",
+        "en": "A young cadet not yet a Navigator, spice-blue eyes fixed on a little constellation orb floating between their hands as they practise seeing the way ahead.",
+        "zh": "尚未成为领航员的年轻候选生，香料染蓝的眼睛凝视着双手间漂浮的小星座球，练习预见前路。"
+      }
+    },
+    {
+      "id": "three-body/building/fleet-tower.svg",
+      "name": {
+        "ko": "삼체 함대 관제탑",
+        "en": "Trisolaran Fleet Control Tower",
+        "zh": "三体舰队指挥塔"
+      },
+      "emoji": "📡",
+      "kind": "건물",
+      "desc": {
+        "ko": "지구로 떠나는 삼체 함대와 신호를 주고받던 계단식 탑이에요. 꼭대기 접시 안테나가 하늘을 따라 천천히 돌아요.",
+        "en": "A stepped tower that exchanged signals with the Trisolaran fleet bound for Earth. Its dish antenna slowly turns to follow the sky.",
+        "zh": "与驶向地球的三体舰队互通信号的阶梯塔。塔顶的碟形天线随天空缓缓转动。"
+      }
+    },
+    {
+      "id": "three-body/landmark/game-pyramid.svg",
+      "name": {
+        "ko": "주 문왕의 피라미드",
+        "en": "Pyramid of King Wen",
+        "zh": "周文王的金字塔"
+      },
+      "emoji": "🔺",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "게임 '삼체' 첫 판에 나오는 사막 한가운데의 거대한 피라미드예요. 꼭대기 제단에서 주 문왕이 해의 움직임을 점쳤어요.",
+        "en": "The giant desert pyramid of the first level of the game \"Three Body.\" From the altar at its top, King Wen of Zhou divined the motion of the suns.",
+        "zh": "游戏《三体》第一关里沙漠中央的巨大金字塔。周文王在塔顶祭坛上占卜太阳的运行。"
+      }
+    },
+    {
+      "id": "three-body/landmark/painter-tower.svg",
+      "name": {
+        "ko": "바늘구멍 화가의 탑",
+        "en": "Tower of the Needle-Eye Painter",
+        "zh": "针眼画师之塔"
+      },
+      "emoji": "🖌️",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "윈톈밍의 동화 속, 그리는 사람마다 그림 속으로 사라지게 하는 화가가 사는 먹빛 탑이에요.",
+        "en": "The ink-dark tower of the painter in Yun Tianming's fairy tale, who makes whoever he paints vanish into the picture.",
+        "zh": "云天明童话里那位画谁谁就消失在画中的画师所住的墨色高塔。"
+      }
+    },
+    {
+      "id": "three-body/structure/easel.svg",
+      "name": {
+        "ko": "화가의 이젤",
+        "en": "The Painter's Easel",
+        "zh": "画师的画架"
+      },
+      "emoji": "🖼️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "바늘구멍 화가가 그린 그림이 걸린 이젤이에요. 그림 속에 빨려 들어간 사람의 흐린 모습이 가끔 비쳐요.",
+        "en": "An easel holding one of the Needle-Eye Painter's pictures. The faint figure of someone drawn into it sometimes shows through.",
+        "zh": "挂着针眼画师作品的画架。画里偶尔浮现出被吸进去的人的模糊身影。"
+      }
+    },
+    {
+      "id": "three-body/building/tea-house.svg",
+      "name": {
+        "ko": "지자의 다실",
+        "en": "Sophon's Tea House",
+        "zh": "智子的茶室"
+      },
+      "emoji": "🍵",
+      "kind": "건물",
+      "desc": {
+        "ko": "소우주 647호에서 지자가 청신과 관이판에게 차를 내던 작은 일본식 다실이에요. 옆의 대나무 물 홈통이 톡톡 소리를 내요.",
+        "en": "The small Japanese-style tea house in Mini-Universe 647 where Sophon served tea to Cheng Xin and Guan Yifan. The bamboo water spout beside it clacks now and then.",
+        "zh": "647号小宇宙里智子为程心和关一帆奉茶的小小日式茶室。旁边的竹筒添水不时发出“嗒”的一声。"
+      }
+    },
+    {
+      "id": "three-body/nature/blue-grass.svg",
+      "name": {
+        "ko": "블루 행성의 푸른 풀",
+        "en": "Blue Grass of Planet Blue",
+        "zh": "蓝星的蓝草"
+      },
+      "emoji": "🌾",
+      "kind": "자연",
+      "desc": {
+        "ko": "블루 행성의 눈밭 사이로 솟은 파란 풀이에요. 이 행성이 '블루' 라는 이름을 얻은 까닭이에요.",
+        "en": "The blue grass that rises through the snow of Planet Blue — the reason the planet got its name.",
+        "zh": "从蓝星雪地里冒出的蓝色草丛，这颗行星也因此得名“蓝星”。"
+      }
+    },
+    {
+      "id": "sun/nature/solar-wind.svg",
+      "name": {
+        "ko": "태양풍",
+        "en": "Solar Wind",
+        "zh": "太阳风"
+      },
+      "emoji": "💨",
+      "kind": "하늘",
+      "desc": {
+        "ko": "태양에서 쉬지 않고 불어 나오는 전기를 띤 가스 바람이에요. 코로나 구멍에서 나오는 빠른 바람은 초속 약 750km로, 2~4일이면 지구에 닿아 오로라를 피워요. 태양계 전체를 감싸는 거대한 거품(태양권)도 이 바람이 만들어요.",
+        "en": "A wind of electrically charged gas that blows from the Sun without stopping. The fast wind from coronal holes travels at about 750 km/s and reaches Earth in 2–4 days, lighting up auroras. This wind also blows the giant bubble, the heliosphere, that wraps the whole solar system.",
+        "zh": "从太阳不停吹出的带电气体之风。来自冕洞的快速太阳风速度约每秒750公里，2~4天就能到达地球点亮极光。包裹整个太阳系的巨大气泡（日球层）也是这股风吹出来的。"
+      }
+    },
+    {
+      "id": "sun/nature/polar-plume.svg",
+      "name": {
+        "ko": "극 깃털",
+        "en": "Polar Plume",
+        "zh": "极羽"
+      },
+      "emoji": "🪶",
+      "kind": "자연",
+      "desc": {
+        "ko": "코로나 구멍 바닥의 작은 자기 다발에서 위로 길게 뻗은 옅은 빛줄기예요. 개기일식 때 태양 극 쪽에 빗살처럼 보이는 줄기로, 하루쯤 살다 사라져요. 빠른 태양풍이 어디서 시작되는지 알려 주는 단서예요.",
+        "en": "A faint ray of light stretching upward from a small magnetic bundle at the base of a coronal hole. These are the comb-like streaks seen at the Sun's poles during a total eclipse, each lasting about a day — clues to where the fast solar wind begins.",
+        "zh": "从冕洞底部的小磁束向上长长伸出的淡淡光柱。日全食时在太阳极区看到的梳齿状光条就是它们，每条大约存在一天，是追踪快速太阳风起源的线索。"
+      }
+    },
+    {
+      "id": "sun/nature/flare-arcade.svg",
+      "name": {
+        "ko": "플레어 고리 아케이드",
+        "en": "Post-flare Loop Arcade",
+        "zh": "耀斑后环拱"
+      },
+      "emoji": "🌉",
+      "kind": "자연",
+      "desc": {
+        "ko": "플레어가 터진 뒤 두 줄 밝은 리본 사이를 다리처럼 잇는 고리들이에요. 갓 다시 이어진 자기력선에 수천만 °C 가스가 차올라 안쪽 고리부터 차례로 빛나고 식어요. 몇 시간 동안 새 고리가 계속 생겨요.",
+        "en": "Rows of loops bridging the two bright ribbons after a flare. Gas at tens of millions of degrees fills freshly reconnected field lines, so the loops glow and cool one after another, inner ones first. New loops keep forming for hours.",
+        "zh": "耀斑过后像桥一样连接两条亮带的成排磁环。数千万摄氏度的气体充满刚刚重新连接的磁力线，环从内侧开始依次发光又冷却。几个小时里新环不断生成。"
+      }
+    },
+    {
+      "id": "sun/nature/cme.svg",
+      "name": {
+        "ko": "코로나 질량 방출",
+        "en": "Coronal Mass Ejection",
+        "zh": "日冕物质抛射"
+      },
+      "emoji": "🫧",
+      "kind": "하늘",
+      "desc": {
+        "ko": "수십억 톤의 플라스마가 거품처럼 부풀어 우주로 날아가는 태양 폭발이에요. 밝은 앞 껍질, 어두운 빈 속, 밝은 심의 '세 겹' 모습이 특징이에요. 지구에 오면 큰 자기 폭풍과 낮은 위도의 오로라를 일으켜요.",
+        "en": "A solar eruption that hurls billions of tons of plasma into space, swelling like a bubble. It typically shows three parts: a bright front shell, a dark hollow and a bright core. When one hits Earth it sparks big magnetic storms and auroras far from the poles.",
+        "zh": "几十亿吨等离子体像气泡一样膨胀着飞向太空的太阳爆发。典型的“三层”结构是：明亮的前沿外壳、暗的空腔和明亮的核心。若击中地球，会引发大型磁暴和低纬度极光。"
+      }
+    },
+    {
+      "id": "space/solar-orbiter.svg",
+      "name": {
+        "ko": "솔라 오비터",
+        "en": "Solar Orbiter",
+        "zh": "太阳轨道飞行器"
+      },
+      "emoji": "🛰️",
+      "kind": "탈것",
+      "desc": {
+        "ko": "유럽우주국과 NASA가 2020년에 보낸 태양 탐사선이에요. 네모난 검은 티타늄 방패 뒤에 숨어 작은 문으로 태양을 내다보고, 궤도를 점점 기울여 2025년 처음으로 태양의 극을 찍었어요.",
+        "en": "A solar probe launched by ESA and NASA in 2020. It hides behind a square black titanium heat shield and peers at the Sun through little doors, and by gradually tilting its orbit it photographed the Sun's poles for the first time in 2025.",
+        "zh": "欧洲航天局和NASA于2020年发射的太阳探测器。它躲在方形黑色钛隔热盾后面，透过小门观察太阳，并逐渐倾斜轨道，在2025年首次拍下了太阳的极区。"
+      }
+    },
+    {
+      "id": "mercury/vehicle/bepicolombo.svg",
+      "name": {
+        "ko": "베피콜롬보",
+        "en": "BepiColombo",
+        "zh": "贝皮可伦坡号"
+      },
+      "emoji": "🛰️",
+      "kind": "탈것",
+      "desc": {
+        "ko": "유럽과 일본이 함께 보낸 수성 탐사선이에요. 유럽 궤도선 MPO, 일본 궤도선 '미오', 추진 모듈이 한 줄로 쌓인 채 이온 엔진을 켜고 7년 넘게 날아가요. 2026년 말 수성 궤도에 들어가 둘로 나뉘도록 계획됐어요.",
+        "en": "A Mercury probe sent jointly by Europe and Japan. Europe's MPO orbiter, Japan's Mio and a propulsion module fly stacked in a line, ion engines glowing, on a journey of more than seven years. It was planned to enter Mercury orbit in late 2026 and split in two.",
+        "zh": "欧洲和日本联合发射的水星探测器。欧洲的MPO轨道器、日本的“未央”和推进模块叠成一列，开着离子发动机飞行七年多，计划于2026年底进入水星轨道后一分为二。"
+      }
+    },
+    {
+      "id": "venus/vehicle/magellan.svg",
+      "name": {
+        "ko": "마젤란",
+        "en": "Magellan",
+        "zh": "麦哲伦号"
+      },
+      "emoji": "🛰️",
+      "kind": "탈것",
+      "desc": {
+        "ko": "1990~94년 금성을 돌며 구름을 뚫는 레이더로 땅의 98%를 지도로 만든 NASA 탐사선이에요. 큰 접시 안테나는 보이저의 예비 부품을 그대로 썼어요. 임무 끝에는 금성 대기로 내려가 공기 브레이크 실험을 하고 사라졌어요.",
+        "en": "A NASA probe that orbited Venus from 1990 to 1994, mapping 98% of the surface with cloud-piercing radar. Its big dish antenna was a spare part left over from Voyager. At the end it dove into Venus's atmosphere for an aerobraking test and was lost.",
+        "zh": "1990~94年绕金星运行、用能穿透云层的雷达绘制了98%地表的NASA探测器。它的大天线是旅行者号剩下的备件。任务结束时它降入金星大气做空气制动实验后消失了。"
+      }
+    },
+    {
+      "id": "venus/vehicle/havoc-airship.svg",
+      "name": {
+        "ko": "HAVOC 비행선",
+        "en": "HAVOC Airship",
+        "zh": "HAVOC飞艇"
+      },
+      "emoji": "🎈",
+      "kind": "탈것",
+      "desc": {
+        "ko": "NASA 연구진이 2015년 내놓은 '금성 고고도 운영 구상'의 비행선이에요. 길이 130m 헬륨 기낭 위를 태양전지로 덮고, 두 사람이 구름 위 50km에서 한 달쯤 머무는 계획이에요. 아직 실제로 만들지는 않은 상상 속 탈것이에요.",
+        "en": "The airship from the 'High Altitude Venus Operational Concept' proposed by NASA researchers in 2015: a 130 m helium envelope covered in solar cells, carrying two people to stay about 50 km up, above the clouds, for a month. It's a vehicle of the imagination that hasn't been built.",
+        "zh": "NASA研究人员2015年提出的“金星高空作业构想”中的飞艇：长130米的氦气囊上覆盖太阳能电池，载两人在云上50公里处停留约一个月。这是尚未建造的想象中的交通工具。"
+      }
+    },
+    {
+      "id": "venus/nature/acid-cloud.svg",
+      "name": {
+        "ko": "황산 구름",
+        "en": "Sulfuric Acid Cloud",
+        "zh": "硫酸云"
+      },
+      "emoji": "☁️",
+      "kind": "자연",
+      "desc": {
+        "ko": "금성을 뒤덮은 연노랑 구름은 물이 아니라 황산 방울이에요. 시속 360km 바람에 실려 4일 만에 금성을 한 바퀴 돌고, 자외선으로 보면 정체 모를 흡수체가 만든 갈색 줄무늬가 보여요.",
+        "en": "The pale yellow clouds wrapping Venus are droplets of sulfuric acid, not water. Carried by 360 km/h winds, they circle the planet in four days, and in ultraviolet light they show brown streaks made by a mysterious absorber.",
+        "zh": "覆盖金星的淡黄色云不是水，而是硫酸液滴。它们乘着每小时360公里的风，四天就绕金星一圈；用紫外线看，还能看到一种神秘吸收体形成的褐色条纹。"
+      }
+    },
+    {
+      "id": "jupiter/nature/great-red-spot.svg",
+      "name": {
+        "ko": "대적점",
+        "en": "Great Red Spot",
+        "zh": "大红斑"
+      },
+      "emoji": "🔴",
+      "kind": "자연",
+      "desc": {
+        "ko": "지구보다 큰 목성의 고기압 폭풍이에요. 바깥 테는 시속 400km 넘게 빠르게 돌고, 한가운데는 거의 멈춰 있어요. 190년 넘게 관측됐지만 점점 작아지고 있고, 붉은색의 정체는 아직 확실하지 않아요.",
+        "en": "Jupiter's high-pressure storm, bigger than Earth. Its outer collar whirls at over 400 km/h while the center is almost still. It has been observed for more than 190 years but is slowly shrinking, and the cause of its red color is still uncertain.",
+        "zh": "比地球还大的木星高压风暴。外圈以每小时400多公里的速度飞转，中心却几乎静止。它已被观测190多年，但正在慢慢缩小，红色的成因至今仍不确定。"
+      }
+    },
+    {
+      "id": "jupiter/nature/polar-cyclone.svg",
+      "name": {
+        "ko": "목성 극 사이클론",
+        "en": "Jovian Polar Cyclone",
+        "zh": "木星极地气旋"
+      },
+      "emoji": "🌀",
+      "kind": "자연",
+      "desc": {
+        "ko": "목성 극에 모여 있는 지름 수천 km의 저기압 소용돌이예요. 남극에서는 하나를 다섯 개가 오각형으로, 북극에서는 하나를 여덟 개가 팔각형으로 둘러싸고 있어요. 2016년 주노가 처음 찾았어요.",
+        "en": "Low-pressure whirlpools thousands of kilometers wide clustered at Jupiter's poles. At the south pole five surround one in a pentagon; at the north pole eight surround one in an octagon. Juno discovered them in 2016.",
+        "zh": "聚集在木星两极、直径数千公里的低压漩涡。南极是五个围着一个排成五边形，北极是八个围着一个排成八边形。2016年由朱诺号首次发现。"
+      }
+    },
+    {
+      "id": "saturn/nature/ring-boulder.svg",
+      "name": {
+        "ko": "고리 얼음 덩이",
+        "en": "Ring Boulder",
+        "zh": "环中冰块"
+      },
+      "emoji": "🧊",
+      "kind": "자연",
+      "desc": {
+        "ko": "토성 고리를 이루는 물얼음 덩이예요. 큰 것은 집채만 하고, 작은 알갱이들이 느슨하게 붙었다 떨어지기를 되풀이해요. 서로 부딪히며 천천히 토성을 돌아요.",
+        "en": "A chunk of water ice from Saturn's rings. The biggest are the size of a house, with small grains loosely sticking on and breaking off again and again as they bump along on their slow way around Saturn.",
+        "zh": "组成土星环的水冰块。大的有房子那么大，小颗粒松散地附着上去又脱落，反复不停，它们互相碰撞着慢慢绕土星转。"
+      }
+    },
+    {
+      "id": "saturn/nature/pan.svg",
+      "name": {
+        "ko": "판",
+        "en": "Pan",
+        "zh": "土卫十八（潘）"
+      },
+      "emoji": "🥟",
+      "kind": "하늘",
+      "desc": {
+        "ko": "토성 A고리의 엥케 틈 한가운데를 도는 지름 약 28km의 작은 위성이에요. 지나가며 입자를 쓸어 내 틈을 비워 두는 '양치기 위성'이에요. 적도에 고리 먼지가 쌓여 라비올리나 만두처럼 생겼어요.",
+        "en": "A little moon about 28 km across that orbits in the middle of the Encke Gap in Saturn's A ring. As a 'shepherd moon' it sweeps particles aside to keep the gap open. Ring dust piled on its equator makes it look like a ravioli or dumpling.",
+        "zh": "在土星A环恩克环缝正中运行、直径约28公里的小卫星。作为“牧羊犬卫星”，它扫开粒子让环缝保持空旷。赤道上堆积的环尘让它看起来像意式饺子或中式饺子。"
+      }
+    },
+    {
+      "id": "saturn/nature/prometheus.svg",
+      "name": {
+        "ko": "프로메테우스",
+        "en": "Prometheus",
+        "zh": "土卫十六（普罗米修斯）"
+      },
+      "emoji": "🥔",
+      "kind": "하늘",
+      "desc": {
+        "ko": "토성 F고리 바로 안쪽을 도는 길이 136km의 감자 모양 위성이에요. 14.7시간마다 F고리에 다가와 고리 가닥을 끌어당겨, 고리에 물결 같은 홈을 남겨요. 바깥쪽 판도라와 함께 F고리를 가둬요.",
+        "en": "A potato-shaped moon 136 km long orbiting just inside Saturn's F ring. Every 14.7 hours it swings close and tugs strands out of the ring, leaving wavy channels. Together with Pandora on the outside it corrals the F ring.",
+        "zh": "在土星F环内侧运行、长136公里的土豆形卫星。每14.7小时它靠近F环，把环丝拉出来，在环上留下波浪状的沟。它和外侧的潘多拉一起把F环圈住。"
+      }
+    },
+    {
+      "id": "saturn/nature/enceladus-geyser.svg",
+      "name": {
+        "ko": "엔셀라두스 간헐천",
+        "en": "Enceladus Geyser",
+        "zh": "土卫二间歇泉"
+      },
+      "emoji": "⛲",
+      "kind": "자연",
+      "desc": {
+        "ko": "엔셀라두스 남극의 틈에서 얼음 밑 바다의 물이 얼음 알갱이와 수증기로 솟구치는 분출이에요. 카시니가 그 속을 날며 소금·유기물·수소를 찾았어요. 뿜어진 알갱이는 토성 E고리가 돼요.",
+        "en": "A jet of ice grains and water vapor shooting from cracks at Enceladus's south pole, fed by an ocean beneath the ice. Cassini flew through and found salt, organic molecules and hydrogen. The grains it sprays form Saturn's E ring.",
+        "zh": "冰下海洋的水从土卫二南极的裂缝中化作冰粒和水蒸气喷出。卡西尼号穿过喷流，发现了盐、有机分子和氢。喷出的冰粒形成了土星的E环。"
+      }
+    },
+    {
+      "id": "uranus/nature/shepherd-moon.svg",
+      "name": {
+        "ko": "천왕성 양치기 위성",
+        "en": "Uranian Shepherd Moon",
+        "zh": "天王星牧羊犬卫星"
+      },
+      "emoji": "🐑",
+      "kind": "하늘",
+      "desc": {
+        "ko": "천왕성 ε 고리 양옆을 도는 코델리아(약 40km)와 오필리아(약 43km)예요. 고리를 사이에 두고 돌며 입자가 흩어지지 않게 좁은 고리로 붙잡아 둬요. 숯처럼 어두운 표면이에요.",
+        "en": "Cordelia (about 40 km) and Ophelia (about 43 km), which orbit on either side of Uranus's epsilon ring and keep its particles herded into a narrow band. Their surfaces are as dark as charcoal.",
+        "zh": "在天王星ε环两侧运行的天卫六（约40公里）和天卫七（约43公里）。它们夹着环运行，把粒子圈成窄窄的一条，表面像木炭一样黑。"
+      }
+    },
+    {
+      "id": "uranus/nature/falling-boulder.svg",
+      "name": {
+        "ko": "떨어지는 얼음 바위",
+        "en": "Falling Ice Boulder",
+        "zh": "下落的冰岩"
+      },
+      "emoji": "🪨",
+      "kind": "자연",
+      "desc": {
+        "ko": "미란다의 베로나 절벽에서 떨어지는 얼음 바위예요. 중력이 지구의 1/130이라 20km 절벽을 다 떨어지는 데 약 12분이 걸려요. 천천히 데굴데굴 돌며 내려가요.",
+        "en": "A boulder of ice falling from Verona Rupes on Miranda. With gravity 1/130 of Earth's, it takes about 12 minutes to fall the full 20 km, tumbling slowly all the way down.",
+        "zh": "从天卫五维罗纳断崖落下的冰岩。那里的重力只有地球的1/130，落完20公里的悬崖大约要12分钟，一路慢慢翻滚着下去。"
+      }
+    },
+    {
+      "id": "neptune/nature/triton-geyser.svg",
+      "name": {
+        "ko": "트리톤 질소 간헐천",
+        "en": "Triton Nitrogen Geyser",
+        "zh": "海卫一氮间歇泉"
+      },
+      "emoji": "🌋",
+      "kind": "자연",
+      "desc": {
+        "ko": "햇빛에 데워진 질소 얼음 밑에서 질소 가스가 터져, 검은 먼지 기둥이 8km 높이로 곧게 솟는 차가운 간헐천이에요. 꼭대기에서 바람에 꺾여 150km 넘게 끌리고, 땅에는 검은 줄무늬를 남겨요.",
+        "en": "A cold geyser where nitrogen gas, warmed beneath the ice by sunlight, bursts out and sends a column of dark dust straight up 8 km. At the top the wind bends it over and drags it more than 150 km, leaving dark streaks on the ground.",
+        "zh": "阳光加热冰下的氮气，爆发喷出，让黑色尘柱笔直升到8公里高的冷间歇泉。顶部被风吹弯，拖出150多公里，在地面上留下黑色条纹。"
+      }
+    },
+    {
+      "id": "neptune/nature/galatea.svg",
+      "name": {
+        "ko": "갈라테아",
+        "en": "Galatea",
+        "zh": "海卫六（加拉忒亚）"
+      },
+      "emoji": "🌑",
+      "kind": "하늘",
+      "desc": {
+        "ko": "해왕성 아담스 고리 바로 안쪽을 도는 지름 약 176km의 위성이에요. 1989년 보이저 2호가 찾았고, 고리의 먼지 덩이 '호'를 붙잡아 두는 데 한몫한다고 여겨져요.",
+        "en": "A moon about 176 km across orbiting just inside Neptune's Adams ring. Voyager 2 discovered it in 1989, and it's thought to help hold the ring's dusty 'arcs' in place.",
+        "zh": "在海王星亚当斯环内侧运行、直径约176公里的卫星。1989年由旅行者2号发现，人们认为它帮助维持环上的尘埃“弧”。"
+      }
+    },
+    {
+      "id": "pluto/nature/ice-peak.svg",
+      "name": {
+        "ko": "명왕성 얼음 봉우리",
+        "en": "Pluto Ice Peak",
+        "zh": "冥王星冰峰"
+      },
+      "emoji": "🏔️",
+      "kind": "자연",
+      "desc": {
+        "ko": "영하 230°C에서 바위처럼 단단해진 물얼음으로 된 산봉우리예요. 텐징 산맥의 봉우리는 6km 넘게 솟아요. 골에는 붉은 톨린 먼지가, 꼭대기에는 메탄 서리가 앉아요.",
+        "en": "A mountain peak of water ice frozen rock-hard at −230°C. Peaks in Tenzing Montes rise more than 6 km. Red tholin dust settles in the gullies and methane frost on the summits.",
+        "zh": "由零下230°C冻得像岩石一样坚硬的水冰构成的山峰。丹增山脉的山峰高达6公里以上。沟谷里落着红色托林尘，山顶覆盖着甲烷霜。"
+      }
+    },
+    {
+      "id": "pluto/nature/frosted-peak.svg",
+      "name": {
+        "ko": "메탄 서리 봉우리",
+        "en": "Methane-capped Peak",
+        "zh": "甲烷霜峰"
+      },
+      "emoji": "🗻",
+      "kind": "자연",
+      "desc": {
+        "ko": "명왕성 크툴루 지역의 검붉은 산 가운데 꼭대기만 하얀 봉우리예요. 눈처럼 보이지만 메탄 서리로, 높은 곳 대기에 메탄이 많아 산마루에 얼어붙어요. 2016년 뉴호라이즌스 사진으로 확인됐어요.",
+        "en": "A dark red mountain in Pluto's Cthulhu region with only its top turned white. It looks like snow but is methane frost, which freezes onto ridgelines because the air higher up holds more methane. New Horizons' pictures confirmed it in 2016.",
+        "zh": "冥王星克苏鲁区暗红色群山中只有山顶发白的山峰。看起来像雪，其实是甲烷霜——高处大气中甲烷更多，于是冻结在山脊上。2016年新视野号的照片证实了这一点。"
+      }
+    },
+    {
+      "id": "gotg/landmark/nova-hq.svg",
+      "name": {
+        "ko": "노바 군단 본부",
+        "en": "Nova Corps Headquarters",
+        "zh": "新星军团总部"
+      },
+      "emoji": "🏛️",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "잔다르 수도 한가운데 선 노바 군단의 본부예요. 탑 위 금빛 별 문장은 은하 경찰 노바 군단의 상징이고, 날개 끝 착륙 패드로 스타블래스터들이 쉴 새 없이 오가요. 1편에서 로난과 맞선 마지막 싸움도 이 도시 하늘에서 벌어졌어요.",
+        "en": "The Nova Corps headquarters at the heart of Xandar's capital. The golden star crest on the tower is the emblem of the galactic police, and Starblasters come and go from the landing pads at the wing tips. The final battle against Ronan in Vol. 1 was fought in the skies above this city.",
+        "zh": "矗立在桑达尔首都中心的新星军团总部。塔顶的金色星徽是银河警察新星军团的象征，星际战机不停地在两翼末端的停机坪起降。第一部对抗罗南的最后一战就发生在这座城市上空。"
+      }
+    },
+    {
+      "id": "gotg/people/nova-prime.svg",
+      "name": {
+        "ko": "노바 프라임",
+        "en": "Nova Prime",
+        "zh": "新星总督"
+      },
+      "emoji": "⭐",
+      "kind": "사람",
+      "desc": {
+        "ko": "노바 군단을 이끄는 최고 지휘관 이라니 라엘이에요. 은백색 단발에 금빛 별이 달린 제복을 입었어요. 1편에서 처음엔 가디언즈를 믿지 않았지만, 결국 그들의 손을 잡고 잔다르를 지켜 냈어요.",
+        "en": "Irani Rael, the supreme commander of the Nova Corps, with a silver-white bob and a uniform bearing the golden star. In Vol. 1 she didn't trust the Guardians at first, but in the end she took their hand and saved Xandar.",
+        "zh": "新星军团的最高指挥官伊拉妮·拉埃尔。银白色短发，制服上缀着金色星徽。第一部中她起初并不信任护卫队，最终却与他们携手守护了桑达尔。"
+      }
+    },
+    {
+      "id": "gotg/structure/morag-arch.svg",
+      "name": {
+        "ko": "물에 잠긴 아치",
+        "en": "Sunken Arch",
+        "zh": "沉没的拱门"
+      },
+      "emoji": "🏛️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "바다가 차오르며 반쯤 잠긴 모라그의 옛 돌 아치예요. 꼭대기 쐐기돌에는 사라진 문명의 문양이 희미하게 남았고, 이끼와 덩굴이 천천히 돌을 덮어 가요.",
+        "en": "An ancient stone arch on Morag, half-drowned by the rising sea. Faint carvings of a vanished civilisation remain on the keystone while moss and vines slowly cover the stones.",
+        "zh": "海水上涨后半没在水中的莫拉格古老石拱。拱顶楔石上隐约留着消失文明的纹样，苔藓和藤蔓正慢慢覆盖石块。"
+      }
+    },
+    {
+      "id": "gotg/landmark/boot-of-jemiah.svg",
+      "name": {
+        "ko": "보트 오브 제마이아",
+        "en": "The Boot of Jemiah",
+        "zh": "杰迈亚之靴"
+      },
+      "emoji": "🍺",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "노웨어 뒷골목의 시끌벅적한 술집이에요. 지붕 위 분홍 네온 장화가 간판이고, 안에서는 오를로니 경주 내기가 한창이에요. 1편에서 드랙스가 로난을 부르겠다며 큰소리친 곳도 바로 여기예요.",
+        "en": "A rowdy bar in a Knowhere back alley, marked by the pink neon boot on its roof. Inside, bets on orloni races are always running. In Vol. 1 this is where Drax loudly called Ronan out.",
+        "zh": "虚无知地后巷里热闹的酒吧。屋顶上的粉色霓虹靴子就是招牌，里面奥洛尼赛跑的赌局总在进行。第一部中德拉克斯扬言要叫罗南来，就是在这里。"
+      }
+    },
+    {
+      "id": "gotg/people/ravager.svg",
+      "name": {
+        "ko": "라바저 대원",
+        "en": "Ravager",
+        "zh": "掠夺者船员"
+      },
+      "emoji": "🏴‍☠️",
+      "kind": "사람",
+      "desc": {
+        "ko": "붉은 가죽 코트에 불꽃 문장을 단 우주 해적단 라바저스의 대원이에요. 생김새도 피부색도 제각각이지만 \"라바저는 라바저끼리\"라는 의리로 뭉쳐 있어요.",
+        "en": "A member of the Ravagers, space pirates in red leather coats bearing the flame crest. They come in every shape and colour, but stick together by the Ravager code.",
+        "zh": "身穿红色皮外套、佩戴火焰徽章的宇宙海盗掠夺者团的船员。长相、肤色各不相同，却靠“掠夺者的规矩”团结在一起。"
+      }
+    },
+    {
+      "id": "gotg/people/stakar.svg",
+      "name": {
+        "ko": "스타카 오고드",
+        "en": "Stakar Ogord",
+        "zh": "斯塔卡·奥高德"
+      },
+      "emoji": "👑",
+      "kind": "사람",
+      "desc": {
+        "ko": "라바저스 백 개 무리를 거느린 큰 대장이에요. Vol.2에서 콘트락시아 술집 거리에서 옛 동료 욘두와 다시 마주쳐요. 욘두의 장례식 날, 라바저스 배들이 하늘 가득 불꽃을 쏘아 올리며 그를 기렸지요.",
+        "en": "The great captain who leads a hundred Ravager clans. In Vol. 2 he runs into his old comrade Yondu on Contraxia's pleasure street — and at Yondu's funeral, Ravager ships fill the sky with fireworks in his honour.",
+        "zh": "统领一百支掠夺者队伍的大首领。第二部中他在康特拉夏的娱乐街与老战友勇度重逢。勇度葬礼那天，掠夺者的飞船在天空中放满烟火向他致敬。"
+      }
+    },
+    {
+      "id": "gotg/structure/ravager-campfire.svg",
+      "name": {
+        "ko": "라바저 모닥불",
+        "en": "Ravager Campfire",
+        "zh": "掠夺者篝火"
+      },
+      "emoji": "🔥",
+      "kind": "구조물",
+      "desc": {
+        "ko": "라바저스가 야영지 한가운데 피운 모닥불이에요. 보급 상자에 걸터앉아 불을 쬐며, 오늘 벌어들인 이야기를 늘어놓곤 해요.",
+        "en": "The campfire the Ravagers light in the middle of their camp. They perch on supply crates, warm their hands and swap tales of the day's haul.",
+        "zh": "掠夺者在营地中央生起的篝火。他们坐在补给箱上烤火，讲着当天的收获。"
+      }
+    },
+    {
+      "id": "gotg/landmark/ego-brain.svg",
+      "name": {
+        "ko": "이고의 뇌 핵",
+        "en": "Ego's Brain",
+        "zh": "伊戈的大脑核心"
+      },
+      "emoji": "🧠",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "살아 있는 행성 이고의 한가운데, 깊은 동굴 속에서 빛나는 거대한 뇌예요. 행성의 모든 꽃과 땅이 이 핵에서 뻗어 나간 '이고 자신'이에요. Vol.2에서 로켓과 아기 그루트가 이 동굴까지 내려와 이야기를 끝맺어요.",
+        "en": "A giant glowing brain in a deep cavern at the heart of the living planet Ego. Every flower and stone on the planet grows out of this core — they are all Ego himself. In Vol. 2, Rocket and Baby Groot descend to this cavern to end the story.",
+        "zh": "活体星球伊戈的中心，深洞里发光的巨大大脑。星球上的每一朵花、每一块土地都是从这个核心延伸出的“伊戈本身”。第二部中火箭和格鲁特宝宝下到这个洞穴，为故事画上句号。"
+      }
+    },
+    {
+      "id": "gotg/structure/sovereign-console.svg",
+      "name": {
+        "ko": "소버린 원격 조종석",
+        "en": "Sovereign Remote Pilot Booth",
+        "zh": "君主族远程驾驶舱"
+      },
+      "emoji": "🕹️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "소버린 사람들은 직접 우주로 나가지 않아요. 궁전 안 금빛 조종석에 앉아, 오락실 게임처럼 멀리 있는 비행정을 조종하지요. Vol.2에서 가디언즈를 쫓던 비행정 함대도 모두 여기서 움직였어요.",
+        "en": "The Sovereign never fly into space themselves. They sit at golden booths inside the palace and pilot distant ships like an arcade game. The fleet that chased the Guardians in Vol. 2 was flown entirely from here.",
+        "zh": "君主族从不亲自飞向太空。他们坐在宫殿里的金色驾驶舱，像玩街机游戏一样操控远处的飞行器。第二部中追击护卫队的整支舰队都是从这里操控的。"
+      }
+    },
+    {
+      "id": "gotg/building/counter-earth-diner.svg",
+      "name": {
+        "ko": "카운터-어스 다이너",
+        "en": "Counter-Earth Diner",
+        "zh": "反地球餐馆"
+      },
+      "emoji": "☕",
+      "kind": "건물",
+      "desc": {
+        "ko": "지구의 옛 길가 식당을 그대로 본떠 지은 은빛 다이너예요. 둥근 의자와 빨간 줄무늬, 커피잔 네온까지 똑같지만, 손님은 동물에서 진화한 카운터-어스 주민들이에요.",
+        "en": "A silver diner copied straight from Earth's old roadside restaurants — round stools, red stripe, even a neon coffee cup. The customers, though, are Counter-Earthers evolved from animals.",
+        "zh": "完全仿照地球老式路边餐馆建造的银色餐馆。圆凳、红色条纹、连咖啡杯霓虹灯都一模一样，只是客人是由动物进化而来的反地球居民。"
+      }
+    },
+    {
+      "id": "gotg/structure/counter-earth-streetlamp.svg",
+      "name": {
+        "ko": "카운터-어스 가로등",
+        "en": "Counter-Earth Streetlamp",
+        "zh": "反地球路灯"
+      },
+      "emoji": "💡",
+      "kind": "구조물",
+      "desc": {
+        "ko": "지구 도시를 본뜬 카운터-어스 시내의 가로등이에요. 초록 도로 표지판과 빨간 소화전까지 꼼꼼하게 따라 만들었어요.",
+        "en": "A streetlamp in downtown Counter-Earth, copied from Earth's cities — green street sign and red fire hydrant included.",
+        "zh": "仿照地球城市建造的反地球市中心路灯，连绿色路牌和红色消防栓都一丝不苟地复刻了。"
+      }
+    },
+    {
+      "id": "alien/nature/basalt-spire.svg",
+      "name": {
+        "ko": "LV-426 현무암 첨탑",
+        "en": "LV-426 Basalt Spire",
+        "zh": "LV-426玄武岩尖塔"
+      },
+      "emoji": "🪨",
+      "kind": "자연",
+      "desc": {
+        "ko": "쉬지 않는 폭풍에 깎여 비틀린 검은 바위 기둥이에요. 갈비뼈처럼 휘어 오른 주름이 꼭 커다란 생물의 뼈 같고, 바람 맞는 쪽엔 잿빛 모래가 붙어 있어요.",
+        "en": "A black pillar of rock twisted by endless storms. Its rib-like ridges look like the bones of some great creature, and grey sand clings to its windward side.",
+        "zh": "被不停的风暴雕刻扭曲的黑色石柱。像肋骨一样弯曲的褶皱仿佛巨大生物的骨骼，迎风的一面粘着灰色的沙。"
+      }
+    },
+    {
+      "id": "alien/landmark/juggernaut-crash.svg",
+      "name": {
+        "ko": "추락한 저거노트",
+        "en": "Crashed Juggernaut",
+        "zh": "坠毁的主宰号"
+      },
+      "emoji": "🛸",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "LV-223에 옆으로 누워 박힌 엔지니어의 말굽 우주선이에요. 프로메테우스호가 몸을 던져 막아 떨어졌어요. 갈라진 틈으로 푸른 빛이 새어 나오고 아직 연기가 피어올라요.",
+        "en": "The Engineers' horseshoe ship lying on its side, half-buried in LV-223 after the Prometheus rammed it. Blue light leaks from its cracks and smoke still rises.",
+        "zh": "侧躺着插在LV-223地面上的工程师马蹄形飞船，是被普罗米修斯号撞下来的。裂缝里透出蓝光，仍冒着烟。"
+      }
+    },
+    {
+      "id": "alien/vehicle/haul-truck.svg",
+      "name": {
+        "ko": "광석 운반 트럭",
+        "en": "Ore Haul Truck",
+        "zh": "矿石运输卡车"
+      },
+      "emoji": "🚛",
+      "kind": "탈것",
+      "desc": {
+        "ko": "잭슨스 스타 노천 광산을 오르내리는 거대한 덤프트럭이에요. 바퀴가 사람 키보다 크고, 짐칸엔 검은 광석이 가득해요. 빗속에서도 주황 경광등을 깜빡이며 쉬지 않고 일해요.",
+        "en": "A giant dump truck that climbs in and out of Jackson's Star's open-pit mine. Its tyres are taller than a person and its bed is heaped with black ore; it works on through the rain, orange beacon flashing.",
+        "zh": "在杰克逊之星露天矿上下往返的巨型自卸卡车。轮胎比人还高，车斗里装满黑色矿石，在雨中闪着橙色警示灯不停工作。"
+      }
+    },
+    {
+      "id": "odyssey/nature/vent-chimney.svg",
+      "name": {
+        "ko": "유로파 열수 분출구",
+        "en": "Europan Vent Chimney",
+        "zh": "木卫二热泉烟囱"
+      },
+      "emoji": "🌋",
+      "kind": "자연",
+      "desc": {
+        "ko": "『2010』 소설 속 유로파 얼음 밑 바다의 따뜻한 굴뚝이에요. 광물이 켜켜이 쌓인 굴뚝 위로 따뜻한 물이 솟고, 둘레엔 빨간 끝의 관 생물들이 너울거려요.",
+        "en": "A warm chimney in the sea beneath Europa's ice, from the novel 2010. Warm water rises from its layered mineral stack, and red-tipped tube creatures sway around it.",
+        "zh": "小说《2010》中木卫二冰下海洋里的温暖烟囱。层层矿物堆成的烟囱上涌出温水，周围摇曳着红色顶端的管状生物。"
+      }
+    },
+    {
+      "id": "hailmary/structure/xenonite-kiln.svg",
+      "name": {
+        "ko": "제노나이트 가마",
+        "en": "Xenonite Kiln",
+        "zh": "氙石窑"
+      },
+      "emoji": "⚒️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "에리디언들이 호박빛 액체와 잿빛 액체를 섞어 제노나이트를 굳히는 작업대예요. 빛이 없는 에리드에서는 작업 신호도 소리 물결로 알려요.",
+        "en": "The workbench where Eridians mix an amber liquid and a grey one to set xenonite. On lightless Erid, even its work signals are sent as ripples of sound.",
+        "zh": "厄里德人把琥珀色和灰色两种液体混合、固化成氙石的工作台。在没有光的厄里德，连工作信号也用声波传递。"
+      }
+    },
+    {
+      "id": "alien/structure/vent-stack.svg",
+      "name": {
+        "ko": "갱도 환기탑",
+        "en": "Mine Ventilation Stack",
+        "zh": "矿井通风塔"
+      },
+      "emoji": "💨",
+      "kind": "구조물",
+      "desc": {
+        "ko": "피오리나 161 지하 폐광으로 바람을 불어 넣는 낡은 콘크리트 탑이에요. 옆구리 환풍기가 천천히 돌고, 꼭대기 쇠망 너머로 하얀 김이 피어올라요.",
+        "en": "An old concrete tower that blows air into Fiorina 161's abandoned mine. A fan turns slowly on its side and white steam rises through the grille at the top.",
+        "zh": "往菲奥里纳161地下废矿送风的旧混凝土塔。侧面的风扇缓缓转动，顶部铁网后冒出白色蒸汽。"
       }
     }
   ]

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 30"><style>
+    @keyframes wsa_g{0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes wsa_p{0%{transform:translate(0,0) rotate(0);opacity:0}20%{opacity:1}100%{transform:translate(-5px,-6px) rotate(-30deg);opacity:0}}
+    .wsa-g{animation:wsa_g 4s ease-in-out infinite}.wsa-g2{animation-delay:1.3s}.wsa-g3{animation-delay:2.6s}
+    .wsa-p{animation:wsa_p 7s ease-out infinite}
+  </style>
+  <!-- 어머니 학교의 기록 보관소: 회백색 돌로 지은 둥근 탑과 낮은 날개 건물, 가늘고 높은 창마다 따뜻한 빛이 차례로 숨쉰다. 탑 꼭대기엔 베네 게세리트의 큰 눈 문양 돔, 정문 위엔 '나는 두려워하지 않으리라' 기도문 띠, 계단 위로 종이 한 장이 날린다 -->
+  <ellipse cx="17" cy="29" rx="16" ry="1.1" fill="#2e4a3a" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="1.4" y="15" width="9.4" height="13.6" rx="0.4" fill="#ddd8ce"/>
+    <rect x="23.2" y="15" width="9.4" height="13.6" rx="0.4" fill="#ddd8ce"/>
+    <path d="M0.8 15.4 L6.1 12 L11.4 15.4 Z M22.6 15.4 L27.9 12 L33.2 15.4 Z" fill="#6a6a7a"/>
+    <rect x="10.4" y="8" width="13.2" height="20.6" rx="0.6" fill="#ebe7de"/>
+    <path d="M9.6 8.4 Q17 -1.6 24.4 8.4 Z" fill="#5a5a6e"/>
+    <rect x="9.6" y="7.6" width="14.8" height="1.6" rx="0.4" fill="#4a4a5a"/>
+    <path d="M14.4 28.6 V23 Q17 20.6 19.6 23 V28.6 Z" fill="#4a3a32"/>
+    <rect x="11.6" y="19.6" width="10.8" height="1.4" rx="0.3" fill="#c9b47a"/>
+    <path d="M13 28.6 H21 M12.4 29.2 H21.6" fill="none" stroke-width="0.4"/>
+  </g>
+  <g transform="translate(17 4.6)"><ellipse rx="2.6" ry="1.4" fill="#f4f1ea" stroke="#5b4636" stroke-width="0.35"/><circle r="0.9" fill="#3a5a8a"/><circle r="0.4" fill="#1a1a2a"/><circle cx="0.3" cy="-0.3" r="0.18" fill="#fff"/></g>
+  <path d="M12.4 20.3 h0.8 m0.6 0 h1.4 m0.6 0 h0.6 m0.6 0 h1.6 m0.6 0 h0.8 m0.6 0 h1.2" stroke="#5b4636" stroke-width="0.3"/>
+  <g fill="#3a3040" stroke="#5b4636" stroke-width="0.3">
+    <rect x="12" y="10.6" width="1.6" height="6.6" rx="0.8"/><rect x="16.2" y="10.6" width="1.6" height="6.6" rx="0.8"/><rect x="20.4" y="10.6" width="1.6" height="6.6" rx="0.8"/>
+    <rect x="3" y="18" width="1.6" height="5" rx="0.8"/><rect x="7.4" y="18" width="1.6" height="5" rx="0.8"/><rect x="25" y="18" width="1.6" height="5" rx="0.8"/><rect x="29.4" y="18" width="1.6" height="5" rx="0.8"/>
+  </g>
+  <g fill="#ffd77a" style="opacity:calc(0.35 + var(--night,0) * 0.65)">
+    <rect x="12.3" y="11" width="1" height="5.8" rx="0.5" class="wsa-g"/><rect x="16.5" y="11" width="1" height="5.8" rx="0.5" class="wsa-g wsa-g2"/><rect x="20.7" y="11" width="1" height="5.8" rx="0.5" class="wsa-g wsa-g3"/>
+    <rect x="3.3" y="18.4" width="1" height="4.2" rx="0.5" class="wsa-g wsa-g2"/><rect x="7.7" y="18.4" width="1" height="4.2" rx="0.5" class="wsa-g"/><rect x="25.3" y="18.4" width="1" height="4.2" rx="0.5" class="wsa-g wsa-g3"/><rect x="29.7" y="18.4" width="1" height="4.2" rx="0.5" class="wsa-g"/>
+  </g>
+  <g stroke="#c8c0b0" stroke-width="0.3"><path d="M10.6 13 H23.4 M10.6 24 H14 M20 24 H23.4 M1.6 24.6 H10.6 M23.4 24.6 H32.4"/></g>
+  <path d="M11.4 9.6 Q11.2 18 11.6 27" stroke="#fff" stroke-width="0.6" opacity="0.6" fill="none"/>
+  <path d="M19 27 l1.4 -.4 l.4 1 l-1.4 .4 z" fill="#fbf6ea" stroke="#5b4636" stroke-width="0.2" class="wsa-p"/>
+</svg>

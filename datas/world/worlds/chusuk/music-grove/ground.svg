@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1022">
+  <!-- 츄숙 울림나무 숲 — 둥근 숲속 빈터 안 반원 객석(풀 계단 다섯 줄)과 북쪽 음악당 자리, 동쪽 건조대 줄과 장작 마당(나무 바닥), 서쪽 시냇물, 사방 숲 -->
+  <defs>
+    <pattern id="base" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="17" cy="15" r="6" fill="#acd898" opacity="0.45"/>
+      <circle cx="5" cy="6" r="0.9" fill="#7ab868"/><circle cx="12" cy="20" r="0.7" fill="#7ab868"/><circle cx="21" cy="4" r="0.6" fill="#7ab868"/>
+    </pattern>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="1062" fill="#9fd08a"/>
+  <rect x="-20" y="-20" width="1000" height="1062" fill="url(#base)"/>
+  <path d="M741.4 460.0 L742.0 473.7 L741.7 487.5 L740.6 501.3 L738.6 515.0 L735.8 528.7 L732.0 542.2 L727.4 555.6 L721.9 568.8 L715.4 581.6 L708.1 594.2 L699.9 606.3 L690.8 617.9 L680.9 629.1 L670.3 639.7 L658.9 649.7 L646.8 659.0 L634.0 667.7 L620.7 675.6 L606.9 682.8 L592.7 689.2 L578.1 694.9 L563.2 699.8 L548.0 703.9 L532.7 707.3 L517.3 709.9 L501.8 711.9 L486.3 713.1 L470.8 713.7 L455.3 713.6 L440.0 713.0 L424.8 711.7 L409.7 709.9 L394.8 707.5 L380.0 704.7 L365.4 701.3 L351.0 697.4 L336.8 693.1 L322.8 688.2 L309.0 682.9 L295.4 677.1 L282.1 670.8 L269.0 664.0 L256.3 656.6 L243.9 648.8 L231.8 640.4 L220.2 631.5 L209.1 622.0 L198.5 612.1 L188.5 601.6 L179.1 590.6 L170.4 579.1 L162.4 567.1 L155.2 554.7 L148.9 542.0 L143.5 528.9 L139.0 515.5 L135.4 501.8 L132.8 488.0 L131.3 474.0 L130.7 460.0 L131.1 446.0 L132.5 432.0 L134.9 418.1 L138.3 404.4 L142.6 390.9 L147.8 377.7 L153.8 364.8 L160.7 352.2 L168.3 340.0 L176.7 328.2 L185.7 316.9 L195.4 306.0 L205.6 295.5 L216.5 285.6 L227.8 276.1 L239.7 267.2 L252.0 258.7 L264.7 250.9 L277.8 243.5 L291.2 236.7 L305.1 230.5 L319.2 224.8 L333.6 219.7 L348.3 215.3 L363.2 211.5 L378.3 208.3 L393.5 205.7 L408.9 203.9 L424.4 202.7 L440.0 202.3 L455.6 202.5 L471.1 203.5 L486.6 205.2 L501.9 207.7 L517.0 210.8 L532.0 214.7 L546.6 219.2 L561.0 224.5 L575.0 230.4 L588.6 237.0 L601.7 244.2 L614.4 252.0 L626.6 260.3 L638.2 269.2 L649.3 278.6 L659.9 288.4 L669.9 298.7 L679.2 309.4 L688.0 320.4 L696.2 331.8 L703.7 343.6 L710.6 355.6 L716.9 367.9 L722.5 380.5 L727.4 393.3 L731.7 406.3 L735.2 419.5 L738.0 432.9 L740.1 446.4 Z" fill="#c0e6a8" stroke="#7ab868" stroke-width="3"/>
+  <path d="M330 400 A110 110 0 0 0 550 400" fill="none" stroke="#8cc47a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M330 400 A110 110 0 0 0 550 400" fill="none" stroke="#b2dc98" stroke-width="6" stroke-linecap="round"/>
+  <path d="M294 400 A146 146 0 0 0 586 400" fill="none" stroke="#8cc47a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M294 400 A146 146 0 0 0 586 400" fill="none" stroke="#b2dc98" stroke-width="6" stroke-linecap="round"/>
+  <path d="M258 400 A182 182 0 0 0 622 400" fill="none" stroke="#8cc47a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M258 400 A182 182 0 0 0 622 400" fill="none" stroke="#b2dc98" stroke-width="6" stroke-linecap="round"/>
+  <path d="M222 400 A218 218 0 0 0 658 400" fill="none" stroke="#8cc47a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M222 400 A218 218 0 0 0 658 400" fill="none" stroke="#b2dc98" stroke-width="6" stroke-linecap="round"/>
+  <path d="M186 400 A254 254 0 0 0 694 400" fill="none" stroke="#8cc47a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M186 400 A254 254 0 0 0 694 400" fill="none" stroke="#b2dc98" stroke-width="6" stroke-linecap="round"/>
+  <rect x="660" y="280" width="260" height="300" rx="14" fill="#d8b88a" stroke="#8a6a4a" stroke-width="3"/>
+  <g stroke="#b8946a" stroke-width="2"><path d="M660 300 H920"/><path d="M660 324 H920"/><path d="M660 348 H920"/><path d="M660 372 H920"/><path d="M660 396 H920"/><path d="M660 420 H920"/><path d="M660 444 H920"/><path d="M660 468 H920"/><path d="M660 492 H920"/><path d="M660 516 H920"/><path d="M660 540 H920"/><path d="M660 564 H920"/></g>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M120 -20 C80 200 160 400 100 600 C60 760 140 900 100 1100" stroke="#7ab868" stroke-width="50"/>
+    <path d="M120 -20 C80 200 160 400 100 600 C60 760 140 900 100 1100" stroke="#5b4636" stroke-width="38"/>
+    <path d="M120 -20 C80 200 160 400 100 600 C60 760 140 900 100 1100" stroke="#cfe6b0" stroke-width="35"/>
+    <path d="M120 -20 C80 200 160 400 100 600 C60 760 140 900 100 1100" stroke="#ffffff" stroke-width="26"/>
+    <path d="M120 -20 C80 200 160 400 100 600 C60 760 140 900 100 1100" stroke="#8fd4e6" stroke-width="24" data-zone="water"/>
+    <path d="M120 -20 C80 200 160 400 100 600 C60 760 140 900 100 1100" stroke="url(#ripple)" stroke-width="20"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M440 720 C440 820 470 920 460 1100" stroke="#8a6a4a" stroke-width="11.4"/><path d="M440 720 C440 820 470 920 460 1100" stroke="#d9c49a" stroke-width="10"/></g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M740 280 C760 180 800 80 820 -20" stroke="#8a6a4a" stroke-width="11.4"/><path d="M740 280 C760 180 800 80 820 -20" stroke="#d9c49a" stroke-width="10"/></g>
+</svg>

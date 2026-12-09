@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 16" data-foot="0.5 0.8"><style>
+    @keyframes sb_bob{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(0.5px) rotate(1.5deg)}}
+    @keyframes sb_bub{0%{transform:translate(0,0) scale(0.6);opacity:0}15%{opacity:0.95}100%{transform:translate(-7px,-2.4px) scale(1.2);opacity:0}}
+    @keyframes sb_foam{0%,100%{opacity:0.55}50%{opacity:0.95}}
+    .sb-bob{transform-box:view-box;transform-origin:22px 12px;animation:sb_bob 2.4s ease-in-out infinite}
+    .sb-bub{transform-box:fill-box;transform-origin:50% 50%;animation:sb_bub 2.2s ease-out infinite}
+    .sb-foam{animation:sb_foam 1.6s ease-in-out infinite}
+  </style>
+  <!-- 비누 배 (옆모습, 앞이 오른쪽): 이슬 공주가 먹보 바다를 건넌 작은 나무배. 돛도 노도 없이, 고물에 매단 비누 한 조각이 물에 녹으며
+       뒤쪽 물의 표면 장력을 무너뜨려 배가 앞으로 미끄러진다 — 그래서 꽁무니에 비누 거품이 몽글몽글 끝없이 남는다. 뱃전엔 물결 그림, 이물엔 작은 초롱 -->
+  <!-- 비누 거품 꼬리 -->
+  <g class="sb-foam" fill="#ffffff" stroke="#bfe0f4" stroke-width="0.25">
+    <ellipse cx="6" cy="12.4" rx="5" ry="1"/>
+    <ellipse cx="1.6" cy="12.6" rx="2" ry="0.6" opacity="0.7"/>
+  </g>
+  <g fill="#f4fbff" stroke="#9fd0ee" stroke-width="0.25">
+    <circle class="sb-bub" cx="8" cy="10.8" r="0.9"/>
+    <circle class="sb-bub" cx="6.6" cy="11.4" r="0.6" style="animation-delay:-0.7s"/>
+    <circle class="sb-bub" cx="9" cy="11.6" r="0.5" style="animation-delay:-1.4s"/>
+    <circle class="sb-bub" cx="7.4" cy="10.2" r="0.4" style="animation-delay:-1.8s"/>
+  </g>
+  <g class="sb-bob" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 고물의 비누 (분홍, 반쯤 녹음) -->
+    <path d="M9.4 9 L9.4 11.6" fill="none" stroke-width="0.35"/>
+    <rect x="8" y="11" width="3" height="1.6" rx="0.7" fill="#ffc2d6"/>
+    <path d="M8.6 11.4 Q9.4 11.2 10.4 11.5" fill="none" stroke="#fff" stroke-width="0.3"/>
+    <!-- 배 몸통 -->
+    <path d="M9 7.6 L36.4 7.6 Q38.4 7 39 5 Q38.4 10.6 34 12 L13 12 Q10 11.4 9 7.6 Z" fill="#c98a4a"/>
+    <path d="M9.6 8.8 H36.8" fill="none" stroke="#8a5a2a" stroke-width="0.35"/>
+    <!-- 뱃전 물결 그림 -->
+    <path d="M13 10.4 q1.2 -1 2.4 0 q1.2 1 2.4 0 q1.2 -1 2.4 0 q1.2 1 2.4 0 q1.2 -1 2.4 0 q1.2 1 2.4 0 q1.2 -1 2.4 0 q1.2 1 2.4 0" fill="none" stroke="#3f7fc0" stroke-width="0.45"/>
+    <!-- 뱃전 위 테 -->
+    <path d="M8.6 7.6 H36.8 Q38.6 7 39.4 4.6" fill="none" stroke="#7a4a22" stroke-width="0.9"/>
+    <!-- 이물 초롱 -->
+    <path d="M37.4 5.4 L37.4 2.4 L35.8 2.4" fill="none" stroke-width="0.4"/>
+    <path d="M35.8 2.4 V3" fill="none" stroke-width="0.3"/>
+    <ellipse cx="35.8" cy="4" rx="0.9" ry="1.1" fill="#e2483a" stroke-width="0.35"/>
+    <ellipse cx="35.8" cy="4" rx="0.4" ry="0.7" fill="#ffd36e" stroke="none" class="sb-foam"/>
+    <!-- 배 안의 짐: 접힌 검은 우산·보따리 -->
+    <path d="M18 7.6 L27 5.6" fill="none" stroke="#2b2b2b" stroke-width="0.9"/>
+    <path d="M27 5.6 L27.8 5.4" fill="none" stroke="#b5832a" stroke-width="0.6"/>
+    <path d="M28.6 7.6 Q28.4 5 30.6 5 Q32.8 5 32.6 7.6 Z" fill="#7fb0d8"/>
+    <path d="M30.2 5 L30.8 4.2 L31.2 5" fill="none" stroke-width="0.35"/>
+  </g>
+  <!-- 물결 -->
+  <path d="M12 13.4 q2 -0.8 4 0 q2 0.8 4 0 q2 -0.8 4 0 q2 0.8 4 0 q2 -0.8 4 0 q2 0.8 4 0" fill="none" stroke="#ffffff" stroke-width="0.45" stroke-linecap="round" opacity="0.8"/>
+</svg>

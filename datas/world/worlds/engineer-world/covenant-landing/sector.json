@@ -1,0 +1,20 @@
+{
+  "local": {"size": [960, 962], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "alien/vehicle/covenant-lander.svg", "at": [600, 470], "scale": 4.2},
+    {"use": "alien/nature/dark-pine.svg", "at": [[120, 170], [150, 240], [110, 320], [140, 400], [120, 470], [100, 560], [140, 640]], "scale": 2.4},
+    {"use": "alien/nature/wheat.svg", "at": [[420, 260], [470, 280], [760, 300], [820, 260], [880, 360], [420, 700], [480, 740], [760, 740], [800, 780], [820, 200], [520, 160], [680, 860]], "scale": 2.0},
+    {"use": "alien/structure/wy-crate.svg", "at": [[700, 520], [716, 530]], "scale": 1.3},
+    {"use": "alien/people/oram.svg", "count": 1, "area": [440, 400, 320, 160], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}, "avoid": ["water"]},
+    {"use": "alien/people/tennessee.svg", "count": 1, "area": [500, 520, 200, 80], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}, "avoid": ["water"]},
+    {"use": "alien/people/daniels.svg", "count": 1, "area": [320, 420, 200, 120], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}, "avoid": ["water"]},
+    {"use": "alien/people/walter.svg", "count": 1, "area": [440, 560, 240, 120], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}, "avoid": ["water"]},
+    {"use": "alien/people/david.svg", "count": 1, "area": [280, 160, 220, 160], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}, "avoid": ["water"]}
+  ],
+  "labels": [
+    {"text": {"ko": "커버넌트 착륙지", "en": "Covenant Landing Site", "zh": "契约号着陆点"}, "at": [600, 330], "size": 15, "color": "#3f464c", "info": {"emoji": "🛬", "kind": "지명", "title": {"ko": "커버넌트 착륙지", "en": "Covenant Landing Site", "zh": "契约号着陆点"}, "desc": {"ko": "커버넌트호 대원들이 어디선가 흘러나온 존 덴버의 노래를 따라 내려온 곳이에요. 착륙선이 내려앉으며 밀이 동그랗게 눌려 누웠어요.", "en": "Where the Covenant crew came down after tracing a snatch of John Denver singing. The lander flattened the wheat in a wide circle as it set down.", "zh": "契约号船员循着不知从哪里传来的约翰·丹佛的歌声降落的地方。着陆艇落下时把麦子压成了一个圆。"}}},
+    {"text": {"ko": "끝없는 밀밭", "en": "Endless Wheat", "zh": "无边的麦田"}, "at": [800, 620], "size": 12, "color": "#3f464c", "info": {"emoji": "🌾", "kind": "지명", "title": {"ko": "끝없는 밀밭", "en": "Endless Wheat", "zh": "无边的麦田"}, "desc": {"ko": "지구의 밀과 똑같은 밀이 끝도 없이 익어 있어요. 그런데 새 소리도, 벌레 소리도 들리지 않아 대원들이 고개를 갸웃했어요.", "en": "Wheat exactly like Earth's ripens as far as the eye can see — yet there's no birdsong, no insects, and the crew wondered why.", "zh": "和地球一模一样的麦子一望无际地成熟着。可是没有鸟鸣、也没有虫声，船员们都觉得奇怪。"}}},
+    {"text": {"ko": "전나무 숲과 강", "en": "Fir Forest & River", "zh": "冷杉林与河流"}, "at": [110, 40], "size": 12, "color": "#3f464c", "info": {"emoji": "🌲", "kind": "지명", "title": {"ko": "전나무 숲과 강", "en": "Fir Forest & River", "zh": "冷杉林与河流"}, "desc": {"ko": "밀밭 서쪽을 감싸는 짙은 침엽수 숲과 차가운 강이에요. 강을 따라 걸으면 엔지니어의 도시가 나와요.", "en": "The dark conifer forest and cold river along the wheat's western edge. Follow the river and you reach the Engineers' city.", "zh": "环绕麦田西侧的深色针叶林和冰冷的河。沿着河走，就能到达工程师的城市。"}}},
+    {"text": {"ko": "돌다리", "en": "Stone Bridge", "zh": "石桥"}, "at": [232, 500], "size": 10, "color": "#3f464c", "info": {"emoji": "🌉", "kind": "지명", "title": {"ko": "돌다리", "en": "Stone Bridge", "zh": "石桥"}, "desc": {"ko": "누가 언제 놓았는지 모르는 오래된 돌다리예요. 이끼 낀 돌 위로 대원들이 숲으로 건너갔어요.", "en": "An old stone bridge — nobody knows who laid it, or when. The crew crossed its mossy stones into the forest.", "zh": "一座不知何人何时搭建的古老石桥，船员们踩着长满青苔的石头过河进了森林。"}}}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/vehicle/halo.svg", "at": [300, 640], "scale": 4.2},
+    {"use": "three-body/nature/blue-grass.svg", "count": 46, "area": [40, 40, 880, 880], "scale": 1.6, "spacing": 34, "avoid": ["water"]},
+    {"use": "polar/nature/snow-rock.svg", "count": 10, "area": [60, 60, 840, 840], "scale": 1.2, "spacing": 80, "avoid": ["water"]},
+    {"use": "lesmis/nature/snowy-fir.svg", "count": 10, "area": [40, 760, 880, 160], "scale": 1.4, "spacing": 50, "avoid": ["water"]},
+    {"use": "three-body/people/yun-tianming.svg", "count": 1, "area": [400, 560, 160, 120], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/ai-aa.svg", "count": 1, "area": [400, 560, 160, 120], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "three-body/people/cheng-xin.svg", "count": 1, "area": [220, 700, 160, 80], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "블루 행성 눈 벌판", "en": "Snowfield of Planet Blue", "zh": "蓝星雪原"}, "at": [480, 110], "size": 15, "info": {"emoji": "💙", "kind": "지명", "title": {"ko": "블루 행성 눈 벌판", "en": "Snowfield of Planet Blue", "zh": "蓝星雪原"}, "desc": {"ko": "별 DX3906 을 도는 블루 행성은 겨울이 오면 온 땅이 눈에 덮이고, 그 사이로 파란 풀이 얼굴을 내밀어요. 청신과 AA 는 성환호를 타고 무너지는 태양계를 빠져나와 이 행성에 닿았어요. AA 는 이곳에 남아 윈톈밍과 함께 살았다고 해요.", "en": "When winter comes to Planet Blue, orbiting the star DX3906, the whole land is covered in snow, and blue grass peeks through. Cheng Xin and AA reached this planet aboard the Halo after escaping the collapsing Solar System. AA, it is said, stayed here and lived with Yun Tianming.", "zh": "环绕DX3906恒星的蓝星，到了冬天整片大地都被白雪覆盖，蓝色的草从雪间探出头来。程心和AA乘星环号逃离坍塌的太阳系后抵达了这颗行星。据说AA留在了这里，和云天明一起生活。"}}},
+    {"text": {"ko": "성환호 착륙지", "en": "Halo Landing Site", "zh": "星环号着陆点"}, "at": [300, 540], "size": 12, "info": {"emoji": "🛸", "kind": "지명", "title": {"ko": "성환호 착륙지", "en": "Halo Landing Site", "zh": "星环号着陆点"}, "desc": {"ko": "곡률 추진선 성환호가 내려앉으며 눈을 녹인 자리예요. 둥그렇게 드러난 땅에서 파란 풀이 먼저 돋았어요.", "en": "Where the curvature-drive ship Halo set down and melted the snow. Blue grass sprouted first on the round patch of bare ground.", "zh": "曲率驱动飞船星环号降落时融化积雪的地方。蓝草最先从这片露出的圆形土地上冒了出来。"}}},
+    {"text": {"ko": "얼음 호수", "en": "Frozen Lake", "zh": "冰湖"}, "at": [620, 260], "size": 11, "color": "#3f6fb8", "info": {"emoji": "🧊", "kind": "지명", "title": {"ko": "얼음 호수", "en": "Frozen Lake", "zh": "冰湖"}, "desc": {"ko": "겨울 내내 꽁꽁 얼어 있는 호수예요.", "en": "A lake frozen solid all winter long.", "zh": "整个冬天都冻得结结实实的湖。"}}}
+  ]
+}

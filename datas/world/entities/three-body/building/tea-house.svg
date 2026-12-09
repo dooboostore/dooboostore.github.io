@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 4 42 30"><style>
+    @keyframes tb30f086fc_0{0%,100%{transform:translate(36.4px,28.2px) rotate(0deg) translate(-36.4px,-28.2px)}50%{transform:translate(36.4px,28.2px) rotate(-26deg) translate(-36.4px,-28.2px)}}
+    .tb30f086fc0{transform-box:view-box;transform-origin:0 0;animation:tb30f086fc_0 3.6s ease-in-out 0s infinite}
+    @keyframes tb30f086fc_1{0%,100%{opacity:0}50%{opacity:1}}
+    .tb30f086fc1{animation:tb30f086fc_1 3.6s ease-in-out 0s infinite}
+  </style>
+  <!-- 지자의 다실: 기와 팔작지붕 아래 하얀 미닫이 장지문이 늘어선 작은 일본식 다실. 나무 툇마루와 무릎으로 드나드는 작은 문, 왼쪽 돌등롱(밤엔 불빛), 오른쪽 대나무 물 홈통이 물이 차면 톡 기울며 물방울을 떨어뜨림 -->
+  <ellipse cx="20" cy="32.4" rx="19" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 툇마루(엔가와)와 기단 -->
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="27" width="26" height="3.4" rx="0.4" fill="#b8956a"/></g>
+  <g stroke="#8a6c48" stroke-width="0.25"><path d="M6 27 v3.4"/><path d="M9 27 v3.4"/><path d="M12 27 v3.4"/><path d="M15 27 v3.4"/><path d="M18 27 v3.4"/><path d="M21 27 v3.4"/><path d="M24 27 v3.4"/><path d="M27 27 v3.4"/></g>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><rect x="5.6" y="16" width="22.6" height="11" fill="#e8dcc0"/></g>
+  <g fill="#f8f4e8" stroke="#5b4636" stroke-width="0.25"><rect x="8.6" y="17.6" width="3.6" height="7.6" rx="0.2"/><rect x="12.4" y="17.6" width="3.6" height="7.6" rx="0.2"/><rect x="16.2" y="17.6" width="3.6" height="7.6" rx="0.2"/><rect x="20.0" y="17.6" width="3.6" height="7.6" rx="0.2"/></g>
+  <g fill="#ffe9a8" style="opacity: calc(0 + var(--night, 0) * 0.85)"><rect x="8.6" y="17.6" width="3.6" height="7.6" rx="0.2"/><rect x="12.4" y="17.6" width="3.6" height="7.6" rx="0.2"/><rect x="16.2" y="17.6" width="3.6" height="7.6" rx="0.2"/><rect x="20.0" y="17.6" width="3.6" height="7.6" rx="0.2"/></g>
+  <g stroke="#8a6c48" stroke-width="0.2" fill="none"><path d="M10.4 17.6 v7.6"/><path d="M14.200000000000001 17.6 v7.6"/><path d="M18.0 17.6 v7.6"/><path d="M21.8 17.6 v7.6"/><path d="M8.6 19.6 h15"/><path d="M8.6 21.6 h15"/><path d="M8.6 23.4 h15"/></g>
+  <path d="M5.6 16 V27 M28.2 16 V27" stroke="#5b4636" stroke-width="0.6"/>
+  <!-- 무릎 들어가는 작은 문 (니지리구치) -->
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><rect x="24.4" y="22.4" width="3" height="3.4" rx="0.2" fill="#6e5236"/></g>
+  <!-- 기와 팔작지붕 -->
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M1.6 16.4 Q6 15.4 8 9.6 L26 9.6 Q28 15.4 32.4 16.4 Z" fill="#5e6470"/><path d="M8 9.6 L11.4 5.4 L22.6 5.4 L26 9.6 Z" fill="#6e7480"/></g>
+  <g stroke="#4a4e5a" stroke-width="0.25"><path d="M9 9.8 L10.8 16"/><path d="M11 9.8 L12.3 16"/><path d="M13 9.8 L13.9 16"/><path d="M15 9.8 L15.4 16"/><path d="M17 9.8 L17.0 16"/><path d="M19 9.8 L18.6 16"/><path d="M21 9.8 L20.1 16"/><path d="M23 9.8 L21.7 16"/><path d="M25 9.8 L23.2 16"/></g>
+  <path d="M10.6 5.6 h12.8" stroke="#5b4636" stroke-width="0.9" stroke-linecap="round"/>
+  <path d="M2.6 16 Q6.4 15 8.4 10 M11.6 5.8 L8.6 9.4" stroke="#fff" stroke-width="0.4" opacity="0.3" fill="none"/>
+  <!-- 돌등롱 -->
+  <g transform="translate(-0.6 0)"><g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><rect x="0.6" y="29" width="3.4" height="1.4" rx="0.3" fill="#a8a49c"/><rect x="1.6" y="24.6" width="1.4" height="4.4" fill="#b8b4ac"/><rect x="0.8" y="22" width="3" height="2.6" rx="0.3" fill="#c8c4bc"/><path d="M0 22 L2.3 19.8 L4.6 22 Z" fill="#a8a49c"/></g><rect x="1.6" y="22.6" width="1.4" height="1.4" fill="#ffd36e" style="opacity: calc(0.25 + var(--night, 0) * 0.75)"/></g>
+  <!-- 대나무 물 홈통 (시시오도시): 물이 차면 톡 기울었다 돌아옴 -->
+  <path d="M38.2 24 L38.2 31 M34.6 28.4 L38.2 28.4" stroke="#5b4636" stroke-width="0.4"/>
+  <g class="tb30f086fc0"><g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M33 27.6 L39.6 28.8 L39.6 29.6 L33 28.4 Z" fill="#8ab84a"/></g><path d="M35 27.9 v0.8 M37.2 28.3 v0.8" stroke="#5a8a2a" stroke-width="0.2"/></g>
+  <path d="M39.6 21.4 V31.2" stroke="#5b4636" stroke-width="0.45"/><path d="M39.6 21.4 V31.2" stroke="#7a9a4a" stroke-width="0.25"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M39.4 21.6 L33.4 24.8 L33.4 25.6 L39.4 22.4 Z" fill="#9cc85a"/></g>
+  <g class="tb30f086fc1"><circle cx="33.4" cy="26.4" r="0.35" fill="#7cc6ea"/></g>
+  <ellipse cx="36" cy="31" rx="3.6" ry="1" fill="#7cc6ea" stroke="#5b4636" stroke-width="0.3"/>
+  <g fill="#9a968e" stroke="#5b4636" stroke-width="0.2"><ellipse cx="32.4" cy="31.2" rx="1" ry="0.5"/><ellipse cx="39.6" cy="31.4" rx="0.9" ry="0.45"/></g>
+</svg>

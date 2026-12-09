@@ -816,3 +816,12 @@ lazycollect 의 기존 SubLayer 데이터(비둘기 등)를 재사용하려면 *
 - 엔티티 64개 `entities/lesmis/**` — 인물 27명은 한 명씩 실루엣·옷·소품을 따로 (목·손·옷 주름 2톤, 숨쉬기·깜빡임). 군중(죄수·국민방위군·ABC 학생·마을 여인·노동자)만 `--coat`·`--shawl` 같은 변수로 색을 나눈다.
 - 한계: 몽페르메유와 파리가 실제로 0.05° 떨어져 있어 둘 다 붙어 있을 때 HUD 이름은 `sectors` 배열에서 먼저 나온 장면을 고른다(`updatePlace` 의 `sectors.find`). 엔진은 건드리지 않았다.
 - 생성기는 레포 밖 scratchpad `F/` (gen.py 장면·실내, world.py 지구본, merge.py 가 worlds.json/entities.json 의 lesmis 항목만 갈아 끼움, build.sh 가 셋 + 실내 지면 smil-to-css).
+
+### 8.x 성능·조작 정리 (2026-12-10)
+- **원인**: 개체 SVG 수백 개가 매 프레임 벡터로 다시 그려졌다(Chromium 측정: 뉴욕 18fps). 애니메이션을 멈춰도 안 빨라지고, 개체를 비트맵으로 바꾸면 60fps.
+- **LOD 비트맵**(scene.ts `lod`, entity.ts `rasterSymbol`): 화면 높이 48px 미만 개체는 심볼을 그 크기 PNG 로 구워 `<image>` 로 바꾼다. view(걷는 방향)·`--night`(4단계)·색 변수가 키 — 바뀌면 다시 굽는다. 조립형은 `<use>` 를 중첩 svg 로 펼쳐 굽는다. 구운 개체는 `.lod` 로 숨쉬기 멈춤. 뉴욕 18→44, 파리(향수) 37→60fps.
+- 판도라·레미제라블 파리는 개체가 원인이 아니다: 헤드리스 측정에서는 날씨(비) 합성층이 무겁게 잡혔다(소프트웨어 합성 탓일 수 있어 손대지 않음).
+- **그림 `<style>` 이름 범위**(entity.ts `scopeStyles`): 한 shadow root 에 모든 그림의 style 이 모여 `.blink`·`@keyframes sway` 같은 흔한 이름이 서로 덮였다. 파일 안 style 에 정의된 클래스·keyframes 만 파일 접두어를 붙인다(엔진 CSS 가 쓰는 클래스는 그대로).
+- 지하철·실내: 손가락 끌기를 직접 처리(`touch-action: none`). 실내 남는 여백은 장면 첫 바탕 rect 색으로 칠한다.
+- 세계 건너가기 줌아웃 ≤0.9s·페이드 0.4s·내려앉기 ≤1.8s. 이동 중 🎲 는 `goToken` 으로 앞선 이동을 끊는다.
+- 📍 옆 지역 이름 → 지역 도감(`Sector.desc`, 모든 sector 에 ko/en/zh). 모바일에서도 세계 이름 표시. 지구본 교통 중 들어갈 수 있는 것은 `enter-tag`(점+이름).

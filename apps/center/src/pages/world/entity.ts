@@ -29,8 +29,27 @@ export type Entity = {
 const symbolId = (id: string) => 'e-' + id.replace(/[^a-zA-Z0-9]/g, '-');
 
 // svg 파일 안 id 충돌 방지: id / url(#..) / href="#.." 에 접두어
+// 파일 안 <style> 의 클래스·@keyframes 이름도 파일마다 고유하게: shadow root 하나에 모든 그림의 <style> 이 모이므로
+// 흔한 이름(.blink, @keyframes sway)이 겹치면 나중 것이 앞 것을 덮었다. 그 파일 <style> 에 정의된 이름만 바꾼다 (엔진 CSS 가 쓰는 클래스는 그대로)
+const scopeStyles = (text: string, prefix: string) => {
+  const css = [...text.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)].map((m) => m[1]).join('\n');
+  if (!css) return text;
+  const p = prefix.replace(/[^a-zA-Z0-9_-]/g, '-');
+  const esc = (n: string) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const keys = new Set([...css.matchAll(/@keyframes\s+([\w-]+)/g)].map((m) => m[1]));
+  const classes = new Set([...css.replace(/@keyframes[^{]*\{(?:[^{}]*\{[^}]*\})*[^}]*\}/g, '').matchAll(/\.(-?[_a-zA-Z][\w-]*)/g)].map((m) => m[1]));
+  let out = text;
+  for (const k of keys) out = out.replace(new RegExp(`(?<![\\w-])${esc(k)}(?![\\w-])`, 'g'), `${p}${k}`);
+  for (const c of classes) {
+    const re = new RegExp(`(?<![\\w-])${esc(c)}(?![\\w-])`, 'g');
+    out = out
+      .replace(/<style[^>]*>[\s\S]*?<\/style>/g, (st) => st.replace(new RegExp(`\\.${esc(c)}(?![\\w-])`, 'g'), `.${p}${c}`))
+      .replace(/\bclass="([^"]*)"/g, (_m, v: string) => `class="${v.replace(re, `${p}${c}`)}"`);
+  }
+  return out;
+};
 export const prefixIds = (text: string, prefix: string) =>
-  text
+  scopeStyles(text, prefix)
     .replace(/\bid="([^"]+)"/g, `id="${prefix}$1"`)
     .replace(/url\(#([^)]+)\)/g, `url(#${prefix}$1)`)
     .replace(/href="#([^"]+)"/g, `href="#${prefix}$1"`);
@@ -153,3 +172,58 @@ export class EntityRegistry {
     over.forEach((it) => sym.appendChild(partEl(it)));
   }
 }
+
+// ---- 멀리서 작게 보이는 개체는 비트맵으로 (LOD)
+// 작게 보일 때도 SVG 를 매 프레임 벡터로 다시 그리면 한 장면에 수백 개라 프레임이 반토막 났다 (뉴욕 18fps → 60fps).
+// 심볼을 그 크기의 PNG 로 한 번 구워 <image> 로 바꿔 끼운다. 불빛(--night)·색 변수는 굽는 순간의 값으로 고정되므로 키에 넣는다
+const rasters = new Map<string, Promise<string | undefined>>();
+const inlineSymbol = (root: Document | ShadowRoot, el: Element, depth = 0): string => {
+  // 조립형(parts) 심볼 안의 <use> 는 이미지 안에서 풀리지 않는다 → 가리키는 심볼을 중첩 <svg> 로 펼친다
+  if (el.tagName === 'use' && depth < 6) {
+    const ref = root.getElementById((el.getAttribute('href') ?? '').slice(1));
+    if (!ref) return '';
+    const a = (k: string) => (el.getAttribute(k) != null ? ` ${k}="${el.getAttribute(k)}"` : '');
+    const inner = [...ref.children].map((c) => inlineSymbol(root, c, depth + 1)).join('');
+    const svg = `<svg${a('x')}${a('y')}${a('width')}${a('height')} viewBox="${ref.getAttribute('viewBox') ?? ''}" overflow="visible">${inner}</svg>`;
+    return el.getAttribute('transform') || el.getAttribute('style') ? `<g${a('transform')}${a('style')}${a('class')}>${svg}</g>` : svg;
+  }
+  if (!el.querySelector('use')) return new XMLSerializer().serializeToString(el);
+  const clone = el.cloneNode(false) as Element;
+  const open = new XMLSerializer().serializeToString(clone).replace(/\/>$|><\/[^>]+>$/, '>');
+  return open + [...el.children].map((c) => inlineSymbol(root, c, depth)).join('') + `</${el.tagName}>`;
+};
+export const rasterSymbol = (w: Win, root: Document | ShadowRoot, symId: string, style: string, hPx: number): Promise<string | undefined> => {
+  const key = `${symId}|${style}|${hPx}`;
+  let p = rasters.get(key);
+  if (!p) {
+    p = (async () => {
+      const sym = root.getElementById(symId);
+      const vb = sym?.getAttribute('viewBox')?.split(/[\s,]+/).map(Number);
+      if (!sym || !vb || !(vb[2] > 0 && vb[3] > 0)) return undefined;
+      // 심볼은 overflow visible — 연기·깃발이 viewBox 밖으로 나가므로 사방 25% 여유를 두고 굽는다
+      const [x, y, bw, bh] = [vb[0] - vb[2] / 4, vb[1] - vb[3] / 4, vb[2] * 1.5, vb[3] * 1.5];
+      const s = (hPx * 1.5) / bh;
+      const W = Math.max(1, Math.ceil(bw * s)), H = Math.max(1, Math.ceil(bh * s));
+      const body = [...sym.children].map((c) => inlineSymbol(root, c)).join('');
+      const txt = `<svg xmlns="${SVGNS}" width="${W}" height="${H}" viewBox="${x} ${y} ${bw} ${bh}"><g style="${style}">${body}</g></svg>`;
+      const url = URL.createObjectURL(new Blob([txt], { type: 'image/svg+xml' }));
+      try {
+        const img = new w.Image();
+        img.src = url;
+        await img.decode();
+        const cv = w.document.createElement('canvas');
+        cv.width = W;
+        cv.height = H;
+        cv.getContext('2d')!.drawImage(img, 0, 0);
+        const blob = await new Promise<Blob | null>((r) => cv.toBlob(r));
+        return blob ? URL.createObjectURL(blob) : undefined;
+      } catch {
+        return undefined; // 못 구우면 벡터 그대로
+      } finally {
+        URL.revokeObjectURL(url);
+      }
+    })();
+    rasters.set(key, p);
+  }
+  return p;
+};

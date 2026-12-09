@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 28"><style>
+    @keyframes c2ht_spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+    @keyframes c2ht_blink{0%,55%,100%{opacity:0.25}62%,90%{opacity:1}}
+    @keyframes c2ht_bob{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,-0.3px)}}
+    @keyframes c2ht_rain{0%{transform:translate(0px,0px)}100%{transform:translate(-1px,4px)}}
+    .c2htw{transform-box:fill-box;transform-origin:50% 50%;animation:c2ht_spin 2.4s linear 0s infinite}
+    .c2htb{animation:c2ht_blink 1.4s linear 0s infinite}
+    .c2htbody{animation:c2ht_bob 0.6s ease-in-out 0s infinite}
+    .c2htr{animation:c2ht_rain 0.8s linear 0s infinite}
+  </style>
+  <!-- 광석 운반 트럭: 잭슨스 스타 노천광의 거대한 덤프트럭. 사람 키보다 큰 울퉁불퉁 타이어 넷, 바퀴 위 높은 운전실과 사다리, 녹슨 노란 차체에 회사 번호, 짐칸 가득 실린 검은 광석, 지붕의 주황 경광등과 앞을 비추는 전조등, 빗물에 번들거리는 차체 -->
+  <ellipse cx="22" cy="27" rx="21" ry="1" fill="#1e2026" opacity="0.3"/>
+  <g class="c2htbody">
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 짐칸 -->
+    <path d="M14 8 L42 6.4 L42.6 16.4 L15 17 Z" fill="#c9a030"/>
+    <path d="M15 17 L42.6 16.4 L42.6 18 L15 18.6 Z" fill="#8a6a1e"/>
+    <!-- 실린 광석 -->
+    <path d="M15 8 C17 4.4 20 5 22 6.6 C24 3.6 28 3.8 30 6 C32 3.6 36 4 38 5.4 C39.6 4.4 41.4 5.2 42 6.4 L14 8 Z" fill="#3a3a40"/>
+    <!-- 차대 -->
+    <rect x="3" y="17.6" width="39" height="3" rx="0.6" fill="#4a4844"/>
+    <!-- 운전실 -->
+    <path d="M2.6 9 L12.6 9 L13.4 17.6 L2.6 17.6 Z" fill="#d9ad3c"/>
+    <rect x="4" y="10.4" width="7.4" height="3.6" rx="0.5" fill="#2f3a46"/>
+    <!-- 사다리 -->
+    <path d="M1.6 12 L1.6 20 M3 12 L3 20" fill="none" stroke-width="0.4"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.3"><path d="M1.6 13.6 H3 M1.6 15.4 H3 M1.6 17.2 H3 M1.6 19 H3"/></g>
+  <!-- 짐칸 보강 골 -->
+  <g stroke="#9a7a1e" stroke-width="0.45"><path d="M20 7.8 L20.4 16.8 M26 7.4 L26.2 16.7 M32 7 L32.2 16.6 M38 6.6 L38.2 16.5"/></g>
+  <!-- 회사 번호, 경고 줄무늬 -->
+  <text x="28" y="13.6" font-size="3" font-family="monospace" font-weight="bold" fill="#5b4636">47</text>
+  <g fill="#2a2420"><path d="M3 17.6 h1.4 l-1 3 h-1.4 Z M6 17.6 h1.4 l-1 3 h-1.4 Z M9 17.6 h1.4 l-1 3 h-1.4 Z"/></g>
+  <!-- 녹 -->
+  <g fill="#a0582e" opacity="0.45"><path d="M16 9 q0.6 3 0 6 q-0.9 -3 0 -6 Z"/><path d="M40 8 q0.5 2.6 0 5.4 q-0.8 -2.6 0 -5.4 Z"/><path d="M9 14 q2 0.4 3 2 q-2 -0.2 -3 -2 Z"/></g>
+  <!-- 운전실 불빛 · 전조등 · 경광등 -->
+  <g fill="#ffcf7a" style="opacity: calc(0.35 + var(--night, 0) * 0.65)"><rect x="4.6" y="11" width="2.6" height="2.4" rx="0.3"/></g>
+  <path d="M2.6 15 L-6 13.4 L-6 18.6 Z" fill="#fff3c0" style="opacity: calc(0.05 + var(--night, 0) * 0.35)"/>
+  <rect x="2" y="14.6" width="1.2" height="1.4" rx="0.3" fill="#fff6d0" stroke="#5b4636" stroke-width="0.25"/>
+  <circle cx="7.6" cy="8.4" r="0.8" fill="#ff8a2a" stroke="#5b4636" stroke-width="0.25" class="c2htb"/>
+  <path d="M4.4 10.6 L6.4 10.6" stroke="#fff" stroke-opacity="0.5" stroke-width="0.4"/>
+  </g>
+  <!-- 바퀴 -->
+  <g>
+    <g class="c2htw"><circle cx="9" cy="22" r="4.6" fill="#2a2a2e" stroke="#5b4636" stroke-width="0.55"/><g stroke="#45454c" stroke-width="0.7"><path d="M9 17.6 V19.2 M9 24.8 V26.4 M4.6 22 H6.2 M11.8 22 H13.4 M5.9 18.9 L7 20 M11 24 L12.1 25.1 M12.1 18.9 L11 20 M7 24 L5.9 25.1"/></g><circle cx="9" cy="22" r="2" fill="#8a8478" stroke="#5b4636" stroke-width="0.4"/><circle cx="9" cy="22" r="0.6" fill="#4a4844"/></g>
+    <g class="c2htw"><circle cx="34" cy="22" r="4.6" fill="#2a2a2e" stroke="#5b4636" stroke-width="0.55"/><g stroke="#45454c" stroke-width="0.7"><path d="M34 17.6 V19.2 M34 24.8 V26.4 M29.6 22 H31.2 M36.8 22 H38.4 M30.9 18.9 L32 20 M36 24 L37.1 25.1 M37.1 18.9 L36 20 M32 24 L30.9 25.1"/></g><circle cx="34" cy="22" r="2" fill="#8a8478" stroke="#5b4636" stroke-width="0.4"/><circle cx="34" cy="22" r="0.6" fill="#4a4844"/></g>
+  </g>
+  <!-- 빗줄기 -->
+  <g stroke="#9fd0e8" stroke-width="0.25" stroke-linecap="round" opacity="0.6" class="c2htr"><path d="M10 1 l-0.4 1.4 M20 0 l-0.4 1.4 M30 1 l-0.4 1.4 M40 0.4 l-0.4 1.4"/></g>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "local": {"size": [960, 975], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "hailmary/vehicle/hail-mary.svg", "at": [250, 540], "scale": 3.4, "z": 30},
+    {"use": "hailmary/vehicle/blip-a.svg", "at": [740, 420], "scale": 3.2, "z": 30},
+    {"use": "hailmary/structure/fist-bump.svg", "at": [490, 500], "scale": 2.2, "z": 22},
+    {"use": "hailmary/space/astrophage-glint.svg", "count": 8, "scale": 2.4, "behavior": {"type": "route", "path": "M-20 980 C200 760 300 640 380 560 C460 480 520 420 600 340 C700 240 820 120 980 -20", "dur": 30}}
+  ],
+  "labels": [
+    {"text": {"ko": "첫 만남의 터널", "en": "The First-Contact Tunnel", "zh": "初次相遇的通道"}, "at": [490, 400], "size": 15, "color": "#3f464c", "info": {"emoji": "🤝", "kind": "지명", "title": {"ko": "첫 만남의 터널", "en": "The First-Contact Tunnel", "zh": "初次相遇的通道"}, "desc": {"ko": "타우 세티 궤도에서 마주친 헤일메리호와 블립-A를 로키가 제노나이트 터널로 이었어요. 가운데 투명한 벽을 사이에 두고 그레이스와 로키가 처음 만나 주먹을 맞댔어요.", "en": "Over Tau Ceti, Rocky linked the Hail Mary and the Blip-A with a xenonite tunnel. With a clear wall between them, Grace and Rocky met for the first time — and bumped fists.", "zh": "在鲸鱼座τ的轨道上，洛基用氙石通道连接了万福玛利亚号和Blip-A。隔着中间透明的墙，格雷斯和洛基第一次见面，碰了碰拳头。"}}},
+    {"text": {"ko": "페트로바 선", "en": "Petrova Line", "zh": "佩特洛娃线"}, "at": [860, 120], "size": 11, "color": "#3f464c", "info": {"emoji": "🌸", "kind": "지명", "title": {"ko": "페트로바 선", "en": "Petrova Line", "zh": "佩特洛娃线"}, "desc": {"ko": "아스트로파지가 번식하러 행성으로 날아가며 그리는 희미한 빛의 선이에요. 타우 세티만은 이 선에도 어두워지지 않았어요.", "en": "The faint line of light Astrophage traces as it flies to a planet to breed. Tau Ceti alone didn't dim, despite it.", "zh": "噬星体飞往行星繁殖时划出的微弱光线。唯独鲸鱼座τ没有因此变暗。"}}}
+  ]
+}

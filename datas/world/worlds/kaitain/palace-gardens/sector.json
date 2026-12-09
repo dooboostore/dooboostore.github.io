@@ -1,0 +1,27 @@
+{
+  "local": {"size": [960, 975], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/structure/imperial-fountain.svg", "at": [[480, 300], [480, 760]], "scale": 2.2},
+    {"use": "dune/kaitain/topiary.svg", "at": [[100, 330], [400, 330], [560, 330], [860, 330], [150, 790], [400, 790], [560, 790], [820, 790], [400, 600], [560, 600], [400, 120], [560, 120]], "scale": 1.7},
+    {"use": "dune/structure/arch-gate.svg", "at": [480, 900], "scale": 1.8},
+    {"use": "dune/structure/banner.svg", "at": [[410, 890], [550, 890]], "scale": 1.3, "vars": {"--banner": "#e0a83a"}},
+    {"use": "dune/kaitain/courtier.svg", "count": 6, "area": [120, 270, 720, 60], "scale": 0.9, "spacing": 24, "behavior": {"type": "wander", "speed": 1.4, "pause": [2, 9]}, "avoid": ["water"]},
+    {"use": "dune/kaitain/courtier.svg", "count": 4, "area": [120, 730, 720, 60], "scale": 0.9, "spacing": 24, "behavior": {"type": "wander", "speed": 1.4, "pause": [2, 9]}, "avoid": ["water"]},
+    {"use": "dune/people/irulan.svg", "count": 1, "area": [520, 400, 30, 300], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "dune/people/emperor.svg", "count": 1, "area": [420, 420, 26, 200], "scale": 1.0, "spacing": 10, "behavior": {"type": "wander", "speed": 1.0, "pause": [2, 9]}},
+    {"use": "dune/people/fenring.svg", "count": 1, "area": [600, 280, 120, 40], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "dune/people/margot.svg", "count": 1, "area": [620, 740, 120, 40], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 1.4, "pause": [2, 9]}},
+    {"use": "dune/people/sardaukar.svg", "count": 2, "area": [400, 860, 160, 20], "scale": 0.85, "spacing": 10, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "nature/flowers.svg", "count": 14, "area": [100, 380, 280, 320], "scale": 0.9, "spacing": 30},
+    {"use": "nature/flowers.svg", "count": 14, "area": [580, 380, 280, 320], "scale": 0.9, "spacing": 30},
+    {"use": "nature/flowers.svg", "count": 8, "area": [100, 60, 280, 160], "scale": 0.9, "spacing": 30},
+    {"use": "nature/flowers.svg", "count": 8, "area": [580, 60, 280, 160], "scale": 0.9, "spacing": 30},
+    {"use": "italy/nature/umbrella-pine.svg", "at": [[70, 560], [890, 560]], "scale": 1.4},
+    {"use": "animal/butterfly", "count": 10, "area": [80, 340, 800, 600], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#ff9ab8"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "황궁 정원", "en": "Imperial Gardens", "zh": "皇宫花园"}, "at": [240, 520], "size": 13, "info": {"emoji": "🌹", "kind": "지명", "title": {"ko": "황궁 정원", "en": "Imperial Gardens", "zh": "皇宫花园"}, "desc": {"ko": "카이테인 황궁 뒤에 펼쳐진 정원이에요. 원작 속 카이테인은 화창한 날씨와 끝없는 꽃밭의 수도 행성이에요. 사자 정원수와 붉은·금빛 꽃 무늬는 모두 코리노 황가의 색이에요.", "en": "The gardens spread behind the palace on Kaitain. In the books Kaitain is a sunny capital world of endless flowerbeds; the lion topiaries and red-and-gold patterns are all Corrino colours.", "zh": "展开在卡伊坦皇宫后面的花园。原著中卡伊坦是阳光明媚、花圃无边的首都星。狮子造型树和红金花纹都是柯林诺皇族的颜色。"}}},
+    {"text": {"ko": "반사 연못", "en": "Reflecting Canal", "zh": "倒影池"}, "at": [510, 200], "size": 9, "info": {"emoji": "💧", "kind": "지명", "title": {"ko": "반사 연못", "en": "Reflecting Canal", "zh": "倒影池"}, "desc": {"ko": "정원 한가운데 길게 놓인 연못이에요. 물 한 방울이 생명인 아라키스와 달리, 황궁은 물을 이렇게 장식으로 써요 — 그 자체가 권력의 표시예요.", "en": "A long pool down the middle of the gardens. Unlike Arrakis, where every drop is life, the palace uses water as decoration — a show of power in itself.", "zh": "花园正中长长的水池。与滴水即生命的厄拉科斯不同，皇宫把水当装饰——这本身就是权力的象征。"}}},
+    {"text": {"ko": "사자 정원수", "en": "Lion Topiaries", "zh": "狮子造型树"}, "at": [720, 600], "size": 9, "info": {"emoji": "🦁", "kind": "지명", "title": {"ko": "사자 정원수", "en": "Lion Topiaries", "zh": "狮子造型树"}, "desc": {"ko": "회양목을 사자 모양으로 다듬은 정원수예요. 사자는 코리노 황가의 문장이고, 이루란 공주의 이야기 곳곳에도 황금 사자가 나와요.", "en": "Boxwood clipped into lions. The lion is the crest of House Corrino, and golden lions appear throughout Princess Irulan's writings.", "zh": "修剪成狮子形状的黄杨。狮子是柯林诺皇族的纹章，伊勒琅公主的文字里也处处出现金狮。"}}}
+  ]
+}

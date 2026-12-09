@@ -1,0 +1,17 @@
+{
+  "local": {"size": [960, 989], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "alien/building/colony-hab.svg", "at": [[200, 700], [520, 720], [250, 830], [150, 770]], "scale": 2.3, "vars": {"--wall": ["#e8e2d2", "#d8e4ea", "#f0e2c8"]}},
+    {"use": "alien/building/log-cabin.svg", "at": [[130, 640], [600, 820]], "scale": 2.3},
+    {"use": "alien/structure/embryo-crate.svg", "at": [[430, 700], [446, 710]], "scale": 1.4},
+    {"use": "alien/people/colonist.svg", "count": 6, "area": [60, 100, 600, 440], "scale": 1.3, "spacing": 40, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "avoid": ["water"], "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#c68e64", "#8a5a3e"], "--hair": ["#2a2421", "#6b4a35", "#d9b36a", "#a7a29d"], "--shirt": ["#e9785a", "#8cbfdc", "#f3d38a", "#a8d5b0", "#c9a6f2", "#fbfbf8"]}},
+    {"use": "alien/people/colonist.svg", "count": 4, "area": [230, 680, 180, 80], "scale": 1.3, "spacing": 24, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "avoid": ["water"], "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#c68e64", "#8a5a3e"], "--hair": ["#2a2421", "#6b4a35", "#d9b36a", "#a7a29d"], "--shirt": ["#e9785a", "#8cbfdc", "#f3d38a", "#a8d5b0", "#c9a6f2", "#fbfbf8"]}},
+    {"use": "alien/people/daniels.svg", "count": 1, "area": [240, 680, 180, 80], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}, "avoid": ["water"]}
+  ],
+  "labels": [
+    {"text": {"ko": "계단식 과수원", "en": "Terraced Orchards", "zh": "梯田果园"}, "at": [480, 40], "size": 14, "color": "#3f464c", "info": {"emoji": "🍎", "kind": "지명", "title": {"ko": "계단식 과수원", "en": "Terraced Orchards", "zh": "梯田果园"}, "desc": {"ko": "개척민들이 산비탈을 층층이 깎아 만든 과수원과 밭이에요. 커버넌트호가 싣고 온 지구의 씨앗과 묘목이 여기서 처음 뿌리를 내렸어요(상상).", "en": "Orchards and fields the settlers cut into the hillside in steps. The Earth seeds and saplings carried by the Covenant first took root here (imagined).", "zh": "开拓者们沿着山坡一层层开出的果园和田地。契约号带来的地球种子和树苗最先在这里扎根（想象）。"}}},
+    {"text": {"ko": "계단 폭포", "en": "Terrace Falls", "zh": "梯田瀑布"}, "at": [820, 200], "size": 11, "color": "#3f464c", "info": {"emoji": "💦", "kind": "지명", "title": {"ko": "계단 폭포", "en": "Terrace Falls", "zh": "梯田瀑布"}, "desc": {"ko": "산꼭대기 눈 녹은 물이 계단마다 작은 폭포를 이루며 내려와 밭을 적셔요.", "en": "Snowmelt from the peak tumbles down the terraces in little falls, watering the fields on its way.", "zh": "山顶融化的雪水沿着每层梯田形成小瀑布流下，浇灌着田地。"}}},
+    {"text": {"ko": "마을 광장", "en": "Village Square", "zh": "村庄广场"}, "at": [360, 860], "size": 12, "color": "#3f464c", "info": {"emoji": "⛲", "kind": "지명", "title": {"ko": "마을 광장", "en": "Village Square", "zh": "村庄广场"}, "desc": {"ko": "작은 분수가 있는 개척 마을의 광장이에요. 대니얼스는 언젠가 호숫가에 오두막을 짓는 꿈을 이웃들에게 이야기했어요(상상).", "en": "The settlement's square with its small fountain. Daniels told her neighbours of her dream to build a cabin by the lake one day (imagined).", "zh": "有小喷泉的开拓村广场。丹尼尔斯向邻居们讲述了有一天要在湖边建小木屋的梦想（想象）。"}}},
+    {"text": {"ko": "물레방아", "en": "Water Wheel", "zh": "水车"}, "at": [600, 700], "size": 10, "color": "#3f464c", "info": {"emoji": "⚙️", "kind": "지명", "title": {"ko": "물레방아", "en": "Water Wheel", "zh": "水车"}, "desc": {"ko": "시냇물로 도는 물레방아예요. 곡식을 빻고 작은 전기도 만들어요.", "en": "A water wheel turned by the stream — it grinds grain and makes a little electricity too.", "zh": "由溪水带动的水车，既能磨谷子，也能发一点电。"}}}
+  ]
+}

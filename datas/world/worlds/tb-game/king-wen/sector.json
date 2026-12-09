@@ -1,0 +1,18 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/landmark/game-pyramid.svg", "at": [480, 470], "scale": 4.6},
+    {"use": "three-body/structure/stone-tablet.svg", "at": [[360, 610], [600, 610]], "scale": 1.6},
+    {"use": "three-body/structure/dried-scroll.svg", "at": [[250, 760], [700, 770], [380, 840], [580, 860], [150, 600], [820, 600]], "scale": 1.6},
+    {"use": "dune/nature/rock.svg", "count": 10, "area": [40, 40, 880, 880], "scale": 1.1, "spacing": 70, "avoid": ["road"]},
+    {"use": "dune/nature/thornbush.svg", "count": 8, "area": [40, 40, 880, 880], "scale": 1, "spacing": 70, "avoid": ["road"]},
+    {"use": "three-body/people/king-wen.svg", "count": 1, "area": [430, 660, 100, 100], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/mozi.svg", "count": 1, "area": [260, 640, 120, 100], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/jin-cheng.svg", "count": 1, "area": [600, 640, 120, 100], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/trisolaran.svg", "count": 10, "area": [200, 640, 560, 260], "scale": 0.8, "spacing": 14, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}, "vars": {"--skin": ["#e6d8c8", "#d8e4e8", "#f0dcc8", "#dcd0e6"], "--robe": ["#d8c8a8", "#c8d8c0", "#e8dcc8", "#c8c4dc"], "--sash": ["#6aa8c8", "#e8a05a", "#9cc87a", "#c98ab8"], "--hair": ["#7a8aa0", "#a8a49c", "#5a6a8a", "#c8c0b0"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "주 문왕의 피라미드", "en": "Pyramid of King Wen of Zhou", "zh": "周文王的金字塔"}, "at": [480, 150], "size": 15, "info": {"emoji": "🔺", "kind": "지명", "title": {"ko": "주 문왕의 피라미드", "en": "Pyramid of King Wen of Zhou", "zh": "周文王的金字塔"}, "desc": {"ko": "가상현실 게임 '삼체' 의 첫 판이에요. 주 문왕은 해가 뜨고 지는 때를 점쳐 항세기를 맞히려 했지만, 세 해는 늘 예상을 깨고 나타났어요. 사람들은 난세기가 오면 몸을 말려 두루마리처럼 쉬었죠. 왕먀오는 이 게임에서 삼체 세계가 얼마나 혹독한지 처음 알게 돼요.", "en": "The first level of the VR game \"Three Body.\" King Wen of Zhou tried to divine sunrise and sunset to predict the Stable Eras, but the three suns always defied him. When chaos came, people dehydrated and rested like scrolls. In this game Wang Miao first learns how harsh Trisolaris is.", "zh": "虚拟现实游戏《三体》的第一关。周文王想通过占卜日出日落来预测恒纪元，但三颗太阳总是出人意料。乱纪元来临时，人们就脱水成卷休眠。汪淼正是在这个游戏里第一次了解到三体世界有多么严酷。"}}},
+    {"text": {"ko": "모닥불 자리", "en": "Campfire Rings", "zh": "篝火堆"}, "at": [300, 740], "size": 11, "info": {"emoji": "🔥", "kind": "지명", "title": {"ko": "모닥불 자리", "en": "Campfire Rings", "zh": "篝火堆"}, "desc": {"ko": "해가 사라진 긴 밤에 사람들이 모여 몸을 녹이던 자리예요.", "en": "Where people gathered to warm themselves through the long nights when the suns vanished.", "zh": "太阳消失的漫漫长夜里，人们聚在一起取暖的地方。"}}}
+  ]
+}

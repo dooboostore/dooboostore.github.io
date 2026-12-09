@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -7 20 14" data-foot="0.5 0.5"><style>
+    @keyframes srb_tw{0%,100%{opacity:0.2}50%{opacity:1}}
+    .srb-t{animation:srb_tw 2.6s ease-in-out infinite}
+  </style>
+  <!-- 고리 얼음 덩이 무리: 토성 고리는 모래알부터 집채만 한 덩이까지 물얼음 조각이 99%. 큰 덩이 하나에 작은 알갱이들이 느슨하게 들러붙은 '잔해 더미'(서로 붙었다 떨어지기를 되풀이한다). 색은 변수 bit, 햇빛에 반짝이는 서리 -->
+  <ellipse cx="0.4" cy="4" rx="8.6" ry="2" fill="#2a2a3a" opacity="0.18"/>
+  <g stroke="#7a6e5c" stroke-width="0.35" stroke-linejoin="round">
+    <path d="M-5.6 1.4 C-6.4 -1.6 -4 -4.4 -0.6 -4.2 C2.4 -5.4 5.8 -3.6 6 -0.6 C6.4 2.4 3.6 4 0.4 3.6 C-2 4.4 -4.8 3.6 -5.6 1.4 Z" fill="var(--bit, #e4dccb)"/>
+    <path d="M5.4 2.6 C5.2 1.2 6.6 0.2 7.8 0.8 C9 1.4 8.8 3.2 7.6 3.6 C6.6 4 5.6 3.6 5.4 2.6 Z" fill="var(--bit, #e4dccb)"/>
+    <path d="M-8.6 -0.6 C-8.8 -1.6 -7.8 -2.4 -6.8 -2 C-6 -1.6 -6 -0.4 -6.8 0 C-7.6 0.4 -8.4 0.2 -8.6 -0.6 Z" fill="var(--bit, #e4dccb)"/>
+    <circle cx="-3.8" cy="4.6" r="0.9" fill="var(--bit, #e4dccb)"/>
+    <circle cx="3.4" cy="-5.2" r="0.7" fill="var(--bit, #e4dccb)"/>
+  </g>
+  <!-- 큰 덩이의 우툴두툴 면·그늘 -->
+  <path d="M-3.6 2.6 Q0 4 4.6 1.6" fill="none" stroke="#000" stroke-opacity="0.13" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M-1.6 -1 L0.6 -2 M1.6 0.4 L3 -0.6" stroke="#9a8e7a" stroke-width="0.3" stroke-linecap="round"/>
+  <ellipse cx="-2" cy="-2.4" rx="2" ry="0.9" fill="#ffffff" opacity="0.65"/>
+  <g fill="#ffffff" class="srb-t"><path d="M1.4 -3.6 l0.3 0.8 0.8 0.3 -0.8 0.3 -0.3 0.8 -0.3 -0.8 -0.8 -0.3 0.8 -0.3 Z"/></g>
+  <g fill="#ffffff" class="srb-t" style="animation-delay:-1.3s"><path d="M7.4 0.8 l0.2 0.5 0.5 0.2 -0.5 0.2 -0.2 0.5 -0.2 -0.5 -0.5 -0.2 0.5 -0.2 Z"/></g>
+</svg>

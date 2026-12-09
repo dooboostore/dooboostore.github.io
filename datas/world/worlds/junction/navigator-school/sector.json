@@ -1,0 +1,16 @@
+{
+  "local": {"size": [960, 1022], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/junction/spice-tank.svg", "at": [[591, 505], [527, 570], [435, 571], [370, 507], [369, 415], [433, 350], [525, 349], [590, 413], [670, 460], [645, 555], [575, 625], [480, 650], [385, 625], [315, 555], [290, 460], [315, 365], [385, 295], [480, 270], [575, 295], [645, 365]], "scale": 1.6},
+    {"use": "dune/junction/guild-spire.svg", "at": [[240, 150], [720, 150]], "scale": 2.2},
+    {"use": "dune/vehicle/heighliner.svg", "at": [[480, 900]], "scale": 1.2},
+    {"use": "dune/junction/guild-cadet.svg", "count": 6, "area": [380, 380, 200, 160], "scale": 0.9, "spacing": 26, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "dune/junction/guild-agent.svg", "count": 3, "area": [100, 640, 760, 120], "scale": 0.9, "spacing": 60, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "dune/people/navigator.svg", "count": 1, "area": [440, 420, 80, 80], "scale": 1.0, "spacing": 10, "behavior": {"type": "wander", "speed": 0.8, "pause": [2, 9]}},
+    {"use": "dune/people/edric.svg", "count": 1, "area": [600, 760, 120, 60], "scale": 1.0, "spacing": 10, "behavior": {"type": "wander", "speed": 0.8, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "항해사 학교", "en": "Navigator School", "zh": "领航员学校"}, "at": [480, 200], "size": 12, "info": {"emoji": "🔮", "kind": "지명", "title": {"ko": "항해사 학교", "en": "Navigator School", "zh": "领航员学校"}, "desc": {"ko": "우주 길드의 행성 정션에 있는 항해사 학교예요. 후보생들은 스파이스 가스로 가득한 탱크 속에서 지내며 몸이 바뀌고 앞날을 내다보는 힘을 얻어 항해사가 돼요.", "en": "The Navigator school on Junction, a Spacing Guild world. Cadets live in tanks of spice gas until their bodies change and they gain the prescience to become Navigators.", "zh": "宇航公会星球交汇点上的领航员学校。候选生住在充满香料气体的舱里，身体渐渐改变，获得预知能力，成为领航员。"}}},
+    {"text": {"ko": "하이라이너 착륙장", "en": "Heighliner Field", "zh": "大型宇航船泊场"}, "at": [480, 1010], "size": 9, "info": {"emoji": "🛸", "kind": "지명", "title": {"ko": "하이라이너 착륙장", "en": "Heighliner Field", "zh": "大型宇航船泊场"}, "desc": {"ko": "거대한 하이라이너가 내려앉는 착륙장이에요. 항해사만이 이 배를 접힌 공간으로 이끌 수 있어요.", "en": "Where the great Heighliners set down. Only a Navigator can guide such a ship through folded space.", "zh": "巨大的宇航船降落的泊场。只有领航员能引导这种船穿越折叠空间。"}}}
+  ]
+}

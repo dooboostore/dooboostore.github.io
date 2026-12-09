@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 -22 14 24" data-foot="0.5 0.92"><style>
+    @keyframes spl_sh{0%,100%{opacity:0.55;transform:scaleX(1)}50%{opacity:0.85;transform:scaleX(1.08)}}
+    .spl-a{transform-box:fill-box;transform-origin:50% 100%;animation:spl_sh 7s ease-in-out infinite}
+  </style>
+  <!-- 극 깃털 (플룸): 코로나 구멍 바닥의 밝은 자기 다발에서 위로 길게 뻗은 옅은 빛줄기. 아래 뿌리는 작고 밝은 점(자기 집중점), 위로 갈수록 넓고 흐려진다 -->
+  <defs><linearGradient id="spl-gr" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fffbe8" stop-opacity="0.95"/><stop offset="0.5" stop-color="#ffe7a8" stop-opacity="0.45"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></linearGradient></defs>
+  <path class="spl-a" d="M-0.9 0 C-1.6 -6 -3.4 -14 -5.6 -21.5 L5.6 -21.5 C3.4 -14 1.6 -6 0.9 0 Z" fill="url(#spl-gr)"/>
+  <path d="M-0.3 -0.5 C-0.6 -7 -1.4 -14 -2.2 -21" stroke="#ffffff" stroke-width="0.35" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M0.4 -0.5 C0.8 -7 1.6 -14 2.6 -21" stroke="#ffffff" stroke-width="0.3" fill="none" opacity="0.4" stroke-linecap="round"/>
+  <ellipse cx="0" cy="0" rx="1.8" ry="0.9" fill="#fff4c8" stroke="#d08a3a" stroke-width="0.3"/>
+  <circle cx="0" cy="-0.1" r="0.45" fill="#ffffff"/>
+</svg>

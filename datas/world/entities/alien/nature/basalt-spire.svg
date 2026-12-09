@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 34"><style>
+    @keyframes c2bs_dust{0%{transform:translate(0px,0px);opacity:0}20%{opacity:0.7}100%{transform:translate(-7px,-1px);opacity:0}}
+    .c2bsd1{animation:c2bs_dust 3.2s linear 0s infinite}.c2bsd2{animation:c2bs_dust 3.2s linear -1.5s infinite}
+  </style>
+  <!-- LV-426 현무암 첨탑: 끊임없는 폭풍에 깎여 비틀린 검은 바위 기둥. 갈비뼈처럼 휘어 오르는 주름 능선, 바람 맞는 쪽의 잿빛 모래 자국, 밑동에 쌓인 자갈과 흩날리는 먼지, 꼭대기는 손가락처럼 갈라져요 -->
+  <ellipse cx="10" cy="33" rx="9" ry="1" fill="#1e2026" opacity="0.3"/>
+  <path d="M2.6 33 C3 31 4.4 30.4 6 30.8 L14.4 30.6 C16 30.2 17.4 31 17.6 33 Z" fill="#4a4c52" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round">
+    <path d="M5 31 C4.4 26 5.6 22 4.8 17 C4.2 13 5.6 8.6 7.4 5.4 C7.8 3.4 7.2 1.8 8 0.6 C8.8 2 8.8 3.6 9.6 4.4 C10.2 2.6 11.4 1.6 12.4 1.2 C11.8 3 12 5 12.6 6.4 C14 9.6 14.4 13.6 13.6 17.6 C13 21 15 25.6 15.4 31 Z" fill="#3a3c44"/>
+    <path d="M9.6 4.4 C9.4 8 10.6 12 9.8 17 C9.2 21 10.4 26 10.8 31 L15.4 31 C15 25.6 13 21 13.6 17.6 C14.4 13.6 14 9.6 12.6 6.4 C12 5 11.8 3 12.4 1.2 C11.4 1.6 10.2 2.6 9.6 4.4 Z" fill="#2c2e36"/>
+  </g>
+  <!-- 갈비뼈 주름 -->
+  <g fill="none" stroke="#56596a" stroke-width="0.45" stroke-linecap="round">
+    <path d="M5.4 27 Q8 25.6 10.4 27.2 M5 23 Q7.6 21.4 10 23 M5.2 19 Q7.4 17.6 9.8 18.8 M5.6 15 Q7.6 13.6 9.8 14.8 M6.4 11 Q8 9.8 9.8 10.8 M7 7.6 Q8.4 6.8 9.6 7.6"/>
+  </g>
+  <g fill="none" stroke="#1e2026" stroke-width="0.45" stroke-linecap="round">
+    <path d="M10.8 27.4 Q12.8 26 14.8 27 M10.4 23.4 Q12.4 22 14 22.8 M10 19.2 Q11.8 18 13.4 18.6 M10 15 Q11.6 13.8 13.6 14.4 M10 11 Q11.4 10 13 10.4"/>
+  </g>
+  <!-- 바람 맞는 쪽 모래 자국 -->
+  <g fill="#8a8678" opacity="0.55"><path d="M5 30 C5.6 28.6 6.2 27.8 7.4 27.6 C6.6 28.4 6.4 29.2 6.6 30.2 Z"/><path d="M5.2 21.4 C5.8 20.4 6.6 20 7.6 20 C6.8 20.6 6.4 21 6.4 21.8 Z"/><path d="M6 13.4 C6.6 12.6 7.2 12.4 8 12.4 C7.4 12.8 7 13.2 7 13.8 Z"/></g>
+  <path d="M7.4 5.4 C6.6 9 5.4 12 5.6 16" stroke="#7a7e8e" stroke-width="0.4" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <!-- 자갈 -->
+  <g fill="#55575e" stroke="#5b4636" stroke-width="0.3"><ellipse cx="3.6" cy="32.2" rx="1" ry="0.6"/><ellipse cx="16.4" cy="32.4" rx="0.8" ry="0.5"/><ellipse cx="17.6" cy="31.6" rx="0.5" ry="0.35"/></g>
+  <!-- 흩날리는 먼지 -->
+  <g fill="#b5ae98"><circle class="c2bsd1" cx="17" cy="24" r="0.4"/><circle class="c2bsd2" cx="18" cy="15" r="0.35"/><circle class="c2bsd1" cx="16" cy="9" r="0.3"/><circle class="c2bsd2" cx="18.6" cy="28" r="0.45"/></g>
+</svg>

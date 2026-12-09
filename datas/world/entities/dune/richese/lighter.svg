@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20"><style>
+    @keyframes rli_f{0%,100%{transform:scaleX(1);opacity:.85}50%{transform:scaleX(1.4);opacity:1}}
+    @keyframes rli_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.6px)}}
+    @keyframes rli_l{0%,100%{opacity:.3}50%{opacity:1}}
+    .rli-f{transform-box:fill-box;transform-origin:100% 50%;animation:rli_f .5s ease-in-out infinite}
+    .rli-b{animation:rli_b 3s ease-in-out infinite}
+    .rli-l{animation:rli_l 1.4s ease-in-out infinite}
+  </style>
+  <!-- 리체스 화물 셔틀(라이터): 은빛 둥근 몸체에 짧은 삼각 날개, 둥근 조종석 창, 옆구리엔 리체스 푸른 네모 문장과 화물칸 문. 뒤의 엔진 셋에서 파란 불꽃이 떨리고, 날개 끝 표시등이 깜빡인다 (오른쪽을 본다) -->
+  <g class="rli-b">
+  <g class="rli-f" fill="#8ad4ff"><path d="M3.6 9 L0 8 L0.6 10 L0 12 L3.6 11 Z" opacity="0.9"/><path d="M3.6 12.6 L1 12.4 L1.6 13.6 L3.6 13.8 Z" opacity="0.8"/><path d="M3.6 7.4 L1 7 L1.6 8.2 L3.6 8.4 Z" opacity="0.8"/></g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10 10.6 L7 17.6 L13 17.6 L16 11.6 Z" fill="#9aa4b0"/>
+    <path d="M10 9.4 L7.6 3.6 L12.4 3.6 L15.4 9 Z" fill="#b8c0ca"/>
+    <path d="M3.6 7 C3.6 5.6 5 5 7 5 H22 C26.6 5 29.4 7.6 29.4 10.4 C29.4 13.2 26.6 15.6 22 15.6 H7 C5 15.6 3.6 15 3.6 13.6 Z" fill="#dfe5ec"/>
+    <path d="M23.2 6.4 C26 6.6 27.8 8.2 28.2 10 H23.2 Z" fill="#8fc0e0"/>
+    <rect x="11.6" y="8" width="6" height="5" rx="0.6" fill="#c3ccd6"/>
+    <rect x="2.6" y="6.6" width="1.6" height="1.8" rx="0.3" fill="#6a7482"/><rect x="2.6" y="9.4" width="1.6" height="1.8" rx="0.3" fill="#6a7482"/><rect x="2.6" y="12.2" width="1.6" height="1.8" rx="0.3" fill="#6a7482"/>
+  </g>
+  <path d="M14.6 8 V13" stroke="#9aa4b0" stroke-width="0.35"/>
+  <rect x="19.4" y="8.4" width="2.6" height="2.6" rx="0.3" fill="#3a5aa8" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M20.2 9.7 L20.7 9.2 L21.2 9.7 L20.7 10.2 Z" fill="#e8ecf4"/>
+  <path d="M6 6.2 H21" stroke="#fff" stroke-width="0.6" opacity="0.7"/>
+  <path d="M6 14.6 H22" stroke="#a8b0ba" stroke-width="0.5"/>
+  <circle cx="7.6" cy="17.4" r="0.5" fill="#ff5a5a" class="rli-l"/><circle cx="8" cy="3.8" r="0.5" fill="#6aff8a" class="rli-l" style="animation-delay:.7s"/>
+  <path d="M24.4 7 Q26.6 7.4 27.4 9" stroke="#fff" stroke-width="0.4" fill="none" opacity="0.8"/>
+  </g>
+</svg>

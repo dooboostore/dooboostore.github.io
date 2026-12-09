@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11 -8 22 16" data-foot="0.5 0.5">
+  <!-- 판 (토성의 '라비올리' 위성, 앞이 위쪽 = 공전 방향): 지름 약 28km, 엥케 틈 한가운데를 돌며 틈을 비워 두는 양치기 위성. 둥근 몸통 둘레에 고리 입자가 쌓여 생긴 날카로운 적도 능선(만두 주름) — 위에서 비스듬히 본 모습 -->
+  <ellipse cx="0" cy="4.6" rx="9" ry="1.8" fill="#1a1a28" opacity="0.2"/>
+  <!-- 적도 능선 (만두 테) -->
+  <path d="M-10.4 0.6 C-8 -1.4 -4 -2 0 -2 C4 -2 8 -1.4 10.4 0.6 C8 2.6 4 3.2 0 3.2 C-4 3.2 -8 2.6 -10.4 0.6 Z" fill="#e8dcc4" stroke="#6a5a48" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M-10.2 0.6 C-6 1.6 6 1.6 10.2 0.6" fill="none" stroke="#a89878" stroke-width="0.35"/>
+  <!-- 둥근 몸통 (위 반구) -->
+  <path d="M-6 0 C-6 -4.4 -3.4 -6.8 0 -6.8 C3.4 -6.8 6 -4.4 6 0 C4 0.8 -4 0.8 -6 0 Z" fill="#cdbfa6" stroke="#6a5a48" stroke-width="0.45"/>
+  <!-- 크레이터·홈 -->
+  <g fill="#a89676" stroke="#7a6a54" stroke-width="0.2"><ellipse cx="-2.4" cy="-3.4" rx="1.1" ry="0.7"/><ellipse cx="2" cy="-4.6" rx="0.7" ry="0.45"/><ellipse cx="3.2" cy="-1.8" rx="0.6" ry="0.4"/></g>
+  <path d="M-4.6 -1.6 Q-1 -2.6 2.6 -1.2" fill="none" stroke="#a89676" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M-4.4 -3.6 A5 5 0 0 1 -1.4 -6.2" fill="none" stroke="#fff" stroke-width="0.6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M-8 -0.4 Q-4 -1.4 -1 -1.4" fill="none" stroke="#fff" stroke-width="0.45" stroke-linecap="round" opacity="0.8"/>
+</svg>

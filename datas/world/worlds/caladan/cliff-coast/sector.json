@@ -1,0 +1,22 @@
+{
+  "local": {"size": [960, 1051], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/caladan/lighthouse.svg", "at": [725, 530], "scale": 2.2},
+    {"use": "dune/caladan/cottage.svg", "at": [[250, 430], [360, 430], [250, 540], [360, 540], [470, 520]], "scale": 1.6},
+    {"use": "dune/caladan/hawk-banner.svg", "at": [[310, 455], [560, 470]], "scale": 1.2},
+    {"use": "nature/round-tree.svg", "at": [[200, 420], [420, 560], [520, 420], [600, 640], [560, 120]], "scale": 1.3},
+    {"use": "dune/caladan/pundi-farmer.svg", "count": 4, "area": [60, 80, 220, 300], "scale": 0.85, "spacing": 30, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "dune/caladan/pundi-farmer.svg", "count": 4, "area": [60, 640, 440, 300], "scale": 0.85, "spacing": 30, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 5, "area": [220, 400, 280, 180], "scale": 0.72, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--shirt": ["#3f7a4e", "#5f9a6a", "#e8dcc0"], "--pants": ["#3a4a3a", "#5a4a3a"]}},
+    {"use": "dune/people/atreides-soldier.svg", "count": 1, "area": [560, 440, 90, 60], "scale": 0.85, "spacing": 10, "behavior": {"type": "wander", "speed": 1.5, "pause": [2, 9]}},
+    {"use": "dune/caladan/fishing-boat.svg", "count": 2, "scale": 1.2, "layer": "water", "behavior": {"type": "route", "path": "M840 90 C780 180 780 300 860 390", "dur": 90}},
+    {"use": "dune/caladan/fishing-boat.svg", "count": 2, "scale": 1.2, "layer": "water", "behavior": {"type": "route", "path": "M780 880 C760 800 780 720 860 660", "dur": 100}},
+    {"use": "dune/caladan/rain-cloud.svg", "count": 2, "z": 70, "scale": 2.2, "behavior": {"type": "route", "path": "M1040 300 C700 240 400 340 -80 260", "dur": 170}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 200 C300 140 700 260 1020 180", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "판디 논", "en": "Pundi Rice Paddies", "zh": "潘迪稻田"}, "at": [260, 90], "size": 13, "info": {"emoji": "🌾", "kind": "지명", "title": {"ko": "판디 논", "en": "Pundi Rice Paddies", "zh": "潘迪稻田"}, "desc": {"ko": "칼라단의 주식인 판디 쌀을 키우는 물 논이에요. 아트레이데스 가문의 재산은 바다의 물고기와 이 판디 쌀에서 나왔어요. 모내기하는 농부들이 논 사이를 천천히 오가요.", "en": "Flooded paddies growing pundi rice, Caladan's staple. House Atreides drew its wealth from the sea's fish and from this pundi rice. Farmers wade slowly between the paddies, setting out seedlings.", "zh": "种植卡拉丹主粮潘迪稻的水田。厄崔迪家族的财富来自大海的鱼和这些潘迪稻。插秧的农夫在稻田间慢慢走动。"}}},
+    {"text": {"ko": "곶의 등대", "en": "Headland Lighthouse", "zh": "岬角灯塔"}, "at": [725, 560], "size": 10, "info": {"emoji": "🗼", "kind": "지명", "title": {"ko": "곶의 등대", "en": "Headland Lighthouse", "zh": "岬角灯塔"}, "desc": {"ko": "절벽 끝 곶에 선 등대예요. 칼라단의 바다는 거칠고 비바람이 잦아서, 밤이면 등불이 빛줄기로 바다를 쓸며 고깃배들을 집으로 이끌어요.", "en": "A lighthouse on the headland at the cliff's edge. Caladan's seas are rough and stormy, so at night its beam sweeps the water to guide the fishing boats home.", "zh": "立在悬崖尽头岬角上的灯塔。卡拉丹的海面风高浪急，夜里灯光扫过海面，引导渔船回家。"}}},
+    {"text": {"ko": "칼라단 바다", "en": "Caladan Sea", "zh": "卡拉丹海"}, "at": [860, 120], "size": 12, "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "칼라단 바다", "en": "Caladan Sea", "zh": "卡拉丹海"}, "desc": {"ko": "행성 대부분을 덮은 바다예요. 소설 첫머리에서 폴은 이 바다를 떠나 사막 행성 아라키스로 가요. 물이 넘치는 이곳과 물 한 방울이 귀한 아라키스는 정반대예요.", "en": "The ocean that covers most of the planet. At the start of the novel Paul leaves this sea for the desert world of Arrakis — water-rich Caladan is its exact opposite.", "zh": "覆盖大半个星球的海洋。小说开头保罗离开这片海去了沙漠星球厄拉科斯——水源丰沛的卡拉丹与滴水珍贵的厄拉科斯截然相反。"}}}
+  ]
+}

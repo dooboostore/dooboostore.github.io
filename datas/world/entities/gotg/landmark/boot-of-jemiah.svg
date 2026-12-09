@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 34"><style>
+    @keyframes s1e5j5fa_0{0%{opacity:1}20%{opacity:0.55}40%{opacity:1}60%{opacity:1}80%{opacity:0.4}100%{opacity:1}}
+    @keyframes s1e5j5fa_1{0%{cy:13.6px}50%{cy:8px}100%{cy:13.6px}}
+    @keyframes s1e5j5fa_2{0%{opacity:0.7}50%{opacity:0}100%{opacity:0.7}}
+    .s1e5j5fae3{animation:s1e5j5fa_0 4s linear 0s infinite}
+    .s1e5j5fae4{animation:s1e5j5fa_1 3s linear 0s infinite,s1e5j5fa_2 3s linear 0s infinite}
+  </style>
+  <!-- 보트 오브 제마이아: 녹슨 금속판을 리벳으로 이어 붙인 둥근 지붕 술집, 지붕 위 분홍 네온 장화 간판, 동그란 창 셋(주황 불빛), 둥근 문과 계단, 옆으로 삐져나온 배관과 김, 문 앞 술통. 밤엔 네온이 더 밝다 -->
+  <ellipse cx="22" cy="33" rx="20" ry="1" fill="#3b5a2e" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3 32.6 L3 18 Q3 9 22 9 Q41 9 41 18 L41 32.6 Z" fill="#8a7464"/>
+    <path d="M3 18 Q3 11 22 11 Q41 11 41 18" fill="none" stroke="#6e5a4c" stroke-width="0.5"/>
+    <path d="M12.6 9.6 L12.6 32.6 M31.4 9.6 L31.4 32.6" fill="none" stroke="#6e5a4c" stroke-width="0.5"/>
+    <path d="M17.6 32.6 L17.6 25 Q17.6 21 22 21 Q26.4 21 26.4 25 L26.4 32.6 Z" fill="#4a3a34"/>
+    <circle cx="8" cy="22" r="2.6" fill="#ffb35a"/><circle cx="36" cy="22" r="2.6" fill="#ffb35a"/><circle cx="22" cy="15.4" r="2" fill="#ffb35a"/>
+    <path d="M41 24 L43.4 24 L43.4 15 M41 28 L42.4 28" fill="none" stroke="#7a6a5e" stroke-width="1.1"/>
+    <rect x="35.6" y="28.6" width="4" height="4" rx="1.4" fill="#a8743e"/>
+    <path d="M16.6 32.8 L27.4 32.8" stroke-width="0.8"/>
+    <!-- 장화 간판 받침 -->
+    <path d="M18 9.4 L18 6.6 M26 9.4 L26 6.6" fill="none" stroke-width="0.5"/>
+  </g>
+  <!-- 네온 장화: 굽 높은 장화 윤곽 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 0.6 L22.4 0.6 L22.4 3.6 Q22.6 4.2 23.4 4.3 L25.6 4.6 Q26.6 4.8 26.6 5.6 L26.6 6.2 L20.8 6.2 L20.6 5.4 L19.9 5.4 L19.7 6.2 L18.6 6.2 L19 3.4 Z" stroke="#ff4fa8" stroke-width="1.6" opacity="0.35"/>
+    <path d="M19 0.6 L22.4 0.6 L22.4 3.6 Q22.6 4.2 23.4 4.3 L25.6 4.6 Q26.6 4.8 26.6 5.6 L26.6 6.2 L20.8 6.2 L20.6 5.4 L19.9 5.4 L19.7 6.2 L18.6 6.2 L19 3.4 Z" stroke="#ff8fd0" stroke-width="0.6" class="s1e5j5fae3"/>
+    <path d="M18.8 1.6 L22.6 1.6" stroke="#ffe08a" stroke-width="0.5"/><path d="M21 6.2 L21.2 5.2 Q23 5 24.6 5.4" stroke="#ffd0ea" stroke-width="0.3"/>
+  </g>
+  <g fill="#c9b8a8"><circle cx="5" cy="17" r="0.35"/><circle cx="5" cy="25" r="0.35"/><circle cx="5" cy="31" r="0.35"/><circle cx="39" cy="17" r="0.35"/><circle cx="39" cy="25" r="0.35"/><circle cx="39" cy="31" r="0.35"/><circle cx="14.4" cy="13" r="0.35"/><circle cx="29.6" cy="13" r="0.35"/><circle cx="14.4" cy="28" r="0.35"/><circle cx="29.6" cy="28" r="0.35"/></g>
+  <g fill="none" stroke="#5b4636" stroke-width="0.3"><circle cx="8" cy="22" r="1.9"/><circle cx="36" cy="22" r="1.9"/><circle cx="22" cy="15.4" r="1.4"/></g>
+  <path d="M6.8 21 Q7.4 20.2 8.4 20.2 M34.8 21 Q35.4 20.2 36.4 20.2" stroke="#fff" stroke-width="0.4" opacity="0.7" fill="none" stroke-linecap="round"/>
+  <!-- 녹 얼룩 -->
+  <g fill="#a85a3a" opacity="0.35"><ellipse cx="10" cy="29" rx="1.6" ry="0.8"/><ellipse cx="33" cy="14" rx="1.4" ry="0.6"/><ellipse cx="28" cy="30" rx="1" ry="1.4"/></g>
+  <circle cx="24.8" cy="27.4" r="0.4" fill="#e6c27a"/>
+  <path d="M36 29.8 L39.2 29.8 M36 31.4 L39.2 31.4" stroke="#6a4a2e" stroke-width="0.3"/>
+  <!-- 배관 김 -->
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="43.4" cy="13.6" r="0.9" class="s1e5j5fae4"/>
+  </g>
+  <path d="M5 16 Q10 11.4 20 10.6" stroke="#fff" stroke-width="0.7" opacity="0.3" fill="none" stroke-linecap="round"/>
+  <g style="opacity: var(--night, 0)">
+    <circle cx="8" cy="22" r="3.4" fill="#ffb35a" opacity="0.4"/><circle cx="36" cy="22" r="3.4" fill="#ffb35a" opacity="0.4"/>
+    <path d="M18.2 32.6 L18.2 25.2 Q18.2 21.6 22 21.6 Q25.8 21.6 25.8 25.2 L25.8 32.6 Z" fill="#ffcf8a" opacity="0.7"/>
+    <ellipse cx="21.6" cy="3.6" rx="6" ry="4" fill="#ff8fd0" opacity="0.25"/>
+  </g>
+</svg>

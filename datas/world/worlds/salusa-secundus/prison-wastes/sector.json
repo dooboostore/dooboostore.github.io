@@ -1,0 +1,18 @@
+{
+  "local": {"size": [960, 1022], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/salusa/prison-block.svg", "at": [[160, 240], [330, 240], [240, 420]], "scale": 2.6},
+    {"use": "dune/nature/salusa-rock.svg", "at": [[620, 160], [860, 260], [120, 640], [890, 480], [560, 920]], "scale": 2.0},
+    {"use": "dune/nature/thornbush.svg", "count": 14, "area": [480, 60, 460, 400], "scale": 1.4, "spacing": 40},
+    {"use": "dune/nature/thornbush.svg", "count": 10, "area": [60, 560, 300, 420], "scale": 1.4, "spacing": 40},
+    {"use": "dune/salusa/prisoner.svg", "count": 6, "area": [370, 620, 220, 140], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 1.0, "pause": [2, 9]}},
+    {"use": "dune/salusa/prisoner.svg", "count": 5, "area": [80, 150, 320, 330], "scale": 0.9, "spacing": 24, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "dune/people/sardaukar.svg", "count": 4, "area": [80, 300, 340, 180], "scale": 0.9, "spacing": 30, "behavior": {"type": "wander", "speed": 2.4, "pause": [2, 9]}},
+    {"use": "dune/people/bashar.svg", "count": 1, "area": [200, 520, 80, 120], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 1.4, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "제국 감옥 행성", "en": "Prison Planet", "zh": "帝国监狱星"}, "at": [240, 100], "size": 12, "info": {"emoji": "⛓️", "kind": "지명", "title": {"ko": "제국 감옥 행성", "en": "Prison Planet", "zh": "帝国监狱星"}, "desc": {"ko": "살루사 세쿤더스는 황제의 감옥 행성이에요. 원작에 따르면 이 혹독한 땅에서 살아남은 사람들 가운데서 황제의 정예병 사다우카를 골라 키워요.", "en": "Salusa Secundus is the Emperor's prison planet. According to the novels, the Emperor's elite Sardaukar are chosen and raised from those who survive this brutal land.", "zh": "萨鲁撒·塞康达斯是皇帝的监狱星。原著中，皇帝的精锐萨督卡就是从在这片严酷土地上活下来的人中挑选培养的。"}}},
+    {"text": {"ko": "옛 구덩이", "en": "Old Crater", "zh": "古老陨坑"}, "at": [740, 820], "size": 10, "info": {"emoji": "💥", "kind": "지명", "title": {"ko": "옛 구덩이", "en": "Old Crater", "zh": "古老陨坑"}, "desc": {"ko": "행성이 옛날 원자 공격을 받아 망가진 흔적이에요. 원작 부록에는 이 일로 코리노 황가가 수도를 카이테인으로 옮겼다고 나와요.", "en": "A scar from the atomic attack that once ruined the planet. The novel's appendix says this is why House Corrino moved its capital to Kaitain.", "zh": "这颗星球昔日遭受原子攻击留下的伤痕。原著附录说，柯林诺皇族正是因此把首都迁到了卡伊坦。"}}},
+    {"text": {"ko": "수감자 텃밭", "en": "Prisoners' Garden", "zh": "囚犯菜园"}, "at": [450, 770], "size": 9, "info": {"emoji": "🌱", "kind": "지명", "title": {"ko": "수감자 텃밭", "en": "Prisoners' Garden", "zh": "囚犯菜园"}, "desc": {"ko": "수감자들이 깡통으로 물을 길어 일군 작은 텃밭이에요. 아라키스가 푸르게 바뀌었듯, 언젠가 이 땅도 다시 푸르러질지 몰라요.", "en": "A tiny garden the prisoners coaxed out of the dirt, watered by the can. As Arrakis was greened, perhaps this land too may one day turn green again.", "zh": "囚犯们用铁罐打水开垦出的小菜园。正如厄拉科斯被绿化，也许有一天这片土地也会重新变绿。"}}}
+  ]
+}

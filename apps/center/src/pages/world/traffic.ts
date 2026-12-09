@@ -8,6 +8,7 @@
 //    배(z=0)는 항상 보인다 (아이콘 크기는 화면 px 고정).
 import { geoDistance, geoInterpolate, GeoProjection, geoRotation } from 'd3-geo';
 import { EntityRegistry, SVGNS, useAt, Win } from './entity';
+import { Text, tr } from './i18n';
 
 type LL = [number, number];
 // upright: 진행 방향으로 돌리지 않고 늘 세워 둔다 (구름). opacity: 그림 자체 투명도
@@ -25,10 +26,11 @@ const altScale = (r: Route) => {
   return 1 + 0.045 * (1 - Math.exp(-z / 6));
 };
 let RADIUS_REF = 6371;
-type Vehicle = { el: SVGGElement; body: SVGGElement; shadow?: SVGGElement; route: Route; offset: number; at: (u: number) => LL; total: number; born: number; wx: boolean; face?: (left: boolean) => void; left?: boolean };
+type Vehicle = { el: SVGGElement; body: SVGGElement; shadow?: SVGGElement; route: Route; offset: number; at: (u: number) => LL; total: number; born: number; wx: boolean; face?: (left: boolean) => void; left?: boolean; tag?: SVGGElement };
 
 export class Traffic {
   private vehicles: Vehicle[] = [];
+  enter?: Map<string, Text>; // 들어갈 수 있는 것: 장면의 enter-tag 처럼 '점 + 이름' 을 붙인다
   private sea: SVGGElement;
   private air: SVGGElement;
   private wx: SVGGElement; // 구름·태풍 전용층: 실시간 도착·토글 때 여기만 갈아끼워 배·비행기는 안 깜빡인다
@@ -164,10 +166,24 @@ export class Traffic {
           route.upright && e.views.left && e.views.right
             ? (left: boolean) => [u, ...(shadow ? [shadow.querySelector('use')!] : [])].forEach((it) => it.setAttribute('href', '#' + e.views[left ? 'left' : 'right']))
             : undefined;
-        el.appendChild(body);
+        const name = this.enter?.get(route.use);
+        let tag: SVGGElement | undefined;
+        if (name) {
+          tag = this.w.document.createElementNS(SVGNS, 'g');
+          tag.setAttribute('class', 'enter-tag');
+          const dot = this.w.document.createElementNS(SVGNS, 'circle');
+          dot.setAttribute('r', '3');
+          const t = this.w.document.createElementNS(SVGNS, 'text');
+          t.setAttribute('y', '-6');
+          t.setAttribute('font-size', '11');
+          t.setAttribute('text-anchor', 'middle');
+          t.textContent = tr(name);
+          tag.append(dot, t);
+          el.appendChild(tag);
+        }
         if (wx) (route.kind === 'space' ? this.wxSpace : this.wx).appendChild(el);
         else (route.kind === 'space' ? this.space : flyer(route) ? this.sky : route.kind === 'air' ? this.air : this.sea).appendChild(el);
-        this.vehicles.push({ el, body, shadow, route, offset: i / n + ri * 0.137, at, total, born: this.w.performance.now() / 1000, wx, face });
+        this.vehicles.push({ el, body, shadow, route, offset: i / n + ri * 0.137, at, total, born: this.w.performance.now() / 1000, wx, face, tag });
       }
     });
   }
@@ -250,6 +266,7 @@ export class Traffic {
         const lift = sz * Math.min(0.6, z / 25);
         v.body.setAttribute('transform', `translate(${(-lift * 0.55).toFixed(1)} ${(-lift).toFixed(1)}) ${turn}`);
       } else v.body.setAttribute('transform', turn);
+      v.tag?.setAttribute('transform', `translate(0 ${(-sz * 0.6 - 4).toFixed(1)})`);
     }
   }
 }

@@ -1,8 +1,11 @@
 {
   "local": {"size": [960, 640], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
-    {"use": "rama/building/nyc-tower.svg", "at": [[236, 301], [296, 268], [356, 301], [420, 301], [480, 268], [540, 301], [604, 301], [664, 268], [724, 301]], "scale": 3.2, "vars": {"--wall": ["#aeb6c4", "#b8b4c8", "#a4b4c4", "#bcc2cc"]}},
-    {"use": "rama/building/nyc-tower.svg", "at": [[353, 356], [239, 356], [537, 356], [423, 356], [721, 356], [607, 356]], "scale": 2.2, "flip": true, "vars": {"--wall": ["#c4cad4", "#c2bcd0", "#b4c4d2"]}},
+    {"use": "rama/building/nyc-tower.svg", "at": [[296, 268], [480, 268], [664, 268]], "scale": 3.2, "vars": {"--wall": ["#aeb6c4", "#aeb6c4", "#aeb6c4"]}},
+    {"use": "rama/building/nyc-prism.svg", "at": [[236, 301], [420, 301], [604, 301]], "scale": 2.6, "vars": {"--wall": ["#b8b4c8", "#b8b4c8", "#b8b4c8"]}},
+    {"use": "rama/building/nyc-prism.svg", "at": [[356, 301], [540, 301], [724, 301]], "scale": 2.6, "vars": {"--wall": ["#a4b4c4", "#a4b4c4", "#a4b4c4"]}},
+    {"use": "rama/building/nyc-cone.svg", "at": [[239, 356], [423, 356], [607, 356]], "scale": 2.2, "vars": {"--wall": ["#c4cad4", "#c4cad4", "#c4cad4"]}},
+    {"use": "rama/building/nyc-cone.svg", "at": [[353, 356], [537, 356], [721, 356]], "scale": 2.2, "vars": {"--wall": ["#b4c4d2", "#b4c4d2", "#b4c4d2"]}},
     {"use": "rama/building/nyc-lattice.svg", "at": [[296, 350], [480, 350], [664, 350]], "scale": 2.6},
     {"use": "rama/vehicle/resolution.svg", "count": 1, "scale": 3, "layer": "water", "behavior": {"type": "route", "path": "M480 525 C700 525 855 440 855 320 C855 200 700 115 480 115 C260 115 105 200 105 320 C105 440 260 525 480 525", "dur": 110}},
     {"use": "rama/animal/sea-shark.svg", "count": 2, "scale": 2.6, "layer": "water", "behavior": {"type": "route", "path": "M210 560 C340 540 460 575 600 552 C680 540 730 556 760 550", "dur": 30}},

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes gla_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.2px)}}
+    @keyframes gla_k{0%,88%,100%{transform:scaleY(1)}92%{transform:scaleY(.1)}}
+    @keyframes gla_l{0%,100%{opacity:.55}50%{opacity:1}}
+    .gla-b{animation:gla_b 4.4s ease-in-out infinite}
+    .gla-k{transform-box:fill-box;transform-origin:center;animation:gla_k 5.6s linear infinite}
+    .gla-l{animation:gla_l 2.6s ease-in-out infinite}
+  </style>
+  <!-- 기에디 프라임 노역자 (치비): 핏기 없는 창백한 얼굴, 짧게 민 머리, 기름 얼룩 묻은 회청색 작업복에 주황 반사띠, 목에 두른 낡은 천. 한 손에 작은 등, 다른 손엔 렌치. 지친 눈으로 천천히 숨쉬고 깜빡인다 -->
+  <ellipse cx="6" cy="17.45" rx="3.6" ry="0.55" fill="#1a1a1e" opacity="0.25"/>
+  <g class="gla-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="3.9" y="14.6" width="1.6" height="2.8" rx="0.5" fill="#4a5060"/><rect x="6.5" y="14.6" width="1.6" height="2.8" rx="0.5" fill="#4a5060"/>
+    <path d="M3.6 16.8 H5.7 V17.5 H3.4 Z M6.3 16.8 H8.4 L8.6 17.5 H6.3 Z" fill="#2a2a30"/>
+    <path d="M3.4 10.2 C3 12 3 13.8 3.4 15 H8.6 C9 13.8 9 12 8.6 10.2 Q6 9.4 3.4 10.2 Z" fill="#6a7484"/>
+    <path d="M3.2 12.6 H8.8" fill="none" stroke="#e0782a" stroke-width="0.6"/>
+    <path d="M6 10 V15" fill="none" stroke="#4a5262" stroke-width="0.3"/>
+    <rect x="5.4" y="9" width="1.2" height="1.4" rx="0.4" fill="#e6dcd6"/>
+    <path d="M4.4 9.8 Q6 10.8 7.6 9.8 L7.8 10.6 Q6 11.6 4.2 10.6 Z" fill="#8a7a6a"/>
+    <ellipse cx="3.3" cy="11.8" rx="0.75" ry="1.4" fill="#6a7484" transform="rotate(16 3.3 11.8)"/>
+    <ellipse cx="8.7" cy="11.8" rx="0.75" ry="1.4" fill="#6a7484" transform="rotate(-16 8.7 11.8)"/>
+    <circle cx="2.9" cy="13.2" r="0.5" fill="#e6dcd6"/><circle cx="9.1" cy="13.2" r="0.5" fill="#e6dcd6"/>
+    <path d="M9.1 13.6 L9.4 15.6 M8.9 15.4 L9.9 15.8" fill="none" stroke="#8a8a92" stroke-width="0.45"/>
+    <circle cx="6" cy="5.6" r="4.1" fill="#ece2dc"/>
+    <path d="M1.9 5.4 C2 2.6 3.8 1.4 6 1.4 C8.2 1.4 10 2.6 10.1 5.4 C9.4 4 8 3.2 6 3.2 C4 3.2 2.6 4 1.9 5.4 Z" fill="#8a8a8a"/>
+  </g>
+  <g transform="translate(2.9 15.4)"><path d="M-0.8 -1.6 H0.8 L0.6 0.6 H-0.6 Z" fill="#3a3a42" stroke="#5b4636" stroke-width="0.25"/><circle cy="-0.5" r="0.55" fill="#ffc46a" class="gla-l"/></g>
+  <g fill="#8a8a8a" opacity="0.5"><circle cx="3.4" cy="3.6" r="0.2"/><circle cx="4.4" cy="2.9" r="0.2"/><circle cx="5.6" cy="2.6" r="0.2"/><circle cx="6.8" cy="2.7" r="0.2"/><circle cx="8" cy="3.1" r="0.2"/></g>
+  <g transform="translate(4.4 6.2)"><g class="gla-k"><ellipse rx="0.46" ry="0.5" fill="#3d2b22"/><circle cx="0.14" cy="-0.16" r="0.13" fill="#fff"/></g></g>
+  <g transform="translate(7.6 6.2)"><g class="gla-k"><ellipse rx="0.46" ry="0.5" fill="#3d2b22"/><circle cx="0.14" cy="-0.16" r="0.13" fill="#fff"/></g></g>
+  <path d="M3.8 5.4 L5 5.7 M8.2 5.4 L7 5.7" stroke="#6a6a6a" stroke-width="0.22"/>
+  <path d="M5.4 8 Q6 7.8 6.6 8" stroke="#8a5a4a" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+  <path d="M3.8 6.9 Q4.4 7.2 5 6.9 M7 6.9 Q7.6 7.2 8.2 6.9" stroke="#b8a8a8" stroke-width="0.18" fill="none"/>
+  <g fill="#2a2a30" opacity="0.45"><ellipse cx="8.2" cy="7.4" rx="0.5" ry="0.3"/><ellipse cx="4" cy="13.6" rx="0.5" ry="0.3"/><ellipse cx="7.4" cy="14.2" rx="0.4" ry="0.25"/></g>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "local": {"size": [960, 975], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "odyssey/nature/vent-chimney.svg", "at": [[420, 430], [540, 380], [480, 560], [300, 600], [640, 520]], "scale": 3.2},
+    {"use": "odyssey/nature/europa-life.svg", "at": [[360, 500], [600, 460], [400, 640], [560, 620], [240, 520], [700, 420]], "scale": 2.6},
+    {"use": "odyssey/structure/monolith.svg", "at": [820, 560], "scale": 3.4}
+  ],
+  "labels": [
+    {"text": {"ko": "열수 분출구 정원", "en": "Hydrothermal Vent Garden", "zh": "热泉喷口花园"}, "at": [480, 300], "size": 15, "color": "#3f464c", "info": {"emoji": "🌋", "kind": "지명", "title": {"ko": "열수 분출구 정원", "en": "Hydrothermal Vent Garden", "zh": "热泉喷口花园"}, "desc": {"ko": "아서 C. 클라크의 소설 『2010』은 유로파의 두꺼운 얼음 밑 바다에 따뜻한 물이 솟는 굴뚝이 있고, 그 둘레에 생명이 모여 산다고 그렸어요. 목성이 작은 태양이 된 뒤로 이 생명들은 빛을 향해 자라기 시작해요.", "en": "Arthur C. Clarke's novel 2010 imagined chimneys of warm water rising from the sea beneath Europa's thick ice, with life gathered around them. After Jupiter becomes a small sun, that life begins to grow toward the light.", "zh": "阿瑟·克拉克的小说《2010》描绘了木卫二厚冰层下的海洋里涌出温水的\"烟囱\"，生命就聚集在它们周围。木星变成小太阳后，这些生命开始向着光生长。"}}},
+    {"text": {"ko": "얼음 틈의 빛", "en": "Light Through the Ice", "zh": "冰缝透下的光"}, "at": [290, 120], "size": 11, "color": "#3f464c", "info": {"emoji": "✨", "kind": "지명", "title": {"ko": "얼음 틈의 빛", "en": "Light Through the Ice", "zh": "冰缝透下的光"}, "desc": {"ko": "얼음 천장이 갈라진 틈으로 희미한 빛이 비스듬히 내려와요. 깊은 바닷속에서 유일하게 하늘을 느낄 수 있는 곳이에요.", "en": "A faint light slants down through cracks in the icy ceiling — the only hint of sky this deep in the sea.", "zh": "微光从冰顶的裂缝斜斜地洒下来，是深海里唯一能感受到天空的地方。"}}},
+    {"text": {"ko": "깊은 해구", "en": "Deep Trench", "zh": "深海沟"}, "at": [480, 920], "size": 11, "color": "#3f464c", "info": {"emoji": "🕳️", "kind": "지명", "title": {"ko": "깊은 해구", "en": "Deep Trench", "zh": "深海沟"}, "desc": {"ko": "바다 밑바닥이 더 깊이 꺼져 내려간 골짜기예요. 유로파의 바다는 지구의 모든 바다를 합친 것보다 물이 많다고 해요.", "en": "A canyon where the sea floor drops away even deeper. Europa's ocean is thought to hold more water than all of Earth's oceans combined.", "zh": "海底更深地陷下去的峡谷。据说木卫二的海洋比地球所有海洋加起来的水还要多。"}}},
+    {"text": {"ko": "바닷속 모노리스", "en": "The Undersea Monolith", "zh": "海底石板"}, "at": [820, 460], "size": 11, "color": "#3f464c", "info": {"emoji": "⬛", "kind": "지명", "title": {"ko": "바닷속 모노리스", "en": "The Undersea Monolith", "zh": "海底石板"}, "desc": {"ko": "\"이 모든 세계는 너희의 것이다. 유로파만은 빼고. 그곳에는 내려앉지 마라.\" 모노리스는 유로파의 생명이 스스로 자라도록 조용히 지켜보고 있어요.", "en": "\"All these worlds are yours — except Europa. Attempt no landing there.\" The monolith quietly watches over Europa's life, letting it grow on its own.", "zh": "\"这些世界都是你们的——除了欧罗巴。不要试图在那里降落。\"石板静静守护着木卫二的生命，让它们自己成长。"}}}
+  ]
+}

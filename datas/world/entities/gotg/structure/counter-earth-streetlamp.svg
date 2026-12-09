@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 22">
+  <!-- 카운터-어스 시내 가로등: 1980년대 미국 도시풍 검은 쇠기둥, 굽은 팔 끝의 둥근 등갓, 기둥에 붙은 초록 도로 표지판과 빨간 소화전. 밤엔 등 아래가 노랗게 밝다 -->
+  <ellipse cx="4" cy="21.4" rx="3" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <ellipse cx="7.6" cy="20" rx="3.6" ry="1.2" fill="#ffe9a3" style="opacity: calc(var(--night, 0) * 0.6)"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.4 21.2 L3.6 4 Q3.8 1.6 6.4 1.6 L7.6 1.6" fill="none" stroke="#3a3f48" stroke-width="0.9"/>
+    <path d="M6.4 1.4 Q8.6 0.6 9.4 2.4 L6.4 2.6 Z" fill="#4a505a"/>
+    <rect x="1.4" y="7.6" width="4.6" height="1.6" rx="0.3" fill="#2e8a5a"/>
+    <path d="M2.4 20.4 L2.4 18.4 Q3 17.6 3.6 18.4 L3.6 20.4 Z" fill="#e2453a" stroke-width="0.35"/>
+    <rect x="2.6" y="20.6" width="2" height="0.8" rx="0.3" fill="#4a505a"/>
+  </g>
+  <ellipse cx="7.9" cy="2.6" rx="1.2" ry="0.4" fill="#fff6c8"/>
+  <path d="M2 8.4 L5.4 8.4" stroke="#fff" stroke-width="0.3"/>
+  <path d="M6.4 2.6 L9.4 2.4 L10 6 L5.8 6.2 Z" fill="#fff6c8" style="opacity: calc(var(--night, 0) * 0.45)"/>
+</svg>

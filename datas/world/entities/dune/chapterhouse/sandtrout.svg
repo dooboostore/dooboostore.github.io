@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 10"><style>
+    @keyframes cst_w{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-0.45px) scaleY(1.1)}}
+    @keyframes cst_f{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.82)}}
+    @keyframes cst_d{0%{transform:translate(0,0);opacity:.8}100%{transform:translate(-3px,-1px);opacity:0}}
+    @keyframes cst_e{0%,88%,100%{transform:scaleY(1)}92%{transform:scaleY(.2)}}
+    .cst-w{transform-box:fill-box;transform-origin:50% 100%;animation:cst_w 1.4s ease-in-out infinite}
+    .cst-w1{animation-delay:0s}.cst-w2{animation-delay:.2s}.cst-w3{animation-delay:.4s}.cst-w4{animation-delay:.6s}
+    .cst-f{transform-box:fill-box;transform-origin:50% 0;animation:cst_f 1.4s ease-in-out infinite}
+    .cst-d{animation:cst_d 1.4s ease-out infinite}.cst-d2{animation-delay:.7s}
+    .cst-e{transform-box:fill-box;transform-origin:center;animation:cst_e 5s linear infinite}
+  </style>
+  <!-- 모래송어: 어린 모래벌레의 앞 단계. 손바닥만 한 납작한 가죽 몸이 마디마다 차례로 들썩이며 모래를 기어간다.
+       몸 가장자리엔 반투명한 막(물을 감싸 쥐는 막)이 물결치고, 등엔 가죽 주름과 젖은 윤기, 둥근 앞머리엔 오므린 입과 작은 감각 점.
+       위는 밝은 모래색·아래는 짙은 가죽색 2톤, 꼬리 쪽엔 튀는 모래알 (오른쪽으로 간다) -->
+  <ellipse cx="12" cy="9.3" rx="11" ry="0.65" fill="#8a6a3a" opacity="0.25"/>
+  <g fill="#e8c88a"><circle cx="1.4" cy="8.5" r="0.4" class="cst-d"/><circle cx="2.2" cy="7.9" r="0.3" class="cst-d cst-d2"/><circle cx="1" cy="7.6" r="0.22" class="cst-d cst-d2"/></g>
+  <!-- 막: 몸 둘레의 반투명 지느러미 막, 물결친다 -->
+  <g class="cst-f"><path d="M0.9 9.2 Q2.2 8.4 3.6 9.3 Q5 8.5 6.6 9.3 Q8.2 8.5 9.9 9.3 Q11.6 8.5 13.3 9.3 Q15 8.5 16.7 9.3 Q18.4 8.5 20 9.3 Q21.6 8.6 23.4 9.2 Q23.4 9.8 22.6 9.8 Q12 10.1 1.6 9.8 Q0.8 9.7 0.9 9.2 Z" fill="#dcc6e6" opacity="0.75" stroke="#9a7fa8" stroke-width="0.25" stroke-linejoin="round"/></g>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <!-- 꼬리 쪽 → 머리 쪽 마디 4개, 뒤 마디가 앞 마디 밑으로 겹친다 -->
+    <g class="cst-w cst-w4"><path d="M2.2 9 C2.2 7.4 3.4 6.4 5 6.4 C6.6 6.4 7.6 7.4 7.6 9 Z" fill="#9a8270"/><path d="M2.6 8.9 C2.8 7.9 3.6 7.3 4.6 7.2" fill="none" stroke="#7d6656" stroke-width="0.3"/></g>
+    <g class="cst-w cst-w3"><path d="M6.2 9 C6 6.4 7.6 5.2 9.6 5.2 C11.6 5.2 12.6 6.6 12.6 9 Z" fill="#a88e7a"/></g>
+    <g class="cst-w cst-w2"><path d="M11 9 C10.8 6 12.6 4.7 14.6 4.7 C16.6 4.7 17.6 6.2 17.6 9 Z" fill="#b49a84"/></g>
+    <g class="cst-w cst-w1"><path d="M16 9 C15.8 6.2 17.4 5 19.2 5 C21.6 5 23.2 6.6 23.2 8.2 C23.2 8.7 23 9 22.6 9 Z" fill="#c0a48c"/></g>
+  </g>
+  <!-- 아랫배 그늘 (2톤) -->
+  <g fill="#7d6656" opacity="0.55">
+    <path d="M2.6 9 Q5 8 7.4 9 Z" class="cst-w cst-w4"/><path d="M6.6 9 Q9.6 7.8 12.4 9 Z" class="cst-w cst-w3"/><path d="M11.4 9 Q14.4 7.7 17.4 9 Z" class="cst-w cst-w2"/><path d="M16.4 9 Q19.6 7.8 22.8 8.9 Z" class="cst-w cst-w1"/>
+  </g>
+  <!-- 가죽 주름과 젖은 윤기 -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#7d6656" stroke-width="0.22" opacity="0.8">
+      <path d="M8.2 6.2 Q8.6 7 8.4 7.8 M10.4 6 Q10.8 6.8 10.6 7.6" class="cst-w cst-w3"/>
+      <path d="M13.2 5.6 Q13.6 6.5 13.4 7.4 M15.6 5.5 Q16 6.4 15.8 7.3" class="cst-w cst-w2"/>
+      <path d="M18 6 Q18.3 6.8 18.1 7.6" class="cst-w cst-w1"/>
+    </g>
+    <g stroke="#f4e6d6" stroke-width="0.45" opacity="0.9">
+      <path d="M3.4 7.2 Q4.2 6.8 5 6.9" class="cst-w cst-w4"/><path d="M7.4 6 Q8.8 5.5 10 5.8" class="cst-w cst-w3"/><path d="M12.2 5.4 Q13.8 4.9 15 5.3" class="cst-w cst-w2"/><path d="M17.2 5.7 Q18.6 5.3 19.8 5.6" class="cst-w cst-w1"/>
+    </g>
+  </g>
+  <!-- 앞머리: 오므린 입(방사 주름), 감각 점 둘 -->
+  <g class="cst-w cst-w1">
+    <ellipse cx="22.1" cy="7.7" rx="0.55" ry="0.45" fill="#6a4e44" stroke="#5b4636" stroke-width="0.25"/>
+    <path d="M22.1 7.25 V7.45 M22.6 7.7 H22.4 M22.1 8.15 V7.95 M21.6 7.7 H21.8" stroke="#e0c4b0" stroke-width="0.14" stroke-linecap="round"/>
+    <g class="cst-e" fill="#3d2b22"><circle cx="20.6" cy="6.5" r="0.2"/><circle cx="21.5" cy="6.2" r="0.17"/></g>
+    <ellipse cx="20.4" cy="7.6" rx="0.45" ry="0.22" fill="#ff9e9e" opacity="0.4"/>
+  </g>
+</svg>

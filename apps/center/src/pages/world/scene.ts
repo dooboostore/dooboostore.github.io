@@ -14,7 +14,7 @@
 //   - 무작위 배치(count+area)와 wander 는 avoid 구역(기본 water)에 들어가지 않는다. allow 구역(기본 bridge)은 예외.
 //   - wander 는 목적지뿐 아니라 가는 길 전체를 검사한다 → 강 건너편으로는 다리로만 건넌다.
 import { Text, tr } from './i18n';
-import { Behavior, Entity, EntityRegistry, parseSvg, prefixIds, SVGNS, useAt, Win } from './entity';
+import { Behavior, Entity, EntityRegistry, parseSvg, prefixIds, rasterSymbol, SVGNS, useAt, Win } from './entity';
 
 type XY = [number, number];
 type Vars = Record<string, string | string[]>;
@@ -235,7 +235,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
 
   const entities = await Promise.all(sector.placements.map((p) => reg.load(p.use)));
   // 모든 배치 개체: 현재 발 위치(pos)와 크기 — 화면 밖·너무 작게 보이는 것은 숨기고(컬링·LOD), 보이는 것만 깊이 정렬한다
-  type Item = { el: SVGGElement; use: string; moving: boolean; pos: () => XY; w: number; h: number; foot: XY; z: number; minPx: number; inWorld: boolean; shown: boolean };
+  type Item = { el: SVGGElement; use: string; moving: boolean; pos: () => XY; w: number; h: number; foot: XY; z: number; minPx: number; inWorld: boolean; shown: boolean; lodKey?: string; img?: SVGImageElement };
   const items: Item[] = [];
   const issues: string[] = [];
   const flying: { el: SVGGElement; z: number }[] = [];
@@ -406,12 +406,60 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
       }
     }
     placeTags();
+    lod();
     const vis = items.filter((it) => it.inWorld && it.shown).map((it) => ({ el: it.el, y: it.pos()[1] }));
     vis.sort((a, b) => a.y - b.y);
     let prev: Element | null = null;
     for (const { el } of vis) {
       if (prev && !(prev.compareDocumentPosition(el) & w.Node.DOCUMENT_POSITION_FOLLOWING)) worldL.insertBefore(el, prev.nextSibling);
       prev = el;
+    }
+  };
+  // 작게 보이는 개체(화면 높이 LOD_PX 미만)는 구운 비트맵으로. 걷는 방향(view)·불빛(--night)·색 변수가 바뀌면 다시 굽는다
+  const LOD_PX = 48;
+  const host = root.getRootNode() as Document | ShadowRoot;
+  const lod = () => {
+    if (!view) return; // 실내 화면 등 카메라 정보가 없으면 늘 벡터
+    const dpr = w.devicePixelRatio || 1;
+    for (const it of items) {
+      const u = it.el.querySelector('use');
+      if (!u) continue;
+      const onPx = it.h * px;
+      const want = it.shown && onPx < LOD_PX;
+      let key: string | undefined;
+      let style = '';
+      let hPx = 0;
+      if (want) {
+        const cs = w.getComputedStyle(it.el);
+        const night = Math.round(Number(cs.getPropertyValue('--night') || 0) * 4) / 4;
+        style = [...it.el.style].filter((k) => k.startsWith('--')).map((k) => `${k}:${it.el.style.getPropertyValue(k)}`).concat(`--night:${night}`, `--aurora:${cs.getPropertyValue('--aurora') || 0}`).join(';');
+        hPx = Math.min(256, 2 ** Math.ceil(Math.log2(Math.max(8, onPx * dpr))));
+        key = `${u.getAttribute('href')}|${style}|${hPx}`;
+      }
+      if (key === it.lodKey) continue;
+      it.lodKey = key;
+      if (!key) {
+        it.img?.remove();
+        it.img = undefined;
+        u.style.display = '';
+        it.el.classList.remove('lod');
+        continue;
+      }
+      rasterSymbol(w, host, u.getAttribute('href')!.slice(1), style, hPx).then((url) => {
+        if (!url || it.lodKey !== key || !alive) return;
+        const img = it.img ?? (doc.createElementNS(SVGNS, 'image') as SVGImageElement);
+        const n = (k: string) => Number(u.getAttribute(k));
+        img.setAttribute('x', String(n('x') - n('width') / 4));
+        img.setAttribute('y', String(n('y') - n('height') / 4));
+        img.setAttribute('width', String(n('width') * 1.5));
+        img.setAttribute('height', String(n('height') * 1.5));
+        img.setAttribute('preserveAspectRatio', 'none');
+        img.setAttribute('href', url);
+        if (!it.img) u.after(img);
+        it.img = img;
+        u.style.display = 'none';
+        it.el.classList.add('lod');
+      });
     }
   };
   update();

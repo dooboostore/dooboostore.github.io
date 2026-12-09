@@ -1,0 +1,15 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "jupiter/nature/great-red-spot.svg", "at": [537.6, 480.0], "scale": 10.4},
+    {"use": "jupiter/nature/white-oval.svg", "count": 2, "scale": 2.8, "behavior": {"type": "route", "path": "M1020 864 L-60 883", "dur": 140}},
+    {"use": "jupiter/nature/convective-plume.svg", "count": 3, "scale": 2.6, "behavior": {"type": "route", "path": "M-40 96 L1000 115", "dur": 100}},
+    {"use": "jupiter/vehicle/juno.svg", "count": 1, "scale": 2.8, "z": 40, "behavior": {"type": "route", "path": "M96 -60 C288 384 480 576 672 1020", "dur": 30, "rotate": "auto"}}
+  ],
+  "labels": [
+    {"text": {"ko": "대적점", "en": "Great Red Spot", "zh": "大红斑"}, "at": [538, 280], "size": 15, "info": {"emoji": "🔴", "kind": "지명", "title": {"ko": "대적점", "en": "Great Red Spot", "zh": "大红斑"}, "desc": {"ko": "지구보다 큰 거대한 고기압 폭풍이에요. 1830년대부터 꾸준히 관측됐고(어쩌면 1665년부터), 바깥 가장자리 바람은 시속 400km가 넘어요. 6일쯤에 한 바퀴씩 시계 반대 방향으로 돌아요. 붉은색이 어디서 오는지는 아직 확실하지 않아요.", "en": "A giant high-pressure storm bigger than Earth. It has been watched steadily since the 1830s (maybe since 1665), and winds at its outer edge top 400 km/h. It turns counterclockwise about once every six days. Where its red color comes from is still not certain.", "zh": "比地球还大的巨型高压风暴。从19世纪30年代起就一直有观测记录（也许从1665年起），外缘风速超过每小时400公里，大约六天逆时针转一圈。红色从哪里来至今还不确定。"}}},
+    {"text": {"ko": "줄어드는 폭풍", "en": "A Shrinking Storm", "zh": "正在缩小的风暴"}, "at": [738, 630], "size": 11, "info": {"emoji": "📏", "kind": "지명", "title": {"ko": "줄어드는 폭풍", "en": "A Shrinking Storm", "zh": "正在缩小的风暴"}, "desc": {"ko": "100여 년 전엔 지구 세 개가 들어갈 만큼 컸는데, 지금은 폭이 약 1만 6천km로 지구 하나 남짓이에요. 대신 위아래로 높아지고 더 둥글어지고 있어요. 주노는 이 폭풍의 뿌리가 구름 아래 300~500km까지 내려간다는 걸 쟀어요.", "en": "A century ago it was wide enough to hold three Earths; now it's about 16,000 km across, just over one Earth. It's becoming taller and rounder instead. Juno measured that its roots reach 300–500 km below the cloud tops.", "zh": "一百多年前它大得能装下三个地球，现在宽约1.6万公里，只比一个地球多一点。它正变得更高、更圆。朱诺号测出它的根部深入云顶以下300~500公里。"}}},
+    {"text": {"ko": "붉은점 홈", "en": "Red Spot Hollow", "zh": "红斑凹槽"}, "at": [278, 340], "size": 10, "info": {"emoji": "⚪", "kind": "지명", "title": {"ko": "붉은점 홈", "en": "Red Spot Hollow", "zh": "红斑凹槽"}, "desc": {"ko": "대적점이 띠를 밀어내 둘레에 생긴 하얀 테예요. 대적점이 작아지면서 홈도 같이 좁아져요.", "en": "The white rim around the Great Red Spot, where it shoves the surrounding belt aside. As the storm shrinks, the hollow narrows too.", "zh": "大红斑把周围的云带推开，在四周形成的白色环。风暴缩小时，凹槽也跟着变窄。"}}},
+    {"text": {"ko": "난류 꼬리", "en": "Turbulent Wake", "zh": "湍流尾迹"}, "at": [130, 520], "size": 10, "info": {"emoji": "🌀", "kind": "지명", "title": {"ko": "난류 꼬리", "en": "Turbulent Wake", "zh": "湍流尾迹"}, "desc": {"ko": "대적점 서쪽으로 끌리는 소용돌이 조각들이에요. 남적도띠의 바람이 폭풍을 스치며 찢겨 나가 작은 회오리가 줄줄이 생겨요.", "en": "The trail of swirling scraps dragged out west of the Great Red Spot. Winds of the South Equatorial Belt tear past the storm, spinning off rows of little eddies.", "zh": "拖在大红斑西侧的漩涡碎片。南赤道带的风擦过风暴被撕裂，形成一串串小旋涡。"}}}
+  ]
+}

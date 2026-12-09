@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 28"><style>
+    @keyframes spb_l{0%,100%{transform:rotate(-30deg)}50%{transform:rotate(30deg)}}
+    @keyframes spb_f{0%,100%{transform:skewX(0)}50%{transform:skewX(-10deg)}}
+    .spb-l{transform-box:view-box;transform-origin:30px 4.6px;animation:spb_l 7s ease-in-out infinite}
+    .spb-f{transform-box:fill-box;transform-origin:0 50%;animation:spb_f 2.6s ease-in-out infinite}
+  </style>
+  <!-- 살루사 세쿤더스 제국 감옥: 잿빛 바위 대지 위 낮고 육중한 돌 감방동, 쇠창살 좁은 창이 줄지어 있고 철문 위엔 코리노 사자 문장. 오른쪽 감시탑 꼭대기 탐조등이 천천히 좌우로 쓸고, 지붕엔 녹슨 안테나와 해진 깃발 -->
+  <ellipse cx="18" cy="27" rx="17" ry="1.2" fill="#3a2a2a" opacity="0.25"/>
+  <g class="spb-l" style="opacity:calc(0.2 + var(--night,0) * 0.6)"><path d="M30 4.6 L10 0 L12 9 Z" fill="#fff4c8" opacity="0.5"/></g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1 26.6 L2.2 12.4 L25 12.4 L26.2 26.6 Z" fill="#7a7470"/>
+    <rect x="1.4" y="10.6" width="24.6" height="2.4" rx="0.4" fill="#5e5854"/>
+    <path d="M10.8 26.6 V20 Q13.6 17.8 16.4 20 V26.6 Z" fill="#4a4a52"/>
+    <path d="M12 26.6 V20.4 M13.6 26.6 V19.4 M15.2 26.6 V20.4" fill="none" stroke="#2e2e36" stroke-width="0.35"/>
+    <rect x="27" y="7" width="6" height="19.6" rx="0.4" fill="#6a6460"/>
+    <rect x="26" y="5.6" width="8" height="2" rx="0.4" fill="#4e4844"/>
+    <path d="M26.6 5.6 V3.6 M33.4 5.6 V3.6 M26.4 3.6 H33.6" fill="none" stroke-width="0.4"/>
+    <rect x="28.6" y="3.2" width="2.8" height="2.6" rx="0.6" fill="#3a3a42"/>
+    <path d="M5 10.6 V6.4 M5 6.4 L3.6 5 M5 6.4 L6.4 5" fill="none" stroke="#8a6a4a" stroke-width="0.45"/>
+    <path d="M20 10.6 V5" fill="none" stroke-width="0.4"/>
+  </g>
+  <circle cx="30" cy="4.6" r="0.9" fill="#fff0a8" style="opacity:calc(0.5 + var(--night,0) * 0.5)"/>
+  <g fill="#2e2e36" stroke="#5b4636" stroke-width="0.3">
+    <rect x="3.6" y="15" width="2.2" height="3" rx="0.3"/><rect x="7.6" y="15" width="2.2" height="3" rx="0.3"/><rect x="17.6" y="15" width="2.2" height="3" rx="0.3"/><rect x="21.4" y="15" width="2.2" height="3" rx="0.3"/>
+    <rect x="28.8" y="10" width="2.4" height="2.8" rx="0.3"/><rect x="28.8" y="16.4" width="2.4" height="2.8" rx="0.3"/>
+  </g>
+  <g stroke="#9a9a9a" stroke-width="0.25"><path d="M4.3 15 V18 M5.1 15 V18 M8.3 15 V18 M9.1 15 V18 M18.3 15 V18 M19.1 15 V18 M22.1 15 V18 M22.9 15 V18 M29.6 10 V12.8 M30.4 10 V12.8"/></g>
+  <g fill="#ffd77a" style="opacity:calc(0.1 + var(--night,0) * 0.6)"><rect x="7.8" y="15.2" width="0.4" height="2.6"/><rect x="21.6" y="15.2" width="0.4" height="2.6"/><rect x="29" y="16.6" width="0.5" height="2.4"/></g>
+  <g transform="translate(13.6 15)"><circle r="1.6" fill="#e0b84a" stroke="#5b4636" stroke-width="0.3"/><path d="M-0.8 0.6 Q-0.9 -0.8 0.2 -1 Q1 -0.6 0.8 0.2 L0.2 0.8 Z" fill="#b8323a"/></g>
+  <g fill="#5e5854" opacity="0.7"><path d="M3 22 h3 M8 24 h2 M18 21.6 h3 M21 24.6 h3" stroke="#5e5854" stroke-width="0.4"/></g>
+  <path d="M20 5 L23.4 5.8 L20 6.8 Z" fill="#a8423a" stroke="#5b4636" stroke-width="0.25" class="spb-f"/>
+  <path d="M0 26.8 Q6 25.6 10 26.6 M26 26.6 Q31 25.8 36 26.8" stroke="#8a7a6a" stroke-width="0.5" fill="none"/>
+</svg>

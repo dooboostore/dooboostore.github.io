@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 22"><style>
+    @keyframes nc_ring{0%,100%{opacity:0.25}50%{opacity:1}}
+    @keyframes nc_orb{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.8px)}}
+    .nc-ring{animation:nc_ring 3s ease-in-out infinite}
+    .nc-r2{animation-delay:-1s}.nc-r3{animation-delay:-2s}
+    .nc-orb{animation:nc_orb 3.4s ease-in-out infinite}
+  </style>
+  <!-- 라마 '뉴욕'의 층층 원뿔 건물: 둥근 단 넷을 차곡차곡 쌓아 좁혀 올린 금속 탑. 단마다 빛 띠가 차례로 밝아졌다 꺼지고,
+       꼭대기 받침 위에 매끈한 은빛 공이 살짝 떠 있다 (벽 색은 배치마다 달라요) -->
+  <ellipse cx="10" cy="21.2" rx="8.4" ry="0.8" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#3e4450" stroke-width="0.4" stroke-linejoin="round">
+    <!-- 1단 -->
+    <path d="M1.4 21 L1.4 17.6 Q10 15.8 18.6 17.6 L18.6 21 Q10 22.2 1.4 21 Z" fill="var(--wall, #aeb6c4)"/>
+    <path d="M1.4 17.6 Q10 15.8 18.6 17.6 Q10 19.4 1.4 17.6 Z" fill="var(--wall, #aeb6c4)"/>
+    <!-- 2단 -->
+    <path d="M3.4 17.8 L3.4 13.8 Q10 12.4 16.6 13.8 L16.6 17.8 Q10 19 3.4 17.8 Z" fill="var(--wall, #aeb6c4)"/>
+    <path d="M3.4 13.8 Q10 12.4 16.6 13.8 Q10 15.2 3.4 13.8 Z" fill="var(--wall, #aeb6c4)"/>
+    <!-- 3단 -->
+    <path d="M5.4 14 L5.4 10.2 Q10 9.2 14.6 10.2 L14.6 14 Q10 15 5.4 14 Z" fill="var(--wall, #aeb6c4)"/>
+    <path d="M5.4 10.2 Q10 9.2 14.6 10.2 Q10 11.2 5.4 10.2 Z" fill="var(--wall, #aeb6c4)"/>
+    <!-- 4단 -->
+    <path d="M7.2 10.4 L7.2 7.2 Q10 6.6 12.8 7.2 L12.8 10.4 Q10 11 7.2 10.4 Z" fill="var(--wall, #aeb6c4)"/>
+    <path d="M7.2 7.2 Q10 6.6 12.8 7.2 Q10 7.8 7.2 7.2 Z" fill="var(--wall, #aeb6c4)"/>
+    <!-- 꼭대기 받침 -->
+    <path d="M9 7 L9.4 5.2 L10.6 5.2 L11 7 Z" fill="#8a93a2"/>
+  </g>
+  <!-- 오른쪽 그늘 · 왼쪽 빛 -->
+  <g fill="#2a3040" opacity="0.26">
+    <path d="M13 21.8 Q16 21.6 18.6 21 L18.6 17.6 Q16 18.4 13 18.6 Z"/>
+    <path d="M12.4 18.6 Q14.6 18.4 16.6 17.8 L16.6 13.8 Q14.6 14.6 12.4 14.7 Z"/>
+    <path d="M11.8 14.8 Q13.4 14.6 14.6 14 L14.6 10.2 Q13.4 10.9 11.8 11 Z"/>
+    <path d="M11.2 10.9 Q12.2 10.8 12.8 10.4 L12.8 7.2 Q12.2 7.6 11.2 7.7 Z"/>
+  </g>
+  <path d="M2.2 18.4 V20.4 M4.2 14.6 V17 M6.2 11 V13.4 M7.9 7.8 V9.8" stroke="#ffffff" stroke-width="0.5" opacity="0.5" stroke-linecap="round"/>
+  <!-- 단마다 빛 띠 (차례로) -->
+  <g fill="none" stroke="#bfe8ff" stroke-width="0.55" stroke-linecap="round">
+    <path class="nc-ring" d="M2 19.6 Q10 20.9 18 19.6"/>
+    <path class="nc-ring nc-r2" d="M4 16 Q10 17.2 16 16"/>
+    <path class="nc-ring nc-r3" d="M6 12.4 Q10 13.4 14 12.4"/>
+  </g>
+  <!-- 떠 있는 은빛 공 -->
+  <g class="nc-orb">
+    <circle cx="10" cy="3.2" r="2" fill="#d8dee8" stroke="#3e4450" stroke-width="0.4"/>
+    <path d="M8.8 2.4 Q9.4 1.6 10.4 1.6" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-linecap="round"/>
+  </g>
+</svg>

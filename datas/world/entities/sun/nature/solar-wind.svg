@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -16 16 32" data-foot="0.5 0.5"><style>
+    @keyframes swd_flow{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-24}}
+    @keyframes swd_glow{0%,100%{opacity:0.45}50%{opacity:0.9}}
+    .swd-f{stroke-dasharray:5 3 2 2;animation:swd_flow 1.6s linear infinite}
+    .swd-g{animation:swd_glow 2.4s ease-in-out infinite}
+  </style>
+  <!-- 태양풍 다발 (위에서 본 모습, 앞이 위쪽): 코로나 구멍의 열린 자기력선을 따라 초속 수백 km로 빠져나가는 플라스마 줄기. 끝이 흐트러진 빛 가닥 다발, 앞쪽(위)일수록 가늘고 성기며, 줄기마다 흐르는 알갱이(양성자·전자) -->
+  <path d="M0 15 C-4 8 -5 -2 -3 -15 L3 -15 C5 -2 4 8 0 15 Z" fill="#fff2c4" opacity="0.18" class="swd-g"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M0 14 C-1 6 -2 -4 -4 -15" stroke="#ffe08a" stroke-width="1.1" opacity="0.75"/>
+    <path d="M0 14 C0 6 0 -4 0 -15.5" stroke="#fff8dc" stroke-width="1.4"/>
+    <path d="M0 14 C1 6 2 -4 4 -15" stroke="#ffe08a" stroke-width="1.1" opacity="0.75"/>
+    <path d="M-1 12 C-3 4 -5 -6 -7 -13" stroke="#ffc864" stroke-width="0.6" opacity="0.55"/>
+    <path d="M1 12 C3 4 5 -6 7 -13" stroke="#ffc864" stroke-width="0.6" opacity="0.55"/>
+    <path d="M0 14 C-1 6 -2 -4 -4 -15" stroke="#ffffff" stroke-width="0.5" class="swd-f"/>
+    <path d="M0 14 C0 6 0 -4 0 -15.5" stroke="#ffffff" stroke-width="0.6" class="swd-f" style="animation-delay:-0.5s"/>
+    <path d="M0 14 C1 6 2 -4 4 -15" stroke="#ffffff" stroke-width="0.5" class="swd-f" style="animation-delay:-1s"/>
+  </g>
+  <!-- 뿌리 쪽 밝은 매듭 -->
+  <ellipse cx="0" cy="13.4" rx="2" ry="1.4" fill="#fff4c8" stroke="#e8a040" stroke-width="0.3"/>
+  <ellipse cx="-0.4" cy="13" rx="0.8" ry="0.5" fill="#ffffff"/>
+</svg>

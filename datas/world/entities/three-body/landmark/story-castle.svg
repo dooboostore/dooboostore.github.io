@@ -1,24 +1,167 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -7 60 65"><style>
-    @keyframes tb76e89657_0{0%,100%{transform:translate(14px,2px) rotate(-10deg) translate(-14px,-2px)}50%{transform:translate(14px,2px) rotate(10deg) translate(-14px,-2px)}}
-    .tb76e896570{transform-box:view-box;transform-origin:0 0;animation:tb76e89657_0 1.8s ease-in-out 0s infinite}
-    @keyframes tb76e89657_1{0%,100%{transform:translate(30px,2px) rotate(-10deg) translate(-30px,-2px)}50%{transform:translate(30px,2px) rotate(10deg) translate(-30px,-2px)}}
-    .tb76e896571{transform-box:view-box;transform-origin:0 0;animation:tb76e89657_1 1.8s ease-in-out 0.5s infinite}
-    @keyframes tb76e89657_2{0%,100%{transform:translate(46px,2px) rotate(-10deg) translate(-46px,-2px)}50%{transform:translate(46px,2px) rotate(10deg) translate(-46px,-2px)}}
-    .tb76e896572{transform-box:view-box;transform-origin:0 0;animation:tb76e89657_2 1.8s ease-in-out 0.9s infinite}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 76"><style>
+    @keyframes sp_bell{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+    @keyframes sp_ban{0%,100%{transform:skewY(-4deg) scaleX(1)}50%{transform:skewY(5deg) scaleX(0.92)}}
+    @keyframes sp_lan{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+    @keyframes sp_glow{0%,100%{opacity:0.45}50%{opacity:0.95}}
+    @keyframes sp_cloud{0%,100%{transform:translateX(-1.5px)}50%{transform:translateX(1.5px)}}
+    @keyframes sp_wave{0%,100%{transform:translateX(0)}50%{transform:translateX(-2px)}}
+    .sp-bell{transform-box:fill-box;transform-origin:50% 0;animation:sp_bell 2.6s ease-in-out infinite}
+    .sp-bell2{animation-delay:-1.3s}
+    .sp-ban{transform-box:fill-box;transform-origin:0 0;animation:sp_ban 3.4s ease-in-out infinite}
+    .sp-ban2{animation-delay:-1.7s}
+    .sp-lan{transform-box:fill-box;transform-origin:50% 0;animation:sp_lan 3s ease-in-out infinite}
+    .sp-glow{animation:sp_glow 2.8s ease-in-out infinite}
+    .sp-cloud{animation:sp_cloud 7s ease-in-out infinite}
+    .sp-wave{animation:sp_wave 4s ease-in-out infinite}
   </style>
-  <!-- 이야기 없는 왕국의 성: 동화 속 왕국의 연보랏빛 성. 보라·분홍 고깔 지붕 세 개 위로 깃발이 나부끼고, 아치 창마다 노란 불빛, 성문 앞 분홍 꽃 -->
-  <ellipse cx="30" cy="57" rx="29" ry="1.6" fill="#3b5a2e" opacity="0.22"/>
-  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M2 56 Q6 44 16 42 L44 42 Q54 44 58 56 Z" fill="#9cc87a"/>
-    <rect x="10" y="26" width="40" height="20" rx="1" fill="#f4ecf8"/>
-    <rect x="9" y="8" width="10" height="38" rx="1" fill="#ece0f4"/><rect x="41" y="8" width="10" height="38" rx="1" fill="#ece0f4"/><rect x="24" y="14" width="12" height="32" rx="1" fill="#f6eefa"/>
-    <path d="M8 8.6 L14 -2 L20 8.6 Z M40 8.6 L46 -2 L52 8.6 Z" fill="#7a6ac8"/><path d="M23 14.6 L30 2 L37 14.6 Z" fill="#c86aa8"/></g>
-  <g stroke="#5b4636" stroke-width="0.35" fill="#f4ecf8"><rect x="11" y="24.4" width="2.4" height="2" rx="0.3"/><rect x="15" y="24.4" width="2.4" height="2" rx="0.3"/><rect x="43" y="24.4" width="2.4" height="2" rx="0.3"/><rect x="47" y="24.4" width="2.4" height="2" rx="0.3"/></g>
-  <g fill="#ffe9a8" stroke="#5b4636" stroke-width="0.3"><path d="M12.8 17 L12.8 14.8 Q14.0 13.4 15.200000000000001 14.8 L15.200000000000001 17 Z"/><path d="M12.8 25 L12.8 22.8 Q14.0 21.4 15.200000000000001 22.8 L15.200000000000001 25 Z"/><path d="M44.8 17 L44.8 14.8 Q46.0 13.4 47.199999999999996 14.8 L47.199999999999996 17 Z"/><path d="M44.8 25 L44.8 22.8 Q46.0 21.4 47.199999999999996 22.8 L47.199999999999996 25 Z"/><path d="M28.8 23 L28.8 20.8 Q30.0 19.4 31.2 20.8 L31.2 23 Z"/><path d="M28.8 31 L28.8 28.8 Q30.0 27.4 31.2 28.8 L31.2 31 Z"/><path d="M16 35 L16 32.8 Q17.2 31.4 18.4 32.8 L18.4 35 Z"/><path d="M42 35 L42 32.8 Q43.2 31.4 44.4 32.8 L44.4 35 Z"/></g>
-  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M26 46 L26 38 Q30 33.6 34 38 L34 46 Z" fill="#8a5a6a"/></g><path d="M30 38 V46" stroke="#5b4636" stroke-width="0.3"/>
-  <g fill="#ffb3c8"><circle cx="20" cy="45" r="0.9"/><circle cx="40" cy="45" r="0.9"/><circle cx="22.4" cy="45.6" r="0.7"/><circle cx="37.6" cy="45.6" r="0.7"/></g>
-  <path d="M14 -2 L14 -6 M30 2 L30 -4 M46 -2 L46 -6" stroke="#5b4636" stroke-width="0.35"/>
-  <g class="tb76e896570"><path d="M14 -6 L17.4 -5.2 L14 -4 Z" fill="#f2c84b" stroke="#5b4636" stroke-width="0.2"/></g>
-  <g class="tb76e896571"><path d="M30 -4 L33.4 -3.2 L30 -2 Z" fill="#9fd0f0" stroke="#5b4636" stroke-width="0.2"/></g>
-  <g class="tb76e896572"><path d="M46 -6 L49.4 -5.2 L46 -4 Z" fill="#f2c84b" stroke="#5b4636" stroke-width="0.2"/></g>
-  <path d="M10 8.4 L14 1.4 M24 14.4 L30 4" stroke="#fff" stroke-width="0.5" opacity="0.35"/>
+  <!-- 이야기 없는 왕국의 궁전 (정면): 흰 대리석 두 단 기단 위의 두 겹 처마 궁전.
+       청록 유리기와 지붕은 처마 끝이 하늘로 휘어 오르고, 용마루 양 끝엔 금빛 치미, 처마 모서리마다 작은 풍경(종)이 흔들린다.
+       붉은 기둥 여섯 사이로 금빛 창살문, 처마 밑엔 청·녹·금 단청 공포와 붉은 등롱. 위층 현판엔 아무 글자도 없다 — '이야기가 없는' 왕국이라서.
+       기단 앞면엔 물결 무늬(바닷물과 바위)가 새겨져 있어, 먹보 바다 한가운데 떠 있는 섬나라임을 보여 준다. 계단 아래 돌사자 한 쌍, 양옆 비단 깃발 -->
+  <defs>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fb0a6"/><stop offset="1" stop-color="#2f7d79"/></linearGradient>
+    <linearGradient id="col" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d8513f"/><stop offset="0.45" stop-color="#ee7a5f"/><stop offset="1" stop-color="#b53b2e"/></linearGradient>
+  </defs>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 상서로운 구름 (뒤에 천천히) -->
+    <g class="sp-cloud" fill="#ffffff" fill-opacity="0.85" stroke="#c9b9d6" stroke-width="0.4">
+      <path d="M4 10 q0 -3 3 -3 q1 -3 4 -2 q3 -1 4 2 q3 0 3 3 Z"/>
+      <path d="M8 8.4 q1.4 -1.4 2.8 0" fill="none"/>
+      <path d="M76 6 q0 -3 3 -3 q1 -3 4 -2 q3 -1 4 2 q3 0 3 3 Z"/>
+      <path d="M82 4.4 q1.4 -1.4 2.8 0" fill="none"/>
+    </g>
+
+    <!-- 비단 깃발 둘 -->
+    <path d="M8 18 V66 M88 18 V66" fill="none" stroke-width="0.7"/>
+    <circle cx="8" cy="17.4" r="0.9" fill="#e8b84a"/><circle cx="88" cy="17.4" r="0.9" fill="#e8b84a"/>
+    <path class="sp-ban" d="M8.3 19 L15 19.6 Q16 26 14.6 34 L12.4 31.6 L10.2 34.4 Q9.4 26 8.3 19 Z" fill="#f2c75c"/>
+    <path class="sp-ban sp-ban2" d="M87.7 19 L81 19.6 Q80 26 81.4 34 L83.6 31.6 L85.8 34.4 Q86.6 26 87.7 19 Z" fill="#f2c75c"/>
+
+    <!-- 아래 기단 (앞면 물결 무늬) -->
+    <rect x="4" y="64" width="88" height="10" rx="0.8" fill="#efe8da"/>
+    <rect x="4" y="64" width="88" height="1.8" fill="#fbf8f1"/>
+    <!-- 위 기단 -->
+    <rect x="13" y="56" width="70" height="8.6" rx="0.6" fill="#f4eee2"/>
+    <rect x="13" y="56" width="70" height="1.6" fill="#fdfbf6"/>
+  </g>
+  <!-- 기단 앞면: 바닷물 물결 (출렁) + 바위 -->
+  <clipPath id="base1"><rect x="4.3" y="66" width="87.4" height="7.7"/></clipPath>
+  <g clip-path="url(#base1)">
+    <g class="sp-wave" fill="none" stroke-linecap="round">
+      <path d="M2 71 q2 -2.4 4 0 q2 2.4 4 0 q2 -2.4 4 0 q2 2.4 4 0 q2 -2.4 4 0 q2 2.4 4 0 q2 -2.4 4 0 q2 2.4 4 0 q2 -2.4 4 0 q2 2.4 4 0 q2 -2.4 4 0 q2 2.4 4 0 q2 -2.4 4 0 q2 2.4 4 0 q2 -2.4 4 0 q2 2.4 4 0 q2 -2.4 4 0 q2 2.4 4 0 q2 -2.4 4 0 q2 2.4 4 0 q2 -2.4 4 0 q2 2.4 4 0 q2 -2.4 4 0 q2 2.4 4 0" stroke="#5b9bd0" stroke-width="0.9"/>
+      <path d="M0 73.6 q2 -2 4 0 q2 2 4 0 q2 -2 4 0 q2 2 4 0 q2 -2 4 0 q2 2 4 0 q2 -2 4 0 q2 2 4 0 q2 -2 4 0 q2 2 4 0 q2 -2 4 0 q2 2 4 0 q2 -2 4 0 q2 2 4 0 q2 -2 4 0 q2 2 4 0 q2 -2 4 0 q2 2 4 0 q2 -2 4 0 q2 2 4 0 q2 -2 4 0 q2 2 4 0 q2 -2 4 0 q2 2 4 0" stroke="#86bfe6" stroke-width="0.7"/>
+    </g>
+    <g fill="#c9bfae" stroke="#5b4636" stroke-width="0.35">
+      <path d="M10 74 L12 68.4 L14.4 70 L16 67.6 L18 74 Z"/>
+      <path d="M78 74 L80 67.6 L82 69.6 L84.2 68 L86 74 Z"/>
+    </g>
+    <path d="M6 68 q1.2 -1.2 2.4 0 M22 68.4 q1.2 -1.2 2.4 0 M66 68.4 q1.2 -1.2 2.4 0 M88 68 q1.2 -1.2 2.4 0" fill="none" stroke="#ffffff" stroke-width="0.6" stroke-linecap="round"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="4" y="64" width="88" height="10" rx="0.8" fill="none"/>
+    <!-- 위 기단 난간 (돌기둥 머리) -->
+    <path d="M13 57.4 H83" fill="none" stroke-width="0.35"/>
+    <path d="M16 56 V54.6 M20 56 V54.6 M24 56 V54.6 M28 56 V54.6 M32 56 V54.6 M36 56 V54.6 M60 56 V54.6 M64 56 V54.6 M68 56 V54.6 M72 56 V54.6 M76 56 V54.6 M80 56 V54.6" fill="none" stroke-width="0.9"/>
+    <path d="M14 54.9 H38 M58 54.9 H82" fill="none" stroke-width="0.4"/>
+    <!-- 위 기단 앞면 구름 새김 -->
+    <path d="M18 61 q1.4 -1.6 2.8 0 q1.4 1.6 2.8 0 M28 61 q1.4 -1.6 2.8 0 q1.4 1.6 2.8 0 M62 61 q1.4 -1.6 2.8 0 q1.4 1.6 2.8 0 M72 61 q1.4 -1.6 2.8 0 q1.4 1.6 2.8 0" fill="none" stroke="#c9bfae" stroke-width="0.5"/>
+
+    <!-- 가운데 계단 + 구름 새긴 답도 -->
+    <path d="M39 56 L57 56 L59 74 L37 74 Z" fill="#f8f4ec"/>
+    <path d="M38.8 58 H57.2 M38.6 60 H57.4 M38.4 62 H57.6 M38.2 64 H57.8 M38 66 H58 M37.8 68 H58.2 M37.6 70 H58.4 M37.4 72 H58.6" fill="none" stroke="#c9bfae" stroke-width="0.35"/>
+    <path d="M45 56 L51 56 L51.6 74 L44.4 74 Z" fill="#ece4d4"/>
+    <path d="M46.4 60 q1.6 -2 3.2 0 q-1.6 1.6 -3.2 0 M46 66 q2 -2.2 4 0 q-2 1.8 -4 0 M46.4 71 q1.6 -1.8 3.2 0" fill="none" stroke="#b9ad98" stroke-width="0.4"/>
+
+    <!-- 돌사자 한 쌍 -->
+    <g fill="#ddd5c6">
+      <rect x="32" y="61" width="4.6" height="3.4" rx="0.4"/>
+      <path d="M32.6 61 Q32 57.6 33.6 56.8 Q35.6 56 36.4 58 Q37 59.4 36 61 Z"/>
+      <rect x="59.4" y="61" width="4.6" height="3.4" rx="0.4"/>
+      <path d="M63.4 61 Q64 57.6 62.4 56.8 Q60.4 56 59.6 58 Q59 59.4 60 61 Z"/>
+    </g>
+    <path d="M33.4 58 q0.8 -0.8 1.6 0 M61 58 q0.8 -0.8 1.6 0" fill="none" stroke-width="0.35"/>
+    <circle cx="34.8" cy="58.4" r="0.3" fill="#5b4636" stroke="none"/><circle cx="61.2" cy="58.4" r="0.3" fill="#5b4636" stroke="none"/>
+
+    <!-- 본전 벽·기둥 -->
+    <rect x="22" y="35" width="52" height="21" fill="#8f2f2a"/>
+    <!-- 창살문 (금빛 격자) -->
+    <g fill="#f2c75c" stroke-width="0.35">
+      <rect x="41.6" y="38" width="5.6" height="18"/><rect x="48.8" y="38" width="5.6" height="18"/>
+      <rect x="33.6" y="38" width="5.8" height="18"/><rect x="56.6" y="38" width="5.8" height="18"/>
+      <rect x="25.6" y="40" width="5.8" height="9"/><rect x="64.6" y="40" width="5.8" height="9"/>
+    </g>
+    <path d="M41.6 41 H47.2 M41.6 44 H47.2 M41.6 47 H47.2 M41.6 50 H47.2 M44.4 38 V51 M48.8 41 H54.4 M48.8 44 H54.4 M48.8 47 H54.4 M48.8 50 H54.4 M51.6 38 V51
+             M33.6 41 H39.4 M33.6 44 H39.4 M33.6 47 H39.4 M36.5 38 V50 M56.6 41 H62.4 M56.6 44 H62.4 M56.6 47 H62.4 M59.5 38 V50
+             M25.6 43 H31.4 M25.6 46 H31.4 M28.5 40 V49 M64.6 43 H70.4 M64.6 46 H70.4 M67.5 40 V49" fill="none" stroke="#b5832a" stroke-width="0.35"/>
+    <path d="M41.6 51 H47.2 M48.8 51 H54.4 M33.6 50 H39.4 M56.6 50 H62.4" fill="none" stroke-width="0.35"/>
+    <circle cx="46.6" cy="47" r="0.45" fill="#e8b84a"/><circle cx="49.4" cy="47" r="0.45" fill="#e8b84a"/>
+    <!-- 붉은 기둥 여섯 -->
+    <g fill="url(#col)">
+      <rect x="22.4" y="35" width="2.4" height="21"/><rect x="31" y="35" width="2.4" height="21"/><rect x="39.4" y="35" width="2.4" height="21"/>
+      <rect x="54.2" y="35" width="2.4" height="21"/><rect x="62.6" y="35" width="2.4" height="21"/><rect x="71.2" y="35" width="2.4" height="21"/>
+    </g>
+    <g fill="#e8dcc6" stroke-width="0.35">
+      <rect x="22" y="54.8" width="3.2" height="1.4" rx="0.4"/><rect x="30.6" y="54.8" width="3.2" height="1.4" rx="0.4"/><rect x="39" y="54.8" width="3.2" height="1.4" rx="0.4"/>
+      <rect x="53.8" y="54.8" width="3.2" height="1.4" rx="0.4"/><rect x="62.2" y="54.8" width="3.2" height="1.4" rx="0.4"/><rect x="70.8" y="54.8" width="3.2" height="1.4" rx="0.4"/>
+    </g>
+    <!-- 아래 처마 밑 단청 공포 -->
+    <rect x="21" y="33" width="54" height="2.6" fill="#2f6f8f"/>
+    <path d="M23 33 V35.6 M26 33 V35.6 M29 33 V35.6 M32 33 V35.6 M35 33 V35.6 M38 33 V35.6 M41 33 V35.6 M44 33 V35.6 M47 33 V35.6 M50 33 V35.6 M53 33 V35.6 M56 33 V35.6 M59 33 V35.6 M62 33 V35.6 M65 33 V35.6 M68 33 V35.6 M71 33 V35.6" fill="none" stroke="#7fc6b6" stroke-width="0.5"/>
+    <path d="M21 34.3 H75" fill="none" stroke="#f2c75c" stroke-width="0.45"/>
+
+    <!-- 위층 벽 -->
+    <rect x="30" y="20" width="36" height="8" fill="#8f2f2a"/>
+    <g fill="#f2c75c" stroke-width="0.3"><rect x="32.6" y="23" width="6" height="4"/><rect x="57.4" y="23" width="6" height="4"/></g>
+    <path d="M32.6 25 H38.6 M35.6 23 V27 M57.4 25 H63.4 M60.4 23 V27" fill="none" stroke="#b5832a" stroke-width="0.3"/>
+    <rect x="29" y="20" width="38" height="2" fill="#2f6f8f"/>
+    <path d="M31 20 V22 M34 20 V22 M37 20 V22 M40 20 V22 M56 20 V22 M59 20 V22 M62 20 V22 M65 20 V22" fill="none" stroke="#7fc6b6" stroke-width="0.45"/>
+    <!-- 빈 현판 (글자가 없는 왕국) -->
+    <rect x="41.4" y="21.4" width="13.2" height="5.6" rx="0.5" fill="#24456b"/>
+    <rect x="42.4" y="22.3" width="11.2" height="3.8" rx="0.3" fill="#2f5a86" stroke="#f2c75c" stroke-width="0.45"/>
+
+    <!-- 아래 지붕 (청록 유리기와, 처마 끝이 휘어 오름) -->
+    <path d="M10 29 Q14 33.2 20.6 33.6 L75.4 33.6 Q82 33.2 86 29 Q80.4 30.6 74.6 27.2 L21.4 27.2 Q15.6 30.6 10 29 Z" fill="url(#roof)"/>
+  </g>
+  <path d="M22.0 27.6 L20.0 33 M24.6 27.6 L22.8 33 M27.2 27.6 L25.6 33 M29.8 27.6 L28.4 33 M32.4 27.6 L31.2 33 M35.0 27.6 L34.0 33 M37.6 27.6 L36.8 33 M40.2 27.6 L39.6 33 M42.8 27.6 L42.4 33 M45.4 27.6 L45.2 33 M48.0 27.6 L48.0 33 M50.6 27.6 L50.8 33 M53.2 27.6 L53.6 33 M55.8 27.6 L56.4 33 M58.4 27.6 L59.2 33 M61.0 27.6 L62.0 33 M63.6 27.6 L64.8 33 M66.2 27.6 L67.6 33 M68.8 27.6 L70.4 33 M71.4 27.6 L73.2 33 M74.0 27.6 L76.0 33" fill="none" stroke="#256663" stroke-width="0.45" stroke-linecap="round"/>
+  <path d="M12.4 30.4 Q16 32.6 20.6 32.8 L75.4 32.8 Q80 32.6 83.6 30.4" fill="none" stroke="#9fe0d4" stroke-width="0.5" stroke-linecap="round" opacity="0.8"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M21 27.2 H75" fill="none" stroke="#e8b84a" stroke-width="1"/>
+
+    <!-- 위 지붕 (팔작지붕, 용마루 + 금빛 치미) -->
+    <path d="M17 16.2 Q21 20.2 27 20.6 L69 20.6 Q75 20.2 79 16.2 Q74 17.4 70 14.4 L62.4 7.8 L33.6 7.8 L26 14.4 Q22 17.4 17 16.2 Z" fill="url(#roof)"/>
+  </g>
+  <path d="M34.0 8.2 L27.0 20 M36.0 8.2 L30.0 20 M38.0 8.2 L33.0 20 M40.0 8.2 L36.0 20 M42.0 8.2 L39.0 20 M44.0 8.2 L42.0 20 M46.0 8.2 L45.0 20 M48.0 8.2 L48.0 20 M50.0 8.2 L51.0 20 M52.0 8.2 L54.0 20 M54.0 8.2 L57.0 20 M56.0 8.2 L60.0 20 M58.0 8.2 L63.0 20 M60.0 8.2 L66.0 20 M62.0 8.2 L69.0 20" fill="none" stroke="#256663" stroke-width="0.45" stroke-linecap="round"/>
+  <path d="M19.4 17.6 Q23 19.6 27 19.8 L69 19.8 Q73 19.6 76.6 17.6" fill="none" stroke="#9fe0d4" stroke-width="0.5" stroke-linecap="round" opacity="0.8"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 내림마루 (금빛) -->
+    <path d="M33.6 7.8 L26 14.4 Q22 17.4 17 16.2 M62.4 7.8 L70 14.4 Q74 17.4 79 16.2" fill="none" stroke="#e8b84a" stroke-width="1.1"/>
+    <!-- 용마루 + 치미 -->
+    <rect x="32.4" y="6" width="31.2" height="2.2" rx="0.6" fill="#e8b84a"/>
+    <path d="M32.6 6.4 Q30 6.4 30 3.6 Q30 1.4 32.4 1.6 Q31.4 2.6 32.2 3.6 Q33.6 2.6 34.4 4 Q34.4 6 32.6 6.4 Z" fill="#f2c75c"/>
+    <path d="M63.4 6.4 Q66 6.4 66 3.6 Q66 1.4 63.6 1.6 Q64.6 2.6 63.8 3.6 Q62.4 2.6 61.6 4 Q61.6 6 63.4 6.4 Z" fill="#f2c75c"/>
+    <!-- 용마루 가운데 보주 -->
+    <path d="M48 2.4 L49.4 6 L46.6 6 Z" fill="#f2c75c"/><circle cx="48" cy="2.2" r="1.1" fill="#ff8a6a"/>
+
+    <!-- 처마 끝 풍경 (흔들) -->
+    <g class="sp-bell"><path d="M17.4 16.4 V17.8" fill="none" stroke-width="0.35"/><path d="M16.6 17.8 Q17.4 16.8 18.2 17.8 L18.4 19.4 H16.4 Z" fill="#e8b84a" stroke-width="0.35"/></g>
+    <g class="sp-bell sp-bell2"><path d="M78.6 16.4 V17.8" fill="none" stroke-width="0.35"/><path d="M77.8 17.8 Q78.6 16.8 79.4 17.8 L79.6 19.4 H77.6 Z" fill="#e8b84a" stroke-width="0.35"/></g>
+    <g class="sp-bell sp-bell2"><path d="M10.4 29.2 V30.6" fill="none" stroke-width="0.35"/><path d="M9.6 30.6 Q10.4 29.6 11.2 30.6 L11.4 32.2 H9.4 Z" fill="#e8b84a" stroke-width="0.35"/></g>
+    <g class="sp-bell"><path d="M85.6 29.2 V30.6" fill="none" stroke-width="0.35"/><path d="M84.8 30.6 Q85.6 29.6 86.4 30.6 L86.6 32.2 H84.6 Z" fill="#e8b84a" stroke-width="0.35"/></g>
+
+    <!-- 붉은 등롱 둘 (흔들, 불빛) -->
+    <g class="sp-lan">
+      <path d="M28.4 35.6 V37" fill="none" stroke-width="0.35"/>
+      <ellipse cx="28.4" cy="39.2" rx="2.2" ry="2.4" fill="#e2483a"/>
+      <rect x="27.2" y="36.6" width="2.4" height="0.7" rx="0.2" fill="#e8b84a" stroke-width="0.3"/><rect x="27.2" y="41.2" width="2.4" height="0.7" rx="0.2" fill="#e8b84a" stroke-width="0.3"/>
+      <path d="M28.4 41.9 V43.6" fill="none" stroke="#e8b84a" stroke-width="0.5"/>
+      <ellipse cx="28.4" cy="39.2" rx="1" ry="1.6" fill="#ffd36e" stroke="none" class="sp-glow"/>
+    </g>
+    <g class="sp-lan" style="animation-delay:-1.5s">
+      <path d="M67.6 35.6 V37" fill="none" stroke-width="0.35"/>
+      <ellipse cx="67.6" cy="39.2" rx="2.2" ry="2.4" fill="#e2483a"/>
+      <rect x="66.4" y="36.6" width="2.4" height="0.7" rx="0.2" fill="#e8b84a" stroke-width="0.3"/><rect x="66.4" y="41.2" width="2.4" height="0.7" rx="0.2" fill="#e8b84a" stroke-width="0.3"/>
+      <path d="M67.6 41.9 V43.6" fill="none" stroke="#e8b84a" stroke-width="0.5"/>
+      <ellipse cx="67.6" cy="39.2" rx="1" ry="1.6" fill="#ffd36e" stroke="none" class="sp-glow"/>
+    </g>
+  </g>
 </svg>

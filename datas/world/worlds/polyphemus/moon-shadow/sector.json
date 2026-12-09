@@ -1,0 +1,13 @@
+{
+  "local": {"size": [960, 965], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "avatar/space/pandora.svg", "at": [800, 300], "scale": 3.4, "z": 60},
+    {"use": "avatar/space/polyphemus-moon.svg", "at": [180, 820], "scale": 2.6, "z": 50},
+    {"use": "avatar/space/venture-star.svg", "count": 1, "scale": 2.6, "behavior": {"type": "route", "rotate": "auto", "path": "M-40 520 C200 480 420 560 620 520 C780 488 880 420 1000 380", "dur": 110}}
+  ],
+  "labels": [
+    {"text": {"ko": "위성 그림자", "en": "Moon Shadows", "zh": "卫星的影子"}, "at": [600, 300], "size": 14, "color": "#3f464c", "info": {"emoji": "🌑", "kind": "지명", "title": {"ko": "위성 그림자", "en": "Moon Shadows", "zh": "卫星的影子"}, "desc": {"ko": "판도라와 이웃 위성들이 해를 가리면 폴리페무스의 구름 위에 둥글고 검은 그림자가 생겨 천천히 미끄러져 가요. 그 그림자 아래 판도라에선 한낮에도 해가 가려지는 일식이 일어나요.", "en": "When Pandora and its sister moons pass before the sun, round dark shadows slide slowly across Polyphemus's clouds — and beneath each, a midday eclipse darkens the moon's sky.", "zh": "潘多拉和邻近卫星挡住太阳时，波吕斐摩斯的云层上会出现圆圆的黑影，缓缓滑过。在那影子之下，潘多拉白天也会发生日食。"}}},
+    {"text": {"ko": "줄무늬 구름 띠", "en": "Banded Clouds", "zh": "条纹云带"}, "at": [480, 120], "size": 11, "color": "#3f464c", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "줄무늬 구름 띠", "en": "Banded Clouds", "zh": "条纹云带"}, "desc": {"ko": "폴리페무스는 토성 같은 가스 행성이에요. 바람 방향이 서로 반대인 띠들이 엇갈려 흐르며 청록빛 줄무늬를 만들어요.", "en": "Polyphemus is a gas giant like Saturn. Its bands, each blowing the opposite way to its neighbour, flow past one another in teal stripes.", "zh": "波吕斐摩斯是像土星一样的气态巨行星，风向相反的云带交错流动，形成青绿色的条纹。"}}},
+    {"text": {"ko": "판도라", "en": "Pandora", "zh": "潘多拉"}, "at": [800, 200], "size": 12, "color": "#3f464c", "info": {"emoji": "🌍", "kind": "지명", "title": {"ko": "판도라", "en": "Pandora", "zh": "潘多拉"}, "desc": {"ko": "폴리페무스를 도는 위성들 가운데 하나로, 나비족과 수많은 생명이 사는 푸른 숲의 세계예요.", "en": "One of the moons circling Polyphemus — the blue forest world home to the Na'vi and countless other lives.", "zh": "环绕波吕斐摩斯的卫星之一，是纳美人和无数生命居住的蓝色森林世界。"}}}
+  ]
+}

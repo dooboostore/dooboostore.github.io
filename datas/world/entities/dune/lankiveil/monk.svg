@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13 18"><style>
+    @keyframes lmo_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.2px)}}
+    @keyframes lmo_k{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+    @keyframes lmo_r{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+    @keyframes lmo_h{0%,100%{opacity:0;transform:translate(0,0) scale(.5)}30%{opacity:.8}80%{opacity:0;transform:translate(1px,-2px) scale(1.4)}}
+    .lmo-b{animation:lmo_b 4.2s ease-in-out infinite}
+    .lmo-k{transform-box:fill-box;transform-origin:center;animation:lmo_k 5s linear infinite}
+    .lmo-r{transform-box:fill-box;transform-origin:center;animation:lmo_r 6s linear infinite}
+    .lmo-h{transform-box:fill-box;transform-origin:center;animation:lmo_h 3.2s ease-out infinite}
+  </style>
+  <!-- 랑키벨 수도승 (치비): 둥글게 민 머리, 진홍 겉옷을 한쪽 어깨에 두르고 안엔 주황 속옷, 위에 털 조끼를 덧입었다. 한 손엔 손잡이 기도 바퀴가 천천히 돌고, 다른 손엔 염주. 추운 산 공기에 하얀 입김이 피어오르며 온화하게 깜빡인다 -->
+  <ellipse cx="6.5" cy="17.45" rx="3.8" ry="0.55" fill="#2e4a3a" opacity="0.22"/>
+  <g class="lmo-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.6 10.2 C3 12.6 2.6 15 2.6 17 Q6.5 17.9 10.4 17 C10.4 15 10 12.6 9.4 10.2 Q6.5 9.4 3.6 10.2 Z" fill="#a8323a"/>
+    <path d="M4 10.4 L8.6 16.8 L10.2 16.6 C10 14 9.8 12 9.2 10.2 Z" fill="#e0782a"/>
+    <path d="M3.8 10.4 L5.4 12.4 L5 16.6 M9.2 10.4 L7.6 12.4" fill="none" stroke="#8a7a6a" stroke-width="0.3"/>
+    <path d="M3.7 10.4 C3.3 12 3.4 13.4 3.8 14.6 L5.2 14.4 L5.4 12.2 Z" fill="#c4a882"/>
+    <rect x="5.9" y="9.2" width="1.2" height="1.4" rx="0.4" fill="#d9a88a"/>
+    <ellipse cx="3.4" cy="12.4" rx="0.8" ry="1.5" fill="#a8323a" transform="rotate(16 3.4 12.4)"/>
+    <circle cx="3" cy="13.8" r="0.5" fill="#d9a88a"/>
+    <ellipse cx="9.6" cy="12.4" rx="0.8" ry="1.5" fill="#a8323a" transform="rotate(-24 9.6 12.4)"/>
+    <circle cx="10.2" cy="13.6" r="0.5" fill="#d9a88a"/>
+    <circle cx="6.5" cy="5.8" r="4" fill="#d9a88a"/>
+    <path d="M2.6 5.2 C3 2.8 4.6 1.8 6.5 1.8 C8.4 1.8 10 2.8 10.4 5.2 C9.6 3.8 8.2 3.2 6.5 3.2 C4.8 3.2 3.4 3.8 2.6 5.2 Z" fill="#7a6458" opacity="0.6"/>
+  </g>
+  <path d="M10.2 13.6 V10.6" stroke="#8a5e3a" stroke-width="0.4"/>
+  <g transform="translate(10.2 9.6)"><g class="lmo-r"><rect x="-0.9" y="-1" width="1.8" height="2" rx="0.4" fill="#e0b84a" stroke="#5b4636" stroke-width="0.3"/><path d="M-0.9 -0.3 H0.9 M-0.9 0.3 H0.9" stroke="#a8843a" stroke-width="0.2"/></g>
+    <path d="M0.9 -0.4 L1.8 -0.8" stroke="#5b4636" stroke-width="0.2"/><circle cx="1.9" cy="-0.8" r="0.25" fill="#5b4636"/></g>
+  <g fill="#6a3a2a"><circle cx="2.6" cy="14.4" r="0.22"/><circle cx="2.8" cy="14.9" r="0.22"/><circle cx="3.2" cy="15.2" r="0.22"/><circle cx="3.6" cy="15" r="0.22"/></g>
+  <g transform="translate(5 6.4)"><g class="lmo-k"><path d="M-0.5 0 Q0 0.45 0.5 0" stroke="#3d2b22" stroke-width="0.32" fill="none" stroke-linecap="round"/></g></g>
+  <g transform="translate(8 6.4)"><g class="lmo-k"><path d="M-0.5 0 Q0 0.45 0.5 0" stroke="#3d2b22" stroke-width="0.32" fill="none" stroke-linecap="round"/></g></g>
+  <path d="M5.8 8.3 Q6.5 8.8 7.2 8.3" stroke="#a0564a" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+  <ellipse cx="3.9" cy="7.6" rx="0.6" ry="0.32" fill="#ff8a8a" opacity="0.55"/><ellipse cx="9.1" cy="7.6" rx="0.6" ry="0.32" fill="#ff8a8a" opacity="0.55"/>
+  <circle cx="8" cy="8.8" r="0.6" fill="#fff" class="lmo-h"/>
+  <path d="M4 2.8 Q5.4 2 6.6 2" stroke="#fff" stroke-opacity="0.45" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

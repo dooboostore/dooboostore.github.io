@@ -1,16 +1,151 @@
 {
-  "local": {"size": [960, 600], "ground": "ground.svg"},
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
   "placements": [
-    {"use": "lesmis/structure/bishop-table.svg", "at": [480, 380], "scale": 6},
-    {"use": "lesmis/structure/silver-candlesticks.svg", "at": [650, 86], "scale": 3.2},
-    {"use": "lesmis/people/bishop-myriel.svg", "at": [330, 400], "scale": 3},
-    {"use": "lesmis/people/valjean-24601.svg", "at": [630, 410], "scale": 3},
-    {"use": "lesmis/people/baptistine.svg", "at": [420, 470], "scale": 3},
-    {"use": "lesmis/people/magloire.svg", "count": 1, "area": [600, 470, 240, 80], "scale": 3, "spacing": 8, "behavior": {"type": "wander", "speed": 10, "pause": [2, 9]}}
+    {
+      "use": "lesmis/structure/bishop-table.svg",
+      "at": [
+        480,
+        380
+      ],
+      "scale": 6
+    },
+    {
+      "use": "lesmis/structure/silver-candlesticks.svg",
+      "at": [
+        650,
+        86
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "lesmis/people/bishop-myriel.svg",
+      "at": [
+        330,
+        400
+      ],
+      "scale": 3
+    },
+    {
+      "use": "lesmis/people/valjean-24601.svg",
+      "at": [
+        630,
+        410
+      ],
+      "scale": 3
+    },
+    {
+      "use": "lesmis/people/baptistine.svg",
+      "at": [
+        420,
+        470
+      ],
+      "scale": 3
+    },
+    {
+      "use": "lesmis/people/magloire.svg",
+      "count": 1,
+      "area": [
+        600,
+        470,
+        240,
+        80
+      ],
+      "scale": 3,
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 10,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    }
   ],
   "labels": [
-    {"text": {"ko": "그날 밤의 식탁", "en": "The Table That Night", "zh": "那晚的餐桌"}, "at": [480, 230], "size": 12, "info": {"emoji": "🍞", "kind": "지명", "title": {"ko": "그날 밤의 식탁", "en": "The Table That Night", "zh": "那晚的餐桌"}, "desc": {"ko": "주교는 노란 통행증을 내미는 낯선 죄수를 \"손님\"이라 부르며 식탁에 앉히고, 귀한 손님에게만 꺼내는 은 식기를 놓으라 했어요. 장 발장은 열아홉 해 만에 처음으로 사람 대접을 받았어요.", "en": "The bishop called the stranger with the yellow passport \"monsieur\", sat him at the table and asked for the silver kept for honoured guests. For the first time in nineteen years Jean Valjean was treated as a man.", "zh": "主教称这个递出黄色通行证的陌生囚犯为“先生”，请他上桌，还吩咐摆上只给贵客用的银餐具。十九年来冉阿让第一次被当作人来对待。"}}},
-    {"text": {"ko": "벽난로 위 은촛대", "en": "Candlesticks on the Mantel", "zh": "壁炉上的银烛台"}, "at": [650, 30], "size": 11, "info": {"emoji": "🕯️", "kind": "지명", "title": {"ko": "벽난로 위 은촛대", "en": "Candlesticks on the Mantel", "zh": "壁炉上的银烛台"}, "desc": {"ko": "주교에게 남은 단 하나의 사치, 할머니께 물려받은 은촛대예요. 은 식기를 훔쳐 달아났다 붙잡혀 온 장 발장에게 주교는 \"왜 촛대는 두고 갔소?\"라며 이것까지 내주었어요. \"이 은으로 당신의 영혼을 하느님께 샀소.\"", "en": "The bishop's last luxury — silver candlesticks inherited from his grandmother. When Valjean was dragged back with the stolen silver, the bishop asked why he had left the candlesticks too, and gave them to him: \"With this silver I have bought your soul for God.\"", "zh": "主教唯一剩下的奢侈品，从祖母那里继承来的银烛台。冉阿让偷走银器被抓回来时，主教却问他“怎么把烛台落下了？”，连它也一并送给他：“我用这银子为上帝赎回了你的灵魂。”"}}},
-    {"text": {"ko": "침대 알코브", "en": "The Alcove Bed", "zh": "凹室里的床"}, "at": [110, 230], "size": 10, "info": {"emoji": "🛏️", "kind": "지명", "title": {"ko": "침대 알코브", "en": "The Alcove Bed", "zh": "凹室里的床"}, "desc": {"ko": "손님에게 내준 커튼 친 침대예요. 장 발장은 이 부드러운 침대에서 몇 시간 만에 깨어나, 찬장의 은 식기를 들고 어둠 속으로 사라졌어요.", "en": "The curtained bed given to the guest. After a few hours on its soft sheets Valjean woke, took the silver from the cupboard and slipped away into the dark.", "zh": "给客人睡的挂着帘子的床。冉阿让在这张柔软的床上睡了几个小时后醒来，拿走橱柜里的银器，消失在黑暗中。"}}}
+    {
+      "text": {
+        "ko": "그날 밤의 식탁",
+        "en": "The Table That Night",
+        "zh": "那晚的餐桌"
+      },
+      "at": [
+        480,
+        292
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🍞",
+        "kind": "지명",
+        "title": {
+          "ko": "그날 밤의 식탁",
+          "en": "The Table That Night",
+          "zh": "那晚的餐桌"
+        },
+        "desc": {
+          "ko": "주교는 노란 통행증을 내미는 낯선 죄수를 \"손님\"이라 부르며 식탁에 앉히고, 귀한 손님에게만 꺼내는 은 식기를 놓으라 했어요. 장 발장은 열아홉 해 만에 처음으로 사람 대접을 받았어요.",
+          "en": "The bishop called the stranger with the yellow passport \"monsieur\", sat him at the table and asked for the silver kept for honoured guests. For the first time in nineteen years Jean Valjean was treated as a man.",
+          "zh": "主教称这个递出黄色通行证的陌生囚犯为“先生”，请他上桌，还吩咐摆上只给贵客用的银餐具。十九年来冉阿让第一次被当作人来对待。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "벽난로 위 은촛대",
+        "en": "Candlesticks on the Mantel",
+        "zh": "壁炉上的银烛台"
+      },
+      "at": [
+        650,
+        30
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🕯️",
+        "kind": "지명",
+        "title": {
+          "ko": "벽난로 위 은촛대",
+          "en": "Candlesticks on the Mantel",
+          "zh": "壁炉上的银烛台"
+        },
+        "desc": {
+          "ko": "주교에게 남은 단 하나의 사치, 할머니께 물려받은 은촛대예요. 은 식기를 훔쳐 달아났다 붙잡혀 온 장 발장에게 주교는 \"왜 촛대는 두고 갔소?\"라며 이것까지 내주었어요. \"이 은으로 당신의 영혼을 하느님께 샀소.\"",
+          "en": "The bishop's last luxury — silver candlesticks inherited from his grandmother. When Valjean was dragged back with the stolen silver, the bishop asked why he had left the candlesticks too, and gave them to him: \"With this silver I have bought your soul for God.\"",
+          "zh": "主教唯一剩下的奢侈品，从祖母那里继承来的银烛台。冉阿让偷走银器被抓回来时，主教却问他“怎么把烛台落下了？”，连它也一并送给他：“我用这银子为上帝赎回了你的灵魂。”"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "침대 알코브",
+        "en": "The Alcove Bed",
+        "zh": "凹室里的床"
+      },
+      "at": [
+        110,
+        230
+      ],
+      "size": 10,
+      "info": {
+        "emoji": "🛏️",
+        "kind": "지명",
+        "title": {
+          "ko": "침대 알코브",
+          "en": "The Alcove Bed",
+          "zh": "凹室里的床"
+        },
+        "desc": {
+          "ko": "손님에게 내준 커튼 친 침대예요. 장 발장은 이 부드러운 침대에서 몇 시간 만에 깨어나, 찬장의 은 식기를 들고 어둠 속으로 사라졌어요.",
+          "en": "The curtained bed given to the guest. After a few hours on its soft sheets Valjean woke, took the silver from the cupboard and slipped away into the dark.",
+          "zh": "给客人睡的挂着帘子的床。冉阿让在这张柔软的床上睡了几个小时后醒来，拿走橱柜里的银器，消失在黑暗中。"
+        }
+      }
+    }
   ]
 }

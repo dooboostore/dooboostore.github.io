@@ -1,0 +1,18 @@
+{
+  "local": {"size": [960, 961], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "hailmary/structure/xenonite-kiln.svg", "at": [[300, 300], [560, 320], [300, 500], [560, 500]], "scale": 2.6},
+    {"use": "hailmary/structure/eridian-dome.svg", "at": [[140, 380], [780, 420], [240, 820], [800, 780]], "scale": 2.6},
+    {"use": "hailmary/structure/xenonite-wall.svg", "at": [[820, 180], [100, 520]], "scale": 2.2},
+    {"use": "hailmary/vehicle/blip-a.svg", "at": [560, 800], "scale": 3.6},
+    {"use": "hailmary/people/rocky.svg", "count": 1, "area": [340, 320, 200, 160], "scale": 1.4, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}, "avoid": ["water"]},
+    {"use": "hailmary/people/eridian.svg", "count": 5, "area": [160, 220, 600, 360], "scale": 1.4, "spacing": 40, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "avoid": ["water"], "vars": {"--shell": ["#b39a7a", "#a08a6e", "#c4a884", "#8e7a62", "#b8a07e"]}},
+    {"use": "hailmary/people/eridian.svg", "count": 2, "area": [440, 680, 260, 220], "scale": 1.4, "spacing": 40, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "avoid": ["water"], "vars": {"--shell": ["#b39a7a", "#a08a6e", "#c4a884", "#8e7a62", "#b8a07e"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "제노나이트 공방 거리", "en": "Xenonite Workshops", "zh": "氙石工坊街"}, "at": [420, 200], "size": 15, "color": "#3f464c", "info": {"emoji": "⚒️", "kind": "지명", "title": {"ko": "제노나이트 공방 거리", "en": "Xenonite Workshops", "zh": "氙石工坊街"}, "desc": {"ko": "에리디언들이 두 가지 액체를 섞어 굳히는 신기한 재료, 제노나이트로 무엇이든 만드는 공방 거리예요. 에리드에는 빛이 없어서 모두 소리로 보고, 소리로 말해요.", "en": "A street of workshops where Eridians make everything from xenonite — a marvel that hardens when two liquids are mixed. Erid has no light, so everyone \"sees\" and talks with sound.", "zh": "厄里德人用两种液体混合固化的神奇材料——氙石制作一切东西的工坊街。厄里德没有光，所以大家都用声音\"看\"、用声音说话。"}}},
+    {"text": {"ko": "오각 광장", "en": "Pentagon Square", "zh": "五角广场"}, "at": [420, 560], "size": 11, "color": "#3f464c", "info": {"emoji": "⬠", "kind": "지명", "title": {"ko": "오각 광장", "en": "Pentagon Square", "zh": "五角广场"}, "desc": {"ko": "에리디언은 다리가 다섯이라 무엇이든 다섯 갈래로 만드는 걸 좋아해요. 광장에서 다섯 길이 뻗어 나가요.", "en": "With five legs, Eridians love making everything five-fold — five roads branch out from this square.", "zh": "厄里德人有五条腿，喜欢把什么都做成五个方向。五条路从广场伸展出去。"}}},
+    {"text": {"ko": "블립-A 조선대", "en": "Blip-A Shipyard", "zh": "Blip-A造船台"}, "at": [560, 960], "size": 12, "color": "#3f464c", "info": {"emoji": "🛸", "kind": "지명", "title": {"ko": "블립-A 조선대", "en": "Blip-A Shipyard", "zh": "Blip-A造船台"}, "desc": {"ko": "로키가 타고 떠난 우주선 블립-A를 지은 곳이에요. 에리디언들은 방사선을 몰라 긴 여행에서 동료들을 잃었고, 로키만 살아남았어요.", "en": "Where the Blip-A, the ship Rocky set out in, was built. Not knowing about radiation, the Eridians lost their crewmates on the long voyage; only Rocky survived.", "zh": "洛基乘坐出发的飞船Blip-A就是在这里建造的。厄里德人不知道辐射的存在，漫长的旅途中失去了同伴，只有洛基活了下来。"}}},
+    {"text": {"ko": "열기 구멍", "en": "Heat Vents", "zh": "热气孔"}, "at": [800, 680], "size": 11, "color": "#3f464c", "info": {"emoji": "♨️", "kind": "지명", "title": {"ko": "열기 구멍", "en": "Heat Vents", "zh": "热气孔"}, "desc": {"ko": "에리드는 뜨겁고 짙은 대기가 누르는 세계예요. 땅의 열기 구멍 둘레가 에리디언들이 가장 좋아하는 따뜻한 쉼터예요.", "en": "Erid is a world pressed by a hot, dense atmosphere. The heat vents in the ground are the Eridians' favourite cosy spots.", "zh": "厄里德是被炽热浓密的大气压着的世界。地上热气孔周围是厄里德人最喜欢的温暖歇脚处。"}}}
+  ]
+}

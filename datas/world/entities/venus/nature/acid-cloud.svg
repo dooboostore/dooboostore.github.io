@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-13 -8 26 16.4" data-foot="0.5 0.5"><style>
+    @keyframes vac_b{0%,100%{transform:scale(0.96)}50%{transform:scale(1.04)}}
+    .vac-a{transform-box:fill-box;transform-origin:50% 60%;animation:vac_b 6s ease-in-out infinite}
+  </style>
+  <!-- 금성 황산 구름 송이 (위에서 본 모습, 앞이 위쪽): 4일에 금성을 한 바퀴 도는 바람(초회전)에 실려 흐르는 연노랑 황산 방울 구름. 크림빛 꼭대기에, 자외선을 먹는 '정체불명 흡수체'가 남긴 갈색 줄무늬가 바람결대로 끌린다 -->
+  <ellipse cx="0" cy="5.4" rx="9" ry="2.6" fill="#eadcae" opacity="0.4"/>
+  <ellipse cx="0" cy="7" rx="6" ry="1.4" fill="#eadcae" opacity="0.28"/>
+  <ellipse cx="0" cy="3" rx="11" ry="4" fill="#8a6a3a" opacity="0.14"/>
+  <g class="vac-a">
+    <g fill="#e6d4a4"><circle cx="-8.4" cy="2.2" r="3"/><circle cx="-4" cy="0.4" r="4.4"/><circle cx="1.6" cy="-1" r="5.4"/><circle cx="7" cy="1" r="3.8"/><circle cx="9.6" cy="2.8" r="2.4"/><circle cx="-1" cy="3" r="3.6"/><circle cx="4" cy="3.2" r="3.2"/></g>
+    <g fill="#faf2da"><circle cx="-8.6" cy="1.6" r="2.6"/><circle cx="-4.2" cy="-0.2" r="4"/><circle cx="1.4" cy="-1.6" r="5"/><circle cx="6.8" cy="0.4" r="3.4"/><circle cx="9.4" cy="2.2" r="2"/><circle cx="-1.2" cy="2.4" r="3.2"/><circle cx="3.8" cy="2.6" r="2.8"/></g>
+    <g fill="#ffffff" opacity="0.8"><circle cx="0.4" cy="-3.6" r="2.4"/><circle cx="-5" cy="-1.8" r="1.6"/><circle cx="6" cy="-1.2" r="1.4"/></g>
+  </g>
+  <path d="M-9.6 2.6 q2 -0.8 4 0 t4 0 t4 0 t4 0 t3.6 0" fill="none" stroke="#c89a5a" stroke-width="0.35" stroke-linecap="round" opacity="0.45"/>
+  
+</svg>

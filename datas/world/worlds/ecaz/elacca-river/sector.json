@@ -1,0 +1,20 @@
+{
+  "local": {"size": [960, 1059], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/ecaz/lumber-mill.svg", "at": [[360, 455], [560, 455]], "scale": 2.4},
+    {"use": "dune/ecaz/lodge.svg", "at": [[140, 300], [240, 250], [680, 300], [800, 260], [170, 200]], "scale": 1.7},
+    {"use": "dune/ecaz/elacca.svg", "count": 30, "area": [40, 680, 620, 300], "scale": 1.5, "spacing": 44, "avoid": ["water", "road"]},
+    {"use": "dune/ecaz/elacca.svg", "count": 12, "area": [740, 680, 200, 280], "scale": 1.5, "spacing": 44, "avoid": ["water", "road"]},
+    {"use": "dune/ecaz/fogwood.svg", "at": [[580, 120], [320, 130], [810, 170]], "scale": 1.8},
+    {"use": "nature/round-tree.svg", "count": 10, "area": [40, 60, 900, 180], "scale": 1.2, "spacing": 50, "avoid": ["road"]},
+    {"use": "dune/ecaz/log-raft.svg", "count": 3, "scale": 1.7, "layer": "water", "behavior": {"type": "route", "path": "M60 550 C200 530 320 505 460 520 C580 545 660 575 760 565 C840 555 900 535 920 530", "dur": 120}},
+    {"use": "dune/ecaz/sculptor.svg", "count": 1, "area": [520, 60, 160, 160], "scale": 0.9, "spacing": 10, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 6, "area": [300, 330, 300, 100], "scale": 0.72, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--shirt": ["#6f8f4e", "#a8c47a", "#b88a5a"], "--pants": ["#5f4a3a", "#4a5a3a"]}},
+    {"use": "people/walker", "count": 3, "area": [60, 200, 260, 160], "scale": 0.72, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--shirt": ["#6f8f4e", "#e8dcc0"], "--pants": ["#5f4a3a"]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 200 C300 160 700 260 1020 180", "dur": 75}}
+  ],
+  "labels": [
+    {"text": {"ko": "엘라카 강", "en": "Elacca River", "zh": "埃拉卡河"}, "at": [180, 620], "size": 12, "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "엘라카 강", "en": "Elacca River", "zh": "埃拉卡河"}, "desc": {"ko": "엘라카 숲 사이를 흐르는 넓은 강이에요. 뗏목꾼들이 붉은 결 엘라카 통나무를 엮어 하류로 실어 날라요.", "en": "A broad river through the elacca forests. Raftsmen lash red-grained elacca logs together and float them downstream.", "zh": "流经埃拉卡森林的宽阔河流。筏夫们把红纹埃拉卡原木捆成木筏顺流运往下游。"}}},
+    {"text": {"ko": "목재소 마을", "en": "Mill Village", "zh": "木材坊村"}, "at": [460, 280], "size": 10, "info": {"emoji": "🪵", "kind": "지명", "title": {"ko": "목재소 마을", "en": "Mill Village", "zh": "木材坊村"}, "desc": {"ko": "물레방아로 톱을 돌리는 목재소 마을이에요. 원작 용어집에서 에카즈의 엘라카 나무는 붉은 결이 아름다운 귀한 목재로 나와요.", "en": "A village of waterwheel-driven sawmills. The novel's glossary describes Ecaz's elacca as a precious wood prized for its red grain.", "zh": "用水车带动锯子的木材坊村。原著术语表中，埃卡兹的埃拉卡木以美丽的红色木纹而珍贵。"}}}
+  ]
+}

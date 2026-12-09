@@ -1,0 +1,17 @@
+{
+  "local": {"size": [960, 981], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gotg/landmark/ego-brain.svg", "at": [480, 470], "scale": 5.2},
+    {"use": "gotg/nature/particle-sparkle.svg", "count": 16, "area": [120, 120, 720, 760], "scale": 2.2, "spacing": 70},
+    {"use": "gotg/nature/ego-flower.svg", "count": 14, "avoid": ["road"], "area": [340, 720, 280, 220], "scale": 1.3, "spacing": 26},
+    {"use": "gotg/people/rocket.svg", "count": 1, "area": [400, 620, 160, 60], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/baby-groot.svg", "count": 1, "area": [430, 600, 100, 50], "scale": 0.7, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "gotg/people/star-lord.svg", "count": 1, "area": [560, 620, 140, 80], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/mantis.svg", "count": 1, "area": [300, 620, 140, 80], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "이고의 뇌 핵", "en": "Ego's Brain", "zh": "伊戈的大脑核心"}, "at": [480, 250], "size": 14, "info": {"emoji": "🧠", "kind": "지명", "title": {"ko": "이고의 뇌 핵", "en": "Ego's Brain", "zh": "伊戈的大脑核心"}, "desc": {"ko": "살아 있는 행성 이고의 한가운데예요. 행성 곳곳으로 빛나는 핏줄이 뻗어 나가요. Vol.2에서 아기 그루트가 아주 조심조심 이 핵까지 와서 이야기를 끝냈어요.", "en": "The very heart of the living planet Ego, sending glowing veins out across the world. In Vol. 2 Baby Groot crept all the way here, very carefully, to end the story.", "zh": "活体星球伊戈的正中心，发光的脉络从这里延伸到星球各处。第二部中格鲁特宝宝小心翼翼地来到这里，结束了故事。"}}},
+    {"text": {"ko": "빛 웅덩이", "en": "Pools of Light", "zh": "光之池"}, "at": [740, 600], "size": 10, "info": {"emoji": "💧", "kind": "지명", "title": {"ko": "빛 웅덩이", "en": "Pools of Light", "zh": "光之池"}, "desc": {"ko": "동굴 바닥에 고인, 은은하게 빛나는 물웅덩이예요. 이고의 힘이 스며 있어 늘 푸르스름하게 반짝여요.", "en": "Softly glowing pools on the cavern floor, always shimmering blue with Ego's power.", "zh": "洞底积着的泛着微光的水洼，渗着伊戈的力量，总是闪着淡蓝色的光。"}}},
+    {"text": {"ko": "동굴 입구 꽃길", "en": "Flower Path to the Cave", "zh": "洞口花径"}, "at": [480, 880], "size": 10, "info": {"emoji": "🌸", "kind": "지명", "title": {"ko": "동굴 입구 꽃길", "en": "Flower Path to the Cave", "zh": "洞口花径"}, "desc": {"ko": "바깥 꽃의 정원에서 동굴 깊이 이어지는 꽃길이에요. 땅 위의 아름다운 정원도 모두 이 핵에서 자라났어요.", "en": "A flower path leading from the gardens above down into the cave — every lovely garden on the surface grew out of this core.", "zh": "从地面花园一直通往洞穴深处的花径。地表美丽的花园全都是从这个核心生长出来的。"}}}
+  ]
+}

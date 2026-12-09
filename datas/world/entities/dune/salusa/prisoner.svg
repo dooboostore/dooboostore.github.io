@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13 18"><style>
+    @keyframes spr_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.2px)}}
+    @keyframes spr_k{0%,88%,100%{transform:scaleY(1)}92%{transform:scaleY(.1)}}
+    @keyframes spr_w{0%,60%,100%{transform:rotate(0)}75%{transform:rotate(-30deg)}}
+    @keyframes spr_d{0%,60%{opacity:0;transform:translateY(0)}70%{opacity:1}100%{opacity:0;transform:translateY(2.4px)}}
+    @keyframes spr_s{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+    .spr-b{animation:spr_b 4s ease-in-out infinite}
+    .spr-k{transform-box:fill-box;transform-origin:center;animation:spr_k 5.4s linear infinite}
+    .spr-w{transform-box:fill-box;transform-origin:85% 20%;animation:spr_w 4.6s ease-in-out infinite}
+    .spr-d{animation:spr_d 4.6s ease-in infinite}
+    .spr-s{transform-box:fill-box;transform-origin:50% 100%;animation:spr_s 4.6s ease-in-out infinite}
+  </style>
+  <!-- 살루사의 수감자 (치비): 짧게 깎은 머리, 바랜 황토빛 수감복에 등번호 천 조각, 해진 소매와 맨발 샌들. 거친 땅 위 작은 새싹 하나에 깡통으로 물을 주며 숨쉬고 깜빡인다 — 이 혹독한 행성에도 무언가를 키우는 사람 -->
+  <ellipse cx="6" cy="17.45" rx="3.8" ry="0.55" fill="#3a2a2a" opacity="0.22"/>
+  <g class="spr-s"><path d="M11 17.4 V15.8" stroke="#6a9a4a" stroke-width="0.4"/><path d="M11 16.2 Q10 15.4 10.2 14.8 Q11 15.2 11 16.2 Z M11 15.8 Q12 15 12.2 14.4 Q11.4 14.6 11 15.8 Z" fill="#8ac85a" stroke="#5b4636" stroke-width="0.2"/></g>
+  <ellipse cx="11" cy="17.4" rx="1.2" ry="0.35" fill="#6a5a4a" opacity="0.6"/>
+  <g class="spr-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="3.6" y="14.6" width="1.6" height="2.6" rx="0.5" fill="#b8a07a"/><rect x="6.2" y="14.6" width="1.6" height="2.6" rx="0.5" fill="#b8a07a"/>
+    <rect x="3.3" y="16.8" width="2.1" height="0.7" rx="0.3" fill="#c98a6a"/><rect x="6" y="16.8" width="2.1" height="0.7" rx="0.3" fill="#c98a6a"/>
+    <path d="M3.2 10.2 C2.8 12 2.8 13.8 3.2 15 H8.2 C8.6 13.8 8.6 12 8.2 10.2 Q5.7 9.4 3.2 10.2 Z" fill="#c9a46a"/>
+    <path d="M3.1 15 L3.6 14.2 L4.2 15 L4.8 14.3 L5.4 15 L6 14.3 L6.6 15 L7.2 14.3 L7.8 15" fill="none" stroke="#a8844a" stroke-width="0.3"/>
+    <rect x="5.1" y="9" width="1.2" height="1.4" rx="0.4" fill="#d9a88a"/>
+    <ellipse cx="3.1" cy="11.8" rx="0.75" ry="1.4" fill="#c9a46a" transform="rotate(14 3.1 11.8)"/>
+    <circle cx="2.8" cy="13.2" r="0.5" fill="#d9a88a"/>
+    <circle cx="5.7" cy="5.6" r="4.1" fill="#d9a88a"/>
+    <path d="M1.6 5.4 C1.8 2.6 3.6 1.4 5.7 1.4 C7.8 1.4 9.6 2.6 9.8 5.4 C9 4 7.6 3.2 5.7 3.2 C3.8 3.2 2.4 4 1.6 5.4 Z" fill="#4a3a32"/>
+  </g>
+  <rect x="4.2" y="11.4" width="2.4" height="1.4" rx="0.2" fill="#f2ead8" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M4.6 12.1 H6.2" stroke="#6a5a4a" stroke-width="0.25" stroke-dasharray="0.4 0.3"/>
+  <g class="spr-w"><g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"><ellipse cx="8.4" cy="11.8" rx="0.75" ry="1.4" fill="#c9a46a" transform="rotate(-40 8.4 11.8)"/><circle cx="9.4" cy="12.8" r="0.5" fill="#d9a88a"/>
+    <path d="M9.2 12.4 H11 L10.8 14.2 H9.4 Z" fill="#9aa0aa"/><path d="M11 12.8 L12 13.4" fill="none" stroke-width="0.35"/></g></g>
+  <circle cx="11.6" cy="14.6" r="0.22" fill="#7cc6ea" class="spr-d"/>
+  <g transform="translate(4.2 6.2)"><g class="spr-k"><ellipse rx="0.44" ry="0.58" fill="#3d2b22"/><circle cx="0.14" cy="-0.18" r="0.13" fill="#fff"/></g></g>
+  <g transform="translate(7.2 6.2)"><g class="spr-k"><ellipse rx="0.44" ry="0.58" fill="#3d2b22"/><circle cx="0.14" cy="-0.18" r="0.13" fill="#fff"/></g></g>
+  <path d="M5.2 8.1 Q5.7 8.4 6.2 8.1" stroke="#8a4a3a" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+  <path d="M7.8 4.6 L8.6 5.2" stroke="#a86a5a" stroke-width="0.25"/>
+  <ellipse cx="3.4" cy="7.4" rx="0.5" ry="0.28" fill="#ff9e9e" opacity="0.4"/>
+  </g>
+</svg>

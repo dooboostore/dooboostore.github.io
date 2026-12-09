@@ -1,0 +1,18 @@
+{
+  "local": {"size": [960, 961], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "alien/vehicle/prometheus.svg", "at": [330, 420], "scale": 4.0},
+    {"use": "alien/landmark/juggernaut-crash.svg", "at": [530, 800], "scale": 6.0},
+    {"use": "alien/vehicle/power-loader.svg", "at": [460, 470], "scale": 1.6},
+    {"use": "alien/structure/wy-crate.svg", "at": [[230, 500], [246, 510], [222, 518], [270, 330]], "scale": 1.3},
+    {"use": "alien/structure/warning-light.svg", "at": [[210, 470], [440, 470], [330, 520]], "scale": 1.4},
+    {"use": "alien/people/shaw.svg", "count": 1, "area": [560, 640, 300, 100], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}, "avoid": ["water", "wall"]},
+    {"use": "alien/people/david.svg", "count": 1, "area": [300, 560, 300, 120], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}, "avoid": ["water", "wall"]}
+  ],
+  "labels": [
+    {"text": {"ko": "프로메테우스 착륙지", "en": "Prometheus Landing Site", "zh": "普罗米修斯号着陆点"}, "at": [330, 300], "size": 14, "color": "#3f464c", "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "프로메테우스 착륙지", "en": "Prometheus Landing Site", "zh": "普罗米修斯号着陆点"}, "desc": {"ko": "2093년 성탄절, 탐사선 프로메테우스호가 별지도를 따라와 내려앉은 계곡이에요. 곧게 뻗은 길 끝에 엔지니어의 돔 신전이 있었어요.", "en": "Christmas 2093: the research ship Prometheus followed the star map here and landed in this valley, where a straight road led to the Engineers' domed temple.", "zh": "2093年圣诞节，科考船普罗米修斯号循着星图来到这里，降落在山谷中。一条笔直的路尽头，就是工程师的圆顶神殿。"}}},
+    {"text": {"ko": "추락한 저거노트", "en": "The Fallen Juggernaut", "zh": "坠落的主宰号"}, "at": [530, 700], "size": 14, "color": "#3f464c", "info": {"emoji": "🛸", "kind": "지명", "title": {"ko": "추락한 저거노트", "en": "The Fallen Juggernaut", "zh": "坠落的主宰号"}, "desc": {"ko": "엔지니어의 말굽 우주선이에요. 떠오르려던 순간 프로메테우스호가 몸을 던져 막아 냈고, 옆으로 쓰러지며 땅에 박혔어요. 쇼 박사는 이 잔해 곁에서 다시 길을 떠날 용기를 냈어요.", "en": "The Engineers' horseshoe ship. As it rose, the Prometheus rammed it to stop it, and it rolled and crashed into the ground. Beside the wreck, Dr. Shaw found the courage to set out again.", "zh": "工程师的马蹄形飞船。它起飞的瞬间，普罗米修斯号撞上去拦住了它，它侧翻着坠落插进地面。肖博士在残骸旁鼓起勇气再次出发。"}}},
+    {"text": {"ko": "계곡 개울", "en": "Valley Stream", "zh": "山谷小溪"}, "at": [600, 500], "size": 11, "color": "#3f464c", "info": {"emoji": "💧", "kind": "지명", "title": {"ko": "계곡 개울", "en": "Valley Stream", "zh": "山谷小溪"}, "desc": {"ko": "메마른 계곡 바닥을 가늘게 흐르는 개울이에요. 탐사대는 이 물을 보고 공기 성분을 다시 확인했어요.", "en": "A thin stream running along the dry valley floor. Seeing it, the crew checked the air once more.", "zh": "沿着干涸谷底细细流淌的小溪。探险队看到它后，又一次检测了空气成分。"}}},
+    {"text": {"ko": "탐사 차량 바퀴 자국", "en": "Rover Tracks", "zh": "探测车车辙"}, "at": [470, 160], "size": 11, "color": "#3f464c", "info": {"emoji": "🚙", "kind": "지명", "title": {"ko": "탐사 차량 바퀴 자국", "en": "Rover Tracks", "zh": "探测车车辙"}, "desc": {"ko": "탐사대를 태운 차량이 신전으로 달려간 바퀴 자국이에요. 계곡 북쪽 끝으로 곧게 이어져요.", "en": "Tracks left by the rovers that carried the crew to the temple, running straight to the valley's northern end.", "zh": "载着探险队驶向神殿的车辆留下的车辙，笔直通向山谷北端。"}}}
+  ]
+}

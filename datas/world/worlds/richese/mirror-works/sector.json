@@ -1,0 +1,17 @@
+{
+  "local": {"size": [960, 1022], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/richese/mirror-factory.svg", "at": [[190, 160], [440, 140], [140, 380], [440, 380], [140, 620], [440, 620], [440, 820]], "scale": 2.4},
+    {"use": "dune/richese/workshop.svg", "at": [[140, 820], [140, 290], [100, 500]], "scale": 1.6},
+    {"use": "dune/richese/lighter.svg", "at": [[760, 200]], "scale": 2.2},
+    {"use": "dune/richese/lighter.svg", "count": 1, "z": 60, "scale": 2.0, "behavior": {"type": "route", "path": "M760 640 C780 500 860 320 1040 120", "dur": 30}},
+    {"use": "dune/richese/korona.svg", "count": 1, "z": 90, "scale": 2.4, "behavior": {"type": "route", "path": "M-80 60 C300 20 700 100 1040 40", "dur": 140}},
+    {"use": "dune/richese/tinker.svg", "count": 6, "area": [320, 200, 220, 600], "scale": 0.85, "spacing": 30, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}, "avoid": ["water"]},
+    {"use": "people/walker", "count": 4, "area": [620, 480, 280, 300], "scale": 0.72, "spacing": 20, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--shirt": ["#3a4a78", "#f6f7fa", "#9fb8d8"], "--pants": ["#3e4656"]}},
+    {"use": "nature/round-tree.svg", "at": [[600, 820], [850, 800], [600, 300], [850, 300]], "scale": 1.2}
+  ],
+  "labels": [
+    {"text": {"ko": "거울 공장 지구", "en": "Mirror Works", "zh": "镜子工厂区"}, "at": [290, 40], "size": 12, "info": {"emoji": "🪞", "kind": "지명", "title": {"ko": "거울 공장 지구", "en": "Mirror Works", "zh": "镜子工厂区"}, "desc": {"ko": "리체스의 공장 지구예요. 리체스는 익스와 함께 제국의 기계·기술 행성이고, 거울과 정밀 부품을 만들어 팔아요. 원작에서 리체스는 익스에 밀린 2등 기술 행성으로 나와요.", "en": "The factory district of Richese, which with Ix is one of the Imperium's machine worlds, making mirrors and precision parts. In the novels Richese is the runner-up to Ix.", "zh": "里奇斯的工厂区。里奇斯与伊克斯一样是帝国的机器技术星球，生产镜子和精密零件。原著中里奇斯是仅次于伊克斯的技术星球。"}}},
+    {"text": {"ko": "셔틀 발사장", "en": "Shuttle Pad", "zh": "驳船发射场"}, "at": [760, 830], "size": 10, "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "셔틀 발사장", "en": "Shuttle Pad", "zh": "驳船发射场"}, "desc": {"ko": "화물 셔틀이 하이라이너로 짐을 실어 나르는 발사장이에요. 하늘에는 리체스의 거대한 궤도 연구소 코로나가 지나가요.", "en": "The pad where cargo lighters haul goods up to the Heighliners. Overhead passes Korona, Richese's great orbital laboratory.", "zh": "货运驳船把货物运上大型宇航船的发射场。天上经过的是里奇斯巨大的轨道研究站科罗纳。"}}}
+  ]
+}

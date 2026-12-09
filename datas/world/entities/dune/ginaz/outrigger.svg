@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 16"><style>
+    @keyframes gou_b{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg) translateY(-0.4px)}}
+    @keyframes gou_s{0%,100%{transform:skewX(0) scaleX(1)}50%{transform:skewX(-4deg) scaleX(1.04)}}
+    .gou-b{transform-box:fill-box;transform-origin:50% 80%;animation:gou_b 3s ease-in-out infinite}
+    .gou-s{transform-box:fill-box;transform-origin:0 100%;animation:gou_s 3s ease-in-out infinite}
+  </style>
+  <!-- 지나즈 아웃리거 카누: 군도의 섬 사이를 오가는 길쭉한 나무 카누. 옆으로 뻗은 두 장대 끝에 작은 부낭, 바람을 안은 세모 돛에는 지나즈의 교차한 두 칼 문양. 안엔 검을 등에 멘 검술사 하나가 앉아 노를 젓는다 (오른쪽을 본다) -->
+  <ellipse cx="15" cy="14.6" rx="14" ry="1" fill="#3a6a8a" opacity="0.3"/>
+  <g class="gou-b">
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8 11.8 L7 14.2 M20 11.8 L21 14.2" fill="none" stroke="#8a5e3a" stroke-width="0.6"/>
+    <path d="M4 14 H24" fill="none" stroke="#8a5e3a" stroke-width="0.4"/>
+    <ellipse cx="14" cy="14.2" rx="9" ry="0.8" fill="#c9a476"/>
+    <path d="M1 10.6 C4 13.4 24 13.4 29 10 L27.6 9.8 C23 11.6 6 11.6 2.4 10 Z" fill="#a8784e"/>
+    <path d="M2.4 10 C6 11.6 23 11.6 27.6 9.8" fill="none" stroke="#e8d4a0" stroke-width="0.4"/>
+    <path d="M13 10.4 V1" fill="none" stroke="#6a4a32" stroke-width="0.6"/>
+  </g>
+  <g class="gou-s"><path d="M13.4 1.4 L22 9.6 L13.4 9.8 Z" fill="#f4ead2" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M15 6 L18.4 8.4 M18.4 6 L15 8.4" stroke="#3a6a9a" stroke-width="0.5" stroke-linecap="round"/><circle cx="16.7" cy="7.2" r="0.45" fill="#e0b84a"/></g>
+  <path d="M12.6 2 L7.6 9.4 L12.6 9.6 Z" fill="#e8dcc0" stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round"/>
+  <g transform="translate(21 5.4)" stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-1.6 -1.6 L1.6 1.6" stroke="#c9ced8" stroke-width="0.4"/>
+    <path d="M-1.2 1.4 Q0 0.6 1.2 1.4 L1.2 4.4 H-1.2 Z" fill="#3a6a9a"/>
+    <circle cy="0" r="1.3" fill="#d9a88a"/>
+    <path d="M-1.3 -0.2 Q0 -2 1.3 -0.2 Q0 -0.8 -1.3 -0.2 Z" fill="#2a2421"/>
+    <path d="M1.2 2.4 L3.4 5" stroke="#8a5e3a" stroke-width="0.4"/><path d="M3 4.4 L3.8 5.6" stroke="#8a5e3a" stroke-width="0.8"/>
+  </g>
+  <circle cx="21.4" cy="5.4" r="0.15" fill="#3d2b22"/>
+  </g>
+  <path d="M0 14.4 q1.4 -.8 2.8 0 M27 14.4 q1.4 -.8 2.8 0" stroke="#fff" stroke-width="0.35" fill="none"/>
+</svg>

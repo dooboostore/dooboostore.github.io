@@ -1,0 +1,19 @@
+{
+  "local": {"size": [960, 1022], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/chapterhouse/weather-tower.svg", "at": [[300, 520], [600, 420], [520, 800]], "scale": 2.4},
+    {"use": "dune/chapterhouse/apple-tree-dry.svg", "at": [[220, 200], [300, 170], [380, 150], [180, 260], [260, 250], [340, 230], [150, 310], [420, 110]], "scale": 1.4},
+    {"use": "dune/animal/sandworm.svg", "at": [[840, 640]], "scale": 2.2},
+    {"use": "dune/chapterhouse/sandtrout.svg", "count": 10, "area": [200, 300, 560, 600], "scale": 1.4, "spacing": 40, "behavior": {"type": "wander", "speed": 2.4, "pause": [1, 4]}},
+    {"use": "dune/nature/rock.svg", "at": [[180, 700], [700, 260], [420, 940]], "scale": 1.6},
+    {"use": "dune/people/sheeana.svg", "count": 1, "area": [700, 560, 100, 200], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "dune/people/bene-gesserit.svg", "count": 4, "area": [260, 440, 400, 400], "scale": 0.9, "spacing": 40, "behavior": {"type": "wander", "speed": 1.4, "pause": [2, 9]}},
+    {"use": "dune/people/darwi-odrade.svg", "count": 1, "area": [100, 260, 200, 60], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 1.0, "pause": [2, 9]}},
+    {"use": "dune/nature/spice-mist.svg", "count": 2, "z": 30, "scale": 2.0, "behavior": {"type": "route", "path": "M-80 700 C300 660 700 760 1040 700", "dur": 120}}
+  ],
+  "labels": [
+    {"text": {"ko": "다가오는 사막", "en": "The Coming Desert", "zh": "逼近的沙漠"}, "at": [520, 330], "size": 12, "info": {"emoji": "🏜️", "kind": "지명", "title": {"ko": "다가오는 사막", "en": "The Coming Desert", "zh": "逼近的沙漠"}, "desc": {"ko": "『성전』에서 베네 게세리트는 아라키스에서 데려온 모래벌레를 위해 성전 행성을 일부러 사막으로 바꿔요. 사막 띠가 해마다 과수원을 삼키며 넓어져요.", "en": "In Chapterhouse: Dune the Bene Gesserit deliberately turn their home world to desert for the sandworm brought from Arrakis. Each year the desert band swallows more orchard.", "zh": "在《圣殿》中，贝尼·杰瑟里特为了从厄拉科斯带来的沙虫，有意把圣殿星变成沙漠。沙漠带每年吞没更多果园。"}}},
+    {"text": {"ko": "모래송어", "en": "Sandtrout", "zh": "沙鳟"}, "at": [460, 640], "size": 9, "info": {"emoji": "🪱", "kind": "지명", "title": {"ko": "모래송어", "en": "Sandtrout", "zh": "沙鳟"}, "desc": {"ko": "모래벌레의 어린 단계예요. 물을 감싸 가둬 땅을 마르게 하고, 그렇게 행성을 사막으로 만들어요.", "en": "The larval stage of the sandworm. By sealing away water they dry the land, turning a planet to desert.", "zh": "沙虫的幼年阶段。它们把水包裹起来使土地干涸，就这样把星球变成沙漠。"}}},
+    {"text": {"ko": "마른 과수원", "en": "Dying Orchard", "zh": "枯萎的果园"}, "at": [260, 330], "size": 9, "info": {"emoji": "🍂", "kind": "지명", "title": {"ko": "마른 과수원", "en": "Dying Orchard", "zh": "枯萎的果园"}, "desc": {"ko": "사막 띠에 먼저 닿은 과수원 끝자락이에요. 오드라데가 아끼던 사과나무들이 잎을 떨구고 있어요.", "en": "The orchard edge the desert reached first. Odrade's beloved apple trees are shedding their leaves.", "zh": "最先被沙漠带吞到的果园边缘，奥德雷德珍爱的苹果树正在落叶。"}}}
+  ]
+}

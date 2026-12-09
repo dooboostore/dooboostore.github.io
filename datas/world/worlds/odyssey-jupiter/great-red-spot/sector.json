@@ -1,0 +1,13 @@
+{
+  "local": {"size": [960, 1035], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "odyssey/vehicle/leonov.svg", "count": 1, "scale": 2.8, "behavior": {"type": "route", "rotate": "auto", "path": "M1000 150 C820 220 700 300 640 340 C560 390 420 400 260 330 C140 280 60 240 -40 230", "dur": 50}},
+    {"use": "odyssey/vehicle/discovery.svg", "count": 1, "scale": 2.6, "behavior": {"type": "route", "rotate": "auto", "path": "M-40 900 C200 860 420 900 600 880 C760 860 880 820 1000 840", "dur": 140}},
+    {"use": "space/io.svg", "at": [860, 640], "scale": 3.0, "z": 36}
+  ],
+  "labels": [
+    {"text": {"ko": "대적점", "en": "The Great Red Spot", "zh": "大红斑"}, "at": [520, 320], "size": 16, "color": "#3f464c", "info": {"emoji": "🌀", "kind": "지명", "title": {"ko": "대적점", "en": "The Great Red Spot", "zh": "大红斑"}, "desc": {"ko": "지구가 통째로 들어갈 만큼 큰 목성의 폭풍이에요. 적어도 350년 넘게 쉬지 않고 반시계 방향으로 돌고 있어요.", "en": "A Jovian storm big enough to swallow the whole Earth. It has been turning counter-clockwise without rest for at least 350 years.", "zh": "大到能装下整个地球的木星风暴，已经不停地逆时针旋转了至少350年。"}}},
+    {"text": {"ko": "레오노프호의 대기 제동", "en": "Leonov's Aerobrake", "zh": "列昂诺夫号的大气制动"}, "at": [800, 230], "size": 12, "color": "#3f464c", "info": {"emoji": "🔥", "kind": "지명", "title": {"ko": "레오노프호의 대기 제동", "en": "Leonov's Aerobrake", "zh": "列昂诺夫号的大气制动"}, "desc": {"ko": "『2010』에서 소련 우주선 레오노프호는 목성 대기를 스치듯 지나며 속도를 줄였어요. 연료를 아끼려는 아슬아슬한 비행이라 선체가 불덩이처럼 달아올랐어요.", "en": "In 2010, the Soviet ship Leonov skimmed through Jupiter's atmosphere to slow down — a hair-raising, fuel-saving manoeuvre that left its heat shield glowing like a fireball.", "zh": "在《2010》中，苏联飞船列昂诺夫号擦过木星大气层来减速。这是为了节省燃料的惊险飞行，船体烧得像火球一样。"}}},
+    {"text": {"ko": "흰 타원 폭풍", "en": "White Ovals", "zh": "白色椭圆风暴"}, "at": [820, 860], "size": 11, "color": "#3f464c", "info": {"emoji": "⚪", "kind": "지명", "title": {"ko": "흰 타원 폭풍", "en": "White Ovals", "zh": "白色椭圆风暴"}, "desc": {"ko": "목성 남반구 띠 사이에 떠다니는 하얀 폭풍들이에요. 서로 합쳐져 \"작은 적점\"이 되기도 해요.", "en": "White storms drifting between the bands of Jupiter's southern hemisphere. Sometimes they merge into a \"Little Red Spot\".", "zh": "漂浮在木星南半球云带之间的白色风暴，有时会合并成\"小红斑\"。"}}}
+  ]
+}

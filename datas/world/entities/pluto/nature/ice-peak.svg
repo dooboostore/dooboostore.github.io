@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -20 28 23" data-foot="0.5 0.9">
+  <!-- 명왕성 물얼음 산봉우리 (텐징 산맥): 영하 230°C에서 바위처럼 단단해진 물얼음 덩이가 6km 넘게 솟은 뾰족한 봉우리. 깎아지른 면, 붉은 톨린 먼지가 앉은 골, 해가 낮아 긴 그늘이 진다. 꼭대기에 메탄 서리가 하얗다. 바탕색은 변수 ice -->
+  <ellipse cx="2" cy="1.4" rx="13" ry="1.8" fill="#3a2a2a" opacity="0.2"/>
+  <path d="M-13 1 L-8.6 -6 L-6.4 -5 L-2.4 -14 L-0.6 -12.6 L1.4 -19 L4 -13.4 L6.2 -14.6 L9.4 -6.4 L11 -7 L13.4 1 Q0 2.4 -13 1 Z" fill="var(--ice, #d8cfc6)" stroke="#4a3a34" stroke-width="0.5" stroke-linejoin="round"/>
+  <!-- 그늘 진 오른쪽 면 -->
+  <path d="M1.4 -19 L4 -13.4 L6.2 -14.6 L9.4 -6.4 L11 -7 L13.4 1 L3 1.6 L2.4 -8 Z" fill="#6a5a6a" opacity="0.42"/>
+  <path d="M-6.4 -5 L-4 -2 L-4.8 1.4 M-0.6 -12.6 L0 -6 L-1.2 1.6" fill="none" stroke="#8a7a74" stroke-width="0.35" stroke-linecap="round"/>
+  <!-- 골의 톨린 먼지 -->
+  <g fill="#b4644a" opacity="0.55"><path d="M-5 -2.6 Q-3.4 -1 -4 1.2 L-5.6 1.2 Z"/><path d="M2.6 -6 Q4 -2 3.4 1.4 L2.2 1.4 Z"/><ellipse cx="8" cy="-2" rx="1.2" ry="0.5"/></g>
+  <!-- 꼭대기 메탄 서리 -->
+  <path d="M-0.4 -16.4 L1.4 -19 L3 -15.6 L1.8 -16.4 L0.8 -15.2 Z" fill="#ffffff"/>
+  <path d="M-3.4 -11.6 L-2.4 -14 L-1.2 -12.8 L-2.4 -12.2 Z" fill="#ffffff" opacity="0.9"/>
+  <path d="M5 -13 L6.2 -14.6 L7 -12.8 Z" fill="#ffffff" opacity="0.85"/>
+  <path d="M-9 -5 L-8.6 -6 L-7.6 -5.4 Z" fill="#ffffff" opacity="0.8"/>
+</svg>

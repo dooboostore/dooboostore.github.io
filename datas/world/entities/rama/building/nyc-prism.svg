@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 30"><style>
+    @keyframes np_run{0%{transform:translateY(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateY(-15px);opacity:0}}
+    @keyframes np_tip{0%,100%{opacity:0.35}50%{opacity:1}}
+    .np-run{animation:np_run 3.6s linear infinite}
+    .np-run2{animation-delay:-1.8s}
+    .np-tip{animation:np_tip 2.6s ease-in-out infinite}
+  </style>
+  <!-- 라마 '뉴욕'의 육각 기둥 건물: 매끈한 육각 기둥 위에 뾰족한 여섯 면 지붕을 얹은 수정 같은 탑. 면마다 빛과 그늘이 갈리고,
+       모서리를 따라 빛 방울이 아래에서 위로 흘러 올라간다. 창도 문도 없다 (벽 색은 배치마다 달라요) -->
+  <ellipse cx="9" cy="29.2" rx="7" ry="0.8" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#3e4450" stroke-width="0.4" stroke-linejoin="round">
+    <!-- 받침 -->
+    <path d="M1.4 29 L1.4 27.4 L9 26.4 L16.6 27.4 L16.6 29 L9 29.6 Z" fill="#8a93a2"/>
+    <!-- 기둥 (세 면이 보인다: 왼·가운데·오른) -->
+    <path d="M2.6 27.4 L2.6 11 L6 10 L6 28 Z" fill="var(--wall, #b8bfcc)"/>
+    <path d="M6 10 L12 10 L12 28 L6 28 Z" fill="var(--wall, #b8bfcc)"/>
+    <path d="M12 10 L15.4 11 L15.4 27.4 L12 28 Z" fill="var(--wall, #b8bfcc)"/>
+    <path d="M12 10 L15.4 11 L15.4 27.4 L12 28 Z" fill="#2a3040" opacity="0.3"/>
+    <path d="M2.6 27.4 L2.6 11 L6 10 L6 28 Z" fill="#ffffff" opacity="0.22"/>
+    <!-- 뾰족 지붕 (여섯 면) -->
+    <path d="M2.6 11 L9 1 L6 10 Z" fill="var(--wall, #b8bfcc)"/>
+    <path d="M2.6 11 L9 1 L6 10 Z" fill="#ffffff" opacity="0.35"/>
+    <path d="M6 10 L9 1 L12 10 Z" fill="var(--wall, #b8bfcc)"/>
+    <path d="M6 10 L9 1 L12 10 Z" fill="#ffffff" opacity="0.12"/>
+    <path d="M12 10 L9 1 L15.4 11 Z" fill="var(--wall, #b8bfcc)"/>
+    <path d="M12 10 L9 1 L15.4 11 Z" fill="#2a3040" opacity="0.35"/>
+  </g>
+  <!-- 가운데 면의 세모 홈 무늬 -->
+  <path d="M7.4 16 L9 13.4 L10.6 16 Z M7.4 21.6 L9 19 L10.6 21.6 Z" fill="none" stroke="#3e4450" stroke-width="0.3" opacity="0.6"/>
+  <!-- 모서리를 타고 오르는 빛 방울 -->
+  <g fill="#e6f6ff">
+    <circle class="np-run" cx="6" cy="27" r="0.45"/>
+    <circle class="np-run np-run2" cx="12" cy="27" r="0.45"/>
+  </g>
+  <circle cx="9" cy="1.2" r="0.7" fill="#bfe8ff" class="np-tip"/>
+</svg>

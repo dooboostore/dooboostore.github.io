@@ -1,0 +1,17 @@
+{
+  "local": {"size": [960, 1253], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/lankiveil/monastery.svg", "at": [480, 430], "scale": 4.4},
+    {"use": "polar/nature/snow-rock.svg", "at": [[240, 560], [700, 560], [140, 760], [820, 900], [300, 900]], "scale": 1.6},
+    {"use": "canada/nature/douglas-fir.svg", "count": 16, "area": [40, 560, 300, 420], "scale": 1.3, "spacing": 44, "avoid": ["water", "road"]},
+    {"use": "canada/nature/douglas-fir.svg", "count": 10, "area": [580, 600, 160, 380], "scale": 1.3, "spacing": 44, "avoid": ["water", "road"]},
+    {"use": "dune/lankiveil/monk.svg", "count": 6, "area": [280, 420, 400, 80], "scale": 0.9, "spacing": 30, "behavior": {"type": "wander", "speed": 1.0, "pause": [2, 9]}},
+    {"use": "dune/lankiveil/monk.svg", "count": 2, "area": [380, 600, 200, 300], "scale": 0.9, "spacing": 40, "behavior": {"type": "wander", "speed": 1.4, "pause": [2, 9]}, "avoid": ["water"]},
+    {"use": "dune/lankiveil/fisher.svg", "count": 1, "area": [400, 860, 120, 80], "scale": 0.9, "spacing": 10, "behavior": {"type": "wander", "speed": 1.4, "pause": [2, 9]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 260 C300 200 700 320 1020 240", "dur": 80}}
+  ],
+  "labels": [
+    {"text": {"ko": "산속 수도원", "en": "Mountain Monastery", "zh": "山中修道院"}, "at": [480, 230], "size": 12, "info": {"emoji": "🛕", "kind": "지명", "title": {"ko": "산속 수도원", "en": "Mountain Monastery", "zh": "山中修道院"}, "desc": {"ko": "랑키벨의 눈 덮인 산속에 숨은 불교이슬람 수도원이에요. 『듄』 프리퀄 소설에서 레토 아트레이데스의 형 같은 이들이 세상을 피해 이런 수도원에 몸을 맡겨요.", "en": "A Buddislamic monastery hidden in Lankiveil's snowy mountains. In the Dune prequel novels, those fleeing the world take refuge in monasteries like this.", "zh": "藏在兰基维尔雪山中的佛伊斯兰修道院。《沙丘》前传小说中，避世之人会到这样的修道院寄身。"}}},
+    {"text": {"ko": "순례 산길", "en": "Pilgrim Path", "zh": "朝圣山路"}, "at": [600, 760], "size": 9, "info": {"emoji": "🥾", "kind": "지명", "title": {"ko": "순례 산길", "en": "Pilgrim Path", "zh": "朝圣山路"}, "desc": {"ko": "포구에서 수도원까지 지그재그로 오르는 눈길이에요. 수도승들과 어부들이 천천히 오르내려요.", "en": "A snowy path zigzagging up from the harbour to the monastery, walked slowly by monks and fishers.", "zh": "从港口曲折通往修道院的雪路，僧人和渔夫慢慢上下。"}}}
+  ]
+}

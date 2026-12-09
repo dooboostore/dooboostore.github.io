@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 26"><style>
+    @keyframes gpj_r{0%,100%{transform:rotate(-11deg)}50%{transform:rotate(11deg)}}
+    @keyframes gpj_c{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+    @keyframes gpj_s{0%{transform:translate(0,0) scale(.5);opacity:0}30%{opacity:.7}100%{transform:translate(2px,-8px) scale(1.8);opacity:0}}
+    .gpj-r{transform-box:view-box;transform-origin:15px 8px;animation:gpj_r 3.2s ease-in-out infinite}
+    .gpj-c{transform-box:view-box;transform-origin:25px 17px;animation:gpj_c 3.2s linear infinite}
+    .gpj-s{transform-box:fill-box;transform-origin:center;animation:gpj_s 4s ease-out infinite}.gpj-s2{animation-delay:2s}
+  </style>
+  <!-- 기에디 프라임 석유 펌프: 기름 웅덩이 위 검은 철골 A자 받침, 시소처럼 끄덕이는 빔과 말머리, 뒤쪽 크랭크 평형추가 빙글 돈다. 하코넨 주황 경고 줄무늬, 배관과 계기판, 작은 굴뚝의 회색 연기 -->
+  <ellipse cx="17" cy="24.8" rx="16" ry="1.2" fill="#1a1a1e" opacity="0.3"/>
+  <path d="M2 24.4 C4 22.6 9 22.4 12 23.6 C14 24.6 8 25.6 2 24.4 Z" fill="#1e1c22" opacity="0.85"/>
+  <path d="M4 23.8 q2 -.6 4 0" stroke="#5a5a7a" stroke-width="0.3" fill="none" opacity="0.7"/>
+  <g fill="#9aa0aa"><circle cx="31" cy="7" r="1" class="gpj-s"/><circle cx="31" cy="7" r="1" class="gpj-s gpj-s2"/></g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="1" y="23" width="32" height="2" rx="0.5" fill="#4a4a52"/>
+    <rect x="29.6" y="8" width="2.6" height="15" rx="0.4" fill="#5a5a62"/>
+    <rect x="22" y="18.4" width="7" height="4.6" rx="0.6" fill="#3a3a42"/>
+    <path d="M11 23 L15 8.4 L19 23" fill="none" stroke="#2a2a30" stroke-width="1.3"/>
+    <path d="M12.3 18 H17.7 M13.4 13.4 H16.6" fill="none" stroke="#2a2a30" stroke-width="0.8"/>
+    <rect x="5.4" y="14" width="1.8" height="9" fill="#6a6a72"/>
+    <rect x="4.6" y="21.4" width="3.4" height="1.6" rx="0.4" fill="#5a5a62"/>
+  </g>
+  <g class="gpj-c"><g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"><path d="M25 17 L25 12.6 L28.4 13.4 L28 17 Z" fill="#c06a2a"/><circle cx="25" cy="17" r="1.6" fill="#3a3a42"/></g>
+    <path d="M25.6 13.2 L27.8 13.8 M25.4 14.6 L28 15.2" stroke="#2a2a30" stroke-width="0.4"/></g>
+  <g class="gpj-r"><g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="4.6" y="6.8" width="21" height="2.4" rx="0.5" fill="#2e2e36"/>
+    <path d="M3 5 Q6.6 4.6 7.4 8 Q6.6 11.4 3 11 Q2 8 3 5 Z" fill="#3a3a42"/>
+    <path d="M6 9.2 V16" fill="none" stroke="#6a6a72" stroke-width="0.5"/>
+    <path d="M25 9.2 L25 12.6" fill="none" stroke="#6a6a72" stroke-width="0.8"/>
+  </g><path d="M9 7.4 L10.4 8.6 M11.4 7.4 L12.8 8.6 M17.4 7.4 L18.8 8.6 M19.8 7.4 L21.2 8.6" stroke="#e0782a" stroke-width="0.7"/>
+    <circle cx="15" cy="8" r="0.9" fill="#8a8a92" stroke="#5b4636" stroke-width="0.3"/></g>
+  <rect x="23" y="19.2" width="2.8" height="2" rx="0.3" fill="#d8e0c0" stroke="#5b4636" stroke-width="0.25"/>
+  <path d="M24.4 20.2 L25.2 19.6" stroke="#c03a2a" stroke-width="0.25"/>
+  <circle cx="27.4" cy="20.2" r="0.5" fill="#e0782a" style="opacity:calc(0.4 + var(--night,0) * 0.6)"/>
+  <path d="M8 22 H22" stroke="#5a5a62" stroke-width="0.6"/>
+</svg>

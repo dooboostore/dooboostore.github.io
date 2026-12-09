@@ -1,28 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-13 -12 27 26" data-foot="0.5 0.5"><style>
-    @keyframes nh_tw{0%,100%{opacity:0.35}50%{opacity:0.85}}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17 -16 34 32" data-foot="0.5 0.5"><style>
+    @keyframes nh_tw{0%,100%{opacity:0.3}50%{opacity:0.9}}
+    @keyframes nh_glow{0%,100%{opacity:0.25}50%{opacity:0.6}}
     .nh-tw{animation:nh_tw 3s ease-in-out infinite}
+    .nh-glow{animation:nh_glow 3.8s ease-in-out infinite}
   </style>
-  <!-- 뉴호라이즌스 (위에서 본 모습, 앞이 위쪽): 그랜드피아노만 한 세모꼴 금박 본체, 그 위의 2.1m 흰 고이득 안테나 접시, 한 모서리로 비죽 나온 검은 핀 달린 원자력 전지(RTG) 한 개, 옆면에 장거리 망원 카메라 로리(LORRI)의 둥근 경통과 색 카메라 랄프. 태양전지판은 없다 — 태양이 너무 멀어서 -->
-  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
-    <!-- RTG (오른쪽 뒤 모서리로) -->
-    <path d="M4 4 L8.6 8" fill="none" stroke-width="0.55"/>
-    <g transform="rotate(-48 9.6 9)">
-      <rect x="7.2" y="7.4" width="5" height="3.2" rx="0.9" fill="#3e4348"/>
-      <path d="M8.2 7 V11 M9.4 7 V11 M10.6 7 V11 M11.8 7 V11" fill="none" stroke="#2a2d31" stroke-width="0.4"/>
+  <!-- 뉴호라이즌스 (비스듬히 내려다본 모습, 앞이 위쪽): 그랜드피아노만 한 납작한 세모 기둥 몸체가 주인공 — 윗면·옆면 모두 금박 단열재.
+       윗면 가운데에 작은 2.1m 흰 접시(몸체를 다 가리지 않는다)와 그 위 중이득 접시, 한 모서리로 비죽 나온 검은 핀 원자력 전지(RTG) 하나(살짝 붉게 데워진다),
+       앞 옆면엔 장거리 망원 카메라 로리(LORRI)의 큰 둥근 구멍·색 카메라 랄프·자외선 분광기 앨리스, 위쪽 모서리엔 태양풍 측정기 스왑(작은 반쪽 접시)·별 추적기 둘.
+       태양전지판은 없다 — 명왕성은 햇빛이 너무 약해서 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- RTG (오른쪽 모서리로 비죽, 검은 방열 핀) -->
+    <path d="M9.4 3.8 L11.6 5.4" fill="none" stroke-width="0.6"/>
+    <g transform="rotate(36 13.8 7)">
+      <ellipse cx="13.8" cy="7" rx="3.6" ry="1.5" class="nh-glow" fill="#ff8a4a" stroke="none" opacity="0.4"/>
+      <rect x="10.8" y="5.8" width="6" height="2.4" rx="0.8" fill="#34383d"/>
+      <path d="M11.8 5 V9 M12.8 5 V9 M13.8 5 V9 M14.8 5 V9 M15.8 5 V9" stroke="#22262a" stroke-width="0.4" fill="none"/>
+      <rect x="16.6" y="6.2" width="0.8" height="1.6" rx="0.3" fill="#8a8f98"/>
     </g>
-    <!-- 세모 본체 -->
-    <path d="M-9.4 6.4 Q-10 5.4 -9.2 4.6 L-1 -8.6 Q0 -9.8 1 -8.6 L9.2 4.6 Q10 5.4 9.4 6.4 Q9 7 8 7 L-8 7 Q-9 7 -9.4 6.4 Z" fill="#e8b84a"/>
-    <!-- 로리 망원 카메라 경통 · 랄프 -->
-    <circle cx="-6.4" cy="4.4" r="1.4" fill="#d4d8dc"/>
-    <circle cx="-6.4" cy="4.4" r="0.6" fill="#3e4348"/>
-    <rect x="3.6" y="3.4" width="2.6" height="2" rx="0.6" fill="#8a8f98"/>
-    <!-- 고이득 안테나 접시 -->
-    <circle cx="0" cy="-0.6" r="5.6" fill="#f6f4ee"/>
-    <circle cx="0" cy="-0.6" r="3.6" fill="none" stroke="#d9d4c8" stroke-width="0.35"/>
-    <path d="M0 -6 V-2 M4.7 2.2 L1.1 0.2 M-4.7 2.2 L-1.1 0.2" fill="none" stroke="#b9b4aa" stroke-width="0.3"/>
-    <circle cx="0" cy="-0.6" r="0.9" fill="#e4e0d6"/>
-    <circle cx="0" cy="-0.6" r="0.4" fill="#8a8f98" stroke-width="0.25"/>
+
+    <!-- 세모 기둥 몸체: 앞 옆면 둘 (두께가 보이게) -->
+    <path d="M-11 4.4 L0 9.6 L0 13.6 L-11 8.4 Z" fill="#c8922c"/>
+    <path d="M11 4.4 L0 9.6 L0 13.6 L11 8.4 Z" fill="#b5822a"/>
+    <!-- 윗면 -->
+    <path d="M-11 4.4 L0 -12.4 L11 4.4 L0 9.6 Z" fill="#e8b84a"/>
   </g>
-  <path d="M-7.4 5.8 Q-4 5 -1 6.2 T5 5.8" fill="none" stroke="#b5832a" stroke-width="0.3" stroke-linecap="round" opacity="0.7"/>
-  <path d="M-4 -3.4 A4.8 4.8 0 0 1 -0.4 -5.4" fill="none" stroke="#fff" stroke-width="0.8" stroke-linecap="round" class="nh-tw"/>
+  <!-- 금박 주름 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-7.6 3.4 Q-5 1.8 -3.4 4.4 Q-1.6 6.6 0.6 5.8" stroke="#f6d77c" stroke-width="0.5"/>
+    <path d="M3 -5.4 Q4.6 -2.6 7.4 -1.2" stroke="#b07a22" stroke-width="0.4" opacity="0.7"/>
+    <path d="M-4.6 -4 Q-3 -6.4 -1.4 -8" stroke="#f6d77c" stroke-width="0.4" opacity="0.8"/>
+    <path d="M-9.4 6.8 Q-6 7.6 -3.4 10" stroke="#a87424" stroke-width="0.35" opacity="0.8"/>
+    <path d="M9.4 6.6 Q6 8.2 3 11.2" stroke="#8f611c" stroke-width="0.35" opacity="0.8"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 앞 옆면 기기: 로리(큰 둥근 구멍) · 랄프 · 앨리스 -->
+    <ellipse cx="-6.4" cy="7.4" rx="1.9" ry="1.7" fill="#c9ccd4" transform="rotate(25 -6.4 7.4)"/>
+    <ellipse cx="-6.4" cy="7.4" rx="1.1" ry="1" fill="#2b2f34" transform="rotate(25 -6.4 7.4)"/>
+    <circle cx="-6.8" cy="7" r="0.3" fill="#fff" stroke="none" class="nh-tw"/>
+    <rect x="-3.4" y="8.4" width="2.2" height="1.8" rx="0.4" fill="#3e4348" transform="rotate(25 -2.3 9.3)"/>
+    <rect x="3" y="9.2" width="2.4" height="1.6" rx="0.4" fill="#e6e8ee" transform="rotate(-25 4.2 10)"/>
+    <path d="M7.2 7.6 L8.6 6.9" fill="none" stroke-width="0.5"/>
+
+    <!-- 스왑 (태양풍 측정기, 위쪽 모서리 근처의 작은 반쪽 접시) · 별 추적기 둘 -->
+    <path d="M-1.6 -9.2 A1.6 1.6 0 0 1 1.6 -9.2 Z" fill="#c9ccd4"/>
+    <rect x="-5.4" y="-4.4" width="1.4" height="1.4" rx="0.4" fill="#3e4348"/>
+    <rect x="-4.6" y="-2.6" width="1.4" height="1.4" rx="0.4" fill="#3e4348"/>
+    <!-- 펩시 (고에너지 입자 상자) -->
+    <rect x="5.4" y="1" width="2.2" height="1.4" rx="0.3" fill="#8a8f98"/>
+
+    <!-- 고이득 접시 (작다 — 몸체 세모가 다 보인다) -->
+    <path d="M-1.6 2.6 L-1.6 4.4 Q0 5.2 1.6 4.4 L1.6 2.6" fill="#8a8f98"/>
+    <ellipse cx="0" cy="0.6" rx="6.4" ry="3.2" fill="#f6f4ee"/>
+    <ellipse cx="0" cy="0.9" rx="5" ry="2.4" fill="#ecebe4" stroke="#d9d4c8" stroke-width="0.3"/>
+    <ellipse cx="0" cy="1.1" rx="2.6" ry="1.1" fill="none" stroke="#d9d4c8" stroke-width="0.25"/>
+    <path d="M-4.6 1.4 L0 -2.4 M4.6 1.4 L0 -2.4 M0 3.4 L0 -2.4" fill="none" stroke="#b9b4aa" stroke-width="0.28"/>
+    <!-- 중이득 접시 (부반사경 위) -->
+    <ellipse cx="0" cy="-2.6" rx="1.5" ry="0.7" fill="#e4e0d6" stroke-width="0.3"/>
+    <path d="M0 -3.2 V-4" fill="none" stroke-width="0.3"/>
+    <ellipse cx="0" cy="-4.3" rx="0.9" ry="0.4" fill="#f6f4ee" stroke-width="0.25"/>
+  </g>
+  <path d="M-5.4 0 Q-3.6 -1.9 -0.6 -2.1" fill="none" stroke="#fff" stroke-width="0.7" stroke-linecap="round" class="nh-tw"/>
+  <path d="M5.6 1.8 Q3 3.4 0 3.5" fill="none" stroke="#000" stroke-opacity="0.08" stroke-width="1" stroke-linecap="round"/>
 </svg>

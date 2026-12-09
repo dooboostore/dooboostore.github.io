@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 40"><style>
+    @keyframes cwt_a{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+    @keyframes cwt_v{0%,100%{transform:rotate(-25deg)}50%{transform:rotate(25deg)}}
+    @keyframes cwt_l{0%,80%,100%{opacity:.2}88%{opacity:1}}
+    .cwt-a{transform-box:view-box;transform-origin:10px 4px;animation:cwt_a 2.6s linear infinite}
+    .cwt-v{transform-box:fill-box;transform-origin:20% 50%;animation:cwt_v 5s ease-in-out infinite}
+    .cwt-l{animation:cwt_l 3s linear infinite}
+  </style>
+  <!-- 성전 기상 관측탑: 사막화를 지켜보는 자매회의 가느다란 흰 관측탑. 사막 쪽으로 모래가 쌓인 돌 기단, 나선 계단을 감은 탑 몸체, 꼭대기엔 컵 풍속계가 빙글 돌고 풍향계가 이리저리, 붉은 경고등이 깜빡인다. 중간 발코니엔 측정기 상자 -->
+  <ellipse cx="10" cy="39" rx="9" ry="1" fill="#6a5a3a" opacity="0.25"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2.6 38.8 L4 33.4 H16 L17.4 38.8 Z" fill="#c9c5b8"/>
+    <path d="M10.6 38.8 C13 36.6 15.6 36 18.6 38.8 Z" fill="#e8c88a"/>
+    <path d="M7.4 33.4 L8.4 8 H11.6 L12.6 33.4 Z" fill="#f4f1ea"/>
+    <rect x="5.4" y="19.6" width="9.2" height="1.4" rx="0.3" fill="#8a8a9a"/>
+    <path d="M5.8 19.6 V17.6 M14.2 19.6 V17.6 M5.6 17.6 H14.4" fill="none" stroke-width="0.4"/>
+    <rect x="12.4" y="16.4" width="2.2" height="3.2" rx="0.3" fill="#e8e4da"/>
+    <rect x="7.6" y="6.6" width="4.8" height="1.8" rx="0.4" fill="#5a5a6e"/>
+    <path d="M10 6.6 V2.6" fill="none" stroke-width="0.45"/>
+    <path d="M9.4 36.6 V34.6 Q10 34 10.6 34.6 V36.6 Z" fill="#6a5a4a"/>
+  </g>
+  <path d="M8.2 28 L11.8 25 M8.4 23 L11.6 20.6 M8.6 15.4 L11.4 13 M8.6 11.4 L11.4 9.2" stroke="#b8b0a0" stroke-width="0.45"/>
+  <g fill="#8a8a9a"><rect x="12.8" y="17" width="1.4" height="0.5"/><rect x="12.8" y="18" width="1" height="0.5"/></g>
+  <g class="cwt-a"><path d="M7.4 4 H12.6 M10 1.4 V6.6" stroke="#5b4636" stroke-width="0.35"/><g fill="#e8ecf4" stroke="#5b4636" stroke-width="0.25"><circle cx="7.2" cy="4" r="0.7"/><circle cx="12.8" cy="4" r="0.7"/><circle cx="10" cy="1.2" r="0.7"/><circle cx="10" cy="6.8" r="0.7"/></g></g>
+  <g class="cwt-v"><path d="M10 9.4 H15.4" stroke="#5b4636" stroke-width="0.35"/><path d="M14.6 8.6 L16.4 9.4 L14.6 10.2 Z" fill="#e0b84a" stroke="#5b4636" stroke-width="0.25"/><path d="M11 8.8 L10.2 9.4 L11 10" fill="none" stroke="#5b4636" stroke-width="0.3"/></g>
+  <circle cx="10" cy="2.4" r="0.6" fill="#ff4a3a" class="cwt-l"/>
+  <path d="M8.6 9 Q8.2 20 8.2 32" stroke="#fff" stroke-width="0.5" opacity="0.6" fill="none"/>
+  <g fill="#e8c88a" opacity="0.8"><ellipse cx="15.6" cy="34.4" rx="1.4" ry="0.4"/><ellipse cx="13.6" cy="33.6" rx="0.8" ry="0.25"/></g>
+</svg>

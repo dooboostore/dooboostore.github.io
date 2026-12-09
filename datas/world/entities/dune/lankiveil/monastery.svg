@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 30"><style>
+    @keyframes lkm_f{0%,100%{transform:skewY(0)}50%{transform:skewY(6deg)}}
+    @keyframes lkm_b{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(14deg)}92%{transform:rotate(-10deg)}}
+    @keyframes lkm_s{0%{transform:translate(0,0) scale(.5);opacity:0}30%{opacity:.7}100%{transform:translate(1px,-7px) scale(1.7);opacity:0}}
+    .lkm-f{transform-box:fill-box;transform-origin:0 50%;animation:lkm_f 2.8s ease-in-out infinite}.lkm-f2{animation-delay:.9s}.lkm-f3{animation-delay:1.8s}
+    .lkm-b{transform-box:fill-box;transform-origin:50% 0;animation:lkm_b 7s ease-in-out infinite}
+    .lkm-s{transform-box:fill-box;transform-origin:center;animation:lkm_s 5s ease-out infinite}
+  </style>
+  <!-- 랑키벨 산속 불교이슬람 수도원: 눈 덮인 바위 비탈 위에 층층이 올린 흰 회벽 건물, 붉은 띠 처마와 금빛 둥근 지붕 꼭지. 처마 아래 작은 종이 가끔 흔들리고, 마당 줄엔 오색 기도 깃발이 바람에 펄럭이며 향 연기가 오른다 -->
+  <ellipse cx="18" cy="29" rx="17" ry="1.1" fill="#2e4a3a" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0.6 28.8 C2 24 6 21.6 10 22 C14 20 22 20 26 22 C30 21.6 34 24 35.4 28.8 Z" fill="#9aa0aa"/>
+    <path d="M2 28.6 C4 25.6 7 24 10 24.2 M26 24.2 C29 24 32 25.6 34 28.6" fill="none" stroke="#f4f7fa" stroke-width="1"/>
+    <rect x="5" y="15.6" width="26" height="8.6" rx="0.4" fill="#f4f1ea"/>
+    <rect x="4.4" y="14.4" width="27.2" height="1.8" rx="0.3" fill="#b8323a"/>
+    <rect x="10" y="7.6" width="16" height="7.2" rx="0.4" fill="#f4f1ea"/>
+    <rect x="9.4" y="6.4" width="17.2" height="1.8" rx="0.3" fill="#b8323a"/>
+    <path d="M14 6.4 Q18 1.4 22 6.4 Z" fill="#e0b84a"/>
+    <path d="M18 2.6 V0.6" fill="none" stroke-width="0.6"/>
+    <path d="M16.2 24.2 V20 Q18 18.6 19.8 20 V24.2 Z" fill="#6a3a2a"/>
+    <path d="M14.6 24.2 H21.4 L22 25.4 H14 Z" fill="#c9c5b8"/>
+  </g>
+  <circle cx="18" cy="0.8" r="0.6" fill="#e0b84a" stroke="#5b4636" stroke-width="0.3"/>
+  <g fill="#f4f7fa"><path d="M4 14.6 Q18 12.6 32 14.6 L31.6 14 Q18 12 4.4 14 Z"/><path d="M9 6.6 Q18 5 27 6.6 L26.6 6 Q18 4.4 9.4 6 Z"/></g>
+  <g fill="#3a2a2a" stroke="#5b4636" stroke-width="0.3"><rect x="7.4" y="17.6" width="2" height="2.6" rx="0.3"/><rect x="11.4" y="17.6" width="2" height="2.6" rx="0.3"/><rect x="22.6" y="17.6" width="2" height="2.6" rx="0.3"/><rect x="26.6" y="17.6" width="2" height="2.6" rx="0.3"/>
+    <rect x="12.6" y="9.4" width="1.8" height="2.6" rx="0.3"/><rect x="17.1" y="9.4" width="1.8" height="2.6" rx="0.3"/><rect x="21.6" y="9.4" width="1.8" height="2.6" rx="0.3"/></g>
+  <g fill="#ffd77a" style="opacity:calc(0.2 + var(--night,0) * 0.8)"><rect x="7.7" y="17.9" width="1.4" height="2" rx="0.2"/><rect x="26.9" y="17.9" width="1.4" height="2" rx="0.2"/><rect x="17.3" y="9.7" width="1.4" height="2" rx="0.2"/></g>
+  <path d="M5 17 H31" stroke="#e0b84a" stroke-width="0.3" stroke-dasharray="0.8 0.6"/>
+  <g class="lkm-b"><path d="M5.6 16.2 V17" stroke="#5b4636" stroke-width="0.3"/><path d="M4.9 18.4 Q5.6 16.4 6.3 18.4 Z" fill="#c4864a" stroke="#5b4636" stroke-width="0.3"/></g>
+  <g class="lkm-b" style="animation-delay:3s"><path d="M30.4 16.2 V17" stroke="#5b4636" stroke-width="0.3"/><path d="M29.7 18.4 Q30.4 16.4 31.1 18.4 Z" fill="#c4864a" stroke="#5b4636" stroke-width="0.3"/></g>
+  <path d="M1 20.4 Q4 22 7.4 21.6 M28.6 21.6 Q32 22 35 20.4" stroke="#5b4636" stroke-width="0.25" fill="none"/>
+  <g stroke="#5b4636" stroke-width="0.2">
+    <path d="M1.6 20.6 l1 0 l-.1 1.4 l-.9 -.2 z" fill="#4a8ad8" class="lkm-f"/><path d="M3.4 21.1 l1 0 l-.1 1.4 l-.9 -.2 z" fill="#f4f4f0" class="lkm-f lkm-f2"/><path d="M5.2 21.4 l1 0 l-.1 1.4 l-.9 -.2 z" fill="#d84a4a" class="lkm-f lkm-f3"/>
+    <path d="M29.6 21.4 l1 0 l-.1 1.4 l-.9 -.2 z" fill="#5ab85a" class="lkm-f"/><path d="M31.4 21.1 l1 0 l-.1 1.4 l-.9 -.2 z" fill="#f0d04a" class="lkm-f lkm-f2"/><path d="M33.2 20.6 l1 0 l-.1 1.4 l-.9 -.2 z" fill="#4a8ad8" class="lkm-f lkm-f3"/>
+  </g>
+  <rect x="12.6" y="24.4" width="1.2" height="1.6" rx="0.3" fill="#c4864a" stroke="#5b4636" stroke-width="0.25"/>
+  <circle cx="13.2" cy="23.6" r="0.7" fill="#e8e8e8" class="lkm-s"/>
+</svg>

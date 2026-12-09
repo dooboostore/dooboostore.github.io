@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 42"><style>
+    @keyframes s4bfw2t_0{0%{opacity:0.12}50%{opacity:0.3}100%{opacity:0.12}}
+    @keyframes s4bfw2t_1{0%{stroke-dashoffset:33}100%{stroke-dashoffset:0}}
+    @keyframes s4bfw2t_2{0%{stroke-dashoffset:33}100%{stroke-dashoffset:0}}
+    @keyframes s4bfw2t_3{0%{stroke-dashoffset:0}100%{stroke-dashoffset:33}}
+    @keyframes s4bfw2t_4{0%{stroke-dashoffset:0}100%{stroke-dashoffset:33}}
+    @keyframes s4bfw2t_5{0%{opacity:0.2}50%{opacity:0.9}100%{opacity:0.2}}
+    @keyframes s4bfw2t_6{0%{opacity:0.9}50%{opacity:0.2}100%{opacity:0.9}}
+    .s4bfw2te7{animation:s4bfw2t_0 4s linear 0s infinite}
+    .s4bfw2te8{animation:s4bfw2t_1 2.4s linear 0s infinite}
+    .s4bfw2te9{animation:s4bfw2t_2 2.4s linear 1.2s infinite}
+    .s4bfw2te10{animation:s4bfw2t_3 2s linear 0s infinite}
+    .s4bfw2te11{animation:s4bfw2t_4 2s linear 1s infinite}
+    .s4bfw2te12{animation:s4bfw2t_5 3s linear 0s infinite}
+    .s4bfw2te13{animation:s4bfw2t_6 3.4s linear 0s infinite}
+  </style>
+  <!-- 이고의 뇌 핵: 행성 깊은 동굴 바닥에 놓인 거대한 빛나는 뇌. 주름진 두 반구, 가운데 깊은 골, 아래로 뻗은 빛줄기 뿌리, 표면을 타고 흐르는 푸른 빛 맥박, 주변의 둥근 빛 무리 -->
+  <ellipse cx="28" cy="24" rx="27" ry="17" fill="#9fe0ff" opacity="0.18" class="s4bfw2te7"/>
+  <ellipse cx="28" cy="40.6" rx="24" ry="1.4" fill="#1e2a40" opacity="0.3"/>
+  <!-- 뿌리 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M13 31 Q9 33 7 36 Q5 39 1.4 40 M18 35 Q15 37 15 39.6 Q15 41 12 41.4 M24 35.6 Q23 38 25 40 M32 35.6 Q33 38 31 40 M38 35 Q41 37 41 39.6 Q41 41 44 41.4 M43 31 Q47 33 49 36 Q51 39 54.6 40" stroke="#5b4636" stroke-width="1.8"/>
+    <path d="M13 31 Q9 33 7 36 Q5 39 1.4 40 M18 35 Q15 37 15 39.6 Q15 41 12 41.4 M24 35.6 Q23 38 25 40 M32 35.6 Q33 38 31 40 M38 35 Q41 37 41 39.6 Q41 41 44 41.4 M43 31 Q47 33 49 36 Q51 39 54.6 40" stroke="#7ad0f0" stroke-width="0.8"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round">
+    <path d="M28 6 C25 3.5 21 3.6 19 5 C16 3.8 12 5 11 8 C7.6 8.6 6 12 7 15 C4.6 17.6 5 22 7.4 24 C6 27.4 8.4 31.4 12 32 C13.6 35 17.6 36.4 21 35 C23.6 36.6 26.4 36.2 28 35 Z" fill="#cfeefc"/>
+    <path d="M 28 6 C 31 3.5 35 3.6 37 5 C 40 3.8 44 5 45 8 C 48.4 8.6 50 12 49 15 C 51.4 17.6 51 22 48.6 24 C 50 27.4 47.6 31.4 44 32 C 42.4 35 38.4 36.4 35 35 C 32.4 36.6 29.6 36.2 28 35 Z" fill="#c4e6fa"/>
+  </g>
+  <path d="M28 6 L28 35" stroke="#5b4636" stroke-width="0.9"/>
+  <!-- 주름 -->
+  <g fill="none" stroke="#6aa8d0" stroke-width="0.7" stroke-linecap="round">
+    <path d="M11 13 Q14 11 16 14 Q18 17 22 15 Q25 13 26 16"/>
+    <path d="M9 20 Q12 18 15 21 Q17 24 21 22 Q24 20 26 23"/>
+    <path d="M10 27 Q13 25 16 28 Q19 31 23 29 Q25 28 26 30"/>
+    <path d="M15 8 Q18 10 21 8 Q24 7 26 10"/>
+    <path d="M45 13 Q42 11 40 14 Q38 17 34 15 Q31 13 30 16"/>
+    <path d="M47 20 Q44 18 41 21 Q39 24 35 22 Q32 20 30 23"/>
+    <path d="M46 27 Q43 25 40 28 Q37 31 33 29 Q31 28 30 30"/>
+    <path d="M41 8 Q38 10 35 8 Q32 7 30 10"/>
+  </g>
+  <!-- 흐르는 빛 맥박 -->
+  <g fill="none" stroke="#ffffff" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="3 30">
+    <path d="M9 20 Q12 18 15 21 Q17 24 21 22 Q24 20 26 23" class="s4bfw2te8"/>
+    <path d="M47 20 Q44 18 41 21 Q39 24 35 22 Q32 20 30 23" class="s4bfw2te9"/>
+    <path d="M13 31 Q9 33 7 36 Q5 39 1.4 40" class="s4bfw2te10"/>
+    <path d="M43 31 Q47 33 49 36 Q51 39 54.6 40" class="s4bfw2te11"/>
+  </g>
+  <path d="M10 12 Q14 6 22 5.4" stroke="#fff" stroke-width="1.4" opacity="0.6" fill="none" stroke-linecap="round"/>
+  <path d="M34 5.4 Q40 5.6 44 8.4" stroke="#fff" stroke-width="1" opacity="0.45" fill="none" stroke-linecap="round"/>
+  <path d="M8 26 Q10 32 16 34.4 M48 26 Q46 32 40 34.4" stroke="#2a5a8a" stroke-width="1.4" opacity="0.18" fill="none"/>
+  <g fill="#bff0ff"><circle cx="1.4" cy="40" r="0.7"/><circle cx="12" cy="41.4" r="0.6"/><circle cx="44" cy="41.4" r="0.6"/><circle cx="54.6" cy="40" r="0.7"/></g>
+  <g fill="#ffffff"><circle cx="4" cy="8" r="0.6" opacity="0.7" class="s4bfw2te12"/><circle cx="52" cy="10" r="0.5" opacity="0.6" class="s4bfw2te13"/><circle cx="50" cy="30" r="0.45"/><circle cx="5" cy="31" r="0.45"/></g>
+</svg>

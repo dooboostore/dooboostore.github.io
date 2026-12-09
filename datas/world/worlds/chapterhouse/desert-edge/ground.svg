@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1022">
+  <!-- 성전 사막 경계 — 행성을 사막으로 바꾸는 모래 띠. 북서쪽 끝에 아직 남은 마른 과수원 흙(갈색 줄), 그 외 전부 굽이치는 모래 언덕 물결, 가운데 관측탑 자리 돌 기단 셋, 동쪽 모래벌레가 지나간 깊은 고랑 -->
+  <defs>
+    <pattern id="base" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="17" cy="15" r="6" fill="#f2dcac" opacity="0.45"/>
+      <circle cx="5" cy="6" r="0.9" fill="#d8b47a"/><circle cx="12" cy="20" r="0.7" fill="#d8b47a"/><circle cx="21" cy="4" r="0.6" fill="#d8b47a"/>
+    </pattern>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="1062" fill="#ecd29a"/>
+  <rect x="-20" y="-20" width="1000" height="1062" fill="url(#base)"/>
+  <path d="M-20 -20 H520 C480 160 380 280 220 340 C120 370 40 370 -20 370 Z" fill="#c9b07a" stroke="#a8844a" stroke-width="3"/>
+  <g stroke="#a8844a" stroke-width="3"><path d="M-20 40 L476 -20"/><path d="M-20 80 L432 20"/><path d="M-20 120 L388 60"/><path d="M-20 160 L344 100"/><path d="M-20 200 L300 140"/><path d="M-20 240 L256 180"/><path d="M-20 280 L212 220"/><path d="M-20 320 L168 260"/><path d="M-20 360 L124 300"/></g>
+  <path d="M-20 260 C200 230 400 284 620 246 C760 226 880 268 980 254" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 306 C200 276 400 330 620 292 C760 272 880 314 980 300" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 352 C200 322 400 376 620 338 C760 318 880 360 980 346" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 398 C200 368 400 422 620 384 C760 364 880 406 980 392" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 444 C200 414 400 468 620 430 C760 410 880 452 980 438" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 490 C200 460 400 514 620 476 C760 456 880 498 980 484" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 536 C200 506 400 560 620 522 C760 502 880 544 980 530" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 582 C200 552 400 606 620 568 C760 548 880 590 980 576" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 628 C200 598 400 652 620 614 C760 594 880 636 980 622" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 674 C200 644 400 698 620 660 C760 640 880 682 980 668" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 720 C200 690 400 744 620 706 C760 686 880 728 980 714" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 766 C200 736 400 790 620 752 C760 732 880 774 980 760" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 812 C200 782 400 836 620 798 C760 778 880 820 980 806" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 858 C200 828 400 882 620 844 C760 824 880 866 980 852" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 904 C200 874 400 928 620 890 C760 870 880 912 980 898" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 950 C200 920 400 974 620 936 C760 916 880 958 980 944" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 996 C200 966 400 1020 620 982 C760 962 880 1004 980 990" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <path d="M-20 1042 C200 1012 400 1066 620 1028 C760 1008 880 1050 980 1036" stroke="#d8b47a" stroke-width="4" fill="none" opacity="0.7"/>
+  <circle cx="300" cy="520" r="34" fill="#c9c5b8" stroke="#8a8a9a" stroke-width="3"/>
+  <circle cx="600" cy="420" r="34" fill="#c9c5b8" stroke="#8a8a9a" stroke-width="3"/>
+  <circle cx="520" cy="800" r="34" fill="#c9c5b8" stroke="#8a8a9a" stroke-width="3"/>
+  <path d="M980 300 C820 380 780 520 840 660 C890 780 840 900 760 1100" stroke="#c49a5a" stroke-width="40" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M980 300 C820 380 780 520 840 660 C890 780 840 900 760 1100" stroke="#e8c88a" stroke-width="18" fill="none" stroke-linecap="round" opacity="0.8"/>
+</svg>

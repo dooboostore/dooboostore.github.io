@@ -1,0 +1,21 @@
+{
+  "local": {"size": [960, 964], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gotg/building/counter-earth-diner.svg", "at": [670, 300], "scale": 3.2},
+    {"use": "gotg/building/counter-earth-house.svg", "at": [[230, 300], [350, 290], [180, 640], [640, 640], [760, 650], [300, 850], [390, 860], [600, 860], [690, 850]], "scale": 2.6, "vars": {"--wall": ["#f2e6d0", "#cfe2f0", "#f6d6c0", "#e0ecd0", "#f4eeb8"], "--roof": ["#8a5a4a", "#5a6a8a", "#6a7a5a", "#a8786a"]}},
+    {"use": "gotg/structure/counter-earth-streetlamp.svg", "at": [[430, 340], [530, 340], [430, 420], [530, 420], [430, 680], [530, 680], [430, 760], [530, 760], [180, 340], [780, 340], [180, 760], [780, 760]], "scale": 2},
+    {"use": "usa/vehicle/car.svg", "at": [[600, 470], [672, 470], [708, 520]], "scale": 1.4},
+    {"use": "usa/vehicle/car.svg", "count": 2, "scale": 1.4, "behavior": {"type": "route", "path": "M-40 370 L1000 370", "dur": 24}},
+    {"use": "usa/vehicle/car.svg", "count": 2, "scale": 1.4, "behavior": {"type": "route", "path": "M1000 730 L-40 730", "dur": 28}},
+    {"use": "nature/round-tree.svg", "at": [[200, 470], [400, 470], [560, 600], [780, 590], [200, 820], [780, 820], [260, 180], [700, 180]], "scale": 1.1},
+    {"use": "gotg/people/counter-earther.svg", "count": 12, "area": [200, 420, 560, 260], "scale": 0.75, "spacing": 14, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--fur": ["#c9a27a", "#9a7a5e", "#e6d6c0", "#7a6a62", "#d9a85a"], "--shirt": ["#e9785a", "#3f7fbf", "#f3d38a", "#a8d5b0", "#c9a6f2"]}},
+    {"use": "gotg/people/rocket.svg", "count": 1, "area": [560, 560, 200, 40], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/gamora.svg", "count": 1, "area": [560, 560, 200, 40], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/teen-groot.svg", "count": 1, "area": [240, 520, 120, 80], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "카운터-어스 시내", "en": "Downtown Counter-Earth", "zh": "反地球市中心"}, "at": [480, 200], "size": 13, "info": {"emoji": "🏙️", "kind": "지명", "title": {"ko": "카운터-어스 시내", "en": "Downtown Counter-Earth", "zh": "反地球市中心"}, "desc": {"ko": "지구의 1980년대 작은 도시를 꼭 닮은 카운터-어스의 중심가예요. 신호등, 다이너, 자동차까지 그대로인데, 길을 걷는 주민들은 동물에서 진화한 사람들이에요.", "en": "The main street of Counter-Earth, a perfect copy of a small 1980s Earth town — traffic lights, diner, cars and all. Only the residents strolling by evolved from animals.", "zh": "和地球1980年代小城一模一样的反地球中心街。红绿灯、餐馆、汽车都照搬了过来，只是街上的居民是由动物进化而来的。"}}},
+    {"text": {"ko": "다이너", "en": "The Diner", "zh": "餐馆"}, "at": [670, 410], "size": 11, "info": {"emoji": "☕", "kind": "지명", "title": {"ko": "다이너", "en": "The Diner", "zh": "餐馆"}, "desc": {"ko": "은빛 기차칸 모양의 길가 식당이에요. 둥근 의자에 앉아 커피 한 잔 하기 좋은 곳이에요.", "en": "A silver, railcar-shaped roadside diner — a nice spot for a cup of coffee on a round stool.", "zh": "银色车厢造型的路边餐馆，坐在圆凳上喝杯咖啡正合适。"}}},
+    {"text": {"ko": "꽃 광장", "en": "Flower Square", "zh": "小花广场"}, "at": [300, 640], "size": 10, "color": "#3f6a2e", "info": {"emoji": "🌷", "kind": "지명", "title": {"ko": "꽃 광장", "en": "Flower Square", "zh": "小花广场"}, "desc": {"ko": "사거리 옆 작은 꽃 광장이에요. 동네 주민들이 모여 이야기를 나누는 쉼터예요.", "en": "A little flower square beside the crossroads where neighbours gather to chat.", "zh": "十字路口旁的小花广场，是街坊们聚在一起聊天的地方。"}}}
+  ]
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9 -30 18 32" data-foot="0.5 0.94"><style>
+    @keyframes seg_up{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-22px);opacity:0}}
+    @keyframes seg_pl{0%,100%{opacity:0.55;transform:scaleX(0.94)}50%{opacity:0.85;transform:scaleX(1.06)}}
+    .seg-p{transform-box:fill-box;transform-origin:50% 100%;animation:seg_pl 4s ease-in-out infinite}
+    .seg-u{animation:seg_up 3.2s linear infinite}
+  </style>
+  <!-- 엔셀라두스 간헐천: 남극 '호랑이 줄무늬' 틈에서 땅속 바다의 물이 얼음 알갱이·수증기로 초속 수백 m 솟구친다. 이 알갱이들이 토성 E고리를 만든다. 뿌리는 푸른 얼음 틈, 위로 퍼지며 옅어지는 기둥, 줄지어 솟는 반짝 알갱이 -->
+  <defs><linearGradient id="seg-g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6aa6d4" stop-opacity="0.95"/><stop offset="0.4" stop-color="#98c6ea" stop-opacity="0.6"/><stop offset="0.85" stop-color="#cfe8fa" stop-opacity="0.12"/><stop offset="1" stop-color="#cfe8fa" stop-opacity="0"/></linearGradient></defs>
+    <path class="seg-p" d="M-1 0 C-1.6 -8 -4 -16 -7 -24 C-8 -27 -4 -29.4 0 -29.4 C4 -29.4 8 -27 7 -24 C4 -16 1.6 -8 1 0 Z" fill="url(#seg-g)"/>
+  <path d="M-0.4 -0.6 C-0.6 -8 -1.6 -18 -3 -28 M0.4 -0.6 C0.8 -8 2 -18 3.6 -28" fill="none" stroke="#ffffff" stroke-width="0.35" stroke-linecap="round" opacity="0.7"/>
+  <g fill="#ffffff">
+    <circle class="seg-u" cx="-0.6" cy="-2" r="0.45"/>
+    <circle class="seg-u" cx="0.8" cy="-2" r="0.35" style="animation-delay:-0.8s"/>
+    <circle class="seg-u" cx="-1.6" cy="-4" r="0.3" style="animation-delay:-1.6s"/>
+    <circle class="seg-u" cx="1.6" cy="-4" r="0.4" style="animation-delay:-2.4s"/>
+    <circle class="seg-u" cx="0" cy="-3" r="0.3" style="animation-delay:-1.2s"/>
+  </g>
+  <!-- 틈 (호랑이 줄무늬 한 토막) -->
+  <path d="M-7 1 Q-3 -0.4 0 0.4 T7 0.2" fill="none" stroke="#3a6a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M-7 1 Q-3 -0.4 0 0.4 T7 0.2" fill="none" stroke="#9fd4f0" stroke-width="0.6" stroke-linecap="round"/>
+</svg>

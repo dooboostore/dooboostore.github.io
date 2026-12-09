@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -24 24 46" data-foot="0.5 0.5"><style>
+    @keyframes vha_prop{to{transform:rotate(360deg)}}
+    @keyframes vha_bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.6px)}}
+    .vha-p{transform-box:fill-box;transform-origin:50% 50%;animation:vha_prop 0.5s linear infinite}
+    .vha-b{animation:vha_bob 5s ease-in-out infinite}
+  </style>
+  <!-- HAVOC 비행선 (NASA 금성 고고도 운영 구상, 위에서 본 모습, 앞이 위쪽): 금성 50km 상공은 기압·온도가 지구와 비슷해서, 사람이 탄 비행선이 구름 위를 떠다니는 구상. 길이 130m의 헬륨 기낭, 윗면 전체를 덮은 태양전지(진한 파랑 칸), 배 밑 승무원 곤돌라, 꼬리 날개 넷, 뒤쪽 프로펠러 두 개 -->
+  <g class="vha-b">
+    <!-- 그림자 쪽 기낭 -->
+    <path d="M0 -22.6 C7 -22.6 9.6 -12 9.6 -1 C9.6 10 6.6 17.6 0 18.6 C-6.6 17.6 -9.6 10 -9.6 -1 C-9.6 -12 -7 -22.6 0 -22.6 Z" fill="#e9e4dc" stroke="#5b4636" stroke-width="0.5"/>
+    <!-- 꼬리 날개 -->
+    <path d="M-6.4 12 L-11 17.4 L-10.4 19.6 L-5.4 16.4 Z M6.4 12 L11 17.4 L10.4 19.6 L5.4 16.4 Z" fill="#d8d2c8" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
+    <path d="M0 15 L0 21.4" stroke="#5b4636" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M0 15 L0 21.4" stroke="#d8d2c8" stroke-width="0.9" stroke-linecap="round"/>
+    <!-- 윗면 태양전지 -->
+    <path d="M0 -19.6 C5 -19.6 6.8 -11 6.8 -1 C6.8 8 4.8 13.6 0 14.4 C-4.8 13.6 -6.8 8 -6.8 -1 C-6.8 -11 -5 -19.6 0 -19.6 Z" fill="#284682" stroke="#1a2a50" stroke-width="0.35"/>
+    <g stroke="#7a9ad0" stroke-width="0.25" fill="none"><path d="M-4.8 -14 L4.8 -14 M-6.2 -9 L6.2 -9 M-6.7 -4 L6.7 -4 M-6.8 1 L6.8 1 M-6.5 6 L6.5 6 M-5.4 10.6 L5.4 10.6"/><path d="M-3.4 -19 C-4.4 -10 -4.4 4 -3.2 13.8 M0 -19.6 L0 14.4 M3.4 -19 C4.4 -10 4.4 4 3.2 13.8"/></g>
+    <path d="M-4 -17 C-5.2 -11 -5.6 -6 -5.6 -1" stroke="#ffffff" stroke-width="0.7" stroke-linecap="round" opacity="0.45" fill="none"/>
+    <!-- 곤돌라 (배 밑, 살짝 비친다) -->
+    <rect x="-1.8" y="-4" width="3.6" height="7" rx="1.4" fill="#f6f2ea" stroke="#5b4636" stroke-width="0.4" opacity="0.92"/>
+    <g fill="#8ad0f0"><circle cx="0" cy="-2.4" r="0.45"/><circle cx="0" cy="-0.6" r="0.45"/><circle cx="0" cy="1.2" r="0.45"/></g>
+    <!-- 프로펠러 -->
+    <g stroke="#5b4636" stroke-width="0.4"><path d="M-8.4 6 L-10.4 6 M8.4 6 L10.4 6"/></g>
+    <g class="vha-p" fill="#7a6a5a"><ellipse cx="-11" cy="6" rx="0.5" ry="2.4"/></g>
+    <g class="vha-p" fill="#7a6a5a"><ellipse cx="11" cy="6" rx="0.5" ry="2.4"/></g>
+    <circle cx="-11" cy="6" r="0.5" fill="#3a2a22"/><circle cx="11" cy="6" r="0.5" fill="#3a2a22"/>
+  </g>
+</svg>

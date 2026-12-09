@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 20"><style>
+    @keyframes gtd_w{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+    @keyframes gtd_a{0%,100%{transform:rotate(0)}50%{transform:rotate(-14deg)}}
+    .gtd-w{transform-box:fill-box;transform-origin:50% 100%;animation:gtd_w 3.6s ease-in-out infinite}
+    .gtd-a{transform-box:fill-box;transform-origin:0 50%;animation:gtd_a 3.6s ease-in-out infinite}
+  </style>
+  <!-- 지나즈 검술 수련 허수아비: 모래에 박은 나무 기둥 위 짚 뭉치 몸통과 둥근 머리, 가슴엔 칼자국 X와 과녁 고리. 회전하는 나무 팔 두 개가 칼을 막는 자세로 흔들리고, 머리엔 해진 붉은 머리띠가 바람에 날린다 -->
+  <ellipse cx="7" cy="19.4" rx="4.6" ry="0.6" fill="#2e4a3a" opacity="0.22"/>
+  <path d="M5.4 19.2 Q7 18.4 8.6 19.2" stroke="#c9b48a" stroke-width="0.8" fill="none"/>
+  <g class="gtd-w">
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="6.3" y="10" width="1.4" height="9.4" rx="0.3" fill="#8a5e3a"/>
+    <path d="M3.8 8 C3.4 10 3.6 13 4.6 14.4 H9.4 C10.4 13 10.6 10 10.2 8 Q7 6.8 3.8 8 Z" fill="#e8cc86"/>
+    <circle cx="7" cy="4.6" r="2.8" fill="#e8cc86"/>
+  </g>
+  <g class="gtd-a"><path d="M9.8 9.6 L13.6 7.8 M9.8 11.4 L13.4 12.8" stroke="#8a5e3a" stroke-width="0.9" stroke-linecap="round"/><path d="M9.8 9.6 L13.6 7.8 M9.8 11.4 L13.4 12.8" stroke="#5b4636" stroke-width="0.25" stroke-linecap="round" opacity="0.5"/></g>
+  <path d="M4.2 9.6 L0.6 8.2" stroke="#8a5e3a" stroke-width="0.9" stroke-linecap="round"/>
+  <g stroke="#c4a04a" stroke-width="0.3" fill="none"><path d="M4.4 9.4 Q7 8.6 9.6 9.4 M4.2 11.6 Q7 11 9.8 11.6 M4.6 13.4 Q7 13 9.4 13.4"/><path d="M5 3.6 Q7 3 9 3.6 M4.6 5.6 Q7 6.2 9.4 5.6"/></g>
+  <circle cx="7" cy="11" r="1.6" fill="none" stroke="#c03a3a" stroke-width="0.4"/><circle cx="7" cy="11" r="0.6" fill="#c03a3a"/>
+  <path d="M5 8.4 L6.4 10 M6.4 8.4 L5 10" stroke="#6a4a32" stroke-width="0.3"/>
+  <path d="M4.2 3.4 Q7 2.4 9.8 3.4 L9.8 4.2 Q7 3.2 4.2 4.2 Z" fill="#d84a4a" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M9.8 3.6 C11 3.4 11.8 4 12.4 3.4 M9.8 4 C10.8 4.6 11.4 5.2 12.2 5" stroke="#d84a4a" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  <g fill="#e8cc86" stroke="#c4a04a" stroke-width="0.2"><path d="M3.8 14.4 l-.4 1 M5 14.4 l-.2 1.1 M9 14.4 l.2 1.1 M10.2 14.4 l.4 1"/></g>
+  </g>
+</svg>

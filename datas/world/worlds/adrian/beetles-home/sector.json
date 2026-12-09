@@ -1,0 +1,16 @@
+{
+  "local": {"size": [960, 965], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "hailmary/nature/taumoeba-bloom.svg", "at": [[150, 480], [340, 600], [620, 820], [120, 300], [820, 520], [500, 880], [820, 700]], "scale": 3.0},
+    {"use": "hailmary/vehicle/hail-mary.svg", "at": [480, 480], "scale": 3.2, "z": 40},
+    {"use": "hailmary/vehicle/beetle.svg", "count": 1, "scale": 2.4, "behavior": {"type": "route", "rotate": "auto", "path": "M470 470 C420 360 300 280 120 160 C60 120 0 90 -40 70", "dur": 26}},
+    {"use": "hailmary/vehicle/beetle.svg", "count": 1, "scale": 2.4, "behavior": {"type": "route", "rotate": "auto", "path": "M490 470 C560 380 640 300 760 240 C860 190 940 160 1000 150", "dur": 30}},
+    {"use": "hailmary/vehicle/beetle.svg", "count": 1, "scale": 2.4, "behavior": {"type": "route", "rotate": "auto", "path": "M470 500 C400 600 300 700 160 820 C100 870 40 920 -40 960", "dur": 34}},
+    {"use": "hailmary/vehicle/beetle.svg", "count": 1, "scale": 2.4, "behavior": {"type": "route", "rotate": "auto", "path": "M500 500 C600 600 720 720 820 820 C880 880 940 930 1000 980", "dur": 38}}
+  ],
+  "labels": [
+    {"text": {"ko": "비틀즈의 귀환", "en": "The Beetles Fly Home", "zh": "甲壳虫们回家"}, "at": [480, 380], "size": 15, "color": "#3f464c", "info": {"emoji": "🪲", "kind": "지명", "title": {"ko": "비틀즈의 귀환", "en": "The Beetles Fly Home", "zh": "甲壳虫们回家"}, "desc": {"ko": "그레이스는 타우메바 연구 결과를 실은 작은 탐사선 네 대에 존, 폴, 조지, 링고라는 이름을 붙였어요. 둘은 지구로, 둘은 에리드로 날아가 두 별을 구할 소식을 전해요.", "en": "Grace named the four little probes carrying the Taumoeba results John, Paul, George and Ringo. Two fly to Earth and two to Erid, carrying the news that will save both stars.", "zh": "格雷斯给装载着陶变虫研究成果的四艘小探测器取名为约翰、保罗、乔治和林戈。两艘飞往地球，两艘飞往厄里德，送去拯救两颗恒星的消息。"}}},
+    {"text": {"ko": "극지 소용돌이", "en": "Polar Vortex", "zh": "极地涡旋"}, "at": [800, 300], "size": 11, "color": "#3f464c", "info": {"emoji": "🌀", "kind": "지명", "title": {"ko": "극지 소용돌이", "en": "Polar Vortex", "zh": "极地涡旋"}, "desc": {"ko": "에이드리언의 북쪽 하늘에서 천천히 도는 차가운 구름 소용돌이예요.", "en": "A cold cloud vortex slowly turning in Adrian's northern sky.", "zh": "在艾德里安北方天空缓缓旋转的寒冷云涡。"}}},
+    {"text": {"ko": "타우메바 꽃무리", "en": "Taumoeba Blooms", "zh": "陶变虫花丛"}, "at": [200, 560], "size": 11, "color": "#3f464c", "info": {"emoji": "🌸", "kind": "지명", "title": {"ko": "타우메바 꽃무리", "en": "Taumoeba Blooms", "zh": "陶变虫花丛"}, "desc": {"ko": "아스트로파지를 먹고 사는 작은 생물 타우메바가 구름 속에서 무리 지어 피어난 모습이에요. 이 생물이 두 별을 지켜 줄 열쇠예요.", "en": "Taumoeba — tiny creatures that feed on Astrophage — blooming in clusters in the clouds. They're the key to saving both stars.", "zh": "以噬星体为食的小生物陶变虫在云中成群盛开。它们是拯救两颗恒星的关键。"}}}
+  ]
+}

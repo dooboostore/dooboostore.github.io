@@ -1,0 +1,19 @@
+{
+  "local": {"size": [960, 994], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/tupile/winery.svg", "at": [490, 420], "scale": 2.6},
+    {"use": "dune/tupile/refuge-manor.svg", "at": [[220, 180]], "scale": 2.0},
+    {"use": "dune/tupile/guild-marker.svg", "at": [[620, 300], [360, 300]], "scale": 1.6},
+    {"use": "italy/nature/umbrella-pine.svg", "at": [[80, 300], [840, 270], [700, 140], [380, 120]], "scale": 1.5},
+    {"use": "nature/flowers.svg", "count": 10, "area": [80, 80, 300, 200], "scale": 0.8, "spacing": 24},
+    {"use": "dune/tupile/grape-picker.svg", "count": 6, "area": [60, 540, 840, 180], "scale": 0.9, "spacing": 40, "behavior": {"type": "wander", "speed": 0.9, "pause": [2, 9]}},
+    {"use": "dune/tupile/grape-picker.svg", "count": 4, "area": [60, 760, 840, 160], "scale": 0.9, "spacing": 40, "behavior": {"type": "wander", "speed": 0.9, "pause": [2, 9]}},
+    {"use": "dune/tupile/exile-noble.svg", "count": 2, "area": [120, 240, 220, 80], "scale": 0.9, "spacing": 30, "behavior": {"type": "wander", "speed": 1.0, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 3, "area": [370, 370, 240, 110], "scale": 0.72, "spacing": 16, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--shirt": ["#f6f3ee", "#8a5a3a"], "--pants": ["#5a4a3a"]}},
+    {"use": "animal/butterfly", "count": 8, "area": [60, 520, 840, 400], "spacing": 40, "vars": {"--wing": ["#ffffff", "#ffd36e", "#c8a8ff"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "포도밭 언덕", "en": "Vineyard Hills", "zh": "葡萄园山丘"}, "at": [300, 980], "size": 12, "info": {"emoji": "🍇", "kind": "지명", "title": {"ko": "포도밭 언덕", "en": "Vineyard Hills", "zh": "葡萄园山丘"}, "desc": {"ko": "투필레의 완만한 언덕을 덮은 포도밭이에요. 원작에서 투필레는 싸움에 진 가문들이 우주 길드의 보호 아래 숨어 사는 피난 행성이에요. 망명 가문들은 이곳에서 조용히 포도를 길러요.", "en": "Vineyards over Tupile's gentle hills. In the novels Tupile is the sanctuary where defeated Houses hide under the Spacing Guild's protection, quietly growing grapes.", "zh": "覆盖图皮勒和缓山丘的葡萄园。原著中图皮勒是战败家族在宇航公会庇护下隐居的避难星，流亡家族在这里静静地种葡萄。"}}},
+    {"text": {"ko": "양조장 마당", "en": "Winery Yard", "zh": "酒庄庭院"}, "at": [490, 520], "size": 9, "info": {"emoji": "🍷", "kind": "지명", "title": {"ko": "양조장 마당", "en": "Winery Yard", "zh": "酒庄庭院"}, "desc": {"ko": "수확한 포도를 모아 포도주를 빚는 마당이에요. 오크통이 줄지어 익어 가요.", "en": "The yard where the harvest is pressed into wine and oak barrels sit ageing in rows.", "zh": "把收获的葡萄酿成酒的庭院，一排排橡木桶静静陈酿。"}}}
+  ]
+}

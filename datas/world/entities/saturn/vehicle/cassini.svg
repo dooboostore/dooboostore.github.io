@@ -1,38 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -14 32 28" data-foot="0.5 0.5"><style>
-    @keyframes cas_tw{0%,100%{opacity:0.35}50%{opacity:0.85}}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-22 -22 44 44" data-foot="0.5 0.5"><style>
+    @keyframes cas_tw{0%,100%{opacity:0.3}50%{opacity:0.9}}
+    @keyframes cas_blink{0%,86%,100%{opacity:0.15}90%{opacity:1}}
     .cas-tw{animation:cas_tw 3s ease-in-out infinite}
+    .cas-blink{animation:cas_blink 2.6s linear infinite}
   </style>
-  <!-- 카시니 토성 탐사선 (위에서 본 모습, 앞이 위쪽): 버스만 한 탐사선 꼭대기의 지름 4m 흰 고이득 안테나 접시가 거의 다 가린다. 접시 밖으로 옆으로 길게 뻗은 11m 자력계 막대, 뒤쪽으로 비죽 나온 검은 핀 달린 원자력 전지(RTG) 셋, 한쪽 옆에 금박 원격탐사 선반(카메라들), 반대쪽에 입자·장 선반 -->
-  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
-    <!-- 자력계 막대 (옆으로 길게) -->
-    <path d="M5 1 H15" fill="none" stroke-width="0.55"/>
-    <path d="M7 0.4 V1.6 M9 0.4 V1.6 M11 0.4 V1.6 M13 0.4 V1.6" fill="none" stroke-width="0.25"/>
-    <rect x="13.8" y="-0.2" width="1.8" height="2.4" rx="0.5" fill="#c9ccd4"/>
-    <!-- RTG 셋 (뒤쪽) -->
-    <g fill="#3e4348">
-      <rect x="-1" y="6.4" width="2" height="5.4" rx="0.6"/>
-      <rect x="-1" y="6.4" width="2" height="5.4" rx="0.6" transform="rotate(48 0 6)"/>
-      <rect x="-1" y="6.4" width="2" height="5.4" rx="0.6" transform="rotate(-48 0 6)"/>
+  <!-- 카시니 토성 탐사선 (비스듬히 내려다본 모습, 앞이 위쪽): 2층 버스만 한 6.8m 키다리 탐사선.
+       맨 위 지름 4m 흰 고이득 안테나 접시 → 짧은 윗 장비칸 → 열두 칸 전자장비 버스 → 금박 단열재에 싸인 굵은 추진 원통 → 아래 주엔진 둘.
+       한쪽 옆구리엔 하위헌스 착륙선(얇은 원반, 앞면 흰 열방패·뒷면 금박 덮개), 반대쪽엔 카메라 원격탐사 선반,
+       아래에서 검은 핀 달린 원자력 전지(RTG) 셋이 비죽, 옆으로 길게 11m 자력계 막대가 뻗는다 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 자력계 막대: 버스에서 오른쪽 위로 길게 (가운데·끝에 센서) -->
+    <path d="M4.2 -6.4 L20.6 -12.2" fill="none" stroke-width="0.5"/>
+    <path d="M4.4 -5.4 L20.6 -11.2" fill="none" stroke-width="0.3"/>
+    <path d="M5.0 -6.7 L6.0 -6.0 L6.7 -7.3 L7.6 -6.6 L8.3 -7.9 L9.3 -7.1 L9.9 -8.4 L10.9 -7.7 L11.6 -9.0 L12.5 -8.3 L13.2 -9.6 L14.1 -8.9 L14.9 -10.2 L15.7 -9.5 L16.5 -10.8 L17.4 -10.0 L18.1 -11.3 L19.0 -10.6" fill="none" stroke-width="0.18" stroke-opacity="0.75"/>
+    <rect x="11.2" y="-9.6" width="1.6" height="2.4" rx="0.5" fill="#c9ccd4" transform="rotate(-19 12 -8.4)"/>
+    <rect x="19.6" y="-13.6" width="2.2" height="3" rx="0.7" fill="#e6e8ee" transform="rotate(-19 20.7 -12.1)"/>
+
+    <!-- 원자력 전지 RTG 셋 (아래 뒤쪽에서 비죽, 검은 방열 핀) -->
+    <g fill="#34383d">
+      <g transform="rotate(38 -3 9)"><rect x="-4.1" y="9" width="2.2" height="6.4" rx="0.7"/><path d="M-4.9 10.4 H-1.1 M-4.9 11.8 H-1.1 M-4.9 13.2 H-1.1 M-4.9 14.6 H-1.1" stroke="#22262a" stroke-width="0.45"/></g>
+      <g transform="rotate(-38 3 9)"><rect x="1.9" y="9" width="2.2" height="6.4" rx="0.7"/><path d="M1.1 10.4 H4.9 M1.1 11.8 H4.9 M1.1 13.2 H4.9 M1.1 14.6 H4.9" stroke="#22262a" stroke-width="0.45"/></g>
+      <rect x="-1.1" y="11.6" width="2.2" height="5.6" rx="0.7"/>
+      <path d="M-1.9 13 H1.9 M-1.9 14.4 H1.9 M-1.9 15.8 H1.9" stroke="#22262a" stroke-width="0.45" fill="none"/>
     </g>
-    <!-- 원격탐사 선반 (금박) / 입자 선반 -->
-    <rect x="-11" y="-3" width="5.6" height="6.4" rx="1" fill="#e8b84a"/>
-    <rect x="-10.4" y="-2" width="1.8" height="1.8" rx="0.5" fill="#3e4348"/>
-    <circle cx="-7" cy="-1" r="0.9" fill="#3e4348"/>
-    <rect x="-9.6" y="1" width="3.2" height="1.4" rx="0.5" fill="#8a8f98"/>
-    <!-- 본체 아래 금박이 접시 밖으로 조금 -->
-    <path d="M-4 4.6 L4 4.6 L3 7 L-3 7 Z" fill="#d9a441"/>
-    <!-- 고이득 안테나 접시 -->
-    <circle r="7.6" fill="#f6f4ee"/>
-    <circle r="5.2" fill="none" stroke="#d9d4c8" stroke-width="0.4"/>
-    <circle r="2.8" fill="none" stroke="#e4e0d6" stroke-width="0.35"/>
-    <!-- 부반사경 받침 셋 -->
-    <path d="M0 -7.2 L0 -1.4 M6.2 3.6 L1.2 0.7 M-6.2 3.6 L-1.2 0.7" fill="none" stroke="#b9b4aa" stroke-width="0.35"/>
-    <circle r="1.3" fill="#e4e0d6"/>
-    <!-- 저이득 안테나 (꼭대기 작은 돌기) -->
-    <circle r="0.6" fill="#8a8f98" stroke-width="0.3"/>
+
+    <!-- 주엔진 둘 (하나는 금박 덮개를 썼다) -->
+    <path d="M-2.6 9.6 L-1 9.6 L-0.6 12.2 L-3 12.2 Z" fill="#8a8f98"/>
+    <path d="M0.8 9.6 L2.6 9.6 L3.2 12 Q1.8 12.8 0.4 12 Z" fill="#d9a441"/>
+
+    <!-- 추진 원통: 금박 단열재 (주름·반짝임) -->
+    <path d="M-4 -3.6 L-4 8.4 Q0 10.6 4 8.4 L4 -3.6 Z" fill="#d9a441"/>
+    <path d="M-4 8.4 Q0 10.6 4 8.4" fill="none" stroke-width="0.45"/>
   </g>
-  <!-- 금박 주름 · 접시 광택 -->
-  <path d="M-10.2 1.6 Q-8.6 0.8 -6 2.2" fill="none" stroke="#b5832a" stroke-width="0.3" stroke-linecap="round" opacity="0.7"/>
-  <path d="M-5.6 -3.8 A6.6 6.6 0 0 1 -0.6 -6.8" fill="none" stroke="#fff" stroke-width="0.9" stroke-linecap="round" class="cas-tw"/>
-  <path d="M6.4 3 A7 7 0 0 1 2 6.8" fill="none" stroke="#000" stroke-opacity="0.08" stroke-width="1.4" stroke-linecap="round"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-2.6 -2.4 Q-3.2 1.2 -2.4 4 Q-2 6.4 -2.8 8.4" stroke="#f6d77c" stroke-width="0.7"/>
+    <path d="M-1.2 -2.8 Q-0.6 0 -1.4 3.2" stroke="#f6d77c" stroke-width="0.35" opacity="0.8"/>
+    <path d="M2.4 -3 Q1.6 0.6 2.6 3.4 Q3.2 6 2.2 8.6" stroke="#b07a22" stroke-width="0.5" opacity="0.8"/>
+    <path d="M-3.4 2.2 Q-1.2 1.4 0.6 2.4 Q2.2 3.2 3.6 2.4" stroke="#b07a22" stroke-width="0.3" opacity="0.6"/>
+    <path d="M-3.6 6 Q-1.6 5 0.4 6.2" stroke="#b07a22" stroke-width="0.3" opacity="0.6"/>
+    <path d="M0.6 -1.2 Q1.4 -0.4 0.8 0.8" stroke="#fff3c8" stroke-width="0.4" opacity="0.9" class="cas-tw"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 열두 칸 전자장비 버스 (검은·은색 칸이 번갈아) -->
+    <path d="M-4.8 -8 L-4.8 -3.4 Q0 -2 4.8 -3.4 L4.8 -8 Z" fill="#5d636c"/>
+    <path d="M-3.2 -7.8 V-2.8 M-1.2 -7.8 V-2.4 M0.8 -7.8 V-2.4 M2.8 -7.8 V-2.7" fill="none" stroke-width="0.3"/>
+    <path d="M-4.6 -7.6 H-3.3 V-3.2 L-4.6 -3.4 Z M-1.1 -7.6 H0.7 V-2.5 H-1.1 Z M2.9 -7.6 H4.6 V-3.5 L2.9 -2.8 Z" fill="#3a3e44" stroke="none"/>
+    <path d="M-3.1 -7.6 H-1.3 V-2.6 L-3.1 -2.9 Z M0.9 -7.6 H2.7 V-2.6 L0.9 -2.5 Z" fill="#9aa0a8" stroke="none"/>
+    <path d="M-4.8 -3.4 Q0 -2 4.8 -3.4" fill="none"/>
+
+    <!-- 입자·장 선반 (왼쪽 위) -->
+    <rect x="-8.6" y="-8.2" width="3.8" height="3" rx="0.5" fill="#c9ccd4"/>
+    <circle cx="-7.6" cy="-6.7" r="0.7" fill="#3e4348"/>
+    <rect x="-6.6" y="-7.6" width="1.4" height="1.2" rx="0.3" fill="#e8b84a"/>
+    <path d="M-8.6 -8.2 L-10.4 -9.6" fill="none" stroke-width="0.3"/><circle cx="-10.6" cy="-9.8" r="0.45" fill="#c9ccd4"/>
+
+    <!-- 원격탐사 선반 (오른쪽): 협각·광각 카메라 흰 경통, 적외선 분광기 -->
+    <rect x="4.6" y="-5.2" width="4.4" height="5.6" rx="0.6" fill="#e8b84a"/>
+    <rect x="5.2" y="-4.4" width="1.8" height="4.6" rx="0.5" fill="#f4f2ec"/>
+    <ellipse cx="6.1" cy="-4.4" rx="0.9" ry="0.4" fill="#3e4348"/>
+    <rect x="7.4" y="-3.6" width="1.2" height="2.4" rx="0.4" fill="#f4f2ec"/>
+    <ellipse cx="8" cy="-3.6" rx="0.6" ry="0.28" fill="#3e4348"/>
+    <rect x="7.3" y="-0.8" width="1.4" height="1" rx="0.3" fill="#8a8f98"/>
+
+    <!-- 하위헌스 착륙선 (왼쪽 옆구리의 얇은 원반 — 뒷면 금박 덮개, 앞면 흰 열방패) -->
+    <path d="M-4 -1.4 L-5.6 -0.8 M-4 3.4 L-5.6 3" fill="none" stroke-width="0.35"/>
+    <ellipse cx="-6" cy="1.1" rx="1.6" ry="4.6" fill="#d9a441"/>
+    <ellipse cx="-7.1" cy="1.1" rx="1.4" ry="4.7" fill="#f1e2cc"/>
+    <path d="M-7.6 -2.6 Q-8.4 1.1 -7.6 4.8" fill="none" stroke="#d8c4a4" stroke-width="0.35"/>
+    <circle cx="-7.3" cy="1.1" r="0.5" fill="#e4d2b4" stroke-width="0.25"/>
+
+    <!-- 윗 장비칸 -->
+    <path d="M-3.2 -10.4 L-3.2 -7.6 Q0 -6.8 3.2 -7.6 L3.2 -10.4 Z" fill="#8a8f98"/>
+    <path d="M-1.4 -10.2 V-7.2 M1.4 -10.2 V-7.2" fill="none" stroke-width="0.25"/>
+
+    <!-- 고이득 안테나 접시 (안쪽이 보이게 비스듬히) -->
+    <ellipse cx="0" cy="-13.4" rx="10" ry="4.6" fill="#f6f4ee"/>
+    <ellipse cx="0" cy="-13" rx="8.2" ry="3.5" fill="#ecebe4" stroke="#d9d4c8" stroke-width="0.3"/>
+    <ellipse cx="0" cy="-12.7" rx="5.4" ry="2.2" fill="none" stroke="#d9d4c8" stroke-width="0.3"/>
+    <ellipse cx="0" cy="-12.5" rx="2.6" ry="1" fill="none" stroke="#e1ddd2" stroke-width="0.3"/>
+    <!-- 부반사경 받침대 넷 + 부반사경 -->
+    <path d="M-8.4 -12 L0 -16.6 M8.4 -12 L0 -16.6 M-3.6 -16.6 L0 -16.6 M3.6 -9.6 L0 -16.6" fill="none" stroke="#b9b4aa" stroke-width="0.3"/>
+    <ellipse cx="0" cy="-12.4" rx="1.1" ry="0.5" fill="#c9ccd4" stroke-width="0.3"/>
+    <ellipse cx="0" cy="-16.8" rx="1.5" ry="0.7" fill="#e4e0d6" stroke-width="0.3"/>
+    <!-- 저이득 안테나 (부반사경 위 작은 돌기) -->
+    <path d="M0 -17.4 V-18.6" fill="none" stroke-width="0.35"/><circle cx="0" cy="-18.9" r="0.45" fill="#8a8f98" stroke-width="0.25"/>
+  </g>
+  <!-- 접시 반짝임 · 그늘, 항법등 -->
+  <path d="M-8.4 -14.4 Q-6 -17.2 -1.4 -17.8" fill="none" stroke="#fff" stroke-width="0.9" stroke-linecap="round" class="cas-tw"/>
+  <path d="M8.6 -11.6 Q5 -9.2 0 -8.8" fill="none" stroke="#000" stroke-opacity="0.08" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="4.6" cy="-7.4" r="0.45" fill="#ff6a4a" class="cas-blink"/>
 </svg>

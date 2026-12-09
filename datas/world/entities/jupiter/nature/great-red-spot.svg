@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -18 60 36" data-foot="0.5 0.5"><style>
+    @keyframes jgr_spin{to{transform:rotate(-360deg)}}
+    @keyframes jgr_in{to{transform:rotate(-360deg)}}
+    .jgr-s{transform-box:view-box;transform-origin:0px 0px;animation:jgr_spin 90s linear infinite}
+    .jgr-i{transform-box:view-box;transform-origin:0px 0px;animation:jgr_in 40s linear infinite}
+  </style>
+  <!-- 대적점 (위에서 본 모습): 지구보다 큰 고기압 소용돌이. 남반구라 시계 반대 방향으로 약 6일에 한 바퀴. 바깥 '칼라'(밝은 테)는 빠르게, 한가운데 짙은 붉은 눈은 느리고 거의 멈춰 있다. 둘레는 남적도띠가 밀려나 흰 '붉은점 홈(Red Spot Hollow)'이 감싼다 -->
+  <defs><radialGradient id="jgr-c" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#b8422a"/><stop offset="0.45" stop-color="#cf5a34"/><stop offset="0.8" stop-color="#e0875a"/><stop offset="1" stop-color="#ecb48a"/></radialGradient></defs>
+  <!-- 붉은점 홈 (밝은 테두리) -->
+  <ellipse rx="29" ry="17" fill="#f7ecd8" stroke="#a8724a" stroke-width="0.6" stroke-opacity="0.5"/>
+  <ellipse rx="26" ry="15" fill="#e8b48c"/>
+  <g transform="scale(1 0.58)">
+    <!-- 칼라: 빠르게 도는 바깥 나선 -->
+    <g class="jgr-s" fill="none" stroke-linecap="round">
+      <circle r="24" fill="url(#jgr-c)"/>
+      <path d="M0 -22 C14 -22 24 -10 22 4 C20 16 6 23 -8 21" stroke="#f6d6b4" stroke-width="2.4" opacity="0.8"/>
+      <path d="M0 22 C-14 22 -24 10 -22 -4 C-20 -16 -6 -23 8 -21" stroke="#f6d6b4" stroke-width="2.4" opacity="0.8"/>
+      <path d="M-2 -17 C10 -18 18 -8 17 3 C16 12 6 18 -4 17" stroke="#f0a77a" stroke-width="1.8"/>
+      <path d="M2 17 C-10 18 -18 8 -17 -3 C-16 -12 -6 -18 4 -17" stroke="#f0a77a" stroke-width="1.8"/>
+      <path d="M20 -12 C23 -8 24 -2 23.6 2 M-20 12 C-23 8 -24 2 -23.6 -2" stroke="#ffffff" stroke-width="1" opacity="0.6"/>
+    </g>
+    <!-- 느린 눈 -->
+    <g class="jgr-i" fill="none" stroke-linecap="round">
+      <circle r="11" fill="#a83822"/>
+      <path d="M-8 -3 C-6 -9 4 -10 8 -4 C11 2 6 8 -1 8" stroke="#c4502e" stroke-width="2.2"/>
+      <path d="M6 3 C4 7 -4 7 -6 2" stroke="#d86a40" stroke-width="1.4"/>
+      <circle cx="-1" cy="0" r="3.6" fill="#8e2a18"/>
+    </g>
+  </g>
+  <!-- 꼭대기 하이라이트, 홈 안쪽 흰 구름 띠 -->
+  <path d="M-22 -7 A24 14 0 0 1 -8 -13.4" fill="none" stroke="#fff" stroke-width="0.8" stroke-linecap="round" opacity="0.55"/>
+  <path d="M-27 4 Q-28 10 -20 14 M27 -4 Q28 -10 20 -14" fill="none" stroke="#fffaf0" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "local": {"size": [960, 1022], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/tleilax/dome-stall.svg", "at": [[320, 422], [371, 350], [450, 313], [538, 320], [610, 371], [647, 450], [640, 538], [589, 610], [422, 640], [350, 589]], "scale": 1.6},
+    {"use": "dune/tleilax/bandalong-house.svg", "at": [[100, 300], [200, 300], [100, 640], [200, 660], [300, 760], [190, 780], [640, 760], [760, 700], [860, 640], [760, 860]], "scale": 1.6},
+    {"use": "saudi/nature/date-palm.svg", "at": [[700, 180], [760, 345], [720, 330], [880, 330], [640, 260]], "scale": 1.5},
+    {"use": "dune/tleilax/face-dancer.svg", "count": 4, "area": [380, 380, 200, 200], "scale": 0.95, "spacing": 30, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}, "avoid": ["water"]},
+    {"use": "dune/people/waff.svg", "count": 1, "area": [440, 560, 80, 60], "scale": 0.9, "spacing": 10, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 7, "area": [300, 300, 360, 360], "scale": 0.72, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "avoid": ["water"], "vars": {"--skin": ["#e8c4a2", "#d9a88a", "#c98a6a"], "--shirt": ["#c4864a", "#e8dcc0", "#8a7a9e"], "--pants": ["#6a5a4a", "#8a6a4a"]}},
+    {"use": "animal/birds.svg", "count": 1, "z": 40, "behavior": {"type": "route", "path": "M-60 700 C300 640 700 760 1020 680", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "얼굴춤꾼 광장", "en": "Face Dancers' Square", "zh": "变脸舞者广场"}, "at": [480, 250], "size": 13, "info": {"emoji": "🎭", "kind": "지명", "title": {"ko": "얼굴춤꾼 광장", "en": "Face Dancers' Square", "zh": "变脸舞者广场"}, "desc": {"ko": "틀레이락스 시장 한가운데 나선 무늬 광장이에요. 얼굴춤꾼들이 춤추다가 순식간에 다른 사람의 얼굴로 바뀌어요. 원작에서 이들은 틀레이락스의 첩자이자 하인이에요.", "en": "A spiral-tiled square at the heart of the Tleilaxu market, where Face Dancers dance and suddenly become someone else. In the novels they are the Tleilaxu's spies and servants.", "zh": "特莱拉克斯市场中心的螺旋纹广场，变脸舞者跳着舞，转眼就换成别人的脸。原著中他们是特莱拉克斯人的间谍和仆人。"}}},
+    {"text": {"ko": "배양액 노점", "en": "Culture Stalls", "zh": "培养液摊"}, "at": [690, 520], "size": 9, "info": {"emoji": "🧪", "kind": "지명", "title": {"ko": "배양액 노점", "en": "Culture Stalls", "zh": "培养液摊"}, "desc": {"ko": "광장을 둥글게 두른 노점들이에요. 유리병 속 빛나는 배양액은 틀레이락스가 생명을 다루는 기술로 이름났다는 것을 떠올리게 해요.", "en": "Stalls ringing the square. Their glowing jars recall the Tleilaxu's fame for their mastery of living flesh.", "zh": "环绕广场的摊铺。瓶中发光的培养液让人想起特莱拉克斯人以操控生命的技术闻名。"}}}
+  ]
+}

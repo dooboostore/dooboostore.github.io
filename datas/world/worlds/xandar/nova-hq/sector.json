@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gotg/landmark/nova-hq.svg", "at": [480, 330], "scale": 3.4},
+    {"use": "gotg/structure/xandar-fountain.svg", "at": [[330, 660], [630, 660]], "scale": 1.6},
+    {"use": "gotg/vehicle/nova-starblaster.svg", "at": [[230, 300], [730, 300], [230, 760], [730, 760]], "scale": 2.2},
+    {"use": "nature/round-tree.svg", "count": 12, "area": [190, 60, 580, 100], "scale": 1.1, "spacing": 36},
+    {"use": "nature/round-tree.svg", "count": 12, "area": [190, 880, 580, 90], "scale": 1.1, "spacing": 36},
+    {"use": "gotg/vehicle/nova-starblaster.svg", "count": 3, "scale": 1.6, "z": 60, "behavior": {"type": "route", "rotate": "auto", "path": "M-60 420 C300 380 660 460 1020 400", "dur": 18}},
+    {"use": "gotg/people/nova-prime.svg", "at": [480, 450], "scale": 0.85},
+    {"use": "gotg/people/nova-officer.svg", "count": 8, "area": [200, 420, 560, 80], "scale": 0.75, "spacing": 14, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/rocket.svg", "count": 1, "area": [380, 520, 200, 120], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/gamora.svg", "count": 1, "area": [380, 520, 200, 120], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 14, "area": [180, 480, 600, 300], "scale": 0.7, "spacing": 10, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--skin": ["#f4d6bd", "#eac3a2", "#9fd8c8", "#c9b0e8", "#f0c9a0", "#8fb8e6"], "--hair": ["#2a2421", "#6b4a35", "#a7a29d", "#d94f8a", "#3f6fb8"], "--shirt": ["#e9785a", "#8cbfdc", "#f3d38a", "#a8d5b0", "#c9a6f2", "#fbfbf8"], "--pants": ["#3d4a6b", "#56627e", "#6a4a3a", "#4a5a4a"]}},
+    {"use": "animal/butterfly", "count": 6, "area": [200, 60, 560, 120], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#a6dcff"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "노바 군단 본부", "en": "Nova Corps HQ", "zh": "新星军团总部"}, "at": [480, 200], "size": 14, "info": {"emoji": "⭐", "kind": "지명", "title": {"ko": "노바 군단 본부", "en": "Nova Corps HQ", "zh": "新星军团总部"}, "desc": {"ko": "은하 경찰 노바 군단의 본부예요. 1편에서 체포된 가디언즈의 기록을 읽던 곳도, 로난에 맞서 잔다르를 지킬 작전을 짠 곳도 여기예요.", "en": "Headquarters of the galactic police, the Nova Corps. This is where the arrested Guardians' records were read in Vol. 1 — and where the plan to defend Xandar from Ronan was made.", "zh": "银河警察新星军团的总部。第一部中宣读被捕护卫队档案的地方、制定对抗罗南守护桑达尔作战计划的地方，都在这里。"}}},
+    {"text": {"ko": "별의 광장", "en": "Star Plaza", "zh": "星之广场"}, "at": [480, 720], "size": 12, "info": {"emoji": "✨", "kind": "지명", "title": {"ko": "별의 광장", "en": "Star Plaza", "zh": "星之广场"}, "desc": {"ko": "바닥에 커다란 금빛 노바 별을 새긴 광장이에요. 1편 마지막, 가디언즈와 노바 군단과 잔다르 시민들이 손을 맞잡아 로난을 막아 낸 순간을 떠올리게 해요.", "en": "A plaza inlaid with a huge golden Nova star. It recalls the end of Vol. 1, when the Guardians, the Nova Corps and the people of Xandar joined hands to stop Ronan.", "zh": "地面刻着巨大金色新星的广场。让人想起第一部结尾，护卫队、新星军团和桑达尔市民手拉手挡住罗南的那一刻。"}}},
+    {"text": {"ko": "착륙 패드", "en": "Landing Pads", "zh": "停机坪"}, "at": [230, 380], "size": 10, "info": {"emoji": "🛬", "kind": "지명", "title": {"ko": "착륙 패드", "en": "Landing Pads", "zh": "停机坪"}, "desc": {"ko": "스타블래스터가 내려앉는 착륙 패드예요. 노바 군단 전투기들이 서로 손을 잡듯 이어져 '노바 그물'을 펼쳤던 1편 장면이 유명해요.", "en": "Landing pads for Starblasters. The Nova Corps fighters are famous for linking up into the glowing \"Nova net\" in Vol. 1.", "zh": "星际战机降落的停机坪。第一部中新星军团战机首尾相连、张开“新星之网”的场面非常有名。"}}},
+    {"text": {"ko": "수로", "en": "Canal", "zh": "水道"}, "at": [90, 480], "size": 10, "color": "#3f6fb8", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "수로", "en": "Canal", "zh": "水道"}, "desc": {"ko": "본부 양옆을 따라 흐르는 맑은 수로예요. 깨끗하고 반듯한 잔다르 도시답게 물빛도 푸르고 고요해요.", "en": "Clear canals running along both sides of the headquarters — calm and blue, like the tidy city of Xandar itself.", "zh": "沿总部两侧流淌的清澈水道。就像整洁的桑达尔城一样，水色湛蓝而宁静。"}}}
+  ]
+}

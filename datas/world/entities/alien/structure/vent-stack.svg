@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -8 18 40"><style>
+    @keyframes c2vs_steam{0%{transform:translate(0px,0px) scale(0.5);opacity:0}20%{opacity:0.7}100%{transform:translate(4px,-10px) scale(1.6);opacity:0}}
+    @keyframes c2vs_fan{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+    @keyframes c2vs_blink{0%,60%,100%{opacity:0.25}70%,90%{opacity:1}}
+    .c2vss1{transform-box:fill-box;transform-origin:50% 50%;animation:c2vs_steam 5s linear 0s infinite}
+    .c2vss2{transform-box:fill-box;transform-origin:50% 50%;animation:c2vs_steam 5s linear -1.7s infinite}
+    .c2vss3{transform-box:fill-box;transform-origin:50% 50%;animation:c2vs_steam 5s linear -3.4s infinite}
+    .c2vsf{transform-box:fill-box;transform-origin:50% 50%;animation:c2vs_fan 3s linear 0s infinite}
+    .c2vsb{animation:c2vs_blink 2s linear 0s infinite}
+  </style>
+  <!-- 갱도 환기탑: 피오리나 161 지하 폐광으로 바람을 불어 넣는 낡은 콘크리트 환기탑. 굵은 원통에 철띠를 두르고, 옆구리엔 천천히 도는 환풍기와 녹슨 사다리, 꼭대기 쇠망 너머로 하얀 김이 피어올라요. 탑 끝엔 깜빡이는 빨간 등 -->
+  <ellipse cx="9" cy="31.4" rx="8.4" ry="0.8" fill="#1e2026" opacity="0.3"/>
+  <!-- 김 -->
+  <g fill="#e6e2dc"><circle class="c2vss1" cx="9" cy="-1" r="2.6"/><circle class="c2vss2" cx="7.6" cy="-1" r="2.2"/><circle class="c2vss3" cx="10.4" cy="-1" r="2.4"/></g>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 받침 -->
+    <path d="M1 31 L2 27.6 L16 27.6 L17 31 Z" fill="#8a837a"/>
+    <!-- 원통 -->
+    <path d="M3.4 27.6 L4.2 1.4 L13.8 1.4 L14.6 27.6 Z" fill="#a59d94"/>
+    <path d="M10.8 1.4 L13.8 1.4 L14.6 27.6 L11.6 27.6 Z" fill="#8e867d"/>
+    <!-- 꼭대기 쇠망 테 -->
+    <rect x="3.4" y="-0.2" width="11.2" height="2" rx="0.4" fill="#6e665e"/>
+    <!-- 환풍기 상자 -->
+    <rect x="-0.6" y="14" width="6" height="6" rx="0.6" fill="#6e665e"/>
+  </g>
+  <g class="c2vsf"><circle cx="2.4" cy="17" r="2.2" fill="#4e4842" stroke="#5b4636" stroke-width="0.35"/><path d="M2.4 14.9 L2.4 19.1 M0.3 17 L4.5 17 M0.9 15.5 L3.9 18.5 M3.9 15.5 L0.9 18.5" stroke="#8e867d" stroke-width="0.5"/><circle cx="2.4" cy="17" r="0.5" fill="#a59d94"/></g>
+  <!-- 철띠 -->
+  <g stroke="#6e665e" stroke-width="0.8"><path d="M3.9 8 H14.1 M3.7 14 H14.3 M3.5 21 H14.5"/></g>
+  <g fill="#5e5852"><circle cx="5" cy="8" r="0.3"/><circle cx="8" cy="8" r="0.3"/><circle cx="11" cy="8" r="0.3"/><circle cx="5" cy="21" r="0.3"/><circle cx="8" cy="21" r="0.3"/><circle cx="11" cy="21" r="0.3"/></g>
+  <!-- 쇠망 -->
+  <g stroke="#3e3a36" stroke-width="0.3"><path d="M4.6 0 V1.6 M6 0 V1.6 M7.4 0 V1.6 M8.8 0 V1.6 M10.2 0 V1.6 M11.6 0 V1.6 M13 0 V1.6"/></g>
+  <!-- 사다리 -->
+  <g stroke="#7a5a3a" stroke-width="0.4" fill="none"><path d="M12 3 V27.4 M13.4 3 V27.4"/><path d="M12 5 H13.4 M12 7.4 H13.4 M12 9.8 H13.4 M12 12.2 H13.4 M12 14.6 H13.4 M12 17 H13.4 M12 19.4 H13.4 M12 21.8 H13.4 M12 24.2 H13.4"/></g>
+  <!-- 녹과 얼룩 -->
+  <g fill="#9a6a44" opacity="0.4"><path d="M5 9 q0.6 4 0 8 q-0.9 -4 0 -8 Z"/><path d="M9.6 22 q0.4 2.4 0 5 q-0.7 -2.4 0 -5 Z"/></g>
+  <path d="M5 2 L4.4 26" stroke="#fff" stroke-opacity="0.25" stroke-width="0.6"/>
+  <!-- 경고 칠 -->
+  <g fill="#f2c14e" stroke="#5b4636" stroke-width="0.2"><rect x="4.4" y="24" width="6" height="2" rx="0.2"/></g>
+  <g stroke="#2a2420" stroke-width="0.45"><path d="M5.2 24 l-0.6 2 M6.6 24 l-0.6 2 M8 24 l-0.6 2 M9.4 24 l-0.6 2"/></g>
+  <circle cx="9" cy="-0.8" r="0.6" fill="#ff5a4a" class="c2vsb"/>
+</svg>

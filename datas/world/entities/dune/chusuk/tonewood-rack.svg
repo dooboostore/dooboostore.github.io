@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 22"><style>
+    @keyframes cht_s{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+    @keyframes cht_n{0%{transform:translate(0,0);opacity:0}20%{opacity:1}100%{transform:translate(3px,-6px);opacity:0}}
+    .cht-s{transform-box:fill-box;transform-origin:50% 0;animation:cht_s 4s ease-in-out infinite}.cht-s2{animation-delay:1.3s}.cht-s3{animation-delay:2.6s}
+    .cht-n{animation:cht_n 5s ease-out infinite}
+  </style>
+  <!-- 츄숙의 울림나무 건조대: 이끼 지붕 얹은 나무 틀에 판재가 층층이 쌓여 바람에 마르고, 처마엔 깎다 만 발리셋 몸통 셋이 매달려 흔들린다. 바람이 판재 사이를 지나면 작은 음표 하나가 피어오른다 -->
+  <ellipse cx="14" cy="21" rx="13" ry="1" fill="#2e4a3a" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2.4 20.8 V6 M25.6 20.8 V6 M14 20.8 V5" fill="none" stroke="#7a5236" stroke-width="0.9"/>
+    <path d="M0.6 6.6 L14 1.4 L27.4 6.6 L27 7.6 L14 2.6 L1 7.6 Z" fill="#7aa05a"/>
+    <rect x="3.4" y="17.6" width="9.6" height="1.2" rx="0.2" fill="#d8a86a"/><rect x="3.4" y="16.2" width="9.6" height="1.2" rx="0.2" fill="#e8c088"/><rect x="3.4" y="14.8" width="9.6" height="1.2" rx="0.2" fill="#c8945a"/>
+    <rect x="3.4" y="12.4" width="9.6" height="1.2" rx="0.2" fill="#e8c088"/><rect x="3.4" y="11" width="9.6" height="1.2" rx="0.2" fill="#d8a86a"/>
+    <rect x="15" y="17.6" width="9.6" height="1.2" rx="0.2" fill="#b87a4a"/><rect x="15" y="16.2" width="9.6" height="1.2" rx="0.2" fill="#c8945a"/><rect x="15" y="14.8" width="9.6" height="1.2" rx="0.2" fill="#b87a4a"/>
+    <rect x="15" y="12.4" width="9.6" height="1.2" rx="0.2" fill="#d8a86a"/><rect x="15" y="11" width="9.6" height="1.2" rx="0.2" fill="#c8945a"/>
+    <path d="M2.4 19 H25.6 M2.4 13.8 H25.6" fill="none" stroke="#7a5236" stroke-width="0.6"/>
+  </g>
+  <g stroke="#a8784a" stroke-width="0.2" fill="none"><path d="M4 17 q2 -.3 4 0 q2 .3 4 0 M16 15.4 q2 -.3 4 0 q2 .3 4 0 M4 11.6 q2 -.3 4 0 q2 .3 4 0 M16 12.9 q2 -.3 4 0 q2 .3 4 0"/></g>
+  <g stroke="#5b4636" stroke-width="0.35">
+    <g class="cht-s"><path d="M6 4.8 V6.6" /><path d="M6 6.6 C4.6 6.8 4.4 8.6 5.2 9.4 C5.6 9.8 6.4 9.8 6.8 9.4 C7.6 8.6 7.4 6.8 6 6.6 Z" fill="#e0a860"/><circle cx="6" cy="8.2" r="0.4" fill="#5a3e2e"/></g>
+    <g class="cht-s cht-s2"><path d="M14 4.2 V6" /><path d="M14 6 C12.4 6.2 12.2 8.4 13.2 9.2 C13.6 9.6 14.4 9.6 14.8 9.2 C15.8 8.4 15.6 6.2 14 6 Z" fill="#c8844a"/><circle cx="14" cy="7.8" r="0.45" fill="#5a3e2e"/></g>
+    <g class="cht-s cht-s3"><path d="M22 4.8 V6.6" /><path d="M22 6.6 C20.6 6.8 20.4 8.6 21.2 9.4 C21.6 9.8 22.4 9.8 22.8 9.4 C23.6 8.6 23.4 6.8 22 6.6 Z" fill="#f0c080"/><circle cx="22" cy="8.2" r="0.4" fill="#5a3e2e"/></g>
+  </g>
+  <g fill="#8aac6a" opacity="0.8"><ellipse cx="7" cy="4.2" rx="1.6" ry="0.4" transform="rotate(-20 7 4.2)"/><ellipse cx="21" cy="4.2" rx="1.6" ry="0.4" transform="rotate(20 21 4.2)"/></g>
+  <g class="cht-n" fill="#5b4636"><ellipse cx="18" cy="10" rx="0.55" ry="0.4"/><path d="M18.5 10 V8 L19.4 8.4" stroke="#5b4636" stroke-width="0.25" fill="none"/></g>
+</svg>

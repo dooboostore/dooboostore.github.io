@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 22"><style>
+    @keyframes tds_j{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.5px)}}
+    @keyframes tds_g{0%,100%{opacity:.45}50%{opacity:1}}
+    .tds-j{animation:tds_j 3s ease-in-out infinite}.tds-j2{animation-delay:1s}.tds-j3{animation-delay:2s}
+    .tds-g{animation:tds_g 2.4s ease-in-out infinite}
+  </style>
+  <!-- 틀레이락스 시장의 둥근 지붕 노점: 바랜 하늘색 반구 지붕에 구리 띠와 꼭지, 앞이 열린 진열대엔 유리병 속 은은하게 빛나는 배양액(초록·분홍·노랑)이 줄지어 있다. 병이 살짝 출렁이고, 처마엔 나선 무늬 천 -->
+  <ellipse cx="13" cy="21" rx="12" ry="1" fill="#2e4a3a" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="2.6" y="10" width="20.8" height="10.6" rx="0.6" fill="#e6dcc8"/>
+    <path d="M1.4 10.6 Q13 -4 24.6 10.6 Z" fill="#8fbfd0"/>
+    <path d="M5 8 Q13 -0.6 21 8" fill="none" stroke="#c4864a" stroke-width="0.7"/>
+    <path d="M12.4 2.2 H13.6 V0.6 H12.4 Z" fill="#c4864a"/>
+    <rect x="1" y="10.2" width="24" height="1.8" rx="0.4" fill="#c4864a"/>
+    <rect x="4" y="12.8" width="18" height="6.4" rx="0.4" fill="#5a4a3e"/>
+    <rect x="3.6" y="17.4" width="18.8" height="1.4" rx="0.3" fill="#b08a5a"/>
+    <rect x="3.6" y="14.8" width="18.8" height="0.8" rx="0.3" fill="#b08a5a"/>
+  </g>
+  <path d="M2 12 q1.4 1.6 2.8 0 q1.4 1.6 2.8 0 q1.4 1.6 2.8 0 q1.4 1.6 2.8 0 q1.4 1.6 2.8 0 q1.4 1.6 2.8 0 q1.4 1.6 2.8 0 q1.4 1.6 2.8 0" fill="#d87a5a" stroke="#5b4636" stroke-width="0.3"/>
+  <g fill="none" stroke="#f4e0c0" stroke-width="0.25"><path d="M4.4 12.4 a0.5 0.5 0 1 1 0.6 0.4"/><path d="M10 12.4 a0.5 0.5 0 1 1 0.6 0.4"/><path d="M15.6 12.4 a0.5 0.5 0 1 1 0.6 0.4"/><path d="M21.2 12.4 a0.5 0.5 0 1 1 0.6 0.4"/></g>
+  <g stroke="#5b4636" stroke-width="0.3">
+    <g class="tds-j"><rect x="5" y="13.2" width="1.6" height="1.8" rx="0.5" fill="#d8f0e0"/><rect x="5.2" y="13.8" width="1.2" height="1.1" rx="0.3" fill="#7ad88a" class="tds-g"/></g>
+    <g class="tds-j tds-j2"><rect x="8" y="13" width="1.8" height="2" rx="0.5" fill="#f8e0ec"/><rect x="8.2" y="13.7" width="1.4" height="1.2" rx="0.3" fill="#f08ab8" class="tds-g"/></g>
+    <g class="tds-j tds-j3"><rect x="11.4" y="13.2" width="1.6" height="1.8" rx="0.5" fill="#fff4d0"/><rect x="11.6" y="13.8" width="1.2" height="1.1" rx="0.3" fill="#f0d04a" class="tds-g"/></g>
+    <g class="tds-j"><rect x="14.6" y="13" width="1.8" height="2" rx="0.5" fill="#d8f0e0"/><rect x="14.8" y="13.7" width="1.4" height="1.2" rx="0.3" fill="#7ad88a" class="tds-g"/></g>
+    <g class="tds-j tds-j2"><rect x="18" y="13.2" width="1.6" height="1.8" rx="0.5" fill="#f8e0ec"/><rect x="18.2" y="13.8" width="1.2" height="1.1" rx="0.3" fill="#f08ab8" class="tds-g"/></g>
+    <g class="tds-j tds-j3"><ellipse cx="7" cy="17" rx="1.2" ry="0.8" fill="#e8dcc0"/><ellipse cx="11" cy="17" rx="1.2" ry="0.8" fill="#c9a46a"/><ellipse cx="15" cy="17" rx="1.2" ry="0.8" fill="#e8dcc0"/><ellipse cx="19" cy="17" rx="1.2" ry="0.8" fill="#c9a46a"/></g>
+  </g>
+  <path d="M6 5.4 Q9 2.6 12 2.4" stroke="#fff" stroke-opacity="0.5" stroke-width="0.6" fill="none"/>
+  <g style="opacity:calc(0.15 + var(--night,0) * 0.6)" fill="#c8ffd0"><ellipse cx="13" cy="16" rx="9" ry="3" opacity="0.4"/></g>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/building/fleet-tower.svg", "at": [470, 470], "scale": 3.2},
+    {"use": "three-body/vehicle/trisolaran-ship.svg", "at": [[300, 300], [520, 620]], "scale": 4.2},
+    {"use": "three-body/vehicle/trisolaran-ship.svg", "count": 1, "scale": 4.2, "z": 40, "behavior": {"type": "route", "rotate": "auto", "path": "M660 260 C680 160 740 60 820 -80", "dur": 30}},
+    {"use": "three-body/building/trisolaris-pyramid.svg", "at": [[190, 230], [790, 210], [190, 760]], "scale": 2.2},
+    {"use": "three-body/building/scroll-storehouse.svg", "at": [[800, 740], [90, 470]], "scale": 2.2},
+    {"use": "three-body/structure/dried-scroll.svg", "at": [[760, 790], [830, 690], [130, 520], [60, 420]], "scale": 1.5},
+    {"use": "dune/nature/rock.svg", "count": 12, "area": [40, 40, 880, 880], "scale": 1, "spacing": 70, "avoid": ["road"]},
+    {"use": "three-body/people/trisolaran.svg", "count": 12, "area": [160, 160, 620, 600], "scale": 0.8, "spacing": 14, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "vars": {"--skin": ["#e6d8c8", "#d8e4e8", "#f0dcc8", "#dcd0e6"], "--robe": ["#d8c8a8", "#c8d8c0", "#e8dcc8", "#c8c4dc"], "--sash": ["#6aa8c8", "#e8a05a", "#9cc87a", "#c98ab8"], "--hair": ["#7a8aa0", "#a8a49c", "#5a6a8a", "#c8c0b0"]}},
+    {"use": "three-body/people/listener-1379.svg", "count": 1, "area": [420, 520, 120, 80], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "함대 출항장", "en": "Fleet Launch Field", "zh": "舰队出发场"}, "at": [470, 110], "size": 15, "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "함대 출항장", "en": "Fleet Launch Field", "zh": "舰队出发场"}, "desc": {"ko": "지구에서 온 메시지를 받은 삼체 세계는 4광년 떨어진 지구로 함대를 보냈어요. 세 해 때문에 언제 사라질지 모르는 세계를 떠나 새 보금자리를 찾으려는 거였죠. 배들은 이런 발사 마당에서 하나둘 떠올라 4백 년이 넘는 긴 항해를 시작했어요.", "en": "After receiving Earth's message, Trisolaris sent a fleet toward Earth, four light-years away — a search for a new home, away from a world that the three suns might destroy at any time. From launch fields like this one the ships rose one by one, beginning a voyage of more than four centuries.", "zh": "收到地球的信息后，三体世界向四光年外的地球派出了舰队——为了离开随时可能被三颗太阳毁灭的世界，去寻找新的家园。舰船从这样的发射场一艘艘升起，开始了长达四百多年的航行。"}}},
+    {"text": {"ko": "함대 관제탑", "en": "Fleet Control Tower", "zh": "舰队指挥塔"}, "at": [470, 330], "size": 12, "info": {"emoji": "📡", "kind": "지명", "title": {"ko": "함대 관제탑", "en": "Fleet Control Tower", "zh": "舰队指挥塔"}, "desc": {"ko": "떠나는 배들과 끝까지 신호를 주고받는 탑이에요. 꼭대기 접시 안테나가 하늘을 따라 천천히 고개를 돌려요.", "en": "The tower that keeps exchanging signals with departing ships to the last. Its dish antenna slowly turns to follow the sky.", "zh": "与出发的舰船保持通信直到最后的塔。塔顶的碟形天线随着天空缓缓转动。"}}},
+    {"text": {"ko": "서리 벌판", "en": "Frost Plain", "zh": "霜原"}, "at": [100, 880], "size": 11, "color": "#3f6fb8", "info": {"emoji": "❄️", "kind": "지명", "title": {"ko": "서리 벌판", "en": "Frost Plain", "zh": "霜原"}, "desc": {"ko": "지난 난세기에 해가 멀어져 꽁꽁 얼었던 땅이 아직 다 녹지 않았어요.", "en": "Ground that froze solid when the suns drifted away in the last Chaotic Era, still not fully thawed.", "zh": "上一个乱纪元太阳远去时冻得结结实实的土地，至今还没完全化开。"}}}
+  ]
+}

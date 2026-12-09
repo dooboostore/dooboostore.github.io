@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13 19"><style>
+    @keyframes tfd_b{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-0.35px) rotate(-3deg)}75%{transform:translateY(-0.35px) rotate(3deg)}}
+    @keyframes tfd_a{0%,40%{opacity:1}41%,92%{opacity:0}93%,100%{opacity:1}}
+    @keyframes tfd_h{0%,40%{opacity:0}41%,46%{opacity:1}47%,86%{opacity:0}87%,92%{opacity:1}93%,100%{opacity:0}}
+    @keyframes tfd_c{0%,46%{opacity:0}47%,86%{opacity:1}87%,100%{opacity:0}}
+    @keyframes tfd_s{0%,40%,47%,86%,93%,100%{opacity:0}43%,89%{opacity:.85}}
+    @keyframes tfd_r{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(16deg)}}
+    @keyframes tfd_l{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(10deg)}}
+    @keyframes tfd_e{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.15)}}
+    .tfd-b{transform-box:fill-box;transform-origin:50% 100%;animation:tfd_b 3s ease-in-out infinite}
+    .tfd-a{animation:tfd_a 10s linear infinite}.tfd-h{animation:tfd_h 10s linear infinite}.tfd-c{animation:tfd_c 10s linear infinite}
+    .tfd-s{animation:tfd_s 10s ease-in-out infinite}
+    .tfd-r{transform-box:fill-box;transform-origin:50% 0;animation:tfd_r 1.5s ease-in-out infinite}
+    .tfd-l{transform-box:fill-box;transform-origin:90% 90%;animation:tfd_l 1.5s ease-in-out infinite}
+    .tfd-e{transform-box:fill-box;transform-origin:center;animation:tfd_e 4.6s linear infinite}
+  </style>
+  <!-- 틀레이락스 얼굴춤꾼 (치비): 몸에 꼭 맞는 회보랏빛 춤옷(오른쪽 그늘·왼쪽 빛), 금빛 허리끈, 어깨에서 흘러내리는 리본 두 가닥. 한 팔을 치켜들고 발끝으로 좌우로 흔들며 춤춘다.
+       10초마다 얼굴이 바뀐다: 웃는 검은 머리 얼굴 → 반쯤 바뀐 얼굴(왼쪽은 아직 원래 얼굴, 오른쪽은 이미 금발의 가는 눈, 가운데 물결 솔기에 은빛 아른거림) → 금발 얼굴 → 다시 반쯤 → 처음 얼굴 -->
+  <ellipse cx="6.5" cy="18.4" rx="3.2" ry="0.5" fill="#2e4a3a" opacity="0.22"/>
+  <g class="tfd-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 다리: 발끝으로 선 춤 신 -->
+    <path d="M5.5 14.4 C5.3 15.6 5 16.8 4.8 17.8" fill="none" stroke="#5b4636" stroke-width="1.5"/>
+    <path d="M5.5 14.4 C5.3 15.6 5 16.8 4.8 17.8" fill="none" stroke="#7a6a8e" stroke-width="0.9"/>
+    <path d="M7.5 14.4 C7.8 15.6 8.2 16.8 8.4 17.8" fill="none" stroke="#5b4636" stroke-width="1.5"/>
+    <path d="M7.5 14.4 C7.8 15.6 8.2 16.8 8.4 17.8" fill="none" stroke="#685a7c" stroke-width="0.9"/>
+    <path d="M4.1 18.2 Q4.6 17.5 5.3 17.7 Q5.5 18.2 5 18.3 Z" fill="#c9b8d8"/>
+    <path d="M8 17.7 Q8.7 17.5 9.1 18.2 L8.3 18.3 Q7.9 18.2 8 17.7 Z" fill="#c9b8d8"/>
+    <!-- 치켜든 왼팔(그림 왼쪽) — 소매·팔뚝·편 손 -->
+    <path d="M4.5 10.9 C3.6 10.3 2.9 9.5 2.4 8.4" fill="none" stroke="#5b4636" stroke-width="1.35"/>
+    <path d="M4.5 10.9 C3.6 10.3 2.9 9.5 2.4 8.4" fill="none" stroke="#8a7a9e" stroke-width="0.75"/>
+    <path d="M2.6 8.9 C2.3 8.3 2.1 7.8 2 7.4" fill="none" stroke="#5b4636" stroke-width="1.05"/>
+    <path d="M2.6 8.9 C2.3 8.3 2.1 7.8 2 7.4" fill="none" stroke="#e9dccf" stroke-width="0.5"/>
+  </g>
+  <!-- 편 손: 손바닥 + 엄지 + 손가락 결 -->
+  <g transform="translate(1.9 6.8) rotate(-12)" stroke="#5b4636" stroke-width="0.28" stroke-linejoin="round">
+    <path d="M-0.45 0.6 C-0.6 0 -0.5 -0.6 -0.2 -0.75 C0.1 -0.85 0.45 -0.7 0.5 -0.3 C0.55 0.1 0.45 0.55 0.3 0.75 Z" fill="#ead9c9"/>
+    <path d="M0.42 0.2 C0.75 0.05 0.95 0.2 0.85 0.45 C0.75 0.6 0.5 0.6 0.38 0.5" fill="#ead9c9"/>
+    <path d="M-0.15 -0.55 V-0.15 M0.15 -0.6 V-0.2" fill="none" stroke-width="0.14" stroke="#b8a090"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 몸통: 2톤 춤옷 -->
+    <path d="M4.4 10.3 C4 11.9 4.2 13.5 4.8 14.9 H8.2 C8.8 13.5 9 11.9 8.6 10.3 Q6.5 9.5 4.4 10.3 Z" fill="#8a7a9e"/>
+  </g>
+  <path d="M6.9 9.9 Q8.2 10 8.55 10.5 C8.9 12 8.7 13.5 8.15 14.75 H6.9 C7.4 13.3 7.4 11.6 6.9 9.9 Z" fill="#6f6186"/>
+  <path d="M4.85 11 C4.6 12.2 4.7 13.3 5.1 14.3" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <path d="M5.6 12.9 Q6 13.6 5.7 14.4 M7.4 13 Q7.1 13.7 7.4 14.4" stroke="#4e4262" stroke-opacity="0.45" stroke-width="0.22" fill="none" stroke-linecap="round"/>
+  <path d="M4.6 12.1 Q6.5 12.9 8.4 12.1" fill="none" stroke="#5b4636" stroke-width="0.95" stroke-linecap="round"/>
+  <path d="M4.6 12.1 Q6.5 12.9 8.4 12.1" fill="none" stroke="#e0c86a" stroke-width="0.55" stroke-linecap="round"/>
+  <path d="M7.6 12.5 L8 13.6 M8 12.4 L8.6 13.3" stroke="#e0c86a" stroke-width="0.3" stroke-linecap="round"/>
+  <!-- 내린 오른팔: 리본을 쥔 주먹 -->
+  <g stroke-linecap="round" fill="none">
+    <path d="M8.6 10.7 C9.6 11.3 10.4 12.1 10.9 13" stroke="#5b4636" stroke-width="1.35"/>
+    <path d="M8.6 10.7 C9.6 11.3 10.4 12.1 10.9 13" stroke="#6f6186" stroke-width="0.75"/>
+  </g>
+  <g transform="translate(11.1 13.35) rotate(30)" stroke="#5b4636" stroke-width="0.28" stroke-linejoin="round">
+    <path d="M-0.5 -0.35 Q-0.5 -0.65 0 -0.62 Q0.55 -0.6 0.55 -0.1 Q0.55 0.45 0 0.48 Q-0.5 0.48 -0.5 -0.35 Z" fill="#ead9c9"/>
+    <path d="M-0.2 -0.5 V-0.05 M0.1 -0.52 V-0.05" fill="none" stroke-width="0.13" stroke="#b8a090"/>
+  </g>
+  <!-- 목: 가는 목과 둥근 깃 -->
+  <path d="M5.85 8.4 H7.15 V10.1 Q6.5 10.5 5.85 10.1 Z" fill="#e2d2c4" stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round"/>
+  <path d="M6.6 8.5 V10" stroke="#c4ad9c" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M5.2 10.1 Q6.5 10.9 7.8 10.1" fill="none" stroke="#5b4636" stroke-width="0.35"/>
+  <!-- 리본 두 가닥 -->
+  <g class="tfd-r"><path d="M4.6 10.4 C3.4 12.6 3.8 15 2.6 16.6" stroke="#d86a9a" stroke-width="0.55" fill="none" stroke-linecap="round"/><path d="M11.2 13.6 C11.8 14.6 11.4 15.8 12.2 16.8" stroke="#6ac0d8" stroke-width="0.55" fill="none" stroke-linecap="round"/></g>
+  <!-- 머리(살) -->
+  <circle cx="6.5" cy="5.1" r="3.75" fill="#e9dccf" stroke="#5b4636" stroke-width="0.4"/>
+  <path d="M8.6 7.6 Q7.8 8.6 6.3 8.75 Q8.4 8.8 9.4 7.2 Z" fill="#d6c3b2" opacity="0.7"/>
+  <!-- 얼굴 A: 검은 단발, 동그란 눈, 웃음 -->
+  <g class="tfd-a">
+    <path d="M2.75 5.3 C2.5 2.3 4.3 1.2 6.5 1.2 C8.7 1.2 10.5 2.3 10.25 5.3 C9.6 3.8 8.2 3.1 6.5 3.3 C4.8 3.1 3.4 3.8 2.75 5.3 Z" fill="#2a2228" stroke="#5b4636" stroke-width="0.4"/>
+    <path d="M4 2.2 Q5 1.6 6.2 1.7" stroke="#fff" stroke-opacity="0.3" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+    <g class="tfd-e"><ellipse cx="5.1" cy="5.6" rx="0.5" ry="0.65" fill="#3d2b22"/><ellipse cx="7.9" cy="5.6" rx="0.5" ry="0.65" fill="#3d2b22"/><circle cx="5.25" cy="5.38" r="0.17" fill="#fff"/><circle cx="8.05" cy="5.38" r="0.17" fill="#fff"/></g>
+    <path d="M5.8 7.2 Q6.5 7.9 7.2 7.2" stroke="#a0564a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="4.1" cy="6.8" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.5"/><ellipse cx="8.9" cy="6.8" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.5"/>
+  </g>
+  <!-- 반쯤 바뀐 얼굴: 왼쪽 반은 A, 오른쪽 반은 B. 가운데 물결 솔기 -->
+  <g class="tfd-h">
+    <path d="M2.75 5.3 C2.5 2.3 4.3 1.2 6.5 1.2 C6.3 1.9 6.7 2.5 6.4 3.3 C4.8 3.1 3.4 3.8 2.75 5.3 Z" fill="#2a2228" stroke="#5b4636" stroke-width="0.4"/>
+    <path d="M6.5 1.1 C8.6 1.1 10.9 2.3 10.4 5.7 C10 4.3 9.6 3.7 9.2 3.5 C8.4 3.9 7.3 4 6.4 3.3 C6.7 2.5 6.3 1.9 6.5 1.1 Z" fill="#d8b04a" stroke="#5b4636" stroke-width="0.4"/>
+    <ellipse cx="5.1" cy="5.6" rx="0.5" ry="0.65" fill="#3d2b22"/><circle cx="5.25" cy="5.38" r="0.17" fill="#fff"/>
+    <path d="M7.4 5.65 H8.5" stroke="#3d2b22" stroke-width="0.4" stroke-linecap="round"/>
+    <path d="M7.3 4.9 L8.5 5.05" stroke="#a8843a" stroke-width="0.25" stroke-linecap="round"/>
+    <path d="M5.7 7.2 Q6.1 7.6 6.5 7.4 H7.3" stroke="#a0564a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="4.1" cy="6.8" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.5"/>
+    <path d="M6.45 3.3 Q6.9 4.3 6.4 5.2 Q5.95 6.2 6.5 7.1 Q6.9 7.9 6.5 8.8" stroke="#c8b6e8" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 얼굴 B: 금발 옆가르마, 가는 눈, 무표정 -->
+  <g class="tfd-c">
+    <path d="M2.6 5.7 C2.2 2.3 4.4 1.1 6.5 1.1 C8.6 1.1 10.9 2.3 10.4 5.7 C10 4.3 9.6 3.7 9.2 3.5 C8 4.1 5 4.1 3.8 3.5 C3.4 3.7 3 4.3 2.6 5.7 Z" fill="#d8b04a" stroke="#5b4636" stroke-width="0.4"/>
+    <path d="M7.4 1.5 Q8.8 1.9 9.6 3" stroke="#fff3c4" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+    <path d="M4.5 5.65 H5.6 M7.4 5.65 H8.5" stroke="#3d2b22" stroke-width="0.4" stroke-linecap="round"/>
+    <path d="M4.4 4.9 L5.7 5.05 M8.6 4.9 L7.3 5.05" stroke="#a8843a" stroke-width="0.25" stroke-linecap="round"/>
+    <path d="M6.05 7.35 H6.95" stroke="#a0564a" stroke-width="0.3" stroke-linecap="round"/>
+    <path d="M6.5 6 L6.3 6.7 H6.7" stroke="#c9a08a" stroke-width="0.2" fill="none"/>
+  </g>
+  <!-- 바뀌는 순간의 은빛 아른거림 -->
+  <g class="tfd-s" fill="#efe6ff"><circle cx="6.5" cy="5.2" r="3.3" opacity="0.35"/><circle cx="3" cy="2.6" r="0.35"/><circle cx="10.2" cy="3.2" r="0.3"/><circle cx="9.8" cy="8" r="0.28"/><circle cx="2.8" cy="8.2" r="0.22"/></g>
+  <ellipse cx="4.6" cy="2.8" rx="1.3" ry="0.5" fill="#fff" opacity="0.22" transform="rotate(-20 4.6 2.8)"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48"><style>
+    @keyframes szdc77d_0{0%{opacity:1}50%{opacity:0.3}100%{opacity:1}}
+    .szdc77de1{animation:szdc77d_0 2.2s linear 0s infinite}
+  </style>
+  <!-- 노바 군단 본부: 가운데 흰 탑(금빛 노바 별 문장, 파란 유리 띠), 양옆으로 휘어 내려오는 날개 건물 둘(곡선 지붕 금빛 테), 앞 넓은 계단, 날개 끝 착륙 패드 둘, 탑 꼭대기 신호등. 밤엔 유리 띠와 문장이 빛난다 -->
+  <ellipse cx="36" cy="46.8" rx="34" ry="1.4" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="6.6" cy="43.6" rx="6" ry="2.2" fill="#c9d3e0"/><ellipse cx="65.4" cy="43.6" rx="6" ry="2.2" fill="#c9d3e0"/>
+    <path d="M2 44 Q6 30 22 26 L26 26 L26 44 Z" fill="#f4f6fa"/>
+    <path d="M70 44 Q66 30 50 26 L46 26 L46 44 Z" fill="#f4f6fa"/>
+    <path d="M3.4 38 Q8 30.4 22 28.4 M68.6 38 Q64 30.4 50 28.4" fill="none" stroke="#e6b33a" stroke-width="1"/>
+    <path d="M8.4 41.4 Q11 35.6 22 33.6 L22 41.4 Z M63.6 41.4 Q61 35.6 50 33.6 L50 41.4 Z" fill="#7fb6e6"/>
+    <rect x="24" y="12" width="24" height="32" rx="2.4" fill="#ffffff"/>
+    <path d="M24 16 Q36 4 48 16 Z" fill="#eef2f8"/>
+    <rect x="27" y="22" width="18" height="3.2" rx="1.2" fill="#7fb6e6"/>
+    <rect x="27" y="28" width="18" height="3.2" rx="1.2" fill="#7fb6e6"/>
+    <rect x="27" y="34" width="18" height="3.2" rx="1.2" fill="#7fb6e6"/>
+    <path d="M30 44 L31 39.4 L41 39.4 L42 44 Z" fill="#dfe6f0"/>
+    <path d="M32.6 39.4 L32.6 44 M36 39.4 L36 44 M39.4 39.4 L39.4 44" fill="none" stroke-width="0.4"/>
+    <path d="M36 4.6 L36 1.4" fill="none"/>
+  </g>
+  <circle cx="36" cy="1.2" r="0.9" fill="#ff7a5a" stroke="#5b4636" stroke-width="0.35" class="szdc77de1"/>
+  <!-- 노바 별 문장: 둥근 판 + 금빛 여덟 갈래 별 -->
+  <circle cx="36" cy="13.4" r="3.6" fill="#2f5aa8" stroke="#5b4636" stroke-width="0.5"/>
+  <path d="M36 9.6 L36.9 12.5 L39.8 13.4 L36.9 14.3 L36 17.2 L35.1 14.3 L32.2 13.4 L35.1 12.5 Z" fill="#ffd25a" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+  <path d="M33.4 10.8 L38.6 16 M38.6 10.8 L33.4 16" stroke="#ffd25a" stroke-width="0.5" stroke-linecap="round"/>
+  <circle cx="36" cy="13.4" r="0.9" fill="#fff3c0"/>
+  <g stroke="#fff" stroke-width="0.5" opacity="0.6" stroke-linecap="round"><path d="M28 23 L31 23 M28 29 L30 29 M28 35 L31 35"/></g>
+  <g stroke="#5a86c4" stroke-width="0.3" opacity="0.7"><path d="M30 22 L30 25.2 M33 22 L33 25.2 M36 22 L36 25.2 M39 22 L39 25.2 M42 22 L42 25.2 M30 28 L30 31.2 M33 28 L33 31.2 M36 28 L36 31.2 M39 28 L39 31.2 M42 28 L42 31.2 M30 34 L30 37.2 M33 34 L33 37.2 M36 34 L36 37.2 M39 34 L39 37.2 M42 34 L42 37.2"/></g>
+  <g fill="#fff" stroke="#5b4636" stroke-width="0.25"><path d="M4.6 43.6 L8.6 43.6 M6.6 42.4 L6.6 44.8 M63.4 43.6 L67.4 43.6 M65.4 42.4 L65.4 44.8" fill="none" stroke="#5a86c4" stroke-width="0.4"/></g>
+  <path d="M25.4 14 L25.4 42" stroke="#fff" stroke-width="1" opacity="0.7"/>
+  <path d="M46.6 14 L46.6 42" stroke="#000" stroke-width="1" opacity="0.06"/>
+  <path d="M5 40 Q9 32.6 21 30" stroke="#fff" stroke-width="0.8" opacity="0.6" fill="none" stroke-linecap="round"/>
+  <g style="opacity: var(--night, 0)">
+    <g fill="#cfe8ff"><rect x="27.4" y="22.4" width="17.2" height="2.4" rx="1"/><rect x="27.4" y="28.4" width="17.2" height="2.4" rx="1"/><rect x="27.4" y="34.4" width="17.2" height="2.4" rx="1"/></g>
+    <path d="M9 41 Q11.4 36 21.6 34.2 L21.6 41 Z M63 41 Q60.6 36 50.4 34.2 L50.4 41 Z" fill="#cfe8ff" opacity="0.8"/>
+    <circle cx="36" cy="13.4" r="4.4" fill="#ffd25a" opacity="0.35"/>
+    <ellipse cx="6.6" cy="43.6" rx="5" ry="1.6" fill="none" stroke="#9fd0ff" stroke-width="0.5"/><ellipse cx="65.4" cy="43.6" rx="5" ry="1.6" fill="none" stroke="#9fd0ff" stroke-width="0.5"/>
+  </g>
+</svg>

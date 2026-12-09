@@ -1,0 +1,19 @@
+{
+  "local": {"size": [960, 1051], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "alien/structure/vent-stack.svg", "at": [[260, 200], [880, 330], [700, 880], [660, 640]], "scale": 2.6},
+    {"use": "alien/structure/wy-crate.svg", "at": [[240, 560], [256, 572], [232, 580], [700, 470], [716, 480]], "scale": 1.3},
+    {"use": "alien/structure/warning-light.svg", "at": [[90, 300], [640, 210], [780, 740]], "scale": 1.4},
+    {"use": "alien/animal/ox.svg", "count": 1, "area": [100, 560, 160, 80], "scale": 1.4, "spacing": 10, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "alien/people/dillon.svg", "count": 1, "area": [400, 420, 160, 120], "scale": 1.35, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "alien/people/ripley.svg", "count": 1, "area": [420, 400, 160, 140], "scale": 1.3, "spacing": 10, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "alien/people/prisoner.svg", "count": 7, "area": [120, 300, 520, 300], "scale": 1.3, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "avoid": ["water", "wall"], "vars": {"--skin": ["#f0c9a8", "#e0b08a", "#c68e64", "#8a5a3e", "#6a4430"], "--coat": ["#6a5a48", "#5a5650", "#6e6050", "#4e4a44"], "--scarf": ["#8a3a32", "#3f5a7a", "#6a7a3a", "#9a7a4a"]}},
+    {"use": "alien/people/prisoner.svg", "count": 2, "area": [100, 780, 300, 160], "scale": 1.3, "spacing": 20, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}, "avoid": ["water", "wall"], "vars": {"--skin": ["#f0c9a8", "#e0b08a", "#c68e64", "#8a5a3e", "#6a4430"], "--coat": ["#6a5a48", "#5a5650", "#6e6050", "#4e4a44"], "--scarf": ["#8a3a32", "#3f5a7a", "#6a7a3a", "#9a7a4a"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "폐광 갱도", "en": "Abandoned Mine Shafts", "zh": "废弃矿井"}, "at": [720, 70], "size": 14, "color": "#3f464c", "info": {"emoji": "⛏️", "kind": "지명", "title": {"ko": "폐광 갱도", "en": "Abandoned Mine Shafts", "zh": "废弃矿井"}, "desc": {"ko": "교도소가 생기기 전 광산이었던 시절의 갱도예요. 땅 밑으로 끝없이 이어진 통로가 미로 같아서, 수감자들도 지도 없이는 들어가지 않아요.", "en": "Shafts left from the days before the prison, when this was a mine. The tunnels run on underground like a maze — even the inmates never go in without a map.", "zh": "监狱建成前、这里还是矿山时留下的矿井。地下通道像迷宫一样无尽延伸，连囚犯们没有地图也不敢进去。"}}},
+    {"text": {"ko": "환기탑", "en": "Ventilation Stacks", "zh": "通风塔"}, "at": [260, 110], "size": 12, "color": "#3f464c", "info": {"emoji": "💨", "kind": "지명", "title": {"ko": "환기탑", "en": "Ventilation Stacks", "zh": "通风塔"}, "desc": {"ko": "지하 갱도에 바람을 불어 넣는 낡은 환기탑이에요. 김이 끊이지 않고 피어올라 안개 낀 하늘과 섞여요.", "en": "Old towers that blow air down into the shafts. Steam rises from them without end, mixing into the misty sky.", "zh": "往地下矿井送风的旧通风塔，蒸汽不断冒出，与雾蒙蒙的天空融为一体。"}}},
+    {"text": {"ko": "광차 레일", "en": "Ore Cart Rails", "zh": "矿车轨道"}, "at": [120, 480], "size": 11, "color": "#3f464c", "info": {"emoji": "🛤️", "kind": "지명", "title": {"ko": "광차 레일", "en": "Ore Cart Rails", "zh": "矿车轨道"}, "desc": {"ko": "광석을 실어 나르던 수레 레일이에요. 이제는 녹이 슬어 수감자들이 공구를 옮길 때만 가끔 써요.", "en": "Rails that once carried ore carts. Rusted now, they're only used now and then when the inmates move tools.", "zh": "过去运矿石的矿车轨道，如今锈迹斑斑，只有囚犯们搬工具时偶尔用一用。"}}},
+    {"text": {"ko": "펌프장 수조", "en": "Pump House Cistern", "zh": "水泵房蓄水池"}, "at": [480, 790], "size": 11, "color": "#3f464c", "info": {"emoji": "💧", "kind": "지명", "title": {"ko": "펌프장 수조", "en": "Pump House Cistern", "zh": "水泵房蓄水池"}, "desc": {"ko": "갱도에 스며든 물을 퍼 올려 모아 두는 수조예요. 차가운 물에 등불 빛이 흔들려요.", "en": "A cistern for the water pumped up from the flooded shafts. Lantern light wavers on its cold surface.", "zh": "收集从矿井抽上来的渗水的蓄水池，冰冷的水面上灯光摇曳。"}}}
+  ]
+}

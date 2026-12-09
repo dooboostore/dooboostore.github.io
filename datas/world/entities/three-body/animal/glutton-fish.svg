@@ -1,15 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19 10"><style>
-    @keyframes tb4155f25d_0{0%,100%{transform:translate(13px,5px) rotate(-14deg) translate(-13px,-5px)}50%{transform:translate(13px,5px) rotate(14deg) translate(-13px,-5px)}}
-    .tb4155f25d0{transform-box:view-box;transform-origin:0 0;animation:tb4155f25d_0 0.8s ease-in-out 0s infinite}
-    @keyframes tb4155f25d_1{0%,100%{transform:translate(2.6px,5.6px) scale(1) translate(-2.6px,-5.6px)}50%{transform:translate(2.6px,5.6px) scale(1.15) translate(-2.6px,-5.6px)}}
-    .tb4155f25d1{transform-box:view-box;transform-origin:0 0;animation:tb4155f25d_1 1.2s ease-in-out 0s infinite}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 13"><style>
+    @keyframes gf_tail{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(16deg)}}
+    @keyframes gf_jaw{0%,62%,100%{transform:rotate(0deg)}72%{transform:rotate(22deg)}84%{transform:rotate(0deg)}}
+    @keyframes gf_fin{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-20deg)}}
+    @keyframes gf_bub{0%{transform:translate(0,0);opacity:0}20%{opacity:0.9}100%{transform:translate(-3px,-5px);opacity:0}}
+    .gf-tail{transform-box:fill-box;transform-origin:0% 50%;animation:gf_tail 0.9s ease-in-out infinite}
+    .gf-jaw{transform-box:fill-box;transform-origin:90% 10%;animation:gf_jaw 2.6s ease-in-out infinite}
+    .gf-fin{transform-box:fill-box;transform-origin:50% 0%;animation:gf_fin 1.2s ease-in-out infinite}
+    .gf-bub{animation:gf_bub 2.6s ease-out infinite}
   </style>
-  <!-- 먹보 물고기 (동화 『먹보 바다』): 뭐든 꿀꺽 삼키는 보랏빛 물고기. 뾰족한 이빨의 입을 오물거리고 꼬리를 살랑, 옆모습으로 왼쪽을 보며 헤엄침 -->
-  <g class="tb4155f25d0"><g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M13 5 L18 1.4 Q17 5 18 8.6 Z" fill="#6a4ac8"/></g></g>
-  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M2 5 Q4 0.4 9 0.6 Q14 1 14 5 Q14 9 9 9.4 Q4 9.6 2 5 Z" fill="#8a6ad8"/></g>
-  <path d="M8 1.2 Q10 0 12 1.4 M8 8.8 Q10 10 12 8.6" stroke="#6a4ac8" stroke-width="0.5" fill="none"/>
-  <g stroke="#b89af0" stroke-width="0.3" fill="none"><path d="M7 3 q0.8 2 0 4 M9 2.6 q0.8 2.4 0 4.8 M11 3 q0.8 2 0 4"/></g>
-  <g class="tb4155f25d1"><path d="M2 5 L4.4 4 L4.4 6 Z" fill="#3a2a5a"/><path d="M2.6 4.6 L3 4.2 M2.6 5.4 L3 5.8 M3.4 4.4 L3.6 4.1 M3.4 5.6 L3.6 5.9" stroke="#fff" stroke-width="0.25"/></g>
-  <circle cx="5.6" cy="3.6" r="0.75" fill="#fff" stroke="#5b4636" stroke-width="0.25"/><circle cx="5.4" cy="3.6" r="0.4" fill="#1a1a1e"/><circle cx="5.3" cy="3.4" r="0.14" fill="#fff"/>
-  <path d="M4 2.6 Q6 1.4 8 1.6" stroke="#fff" stroke-width="0.4" opacity="0.4" fill="none"/>
+  <!-- 먹보 물고기 (옆모습, 입이 왼쪽): 배가 늘 빵빵한 보랏빛 동화 물고기. 몸통보다 큰 입을 쩍 벌렸다 꿀꺽 다물고(톱니 같은 작은 이빨),
+       동그란 눈은 늘 다음 먹이를 찾는다. 등지느러미는 왕관처럼 뾰족, 비늘은 반달 무늬, 배는 연보라. 먹고 나면 작은 거품이 뽀글 -->
+  <g stroke="#3d2a5c" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 꼬리 (살랑) -->
+    <path class="gf-tail" d="M19.4 6.6 L23.6 2.4 Q22.4 6.6 23.6 10.8 Z" fill="#6c4cc4"/>
+    <!-- 등지느러미 (왕관처럼) -->
+    <path d="M8.6 2.6 L9.6 0.4 L10.8 2 L12.2 0.2 L13.4 2 L14.8 0.8 L15.6 3 Z" fill="#a98ef0"/>
+    <!-- 몸통 -->
+    <path d="M4.6 4.4 Q8 1.6 13 1.8 Q18.4 2.2 20 6.6 Q18.4 11.2 13 11.4 Q8 11.6 4.6 8.8 Z" fill="#8a6ad8"/>
+    <!-- 배 (연보라, 빵빵) -->
+    <path d="M5.4 8.2 Q9 11.2 13.4 11 Q17.4 10.6 19 7.8 Q15 9.6 10.4 9.2 Q7.6 9 5.4 8.2 Z" fill="#cdb8f6" stroke="none"/>
+    <!-- 아래턱 (꿀꺽) -->
+    <g class="gf-jaw">
+      <path d="M1 7.4 Q3 10.2 6.4 9.6 L5.6 7.2 Z" fill="#7a5ad0"/>
+      <path d="M1.8 7.6 L2.4 8.4 L3 7.6 L3.6 8.5 L4.2 7.6 L4.8 8.4" fill="#fffaf0" stroke-width="0.25"/>
+    </g>
+    <!-- 위턱 + 입속 -->
+    <path d="M0.6 6.8 Q1.4 3.6 5.8 3.6 L6 7.2 Z" fill="#8a6ad8"/>
+    <path d="M1.2 6.6 Q2 5 4.6 5 L5.6 7.2 Z" fill="#5a2a4a" stroke="none"/>
+    <path d="M1.4 6.4 L2 5.6 L2.6 6.4 L3.2 5.4 L3.8 6.4 L4.4 5.4 L5 6.4" fill="#fffaf0" stroke-width="0.25"/>
+  </g>
+  <!-- 비늘 (반달) -->
+  <g fill="none" stroke="#6c4cc4" stroke-width="0.35" stroke-linecap="round" opacity="0.9">
+    <path d="M10 4.4 q0.9 1 1.8 0 M12.6 4.4 q0.9 1 1.8 0 M15.2 4.6 q0.9 1 1.8 0 M11.2 6.4 q0.9 1 1.8 0 M13.8 6.4 q0.9 1 1.8 0 M16.4 6.6 q0.9 1 1.8 0"/>
+  </g>
+  <g stroke="#3d2a5c" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 아가미 선 -->
+    <path d="M7.4 3.4 Q8.6 6.6 7.4 9.6" fill="none"/>
+    <!-- 가슴지느러미 -->
+    <path class="gf-fin" d="M9.4 7 Q11.6 7.4 11.8 9.4 Q10 9.2 9.4 7 Z" fill="#a98ef0"/>
+    <!-- 눈 -->
+    <circle cx="6.4" cy="4.4" r="1.35" fill="#fff"/>
+    <circle cx="6" cy="4.5" r="0.75" fill="#2a1c3c" stroke="none"/>
+    <circle cx="5.8" cy="4.2" r="0.28" fill="#fff" stroke="none"/>
+  </g>
+  <!-- 뺨 · 등 광택 -->
+  <ellipse cx="7.8" cy="6.6" rx="0.8" ry="0.5" fill="#ff9fc0" opacity="0.55"/>
+  <path d="M9 3 Q12 2.2 15.4 2.8" fill="none" stroke="#d9cbff" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- 거품 -->
+  <circle cx="1" cy="4" r="0.55" fill="none" stroke="#e8f6ff" stroke-width="0.3" class="gf-bub"/>
+  <circle cx="1.8" cy="3" r="0.35" fill="none" stroke="#e8f6ff" stroke-width="0.25" class="gf-bub" style="animation-delay:-1.2s"/>
 </svg>

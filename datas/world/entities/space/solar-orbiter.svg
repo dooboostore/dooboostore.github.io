@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -12 30 26" data-foot="0.5 0.5"><style>
+    @keyframes sso_hot{0%,100%{opacity:0.25}50%{opacity:0.55}}
+    .sso-h{animation:sso_hot 3s ease-in-out infinite}
+  </style>
+  <!-- 솔라 오비터 (위에서 본 모습, 앞이 위쪽 = 태양 쪽): 맨 앞에 납작한 '네모' 방열 방패(검게 그을린 티타늄 박 — 파커의 둥근 흰 방패와 다르다)와 망원경이 내다보는 작은 문들, 그늘 속 상자형 본체(금박), 옆으로 길게 뻗은 태양전지판 두 장(끝을 비스듬히 틀어 열을 피한다), 뒤로 4.4m 장비 막대와 고이득 안테나 접시 -->
+  <rect x="-9" y="-11.6" width="18" height="3" rx="0.6" fill="#ff9a4a" class="sso-h"/>
+  <g stroke="#3a2a22" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 장비 막대 (뒤로) -->
+    <path d="M0 4.6 L0 12.6" fill="none" stroke="#5b4636" stroke-width="0.55"/>
+    <path d="M-0.8 8 L0.8 8 M-0.8 10.6 L0.8 10.6" stroke="#5b4636" stroke-width="0.4"/>
+    <rect x="-0.9" y="12.4" width="1.8" height="1" rx="0.3" fill="#c9ccd4"/>
+    <!-- 태양전지판 (본체 양옆, 끝을 틀었다) -->
+    <path d="M-4.6 -0.8 L-14 -2 L-14.2 2.4 L-4.6 2.2 Z" fill="#2f4c86"/>
+    <path d="M4.6 -0.8 L14 -2 L14.2 2.4 L4.6 2.2 Z" fill="#2f4c86"/>
+    <path d="M-7.6 -1.2 L-7.6 2.3 M-10.6 -1.6 L-10.6 2.4 M7.6 -1.2 L7.6 2.3 M10.6 -1.6 L10.6 2.4" stroke="#9ab8e0" stroke-width="0.25"/>
+    <path d="M-4.6 0.7 L-14.1 0.2 M4.6 0.7 L14.1 0.2" stroke="#9ab8e0" stroke-width="0.2"/>
+    <!-- 상자형 본체 (금박) -->
+    <rect x="-4.6" y="-7.6" width="9.2" height="12.2" rx="0.6" fill="#e2b04a"/>
+    <path d="M-3.6 -5 Q-1 -6 1 -4.6 T3.8 -3.6 M-3.8 0 Q-1.6 -1 0.6 0.4 T3.6 1.6" fill="none" stroke="#b5832a" stroke-width="0.3"/>
+    <!-- 고이득 안테나 (본체 옆, 접시) -->
+    <path d="M4.6 3.4 L6.8 5.6" fill="none" stroke-width="0.4"/>
+    <ellipse cx="7.8" cy="6.6" rx="2.2" ry="1.6" fill="#eef0f3"/>
+    <circle cx="7.8" cy="6.6" r="0.4" fill="#8a8f98"/>
+    <!-- 네모 방열 방패 -->
+    <rect x="-8.6" y="-11.2" width="17.2" height="3.8" rx="0.5" fill="#2e2622"/>
+    <rect x="-8.6" y="-7.8" width="17.2" height="0.9" rx="0.3" fill="#8a7f76"/>
+  </g>
+  <!-- 방패의 망원경 문들 (열렸다 닫힌다) -->
+  <g fill="#ffcf7a" stroke="#1a1410" stroke-width="0.2"><rect x="-6.4" y="-10.4" width="1.6" height="1.4" rx="0.3"/><rect x="-3" y="-10.4" width="1.2" height="1.4" rx="0.3"/><rect x="-0.8" y="-10.6" width="1.8" height="1.8" rx="0.4"/><rect x="2.6" y="-10.4" width="1.2" height="1.4" rx="0.3"/><rect x="5" y="-10.4" width="1.4" height="1.4" rx="0.3"/></g>
+  <path d="M-8 -10.8 L8 -10.8" stroke="#6a5a50" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M-3.8 -6.6 L2.6 -6.6" stroke="#fff" stroke-opacity="0.5" stroke-width="0.45" stroke-linecap="round"/>
+</svg>

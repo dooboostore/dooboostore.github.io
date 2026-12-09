@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -20 40 40" data-foot="0.5 0.5"><style>
+    @keyframes jpc_spin{to{transform:rotate(360deg)}}
+    .jpc-s{transform-box:view-box;transform-origin:0px 0px;animation:jpc_spin 70s linear infinite}
+  </style>
+  <!-- 목성 남극 사이클론 (주노가 찍은 모습): 지름 수천 km의 저기압 소용돌이. 남반구라 시계 방향으로 감긴다. 바깥 나선팔 사이로 푸른 그늘, 가운데는 높이 솟은 밝은 구름 꼭대기 둥근 눈. 색은 변수 cy -->
+  <circle r="19" fill="var(--cy, #a9b8c6)" opacity="0.45"/>
+  <g class="jpc-s" fill="none" stroke-linecap="round">
+    <circle r="16" fill="var(--cy, #a9b8c6)"/>
+    <path d="M0 -3 C6 -4 9 2 6 7 C2 12 -8 11 -11 4 C-14 -4 -8 -13 2 -14 C12 -15 18 -6 17 4" stroke="#eef2f6" stroke-width="2.4"/>
+    <path d="M0 3 C-6 4 -9 -2 -6 -7 C-2 -12 8 -11 11 -4 C14 4 8 13 -2 14 C-12 15 -18 6 -17 -4" stroke="#dfe6ee" stroke-width="2"/>
+    <path d="M3 -8 C8 -7 11 -2 10 3 M-3 8 C-8 7 -11 2 -10 -3" stroke="#6a7f96" stroke-width="1.4" opacity="0.6"/>
+    <path d="M14 -10 C17 -6 18 -2 18 2 M-14 10 C-17 6 -18 2 -18 -2" stroke="#ffffff" stroke-width="0.8" opacity="0.6"/>
+  </g>
+  <circle r="4.4" fill="#f6f8fa" stroke="#8a9cb0" stroke-width="0.4"/>
+  <circle cx="-1.2" cy="-1.2" r="1.6" fill="#ffffff"/>
+  <path d="M-13 -9 A16 16 0 0 1 -4 -15.4" fill="none" stroke="#fff" stroke-width="0.8" stroke-linecap="round" opacity="0.6"/>
+</svg>

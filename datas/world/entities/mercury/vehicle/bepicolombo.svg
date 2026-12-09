@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-19 -15 38 32" data-foot="0.5 0.5"><style>
+    @keyframes sbc_ion{0%,100%{opacity:0.5;transform:scaleY(0.9)}50%{opacity:0.95;transform:scaleY(1.15)}}
+    .sbc-i{transform-box:fill-box;transform-origin:50% 0%;animation:sbc_ion 1.4s ease-in-out infinite}
+  </style>
+  <!-- 베피콜롬보 (유럽·일본, 위에서 본 모습, 앞이 위쪽): 세 우주선이 한 줄로 쌓인 '기차'. 맨 앞 원뿔 차양막(MOSIF) 속에 일본의 팔각 원통 '미오'(MMO, 위아래 반은 태양전지·반은 거울), 가운데 유럽의 '수성 행성 궤도선'(MPO, 한쪽에 큰 은빛 방열판과 날개 하나), 맨 뒤 추진 모듈(MTM)에 30m 가까운 태양전지 날개 두 장과 파랗게 빛나는 이온 엔진 -->
+  <!-- 이온 엔진 불꽃 -->
+  <path class="sbc-i" d="M-1.6 12.6 L1.6 12.6 L0.6 16.6 L-0.6 16.6 Z" fill="#8ab8ff" opacity="0.8"/>
+  <path class="sbc-i" d="M-0.6 12.6 L0.6 12.6 L0.2 15.6 L-0.2 15.6 Z" fill="#e6f0ff"/>
+  <g stroke="#3a2a22" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- MTM 태양전지 날개 (두 장, 각 5패널) -->
+    <path d="M-4 8.6 L-18.4 7.4 L-18.4 11.4 L-4 11.2 Z" fill="#2f4c86"/>
+    <path d="M4 8.6 L18.4 7.4 L18.4 11.4 L4 11.2 Z" fill="#2f4c86"/>
+    <path d="M-6.9 8.4 L-6.9 11.2 M-9.8 8.1 L-9.8 11.3 M-12.7 7.9 L-12.7 11.3 M-15.6 7.6 L-15.6 11.4 M6.9 8.4 L6.9 11.2 M9.8 8.1 L9.8 11.3 M12.7 7.9 L12.7 11.3 M15.6 7.6 L15.6 11.4" stroke="#9ab8e0" stroke-width="0.25"/>
+    <!-- MTM 몸체 -->
+    <rect x="-4" y="6.6" width="8" height="6" rx="0.6" fill="#d9dce2"/>
+    <circle cx="0" cy="12.2" r="1" fill="#6a6f78"/>
+    <!-- MPO: 날개 하나(한쪽) + 큰 방열판 -->
+    <path d="M-4.6 -1.4 L-12.6 -3.4 L-12.6 0.6 L-4.6 1.4 Z" fill="#26407a"/>
+    <path d="M-7.2 -2 L-7.2 1 M-9.8 -2.6 L-9.8 0.8" stroke="#9ab8e0" stroke-width="0.25"/>
+    <rect x="-4.6" y="-3.4" width="9.2" height="10" rx="0.6" fill="#e6b84e"/>
+    <rect x="4.6" y="-2.6" width="4.4" height="8.4" rx="0.4" fill="#e8eef4"/>
+    <path d="M5.4 -2 L5.4 5.2 M6.4 -2 L6.4 5.2 M7.4 -2 L7.4 5.2 M8.3 -2 L8.3 5.2" stroke="#a8b4c4" stroke-width="0.2"/>
+    <!-- MOSIF 원뿔 차양막 (앞) -->
+    <path d="M-5.6 -3.4 L-3.6 -13.4 L3.6 -13.4 L5.6 -3.4 Z" fill="#cfc8bc"/>
+    <path d="M-4.6 -8.4 L4.6 -8.4" stroke="#8a8278" stroke-width="0.3"/>
+  </g>
+  <!-- 차양막 사이로 보이는 미오(팔각 원통): 반은 태양전지(파랑), 반은 거울(은빛) -->
+  <path d="M-2.6 -12.6 L2.6 -12.6 L3.4 -10.4 L3.4 -6 L2.6 -4.2 L-2.6 -4.2 L-3.4 -6 L-3.4 -10.4 Z" fill="#c4ccd8" stroke="#3a2a22" stroke-width="0.35"/>
+  <path d="M-3.4 -8.4 L3.4 -8.4 L3.4 -6 L2.6 -4.2 L-2.6 -4.2 L-3.4 -6 Z" fill="#3a5aa0" opacity="0.85"/>
+  <path d="M-2 -11.8 L1.6 -11.8" stroke="#fff" stroke-width="0.4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M-3.4 -2.4 Q-1 -3 1.2 -1.8 T4 -0.6" fill="none" stroke="#b5832a" stroke-width="0.3"/>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/landmark/painter-tower.svg", "at": [480, 300], "scale": 4.2},
+    {"use": "three-body/structure/easel.svg", "at": [[622, 472], [539, 543], [413, 536], [329, 478], [328, 386], [422, 314], [543, 319], [627, 391]], "scale": 2.2},
+    {"use": "perfume/building/grasse-house.svg", "at": [[180, 240], [290, 190], [150, 470], [790, 240], [680, 190], [820, 470], [190, 610], [780, 610]], "scale": 2},
+    {"use": "nature/round-tree.svg", "count": 26, "area": [40, 40, 880, 640], "scale": 1.4, "spacing": 50, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 30, "area": [40, 560, 880, 380], "scale": 0.9, "spacing": 22, "avoid": ["water", "road"]},
+    {"use": "three-body/animal/glutton-fish.svg", "count": 1, "scale": 2, "layer": "water", "behavior": {"type": "route", "path": "M930 774 C780 820 660 740 480 780 C300 820 160 702 40 746", "dur": 50}},
+    {"use": "three-body/people/needle-eye-painter.svg", "count": 1, "area": [430, 470, 100, 60], "scale": 0.9, "spacing": 8, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "three-body/people/ice-sand.svg", "count": 1, "area": [560, 360, 100, 80], "scale": 0.9, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/princess-dewdrop.svg", "count": 1, "area": [360, 860, 240, 60], "scale": 0.9, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "three-body/people/long-sail.svg", "count": 1, "area": [360, 860, 240, 60], "scale": 0.9, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "바늘구멍 화가의 탑", "en": "Tower of the Needle-Eye Painter", "zh": "针眼画师之塔"}, "at": [480, 90], "size": 15, "info": {"emoji": "🖌️", "kind": "지명", "title": {"ko": "바늘구멍 화가의 탑", "en": "Tower of the Needle-Eye Painter", "zh": "针眼画师之塔"}, "desc": {"ko": "동화 『왕궁의 새 화가』 속 무서운 화가가 사는 탑이에요. 바늘구멍만 한 작은 눈으로 누군가를 그리면, 그 사람은 그림 속으로 빨려 들어가 사라져요. 얼음 모래 왕자는 이 화가를 시켜 왕국 사람들을 하나둘 그림으로 만들었어요. 이 이야기 속에는 '세상을 2차원으로 만드는 무기' 에 대한 비밀이 숨어 있었대요.", "en": "The tower of the fearsome painter from the tale \"The New Royal Painter.\" When he paints someone with his needle-eye-small eyes, they are drawn into the picture and vanish. Prince Ice Sand had him turn the kingdom's people into paintings one by one. Hidden in this story, they say, was a secret about a weapon that makes the world two-dimensional.", "zh": "童话《王宫的新画师》里可怕画师住的塔。他用针眼般的小眼睛画下谁，谁就会被吸进画里消失。冰沙王子让他把王国里的人一个个画进画里。据说这个故事里藏着关于“把世界变成二维的武器”的秘密。"}}},
+    {"text": {"ko": "그림 광장", "en": "Square of Paintings", "zh": "画之广场"}, "at": [480, 600], "size": 12, "info": {"emoji": "🖼️", "kind": "지명", "title": {"ko": "그림 광장", "en": "Square of Paintings", "zh": "画之广场"}, "desc": {"ko": "그려진 사람들이 담긴 이젤이 빙 둘러선 광장이에요. 그림 속 흐릿한 사람들은 가끔 나타났다 사라져요.", "en": "A square ringed with easels holding painted people. The faint figures in the pictures sometimes appear and fade away.", "zh": "一圈画架围绕的广场，画架上是被画进去的人。画中模糊的身影时隐时现。"}}},
+    {"text": {"ko": "무지개 돌다리", "en": "Rainbow Stone Bridge", "zh": "彩虹石桥"}, "at": [480, 880], "size": 11, "color": "#3f6fb8", "info": {"emoji": "🌉", "kind": "지명", "title": {"ko": "무지개 돌다리", "en": "Rainbow Stone Bridge", "zh": "彩虹石桥"}, "desc": {"ko": "공주와 긴 돛이 왕국으로 돌아오는 길에 건너는 다리예요.", "en": "The bridge the princess and Long Sail cross on their way back to the kingdom.", "zh": "公主和长帆回王国时走过的桥。"}}}
+  ]
+}

@@ -1,25 +1,314 @@
 {
-  "local": {"size": [960, 600], "ground": "ground.svg"},
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
   "placements": [
-    {"use": "alien/structure/cryo-pod.svg", "at": [[265.1, 154.0], [329.2, 173.6], [344.9, 217.6], [300.5, 252.9], [229.4, 252.8], [185.0, 217.5], [200.9, 173.5]], "scale": 2.0},
-    {"use": "alien/structure/mess-table.svg", "at": [505, 460], "scale": 3.2},
-    {"use": "alien/structure/mother-computer.svg", "at": [700, 260], "scale": 2.6},
-    {"use": "alien/structure/warning-light.svg", "at": [[200, 300], [420, 300], [560, 300], [760, 300]], "scale": 2.2},
-    {"use": "alien/structure/wy-crate.svg", "at": [[230, 452], [262, 460]], "scale": 2.0},
-    {"use": "alien/people/dallas.svg", "count": 1, "area": [790, 240, 70, 140], "scale": 1.9},
-    {"use": "alien/people/lambert.svg", "count": 1, "area": [790, 240, 70, 140], "scale": 1.9},
-    {"use": "alien/people/kane.svg", "count": 1, "area": [400, 380, 210, 140], "scale": 1.9},
-    {"use": "alien/people/ripley.svg", "count": 1, "area": [400, 380, 210, 140], "scale": 1.9},
-    {"use": "alien/people/ash.svg", "count": 1, "area": [640, 130, 120, 150], "scale": 1.9},
-    {"use": "alien/people/parker.svg", "count": 1, "area": [140, 400, 140, 60], "scale": 1.9},
-    {"use": "alien/people/brett.svg", "count": 1, "area": [140, 400, 140, 60], "scale": 1.9},
-    {"use": "alien/animal/jones.svg", "count": 1, "area": [140, 276, 720, 48], "scale": 1.7}
+    {
+      "use": "alien/structure/cryo-pod.svg",
+      "at": [
+        [
+          221.0,
+          120.0
+        ],
+        [
+          263.2,
+          140.3
+        ],
+        [
+          273.6,
+          186.0
+        ],
+        [
+          244.4,
+          222.7
+        ],
+        [
+          197.6,
+          222.7
+        ],
+        [
+          168.4,
+          186.0
+        ],
+        [
+          178.8,
+          140.3
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "alien/structure/mess-table.svg",
+      "at": [
+        520,
+        474
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "alien/structure/mother-computer.svg",
+      "at": [
+        498,
+        196
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "alien/structure/warning-light.svg",
+      "at": [
+        [
+          130,
+          300
+        ],
+        [
+          470,
+          300
+        ],
+        [
+          580,
+          300
+        ],
+        [
+          366,
+          110
+        ],
+        [
+          676,
+          110
+        ],
+        [
+          366,
+          520
+        ],
+        [
+          676,
+          520
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "alien/structure/wy-crate.svg",
+      "at": [
+        [
+          676,
+          418
+        ],
+        [
+          676,
+          446
+        ],
+        [
+          366,
+          420
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "alien/people/dallas.svg",
+      "at": [
+        780,
+        214
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "alien/people/lambert.svg",
+      "at": [
+        780,
+        414
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "alien/people/kane.svg",
+      "at": [
+        452,
+        462
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "alien/people/ripley.svg",
+      "at": [
+        590,
+        470
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "alien/people/ash.svg",
+      "at": [
+        540,
+        244
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "alien/people/parker.svg",
+      "at": [
+        235,
+        516
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "alien/people/brett.svg",
+      "at": [
+        282,
+        492
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "alien/animal/jones.svg",
+      "at": [
+        610,
+        312
+      ],
+      "scale": 1.7
+    }
   ],
   "labels": [
-    {"text": {"ko": "냉동 수면실", "en": "Hypersleep Vault", "zh": "超眠舱室"}, "at": [265, 104], "size": 13, "color": "#3f464c", "info": {"emoji": "🛌", "kind": "지명", "title": {"ko": "냉동 수면실", "en": "Hypersleep Vault", "zh": "超眠舱室"}, "desc": {"ko": "긴 우주 여행 동안 승무원들이 잠드는 방이에요. 꽃잎처럼 둥글게 놓인 캡슐이 천천히 열리면 아침이 시작돼요.", "en": "Where the crew sleeps through long voyages. When the petal-shaped pods slowly open, morning begins.", "zh": "长途航行时船员们沉睡的房间。花瓣般排列的睡舱缓缓打开，早晨便开始了。"}}},
-    {"text": {"ko": "식당", "en": "Mess", "zh": "餐厅"}, "at": [505, 372], "size": 13, "color": "#3f464c", "info": {"emoji": "☕", "kind": "지명", "title": {"ko": "식당", "en": "Mess", "zh": "餐厅"}, "desc": {"ko": "깨어난 승무원들이 둘러앉아 커피를 마시며 수다를 떠는 하얀 원탁이에요. 고양이 존스도 곧잘 찾아와요.", "en": "The white round table where the waking crew sits with coffee and chatter. Jones the cat often drops by too.", "zh": "醒来的船员们围坐喝咖啡聊天的白色圆桌，猫咪琼斯也常来串门。"}}},
-    {"text": {"ko": "마더 방", "en": "Mother's Room", "zh": "母亲电脑室"}, "at": [700, 118], "size": 13, "color": "#3f464c", "info": {"emoji": "💡", "kind": "지명", "title": {"ko": "마더 방", "en": "Mother's Room", "zh": "母亲电脑室"}, "desc": {"ko": "작은 전구가 빼곡한 하얀 방에서 중앙 컴퓨터 마더(MU/TH/UR 6000)와 대화할 수 있어요.", "en": "In this white room lined with tiny bulbs you can talk to the ship's computer, Mother (MU/TH/UR 6000).", "zh": "在这间布满小灯泡的白色房间里，可以和中央电脑“母亲”（MU/TH/UR 6000）对话。"}}},
-    {"text": {"ko": "조종실", "en": "Bridge", "zh": "驾驶舱"}, "at": [828, 216], "size": 13, "color": "#3f464c", "info": {"emoji": "🧭", "kind": "지명", "title": {"ko": "조종실", "en": "Bridge", "zh": "驾驶舱"}, "desc": {"ko": "달라스 선장과 항법사 램버트가 별을 보며 길을 찾는 곳이에요. 창밖으로 LV-426의 폭풍이 보여요.", "en": "Where Captain Dallas and navigator Lambert plot the course by the stars. LV-426's storms swirl past the window.", "zh": "达拉斯船长和领航员兰伯特看着星星找航线的地方，窗外是LV-426的风暴。"}}},
-    {"text": {"ko": "기관실", "en": "Engine Room", "zh": "机舱"}, "at": [205, 346], "size": 13, "color": "#3f464c", "info": {"emoji": "🔧", "kind": "지명", "title": {"ko": "기관실", "en": "Engine Room", "zh": "机舱"}, "desc": {"ko": "기관사 파커와 브렛이 엔진을 돌보는 곳이에요. 김이 새는 파이프를 고치며 투덜투덜 이야기를 나눠요.", "en": "Engineers Parker and Brett look after the engines here, grumbling cheerfully as they patch leaky pipes.", "zh": "轮机员帕克和布雷特照看引擎的地方，他们一边修漏气的管子一边嘀嘀咕咕。"}}}
+    {
+      "text": {
+        "ko": "냉동 수면실",
+        "en": "Hypersleep Vault",
+        "zh": "超眠舱室"
+      },
+      "at": [
+        221,
+        92
+      ],
+      "size": 13,
+      "color": "#3f464c",
+      "info": {
+        "emoji": "🛌",
+        "kind": "지명",
+        "title": {
+          "ko": "냉동 수면실",
+          "en": "Hypersleep Vault",
+          "zh": "超眠舱室"
+        },
+        "desc": {
+          "ko": "긴 우주 여행 동안 승무원들이 잠드는 방이에요. 꽃잎처럼 둥글게 놓인 캡슐이 천천히 열리면 아침이 시작돼요.",
+          "en": "Where the crew sleeps through long voyages. When the petal-shaped pods slowly open, morning begins.",
+          "zh": "长途航行时船员们沉睡的房间。花瓣般排列的睡舱缓缓打开，早晨便开始了。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "식당",
+        "en": "Mess",
+        "zh": "餐厅"
+      },
+      "at": [
+        520,
+        362
+      ],
+      "size": 13,
+      "color": "#3f464c",
+      "info": {
+        "emoji": "☕",
+        "kind": "지명",
+        "title": {
+          "ko": "식당",
+          "en": "Mess",
+          "zh": "餐厅"
+        },
+        "desc": {
+          "ko": "깨어난 승무원들이 둘러앉아 커피를 마시며 수다를 떠는 하얀 원탁이에요. 고양이 존스도 곧잘 찾아와요.",
+          "en": "The white round table where the waking crew sits with coffee and chatter. Jones the cat often drops by too.",
+          "zh": "醒来的船员们围坐喝咖啡聊天的白色圆桌，猫咪琼斯也常来串门。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "마더 방",
+        "en": "Mother's Room",
+        "zh": "母亲电脑室"
+      },
+      "at": [
+        498,
+        118
+      ],
+      "size": 13,
+      "color": "#3f464c",
+      "info": {
+        "emoji": "💡",
+        "kind": "지명",
+        "title": {
+          "ko": "마더 방",
+          "en": "Mother's Room",
+          "zh": "母亲电脑室"
+        },
+        "desc": {
+          "ko": "작은 전구가 빼곡한 하얀 방에서 중앙 컴퓨터 마더(MU/TH/UR 6000)와 대화할 수 있어요.",
+          "en": "In this white room lined with tiny bulbs you can talk to the ship's computer, Mother (MU/TH/UR 6000).",
+          "zh": "在这间布满小灯泡的白色房间里，可以和中央电脑“母亲”（MU/TH/UR 6000）对话。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "조종실",
+        "en": "Bridge",
+        "zh": "驾驶舱"
+      },
+      "at": [
+        760,
+        140
+      ],
+      "size": 13,
+      "color": "#3f464c",
+      "info": {
+        "emoji": "🧭",
+        "kind": "지명",
+        "title": {
+          "ko": "조종실",
+          "en": "Bridge",
+          "zh": "驾驶舱"
+        },
+        "desc": {
+          "ko": "달라스 선장과 항법사 램버트가 별을 보며 길을 찾는 곳이에요. 창밖으로 LV-426의 폭풍이 보여요.",
+          "en": "Where Captain Dallas and navigator Lambert plot the course by the stars. LV-426's storms swirl past the window.",
+          "zh": "达拉斯船长和领航员兰伯特看着星星找航线的地方，窗外是LV-426的风暴。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "기관실",
+        "en": "Engine Room",
+        "zh": "机舱"
+      },
+      "at": [
+        218,
+        400
+      ],
+      "size": 13,
+      "color": "#3f464c",
+      "info": {
+        "emoji": "🔧",
+        "kind": "지명",
+        "title": {
+          "ko": "기관실",
+          "en": "Engine Room",
+          "zh": "机舱"
+        },
+        "desc": {
+          "ko": "기관사 파커와 브렛이 엔진을 돌보는 곳이에요. 김이 새는 파이프를 고치며 투덜투덜 이야기를 나눠요.",
+          "en": "Engineers Parker and Brett look after the engines here, grumbling cheerfully as they patch leaky pipes.",
+          "zh": "轮机员帕克和布雷特照看引擎的地方，他们一边修漏气的管子一边嘀嘀咕咕。"
+        }
+      }
+    }
   ]
 }

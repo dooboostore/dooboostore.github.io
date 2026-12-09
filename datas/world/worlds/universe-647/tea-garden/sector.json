@@ -1,0 +1,21 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/building/tea-house.svg", "at": [480, 300], "scale": 4.4},
+    {"use": "japan/nature/sakura.svg", "at": [[150, 230], [820, 230], [140, 420]], "scale": 2.2},
+    {"use": "usa/nature/red-maple.svg", "at": [[830, 420], [560, 880], [300, 170], [690, 170]], "scale": 2},
+    {"use": "nature/pine.svg", "count": 9, "area": [100, 120, 760, 340], "scale": 1.6, "spacing": 70, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 6, "area": [60, 820, 400, 100], "scale": 1.3, "spacing": 50, "avoid": ["water", "road"]},
+    {"use": "vietnam/nature/lotus.svg", "at": [[700, 600], [740, 680], [640, 700]], "scale": 1.1, "layer": "water"},
+    {"use": "nature/flowers.svg", "count": 26, "area": [40, 120, 880, 360], "scale": 0.8, "spacing": 26, "avoid": ["water", "road"]},
+    {"use": "three-body/people/sophon.svg", "count": 1, "area": [430, 380, 120, 60], "scale": 0.9, "spacing": 8, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "three-body/people/cheng-xin.svg", "count": 1, "area": [520, 420, 140, 80], "scale": 0.9, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "three-body/people/guan-yifan.svg", "count": 1, "area": [600, 760, 200, 80], "scale": 0.9, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 5, "area": [160, 140, 700, 300], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#ffb3c8"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "지자의 다실", "en": "Sophon's Tea House", "zh": "智子的茶室"}, "at": [480, 130], "size": 15, "info": {"emoji": "🍵", "kind": "지명", "title": {"ko": "지자의 다실", "en": "Sophon's Tea House", "zh": "智子的茶室"}, "desc": {"ko": "지자는 기모노를 입은 여인의 모습으로 청신과 관이판을 맞이하며 차를 내었어요. 사방 1킬로미터뿐인 작은 우주 647호에서, 두 사람은 바깥 우주가 끝나고 다시 태어나기를 기다리며 조용한 날들을 보냈어요.", "en": "Taking the form of a woman in kimono, Sophon welcomed Cheng Xin and Guan Yifan with tea. In Mini-Universe 647, just one kilometer across, the two spent quiet days waiting for the outer universe to end and be reborn.", "zh": "智子以身着和服的女子形象迎接程心和关一帆，为他们奉茶。在每边只有一公里的647号小宇宙里，两人度过了安静的日子，等待外面的宇宙终结并重生。"}}},
+    {"text": {"ko": "마른 정원", "en": "Dry Garden", "zh": "枯山水"}, "at": [310, 500], "size": 11, "info": {"emoji": "🪨", "kind": "지명", "title": {"ko": "마른 정원", "en": "Dry Garden", "zh": "枯山水"}, "desc": {"ko": "물을 쓰지 않고 모래 물결과 돌만으로 바다와 섬을 그린 정원이에요.", "en": "A garden that draws sea and islands with only raked sand and stones, no water at all.", "zh": "不用一滴水，只用耙出的沙纹和石头描绘大海与岛屿的庭园。"}}},
+    {"text": {"ko": "연못", "en": "Pond", "zh": "池塘"}, "at": [680, 760], "size": 11, "color": "#3f6fb8", "info": {"emoji": "🪷", "kind": "지명", "title": {"ko": "연못", "en": "Pond", "zh": "池塘"}, "desc": {"ko": "붉은 나무다리가 걸린 작은 연못이에요.", "en": "A small pond spanned by a red wooden bridge.", "zh": "架着红色木桥的小池塘。"}}}
+  ]
+}

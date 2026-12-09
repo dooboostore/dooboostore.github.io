@@ -1,0 +1,17 @@
+{
+  "local": {"size": [960, 1319], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "odyssey/structure/monolith.svg", "at": [480, 560], "scale": 4.0},
+    {"use": "odyssey/structure/floodlight.svg", "at": [[320, 410], [640, 410], [320, 664], [640, 664]], "scale": 2.2},
+    {"use": "odyssey/vehicle/moonbus.svg", "at": [[580, 760]], "scale": 2.8},
+    {"use": "odyssey/vehicle/moonbus.svg", "count": 1, "scale": 2.8, "behavior": {"type": "route", "path": "M300 1340 C320 1120 380 900 440 760 C470 700 480 690 490 680", "dur": 60}},
+    {"use": "odyssey/people/floyd.svg", "count": 1, "area": [380, 660, 200, 80], "scale": 1.4, "spacing": 10, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "odyssey/people/scientist.svg", "count": 4, "area": [340, 660, 300, 120], "scale": 1.4, "spacing": 24, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "TMA-1 발굴지", "en": "TMA-1 Excavation", "zh": "TMA-1挖掘现场"}, "at": [480, 400], "size": 15, "color": "#3f464c", "info": {"emoji": "⬛", "kind": "지명", "title": {"ko": "TMA-1 발굴지", "en": "TMA-1 Excavation", "zh": "TMA-1挖掘现场"}, "desc": {"ko": "티코 크레이터 땅속에서 강한 자기 이상이 잡혀 파 보니, 400만 년 전 누군가 일부러 묻어 둔 검은 돌판이 나왔어요. 사람들은 \"티코 자기 이상 1호\", TMA-1이라 불렀어요.", "en": "A strong magnetic anomaly beneath Tycho led to a dig — and a black slab someone had deliberately buried four million years ago. They named it Tycho Magnetic Anomaly One: TMA-1.", "zh": "第谷环形山地下探测到强烈的磁异常，挖开后发现了一块四百万年前被人有意埋下的黑色石板，人们称它为\"第谷磁异常一号\"——TMA-1。"}}},
+    {"text": {"ko": "달의 해돋이", "en": "Lunar Sunrise", "zh": "月球日出"}, "at": [480, 720], "size": 11, "color": "#3f464c", "info": {"emoji": "🌅", "kind": "지명", "title": {"ko": "달의 해돋이", "en": "Lunar Sunrise", "zh": "月球日出"}, "desc": {"ko": "플로이드 박사 일행이 모노리스 앞에서 기념사진을 찍으려던 순간, 처음으로 햇빛이 돌판에 닿았어요. 돌판은 목성 쪽으로 날카로운 신호음을 보냈어요.", "en": "Just as Dr. Floyd's party posed for a photo before the monolith, sunlight touched it for the first time — and it sent a piercing signal toward Jupiter.", "zh": "弗洛伊德博士一行正要在石板前合影时，阳光第一次照到了它。石板朝木星方向发出了一声尖锐的信号。"}}},
+    {"text": {"ko": "티코 크레이터 벽", "en": "Tycho's Terraced Wall", "zh": "第谷环形山内壁"}, "at": [480, 60], "size": 12, "color": "#3f464c", "info": {"emoji": "⛰️", "kind": "지명", "title": {"ko": "티코 크레이터 벽", "en": "Tycho's Terraced Wall", "zh": "第谷环形山内壁"}, "desc": {"ko": "지름 86킬로미터의 젊은 크레이터 티코의 계단 모양 안쪽 벽이에요. 사방으로 뻗은 밝은 광조는 지구에서도 보여요.", "en": "The terraced inner wall of Tycho, a young crater 86 km across. Its bright rays fanning out in every direction can be seen from Earth.", "zh": "直径86公里的年轻环形山第谷的阶梯状内壁。向四周延伸的明亮辐射纹从地球上也能看到。"}}},
+    {"text": {"ko": "달 버스 길", "en": "Moonbus Track", "zh": "月球巴士车道"}, "at": [300, 1060], "size": 11, "color": "#3f464c", "info": {"emoji": "🚌", "kind": "지명", "title": {"ko": "달 버스 길", "en": "Moonbus Track", "zh": "月球巴士车道"}, "desc": {"ko": "클라비우스 기지에서 발굴지까지 달 버스가 낮게 날아다니는 길이에요. 레골리스에 바퀴 자국 같은 착륙 흔적이 남았어요.", "en": "The route the moonbus skims low along between Clavius Base and the dig. Its landing marks have left track-like grooves in the regolith.", "zh": "月球巴士在克拉维斯基地与挖掘现场之间低空往返的路线，月壤上留下了车辙般的着陆痕迹。"}}}
+  ]
+}

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 40"><style>
+    @keyframes ps_sw{0%,100%{transform:rotate(-2.4deg)}50%{transform:rotate(2.4deg)}}
+    @keyframes ps_blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(0.1)}}
+    .ps-sw{transform-box:fill-box;transform-origin:50% 0;animation:ps_sw 4.2s ease-in-out infinite}
+    .ps-sw2{animation-duration:3.6s;animation-delay:-1.2s}
+    .ps-sw3{animation-duration:4.8s;animation-delay:-2.6s}
+    .ps-sw4{animation-duration:3.9s;animation-delay:-0.6s}
+    .ps-blink{transform-box:fill-box;transform-origin:50% 50%;animation:ps_blink 5s linear infinite}
+  </style>
+  <!-- 그림이 된 사람들: 바늘구멍 화가가 그린 왕·왕비·대신·병사가 그림 속으로 사라지고, 그 족자가 붉은 옻칠 걸이에 나란히 걸려 있다.
+       족자마다 흰 종이에 먹으로 그린 사람이 하나씩 — 바람에 족자가 살랑일 때 그림 속 눈이 가끔 깜빡인다 (그림 속에서도 살아 있다) -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 그림자 -->
+    <ellipse cx="32" cy="38.4" rx="30" ry="1.4" fill="#000" fill-opacity="0.12" stroke="none"/>
+    <!-- 걸이 기둥 둘 + 받침 -->
+    <rect x="3" y="4" width="2.4" height="34" fill="#b53b2e"/>
+    <rect x="58.6" y="4" width="2.4" height="34" fill="#b53b2e"/>
+    <path d="M1 38 H8 M56 38 H63" fill="none" stroke-width="1.2"/>
+    <!-- 위 가로대 (끝이 휘어 오름) -->
+    <path d="M0.4 3 Q2 5 4 4.6 H60 Q62 5 63.6 3 Q62.6 6.4 60 6.6 H4 Q1.4 6.4 0.4 3 Z" fill="#c9473a"/>
+    <path d="M4 5.6 H60" fill="none" stroke="#e8b84a" stroke-width="0.5"/>
+
+    <!-- 족자 1: 왕 (금관·용포) -->
+    <g class="ps-sw">
+      <path d="M13 6.6 V8.4" fill="none" stroke-width="0.35"/>
+      <rect x="8" y="8.4" width="10" height="1.2" rx="0.5" fill="#3e2a22"/>
+      <rect x="8.6" y="9.6" width="8.8" height="23" fill="#4a6fa8"/>
+      <rect x="9.6" y="11" width="6.8" height="19.6" fill="#fbf6ea" stroke-width="0.3"/>
+      <rect x="7.6" y="32.6" width="10.8" height="1.4" rx="0.6" fill="#3e2a22"/>
+      <g stroke="#2b2b2b" stroke-width="0.35" fill="none">
+        <path d="M11.2 15.4 L11.6 13.6 L12.4 14.6 L13 13.2 L13.6 14.6 L14.4 13.6 L14.8 15.4 Z" fill="#f2c75c"/>
+        <circle cx="13" cy="17.2" r="1.8" fill="#fbf6ea"/>
+        <path d="M10.4 27.8 Q10.6 21 13 19.4 Q15.4 21 15.6 27.8 Z" fill="#f2c75c" fill-opacity="0.6"/>
+        <path d="M13 20.4 V27.6 M11.6 23.6 Q13 24.6 14.4 23.6" stroke-width="0.3"/>
+        <path d="M12.2 18.6 Q13 19.6 13.8 18.6" stroke-width="0.3"/>
+      </g>
+      <g class="ps-blink"><circle cx="12.3" cy="17" r="0.25" fill="#2b2b2b"/><circle cx="13.7" cy="17" r="0.25" fill="#2b2b2b"/></g>
+      <rect x="14.4" y="28.6" width="1.4" height="1.4" fill="#d9443a" stroke="none" opacity="0.8"/>
+    </g>
+
+    <!-- 족자 2: 왕비 (높은 머리·비녀) -->
+    <g class="ps-sw ps-sw2">
+      <path d="M25.4 6.6 V8.4" fill="none" stroke-width="0.35"/>
+      <rect x="20.4" y="8.4" width="10" height="1.2" rx="0.5" fill="#3e2a22"/>
+      <rect x="21" y="9.6" width="8.8" height="23" fill="#7a5aa8"/>
+      <rect x="22" y="11" width="6.8" height="19.6" fill="#fbf6ea" stroke-width="0.3"/>
+      <rect x="20" y="32.6" width="10.8" height="1.4" rx="0.6" fill="#3e2a22"/>
+      <g stroke="#2b2b2b" stroke-width="0.35" fill="none">
+        <path d="M23.8 16 Q23.4 13 25.4 12.8 Q27.4 13 27 16" fill="#2b2b2b"/>
+        <path d="M23.4 13.8 H22.6 M27.4 13.8 H28.2" stroke="#e8b84a" stroke-width="0.45"/>
+        <circle cx="25.4" cy="17.2" r="1.8" fill="#fbf6ea"/>
+        <path d="M22.6 28 Q23.4 21.6 25.4 19.6 Q27.4 21.6 28.2 28 Z" fill="#ff9fb4" fill-opacity="0.5"/>
+        <path d="M23.4 22.6 Q25.4 24 27.4 22.6 M24 25.6 Q25.4 26.6 26.8 25.6" stroke-width="0.3"/>
+        <path d="M24.8 18.6 Q25.4 19.2 26 18.6" stroke="#d9443a" stroke-width="0.3"/>
+      </g>
+      <g class="ps-blink" style="animation-delay:-1.4s"><circle cx="24.7" cy="17" r="0.25" fill="#2b2b2b"/><circle cx="26.1" cy="17" r="0.25" fill="#2b2b2b"/></g>
+      <rect x="26.8" y="28.6" width="1.4" height="1.4" fill="#d9443a" stroke="none" opacity="0.8"/>
+    </g>
+
+    <!-- 족자 3: 대신 (날개 달린 관모·홀) -->
+    <g class="ps-sw ps-sw3">
+      <path d="M38.2 6.6 V8.4" fill="none" stroke-width="0.35"/>
+      <rect x="33.2" y="8.4" width="10" height="1.2" rx="0.5" fill="#3e2a22"/>
+      <rect x="33.8" y="9.6" width="8.8" height="23" fill="#3f8f6a"/>
+      <rect x="34.8" y="11" width="6.8" height="19.6" fill="#fbf6ea" stroke-width="0.3"/>
+      <rect x="32.8" y="32.6" width="10.8" height="1.4" rx="0.6" fill="#3e2a22"/>
+      <g stroke="#2b2b2b" stroke-width="0.35" fill="none">
+        <path d="M36.8 15.2 Q36.8 13.4 38.2 13.4 Q39.6 13.4 39.6 15.2 Z" fill="#2b2b2b"/>
+        <path d="M36.8 14.6 H35.4 M39.6 14.6 H41" stroke-width="0.6"/>
+        <circle cx="38.2" cy="17" r="1.7" fill="#fbf6ea"/>
+        <path d="M35.6 28 L36.2 20.6 Q38.2 19.4 40.2 20.6 L40.8 28 Z" fill="#7fb0d8" fill-opacity="0.45"/>
+        <path d="M37.4 21.4 L38.6 26.4" stroke-width="0.6"/>
+        <path d="M37.6 18.8 Q38.2 19.6 38.8 18.8" stroke-width="0.25"/>
+      </g>
+      <g class="ps-blink" style="animation-delay:-2.6s"><circle cx="37.5" cy="16.8" r="0.25" fill="#2b2b2b"/><circle cx="38.9" cy="16.8" r="0.25" fill="#2b2b2b"/></g>
+      <rect x="39.6" y="28.6" width="1.4" height="1.4" fill="#d9443a" stroke="none" opacity="0.8"/>
+    </g>
+
+    <!-- 족자 4: 병사 (투구·창) -->
+    <g class="ps-sw ps-sw4">
+      <path d="M50.8 6.6 V8.4" fill="none" stroke-width="0.35"/>
+      <rect x="45.8" y="8.4" width="10" height="1.2" rx="0.5" fill="#3e2a22"/>
+      <rect x="46.4" y="9.6" width="8.8" height="23" fill="#a8603a"/>
+      <rect x="47.4" y="11" width="6.8" height="19.6" fill="#fbf6ea" stroke-width="0.3"/>
+      <rect x="45.4" y="32.6" width="10.8" height="1.4" rx="0.6" fill="#3e2a22"/>
+      <g stroke="#2b2b2b" stroke-width="0.35" fill="none">
+        <path d="M53.4 12.4 V28.6 M53.4 12.4 L52.8 14 H54 Z" fill="#2b2b2b"/>
+        <path d="M49.2 16.2 Q49.2 13.8 50.8 13.6 Q52.4 13.8 52.4 16.2 Z" fill="#8a8f98" fill-opacity="0.6"/>
+        <path d="M50.8 13.6 V12.6" stroke="#d9443a" stroke-width="0.6"/>
+        <circle cx="50.8" cy="17.2" r="1.6" fill="#fbf6ea"/>
+        <path d="M48.6 28 L49 20.6 Q50.8 19.6 52.6 20.6 L53 28 Z" fill="#c98a5a" fill-opacity="0.45"/>
+        <path d="M48.8 23.2 H52.8 M49 25.4 H52.8" stroke-width="0.3"/>
+        <path d="M50.2 18.6 H51.4" stroke-width="0.25"/>
+      </g>
+      <g class="ps-blink" style="animation-delay:-3.6s"><circle cx="50.2" cy="17" r="0.25" fill="#2b2b2b"/><circle cx="51.4" cy="17" r="0.25" fill="#2b2b2b"/></g>
+      <rect x="47.8" y="28.6" width="1.4" height="1.4" fill="#d9443a" stroke="none" opacity="0.8"/>
+    </g>
+  </g>
+</svg>

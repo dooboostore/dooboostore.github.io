@@ -1,0 +1,22 @@
+{
+  "local": {"size": [960, 975], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "nature/pine.svg", "avoid": ["water"], "count": 26, "area": [20, 40, 760, 200], "scale": 1.6, "spacing": 44, "vars": {"--leaf": ["#3f6a4a", "#4a7a52", "#365e44"]}},
+    {"use": "nature/pine.svg", "avoid": ["water"], "count": 22, "area": [20, 760, 760, 220], "scale": 1.6, "spacing": 44, "vars": {"--leaf": ["#3f6a4a", "#4a7a52", "#365e44"]}},
+    {"use": "nature/pine.svg", "avoid": ["water"], "count": 10, "area": [20, 240, 140, 520], "scale": 1.6, "spacing": 44, "vars": {"--leaf": ["#3f6a4a", "#4a7a52", "#365e44"]}},
+    {"use": "gotg/vehicle/ravager-ship.svg", "at": [600, 380], "scale": 3.6},
+    {"use": "gotg/structure/ravager-campfire.svg", "at": [[420, 600]], "scale": 2.4},
+    {"use": "gotg/structure/ravager-campfire.svg", "at": [[300, 470]], "scale": 1.8},
+    {"use": "gotg/people/ravager.svg", "count": 7, "area": [320, 540, 220, 120], "scale": 0.75, "spacing": 14, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}, "vars": {"--skin": ["#7fb0d8", "#9fd8a0", "#c9a6e8", "#e8b48a", "#a8c0c8", "#f0c9a0"], "--hair": ["#3a2e28", "#6b4a35", "#c9c3b8", "#2a2421", "#8a3a2e"]}},
+    {"use": "gotg/people/yondu.svg", "count": 1, "area": [380, 560, 100, 60], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
+    {"use": "gotg/people/kraglin.svg", "count": 1, "area": [330, 560, 140, 70], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "gotg/people/rocket.svg", "count": 1, "area": [230, 420, 120, 80], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/people/baby-groot.svg", "count": 1, "area": [240, 430, 100, 60], "scale": 0.7, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 5, "area": [200, 300, 500, 400], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "라바저 야영지", "en": "Ravager Camp", "zh": "掠夺者营地"}, "at": [440, 690], "size": 13, "info": {"emoji": "🔥", "kind": "지명", "title": {"ko": "라바저 야영지", "en": "Ravager Camp", "zh": "掠夺者营地"}, "desc": {"ko": "라바저스가 숲속 빈터에 배를 내리고 차린 야영지예요. Vol.2에서 욘두 일당은 여기서 로켓을 붙잡지만, 이 일은 욘두와 가디언즈를 한편으로 묶는 계기가 돼요.", "en": "The camp the Ravagers pitched after landing in a forest clearing. In Vol. 2 Yondu's crew catch Rocket here — the start of what brings Yondu and the Guardians onto the same side.", "zh": "掠夺者在林间空地降落后搭起的营地。第二部中勇度一伙在这里抓住了火箭，这件事却让勇度和护卫队站到了一起。"}}},
+    {"text": {"ko": "이클립터호", "en": "The Eclector", "zh": "日蚀者号"}, "at": [600, 270], "size": 12, "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "이클립터호", "en": "The Eclector", "zh": "日蚀者号"}, "desc": {"ko": "욘두가 이끄는 라바저스의 모함 이클립터호예요. 녹슨 붉은 선체 곳곳에 오랜 모험의 흔적이 남아 있어요.", "en": "The Eclector, mothership of Yondu's Ravagers — its rusty red hull marked by years of adventure.", "zh": "勇度率领的掠夺者母舰日蚀者号。锈红色的船身上处处留着多年冒险的痕迹。"}}},
+    {"text": {"ko": "숲 개울", "en": "Forest Stream", "zh": "林间小溪"}, "at": [880, 500], "size": 10, "color": "#3f6fb8", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "숲 개울", "en": "Forest Stream", "zh": "林间小溪"}, "desc": {"ko": "야영지 옆을 흐르는 맑은 개울이에요. 라바저스가 물을 길어 가고, 아기 그루트는 물가에서 장난을 쳐요.", "en": "A clear stream beside the camp, where the Ravagers fetch water and Baby Groot splashes about.", "zh": "营地旁流过的清澈小溪。掠夺者在这里打水，格鲁特宝宝在水边玩耍。"}}}
+  ]
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1319"><style>
+    @keyframes s1_lt{0%,100%{opacity:0.5}50%{opacity:0.8}}.s1l{animation:s1_lt 4s ease-in-out 0s infinite}
+    @keyframes s1_bk{0%,70%,100%{opacity:0.3}80%,92%{opacity:1}}.s1b{animation:s1_bk 2s linear 0s infinite}
+  </style>
+
+  <!-- 티코 크레이터 — TMA-1 발굴지. 잿빛 레골리스, 크레이터 안쪽 계단 벽(북쪽, 못 걸음)과 가운데 봉우리 자락, 사방으로 뻗은 밝은 광조, 네모로 깊게 판 발굴 구덩이와 경사로, 둘레를 비추는 투광등, 달 버스가 오가는 바퀴 자국 길, 작은 크레이터들, 날카로운 검은 그림자 -->
+  <defs>
+    <pattern id="rego" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="18" r="8" fill="#b8b6b0" opacity="0.4"/><circle cx="6" cy="6" r="1.4" fill="#8e8c86"/><circle cx="16" cy="26" r="0.8" fill="#8e8c86"/><circle cx="26" cy="4" r="2.2" fill="none" stroke="#9a9892" stroke-width="0.6"/>
+    </pattern>
+    <radialGradient id="lamp" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff6d6" stop-opacity="0.8"/><stop offset="1" stop-color="#fff6d6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pitg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#6e6c68"/><stop offset="1" stop-color="#9e9c96"/></radialGradient></defs>
+  <rect x="-20" y="-20" width="1000" height="1359" fill="#a8a6a0"/>
+  <rect x="-20" y="-20" width="1000" height="1359" fill="url(#rego)"/>
+  <g stroke="#e6e4de" stroke-linecap="round" opacity="0.35"><path d="M480 -200 L1180 1012" stroke-width="18"/><path d="M480 -200 L913 1131" stroke-width="28"/><path d="M480 -200 L529 1199" stroke-width="38"/><path d="M480 -200 L213 1174" stroke-width="18"/><path d="M480 -200 L-134 1058" stroke-width="28"/><path d="M480 -200 L-420 872" stroke-width="38"/></g>
+  <path d="M-20 60 C200 140 760 140 980 60 L980 -20 L-20 -20 Z" fill="#8e8c86" stroke="#5b4636" stroke-width="2" data-zone="water"/>
+  <path d="M-20 106 C200 186 760 186 980 106 L980 -20 L-20 -20 Z" fill="#9a9892" stroke="#5b4636" stroke-width="2"/>
+  <path d="M-20 152 C200 232 760 232 980 152 L980 -20 L-20 -20 Z" fill="#a4a29c" stroke="#5b4636" stroke-width="2"/>
+  <path d="M-20 198 C200 278 760 278 980 198 L980 -20 L-20 -20 Z" fill="#aeaca6" stroke="#5b4636" stroke-width="2"/>
+  <path d="M-20 60 C200 140 760 140 980 60" fill="none" stroke="#2a2a30" stroke-width="10" opacity="0.4"/>
+  <circle cx="120" cy="520" r="40" fill="#c4c2bc"/>
+  <circle cx="120" cy="520" r="34" fill="#8e8c86" stroke="#5b4636" stroke-width="1.6" data-zone="wall"/>
+  <path d="M93 506 A34 34 0 0 1 147 506" fill="none" stroke="#5e5c58" stroke-width="10" opacity="0.6"/>
+  <circle cx="860" cy="440" r="32" fill="#c4c2bc"/>
+  <circle cx="860" cy="440" r="26" fill="#8e8c86" stroke="#5b4636" stroke-width="1.6" data-zone="wall"/>
+  <path d="M839 430 A26 26 0 0 1 881 430" fill="none" stroke="#5e5c58" stroke-width="8" opacity="0.6"/>
+  <circle cx="780" cy="900" r="46" fill="#c4c2bc"/>
+  <circle cx="780" cy="900" r="40" fill="#8e8c86" stroke="#5b4636" stroke-width="1.6" data-zone="wall"/>
+  <path d="M748 884 A40 40 0 0 1 812 884" fill="none" stroke="#5e5c58" stroke-width="12" opacity="0.6"/>
+  <circle cx="160" cy="980" r="28" fill="#c4c2bc"/>
+  <circle cx="160" cy="980" r="22" fill="#8e8c86" stroke="#5b4636" stroke-width="1.6" data-zone="wall"/>
+  <path d="M142 971 A22 22 0 0 1 178 971" fill="none" stroke="#5e5c58" stroke-width="7" opacity="0.6"/>
+  <circle cx="420" cy="1080" r="36" fill="#c4c2bc"/>
+  <circle cx="420" cy="1080" r="30" fill="#8e8c86" stroke="#5b4636" stroke-width="1.6" data-zone="wall"/>
+  <path d="M396 1068 A30 30 0 0 1 444 1068" fill="none" stroke="#5e5c58" stroke-width="9" opacity="0.6"/>
+  <circle cx="880" cy="1200" r="40" fill="#c4c2bc"/>
+  <circle cx="880" cy="1200" r="34" fill="#8e8c86" stroke="#5b4636" stroke-width="1.6" data-zone="wall"/>
+  <path d="M853 1186 A34 34 0 0 1 907 1186" fill="none" stroke="#5e5c58" stroke-width="10" opacity="0.6"/>
+  <circle cx="100" cy="760" r="24" fill="#c4c2bc"/>
+  <circle cx="100" cy="760" r="18" fill="#8e8c86" stroke="#5b4636" stroke-width="1.6" data-zone="wall"/>
+  <path d="M86 753 A18 18 0 0 1 114 753" fill="none" stroke="#5e5c58" stroke-width="5" opacity="0.6"/>
+  <path d="M300 1339 C320 1119 380 899 440 760 C470 700 480 680 480 660" fill="none" stroke="#8a8882" stroke-width="5" stroke-dasharray="4 3" transform="translate(-9 0)"/>
+  <path d="M300 1339 C320 1119 380 899 440 760 C470 700 480 680 480 660" fill="none" stroke="#8a8882" stroke-width="5" stroke-dasharray="4 3" transform="translate(9 0)"/>
+  <path d="M300 1339 C320 1119 380 899 440 760 C470 700 480 680 480 660" fill="none" stroke="#bcbab4" stroke-width="12" opacity="0.35" data-zone="road"/>
+  <rect x="330" y="420" width="300" height="230" rx="6" fill="#b4b2ac" stroke="#5b4636" stroke-width="2.4"/>
+  <rect x="360" y="446" width="240" height="180" rx="4" fill="#8e8c86" stroke="#5b4636" stroke-width="2"/>
+  <rect x="392" y="472" width="176" height="128" rx="3" fill="url(#pitg)" stroke="#5b4636" stroke-width="2"/>
+  <path d="M480 650 L480 600" stroke="#c8c6c0" stroke-width="30"/>
+  <g stroke="#a4a29c" stroke-width="1.4"><path d="M466 604 H494 M466 614 H494 M466 624 H494 M466 634 H494 M466 644 H494"/></g>
+  <path d="M330 420 H630 V650 H330 Z" fill="none" stroke="#f2c14e" stroke-width="1.4" stroke-dasharray="6 6" transform="translate(-14 -14) scale(1.03)"/>
+  <g><circle class="s1l" cx="320" cy="410" r="58" fill="url(#lamp)" style="opacity: calc(0.35 + var(--night, 0) * 0.5)"/><circle class="s1l" cx="640" cy="410" r="58" fill="url(#lamp)" style="opacity: calc(0.35 + var(--night, 0) * 0.5)"/><circle class="s1l" cx="320" cy="660" r="58" fill="url(#lamp)" style="opacity: calc(0.35 + var(--night, 0) * 0.5)"/><circle class="s1l" cx="640" cy="660" r="58" fill="url(#lamp)" style="opacity: calc(0.35 + var(--night, 0) * 0.5)"/></g>
+  <g fill="#ff6a4a" class="s1b"><circle cx="300" cy="720" r="3"/><circle cx="660" cy="720" r="3"/></g>
+  <g fill="#2a2a30" opacity="0.25"><path d="M630 430 L720 470 L720 660 L630 650 Z"/></g>
+</svg>

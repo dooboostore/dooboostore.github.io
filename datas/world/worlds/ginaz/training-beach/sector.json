@@ -1,0 +1,20 @@
+{
+  "local": {"size": [960, 1022], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/ginaz/dojo.svg", "at": [[480, 220]], "scale": 2.4},
+    {"use": "dune/ginaz/training-dummy.svg", "at": [[120, 330], [180, 330], [240, 330], [300, 330], [660, 330], [720, 330], [780, 330], [840, 330]], "scale": 1.6},
+    {"use": "spain/nature/palm.svg", "count": 14, "area": [40, 40, 880, 180], "scale": 1.5, "spacing": 50},
+    {"use": "dune/ginaz/swordmaster.svg", "count": 2, "area": [180, 380, 100, 100], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "dune/ginaz/swordmaster.svg", "count": 2, "area": [430, 350, 100, 100], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "dune/ginaz/swordmaster.svg", "count": 2, "area": [680, 380, 100, 100], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "dune/people/duncan-ghola.svg", "count": 1, "area": [300, 440, 360, 60], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "dune/ginaz/outrigger.svg", "count": 2, "scale": 1.8, "layer": "water", "behavior": {"type": "route", "path": "M60 720 C260 680 500 760 900 700", "dur": 80}},
+    {"use": "dune/ginaz/outrigger.svg", "count": 1, "scale": 1.8, "layer": "water", "behavior": {"type": "route", "path": "M880 860 C640 820 360 880 80 820", "dur": 90}},
+    {"use": "animal/turtle.svg", "count": 2, "scale": 1.0, "layer": "water", "behavior": {"type": "route", "path": "M200 900 C400 860 600 940 800 880", "dur": 120}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 300 C300 240 700 360 1020 280", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "수련 해변", "en": "Training Beach", "zh": "修炼海滩"}, "at": [480, 500], "size": 12, "info": {"emoji": "⚔️", "kind": "지명", "title": {"ko": "수련 해변", "en": "Training Beach", "zh": "修炼海滩"}, "desc": {"ko": "지나즈 검술 학교의 해변 수련장이에요. 원작에서 지나즈의 검술사들은 제국 최고의 검객이고, 던컨 아이다호도 이곳에서 8년을 수련해 검술사가 됐어요. 모래 위 고리 안에서 대련해요.", "en": "The beach training ground of the Ginaz school. In the novels Ginaz swordmasters are the finest blades in the Imperium; Duncan Idaho trained here for eight years. They spar inside rings in the sand.", "zh": "吉纳兹剑术学校的海滩修炼场。原著中吉纳兹剑术大师是帝国最好的剑客，邓肯·艾达荷在这里修炼八年成为剑术大师。他们在沙上的圆圈里对练。"}}},
+    {"text": {"ko": "비취 석호", "en": "Jade Lagoon", "zh": "翡翠泻湖"}, "at": [300, 760], "size": 10, "info": {"emoji": "🏝️", "kind": "지명", "title": {"ko": "비취 석호", "en": "Jade Lagoon", "zh": "翡翠泻湖"}, "desc": {"ko": "군도의 섬들을 잇는 얕은 석호예요. 아웃리거 카누가 섬 사이를 오가고 바다거북이 천천히 헤엄쳐요.", "en": "A shallow lagoon linking the islands of the archipelago, where outrigger canoes ply between isles and sea turtles swim slowly by.", "zh": "连接群岛各岛的浅泻湖，舷外浮杆舟往来岛间，海龟慢慢游过。"}}}
+  ]
+}

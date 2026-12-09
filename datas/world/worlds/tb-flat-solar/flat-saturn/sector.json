@@ -1,0 +1,11 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "three-body/vehicle/halo.svg", "count": 1, "scale": 3.6, "z": 40, "behavior": {"type": "route", "rotate": "auto", "path": "M-60 900 C220 760 420 860 620 700 C780 570 860 340 1020 220", "dur": 46}}
+  ],
+  "labels": [
+    {"text": {"ko": "2차원 토성", "en": "The Flattened Saturn", "zh": "二维土星"}, "at": [480, 300], "size": 15, "info": {"emoji": "🪐", "kind": "지명", "title": {"ko": "2차원 토성", "en": "The Flattened Saturn", "zh": "二维土星"}, "desc": {"ko": "차원 쐐기에 닿은 태양계는 두께가 0 인 거대한 그림으로 무너졌어요. 토성도 고리와 구름 띠를 고스란히 간직한 채 납작하게 펼쳐져, 끝없이 넓고 아름다운 그림이 되었죠. 청신과 AA 는 성환호를 타고 빛의 속도로 이 그림 위를 빠져나갔어요.", "en": "Touched by the dual-vector foil, the Solar System collapsed into a vast painting with zero thickness. Saturn too spread out flat, keeping every ring and cloud band — an endlessly wide, beautiful picture. Cheng Xin and AA escaped across it at light speed aboard the Halo.", "zh": "触到二向箔的太阳系跌落成了一幅厚度为零的巨画。土星也完整保留着光环和云带，平平地铺展开来，成了一幅无边无际的美丽图画。程心和AA乘着星环号以光速掠过这幅画逃离。"}}},
+    {"text": {"ko": "카시니 간극", "en": "Cassini Division", "zh": "卡西尼环缝"}, "at": [480, 712], "size": 11, "color": "#ffe9a8", "info": {"emoji": "⭕", "kind": "지명", "title": {"ko": "카시니 간극", "en": "Cassini Division", "zh": "卡西尼环缝"}, "desc": {"ko": "A 고리와 B 고리 사이의 어두운 틈이에요. 납작한 그림 속에서도 그대로 남았어요.", "en": "The dark gap between the A and B rings, preserved even in the flat painting.", "zh": "A环和B环之间的暗缝，在平面画里也原样保留着。"}}},
+    {"text": {"ko": "2차원 타이탄", "en": "Flattened Titan", "zh": "二维土卫六"}, "at": [160, 196], "size": 11, "color": "#ffe9a8", "info": {"emoji": "🟠", "kind": "지명", "title": {"ko": "2차원 타이탄", "en": "Flattened Titan", "zh": "二维土卫六"}, "desc": {"ko": "토성의 가장 큰 위성이에요. 주황빛 안개까지 납작한 원판에 그려졌어요.", "en": "Saturn's largest moon, its orange haze painted onto a flat disk.", "zh": "土星最大的卫星，连橙色雾霭也被画进了扁平的圆盘里。"}}}
+  ]
+}

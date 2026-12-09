@@ -1,0 +1,18 @@
+{
+  "local": {"size": [960, 994], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/wallach/archive.svg", "at": [480, 230], "scale": 3.2},
+    {"use": "dune/wallach/litany-stone.svg", "at": [[240, 120], [720, 120], [240, 300], [720, 300]], "scale": 1.5},
+    {"use": "nature/round-tree.svg", "at": [[110, 420], [850, 420], [110, 640], [850, 640], [640, 780], [840, 720]], "scale": 1.4},
+    {"use": "dune/wallach/acolyte.svg", "count": 8, "area": [360, 460, 240, 240], "scale": 0.9, "spacing": 30, "behavior": {"type": "wander", "speed": 1.4, "pause": [2, 9]}},
+    {"use": "dune/wallach/proctor.svg", "count": 1, "area": [420, 520, 120, 120], "scale": 1.0, "spacing": 10, "behavior": {"type": "wander", "speed": 0.8, "pause": [2, 9]}},
+    {"use": "dune/wallach/proctor.svg", "count": 1, "area": [280, 120, 400, 160], "scale": 1.0, "spacing": 10, "behavior": {"type": "wander", "speed": 1.0, "pause": [2, 9]}},
+    {"use": "dune/people/mohiam.svg", "count": 1, "area": [440, 340, 80, 60], "scale": 1.0, "spacing": 10, "behavior": {"type": "wander", "speed": 1.0, "pause": [2, 9]}},
+    {"use": "dune/wallach/acolyte.svg", "count": 3, "area": [200, 120, 560, 180], "scale": 0.9, "spacing": 40, "behavior": {"type": "wander", "speed": 1.4, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 8, "area": [120, 780, 420, 160], "spacing": 30, "vars": {"--wing": ["#ffffff", "#d8c8ff", "#ffd36e"]}}
+  ],
+  "labels": [
+    {"text": {"ko": "기록 보관소", "en": "The Archives", "zh": "档案馆"}, "at": [480, 40], "size": 12, "info": {"emoji": "📚", "kind": "지명", "title": {"ko": "기록 보관소", "en": "The Archives", "zh": "档案馆"}, "desc": {"ko": "베네 게세리트는 수천 년 동안 귀족 가문의 혈통을 기록하며 퀴사츠 해더락을 길러 내려 했어요. 그 기록이 잠든 곳이에요.", "en": "For thousands of years the Bene Gesserit recorded the bloodlines of the noble Houses, trying to breed the Kwisatz Haderach. Those records sleep here.", "zh": "数千年来，贝尼·杰瑟里特记录贵族家族的血统，试图培育出魁萨茨·哈德拉赫，这些记录就沉睡在这里。"}}},
+    {"text": {"ko": "프라나-빈두 마당", "en": "Prana-bindu Court", "zh": "普拉纳-宾度庭院"}, "at": [480, 790], "size": 11, "info": {"emoji": "🧘", "kind": "지명", "title": {"ko": "프라나-빈두 마당", "en": "Prana-bindu Court", "zh": "普拉纳-宾度庭院"}, "desc": {"ko": "수련생들이 몸의 신경과 근육 하나하나를 다스리는 프라나-빈두 수련을 하는 마당이에요. 원작에서 제시카가 폴에게 가르친 것도 이 기술이에요.", "en": "A court where acolytes practise prana-bindu, control of every nerve and muscle. In the novel it is what Jessica taught Paul.", "zh": "修习生在这里练习普拉纳-宾度，掌控每一根神经和肌肉。原著中杰西卡教给保罗的正是这门功夫。"}}}
+  ]
+}

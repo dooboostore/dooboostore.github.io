@@ -1,0 +1,17 @@
+{
+  "local": {"size": [960, 1022], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/giedi/factory.svg", "at": [[200, 150], [480, 150], [760, 150]], "scale": 2.0},
+    {"use": "dune/giedi/tower.svg", "at": [[90, 300], [870, 300]], "scale": 1.6},
+    {"use": "dune/giedi/pump-jack.svg", "at": [[110, 410], [380, 420], [580, 410], [860, 400], [110, 560], [400, 580], [600, 580], [860, 560], [110, 740], [380, 740], [600, 760], [820, 740], [480, 880], [620, 880], [340, 880]], "scale": 1.8},
+    {"use": "dune/giedi/laborer.svg", "count": 8, "area": [260, 340, 440, 280], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}, "avoid": ["road"]},
+    {"use": "dune/giedi/laborer.svg", "count": 3, "area": [60, 660, 160, 260], "scale": 0.9, "spacing": 20, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "dune/giedi/soldier.svg", "count": 4, "area": [200, 310, 560, 40], "scale": 0.95, "spacing": 30, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
+    {"use": "dune/vehicle/ornithopter.svg", "count": 1, "z": 60, "scale": 1.2, "behavior": {"type": "route", "path": "M-60 600 C300 500 700 700 1020 560", "dur": 40}}
+  ],
+  "labels": [
+    {"text": {"ko": "석유 평원", "en": "Oil Plains", "zh": "石油平原"}, "at": [480, 470], "size": 13, "info": {"emoji": "🛢️", "kind": "지명", "title": {"ko": "석유 평원", "en": "Oil Plains", "zh": "石油平原"}, "desc": {"ko": "하코넨 가문이 기에디 프라임의 땅을 끝없이 퍼내는 석유 평원이에요. 원작에서 기에디 프라임은 기름과 공장으로 뒤덮인 산업 행성으로 그려져요. 펌프들이 쉬지 않고 고개를 끄덕여요.", "en": "The oil plains where House Harkonnen pumps Giedi Prime dry. In the novels Giedi Prime is an industrial world smothered in oil and factories, and the pumps here nod without rest.", "zh": "哈克南家族无休止抽取吉迪主星资源的石油平原。原著中吉迪主星是被石油和工厂覆盖的工业星球，这里的抽油机永不停歇地点着头。"}}},
+    {"text": {"ko": "배관 길", "en": "Pipeline Roads", "zh": "管道路"}, "at": [240, 650], "size": 9, "info": {"emoji": "🚧", "kind": "지명", "title": {"ko": "배관 길", "en": "Pipeline Roads", "zh": "管道路"}, "desc": {"ko": "두꺼운 배관을 따라 깔린 길이에요. 주황 경고선을 따라 노역자들과 하코넨 병사들이 오가요.", "en": "Roads laid along thick pipelines. Labourers and Harkonnen troops walk the orange warning lines.", "zh": "沿着粗大管道铺设的道路，劳工和哈克南士兵沿着橙色警示线来来往往。"}}},
+    {"text": {"ko": "공장 구역", "en": "Factory Block", "zh": "工厂区"}, "at": [480, 60], "size": 10, "info": {"emoji": "🏭", "kind": "지명", "title": {"ko": "공장 구역", "en": "Factory Block", "zh": "工厂区"}, "desc": {"ko": "평원 북쪽의 정제 공장 구역이에요. 검은 태양 빛이 흐린 하늘 아래, 굴뚝마다 회색 연기가 피어올라요.", "en": "The refinery block to the north. Under the dim light of the black sun, grey smoke rises from every stack.", "zh": "平原北边的精炼工厂区。在黑色太阳昏暗的光线下，每根烟囱都冒着灰烟。"}}}
+  ]
+}

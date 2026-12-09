@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 44"><style>
+    @keyframes cll_b{0%,100%{transform:rotate(-38deg)}50%{transform:rotate(38deg)}}
+    @keyframes cll_g{0%,100%{opacity:.55}50%{opacity:1}}
+    @keyframes cll_w{0%{transform:translateX(0)}100%{transform:translateX(-6px)}}
+    .cll-b{transform-box:view-box;transform-origin:12px 9.6px;animation:cll_b 6s ease-in-out infinite}
+    .cll-g{animation:cll_g 3s ease-in-out infinite}
+    .cll-w{animation:cll_w 4s linear infinite alternate}
+  </style>
+  <!-- 칼라단 절벽 등대: 검은 바위 위 흰 돌탑에 아트레이데스 초록 띠 둘, 꼭대기 유리 등실과 난간 발코니, 매 문장 깃발. 등불이 숨쉬듯 밝아지고 빛줄기가 바다 쪽으로 천천히 쓸고, 바위 발치엔 흰 물보라 -->
+  <ellipse cx="12" cy="42.6" rx="11" ry="1.3" fill="#2e4a3a" opacity="0.22"/>
+  <g class="cll-b" style="opacity:calc(0.25 + var(--night,0) * 0.6)"><path d="M12 9.6 L-8 4 L-8 15 Z" fill="#fff6c8" opacity="0.55"/><path d="M12 9.6 L32 4 L32 15 Z" fill="#fff6c8" opacity="0.3"/></g>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1 42.6 C1 38.6 3 36.4 6 35.6 C8 34 16 34 18.4 35.4 C21.4 36.2 23 38.6 23 42.6 Z" fill="#4a4e58"/>
+    <path d="M3 41.2 C4 39 6 38 8 38.2 M15.4 37.6 C18 37.6 20.4 39 21 41" fill="none" stroke="#6a707c"/>
+    <path d="M6.4 36 L7.6 14.4 H16.4 L17.6 36 Z" fill="#f4f1ea"/>
+    <path d="M7.2 21 L16.8 21 L17 24.2 L7 24.2 Z" fill="#3f7a4e"/>
+    <path d="M6.8 29.2 L17.2 29.2 L17.4 32.2 L6.6 32.2 Z" fill="#3f7a4e"/>
+    <path d="M10.2 36 V32.8 Q12 31.4 13.8 32.8 V36 Z" fill="#5a3e2e"/>
+    <rect x="10.8" y="25.6" width="2.4" height="2.4" rx="1.2" fill="#3a4450"/>
+    <rect x="10.9" y="16.4" width="2.2" height="2.6" rx="1.1" fill="#3a4450"/>
+    <rect x="5.6" y="13.2" width="12.8" height="1.6" rx="0.4" fill="#2e3440"/>
+    <path d="M6 13.2 V11 M8.4 13.2 V11 M10.8 13.2 V11 M13.2 13.2 V11 M15.6 13.2 V11 M18 13.2 V11 M5.8 11 H18.2" fill="none" stroke-width="0.4"/>
+    <rect x="8.6" y="6.6" width="6.8" height="6.4" rx="0.6" fill="#cfe6ec"/>
+    <path d="M10.9 6.6 V13 M13.1 6.6 V13" fill="none" stroke-width="0.35"/>
+    <path d="M7.8 6.8 L12 2.4 L16.2 6.8 Z" fill="#2e3440"/>
+    <path d="M12 2.4 V0.4" fill="none"/>
+  </g>
+  <circle cx="12" cy="9.6" r="1.9" fill="#ffe27a" class="cll-g"/>
+  <circle cx="12" cy="9.6" r="0.9" fill="#fffbe6"/>
+  <path d="M12 0.6 L14.8 1.4 L12 2.2 Z" fill="#3f7a4e" stroke="#5b4636" stroke-width="0.25"/>
+  <path d="M13 1.2 q.4 -.3 .8 0" stroke="#e8d27a" stroke-width="0.2" fill="none"/>
+  <path d="M8 16 Q8.4 25 8 34" stroke="#ffffff" stroke-width="0.6" opacity="0.7" fill="none"/>
+  <path d="M15.6 16 Q15.8 25 16.2 34" stroke="#d8d2c4" stroke-width="0.6" fill="none"/>
+  <g fill="#ffd77a" style="opacity:calc(0.2 + var(--night,0) * 0.8)"><rect x="11.1" y="25.8" width="1.8" height="2" rx="0.9"/><rect x="11.2" y="16.6" width="1.6" height="2.2" rx="0.8"/></g>
+  <g fill="#ffffff" class="cll-w"><ellipse cx="3" cy="41.6" rx="2.6" ry="0.7" opacity="0.9"/><ellipse cx="21.6" cy="41.4" rx="2.2" ry="0.6" opacity="0.85"/><circle cx="1.8" cy="40.4" r="0.5"/><circle cx="22.4" cy="40.2" r="0.4"/></g>
+</svg>

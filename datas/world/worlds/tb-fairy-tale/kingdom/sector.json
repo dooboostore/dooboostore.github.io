@@ -1,20 +1,466 @@
 {
-  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
   "placements": [
-    {"use": "three-body/landmark/story-castle.svg", "at": [480, 480], "scale": 3.4},
-    {"use": "three-body/people/prince-deep-water.svg", "at": [[200, 790]], "scale": 3, "layer": "water"},
-    {"use": "three-body/animal/glutton-fish.svg", "count": 3, "scale": 2.2, "layer": "water", "behavior": {"type": "route", "path": "M900 120 C700 60 300 40 100 140 C40 300 40 640 120 820", "dur": 60}},
-    {"use": "three-body/animal/glutton-fish.svg", "count": 2, "scale": 2, "layer": "water", "behavior": {"type": "route", "path": "M880 300 C920 500 900 700 760 760", "dur": 40}},
-    {"use": "nature/round-tree.svg", "count": 22, "area": [220, 280, 520, 380], "scale": 1.4, "spacing": 40, "avoid": ["water", "road"]},
-    {"use": "three-body/people/princess-dewdrop.svg", "count": 1, "area": [320, 530, 320, 100], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2.5, "pause": [2, 9]}},
-    {"use": "three-body/people/long-sail.svg", "count": 1, "area": [320, 530, 320, 100], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 3, "pause": [2, 9]}},
-    {"use": "three-body/people/needle-eye-painter.svg", "count": 1, "area": [580, 450, 140, 120], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
-    {"use": "three-body/people/ice-sand.svg", "count": 1, "area": [240, 450, 140, 120], "scale": 0.85, "spacing": 8, "behavior": {"type": "wander", "speed": 2, "pause": [2, 9]}},
-    {"use": "animal/butterfly", "count": 8, "area": [180, 240, 600, 460], "spacing": 30, "vars": {"--wing": ["#ffffff", "#ffd36e", "#ffb3c8"]}}
+    {
+      "use": "three-body/landmark/story-castle.svg",
+      "at": [
+        480,
+        470
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "three-body/people/prince-deep-water.svg",
+      "at": [
+        [
+          200,
+          790
+        ]
+      ],
+      "scale": 3,
+      "layer": "water"
+    },
+    {
+      "use": "three-body/animal/glutton-fish.svg",
+      "count": 4,
+      "scale": 2.2,
+      "layer": "water",
+      "behavior": {
+        "type": "route",
+        "path": "M900 120 C700 60 300 40 100 140 C40 300 40 640 120 820",
+        "dur": 60
+      }
+    },
+    {
+      "use": "three-body/animal/glutton-fish.svg",
+      "count": 3,
+      "scale": 2,
+      "layer": "water",
+      "behavior": {
+        "type": "route",
+        "path": "M880 300 C920 500 900 700 760 760",
+        "dur": 40
+      }
+    },
+    {
+      "use": "three-body/structure/painted-scrolls.svg",
+      "at": [
+        640,
+        486
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "three-body/structure/snow-wave-easel.svg",
+      "at": [
+        330,
+        488
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "china/structure/pavilion.svg",
+      "at": [
+        [
+          700,
+          420
+        ],
+        [
+          262,
+          420
+        ]
+      ],
+      "scale": 2.2,
+      "vars": {
+        "--roof": "#3f9a80"
+      }
+    },
+    {
+      "use": "china/structure/lantern-pole.svg",
+      "at": [
+        [
+          456,
+          640
+        ],
+        [
+          504,
+          640
+        ],
+        [
+          452,
+          590
+        ],
+        [
+          508,
+          590
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "japan/nature/sakura.svg",
+      "at": [
+        [
+          330,
+          330
+        ],
+        [
+          612,
+          320
+        ],
+        [
+          380,
+          600
+        ],
+        [
+          590,
+          610
+        ],
+        [
+          230,
+          560
+        ],
+        [
+          700,
+          560
+        ]
+      ],
+      "scale": 2.0,
+      "vars": {
+        "--leaf": [
+          "#ffc8da",
+          "#ffd6e4",
+          "#ffb8cf"
+        ]
+      }
+    },
+    {
+      "use": "china/nature/willow.svg",
+      "at": [
+        [
+          205,
+          470
+        ],
+        [
+          760,
+          470
+        ],
+        [
+          300,
+          660
+        ],
+        [
+          625,
+          632
+        ],
+        [
+          420,
+          690
+        ],
+        [
+          548,
+          668
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "nature/pine.svg",
+      "at": [
+        [
+          400,
+          300
+        ],
+        [
+          560,
+          300
+        ],
+        [
+          300,
+          380
+        ],
+        [
+          660,
+          380
+        ]
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "three-body/vehicle/soap-boat.svg",
+      "count": 1,
+      "scale": 2.2,
+      "layer": "water",
+      "behavior": {
+        "type": "route",
+        "path": "M60 560 C70 760 220 880 420 860 C560 850 640 800 760 860",
+        "dur": 70
+      }
+    },
+    {
+      "use": "three-body/people/princess-dewdrop.svg",
+      "count": 1,
+      "area": [
+        320,
+        530,
+        320,
+        100
+      ],
+      "scale": 0.85,
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.5,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "three-body/people/long-sail.svg",
+      "count": 1,
+      "area": [
+        320,
+        530,
+        320,
+        100
+      ],
+      "scale": 0.85,
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "three-body/people/needle-eye-painter.svg",
+      "count": 1,
+      "area": [
+        290,
+        470,
+        110,
+        70
+      ],
+      "scale": 0.85,
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "three-body/people/ice-sand.svg",
+      "count": 1,
+      "area": [
+        240,
+        450,
+        140,
+        120
+      ],
+      "scale": 0.85,
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "animal/butterfly",
+      "count": 8,
+      "area": [
+        180,
+        240,
+        600,
+        460
+      ],
+      "spacing": 30,
+      "vars": {
+        "--wing": [
+          "#ffffff",
+          "#ffd36e",
+          "#ffb3c8"
+        ]
+      }
+    }
   ],
   "labels": [
-    {"text": {"ko": "이야기 없는 왕국", "en": "The Kingdom Without Stories", "zh": "无故事王国"}, "at": [480, 200], "size": 15, "info": {"emoji": "🏰", "kind": "지명", "title": {"ko": "이야기 없는 왕국", "en": "The Kingdom Without Stories", "zh": "无故事王国"}, "desc": {"ko": "윈톈밍이 삼체 함대에 잡혀 있으면서 청신에게 들려준 동화 세 편 『왕궁의 새 화가』·『먹보 바다』·『깊은 물 왕자』의 무대예요. 겉으로는 공주와 왕자의 이야기지만, 그 안에 지구를 구할 비밀이 겹겹이 숨겨져 있었어요.", "en": "The setting of the three fairy tales Yun Tianming told Cheng Xin while held by the Trisolaran fleet: \"The New Royal Painter,\" \"The Glutton's Sea\" and \"Prince Deep Water.\" On the surface they are tales of princesses and princes — but layer upon layer of secrets to save Earth were hidden inside.", "zh": "云天明在被三体舰队扣留期间讲给程心的三个童话《王宫的新画师》《饕餮海》《深水王子》的舞台。表面上是公主和王子的故事，里面却层层藏着拯救地球的秘密。"}}},
-    {"text": {"ko": "먹보 바다", "en": "The Glutton's Sea", "zh": "饕餮海"}, "at": [150, 360], "size": 12, "color": "#1f4f7a", "info": {"emoji": "🐟", "kind": "지명", "title": {"ko": "먹보 바다", "en": "The Glutton's Sea", "zh": "饕餮海"}, "desc": {"ko": "뭐든 꿀꺽 삼키는 먹보 물고기들이 사는 바다예요. 물고기들이 서로 잡아먹어 바다가 텅 비게 되는 이야기가 숨어 있어요.", "en": "A sea of glutton fish that swallow anything — hiding a tale of fish devouring one another until the sea is empty.", "zh": "住着什么都吞的饕餮鱼的大海，里面藏着鱼群互相吞食、直到海里空空荡荡的故事。"}}},
-    {"text": {"ko": "깊은 물 왕자", "en": "Prince Deep Water", "zh": "深水王子"}, "at": [200, 830], "size": 12, "color": "#1f4f7a", "info": {"emoji": "🫅", "kind": "지명", "title": {"ko": "깊은 물 왕자", "en": "Prince Deep Water", "zh": "深水王子"}, "desc": {"ko": "아무리 멀리서 봐도 늘 같은 크기로 보이는 신비한 거인 왕자예요. 그가 바다를 건너 공주를 도우러 와요.", "en": "A mysterious giant prince who always looks the same size no matter how far away he is. He crosses the sea to help the princess.", "zh": "无论离多远看都一样大的神秘巨人王子，他渡海前来帮助公主。"}}}
+    {
+      "text": {
+        "ko": "이야기 없는 왕국",
+        "en": "The Kingdom Without Stories",
+        "zh": "无故事王国"
+      },
+      "at": [
+        480,
+        200
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🏰",
+        "kind": "지명",
+        "title": {
+          "ko": "이야기 없는 왕국",
+          "en": "The Kingdom Without Stories",
+          "zh": "无故事王国"
+        },
+        "desc": {
+          "ko": "윈톈밍이 삼체 함대에 잡혀 있으면서 청신에게 들려준 동화 세 편 『왕궁의 새 화가』·『먹보 바다』·『깊은 물 왕자』의 무대예요. 겉으로는 공주와 왕자의 이야기지만, 그 안에 지구를 구할 비밀이 겹겹이 숨겨져 있었어요.",
+          "en": "The setting of the three fairy tales Yun Tianming told Cheng Xin while held by the Trisolaran fleet: \"The New Royal Painter,\" \"The Glutton's Sea\" and \"Prince Deep Water.\" On the surface they are tales of princesses and princes — but layer upon layer of secrets to save Earth were hidden inside.",
+          "zh": "云天明在被三体舰队扣留期间讲给程心的三个童话《王宫的新画师》《饕餮海》《深水王子》的舞台。表面上是公主和王子的故事，里面却层层藏着拯救地球的秘密。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "먹보 바다",
+        "en": "The Glutton's Sea",
+        "zh": "饕餮海"
+      },
+      "at": [
+        150,
+        360
+      ],
+      "size": 12,
+      "color": "#1f4f7a",
+      "info": {
+        "emoji": "🐟",
+        "kind": "지명",
+        "title": {
+          "ko": "먹보 바다",
+          "en": "The Glutton's Sea",
+          "zh": "饕餮海"
+        },
+        "desc": {
+          "ko": "뭐든 꿀꺽 삼키는 먹보 물고기들이 사는 바다예요. 물고기들이 서로 잡아먹어 바다가 텅 비게 되는 이야기가 숨어 있어요.",
+          "en": "A sea of glutton fish that swallow anything — hiding a tale of fish devouring one another until the sea is empty.",
+          "zh": "住着什么都吞的饕餮鱼的大海，里面藏着鱼群互相吞食、直到海里空空荡荡的故事。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "깊은 물 왕자",
+        "en": "Prince Deep Water",
+        "zh": "深水王子"
+      },
+      "at": [
+        200,
+        830
+      ],
+      "size": 12,
+      "color": "#1f4f7a",
+      "info": {
+        "emoji": "🫅",
+        "kind": "지명",
+        "title": {
+          "ko": "깊은 물 왕자",
+          "en": "Prince Deep Water",
+          "zh": "深水王子"
+        },
+        "desc": {
+          "ko": "아무리 멀리서 봐도 늘 같은 크기로 보이는 신비한 거인 왕자예요. 그가 바다를 건너 공주를 도우러 와요.",
+          "en": "A mysterious giant prince who always looks the same size no matter how far away he is. He crosses the sea to help the princess.",
+          "zh": "无论离多远看都一样大的神秘巨人王子，他渡海前来帮助公主。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "그림이 된 사람들",
+        "en": "The Painted People",
+        "zh": "被画进画里的人"
+      },
+      "at": [
+        640,
+        400
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🖼️",
+        "kind": "지명",
+        "title": {
+          "ko": "그림이 된 사람들",
+          "en": "The Painted People",
+          "zh": "被画进画里的人"
+        },
+        "desc": {
+          "ko": "바늘구멍 화가가 그린 왕과 왕비, 대신과 병사들이에요. 그림에 그려지는 순간 사람은 세상에서 사라지고 족자 속에만 남아요. 그래도 그림 속에서 가끔 눈을 깜빡여요.",
+          "en": "The king, queen, ministers and soldiers painted by Needle-Eye. The moment someone is painted they vanish from the world and live on only in the scroll — though now and then they still blink inside the picture.",
+          "zh": "针眼画师画下的国王、王后、大臣和士兵。一旦被画进画里，人就从世上消失，只留在卷轴之中——不过他们在画里偶尔还会眨眨眼。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "바늘구멍 화가의 화판",
+        "en": "Needle-Eye's Easel",
+        "zh": "针眼画师的画架"
+      },
+      "at": [
+        330,
+        395
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🎨",
+        "kind": "지명",
+        "title": {
+          "ko": "바늘구멍 화가의 화판",
+          "en": "Needle-Eye's Easel",
+          "zh": "针眼画师的画架"
+        },
+        "desc": {
+          "ko": "물결 결이 비치는 새하얀 설랑지(雪浪紙)에 바늘구멍 화가가 그림을 그리는 곳이에요. 빨랫줄엔 말리는 종이가 펄럭이고, 화판 위의 사람은 아직 그리는 중이에요.",
+          "en": "Where Needle-Eye paints on snow-white snow-wave paper with a faint ripple grain. Sheets flap on the drying line, and the figure on the easel is still being drawn.",
+          "zh": "针眼画师在透着水波纹理的雪浪纸上作画的地方。晾绳上的纸随风翻飞，画架上的人还没有画完。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "비누 배",
+        "en": "The Soap Boat",
+        "zh": "肥皂船"
+      },
+      "at": [
+        300,
+        900
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🫧",
+        "kind": "지명",
+        "title": {
+          "ko": "비누 배",
+          "en": "The Soap Boat",
+          "zh": "肥皂船"
+        },
+        "desc": {
+          "ko": "이슬 공주가 먹보 바다를 건넌 작은 배예요. 돛도 노도 없이, 고물에 매단 비누가 녹으면서 배를 앞으로 밀어 줘요. 그래서 배 뒤엔 늘 거품이 몽글몽글 남아요.",
+          "en": "The little boat Princess Dewdrop took across the Glutton's Sea. With no sail or oars, a bar of soap tied to the stern melts and pushes the boat forward — which is why a trail of bubbles always follows it.",
+          "zh": "露珠公主渡过饕餮海时乘坐的小船。没有帆也没有桨，系在船尾的肥皂一边融化一边推着船向前，所以船后总留着一串泡泡。"
+        }
+      }
+    }
   ]
 }

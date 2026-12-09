@@ -1,0 +1,14 @@
+{
+  "local": {"size": [960, 960], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "odyssey/vehicle/discovery.svg", "count": 1, "scale": 2.6, "behavior": {"type": "route", "rotate": "auto", "path": "M-40 120 C200 90 500 130 700 100 C820 80 900 110 1000 130", "dur": 70}},
+    {"use": "odyssey/vehicle/eva-pod.svg", "count": 1, "scale": 2.2, "behavior": {"type": "route", "path": "M700 110 C680 200 620 260 560 300 C500 340 440 330 420 280", "dur": 36}},
+    {"use": "space/titan.svg", "at": [640, 780], "scale": 2.6, "z": 36}
+  ],
+  "labels": [
+    {"text": {"ko": "적도 산맥", "en": "The Equatorial Ridge", "zh": "赤道山脊"}, "at": [480, 380], "size": 15, "color": "#3f464c", "info": {"emoji": "⛰️", "kind": "지명", "title": {"ko": "적도 산맥", "en": "The Equatorial Ridge", "zh": "赤道山脊"}, "desc": {"ko": "이아페투스의 적도를 따라 1300킬로미터나 이어지는 높이 20킬로미터의 산맥이에요. 그래서 이아페투스는 호두처럼 보여요. 왜 생겼는지는 아직 아무도 몰라요.", "en": "A ridge 20 km high running 1,300 km along Iapetus's equator — it makes the moon look like a walnut. Nobody yet knows how it formed.", "zh": "沿着伊阿珀托斯赤道延伸1300公里、高20公里的山脊，让这颗卫星看起来像一颗核桃。它是怎么形成的，至今没有人知道。"}}},
+    {"text": {"ko": "흰 얼음 쪽", "en": "The Bright Side", "zh": "明亮的冰面"}, "at": [480, 60], "size": 11, "color": "#3f464c", "info": {"emoji": "⬜", "kind": "지명", "title": {"ko": "흰 얼음 쪽", "en": "The Bright Side", "zh": "明亮的冰面"}, "desc": {"ko": "이아페투스는 한쪽은 눈처럼 희고 다른 쪽은 숯처럼 검은 두 얼굴의 위성이에요. 북쪽의 이 얼음 들판은 햇빛을 거의 다 되비춰요.", "en": "Iapetus is two-faced: one side snow-white, the other charcoal-dark. These northern ice fields reflect nearly all the sunlight.", "zh": "伊阿珀托斯是一颗\"双面\"卫星，一面像雪一样白，一面像木炭一样黑。北边这片冰原几乎反射了全部阳光。"}}},
+    {"text": {"ko": "카시니 지역", "en": "Cassini Regio", "zh": "卡西尼区"}, "at": [480, 760], "size": 12, "color": "#3f464c", "info": {"emoji": "🟫", "kind": "지명", "title": {"ko": "카시니 지역", "en": "Cassini Regio", "zh": "卡西尼区"}, "desc": {"ko": "먼지가 내려앉아 검붉게 물든 땅이에요. 소설 『2001』에서 보먼은 흰 땅 한가운데 검은 눈동자 같은 무늬를 보고 그곳으로 내려갔어요.", "en": "Ground darkened red-black by settling dust. In the novel 2001, Bowman saw a dark eye-like mark amid the white and went down toward it.", "zh": "落满尘埃、染成暗红黑色的土地。在小说《2001》中，鲍曼看到白色大地中央一个黑眼珠般的图案，便朝那里降落。"}}},
+    {"text": {"ko": "디스커버리호", "en": "Discovery", "zh": "发现号"}, "at": [820, 60], "size": 11, "color": "#3f464c", "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "디스커버리호", "en": "Discovery", "zh": "发现号"}, "desc": {"ko": "소설에서는 디스커버리호가 목성이 아니라 토성으로 향해 이아페투스 곁을 돌아요. 보먼은 홀로 EVA 포드를 타고 내려가요.", "en": "In the novel, Discovery heads for Saturn rather than Jupiter and circles Iapetus. Bowman goes down alone in an EVA pod.", "zh": "在小说里，发现号前往的不是木星而是土星，绕着伊阿珀托斯飞行。鲍曼独自乘坐舱外活动舱降落。"}}}
+  ]
+}

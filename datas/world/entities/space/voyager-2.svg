@@ -1,36 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -14 40 28" data-foot="0.5 0.5"><style>
-    @keyframes vg_tw{0%,100%{opacity:0.35}50%{opacity:0.85}}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-25 -24 50 48" data-foot="0.5 0.5"><style>
+    @keyframes vg_tw{0%,100%{opacity:0.3}50%{opacity:0.9}}
+    @keyframes vg_rec{0%,100%{opacity:0.2}50%{opacity:0.75}}
+    @keyframes vg_scan{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(8deg)}}
     .vg-tw{animation:vg_tw 3.4s ease-in-out infinite}
+    .vg-rec{animation:vg_rec 4.6s ease-in-out infinite}
+    .vg-scan{transform-box:view-box;transform-origin:11.6px 8.4px;animation:vg_scan 9s ease-in-out infinite}
   </style>
-  <!-- 보이저 2호 (위에서 본 모습, 앞이 위쪽): 지름 3.7m 흰 고이득 안테나 접시가 십각형 본체를 덮고, 세 막대가 뻗는다 — 한쪽엔 13m짜리 가는 자력계 막대(마디마디 접힌 줄), 반대쪽엔 원자력 전지(RTG) 셋이 줄줄이 달린 막대, 뒤쪽엔 카메라·분광계가 얹힌 과학 막대와 스캔 받침. 금 레코드판이 본체 옆에 붙어 있다 -->
-  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
-    <!-- 자력계 막대 (왼쪽 길게, 삼각 트러스) -->
-    <path d="M-5 -1 L-19 -4" fill="none" stroke-width="0.5"/>
-    <path d="M-7 -1.4 L-8 -0.6 M-9.4 -1.9 L-10.4 -1.1 M-11.8 -2.4 L-12.8 -1.6 M-14.2 -2.9 L-15.2 -2.1 M-16.6 -3.4 L-17.6 -2.6" fill="none" stroke-width="0.25"/>
-    <circle cx="-19.2" cy="-4" r="0.8" fill="#c9ccd4"/>
-    <!-- RTG 막대 (오른쪽) -->
-    <path d="M5 1.6 L16.4 4.4" fill="none" stroke-width="0.5"/>
-    <g fill="#3e4348">
-      <rect x="9" y="1.2" width="2.2" height="3.4" rx="0.7" transform="rotate(14 10 3)"/>
-      <rect x="11.6" y="1.9" width="2.2" height="3.4" rx="0.7" transform="rotate(14 12.6 3.6)"/>
-      <rect x="14.2" y="2.5" width="2.2" height="3.4" rx="0.7" transform="rotate(14 15.2 4.2)"/>
-    </g>
-    <!-- 과학 막대 (뒤쪽) + 스캔 받침 -->
-    <path d="M1 6 L5 12" fill="none" stroke-width="0.5"/>
-    <rect x="3.4" y="10.4" width="4.6" height="3" rx="0.8" fill="#8a8f98"/>
-    <circle cx="5" cy="11.9" r="0.8" fill="#3e4348"/>
-    <rect x="6.2" y="11" width="1.4" height="1.6" rx="0.4" fill="#e8b84a"/>
-    <!-- 십각형 본체 (접시 밖으로 살짝) -->
-    <path d="M-4.6 4 L-2 6.2 L2 6.2 L4.6 4 L5.4 1 L4.6 -2 L-4.6 -2 L-5.4 1 Z" fill="#c9ccd4"/>
-    <!-- 금 레코드판 -->
-    <circle cx="-3.4" cy="4.4" r="1.5" fill="#e8b84a"/>
-    <!-- 고이득 안테나 접시 -->
-    <circle cx="0" cy="-1.6" r="7.6" fill="#f6f4ee"/>
-    <circle cx="0" cy="-1.6" r="5" fill="none" stroke="#d9d4c8" stroke-width="0.4"/>
-    <path d="M0 -8.8 L0 -3 M6.2 2 L1.2 -0.8 M-6.2 2 L-1.2 -0.8" fill="none" stroke="#b9b4aa" stroke-width="0.35"/>
-    <circle cx="0" cy="-1.6" r="1.3" fill="#e4e0d6"/>
-    <circle cx="0" cy="-1.6" r="0.55" fill="#8a8f98" stroke-width="0.3"/>
+  <!-- 보이저 2호 (비스듬히 내려다본 모습, 앞이 위쪽): 몸집보다 막대가 훨씬 긴 '거미' 같은 탐사선.
+       위쪽 지름 3.7m 흰 접시(갈비살 무늬, 네 다리 받침 위 부반사경) 아래로 은·검정 판이 번갈아 붙은 열 모 본체, 그 앞면에 금 레코드판.
+       왼쪽 위로 13m 유리섬유 자력계 막대(접혔다 펴진 삼각 트러스, 가운데·끝에 센서),
+       왼쪽 아래로 원자력 전지 셋이 사슬처럼 이어진 RTG 막대, 오른쪽 아래로 우주선·입자 센서가 달린 과학 막대 끝에
+       카메라 둘(협각·광각)·적외선 망원경 접시가 얹힌 스캔 받침(천천히 고개를 돌린다), 아래로 10m 전파 안테나 두 가닥이 V자 -->
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <!-- 플라스마파 안테나 둘 (아래로 V) -->
+    <path d="M-1 2.6 L-7 22.6 M1 2.6 L7 22.6" stroke-width="0.28" stroke-opacity="0.85"/>
+    <!-- 자력계 막대: 삼각 트러스 -->
+    <path d="M-4.6 -6.4 L-23 -21.4" stroke-width="0.45"/>
+    <path d="M-4.6 -5.4 L-23 -20.4" stroke-width="0.25"/>
+    <path d="M-6 -6.2 L-7.2 -6.8 L-8.4 -8 L-9.6 -8.6 L-10.8 -9.8 L-12 -10.4 L-13.2 -11.6 L-14.4 -12.2 L-15.6 -13.4 L-16.8 -14 L-18 -15.2 L-19.2 -15.8 L-20.4 -17 L-21.6 -17.6" stroke-width="0.16" stroke-opacity="0.7"/>
   </g>
-  <circle cx="-3.4" cy="4.4" r="0.5" fill="#b5832a"/>
-  <path d="M-5.6 -5.6 A6.6 6.6 0 0 1 -0.6 -8.4" fill="none" stroke="#fff" stroke-width="0.9" stroke-linecap="round" class="vg-tw"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-14.6" y="-14.6" width="1.6" height="2.2" rx="0.5" fill="#c9ccd4" transform="rotate(-39 -13.8 -13.5)"/>
+    <rect x="-24.2" y="-23" width="2" height="2.8" rx="0.6" fill="#e6e8ee" transform="rotate(-39 -23.2 -21.6)"/>
+
+    <!-- RTG 막대 + 원자력 전지 셋 (사슬) -->
+    <path d="M-5.6 -1.4 L-18.4 6.2" fill="none" stroke-width="0.55"/>
+    <g fill="#34383d">
+      <g transform="rotate(-30.7 -9.2 0.8)"><rect x="-11" y="-0.2" width="3.6" height="2" rx="0.6"/><path d="M-10.4 -0.8 V2.4 M-9.2 -0.8 V2.4 M-8 -0.8 V2.4" stroke="#22262a" stroke-width="0.4"/></g>
+      <g transform="rotate(-30.7 -13 3.1)"><rect x="-14.8" y="2.1" width="3.6" height="2" rx="0.6"/><path d="M-14.2 1.5 V4.7 M-13 1.5 V4.7 M-11.8 1.5 V4.7" stroke="#22262a" stroke-width="0.4"/></g>
+      <g transform="rotate(-30.7 -16.8 5.3)"><rect x="-18.6" y="4.3" width="3.6" height="2" rx="0.6"/><path d="M-18 3.7 V6.9 M-16.8 3.7 V6.9 M-15.6 3.7 V6.9" stroke="#22262a" stroke-width="0.4"/></g>
+    </g>
+
+    <!-- 과학 막대 (오른쪽 아래) + 우주선 센서·저에너지 입자 회전대 -->
+    <path d="M5.4 -1 L11.6 8.4" fill="none" stroke-width="0.55"/>
+    <rect x="6.6" y="1" width="2.2" height="1.6" rx="0.3" fill="#c9ccd4" transform="rotate(56 7.7 1.8)"/>
+    <circle cx="9.4" cy="4.6" r="1" fill="#8a8f98"/><circle cx="9.4" cy="4.6" r="0.4" fill="#3e4348" stroke="none"/>
+    <!-- 스캔 받침 (천천히 고개를 돌린다) -->
+    <g class="vg-scan">
+      <rect x="9.6" y="7.2" width="5.4" height="3.6" rx="0.6" fill="#5d636c"/>
+      <rect x="10.2" y="7.6" width="4.6" height="1.3" rx="0.5" fill="#f4f2ec"/>
+      <ellipse cx="14.8" cy="8.25" rx="0.35" ry="0.65" fill="#3e4348" stroke-width="0.2"/>
+      <rect x="10.6" y="9.2" width="2.8" height="1.1" rx="0.45" fill="#f4f2ec"/>
+      <ellipse cx="13.4" cy="9.75" rx="0.3" ry="0.55" fill="#3e4348" stroke-width="0.2"/>
+      <ellipse cx="15.6" cy="10.8" rx="2" ry="1.3" fill="#d9a441"/>
+      <ellipse cx="15.6" cy="10.8" rx="1" ry="0.6" fill="#8a6a22" stroke="none"/>
+    </g>
+
+    <!-- 열 모 본체 (은·검정 판 번갈아) -->
+    <path d="M-6 -6 L-6 0.2 L-3.4 2.4 L3.4 2.4 L6 0.2 L6 -6 Z" fill="#5d636c"/>
+    <path d="M-6 0.2 L-3.4 2.4 L-3.4 -4 L-6 -6 Z" fill="#3a3e44"/>
+    <path d="M3.4 2.4 L6 0.2 L6 -6 L3.4 -4 Z" fill="#9aa0a8"/>
+    <path d="M-3.4 2.4 L3.4 2.4 L3.4 -4 L-3.4 -4 Z" fill="#7a8088"/>
+    <path d="M-3.4 -4 V2.4 M3.4 -4 V2.4" fill="none" stroke-width="0.3"/>
+    <!-- 금 레코드판 (소리와 그림을 새긴 '지구의 소리') -->
+    <circle cx="0" cy="-0.6" r="2.4" fill="#e6b54a"/>
+    <circle cx="0" cy="-0.6" r="1.7" fill="none" stroke="#b5832a" stroke-width="0.2"/>
+    <circle cx="0" cy="-0.6" r="1.1" fill="none" stroke="#b5832a" stroke-width="0.2"/>
+    <circle cx="0" cy="-0.6" r="0.4" fill="#b5832a" stroke="none"/>
+    <path d="M-1.4 -1.8 A1.9 1.9 0 0 1 0.4 -2.5" fill="none" stroke="#fff6d4" stroke-width="0.45" class="vg-rec"/>
+    <!-- 아래 추진 노즐 -->
+    <path d="M-1.2 2.4 L-1.6 3.6 L1.6 3.6 L1.2 2.4" fill="#8a8f98"/>
+
+    <!-- 고이득 안테나 접시 (갈비살) -->
+    <ellipse cx="0" cy="-9.8" rx="10.4" ry="4.8" fill="#f6f4ee"/>
+    <ellipse cx="0" cy="-9.4" rx="8.8" ry="3.8" fill="#ecebe4" stroke="#d9d4c8" stroke-width="0.3"/>
+    <path d="M0 -9 L0 -13.2 M0 -9 L6.2 -12.1 M0 -9 L8.8 -9.4 M0 -9 L6.2 -6.6 M0 -9 L-6.2 -12.1 M0 -9 L-8.8 -9.4 M0 -9 L-6.2 -6.6 M0 -9 L0 -5.6" fill="none" stroke="#d9d4c8" stroke-width="0.25"/>
+    <ellipse cx="0" cy="-9.1" rx="4.4" ry="1.8" fill="none" stroke="#d9d4c8" stroke-width="0.25"/>
+    <!-- 부반사경 받침 넷 -->
+    <path d="M-7.4 -10.6 L0 -14.4 M7.4 -10.6 L0 -14.4 M-4.2 -7.2 L0 -14.4 M4.2 -7.2 L0 -14.4" fill="none" stroke="#b9b4aa" stroke-width="0.28"/>
+    <ellipse cx="0" cy="-9" rx="1" ry="0.45" fill="#c9ccd4" stroke-width="0.3"/>
+    <ellipse cx="0" cy="-14.6" rx="1.4" ry="0.65" fill="#e4e0d6" stroke-width="0.3"/>
+  </g>
+  <path d="M-8.6 -11 Q-6 -14 -1.4 -14.4" fill="none" stroke="#fff" stroke-width="0.9" stroke-linecap="round" class="vg-tw"/>
+  <path d="M9 -8 Q5.4 -5.2 0 -5" fill="none" stroke="#000" stroke-opacity="0.08" stroke-width="1.2" stroke-linecap="round"/>
 </svg>

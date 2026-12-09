@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 26"><style>
+    @keyframes kto_f{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+    @keyframes kto_p{0%{transform:translate(0,0);opacity:0}20%{opacity:1}100%{transform:translate(3px,7px) rotate(120deg);opacity:0}}
+    .kto-f{transform-box:fill-box;transform-origin:50% 100%;animation:kto_f 5s ease-in-out infinite}
+    .kto-p{animation:kto_p 6s ease-in infinite}.kto-p2{animation-delay:3s}
+  </style>
+  <!-- 카이테인 황궁 정원의 사자 정원수: 금테 두른 흰 대리석 화분 위, 다듬은 회양목으로 빚은 코리노 가문의 앉은 사자(옆모습). 둥근 갈기 뭉치 속 밝은 얼굴과 주둥이, 귀, 곧게 세운 앞다리, 엉덩이와 둥글게 말린 꼬리 끝 술. 화분 둘레 붉은 꽃이 살랑이고 꽃잎이 떨어진다 -->
+  <ellipse cx="11" cy="25" rx="9" ry="1" fill="#2e4a3a" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.4 19 H18.6 L17.4 24.8 H4.6 Z" fill="#f2eee6"/>
+    <rect x="2.8" y="18" width="16.4" height="1.6" rx="0.5" fill="#e0b84a"/>
+    <path d="M5 23.4 H17" fill="none" stroke="#e0b84a" stroke-width="0.6"/>
+    <path d="M17.4 15.4 C19.6 15 20.6 12.6 19.8 10.6" fill="none" stroke="#4f8a4a" stroke-width="0.9"/>
+    <circle cx="19.7" cy="10.2" r="1.2" fill="#5f9a54"/>
+    <path d="M9 18 C8.4 14.6 9.6 11.6 12.4 11 C15.6 10.4 18 12.4 18 15.2 C18 16.6 17.6 17.6 17 18 Z" fill="#4f8a4a"/>
+    <ellipse cx="15.8" cy="16.6" rx="2.2" ry="1.6" fill="#5f9a54"/>
+    <rect x="8.4" y="12" width="1.9" height="6.2" rx="0.9" fill="#5f9a54"/>
+    <rect x="10.8" y="12.2" width="1.9" height="6" rx="0.9" fill="#4f8a4a"/>
+    <ellipse cx="9.2" cy="18" rx="1.4" ry="0.7" fill="#78b066"/><ellipse cx="11.8" cy="18" rx="1.4" ry="0.7" fill="#6aa05e"/>
+    <path d="M8 1.6 C10 0.6 12.4 1.2 13.4 2.8 C15 3.2 15.8 5 15 6.4 C15.8 8 14.6 9.8 12.8 9.8 C11.8 11.2 9.2 11.4 8 10.2 C6.2 10.4 4.8 9 5.2 7.4 C4 6.2 4.6 4.2 6 3.8 C6.2 2.6 7 1.8 8 1.6 Z" fill="#3f7a3e"/>
+    <path d="M6.4 3.8 L5.8 2.4 L7.4 3 Z M11.4 3 L12.6 2 L12.4 3.6 Z" fill="#5f9a54"/>
+    <ellipse cx="9" cy="6.4" rx="3" ry="2.8" fill="#8cc47a"/>
+    <ellipse cx="7.8" cy="7.8" rx="1.8" ry="1.3" fill="#a6d48e"/>
+  </g>
+  <g fill="#2f6a30" opacity="0.6"><circle cx="6" cy="5" r="0.45"/><circle cx="13.6" cy="4.4" r="0.45"/><circle cx="14" cy="7.6" r="0.45"/><circle cx="6.2" cy="9" r="0.45"/><circle cx="10.6" cy="10.4" r="0.45"/><circle cx="14" cy="13" r="0.5"/><circle cx="16.4" cy="14.6" r="0.45"/><circle cx="12.8" cy="15.6" r="0.45"/></g>
+  <g fill="#3d2b22"><circle cx="8.6" cy="5.8" r="0.42"/><circle cx="10.6" cy="5.6" r="0.4"/></g>
+  <path d="M6.9 7.4 L7.6 7.9 L8.2 7.3 Z" fill="#3d2b22"/>
+  <path d="M7.6 7.9 Q7.4 8.6 8.2 8.8" stroke="#3d2b22" stroke-width="0.25" fill="none"/>
+  <path d="M8.6 17.4 V18.4 M9.6 17.4 V18.4 M11.2 17.4 V18.4 M12.2 17.4 V18.4" stroke="#3f7a3e" stroke-width="0.25"/>
+  <g class="kto-f"><g stroke="#5b4636" stroke-width="0.3"><circle cx="4.2" cy="17.6" r="1" fill="#e04a4a"/><circle cx="6.2" cy="17.8" r="0.9" fill="#f06a5a"/><circle cx="16" cy="18.2" r="0.9" fill="#e04a4a"/><circle cx="18" cy="17.6" r="1" fill="#f06a5a"/></g>
+    <g fill="#ffe08a"><circle cx="4.2" cy="17.6" r="0.3"/><circle cx="6.2" cy="17.8" r="0.3"/><circle cx="16" cy="18.2" r="0.3"/><circle cx="18" cy="17.6" r="0.3"/></g></g>
+  <ellipse cx="4" cy="19" rx="0.6" ry="0.35" fill="#e04a4a" class="kto-p"/>
+  <ellipse cx="17.6" cy="19" rx="0.6" ry="0.35" fill="#f06a5a" class="kto-p kto-p2"/>
+  <path d="M6 21 Q11 20 16 21" stroke="#d8d2c4" stroke-width="0.5" fill="none"/>
+</svg>

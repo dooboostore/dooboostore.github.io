@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 14"><style>
+    @keyframes elr_b{0%,100%{transform:rotate(-1.5deg) translateY(0)}50%{transform:rotate(1.5deg) translateY(-0.4px)}}
+    @keyframes elr_p{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(18deg)}}
+    .elr-b{transform-box:fill-box;transform-origin:50% 80%;animation:elr_b 3.4s ease-in-out infinite}
+    .elr-p{transform-box:fill-box;transform-origin:50% 10%;animation:elr_p 3.4s ease-in-out infinite}
+  </style>
+  <!-- 에카즈 통나무 뗏목: 붉은 결 엘라카 통나무 다섯을 밧줄로 묶어 띄운 뗏목. 뒤에서 뗏목꾼이 긴 장대를 밀고, 앞엔 짐 꾸러미와 작은 초롱. 물 위에서 살랑 흔들리며 물살을 가른다 -->
+  <ellipse cx="13" cy="12.6" rx="12" ry="1.1" fill="#3a6a8a" opacity="0.3"/>
+  <g class="elr-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <rect x="2" y="7.4" width="22" height="1.6" rx="0.8" fill="#b04a36"/>
+    <rect x="1.4" y="8.8" width="22.6" height="1.6" rx="0.8" fill="#c0503a"/>
+    <rect x="2.2" y="10.2" width="21.6" height="1.6" rx="0.8" fill="#a84434"/>
+    <path d="M6 7.2 V12 M19.6 7.2 V12" fill="none" stroke="#e8d4a0" stroke-width="0.6"/>
+    <rect x="15" y="4.4" width="3.4" height="3.2" rx="0.6" fill="#c9a46a"/>
+    <path d="M15 6 H18.4 M16.7 4.4 V7.6" fill="none" stroke="#8a6a40" stroke-width="0.3"/>
+    <path d="M20.6 7.4 V4.4 M20 4.4 H21.6" fill="none" stroke="#6a4a32" stroke-width="0.35"/>
+    <rect x="20.2" y="4.6" width="1.4" height="1.6" rx="0.4" fill="#f4e4c0"/>
+  </g>
+  <circle cx="20.9" cy="5.4" r="0.5" fill="#ffc46a" style="opacity:calc(0.3 + var(--night,0) * 0.7)"/>
+  <g fill="#f4c4a0"><circle cx="2.2" cy="8.2" r="0.5"/><circle cx="1.6" cy="9.6" r="0.5"/><circle cx="2.4" cy="11" r="0.5"/></g>
+  <!-- 뗏목꾼: 삿갓 아래 그을린 얼굴, 목에 두른 수건, 소매 걷은 2톤 저고리, 두 손으로 장대를 쥐고 몸을 앞으로 기울여 민다 -->
+  <g transform="translate(4.3 -0.2)">
+    <g class="elr-p"><path d="M5.2 1.6 L-0.6 12.6" stroke="#5b4636" stroke-width="0.75" stroke-linecap="round"/><path d="M5.2 1.6 L-0.6 12.6" stroke="#a7784a" stroke-width="0.4" stroke-linecap="round"/></g>
+    <g stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 다리: 걷어 올린 바지, 맨발 -->
+      <path d="M2.3 5.9 L1.7 7.5" stroke-width="1.05"/><path d="M2.3 5.9 L1.7 7.5" stroke="#4f5f72" stroke-width="0.6"/>
+      <path d="M3.4 5.9 L4 7.5" stroke-width="1.05"/><path d="M3.4 5.9 L4 7.5" stroke="#43526a" stroke-width="0.6"/>
+      <path d="M1.1 7.75 Q1.6 7.3 2.1 7.6 L2 7.85 Z" fill="#c98f6c"/><path d="M3.7 7.6 Q4.3 7.35 4.7 7.8 L3.8 7.85 Z" fill="#c98f6c"/>
+      <!-- 몸통: 기울인 저고리 -->
+      <path d="M1.7 3.3 Q2.9 2.8 4.1 3.4 L4 6 H1.8 Z" fill="#6f8f4e"/>
+    </g>
+    <path d="M3.1 3.15 Q3.9 3.3 4.05 3.5 L3.98 5.95 H3.1 Z" fill="#587a3c"/>
+    <path d="M2.1 3.7 V5.6" stroke="#fff" stroke-opacity="0.3" stroke-width="0.3" stroke-linecap="round"/>
+    <path d="M1.8 5.1 H4" stroke="#5b4636" stroke-width="0.45"/><path d="M1.8 5.1 H4" stroke="#c9a46a" stroke-width="0.25"/>
+    <g stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <!-- 두 팔: 뒤쪽 팔은 위, 앞쪽 팔은 아래에서 장대를 쥔다 -->
+      <path d="M3.9 3.6 Q4.6 3.2 4.75 2.7" stroke-width="0.95"/><path d="M3.9 3.6 Q4.6 3.2 4.75 2.7" stroke="#6f8f4e" stroke-width="0.5"/>
+      <path d="M3.8 4.3 Q3.4 5 2.95 5.25" stroke-width="0.95"/><path d="M3.8 4.3 Q3.4 5 2.95 5.25" stroke="#587a3c" stroke-width="0.5"/>
+    </g>
+    <!-- 손: 장대를 감싼 주먹 -->
+    <g stroke="#5b4636" stroke-width="0.22" fill="#d9a88a"><ellipse cx="4.85" cy="2.45" rx="0.36" ry="0.3"/><ellipse cx="2.75" cy="5.35" rx="0.36" ry="0.3"/></g>
+    <path d="M4.72 2.3 V2.6 M2.62 5.2 V5.5" stroke="#a87a5c" stroke-width="0.1"/>
+    <!-- 목과 수건 -->
+    <path d="M2.55 2.45 H3.25 V3.2 H2.55 Z" fill="#d9a88a" stroke="#5b4636" stroke-width="0.25"/>
+    <path d="M2.1 3.2 Q2.9 3.6 3.8 3.2 L3.7 3.55 Q2.9 3.9 2.15 3.55 Z" fill="#f1e6cf" stroke="#5b4636" stroke-width="0.22"/>
+    <!-- 머리 -->
+    <circle cx="2.95" cy="1.55" r="1.15" fill="#d9a88a" stroke="#5b4636" stroke-width="0.3"/>
+    <ellipse cx="2.4" cy="1.8" rx="0.3" ry="0.16" fill="#ff9e9e" opacity="0.5"/>
+    <circle cx="3.05" cy="1.55" r="0.13" fill="#3d2b22"/><circle cx="3.6" cy="1.55" r="0.13" fill="#3d2b22"/>
+    <path d="M3.15 2.05 Q3.4 2.2 3.6 2.02" stroke="#9a5446" stroke-width="0.15" fill="none" stroke-linecap="round"/>
+    <!-- 삿갓 -->
+    <path d="M1.2 1.05 Q2.9 -0.75 4.7 1.05 Q2.95 1.35 1.2 1.05 Z" fill="#e8cc86" stroke="#5b4636" stroke-width="0.28" stroke-linejoin="round"/>
+    <path d="M2.95 0.05 V1.2 M2.2 0.6 L2.6 1.15 M3.7 0.6 L3.3 1.15" stroke="#b99a58" stroke-width="0.12" stroke-linecap="round"/>
+  </g>
+  </g>
+  <path d="M0 12.4 q1.6 -.8 3.2 0 M22.6 12.2 q1.6 -.8 3.2 0" stroke="#fff" stroke-width="0.35" fill="none"/>
+</svg>

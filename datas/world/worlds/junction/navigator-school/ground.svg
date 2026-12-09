@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1022">
+  <!-- 정션 항해사 학교 — 금속판 바닥의 넓은 마당. 가운데 둥근 탱크 홀(동심원 바닥 무늬), 둘레 바큇살 통로, 북쪽 길드 첨탑 자리, 남쪽 하이라이너 착륙장(큰 원과 주황 표시), 곳곳 스파이스 가스 배관 -->
+  <defs>
+    <pattern id="base" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="17" cy="15" r="6" fill="#b4b8c4" opacity="0.45"/>
+      <circle cx="5" cy="6" r="0.9" fill="#9094a2"/><circle cx="12" cy="20" r="0.7" fill="#9094a2"/><circle cx="21" cy="4" r="0.6" fill="#9094a2"/>
+    </pattern>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="1062" fill="#a8acb8"/>
+  <rect x="-20" y="-20" width="1000" height="1062" fill="url(#base)"/>
+  <g stroke="#9a9eac" stroke-width="2"><path d="M0 -20 V1100"/><path d="M60 -20 V1100"/><path d="M120 -20 V1100"/><path d="M180 -20 V1100"/><path d="M240 -20 V1100"/><path d="M300 -20 V1100"/><path d="M360 -20 V1100"/><path d="M420 -20 V1100"/><path d="M480 -20 V1100"/><path d="M540 -20 V1100"/><path d="M600 -20 V1100"/><path d="M660 -20 V1100"/><path d="M720 -20 V1100"/><path d="M780 -20 V1100"/><path d="M840 -20 V1100"/><path d="M900 -20 V1100"/><path d="M960 -20 V1100"/><path d="M-20 0 H980"/><path d="M-20 60 H980"/><path d="M-20 120 H980"/><path d="M-20 180 H980"/><path d="M-20 240 H980"/><path d="M-20 300 H980"/><path d="M-20 360 H980"/><path d="M-20 420 H980"/><path d="M-20 480 H980"/><path d="M-20 540 H980"/><path d="M-20 600 H980"/><path d="M-20 660 H980"/><path d="M-20 720 H980"/><path d="M-20 780 H980"/><path d="M-20 840 H980"/><path d="M-20 900 H980"/><path d="M-20 960 H980"/><path d="M-20 1020 H980"/><path d="M-20 1080 H980"/></g>
+  <circle cx="480" cy="460" r="230" fill="#c9ccd6" stroke="#5a5e6c" stroke-width="5"/>
+  <g fill="none" stroke="#e0a05a" stroke-width="3" opacity="0.7"><circle cx="480" cy="460" r="60"/><circle cx="480" cy="460" r="120"/><circle cx="480" cy="460" r="180"/></g>
+  <g stroke="#7a7e8c" stroke-width="14" stroke-linecap="round"><path d="M710 460 L810 460"/><path d="M595 659 L645 746"/><path d="M365 659 L315 746"/><path d="M250 460 L150 460"/><path d="M365 261 L315 174"/><path d="M595 261 L645 174"/></g>
+  <circle cx="480" cy="900" r="110" fill="#8a8e9c" stroke="#5a5e6c" stroke-width="4"/>
+  <circle cx="480" cy="900" r="80" fill="none" stroke="#e0782a" stroke-width="6" stroke-dasharray="22 12"/>
+  <g stroke="#c4864a" stroke-width="6" fill="none" opacity="0.8"><path d="M60 120 C200 200 300 300 300 460"/><path d="M900 120 C760 200 660 300 660 460"/><path d="M60 800 C200 760 300 700 360 640"/></g>
+</svg>

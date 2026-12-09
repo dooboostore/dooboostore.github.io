@@ -1,0 +1,23 @@
+{
+  "local": {"size": [960, 1109], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/ix/vent.svg", "at": [[200, 500], [640, 300], [580, 840], [790, 500]], "scale": 2.2},
+    {"use": "dune/ix/lift-hatch.svg", "at": [[250, 540], [600, 330], [620, 800], [250, 880], [760, 540]], "scale": 2.2},
+    {"use": "switzerland/nature/spruce.svg", "count": 26, "area": [40, 40, 880, 220], "scale": 1.3, "spacing": 44, "avoid": ["water"]},
+    {"use": "switzerland/nature/spruce.svg", "count": 18, "area": [40, 600, 340, 200], "scale": 1.3, "spacing": 44, "avoid": ["water"]},
+    {"use": "nature/round-tree.svg", "count": 18, "area": [420, 400, 480, 300], "scale": 1.3, "spacing": 44, "avoid": ["water"]},
+    {"use": "nature/pine.svg", "count": 16, "area": [40, 900, 880, 160], "scale": 1.3, "spacing": 44, "avoid": ["water"]},
+    {"use": "nature/round-tree.svg", "count": 10, "area": [300, 640, 260, 220], "scale": 1.3, "spacing": 44, "avoid": ["water"]},
+    {"use": "nature/flowers.svg", "count": 16, "area": [150, 300, 700, 600], "scale": 0.7, "spacing": 20, "avoid": ["water"]},
+    {"use": "dune/ix/engineer.svg", "count": 2, "area": [180, 480, 120, 100], "scale": 0.85, "spacing": 20, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "dune/ix/engineer.svg", "count": 2, "area": [560, 280, 120, 100], "scale": 0.85, "spacing": 20, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "dune/ix/engineer.svg", "count": 1, "area": [720, 480, 120, 100], "scale": 0.85, "spacing": 20, "behavior": {"type": "wander", "speed": 1.6, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 8, "area": [100, 300, 760, 600], "spacing": 40, "vars": {"--wing": ["#ffffff", "#d8ffb0", "#a6dcff"]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 400 C300 340 700 460 1020 380", "dur": 80}}
+  ],
+  "labels": [
+    {"text": {"ko": "익스 지표의 숲", "en": "Forests of Ix", "zh": "伊克斯地表森林"}, "at": [480, 140], "size": 13, "info": {"emoji": "🌲", "kind": "지명", "title": {"ko": "익스 지표의 숲", "en": "Forests of Ix", "zh": "伊克斯地表森林"}, "desc": {"ko": "익스는 도시를 통째로 땅속에 지었어요. 그래서 위에서 보면 사람 손이 닿지 않은 숲뿐이에요. 『듄』 프리퀄 소설에서 우주선이 내려다봐도 이 위장을 알아채지 못한다고 나와요.", "en": "Ix built its cities entirely underground, so from above it looks like untouched forest. In the Dune prequel novels, even ships overhead cannot see through the disguise.", "zh": "伊克斯把整座城市建在地下，所以从上面看只有原始森林。《沙丘》前传小说中，就连头顶飞过的飞船也看不破这层伪装。"}}},
+    {"text": {"ko": "위장 환기구", "en": "Disguised Vents", "zh": "伪装通风口"}, "at": [640, 250], "size": 9, "info": {"emoji": "♨️", "kind": "지명", "title": {"ko": "위장 환기구", "en": "Disguised Vents", "zh": "伪装通风口"}, "desc": {"ko": "그루터기처럼 꾸민 환기구예요. 땅속 도시의 따뜻한 공기가 쇠 그물 사이로 김처럼 피어올라요.", "en": "Vents dressed as old stumps. Warm air from the city below rises through the mesh like steam.", "zh": "伪装成老树桩的通风口。地下城的暖空气透过铁网像白汽一样冒出来。"}}},
+    {"text": {"ko": "승강 해치", "en": "Lift Hatches", "zh": "升降舱口"}, "at": [250, 960], "size": 9, "info": {"emoji": "🕳️", "kind": "지명", "title": {"ko": "승강 해치", "en": "Lift Hatches", "zh": "升降舱口"}, "desc": {"ko": "땅속 도시와 지표를 잇는 둥근 해치예요. 이끼와 낙엽에 덮여 있다가 가끔 열리면 아래에서 금빛이 새어 나와요.", "en": "Round hatches linking the city to the surface. Moss and leaves cover them, and when one opens golden light spills up from below.", "zh": "连接地下城和地表的圆形舱口，平时被苔藓和落叶覆盖，偶尔打开时底下透出金光。"}}}
+  ]
+}

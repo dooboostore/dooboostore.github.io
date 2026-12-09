@@ -16,7 +16,7 @@ type LL = [number, number];
 type LonLat = { lon: number; lat: number };
 type View = LonLat & { k: number };
 type Bounds = [[number, number], [number, number]]; // [[서경, 남위], [동경, 북위]]
-type Sector = { id: string; name: Text; geo: LonLat; zoom: [number, number]; local?: boolean; bounds?: Bounds; focus?: Bounds; country?: string; outline?: LL[]; metro?: string }; // outline: 미리 줄여 둔 경계 실루엣 (tools/build-outlines.py). metro: 실시간 지하철 노선도 파일 (sector 폴더 기준, metro.ts)
+type Sector = { id: string; name: Text; desc?: Text; geo: LonLat; zoom: [number, number]; local?: boolean; bounds?: Bounds; focus?: Bounds; country?: string; outline?: LL[]; metro?: string }; // outline: 미리 줄여 둔 경계 실루엣 (tools/build-outlines.py). metro: 실시간 지하철 노선도 파일 (sector 폴더 기준, metro.ts)
 // system: 이 세계가 속한 묶음 (worlds.json 의 systems — 태양계 solar, 듄 dune …). desc: 묶음 시트의 한 줄 설명
 // around: 이 세계가 도는 세계 (달 → 지구) — 묶음 카드에서 그 옆에 작게. source: 영화(film)·원작 소설(book)에 나오는 세계 (이야기 묶음)
 type WorldMeta = { id: string; name: Text; icon: string; system: string; desc?: Text; around?: string; source?: 'film' | 'book'; sectors: Sector[] };
@@ -520,6 +520,7 @@ export default (win: Window) => {
       this.live = {};
       // 지구: 장식 구름·태풍은 그리지 않고, 실시간이 오면 그리고 실패해야 장식을 깐다 (처음부터 있으면 한국 근처 장식이 팍 튐)
       const weatherish = (r: Route) => r.use === 'globe/cloud.svg' || r.use === 'globe/typhoon' || r.use === 'globe/iss.svg';
+      if (this.traffic) this.traffic.enter = await this.enterNames();
       this.traffic?.set(id === 'earth' ? (world.traffic ?? []).filter((r) => !weatherish(r)) : world.traffic ?? [], world.radiusKm);
       // 실시간이 캐시로 먼저 와 있으면 Traffic 보다 먼저 도착해 유실된다 → 여기서 한 번 깔아 둔다
       this.applyTraffic();
@@ -1165,6 +1166,7 @@ export default (win: Window) => {
       }
       this.soonTextEl.textContent = this.worldId === 'earth' ? t('soon') : t('soonSpace');
       this.soonEl.classList.toggle('show', soon && !this.loadingShown);
+      this.hereSub = sub;
       this.metroHere = sub?.metro ? sub : undefined;
       this.btnMetroEl.style.display = this.metroHere ? '' : 'none';
       this.setPlace(place);
@@ -1924,8 +1926,13 @@ export default (win: Window) => {
         clipPath.setAttribute('d', polys.flat().map((ring) => 'M' + ring.map(([lo, la]) => `${(((lo - w0) / (e0 - w0)) * sw).toFixed(1)} ${(((n0 - la) / (n0 - s0)) * sh).toFixed(1)}`).join('L') + 'Z').join(''));
         g.setAttribute('clip-path', 'url(#inside-clip)');
       }
-      // 세로 화면(모바일)은 높이를 채워 시작 — 폭에 맞추면 위아래가 텅 빈다. 옆으로는 끌어서 본다
-      const bw = this.insideBodyEl.clientWidth, bh = this.insideBodyEl.clientHeight;
+      // 비율이 화면과 달라 남는 여백은 장면 바탕색으로 칠한다 (장면 맨 아래 깔린 첫 rect 의 색). 세로 화면(모바일)은 높이를 채워 시작
+      const bg = [...g.querySelectorAll('rect')].find((r) => !r.closest('defs, pattern, symbol, clipPath, mask, .inst'));
+      let fill = bg ? w.getComputedStyle(bg).fill : '';
+      const ref = /url\(["']?#([^"')]+)/.exec(fill)?.[1]; // 그라데이션이면 첫 색
+      if (ref) fill = (g.querySelector(`[id="${ref}"] stop`) as SVGStopElement | null)?.getAttribute('stop-color') ?? '';
+      this.insideBodyEl.style.background = fill;
+      const bw = this.insideBodyEl.clientWidth - 8, bh = this.insideBodyEl.clientHeight - 8;
       this.insideZ = clamp(bh / sh / Math.min(bw / sw, bh / sh), 1, 3);
       this.sizeInside();
       this.insideBodyEl.scrollLeft = (this.insideBodyEl.scrollWidth - this.insideBodyEl.clientWidth) / 2;
@@ -2089,10 +2096,13 @@ export default (win: Window) => {
 
     // keepZoom: 자동·무작위 이동은 지금 확대 정도를 이어 간다.
     //   지역마다 크기가 달라(독도 ↔ 도쿄) 줌 숫자 대신 '지역 전체가 꼭 차는 줌'에 대한 배율로 옮긴다. 지구본에서 출발하면 기본(지역 전체)
+    private goToken = 0;
     private async goRegion(worldId: string, sectorId: string, keepZoom = false) {
       const ratio = keepZoom ? this.zoomRatio() : 1;
       const moved = worldId !== this.worldId;
+      const token = ++this.goToken;
       if (moved) await this.travelToWorld(worldId);
+      if (token !== this.goToken) return; // 가는 도중 다른 곳(🎲 등)을 골랐다
       const s = this.sectors.find((it) => it.id === sectorId);
       if (s) this.flyTo(s, ratio);
       if (moved && this.flight) this.flight.dur = Math.min(this.flight.dur, 1800); // 세계를 건너왔으면 내려앉기는 짧게
@@ -2172,6 +2182,9 @@ export default (win: Window) => {
 
     @event('#btn-random', 'click')
     async onRandom() {
+      // 이동 중이어도 새로 고른 곳으로: 진행 중인 비행·세계 건너가기를 끊는다
+      this.goToken++;
+      this.flight = undefined;
       // 현재 세계 안에서: 만들어진 마을(가중치 높게) · 준비 중 마커 · 나라(지구) / 이름 있는 지형(달·화성)
       type Dest = { key: string; name: string; go: () => void };
       const dests: Dest[] = [];
@@ -2603,6 +2616,20 @@ export default (win: Window) => {
       this.writeUrl();
     }
 
+    // 📍 옆 지금 보는 곳을 누르면 그 지역의 도감 (지역 밖이면 이름 있는 지형, 그것도 없으면 세계 도감)
+    private hereSub?: Sector;
+    @event('#place', 'click')
+    onPlace() {
+      const s = this.hereSub, m = this.meta;
+      if (s && m) {
+        const iso = s.country ?? this.isoOf.get(s.id);
+        return this.showInfo({ label: { text: s.name, at: [0, 0], info: { emoji: (iso && flagOf(iso)) || m.icon, kind: '지역', title: s.name, desc: s.desc } }, place: m.name, moving: false });
+      }
+      const f = this.hereFeat;
+      if (f?.desc) return this.showInfo({ label: { text: f.name ?? '', at: [0, 0], info: { emoji: m?.icon ?? '🪐', kind: '지형', title: f.name, desc: f.desc } }, moving: false });
+      this.onTitle();
+    }
+
     // 홈 옆 '작은 ○○' 를 누르면 지금 세계의 도감 (묶음 이름이 분류 옆에)
     @event('.title', 'click')
     onTitle() {
@@ -2660,7 +2687,8 @@ export default (win: Window) => {
           /* 들어갈 수 있는 개체(entities.json enter): 지역 마커와 같은 모양 — 발밑 주황 점 + 머리 위 이름. 누르면 도감 → 들어가기 */
           .enter-tag { cursor: pointer; }
           .enter-tag circle { fill: #ff8f70; stroke: #fff; stroke-width: 1.5; }
-          .enter-tag text { font-weight: 700; fill: #34465a; stroke: rgba(255,255,255,0.92); stroke-width: 3.5px; }
+          .enter-tag text { font-weight: 700; fill: #34465a; stroke: rgba(255,255,255,0.92); stroke-width: 3.5px; paint-order: stroke; stroke-linejoin: round; text-anchor: middle; }
+          #traffic .enter-tag text { font-size: 12px; }
           .marker.top text { font-size: 15px; }
           .marker.nolabel text { display: none; }
           .marker .soon-tag { font-size: 10px; font-weight: 700; fill: #9a7b3c; }
@@ -2706,6 +2734,7 @@ export default (win: Window) => {
           #me .pulse { fill: #3b82f6; opacity: 0.35; transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out infinite; }
           @keyframes pulse { from { transform: scale(0.6); opacity: 0.5; } to { transform: scale(2.4); opacity: 0; } }
           .walking .body { animation: bob 0.44s ease-in-out infinite alternate; }
+          .inst.lod .body { animation: none; } /* 비트맵으로 구운(작게 보이는) 개체는 숨쉬기도 멈춘다 — 그 크기에선 안 보이고 다시 그리기만 든다 */
           /* 실시간 파도(Open-Meteo Marine): 물 위 것이 파고만큼 흔들린다 — 1 잔잔 0.5~1.5 m · 2 1.5~3 m · 3 그 이상 */
           #scenes[data-sea] .water-l .body { transform-box: view-box; transform-origin: 0 0; }
           #scenes[data-sea="1"] .water-l .body { animation: sea1 3.4s ease-in-out infinite alternate; }
@@ -2744,6 +2773,7 @@ export default (win: Window) => {
           .bar > * { pointer-events: auto; }
           .btns { display: flex; gap: 8px; align-items: center; }
           .title { font-weight: 800; font-size: 15px; padding: 8px 14px; white-space: nowrap; cursor: pointer; }
+          #place { cursor: pointer; }
           .hud { position: absolute; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 6px; pointer-events: none; max-width: calc(100vw - 32px); }
           /* 언어: 지금 장소 위 작은 알약 세 개 */
           /* 언어: 접힌 동그란 버튼에 지금 언어, 누르면 위로 펼쳐지는 작은 메뉴 */
@@ -2910,7 +2940,8 @@ export default (win: Window) => {
             .m-tabs { gap: 6px; flex-wrap: nowrap; }
             .m-tab { width: 34px; height: 34px; font-size: 14px; }
             .bar { left: 10px; right: 10px; top: calc(10px + env(safe-area-inset-top, 0px)); }
-            .title, .hint { display: none; }
+            .hint { display: none; }
+            .title { font-size: 13px; padding: 7px 10px; max-width: 34vw; overflow: hidden; text-overflow: ellipsis; }
             .btns { gap: 6px; }
             button { width: 40px; height: 40px; border-radius: 12px; font-size: 17px; }
             .hud { left: 10px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); max-width: calc(100vw - 80px); }

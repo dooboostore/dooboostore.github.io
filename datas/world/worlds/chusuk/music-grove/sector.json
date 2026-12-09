@@ -1,0 +1,22 @@
+{
+  "local": {"size": [960, 1022], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "dune/chusuk/music-shell.svg", "at": [440, 360], "scale": 3.4},
+    {"use": "dune/chusuk/tonewood-rack.svg", "at": [[730, 340], [860, 340], [730, 460], [860, 460], [790, 570]], "scale": 1.8},
+    {"use": "dune/chusuk/luthier-shop.svg", "at": [[820, 160]], "scale": 1.6},
+    {"use": "nature/round-tree.svg", "count": 22, "area": [180, 40, 480, 140], "scale": 1.3, "spacing": 44, "avoid": ["water", "road"]},
+    {"use": "nature/round-tree.svg", "count": 22, "area": [180, 740, 720, 220], "scale": 1.3, "spacing": 44, "avoid": ["water", "road"]},
+    {"use": "nature/ginkgo.svg", "count": 10, "area": [20, 100, 60, 800], "scale": 1.2, "spacing": 50, "avoid": ["water"]},
+    {"use": "nature/flowers.svg", "count": 14, "area": [200, 220, 480, 460], "scale": 0.7, "spacing": 24},
+    {"use": "dune/chusuk/baliset-player.svg", "count": 3, "area": [380, 380, 120, 40], "scale": 0.95, "spacing": 24, "behavior": {"type": "wander", "speed": 0.8, "pause": [2, 9]}},
+    {"use": "dune/chusuk/varota.svg", "count": 1, "area": [700, 400, 200, 120], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "people/walker", "count": 8, "area": [250, 480, 380, 160], "scale": 0.72, "spacing": 16, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--shirt": ["#e8a060", "#d86a6a", "#6a9ad8", "#f0d070"], "--pants": ["#5a4a3a", "#3a4a6a"]}},
+    {"use": "dune/caladan/gurney.svg", "count": 1, "area": [300, 620, 200, 60], "scale": 0.95, "spacing": 10, "behavior": {"type": "wander", "speed": 1.4, "pause": [2, 9]}},
+    {"use": "animal/butterfly", "count": 8, "area": [200, 200, 600, 600], "spacing": 40, "vars": {"--wing": ["#ffffff", "#ffd36e", "#ff9ab8"]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 160 C300 120 700 220 1020 140", "dur": 70}}
+  ],
+  "labels": [
+    {"text": {"ko": "숲속 음악당", "en": "Forest Music Shell", "zh": "林中音乐台"}, "at": [440, 220], "size": 12, "info": {"emoji": "🎼", "kind": "지명", "title": {"ko": "숲속 음악당", "en": "Forest Music Shell", "zh": "林中音乐台"}, "desc": {"ko": "츄숙 사람들이 저녁마다 모이는 숲속 음악당이에요. 츄숙은 발리셋 같은 악기로 이름난 ‘음악 행성’이에요. 거니 할렉의 아홉 줄 발리셋도 이곳 장인 바로타가 만들었어요.", "en": "The forest music shell where Chusuk gathers every evening. Chusuk is the music planet, famed for instruments like the baliset; Gurney Halleck's nine-string was made by its master Varota.", "zh": "丘苏克人每晚聚集的林中音乐台。丘苏克以巴厘琴等乐器闻名，是“音乐星球”。格尼·哈莱克的九弦巴厘琴就出自这里的工匠瓦罗塔之手。"}}},
+    {"text": {"ko": "울림나무 마당", "en": "Tonewood Yard", "zh": "音木场"}, "at": [790, 620], "size": 9, "info": {"emoji": "🪵", "kind": "지명", "title": {"ko": "울림나무 마당", "en": "Tonewood Yard", "zh": "音木场"}, "desc": {"ko": "악기 판재를 몇 해씩 바람에 말리는 마당이에요. 잘 마른 나무만이 맑게 울려요.", "en": "A yard where instrument boards dry in the wind for years — only well-seasoned wood rings true.", "zh": "让乐器板材在风中晾上好几年的木场，只有充分晾干的木头才能发出清亮的声音。"}}}
+  ]
+}

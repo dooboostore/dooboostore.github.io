@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 26"><style>
+    @keyframes c2xk_heat{0%,100%{opacity:0.35}50%{opacity:0.9}}
+    @keyframes c2xk_drip{0%{transform:translate(0px,0px);opacity:0}15%{opacity:1}80%{transform:translate(0px,4.4px);opacity:1}100%{transform:translate(0px,4.6px);opacity:0}}
+    @keyframes c2xk_wave{0%{transform:translate(0px,0px) scale(0.6);opacity:0.8}100%{transform:translate(0px,0px) scale(1.6);opacity:0}}
+    .c2xkh{animation:c2xk_heat 2.6s ease-in-out 0s infinite}
+    .c2xkd{animation:c2xk_drip 2.2s ease-in 0s infinite}
+    .c2xkw1{transform-box:fill-box;transform-origin:50% 50%;animation:c2xk_wave 2.4s linear 0s infinite}
+    .c2xkw2{transform-box:fill-box;transform-origin:50% 50%;animation:c2xk_wave 2.4s linear -1.2s infinite}
+  </style>
+  <!-- 제노나이트 공방: 에리디언들이 두 가지 액체를 섞어 무엇이든 단단한 제노나이트로 굳히는 작업대. 다리 셋 달린 둥근 가마 위에 두 개의 통(호박빛 · 잿빛)이 관으로 이어져 가운데 거푸집에 한 방울씩 떨어지고, 거푸집 속에선 새 판이 굳어 가요. 에리드는 빛이 없는 곳이라 소리(물결 무늬)로 작업 상태를 알려요 -->
+  <ellipse cx="15" cy="25.2" rx="13.6" ry="0.8" fill="#2a2420" opacity="0.3"/>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 다리 -->
+    <path d="M7 19 L5 25 M23 19 L25 25 M15 20 L15 25" fill="none" stroke-width="1.1"/>
+    <!-- 가마 -->
+    <path d="M4 15 C4 12 9 10.6 15 10.6 C21 10.6 26 12 26 15 L26 18 C26 20 21 21 15 21 C9 21 4 20 4 18 Z" fill="#7a6a58"/>
+    <ellipse cx="15" cy="15" rx="11" ry="3.6" fill="#8a7a66"/>
+    <!-- 거푸집 -->
+    <ellipse cx="15" cy="15" rx="6" ry="1.9" fill="#4a3e34"/>
+    <ellipse cx="15" cy="15" rx="4.6" ry="1.3" fill="#b8a888" class="c2xkh"/>
+    <!-- 통 둘 -->
+    <path d="M3 4 L9 4 L8.6 10 L3.4 10 Z" fill="#d9a04a"/>
+    <path d="M21 4 L27 4 L26.6 10 L21.4 10 Z" fill="#9a9a96"/>
+    <ellipse cx="6" cy="4" rx="3" ry="0.9" fill="#e8b860"/>
+    <ellipse cx="24" cy="4" rx="3" ry="0.9" fill="#b4b4b0"/>
+    <!-- 관 -->
+    <path d="M8.6 7 C11 7 13 8 14.4 10.4 M21.4 7 C19 7 17 8 15.6 10.4" fill="none" stroke-width="1.2"/>
+  </g>
+  <path d="M8.6 7 C11 7 13 8 14.4 10.4" fill="none" stroke="#e8b860" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M21.4 7 C19 7 17 8 15.6 10.4" fill="none" stroke="#c8c8c4" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- 떨어지는 방울 -->
+  <circle cx="15" cy="10.6" r="0.55" fill="#d8b878" stroke="#5b4636" stroke-width="0.2" class="c2xkd"/>
+  <!-- 통 무늬 (에리디언 음표 문자) -->
+  <g fill="none" stroke="#7a5428" stroke-width="0.35" stroke-linecap="round"><path d="M4.4 6 l1 1 l1 -1 l1 1 M4.6 8 h3"/></g>
+  <g fill="none" stroke="#6a6a66" stroke-width="0.35" stroke-linecap="round"><path d="M22.4 6 l1 1 l1 -1 l1 1 M22.6 8 h3"/></g>
+  <!-- 가마 띠와 리벳 -->
+  <path d="M4.2 17 C8 18.6 22 18.6 25.8 17" stroke="#5a4a3a" stroke-width="0.6" fill="none"/>
+  <g fill="#c8b898"><circle cx="7" cy="17.8" r="0.35"/><circle cx="11" cy="18.4" r="0.35"/><circle cx="15" cy="18.6" r="0.35"/><circle cx="19" cy="18.4" r="0.35"/><circle cx="23" cy="17.8" r="0.35"/></g>
+  <!-- 소리 물결 (작업 신호) -->
+  <g fill="none" stroke="#f2e2b0" stroke-width="0.4"><circle class="c2xkw1" cx="15" cy="15" r="7"/><circle class="c2xkw2" cx="15" cy="15" r="7"/></g>
+</svg>

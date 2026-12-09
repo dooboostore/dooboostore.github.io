@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -27 34 30" data-foot="0.18 0.9"><style>
+    @keyframes ntg_puff{0%{opacity:0;transform:translate(0,0) scale(0.7)}20%{opacity:0.85}100%{opacity:0;transform:translate(14px,0.6px) scale(1.3)}}
+    @keyframes ntg_col{0%,100%{opacity:0.75;transform:scaleX(0.92)}50%{opacity:1;transform:scaleX(1.08)}}
+    .ntg-p{transform-box:fill-box;transform-origin:50% 50%;animation:ntg_puff 7s linear infinite}
+    .ntg-c{transform-box:fill-box;transform-origin:50% 100%;animation:ntg_col 3.4s ease-in-out infinite}
+  </style>
+  <!-- 트리톤 질소 간헐천 (보이저 2호가 1989년 발견): 햇빛에 데워진 투명한 질소 얼음 밑에서 질소 가스가 터져, 어두운 먼지를 섞은 연기 기둥이 8km 높이까지 곧게 솟는다. 그 높이에서 옅은 바람을 만나 옆으로 꺾여 150km 넘게 몽글몽글 끌린다. 땅엔 바람 방향으로 검은 줄무늬가 남는다 -->
+  <defs><linearGradient id="ntg-g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3e3232"/><stop offset="0.7" stop-color="#5e4e4c" stop-opacity="0.85"/><stop offset="1" stop-color="#7a6a66" stop-opacity="0.6"/></linearGradient></defs>
+  <!-- 땅의 검은 줄무늬 (바람 쪽으로 가늘어진다) -->
+  <path d="M-1 1.2 C6 0.6 15 0.4 27 0.9 C15 2.2 6 2.6 -1 2 Z" fill="#3a2c2c" opacity="0.45"/>
+  <!-- 곧게 솟는 기둥: 밑은 좁고 위로 조금 넓어지는 연기 -->
+  <path class="ntg-c" d="M-1.1 1 C-1.6 -6 -2 -14 -2.4 -21 C-1 -22.4 2.4 -22.4 3 -21 C2.4 -14 1.8 -6 1.1 1 Z" fill="url(#ntg-g)"/>
+  <path d="M-0.2 0 C-0.4 -7 -0.6 -14 -0.8 -20.4" fill="none" stroke="#a8968e" stroke-width="0.35" stroke-linecap="round" opacity="0.6"/>
+  <!-- 꺾여 끌리는 몽글몽글한 꼬리 -->
+  <g fill="#6a5a58">
+    <ellipse cx="2" cy="-22" rx="3.2" ry="2.2" opacity="0.95"/>
+    <ellipse cx="6.4" cy="-22.6" rx="3.6" ry="2" opacity="0.85"/>
+    <ellipse cx="11.4" cy="-22.4" rx="4" ry="1.8" opacity="0.7"/>
+    <ellipse cx="17" cy="-22" rx="4.4" ry="1.6" opacity="0.5"/>
+    <ellipse cx="23" cy="-21.6" rx="4.6" ry="1.4" opacity="0.32"/>
+  </g>
+  <path d="M0 -23.4 C4 -24.8 10 -24.4 16 -23.6" fill="none" stroke="#c8b8b2" stroke-width="0.45" stroke-linecap="round" opacity="0.7"/>
+  <g fill="#7a6a66"><circle class="ntg-p" cx="4" cy="-22.4" r="1.4"/><circle class="ntg-p" cx="4" cy="-22" r="1.1" style="animation-delay:-2.3s"/><circle class="ntg-p" cx="4" cy="-22.6" r="1.2" style="animation-delay:-4.6s"/></g>
+  <!-- 분출구: 분홍 질소 얼음에 뚫린 검은 구멍 -->
+  <ellipse cx="0" cy="1.2" rx="2.6" ry="0.9" fill="#e6c8c2" stroke="#8a6a66" stroke-width="0.3"/>
+  <ellipse cx="0" cy="1.1" rx="1.4" ry="0.5" fill="#2a2020"/>
+</svg>

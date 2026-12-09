@@ -1,0 +1,18 @@
+{
+  "local": {"size": [960, 964], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gotg/structure/morag-arch.svg", "at": [[170, 320], [730, 300], [390, 640], [250, 800], [690, 820]], "scale": 2.4},
+    {"use": "gotg/structure/morag-ruin.svg", "at": [[240, 280], [700, 240], [440, 580], [530, 640], [200, 780], [760, 800]], "scale": 2.2},
+    {"use": "gotg/vehicle/milano.svg", "at": [470, 600], "scale": 2.4},
+    {"use": "gotg/nature/morag-rain.svg", "count": 22, "area": [40, 60, 880, 980], "scale": 3.2, "spacing": 110},
+    {"use": "gotg/people/star-lord.svg", "count": 1, "area": [180, 260, 140, 80], "scale": 0.75, "spacing": 8, "behavior": {"type": "wander", "speed": 4, "pause": [2, 9]}},
+    {"use": "gotg/animal/orloni.svg", "count": 3, "area": [600, 220, 180, 80], "scale": 0.7, "spacing": 16, "behavior": {"type": "wander", "speed": 6, "pause": [2, 9]}},
+    {"use": "gotg/animal/orloni.svg", "count": 2, "area": [130, 770, 180, 50], "scale": 0.7, "spacing": 16, "behavior": {"type": "wander", "speed": 6, "pause": [2, 9]}},
+    {"use": "gotg/animal/orloni.svg", "count": 2, "area": [380, 560, 200, 60], "scale": 0.7, "spacing": 16, "behavior": {"type": "wander", "speed": 6, "pause": [2, 9]}}
+  ],
+  "labels": [
+    {"text": {"ko": "모라그 잠긴 폐허", "en": "Drowned Ruins of Morag", "zh": "莫拉格沉没废墟"}, "at": [480, 140], "size": 14, "color": "#2f5a78", "info": {"emoji": "🌊", "kind": "지명", "title": {"ko": "모라그 잠긴 폐허", "en": "Drowned Ruins of Morag", "zh": "莫拉格沉没废墟"}, "desc": {"ko": "바다가 차올라 통째로 잠겨 버린 모라그의 옛 도시예요. 물 아래로 길과 집터가 비치고, 돌 섬 몇 개만 남아 아치와 기둥을 붙들고 있어요.", "en": "An ancient Morag city swallowed by the rising sea. Streets and foundations shimmer under the water, and only a few stone islands still hold up arches and pillars.", "zh": "海水上涨后整个被淹没的莫拉格古城。水下隐约可见街道和房基，只剩几座石岛还撑着拱门和石柱。"}}},
+    {"text": {"ko": "징검다리", "en": "Stepping Stones", "zh": "踏脚石"}, "at": [360, 450], "size": 10, "info": {"emoji": "🪨", "kind": "지명", "title": {"ko": "징검다리", "en": "Stepping Stones", "zh": "踏脚石"}, "desc": {"ko": "섬과 섬을 잇던 옛 돌길이 물 위로 꼭대기만 내민 징검다리예요.", "en": "The tops of old stone paths poking out of the water — stepping stones between the islands.", "zh": "连接岛屿的旧石路只在水面露出顶端，成了一串踏脚石。"}}},
+    {"text": {"ko": "오를로니 둥지", "en": "Orloni Nest", "zh": "奥洛尼巢穴"}, "at": [690, 330], "size": 10, "info": {"emoji": "🦎", "kind": "지명", "title": {"ko": "오를로니 둥지", "en": "Orloni Nest", "zh": "奥洛尼巢穴"}, "desc": {"ko": "젖은 돌 틈에 사는 작은 외계 생물 오를로니들의 쉼터예요. 1편 첫 장면에서 피터가 노래에 맞춰 춤추며 발로 툭 찼던 그 녀석들이에요.", "en": "A hideout for the little alien orloni that live in the wet cracks — the same critters Peter kicked aside while dancing in the opening of Vol. 1.", "zh": "住在湿石缝里的小外星生物奥洛尼的栖身处。就是第一部开场彼得跟着音乐跳舞时一脚踢开的那些小家伙。"}}}
+  ]
+}
