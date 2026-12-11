@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 18">
+  <!-- 지열 온실: 땅속 뜨거운 물로 데우는 긴 유리 온실. 둥근 지붕 유리, 안에 토마토·오이 덩굴. 밤엔 생장등이 주황빛으로 켜진다 -->
+  <ellipse cx="18" cy="17.2" rx="17" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="2" y="14.6" width="32" height="2.2" rx="0.5" fill="#d8d3ca"/>
+    <path d="M2.4 14.8 L2.4 8.6 C2.4 5 5 2.8 9 2.8 L27 2.8 C31 2.8 33.6 5 33.6 8.6 L33.6 14.8 Z" fill="#d8eef0"/>
+  </g>
+  <!-- 안쪽 덩굴 -->
+  <g stroke="#4f7d3c" stroke-width="0.5" fill="none" stroke-linecap="round">
+    <path d="M6 14.6 L6 7 M10.6 14.6 L10.6 6.4 M15.2 14.6 L15.2 6 M19.8 14.6 L19.8 6 M24.4 14.6 L24.4 6.4 M29 14.6 L29 7"/>
+  </g>
+  <g fill="#7fb35e">
+    <ellipse cx="6" cy="9.4" rx="1.6" ry="2.6"/><ellipse cx="10.6" cy="9" rx="1.7" ry="2.8"/><ellipse cx="15.2" cy="8.8" rx="1.7" ry="2.8"/><ellipse cx="19.8" cy="8.8" rx="1.7" ry="2.8"/><ellipse cx="24.4" cy="9" rx="1.7" ry="2.8"/><ellipse cx="29" cy="9.4" rx="1.6" ry="2.6"/>
+    <ellipse cx="6" cy="12.6" rx="1.4" ry="1.8"/><ellipse cx="15.2" cy="12.4" rx="1.4" ry="1.8"/><ellipse cx="24.4" cy="12.4" rx="1.4" ry="1.8"/>
+  </g>
+  <g fill="#e5574a" stroke="#5b4636" stroke-width="0.2"><circle cx="5.4" cy="10.6" r="0.6"/><circle cx="11.2" cy="11" r="0.6"/><circle cx="14.6" cy="9.8" r="0.6"/><circle cx="20.4" cy="11.2" r="0.6"/><circle cx="25" cy="10" r="0.6"/><circle cx="28.4" cy="11.6" r="0.6"/><circle cx="19.4" cy="8.4" r="0.55" fill="#f29a3a"/></g>
+  <!-- 유리 틀 -->
+  <g stroke="#7d9ea6" stroke-width="0.4" fill="none">
+    <path d="M8.2 2.9 L8.2 14.6 M13.4 2.8 L13.4 14.6 M18 2.8 L18 14.6 M22.6 2.8 L22.6 14.6 M27.8 2.9 L27.8 14.6 M2.6 8.6 L33.4 8.6"/>
+  </g>
+  <path d="M2.4 14.8 L2.4 8.6 C2.4 5 5 2.8 9 2.8 L27 2.8 C31 2.8 33.6 5 33.6 8.6 L33.6 14.8" stroke="#5b4636" stroke-width="0.45" fill="none"/>
+  <path d="M4 7 C4.6 5 6.4 3.8 9 3.6 L20 3.6" stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.7" fill="none" stroke-linecap="round"/>
+  <path d="M3 14 L10 4 M14 14 L20 4" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.35"/>
+  <g style="opacity: var(--night, 0)"><path d="M3 14.4 L3 8.6 C3 5.4 5.4 3.4 9 3.4 L27 3.4 C30.6 3.4 33 5.4 33 8.6 L33 14.4 Z" fill="#ffb347" opacity="0.6"/></g>
+</svg>

@@ -1,0 +1,310 @@
+{
+ "radiusKm": 6371,
+ "surface": [
+  "#9fdcf5",
+  "#5fb0e0"
+ ],
+ "glow": "#9fd3ff",
+ "countries": "../earth/countries.json",
+ "land": [
+  "#cfe6ae",
+  "#c6e0a4",
+  "#d4ebb6",
+  "#dbeec0",
+  "#c9e2a8"
+ ],
+ "border": "#8fbd76",
+ "spin": 2.5,
+ "radio": false,
+ "atmosphere": true,
+ "traffic": [
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 몬태나",
+    "en": "Shell · Montana",
+    "zh": "外星舱 · 蒙大拿"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     -108.9,
+     47.6
+    ],
+    [
+     -108.84,
+     47.62
+    ]
+   ]
+  },
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 상하이",
+    "en": "Shell · Shanghai",
+    "zh": "外星舱 · 上海"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     121.2,
+     31.35
+    ],
+    [
+     121.26,
+     31.37
+    ]
+   ]
+  },
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 시베리아",
+    "en": "Shell · Siberia",
+    "zh": "外星舱 · 西伯利亚"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     96.0,
+     62.0
+    ],
+    [
+     96.06,
+     62.02
+    ]
+   ]
+  },
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 그린란드",
+    "en": "Shell · Greenland",
+    "zh": "外星舱 · 格陵兰"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     -41.0,
+     71.5
+    ],
+    [
+     -40.94,
+     71.52
+    ]
+   ]
+  },
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 시에라리온",
+    "en": "Shell · Sierra Leone",
+    "zh": "外星舱 · 塞拉利昂"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     -11.8,
+     8.6
+    ],
+    [
+     -11.74,
+     8.62
+    ]
+   ]
+  },
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 수단",
+    "en": "Shell · Sudan",
+    "zh": "外星舱 · 苏丹"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     32.5,
+     15.6
+    ],
+    [
+     32.56,
+     15.62
+    ]
+   ]
+  },
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 베네수엘라",
+    "en": "Shell · Venezuela",
+    "zh": "外星舱 · 委内瑞拉"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     -66.2,
+     7.6
+    ],
+    [
+     -66.14,
+     7.62
+    ]
+   ]
+  },
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 스리랑카",
+    "en": "Shell · Sri Lanka",
+    "zh": "外星舱 · 斯里兰卡"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     80.7,
+     7.9
+    ],
+    [
+     80.76,
+     7.92
+    ]
+   ]
+  },
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 파키스탄",
+    "en": "Shell · Pakistan",
+    "zh": "外星舱 · 巴基斯坦"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     69.4,
+     30.2
+    ],
+    [
+     69.46,
+     30.22
+    ]
+   ]
+  },
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 덴마크",
+    "en": "Shell · Denmark",
+    "zh": "外星舱 · 丹麦"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     9.4,
+     56.1
+    ],
+    [
+     9.46,
+     56.12
+    ]
+   ]
+  },
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 오스트레일리아",
+    "en": "Shell · Australia",
+    "zh": "外星舱 · 澳大利亚"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     133.8,
+     -25.3
+    ],
+    [
+     133.86,
+     -25.28
+    ]
+   ]
+  },
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "kind": "air",
+   "z": 35,
+   "upright": true,
+   "size": 22,
+   "name": {
+    "ko": "셸 · 홋카이도",
+    "en": "Shell · Hokkaido",
+    "zh": "外星舱 · 北海道"
+   },
+   "dur": 40,
+   "pingpong": true,
+   "path": [
+    [
+     142.8,
+     43.2
+    ],
+    [
+     142.86,
+     43.22
+    ]
+   ]
+  }
+ ]
+}

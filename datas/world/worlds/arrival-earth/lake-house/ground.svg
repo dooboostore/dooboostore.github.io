@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960">
+  <!-- 루이스의 호숫가 집 — 지면만 그린다 (집·나무·담요·꽃·울타리 같은 것은 모두 개체). 사람 키 약 19 단위.
+       오른쪽 위 절반은 숲에 둘러싸인 고요한 호수(깊을수록 진하게, 건너편 숲 그림자, 반짝이는 잔물결, 수련),
+       물가는 고운 모래와 자갈, 집 앞 잔디밭에서 호수까지 납작한 디딤돌 길, 물 위로 뻗은 나무 잔교(널판·말뚝),
+       아래쪽 숲에서 집 옆까지 올라오는 자갈 진입로(바퀴 자국·가장자리 풀), 숲 바닥의 이끼 낀 오솔길 -->
+  <defs>
+    <pattern id="lawn" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="15" r="6" fill="#d9efb4" opacity="0.5"/>
+      <path d="M4 8 l1.1 -2.4 l1.1 2.4 M12 19 l1 -2 l1 2 M19 4 l0.8 -1.8 l0.8 1.8" stroke="#8fc06a" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="20" cy="12" r="0.8" fill="#fff8d6"/><circle cx="7" cy="16" r="0.6" fill="#f4c4dc"/>
+    </pattern>
+    <pattern id="forest" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="12" r="8" fill="#b7d494" opacity="0.6"/>
+      <path d="M20 22 l1 -2 l1 2 M5 26 l1 -2 l1 2" stroke="#7fa862" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+      <circle cx="24" cy="8" r="1" fill="#c9a878" opacity="0.7"/><path d="M16 4 q2 -1 3 0.6" stroke="#a87a52" stroke-width="0.7" fill="none"/>
+    </pattern>
+    <pattern id="sand" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#eadfc0"/>
+      <circle cx="4" cy="5" r="0.9" fill="#d6c79e"/><circle cx="11" cy="11" r="0.7" fill="#cfbf94"/><circle cx="13" cy="3" r="1.1" fill="#c9c3b6"/><circle cx="6" cy="13" r="0.6" fill="#f6efdc"/>
+    </pattern>
+    <pattern id="gravel" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#e3dac4"/>
+      <circle cx="3" cy="4" r="1.2" fill="#cfc4a8"/><circle cx="10" cy="9" r="1" fill="#d6ccb2"/><circle cx="11" cy="2" r="0.8" fill="#c4b898"/><circle cx="5" cy="11" r="0.9" fill="#f1ead8"/>
+    </pattern>
+    <pattern id="ripple" width="34" height="24" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M19 19 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+    <radialGradient id="deep" cx="0.8" cy="0.2" r="0.9"><stop offset="0" stop-color="#6fa8cc"/><stop offset="0.6" stop-color="#8cc3e0"/><stop offset="1" stop-color="#b2dcef"/></radialGradient>
+    <style>
+      @keyframes shim { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.8; } }
+      .shim { animation: shim 5s ease-in-out infinite; }
+      .shim2 { animation: shim 5s ease-in-out -2.5s infinite; }
+    </style>
+  </defs>
+  <!-- 숲 바닥 (가장자리) → 잔디밭 (집 둘레) -->
+  <rect x="-20" y="-20" width="1000" height="1000" fill="#c2dc9c"/>
+  <rect x="-20" y="-20" width="1000" height="1000" fill="url(#forest)"/>
+  <path d="M120 420 Q140 350 260 330 L420 326 Q500 336 520 400 L560 520 Q580 600 520 640 L420 700 Q330 740 220 720 Q120 700 110 600 Z" fill="#cbe6a6" opacity="0.55"/>
+  <path d="M120 420 Q140 350 260 330 L420 326 Q500 336 520 400 L560 520 Q580 600 520 640 L420 700 Q330 740 220 720 Q120 700 110 600 Z" fill="url(#lawn)"/>
+  <!-- 숲 오솔길 (이끼 낀 흙길, 왼쪽 숲으로) -->
+  <path d="M120 560 C80 540 50 500 30 470 C10 440 -10 430 -30 420" fill="none" stroke="#c9b48a" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+  <path d="M120 560 C80 540 50 500 30 470 C10 440 -10 430 -30 420" fill="none" stroke="#dccaa0" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 5"/>
+
+  <!-- 호수: 물가 모래 → 물 → 건너편 숲 그림자 → 잔물결 -->
+  <path d="M430 -20 L980 -20 L980 700 Q900 720 820 660 Q740 600 700 520 Q660 450 580 420 Q510 398 486 330 Q462 260 478 180 Q492 100 452 -20 Z" fill="url(#sand)" stroke="#d6c69a" stroke-width="2"/>
+  <path d="M462 -20 L980 -20 L980 680 Q900 700 830 644 Q756 586 716 508 Q676 434 596 404 Q526 382 504 318 Q484 252 500 176 Q514 96 476 -20 Z" fill="url(#deep)" data-zone="water"/>
+  <path d="M462 -20 L980 -20 L980 680 Q900 700 830 644 Q756 586 716 508 Q676 434 596 404 Q526 382 504 318 Q484 252 500 176 Q514 96 476 -20 Z" fill="url(#ripple)"/>
+  <!-- 물가에 찰랑이는 흰 거품선 -->
+  <path d="M476 -20 Q514 96 500 176 Q484 252 504 318 Q526 382 596 404 Q676 434 716 508 Q756 586 830 644 Q900 700 980 680" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.6" stroke-dasharray="18 10"/>
+  <g fill="#5f8f6e" opacity="0.16"><ellipse cx="640" cy="40" rx="150" ry="44"/><ellipse cx="880" cy="34" rx="130" ry="40"/></g>
+  <g stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <path class="shim" d="M640 220 h30 M760 160 h24 M820 300 h36 M700 380 h22 M880 460 h28 M600 120 h20"/>
+    <path class="shim2" d="M560 260 h22 M700 290 h26 M900 220 h24 M800 540 h30 M660 330 h18 M840 400 h22"/>
+  </g>
+  <!-- 수련 잎과 꽃 (작게, 물가 가까이) -->
+  <g fill="#7fb36a" stroke="#5e8f52" stroke-width="0.8"><path d="M548 230 a7 5 0 1 1 1 0 Z"/><path d="M562 244 a6 4.4 0 1 1 1 0 Z"/><path d="M540 248 a5 3.6 0 1 1 1 0 Z"/><path d="M770 590 a7 5 0 1 1 1 0 Z"/><path d="M786 604 a5.4 4 0 1 1 1 0 Z"/></g>
+  <g fill="#f8c6d8" stroke="#e090ac" stroke-width="0.5"><circle cx="550" cy="228" r="2.2"/><circle cx="772" cy="588" r="2.2"/></g>
+  <!-- 물가 자갈 -->
+  <g fill="#c9c3b6" stroke="#a49d90" stroke-width="0.6"><ellipse cx="492" cy="350" rx="4" ry="2.4"/><ellipse cx="500" cy="362" rx="3" ry="2"/><ellipse cx="560" cy="404" rx="3.4" ry="2.2"/><ellipse cx="690" cy="540" rx="4" ry="2.4"/><ellipse cx="704" cy="556" rx="3" ry="2"/><ellipse cx="480" cy="200" rx="3.4" ry="2"/></g>
+
+  <!-- 집 앞에서 호수까지 납작한 디딤돌 (돌마다 결과 이끼) -->
+  <g stroke="#a39b8c" stroke-width="0.8">
+    <path d="M392 494 q6 -4 12 0 q2 4 -6 6 q-8 0 -6 -6 Z" fill="#dcd6ca"/>
+    <path d="M414 484 q7 -3 12 1 q1 4 -6 5 q-8 0 -6 -6 Z" fill="#d6d0c2"/>
+    <path d="M436 472 q6 -4 12 0 q2 4 -6 6 q-8 0 -6 -6 Z" fill="#dcd6ca"/>
+    <path d="M458 462 q7 -3 12 1 q1 4 -6 5 q-8 0 -6 -6 Z" fill="#d6d0c2"/>
+  </g>
+  <g fill="none" stroke="#b9b1a2" stroke-width="0.6"><path d="M396 496 l4 1 M418 486 l5 0 M440 474 l4 1 M462 464 l5 0"/></g>
+  <g fill="#9cc07e" opacity="0.7"><circle cx="402" cy="499" r="1.6"/><circle cx="446" cy="477" r="1.4"/></g>
+
+  <!-- 나무 잔교: 잔디밭 끝에서 물 위로 (사람이 걸을 수 있는 다리 구역) -->
+  <g stroke="#7a5a3a" stroke-width="1.4" stroke-linejoin="round">
+    <path d="M470 452 L592 380 L606 400 L484 472 Z" fill="#c49a68" data-zone="bridge"/>
+    <g fill="none" stroke="#9a7450" stroke-width="1"><path d="M482 445 L496 465 M494 438 L508 458 M506 431 L520 451 M518 424 L532 444 M530 417 L544 437 M542 410 L556 430 M554 403 L568 423 M566 396 L580 416 M578 389 L592 409"/></g>
+    <path d="M470 452 L592 380 M484 472 L606 400" fill="none" stroke="#6a4a2a" stroke-width="2"/>
+  </g>
+  <g fill="#8a6440" stroke="#5b4636" stroke-width="1"><rect x="588" y="372" width="5" height="12" rx="2"/><rect x="603" y="392" width="5" height="12" rx="2"/><rect x="540" y="398" width="4" height="10" rx="2"/><rect x="552" y="418" width="4" height="10" rx="2"/></g>
+
+  <!-- 자갈 진입로: 아래 숲에서 집 옆까지 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 990 C304 910 330 850 320 790 C312 740 300 690 270 640" stroke="#cfc2a2" stroke-width="30"/>
+    <path d="M300 990 C304 910 330 850 320 790 C312 740 300 690 270 640" stroke="url(#gravel)" stroke-width="24" data-zone="road"/>
+    <path d="M294 990 C298 910 324 850 314 790 C306 740 294 690 264 640 M306 990 C310 910 336 850 326 790 C318 740 306 690 276 640" stroke="#cbbd98" stroke-width="2" opacity="0.8"/>
+  </g>
+  <!-- 진입로 가장자리 풀 -->
+  <g stroke="#8fb86c" stroke-width="1.4" stroke-linecap="round" fill="none"><path d="M284 960 l-3 -6 M286 962 l1 -7 M338 900 l3 -6 M340 902 l-1 -7 M302 780 l-4 -6 M304 782 l0 -7 M336 760 l3 -6 M266 690 l-4 -5 M290 700 l3 -6"/></g>
+</svg>

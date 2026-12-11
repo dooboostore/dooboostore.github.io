@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 14">
+  <!-- 작업대: 접이식 탁자 위에 펼친 지도(구불구불한 길과 표시), 돌로 눌러 둔 귀퉁이, 머그잔, 측정 장비와 작은 화분 -->
+  <ellipse cx="12" cy="13.4" rx="11" ry="0.6" fill="#5a3a2a" opacity="0.22"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 7 L2 13 M21 7 L22 13 M5 7 L6 13 M19 7 L18 13" fill="none"/>
+    <path d="M1 5.4 L23 5.4 L22.4 7.4 L1.6 7.4 Z" fill="#c9a06a"/>
+    <!-- 지도 -->
+    <path d="M4 2 L15 1.6 L15.6 5.6 L3.6 5.8 Z" fill="#f6ecd2"/>
+    <rect x="18" y="2.4" width="2.4" height="3" rx="0.5" fill="#f4f1ea"/>
+    <rect x="16" y="3.6" width="1.6" height="1.8" rx="0.3" fill="#4a5058"/>
+  </g>
+  <path d="M5 4.4 Q7 2.6 9 3.8 Q11 5 13.6 2.8" stroke="#d9573f" stroke-width="0.35" fill="none" stroke-dasharray="0.8 0.6"/>
+  <path d="M6 2.6 Q8 3.4 9.8 2.4 M11 4.6 Q12.6 4 14 4.8" stroke="#8fb06a" stroke-width="0.4" fill="none"/>
+  <circle cx="13.6" cy="2.8" r="0.5" fill="#e05a4f"/>
+  <ellipse cx="4.2" cy="2.2" rx="0.8" ry="0.5" fill="#b8785e" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M18.4 2.2 Q19.2 1.6 20 2.2" stroke="#ffffff" stroke-width="0.3" fill="none" opacity="0.8"/>
+  <path d="M16.4 4.2 h0.8" stroke="#7fe0a0" stroke-width="0.4"/>
+  <path d="M21.6 5.2 L21.8 3.4" stroke="#4f8a3a" stroke-width="0.3"/><circle cx="21.8" cy="3.2" r="0.6" fill="#8fd47a"/>
+</svg>

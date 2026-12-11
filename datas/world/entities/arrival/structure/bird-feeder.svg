@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 20"><style>
+    @keyframes arvbf_hop{0%,40%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,-0.6px)}60%{transform:translate(0px,0px)}}
+    .arvbf-hop{transform-box:view-box;transform-origin:0 0;animation:arvbf_hop 2.2s ease-in-out infinite}
+    @keyframes arvbf_peck{0%,60%,100%{transform:translate(7.4px,8px) rotate(0deg) translate(-7.4px,-8px)}70%,80%{transform:translate(7.4px,8px) rotate(25deg) translate(-7.4px,-8px)}}
+    .arvbf-peck{transform-box:view-box;transform-origin:0 0;animation:arvbf_peck 1.8s ease-in-out infinite}
+  </style>
+  <!-- 새 모이통: 긴 나무 기둥 위 작은 집 모양 모이통, 씨앗 접시. 박새 한 마리는 모이를 쪼고 한 마리는 지붕에서 콩콩 -->
+  <ellipse cx="5" cy="19.6" rx="2.6" ry="0.4" fill="#3b5a2e" opacity="0.2"/>
+  <rect x="4.4" y="9" width="1.2" height="10.6" rx="0.3" fill="#8a6644" stroke="#5b4636" stroke-width="0.3"/>
+  <!-- 모이통 집 -->
+  <path d="M2 9 L2 5.6 L8 5.6 L8 9 Z" fill="#e8dcc4" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M1 5.8 L5 2.6 L9 5.8 Z" fill="#c0564a" stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round"/>
+  <circle cx="5" cy="7.2" r="0.8" fill="#6e4f36"/>
+  <path d="M1.2 9 L8.8 9 L8.4 9.8 L1.6 9.8 Z" fill="#b48a5a" stroke="#5b4636" stroke-width="0.3"/>
+  <g fill="#e0c88a"><circle cx="3" cy="8.9" r="0.2"/><circle cx="3.6" cy="8.8" r="0.2"/><circle cx="6.8" cy="8.9" r="0.2"/></g>
+  <!-- 박새: 접시 위 · 지붕 위 -->
+  <g class="arvbf-peck"><ellipse cx="7.6" cy="8.2" rx="0.9" ry="0.6" fill="#f2d67a" stroke="#5b4636" stroke-width="0.15"/><circle cx="8.3" cy="7.6" r="0.45" fill="#2f2f33"/><circle cx="8.4" cy="7.7" r="0.18" fill="#fff"/><path d="M8.7 7.6 l0.3 0.1" stroke="#5b4636" stroke-width="0.2"/><path d="M6.8 8.2 l-0.5 0.3" stroke="#6f8096" stroke-width="0.3"/></g>
+  <g class="arvbf-hop"><ellipse cx="4.6" cy="2.6" rx="0.8" ry="0.55" fill="#9fb6c8" stroke="#5b4636" stroke-width="0.15"/><circle cx="4" cy="2.1" r="0.4" fill="#4f6fa0"/><path d="M3.6 2.1 l-0.3 0.1" stroke="#5b4636" stroke-width="0.2"/></g>
+</svg>

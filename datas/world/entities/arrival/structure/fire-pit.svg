@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 12"><style>
+    @keyframes arvfp_flame{0%,100%{transform:translate(8px,8.4px) scale(1,1) translate(-8px,-8.4px)}50%{transform:translate(8px,8.4px) scale(0.9,1.15) translate(-8px,-8.4px)}}
+    .arvfp-flame{transform-box:view-box;transform-origin:0 0;animation:arvfp_flame 0.9s ease-in-out infinite}
+    @keyframes arvfp_spark{0%{transform:translate(0px,0px);opacity:0}20%{opacity:1}100%{transform:translate(0.6px,-4px);opacity:0}}
+    .arvfp-spark{transform-box:view-box;transform-origin:0 0;animation:arvfp_spark 1.8s ease-out infinite}
+    .arvfp-spark2{transform-box:view-box;transform-origin:0 0;animation:arvfp_spark 1.8s ease-out -0.9s infinite}
+  </style>
+  <!-- 호숫가 모닥불 자리: 둥근 돌을 빙 둘러 쌓고 장작을 엇갈려 얹었다. 주황·노랑 불꽃이 일렁이고 불티가 톡톡 오른다.
+       밤이면(night 변수) 둘레에 따뜻한 빛이 번진다 -->
+  <g style="opacity: calc(0.15 + var(--night, 0) * 0.7)"><ellipse cx="8" cy="9" rx="7.8" ry="3" fill="#ffd27a" opacity="0.55"/></g>
+  <ellipse cx="8" cy="11.2" rx="6.4" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 뒤쪽 돌 -->
+  <g fill="#a8a398" stroke="#6f6a62" stroke-width="0.35"><ellipse cx="4" cy="8.2" rx="1.5" ry="1"/><ellipse cx="6.6" cy="7.6" rx="1.5" ry="0.9"/><ellipse cx="9.4" cy="7.6" rx="1.5" ry="0.9"/><ellipse cx="12" cy="8.2" rx="1.5" ry="1"/></g>
+  <!-- 장작 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linecap="round"><path d="M4.6 9.6 L10.8 7.4" stroke="#8a6644" stroke-width="1.1"/><path d="M5.4 7.4 L11.4 9.6" stroke="#7a5a3c" stroke-width="1.1"/></g>
+  <!-- 불꽃 -->
+  <g class="arvfp-flame">
+    <path d="M5.6 8.8 Q5.2 6 7 4.4 Q6.8 6 8 5.4 Q8.2 3.4 9.4 2.4 Q9.4 4.6 10.4 5.6 Q11 7 10.4 8.8 Z" fill="#f08a3c"/>
+    <path d="M6.8 8.8 Q6.6 7 7.8 6 Q8 7 8.8 6.2 Q9.6 7.2 9.4 8.8 Z" fill="#f7d56a"/>
+  </g>
+  <g fill="#ffd27a"><circle class="arvfp-spark" cx="8.6" cy="3.6" r="0.25"/><circle class="arvfp-spark2" cx="7.4" cy="4.4" r="0.22"/></g>
+  <!-- 앞쪽 돌 -->
+  <g fill="#b9b4aa" stroke="#6f6a62" stroke-width="0.35"><ellipse cx="2.8" cy="9.8" rx="1.6" ry="1.1"/><ellipse cx="5.4" cy="10.4" rx="1.6" ry="1"/><ellipse cx="8" cy="10.6" rx="1.6" ry="1"/><ellipse cx="10.6" cy="10.4" rx="1.6" ry="1"/><ellipse cx="13.2" cy="9.8" rx="1.6" ry="1.1"/></g>
+  <g fill="#fff" opacity="0.4"><ellipse cx="2.4" cy="9.4" rx="0.6" ry="0.25"/><ellipse cx="7.6" cy="10.2" rx="0.6" ry="0.25"/><ellipse cx="12.8" cy="9.4" rx="0.6" ry="0.25"/></g>
+</svg>

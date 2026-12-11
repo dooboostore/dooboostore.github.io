@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 22"><style>
+    @keyframes track{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(10deg)}}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+    .t{transform-box:fill-box;transform-origin:50% 90%;animation:track 18s ease-in-out infinite}
+    .l{animation:blink 1.8s linear infinite}
+  </style>
+  <!-- 위성 추적 안테나: 하얀 접시가 하늘을 지나가는 우주선을 따라 천천히 고개를 돌린다. 받침 기둥과 작은 장비 상자, 꼭대기 빨간 불 -->
+  <ellipse cx="10" cy="21.4" rx="7" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="5" y="17.6" width="10" height="3.8" rx="0.6" fill="#dfe3e8"/>
+    <path d="M10 17.6 L10 12" stroke-width="1.2"/>
+    <path d="M10 17.6 L10 12" stroke="#c9cfd6" stroke-width="0.6"/>
+    <g class="t">
+      <path d="M2 6.6 Q10 16 18 6.6 Q10 9.6 2 6.6 Z" fill="#f6f7f8"/>
+      <path d="M4 7.6 Q10 13.6 16 7.6" fill="none" stroke-width="0.3" opacity="0.5"/>
+      <path d="M10 11.6 L10 4.4 M6.4 8 L10 4.4 L13.6 8" fill="none" stroke-width="0.35"/>
+      <circle cx="10" cy="4.2" r="0.7" fill="#c9cfd6"/>
+    </g>
+    <rect x="12.6" y="18.4" width="1.6" height="1.2" rx="0.2" fill="#9fe6ff" stroke-width="0.25"/>
+  </g>
+  <circle cx="10" cy="3.2" r="0.4" fill="#ff5a4a" class="l"/>
+</svg>

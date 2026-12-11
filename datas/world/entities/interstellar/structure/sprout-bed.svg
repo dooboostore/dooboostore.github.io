@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 12"><style>
+    @keyframes sw{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+    .sw{transform-box:fill-box;transform-origin:50% 100%;animation:sw 3s ease-in-out 0s infinite}.sw2{transform-box:fill-box;transform-origin:50% 100%;animation:sw 3s ease-in-out -1.5s infinite}
+  </style>
+  <!-- 첫 텃밭: 낮은 나무 틀에 검은 흙, 줄지어 돋은 새싹들, 반투명 비닐 덮개 고리. 에드먼즈 행성에서 처음 싹튼 지구의 생명 -->
+  <ellipse cx="11" cy="11.4" rx="10" ry="0.5" fill="#5a3a2a" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <rect x="1" y="7" width="20" height="4" rx="0.6" fill="#a8783e"/>
+    <rect x="1.8" y="7.6" width="18.4" height="1.4" rx="0.4" fill="#4a3424"/>
+  </g>
+  <g stroke="#4f8a3a" stroke-width="0.25" stroke-linejoin="round">
+    <g class="sw"><path d="M4 7.8 V6 M4 6.6 Q2.8 5.6 2.8 6.6 Q3.4 7 4 6.6 Z M4 6.2 Q5.2 5.2 5.2 6.2 Q4.6 6.6 4 6.2 Z" fill="#8fd47a"/></g>
+    <g class="sw2"><path d="M8 7.8 V5.4 M8 6.2 Q6.6 5 6.6 6.2 Q7.3 6.6 8 6.2 Z M8 5.7 Q9.4 4.5 9.4 5.7 Q8.7 6.1 8 5.7 Z" fill="#7cc46a"/></g>
+    <g class="sw"><path d="M12 7.8 V6.2 M12 6.8 Q10.9 5.9 10.9 6.8 Q11.4 7.1 12 6.8 Z M12 6.4 Q13.1 5.5 13.1 6.4 Q12.6 6.7 12 6.4 Z" fill="#8fd47a"/></g>
+    <g class="sw2"><path d="M16 7.8 V5.6 M16 6.4 Q14.7 5.3 14.7 6.4 Q15.3 6.8 16 6.4 Z M16 5.9 Q17.3 4.8 17.3 5.9 Q16.7 6.3 16 5.9 Z" fill="#7cc46a"/></g>
+    <g class="sw"><path d="M19 7.8 V6.6 M19 7.1 Q18.2 6.4 18.2 7.1 Q18.6 7.3 19 7.1 Z" fill="#8fd47a"/></g>
+  </g>
+  <path d="M2 7.2 Q6 1.6 11 1.6 Q16 1.6 20 7.2" stroke="#ffffff" stroke-width="0.4" fill="none" opacity="0.8"/>
+  <path d="M6.6 7.2 Q8 3.4 11 3.2 M15.4 7.2 Q14 3.4 11 3.2" stroke="#ffffff" stroke-width="0.3" fill="none" opacity="0.6"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><style>
+    @keyframes arvlp_sway{0%,100%{transform:translate(8px,15px) rotate(-2.5deg) translate(-8px,-15px)}50%{transform:translate(8px,15px) rotate(2.5deg) translate(-8px,-15px)}}
+    .arvlp-sway{transform-box:view-box;transform-origin:0 0;animation:arvlp_sway 3.8s ease-in-out infinite}
+  </style>
+  <!-- 루핀 꽃무리: 몬태나 호숫가에 흔한 들꽃. 손바닥처럼 갈라진 잎 무더기 위로 종 모양 작은 꽃이 층층이 달린 꽃대 넷.
+       꽃 색은 petal 변수(기본 보라)·petal2 변수(기본 분홍) — 배치마다 바꿔 심는다 -->
+  <ellipse cx="8" cy="15.4" rx="5.4" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g class="arvlp-sway">
+    <!-- 꽃대 -->
+    <g stroke="#5e8f52" stroke-width="0.45" stroke-linecap="round"><path d="M4.4 14 L3.8 5.6 M7.4 14 L7.2 2.6 M9.6 14 L10 4.4 M12 14 L12.8 7"/></g>
+    <!-- 층층이 달린 종 모양 꽃 (아래는 크고 위로 갈수록 작게) -->
+    <g fill="var(--petal, #8f7ad6)" stroke="#5b4a8e" stroke-width="0.18">
+      <ellipse cx="3.3" cy="9.6" rx="0.75" ry="0.55"/><ellipse cx="4.4" cy="9" rx="0.75" ry="0.55"/><ellipse cx="3.4" cy="8.2" rx="0.65" ry="0.5"/><ellipse cx="4.3" cy="7.5" rx="0.6" ry="0.45"/><ellipse cx="3.6" cy="6.8" rx="0.5" ry="0.4"/><ellipse cx="3.9" cy="6" rx="0.4" ry="0.35"/>
+      <ellipse cx="6.6" cy="7.8" rx="0.8" ry="0.6"/><ellipse cx="7.8" cy="7.2" rx="0.8" ry="0.6"/><ellipse cx="6.7" cy="6.4" rx="0.7" ry="0.5"/><ellipse cx="7.7" cy="5.6" rx="0.65" ry="0.48"/><ellipse cx="6.9" cy="4.8" rx="0.55" ry="0.42"/><ellipse cx="7.5" cy="4" rx="0.45" ry="0.38"/><ellipse cx="7.2" cy="3.2" rx="0.35" ry="0.32"/>
+    </g>
+    <g fill="var(--petal2, #e78fb8)" stroke="#9a4f74" stroke-width="0.18">
+      <ellipse cx="9.4" cy="9.4" rx="0.75" ry="0.55"/><ellipse cx="10.5" cy="8.8" rx="0.75" ry="0.55"/><ellipse cx="9.5" cy="8" rx="0.65" ry="0.5"/><ellipse cx="10.4" cy="7.2" rx="0.6" ry="0.45"/><ellipse cx="9.7" cy="6.4" rx="0.5" ry="0.4"/><ellipse cx="10.1" cy="5.6" rx="0.42" ry="0.36"/><ellipse cx="9.9" cy="4.9" rx="0.34" ry="0.3"/>
+    </g>
+    <g fill="var(--petal, #8f7ad6)" stroke="#5b4a8e" stroke-width="0.18">
+      <ellipse cx="12" cy="11" rx="0.7" ry="0.5"/><ellipse cx="13" cy="10.4" rx="0.7" ry="0.5"/><ellipse cx="12.2" cy="9.6" rx="0.6" ry="0.45"/><ellipse cx="13" cy="8.9" rx="0.5" ry="0.4"/><ellipse cx="12.6" cy="8.1" rx="0.42" ry="0.35"/><ellipse cx="12.8" cy="7.4" rx="0.32" ry="0.3"/>
+    </g>
+    <!-- 꽃잎 끝 흰 점 (빛) -->
+    <g fill="#fff" opacity="0.6"><circle cx="3.5" cy="9.4" r="0.18"/><circle cx="6.8" cy="7.6" r="0.2"/><circle cx="9.6" cy="9.2" r="0.18"/><circle cx="12.2" cy="10.8" r="0.16"/></g>
+  </g>
+  <!-- 손바닥 모양 잎 무더기 -->
+  <g fill="#7fb36a" stroke="#4f7f46" stroke-width="0.3" stroke-linejoin="round">
+    <path d="M2 14.6 Q2.4 11.8 4.6 12.4 Q5.4 10.8 7 11.6 Q8.4 10.4 9.6 11.6 Q11.4 10.6 12.2 12.2 Q14.4 11.8 14.2 14.6 Q8 15.6 2 14.6 Z"/>
+  </g>
+  <g fill="none" stroke="#5e8f52" stroke-width="0.25" stroke-linecap="round"><path d="M4.6 12.6 L5.2 14.4 M7 11.8 L7.4 14.4 M9.6 11.8 L9.4 14.4 M12.2 12.4 L11.6 14.4"/></g>
+  <g fill="#a2d18c" opacity="0.7"><ellipse cx="5.6" cy="12.6" rx="0.8" ry="0.35"/><ellipse cx="10.6" cy="12" rx="0.8" ry="0.35"/></g>
+</svg>

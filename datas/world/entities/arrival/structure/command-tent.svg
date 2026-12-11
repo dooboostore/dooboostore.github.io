@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 30"><style>
+    @keyframes arvct_flag{0%,100%{transform:translate(40px,3px) skewY(0deg) translate(-40px,-3px)}50%{transform:translate(40px,3px) skewY(-6deg) translate(-40px,-3px)}}
+    .arvct-flag{transform-box:view-box;transform-origin:0 0;animation:arvct_flag 2.6s ease-in-out infinite}
+    @keyframes arvct_screen{0%,100%{opacity:0.7}50%{opacity:1}}
+    .arvct-screen{animation:arvct_screen 2.2s ease-in-out infinite}
+  </style>
+  <!-- 지휘 천막: 둥근 지붕의 큰 국방색 천막, 걷어 올린 입구 너머로 지도 탁자와 모니터 불빛, 비닐 창 셋,
+       줄로 당겨 고정한 말뚝, 옆에 꽂은 깃대와 성조기. 웨버 대령이 회의를 여는 곳 -->
+  <ellipse cx="24" cy="28.6" rx="22" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 고정 줄 · 말뚝 -->
+  <g stroke="#7a6a50" stroke-width="0.3" stroke-linecap="round"><path d="M4 14 L0.8 27.6 M44 14 L47.2 27.6 M12 8 L6 27.8 M36 8 L42 27.8"/></g>
+  <g fill="#6b5a40"><rect x="0.4" y="27.2" width="0.8" height="0.9" rx="0.2"/><rect x="46.8" y="27.2" width="0.8" height="0.9" rx="0.2"/><rect x="5.6" y="27.4" width="0.8" height="0.8" rx="0.2"/><rect x="41.6" y="27.4" width="0.8" height="0.8" rx="0.2"/></g>
+  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 천막 몸체: 둥근 반원통 -->
+    <path d="M3 28 L3 15 Q3 5.6 24 5.4 Q45 5.6 45 15 L45 28 Z" fill="#7f8a5c"/>
+    <!-- 지붕 겹 (덧씌운 플라이) -->
+    <path d="M2 16 Q2 4.2 24 4 Q46 4.2 46 16 Q40 12.4 24 12.2 Q8 12.4 2 16 Z" fill="#6e7a4e"/>
+  </g>
+  <!-- 천 이음선 · 빛 -->
+  <g stroke="#66714a" stroke-width="0.35" fill="none" opacity="0.8"><path d="M14 6.2 Q12.6 16 13 28 M34 6.2 Q35.4 16 35 28"/></g>
+  <path d="M8 8.6 Q16 5.4 26 5.4" stroke="#e8edd8" stroke-width="0.8" opacity="0.3" fill="none" stroke-linecap="round"/>
+  <!-- 비닐 창 (안쪽 따뜻한 불빛) -->
+  <g stroke="#5b4636" stroke-width="0.4"><rect x="5.6" y="16" width="5.4" height="3.6" rx="0.5" fill="#f9e6b0"/><rect x="37" y="16" width="5.4" height="3.6" rx="0.5" fill="#f9e6b0"/></g>
+  <path d="M8.3 16 L8.3 19.6 M39.7 16 L39.7 19.6" stroke="#c9b47a" stroke-width="0.3"/>
+  <!-- 입구: 말아 올린 문 자락 -->
+  <path d="M17 28 L17.4 15.6 Q24 13.4 30.6 15.6 L31 28 Z" fill="#3d3a2e" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/>
+  <path d="M16.6 15.2 Q24 12.6 31.4 15.2 Q31 16.6 30 16.4 Q24 14.4 18 16.4 Q17 16.6 16.6 15.2 Z" fill="#6e7a4e" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+  <!-- 안쪽: 지도 탁자 · 모니터 둘 · 의자 -->
+  <rect class="arvct-screen" x="19.6" y="17.6" width="3.4" height="2.4" rx="0.3" fill="#8fd4f2"/>
+  <rect class="arvct-screen" x="24.8" y="17.6" width="3.4" height="2.4" rx="0.3" fill="#a8f0c4"/>
+  <path d="M20.2 18.4 h2 M20.2 19.2 h1.3 M25.4 19.4 l0.8 -0.8 l0.7 0.5 l0.9 -0.9" stroke="#2f5a72" stroke-width="0.2" fill="none"/>
+  <path d="M18.6 23.6 L29.4 23.6 L28.6 25 L19.4 25 Z" fill="#c9a874" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+  <rect x="20.4" y="22.6" width="6.4" height="1.2" rx="0.2" fill="#e9e1c6"/>
+  <path d="M21 23 q1.4 -0.4 2.4 0.2 q1 0.5 2.6 -0.1" stroke="#6f93c4" stroke-width="0.2" fill="none"/>
+  <path d="M19.6 25 L19.6 28 M28.4 25 L28.4 28" stroke="#8a6a44" stroke-width="0.4"/>
+  <!-- 입구 앞 나무 깔판 -->
+  <path d="M16 28 L32 28 L31.4 29 L16.6 29 Z" fill="#b48a5a" stroke="#5b4636" stroke-width="0.3"/>
+  <!-- 깃대 · 성조기 -->
+  <path d="M40 3 L40 28" stroke="#8a8f96" stroke-width="0.45" stroke-linecap="round"/>
+  <circle cx="40" cy="2.8" r="0.45" fill="#e8c25a"/>
+  <g class="arvct-flag">
+    <rect x="40.2" y="3.2" width="6" height="3.8" fill="#f4f1ea" stroke="#5b4636" stroke-width="0.25"/>
+    <path d="M40.2 3.8 h6 M40.2 5 h6 M40.2 6.2 h6" stroke="#c0463c" stroke-width="0.55"/>
+    <rect x="40.2" y="3.2" width="2.6" height="2.1" fill="#4f6fa0"/>
+    <g fill="#fff"><circle cx="40.8" cy="3.8" r="0.15"/><circle cx="41.6" cy="3.8" r="0.15"/><circle cx="42.3" cy="3.8" r="0.15"/><circle cx="41.2" cy="4.6" r="0.15"/><circle cx="42" cy="4.6" r="0.15"/></g>
+  </g>
+</svg>

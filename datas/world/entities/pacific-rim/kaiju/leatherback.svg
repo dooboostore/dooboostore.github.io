@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 30"><style>
+    @keyframes lb-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(0.5px)}}
+    @keyframes lb-emp{0%,100%{opacity:0.5}50%{opacity:1}}
+    @keyframes lb-spark{0%,100%{opacity:0}45%,55%{opacity:1}}
+    .lb-bob{animation:lb-bob 3.6s ease-in-out infinite}
+    .lb-emp{animation:lb-emp 2s ease-in-out infinite}
+    .lb-spark{animation:lb-spark 2s linear infinite}
+  </style>
+  <!-- 레더백 (카테고리 4): 고릴라처럼 등이 굽은 커다란 카이주. 바다에 몸을 담그고 굵은 두 팔로 물을 짚고 있다.
+       짙은 청록 가죽, 등에 매단 둥근 전자기 주머니(EMP 기관)가 파랗게 맥박치고 작은 번개가 튄다. 작은 눈이 순하게 반짝 (오른쪽을 향함) -->
+  <ellipse cx="24" cy="25" rx="20" ry="3" fill="#2a6a8a" opacity="0.25"/>
+  <g class="lb-bob">
+    <g stroke="#1e3430" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 굽은 등 몸통 -->
+      <path d="M8 24 Q8 12 20 9.6 Q30 8.6 34 14 Q36 18 36 24 Z" fill="#3e6a64"/>
+      <!-- 등의 EMP 주머니 -->
+      <path d="M13 13.6 Q13.4 7.6 19 7.4 Q24.4 7.6 24.6 12.6 Q24 15.6 18.8 15.8 Q13.4 15.8 13 13.6 Z" fill="#2e5a8a"/>
+      <!-- 굵은 팔 (물을 짚음) -->
+      <path d="M29 15.4 Q33 14.6 36.4 17.6 Q38.4 20.6 38 24.4 L33.6 24.4 Q33.4 21 31.4 19.6 Z" fill="#4a7a72"/>
+      <path d="M10.4 16 Q7 16.4 5.6 19.6 Q5 22 5.4 24.4 L9.4 24.4 Q9.6 21.4 11.2 20 Z" fill="#4a7a72"/>
+      <!-- 머리 (몸 앞쪽에 낮게) -->
+      <path d="M30.6 12.6 Q32 9.4 36 9.6 Q40 10 40.4 13.6 Q40.6 16.6 37.4 17.6 Q33.4 18 31.6 16.4 Q30.2 15 30.6 12.6 Z" fill="#4a7a72"/>
+    </g>
+    <!-- EMP 빛 · 번개 -->
+    <path d="M14.6 12.8 Q15 9 19 8.8 Q23 9 23.2 12.4 Q22.6 14.4 18.8 14.6 Q15 14.4 14.6 12.8 Z" fill="#5fe0ff" class="lb-emp"/>
+    <path d="M16.4 11.6 Q18 10.2 19.6 11.6 Q21.2 13 22.4 11.4" stroke="#e8fbff" stroke-width="0.4" fill="none" stroke-linecap="round" class="lb-emp"/>
+    <path d="M17 7.4 L16.2 5.8 L17.4 6.2 L16.8 4.6 M21.6 7.6 L22.8 6.2 L21.8 6.2 L22.8 4.8" stroke="#9ff4ff" stroke-width="0.4" fill="none" stroke-linecap="round" stroke-linejoin="round" class="lb-spark"/>
+    <!-- 가죽 주름 · 등 혹 -->
+    <path d="M10.6 20 Q16 18 22 19 M12.6 22.6 Q20 21 28 22" stroke="#2e5650" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+    <path d="M26 11.2 Q27.4 10.2 28.6 11.6 M27.6 13 Q29 12.2 30 13.4" stroke="#2e5650" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+    <path d="M33.8 22.8 L34.2 24 M35.4 22.6 L35.8 24 M37 22.8 L37.2 24 M6.4 22.8 L6.2 24 M7.8 22.6 L7.6 24" stroke="#1e3430" stroke-width="0.4" stroke-linecap="round"/>
+    <!-- 얼굴: 작은 눈 · 넓은 코 · 순한 입 -->
+    <circle cx="36.6" cy="12.6" r="0.8" fill="#1e2a2a"/>
+    <circle cx="36.6" cy="12.6" r="0.5" fill="#9ff4ff"/>
+    <circle cx="36.8" cy="12.4" r="0.18" fill="#fff"/>
+    <path d="M38.6 14 Q39.6 14.2 39.8 14.8" stroke="#1e3430" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+    <path d="M34.6 15.8 Q37 16.6 39.2 15.6" stroke="#1e3430" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+    <path d="M33.6 11 Q35.6 9.8 37.6 10.6" stroke="#1e3430" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <path d="M0 24 Q4 22.8 8 24 Q12 25.2 16 24 Q20 22.8 24 24 Q28 25.2 32 24 Q36 22.8 40 24 Q44 25.2 48 24 L48 30 L0 30 Z" fill="#5fa8d0"/>
+  <path d="M3 25.4 Q7 24.4 11 25.4 M30 25.6 Q34 24.6 38 25.6 M4 22.6 Q5.6 21.8 7.2 22.6 M36 22.6 Q37.6 21.8 39.2 22.6" stroke="#e8f8ff" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <path d="M14 27 Q17 26.2 20 27 M40 27 Q43 26.2 46 27" stroke="#9fd0ea" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+</svg>

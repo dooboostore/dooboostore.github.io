@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <style>
+    @keyframes bub { 0% { transform: translate(0, 0); opacity: 0; } 30% { opacity: 1; } 100% { transform: translate(0.2px, -1.6px); opacity: 0; } }
+    .b1 { animation: bub 1.6s ease-out infinite; }
+    .b2 { animation: bub 1.6s ease-out 0.8s infinite; }
+  </style>
+  <!-- 알렉스 포겔 (화학자, 독일): 이마가 살짝 넓은 짧은 연갈색 머리와 짧게 다듬은 턱수염, 키가 크고 마른 몸, 연회색 실험복 위 독일 국기 패치, 손에 보글보글 초록 플라스크 -->
+  <ellipse cx="6" cy="17.5" rx="3.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.2 17.3 L4.3 14.2 L5.7 14.2 L5.6 17.3 Z M6.4 17.3 L6.3 14.2 L7.7 14.2 L7.8 17.3 Z" fill="#4a5262"/>
+    <rect x="3.6" y="16.6" width="2.2" height="1" rx="0.5" fill="#3d3530"/><rect x="6.2" y="16.6" width="2.2" height="1" rx="0.5" fill="#3d3530"/>
+    <!-- 실험복: 길게 내려온 옷자락 -->
+    <path d="M3.4 15.4 C3 12 3.9 10.2 6 10.2 C8.1 10.2 9 12 8.6 15.4 L7.2 15.4 L6 13 L4.8 15.4 Z" fill="#e8e9ec"/>
+    <path d="M5 10.4 L6 12.6 L7 10.4" fill="#40597d" stroke-width="0.35"/>
+    <!-- 왼팔 -->
+    <path d="M3.5 11.1 C2.6 11.8 2.4 12.9 2.7 13.9" fill="none" stroke-width="1.5"/><path d="M3.5 11.1 C2.6 11.8 2.4 12.9 2.7 13.9" fill="none" stroke="#e8e9ec" stroke-width="0.8"/>
+    <circle cx="2.8" cy="14.1" r="0.62" fill="#f4d9c4"/>
+  </g>
+  <!-- 독일 국기 패치 · 펜 -->
+  <rect x="7.1" y="11.4" width="1.1" height="0.75" rx="0.1" fill="#2a2421" stroke="#5b4636" stroke-width="0.12"/><rect x="7.1" y="11.65" width="1.1" height="0.25" fill="#d64a3a"/><rect x="7.1" y="11.9" width="1.1" height="0.25" fill="#f2c14e"/>
+  <path d="M4.3 11.4 L4.3 12.4" stroke="#3f6fb8" stroke-width="0.3" stroke-linecap="round"/>
+  <!-- 머리 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <circle cx="6" cy="6" r="4.4" fill="#f4d9c4"/>
+    <path d="M1.6 6.2 A4.6 4.6 0 1 1 10.4 6.2 C10.1 4.8 9.4 4 8.6 3.9 Q7.4 3.2 6 3.5 Q4.6 3.2 3.4 3.9 C2.6 4 1.9 4.8 1.6 6.2 Z" fill="#a8835e"/>
+    <!-- 턱수염 -->
+    <path d="M2.3 7.2 Q2.6 10.8 6 10.9 Q9.4 10.8 9.7 7.2 Q9 8.8 8 8.8 Q7 9.8 6 9.8 Q5 9.8 4 8.8 Q3 8.8 2.3 7.2 Z" fill="#a8835e"/>
+  </g>
+  <path d="M4.1 5.6 L5.2 5.6 M6.8 5.6 L7.9 5.6" stroke="#7a5a3c" stroke-width="0.4" stroke-linecap="round"/>
+  <g fill="#3d2b22"><ellipse cx="4.7" cy="6.8" rx="0.4" ry="0.55"/><ellipse cx="7.3" cy="6.8" rx="0.4" ry="0.55"/></g>
+  <g fill="#fff"><circle cx="4.83" cy="6.6" r="0.14"/><circle cx="7.43" cy="6.6" r="0.14"/></g>
+  <g fill="#f4a08a" opacity="0.55"><ellipse cx="3.5" cy="7.8" rx="0.55" ry="0.33"/><ellipse cx="8.5" cy="7.8" rx="0.55" ry="0.33"/></g>
+  <path d="M5.3 8.9 Q6 9.4 6.7 8.9" stroke="#8a4f3f" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 오른팔: 플라스크를 눈높이로 -->
+    <path d="M8.5 11.1 C9.5 11.2 10.2 10.7 10.4 10" fill="none" stroke-width="1.5"/><path d="M8.5 11.1 C9.5 11.2 10.2 10.7 10.4 10" fill="none" stroke="#e8e9ec" stroke-width="0.8"/>
+    <path transform="translate(0.4 0)" d="M9.6 7.2 L9.6 8 L8.9 9.6 Q8.8 10.2 9.4 10.2 L10.8 10.2 Q11.4 10.2 11.3 9.6 L10.6 8 L10.6 7.2 Z" fill="#eaf6ff"/>
+    <path transform="translate(0.4 0)" d="M9.15 9.1 L11.05 9.1 L11.3 9.6 Q11.4 10.2 10.8 10.2 L9.4 10.2 Q8.8 10.2 8.9 9.6 Z" fill="#8fe08a" stroke="none"/>
+    <circle cx="10.5" cy="10.1" r="0.6" fill="#f4d9c4"/>
+  </g>
+  <g fill="#c6f5c0"><circle class="b1" cx="10.4" cy="8.9" r="0.22"/><circle class="b2" cx="10.9" cy="9" r="0.17"/></g>
+</svg>

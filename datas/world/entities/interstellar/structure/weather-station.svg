@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 24"><style>
+    @keyframes sp{from{transform:translate(7px,3.6px) rotate(0deg) translate(-7px,-3.6px)}to{transform:translate(7px,3.6px) rotate(360deg) translate(-7px,-3.6px)}}
+    .sp{transform-box:view-box;transform-origin:0 0;animation:sp 1.6s linear 0s infinite}
+    @keyframes bl{0%,100%{opacity:1}50%{opacity:0.25}}
+    .bl{animation:bl 1.4s ease-in-out 0s infinite}
+  </style>
+  <!-- 기상 측정기: 가는 기둥 꼭대기에 빙글 도는 컵 풍속계, 바람 방향 깃, 가운데 하얀 측정 상자와 깜빡이는 불빛 -->
+  <ellipse cx="7" cy="23.4" rx="4" ry="0.6" fill="#5a3a2a" opacity="0.22"/>
+  <path d="M7 4 V23" stroke="#5b4636" stroke-width="0.9" stroke-linecap="round"/>
+  <path d="M7 4 V23" stroke="#d6d9de" stroke-width="0.45" stroke-linecap="round"/>
+  <path d="M4.4 23 L7 19 L9.6 23" stroke="#5b4636" stroke-width="0.45" fill="none"/>
+  <g class="sp" stroke="#5b4636" stroke-width="0.35">
+    <path d="M7 3.6 H11 M7 3.6 H3 M7 3.6 V0.6" fill="none"/>
+    <circle cx="11" cy="3.6" r="0.9" fill="#f08a3c"/><circle cx="3" cy="3.6" r="0.9" fill="#f08a3c"/><circle cx="7" cy="0.8" r="0.8" fill="#f08a3c"/>
+  </g>
+  <path d="M7 8 L11.6 8 L12 7 L12.4 9 L11.6 9 Z" fill="#3d6cb4" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+  <rect x="4.6" y="12" width="4.8" height="4.4" rx="0.6" fill="#f4f3ee" stroke="#5b4636" stroke-width="0.4"/>
+  <path d="M5.2 13.2 h3.6 M5.2 14.4 h3.6 M5.2 15.6 h3.6" stroke="#c9cdd2" stroke-width="0.4"/>
+  <circle cx="8.6" cy="12.8" r="0.35" fill="#7fd6a0" class="bl"/>
+</svg>

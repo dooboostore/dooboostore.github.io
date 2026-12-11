@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.2px)}}
+    .br{transform-box:view-box;transform-origin:0 0;animation:br 3.2s ease-in-out 0s infinite}
+    @keyframes st{0%{opacity:0;transform:translate(0px,0px)}40%{opacity:0.85}100%{opacity:0;transform:translate(0.3px,-1.4px)}}
+    .st{transform-box:view-box;transform-origin:0 0;animation:st 2.4s ease-out 0s infinite}.st2{transform-box:view-box;transform-origin:0 0;animation:st 2.4s ease-out -1.2s infinite}
+  </style>
+  <!-- 도널드 할아버지 (쿠퍼의 장인): 숱이 적어 뒤로 넘긴 흰 머리, 네모난 뿔테 안경, 덥수룩한 흰 눈썹, 빨강·검정 체크 셔츠 위 올리브색 패딩 조끼, 볼록한 배와 카키 바지. 김이 오르는 커피 머그를 들고 현관에서 쉰다 -->
+  <ellipse cx="8" cy="23.4" rx="4.4" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.6 17.8 L5.5 21.4 L7.6 21.4 L7.7 17.8 Z" fill="#b8a27a"/>
+    <path d="M10.4 17.8 L10.5 21.4 L8.4 21.4 L8.3 17.8 Z" fill="#b8a27a"/>
+    <path d="M5.1 21.1 Q4.8 23.4 5.8 23.4 L7.9 23.4 Q8 22.4 7.8 21.1 Z" fill="#5a3a2a"/>
+    <path d="M10.9 21.1 Q11.2 23.4 10.2 23.4 L8.1 23.4 Q8 22.4 8.2 21.1 Z" fill="#5a3a2a"/>
+  </g>
+  <g class="br">
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 체크 셔츠 (볼록한 배) -->
+      <path d="M4.6 11.8 Q8 10.8 11.4 11.8 Q12.2 15 11.4 18.1 Q8 18.7 4.6 18.1 Q3.8 15 4.6 11.8 Z" fill="#a8343a"/>
+    </g>
+    <g stroke="#2a2224" stroke-width="0.4" opacity="0.55"><path d="M7.2 11.2 V18.5 M8.8 11.2 V18.5 M4.4 14 H11.6 M4.3 16.4 H11.7"/></g>
+    <!-- 올리브 패딩 조끼 (앞이 열림) -->
+    <path d="M4.6 11.8 Q5.6 11.2 6.8 11.1 L6.6 18.3 Q5.4 18.4 4.6 18.1 Q3.8 15 4.6 11.8 Z M11.4 11.8 Q10.4 11.2 9.2 11.1 L9.4 18.3 Q10.6 18.4 11.4 18.1 Q12.2 15 11.4 11.8 Z" fill="#7a7a46" stroke="#5b4636" stroke-width="0.38" stroke-linejoin="round"/>
+    <path d="M4.2 13.8 H6.7 M4 15.9 H6.6 M11.8 13.8 H9.3 M12 15.9 H9.4" stroke="#5e5e34" stroke-width="0.3"/>
+    <path d="M4.6 17.6 Q8 18.2 11.4 17.6" stroke="#5a4030" stroke-width="0.55" fill="none"/>
+    <!-- 왼팔: 내려놓은 팔 -->
+    <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M4.6 12.1 Q3.4 13.8 3.6 16.2" stroke-width="1.6"/>
+      <path d="M4.6 12.1 Q3.4 13.8 3.6 16.2" stroke="#a8343a" stroke-width="0.85"/>
+    </g>
+    <circle cx="3.65" cy="16.5" r="0.58" fill="#efcfb3" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 오른팔: 커피 머그 -->
+    <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M11.4 12.1 Q12.7 13.2 12.4 14.8 Q12 15.3 11.4 15.2" stroke-width="1.6"/>
+      <path d="M11.4 12.1 Q12.7 13.2 12.4 14.8 Q12 15.3 11.4 15.2" stroke="#a8343a" stroke-width="0.85"/>
+    </g>
+    <path d="M10.1 13.9 L11.9 13.9 L11.8 15.7 Q11 16 10.2 15.7 Z" fill="#e8e2d0" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M11.9 14.3 Q12.6 14.4 12.5 15 Q12.4 15.4 11.8 15.3" stroke="#5b4636" stroke-width="0.25" fill="none"/>
+    <path d="M10.3 14.6 h1.4" stroke="#3d6cb4" stroke-width="0.3"/>
+    <circle cx="11.2" cy="15.3" r="0.55" fill="#efcfb3" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M10.7 13.6 q-0.3 -0.4 0 -0.8" stroke="#ffffff" stroke-width="0.28" fill="none" stroke-linecap="round" class="st"/>
+    <path d="M11.3 13.6 q-0.3 -0.4 0 -0.8" stroke="#ffffff" stroke-width="0.28" fill="none" stroke-linecap="round" class="st2"/>
+    <rect x="7.3" y="9.7" width="1.4" height="1.4" rx="0.45" fill="#e2bea0" stroke="#5b4636" stroke-width="0.32"/>
+    <g transform="translate(0 -0.5)">
+      <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+        <circle cx="3.75" cy="7.5" r="0.78" fill="#efcfb3"/><circle cx="12.25" cy="7.5" r="0.78" fill="#efcfb3"/>
+        <circle cx="8" cy="6.6" r="4.3" fill="#efcfb3"/>
+        <!-- 뒤로 넘긴 숱 적은 흰 머리 (이마가 넓게) -->
+        <path d="M3.8 6.8 C3.4 3.8 5.4 1.9 8 1.9 C10.6 1.9 12.6 3.8 12.2 6.8 Q11.8 4.6 10.4 4 Q8 3.3 5.6 4 Q4.2 4.6 3.8 6.8 Z" fill="#ecebe8"/>
+      </g>
+      <path d="M5.4 3.6 Q6.6 2.6 8 2.5 Q9.4 2.6 10.6 3.6" stroke="#cfcbc4" stroke-width="0.22" fill="none" stroke-linecap="round"/>
+      <path d="M6.2 4.8 Q8 4.4 9.8 4.8" stroke="#d6b494" stroke-width="0.18" fill="none" stroke-linecap="round"/>
+      <!-- 덥수룩한 흰 눈썹 -->
+      <path d="M5 6 Q5.9 5.4 6.9 5.9 M9.1 5.9 Q10.1 5.4 11 6" stroke="#f6f4f0" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+      <path d="M5 6 Q5.9 5.4 6.9 5.9 M9.1 5.9 Q10.1 5.4 11 6" stroke="#8a7a6a" stroke-width="0.15" fill="none" stroke-linecap="round"/>
+      <!-- 네모 뿔테 안경 -->
+      <g fill="#e8f4fa" fill-opacity="0.3" stroke="#3a2c26" stroke-width="0.38"><rect x="4.9" y="6.7" width="2.3" height="1.6" rx="0.4"/><rect x="8.8" y="6.7" width="2.3" height="1.6" rx="0.4"/></g>
+      <path d="M7.2 7.3 Q8 7 8.8 7.3" stroke="#3a2c26" stroke-width="0.3" fill="none"/>
+      <ellipse cx="6.05" cy="7.55" rx="0.36" ry="0.46" fill="#3a2a20"/><ellipse cx="9.95" cy="7.55" rx="0.36" ry="0.46" fill="#3a2a20"/>
+      <circle cx="6.17" cy="7.4" r="0.13" fill="#fff"/><circle cx="10.07" cy="7.4" r="0.13" fill="#fff"/>
+      <!-- 큰 코 · 너털웃음 -->
+      <path d="M8 8.2 Q8.9 9 8 9.4 Q7.6 9.4 7.5 9.1" stroke="#c09878" stroke-width="0.32" fill="#e8c2a2" stroke-linecap="round"/>
+      <path d="M6.6 9.2 Q6.3 9.8 6.7 10.3 M9.4 9.2 Q9.7 9.8 9.3 10.3" stroke="#c9a888" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+      <path d="M6.9 10 Q8 10.9 9.1 10 Z" fill="#b8504a" stroke="#8a4f3f" stroke-width="0.25" stroke-linejoin="round"/>
+      <g fill="#f0907a" opacity="0.45"><ellipse cx="5" cy="9.1" rx="0.7" ry="0.38"/><ellipse cx="11" cy="9.1" rx="0.7" ry="0.38"/></g>
+    </g>
+  </g>
+</svg>

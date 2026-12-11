@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 30"><style>
+    @keyframes bl{0%,100%{opacity:1}50%{opacity:0.25}}
+    .bl{animation:bl 2s ease-in-out 0s infinite}
+  </style>
+  <!-- NASA 비밀 기지 입구: 풀 덮인 언덕을 파고든 콘크리트 벽에 둥근 방폭문, 위엔 경고등과 작은 NASA 표지판. 세상이 잊은 줄 알았던 NASA 가 여기 숨어 있었다 -->
+  <ellipse cx="22" cy="29.2" rx="21" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 언덕 -->
+    <path d="M1 28.6 Q4 12 14 8 Q22 4.8 30 8 Q40 12 43 28.6 Z" fill="#9ab86a"/>
+    <!-- 콘크리트 벽 -->
+    <path d="M9 28.6 L10 14 L34 14 L35 28.6 Z" fill="#c9c6bc"/>
+    <!-- 둥근 방폭문 -->
+    <circle cx="22" cy="21.6" r="6.4" fill="#8a9098"/>
+    <circle cx="22" cy="21.6" r="4.6" fill="#a9b0b7"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.4"><path d="M22 17 V26.2 M17.4 21.6 H26.6 M18.8 18.4 L25.2 24.8 M25.2 18.4 L18.8 24.8"/></g>
+  <circle cx="22" cy="21.6" r="1.4" fill="#e8c13a" stroke="#5b4636" stroke-width="0.35"/>
+  <g stroke="#e8c13a" stroke-width="0.9"><path d="M11 27.4 l1.6 -1.6 M13.4 27.4 l1.6 -1.6 M29 27.4 l1.6 -1.6 M31.4 27.4 l1.6 -1.6"/></g>
+  <path d="M10 14.2 H34" stroke="#a9a69c" stroke-width="0.6"/>
+  <!-- 표지판 · 경고등 -->
+  <rect x="17.6" y="10.6" width="8.8" height="2.6" rx="0.4" fill="#f6f6f4" stroke="#5b4636" stroke-width="0.35"/>
+  <circle cx="19.4" cy="11.9" r="0.9" fill="#3d6cb4"/><path d="M18.7 12.1 Q19.4 11.5 20.1 11.8" stroke="#d9573f" stroke-width="0.25" fill="none"/>
+  <path d="M21 11.9 h4.6" stroke="#9aa1a8" stroke-width="0.4"/>
+  <circle cx="12" cy="13" r="0.8" fill="#ff7a4a" stroke="#5b4636" stroke-width="0.25" class="bl"/>
+  <circle cx="32" cy="13" r="0.8" fill="#ff7a4a" stroke="#5b4636" stroke-width="0.25" class="bl"/>
+  <!-- 언덕 풀 -->
+  <path d="M5 20 l0.6 -1.4 l0.6 1.4 M37 19 l0.6 -1.4 l0.6 1.4 M15 9.6 l0.5 -1.2 l0.5 1.2 M28 9.4 l0.5 -1.2 l0.5 1.2" stroke="#5a7a3a" stroke-width="0.35" fill="none"/>
+</svg>

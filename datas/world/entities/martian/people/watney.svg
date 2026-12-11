@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <style>
+    @keyframes bob { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(0, -0.3px); } }
+    @keyframes toss { 0%, 100% { transform: translate(0, 0) rotate(0deg); } 45% { transform: translate(0, -2.2px) rotate(160deg); } 55% { transform: translate(0, -2.2px) rotate(200deg); } }
+    .bob { animation: bob 1.4s ease-in-out infinite; }
+    .toss { transform-box: fill-box; transform-origin: center; animation: toss 2.4s ease-in-out infinite; }
+  </style>
+  <!-- 마크 와트니 (허브 안 평상복): 짧은 갈색 머리에 덥수룩한 수염 자국, 남색 NASA 작업복(아레스 3 임무 패치·이름표), 한 손엔 직접 키운 감자를 통통 던지며 씩 웃는다 -->
+  <ellipse cx="6" cy="17.5" rx="3.4" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g class="bob">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4 17.3 L4.1 14.6 L5.7 14.6 L5.6 17.3 Z M6.4 17.3 L6.3 14.6 L7.9 14.6 L8 17.3 Z" fill="#33496e"/>
+      <rect x="3.4" y="16.6" width="2.4" height="1" rx="0.5" fill="#4a3f38"/><rect x="6.2" y="16.6" width="2.4" height="1" rx="0.5" fill="#4a3f38"/>
+      <path d="M3.2 14.8 C2.9 12 3.8 10.4 6 10.4 C8.2 10.4 9.1 12 8.8 14.8 Q6 15.5 3.2 14.8 Z" fill="#3f5e8c"/>
+      <rect x="3.1" y="13.6" width="5.8" height="0.8" rx="0.3" fill="#2f4566"/>
+      <!-- 왼팔: 허리에 손 -->
+      <path d="M3.4 11.2 C2.4 11.8 2.2 12.8 2.6 13.6" fill="none" stroke-width="1.5"/><path d="M3.4 11.2 C2.4 11.8 2.2 12.8 2.6 13.6" fill="none" stroke="#3f5e8c" stroke-width="0.8"/>
+      <circle cx="2.8" cy="13.8" r="0.65" fill="#f1cfb2"/>
+      <!-- 오른팔: 앞으로 내밀어 감자를 받는 손 -->
+      <path d="M8.6 11.2 C9.6 11.6 10.1 12.2 10.2 12.9" fill="none" stroke-width="1.5"/><path d="M8.6 11.2 C9.6 11.6 10.1 12.2 10.2 12.9" fill="none" stroke="#3f5e8c" stroke-width="0.8"/>
+      <circle cx="10.2" cy="13.2" r="0.65" fill="#f1cfb2"/>
+    </g>
+    <!-- 감자 (눈 몇 개, 흙 묻은 갈색) -->
+    <g class="toss">
+      <ellipse cx="10.2" cy="11.6" rx="0.95" ry="0.72" fill="#c49a62" stroke="#5b4636" stroke-width="0.35"/>
+      <g fill="#8a6a40"><circle cx="9.8" cy="11.4" r="0.12"/><circle cx="10.5" cy="11.8" r="0.12"/><circle cx="10.4" cy="11.3" r="0.1"/></g>
+    </g>
+    <!-- 이름표 · 아레스 3 패치 · 지퍼 -->
+    <path d="M6 10.6 L6 13.4" stroke="#2f4566" stroke-width="0.35"/>
+    <circle cx="4.5" cy="11.7" r="0.72" fill="#f08a3c" stroke="#5b4636" stroke-width="0.25"/><path d="M4.15 11.95 L4.5 11.35 L4.85 11.95" stroke="#fff" stroke-width="0.22" fill="none" stroke-linejoin="round"/>
+    <rect x="6.6" y="11.3" width="1.6" height="0.6" rx="0.15" fill="#f4efe4" stroke="#5b4636" stroke-width="0.18"/>
+    <!-- 머리 -->
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+      <circle cx="6" cy="6.2" r="4.7" fill="#f1cfb2"/>
+      <!-- 수염 자국: 턱을 따라 살짝 짙게 -->
+      <path d="M2.3 7.8 Q2.9 10.6 6 10.8 Q9.1 10.6 9.7 7.8 Q8.6 9.6 6 9.7 Q3.4 9.6 2.3 7.8 Z" fill="#a37a5c" fill-opacity="0.45" stroke="none"/>
+      <!-- 짧은 갈색 머리, 앞머리 살짝 올림 -->
+      <path d="M1.2 6.8 A4.9 4.9 0 1 1 10.8 6.8 C10.4 5.2 9.6 4.4 8.4 4.3 C7.8 3.6 6.6 3.4 5.6 4 C4.6 3.6 3.4 4 2.9 4.7 C2 5 1.4 5.8 1.2 6.8 Z" fill="#7a5236"/>
+      <path d="M5.4 3.9 C5.6 2.6 6.8 2.2 7.6 2.8 C6.8 2.9 6.3 3.4 6.2 4 Z" fill="#7a5236"/>
+    </g>
+    <path d="M3.6 3.4 Q4.6 2.6 5.6 2.9" stroke="#b58660" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+    <!-- 눈썹 · 눈 · 볼 · 웃는 입 -->
+    <path d="M3.9 5.9 L5.1 5.7 M6.9 5.7 L8.1 5.9" stroke="#5a3c28" stroke-width="0.4" stroke-linecap="round"/>
+    <g fill="#3d2b22"><ellipse cx="4.6" cy="7.2" rx="0.45" ry="0.62"/><ellipse cx="7.4" cy="7.2" rx="0.45" ry="0.62"/></g>
+    <g fill="#fff"><circle cx="4.75" cy="6.95" r="0.17"/><circle cx="7.55" cy="6.95" r="0.17"/></g>
+    <g fill="#f4a08a" opacity="0.65"><ellipse cx="3.3" cy="8.4" rx="0.7" ry="0.4"/><ellipse cx="8.7" cy="8.4" rx="0.7" ry="0.4"/></g>
+    <path d="M4.9 8.7 Q6 9.9 7.1 8.7 Z" fill="#c0504a" stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round"/>
+    <path d="M5.2 8.75 L6.8 8.75" stroke="#fff" stroke-width="0.3"/>
+  </g>
+</svg>

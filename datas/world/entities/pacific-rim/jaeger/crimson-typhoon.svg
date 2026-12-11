@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 64"><style>
+    @keyframes ct-spin{to{transform:rotate(360deg)}}
+    @keyframes ct-glow{0%,100%{opacity:0.7}50%{opacity:1}}
+    @keyframes ct-sway{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.3px)}}
+    .ct-saw{transform-box:fill-box;transform-origin:center;animation:ct-spin 1.6s linear infinite}
+    .ct-glow{animation:ct-glow 2s ease-in-out infinite}
+    .ct-up{animation:ct-sway 3.8s ease-in-out infinite}
+  </style>
+  <!-- 크림슨 타이푼 (마크 4, 중국): 팔이 셋인 빨간 예거. 세쌍둥이 조종사가 함께 타는 둥근 유리 돔 머리(창 셋),
+       왼쪽에 팔 하나·오른쪽에 팔 둘, 손끝마다 빙글 도는 톱날 '썬더클라우드', 금색 장식 줄과 허리의 넓은 갑옷 띠 -->
+  <ellipse cx="22" cy="62.8" rx="14" ry="1.1" fill="#2a3040" opacity="0.22"/>
+  <g stroke="#3e2a2e" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M14.4 39 L20 39 L19.8 48 L14.8 48 Z" fill="#a8222c"/>
+    <path d="M24 39 L29.6 39 L29.2 48 L24.2 48 Z" fill="#a8222c"/>
+    <path d="M14.2 48.6 L20.2 48.6 L20.6 59 L13.8 59 Z" fill="#c8303a"/>
+    <path d="M23.8 48.6 L29.8 48.6 L30.2 59 L23.4 59 Z" fill="#c8303a"/>
+    <path d="M12.2 62 Q12.2 58.4 14.8 58.4 L20 58.4 Q21.6 58.6 21.4 62 Z" fill="#7e1a22"/>
+    <path d="M31.8 62 Q31.8 58.4 29.2 58.4 L24 58.4 Q22.4 58.6 22.6 62 Z" fill="#7e1a22"/>
+    <circle cx="17.3" cy="48.3" r="2.1" fill="#e8c04a"/><circle cx="26.7" cy="48.3" r="2.1" fill="#e8c04a"/>
+  </g>
+  <path d="M15.4 51 L15.2 57 M19.2 51 L19.4 57 M24.8 51 L24.6 57 M28.6 51 L28.8 57" stroke="#8e1e26" stroke-width="0.4"/>
+  <g class="ct-up">
+    <g stroke="#3e2a2e" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 넓은 허리 갑옷 띠 -->
+      <path d="M12.6 34 L31.4 34 L30.4 40.6 Q22 41.8 13.6 40.6 Z" fill="#7e1a22"/>
+      <!-- 몸통 (아래로 넓은 항아리 모양) -->
+      <path d="M11.6 17.6 Q22 15 32.4 17.6 Q33.2 24 31.6 29 Q31.6 32 31.4 34.6 Q22 36 12.6 34.6 Q12.4 32 12.4 29 Q10.8 24 11.6 17.6 Z" fill="#c8303a"/>
+      <path d="M14.4 18.6 Q22 16.8 29.6 18.6 Q30 23.6 28.4 27.6 Q22 29 15.6 27.6 Q14 23.6 14.4 18.6 Z" fill="#dc4a50"/>
+    </g>
+    <!-- 금색 장식: 가슴 문양 · 허리 줄 -->
+    <path d="M17 21.4 Q22 19 27 21.4 L26.2 23 Q22 21.2 17.8 23 Z" fill="#e8c04a" stroke="#3e2a2e" stroke-width="0.3"/>
+    <circle cx="22" cy="24.6" r="1.6" fill="#ffd27a" stroke="#3e2a2e" stroke-width="0.35" class="ct-glow"/>
+    <path d="M13 36.2 L31 36.2 M13.4 38.6 L30.6 38.6" stroke="#e8c04a" stroke-width="0.5"/>
+    <path d="M14 30.2 Q22 31.2 30 30.2 M13.6 32.6 Q22 33.6 30.4 32.6" stroke="#9a2028" stroke-width="0.5" fill="none"/>
+    <path d="M30.2 19.4 Q31.4 24 29.6 28.4" stroke="#9a2028" stroke-width="0.6" fill="none" opacity="0.7"/>
+    <!-- 왼팔 하나 (굵게) -->
+    <g stroke="#3e2a2e" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M6.4 21.6 L11.4 21.6 L11 31 L6.8 31 Z" fill="#a8222c"/>
+      <circle cx="8.9" cy="31.4" r="1.8" fill="#e8c04a"/>
+      <path d="M5.8 32.4 L12 32.4 L12.4 40.6 L5.4 40.6 Z" fill="#c8303a"/>
+      <path d="M4.2 21 Q4 15.4 9.6 15 Q13.8 15.4 13.6 19.8 Q13 22.8 9 23 Q4.2 23 4.2 21 Z" fill="#dc4a50"/>
+    </g>
+    <!-- 오른팔 둘: 바깥 팔은 어깨에서, 안쪽 팔은 옆구리에서 나온다 -->
+    <g stroke="#3e2a2e" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 안쪽 팔 (옆구리) -->
+      <path d="M30.4 24.6 L33.4 25.4 L32.6 32.8 L29.8 32.4 Z" fill="#a8222c"/>
+      <circle cx="31.3" cy="33" r="1.4" fill="#e8c04a"/>
+      <path d="M29.4 33.8 L33 34.2 L32.6 40.8 L29.4 40.6 Z" fill="#c8303a"/>
+      <!-- 바깥 팔 (어깨) -->
+      <path d="M33 21.4 L37.8 21.4 L37.2 30.8 L33.6 30.8 Z" fill="#a8222c"/>
+      <circle cx="35.4" cy="31.3" r="1.6" fill="#e8c04a"/>
+      <path d="M33.2 32.2 L38.4 32.2 L38.8 40.2 L33.6 40.2 Z" fill="#c8303a"/>
+      <path d="M39.8 21 Q40 15.4 34.4 15 Q30.2 15.4 30.4 19.8 Q31 22.8 35 23 Q39.8 23 39.8 21 Z" fill="#dc4a50"/>
+    </g>
+    <path d="M5 17.8 Q9 16.2 13 17.6 M39 17.8 Q35 16.2 31 17.6" stroke="#e8c04a" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+    <!-- 세 손끝의 톱날 (빙글) -->
+    <g class="ct-saw"><circle cx="8.9" cy="43.4" r="3.2" fill="#c9ccd2" stroke="#3e2a2e" stroke-width="0.45"/><path d="M8.9 40.2 L9.6 41.6 M12.1 43.4 L10.7 44.1 M8.9 46.6 L8.2 45.2 M5.7 43.4 L7.1 42.7 M11.2 41.1 L10.6 42.3 M11.2 45.7 L10 45.1 M6.6 45.7 L7.2 44.5 M6.6 41.1 L7.8 41.7" stroke="#3e2a2e" stroke-width="0.4"/><circle cx="8.9" cy="43.4" r="1" fill="#e8c04a" stroke="#3e2a2e" stroke-width="0.3"/></g>
+    <g class="ct-saw" transform="translate(1.6 1.8)"><circle cx="34.6" cy="41" r="2.6" fill="#c9ccd2" stroke="#3e2a2e" stroke-width="0.45"/><path d="M34.6 38.4 L35.2 39.6 M37.2 41 L36 41.6 M34.6 43.6 L34 42.4 M32 41 L33.2 40.4" stroke="#3e2a2e" stroke-width="0.4"/><circle cx="34.6" cy="41" r="0.8" fill="#e8c04a" stroke="#3e2a2e" stroke-width="0.3"/></g>
+    <g class="ct-saw" transform="translate(-1.6 -0.6)"><circle cx="32.6" cy="43.8" r="2.4" fill="#c9ccd2" stroke="#3e2a2e" stroke-width="0.45"/><path d="M32.6 41.4 L33.2 42.4 M35 43.8 L33.9 44.4 M32.6 46.2 L32 45.2 M30.2 43.8 L31.3 43.2" stroke="#3e2a2e" stroke-width="0.4"/><circle cx="32.6" cy="43.8" r="0.7" fill="#e8c04a" stroke="#3e2a2e" stroke-width="0.3"/></g>
+    <!-- 목 깃 -->
+    <path d="M17.2 16.2 Q22 15 26.8 16.2 L26.2 18 Q22 17.2 17.8 18 Z" fill="#7e1a22" stroke="#3e2a2e" stroke-width="0.5" stroke-linejoin="round"/>
+    <!-- 둥근 유리 돔 머리 (창 셋 = 세쌍둥이) -->
+    <path d="M16.6 15.6 Q16.2 7.8 22 7.6 Q27.8 7.8 27.4 15.6 Q22 17 16.6 15.6 Z" fill="#c8303a" stroke="#3e2a2e" stroke-width="0.55" stroke-linejoin="round"/>
+    <path d="M17.6 13.6 Q17.6 9.4 22 9.2 Q26.4 9.4 26.4 13.6 Q22 14.6 17.6 13.6 Z" fill="#3a2a30" stroke="#3e2a2e" stroke-width="0.4"/>
+    <g class="ct-glow" fill="#ffe08a"><circle cx="19.6" cy="12" r="0.9"/><circle cx="22" cy="11.2" r="0.9"/><circle cx="24.4" cy="12" r="0.9"/></g>
+    <path d="M18.6 10.4 Q20 9.6 21.6 9.8" stroke="#fff" stroke-width="0.35" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <path d="M22 7.6 L22 6" stroke="#3e2a2e" stroke-width="0.5"/><circle cx="22" cy="5.7" r="0.6" fill="#e8c04a" stroke="#3e2a2e" stroke-width="0.3"/>
+  </g>
+</svg>

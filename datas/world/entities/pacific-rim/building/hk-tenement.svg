@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 44"><style>
+    @keyframes ht-win{0%,100%{opacity:0.75}50%{opacity:1}}
+    @keyframes ht-cloth{0%,100%{transform:skewX(-6deg)}50%{transform:skewX(6deg)}}
+    .ht-win{animation:ht-win 3.4s ease-in-out infinite}
+    .ht-cloth{transform-box:fill-box;transform-origin:50% 0;animation:ht-cloth 2.6s ease-in-out infinite}
+  </style>
+  <!-- 홍콩 구룡의 좁고 높은 아파트(당루): 층마다 창, 창밖으로 튀어나온 에어컨 실외기, 장대에 널린 빨래가 살랑,
+       옥상 물탱크와 안테나, 1층 가게 셔터와 차양. 벽 색은 wall 변수 (분홍·연두·하늘·살구) -->
+  <ellipse cx="12" cy="43.6" rx="11" ry="0.4" fill="#2a3040" opacity="0.18"/>
+  <g stroke="#3e3a44" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="2" y="6" width="20" height="37.6" fill="var(--wall, #e8b8b8)"/>
+    <!-- 옥상 물탱크 · 난간 -->
+    <rect x="12.6" y="1.8" width="6" height="4.2" rx="0.6" fill="#d6dadf"/>
+    <rect x="1.4" y="5.4" width="21.2" height="1.2" fill="#c9c4bc"/>
+    <!-- 1층 가게 -->
+    <rect x="2" y="36" width="20" height="7.6" fill="#5a5660"/>
+    <rect x="3.4" y="37.4" width="7.6" height="6.2" fill="#9aa0a8"/>
+    <rect x="13" y="37.4" width="7.6" height="6.2" fill="#ffd88a"/>
+  </g>
+  <path d="M3.4 38.6 L11 38.6 M3.4 39.8 L11 39.8 M3.4 41 L11 41 M3.4 42.2 L11 42.2" stroke="#7a8088" stroke-width="0.3"/>
+  <path d="M12.4 36 L21.6 36 L22.4 37.6 L11.6 37.6 Z" fill="#c8443c" stroke="#3e3a44" stroke-width="0.35"/>
+  <path d="M13.6 36 L13.2 37.6 M15.6 36 L15.4 37.6 M17.6 36 L17.6 37.6 M19.6 36 L19.8 37.6" stroke="#fbf6e6" stroke-width="0.5"/>
+  <path d="M15.6 1.8 L15.6 0.4 M17.6 1.8 L18.4 0.2" stroke="#3e3a44" stroke-width="0.3"/>
+  <!-- 창 (층마다 셋), 불 켜진 창 몇 -->
+  <g stroke="#3e3a44" stroke-width="0.3">
+    <g fill="#8ab4d0">
+      <rect x="4" y="8.4" width="3.6" height="3.4" rx="0.3"/><rect x="10.2" y="8.4" width="3.6" height="3.4" rx="0.3"/>
+      <rect x="10.2" y="14.6" width="3.6" height="3.4" rx="0.3"/><rect x="16.4" y="14.6" width="3.6" height="3.4" rx="0.3"/>
+      <rect x="4" y="20.8" width="3.6" height="3.4" rx="0.3"/><rect x="16.4" y="20.8" width="3.6" height="3.4" rx="0.3"/>
+      <rect x="4" y="27" width="3.6" height="3.4" rx="0.3"/><rect x="10.2" y="27" width="3.6" height="3.4" rx="0.3"/>
+    </g>
+    <g fill="#ffd88a" class="ht-win">
+      <rect x="16.4" y="8.4" width="3.6" height="3.4" rx="0.3"/><rect x="4" y="14.6" width="3.6" height="3.4" rx="0.3"/>
+      <rect x="10.2" y="20.8" width="3.6" height="3.4" rx="0.3"/><rect x="16.4" y="27" width="3.6" height="3.4" rx="0.3"/>
+    </g>
+  </g>
+  <!-- 에어컨 실외기 -->
+  <g fill="#e8e8e4" stroke="#3e3a44" stroke-width="0.3">
+    <rect x="7.8" y="10.6" width="2.2" height="1.8" rx="0.2"/><rect x="14" y="16.8" width="2.2" height="1.8" rx="0.2"/><rect x="7.8" y="29.2" width="2.2" height="1.8" rx="0.2"/><rect x="1" y="22.6" width="2.2" height="1.8" rx="0.2"/>
+  </g>
+  <g stroke="#9a9a96" stroke-width="0.2"><path d="M8.3 11.5 L9.5 11.5 M14.5 17.7 L15.7 17.7 M8.3 30.1 L9.5 30.1 M1.5 23.5 L2.7 23.5"/></g>
+  <!-- 빨래 장대 -->
+  <path d="M20 24.6 L23.6 24.6 M2 31 L0 31" stroke="#8a6446" stroke-width="0.35"/>
+  <g class="ht-cloth"><path d="M20.6 24.6 L20.4 26.8 L21.8 26.8 L21.6 24.6 Z" fill="#5f8ed8" stroke="#3e3a44" stroke-width="0.2"/></g>
+  <g class="ht-cloth"><path d="M22 24.6 L22 26 L23.4 26 L23.4 24.6 Z" fill="#f2c43a" stroke="#3e3a44" stroke-width="0.2"/></g>
+  <g class="ht-cloth"><path d="M0.2 31 L0.2 32.8 L1.6 32.8 L1.6 31 Z" fill="#e8605a" stroke="#3e3a44" stroke-width="0.2"/></g>
+  <path d="M2 18.6 L22 18.6 M2 24.8 L22 24.8 M2 12.4 L22 12.4 M2 31 L22 31" stroke="#000" stroke-opacity="0.08" stroke-width="0.4"/>
+</svg>

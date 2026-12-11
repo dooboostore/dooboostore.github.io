@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes arvhn_hop{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,-0.35px)}}
+    .arvhn-hop{transform-box:view-box;transform-origin:0 0;animation:arvhn_hop 1.8s ease-in-out infinite}
+    @keyframes arvhn_hair{0%,100%{transform:translate(8px,10px) rotate(-2.4deg) translate(-8px,-10px)}50%{transform:translate(8px,10px) rotate(2.4deg) translate(-8px,-10px)}}
+    .arvhn-hair{transform-box:view-box;transform-origin:0 0;animation:arvhn_hair 1.8s ease-in-out infinite}
+    @keyframes arvhn_blink{0%,88%,100%{transform:translate(8px,11.6px) scale(1,1) translate(-8px,-11.6px)}92%{transform:translate(8px,11.6px) scale(1,0.1) translate(-8px,-11.6px)}}
+    .arvhn-blink{transform-box:view-box;transform-origin:0 0;animation:arvhn_blink 4s linear 0.4s infinite}
+  </style>
+  <!-- 한나 (루이스의 딸, 예닐곱 살): 어깨 아래로 내려오는 연갈색 긴 머리에 노란 머리핀, 하늘색 줄무늬 티셔츠와 멜빵 청치마,
+       무릎까지 오는 흰 양말과 빨간 운동화. 크레용으로 그린 '엄마랑 나' 그림을 두 손으로 번쩍 들어 보인다 -->
+  <ellipse cx="8" cy="23.4" rx="3.4" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g class="arvhn-hop">
+    <!-- 다리 · 양말 · 운동화 -->
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M6.6 19.4 L6.5 22.4 L7.6 22.4 L7.7 19.4 Z" fill="#f2d4bf"/><path d="M9.4 19.4 L9.5 22.4 L8.4 22.4 L8.3 19.4 Z" fill="#f2d4bf"/>
+      <path d="M6.5 20.6 L6.5 22.4 L7.6 22.4 L7.6 20.6 Z M9.5 20.6 L9.5 22.4 L8.4 22.4 L8.4 20.6 Z" fill="#fbfbf6"/>
+      <path d="M6.2 22.2 Q5.9 23.2 6.6 23.3 L7.9 23.3 Q8 22.7 7.7 22.2 Z" fill="#d9544a"/><path d="M9.8 22.2 Q10.1 23.2 9.4 23.3 L8.1 23.3 Q8 22.7 8.3 22.2 Z" fill="#d9544a"/>
+    </g>
+    <path d="M6.3 23.1 L7.8 23.1 M9.7 23.1 L8.2 23.1" stroke="#fff" stroke-width="0.24" stroke-linecap="round"/>
+    <!-- 뒷머리 (긴 머리, 걸음마다 찰랑) -->
+    <g class="arvhn-hair"><path d="M4.2 11 Q3.6 15.2 4.8 16.4 Q5.9 16.6 6.2 15.6 L5.9 11.6 Z M11.8 11 Q12.4 15.2 11.2 16.4 Q10.1 16.6 9.8 15.6 L10.1 11.6 Z" fill="#b07a4c" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/></g>
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 줄무늬 티셔츠 -->
+      <path d="M5.6 15 Q8 14.4 10.4 15 L10.5 17.4 L5.5 17.4 Z" fill="#bfe0f2"/>
+      <!-- 멜빵 청치마 -->
+      <path d="M5.4 17 L10.6 17 L11.3 19.8 Q8 20.4 4.7 19.8 Z" fill="#6f93c4"/>
+      <path d="M6.3 15.2 L6.4 17.2 M9.7 15.2 L9.6 17.2" stroke="#6f93c4" stroke-width="0.5"/>
+    </g>
+    <path d="M5.8 15.8 L10.2 15.8 M5.6 16.6 L10.4 16.6" stroke="#fff" stroke-width="0.28" opacity="0.85"/>
+    <circle cx="6.4" cy="17.3" r="0.18" fill="#f2c94c"/><circle cx="9.6" cy="17.3" r="0.18" fill="#f2c94c"/>
+    <path d="M7.2 18.2 h1.6 v0.9 q-0.8 0.3 -1.6 0 Z" fill="none" stroke="#4f72a6" stroke-width="0.18"/>
+    <!-- 왼팔: 옆으로 살짝 벌려 균형 -->
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M5.7 15.1 Q4.6 15.6 4.4 17.4 L5.3 17.6 Q5.5 16.4 6.1 16 Z" fill="#bfe0f2"/>
+      <path d="M4.4 16.9 L5.3 17.1 L5.2 18.2 L4.4 18.1 Z" fill="#f2d4bf"/>
+    </g>
+    <circle cx="4.8" cy="18.3" r="0.52" fill="#f2d4bf" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 오른팔: 그림을 번쩍 들어 올린다 -->
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M10.3 15.1 Q11.6 14.6 11.9 13.2 L11 12.9 Q10.7 13.9 9.9 14.3 Z" fill="#bfe0f2"/>
+      <path d="M11 13 L11.9 13.2 Q12.4 11.4 12.6 9.6 L11.8 9.5 Q11.4 11.2 11 13 Z" fill="#f2d4bf"/>
+    </g>
+    <!-- 목 -->
+    <rect x="7.3" y="14" width="1.4" height="1.1" rx="0.45" fill="#f2d4bf" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 얼굴 · 앞머리 -->
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+      <circle cx="8" cy="10.6" r="3.9" fill="#f2d4bf"/>
+      <path d="M4.1 11.4 C3.8 7.8 5.7 6.4 8 6.4 C10.3 6.4 12.2 7.8 11.9 11.4 L11.3 11.3 Q11 9.4 9.8 8.9 Q8.6 9.8 6.4 9.5 Q5 9.8 4.7 11.3 Z" fill="#b07a4c"/>
+    </g>
+    <path d="M5.6 7.6 Q6.9 6.9 8.4 7" stroke="#fff" stroke-width="0.5" opacity="0.3" fill="none" stroke-linecap="round"/>
+    <!-- 노란 별 머리핀 -->
+    <path d="M10.6 7.9 L10.8 8.4 L11.3 8.4 L10.9 8.7 L11.05 9.2 L10.6 8.9 L10.15 9.2 L10.3 8.7 L9.9 8.4 L10.4 8.4 Z" fill="#f2c94c" stroke="#c99a2e" stroke-width="0.12"/>
+    <g class="arvhn-blink"><ellipse cx="6.6" cy="11.6" rx="0.46" ry="0.62" fill="#3a2e28"/><ellipse cx="9.4" cy="11.6" rx="0.46" ry="0.62" fill="#3a2e28"/><circle cx="6.76" cy="11.38" r="0.18" fill="#fff"/><circle cx="9.56" cy="11.38" r="0.18" fill="#fff"/></g>
+    <ellipse cx="5.6" cy="12.6" rx="0.66" ry="0.38" fill="#ff9e9e" opacity="0.45"/><ellipse cx="10.4" cy="12.6" rx="0.66" ry="0.38" fill="#ff9e9e" opacity="0.45"/>
+    <!-- 활짝 웃는 입 -->
+    <path d="M7.3 12.9 Q8 13.6 8.7 12.9 Z" fill="#c0564a" stroke="#8a4f3f" stroke-width="0.2" stroke-linejoin="round"/>
+    <!-- 들어 올린 크레용 그림 (엄마·나·해) — 오른손에 쥐었다 -->
+    <g transform="rotate(8 12.6 6.8)">
+      <rect x="10.2" y="5.2" width="4.6" height="3.6" rx="0.25" fill="#fffdf6" stroke="#5b4636" stroke-width="0.3"/>
+      <circle cx="14" cy="6" r="0.45" fill="#f2c94c"/>
+      <path d="M10.8 8.4 Q12.4 7.9 14.4 8.4" stroke="#7cc06a" stroke-width="0.3" fill="none"/>
+      <circle cx="11.4" cy="6.5" r="0.38" fill="none" stroke="#b0573c" stroke-width="0.18"/><path d="M11.4 6.9 L11.4 7.9 M11 7.3 L11.8 7.3" stroke="#6f93c4" stroke-width="0.2"/>
+      <circle cx="12.6" cy="7" r="0.3" fill="none" stroke="#b0573c" stroke-width="0.18"/><path d="M12.6 7.3 L12.6 8 M12.3 7.6 L12.9 7.6" stroke="#d9544a" stroke-width="0.2"/>
+    </g>
+    <circle cx="12.2" cy="9.2" r="0.55" fill="#f2d4bf" stroke="#5b4636" stroke-width="0.3"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 30"><style>
+    @keyframes sl-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(0.45px)}}
+    @keyframes sl-glow{0%,100%{opacity:0.5}50%{opacity:1}}
+    @keyframes sl-crest{0%,100%{opacity:0.6}50%{opacity:1}}
+    .sl-bob{animation:sl-bob 4.4s ease-in-out infinite}
+    .sl-glow{animation:sl-glow 2.6s ease-in-out infinite}
+    .sl-crest{animation:sl-crest 3.2s ease-in-out infinite}
+  </style>
+  <!-- 슬래턴 (카테고리 5, 가장 큰 카이주): 머리에 세 갈래 망치 모양 볏이 솟은 거대한 카이주. 밤하늘 같은 짙은 남색 몸,
+       등과 볏 가장자리를 따라 별처럼 푸른 점이 빛난다. 꼬리 둘이 물살을 가르고, 고요하고 위엄 있게 바다 깊은 곳을 바라본다 -->
+  <ellipse cx="24" cy="25" rx="22" ry="3.2" fill="#2a6a8a" opacity="0.25"/>
+  <g class="sl-bob">
+    <g stroke="#1a1a30" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 꼬리 둘 -->
+      <path d="M6 22.4 Q1.6 19.6 1.6 15.4 Q3.6 17.4 7.8 19.6 Z" fill="#33386a"/>
+      <path d="M8 23 Q3.6 23 2 20.6 Q5 21 9 21.6 Z" fill="#2a2e5a"/>
+      <!-- 거대한 몸통 -->
+      <path d="M6.6 24 Q7 12 20 9.6 Q31 8.6 35.4 15.6 Q37 19.6 37 24 Z" fill="#3a4076"/>
+      <!-- 목 · 머리 -->
+      <path d="M30 13 Q31.6 8 36.4 7.4 Q41.6 7.4 43.2 11 Q44 14.4 40.6 16 Q36 17.4 32.6 16.4 Q30 15.4 30 13 Z" fill="#454c86"/>
+      <!-- 세 갈래 망치 볏 -->
+      <path d="M34 8.4 Q33 4.4 34.6 1.6 Q35.6 4.6 36.4 7.6 Z" fill="#525aa0"/>
+      <path d="M37.4 7.4 Q37.6 3 39.8 0.8 Q40 4.4 39.4 7.6 Z" fill="#525aa0"/>
+      <path d="M40.4 8.2 Q42 4.6 45 3.6 Q44 6.8 42 9.4 Z" fill="#525aa0"/>
+    </g>
+    <!-- 별 같은 푸른 점 (등 · 볏) -->
+    <g fill="#9fd8ff" class="sl-glow"><circle cx="12" cy="15.4" r="0.45"/><circle cx="16" cy="12.6" r="0.5"/><circle cx="20.6" cy="11.2" r="0.45"/><circle cx="25" cy="11" r="0.5"/><circle cx="29" cy="12" r="0.4"/><circle cx="14.4" cy="18.6" r="0.35"/><circle cx="22" cy="15" r="0.35"/></g>
+    <g fill="#c8ecff" class="sl-crest"><circle cx="34.6" cy="2.6" r="0.4"/><circle cx="39.6" cy="1.8" r="0.4"/><circle cx="44.2" cy="4.4" r="0.4"/></g>
+    <path d="M9.6 21.6 Q18 18.6 30 20.6" stroke="#5a64a8" stroke-width="0.6" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <!-- 얼굴: 두 쌍의 눈 (잔잔하게) · 긴 입 -->
+    <circle cx="38" cy="11.2" r="0.95" fill="#121428"/><circle cx="38" cy="11.2" r="0.62" fill="#8ff0ff" class="sl-glow"/><circle cx="38.25" cy="10.95" r="0.2" fill="#fff"/>
+    <circle cx="40.6" cy="11.6" r="0.6" fill="#121428"/><circle cx="40.6" cy="11.6" r="0.38" fill="#8ff0ff" class="sl-glow"/>
+    <path d="M35.6 14.6 Q39.4 15.4 42.6 13.6" stroke="#1a1a30" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+    <path d="M32 12.4 Q33.4 11.4 35 12" stroke="#2a2e5a" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  </g>
+  <path d="M0 24 Q4 22.8 8 24 Q12 25.2 16 24 Q20 22.8 24 24 Q28 25.2 32 24 Q36 22.8 40 24 Q44 25.2 48 24 L48 30 L0 30 Z" fill="#5fa8d0"/>
+  <path d="M2 25.4 Q6 24.4 10 25.4 M22 25.6 Q26 24.6 30 25.6 M38 25.4 Q42 24.4 46 25.4" stroke="#e8f8ff" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <path d="M10 27 Q13 26.2 16 27 M32 27 Q35 26.2 38 27" stroke="#9fd0ea" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+</svg>

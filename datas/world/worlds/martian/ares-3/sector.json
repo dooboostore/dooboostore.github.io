@@ -1,0 +1,307 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "martian/nature/mesa.svg",
+      "at": [
+        [
+          200,
+          232
+        ],
+        [
+          760,
+          218
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "martian/nature/mesa.svg",
+      "at": [
+        480,
+        150
+      ],
+      "scale": 2.2,
+      "flip": true
+    },
+    {
+      "use": "martian/structure/hab.svg",
+      "at": [
+        480,
+        575
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "martian/structure/comms-dish.svg",
+      "at": [
+        665,
+        455
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "martian/structure/solar-panel-row.svg",
+      "at": [
+        [
+          700,
+          655
+        ],
+        [
+          720,
+          712
+        ],
+        [
+          700,
+          770
+        ]
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "martian/structure/solar-panel.svg",
+      "at": [
+        [
+          812,
+          650
+        ],
+        [
+          806,
+          715
+        ],
+        [
+          585,
+          760
+        ],
+        [
+          610,
+          815
+        ]
+      ],
+      "scale": 1.4
+    },
+    {
+      "use": "martian/vehicle/rover.svg",
+      "at": [
+        300,
+        660
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "martian/vehicle/rover.svg",
+      "count": 1,
+      "scale": 1.6,
+      "behavior": {
+        "type": "route",
+        "path": "M330 720 Q260 770 240 820 Q330 880 470 850 Q600 820 690 860 Q790 860 820 790 Q840 650 700 625 Q560 650 420 690 Q360 705 330 720",
+        "dur": 70
+      }
+    },
+    {
+      "use": "martian/people/watney-suit.svg",
+      "count": 1,
+      "area": [
+        250,
+        620,
+        460,
+        200
+      ],
+      "scale": 1.0,
+      "behavior": {
+        "type": "wander",
+        "speed": 9,
+        "pause": [
+          2,
+          6
+        ]
+      }
+    },
+    {
+      "use": "martian/structure/supply-pod.svg",
+      "at": [
+        [
+          300,
+          500
+        ]
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "martian/structure/supply-pod.svg",
+      "at": [
+        [
+          245,
+          560
+        ]
+      ],
+      "scale": 1.5,
+      "flip": true
+    },
+    {
+      "use": "mars/nature/mars-rock.svg",
+      "count": 9,
+      "area": [
+        140,
+        280,
+        680,
+        110
+      ],
+      "scale": 0.9,
+      "spacing": 50
+    },
+    {
+      "use": "mars/nature/mars-rock.svg",
+      "count": 5,
+      "area": [
+        90,
+        380,
+        120,
+        360
+      ],
+      "scale": 1.0,
+      "spacing": 50
+    },
+    {
+      "use": "mars/nature/mars-rock.svg",
+      "count": 5,
+      "area": [
+        260,
+        830,
+        420,
+        70
+      ],
+      "scale": 0.8,
+      "spacing": 50
+    },
+    {
+      "use": "mars/nature/dust-devil",
+      "count": 2,
+      "area": [
+        160,
+        280,
+        620,
+        420
+      ],
+      "scale": 1.0,
+      "spacing": 200
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "태양광 패널 밭",
+        "en": "Solar field",
+        "zh": "太阳能板阵"
+      },
+      "at": [
+        740,
+        612
+      ],
+      "size": 12,
+      "color": "#6f6a7a",
+      "info": {
+        "emoji": "🔆",
+        "kind": "지명",
+        "title": {
+          "ko": "태양광 패널 밭",
+          "en": "Solar field",
+          "zh": "太阳能板阵"
+        },
+        "desc": {
+          "ko": "허브의 전기를 만드는 패널들이 줄지어 서 있어요. 마크가 먼지를 닦아 둔 덕분에 NASA 는 그가 살아 있다는 걸 알았어요.",
+          "en": "Rows of panels making the Hab's power. Because Mark had dusted them off, NASA realised he was alive.",
+          "zh": "为居住舱发电的太阳能板排成一排排。正因为马克把它们擦干净了，美国宇航局才知道他还活着。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "MAV 발사 자리",
+        "en": "MAV launch site",
+        "zh": "火星上升器发射点"
+      },
+      "at": [
+        270,
+        282
+      ],
+      "size": 12,
+      "color": "#6f6a7a",
+      "info": {
+        "emoji": "🚀",
+        "kind": "지명",
+        "title": {
+          "ko": "MAV 발사 자리",
+          "en": "MAV launch site",
+          "zh": "火星上升器发射点"
+        },
+        "desc": {
+          "ko": "모래폭풍 날 대원들이 MAV 를 타고 떠난 자리예요. 그을린 흙과 다리 받침 자국만 남았어요.",
+          "en": "Where the crew lifted off in the MAV on the day of the storm. Only scorched soil and the footpad marks remain.",
+          "zh": "沙尘暴那天队员们乘火星上升器离开的地方，只留下烧焦的泥土和着陆腿的印记。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "RTG 묻은 곳",
+        "en": "Buried RTG",
+        "zh": "埋RTG的地方"
+      },
+      "at": [
+        621,
+        845
+      ],
+      "size": 11,
+      "color": "#6f6a7a",
+      "info": {
+        "emoji": "🚩",
+        "kind": "지명",
+        "title": {
+          "ko": "RTG 묻은 곳",
+          "en": "Buried RTG",
+          "zh": "埋RTG的地方"
+        },
+        "desc": {
+          "ko": "따뜻한 열을 내는 RTG 를 허브에서 멀리 묻어 둔 자리예요. 마크는 추운 밤 로버를 데우려고 이걸 다시 파냈어요.",
+          "en": "Where the heat-making RTG was buried far from the Hab. Mark dug it back up to keep the rover warm on cold nights.",
+          "zh": "把会发热的RTG埋在离居住舱很远的地方。马克后来又把它挖出来，用来在寒夜里给火星车取暖。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "아키달리아 평원",
+        "en": "Acidalia Planitia",
+        "zh": "阿西达利亚平原"
+      },
+      "at": [
+        150,
+        450
+      ],
+      "size": 12,
+      "color": "#8a6a5a",
+      "info": {
+        "emoji": "🏜️",
+        "kind": "지명",
+        "title": {
+          "ko": "아키달리아 평원",
+          "en": "Acidalia Planitia",
+          "zh": "阿西达利亚平原"
+        },
+        "desc": {
+          "ko": "화성 북쪽의 넓고 판판한 평원이에요. 아주 먼 옛날엔 바다 밑이었을지도 몰라요.",
+          "en": "A broad, flat plain in the north of Mars — perhaps the floor of a sea long, long ago.",
+          "zh": "火星北部宽阔平坦的平原，很久很久以前也许是海底。"
+        }
+      }
+    }
+  ]
+}

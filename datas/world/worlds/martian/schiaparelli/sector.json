@@ -1,0 +1,197 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "martian/vehicle/mav.svg",
+      "at": [
+        500,
+        575
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "martian/structure/supply-pod.svg",
+      "at": [
+        [
+          690,
+          520
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "martian/structure/supply-pod.svg",
+      "at": [
+        [
+          300,
+          700
+        ]
+      ],
+      "scale": 1.6,
+      "flip": true
+    },
+    {
+      "use": "martian/vehicle/rover.svg",
+      "at": [
+        392,
+        690
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "martian/people/watney-suit.svg",
+      "count": 1,
+      "area": [
+        400,
+        620,
+        220,
+        90
+      ],
+      "scale": 1.0,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "use": "martian/nature/mesa.svg",
+      "at": [
+        [
+          760,
+          300
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "mars/nature/mars-rock.svg",
+      "count": 10,
+      "area": [
+        160,
+        560,
+        640,
+        300
+      ],
+      "scale": 0.9,
+      "spacing": 50
+    },
+    {
+      "use": "mars/nature/mars-rock.svg",
+      "count": 6,
+      "area": [
+        620,
+        360,
+        220,
+        160
+      ],
+      "scale": 1.0,
+      "spacing": 50
+    },
+    {
+      "use": "mars/nature/dust-devil",
+      "count": 3,
+      "area": [
+        160,
+        420,
+        640,
+        420
+      ],
+      "scale": 1.1,
+      "spacing": 180
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "아레스 4 MAV",
+        "en": "Ares 4 MAV",
+        "zh": "阿瑞斯4号火星上升器"
+      },
+      "at": [
+        500,
+        410
+      ],
+      "size": 13,
+      "color": "#6f6a7a",
+      "info": {
+        "emoji": "🚀",
+        "kind": "지명",
+        "title": {
+          "ko": "아레스 4 MAV 발사대",
+          "en": "Ares 4 MAV pad",
+          "zh": "阿瑞斯4号火星上升器发射台"
+        },
+        "desc": {
+          "ko": "다음 탐사대를 위해 미리 내려온 MAV 가 서 있는 자리예요. 마크는 무게를 줄이려고 창문과 덮개까지 떼어 내고, 이걸 타고 헤르메스호를 향해 날아올라요.",
+          "en": "Where the MAV sent ahead for the next crew stands. To save weight Mark strips off even its window and nose cover, then rides it up to meet the Hermes.",
+          "zh": "为下一批队员提前降落的火星上升器就立在这里。马克为了减重连窗户和整流罩都拆了，乘着它飞向赫尔墨斯号。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "크레이터 테두리",
+        "en": "Crater rim",
+        "zh": "陨击坑边缘"
+      },
+      "at": [
+        400,
+        190
+      ],
+      "size": 12,
+      "color": "#8a6a5a",
+      "info": {
+        "emoji": "⛰️",
+        "kind": "지명",
+        "title": {
+          "ko": "스키아파렐리 크레이터 테두리",
+          "en": "Schiaparelli crater rim",
+          "zh": "斯基亚帕雷利陨击坑边缘"
+        },
+        "desc": {
+          "ko": "지름 460킬로미터가 넘는 크레이터의 가장자리예요. 마크의 로버는 이 비탈을 천천히 내려와 마침내 MAV 앞에 섰어요.",
+          "en": "The edge of a crater more than 460 km across. Mark's rover crept down this slope and finally stopped in front of the MAV.",
+          "zh": "直径超过460公里的陨击坑边缘。马克的火星车沿着这片斜坡慢慢开下来，终于停在了火星上升器前面。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "보급 캡슐",
+        "en": "Supply pods",
+        "zh": "补给舱"
+      },
+      "at": [
+        700,
+        452
+      ],
+      "size": 11,
+      "color": "#6f6a7a",
+      "info": {
+        "emoji": "📦",
+        "kind": "지명",
+        "title": {
+          "ko": "아레스 4 보급 캡슐",
+          "en": "Ares 4 supply pods",
+          "zh": "阿瑞斯4号补给舱"
+        },
+        "desc": {
+          "ko": "아레스 4 대원들이 쓸 물건을 싣고 미리 내려온 캡슐들이에요. 주황 낙하산이 아직 바람에 살랑거려요.",
+          "en": "Pods sent down early with supplies for the Ares 4 crew. Their orange parachutes still flutter in the breeze.",
+          "zh": "提前送下来、装着阿瑞斯4号队员物资的补给舱，橙色降落伞还在风里轻轻飘动。"
+        }
+      }
+    }
+  ]
+}

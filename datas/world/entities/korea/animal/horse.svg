@@ -1,15 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 18">
-  <!-- 제주 조랑말 (오른쪽을 향함): 작고 둥근 몸, 짧은 다리, 갈기와 꼬리. 색은 coat/mane 변수 -->
-  <ellipse cx="13" cy="17.2" rx="11" ry="0.8" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 제주 조랑말 (오른쪽을 향함): 키 작고 다부진 몸, 굵고 짧은 네 다리(먼 쪽 둘은 살짝 어둡게), 목을 따라 난 갈기와 이마 앞머리, 길게 늘어진 꼬리.
+       색은 coat(털) / mane(갈기·꼬리) 변수 -->
+  <ellipse cx="13" cy="17.2" rx="10.5" ry="0.8" fill="#3b5a2e" opacity="0.18"/>
   <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M4.4 12.8 Q3 10.4 4.4 8.6 Q6 6.6 9 6.6 L15 6.6 Q18 6.6 19.4 8.2 Q21 9.8 20 12.2 L18 12.2 L17 15.8 L14.8 15.8 L14.8 12.4 L8.8 12.4 L8.6 15.8 L6.4 15.8 L6.2 12.6 Z" fill="var(--coat, #b97f55)"/>
-    <path d="M18.4 8.6 Q20 5.2 22.4 4.6 Q24.4 4.4 24.8 6.2 L22.2 7.6 L21.4 10.4 Z" fill="var(--coat, #b97f55)"/>
-    <path d="M21.6 4.8 Q22.6 3.2 24 3.4 L24.6 4.6 L22.8 5.2" fill="var(--coat, #b97f55)"/>
-    <path d="M4.4 8.2 Q4.8 5.8 7 4.8 L8 6.6 Q6.2 7.2 5.8 9.2 Z" fill="var(--mane, #6b4a35)"/>
-    <path d="M4.6 12.8 L2.8 11.2 L3.2 13.8 L5 14.4" fill="var(--mane, #6b4a35)"/>
-    <path d="M8.4 6.8 Q10 5.4 12 5.6" stroke="#fff" stroke-opacity="0.35" stroke-width="0.5"/>
+    <!-- 먼 쪽 다리 (뒤·앞) -->
+    <path d="M7.4 11.6 L7.6 15.7 L9.2 15.7 L9.4 11.8 Z" fill="var(--coat, #b97f55)"/>
+    <path d="M7.4 11.6 L7.6 15.7 L9.2 15.7 L9.4 11.8 Z" fill="#000" fill-opacity="0.18" stroke="none"/>
+    <path d="M16.4 11.6 L16.6 15.7 L18.2 15.7 L18.4 11.4 Z" fill="var(--coat, #b97f55)"/>
+    <path d="M16.4 11.6 L16.6 15.7 L18.2 15.7 L18.4 11.4 Z" fill="#000" fill-opacity="0.18" stroke="none"/>
+    <rect x="7.5" y="15.3" width="1.8" height="1" rx="0.3" fill="#4a3a2e"/>
+    <rect x="16.5" y="15.3" width="1.8" height="1" rx="0.3" fill="#4a3a2e"/>
+    <!-- 꼬리: 엉덩이에서 아래로 풍성하게 -->
+    <path d="M5.4 8.2 Q2.8 8.4 2.4 11.4 Q2.2 13.8 3.4 15 Q3.6 12.8 4.4 11.6 Q5 10.6 5.8 10.2 Z" fill="var(--mane, #6b4a35)"/>
+    <!-- 가까운 쪽 다리: 뒷다리는 허벅지가 굵게, 앞다리는 곧게 -->
+    <path d="M5.4 10.4 Q5.2 13 5.8 15.7 L7.6 15.7 L8.4 12.4 Z" fill="var(--coat, #b97f55)"/>
+    <path d="M14.6 11.8 L14.8 15.7 L16.6 15.7 L17 11.6 Z" fill="var(--coat, #b97f55)"/>
+    <rect x="5.7" y="15.3" width="2" height="1" rx="0.3" fill="#4a3a2e"/>
+    <rect x="14.7" y="15.3" width="2" height="1" rx="0.3" fill="#4a3a2e"/>
+    <!-- 목: 어깨에서 머리로 비스듬히 -->
+    <path d="M15 7.4 Q16.2 4.6 19.2 3.2 L21.4 5.4 Q19.6 6.8 18.8 9.8 Z" fill="var(--coat, #b97f55)"/>
+    <!-- 몸통: 둥근 통 모양 (목·다리 윗부분을 덮어 이음선이 안 보이게) -->
+    <path d="M5 9.8 Q5 7 8.2 6.8 L15.2 6.8 Q17.8 6.8 18.6 8.8 Q19.2 11.2 17.6 12.2 Q13 13.2 8.2 12.6 Q5 12.2 5 9.8 Z" fill="var(--coat, #b97f55)"/>
+    <!-- 목이 몸으로 이어지는 자리: 몸통 테두리를 털색으로 덮어 한 덩어리로 -->
+    <path d="M15.6 6.4 L17.4 6.75 L18.8 8.5 L18.3 9.3 L17.2 7.9 L15.6 7.4 Z" fill="var(--coat, #b97f55)" stroke="none"/>
+    <!-- 머리: 길쭉하게 아래로 기울고, 주둥이는 살짝 밝게 -->
+    <path d="M19 3.4 Q20.4 2 22.1 2.5 L24.9 5.8 Q25.5 7.1 24.2 7.5 Q23 7.7 22 6.8 L20.1 5.5 Z" fill="var(--coat, #b97f55)"/>
+    <path d="M23.4 5.6 Q24.8 5.6 25 6.6 Q24.8 7.4 23.8 7.4 Q23 7.2 22.9 6.4 Z" fill="#fff" fill-opacity="0.3" stroke="none"/>
+    <!-- 귀 -->
+    <path d="M20.1 2.9 L20.3 0.9 L21.4 2.4 Z" fill="var(--coat, #b97f55)"/>
+    <!-- 갈기: 귀 뒤에서 목덜미를 따라 어깨까지, 이마에 앞머리 -->
+    <path d="M20.3 2.6 Q17.6 3.2 15.9 5.4 Q15 6.6 14.6 7.8 L16 7.4 Q16.8 5.8 18.6 4.6 Q19.6 3.9 20.6 3.7 Z" fill="var(--mane, #6b4a35)"/>
+    <path d="M21 2.4 Q22 2 22.6 2.8 Q21.8 3 21.4 3.6 Z" fill="var(--mane, #6b4a35)"/>
   </g>
-  <circle cx="22.6" cy="6.2" r="0.35" fill="#3e4348"/>
-  <circle cx="22.4" cy="5.4" r="0.6" fill="#fff" opacity="0.4"/>
-  <path d="M3 15.4 Q13 17.6 23 15.4" stroke="#5b4636" stroke-width="0.3" fill="none" opacity="0.3"/>
+  <!-- 눈 · 콧구멍 · 입 -->
+  <ellipse cx="21.9" cy="4.1" rx="0.42" ry="0.5" fill="#3e4348"/>
+  <circle cx="22.05" cy="3.95" r="0.15" fill="#fff"/>
+  <circle cx="24.5" cy="6.4" r="0.22" fill="#4a3a2e"/>
+  <path d="M23.6 7.2 Q24.1 7.4 24.6 7.2" stroke="#5b4636" stroke-width="0.25" fill="none" stroke-linecap="round"/>
+  <!-- 등 윤기 -->
+  <path d="M8.6 7.4 Q11 6.6 13.6 7" stroke="#fff" stroke-opacity="0.35" stroke-width="0.5" fill="none" stroke-linecap="round"/>
 </svg>

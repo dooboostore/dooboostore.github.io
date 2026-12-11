@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes hb-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.16px)}}
+    @keyframes hb-tooth{0%,80%,100%{opacity:0}88%{opacity:1}}
+    .hb-body{animation:hb-bob 3.6s ease-in-out infinite}
+    .hb-glint{animation:hb-tooth 3s linear infinite}
+  </style>
+  <!-- 한니발 차우: 홍콩 뼈 골목의 카이주 부위 상인. 덩치 크고 배가 나온 몸, 뒤로 넘긴 검은 머리, 금테 빨간 선글라스,
+       눈썹을 가르는 흉터, 반짝이는 금니. 금색 단추와 깃 장식의 진홍색 정장, 검은 셔츠에 금 목걸이, 앞코가 금빛인 구두 -->
+  <ellipse cx="8" cy="23.3" rx="5.4" ry="0.64" fill="#3b2a22" opacity="0.22"/>
+  <g stroke="#4a2e2a" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.6 19.2 L5.4 22 L7.6 22 L7.8 19.2 Z" fill="#8e1e26"/>
+    <path d="M8.2 19.2 L8.4 22 L10.6 22 L10.4 19.2 Z" fill="#8e1e26"/>
+    <path d="M4.8 22.9 Q4.9 21.8 6.4 21.8 Q7.8 21.8 7.9 22.9 Q6.3 23.2 4.8 22.9 Z" fill="#1e1a1c"/>
+    <path d="M11.2 22.9 Q11.1 21.8 9.6 21.8 Q8.2 21.8 8.1 22.9 Q9.7 23.2 11.2 22.9 Z" fill="#1e1a1c"/>
+  </g>
+  <!-- 금빛 앞코 -->
+  <path d="M4.8 22.9 Q4.9 22.2 5.6 22 L5.8 23 Q5.2 23 4.8 22.9 Z M11.2 22.9 Q11.1 22.2 10.4 22 L10.2 23 Q10.8 23 11.2 22.9 Z" fill="#e8c04a"/>
+  <g class="hb-body">
+    <g stroke="#4a2e2a" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 검은 셔츠 -->
+      <path d="M6.4 10.9 Q8 10.5 9.6 10.9 L9.8 17 L6.2 17 Z" fill="#26222a"/>
+      <!-- 진홍색 정장 (배가 둥글게 나옴) -->
+      <path d="M3.8 11.6 Q5.8 10.6 7 10.9 L7.2 14.4 Q6.4 16.6 7.4 19.4 Q5.4 19.8 3.4 19.3 Q2.8 16.4 3.4 14.4 Q3.2 12.8 3.8 11.6 Z" fill="#b8262e"/>
+      <path d="M12.2 11.6 Q10.2 10.6 9 10.9 L8.8 14.4 Q9.6 16.6 8.6 19.4 Q10.6 19.8 12.6 19.3 Q13.2 16.4 12.6 14.4 Q12.8 12.8 12.2 11.6 Z" fill="#b8262e"/>
+      <!-- 금색 깃 장식 -->
+      <path d="M7 10.9 L5.8 13.8 L4.6 11.8 Z M9 10.9 L10.2 13.8 L11.4 11.8 Z" fill="#d9a83a"/>
+    </g>
+    <!-- 배 (셔츠가 둥글게) -->
+    <path d="M7.2 14.4 Q8 13.8 8.8 14.4 Q9.6 16.6 8.6 19 Q8 19.2 7.4 19 Q6.4 16.6 7.2 14.4 Z" fill="#26222a"/>
+    <path d="M6.9 17.6 Q8 18.2 9.1 17.6" stroke="#3a3440" stroke-width="0.3" fill="none"/>
+    <!-- 금 목걸이 · 금 단추 · 주머니 손수건 -->
+    <path d="M6.7 11.2 Q8 12.8 9.3 11.2" stroke="#e8c04a" stroke-width="0.3" fill="none"/>
+    <circle cx="8" cy="12.3" r="0.3" fill="#e8c04a" stroke="#4a2e2a" stroke-width="0.12"/>
+    <circle cx="6.4" cy="15.6" r="0.26" fill="#e8c04a"/><circle cx="6.6" cy="17.2" r="0.26" fill="#e8c04a"/>
+    <path d="M10.2 13.6 L11.2 13.4 L11 14.1 Z" fill="#e8c04a" stroke="#4a2e2a" stroke-width="0.12"/>
+    <path d="M11.6 12.4 Q12.4 14.2 12.2 16.4 L12.6 19.2 L12.6 19.3 Q13.2 16.4 12.6 14.4 Q12.8 12.8 12.2 11.6 Z" fill="#000" opacity="0.2"/>
+    <!-- 굵은 팔 · 반지 낀 손 -->
+    <g stroke="#4a2e2a" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M3.9 11.7 Q2.4 12.6 2.3 15 Q2.3 16.8 2.8 17.8 L4.2 17.6 Q4 16 4.3 14.6 L4.6 12.8 Z" fill="#b8262e"/>
+      <path d="M12.1 11.7 Q13.6 12.6 13.7 15 Q13.7 16.8 13.2 17.8 L11.8 17.6 Q12 16 11.7 14.6 L11.4 12.8 Z" fill="#b8262e"/>
+      <path d="M2.7 17.6 Q2.4 18.9 3.5 19 Q4.4 18.9 4.2 17.6 Z" fill="#e2b48e"/>
+      <path d="M13.3 17.6 Q13.6 18.9 12.5 19 Q11.6 18.9 11.8 17.6 Z" fill="#e2b48e"/>
+    </g>
+    <path d="M2.8 16.9 L4.2 16.9 M11.8 16.9 L13.2 16.9" stroke="#d9a83a" stroke-width="0.4"/>
+    <circle cx="3.9" cy="18.2" r="0.2" fill="#e8c04a"/><circle cx="12.1" cy="18.2" r="0.2" fill="#e8c04a"/>
+    <!-- 목 (굵고 짧다) -->
+    <path d="M6.6 9.1 L6.6 10.9 Q8 11.6 9.4 10.9 L9.4 9.1 Z" fill="#e2b48e" stroke="#4a2e2a" stroke-width="0.32" stroke-linejoin="round"/>
+    <!-- 큰 머리 (넓은 턱) -->
+    <path d="M4.4 6 Q4.3 2.7 8 2.6 Q11.7 2.7 11.6 6 Q11.7 8.6 10.6 9.6 Q8 10.6 5.4 9.6 Q4.3 8.6 4.4 6 Z" fill="#ecbe98" stroke="#4a2e2a" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M4.5 6.2 Q3.7 6.1 3.8 6.9 Q3.9 7.6 4.6 7.4 M11.5 6.2 Q12.3 6.1 12.2 6.9 Q12.1 7.6 11.4 7.4" fill="#e2b48e" stroke="#4a2e2a" stroke-width="0.3"/>
+    <!-- 뒤로 넘긴 검은 머리 -->
+    <path d="M4.3 5.4 Q4 2 8 1.9 Q12 2 11.7 5.4 Q11 3.6 8 3.4 Q5 3.6 4.3 5.4 Z" fill="#1e1a1c" stroke="#4a2e2a" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M5.6 2.8 Q8 2.2 10.4 2.8 M6 3.3 Q8 2.8 10 3.3" stroke="#5a5660" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+    <!-- 금테 빨간 선글라스 -->
+    <path d="M5.2 5.6 L7.6 5.6 L7.4 6.9 Q6.4 7.3 5.4 6.9 Z M8.4 5.6 L10.8 5.6 L10.6 6.9 Q9.6 7.3 8.6 6.9 Z" fill="#c8303a" fill-opacity="0.85" stroke="#d9a83a" stroke-width="0.26" stroke-linejoin="round"/>
+    <path d="M7.6 5.8 L8.4 5.8 M5.2 5.7 L4.5 5.5 M10.8 5.7 L11.5 5.5" stroke="#d9a83a" stroke-width="0.24"/>
+    <path d="M5.7 5.9 L6.3 5.9 M8.9 5.9 L9.5 5.9" stroke="#ffd0d4" stroke-width="0.2" stroke-linecap="round"/>
+    <!-- 흉터 (왼 눈썹을 가로질러) -->
+    <path d="M5.6 4.4 L6.6 5.4 M5.9 4.7 L6.2 4.5 M6.2 5 L6.5 4.8" stroke="#b8705a" stroke-width="0.2" stroke-linecap="round"/>
+    <path d="M8.6 4.8 Q9.6 4.4 10.6 4.8" stroke="#1e1a1c" stroke-width="0.44" fill="none" stroke-linecap="round"/>
+    <path d="M6.6 4.9 Q7.1 4.8 7.4 4.9" stroke="#1e1a1c" stroke-width="0.44" fill="none" stroke-linecap="round"/>
+    <!-- 큰 코 · 씩 웃는 입 + 금니 -->
+    <path d="M7.5 7.3 Q7.3 8.1 8 8.15 Q8.7 8.1 8.5 7.3" stroke="#c99470" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+    <path d="M6.5 8.6 Q8 9.6 9.5 8.6 Q8 9 6.5 8.6 Z" fill="#7a2a2a" stroke="#4a2e2a" stroke-width="0.24" stroke-linejoin="round"/>
+    <rect x="8.2" y="8.72" width="0.5" height="0.42" rx="0.1" fill="#e8c04a"/>
+    <path d="M8.7 8.5 L8.9 8.3 M8.95 8.85 L9.2 8.9" class="hb-glint" stroke="#fff8c0" stroke-width="0.16" stroke-linecap="round"/>
+  </g>
+</svg>

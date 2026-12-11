@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.2px)}}
+    .br{transform-box:view-box;transform-origin:0 0;animation:br 2.4s ease-in-out 0s infinite}
+    @keyframes tx{0%,100%{opacity:1}50%{opacity:0.35}}
+    .tx{animation:tx 1.4s steps(2) 0s infinite}.tx2{animation:tx 2.2s steps(2) -0.6s infinite}
+  </style>
+  <!-- CASE: TARS 와 같은 모양의 로봇이지만 더 짙은 쇳빛, 네 판을 가지런히 모은 차분한 자세, 판마다 위쪽에 주황 표식, 화면엔 주황 글자 -->
+  <ellipse cx="8" cy="23.4" rx="4.4" ry="0.7" fill="#3b5a2e" opacity="0.22"/>
+  <g class="br">
+    <g transform="translate(0 0)">
+      <rect x="4.3" y="3.2" width="1.75" height="19.4" rx="0.45" fill="#737b83" stroke="#4a4f56" stroke-width="0.38"/>
+      <rect x="4.55" y="3.6" width="0.32" height="18.6" rx="0.16" fill="#959ca3"/>
+      <rect x="5.55" y="3.6" width="0.28" height="18.6" rx="0.14" fill="#5d646b"/>
+      <path d="M4.40 9.4 H5.95 M4.40 15.8 H5.95" stroke="#4a4f56" stroke-width="0.25"/>
+      <rect x="4.60" y="22.2" width="1.15" height="0.55" rx="0.2" fill="#3a3f46"/>
+      <rect x="4.70" y="3.7" width="0.95" height="0.35" rx="0.15" fill="#f08a3c"/>
+    </g>
+    <g transform="translate(0 0)">
+      <rect x="6.2" y="3.2" width="1.75" height="19.4" rx="0.45" fill="#737b83" stroke="#4a4f56" stroke-width="0.38"/>
+      <rect x="6.45" y="3.6" width="0.32" height="18.6" rx="0.16" fill="#959ca3"/>
+      <rect x="7.45" y="3.6" width="0.28" height="18.6" rx="0.14" fill="#5d646b"/>
+      <path d="M6.30 9.4 H7.85 M6.30 15.8 H7.85" stroke="#4a4f56" stroke-width="0.25"/>
+      <rect x="6.50" y="22.2" width="1.15" height="0.55" rx="0.2" fill="#3a3f46"/>
+      <rect x="6.60" y="3.7" width="0.95" height="0.35" rx="0.15" fill="#f08a3c"/>
+    </g>
+    <g transform="translate(0 0)">
+      <rect x="8.05" y="3.2" width="1.75" height="19.4" rx="0.45" fill="#737b83" stroke="#4a4f56" stroke-width="0.38"/>
+      <rect x="8.30" y="3.6" width="0.32" height="18.6" rx="0.16" fill="#959ca3"/>
+      <rect x="9.30" y="3.6" width="0.28" height="18.6" rx="0.14" fill="#5d646b"/>
+      <path d="M8.15 9.4 H9.70 M8.15 15.8 H9.70" stroke="#4a4f56" stroke-width="0.25"/>
+      <rect x="8.35" y="22.2" width="1.15" height="0.55" rx="0.2" fill="#3a3f46"/>
+      <rect x="8.45" y="3.7" width="0.95" height="0.35" rx="0.15" fill="#f08a3c"/>
+    </g>
+    <g transform="translate(0 0)">
+      <rect x="9.95" y="3.2" width="1.75" height="19.4" rx="0.45" fill="#737b83" stroke="#4a4f56" stroke-width="0.38"/>
+      <rect x="10.20" y="3.6" width="0.32" height="18.6" rx="0.16" fill="#959ca3"/>
+      <rect x="11.20" y="3.6" width="0.28" height="18.6" rx="0.14" fill="#5d646b"/>
+      <path d="M10.05 9.4 H11.60 M10.05 15.8 H11.60" stroke="#4a4f56" stroke-width="0.25"/>
+      <rect x="10.25" y="22.2" width="1.15" height="0.55" rx="0.2" fill="#3a3f46"/>
+      <rect x="10.35" y="3.7" width="0.95" height="0.35" rx="0.15" fill="#f08a3c"/>
+    </g>
+    <!-- 화면: 가운데 두 판에 걸친 작은 표시창 -->
+    <rect x="6.45" y="4.6" width="3.1" height="2.3" rx="0.3" fill="#2c3238" stroke="#4a4f56" stroke-width="0.3"/>
+    <path d="M6.85 5.2 h1.6" stroke="#ffc878" stroke-width="0.28" class="tx"/>
+    <path d="M6.85 5.75 h2.2" stroke="#ffc878" stroke-width="0.28" class="tx2"/>
+    <path d="M6.85 6.3 h1.1" stroke="#ffc878" stroke-width="0.28"/>
+    <rect x="6.45" y="4.6" width="3.1" height="2.3" rx="0.3" fill="#ffb860" opacity="0.12"/>
+    <!-- 스피커 구멍 -->
+    <g fill="#3a3f46"><circle cx="7.4" cy="12.2" r="0.14"/><circle cx="8" cy="12.2" r="0.14"/><circle cx="8.6" cy="12.2" r="0.14"/><circle cx="7.7" cy="12.7" r="0.14"/><circle cx="8.3" cy="12.7" r="0.14"/></g>
+  </g>
+</svg>

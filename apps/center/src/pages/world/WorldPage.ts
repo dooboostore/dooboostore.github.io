@@ -4,10 +4,11 @@ import { geoInterpolate, geoCircle, geoContains, geoDistance, geoGraticule10, ge
 import { EntityRegistry, SVGNS, Win } from './entity';
 import { mountScene, Picked, Scene, SectorJson } from './scene';
 import { getLang, isLang, LANGS, setLang, t, Text, tKind, tr } from './i18n';
-import { Aurora, auroraAt, cityLights, Light, liveAurora, liveClouds, liveIss, liveQuakes, liveSea, liveStorms, liveSunspots, liveWeather } from './live';
+import { Aurora, auroraAt, cityLights, fakeNames, Light, liveAurora, liveClouds, liveIss, liveQuakes, liveSea, liveStorms, liveSunspots, liveWeather } from './live';
 import { distanceKm, Station, stationsNear } from './radio';
 import { drawLine, drawTrains, fetchTrains, LineBox, MetroData, sizeLine, Train } from './metro';
 import { Route, Traffic } from './traffic';
+import { playVoice, stopVoice, Voice } from './voice';
 
 const tagName = 'center-world-page';
 const DATA = '/datas/world/';
@@ -47,9 +48,9 @@ type Feat = { f: FeatureJson; geo: any; el: SVGPathElement };
 // 도감 항목: entities.json 의 개체 항목, sector.json 의 info[지명]
 // 도감 카드 그림 창 바탕 (분류별 파스텔)
 const ART_BG: Record<string, string> = { 랜드마크: '#fbe3c0', 건물: '#f4dccb', 자연: '#d6efc7', 동물: '#fde2cf', 사람: '#fadbe1', 탈것: '#d7e7f7', 구조물: '#e8e1f3', 하늘: '#dbe4fb', 바다: '#cfeef2', 지명: '#efe6d2', 지역: '#efe6d2', 세계: '#e3dcf7', 지형: '#e9e3d6', 흑점: '#fcd9b8' };
-type DexEntry = { no?: number; name?: Text; title?: Text; emoji?: string; kind?: string; desc?: Text; metro?: boolean; world?: string; enter?: string }; // enter: 안으로 들어가는 장면 폴더 (datas/world 기준, sector 와 같은 형식) // metro: 누르면 그 지역 실시간 지하철로 들어가는 입구. world: 그 세계로 가는 칩 (촬영지 → 아라키스)
+type DexEntry = { no?: number; name?: Text; title?: Text; emoji?: string; kind?: string; desc?: Text; metro?: boolean; world?: string; enter?: string; fake?: boolean; gender?: 'female' | 'male'; voice?: Voice }; // voice: 도감 ▶ 로 듣는 소리 재료 (voice.ts) // fake: 특징 없는 보행자 — 지역 나라에 맞는 가상 이름을 붙여도 되는 개체 (gender 는 그 이름의 성별). enter: 안으로 들어가는 장면 폴더 (datas/world 기준, sector 와 같은 형식) // metro: 누르면 그 지역 실시간 지하철로 들어가는 입구. world: 그 세계로 가는 칩 (촬영지 → 아라키스)
 // 누른 것: 장면 개체(use)·지명(label) 또는 지구본 교통(use + place = 항로 이름). geo = 지금 위치
-type Dex = { use?: string; label?: import('./scene').Label; sectorId?: string; place?: Text; moving: boolean; geo?: () => LL | undefined };
+type Dex = { use?: string; label?: import('./scene').Label; sectorId?: string; place?: Text; moving: boolean; geo?: () => LL | undefined; key?: string };
 type Mounted = { scene: Scene; wrap: SVGGElement; clip: SVGClipPathElement; line: SVGPathElement; at: number };
 
 const K_MIN = 0.7;
@@ -102,7 +103,14 @@ const PHASES: Record<Phase, { tint: string; op: number; night: number; icon: str
 type WeatherMode = Weather | 'random' | 'live'; // live: 화면 중심의 지금 실제 날씨 (Open-Meteo)
 const ENV_KEY = 'world.env';
 const LANG_KEY = 'world.lang';
+const SEED_KEY = 'world.seed'; // 가상 이름 seed (처음 온 사람은 무작위로 정해 저장)
 const ENV_SHUFFLE_MS = 30000; // 랜덤 시간·날씨가 바뀌는 간격
+// 지역 나라(sector.country) → 가상 이름 언어 (FakerAPI). 맞는 언어가 없는 나라(케냐·캄보디아·모로코)는 이름을 붙이지 않는다
+const FAKE_LOCALE: Record<string, string> = {
+  KR: 'ko_KR', KP: 'ko_KR', JP: 'ja_JP', CN: 'zh_CN', TW: 'zh_TW', US: 'en_US', CA: 'en_CA', GB: 'en_GB', AU: 'en_AU', NZ: 'en_NZ', ZA: 'en_ZA', IN: 'en_IN', AQ: 'en_US',
+  FR: 'fr_FR', DE: 'de_DE', CH: 'de_CH', IT: 'it_IT', ES: 'es_ES', MX: 'es_PE', PE: 'es_PE', BR: 'pt_BR', NL: 'nl_NL', GR: 'el_GR', IS: 'is_IS', NO: 'nb_NO', RU: 'ru_RU',
+  TR: 'tr_TR', IR: 'fa_IR', SA: 'ar_SA', AE: 'ar_SA', EG: 'ar_EG', JO: 'ar_JO', TH: 'th_TH', VN: 'vi_VN',
+};
 // 지역에 내려앉을 때 사람 키 = 화면 폭 × 이 값 (화면 폭 1280 → 약 19px, 휴대폰 390 → 6px: 예전 '지역 전체가 꼭 차는' 줌의 보통 크기)
 const PERSON_PX = 0.015;
 const TOUR_STAY_MS = 25000; // 자동 여행: 한 지역에 머무는 시간
@@ -205,6 +213,7 @@ export default (win: Window) => {
     @query('#boundaries') private boundariesEl!: SVGGElement;
     @query('#btn-env') private btnEnvEl!: HTMLElement;
     @query('#btn-tour') private btnTourEl!: HTMLElement;
+    @query('#btn-chase') private btnChaseEl!: HTMLElement;
     @query('#env-globe') private envGlobeEl!: HTMLElement;
     @query('.langs') private langsEl!: HTMLElement;
     @query('#btn-lang') private btnLangEl!: HTMLElement;
@@ -261,6 +270,7 @@ export default (win: Window) => {
     @query('#soon-text') private soonTextEl!: HTMLElement;
     @query('#stage') private stageEl!: SVGSVGElement;
     @query('#stars') private starsEl!: SVGGElement;
+    @query('#sky-fx') private skyFxEl!: SVGGElement;
     @query('#stations') private stationsEl!: HTMLElement;
     @query('#stations-list') private stationsListEl!: HTMLElement;
     @query('#stations-title') private stationsTitleEl!: HTMLElement;
@@ -338,6 +348,22 @@ export default (win: Window) => {
       const wx = q.get('wx');
       if (isWeather(wx)) this.weather = wx;
       this.onEnvShuffle();
+      // 가상 이름 seed: 주소(seed=) → 저장한 것 → 처음이면 무작위로 정해 저장. 주소에는 늘 박아 둔다 (공유하면 같은 이름)
+      {
+        const ok = (v: unknown) => (Number.isInteger(v) && (v as number) > 0 ? (v as number) : undefined);
+        let saved: number | undefined;
+        try {
+          saved = ok(Number(w.localStorage.getItem(SEED_KEY)));
+        } catch {
+          /* 없음 */
+        }
+        this.fakeSeed = ok(num('seed')) ?? saved ?? 1 + Math.floor(Math.random() * 99999);
+        try {
+          w.localStorage.setItem(SEED_KEY, String(this.fakeSeed));
+        } catch {
+          /* 저장 안 됨 — 이번만 */
+        }
+      }
       const lat = num('lat'), lon = num('lon'), z = num('z');
       const view = lat != null && lon != null ? { lat: clamp(lat, -85, 85), lon: wrap(lon), k: clamp(z ?? 1, K_MIN, K_MAX) } : undefined;
 
@@ -358,6 +384,63 @@ export default (win: Window) => {
         console.error('[world] 데이터 로드 실패', e);
         this.setPlace(t('loadFail'));
       }
+    }
+
+    // 🌠 하늘에 지나가는 것: 별똥별(자주·빠르게)과 혜성(드물게·천천히). 우주가 화면에 보일 때만 (지구본이 화면을 다 덮으면 쉰다)
+    private cometUntil = 0;
+    @setInterval(1000)
+    onSkyTick() {
+      if (!this.W || w.document.hidden || w.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+      if (this.R0 * this.k > Math.hypot(this.W, this.H) / 2) return; // 지구본이 화면을 다 덮었다
+      if (Math.random() < 0.22) this.shoot(false);
+      if (now() > this.cometUntil && Math.random() < 1 / 40) this.shoot(true);
+    }
+    private shoot(comet: boolean) {
+      const ns = (tag: string) => w.document.createElementNS(SVGNS, tag);
+      const { W, H } = this;
+      // 화면 가장자리 근처에서 시작해 비스듬히 가로지른다
+      const fromLeft = Math.random() < 0.5;
+      const x = fromLeft ? Math.random() * W * 0.5 : W * (0.5 + Math.random() * 0.5);
+      const y = Math.random() * H * (comet ? 0.8 : 0.5);
+      const rad = ((comet ? 8 + Math.random() * 20 : 20 + Math.random() * 30) * Math.PI) / 180; // 아래로 기운 각도
+      const len = comet ? Math.max(W, H) * (0.5 + Math.random() * 0.3) : 140 + Math.random() * 160; // 움직이는 거리
+      const dx = Math.cos(rad) * len * (fromLeft ? 1 : -1), dy = Math.sin(rad) * len;
+      const tail = comet ? 90 + Math.random() * 60 : 50 + Math.random() * 40;
+      const g = ns('g');
+      g.setAttribute('class', comet ? 'comet' : 'meteor');
+      // 꼬리는 진행 반대쪽으로 가늘어지는 삼각형, 머리는 밝은 점 (혜성은 빛무리까지)
+      const rot = (Math.atan2(dy, dx) * 180) / Math.PI;
+      const body = ns('g');
+      body.setAttribute('transform', `rotate(${rot.toFixed(1)})`);
+      const tl = ns('path');
+      const wid = comet ? 3.2 : 1.1;
+      tl.setAttribute('d', `M0 ${-wid}L${-tail} 0L0 ${wid}Z`);
+      tl.setAttribute('fill', comet ? 'url(#comet-tail)' : 'url(#meteor-tail)');
+      body.appendChild(tl);
+      if (comet) {
+        const halo = ns('circle');
+        halo.setAttribute('r', '7');
+        halo.setAttribute('fill', 'url(#comet-halo)');
+        body.appendChild(halo);
+      }
+      const head = ns('circle');
+      head.setAttribute('r', comet ? '2.2' : '1.2');
+      head.setAttribute('fill', comet ? '#eaf6ff' : '#fff');
+      body.appendChild(head);
+      g.appendChild(body);
+      this.skyFxEl.appendChild(g);
+      const dur = comet ? 16000 + Math.random() * 8000 : 700 + Math.random() * 600;
+      if (comet) this.cometUntil = now() + dur + 20000;
+      const a = g.animate(
+        [
+          { transform: `translate(${x}px, ${y}px)`, opacity: 0 },
+          { opacity: 1, offset: 0.15 },
+          { opacity: comet ? 1 : 0.9, offset: comet ? 0.85 : 0.7 },
+          { transform: `translate(${x + dx}px, ${y + dy}px)`, opacity: 0 },
+        ],
+        { duration: dur, easing: comet ? 'linear' : 'ease-in' },
+      );
+      a.onfinish = () => g.remove();
     }
 
     @onDisconnected
@@ -382,10 +465,16 @@ export default (win: Window) => {
       this.W = r.width;
       this.H = r.height;
       this.R0 = Math.min(this.W, this.H) * 0.42;
+      // 별: 절반은 저마다 다른 빠르기로 깜빡이고, 몇 개는 십자로 반짝인다 (빛깔도 살짝 푸르거나 노랗게)
       let html = '';
+      const tint = () => pick(['#ffffff', '#ffffff', '#ffffff', '#cfe0ff', '#fff1c9']);
       for (let i = 0; i < 160; i++) {
-        const tw = Math.random() < 0.3 ? ` class="tw" style="animation-delay:${(-Math.random() * 6).toFixed(2)}s"` : '';
-        html += `<circle cx="${(Math.random() * this.W).toFixed(1)}" cy="${(Math.random() * this.H).toFixed(1)}" r="${(Math.random() * 1.1 + 0.3).toFixed(2)}" opacity="${(Math.random() * 0.6 + 0.3).toFixed(2)}"${tw}/>`;
+        const tw = Math.random() < 0.5 ? ` class="tw" style="animation-duration:${(3 + Math.random() * 5).toFixed(1)}s;animation-delay:${(-Math.random() * 8).toFixed(2)}s"` : '';
+        html += `<circle cx="${(Math.random() * this.W).toFixed(1)}" cy="${(Math.random() * this.H).toFixed(1)}" r="${(Math.random() * 1.1 + 0.3).toFixed(2)}" opacity="${(Math.random() * 0.6 + 0.3).toFixed(2)}" fill="${tint()}"${tw}/>`;
+      }
+      for (let i = 0; i < 9; i++) {
+        const r = 2.5 + Math.random() * 2.5;
+        html += `<g transform="translate(${(Math.random() * this.W).toFixed(1)} ${(Math.random() * this.H).toFixed(1)})"><path class="spark" d="M0 ${-r}Q0 0 ${r} 0Q0 0 0 ${r}Q0 0 ${-r} 0Q0 0 0 ${-r}Z" fill="${tint()}" style="animation-duration:${(4 + Math.random() * 4).toFixed(1)}s;animation-delay:${(-Math.random() * 8).toFixed(2)}s"/></g>`;
       }
       this.starsEl.innerHTML = html;
       this.dirty = true;
@@ -580,6 +669,7 @@ export default (win: Window) => {
       this.mounted.forEach((m) => m.scene.relabel());
       this.renderWorldMenu();
       this.btnTourEl.title = this.touring ? t('tourOff') : t('tourOn');
+      this.btnChaseEl.title = this.chasing ? t('chaseOff') : t('chaseOn');
       this.sheetKey = '';
       if (this.stationsEl.classList.contains('show')) this.renderStations();
       if (this.searchEl.classList.contains('show')) this.renderSearch();
@@ -791,12 +881,15 @@ export default (win: Window) => {
       const dt = Math.min(0.05, (t - (this.last || t)) / 1000);
       this.last = t;
       if (this.follow) this.followStep(dt);
+      if (this.insideFollow) this.insideFollowStep(dt);
       // 자동 여행: 다음 지역까지 남은 시간을 버튼 테두리 링으로 (1 → 0)
       if ((this.timeMode === 'random' || this.weather === 'random') && this.envEl.classList.contains('show')) {
         const p = String(clamp(1 - (now() - this.shuffleAt) / ENV_SHUFFLE_MS, 0, 1));
         this.envEl.querySelectorAll<HTMLElement>('[data-time="random"].on, [data-weather="random"].on, [data-cycle].on').forEach((el) => el.style.setProperty('--p', p));
       }
-      if (this.touring) this.btnTourEl.style.setProperty('--p', String(clamp(1 - (now() - this.lastInteract) / TOUR_STAY_MS, 0, 1)));
+      const left = String(clamp(1 - (now() - this.lastInteract) / TOUR_STAY_MS, 0, 1));
+      if (this.touring) this.btnTourEl.style.setProperty('--p', left);
+      if (this.chasing) this.btnChaseEl.style.setProperty('--p', left);
       if (this.flight) {
         this.flightStep();
       } else if (this.target) {
@@ -1009,6 +1102,9 @@ export default (win: Window) => {
           pend.boundary = b;
           this.dirty = true;
         }).catch(() => undefined);
+        // 이 나라 가상 이름도 미리 받아 둔다 (누르자마자 이름이 뜨게)
+        const fl = FAKE_LOCALE[s.country ?? ''];
+        if (fl) for (const g of [undefined, 'female', 'male'] as const) this.fakePool(fl, g);
         p = this.enterNames().then((en) => mountScene(w, this.registry!, dir, slug, wrapEl, s.bounds, en)).then((scene) => {
           if (this.scenes.get(s.id) !== p) {
             scene.stop(); // 로딩 중에 멀어짐
@@ -1192,6 +1288,7 @@ export default (win: Window) => {
       else q.delete('lang');
       if (this.weather !== 'live') q.set('wx', this.weather);
       else q.delete('wx');
+      q.set('seed', String(this.fakeSeed));
       const url = `${w.location.pathname}?${q.toString()}`;
       if (url === this.lastUrl) return;
       this.lastUrl = url;
@@ -1379,6 +1476,7 @@ export default (win: Window) => {
     }
 
     private onSheetClose() {
+      stopVoice(); // 도감을 닫으면 소리도
       this.sheetEls.forEach((it) => it.classList.remove('show'));
     }
 
@@ -1398,6 +1496,7 @@ export default (win: Window) => {
       const id = (e.target as Element).closest<HTMLElement>('[data-world]')?.dataset.world;
       if (!id) return;
       this.onSheetClose();
+      this.closeInsideAll(); // 실내에 있었으면 나와서 간다
       // 지금 세계를 다시 누르면 전체 보기로 (줌 아웃)
       if (id === this.worldId) {
         this.target = { lon: this.lon, lat: clamp(this.lat, -30, 30), k: 1 };
@@ -1576,11 +1675,28 @@ export default (win: Window) => {
         const [sw, sh] = m.scene.size;
         return [b[0][0] + (x / sw) * (b[1][0] - b[0][0]), b[1][1] - (y / sh) * (b[1][1] - b[0][1])];
       };
-      return { use: picked.use, label: picked.label, sectorId: id, place: sector?.name, moving: picked.moving, geo };
+      return { use: picked.use, label: picked.label, sectorId: id, place: sector?.name, moving: picked.moving, geo, key: picked.key };
     }
 
     private loadDex() {
       return (this.dex ??= w.fetch(DATA + 'entities.json').then((r) => r.json()).then((j: { entities: ({ id: string } & DexEntry)[] }) => new Map(j.entities.filter((it) => it.desc).map((it, i) => [it.id, { ...it, no: i + 1 }] as const))));
+    }
+    // 가상 이름: 나라·성별마다 seed 목록(200개)을 받아 두고, 사람마다 '세계/지역#배치번호.몇째' 해시로 하나를 고른다
+    //   → 다시 눌러도·장면이 다시 붙어도·새로고침해도·다른 기기에서도 같은 사람은 같은 이름. 실패하면 이름 없이 (다음에 다시 받는다)
+    //   seed 는 주소(seed=)로 — 바꾸면 모든 이름이 다른 목록으로, 링크를 공유하면 받는 쪽도 같은 이름
+    private fakeSeed = 1; // 시작할 때 주소·저장값·무작위로 정한다
+    private fakePools = new Map<string, Promise<string[]>>();
+    private fakePool(locale: string, gender?: 'female' | 'male') {
+      const key = `${locale}/${gender ?? ''}`;
+      let p = this.fakePools.get(key);
+      if (!p) this.fakePools.set(key, (p = fakeNames(w, locale, this.fakeSeed, gender).catch(() => [])));
+      return { key, p };
+    }
+    private async fakeName(who: string, locale: string, gender?: 'female' | 'male') {
+      const { key, p } = this.fakePool(locale, gender);
+      const pool = await p;
+      if (!pool.length && this.fakePools.get(key) === p) this.fakePools.delete(key);
+      return pool.length ? pool[Math.abs(hash(who)) % pool.length] : undefined;
     }
     // 들어갈 수 있는 엔티티 id → 이름 (장면의 '점 + 이름' 표시용)
     private enterMap?: Promise<Map<string, Text>>;
@@ -1616,10 +1732,15 @@ export default (win: Window) => {
       if (this.infoPick !== d) return; // 그 사이 다른 걸 눌렀다
       const title = tr(e?.title ?? e?.name) || d.use || '';
       this.infoTitleEl.textContent = d.use ? title : `${e?.emoji ?? (d.label ? '📍' : '🔎')} ${title}`;
+      // 특징 없는 보행자(fake): 그 지역 나라 말로 된 가상 이름 — 받는 대로 제목 뒤에 붙인다. 같은 사람은 언제 봐도 같은 이름
+      const locale = e?.fake && d.key ? FAKE_LOCALE[this.sectors.find((s) => s.id === d.sectorId)?.country ?? ''] : undefined;
+      if (locale) void this.fakeName(`${this.worldId}/${d.sectorId}#${d.key}`, locale, e!.gender).then((n) => n && this.infoPick === d && (this.infoTitleEl.textContent = `${title} · ${n}`));
       // 도감 카드 그림 창: 개체면 실제 그림(움직임 그대로), 지명·지형이면 큰 이모지. 바탕색은 분류별
       const art = this.infoArtEl;
       art.style.setProperty('--art', ART_BG[e?.kind ?? (d.label ? '지명' : '')] ?? '#f3ead8');
-      art.innerHTML = `${e?.no ? `<span class="art-no">No. ${String(e.no).padStart(3, '0')}</span>` : ''}<span class="art-ground"></span>`;
+      stopVoice();
+      art.innerHTML = `${e?.no ? `<span class="art-no">No. ${String(e.no).padStart(3, '0')}</span>` : ''}<span class="art-ground"></span>${e?.voice ? `<canvas class="art-wave" width="240" height="40"></canvas><button class="art-play" title="${esc(t('listen'))}">▶</button>` : ''}`;
+      this.infoVoice = e?.voice;
       const img = d.use ? await this.dexImage(d.use) : undefined;
       if (this.infoPick !== d) return;
       if (img) {
@@ -1973,6 +2094,23 @@ export default (win: Window) => {
       w.history.replaceState(w.history.state, '', `${w.location.pathname}?${q.toString()}`);
     }
 
+    // 🎥 실내에서 따라가기: 개체가 실내 화면 가운데 오도록 스크롤을 부드럽게 옮긴다 (실내를 만지거나 나가면 멈춤)
+    private insideFollow?: Picked;
+    private insideFollowStart(p: Picked) {
+      this.insideFollow = p;
+      const r = this.insideBodyEl.getBoundingClientRect();
+      this.insideZoomAt(r.left + r.width / 2, r.top + r.height / 2, 2.5 / this.insideZ); // 실내 맞춤의 2.5배로 다가간다
+    }
+    private insideFollowStep(dt: number) {
+      const s = this.inside[this.inside.length - 1]?.scene;
+      if (!s || !this.inside.length) return void (this.insideFollow = undefined);
+      const [x, y] = this.insideFollow!.pos();
+      const sv = this.insideSvgEl.getBoundingClientRect(), b = this.insideBodyEl.getBoundingClientRect();
+      const a = 1 - Math.exp(-dt * 4);
+      this.insideBodyEl.scrollLeft += (sv.left + (x / s.size[0]) * sv.width - (b.left + b.width / 2)) * a;
+      this.insideBodyEl.scrollTop += (sv.top + (y / s.size[1]) * sv.height - (b.top + b.height / 2)) * a;
+    }
+
     // 줌·끌기: 지하철 화면과 같은 방식 (휠·핀치·＋/－, 마우스 끌기)
     private insideZoomAt(cx: number, cy: number, f: number) {
       const z = clamp(this.insideZ * f, 1, 6);
@@ -1989,6 +2127,8 @@ export default (win: Window) => {
     @event('#inside-body', 'wheel', { passive: false })
     onInsideWheel(e: WheelEvent) {
       e.preventDefault();
+      this.insideFollow = undefined;
+      this.touch();
       this.insideZoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0018)));
     }
 
@@ -2000,6 +2140,8 @@ export default (win: Window) => {
 
     @event('#inside-body', 'pointerdown')
     onInsideDown(e: PointerEvent) {
+      this.insideFollow = undefined;
+      this.touch();
       this.insidePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       this.insideDown = [e.clientX, e.clientY];
     }
@@ -2037,6 +2179,47 @@ export default (win: Window) => {
       if (!picked) return;
       this.tapAt = [e.clientX, e.clientY];
       this.showInfo({ use: picked.use, label: picked.label, place: top.name, moving: false });
+    }
+
+    // 🔊 도감 ▶: 개체 소리를 만들어 틀고, 나는 동안 그림 창 아래에 음파 막대를 그린다. 다시 누르면 멈춤
+    private infoVoice?: Voice;
+    @eventDelegate('.art-play', 'click')
+    onArtPlay(e: MouseEvent) {
+      const btn = (e.target as Element).closest<HTMLButtonElement>('.art-play')!;
+      if (btn.classList.contains('on')) return stopVoice();
+      const v = this.infoVoice;
+      const p = v && playVoice(w, v);
+      if (!p) return;
+      const cv = this.infoArtEl.querySelector<HTMLCanvasElement>('.art-wave');
+      const g = cv?.getContext('2d');
+      const bins = new Uint8Array(p.analyser.frequencyBinCount);
+      const end = now() + p.dur * 1000 + 250;
+      btn.classList.add('on');
+      btn.textContent = '■';
+      cv?.classList.add('on');
+      const draw = () => {
+        if (!btn.isConnected || now() > end) {
+          btn.classList.remove('on');
+          btn.textContent = '▶';
+          cv?.classList.remove('on');
+          return;
+        }
+        if (g && cv) {
+          p.analyser.getByteFrequencyData(bins);
+          g.clearRect(0, 0, cv.width, cv.height);
+          const n = 24, bw = cv.width / n;
+          g.fillStyle = '#e0844f';
+          for (let i = 0; i < n; i++) {
+            const v = bins[Math.floor((i / n) * bins.length * 0.6)] / 255;
+            const h = Math.max(2, v * cv.height);
+            g.beginPath();
+            g.roundRect(i * bw + 2, (cv.height - h) / 2, bw - 4, h, 3);
+            g.fill();
+          }
+        }
+        w.requestAnimationFrame(draw);
+      };
+      draw();
     }
 
     @event('#btn-follow', 'click')
@@ -2106,6 +2289,7 @@ export default (win: Window) => {
     //   사람이 없는 장면이 끼면: 이어 갈 때는 장면 단위끼리, 처음 갈 때는 지역 전체가 꼭 차게
     private goToken = 0;
     private async goRegion(worldId: string, sectorId: string, keepZoom = false, from = keepZoom ? this.viewing() : undefined) {
+      this.closeInsideAll(); // 실내에 있었으면 나와서 간다 (🎲·검색·자동 여행 모두 여기로)
       const fromInfo = from && (await this.sceneScale(this.worldId, from.s.id));
       const moved = worldId !== this.worldId;
       const token = ++this.goToken;
@@ -2235,6 +2419,7 @@ export default (win: Window) => {
 
     @event('#btn-tour', 'click')
     onTourToggle() {
+      if (!this.touring && this.chasing) this.onChaseToggle(); // 둘 중 하나만
       this.touring = !this.touring;
       const b = this.btnTourEl;
       b.textContent = this.touring ? '⏸️' : '▶️';
@@ -2262,6 +2447,93 @@ export default (win: Window) => {
         this.goRegion(r.wm.id, r.s.id, true);
       });
     }
+    // 🎥 무작위 따라가기: 켜 두면 아무 세계 아무 지역의 아무 개체(움직이는 것 먼저)를 골라 따라간다. 머무는 시간·손으로 움직이면 쉬는 건 자동 여행과 같다
+    private chasing = false;
+    private chaseWant?: { world: string; sector: string; at: number; ready?: boolean; inside?: string }; // 날아가는 중인 지역(또는 들어가는 실내 inside) — 내려앉아 장면이 붙으면 그 안에서 고른다. ready: 줌을 정하고 비행을 시작했음
+    // 장면에서 따라갈 개체 하나: 도감에 있는 것 중 움직이는 것 먼저
+    private async chasePick(scene: Scene) {
+      const dex = await this.loadDex();
+      const all = [...scene.el.querySelectorAll('.inst')].map((el) => scene.pick(el)).filter((p): p is Picked => !!p?.use && dex.has(p.use));
+      const moving = all.filter((p) => p.moving);
+      const p = pick(moving.length ? moving : all);
+      return p && { p, e: dex.get(p.use!)! };
+    }
+
+    @event('#btn-chase', 'click')
+    onChaseToggle() {
+      if (!this.chasing && this.touring) this.onTourToggle();
+      this.chasing = !this.chasing;
+      const b = this.btnChaseEl;
+      b.title = this.chasing ? t('chaseOff') : t('chaseOn');
+      b.classList.toggle('on', this.chasing);
+      this.chaseWant = undefined;
+      if (!this.chasing) {
+        this.stopFollow();
+        this.insideFollow = undefined;
+        return this.toast(t('chaseStopped'));
+      }
+      this.lastInteract = -Infinity;
+      void this.onChaseTick();
+    }
+
+    @setInterval(1000)
+    async onChaseTick() {
+      if (!this.chasing) return;
+      const cw = this.chaseWant;
+      if (cw?.inside) {
+        // 실내: 들어가서 장면이 붙으면 그 안에서 고른다
+        const top = this.inside[this.inside.length - 1];
+        if (top?.path !== cw.inside || !top.scene) {
+          if (now() - cw.at > 15000) this.chaseWant = undefined;
+          return;
+        }
+        this.chaseWant = undefined;
+        const c = await this.chasePick(top.scene);
+        if (!c) return void (this.lastInteract = -Infinity);
+        this.insideFollowStart(c.p);
+        this.touch();
+        return this.toast(`🎥 ${c.e.emoji ?? ''} ${t('chaseNow', tr(c.e.name ?? c.e.title ?? ''))}`);
+      }
+      if (cw) {
+        // 손으로 움직여 비행이 끊기면 한동안 기다렸다 다시 고른다
+        if (!cw.ready || this.worldId !== cw.world || this.flight || this.sceneOpacity(cw.sector) < 0.5) {
+          if (now() - cw.at > 15000) this.chaseWant = undefined;
+          return;
+        }
+        this.chaseWant = undefined;
+        const m = this.mounted.get(cw.sector);
+        if (!m) return;
+        const c = await this.chasePick(m.scene);
+        if (!c) return void (this.lastInteract = -Infinity); // 도감에 있는 개체가 없는 장면 → 바로 다른 곳
+        const { p, e } = c;
+        const d = this.sceneDex(cw.sector, p);
+        this.target = null;
+        this.wantId = cw.sector; // 따라가는 동안 장면이 떨어지지 않게
+        this.follow = { dex: d, k: clamp(this.k * 2.5, K_MIN, K_MAX) }; // 사람 키 기준으로 내려앉은 줌에서 조금 더 다가간다
+        this.touch();
+        return this.toast(`🎥 ${e.emoji ?? ''} ${t('chaseNow', tr(e.name ?? e.title ?? ''))}`);
+      }
+      if (now() - this.lastInteract < TOUR_STAY_MS) return;
+      this.touch();
+      this.stopFollow();
+      this.closeInsideAll();
+      // 넷에 하나는 들어갈 수 있는 실내(노스트로모호·주교의 집…) 안의 누군가
+      const ins = Math.random() < 1 / 4 ? await this.interiors() : [];
+      const i = ins.length ? this.pickNew(ins, (it) => it.key) : undefined;
+      if (i) {
+        this.chaseWant = { world: i.world ?? this.worldId, sector: '', at: now(), inside: i.path };
+        this.toast(`🎥 🚪 ${t('goingTo', tr(i.name))}`);
+        return void this.goInterior(i);
+      }
+      const r = this.pickRegion();
+      if (!r) return;
+      const want: NonNullable<typeof this.chaseWant> = { world: r.wm.id, sector: r.s.id, at: now() };
+      this.chaseWant = want;
+      this.toast(`🎥 ${r.wm.icon} ${t('goingTo', tr(r.s.name))}`);
+      // 사람 키 기본 크기로 내려앉는다 (따라가며 당긴 줌을 이어 가지 않게)
+      void this.goRegion(r.wm.id, r.s.id).then(() => (want.ready = true));
+    }
+
     @event('#btn-share', 'click')
     async onShare() {
       this.writeUrl();
@@ -2680,9 +2952,12 @@ export default (win: Window) => {
           .wrap { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #33406b 0%, #1d2444 55%, #12162b 100%); }
           #stage { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
           #stage:active { cursor: grabbing; }
-          #stars circle { fill: #fff; }
           #stars .tw { animation: tw 6s ease-in-out infinite; }
-          @keyframes tw { 50% { opacity: 0.1; } }
+          @keyframes tw { 50% { opacity: 0.08; } }
+          #stars .spark { transform-box: fill-box; transform-origin: center; animation: spark 6s ease-in-out infinite; }
+          @keyframes spark { 0%, 100% { opacity: 0.25; transform: scale(0.45); } 50% { opacity: 1; transform: scale(1); } }
+          #sky-fx { pointer-events: none; }
+          @media (prefers-reduced-motion: reduce) { #stars .tw, #stars .spark { animation: none; } }
           .wrap[data-world="sun"] #surface { fill: url(#sun-grad); }
           .prom path { fill: none; stroke: #ff8a50; stroke-width: 0.016; stroke-linecap: round; opacity: 0.8; }
           .prom { animation: prom 9s ease-in-out infinite alternate; transform-box: view-box; transform-origin: 0 0; }
@@ -2788,9 +3063,11 @@ export default (win: Window) => {
           button:active { transform: translateY(2px); box-shadow: 0 1px 0 #dcc29b; }
           .badge { position: absolute; right: -6px; bottom: -6px; font-size: 13px; line-height: 1; background: #fff8ec; border: 1.5px solid #ead7b8; border-radius: 10px; padding: 2px; }
           .panel { background: #fff8ec; border: 2px solid #ead7b8; box-shadow: 0 3px 0 #dcc29b; color: #6b4f3a; border-radius: 16px; }
-          .bar { position: absolute; top: calc(14px + env(safe-area-inset-top, 0px)); left: 16px; right: 16px; display: flex; justify-content: space-between; align-items: center; pointer-events: none; gap: 8px; }
+          .bar { position: absolute; top: calc(14px + env(safe-area-inset-top, 0px)); left: 16px; right: 16px; display: flex; justify-content: space-between; align-items: flex-start; pointer-events: none; gap: 8px; }
           .bar > * { pointer-events: auto; }
           .btns { display: flex; gap: 8px; align-items: center; }
+          .btns.col { flex-direction: column; align-items: flex-end; pointer-events: none; } /* 빈 자리는 지구본 끌기를 막지 않게 */
+          .btns.col button { pointer-events: auto; }
           .title { font-weight: 800; font-size: 15px; padding: 8px 14px; white-space: nowrap; cursor: pointer; }
           #place { cursor: pointer; }
           .hud { position: absolute; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 6px; pointer-events: none; max-width: calc(100vw - 32px); }
@@ -2830,12 +3107,12 @@ export default (win: Window) => {
           #toast.show, #soon.show, #loading.show { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
           #btn-soon, .chip, .st { width: auto; height: 34px; padding: 0 12px; font-size: 13px; font-weight: 800; border-radius: 12px; box-shadow: 0 2px 0 #dcc29b; }
           #btn-soon { background: #ffe7a8; border-color: #f0c96a; box-shadow: 0 2px 0 #e0b04f; white-space: nowrap; }
-          #btn-tour, #env .chip { position: relative; }
+          #btn-tour, #btn-chase, #env .chip { position: relative; }
           /* 남은 시간 링: 테두리 자리에 원뿔 그라디언트를 깔고 가운데를 마스크로 뚫는다 */
-          #btn-tour.on::before, #env .chip.on[data-time="random"]::before, #env .chip.on[data-weather="random"]::before, #env .chip.on[data-cycle]::before { content: ''; position: absolute; inset: -2px; border-radius: inherit; padding: 3px; pointer-events: none;
+          #btn-tour.on::before, #btn-chase.on::before, #env .chip.on[data-time="random"]::before, #env .chip.on[data-weather="random"]::before, #env .chip.on[data-cycle]::before { content: ''; position: absolute; inset: -2px; border-radius: inherit; padding: 3px; pointer-events: none;
             background: conic-gradient(#e0844f calc(var(--p, 1) * 1turn), transparent 0);
             -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
-          #btn-tour.on, .chip.on, .st.on { background: #ffe7a8; border-color: #f0c96a; box-shadow: 0 2px 0 #e0b04f; }
+          #btn-tour.on, #btn-chase.on, .chip.on, .st.on { background: #ffe7a8; border-color: #f0c96a; box-shadow: 0 2px 0 #e0b04f; }
           /* 시트: 데스크톱은 오른쪽 위 패널, 모바일은 아래에서 올라오는 시트 */
           .sheet { position: absolute; top: calc(70px + env(safe-area-inset-top, 0px)); right: 16px; width: min(400px, calc(100vw - 32px)); max-height: min(70vh, 560px); overflow: hidden;
             padding: 12px 14px 14px; display: none; flex-direction: column; gap: 10px; z-index: 10; }
@@ -2850,6 +3127,10 @@ export default (win: Window) => {
           .info-art img { position: relative; max-width: 74%; max-height: 138px; object-fit: contain; filter: drop-shadow(0 3px 0 #0000001a); }
           .info-art .art-ground { position: absolute; bottom: 16px; left: 50%; width: 46%; height: 14px; transform: translateX(-50%); border-radius: 50%; background: #3b5a2e22; }
           .info-art .art-emoji { position: relative; font-size: 76px; line-height: 1; filter: drop-shadow(0 3px 0 #0000001a); }
+          .info-art .art-play { position: absolute; right: 10px; bottom: 10px; width: 38px; height: 38px; border-radius: 50%; border: 2px solid #f0c96a; background: #fffaf0; color: #c26a2e; font-size: 15px; box-shadow: 0 2px 0 #e0b04f; cursor: pointer; }
+          .info-art .art-play.on { background: #ffe7a8; }
+          .info-art .art-wave { position: absolute; left: 50%; bottom: 8px; width: 60%; height: 40px; transform: translateX(-50%); opacity: 0; transition: opacity .2s; pointer-events: none; }
+          .info-art .art-wave.on { opacity: 0.85; }
           .info-art .art-no { position: absolute; top: 9px; left: 11px; font-size: 11px; font-weight: 800; color: #8a6b4c; background: #fffaf0d8; border-radius: 10px; padding: 2px 9px; letter-spacing: 0.5px; }
           .info-desc { margin: 0 0 12px; font-size: 14px; line-height: 1.65; color: #5b4636; word-break: keep-all; }
           .sheet-head { display: flex; align-items: center; justify-content: space-between; font-weight: 800; font-size: 14px; gap: 8px; }
@@ -2927,6 +3208,12 @@ export default (win: Window) => {
           #inside-title { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
           #inside-svg { margin: auto; display: block; }
           #info { z-index: 16; } /* 실내·지하철 화면 위에서도 도감이 보이게 */
+          /* 실내 화면에서도 위 버튼줄(🎲·▶️·🎥·⛅·🔍·🌏)은 그대로: 버튼줄을 실내 위로 올리고, 실내는 그 아래에서 시작. 시트(날씨·검색·세계)도 실내 위로 */
+          .wrap:has(#inside.show) .bar, .wrap:has(#inside.show) .hud, .wrap:has(#inside.show) .fabs { z-index: 17; } /* 아래 버튼(📍·언어·📻·🔗)도 실내 그림 위에 떠 있게 */
+          .wrap:has(#inside.show) .hint { display: none; }
+          .wrap:has(#inside.show) .sheet { z-index: 18; } /* 도감·날씨·검색 시트는 버튼줄보다도 위 (버튼이 도감을 가리지 않게) */
+          #inside { padding-top: calc(66px + env(safe-area-inset-top, 0px)); }
+          #inside .m-head { padding-right: 52px; } /* 오른쪽 세로 버튼(🎲▶️🎥) 자리 */
           #metro.show { clip-path: circle(150% at var(--mx, 50%) var(--my, 50%)); visibility: visible; transition: clip-path .7s cubic-bezier(.4,0,.2,1); }
           .m-head { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; color: #5b4636; }
           .m-status { flex: 1; min-width: 0; font-size: 12px; font-weight: 700; color: #9a7b5c; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -2982,6 +3269,10 @@ export default (win: Window) => {
                 <stop id="surface-a" offset="0" stop-color="#9fdcf5"/>
                 <stop id="surface-b" offset="1" stop-color="#5fb0e0"/>
               </radialGradient>
+              <!-- 별똥별·혜성 꼬리: 머리(오른쪽 끝, x=0)에서 밝고 뒤로 갈수록 사라진다 -->
+              <linearGradient id="meteor-tail" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0.95"/><stop offset="1" stop-color="#bcd4ff" stop-opacity="0"/></linearGradient>
+              <linearGradient id="comet-tail" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="#e4f4ff" stop-opacity="0.9"/><stop offset="0.35" stop-color="#9fd0ff" stop-opacity="0.45"/><stop offset="1" stop-color="#7fb0ff" stop-opacity="0"/></linearGradient>
+              <radialGradient id="comet-halo"><stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/><stop offset="0.4" stop-color="#bfe3ff" stop-opacity="0.45"/><stop offset="1" stop-color="#9fd0ff" stop-opacity="0"/></radialGradient>
               <radialGradient id="glow-grad">
                 <stop id="glow-a" offset="0.82" stop-color="#9fd3ff" stop-opacity="0.35"/>
                 <stop id="glow-b" offset="1" stop-color="#9fd3ff" stop-opacity="0"/>
@@ -3017,6 +3308,7 @@ export default (win: Window) => {
             <defs id="entity-defs"></defs>
             <defs id="scene-defs"></defs>
             <g id="stars"></g>
+            <g id="sky-fx"></g>
             <circle id="glow" fill="url(#glow-grad)"/>
             <!-- 태양 코로나: 원판 가장자리부터 부드럽게 번지는 빛무리(틈 없이) + 가장자리 홍염 -->
             <g id="corona" style="display:none">
@@ -3065,12 +3357,18 @@ export default (win: Window) => {
           </div>
           <div class="bar">
             <div class="btns"><button id="btn-back" data-t-title="home">⌂</button><span class="title panel" data-t="title"></span></div>
-            <div class="btns">
-              <button id="btn-env" data-t-title="timeWx">⛅</button>
-              <button id="btn-random" data-t-title="random">🎲</button>
-              <button id="btn-tour" data-t-title="tourOn">▶️</button>
-              <button id="btn-search" data-t-title="search">🔍</button>
-              <button id="btn-world" data-t-title="worlds">🌏</button>
+            <div class="btns col">
+              <div class="btns">
+                <button id="btn-env" data-t-title="timeWx">⛅</button>
+                <button id="btn-search" data-t-title="search">🔍</button>
+                <button id="btn-world" data-t-title="worlds">🌏</button>
+              </div>
+              <!-- 🌏 아래: 무작위로 가기 · 자동 여행 -->
+              <div class="btns col">
+                <button id="btn-random" data-t-title="random">🎲</button>
+                <button id="btn-tour" data-t-title="tourOn">▶️</button>
+                <button id="btn-chase" data-t-title="chaseOn">🎥</button>
+              </div>
             </div>
           </div>
           <div id="info" class="sheet panel">

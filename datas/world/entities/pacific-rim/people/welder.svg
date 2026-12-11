@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes wd-flame{0%,100%{transform:scale(1);opacity:0.9}50%{transform:scale(1.3);opacity:1}}
+    @keyframes wd-spark{0%{opacity:1;transform:translate(0,0)}100%{opacity:0;transform:translate(1.4px,1.6px)}}
+    @keyframes wd-blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(0.1)}}
+    .wd-flame{transform-box:fill-box;transform-origin:0% 50%;animation:wd-flame 0.3s ease-in-out infinite}
+    .wd-s1{animation:wd-spark 0.6s linear infinite}
+    .wd-s2{animation:wd-spark 0.6s linear 0.3s infinite}
+    .wd-eye{transform-box:fill-box;transform-origin:center;animation:wd-blink 4.4s linear infinite}
+  </style>
+  <!-- 섀터돔 용접공: 청회색 작업복, 머리 위로 젖혀 올린 용접 마스크(검은 창), 두꺼운 가죽 장갑과 앞치마,
+       손에 든 용접기 끝에서 파란 불꽃과 불티가 튄다. 말총머리를 한 여성 정비공 -->
+  <ellipse cx="8" cy="23.3" rx="4.4" ry="0.58" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6 18.2 L5.9 22 L7.7 22 L7.9 18.2 Z" fill="#5f7486"/>
+    <path d="M8.1 18.2 L8.3 22 L10.1 22 L10 18.2 Z" fill="#5f7486"/>
+    <path d="M5.4 22.9 Q5.5 21.8 6.8 21.8 Q7.8 21.8 7.9 22.9 Q6.6 23.2 5.4 22.9 Z" fill="#3a3026"/>
+    <path d="M10.6 22.9 Q10.5 21.8 9.2 21.8 Q8.2 21.8 8.1 22.9 Q9.4 23.2 10.6 22.9 Z" fill="#3a3026"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.6 11.4 Q8 10.4 11.4 11.4 Q11.9 13.6 11.6 16 L11.6 18.8 Q8 19.3 4.4 18.8 L4.4 16 Q4.1 13.6 4.6 11.4 Z" fill="#5f7486"/>
+    <!-- 가죽 앞치마 -->
+    <path d="M5.6 12.4 Q8 12 10.4 12.4 L10.8 19.6 Q8 20.2 5.2 19.6 Z" fill="#a87a50"/>
+  </g>
+  <path d="M5.6 12.4 L6.6 11 M10.4 12.4 L9.4 11" stroke="#7a5438" stroke-width="0.3"/>
+  <path d="M6.4 14.4 L9.6 14.4 L9.4 16 L6.6 16 Z" fill="none" stroke="#7a5438" stroke-width="0.24"/>
+  <path d="M10.8 12 Q11.3 14 11.1 16 L11.2 18.6 L11.6 18.8 L11.6 16 Q11.9 13.6 11.4 11.4 Z" fill="#000" opacity="0.16"/>
+  <!-- 팔: 왼손은 허리, 오른손에 용접기 -->
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.6 11.5 Q3.4 12.2 3.3 14.4 Q3.4 16 3.8 16.8 L5 16.6 Q4.8 15.4 4.9 14.2 L5.2 12.6 Z" fill="#5f7486"/>
+    <path d="M3.6 16.6 Q3.3 18 4.4 18.1 Q5.4 17.9 5.1 16.6 Z" fill="#8a5a36"/>
+    <path d="M11.4 11.5 Q12.6 12.2 12.8 13.8 Q12.8 15 12 15.4 L11.2 14.8 Q11.6 14 11.2 13 Z" fill="#5f7486"/>
+    <path d="M11.4 14.6 Q12.2 14.2 12.8 14.8 Q12.8 15.8 11.8 15.8 Q11.2 15.6 11.4 14.6 Z" fill="#8a5a36"/>
+    <!-- 용접기 -->
+    <path d="M12.2 15 L14.4 14 L14.6 14.5 L12.5 15.6 Z" fill="#6a7078"/>
+  </g>
+  <path d="M12 15.6 Q11 18 12.6 20.4" stroke="#2a2a32" stroke-width="0.3" fill="none"/>
+  <g class="wd-flame"><path d="M14.5 14.2 Q15.6 13.8 15.9 14.2 Q15.6 14.6 14.6 14.5 Z" fill="#7fd8ff"/></g>
+  <circle cx="14.7" cy="14.3" r="0.24" fill="#ffffff"/>
+  <circle cx="15.2" cy="14.8" r="0.14" fill="#ffd25a" class="wd-s1"/>
+  <circle cx="14.8" cy="15" r="0.12" fill="#ffb04a" class="wd-s2"/>
+  <!-- 목 -->
+  <path d="M7.1 8.9 L7.1 10.9 Q8 11.3 8.9 10.9 L8.9 8.9 Z" fill="#f0c8a2" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+  <!-- 머리 -->
+  <path d="M4.9 6.4 Q4.8 3.4 8 3.3 Q11.2 3.4 11.1 6.4 Q11.2 8.6 9.8 9.4 Q8 10.2 6.2 9.4 Q4.8 8.6 4.9 6.4 Z" fill="#f2cdaa" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+  <!-- 말총머리 (뒤로 묶음) -->
+  <path d="M10.8 5 Q12.6 5.4 12.6 7.6 Q12.4 9 11.6 9.4 Q11.8 8 11.2 6.8 Z" fill="#7a4a2e" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+  <path d="M5 6.2 Q5.2 4.6 6.4 4.4 L9.8 4.4 Q10.9 4.6 11 6.2 Q10.4 5.2 8 5.1 Q5.6 5.2 5 6.2 Z" fill="#7a4a2e" stroke="#5b4636" stroke-width="0.3"/>
+  <!-- 눈 · 입 · 볼 -->
+  <path d="M6 5.6 Q6.7 5.35 7.4 5.6 M8.6 5.6 Q9.3 5.35 10 5.6" stroke="#5a3a26" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <g fill="#2a2228">
+    <ellipse class="wd-eye" cx="6.7" cy="6.6" rx="0.36" ry="0.42"/>
+    <ellipse class="wd-eye" cx="9.3" cy="6.6" rx="0.36" ry="0.42"/>
+  </g>
+  <circle cx="6.82" cy="6.46" r="0.12" fill="#fff"/><circle cx="9.42" cy="6.46" r="0.12" fill="#fff"/>
+  <path d="M7.3 8.5 Q8 9 8.7 8.5" stroke="#b05a52" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+  <ellipse cx="5.8" cy="7.6" rx="0.5" ry="0.3" fill="#f29a8a" opacity="0.4"/><ellipse cx="10.2" cy="7.6" rx="0.5" ry="0.3" fill="#f29a8a" opacity="0.4"/>
+  <!-- 젖혀 올린 용접 마스크 -->
+  <path d="M4.8 4.8 Q4.6 1.6 8 1.5 Q11.4 1.6 11.2 4.8 Q8 4 4.8 4.8 Z" fill="#3e4652" stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round"/>
+  <rect x="6.4" y="2.4" width="3.2" height="1.1" rx="0.3" fill="#1e2228" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M6.8 2.6 L7.8 2.6" stroke="#6fa8c8" stroke-width="0.2" stroke-linecap="round"/>
+  <path d="M4.8 4.6 L4.3 5.6 M11.2 4.6 L11.7 5.6" stroke="#3e4652" stroke-width="0.4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 12">
+  <!-- 큰고니 (물 위, 오른쪽을 향함): 새하얀 몸과 곧게 선 긴 목, 노랑과 검정이 반반인 부리. 트요르닌 연못의 겨울 손님. 물결 위에서 천천히 까딱 -->
+  <style>@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(0.4px)}}.b{animation:bob 3.2s ease-in-out infinite}</style>
+  <g class="b">
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 몸 (꼬리 쪽이 살짝 들림) -->
+      <path d="M1 7.4 Q0.6 6 1.6 5.4 Q3 6.2 4.4 5.8 Q7 5.2 9 6.4 Q10.4 7.4 9.8 9.2 L2.2 9.2 Q1.2 8.6 1 7.4 Z" fill="#fbfaf6"/>
+      <!-- 날개 결 -->
+      <path d="M3 6.8 Q5.6 6 8 7.2" fill="none" stroke-width="0.3" opacity="0.6"/>
+      <!-- 긴 목 + 머리 -->
+      <path d="M8.2 7 Q8.6 4 9 2.6 Q9.4 1.2 10.8 1.2 Q12 1.4 11.8 2.6 L11 2.8 Q10.2 2.8 10 3.6 Q9.8 5.2 9.8 7.4 Z" fill="#fbfaf6"/>
+      <!-- 부리: 밑동 노랑, 끝 검정 -->
+      <path d="M11.6 1.8 L13.6 2.6 Q13.6 3.2 12.8 3.2 L11.4 3 Z" fill="#2a2a30"/>
+      <path d="M11.6 1.8 L12.4 2.1 L12.3 3.1 L11.4 3 Z" fill="#f2c230" stroke-width="0.3"/>
+    </g>
+    <circle cx="11.1" cy="2" r="0.22" fill="#1e1a18"/>
+  </g>
+  <path d="M0.4 9.3 Q2.6 8.6 4.8 9.3 Q7 10 9.2 9.3 Q10.6 8.8 11.4 9.3" stroke="#ffffff" stroke-width="0.6" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <ellipse cx="5.6" cy="10" rx="5" ry="0.8" fill="#2f6f9a" opacity="0.2"/>
+</svg>

@@ -1,0 +1,523 @@
+{
+ "local": {
+  "size": [
+   960,
+   902
+  ],
+  "ground": "ground.svg",
+  "boundary": "boundary.json"
+ },
+ "placements": [
+  {
+   "use": "pacific-rim/building/hk-tenement.svg",
+   "at": [
+    [
+     50,
+     250
+    ],
+    [
+     140,
+     250
+    ],
+    [
+     230,
+     250
+    ],
+    [
+     320,
+     250
+    ]
+   ],
+   "scale": 3.2,
+   "vars": {
+    "--wall": [
+     "#e8b8b8",
+     "#c8e0b0",
+     "#b8d4ec",
+     "#f2d0a8",
+     "#e0c8ec"
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/building/hk-tenement.svg",
+   "at": [
+    [
+     590,
+     124
+    ],
+    [
+     680,
+     124
+    ],
+    [
+     770,
+     124
+    ],
+    [
+     860,
+     124
+    ]
+   ],
+   "scale": 3.2,
+   "vars": {
+    "--wall": [
+     "#e8b8b8",
+     "#c8e0b0",
+     "#b8d4ec",
+     "#f2d0a8",
+     "#e0c8ec"
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/building/hk-tenement.svg",
+   "at": [
+    [
+     40,
+     414
+    ],
+    [
+     125,
+     414
+    ],
+    [
+     210,
+     414
+    ],
+    [
+     295,
+     414
+    ]
+   ],
+   "scale": 3.4,
+   "vars": {
+    "--wall": [
+     "#e8b8b8",
+     "#c8e0b0",
+     "#b8d4ec",
+     "#f2d0a8",
+     "#e0c8ec"
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/structure/rib-arch.svg",
+   "at": [
+    464,
+    418
+   ],
+   "scale": 4
+  },
+  {
+   "use": "pacific-rim/structure/market-stall.svg",
+   "at": [
+    [
+     426,
+     346
+    ],
+    [
+     506,
+     272
+    ],
+    [
+     426,
+     196
+    ],
+    [
+     506,
+     124
+    ]
+   ],
+   "scale": 2.4,
+   "vars": {
+    "--awning": [
+     "#3fa59a",
+     "#e8605a",
+     "#f2c43a",
+     "#8a7ad8"
+    ]
+   }
+  },
+  {
+   "use": "china/structure/lantern-string.svg",
+   "at": [
+    [
+     464,
+     236
+    ],
+    [
+     464,
+     90
+    ]
+   ],
+   "scale": 4.4
+  },
+  {
+   "use": "pacific-rim/building/bone-temple.svg",
+   "at": [
+    740,
+    312
+   ],
+   "scale": 4.2
+  },
+  {
+   "use": "pacific-rim/structure/neon-kaiju.svg",
+   "at": [
+    [
+     600,
+     214
+    ],
+    [
+     884,
+     230
+    ]
+   ],
+   "scale": 3
+  },
+  {
+   "use": "pacific-rim/structure/market-stall.svg",
+   "at": [
+    [
+     612,
+     392
+    ],
+    [
+     870,
+     392
+    ]
+   ],
+   "scale": 2.4,
+   "vars": {
+    "--awning": [
+     "#e8605a",
+     "#3fa59a"
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/structure/neon-noodle.svg",
+   "at": [
+    [
+     96,
+     566
+    ],
+    [
+     560,
+     566
+    ],
+    [
+     930,
+     566
+    ]
+   ],
+   "scale": 3
+  },
+  {
+   "use": "pacific-rim/structure/neon-pharmacy.svg",
+   "at": [
+    [
+     300,
+     580
+    ],
+    [
+     760,
+     580
+    ]
+   ],
+   "scale": 3.4
+  },
+  {
+   "use": "structure/street-lamp.svg",
+   "at": [
+    [
+     30,
+     544
+    ],
+    [
+     230,
+     544
+    ],
+    [
+     430,
+     544
+    ],
+    [
+     640,
+     544
+    ],
+    [
+     840,
+     544
+    ]
+   ],
+   "scale": 2.4
+  },
+  {
+   "use": "china/vehicle/taxi.svg",
+   "count": 2,
+   "scale": 2,
+   "behavior": {
+    "type": "route",
+    "path": "M-60 452 L1020 452",
+    "dur": 22
+   }
+  },
+  {
+   "use": "china/vehicle/taxi.svg",
+   "count": 2,
+   "scale": 2,
+   "flip": true,
+   "behavior": {
+    "type": "route",
+    "path": "M1020 506 L-60 506",
+    "dur": 26
+   }
+  },
+  {
+   "use": "pacific-rim/vehicle/patrol-boat.svg",
+   "count": 1,
+   "scale": 2.2,
+   "layer": "water",
+   "behavior": {
+    "type": "route",
+    "path": "M120 846 C360 834 620 866 860 842",
+    "dur": 48
+   }
+  },
+  {
+   "use": "animal/birds.svg",
+   "count": 1,
+   "z": 140,
+   "behavior": {
+    "type": "route",
+    "path": "M1000 120 C700 80 300 160 -40 110",
+    "dur": 50
+   }
+  },
+  {
+   "use": "pacific-rim/people/hannibal.svg",
+   "at": [
+    [
+     700,
+     350
+    ]
+   ],
+   "scale": 1
+  },
+  {
+   "use": "pacific-rim/people/bone-vendor.svg",
+   "at": [
+    [
+     400,
+     352
+    ],
+    [
+     540,
+     278
+    ],
+    [
+     400,
+     202
+    ],
+    [
+     640,
+     398
+    ],
+    [
+     900,
+     398
+    ]
+   ],
+   "scale": 0.9
+  },
+  {
+   "use": "pacific-rim/people/newt.svg",
+   "count": 1,
+   "area": [
+    600,
+    330,
+    240,
+    40
+   ],
+   "scale": 0.9,
+   "behavior": {
+    "type": "wander",
+    "speed": 3,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/people/umbrella-walker.svg",
+   "count": 9,
+   "area": [
+    20,
+    548,
+    920,
+    150
+   ],
+   "scale": 0.9,
+   "spacing": 40,
+   "behavior": {
+    "type": "wander",
+    "speed": 4,
+    "pause": [
+     2,
+     9
+    ]
+   },
+   "vars": {
+    "--coat": [
+     "#f2c43a",
+     "#e8605a",
+     "#5f8ed8",
+     "#7ac08a",
+     "#b88ad8"
+    ],
+    "--brolly": [
+     "#e8f4f8",
+     "#ffd6ec",
+     "#d6f6f2"
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/people/umbrella-walker.svg",
+   "count": 3,
+   "area": [
+    410,
+    40,
+    110,
+    360
+   ],
+   "scale": 0.85,
+   "spacing": 30,
+   "behavior": {
+    "type": "wander",
+    "speed": 3,
+    "pause": [
+     2,
+     9
+    ]
+   },
+   "vars": {
+    "--coat": [
+     "#e8605a",
+     "#5f8ed8",
+     "#f2c43a"
+    ]
+   }
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "ko": "뼈 골목",
+    "en": "Bone Slums",
+    "zh": "骨贫民窟"
+   },
+   "at": [
+    464,
+    30
+   ],
+   "size": 15,
+   "info": {
+    "emoji": "🦴",
+    "kind": "지명",
+    "title": {
+     "ko": "뼈 골목",
+     "en": "Bone Slums",
+     "zh": "骨贫民窟"
+    },
+    "desc": {
+     "ko": "오래전 쓰러진 카이주의 뼈 위에 사람들이 그대로 집과 가게를 지어 생긴 동네예요. 갈비뼈가 대문이 되고, 등뼈 마디가 의자가 되었어요. 비가 그치면 골목마다 네온이 물웅덩이에 비쳐 반짝여요.",
+     "en": "A neighbourhood built right on top of the bones of a long-fallen kaiju: a rib became the gateway and spine segments became benches. After the rain, neon glimmers in every puddle.",
+     "zh": "人们直接在很久以前倒下的怪兽骨头上建起房屋和店铺，形成了这个街区：肋骨成了大门，脊骨成了长椅。雨停后，霓虹在每个水洼里闪烁。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "한니발 차우의 뼈 사원",
+    "en": "Hannibal Chau's Bone Temple",
+    "zh": "汉尼拔·周的骨庙"
+   },
+   "at": [
+    740,
+    118
+   ],
+   "size": 13,
+   "info": {
+    "emoji": "🏮",
+    "kind": "지명",
+    "title": {
+     "ko": "한니발 차우의 뼈 사원",
+     "en": "Hannibal Chau's Bone Temple",
+     "zh": "汉尼拔·周的骨庙"
+    },
+    "desc": {
+     "ko": "카이주 부위를 사고파는 한니발 차우의 가게예요. 카이주 뼈 가루는 약으로, 비늘은 장식으로 팔려요. 뉴트는 살아 있는 카이주 뇌를 찾으러 이곳에 왔다가 한니발과 뜻밖의 한 팀이 돼요.",
+     "en": "Hannibal Chau's shop, where kaiju parts are bought and sold — bone powder as medicine, scales as ornaments. Newt comes here looking for a kaiju brain and ends up an unlikely teammate of Hannibal's.",
+     "zh": "汉尼拔·周买卖怪兽部件的店：骨粉当药，鳞片当装饰。纽特为了找怪兽的大脑来到这里，意外地和汉尼拔成了一伙。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "네이선 거리",
+    "en": "Nathan Road",
+    "zh": "弥敦道"
+   },
+   "at": [
+    180,
+    476
+   ],
+   "size": 12,
+   "color": "#f4eefa",
+   "info": {
+    "emoji": "🚕",
+    "kind": "지명",
+    "title": {
+     "ko": "네이선 거리",
+     "en": "Nathan Road",
+     "zh": "弥敦道"
+    },
+    "desc": {
+     "ko": "구룡을 남북으로 가로지르는 큰길이에요. 빨간 택시와 2층 버스, 머리 위로 뻗은 간판들이 홍콩의 밤을 밝혀요.",
+     "en": "The main road running north–south through Kowloon, where red taxis and overhanging signs light up the Hong Kong night.",
+     "zh": "纵贯九龙南北的大马路，红色的士和头顶伸出的招牌点亮了香港的夜晚。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "빅토리아 항 산책로",
+    "en": "Harbour Promenade",
+    "zh": "维港海滨长廊"
+   },
+   "at": [
+    480,
+    800
+   ],
+   "size": 12,
+   "color": "#e8f4ff",
+   "info": {
+    "emoji": "🌃",
+    "kind": "지명",
+    "title": {
+     "ko": "빅토리아 항 산책로",
+     "en": "Harbour Promenade",
+     "zh": "维港海滨长廊"
+    },
+    "desc": {
+     "ko": "바다 건너 홍콩 섬의 불빛을 바라보며 걷는 길이에요. 비 갠 밤엔 물 위에 네온 줄이 길게 흔들려요.",
+     "en": "A waterfront walk facing the lights of Hong Kong Island. On clear nights after rain, long ribbons of neon sway on the water.",
+     "zh": "面朝香港岛灯火的海滨步道。雨后晴朗的夜晚，霓虹的倒影在水面上长长地摇曳。"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 14"><style>
+    @keyframes arvhb_sway{0%,100%{transform:translate(10px,13px) rotate(-1.5deg) translate(-10px,-13px)}50%{transform:translate(10px,13px) rotate(1.5deg) translate(-10px,-13px)}}
+    .arvhb-sway{transform-box:view-box;transform-origin:0 0;animation:arvhb_sway 5s ease-in-out infinite}
+  </style>
+  <!-- 허클베리 덤불: 몬태나 숲가의 낮고 둥근 덤불. 겹겹이 난 작은 타원 잎, 사이사이 보랏빛 동그란 열매 송이 — 곰도 좋아하는 열매 -->
+  <ellipse cx="10" cy="13.3" rx="8.6" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g class="arvhb-sway">
+    <path d="M1.4 12.8 Q0.8 8.6 3.6 7.6 Q4.4 4.4 7.6 4.8 Q9.6 2.4 12.4 4 Q15.6 3.4 16.4 6.6 Q19.4 7.6 18.6 11 Q19 13 17 13 L3 13 Q1.4 13.2 1.4 12.8 Z" fill="#6c9a58" stroke="#4a7a42" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M4 10.6 Q4.6 7.6 7.6 7.4 Q8.6 5.6 11 6.4 Q13.6 6 14.6 8.6 Q16.8 9.4 16 12 Q10 13 4 12 Z" fill="#7faa66" stroke="#55864a" stroke-width="0.3" stroke-linejoin="round"/>
+    <!-- 잎 결 -->
+    <g fill="#99c47e"><ellipse cx="5" cy="9" rx="0.9" ry="0.45" transform="rotate(-30 5 9)"/><ellipse cx="8.6" cy="6.6" rx="0.9" ry="0.45" transform="rotate(20 8.6 6.6)"/><ellipse cx="12.4" cy="5.4" rx="0.9" ry="0.45" transform="rotate(-15 12.4 5.4)"/><ellipse cx="15.6" cy="8.6" rx="0.9" ry="0.45" transform="rotate(35 15.6 8.6)"/><ellipse cx="10.6" cy="9.4" rx="0.9" ry="0.45"/><ellipse cx="3.2" cy="11.4" rx="0.8" ry="0.4" transform="rotate(10 3.2 11.4)"/></g>
+    <g fill="#4f7f46"><ellipse cx="6.8" cy="10.6" rx="0.8" ry="0.4" transform="rotate(25 6.8 10.6)"/><ellipse cx="13.6" cy="10.8" rx="0.8" ry="0.4" transform="rotate(-25 13.6 10.8)"/><ellipse cx="10" cy="4.6" rx="0.7" ry="0.35"/></g>
+    <!-- 열매 송이 -->
+    <g fill="#5b4a8e" stroke="#3a2f5e" stroke-width="0.15"><circle cx="6" cy="8.2" r="0.6"/><circle cx="6.8" cy="8.6" r="0.55"/><circle cx="11.6" cy="7.6" r="0.6"/><circle cx="12.3" cy="8.1" r="0.5"/><circle cx="15" cy="10.4" r="0.6"/><circle cx="9.2" cy="11" r="0.55"/><circle cx="9.9" cy="11.3" r="0.5"/></g>
+    <g fill="#fff" opacity="0.6"><circle cx="5.8" cy="8" r="0.18"/><circle cx="11.4" cy="7.4" r="0.18"/><circle cx="14.8" cy="10.2" r="0.18"/><circle cx="9" cy="10.8" r="0.16"/></g>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 70"><style>
+    @keyframes bl{0%,100%{opacity:1}50%{opacity:0.2}}
+    .bl{animation:bl 1.4s ease-in-out 0s infinite}.bl2{animation:bl 1.4s ease-in-out -0.7s infinite}
+    @keyframes vp{0%{opacity:0;transform:translate(0px,0px) scale(0.6)}40%{opacity:0.8}100%{opacity:0;transform:translate(-3px,-2px) scale(1.4)}}
+    .vp{transform-box:fill-box;transform-origin:50% 50%;animation:vp 3s ease-out 0s infinite}.vp2{transform-box:fill-box;transform-origin:50% 50%;animation:vp 3s ease-out -1.5s infinite}
+  </style>
+  <!-- 발사대의 로켓: 하얀 몸통에 검은 띠를 두른 커다란 로켓, 맨 위엔 레인저가 얹혀 있다. 옆엔 붉은 철골 발사탑(점멸등), 발사대 바닥에서 하얀 김이 스민다 -->
+  <ellipse cx="15" cy="69.2" rx="14" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 발사탑 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <rect x="21" y="10" width="5" height="57" fill="none" stroke="#b8483e" stroke-width="0.9"/>
+  </g>
+  <g stroke="#b8483e" stroke-width="0.5"><path d="M21 14 L26 18 M26 18 L21 22 M21 22 L26 26 M26 26 L21 30 M21 30 L26 34 M26 34 L21 38 M21 38 L26 42 M26 42 L21 46 M21 46 L26 50 M26 50 L21 54 M21 54 L26 58 M26 58 L21 62 M21 62 L26 66"/></g>
+  <path d="M17.6 20 H21 M17.6 34 H21 M17.6 48 H21" stroke="#8a3a32" stroke-width="0.8"/>
+  <circle cx="23.5" cy="9.4" r="0.8" fill="#ff5a4a" class="bl"/>
+  <circle cx="23.5" cy="38" r="0.6" fill="#ff5a4a" class="bl2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 부스터 몸통 -->
+    <path d="M9.4 22 L18.6 22 L18.6 62 L9.4 62 Z" fill="#f4f3ee"/>
+    <!-- 아래 엔진 · 지느러미 -->
+    <path d="M9.4 56 L6 64 L9.4 64 Z M18.6 56 L22 64 L18.6 64 Z" fill="#2c2f35"/>
+    <path d="M10.4 62 L11 66 L17 66 L17.6 62 Z" fill="#6a7078"/>
+    <!-- 위 단 · 레인저 덮개 -->
+    <path d="M10.2 12 L17.8 12 L18.6 22 L9.4 22 Z" fill="#f4f3ee"/>
+    <!-- 얹힌 레인저 (옆모습을 세운 모양) -->
+    <path d="M14 1 Q16.4 4 16.8 9 L17.8 12 L10.2 12 L11.2 9 Q11.6 4 14 1 Z" fill="#f8f8f6"/>
+    <path d="M14 1.8 Q15.6 4.4 15.8 8.2 L14 8.4 Z" fill="#2f3a48"/>
+  </g>
+  <!-- 검은 띠 · 국기 · 글자 대신 줄 -->
+  <g fill="#2c2f35"><rect x="9.4" y="30" width="9.2" height="2.2"/><rect x="9.4" y="46" width="9.2" height="2.2"/><rect x="9.4" y="21.6" width="9.2" height="0.8"/></g>
+  <rect x="12" y="35" width="4" height="2.6" fill="#f6f6f6" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M12 35 h1.8 v1.2 h-1.8 Z" fill="#3d6cb4"/><path d="M13.8 35.6 h2.2 M12 36.4 h4 M12 37 h4" stroke="#d9573f" stroke-width="0.25"/>
+  <path d="M13 40 V44 M15 40 V44" stroke="#9aa1a8" stroke-width="0.4"/>
+  <path d="M10.4 24 V60" stroke="#ffffff" stroke-width="0.6" opacity="0.6"/>
+  <!-- 발사대 -->
+  <rect x="3" y="65.6" width="24" height="3" rx="0.5" fill="#9aa1a8" stroke="#5b4636" stroke-width="0.45"/>
+  <ellipse cx="8" cy="64.6" rx="3" ry="1.8" fill="#ffffff" class="vp"/>
+  <ellipse cx="20" cy="64.8" rx="2.6" ry="1.6" fill="#ffffff" class="vp2"/>
+</svg>

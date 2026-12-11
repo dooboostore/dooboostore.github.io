@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+  <!-- 장작 더미: 집 옆에 가지런히 쌓은 겨울 장작. 동그란 단면마다 나이테, 껍질 색이 조금씩 다르고 맨 위엔 도끼 꽂힌 나무 그루터기 -->
+  <ellipse cx="11" cy="13.5" rx="10" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 받침 각목 -->
+  <rect x="1" y="12.2" width="16" height="1.2" rx="0.3" fill="#8a6644" stroke="#5b4636" stroke-width="0.3"/>
+  <!-- 장작 단면 (아래 넷 → 셋 → 둘) -->
+  <g stroke="#6e4f36" stroke-width="0.35">
+    <g fill="#d9b47e"><circle cx="3" cy="10.4" r="1.9"/><circle cx="6.8" cy="10.4" r="1.9"/><circle cx="10.6" cy="10.4" r="1.9"/><circle cx="14.4" cy="10.4" r="1.9"/>
+      <circle cx="4.9" cy="7" r="1.9"/><circle cx="8.7" cy="7" r="1.9"/><circle cx="12.5" cy="7" r="1.9"/><circle cx="6.8" cy="3.6" r="1.9"/><circle cx="10.6" cy="3.6" r="1.9"/></g>
+  </g>
+  <!-- 껍질 테 · 나이테 -->
+  <g fill="none" stroke="#8a5a3a" stroke-width="0.45"><circle cx="3" cy="10.4" r="1.7"/><circle cx="10.6" cy="10.4" r="1.7"/><circle cx="8.7" cy="7" r="1.7"/><circle cx="6.8" cy="3.6" r="1.7"/></g>
+  <g fill="none" stroke="#b8905e" stroke-width="0.25"><circle cx="3" cy="10.4" r="0.9"/><circle cx="6.8" cy="10.4" r="1"/><circle cx="10.6" cy="10.4" r="0.8"/><circle cx="14.4" cy="10.4" r="1"/><circle cx="4.9" cy="7" r="0.9"/><circle cx="8.7" cy="7" r="1"/><circle cx="12.5" cy="7" r="0.8"/><circle cx="6.8" cy="3.6" r="0.9"/><circle cx="10.6" cy="3.6" r="1"/></g>
+  <g fill="none" stroke="#a87a4a" stroke-width="0.2"><path d="M14.4 10.4 l1.2 -0.8 M12.5 7 l-1 -1 M10.6 3.6 l0.9 1"/></g>
+  <!-- 그루터기 + 도끼 -->
+  <path d="M17 13.2 L17 9.4 Q19 8.8 21 9.4 L21 13.2 Z" fill="#a87a4a" stroke="#5b4636" stroke-width="0.35"/>
+  <ellipse cx="19" cy="9.4" rx="2" ry="0.6" fill="#d9b47e" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M19 9.2 L20.8 5.4" stroke="#8a6644" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M18.4 9.6 L19.6 8.6 L20 9.6 Z" fill="#9aa1aa" stroke="#5b4636" stroke-width="0.2"/>
+</svg>

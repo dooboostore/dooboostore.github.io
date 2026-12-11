@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 8"><style>
+    @keyframes bounce{0%,100%{transform:translate(0px,0px)}25%{transform:translate(2.4px,-1.6px)}50%{transform:translate(4.6px,0px)}75%{transform:translate(2.2px,1.4px)}}
+    .b{animation:bounce 9s ease-in-out infinite}
+  </style>
+  <!-- 떠다니는 탁구공: 톈궁 안에 둥둥 떠서 벽에 닿았다 튕겨 나오기를 끝없이 되풀이하는 하얀 탁구공과 작은 주황 공 -->
+  <g class="b">
+    <circle cx="2.6" cy="4" r="1.6" fill="#ffffff" stroke="#5b4636" stroke-width="0.35"/>
+    <path d="M1.8 3.2 Q2.2 2.8 2.8 2.8" stroke="#c9cfd6" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  </g>
+  <g class="b" style="animation-delay:-4s">
+    <circle cx="4" cy="5.6" r="1.1" fill="#f2994a" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M3.5 5.1 Q3.8 4.8 4.2 4.8" stroke="#ffd2a8" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

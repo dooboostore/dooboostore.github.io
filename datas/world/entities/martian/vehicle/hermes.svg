@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 30">
+  <style>
+    @keyframes spin { to { stroke-dashoffset: -12; } }
+    @keyframes glow { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    .ring { animation: spin 3s linear infinite; }
+    .glow { animation: glow 1.6s ease-in-out infinite; }
+  </style>
+  <!-- 헤르메스호: 지구와 화성을 오가는 이온 엔진 우주선. 가운데 긴 뼈대(트러스), 빙글빙글 도는 거주 링(중력), 양쪽의 커다란 파란 태양광 날개와 흰 방열판, 뒤쪽 이온 엔진의 푸른 빛 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 이온 엔진 불빛 (왼쪽 끝) -->
+    <ellipse class="glow" cx="4.5" cy="15" rx="4.2" ry="1.8" fill="#9fdcff" stroke="none" opacity="0.8"/>
+    <ellipse cx="5.5" cy="15" rx="2" ry="1" fill="#e8f8ff" stroke="none"/>
+    <!-- 태양광 날개 (뒤 · 위아래) -->
+    <rect x="15" y="1.6" width="13" height="8" rx="0.8" fill="#3f6fb8"/>
+    <rect x="15" y="20.4" width="13" height="8" rx="0.8" fill="#3f6fb8"/>
+    <path d="M18.2 1.6 L18.2 9.6 M21.5 1.6 L21.5 9.6 M24.8 1.6 L24.8 9.6 M15 5.6 L28 5.6 M18.2 20.4 L18.2 28.4 M21.5 20.4 L21.5 28.4 M24.8 20.4 L24.8 28.4 M15 24.4 L28 24.4" stroke="#7fb0e8" stroke-width="0.4"/>
+    <path d="M21.5 9.6 L21.5 13 M21.5 17 L21.5 20.4" fill="none"/>
+    <!-- 방열판 (흰 날개) -->
+    <path d="M33 11 L38 4 L42 4 L38 11 Z M33 19 L38 26 L42 26 L38 19 Z" fill="#f4efe4"/>
+    <!-- 뼈대 -->
+    <rect x="7" y="13.4" width="50" height="3.2" rx="1.2" fill="#d9d2c4"/>
+    <path d="M10 13.4 L12 16.6 L14 13.4 L16 16.6 L18 13.4 L20 16.6 L22 13.4 L24 16.6 L26 13.4 L28 16.6 L30 13.4 M44 13.4 L46 16.6 L48 13.4 L50 16.6 L52 13.4" fill="none" stroke="#a89f90" stroke-width="0.35"/>
+    <!-- 엔진 뭉치 -->
+    <path d="M6 12.4 L10 12.4 L10 17.6 L6 17.6 Q5 15 6 12.4 Z" fill="#8f8a84"/>
+    <!-- 거주 링 (기울어진 원) + 바퀴살 -->
+    <ellipse cx="35" cy="15" rx="5.2" ry="11.5" fill="none" stroke-width="2.6"/>
+    <ellipse class="ring" cx="35" cy="15" rx="5.2" ry="11.5" fill="none" stroke="#f4efe4" stroke-width="1.6" stroke-dasharray="4 2"/>
+    <path d="M35 15 L35 3.6 M35 15 L35 26.4 M35 15 L39.6 9.4 M35 15 L30.4 20.6" stroke="#a89f90" stroke-width="0.4"/>
+    <circle cx="35" cy="15" r="2" fill="#e8e1d3"/>
+    <!-- 앞쪽 지휘 모듈 · 도킹 포트 -->
+    <path d="M52 12 L58 12 Q61.6 12.4 62 15 Q61.6 17.6 58 18 L52 18 Z" fill="#f4efe4"/>
+    <rect x="53.6" y="13.6" width="1.6" height="1.4" rx="0.3" fill="#9fd6ff" stroke-width="0.3"/><rect x="56" y="13.6" width="1.6" height="1.4" rx="0.3" fill="#9fd6ff" stroke-width="0.3"/>
+    <path d="M52 16.6 L58.6 16.6" stroke="#e8893a" stroke-width="0.6"/>
+  </g>
+  <circle class="glow" cx="61.4" cy="15" r="0.45" fill="#ff7a5a"/>
+</svg>

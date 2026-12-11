@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 18">
+  <!-- 혹등고래 (만에서 숨 쉬러 떠오름, 오른쪽을 향함): 물 위로 둥근 등과 작은 등지느러미가 솟았다 잠기고, 숨구멍에서 물줄기가 뿜어진다.
+       잠길 때는 꼬리지느러미가 하트처럼 들렸다 사라진다. 물결 고리는 늘 -->
+  <style>
+    @keyframes back{0%,8%{transform:translateY(5px)}20%,48%{transform:translateY(0)}60%,100%{transform:translateY(5px)}}
+    @keyframes blow{0%,18%{opacity:0;transform:scaleY(0.2)}24%{opacity:1;transform:scaleY(1)}40%{opacity:0;transform:scaleY(1.2)}100%{opacity:0}}
+    @keyframes fluke{0%,58%{opacity:0;transform:translateY(5px)}68%{opacity:1;transform:translateY(0)}80%{opacity:1;transform:translateY(0)}92%,100%{opacity:0;transform:translateY(5px)}}
+    .back{animation:back 14s ease-in-out infinite}
+    .blow{animation:blow 14s ease-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+    .fluke{animation:fluke 14s ease-in-out infinite}
+  </style>
+  <defs><clipPath id="sea"><rect x="0" y="0" width="32" height="13.2"/></clipPath></defs>
+  <!-- 물 밑 그림자 -->
+  <ellipse cx="15" cy="14" rx="12" ry="2.2" fill="#1f4f73" opacity="0.25"/>
+  <g clip-path="url(#sea)">
+    <g class="back" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 둥근 등 -->
+      <path d="M4 13.4 C6 8.6 12 7 18 7.4 C22.4 7.8 25.6 9.8 27 13.4 Z" fill="#4f6577"/>
+      <!-- 등지느러미 (작은 혹) -->
+      <path d="M11.4 8.6 Q12.6 6.4 14 7.6 Q13 7.8 12.6 8.4 Z" fill="#4f6577"/>
+      <!-- 숨구멍 -->
+      <path d="M21.8 8 Q22.4 7.6 23 8" fill="none" stroke-width="0.4"/>
+      <!-- 등 빛 -->
+      <path d="M8 10.4 C11 8.6 15 8.2 19 8.4" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6"/>
+      <!-- 혹등고래 혹 (등 위 작은 돌기) -->
+      <g fill="#3f5465" stroke-width="0.3"><circle cx="20" cy="8.2" r="0.35"/><circle cx="24" cy="9.2" r="0.35"/></g>
+    </g>
+    <!-- 꼬리지느러미 -->
+    <g class="fluke" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M5 13.4 L5.4 9.4 Q3 8.4 1.2 6.2 Q3.6 6 5.8 7.4 Q6.2 6.6 6.6 7.4 Q8.8 6 11.2 6.2 Q9.4 8.4 7 9.4 L7.4 13.4 Z" fill="#4f6577"/>
+      <path d="M2 6.6 Q4 6.8 5.6 7.8 M10.4 6.6 Q8.4 6.8 6.8 7.8" fill="none" stroke="#e8eef2" stroke-width="0.5"/>
+    </g>
+  </g>
+  <!-- 물줄기 -->
+  <g class="blow" fill="#f4fbff" stroke="#b9dcef" stroke-width="0.35">
+    <path d="M22.4 7.6 C21.6 5.6 20.2 3.6 20.6 2 C21.4 1.2 22 2 22.4 2.6 C22.8 1.6 23.8 1 24.6 1.8 C25 3.4 23.4 5.6 22.4 7.6 Z"/>
+  </g>
+  <!-- 물결 고리 (흰 거품) -->
+  <path d="M2 13.6 Q5 12.6 8 13.4 Q12 14.2 16 13.2 Q20 12.4 24 13.4 Q27 14 30 13.2" stroke="#ffffff" stroke-width="0.8" fill="none" stroke-linecap="round" opacity="0.95"/>
+  <path d="M5 15 Q10 15.6 15 15 Q20 14.4 25 15" stroke="#ffffff" stroke-width="0.5" fill="none" stroke-linecap="round" opacity="0.6"/>
+</svg>

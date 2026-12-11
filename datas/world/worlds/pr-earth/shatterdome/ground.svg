@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 945">
+  <!-- 섀터돔 홍콩 — 위에서 비스듬히 내려다본 거대한 예거 격납고. 뒤쪽(위) 철벽에 전쟁 시계와 PPDC 휘장,
+       그 앞에 예거 네 대가 서는 정비 칸(경고 줄 테두리), 가운데 노란 통로, 오른쪽 바다로 열린 큰 문과 홍콩 항구,
+       왼쪽 아래 점퍼 헬기장, 가운데 아래 카이주 연구동 자리, 오른쪽 아래 부두 -->
+  <defs>
+    <pattern id="floor" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#c4c9cd"/>
+      <path d="M0 0 H48 M0 0 V48" stroke="#b2b8bd" stroke-width="1.4"/>
+      <circle cx="12" cy="30" r="1" fill="#b8bec3"/><circle cx="36" cy="14" r="0.8" fill="#bcc2c7"/>
+      <path d="M26 36 q4 -1 7 1" stroke="#b5bbc0" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="hazard" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="16" height="16" fill="#f2c43a"/><rect width="8" height="16" fill="#3a3a40"/>
+    </pattern>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="wallrib" width="40" height="150" patternUnits="userSpaceOnUse">
+      <rect width="40" height="150" fill="#5f6a76"/><rect x="0" width="6" height="150" fill="#56606b"/>
+      <circle cx="20" cy="20" r="1.4" fill="#76818c"/><circle cx="20" cy="70" r="1.4" fill="#76818c"/><circle cx="20" cy="120" r="1.4" fill="#76818c"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="985" fill="#c4c9cd"/>
+  <rect x="-20" y="-20" width="1000" height="985" fill="url(#floor)"/>
+
+  <!-- 바다 (오른쪽 큰 문 너머 + 오른쪽 아래 항구): 모래 대신 콘크리트 부두 가장자리 → 물 → 잔물결 -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M868 150 L980 150 L980 965 L560 965 Q600 880 700 840 Q800 800 860 720 Z" fill="#8a929a" stroke="#5b4636" stroke-width="7"/>
+    <path d="M868 150 L980 150 L980 965 L560 965 Q600 880 700 840 Q800 800 860 720 Z" fill="#6fb2da" stroke="#ffffff" stroke-width="1.6" data-zone="water"/>
+    <path d="M868 150 L980 150 L980 965 L560 965 Q600 880 700 840 Q800 800 860 720 Z" fill="url(#ripple)"/>
+  </g>
+  <!-- 항구 너머 홍콩 섬 (멀리) -->
+  <path d="M900 905 Q920 880 945 884 Q965 888 980 878 L980 965 L880 965 Q884 924 900 905 Z" fill="#8fb88a" opacity="0.85"/>
+  <g fill="#c9d4e0" opacity="0.9"><rect x="912" y="884" width="9" height="26" rx="2"/><rect x="928" y="872" width="11" height="38" rx="2"/><rect x="946" y="880" width="8" height="30" rx="2"/></g>
+
+  <!-- 뒤쪽 철벽 (위) -->
+  <rect x="-20" y="-20" width="890" height="170" fill="url(#wallrib)"/>
+  <path d="M-20 150 L870 150" stroke="#3a3e48" stroke-width="6"/>
+  <path d="M-20 142 L870 142" stroke="#f2c43a" stroke-width="3"/>
+  <!-- PPDC 휘장 (벽 왼쪽) -->
+  <circle cx="70" cy="72" r="40" fill="#3f6fb8" stroke="#2e3238" stroke-width="4"/>
+  <circle cx="70" cy="72" r="31" fill="none" stroke="#f2d48a" stroke-width="2"/>
+  <path d="M70 46 L77 64 L96 65 L81 76 L86 95 L70 84 L54 95 L59 76 L44 65 L63 64 Z" fill="#f2d48a"/>
+  <!-- 벽의 큰 칸 번호 판 -->
+  <g font-family="sans-serif" font-weight="800" font-size="26" fill="#e8ecf0" opacity="0.85" text-anchor="middle">
+    <text x="130" y="134">01</text><text x="330" y="134">02</text><text x="530" y="134">03</text><text x="730" y="134">04</text>
+  </g>
+
+  <!-- 예거 정비 칸 (네 개): 짙은 바닥판 + 경고 줄 테두리 -->
+  <g>
+    <rect x="50" y="200" width="160" height="236" rx="6" fill="url(#hazard)"/><rect x="60" y="210" width="140" height="216" rx="4" fill="#8e969e"/>
+    <rect x="250" y="200" width="160" height="236" rx="6" fill="url(#hazard)"/><rect x="260" y="210" width="140" height="216" rx="4" fill="#8e969e"/>
+    <rect x="450" y="200" width="160" height="236" rx="6" fill="url(#hazard)"/><rect x="460" y="210" width="140" height="216" rx="4" fill="#8e969e"/>
+    <rect x="650" y="200" width="160" height="236" rx="6" fill="url(#hazard)"/><rect x="660" y="210" width="140" height="216" rx="4" fill="#8e969e"/>
+  </g>
+  <g stroke="#7c848c" stroke-width="1.4"><path d="M60 300 H200 M60 360 H200 M260 300 H400 M260 360 H400 M460 300 H600 M460 360 H600 M660 300 H800 M660 360 H800"/></g>
+  <!-- 바닥의 예거 발자국 (둥근 자국) -->
+  <g fill="#7f878f" opacity="0.6"><ellipse cx="112" cy="412" rx="16" ry="6"/><ellipse cx="148" cy="412" rx="16" ry="6"/><ellipse cx="312" cy="412" rx="16" ry="6"/><ellipse cx="348" cy="412" rx="16" ry="6"/></g>
+
+  <!-- 가운데 노란 통로 (점선 가장자리) -->
+  <rect x="-20" y="462" width="888" height="70" fill="#b8bec3"/>
+  <path d="M-20 462 H868 M-20 532 H868" stroke="#f2c43a" stroke-width="4" stroke-dasharray="22 12"/>
+  <g fill="#e8ecf0" opacity="0.7"><path d="M120 497 l18 -10 v6 h22 v8 h-22 v6 z"/><path d="M420 497 l18 -10 v6 h22 v8 h-22 v6 z"/><path d="M720 497 l18 -10 v6 h22 v8 h-22 v6 z"/></g>
+
+  <!-- 큰 바다 문 (오른쪽): 두꺼운 문틀과 경고 줄, 레일 -->
+  <rect x="840" y="140" width="34" height="590" fill="url(#hazard)"/>
+  <rect x="846" y="146" width="22" height="578" fill="#5f6a76"/>
+  <path d="M857 160 V710" stroke="#3a3e48" stroke-width="3" stroke-dasharray="14 10"/>
+
+  <!-- 점퍼 헬기장 (왼쪽 아래) -->
+  <circle cx="230" cy="760" r="132" fill="#6c747c" stroke="#5b4636" stroke-width="5"/>
+  <circle cx="230" cy="760" r="112" fill="none" stroke="#f2c43a" stroke-width="7"/>
+  <circle cx="230" cy="760" r="112" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-dasharray="6 10"/>
+  <path d="M190 700 V820 M270 700 V820 M190 760 H270" stroke="#e8ecf0" stroke-width="16" stroke-linecap="round" opacity="0.85"/>
+  <g fill="#ffd27a"><circle cx="230" cy="628" r="4"/><circle cx="362" cy="760" r="4"/><circle cx="230" cy="892" r="4"/><circle cx="98" cy="760" r="4"/><circle cx="323" cy="667" r="4"/><circle cx="137" cy="853" r="4"/><circle cx="323" cy="853" r="4"/><circle cx="137" cy="667" r="4"/></g>
+
+  <!-- 카이주 연구동 자리 (가운데 아래) -->
+  <rect x="470" y="660" width="200" height="140" rx="8" fill="#b3b9be" stroke="#9aa1a7" stroke-width="2"/>
+  <path d="M470 800 H670" stroke="#f2c43a" stroke-width="3"/>
+  <!-- 부두 가장자리 볼라드 · 구명환 -->
+  <g fill="#3a3e48"><circle cx="600" cy="905" r="6"/><circle cx="676" cy="852" r="6"/><circle cx="760" cy="812" r="6"/><circle cx="836" cy="760" r="6"/></g>
+  <circle cx="720" cy="836" r="9" fill="none" stroke="#ff6a3a" stroke-width="5"/>
+  <!-- 바닥 기름 얼룩 · 페인트 화살표 -->
+  <g fill="#9aa1a7" opacity="0.5"><ellipse cx="420" cy="610" rx="24" ry="9"/><ellipse cx="760" cy="590" rx="18" ry="7"/><ellipse cx="80" cy="580" rx="20" ry="8"/></g>
+  <text x="400" y="610" font-family="sans-serif" font-weight="800" font-size="30" fill="#e8ecf0" opacity="0.55" letter-spacing="6">PPDC</text>
+</svg>

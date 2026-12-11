@@ -1,0 +1,102 @@
+{
+ "local": {
+  "size": [
+   960,
+   600
+  ],
+  "ground": "ground.svg"
+ },
+ "placements": [
+  {
+   "use": "pacific-rim/structure/drift-rig.svg",
+   "at": [
+    380,
+    470
+   ],
+   "scale": 3.4
+  },
+  {
+   "use": "pacific-rim/structure/drift-rig.svg",
+   "at": [
+    580,
+    470
+   ],
+   "scale": 3.4
+  },
+  {
+   "use": "pacific-rim/people/raleigh.svg",
+   "at": [
+    380,
+    474
+   ],
+   "scale": 3
+  },
+  {
+   "use": "pacific-rim/people/mako.svg",
+   "at": [
+    580,
+    474
+   ],
+   "scale": 2.9
+  },
+  {
+   "use": "pacific-rim/structure/holo-panel.svg",
+   "at": [
+    [
+     200,
+     360
+    ],
+    [
+     760,
+     360
+    ]
+   ],
+   "scale": 4.4
+  },
+  {
+   "use": "pacific-rim/structure/holo-panel.svg",
+   "at": [
+    480,
+    330
+   ],
+   "scale": 3.2
+  },
+  {
+   "use": "pacific-rim/people/mako-child.svg",
+   "at": [
+    480,
+    540
+   ],
+   "scale": 2.2
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "ko": "드리프트",
+    "en": "The Drift",
+    "zh": "神经元同步"
+   },
+   "at": [
+    480,
+    560
+   ],
+   "size": 16,
+   "color": "#bff4ff",
+   "info": {
+    "emoji": "🧠",
+    "kind": "지명",
+    "title": {
+     "ko": "드리프트",
+     "en": "The Drift",
+     "zh": "神经元同步"
+    },
+    "desc": {
+     "ko": "예거는 너무 커서 한 사람의 머리로는 움직일 수 없어요. 그래서 두 조종사가 생각과 기억을 하나로 이어 함께 움직여요. 이것을 '드리프트'라고 해요. 서로를 믿고 마음을 열어야만 예거가 한 몸처럼 걸어요.",
+     "en": "A Jaeger is too big for one mind to move, so two pilots link their thoughts and memories and move it together — this is the Drift. Only when they trust each other and open up does the Jaeger walk as one.",
+     "zh": "机甲太大，一个人的大脑驾驭不了，于是两名驾驶员把思想和记忆连成一体一起操控，这叫“神经元同步”。只有彼此信任、敞开心扉，机甲才能像一个身体那样行走。"
+    }
+   }
+  }
+ ]
+}

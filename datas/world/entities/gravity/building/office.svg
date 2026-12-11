@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 20"><style>
+    @keyframes win{0%,100%{opacity:0.35}50%{opacity:0.9}}
+    .w{animation:win 5s ease-in-out infinite}
+    .w2{animation-delay:2.5s}
+  </style>
+  <!-- 우주센터 연구동: 길쭉한 2층 건물. 띠처럼 이어진 창, 옥상의 공조기와 작은 접시 안테나, 현관 앞 차양과 자전거 거치대.
+       벽색은 wall 변수 (건물마다 살짝 다르게), 창 몇 칸은 안에서 일하는 사람 불빛이 은은하게 -->
+  <ellipse cx="18" cy="19.4" rx="17" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 옥상 공조기 · 안테나 -->
+    <rect x="6" y="3.4" width="4" height="2" rx="0.4" fill="#c9cfd6"/>
+    <path d="M26 5.4 L26 3.4" stroke-width="0.35"/><path d="M24.4 4 Q26 2.4 27.8 3.4 L26.8 4.2 Z" fill="#f6f7f8"/>
+    <!-- 몸체 -->
+    <rect x="1.4" y="5.2" width="33.2" height="14.2" rx="1" fill="var(--wall, #eee8dc)"/>
+    <rect x="1" y="4.6" width="34" height="1.2" rx="0.5" fill="#cfc6b4"/>
+    <!-- 띠 창 (2층 · 1층) -->
+    <rect x="3" y="7.2" width="30" height="3.2" rx="0.5" fill="#7fb0c8"/>
+    <rect x="3" y="12.4" width="12" height="3.2" rx="0.5" fill="#7fb0c8"/>
+    <rect x="21" y="12.4" width="12" height="3.2" rx="0.5" fill="#7fb0c8"/>
+    <path d="M7 7.2 L7 10.4 M11 7.2 L11 10.4 M15 7.2 L15 10.4 M19 7.2 L19 10.4 M23 7.2 L23 10.4 M27 7.2 L27 10.4 M7 12.4 L7 15.6 M11 12.4 L11 15.6 M25 12.4 L25 15.6 M29 12.4 L29 15.6" stroke-width="0.3"/>
+    <!-- 현관 · 차양 -->
+    <rect x="16" y="12.6" width="4" height="6.8" rx="0.3" fill="#5b8fd0"/>
+    <path d="M15 12.6 L21 12.6 L20.4 11.4 L15.6 11.4 Z" fill="#e8c46a"/>
+    <!-- 자전거 거치대 -->
+    <path d="M22.4 19.4 Q22.4 17.6 23.4 17.6 Q24.4 17.6 24.4 19.4 M25 19.4 Q25 17.6 26 17.6 Q27 17.6 27 19.4" fill="none" stroke-width="0.35"/>
+  </g>
+  <g fill="#fff3b0"><rect class="w" x="8.2" y="7.8" width="2.2" height="2" rx="0.2"/><rect class="w w2" x="20.2" y="7.8" width="2.2" height="2" rx="0.2"/><rect class="w w2" x="4.2" y="13" width="2.2" height="2" rx="0.2"/><rect class="w" x="26.2" y="13" width="2.2" height="2" rx="0.2"/></g>
+  <path d="M3.6 7.8 L5.6 7.8 M3.6 13 L5 13" stroke="#fff" stroke-opacity="0.6" stroke-width="0.35" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,180 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "interstellar/vehicle/endurance.svg",
+      "at": [
+        300,
+        400
+      ],
+      "scale": 6
+    },
+    {
+      "use": "interstellar/vehicle/ranger.svg",
+      "at": [
+        690,
+        430
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "interstellar/vehicle/lander.svg",
+      "at": [
+        610,
+        300
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "interstellar/structure/tesseract.svg",
+      "at": [
+        480,
+        642
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "interstellar/structure/supply-crates.svg",
+      "count": 1,
+      "scale": 1.4,
+      "behavior": {
+        "type": "route",
+        "path": "M760 300 Q860 360 800 460 Q700 400 760 300 Z",
+        "dur": 60
+      }
+    },
+    {
+      "use": "interstellar/people/tars.svg",
+      "count": 1,
+      "scale": 0.68,
+      "behavior": {
+        "type": "route",
+        "path": "M200 560 Q480 500 760 560 Q480 620 200 560 Z",
+        "dur": 44
+      }
+    },
+    {
+      "use": "interstellar/people/cooper-suit.svg",
+      "count": 1,
+      "scale": 0.68,
+      "behavior": {
+        "type": "route",
+        "path": "M420 560 Q480 520 540 560 Q480 600 420 560 Z",
+        "dur": 18
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "가르강튀아",
+        "en": "Gargantua",
+        "zh": "卡冈图雅"
+      },
+      "at": [
+        480,
+        900
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🕳️",
+        "kind": "지명",
+        "title": {
+          "ko": "가르강튀아",
+          "en": "Gargantua",
+          "zh": "卡冈图雅"
+        },
+        "desc": {
+          "ko": "태양 1억 개의 무게를 가진 거대한 블랙홀이에요. 뜨거운 가스 원반이 둘레를 돌며 빛의 고리를 만들고, 그 곁을 도는 행성들에선 시간이 느리게 흘러요.",
+          "en": "A giant black hole with the mass of a hundred million suns. A disc of hot gas circles it in a ring of light, and on the planets nearby time runs slow.",
+          "zh": "质量相当于一亿个太阳的巨大黑洞。炽热的气体盘环绕它形成光环，附近行星上的时间流逝很慢。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "사건의 지평선",
+        "en": "Event horizon",
+        "zh": "事件视界"
+      },
+      "at": [
+        480,
+        700
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "⚫",
+        "kind": "지명",
+        "title": {
+          "ko": "사건의 지평선",
+          "en": "Event horizon",
+          "zh": "事件视界"
+        },
+        "desc": {
+          "ko": "이 선을 넘으면 빛도 돌아 나오지 못해요. 쿠퍼와 TARS 는 이 안으로 떨어져, 미래의 인류가 준비해 둔 테서랙트에 닿아요.",
+          "en": "Beyond this line not even light comes back. Cooper and TARS fall through it — into the tesseract that future humans prepared.",
+          "zh": "越过这条线，连光也无法返回。库珀和塔斯坠入其中，抵达了未来人类准备好的超立方体。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "슬링샷",
+        "en": "The slingshot",
+        "zh": "弹弓效应"
+      },
+      "at": [
+        700,
+        560
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🔁",
+        "kind": "지명",
+        "title": {
+          "ko": "슬링샷",
+          "en": "The slingshot",
+          "zh": "弹弓效应"
+        },
+        "desc": {
+          "ko": "블랙홀 곁을 스치듯 돌며 속도를 얻는 항법이에요. 쿠퍼는 짐을 덜어 인듀어런스호를 에드먼즈 행성으로 보내요.",
+          "en": "Swinging close past the black hole to gain speed. Cooper sheds weight to send the Endurance on to Edmunds' planet.",
+          "zh": "贴着黑洞掠过以获得速度的航法。库珀减轻重量，把“永恒号”送往埃德蒙兹星球。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "밀러 행성",
+        "en": "Miller's Planet",
+        "zh": "米勒星球"
+      },
+      "at": [
+        800,
+        250
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌊",
+        "kind": "지명",
+        "title": {
+          "ko": "밀러 행성",
+          "en": "Miller's Planet",
+          "zh": "米勒星球"
+        },
+        "desc": {
+          "ko": "가르강튀아 가장 가까이를 도는 바다 행성이에요.",
+          "en": "The ocean planet orbiting closest to Gargantua.",
+          "zh": "离卡冈图雅最近的海洋行星。"
+        }
+      }
+    }
+  ]
+}

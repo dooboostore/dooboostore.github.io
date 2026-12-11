@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600"><style>
+    @keyframes cp-ring{0%,100%{opacity:0.45}50%{opacity:0.95}}
+    @keyframes cp-blink{0%,49%{opacity:1}50%,100%{opacity:0.3}}
+    @keyframes cp-wave{0%,100%{transform:translateX(0)}50%{transform:translateX(-12px)}}
+    .cp-ring{animation:cp-ring 2.4s ease-in-out infinite}
+    .cp-blink{animation:cp-blink 1.2s steps(1) infinite}
+    .cp-blink2{animation:cp-blink 1.2s steps(1) 0.6s infinite}
+    .cp-wave{animation:cp-wave 6s ease-in-out infinite}
+  </style>
+  <!-- 집시 데인저 콘포드 (머리 속 조종실): 앞쪽 둥근 유리창 너머로 노을 진 빅토리아 항과 홍콩 섬 불빛, 바다 물결.
+       창틀 아래 계기판 줄과 깜빡이는 단추들, 바닥 가운데 두 조종사가 나란히 서는 둥근 발판(파란 빛 고리 둘),
+       양쪽 벽의 파이프와 노랑·검정 경고 줄. 금속 벽은 파랗게 칠해진 집시의 몸 색 -->
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a6ab8"/><stop offset="0.45" stop-color="#f2a07a"/><stop offset="0.7" stop-color="#ffd8a0"/><stop offset="1" stop-color="#ffe8c0"/>
+    </linearGradient>
+    <pattern id="deck" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#46566e"/><path d="M0 0 H40 M0 0 V40" stroke="#3c4a60" stroke-width="2"/>
+      <circle cx="6" cy="6" r="1.2" fill="#5c6e88"/><circle cx="34" cy="34" r="1.2" fill="#5c6e88"/>
+    </pattern>
+    <pattern id="hazard" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="14" height="14" fill="#f2c43a"/><rect width="7" height="14" fill="#2e3238"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="640" fill="#46566e"/>
+  <rect x="-20" y="-20" width="1000" height="640" fill="url(#deck)"/>
+  <!-- 앞쪽 벽 (파란 금속) -->
+  <rect x="-20" y="-20" width="1000" height="250" fill="#3f6aa6"/>
+  <!-- 둥근 유리창 -->
+  <path d="M120 200 Q120 30 480 24 Q840 30 840 200 Z" fill="url(#dusk)" stroke="#2c3348" stroke-width="10"/>
+  <!-- 창밖: 해 · 홍콩 섬 · 바다 -->
+  <circle cx="610" cy="140" r="34" fill="#ffe0a0" opacity="0.9"/>
+  <path d="M130 168 L190 150 L236 160 L290 132 L340 150 L392 118 L446 146 L500 126 L560 150 L620 130 L680 152 L740 136 L800 160 L832 168 L832 200 L128 200 Z" fill="#6a5a8a" opacity="0.85"/>
+  <g fill="#ffe08a" opacity="0.9"><rect x="250" y="150" width="4" height="6"/><rect x="300" y="146" width="4" height="6"/><rect x="404" y="134" width="4" height="6"/><rect x="420" y="146" width="4" height="6"/><rect x="514" y="140" width="4" height="6"/><rect x="636" y="144" width="4" height="6"/><rect x="700" y="156" width="4" height="6"/><rect x="760" y="150" width="4" height="6"/></g>
+  <g class="cp-wave"><path d="M140 186 Q200 178 260 186 Q320 194 380 186 Q440 178 500 186 Q560 194 620 186 Q680 178 740 186 Q800 194 830 188" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/></g>
+  <!-- 창틀 살 · 반사 -->
+  <path d="M480 24 L480 200 M300 40 L270 200 M660 40 L690 200" stroke="#2c3348" stroke-width="6"/>
+  <path d="M190 80 Q230 54 290 46" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <!-- 계기판 줄 (창 아래) -->
+  <rect x="80" y="196" width="800" height="44" rx="10" fill="#2e3a50" stroke="#1e2638" stroke-width="4"/>
+  <g class="cp-blink"><circle cx="140" cy="218" r="6" fill="#6aff9a"/><circle cx="300" cy="218" r="6" fill="#ff8a5a"/><circle cx="660" cy="218" r="6" fill="#6aff9a"/><circle cx="820" cy="218" r="6" fill="#6ae0ff"/></g>
+  <g class="cp-blink2"><circle cx="170" cy="218" r="6" fill="#6ae0ff"/><circle cx="330" cy="218" r="6" fill="#ffd27a"/><circle cx="630" cy="218" r="6" fill="#ff8a5a"/><circle cx="790" cy="218" r="6" fill="#ffd27a"/></g>
+  <g fill="#1e2638"><rect x="210" y="208" width="60" height="20" rx="4"/><rect x="380" y="208" width="200" height="20" rx="4"/><rect x="690" y="208" width="70" height="20" rx="4"/></g>
+  <path d="M390 218 Q420 210 450 218 Q480 226 510 218 Q540 210 570 218" stroke="#6ae0ff" stroke-width="3" fill="none"/>
+  <rect x="80" y="240" width="800" height="16" fill="url(#hazard)"/>
+  <!-- 양쪽 벽 파이프 -->
+  <g stroke="#2c3348" stroke-width="3">
+    <rect x="-20" y="250" width="70" height="370" fill="#3a5a8e"/><rect x="910" y="250" width="70" height="370" fill="#3a5a8e"/>
+  </g>
+  <g stroke="#8a9ab0" stroke-width="10" stroke-linecap="round" fill="none"><path d="M20 270 V600 M40 270 V600 M920 270 V600 M940 270 V600"/></g>
+  <g stroke="#e8605a" stroke-width="6" stroke-linecap="round"><path d="M10 380 H50 M910 460 H950"/></g>
+  <!-- 바닥 가운데 둥근 발판 + 빛 고리 둘 -->
+  <ellipse cx="480" cy="470" rx="300" ry="80" fill="#36445a" stroke="#2c3348" stroke-width="5"/>
+  <ellipse cx="380" cy="470" rx="96" ry="30" fill="none" stroke="#6ae0ff" stroke-width="5" class="cp-ring"/>
+  <ellipse cx="580" cy="470" rx="96" ry="30" fill="none" stroke="#6ae0ff" stroke-width="5" class="cp-ring"/>
+  <path d="M480 400 V540" stroke="#6ae0ff" stroke-width="3" stroke-dasharray="8 8" opacity="0.6"/>
+</svg>

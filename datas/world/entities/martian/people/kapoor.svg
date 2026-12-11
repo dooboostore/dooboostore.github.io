@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <style>
+    @keyframes nod { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-3deg); } }
+    .nod { transform-box: view-box; transform-origin: 6px 10.4px; animation: nod 2.2s ease-in-out infinite; }
+  </style>
+  <!-- 빈센트 카푸어 (화성 임무 책임자): 짧게 깎은 검은 머리와 다듬은 턱수염, 짙은 갈색 피부, 하늘색 셔츠에 남색 니트 조끼, 목에 NASA 출입증 줄, 한쪽 귀에 통신 이어피스 -->
+  <ellipse cx="6" cy="17.5" rx="3.4" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 17.3 L4.1 14.6 L5.7 14.6 L5.6 17.3 Z M6.4 17.3 L6.3 14.6 L7.9 14.6 L8 17.3 Z" fill="#6b5a48"/>
+    <rect x="3.4" y="16.6" width="2.4" height="1" rx="0.5" fill="#2a2421"/><rect x="6.2" y="16.6" width="2.4" height="1" rx="0.5" fill="#2a2421"/>
+    <path d="M3.2 14.8 C2.9 12 3.8 10.4 6 10.4 C8.2 10.4 9.1 12 8.8 14.8 Q6 15.5 3.2 14.8 Z" fill="#a9cbe8"/>
+    <!-- 니트 조끼 -->
+    <path d="M3.9 11 Q6 13.4 8.1 11 Q8.8 12.6 8.6 14.7 Q6 15.3 3.4 14.7 Q3.2 12.6 3.9 11 Z" fill="#33496e"/>
+    <path d="M4.4 12.6 L7.6 12.6 M4 13.6 L8 13.6" stroke="#2a3c5a" stroke-width="0.25"/>
+    <!-- 출입증 줄 -->
+    <path d="M4.9 10.6 L5.6 13 M7.1 10.6 L6.4 13" fill="none" stroke="#3f6fb8" stroke-width="0.3"/>
+    <rect x="5.3" y="12.9" width="1.4" height="1.4" rx="0.2" fill="#fff" stroke-width="0.25"/>
+    <!-- 팔: 팔짱 -->
+    <path d="M3.4 11.2 C2.6 11.8 2.8 12.8 4.6 13" fill="none" stroke-width="1.5"/><path d="M3.4 11.2 C2.6 11.8 2.8 12.8 4.6 13" fill="none" stroke="#a9cbe8" stroke-width="0.8"/>
+    <path d="M8.6 11.2 C9.4 11.8 9.2 12.8 7.4 13" fill="none" stroke-width="1.5"/><path d="M8.6 11.2 C9.4 11.8 9.2 12.8 7.4 13" fill="none" stroke="#a9cbe8" stroke-width="0.8"/>
+    <circle cx="4.7" cy="13" r="0.55" fill="#7a4e36"/><circle cx="7.3" cy="13" r="0.55" fill="#7a4e36"/>
+  </g>
+  <rect x="5.5" y="13.25" width="1" height="0.3" fill="#2f5aa8"/>
+  <g class="nod">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+      <circle cx="6" cy="6.2" r="4.5" fill="#7a4e36"/>
+      <path d="M1.5 6 A4.6 4.6 0 1 1 10.5 6 C10.3 5 9.8 4.4 9 4.3 C7.6 4 4.4 4 3 4.3 C2.2 4.4 1.7 5 1.5 6 Z" fill="#1f1a18"/>
+      <!-- 턱수염 -->
+      <path d="M2.5 7.6 Q2.8 10.6 6 10.7 Q9.2 10.6 9.5 7.6 Q8.8 9 7.6 9.2 Q6.8 9.9 6 9.9 Q5.2 9.9 4.4 9.2 Q3.2 9 2.5 7.6 Z" fill="#1f1a18"/>
+    </g>
+    <path d="M3.9 6.1 L5.2 5.9 M6.8 5.9 L8.1 6.1" stroke="#1f1a18" stroke-width="0.45" stroke-linecap="round"/>
+    <g fill="#1f1a18"><ellipse cx="4.6" cy="7.1" rx="0.42" ry="0.56"/><ellipse cx="7.4" cy="7.1" rx="0.42" ry="0.56"/></g>
+    <g fill="#fff"><circle cx="4.74" cy="6.9" r="0.15"/><circle cx="7.54" cy="6.9" r="0.15"/></g>
+    <path d="M5.1 8.4 Q6 9.1 6.9 8.4" stroke="#f0d8c8" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+    <!-- 이어피스 -->
+    <path d="M10.4 6.6 Q11 7.6 10.2 8.6" stroke="#3d3530" stroke-width="0.3" fill="none"/><circle cx="10.5" cy="6.6" r="0.35" fill="#3d3530"/>
+  </g>
+</svg>

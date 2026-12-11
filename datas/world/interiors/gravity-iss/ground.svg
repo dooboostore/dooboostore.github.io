@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <style>
+    @keyframes dawnglow{0%,100%{opacity:0.55}50%{opacity:1}}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+    @keyframes drift{0%{transform:translateX(0px)}100%{transform:translateX(-60px)}}
+    .dawn{animation:dawnglow 9s ease-in-out infinite}
+    .bl{animation:blink 1.6s linear infinite}
+    .bl2{animation-delay:0.8s}
+  </style>
+  <!-- 국제우주정거장 모듈 안 (단면): 하얀 원통 통로를 옆에서 본 모습. 벽마다 손잡이와 사물함·노트북·케이블,
+       위쪽엔 걸어 둔 침낭 셋과 상추가 자라는 작은 채소 상자, 왼쪽 아래 둥근 큐폴라 창 너머로 해 뜨는 푸른 지구,
+       오른쪽 끝 둥근 해치 너머 도킹한 소유즈의 좁은 귀환 모듈 -->
+  <defs>
+    <radialGradient id="atm" cx="0.5" cy="0.5" r="0.5"><stop offset="0.93" stop-color="#9fd3ff" stop-opacity="0"/><stop offset="0.97" stop-color="#9fd3ff" stop-opacity="0.7"/><stop offset="1" stop-color="#9fd3ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="dawn" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffb36b" stop-opacity="0.95"/><stop offset="0.5" stop-color="#ffe08a" stop-opacity="0.5"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></linearGradient>
+    <clipPath id="earthclip"><circle cx="230" cy="470" r="118"/></clipPath>
+    <pattern id="wall" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#eef0f2"/><path d="M0 0 H40 V40" fill="none" stroke="#dde1e6" stroke-width="1.4"/><circle cx="6" cy="6" r="1.4" fill="#c9cfd6"/></pattern>
+    <pattern id="locker" width="34" height="26" patternUnits="userSpaceOnUse"><rect width="34" height="26" fill="#e9ecef"/><rect x="2" y="2" width="30" height="22" rx="2" fill="#f6f7f8" stroke="#c9cfd6" stroke-width="1"/><rect x="14" y="10" width="6" height="2.4" rx="1" fill="#9aa1ab"/></pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="640" fill="#1d2444"/>
+  <g><circle cx="678" cy="263" r="1" fill="#fff" opacity="0.69"/><circle cx="397" cy="97" r="1" fill="#fff" opacity="0.37"/><circle cx="104" cy="228" r="0.7" fill="#fff" opacity="0.50"/><circle cx="548" cy="71" r="1.8" fill="#fff" opacity="0.83"/><circle cx="129" cy="259" r="1.3" fill="#fff" opacity="0.73"/><circle cx="470" cy="212" r="1.3" fill="#fff" opacity="0.85"/><circle cx="133" cy="177" r="1.3" fill="#fff" opacity="0.85"/><circle cx="533" cy="373" r="1.3" fill="#fff" opacity="0.38"/><circle cx="226" cy="500" r="1.3" fill="#fff" opacity="0.63"/><circle cx="128" cy="141" r="1.3" fill="#fff" opacity="0.60"/><circle cx="373" cy="79" r="0.7" fill="#fff" opacity="0.71"/><circle cx="82" cy="401" r="0.7" fill="#fff" opacity="0.82"/><circle cx="486" cy="272" r="1.8" fill="#fff" opacity="0.83"/><circle cx="461" cy="194" r="0.7" fill="#fff" opacity="0.65"/><circle cx="369" cy="509" r="1.8" fill="#fff" opacity="0.72"/><circle cx="214" cy="70" r="1.8" fill="#fff" opacity="0.80"/><circle cx="134" cy="375" r="1.3" fill="#fff" opacity="0.81"/><circle cx="278" cy="558" r="1.3" fill="#fff" opacity="0.79"/><circle cx="363" cy="434" r="1.3" fill="#fff" opacity="0.71"/><circle cx="772" cy="260" r="1.3" fill="#fff" opacity="0.63"/><circle cx="569" cy="344" r="1" fill="#fff" opacity="0.57"/><circle cx="93" cy="20" r="1" fill="#fff" opacity="0.46"/><circle cx="470" cy="562" r="1.3" fill="#fff" opacity="0.35"/><circle cx="451" cy="534" r="1.8" fill="#fff" opacity="0.53"/><circle cx="443" cy="115" r="1" fill="#fff" opacity="0.39"/><circle cx="834" cy="521" r="1.8" fill="#fff" opacity="0.43"/><circle cx="244" cy="166" r="1" fill="#fff" opacity="0.76"/><circle cx="645" cy="20" r="0.7" fill="#fff" opacity="0.54"/><circle cx="722" cy="190" r="0.7" fill="#fff" opacity="0.73"/><circle cx="647" cy="283" r="1" fill="#fff" opacity="0.41"/><circle cx="642" cy="175" r="1" fill="#fff" opacity="0.75"/><circle cx="157" cy="121" r="0.7" fill="#fff" opacity="0.67"/><circle cx="630" cy="371" r="1.3" fill="#fff" opacity="0.72"/><circle cx="177" cy="217" r="0.7" fill="#fff" opacity="0.75"/><circle cx="689" cy="98" r="1" fill="#fff" opacity="0.45"/><circle cx="200" cy="26" r="1.8" fill="#fff" opacity="0.75"/><circle cx="260" cy="277" r="1.8" fill="#fff" opacity="0.78"/><circle cx="394" cy="27" r="1.3" fill="#fff" opacity="0.87"/><circle cx="688" cy="142" r="1.8" fill="#fff" opacity="0.40"/><circle cx="452" cy="410" r="0.7" fill="#fff" opacity="0.62"/><circle cx="750" cy="29" r="1.8" fill="#fff" opacity="0.60"/><circle cx="615" cy="525" r="1" fill="#fff" opacity="0.45"/><circle cx="488" cy="241" r="1" fill="#fff" opacity="0.40"/><circle cx="301" cy="65" r="1" fill="#fff" opacity="0.68"/><circle cx="822" cy="129" r="0.7" fill="#fff" opacity="0.59"/><circle cx="343" cy="254" r="1.8" fill="#fff" opacity="0.64"/><circle cx="127" cy="7" r="1.3" fill="#fff" opacity="0.73"/><circle cx="856" cy="600" r="0.7" fill="#fff" opacity="0.43"/><circle cx="464" cy="468" r="1.3" fill="#fff" opacity="0.80"/><circle cx="300" cy="78" r="0.7" fill="#fff" opacity="0.61"/></g>
+
+  <!-- 모듈 통로 (둥근 원통) -->
+  <g stroke="#5b4636" stroke-width="3.4" stroke-linejoin="round">
+    <rect x="30" y="80" width="860" height="440" rx="120" fill="url(#wall)"/>
+  </g>
+  <!-- 위·아래 벽면 장비 줄 -->
+  <g stroke="#5b4636" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="170" y="96" width="560" height="64" rx="10" fill="url(#locker)"/>
+    <rect x="390" y="440" width="420" height="64" rx="10" fill="url(#locker)"/>
+  </g>
+  <!-- 손잡이 (노란 막대) -->
+  <g stroke="#5b4636" stroke-width="2" fill="#f2c14e">
+    <rect x="200" y="176" width="44" height="9" rx="4"/><rect x="420" y="176" width="44" height="9" rx="4"/><rect x="640" y="176" width="44" height="9" rx="4"/>
+    <rect x="430" y="418" width="44" height="9" rx="4"/><rect x="620" y="418" width="44" height="9" rx="4"/>
+  </g>
+  <!-- 걸어 둔 침낭 셋 (파랑·초록·주황) -->
+  <g stroke="#5b4636" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="752" y="104" width="34" height="110" rx="16" fill="#5b8fd0"/><rect x="792" y="104" width="34" height="110" rx="16" fill="#7cbf5a"/><rect x="832" y="112" width="30" height="96" rx="14" fill="#e8893a"/>
+  </g>
+  <g fill="#ffe0c7" stroke="#5b4636" stroke-width="1.6"><circle cx="769" cy="122" r="8"/><circle cx="809" cy="122" r="8"/></g>
+  <!-- 채소 상자: 분홍 빛 아래 자라는 상추 -->
+  <g stroke="#5b4636" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="560" y="196" width="130" height="70" rx="10" fill="#f6f7f8"/>
+    <rect x="568" y="202" width="114" height="10" rx="4" fill="#f7a8d8"/>
+  </g>
+  <g fill="#8fd06a" stroke="#4f8a3a" stroke-width="1.6"><path d="M584 256 q-10 -22 6 -30 q12 10 2 30 Z"/><path d="M612 256 q-12 -26 8 -34 q14 12 2 34 Z"/><path d="M642 256 q-10 -22 6 -30 q12 10 2 30 Z"/><path d="M668 256 q-8 -18 6 -24 q10 8 0 24 Z"/></g>
+  <rect x="560" y="196" width="130" height="70" rx="10" fill="#f7a8d8" opacity="0.12"/>
+  <!-- 노트북 · 케이블 -->
+  <g stroke="#5b4636" stroke-width="2.2" stroke-linejoin="round">
+    <rect x="300" y="200" width="70" height="46" rx="5" fill="#3e4348"/><rect x="306" y="206" width="58" height="34" rx="3" fill="#6fbde0"/>
+    <path d="M296 252 L374 252 L380 262 L290 262 Z" fill="#9aa1ab"/>
+  </g>
+  <path d="M306 228 Q320 214 336 226 Q350 236 362 222" stroke="#ffffff" stroke-width="2" fill="none"/>
+  <path d="M380 262 Q420 300 400 340 Q380 380 430 410" stroke="#e8893a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- 큐폴라 창 (왼쪽 아래 둥근 창) -->
+  <g stroke="#5b4636" stroke-width="4" stroke-linejoin="round">
+    <circle cx="230" cy="470" r="132" fill="#d6dbe1"/>
+    <circle cx="230" cy="470" r="118" fill="#1d2444"/>
+  </g>
+  <!-- 아래로 보이는 푸른 지구: 바다, 연둣빛 땅, 하얀 구름 띠, 가장자리 대기 빛, 왼쪽 가장자리를 따라 해가 뜨는 주황빛 -->
+  <circle cx="230" cy="760" r="326" fill="url(#atm)" clip-path="url(#earthclip)"/>
+  <g clip-path="url(#earthclip)">
+    <circle cx="230" cy="760" r="300" fill="#5fb0e0"/>
+    <ellipse cx="-30" cy="520" rx="120" ry="34" fill="#c8eaa6"/>
+    <ellipse cx="270" cy="550" rx="150" ry="40" fill="#c8eaa6"/>
+    <ellipse cx="530" cy="510" rx="90" ry="26" fill="#c8eaa6"/>
+    <ellipse cx="170" cy="610" rx="90" ry="30" fill="#c8eaa6"/>
+    <path d="M-230 490 q30.0 -16 60.0 -4 q30.0 -18 60.0 0 q30.0 10 60.0 2 q-72.0 16 -180.0 2 Z" fill="#ffffff" opacity="0.85"/>
+    <path d="M-50 504 q40.0 -16 80.0 -4 q40.0 -18 80.0 0 q40.0 10 80.0 2 q-96.0 16 -240.0 2 Z" fill="#ffffff" opacity="0.85"/>
+    <path d="M230 488 q35.0 -16 70.0 -4 q35.0 -18 70.0 0 q35.0 10 70.0 2 q-84.0 16 -210.0 2 Z" fill="#ffffff" opacity="0.85"/>
+    <path d="M470 530 q30.0 -16 60.0 -4 q30.0 -18 60.0 0 q30.0 10 60.0 2 q-72.0 16 -180.0 2 Z" fill="#ffffff" opacity="0.85"/>
+    <path d="M20 570 q45.0 -16 90.0 -4 q45.0 -18 90.0 0 q45.0 10 90.0 2 q-108.0 16 -270.0 2 Z" fill="#ffffff" opacity="0.85"/>
+    <path d="M330 590 q35.0 -16 70.0 -4 q35.0 -18 70.0 0 q35.0 10 70.0 2 q-84.0 16 -210.0 2 Z" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g class="dawn" fill="none" stroke-linecap="round" clip-path="url(#earthclip)"><path d="M120 477 A304 304 0 0 1 215 456" stroke="#ffb36b" stroke-width="18" opacity="0.4"/><path d="M120 477 A304 304 0 0 1 215 456" stroke="#ffe08a" stroke-width="5" opacity="0.85"/></g>
+
+  <g stroke="#5b4636" stroke-width="5" fill="none">
+    <circle cx="230" cy="470" r="118"/>
+    <path d="M230 352 V588 M112 470 H348 M146 386 L314 554 M314 386 L146 554" stroke="#c9cfd6" stroke-width="7" opacity="0.9"/>
+  </g>
+  <circle cx="230" cy="470" r="40" fill="none" stroke="#c9cfd6" stroke-width="8"/>
+  <circle cx="230" cy="470" r="118" fill="none" stroke="#5b4636" stroke-width="4"/>
+  <!-- 소유즈 도킹 해치 (오른쪽 끝) · 그 너머 귀환 모듈 -->
+  <g stroke="#5b4636" stroke-width="3.4" stroke-linejoin="round">
+    <circle cx="880" cy="320" r="92" fill="#b9a487"/>
+    <circle cx="880" cy="320" r="72" fill="#d8c9ae"/>
+    <path d="M830 280 L930 280 M830 360 L930 360" stroke="#9a8470" stroke-width="3"/>
+    <rect x="852" y="300" width="56" height="40" rx="8" fill="#8a7a6e"/>
+    <circle cx="880" cy="320" r="92" fill="none" stroke="#c9cfd6" stroke-width="12"/>
+  </g>
+  <g class="bl"><circle cx="866" cy="312" r="4" fill="#7fe0a0"/></g><g class="bl bl2"><circle cx="894" cy="312" r="4" fill="#ff8a6a"/></g>
+  <!-- 모듈 이음매 고리 -->
+  <path d="M520 84 V516" stroke="#d6dbe1" stroke-width="10"/>
+  <path d="M520 84 V516" stroke="#5b4636" stroke-width="2" stroke-dasharray="2 18"/>
+</svg>

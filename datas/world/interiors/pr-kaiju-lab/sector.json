@@ -1,0 +1,129 @@
+{
+ "local": {
+  "size": [
+   960,
+   600
+  ],
+  "ground": "ground.svg"
+ },
+ "placements": [
+  {
+   "use": "pacific-rim/structure/specimen-tank.svg",
+   "at": [
+    [
+     90,
+     330
+    ],
+    [
+     180,
+     320
+    ],
+    [
+     270,
+     330
+    ]
+   ],
+   "scale": 5
+  },
+  {
+   "use": "pacific-rim/structure/lab-desk.svg",
+   "at": [
+    250,
+    470
+   ],
+   "scale": 6
+  },
+  {
+   "use": "pacific-rim/structure/chalkboard.svg",
+   "at": [
+    720,
+    350
+   ],
+   "scale": 7
+  },
+  {
+   "use": "pacific-rim/structure/ppdc-crates.svg",
+   "at": [
+    [
+     420,
+     560
+    ],
+    [
+     900,
+     560
+    ]
+   ],
+   "scale": 4
+  },
+  {
+   "use": "pacific-rim/people/newt.svg",
+   "at": [
+    150,
+    520
+   ],
+   "scale": 3
+  },
+  {
+   "use": "pacific-rim/people/hermann.svg",
+   "at": [
+    620,
+    500
+   ],
+   "scale": 3
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "ko": "뉴트의 자리",
+    "en": "Newt's side",
+    "zh": "纽特的地盘"
+   },
+   "at": [
+    240,
+    590
+   ],
+   "size": 14,
+   "info": {
+    "emoji": "🧪",
+    "kind": "지명",
+    "title": {
+     "ko": "뉴트의 자리",
+     "en": "Newt's side",
+     "zh": "纽特的地盘"
+    },
+    "desc": {
+     "ko": "카이주를 너무 좋아해서 팔에 카이주 문신까지 새긴 생물학자 뉴트의 연구 자리예요. 표본 통 속 카이주 뇌 조각과 '드리프트'를 해 보는 엉뚱한 실험으로 카이주의 비밀을 알아내요.",
+     "en": "The workspace of biologist Newt, who loves kaiju so much he has them tattooed on his arms. By drifting with a scrap of kaiju brain from a specimen tank — a wild experiment — he uncovers their secret.",
+     "zh": "生物学家纽特的研究角落。他太喜欢怪兽，连手臂上都纹满了怪兽。他用标本罐里的怪兽脑碎片做了一次大胆的“神经元同步”实验，揭开了怪兽的秘密。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "허먼의 자리",
+    "en": "Hermann's side",
+    "zh": "赫尔曼的地盘"
+   },
+   "at": [
+    720,
+    590
+   ],
+   "size": 14,
+   "info": {
+    "emoji": "🧮",
+    "kind": "지명",
+    "title": {
+     "ko": "허먼의 자리",
+     "en": "Hermann's side",
+     "zh": "赫尔曼的地盘"
+    },
+    "desc": {
+     "ko": "숫자를 믿는 수학자 허먼의 자리예요. 칠판 가득한 수식으로 카이주가 점점 더 자주, 한꺼번에 둘씩 나타날 것을 계산해 냈어요. 바닥의 노란 선 너머로 뉴트 물건이 넘어오면 질색해요.",
+     "en": "The workspace of Hermann, a mathematician who trusts numbers. His chalkboard of equations predicted kaiju arriving ever more often — and two at a time. He hates it when Newt's things cross the yellow line on the floor.",
+     "zh": "相信数字的数学家赫尔曼的角落。他用写满黑板的公式算出怪兽会越来越频繁，而且会两只一起出现。纽特的东西一越过地上的黄线，他就受不了。"
+    }
+   }
+  }
+ ]
+}

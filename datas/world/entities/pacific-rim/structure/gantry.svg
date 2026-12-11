@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 72"><style>
+    @keyframes gt-spark{0%{opacity:1;transform:translate(0,0)}100%{opacity:0;transform:translate(1.6px,3px)}}
+    @keyframes gt-lamp{0%,100%{opacity:0.5}50%{opacity:1}}
+    .gt-s1{animation:gt-spark 0.8s linear infinite}
+    .gt-s2{animation:gt-spark 0.8s linear 0.4s infinite}
+    .gt-lamp{animation:gt-lamp 1.4s ease-in-out infinite}
+  </style>
+  <!-- 예거 정비대 (섀터돔 격납고): 예거 한 대를 앞에 세워 두는 거대한 철골 틀. 양옆 기둥, 층마다 노란 난간의 발판,
+       위에서 늘어진 굵은 케이블과 갈고리, 꼭대기 경광등, 발판 위 용접 불티. 예거 뒤에 깔아 둔다 -->
+  <ellipse cx="28" cy="71" rx="26" ry="1" fill="#2a3040" opacity="0.16"/>
+  <g stroke="#3a3e48" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 양옆 기둥 (트러스) -->
+    <rect x="2" y="4" width="5" height="67" fill="#8a94a0"/>
+    <rect x="49" y="4" width="5" height="67" fill="#8a94a0"/>
+    <!-- 꼭대기 들보 -->
+    <rect x="1" y="2" width="54" height="4.4" rx="1" fill="#6c7682"/>
+  </g>
+  <g stroke="#5c6670" stroke-width="0.5">
+    <path d="M2 10 L7 15 M7 10 L2 15 M2 20 L7 25 M7 20 L2 25 M2 30 L7 35 M7 30 L2 35 M2 40 L7 45 M7 40 L2 45 M2 50 L7 55 M7 50 L2 55 M2 60 L7 65 M7 60 L2 65"/>
+    <path d="M49 10 L54 15 M54 10 L49 15 M49 20 L54 25 M54 20 L49 25 M49 30 L54 35 M54 30 L49 35 M49 40 L54 45 M54 40 L49 45 M49 50 L54 55 M54 50 L49 55 M49 60 L54 65 M54 60 L49 65"/>
+  </g>
+  <!-- 층 발판 (옆으로 나온 판 + 노란 난간) -->
+  <g stroke="#3a3e48" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="7" y="22" width="9" height="1.6" fill="#6c7682"/><rect x="40" y="22" width="9" height="1.6" fill="#6c7682"/>
+    <rect x="7" y="40" width="7" height="1.6" fill="#6c7682"/><rect x="42" y="40" width="7" height="1.6" fill="#6c7682"/>
+    <rect x="7" y="56" width="8" height="1.6" fill="#6c7682"/><rect x="41" y="56" width="8" height="1.6" fill="#6c7682"/>
+  </g>
+  <g stroke="#f2c43a" stroke-width="0.5" fill="none" stroke-linecap="round">
+    <path d="M7 19.4 L16 19.4 M9 19.4 L9 22 M12 19.4 L12 22 M15 19.4 L15 22"/>
+    <path d="M40 19.4 L49 19.4 M41 19.4 L41 22 M44 19.4 L44 22 M47 19.4 L47 22"/>
+    <path d="M7 37.4 L14 37.4 M9 37.4 L9 40 M12 37.4 L12 40 M42 37.4 L49 37.4 M44 37.4 L44 40 M47 37.4 L47 40"/>
+    <path d="M7 53.4 L15 53.4 M9 53.4 L9 56 M13 53.4 L13 56 M41 53.4 L49 53.4 M43 53.4 L43 56 M47 53.4 L47 56"/>
+  </g>
+  <!-- 들보에 걸린 경고 띠 -->
+  <g stroke="#2a2a30" stroke-width="0.9"><path d="M6 6.2 L7.6 2.2 M10 6.2 L11.6 2.2 M14 6.2 L15.6 2.2 M40 6.2 L41.6 2.2 M44 6.2 L45.6 2.2 M48 6.2 L49.6 2.2"/></g>
+  <path d="M5 4.2 L17 4.2 M39 4.2 L51 4.2" stroke="#f2c43a" stroke-width="0.6" opacity="0.6"/>
+  <!-- 늘어진 케이블 · 갈고리 -->
+  <path d="M20 6.4 Q19 16 21 22 M36 6.4 Q37 14 35 20" stroke="#3a3e48" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+  <path d="M21 22 Q21.8 23.6 20.6 24.2 Q19.6 24 19.8 23" stroke="#3a3e48" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <path d="M35 20 Q35.8 21.6 34.6 22.2 Q33.6 22 33.8 21" stroke="#3a3e48" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <path d="M26 6.4 Q28 9.4 30 6.4" stroke="#3a3e48" stroke-width="0.5" fill="none"/>
+  <!-- 꼭대기 경광등 -->
+  <circle cx="4.5" cy="1.6" r="1.1" fill="#ff8a3a" stroke="#3a3e48" stroke-width="0.4" class="gt-lamp"/>
+  <circle cx="51.5" cy="1.6" r="1.1" fill="#ff8a3a" stroke="#3a3e48" stroke-width="0.4" class="gt-lamp"/>
+  <!-- 발판 위 용접 불티 -->
+  <circle cx="15.6" cy="21.6" r="0.5" fill="#fff6c8"/>
+  <circle cx="16" cy="22" r="0.3" fill="#ffd25a" class="gt-s1"/><circle cx="15.4" cy="22.2" r="0.25" fill="#ffb04a" class="gt-s2"/>
+  <circle cx="41.4" cy="55.6" r="0.5" fill="#fff6c8"/>
+  <circle cx="41.8" cy="56" r="0.3" fill="#ffd25a" class="gt-s2"/><circle cx="41.2" cy="56.2" r="0.25" fill="#ffb04a" class="gt-s1"/>
+</svg>

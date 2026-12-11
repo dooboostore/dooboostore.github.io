@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 12"><style>
+    @keyframes flo{0%,100%{transform:translate(0px,0px) rotate(-10deg)}50%{transform:translate(0.5px,-0.8px) rotate(12deg)}}
+    .s{transform-box:fill-box;transform-origin:50% 50%;animation:flo 8s ease-in-out infinite}
+  </style>
+  <!-- 우주인 곰 인형: 정거장 사람들이 무중력 표시로 매달아 두던 작은 곰 인형. 하얀 우주복을 입고 팔다리를 벌린 채 둥실둥실 -->
+  <g class="s">
+    <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M2.6 7 L0.8 5.6 M7.4 7 L9.2 5.6 M3.6 10 L2.6 11.4 M6.4 10 L7.4 11.4" stroke-width="1.4"/>
+      <path d="M2.6 7 L0.8 5.6 M7.4 7 L9.2 5.6 M3.6 10 L2.6 11.4 M6.4 10 L7.4 11.4" stroke="#f6f5f0" stroke-width="0.8"/>
+      <ellipse cx="5" cy="8.6" rx="2.6" ry="2.4" fill="#f6f5f0"/>
+      <rect x="4" y="8" width="2" height="1.2" rx="0.3" fill="#5b8fd0" stroke-width="0.25"/>
+      <circle cx="2.7" cy="2.6" r="1" fill="#c8915e"/><circle cx="7.3" cy="2.6" r="1" fill="#c8915e"/>
+      <circle cx="5" cy="4.4" r="2.6" fill="#c8915e"/>
+      <ellipse cx="5" cy="5.4" rx="1.2" ry="0.9" fill="#f0d8b8"/>
+    </g>
+    <circle cx="4.1" cy="4" r="0.3" fill="#2a2421"/><circle cx="5.9" cy="4" r="0.3" fill="#2a2421"/>
+    <ellipse cx="5" cy="5.1" rx="0.35" ry="0.25" fill="#2a2421"/>
+    <g fill="#ff9e9e" opacity="0.6"><circle cx="3.4" cy="5" r="0.35"/><circle cx="6.6" cy="5" r="0.35"/></g>
+  </g>
+</svg>

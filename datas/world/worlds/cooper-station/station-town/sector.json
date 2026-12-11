@@ -1,0 +1,445 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "interstellar/structure/station-house.svg",
+      "at": [
+        90,
+        330
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--roof": "#d9573f",
+        "--wall": "#f4e6cc"
+      },
+      "flip": false
+    },
+    {
+      "use": "interstellar/structure/station-house2.svg",
+      "at": [
+        300,
+        330
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--wall": "#dcecf2",
+        "--awning": "#4fa3c8"
+      },
+      "flip": false
+    },
+    {
+      "use": "interstellar/structure/station-house.svg",
+      "at": [
+        400,
+        334
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--roof": "#4f7fb8",
+        "--wall": "#fbf3e4"
+      },
+      "flip": true
+    },
+    {
+      "use": "interstellar/structure/station-house2.svg",
+      "at": [
+        600,
+        330
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--wall": "#f6e0d8",
+        "--awning": "#e05a6a"
+      },
+      "flip": true
+    },
+    {
+      "use": "interstellar/structure/station-house.svg",
+      "at": [
+        880,
+        330
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--roof": "#5f9a5a",
+        "--wall": "#f2ead6"
+      },
+      "flip": false
+    },
+    {
+      "use": "interstellar/structure/station-house2.svg",
+      "at": [
+        90,
+        560
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--wall": "#f2f0c8",
+        "--awning": "#e8a03a"
+      },
+      "flip": false
+    },
+    {
+      "use": "interstellar/structure/station-house.svg",
+      "at": [
+        300,
+        780
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--roof": "#8a5aa8",
+        "--wall": "#f6eee6"
+      },
+      "flip": false
+    },
+    {
+      "use": "interstellar/structure/station-house2.svg",
+      "at": [
+        410,
+        880
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--wall": "#e4f0dc",
+        "--awning": "#5f9a5a"
+      },
+      "flip": true
+    },
+    {
+      "use": "interstellar/structure/station-house.svg",
+      "at": [
+        620,
+        770
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--roof": "#e8a03a",
+        "--wall": "#f8efdc"
+      },
+      "flip": true
+    },
+    {
+      "use": "interstellar/structure/station-house.svg",
+      "at": [
+        880,
+        560
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--roof": "#c8505a",
+        "--wall": "#eef2f6"
+      },
+      "flip": true
+    },
+    {
+      "use": "interstellar/structure/hospital.svg",
+      "at": [
+        330,
+        600
+      ],
+      "scale": 3
+    },
+    {
+      "use": "interstellar/structure/farmhouse.svg",
+      "at": [
+        140,
+        800
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "interstellar/nature/corn.svg",
+      "count": 4,
+      "area": [
+        44,
+        660,
+        50,
+        100
+      ],
+      "scale": 1.2,
+      "spacing": 18,
+      "avoid": [
+        "water",
+        "road"
+      ]
+    },
+    {
+      "use": "interstellar/structure/bleachers.svg",
+      "at": [
+        690,
+        730
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "switzerland/nature/spruce.svg",
+      "count": 6,
+      "area": [
+        520,
+        520,
+        220,
+        80
+      ],
+      "scale": 0.9,
+      "spacing": 30,
+      "avoid": [
+        "water",
+        "road"
+      ]
+    },
+    {
+      "use": "nature/ginkgo.svg",
+      "count": 6,
+      "area": [
+        20,
+        200,
+        940,
+        140
+      ],
+      "scale": 0.9,
+      "spacing": 70,
+      "avoid": [
+        "water",
+        "road"
+      ]
+    },
+    {
+      "use": "france/animal/ducks.svg",
+      "at": [
+        [
+          616,
+          470
+        ]
+      ],
+      "scale": 0.5,
+      "layer": "water"
+    },
+    {
+      "use": "interstellar/people/murph-old.svg",
+      "scale": 0.68,
+      "at": [
+        360,
+        640
+      ]
+    },
+    {
+      "use": "interstellar/people/cooper.svg",
+      "scale": 0.68,
+      "count": 1,
+      "area": [
+        440,
+        630,
+        260,
+        70
+      ],
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.6,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "interstellar/people/tars.svg",
+      "scale": 0.68,
+      "count": 1,
+      "area": [
+        520,
+        640,
+        180,
+        60
+      ],
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "people/walker",
+      "count": 5,
+      "area": [
+        20,
+        340,
+        940,
+        300
+      ],
+      "scale": 0.5,
+      "spacing": 40,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.6,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/kid",
+      "count": 2,
+      "area": [
+        790,
+        780,
+        140,
+        120
+      ],
+      "scale": 0.5,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 3.4,
+        "pause": [
+          1,
+          5
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "쿠퍼 스테이션",
+        "en": "Cooper Station",
+        "zh": "库珀空间站"
+      },
+      "at": [
+        480,
+        250
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🛰️",
+        "kind": "지명",
+        "title": {
+          "ko": "쿠퍼 스테이션",
+          "en": "Cooper Station",
+          "zh": "库珀空间站"
+        },
+        "desc": {
+          "ko": "머피가 풀어낸 중력 방정식 덕분에 지구를 떠난 사람들이 사는 거대한 원통 정거장이에요. 토성 곁을 돌며, 머피의 아빠 이름을 따 쿠퍼 스테이션이라 불러요.",
+          "en": "The giant cylinder station where the people who left Earth now live — made possible by the gravity equation Murph solved. It circles near Saturn and is named after her father.",
+          "zh": "多亏墨菲解开了引力方程，离开地球的人们住进了这座巨大的圆柱空间站。它绕着土星运行，以墨菲父亲的名字命名为库珀空间站。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "쿠퍼 농가 기념관",
+        "en": "Cooper farmhouse museum",
+        "zh": "库珀农舍纪念馆"
+      },
+      "at": [
+        140,
+        670
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏡",
+        "kind": "지명",
+        "title": {
+          "ko": "쿠퍼 농가 기념관",
+          "en": "Cooper farmhouse museum",
+          "zh": "库珀农舍纪念馆"
+        },
+        "desc": {
+          "ko": "지구에 있던 쿠퍼네 농가를 그대로 옮겨 온 기념관이에요. 낡은 픽업트럭과 옥수수밭까지 그때 모습 그대로예요.",
+          "en": "The Cooper farmhouse from Earth, moved here as a museum — down to the old pickup and the cornfield.",
+          "zh": "把地球上的库珀农舍原样搬来的纪念馆，连旧皮卡和玉米地都保持着当年的样子。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "스테이션 병원",
+        "en": "Station hospital",
+        "zh": "空间站医院"
+      },
+      "at": [
+        330,
+        470
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏥",
+        "kind": "지명",
+        "title": {
+          "ko": "스테이션 병원",
+          "en": "Station hospital",
+          "zh": "空间站医院"
+        },
+        "desc": {
+          "ko": "늙은 머피가 가족에 둘러싸여 아빠를 다시 만난 곳이에요.",
+          "en": "Where old Murph, surrounded by her family, met her father again.",
+          "zh": "年老的墨菲在家人簇拥下与父亲重逢的地方。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "야구장",
+        "en": "Ballpark",
+        "zh": "棒球场"
+      },
+      "at": [
+        860,
+        700
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "⚾",
+        "kind": "지명",
+        "title": {
+          "ko": "야구장",
+          "en": "Ballpark",
+          "zh": "棒球场"
+        },
+        "desc": {
+          "ko": "땅이 하늘로 휘어 올라가는 정거장의 야구장이에요. 높이 친 공이 반대편 동네 지붕을 깨뜨리기도 해요.",
+          "en": "A ballpark where the ground curves up into the sky — a high hit can smash a window in the neighbourhood overhead.",
+          "zh": "地面向天空弯曲的空间站棒球场，高飞球有时会砸破对面街区的窗户。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "오리 연못",
+        "en": "Duck pond",
+        "zh": "鸭子池塘"
+      },
+      "at": [
+        630,
+        420
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🦆",
+        "kind": "지명",
+        "title": {
+          "ko": "오리 연못",
+          "en": "Duck pond",
+          "zh": "鸭子池塘"
+        },
+        "desc": {
+          "ko": "정거장 공원의 작은 연못이에요. 지구에서 데려온 오리들이 헤엄쳐요.",
+          "en": "A little pond in the station park, home to ducks brought from Earth.",
+          "zh": "空间站公园里的小池塘，从地球带来的鸭子在这里游泳。"
+        }
+      }
+    }
+  ]
+}

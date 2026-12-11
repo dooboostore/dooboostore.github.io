@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <style>
+    @keyframes note { 0% { transform: translate(0, 0); opacity: 0; } 25% { opacity: 1; } 100% { transform: translate(-0.2px, -3px); opacity: 0; } }
+    @keyframes sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(3deg); } }
+    .sway { transform-box: view-box; transform-origin: 6px 17px; animation: sway 1.2s ease-in-out infinite; }
+    .n1 { animation: note 2.4s ease-out infinite; }
+    .n2 { animation: note 2.4s ease-out 1.2s infinite; }
+  </style>
+  <!-- 멜리사 루이스 선장: 딸기빛 금발 단발, 남색 헤르메스 승무원 재킷(금색 선장 계급장·임무 패치), 한 손에 70년대 디스코 카세트테이프 — 리듬에 맞춰 살랑, 음표가 떠오른다 -->
+  <ellipse cx="6" cy="17.5" rx="3.3" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g class="sway">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.1 17.3 L4.2 14.6 L5.7 14.6 L5.6 17.3 Z M6.4 17.3 L6.3 14.6 L7.8 14.6 L7.9 17.3 Z" fill="#2e3b55"/>
+      <rect x="3.5" y="16.6" width="2.3" height="1" rx="0.5" fill="#3d3530"/><rect x="6.2" y="16.6" width="2.3" height="1" rx="0.5" fill="#3d3530"/>
+      <path d="M3.3 14.8 C3 12 3.9 10.4 6 10.4 C8.1 10.4 9 12 8.7 14.8 Q6 15.5 3.3 14.8 Z" fill="#33496e"/>
+      <path d="M4.9 10.5 L6 12 L7.1 10.5" fill="#dfe6ee" stroke-width="0.35"/>
+      <rect x="3.2" y="13.6" width="5.6" height="0.7" rx="0.3" fill="#26374f"/>
+      <path d="M3.5 11.2 C2.5 11.8 2.3 12.8 2.6 13.7" fill="none" stroke-width="1.5"/><path d="M3.5 11.2 C2.5 11.8 2.3 12.8 2.6 13.7" fill="none" stroke="#33496e" stroke-width="0.8"/>
+      <circle cx="2.7" cy="13.9" r="0.62" fill="#f6d8c2"/>
+      <!-- 카세트를 든 오른손 -->
+      <path d="M8.5 11.2 C9.4 11.6 9.9 12.2 10 12.8" fill="none" stroke-width="1.5"/><path d="M8.5 11.2 C9.4 11.6 9.9 12.2 10 12.8" fill="none" stroke="#33496e" stroke-width="0.8"/>
+      <rect x="8.9" y="12.6" width="2.4" height="1.6" rx="0.25" fill="#f2c14e" stroke-width="0.3"/>
+      <rect x="9.3" y="12.9" width="1.6" height="0.6" rx="0.15" fill="#fff8e2" stroke-width="0.2"/>
+      <circle cx="9.6" cy="13.2" r="0.17" fill="#5b4636" stroke="none"/><circle cx="10.6" cy="13.2" r="0.17" fill="#5b4636" stroke="none"/>
+      <circle cx="10" cy="14.1" r="0.6" fill="#f6d8c2"/>
+    </g>
+    <!-- 선장 계급장 · 임무 패치 -->
+    <rect x="7.3" y="11.3" width="0.9" height="0.4" rx="0.1" fill="#f2c14e" stroke="#5b4636" stroke-width="0.15"/>
+    <circle cx="4.5" cy="11.8" r="0.62" fill="#6aa7d8" stroke="#5b4636" stroke-width="0.22"/><path d="M4.1 11.9 Q4.5 11.3 4.9 11.9" stroke="#fff" stroke-width="0.2" fill="none"/>
+    <!-- 머리: 단발 뒷부분 → 얼굴 → 앞머리 -->
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+      <path d="M1.5 6.6 Q1.3 10.4 2.6 10.6 L9.4 10.6 Q10.7 10.4 10.5 6.6 Z" fill="#d9965e"/>
+      <circle cx="6" cy="6.2" r="4.5" fill="#f6d8c2"/>
+      <path d="M1.4 7.2 A4.8 4.8 0 1 1 10.6 7.2 C10.2 5.4 9 4.6 7.6 4.6 C6.8 5.6 5 5.9 3.6 5.4 C2.6 5.6 1.8 6.2 1.4 7.2 Z" fill="#e0a468"/>
+    </g>
+    <path d="M3.6 3.2 Q5 2.3 6.6 2.6" stroke="#f6cf9c" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+    <path d="M4 6.4 L5.1 6.3 M6.9 6.3 L8 6.4" stroke="#a86a3c" stroke-width="0.35" stroke-linecap="round"/>
+    <g fill="#3d2b22"><ellipse cx="4.6" cy="7.5" rx="0.42" ry="0.58"/><ellipse cx="7.4" cy="7.5" rx="0.42" ry="0.58"/></g>
+    <g fill="#fff"><circle cx="4.74" cy="7.28" r="0.15"/><circle cx="7.54" cy="7.28" r="0.15"/></g>
+    <g fill="#f4a08a" opacity="0.7"><ellipse cx="3.4" cy="8.6" rx="0.65" ry="0.38"/><ellipse cx="8.6" cy="8.6" rx="0.65" ry="0.38"/></g>
+    <path d="M5.2 9 Q6 9.6 6.8 9" stroke="#b5544c" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 음표 -->
+  <g fill="#7a5fb0">
+    <g class="n1"><ellipse cx="11.1" cy="12" rx="0.42" ry="0.32"/><path d="M11.48 12 L11.48 10.3 L11.95 10.55" stroke="#7a5fb0" stroke-width="0.22" fill="none"/></g>
+    <g class="n2"><ellipse cx="11.2" cy="11" rx="0.38" ry="0.3"/><path d="M11.54 11 L11.54 9.5" stroke="#7a5fb0" stroke-width="0.22" fill="none"/></g>
+  </g>
+</svg>

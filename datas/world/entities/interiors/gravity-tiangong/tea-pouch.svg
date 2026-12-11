@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 10"><style>
+    @keyframes flo{0%,100%{transform:translate(0px,0px) rotate(8deg)}50%{transform:translate(-0.4px,-0.7px) rotate(-8deg)}}
+    .s{transform-box:fill-box;transform-origin:50% 50%;animation:flo 6s ease-in-out infinite}
+  </style>
+  <!-- 우주 차 주머니: 빨대가 달린 은박 차 봉지. 초록 찻잎 그림이 그려져 있고, 무중력에서 천천히 기우뚱 -->
+  <g class="s" stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.6 1 L3.6 2.6" stroke-width="0.6"/>
+    <path d="M3.6 1 L3.6 2.6" stroke="#e05a4a" stroke-width="0.3"/>
+    <path d="M1.4 2.6 L6 2.6 L6.4 8.8 Q3.8 9.6 1 8.8 Z" fill="#dfe3e8"/>
+    <path d="M2.6 5.6 Q3.8 4.2 5 5.6 Q3.8 7 2.6 5.6 Z" fill="#7cbf5a"/>
+    <path d="M3.8 4.6 L3.8 6.6" stroke-width="0.2"/>
+    <path d="M1.8 3.4 L1.9 8" stroke="#fff" stroke-opacity="0.6" stroke-width="0.35"/>
+  </g>
+</svg>

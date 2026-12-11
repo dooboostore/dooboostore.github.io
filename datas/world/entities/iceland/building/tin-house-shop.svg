@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 24">
+  <!-- 라우가베귀르 거리 가게집: 1층은 줄무늬 차양 아래 큰 진열창 가게(빵·커피 간판), 2층은 살림집 창 둘, 지붕 위 작은 지붕창. 벽·지붕·차양 색은 변수 -->
+  <ellipse cx="11" cy="23.2" rx="10" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2.4 23 L2.4 9.4 L11 4.2 L19.6 9.4 L19.6 23 Z" fill="var(--wall, #9fd4c2)"/>
+    <path d="M1 10.4 L10.4 3.4 Q11 3 11.6 3.4 L21 10.4 L19.8 11 L11 4.7 L2.2 11 Z" fill="var(--roof, #3e3e44)"/>
+    <g fill="#cfe1ea" stroke="var(--trim, #ffffff)" stroke-width="0.55">
+      <rect x="4.6" y="11.6" width="3" height="3" rx="0.3"/><rect x="14.4" y="11.6" width="3" height="3" rx="0.3"/><rect x="9.6" y="7" width="2.8" height="2.4" rx="0.3"/>
+    </g>
+    <!-- 간판 -->
+    <rect x="6.6" y="15.2" width="8.8" height="1.8" rx="0.6" fill="#fffaf0"/>
+    <!-- 차양 (줄무늬) -->
+    <path d="M2 17.4 L20 17.4 L19 19.4 L3 19.4 Z" fill="var(--awning, #d6453d)"/>
+    <!-- 진열창 + 문 -->
+    <rect x="3.4" y="19.4" width="7" height="3.6" rx="0.3" fill="#e9dcc0"/>
+    <rect x="14" y="19.4" width="4.6" height="3.6" rx="0.3" fill="#e9dcc0"/>
+    <rect x="11" y="19.6" width="2.4" height="3.4" rx="0.3" fill="var(--door, #3e5c76)"/>
+  </g>
+  <!-- 차양 흰 줄 -->
+  <g stroke="#ffffff" stroke-width="0.7" opacity="0.85"><path d="M4.6 17.6 L4.4 19.2 M7.4 17.6 L7.2 19.2 M10.2 17.6 L10.1 19.2 M13 17.6 L13 19.2 M15.8 17.6 L15.9 19.2 M18.6 17.6 L18.8 19.2"/></g>
+  <!-- 간판 그림: 커피잔 + 빵 -->
+  <g stroke="#5b4636" stroke-width="0.25"><path d="M8.2 15.7 L9.8 15.7 L9.6 16.6 L8.4 16.6 Z" fill="#8a5a3f"/><ellipse cx="12.6" cy="16.1" rx="1.4" ry="0.55" fill="#e3a65a"/></g>
+  <!-- 진열창 안: 빵 바구니 · 화분 -->
+  <g stroke="#5b4636" stroke-width="0.25"><ellipse cx="5.4" cy="21.6" rx="1.1" ry="0.5" fill="#e3a65a"/><ellipse cx="7.8" cy="21.6" rx="1.1" ry="0.5" fill="#d28c48"/><circle cx="16.3" cy="21.2" r="0.7" fill="#6aa56e"/></g>
+  <g stroke="#000" stroke-opacity="0.12" stroke-width="0.3"><path d="M3.6 10 L3.6 15 M8.6 7 L8.6 15 M13.4 7 L13.4 15 M18.4 10 L18.4 15"/></g>
+  <path d="M2.2 10.4 L10.6 4.2" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.5" stroke-linecap="round"/>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="3.8" y="19.8" width="6.2" height="2.8" rx="0.2"/><rect x="14.4" y="19.8" width="3.8" height="2.8" rx="0.2"/><rect x="5" y="12" width="2.2" height="2.2" rx="0.2"/></g>
+</svg>

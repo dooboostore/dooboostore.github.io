@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 20"><style>
+    @keyframes arvpk_bob{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,-0.15px)}}
+    .arvpk-bob{transform-box:view-box;transform-origin:0 0;animation:arvpk_bob 0.7s ease-in-out infinite}
+  </style>
+  <!-- 중국군 수송 트럭: 짙은 녹색 둥근 운전석, 짐칸에 덮은 국방색 천막 덮개(둥근 살대 줄), 문의 붉은 오각별,
+       바퀴 넷. 상하이 착륙지의 천막과 장비를 실어 나른다 -->
+  <ellipse cx="17" cy="19.2" rx="16" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <g class="arvpk-bob">
+    <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 짐칸 천막 덮개 -->
+      <path d="M11.4 15.4 L11.4 6.6 Q11.6 4.4 14 4.4 L30.6 4.4 Q32.8 4.4 32.8 6.6 L32.8 15.4 Z" fill="#7d8a5a"/>
+      <!-- 운전석 -->
+      <path d="M1.2 15.6 L1.2 10 Q1.4 6.6 4.4 6.4 L11 6.4 L11 15.6 Z" fill="#55663f"/>
+    </g>
+    <g stroke="#66714a" stroke-width="0.35"><path d="M16 4.6 L16 15.2 M21 4.6 L21 15.2 M26 4.6 L26 15.2"/></g>
+    <path d="M12.6 6.4 Q20 5.4 30 5.8" stroke="#e8edd8" stroke-width="0.5" opacity="0.35" fill="none" stroke-linecap="round"/>
+    <!-- 창 · 운전병 -->
+    <path d="M2.4 10.4 Q2.6 7.8 4.6 7.6 L9.4 7.6 L9.4 10.4 Z" fill="#bfe3f2" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <circle cx="6.6" cy="9.4" r="0.95" fill="#ecc8a6" stroke="#5b4636" stroke-width="0.22"/><path d="M5.7 9.1 Q6.6 8 7.5 9.1 Z" fill="#7d8f5c" stroke="#5b4636" stroke-width="0.2"/>
+    <path d="M3 9.2 L4 8.4" stroke="#fff" stroke-width="0.35" opacity="0.7" stroke-linecap="round"/>
+    <!-- 붉은 별 -->
+    <path d="M6.6 11.6 L6.9 12.4 L7.8 12.4 L7.1 12.9 L7.35 13.75 L6.6 13.25 L5.85 13.75 L6.1 12.9 L5.4 12.4 L6.3 12.4 Z" fill="#d9483c"/>
+    <rect x="0.8" y="12.6" width="1" height="1.2" rx="0.3" fill="#fff7d6" stroke="#5b4636" stroke-width="0.2"/>
+    <rect x="0.6" y="14.6" width="33" height="1.4" rx="0.4" fill="#3f4a30" stroke="#5b4636" stroke-width="0.3"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.45"><circle cx="5.4" cy="16.6" r="2" fill="#2e2c2a"/><circle cx="20" cy="16.6" r="2" fill="#2e2c2a"/><circle cx="24.6" cy="16.6" r="2" fill="#2e2c2a"/><circle cx="29.2" cy="16.6" r="2" fill="#2e2c2a"/></g>
+  <g fill="#8a8f96"><circle cx="5.4" cy="16.6" r="0.75"/><circle cx="20" cy="16.6" r="0.75"/><circle cx="24.6" cy="16.6" r="0.75"/><circle cx="29.2" cy="16.6" r="0.75"/></g>
+</svg>

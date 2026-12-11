@@ -8,9 +8,11 @@
 //   - 파도·대기질: Open-Meteo Marine / Air Quality — 날씨와 같은 한도(분당 600·시간 5,000)·같은 쉼 규칙
 //   - 지진: USGS (https://earthquake.usgs.gov) — 지난 하루 M4.5 이상, 1분마다 갱신, 한도 없음. 기본 꺼짐
 //   - 태양 흑점: NOAA SWPC solar_regions (https://www.swpc.noaa.gov) — 하루 한 번 갱신되는 활동 영역 목록, 6시간 캐시
+//   - 가상 이름: FakerAPI (https://fakerapi.it) — 실제 사람 아님. 브라우저 직접 호출은 CORS 로 막혀 cors 프록시(metro.ts PROXY)를 거친다
 // 실패하면 undefined → 부르는 쪽이 world.json 의 기본(그림용) 구름·태풍을 그대로 쓴다.
 import type { Route } from "./traffic";
 import type { Win } from "./entity";
+import { PROXY } from "./metro";
 
 export type Weather = "clear" | "cloudy" | "rain" | "storm" | "snow" | "fog";
 
@@ -524,4 +526,11 @@ export async function liveSunspots(w: Win): Promise<SunRegion[] | undefined> {
         circles,
       };
     });
+}
+
+// 가상 이름 n 개 (locale: FakerAPI 언어, 예 ko_KR). 같은 seed 면 언제 받아도 같은 목록. 한·중·일은 성+이름 붙여서, 베트남은 성 이름, 나머지는 이름 성
+export async function fakeNames(w: Win, locale: string, seed: number, gender?: "female" | "male", n = 200): Promise<string[]> {
+  const url = `https://fakerapi.it/api/v2/persons?_quantity=${n}&_locale=${locale}&_seed=${seed}${gender ? `&_gender=${gender}` : ""}`;
+  const j: { data: { firstname: string; lastname: string }[] } = await getJson(w, PROXY + encodeURIComponent(url));
+  return j.data.map((p) => (/^(ko|ja|zh)_/.test(locale) ? `${p.lastname}${p.firstname}` : locale.startsWith("vi_") ? `${p.lastname} ${p.firstname}` : `${p.firstname} ${p.lastname}`));
 }

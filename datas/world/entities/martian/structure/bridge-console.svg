@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 16">
+  <style>
+    @keyframes led { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    .l1 { animation: led 1.3s ease-in-out infinite; } .l2 { animation: led 1.3s ease-in-out 0.6s infinite; }
+  </style>
+  <!-- 헤르메스 조종석: 둥글게 휜 계기판에 화면 셋(궤도도·지구·화성), 버튼 줄, 앞에 조종석 의자 -->
+  <ellipse cx="15" cy="15.4" rx="14" ry="0.6" fill="#5b3a2e" opacity="0.15"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1 9 Q15 4 29 9 L28 12 Q15 7.6 2 12 Z" fill="#c9c1b2"/>
+    <path d="M3 8 L4.4 2.6 L11 1.6 L11.4 6.6 Z" fill="#3d4250"/><path d="M12 6.4 L12 1.4 L18 1.4 L18 6.4 Z" fill="#3d4250"/><path d="M18.6 6.6 L19 1.6 L25.6 2.6 L27 8 Z" fill="#3d4250"/>
+    <path d="M4.2 7.4 L5.2 3.4 L10.2 2.6 L10.6 6.4 Z" fill="#1d2a3a" stroke-width="0.25"/>
+    <path d="M12.8 5.8 L12.8 2.2 L17.2 2.2 L17.2 5.8 Z" fill="#1d2a3a" stroke-width="0.25"/>
+    <path d="M19.4 6.4 L19.8 2.6 L24.8 3.4 L25.8 7.4 Z" fill="#1d2a3a" stroke-width="0.25"/>
+    <!-- 의자 -->
+    <path d="M12 15 L12 11.6 Q12 10 13.6 10 L16.4 10 Q18 10 18 11.6 L18 15" fill="#40597d"/>
+  </g>
+  <path d="M5.6 5.6 Q7.4 3.4 9.6 5.2" stroke="#f2c14e" stroke-width="0.25" fill="none"/><circle cx="6.2" cy="5" r="0.3" fill="#6aa7d8"/><circle cx="9.2" cy="4.8" r="0.3" fill="#e57a4a"/>
+  <circle cx="15" cy="4" r="1.2" fill="#5ba0d8"/><path d="M14.4 3.6 Q15 3.2 15.6 3.8" stroke="#7cc46a" stroke-width="0.35" fill="none"/>
+  <circle cx="22.4" cy="4.8" r="1.1" fill="#e57a4a"/>
+  <g><circle class="l1" cx="6" cy="9.4" r="0.35" fill="#7be08a"/><circle class="l2" cx="8" cy="8.8" r="0.35" fill="#f2c14e"/><circle class="l1" cx="22" cy="8.8" r="0.35" fill="#ff7a5a"/><circle class="l2" cx="24" cy="9.4" r="0.35" fill="#7be08a"/></g>
+</svg>

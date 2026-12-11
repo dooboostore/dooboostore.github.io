@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 22"><style>
+    @keyframes sway{0%,100%{transform:rotate(0deg)}50%{transform:rotate(4deg)}}
+    @keyframes sway2{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-3deg)}}
+    .a{transform-box:fill-box;transform-origin:50% 100%;animation:sway 3.6s ease-in-out infinite}
+    .c{transform-box:fill-box;transform-origin:50% 100%;animation:sway2 4.4s ease-in-out infinite}
+  </style>
+  <!-- 부들 갈대 한 무더기: 물가에 모여 난 길쭉한 잎과 갈색 소시지 같은 부들 이삭, 바람에 서로 엇갈려 살랑인다 -->
+  <ellipse cx="7" cy="21.4" rx="5" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g class="a">
+    <path d="M4 21.4 Q3.4 14 1.6 8.4 Q4.2 13 5.2 21.4 Z" fill="#6fae4e" stroke="#3f6a2e" stroke-width="0.35" stroke-linejoin="round"/>
+    <path d="M5.4 21.4 L5 5.6" stroke="#5a8a3c" stroke-width="0.5"/>
+    <rect x="4.2" y="5" width="1.6" height="5" rx="0.8" fill="#8a5a36" stroke="#5b4636" stroke-width="0.35"/>
+    <path d="M5 5 L5 3.2" stroke="#5a8a3c" stroke-width="0.35"/>
+  </g>
+  <g class="c">
+    <path d="M7 21.4 Q7.4 12 9.8 5.4 Q8.4 13 8.2 21.4 Z" fill="#7cbf5a" stroke="#3f6a2e" stroke-width="0.35" stroke-linejoin="round"/>
+    <path d="M8.6 21.4 L9.2 8" stroke="#5a8a3c" stroke-width="0.5"/>
+    <rect x="8.4" y="7.4" width="1.6" height="4.6" rx="0.8" fill="#9a6640" stroke="#5b4636" stroke-width="0.35"/>
+    <path d="M9.2 7.4 L9.3 5.8" stroke="#5a8a3c" stroke-width="0.35"/>
+    <path d="M10 21.4 Q11.6 15 13.2 11 Q12.6 16 11.2 21.4 Z" fill="#6fae4e" stroke="#3f6a2e" stroke-width="0.35" stroke-linejoin="round"/>
+  </g>
+  <path d="M2.4 21.4 Q2.6 17 1.2 14.6 Q3.4 17 3.6 21.4 Z" fill="#8fcc66" stroke="#3f6a2e" stroke-width="0.35" stroke-linejoin="round"/>
+  <path d="M4.6 6 L4.6 8.8" stroke="#fff" stroke-opacity="0.4" stroke-width="0.35" stroke-linecap="round"/>
+</svg>

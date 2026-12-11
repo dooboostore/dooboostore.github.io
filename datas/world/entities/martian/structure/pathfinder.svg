@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 26">
+  <!-- 마스 패스파인더 착륙선 (1997): 세모 몸체에서 꽃잎처럼 펼친 태양전지판 셋, 가운데 우뚝 선 카메라 마스트, 둘레엔 바람 빠진 하얀 에어백 — 마크가 파내어 지구와 다시 이어 준 오래된 친구 -->
+  <ellipse cx="22" cy="24.6" rx="20" ry="1.2" fill="#5b3a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 바람 빠진 에어백 (울퉁불퉁) -->
+    <path d="M3 22.6 Q2 19.6 5 19 Q6 17.2 8.6 18.2 Q9.6 16.6 12 17.6 L12 23 Q7 23.8 3 22.6 Z" fill="#efe9de"/>
+    <path d="M41 22.6 Q42 19.6 39 19 Q38 17.2 35.4 18.2 Q34.4 16.6 32 17.6 L32 23 Q37 23.8 41 22.6 Z" fill="#efe9de"/>
+    <path d="M5 21 Q7 20 9.4 21 M35 21 Q37 20 39.4 21" fill="none" stroke="#d9d0c0" stroke-width="0.35"/>
+    <!-- 펼친 꽃잎 태양전지판 (왼·오른·앞) -->
+    <path d="M10 21.6 L4 16.4 L11 14.6 L17 19.6 Z" fill="#4a6db0"/>
+    <path d="M34 21.6 L40 16.4 L33 14.6 L27 19.6 Z" fill="#4a6db0"/>
+    <path d="M14 22.8 L30 22.8 L33 25 L11 25 Z" fill="#4a6db0"/>
+    <path d="M7 19 L14 17 M37 19 L30 17 M16 23.9 L28 23.9" fill="none" stroke="#86a8e0" stroke-width="0.35"/>
+    <!-- 몸체 -->
+    <path d="M14 22.8 L17 19.4 L27 19.4 L30 22.8 Z" fill="#c9b78f"/>
+    <rect x="17.4" y="16.4" width="9.2" height="3.2" rx="0.6" fill="#e6d5ac"/>
+    <rect x="18.4" y="17" width="2.4" height="1.6" rx="0.3" fill="#d9a54a" stroke-width="0.3"/>
+    <!-- 카메라 마스트 (IMP) -->
+    <path d="M22 16.4 L22 7.6" fill="none" stroke-width="0.7"/>
+    <rect x="19.6" y="5.2" width="4.8" height="2.6" rx="0.6" fill="#8f8a84"/>
+    <circle cx="20.8" cy="6.5" r="0.7" fill="#3d4250"/><circle cx="23.2" cy="6.5" r="0.7" fill="#3d4250"/>
+    <!-- 저이득 안테나 -->
+    <path d="M25.4 16.4 L26.6 11.6" fill="none"/><circle cx="26.7" cy="11.3" r="0.5" fill="#f4efe4"/>
+  </g>
+  <g fill="#fff" opacity="0.8"><circle cx="20.6" cy="6.3" r="0.2"/><circle cx="23" cy="6.3" r="0.2"/></g>
+</svg>

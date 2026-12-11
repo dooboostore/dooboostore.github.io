@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-13 -10 26 20" data-foot="0.5 0.5"><style>
+    @keyframes glint{0%,80%,100%{opacity:0}88%{opacity:0.9}}
+    .g{animation:glint 6s ease-in-out infinite}
+  </style>
+  <!-- 허블 우주망원경 (위에서 본 모습, 경통 앞이 위): 은빛 보온 포장의 긴 경통, 앞쪽에 활짝 열린 뚜껑, 금빛 띠,
+       양옆으로 펼친 남보라 태양전지판 두 장, 위아래로 뻗은 고이득 안테나. 가끔 전지판에 햇빛이 반짝 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 태양전지판 (막대와 판) -->
+    <path d="M-3 0 L-4.2 0 M3 0 L4.2 0" stroke-width="0.6"/>
+    <rect x="-12.2" y="-2.2" width="8" height="4.4" rx="0.4" fill="#4b4f9a"/>
+    <rect x="4.2" y="-2.2" width="8" height="4.4" rx="0.4" fill="#4b4f9a"/>
+    <path d="M-10.2 -2.2 L-10.2 2.2 M-8.2 -2.2 L-8.2 2.2 M-6.2 -2.2 L-6.2 2.2 M-12.2 0 L-4.2 0 M6.2 -2.2 L6.2 2.2 M8.2 -2.2 L8.2 2.2 M10.2 -2.2 L10.2 2.2 M4.2 0 L12.2 0" stroke="#8f93d8" stroke-width="0.25"/>
+    <!-- 안테나 -->
+    <path d="M-1.6 2 L-4 5.6 M1.6 -2 L4 -5.6" stroke-width="0.4"/>
+    <circle cx="-4.3" cy="6" r="1.1" fill="#eef3f6"/><circle cx="4.3" cy="-6" r="1.1" fill="#eef3f6"/>
+    <!-- 경통: 뒤쪽 굵은 칸 + 앞쪽 경통 -->
+    <rect x="-3" y="-1" width="6" height="9" rx="1.2" fill="#d6dbe1"/>
+    <rect x="-2.6" y="-8" width="5.2" height="8" rx="1" fill="#e9edf1"/>
+    <rect x="-3" y="1.6" width="6" height="1.4" fill="#e8c46a" stroke-width="0.3"/>
+    <path d="M-2 -6 L2 -6 M-2 -3.6 L2 -3.6" stroke-width="0.25" opacity="0.5"/>
+    <!-- 열린 뚜껑 -->
+    <path d="M-2.6 -8 L-3.6 -9.6 L1.4 -9.8 L2.6 -8 Z" fill="#c9cfd6"/>
+    <circle cx="0" cy="-8" r="1.4" fill="#3e4348"/>
+  </g>
+  <path d="M-1.6 -6.8 Q-1.4 -2 -1.6 4" stroke="#fff" stroke-opacity="0.7" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <path d="M-11.4 -1.6 L-5 1.6 M5 -1.6 L11.4 1.6" stroke="#ffffff" stroke-width="0.7" stroke-linecap="round" class="g"/>
+</svg>

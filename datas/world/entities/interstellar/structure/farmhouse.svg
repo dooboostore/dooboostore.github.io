@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 46"><style>
+    @keyframes sw{0%,100%{transform:translate(15px,30.2px) rotate(-4deg) translate(-15px,-30.2px)}50%{transform:translate(15px,30.2px) rotate(4deg) translate(-15px,-30.2px)}}
+    .sw{transform-box:view-box;transform-origin:0 0;animation:sw 3.6s ease-in-out 0s infinite}
+    @keyframes sm{0%{opacity:0;transform:translate(0px,0px)}30%{opacity:0.6}100%{opacity:0;transform:translate(2px,-5px)}}
+    .sm{transform-box:view-box;transform-origin:0 0;animation:sm 4s ease-out 0s infinite}.sm2{transform-box:view-box;transform-origin:0 0;animation:sm 4s ease-out -2s infinite}
+  </style>
+  <!-- 쿠퍼네 농가: 하얀 나무판 벽의 2층 집, 먼지가 내려앉은 회색 지붕과 벽돌 굴뚝(연기), 앞을 길게 두른 현관 베란다(난간·흔들의자·그네), 2층 머피의 방 창 너머 책장, 따뜻한 불빛 창들, 문 앞 계단 -->
+  <ellipse cx="28" cy="45" rx="26" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 굴뚝 -->
+    <rect x="38" y="4" width="4" height="10" fill="#a8503e"/>
+    <path d="M37.4 4 h5.2" stroke-width="1"/>
+    <!-- 2층 지붕 -->
+    <path d="M8 17 L28 4.6 L48 17 Z" fill="#8a8f96"/>
+    <!-- 2층 벽 -->
+    <rect x="11" y="15.6" width="34" height="13" fill="#f4f1ea"/>
+    <!-- 1층 벽 -->
+    <rect x="6" y="28" width="44" height="15.4" fill="#f4f1ea"/>
+    <!-- 베란다 지붕 -->
+    <path d="M3 28.6 L53 28.6 L51 25.4 L5 25.4 Z" fill="#9aa0a7"/>
+  </g>
+  <!-- 나무판 벽 줄 -->
+  <g stroke="#d9d3c6" stroke-width="0.35"><path d="M11.4 18.4 H44.6 M11.4 21 H44.6 M11.4 23.6 H44.6 M6.4 31 H49.6 M6.4 33.6 H49.6 M6.4 36.2 H49.6 M6.4 38.8 H49.6 M6.4 41.4 H49.6"/></g>
+  <!-- 지붕에 쌓인 먼지 -->
+  <path d="M9.6 16.4 L28 5.6 L46.4 16.4" stroke="#d8c8a0" stroke-width="0.8" fill="none" opacity="0.8" stroke-linecap="round"/>
+  <path d="M5.4 25.8 H50.6" stroke="#d8c8a0" stroke-width="0.7" opacity="0.8"/>
+  <!-- 지붕 위 다락 창 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"><path d="M25 13 L28 9.6 L31 13 Z" fill="#f4f1ea"/><rect x="26.6" y="11.2" width="2.8" height="1.8" fill="#ffe7a8"/></g>
+  <!-- 2층 창: 왼쪽은 머피의 방 (책장이 보인다), 오른쪽은 커튼 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="15" y="18" width="8" height="7.4" fill="#ffe7a8"/>
+    <rect x="33" y="18" width="8" height="7.4" fill="#ffe7a8"/>
+  </g>
+  <!-- 머피 방의 책장 -->
+  <rect x="16.2" y="19" width="5.6" height="6" fill="#8a5a3a"/>
+  <g stroke="#6a4024" stroke-width="0.3"><path d="M16.2 21 h5.6 M16.2 23 h5.6"/></g>
+  <g><rect x="16.6" y="19.3" width="0.7" height="1.6" fill="#d9573f"/><rect x="17.4" y="19.5" width="0.6" height="1.4" fill="#3d6cb4"/><rect x="18.1" y="19.2" width="0.7" height="1.7" fill="#e8c13a"/><rect x="19.4" y="19.6" width="0.6" height="1.3" fill="#4f9a4a"/><rect x="20.2" y="19.3" width="0.8" height="1.6" fill="#f4f1ea"/>
+  <rect x="16.6" y="21.3" width="0.8" height="1.6" fill="#7a6a8c"/><rect x="17.6" y="21.4" width="0.6" height="1.5" fill="#e8b84a"/><rect x="19" y="21.2" width="0.7" height="1.7" fill="#c8323a"/><rect x="20" y="21.4" width="1" height="1.5" fill="#3d6cb4"/>
+  <rect x="16.8" y="23.3" width="1.6" height="1.6" fill="#d6d9de"/><rect x="19.2" y="23.3" width="0.7" height="1.6" fill="#4f9a4a"/><rect x="20.1" y="23.4" width="0.7" height="1.5" fill="#d9573f"/></g>
+  <path d="M15 21.7 h8 M19 18 v7.4" stroke="#5b4636" stroke-width="0.45"/>
+  <path d="M33 21.7 h8 M37 18 v7.4" stroke="#5b4636" stroke-width="0.45"/>
+  <path d="M33.3 18.3 Q34.6 21 33.3 25.1 M40.7 18.3 Q39.4 21 40.7 25.1" stroke="#e8a0a0" stroke-width="1" fill="none"/>
+  <!-- 1층 창 · 문 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="10" y="31" width="7.4" height="6.6" fill="#ffe7a8"/>
+    <rect x="38.6" y="31" width="7.4" height="6.6" fill="#ffe7a8"/>
+    <rect x="25" y="30.6" width="6" height="12.8" fill="#7a5034"/>
+  </g>
+  <path d="M10 34.3 h7.4 M13.7 31 v6.6 M38.6 34.3 h7.4 M42.3 31 v6.6" stroke="#5b4636" stroke-width="0.4"/>
+  <rect x="26" y="31.8" width="4" height="3.4" rx="0.4" fill="#ffe7a8" stroke="#5b4636" stroke-width="0.35"/>
+  <circle cx="29.8" cy="37.6" r="0.4" fill="#d8b25a"/>
+  <!-- 베란다 기둥 · 난간 -->
+  <g stroke="#5b4636" stroke-width="0.45">
+    <path d="M5 28.6 V43.4 M17 28.6 V43.4 M39 28.6 V43.4 M51 28.6 V43.4" stroke-width="0.9"/>
+    <path d="M5 37.6 H24.6 M31.4 37.6 H51" stroke-width="0.7"/>
+  </g>
+  <g stroke="#f4f1ea" stroke-width="0.35"><path d="M5 28.6 V43.4 M17 28.6 V43.4 M39 28.6 V43.4 M51 28.6 V43.4"/></g>
+  <g stroke="#5b4636" stroke-width="0.35"><path d="M7 37.6 V42.8 M9 37.6 V42.8 M11 37.6 V42.8 M13 37.6 V42.8 M15 37.6 V42.8 M19 37.6 V42.8 M21 37.6 V42.8 M23 37.6 V42.8 M33 37.6 V42.8 M35 37.6 V42.8 M37 37.6 V42.8 M41 37.6 V42.8 M43 37.6 V42.8 M45 37.6 V42.8 M47 37.6 V42.8 M49 37.6 V42.8"/></g>
+  <!-- 베란다 그네 -->
+  <g class="sw"><path d="M12.4 28.8 V34.4 M17.6 28.8 V34.4" stroke="#5b4636" stroke-width="0.25"/><rect x="11.8" y="34.2" width="6.4" height="1.2" rx="0.4" fill="#c9a06a" stroke="#5b4636" stroke-width="0.3"/></g>
+  <!-- 흔들의자 -->
+  <g stroke="#5b4636" stroke-width="0.35" fill="none"><path d="M42.6 38 L42.4 42.4 Q44.4 43.2 46.4 42.4 L46.2 38" fill="#c9a06a"/><path d="M41.8 43 Q44.4 44.2 47 43"/></g>
+  <!-- 계단 -->
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"><rect x="24" y="43.2" width="8" height="1.1" fill="#d9d3c6"/><rect x="23.2" y="44.2" width="9.6" height="1.1" fill="#d9d3c6"/></g>
+  <!-- 굴뚝 연기 -->
+  <circle cx="40" cy="2.6" r="1.4" fill="#e8e2d6" class="sm"/><circle cx="40.6" cy="2.2" r="1.1" fill="#e8e2d6" class="sm2"/>
+</svg>

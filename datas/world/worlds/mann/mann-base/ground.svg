@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960"><style>
+    @keyframes sp{0%,100%{opacity:0}50%{opacity:0.95}}
+    .s0{animation:sp 3s ease-in-out 0s infinite}.s1{animation:sp 3.8s ease-in-out -1.3s infinite}.s2{animation:sp 4.4s ease-in-out -2.6s infinite}
+    @keyframes dr{0%{transform:translate(0px,0px)}100%{transform:translate(40px,10px)}}
+    .dr{animation:dr 18s ease-in-out 0s infinite alternate}
+    @keyframes wd{0%{transform:translate(0px,0px);opacity:0}15%{opacity:0.8}100%{transform:translate(1080px,40px);opacity:0}}
+    .wd{animation:wd 9s linear 0s infinite}.wd2{animation:wd 12s linear -4s infinite}
+  </style>
+  <!-- 만 행성 — 구름마저 얼어붙은 얼음 세계. 하얗고 푸른 얼음 벌판에 깊은 크레바스가 갈라져 있고, 바람이 빚은 눈 언덕이 겹겹이 이어진다.
+       하늘에 떠 있는 얼음 구름들이 땅에 옅은 그림자를 드리운다 -->
+  <defs>
+    <pattern id="ice" width="44" height="44" patternUnits="userSpaceOnUse"><rect width="44" height="44" fill="#eaf3f8"/><path d="M0 30 Q12 26 22 30 T44 30" stroke="#d6e6f0" stroke-width="2" fill="none"/><circle cx="32" cy="10" r="1.4" fill="#ffffff"/></pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="1000" fill="#e4eff6"/>
+  <rect x="-20" y="-20" width="1000" height="1000" fill="url(#ice)"/>
+  <!-- 바람이 빚은 눈 언덕 -->
+  <g fill="#f6fafc" stroke="#c9dcea" stroke-width="3" stroke-linejoin="round">
+    <path d="M-20 140 Q140 90 300 130 Q420 160 520 120 Q680 70 980 130 L980 -20 L-20 -20 Z"/>
+    <path d="M-20 900 Q160 850 320 880 Q500 910 640 860 Q800 820 980 870 L980 980 L-20 980 Z"/>
+  </g>
+  <path d="M60 128 Q200 100 320 132 M560 116 Q700 84 860 116" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- 얼음 구름 그림자 -->
+  <g class="dr" fill="#9fb8cc" opacity="0.18"><ellipse cx="240" cy="420" rx="150" ry="46"/><ellipse cx="700" cy="300" rx="120" ry="38"/><ellipse cx="620" cy="700" rx="160" ry="44"/></g>
+  <!-- 크레바스 (파랗게 갈라진 틈) -->
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M80 640 Q120 628 160 640 T240 642 T320 650" stroke="#7aa6cc" stroke-width="5"/>
+    <path d="M80 640 Q120 628 160 640 T240 642 T320 650" stroke="#bfe0f2" stroke-width="2"/>
+    <path d="M700 620 Q740 610 780 622 T860 626" stroke="#7aa6cc" stroke-width="4"/>
+    <path d="M700 620 Q740 610 780 622 T860 626" stroke="#bfe0f2" stroke-width="1.6"/>
+    <path d="M540 800 Q570 786 600 796" stroke="#7aa6cc" stroke-width="3"/>
+  </g>
+  <!-- 기지 둘레 밟아 다진 눈길 -->
+  <ellipse cx="500" cy="490" rx="190" ry="80" fill="#dbe8f0" opacity="0.8"/><ellipse cx="500" cy="490" rx="150" ry="60" fill="#d2e2ee" opacity="0.6"/>
+  <g fill="#b9cfe0"><circle cx="470" cy="600" r="3"/><circle cx="486" cy="620" r="3"/><circle cx="474" cy="650" r="3"/><circle cx="490" cy="676" r="3"/><circle cx="480" cy="706" r="3"/></g>
+  <!-- 발자국 길: 레인저·랜더에서 기지로 -->
+  <g fill="#b9cfe0"><ellipse cx="342" cy="566" rx="4" ry="2.6"/><ellipse cx="362" cy="556" rx="4" ry="2.6"/><ellipse cx="384" cy="548" rx="4" ry="2.6"/><ellipse cx="406" cy="538" rx="4" ry="2.6"/><ellipse cx="428" cy="530" rx="4" ry="2.6"/>
+  <ellipse cx="690" cy="568" rx="4" ry="2.6"/><ellipse cx="668" cy="560" rx="4" ry="2.6"/><ellipse cx="646" cy="550" rx="4" ry="2.6"/><ellipse cx="624" cy="542" rx="4" ry="2.6"/><ellipse cx="602" cy="532" rx="4" ry="2.6"/></g>
+  <!-- 랜더가 끌고 온 썰매 자국 -->
+  <path d="M120 600 Q200 586 280 590 M120 612 Q200 598 280 602" stroke="#c4d8e6" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- 바람에 날리는 눈 줄기 -->
+  <g stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.8">
+    <path class="wd" d="M-40 300 q60 -10 120 0"/><path class="wd2" d="M-40 420 q60 -10 120 0"/><path class="wd" d="M-40 760 q60 -10 120 0" style="animation-delay:-3s"/><path class="wd2" d="M-40 620 q60 -10 120 0" style="animation-delay:-5s"/>
+  </g>
+  <!-- 기지 둘레 쌓인 눈 둔덕 -->
+  <g fill="#f8fbfd" stroke="#d2e2ee" stroke-width="1.4" opacity="0.9"><path d="M318 506 Q334 498 352 504 Q338 510 318 506 Z"/><path d="M660 512 Q676 505 694 511 Q678 516 660 512 Z"/></g>
+  <!-- 기지 마당 안 발자국과 썰매 끈 자국, 눈 삽으로 치운 자리 -->
+  <g fill="#b9cfe0"><ellipse cx="452" cy="520" rx="2.2" ry="1.6"/><ellipse cx="462" cy="530" rx="2.2" ry="1.6"/><ellipse cx="474" cy="538" rx="2.2" ry="1.6"/><ellipse cx="520" cy="534" rx="2.2" ry="1.6"/><ellipse cx="534" cy="526" rx="2.2" ry="1.6"/><ellipse cx="548" cy="518" rx="2.2" ry="1.6"/><ellipse cx="590" cy="540" rx="2.2" ry="1.6"/><ellipse cx="604" cy="548" rx="2.2" ry="1.6"/></g>
+  <path d="M400 540 Q470 560 560 556" stroke="#c4d8e6" stroke-width="2.4" fill="none" stroke-dasharray="10 5"/>
+  <path d="M560 470 q20 -6 40 0" stroke="#f8fbfd" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M598 712 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M763 905 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M710 885 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M28 447 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M906 623 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M865 109 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M450 237 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M522 551 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M13 208 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M268 880 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M735 153 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M765 133 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M593 122 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M2 837 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M201 207 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M943 838 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M278 923 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M518 651 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M197 903 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M663 928 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M858 287 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M347 159 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M140 63 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M289 579 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M3 651 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M324 298 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M786 462 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M303 462 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M676 55 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M936 22 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M720 811 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M17 756 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M352 555 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M9 45 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M174 917 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M189 726 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M892 904 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/><path d="M331 341 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s1"/><path d="M504 745 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s2"/><path d="M104 718 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 Z" fill="#ffffff" class="s0"/>
+</svg>

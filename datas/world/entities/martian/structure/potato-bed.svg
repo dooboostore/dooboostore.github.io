@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 16">
+  <style>
+    @keyframes sway { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
+    .a { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 2.8s ease-in-out infinite; }
+    .b { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 3.3s ease-in-out -1.2s infinite; }
+  </style>
+  <!-- 감자 밭 한 두둑: 나무 틀 안 화성 흙에 거름을 섞어 만든 밭, 줄지어 돋은 감자 새싹이 살랑살랑, 앞에 이름표 "SOL 1" — 마크의 첫 농사 -->
+  <ellipse cx="20" cy="15.4" rx="19" ry="0.6" fill="#5b3a2e" opacity="0.16"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="1" y="9" width="38" height="6" rx="1" fill="#b98a5c"/>
+    <path d="M1.6 10.4 L38.4 10.4" stroke="#9a6f48" stroke-width="0.35"/>
+    <path d="M2 9.4 Q20 7.6 38 9.4 L38 10.2 L2 10.2 Z" fill="#8a5a3e" stroke-width="0.35"/>
+    <rect x="17.6" y="11.4" width="4.8" height="2.2" rx="0.3" fill="#f4efe4" stroke-width="0.3"/>
+  </g>
+  <path d="M18.4 12.5 L21.6 12.5" stroke="#5b4636" stroke-width="0.35" stroke-dasharray="0.6 0.4"/>
+  <g fill="#7cc46a" stroke="#4f7d3f" stroke-width="0.3" stroke-linejoin="round">
+    <g class="a"><path d="M5 9.2 Q4.8 7.60 5 6.00" fill="none" stroke="#4f7d3f" stroke-width="0.45"/><ellipse cx="3.95" cy="6.50" rx="1.25" ry="0.72" transform="rotate(-28 3.95 6.50)"/><ellipse cx="6.05" cy="6.20" rx="1.25" ry="0.72" transform="rotate(28 6.05 6.20)"/><ellipse cx="5.00" cy="5.50" rx="0.60" ry="0.85"/></g>
+    <g class="b"><path d="M11 9.2 Q10.8 7.60 11 6.00" fill="none" stroke="#4f7d3f" stroke-width="0.45"/><ellipse cx="9.95" cy="6.50" rx="1.25" ry="0.72" transform="rotate(-28 9.95 6.50)"/><ellipse cx="12.05" cy="6.20" rx="1.25" ry="0.72" transform="rotate(28 12.05 6.20)"/><ellipse cx="11.00" cy="5.50" rx="0.60" ry="0.85"/></g>
+    <g class="a"><path d="M17 9.2 Q16.8 7.60 17 6.00" fill="none" stroke="#4f7d3f" stroke-width="0.45"/><ellipse cx="15.95" cy="6.50" rx="1.25" ry="0.72" transform="rotate(-28 15.95 6.50)"/><ellipse cx="18.05" cy="6.20" rx="1.25" ry="0.72" transform="rotate(28 18.05 6.20)"/><ellipse cx="17.00" cy="5.50" rx="0.60" ry="0.85"/></g>
+    <g class="b"><path d="M23 9.2 Q22.8 7.60 23 6.00" fill="none" stroke="#4f7d3f" stroke-width="0.45"/><ellipse cx="21.95" cy="6.50" rx="1.25" ry="0.72" transform="rotate(-28 21.95 6.50)"/><ellipse cx="24.05" cy="6.20" rx="1.25" ry="0.72" transform="rotate(28 24.05 6.20)"/><ellipse cx="23.00" cy="5.50" rx="0.60" ry="0.85"/></g>
+    <g class="a"><path d="M29 9.2 Q28.8 7.60 29 6.00" fill="none" stroke="#4f7d3f" stroke-width="0.45"/><ellipse cx="27.95" cy="6.50" rx="1.25" ry="0.72" transform="rotate(-28 27.95 6.50)"/><ellipse cx="30.05" cy="6.20" rx="1.25" ry="0.72" transform="rotate(28 30.05 6.20)"/><ellipse cx="29.00" cy="5.50" rx="0.60" ry="0.85"/></g>
+    <g class="b"><path d="M35 9.2 Q34.8 7.60 35 6.00" fill="none" stroke="#4f7d3f" stroke-width="0.45"/><ellipse cx="33.95" cy="6.50" rx="1.25" ry="0.72" transform="rotate(-28 33.95 6.50)"/><ellipse cx="36.05" cy="6.20" rx="1.25" ry="0.72" transform="rotate(28 36.05 6.20)"/><ellipse cx="35.00" cy="5.50" rx="0.60" ry="0.85"/></g>
+  </g>
+  <g fill="#f6f0c8"><circle cx="11" cy="5.2" r="0.32"/><circle cx="29" cy="5.2" r="0.32"/></g>
+</svg>

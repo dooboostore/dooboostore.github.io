@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 22"><style>
+    @keyframes bob{0%,100%{transform:translate(0px,0px) rotate(0deg)}50%{transform:translate(0px,0.4px) rotate(-1.5deg)}}
+    @keyframes ring{0%{opacity:0.8;transform:scale(0.8)}100%{opacity:0;transform:scale(1.25)}}
+    @keyframes steam{0%{opacity:0;transform:translate(0px,0px)}30%{opacity:0.7}100%{opacity:0;transform:translate(0.8px,-4px)}}
+    .b{transform-box:fill-box;transform-origin:50% 100%;animation:bob 4s ease-in-out infinite}
+    .r{transform-box:fill-box;transform-origin:50% 50%;animation:ring 4s ease-out infinite}
+    .r2{animation-delay:2s}
+    .s{animation:steam 5s ease-out infinite}
+    .s2{animation-delay:2.5s}
+  </style>
+  <!-- 선저우 귀환 캡슐: 물가에 반쯤 잠겨 둥실 떠 있는 종 모양 캡슐. 대기권을 지나며 그을린 갈색 열 방패, 하얀 몸체의 붉은 줄,
+       활짝 열린 위쪽 해치 — 라이언이 여기서 빠져나와 헤엄쳐 나왔다. 아직 따뜻한 몸체에서 김이 살짝 오르고, 둘레에 잔물결이 퍼진다 -->
+  <!-- 잔물결 -->
+  <ellipse class="r" cx="15" cy="18.6" rx="13" ry="2.6" fill="none" stroke="#ffffff" stroke-width="0.5"/>
+  <ellipse class="r r2" cx="15" cy="18.6" rx="13" ry="2.6" fill="none" stroke="#ffffff" stroke-width="0.5"/>
+  <g class="b">
+    <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 종 모양 몸체: 어깨는 둥글고 아래로 갈수록 퍼진다 (그을린 아래쪽) -->
+      <path d="M8 18.6 C8.2 14.2 9.4 10 11 7.6 Q15 5.4 19 7.6 C20.6 10 21.8 14.2 22 18.6 Z" fill="#ecebe4"/>
+      <path d="M8.9 13.6 Q15 15.4 21.1 13.6 C21.6 15.4 21.9 17 22 18.6 L8 18.6 C8.1 17 8.4 15.4 8.9 13.6 Z" fill="#9a8470"/>
+      <path d="M10.2 16 Q10.8 14.8 11 13.9 M13.2 17.6 Q13.4 16 13.6 14.8 M17 17.4 Q16.8 16 16.6 14.9 M19.8 16.4 Q19.4 15 19.2 14.2" stroke="#6e5a48" stroke-width="0.35" fill="none" opacity="0.7"/>
+      <path d="M9.9 10.6 Q15 12 20.1 10.6" fill="none" stroke="#d8443a" stroke-width="0.8"/>
+      <!-- 열린 해치 (위쪽 뚜껑이 뒤로 젖혀짐) -->
+      <ellipse cx="15" cy="7" rx="2.8" ry="0.85" fill="#3e4348"/>
+      <path d="M17.4 6.6 L21.2 3.8 L21.8 4.6 L18.2 7.2 Z" fill="#dfe3e8"/>
+      <!-- 작은 창 -->
+      <circle cx="12.4" cy="9.4" r="0.9" fill="#7fb0c8"/>
+      <!-- 물에 잠긴 선 -->
+      <path d="M7.4 18.6 Q15 20.2 22.6 18.6" fill="none" stroke-width="0.4"/>
+    </g>
+    <path d="M11.2 9 Q11.6 7.8 12.6 7.4" stroke="#fff" stroke-opacity="0.75" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+    
+  </g>
+  <!-- 물 위로 보이는 아래쪽 반영 -->
+  <path d="M9 19.2 Q15 21.4 21 19.2" stroke="#7fb0c8" stroke-width="0.6" fill="none" opacity="0.6"/>
+  <!-- 김 -->
+  <path class="s" d="M14 5.6 Q13.6 4.6 14.2 3.8" stroke="#ffffff" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <path class="s s2" d="M16 5.6 Q16.4 4.6 15.8 3.8" stroke="#ffffff" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 30">
+  <!-- 화성의 언덕 (메사): 꼭대기가 판판한 둥근 흙 언덕, 층층이 쌓인 지층 줄과 오른쪽 아래 그늘, 기슭의 자갈 -->
+  <ellipse cx="35" cy="28.4" rx="33" ry="1.6" fill="#5b3a2e" opacity="0.16"/>
+  <g stroke="#a26b4f" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2 28 Q6 20 14 16 Q18 8 30 6.6 Q46 5.6 54 10 Q60 14 62 20 Q66 24 68 28 Z" fill="#e2a37f"/>
+    <path d="M54 10 Q60 14 62 20 Q66 24 68 28 L48 28 Q56 22 54 10 Z" fill="#c98764" stroke="none"/>
+    <path d="M10 22 Q30 18 58 21 M14 17 Q32 13 55 15 M20 11 Q34 8.6 50 10" fill="none" stroke="#c98764" stroke-width="0.8"/>
+    <path d="M24 8 Q34 6.4 44 7.4" fill="none" stroke="#f3c4a4" stroke-width="1.2"/>
+  </g>
+  <g fill="#c98764" stroke="#a26b4f" stroke-width="0.35"><ellipse cx="8" cy="27.4" rx="1.6" ry="0.8"/><ellipse cx="60" cy="27.6" rx="1.4" ry="0.7"/><ellipse cx="22" cy="27.8" rx="1" ry="0.5"/></g>
+</svg>

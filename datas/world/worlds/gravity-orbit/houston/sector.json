@@ -1,0 +1,33 @@
+{
+  "local": {"size": [960, 720], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gravity/building/mission-control.svg", "at": [510, 250], "scale": 3.4},
+    {"use": "gravity/building/office.svg", "at": [[830, 140], [160, 385]], "scale": 3.2},
+    {"use": "gravity/building/office.svg", "at": [[840, 300]], "scale": 3.0, "vars": {"--wall": "#e6eef2"}},
+    {"use": "gravity/building/office.svg", "at": [[560, 700]], "scale": 3.0, "vars": {"--wall": "#f2e8dc"}},
+    {"use": "gravity/landmark/saturn-v.svg", "at": [845, 640], "scale": 2.9},
+    {"use": "gravity/structure/antenna-dish.svg", "at": [[600, 140], [650, 160], [420, 150]], "scale": 2.2},
+    {"use": "gravity/animal/longhorn.svg", "count": 8, "area": [60, 70, 250, 210], "scale": 1.0, "vars": {"--coat": ["#c8834e", "#a8643a", "#3d2b22", "#e8dcc6"], "--spot": ["#f3e6d6", "#ffffff", "#c8834e"]}, "behavior": {"type": "wander", "speed": 3, "pause": [4, 12]}},
+    {"use": "usa/nature/oak.svg", "count": 16, "area": [20, 320, 940, 390], "scale": 1.9, "spacing": 60, "avoid": ["water", "road"]},
+    {"use": "usa/nature/oak.svg", "at": [[370, 70], [440, 90], [560, 60], [660, 70], [350, 180]], "scale": 2.0},
+    {"use": "nature/round-tree.svg", "at": [[60, 330], [240, 330], [900, 520], [740, 520], [240, 640]], "scale": 1.8},
+    {"use": "usa/vehicle/car.svg", "at": [[443, 470], [495, 470], [573, 470], [599, 520], [469, 520], [625, 470]], "scale": 1.2, "vars": {"--car": ["#e0554a", "#5b8fd0", "#f2c14e", "#ffffff", "#7cbf5a"]}},
+    {"use": "usa/vehicle/car.svg", "count": 2, "scale": 1.2, "behavior": {"type": "route", "path": "M-40 392 H1000", "dur": 30}},
+    {"use": "usa/vehicle/car.svg", "count": 1, "scale": 1.2, "behavior": {"type": "route", "path": "M700 760 V-40", "dur": 26}},
+    {"use": "gravity/people/houston.svg", "count": 1, "area": [400, 330, 220, 40], "scale": 1.0, "behavior": {"type": "wander", "speed": 5, "pause": [3, 9]}},
+    {"use": "usa/people/tourist", "count": 4, "area": [740, 560, 200, 110], "scale": 0.9, "behavior": {"type": "wander", "speed": 6, "pause": [2, 7]}},
+    {"use": "usa/people/jogger", "count": 2, "area": [100, 420, 800, 260], "scale": 0.9, "behavior": {"type": "wander", "speed": 14, "pause": [0.5, 2]}},
+    {"use": "usa/people/business", "count": 3, "area": [370, 200, 280, 150], "scale": 0.9, "behavior": {"type": "wander", "speed": 6, "pause": [2, 8]}},
+    {"use": "usa/animal/ducks.svg", "count": 1, "scale": 0.6, "layer": "water", "behavior": {"type": "route", "path": "M110 560 C140 530 200 530 220 570 C200 610 130 610 110 560", "dur": 40}},
+    {"use": "nature/flowers.svg", "count": 12, "area": [30, 320, 900, 380], "scale": 1.2, "spacing": 40, "avoid": ["water", "road"]},
+    {"use": "nature/flowers.svg", "count": 10, "area": [50, 50, 260, 230], "scale": 1.2, "spacing": 40},
+    {"use": "animal/butterfly", "count": 3, "area": [60, 60, 250, 220], "vars": {"--wing": ["#ffd36e", "#ffffff"]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 220 C300 120 640 260 1020 140", "dur": 55}}
+  ],
+  "labels": [
+    {"text": {"ko": "비행 관제센터", "en": "Mission Control", "zh": "飞行控制中心"}, "at": [510, 150], "size": 14, "info": {"emoji": "🎧", "kind": "지명", "title": {"ko": "비행 관제센터", "en": "Mission Control", "zh": "飞行控制中心"}, "desc": {"ko": "우주비행사들과 무전으로 이야기를 나누는 곳이에요. 커다란 세계지도 화면 위로 우주선이 지나가는 길이 그려지고, 관제사들이 콘솔 앞에서 커피를 마시며 밤낮으로 지켜봐요. 영화에서 \"휴스턴, 들리나요?\"의 그 휴스턴이에요.", "en": "Where flight controllers talk to astronauts by radio. Spacecraft tracks glide across a giant world map, and controllers watch over them day and night, coffee in hand. It's the \"Houston, do you copy?\" of the film.", "zh": "与宇航员用无线电对话的地方。巨大的世界地图屏幕上画出飞船的航迹，管制员们端着咖啡日夜守候。电影里那句\"休斯敦，听到吗？\"说的就是这里。"}}},
+    {"text": {"ko": "로켓 공원", "en": "Rocket Park", "zh": "火箭公园"}, "at": [845, 560], "size": 13, "info": {"emoji": "🚀", "kind": "지명", "title": {"ko": "로켓 공원", "en": "Rocket Park", "zh": "火箭公园"}, "desc": {"ko": "달까지 갔던 거대한 새턴 V 로켓이 긴 지붕 아래 옆으로 누워 쉬고 있어요. 다섯 개의 커다란 엔진 노즐 앞에 서면 사람이 개미처럼 작아 보여요.", "en": "The giant Saturn V that once flew to the Moon now rests on its side under a long roof. Stand before its five huge engine nozzles and you feel as small as an ant.", "zh": "曾飞往月球的巨型土星五号火箭，如今侧躺在长长的顶棚下休息。站在它五个巨大的发动机喷口前，人显得像蚂蚁一样小。"}}},
+    {"text": {"ko": "롱혼 목장", "en": "Longhorn pasture", "zh": "长角牛牧场"}, "at": [180, 40], "size": 13, "info": {"emoji": "🐂", "kind": "지명", "title": {"ko": "롱혼 목장", "en": "Longhorn pasture", "zh": "长角牛牧场"}, "desc": {"ko": "우주센터 안에 정말로 텍사스 롱혼 소들이 살아요. 로켓을 만드는 곳 바로 옆에서 소들이 한가로이 풀을 뜯는 모습이 휴스턴다운 풍경이에요.", "en": "Real Texas longhorn cattle live inside the space center. Cows grazing lazily right next to where rockets are built — a very Houston sight.", "zh": "航天中心里真的住着得州长角牛。牛群就在制造火箭的地方旁悠闲吃草，这正是休斯敦特有的风景。"}}},
+    {"text": {"ko": "분수 연못", "en": "Fountain pond", "zh": "喷泉池塘"}, "at": [165, 520], "size": 13, "info": {"emoji": "⛲", "kind": "지명", "title": {"ko": "분수 연못", "en": "Fountain pond", "zh": "喷泉池塘"}, "desc": {"ko": "점심시간이면 연구원들이 연못가 벤치에 앉아 오리 가족을 구경해요. 분수 물소리가 바쁜 하루에 잠깐 쉼표를 찍어 줘요.", "en": "At lunchtime researchers sit by the pond watching the duck family. The splash of the fountain adds a little pause to a busy day.", "zh": "午饭时研究员们坐在池塘边看鸭子一家。喷泉的水声为忙碌的一天点上一个小小的逗号。"}}}
+  ]
+}

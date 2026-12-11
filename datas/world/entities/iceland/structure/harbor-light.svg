@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 20">
+  <!-- 옛 항구 입구 등대: 방파제 끝 둥근 콘크리트 등대(빨강·초록 둘), 꼭대기 유리 등실과 둥근 지붕. 밤엔 등불이 천천히 깜빡 -->
+  <style>@keyframes blink{0%,60%{opacity:0.15}70%,90%{opacity:1}100%{opacity:0.15}}.lamp{animation:blink 4s ease-in-out infinite}</style>
+  <ellipse cx="5" cy="19.3" rx="4.6" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <path d="M1.2 19 L1.6 16.6 Q5 15.8 8.4 16.6 L8.8 19 Z" fill="#b9b3aa"/>
+    <path d="M2.8 16.8 L3.2 7.4 L6.8 7.4 L7.2 16.8 Z" fill="var(--beacon, #d6453d)"/>
+    <rect x="2.6" y="6.6" width="4.8" height="1.2" rx="0.4" fill="#f6f4ee"/>
+    <rect x="3.4" y="3.8" width="3.2" height="2.9" rx="0.5" fill="#cfe1ea"/>
+    <path d="M3 4 Q5 1.4 7 4 Z" fill="#f6f4ee"/>
+    <path d="M5 1.9 L5 0.8" fill="none"/>
+  </g>
+  <path d="M3.1 10.4 L6.9 10.4 M3 13.4 L7 13.4" stroke="#ffffff" stroke-width="0.9" stroke-opacity="0.9"/>
+  <path d="M3.8 8 L3.6 16" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.5" stroke-linecap="round"/>
+  <g style="opacity: var(--night, 0)"><circle cx="5" cy="5.2" r="3" fill="#fff1a8" opacity="0.5" class="lamp"/><circle cx="5" cy="5.2" r="1.1" fill="#ffd77a"/></g>
+</svg>

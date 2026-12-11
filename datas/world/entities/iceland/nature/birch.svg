@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 18">
+  <!-- 아이슬란드 자작나무: 바람에 키가 작게 자라 줄기 여럿이 구불구불 갈라진다. 하얀 줄기에 검은 점, 둥글고 가벼운 잎뭉치 (잎 색 변수: 여름 연두 · 가을 노랑) -->
+  <ellipse cx="7" cy="17.4" rx="5.4" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 줄기 셋 -->
+    <path d="M6 17.2 C6.2 15 5 13 4.4 10.4 L5.2 10.2 C5.8 12.6 7 14.8 6.8 17.2 Z" fill="#f2efe6"/>
+    <path d="M7 17.2 C7.4 15 8.8 13.4 9.2 11 L10 11.2 C9.6 13.6 8.2 15.4 7.8 17.2 Z" fill="#f2efe6"/>
+    <path d="M6.6 15.4 C6.8 13.4 6.8 11.4 7.2 9.4 L7.8 9.6 C7.4 11.6 7.4 13.6 7.2 15.4 Z" fill="#f2efe6"/>
+    <!-- 잎뭉치 (여러 개 겹쳐 가볍게) -->
+    <circle cx="4.2" cy="8.6" r="2.8" fill="var(--leaf, #8cc063)"/>
+    <circle cx="9.8" cy="9" r="2.9" fill="var(--leaf, #8cc063)"/>
+    <circle cx="7" cy="5.4" r="3.4" fill="var(--leaf, #8cc063)"/>
+    <circle cx="4.8" cy="4.4" r="2.2" fill="var(--leaf, #8cc063)"/>
+    <circle cx="9.6" cy="5" r="2.2" fill="var(--leaf, #8cc063)"/>
+  </g>
+  <!-- 잎 그늘 · 빛 -->
+  <g fill="#000" opacity="0.1"><circle cx="9.6" cy="10" r="1.6"/><circle cx="4" cy="9.6" r="1.4"/><circle cx="7.6" cy="7.2" r="1.4"/></g>
+  <g fill="#ffffff" opacity="0.3"><circle cx="6" cy="3.6" r="1"/><circle cx="8.8" cy="4.2" r="0.7"/><circle cx="3.4" cy="7.6" r="0.6"/></g>
+  <!-- 자작 껍질 검은 점 -->
+  <g stroke="#3e3a36" stroke-width="0.35" stroke-linecap="round"><path d="M5.6 14.6 l0.5 -0.1 M5 12.4 l0.5 -0.1 M8.4 14 l0.5 0.1 M8.8 12.6 l0.5 0.1 M7 12.6 l0.4 0"/></g>
+</svg>

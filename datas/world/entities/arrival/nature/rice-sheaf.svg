@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 12"><style>
+    @keyframes arvrs_sway{0%,100%{transform:translate(5px,11px) rotate(-2deg) translate(-5px,-11px)}50%{transform:translate(5px,11px) rotate(2deg) translate(-5px,-11px)}}
+    .arvrs-sway{transform-box:view-box;transform-origin:0 0;animation:arvrs_sway 3.6s ease-in-out infinite}
+  </style>
+  <!-- 볏단: 추수한 벼를 한 아름씩 묶어 세워 말리는 볏가리. 허리를 짚으로 묶고, 위로 고개 숙인 누런 이삭 -->
+  <ellipse cx="5" cy="11.6" rx="3.8" ry="0.4" fill="#3b5a2e" opacity="0.2"/>
+  <g class="arvrs-sway">
+    <path d="M2 11.4 Q2.6 7 4.2 6 L5.8 6 Q7.4 7 8 11.4 Z" fill="#d9b45e" stroke="#9a7a36" stroke-width="0.35" stroke-linejoin="round"/>
+    <g stroke="#b8923e" stroke-width="0.25"><path d="M3.2 11.2 L4.4 6.6 M5 11.2 L5 6.4 M6.8 11.2 L5.6 6.6"/></g>
+    <path d="M3.6 7 Q5 7.8 6.4 7 L6.4 7.8 Q5 8.6 3.6 7.8 Z" fill="#a87a3e"/>
+    <!-- 이삭 (고개 숙임) -->
+    <g fill="none" stroke="#c9a24e" stroke-width="0.5" stroke-linecap="round"><path d="M4.4 6 Q3 4.4 1.6 4.6 M5 6 Q5 3.6 3.6 2.4 M5.4 6 Q6.6 3.6 8 3.4 M5.8 6 Q7.8 5 8.8 6"/></g>
+    <g fill="#e8c878"><circle cx="1.8" cy="4.6" r="0.4"/><circle cx="3.6" cy="2.5" r="0.4"/><circle cx="7.9" cy="3.4" r="0.4"/><circle cx="8.6" cy="5.9" r="0.4"/></g>
+  </g>
+</svg>

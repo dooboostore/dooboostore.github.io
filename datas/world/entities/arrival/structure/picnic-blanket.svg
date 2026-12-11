@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 18">
+  <!-- 피크닉 담요: 사람 둘이 나란히 앉을 만한 빨강·크림 깅엄 체크 담요(가로 26 × 세로 12)를 풀밭에 비스듬히 눕혔다.
+       세로·가로 빨강 줄이 겹치는 칸은 더 진한 빨강, 양쪽 끝 술 장식, 앉았던 자리의 주름, 바람에 살짝 접힌 귀퉁이 -->
+  <defs>
+    <pattern id="gingham" width="2.4" height="2.4" patternUnits="userSpaceOnUse">
+      <rect width="2.4" height="2.4" fill="#f8f1e4"/>
+      <rect width="1.2" height="2.4" fill="#d9483c" fill-opacity="0.45"/>
+      <rect width="2.4" height="1.2" fill="#d9483c" fill-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <ellipse cx="18" cy="16.4" rx="16" ry="1.1" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 풀밭에 눕힌 천: 위가 멀어 보이게 기울인다 -->
+  <g transform="translate(5 4.2) skewX(-28) scale(1 0.92) rotate(-4)">
+    <rect x="0" y="0" width="26" height="12" rx="0.6" fill="url(#gingham)" stroke="#a8473c" stroke-width="0.4"/>
+    <!-- 앉았던 자리 주름 · 접힌 귀퉁이 -->
+    <g fill="none" stroke="#9a6b5c" stroke-width="0.3" opacity="0.55" stroke-linecap="round"><path d="M8 2 Q9.6 6 8.6 10 M17 1.6 Q19 5.6 18 10.4 M11 7.4 Q14 8.4 16 7.6"/></g>
+    <path d="M26 0 L26 4.4 L22.4 0 Z" fill="#efe2cc" stroke="#a8473c" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M22.4 0 L26 4.4" stroke="#c9b49a" stroke-width="0.3"/>
+    <!-- 술 장식 -->
+    <g stroke="#dcc4a2" stroke-width="0.3" stroke-linecap="round"><path d="M1.0 0 l-0.3 -1.1 M1.6 0 l0.1 -1.1" /><path d="M2.6 0 l-0.3 -1.1 M3.2 0 l0.1 -1.1" /><path d="M4.2 0 l-0.3 -1.1 M4.8 0 l0.1 -1.1" /><path d="M5.8 0 l-0.3 -1.1 M6.4 0 l0.1 -1.1" /><path d="M7.4 0 l-0.3 -1.1 M8.0 0 l0.1 -1.1" /><path d="M9.0 0 l-0.3 -1.1 M9.6 0 l0.1 -1.1" /><path d="M10.6 0 l-0.3 -1.1 M11.2 0 l0.1 -1.1" /><path d="M12.2 0 l-0.3 -1.1 M12.8 0 l0.1 -1.1" /><path d="M13.8 0 l-0.3 -1.1 M14.4 0 l0.1 -1.1" /><path d="M15.4 0 l-0.3 -1.1 M16.0 0 l0.1 -1.1" /><path d="M17.0 0 l-0.3 -1.1 M17.6 0 l0.1 -1.1" /><path d="M18.6 0 l-0.3 -1.1 M19.2 0 l0.1 -1.1" /><path d="M20.2 0 l-0.3 -1.1 M20.8 0 l0.1 -1.1" /><path d="M21.8 0 l-0.3 -1.1 M22.4 0 l0.1 -1.1" /><path d="M23.4 0 l-0.3 -1.1 M24.0 0 l0.1 -1.1" /><path d="M25.0 0 l-0.3 -1.1 M25.6 0 l0.1 -1.1" /><path d="M1.0 12 l-0.3 1.1 M1.6 12 l0.1 1.1" /><path d="M2.6 12 l-0.3 1.1 M3.2 12 l0.1 1.1" /><path d="M4.2 12 l-0.3 1.1 M4.8 12 l0.1 1.1" /><path d="M5.8 12 l-0.3 1.1 M6.4 12 l0.1 1.1" /><path d="M7.4 12 l-0.3 1.1 M8.0 12 l0.1 1.1" /><path d="M9.0 12 l-0.3 1.1 M9.6 12 l0.1 1.1" /><path d="M10.6 12 l-0.3 1.1 M11.2 12 l0.1 1.1" /><path d="M12.2 12 l-0.3 1.1 M12.8 12 l0.1 1.1" /><path d="M13.8 12 l-0.3 1.1 M14.4 12 l0.1 1.1" /><path d="M15.4 12 l-0.3 1.1 M16.0 12 l0.1 1.1" /><path d="M17.0 12 l-0.3 1.1 M17.6 12 l0.1 1.1" /><path d="M18.6 12 l-0.3 1.1 M19.2 12 l0.1 1.1" /><path d="M20.2 12 l-0.3 1.1 M20.8 12 l0.1 1.1" /><path d="M21.8 12 l-0.3 1.1 M22.4 12 l0.1 1.1" /><path d="M23.4 12 l-0.3 1.1 M24.0 12 l0.1 1.1" /><path d="M25.0 12 l-0.3 1.1 M25.6 12 l0.1 1.1" /></g>
+  </g>
+</svg>

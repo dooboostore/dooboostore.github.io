@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16"><style>
+    @keyframes nk-flick{0%,100%{opacity:1}20%{opacity:1}21%{opacity:0.3}23%{opacity:1}70%{opacity:1}71%{opacity:0.5}72%{opacity:1}}
+    @keyframes nk-eye{0%,90%,100%{opacity:1}94%{opacity:0.2}}
+    .nk-on{animation:nk-flick 3.8s linear infinite}
+    .nk-eye{animation:nk-eye 3s linear infinite}
+  </style>
+  <!-- 카이주 모양 네온 간판: 노란 네온 선으로 그린 귀여운 카이주 옆얼굴(뿔 셋, 윙크하는 눈)과 '怪獸' 글자. 뼈 골목 기념품 가게 -->
+  <path d="M6 16 L6 13 M18 16 L18 13" stroke="#4a4e58" stroke-width="0.7"/>
+  <rect x="1" y="1" width="22" height="12" rx="1.6" fill="#24203a" stroke="#3e3858" stroke-width="0.5"/>
+  <g class="nk-on" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 10.6 Q3 5 7.4 4.6 L8.2 2.8 L9 4.4 L10 2.6 L10.6 4.6 Q12 5 12 7 Q12 8.6 10.6 8.8 L8 8.8 Q7.4 10.6 3 10.6 Z" stroke="#ffe25a" stroke-width="0.6"/>
+    <path d="M8.4 8.8 L8.8 9.8 L9.4 8.8" stroke="#ffe25a" stroke-width="0.4"/>
+    <text x="17.4" y="9" font-size="4.2" text-anchor="middle" font-weight="700" fill="#fff2b0" stroke="#ffe25a" stroke-width="0.2">怪獸</text>
+  </g>
+  <circle cx="9.6" cy="6.4" r="0.6" fill="#7ff0ff" class="nk-eye"/>
+</svg>

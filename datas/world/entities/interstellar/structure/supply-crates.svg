@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 18">
+  <!-- 보급 상자 더미: 하얀·주황 상자 셋을 쌓고 끈으로 묶었다. 위에 눈이 쌓이기도 한다 (snow 를 1 로) -->
+  <ellipse cx="13" cy="17.3" rx="12" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <rect x="1.6" y="9" width="11" height="8" rx="0.8" fill="#eceae4"/>
+    <rect x="13" y="10" width="11" height="7" rx="0.8" fill="#f08a3c"/>
+    <rect x="6" y="2.6" width="11" height="6.6" rx="0.8" fill="#d6d9de"/>
+  </g>
+  <path d="M7.1 9 V17 M18.5 10 V17 M11.5 2.6 V9.2" stroke="#4fa3c8" stroke-width="0.9"/>
+  <g fill="#f6f6f4" stroke="#5b4636" stroke-width="0.25"><rect x="3" y="11" width="2.6" height="1.6" rx="0.3"/><rect x="20" y="12" width="2.6" height="1.6" rx="0.3"/></g>
+  <path d="M8 5.6 h2 M14 5.6 h1.6" stroke="#9aa1a8" stroke-width="0.4"/>
+  <!-- 눈 모자 -->
+  <g fill="#ffffff" fill-opacity="var(--snow, 0)" stroke="#c4d6ea" stroke-opacity="var(--snow, 0)" stroke-width="0.3"><path d="M5.6 3 Q11.5 0.6 17.4 3 Q17 3.8 11.5 3.6 Q6 3.8 5.6 3 Z"/><path d="M1.2 9.4 Q4 8 6 9.2 L6 9.6 Q3 9.8 1.2 9.4 Z"/><path d="M12.8 10.4 Q18.5 8.6 24.4 10.4 Q22 11 18.5 10.8 Q15 11 12.8 10.4 Z"/></g>
+</svg>

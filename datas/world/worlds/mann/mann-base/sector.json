@@ -1,0 +1,437 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "interstellar/structure/mann-module.svg",
+      "at": [
+        500,
+        470
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "interstellar/nature/frozen-cloud.svg",
+      "at": [
+        240,
+        400
+      ],
+      "scale": 4,
+      "z": 120
+    },
+    {
+      "use": "interstellar/nature/frozen-cloud.svg",
+      "at": [
+        720,
+        290
+      ],
+      "scale": 3,
+      "z": 160,
+      "flip": true
+    },
+    {
+      "use": "interstellar/nature/frozen-cloud.svg",
+      "at": [
+        270,
+        880
+      ],
+      "scale": 4.2,
+      "z": 100
+    },
+    {
+      "use": "polar/structure/weather-tower.svg",
+      "at": [
+        372,
+        470
+      ],
+      "scale": 1.2
+    },
+    {
+      "use": "interstellar/structure/supply-crates.svg",
+      "at": [
+        640,
+        506
+      ],
+      "scale": 1.9,
+      "vars": {
+        "--snow": "1"
+      }
+    },
+    {
+      "use": "interstellar/structure/supply-crates.svg",
+      "at": [
+        330,
+        504
+      ],
+      "scale": 1.5,
+      "vars": {
+        "--snow": "1"
+      },
+      "flip": true
+    },
+    {
+      "use": "interstellar/people/kipp.svg",
+      "at": [
+        540,
+        548
+      ],
+      "scale": 1.2
+    },
+    {
+      "use": "interstellar/structure/dish.svg",
+      "at": [
+        704,
+        452
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "interstellar/structure/water-drum.svg",
+      "at": [
+        432,
+        500
+      ],
+      "scale": 1.4
+    },
+    {
+      "use": "interstellar/structure/water-drum.svg",
+      "at": [
+        448,
+        508
+      ],
+      "scale": 1.2
+    },
+    {
+      "use": "interstellar/structure/work-table.svg",
+      "at": [
+        420,
+        560
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "interstellar/structure/telescope.svg",
+      "at": [
+        664,
+        556
+      ],
+      "scale": 1.7,
+      "flip": true
+    },
+    {
+      "use": "interstellar/structure/weather-station.svg",
+      "at": [
+        600,
+        470
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "interstellar/structure/supply-crates.svg",
+      "at": [
+        596,
+        528
+      ],
+      "scale": 1.2,
+      "vars": {
+        "--snow": "1"
+      },
+      "flip": true
+    },
+    {
+      "use": "interstellar/nature/ice-spire.svg",
+      "at": [
+        250,
+        572
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "polar/nature/snow-rock.svg",
+      "at": [
+        [
+          372,
+          548
+        ],
+        [
+          624,
+          576
+        ],
+        [
+          480,
+          572
+        ]
+      ],
+      "scale": 0.9
+    },
+    {
+      "use": "interstellar/nature/ice-spire.svg",
+      "at": [
+        120,
+        470
+      ],
+      "scale": 3
+    },
+    {
+      "use": "interstellar/nature/ice-spire.svg",
+      "at": [
+        860,
+        440
+      ],
+      "scale": 3.6,
+      "flip": true
+    },
+    {
+      "use": "interstellar/nature/ice-spire.svg",
+      "at": [
+        190,
+        800
+      ],
+      "scale": 2.2,
+      "flip": true
+    },
+    {
+      "use": "interstellar/nature/ice-spire.svg",
+      "at": [
+        820,
+        790
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "interstellar/vehicle/ranger.svg",
+      "at": [
+        720,
+        580
+      ],
+      "scale": 2.2,
+      "flip": true
+    },
+    {
+      "use": "interstellar/vehicle/lander.svg",
+      "at": [
+        300,
+        580
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "polar/nature/snow-rock.svg",
+      "count": 6,
+      "area": [
+        60,
+        640,
+        840,
+        240
+      ],
+      "scale": 1.5,
+      "spacing": 90,
+      "avoid": [
+        "water",
+        "road"
+      ]
+    },
+    {
+      "use": "interstellar/people/mann.svg",
+      "scale": 0.68,
+      "count": 1,
+      "area": [
+        400,
+        490,
+        200,
+        100
+      ],
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "interstellar/people/cooper-suit.svg",
+      "scale": 0.68,
+      "count": 1,
+      "area": [
+        540,
+        510,
+        160,
+        90
+      ],
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "interstellar/people/amelia.svg",
+      "scale": 0.68,
+      "at": [
+        420,
+        560
+      ]
+    },
+    {
+      "use": "interstellar/people/romilly.svg",
+      "scale": 0.68,
+      "at": [
+        610,
+        610
+      ]
+    },
+    {
+      "use": "interstellar/people/tars.svg",
+      "scale": 0.68,
+      "at": [
+        660,
+        520
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "KIPP",
+        "en": "KIPP",
+        "zh": "基普"
+      },
+      "at": [
+        540,
+        566
+      ],
+      "size": 10,
+      "info": {
+        "emoji": "🤖",
+        "kind": "지명",
+        "title": {
+          "ko": "KIPP",
+          "en": "KIPP",
+          "zh": "基普"
+        },
+        "desc": {
+          "ko": "만 박사와 함께 온 로봇이에요. 꺼진 채 경고 띠가 둘려 있어, 함부로 켜면 안 된다는 표시예요.",
+          "en": "The robot that came with Dr. Mann, switched off and wrapped in hazard tape — a warning not to turn it back on.",
+          "zh": "跟曼恩博士一起来的机器人，被关机并缠着警示带——提醒别随便开启。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "만 행성",
+        "en": "Mann's Planet",
+        "zh": "曼恩星球"
+      },
+      "at": [
+        480,
+        250
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🧊",
+        "kind": "지명",
+        "title": {
+          "ko": "만 행성",
+          "en": "Mann's Planet",
+          "zh": "曼恩星球"
+        },
+        "desc": {
+          "ko": "구름마저 얼어붙은 얼음 행성이에요. 만 박사는 이곳이 살기 좋다고 알렸지만, 그 신호엔 오랜 외로움이 숨어 있었어요.",
+          "en": "An ice planet where even the clouds are frozen. Dr. Mann reported it as habitable, but his signal hid years of loneliness.",
+          "zh": "连云都冻住了的冰冻星球。曼恩博士报告说这里适合居住，但那信号背后藏着漫长的孤独。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "만 박사의 기지",
+        "en": "Mann's habitat",
+        "zh": "曼恩博士的基地"
+      },
+      "at": [
+        500,
+        330
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏠",
+        "kind": "지명",
+        "title": {
+          "ko": "만 박사의 기지",
+          "en": "Mann's habitat",
+          "zh": "曼恩博士的基地"
+        },
+        "desc": {
+          "ko": "만 박사가 동면 캡슐에서 깨어나 쿠퍼 일행을 맞이한 거주 모듈이에요.",
+          "en": "The habitat where Dr. Mann woke from hypersleep to greet Cooper's crew.",
+          "zh": "曼恩博士从休眠舱中醒来迎接库珀一行人的居住舱。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "얼어붙은 구름",
+        "en": "Frozen clouds",
+        "zh": "冻结的云"
+      },
+      "at": [
+        240,
+        260
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "☁️",
+        "kind": "지명",
+        "title": {
+          "ko": "얼어붙은 구름",
+          "en": "Frozen clouds",
+          "zh": "冻结的云"
+        },
+        "desc": {
+          "ko": "하늘에 굳은 채 떠 있는 얼음 구름이에요. 땅 위로 옅은 그림자가 지나가요.",
+          "en": "Ice clouds frozen in mid-air, their faint shadows drifting over the ground.",
+          "zh": "冻结在空中的冰云，淡淡的影子从地面掠过。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "크레바스",
+        "en": "Crevasses",
+        "zh": "冰隙"
+      },
+      "at": [
+        200,
+        670
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🧊",
+        "kind": "지명",
+        "title": {
+          "ko": "크레바스",
+          "en": "Crevasses",
+          "zh": "冰隙"
+        },
+        "desc": {
+          "ko": "얼음 벌판이 깊게 갈라진 틈이에요. 발밑을 조심해요.",
+          "en": "Deep cracks in the ice plain — watch your step.",
+          "zh": "冰原上深深裂开的缝隙，小心脚下。"
+        }
+      }
+    }
+  ]
+}

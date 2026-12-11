@@ -1,0 +1,275 @@
+{
+ "radiusKm": 6371,
+ "surface": [
+  "#7cc4e6",
+  "#4a8cc4"
+ ],
+ "glow": "#b8d8ff",
+ "countries": "../earth/countries.json",
+ "land": [
+  "#c8e2a8",
+  "#bfdc9e",
+  "#cfe8b2",
+  "#d6ecbc",
+  "#c4dea2"
+ ],
+ "border": "#8fbd76",
+ "features": "features.json",
+ "styles": {
+  "breach": {
+   "fill": "#9a6ad8",
+   "stroke": "#d8c8ff",
+   "opacity": 0.8
+  },
+  "attack": {
+   "fill": "#e8605a",
+   "stroke": "#fbf6e6",
+   "opacity": 0.9
+  },
+  "wall": {
+   "stroke": "#8a847a",
+   "opacity": 0.9
+  }
+ },
+ "spin": 2.2,
+ "radio": false,
+ "atmosphere": true,
+ "traffic": [
+  {
+   "use": "pacific-rim/structure/breach.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "브리치",
+    "en": "The Breach",
+    "zh": "虫洞"
+   },
+   "dur": 1,
+   "count": 1,
+   "size": 46,
+   "path": [
+    [
+     142.2,
+     11.35
+    ]
+   ]
+  },
+  {
+   "use": "pacific-rim/vehicle/jumper-airlift.svg",
+   "kind": "air",
+   "z": 3,
+   "name": {
+    "ko": "점퍼 편대 (집시 데인저 수송)",
+    "en": "Jumper flight carrying Gipsy Danger",
+    "zh": "跳跃直升机编队（运送危险流浪者）"
+   },
+   "dur": 140,
+   "count": 1,
+   "pingpong": true,
+   "size": 26,
+   "upright": true,
+   "path": [
+    [
+     114.3,
+     22.2
+    ],
+    [
+     120,
+     19.5
+    ],
+    [
+     127,
+     16.5
+    ],
+    [
+     134,
+     14
+    ],
+    [
+     141.4,
+     11.8
+    ]
+   ]
+  },
+  {
+   "use": "pacific-rim/vehicle/patrol-boat.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "홍콩 해안 순찰정",
+    "en": "Hong Kong coastal patrol",
+    "zh": "香港海岸巡逻艇"
+   },
+   "dur": 90,
+   "count": 1,
+   "pingpong": true,
+   "size": 16,
+   "path": [
+    [
+     114.3,
+     21.9
+    ],
+    [
+     115.6,
+     21.3
+    ],
+    [
+     117.2,
+     21.8
+    ]
+   ]
+  },
+  {
+   "use": "pacific-rim/vehicle/patrol-boat.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "시드니 해안 순찰정",
+    "en": "Sydney coastal patrol",
+    "zh": "悉尼海岸巡逻艇"
+   },
+   "dur": 90,
+   "count": 1,
+   "pingpong": true,
+   "size": 16,
+   "path": [
+    [
+     151.6,
+     -33.4
+    ],
+    [
+     151.9,
+     -34.2
+    ],
+    [
+     151.5,
+     -35.0
+    ]
+   ]
+  },
+  {
+   "use": "pacific-rim/vehicle/patrol-boat.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "알래스카만 순찰정",
+    "en": "Gulf of Alaska patrol",
+    "zh": "阿拉斯加湾巡逻艇"
+   },
+   "dur": 110,
+   "count": 1,
+   "pingpong": true,
+   "size": 16,
+   "path": [
+    [
+     -150.6,
+     59.0
+    ],
+    [
+     -148,
+     58.4
+    ],
+    [
+     -145,
+     59.2
+    ]
+   ]
+  },
+  {
+   "use": "pacific-rim/kaiju/knifehead.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "헤엄치는 나이프헤드",
+    "en": "Knifehead, swimming",
+    "zh": "游弋的刀锋头"
+   },
+   "dur": 260,
+   "count": 1,
+   "pingpong": true,
+   "size": 30,
+   "path": [
+    [
+     150,
+     20
+    ],
+    [
+     162,
+     27
+    ],
+    [
+     176,
+     33
+    ],
+    [
+     -170,
+     40
+    ],
+    [
+     -160,
+     48
+    ]
+   ]
+  },
+  {
+   "use": "pacific-rim/kaiju/slattern.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "브리치 곁의 슬래턴",
+    "en": "Slattern near the Breach",
+    "zh": "虫洞旁的斯拉特恩"
+   },
+   "dur": 200,
+   "count": 1,
+   "pingpong": true,
+   "size": 34,
+   "path": [
+    [
+     144.5,
+     9.5
+    ],
+    [
+     148,
+     12
+    ],
+    [
+     150,
+     15.5
+    ]
+   ]
+  },
+  {
+   "use": "pacific-rim/kaiju/otachi.svg",
+   "kind": "sea",
+   "z": 0,
+   "name": {
+    "ko": "헤엄치는 오타치",
+    "en": "Otachi, swimming",
+    "zh": "游弋的尾立"
+   },
+   "dur": 240,
+   "count": 1,
+   "pingpong": true,
+   "size": 30,
+   "path": [
+    [
+     138,
+     4
+    ],
+    [
+     134.5,
+     7
+    ],
+    [
+     131.5,
+     10.5
+    ],
+    [
+     129.5,
+     14
+    ]
+   ]
+  }
+ ]
+}

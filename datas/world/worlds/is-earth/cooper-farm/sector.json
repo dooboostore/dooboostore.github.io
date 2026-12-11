@@ -1,0 +1,362 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "interstellar/structure/farmhouse.svg",
+      "at": [
+        500,
+        440
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "interstellar/structure/barn.svg",
+      "at": [
+        372,
+        430
+      ],
+      "scale": 2.3
+    },
+    {
+      "use": "interstellar/vehicle/pickup.svg",
+      "at": [
+        590,
+        528
+      ],
+      "scale": 1.3
+    },
+    {
+      "use": "interstellar/structure/fence.svg",
+      "at": [
+        [
+          548,
+          650
+        ],
+        [
+          548,
+          730
+        ],
+        [
+          548,
+          810
+        ],
+        [
+          430,
+          690
+        ],
+        [
+          430,
+          770
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "interstellar/nature/corn.svg",
+      "count": 24,
+      "area": [
+        50,
+        40,
+        370,
+        280
+      ],
+      "scale": 1.5,
+      "spacing": 30,
+      "avoid": [
+        "water",
+        "road"
+      ],
+      "vars": {
+        "--leaf": [
+          "#7fb04e",
+          "#8cbc58",
+          "#74a648"
+        ]
+      }
+    },
+    {
+      "use": "interstellar/nature/corn.svg",
+      "count": 24,
+      "area": [
+        570,
+        40,
+        340,
+        280
+      ],
+      "scale": 1.5,
+      "spacing": 30,
+      "avoid": [
+        "water",
+        "road"
+      ],
+      "vars": {
+        "--leaf": [
+          "#86b452",
+          "#7aaa4c",
+          "#92c05e"
+        ]
+      }
+    },
+    {
+      "use": "interstellar/nature/corn.svg",
+      "count": 24,
+      "area": [
+        50,
+        600,
+        370,
+        320
+      ],
+      "scale": 1.5,
+      "spacing": 30,
+      "avoid": [
+        "water",
+        "road"
+      ],
+      "vars": {
+        "--leaf": [
+          "#7fb04e",
+          "#8cbc58",
+          "#6f9e44"
+        ]
+      }
+    },
+    {
+      "use": "interstellar/vehicle/combine.svg",
+      "count": 1,
+      "scale": 1.6,
+      "behavior": {
+        "type": "route",
+        "path": "M610 660 L880 668 L876 900 L612 906 Z",
+        "dur": 70
+      }
+    },
+    {
+      "use": "interstellar/vehicle/drone.svg",
+      "count": 1,
+      "scale": 1.1,
+      "z": 70,
+      "behavior": {
+        "type": "route",
+        "path": "M120 230 A360 150 0 1 1 840 230 A360 150 0 1 1 120 230 Z",
+        "dur": 46,
+        "rotate": "auto"
+      }
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "behavior": {
+        "type": "route",
+        "path": "M-40 560 Q480 420 1000 600",
+        "dur": 34
+      }
+    },
+    {
+      "use": "interstellar/people/cooper.svg",
+      "scale": 0.68,
+      "count": 1,
+      "area": [
+        430,
+        450,
+        200,
+        90
+      ],
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.6,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "interstellar/people/murph-young.svg",
+      "scale": 0.68,
+      "count": 1,
+      "area": [
+        440,
+        470,
+        180,
+        80
+      ],
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 3.2,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "interstellar/people/tom.svg",
+      "scale": 0.68,
+      "count": 1,
+      "area": [
+        300,
+        446,
+        150,
+        100
+      ],
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.8,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "interstellar/people/donald.svg",
+      "scale": 0.68,
+      "at": [
+        452,
+        452
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "쿠퍼네 농장",
+        "en": "The Cooper Farm",
+        "zh": "库珀家的农场"
+      },
+      "at": [
+        500,
+        304
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🌽",
+        "kind": "지명",
+        "title": {
+          "ko": "쿠퍼네 농장",
+          "en": "The Cooper Farm",
+          "zh": "库珀家的农场"
+        },
+        "desc": {
+          "ko": "먼지 폭풍이 잦아진 미래의 미국 시골, 쿠퍼 가족이 옥수수를 키우며 사는 농장이에요. 이곳에서 모든 이야기가 시작되고, 또 끝나요.",
+          "en": "A farm in the dusty American countryside of the future, where the Cooper family grows corn. Everything begins here — and ends here.",
+          "zh": "未来沙尘频发的美国乡村，库珀一家种玉米的农场。一切从这里开始，也在这里结束。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "옥수수밭",
+        "en": "Cornfields",
+        "zh": "玉米地"
+      },
+      "at": [
+        230,
+        190
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌽",
+        "kind": "지명",
+        "title": {
+          "ko": "옥수수밭",
+          "en": "Cornfields",
+          "zh": "玉米地"
+        },
+        "desc": {
+          "ko": "병충해 때문에 밀도 오크라도 사라지고 마지막으로 남은 옥수수밭이에요. 쿠퍼와 머피가 드론을 쫓아 트럭으로 가로질렀어요.",
+          "en": "With wheat and okra lost to blight, corn is the last crop left. Cooper and Murph raced their truck through it chasing a drone.",
+          "zh": "因为病害，小麦和秋葵都没了，只剩下玉米地。库珀和墨菲开着卡车穿过它追逐无人机。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "먼지 폭풍",
+        "en": "Dust storm",
+        "zh": "沙尘暴"
+      },
+      "at": [
+        760,
+        80
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌪️",
+        "kind": "지명",
+        "title": {
+          "ko": "먼지 폭풍",
+          "en": "Dust storm",
+          "zh": "沙尘暴"
+        },
+        "desc": {
+          "ko": "병든 땅에서 일어난 먼지 폭풍이 하늘을 누렇게 덮어요. 집집마다 접시를 엎어 두고 마스크를 써요.",
+          "en": "Dust storms from the dying land turn the sky yellow; families turn their plates over and wear masks.",
+          "zh": "从病弱土地上卷起的沙尘暴把天空染成土黄色，家家户户把盘子倒扣、戴上口罩。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "머피의 방 · 유령의 책장",
+        "en": "Murph's room · the \"ghost\"",
+        "zh": "墨菲的房间 · “幽灵”书架"
+      },
+      "at": [
+        470,
+        330
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "📚",
+        "kind": "지명",
+        "title": {
+          "ko": "머피의 방 · 유령의 책장",
+          "en": "Murph's room · the \"ghost\"",
+          "zh": "墨菲的房间 · “幽灵”书架"
+        },
+        "desc": {
+          "ko": "책이 저절로 떨어지는 머피의 방이에요. 바닥에 쌓인 먼지 줄무늬는 이진수로 된 좌표였고, 그 \"유령\"은 바로 미래에서 온 아빠였어요.",
+          "en": "Murph's room, where books fall on their own. The lines in the dust on the floor were coordinates in binary — and the \"ghost\" was her father, reaching back from the future.",
+          "zh": "书会自己掉下来的墨菲房间。地板上灰尘的条纹是二进制坐标，而那个“幽灵”正是从未来伸手回来的爸爸。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "그루터기 밭",
+        "en": "Stubble field",
+        "zh": "残茬地"
+      },
+      "at": [
+        745,
+        760
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌾",
+        "kind": "지명",
+        "title": {
+          "ko": "그루터기 밭",
+          "en": "Stubble field",
+          "zh": "残茬地"
+        },
+        "desc": {
+          "ko": "수확을 마친 밭이에요. 자율 콤바인이 혼자 오가며 남은 옥수수를 거둬요.",
+          "en": "A harvested field where a self-driving combine trundles back and forth on its own.",
+          "zh": "已经收割完的田地，自动收割机独自来回收拾剩下的玉米。"
+        }
+      }
+    }
+  ]
+}

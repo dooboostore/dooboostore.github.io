@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 11">
+  <!-- 첫 수확 바구니: 엮은 나무 바구니에 담긴 작은 토마토·당근·상추. 에드먼즈 행성에서 처음 거둔 먹거리 -->
+  <ellipse cx="7" cy="10.5" rx="6" ry="0.5" fill="#5a3a2a" opacity="0.22"/>
+  <!-- 담긴 채소 -->
+  <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+    <path d="M3 5 Q2.4 2.4 4.4 2.6 Q5.6 1.4 6.4 3 Q5 4.4 3 5 Z" fill="#7cc46a"/>
+    <circle cx="7.4" cy="4.2" r="1.3" fill="#e05a4f"/><circle cx="9.4" cy="4.6" r="1.1" fill="#e8704a"/>
+    <path d="M10.4 4.6 L13 1.8 L13.4 2.4 L11 5 Z" fill="#f08a3c"/>
+  </g>
+  <path d="M7.4 2.9 l0.3 -0.6 M13.2 1.9 l0.4 -0.8 l0.4 0.3" stroke="#4f8a3a" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  <!-- 바구니 -->
+  <path d="M1.4 5 L12.6 5 L11.4 10 Q7 10.8 2.6 10 Z" fill="#c9915a" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M1.8 6.6 H12.2 M2.2 8.2 H11.8 M4 5.2 L4.4 10.2 M7 5.2 V10.5 M10 5.2 L9.6 10.2" stroke="#a8743e" stroke-width="0.35"/>
+  <path d="M1.2 5 Q7 4 12.8 5" stroke="#8a5a32" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+</svg>

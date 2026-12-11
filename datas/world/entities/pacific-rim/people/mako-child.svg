@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes mc-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.22px)}}
+    @keyframes mc-blink{0%,86%,100%{transform:scaleY(1)}90%{transform:scaleY(0.1)}}
+    @keyframes mc-shoe{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+    .mc-body{animation:mc-bob 2.6s ease-in-out infinite}
+    .mc-eye{transform-box:fill-box;transform-origin:center;animation:mc-blink 3.4s linear infinite}
+    .mc-shoe{transform-box:fill-box;transform-origin:50% 0;animation:mc-shoe 2.6s ease-in-out infinite}
+  </style>
+  <!-- 어린 마코 (기억 속 도쿄): 헝클어진 검은 단발, 파란 코트 원피스, 흰 양말. 한쪽 발에만 빨간 구두를 신고
+       다른 한 짝은 두 손으로 꼭 쥐고 있다. 무서웠던 날이지만 여기선 구해 준 사람을 올려다보며 조금 웃는다 -->
+  <ellipse cx="8" cy="23.3" rx="3.4" ry="0.5" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 다리 · 흰 양말 · 빨간 구두 한 짝 / 맨 양말 한 짝 -->
+    <path d="M6.6 19 L6.5 22.2 L7.7 22.2 L7.8 19 Z" fill="#f4efe6"/>
+    <path d="M8.2 19 L8.3 22.2 L9.5 22.2 L9.4 19 Z" fill="#f4efe6"/>
+    <path d="M6 23 Q6 22 7.1 22 Q8 22 8 23 Q7 23.3 6 23 Z" fill="#d6403a"/>
+    <path d="M10 23 Q10 22.1 9 22.1 Q8.1 22.1 8.1 23 Q9 23.2 10 23 Z" fill="#f4efe6"/>
+  </g>
+  <path d="M6.4 22.3 Q7 22.1 7.6 22.3" stroke="#a82a26" stroke-width="0.2" fill="none"/>
+  <g class="mc-body">
+    <g stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 파란 코트 원피스 (아래로 퍼짐) -->
+      <path d="M5.6 13 Q8 12.2 10.4 13 Q10.6 15 11.4 19.4 Q8 20.2 4.6 19.4 Q5.4 15 5.6 13 Z" fill="#5f8ed8"/>
+      <!-- 둥근 흰 깃 -->
+      <path d="M6.4 12.8 Q7.2 13.9 8 13.2 Q8.8 13.9 9.6 12.8 Q8 12.3 6.4 12.8 Z" fill="#fbf8f0"/>
+    </g>
+    <circle cx="8" cy="14.6" r="0.22" fill="#fbf8f0"/><circle cx="8" cy="15.8" r="0.22" fill="#fbf8f0"/>
+    <path d="M9.6 13.6 Q10.2 15.6 10.6 19.3 L11.4 19.4 Q10.6 15 10.4 13 Z" fill="#000" opacity="0.16"/>
+    <path d="M5 18.6 Q8 19.3 11 18.6" stroke="#4a76c0" stroke-width="0.3" fill="none"/>
+    <!-- 두 팔이 가슴 앞으로: 빨간 구두 한 짝을 꼭 쥠 -->
+    <g stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M5.6 13.2 Q4.6 14 4.8 15.6 Q5.4 16.4 6.6 16.2 L6.8 15.4 L5.8 15.2 Q5.7 14.4 6 13.8 Z" fill="#5f8ed8"/>
+      <path d="M10.4 13.2 Q11.4 14 11.2 15.6 Q10.6 16.4 9.4 16.2 L9.2 15.4 L10.2 15.2 Q10.3 14.4 10 13.8 Z" fill="#5f8ed8"/>
+      <g class="mc-shoe">
+        <path d="M6.6 14.8 Q6.7 16.6 8 16.7 Q9.4 16.6 9.4 14.8 Q8 15.4 6.6 14.8 Z" fill="#d6403a"/>
+      </g>
+      <path d="M6.3 15.6 Q7 15.4 7.2 16 Q7 16.6 6.4 16.4 Z M9.7 15.6 Q9 15.4 8.8 16 Q9 16.6 9.6 16.4 Z" fill="#f6dcc4"/>
+    </g>
+    <path d="M7.2 15.2 Q8 15.5 8.8 15.2" stroke="#a82a26" stroke-width="0.18" fill="none"/>
+    <circle cx="8.6" cy="15.6" r="0.16" fill="#ffd27a"/>
+    <!-- 목 (짧게) -->
+    <path d="M7.3 11.4 L7.3 12.9 Q8 13.2 8.7 12.9 L8.7 11.4 Z" fill="#f6dcc4" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 큰 머리 (아이 비율) : 뒷머리 -->
+    <path d="M3.8 7.4 Q3.6 2.6 8 2.5 Q12.4 2.6 12.2 7.4 Q12.4 10.2 11.6 11.6 Q10.8 11.8 10.4 11.2 L5.6 11.2 Q5.2 11.8 4.4 11.6 Q3.6 10.2 3.8 7.4 Z" fill="#22232e" stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round"/>
+    <!-- 얼굴 -->
+    <path d="M4.6 7.6 Q4.5 3.6 8 3.5 Q11.5 3.6 11.4 7.6 Q11.5 10.2 10 11 Q8 11.9 6 11 Q4.5 10.2 4.6 7.6 Z" fill="#f8dcc4" stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round"/>
+    <!-- 크고 동그란 눈 · 올라간 눈썹 · 작은 입 -->
+    <path d="M5.7 6.7 Q6.4 6.3 7.1 6.6 M8.9 6.6 Q9.6 6.3 10.3 6.7" stroke="#2a2228" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+    <g fill="#2a2228">
+      <ellipse class="mc-eye" cx="6.5" cy="8" rx="0.55" ry="0.62"/>
+      <ellipse class="mc-eye" cx="9.5" cy="8" rx="0.55" ry="0.62"/>
+    </g>
+    <circle cx="6.68" cy="7.78" r="0.2" fill="#fff"/><circle cx="9.68" cy="7.78" r="0.2" fill="#fff"/>
+    <circle cx="6.35" cy="8.2" r="0.08" fill="#fff"/><circle cx="9.35" cy="8.2" r="0.08" fill="#fff"/>
+    <path d="M7.5 9.9 Q8 10.25 8.5 9.9" stroke="#b05a52" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+    <ellipse cx="5.5" cy="9.1" rx="0.65" ry="0.38" fill="#f29a8a" opacity="0.5"/><ellipse cx="10.5" cy="9.1" rx="0.65" ry="0.38" fill="#f29a8a" opacity="0.5"/>
+    <!-- 헝클어진 앞머리 · 삐친 머리카락 -->
+    <path d="M4.2 7.4 Q3.9 3 8 2.8 Q12.1 3 11.8 7.4 Q11.2 6 10.6 5.8 L10 6.6 L9.2 5.6 L8.2 6.4 L7.4 5.6 L6.4 6.5 L5.6 5.7 Q4.8 6 4.2 7.4 Z" fill="#22232e" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M8.6 2.85 Q9 2.1 9.7 2.3 Q9.3 2.5 9.2 2.95 Z" fill="#22232e" stroke="#5b4636" stroke-width="0.22" stroke-linejoin="round"/>
+    <path d="M6 3.6 Q7.4 3 9 3.2" stroke="#5a5c74" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

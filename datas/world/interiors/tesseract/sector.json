@@ -1,0 +1,117 @@
+{
+  "local": {
+    "size": [
+      960,
+      660
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "interstellar/people/murph-young.svg",
+      "at": [
+        452,
+        372
+      ],
+      "scale": 1.1
+    },
+    {
+      "use": "interstellar/people/cooper-suit.svg",
+      "count": 1,
+      "scale": 1.6,
+      "behavior": {
+        "type": "route",
+        "path": "M250 330 Q480 170 710 330 Q480 490 250 330 Z",
+        "dur": 26
+      }
+    },
+    {
+      "use": "interstellar/people/tars.svg",
+      "at": [
+        800,
+        210
+      ],
+      "scale": 1.1
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "머피의 방",
+        "en": "Murph's room",
+        "zh": "墨菲的房间"
+      },
+      "at": [
+        480,
+        250
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "📚",
+        "kind": "지명",
+        "title": {
+          "ko": "머피의 방",
+          "en": "Murph's room",
+          "zh": "墨菲的房间"
+        },
+        "desc": {
+          "ko": "책장 틈 너머로 어린 머피의 방이 보여요. 쿠퍼는 여기서 책을 떨어뜨리고, 먼지에 좌표를 그리고, \"떠나지 마(STAY)\"라고 외쳐요.",
+          "en": "Through the gaps in the bookshelf you can see young Murph's room. Here Cooper knocks books down, writes coordinates in the dust, and pleads \"STAY\".",
+          "zh": "透过书架缝隙能看到小墨菲的房间。库珀在这里推落书本、在灰尘里写下坐标，并喊着“留下（STAY）”。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "시간의 줄",
+        "en": "Strands of time",
+        "zh": "时间之弦"
+      },
+      "at": [
+        190,
+        120
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🧵",
+        "kind": "지명",
+        "title": {
+          "ko": "시간의 줄",
+          "en": "Strands of time",
+          "zh": "时间之弦"
+        },
+        "desc": {
+          "ko": "이 방에선 시간이 공간처럼 펼쳐져, 줄을 따라 과거와 미래로 오갈 수 있어요.",
+          "en": "Here time is laid out like space; follow the strands to move between past and future.",
+          "zh": "在这里时间像空间一样展开，顺着光弦就能往返过去与未来。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "중력 신호",
+        "en": "The gravity message",
+        "zh": "引力讯息"
+      },
+      "at": [
+        480,
+        420
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "⌚",
+        "kind": "지명",
+        "title": {
+          "ko": "중력 신호",
+          "en": "The gravity message",
+          "zh": "引力讯息"
+        },
+        "desc": {
+          "ko": "쿠퍼는 중력으로 손목시계 초침을 모스 부호처럼 움직여, 블랙홀 안의 양자 데이터를 어른 머피에게 보내요.",
+          "en": "Using gravity, Cooper twitches the second hand of a watch in Morse code, sending the quantum data from inside the black hole to grown-up Murph.",
+          "zh": "库珀用引力让手表秒针像摩斯电码一样跳动，把黑洞里的量子数据传给成年的墨菲。"
+        }
+      }
+    }
+  ]
+}

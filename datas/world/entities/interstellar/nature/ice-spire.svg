@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 30"><style>
+    @keyframes sh{0%,100%{opacity:0.2}50%{opacity:0.95}}
+    .sh{animation:sh 4s ease-in-out 0s infinite}
+  </style>
+  <!-- 얼음 첨탑: 바람과 추위가 빚은 푸른 얼음 기둥 셋. 한쪽 면이 밝게 빛나고 꼭대기에 결정이 반짝인다 -->
+  <ellipse cx="10" cy="29.3" rx="9" ry="0.7" fill="#3b5a6e" opacity="0.2"/>
+  <g stroke="#6a8fb0" stroke-width="0.5" stroke-linejoin="round">
+    <path d="M3 29 L5.4 12 L8 29 Z" fill="#cfe4f2"/>
+    <path d="M7 29 L10.4 1.6 L14.4 29 Z" fill="#e2f0fa"/>
+    <path d="M12.6 29 L15.6 14 L18.4 29 Z" fill="#c4dcee"/>
+  </g>
+  <path d="M10.4 2.6 L12.6 28.6 L14 28.6 Z M5.4 13 L7.2 28.6 L7.8 28.6 Z" fill="#ffffff" opacity="0.7"/>
+  <path d="M8.4 20 L11 18.4 M9 25 L12 23.4" stroke="#a8c8e0" stroke-width="0.4"/>
+  <path d="M10.4 0.4 l0.5 1 l1 0.4 l-1 0.4 l-0.5 1 l-0.5 -1 l-1 -0.4 l1 -0.4 Z" fill="#ffffff" class="sh"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96"><style>
+    @keyframes rs{0%,100%{transform:translate(0px,1.6px)}50%{transform:translate(0px,0px)}}
+    .rs{transform-box:view-box;transform-origin:0 0;animation:rs 8s ease-in-out 0s infinite}
+    @keyframes fd{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-40}}
+    .fd{animation:fd 2.6s linear 0s infinite}.fd2{animation:fd 3.4s linear -1s infinite}
+    @keyframes pf{0%,100%{opacity:0.55;transform:scale(0.92)}50%{opacity:0.95;transform:scale(1.06)}}
+    .pf{transform-box:fill-box;transform-origin:50% 60%;animation:pf 3s ease-in-out 0s infinite}.pf2{transform-box:fill-box;transform-origin:50% 60%;animation:pf 3.8s ease-in-out -1.4s infinite}
+    @keyframes fm{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,-0.8px)}}
+    .fm{transform-box:view-box;transform-origin:0 0;animation:fm 2.4s ease-in-out 0s infinite}
+  </style>
+  <!-- 밀러 행성의 산 같은 물결: 하늘까지 솟은 거대한 물 벽. 앞면은 짙은 청록, 위로 갈수록 밝은 하늘빛, 꼭대기엔 말려 오는 흰 거품 마루와 날리는 물보라,
+       벽을 타고 흘러내리는 물줄기와 결, 바닥은 하얀 물보라 구름 속에서 얕은 바다로 녹아든다 -->
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6fbfd"/><stop offset="0.18" stop-color="#9fe0ea"/><stop offset="0.5" stop-color="#4aa6bc"/><stop offset="0.82" stop-color="#2c7a92"/><stop offset="1" stop-color="#3f94a8"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f5a70" stop-opacity="0.35"/><stop offset="0.4" stop-color="#1f5a70" stop-opacity="0"/><stop offset="1" stop-color="#1f5a70" stop-opacity="0.3"/></linearGradient>
+  </defs>
+  <g class="rs">
+    <!-- 물 벽 몸통 -->
+    <path d="M1 90 Q5 52 14 32 Q24 12 46 8 Q72 3 98 6 Q124 9 140 26 Q154 42 159 90 Z" fill="url(#face)"/>
+    <path d="M1 90 Q5 52 14 32 Q24 12 46 8 Q72 3 98 6 Q124 9 140 26 Q154 42 159 90 Z" fill="url(#shade)"/>
+    <!-- 벽의 결 (가로로 부풀어 오른 물살) -->
+    <g fill="none" stroke="#ffffff" stroke-linecap="round" opacity="0.35" stroke-width="0.9">
+      <path d="M18 50 Q40 44 62 48 Q86 52 108 46 Q126 42 140 50"/>
+      <path d="M10 66 Q36 60 64 64 Q92 68 120 62 Q138 58 150 66"/>
+      <path d="M28 32 Q46 26 66 30 Q86 34 104 28 Q116 26 124 32"/>
+    </g>
+    <g fill="none" stroke="#1f5a70" stroke-linecap="round" opacity="0.25" stroke-width="1.4">
+      <path d="M14 58 Q40 52 66 56 Q94 60 122 54 Q140 50 152 58"/>
+      <path d="M22 42 Q44 36 64 40 Q88 44 112 38 Q126 34 134 40"/>
+    </g>
+    <!-- 흘러내리는 물줄기 -->
+    <g fill="none" stroke="#f4fdff" stroke-linecap="round" stroke-width="1.1" stroke-dasharray="7 6">
+      <path class="fd" d="M40 18 Q42 40 38 62 Q36 76 40 86"/>
+      <path class="fd2" d="M70 10 Q74 36 70 60 Q68 76 72 88"/>
+      <path class="fd" d="M98 14 Q100 38 96 62 Q94 78 98 88"/>
+      <path class="fd2" d="M122 30 Q124 50 122 70 Q121 80 124 88"/>
+    </g>
+    <!-- 꼭대기 흰 거품 마루 (울퉁불퉁) -->
+    <g class="fm">
+      <path d="M12 36 Q16 26 24 24 Q28 15 38 14 Q44 7 56 8 Q64 3 76 5 Q86 1 96 4 Q108 2 116 9 Q128 9 134 18 Q144 22 146 32 Q150 36 150 42 Q142 36 136 38 Q130 32 122 33 Q116 26 106 28 Q98 22 88 25 Q78 20 68 24 Q58 20 50 25 Q40 22 34 28 Q26 27 20 32 Q15 32 12 36 Z" fill="#ffffff" stroke="#bfe8f0" stroke-width="0.8" stroke-linejoin="round"/>
+      <g fill="#ffffff"><circle cx="58" cy="9" r="2.4"/><circle cx="76" cy="5.4" r="2"/><circle cx="94" cy="6" r="2.2"/><circle cx="112" cy="12" r="1.8"/><circle cx="40" cy="20" r="1.6"/><circle cx="128" cy="24" r="1.5"/></g>
+      <g fill="#ffffff" opacity="0.7"><circle cx="66" cy="2.4" r="1"/><circle cx="86" cy="1.6" r="0.9"/><circle cx="102" cy="3" r="0.8"/><circle cx="50" cy="8" r="0.8"/></g>
+    </g>
+    <!-- 테두리 (위쪽 윤곽만) -->
+    <path d="M2 88 Q5 52 14 32 Q24 12 46 8 Q72 3 98 6 Q124 9 140 26 Q154 42 158 88" fill="none" stroke="#24647a" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <!-- 바닥 물보라 구름: 벽이 바다에 녹아든다 -->
+  <g fill="#ffffff">
+    <ellipse cx="20" cy="88" rx="22" ry="7" opacity="0.75" class="pf"/>
+    <ellipse cx="56" cy="90" rx="26" ry="7" opacity="0.85" class="pf2"/>
+    <ellipse cx="96" cy="90" rx="26" ry="7" opacity="0.8" class="pf"/>
+    <ellipse cx="136" cy="88" rx="24" ry="7" opacity="0.75" class="pf2"/>
+    <ellipse cx="80" cy="93" rx="78" ry="3.4" opacity="0.6"/>
+  </g>
+  <g fill="#ffffff" opacity="0.8"><circle cx="10" cy="80" r="1.4"/><circle cx="34" cy="82" r="1.2"/><circle cx="74" cy="83" r="1.5"/><circle cx="112" cy="82" r="1.3"/><circle cx="150" cy="80" r="1.2"/></g>
+</svg>

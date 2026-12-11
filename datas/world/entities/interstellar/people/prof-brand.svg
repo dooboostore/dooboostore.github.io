@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.18px)}}
+    .br{transform-box:view-box;transform-origin:0 0;animation:br 3.4s ease-in-out 0s infinite}
+  </style>
+  <!-- 브랜드 교수: 정수리가 벗어진 머리에 옆으로 남은 흰 머리, 동그란 안경, 흰 눈썹과 주름, 회색 스리피스 정장(조끼) · 자주색 넥타이, 살짝 구부정한 자세로 옆구리에 낀 두꺼운 책과 한 손에 분필 -->
+  <ellipse cx="8" cy="23.4" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.8 17.6 L5.7 21.4 L7.7 21.4 L7.8 17.6 Z" fill="#6d7178"/>
+    <path d="M10.2 17.6 L10.3 21.4 L8.3 21.4 L8.2 17.6 Z" fill="#6d7178"/>
+    <path d="M5.3 21.1 Q5 23.4 6 23.4 L7.9 23.4 Q8 22.4 7.8 21.1 Z" fill="#3a2c26"/>
+    <path d="M10.7 21.1 Q11 23.4 10 23.4 L8.1 23.4 Q8 22.4 8.2 21.1 Z" fill="#3a2c26"/>
+  </g>
+  <path d="M6.7 18.2 v3 M9.3 18.2 v3" stroke="#5a5e65" stroke-width="0.18"/>
+  <g class="br">
+    <!-- 살짝 앞으로 숙인 상체 -->
+    <g transform="rotate(4 8 18)">
+      <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.5 18 Q8 18.5 4.5 18 Z" fill="#7d828a"/>
+        <!-- 조끼 -->
+        <path d="M6.3 11.3 L8 13.6 L9.7 11.3 L10.2 17.6 Q8 18 5.8 17.6 Z" fill="#5e636b"/>
+        <!-- 셔츠 깃 · 넥타이 -->
+        <path d="M7.1 11 L8 12.6 L8.9 11 Z" fill="#f4f1ea"/>
+        <path d="M8 11.7 L7.6 12.3 L8 15.2 L8.4 12.3 Z" fill="#8a3a52"/>
+      </g>
+      <g fill="#d8d0c4"><circle cx="8.6" cy="14.8" r="0.15"/><circle cx="8.6" cy="15.8" r="0.15"/><circle cx="8.6" cy="16.8" r="0.15"/></g>
+      <path d="M5.6 15.6 h1.4" stroke="#5b4636" stroke-width="0.22"/>
+      <path d="M9.6 12.2 L9.9 12.8" stroke="#f4f1ea" stroke-width="0.3"/>
+      <!-- 왼팔: 옆구리에 낀 두꺼운 책 -->
+      <g stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round">
+        <rect x="2.3" y="13.3" width="2.4" height="3.2" rx="0.25" fill="#6a3a2a" transform="rotate(-12 3.5 14.9)"/>
+        <path d="M2.6 13.5 L4.6 13.1" stroke="#f2e6c8" stroke-width="0.35" transform="rotate(-12 3.5 14.9)"/>
+        <path d="M2.9 14.8 h1.4" stroke="#d8b25a" stroke-width="0.25" transform="rotate(-12 3.5 14.9)"/>
+      </g>
+      <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" fill="none">
+        <path d="M4.8 12.1 Q4.4 13.6 4.4 15.6" stroke-width="1.7"/>
+        <path d="M4.8 12.1 Q4.4 13.6 4.4 15.6" stroke="#7d828a" stroke-width="0.95"/>
+      </g>
+      <circle cx="4.4" cy="15.8" r="0.58" fill="#ecc9ab" stroke="#5b4636" stroke-width="0.3"/>
+      <!-- 오른팔: 분필 든 손을 들어 설명 중 -->
+      <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" fill="none">
+        <path d="M11.2 12.1 Q12.6 13.2 12.8 14.6 Q12.8 15.2 12.2 15.4" stroke-width="1.7"/>
+        <path d="M11.2 12.1 Q12.6 13.2 12.8 14.6 Q12.8 15.2 12.2 15.4" stroke="#7d828a" stroke-width="0.95"/>
+      </g>
+      <circle cx="12.1" cy="15.4" r="0.58" fill="#ecc9ab" stroke="#5b4636" stroke-width="0.3"/>
+      <rect x="11.6" y="14.3" width="0.38" height="1.1" rx="0.15" fill="#ffffff" stroke="#5b4636" stroke-width="0.15" transform="rotate(25 11.8 14.8)"/>
+      <rect x="7.3" y="9.6" width="1.4" height="1.4" rx="0.45" fill="#e2bea0" stroke="#5b4636" stroke-width="0.32"/>
+      <g transform="translate(0 -0.5)">
+        <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+          <circle cx="3.75" cy="7.4" r="0.75" fill="#eccfb4"/><circle cx="12.25" cy="7.4" r="0.75" fill="#eccfb4"/>
+          <circle cx="8" cy="6.6" r="4.3" fill="#eccfb4"/>
+          <!-- 옆머리만 남은 흰 머리 -->
+          <path d="M3.7 7.6 C3.3 6 3.6 4.6 4.6 4 Q5 5 5.1 6.4 Q4.4 6.8 3.7 7.6 Z" fill="#f2efea"/>
+          <path d="M12.3 7.6 C12.7 6 12.4 4.6 11.4 4 Q11 5 10.9 6.4 Q11.6 6.8 12.3 7.6 Z" fill="#f2efea"/>
+        </g>
+        <!-- 벗어진 정수리 윤기 · 이마 주름 -->
+        <path d="M6.2 2.9 Q7.6 2.3 9 2.6" stroke="#fff" stroke-width="0.55" opacity="0.5" fill="none" stroke-linecap="round"/>
+        <path d="M6.4 4.3 Q8 3.9 9.6 4.3 M6.8 4.9 Q8 4.6 9.2 4.9" stroke="#c9a888" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+        <!-- 흰 눈썹 -->
+        <path d="M5 5.9 Q5.9 5.4 6.9 5.8 M9.1 5.8 Q10.1 5.4 11 5.9" stroke="#f6f4f0" stroke-width="0.55" fill="none" stroke-linecap="round"/>
+        <path d="M5 5.9 Q5.9 5.4 6.9 5.8 M9.1 5.8 Q10.1 5.4 11 5.9" stroke="#8a7a6a" stroke-width="0.15" fill="none" stroke-linecap="round"/>
+        <!-- 동그란 안경 -->
+        <g fill="#e8f4fa" fill-opacity="0.35" stroke="#4a3f38" stroke-width="0.32"><circle cx="6.1" cy="7.5" r="1.15"/><circle cx="9.9" cy="7.5" r="1.15"/></g>
+        <path d="M7.25 7.4 Q8 7.1 8.75 7.4 M4.95 7.3 L4.1 7 M11.05 7.3 L11.9 7" stroke="#4a3f38" stroke-width="0.28" fill="none"/>
+        <ellipse cx="6.1" cy="7.6" rx="0.38" ry="0.5" fill="#3a2a20"/><ellipse cx="9.9" cy="7.6" rx="0.38" ry="0.5" fill="#3a2a20"/>
+        <circle cx="6.22" cy="7.42" r="0.14" fill="#fff"/><circle cx="10.02" cy="7.42" r="0.14" fill="#fff"/>
+        <path d="M8 8.2 Q8.5 9 7.85 9.1" stroke="#c09878" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+        <!-- 입가 팔자 주름 · 온화한 입 -->
+        <path d="M6.5 9.1 Q6.2 9.6 6.5 10.1 M9.5 9.1 Q9.8 9.6 9.5 10.1" stroke="#c9a888" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+        <path d="M7.2 9.9 Q8 10.3 8.8 9.9" stroke="#8a4f3f" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

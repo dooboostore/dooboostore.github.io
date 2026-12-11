@@ -43,7 +43,7 @@ export type SectorJson = {
 export type LabelInfo = { emoji?: string; kind?: string; title?: Text; desc?: Text };
 export type Label = { text: Text; at: XY; size?: number; color?: string; info?: LabelInfo };
 // pick: 화면에서 누른 요소 → 무엇인가 (도감 팝업·카메라 따라가기용). 개체면 use, 지면 지명 라벨이면 label. pos 는 로컬 좌표 (움직이면 계속 바뀜)
-export type Picked = { use?: string; label?: Label; pos: () => XY; moving: boolean };
+export type Picked = { use?: string; label?: Label; pos: () => XY; moving: boolean; key?: string }; // key: 장면 안 개체 하나의 고정 번호 '배치번호.몇째' (다시 붙여도·새로고침해도 같다)
 export type Scene = { relabel: () => void; pick: (target: Element) => Picked | undefined; el: SVGGElement; size: XY; boundary?: any; stop: () => void; issues: string[]; inZone: (x: number, y: number, z: string) => boolean; setCamera: (altitude: number) => void; setView: (view: [number, number, number, number], pxPerUnit: number) => void; walkable: (x: number, y: number, avoid?: string[], allow?: string[]) => boolean };
 
 const DEFAULT_AVOID = ['water'];
@@ -235,7 +235,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
 
   const entities = await Promise.all(sector.placements.map((p) => reg.load(p.use)));
   // 모든 배치 개체: 현재 발 위치(pos)와 크기 — 화면 밖·너무 작게 보이는 것은 숨기고(컬링·LOD), 보이는 것만 깊이 정렬한다
-  type Item = { el: SVGGElement; use: string; moving: boolean; pos: () => XY; w: number; h: number; foot: XY; z: number; minPx: number; inWorld: boolean; shown: boolean; lodKey?: string; img?: SVGImageElement };
+  type Item = { el: SVGGElement; key: string; use: string; moving: boolean; pos: () => XY; w: number; h: number; foot: XY; z: number; minPx: number; inWorld: boolean; shown: boolean; lodKey?: string; img?: SVGImageElement };
   const items: Item[] = [];
   const issues: string[] = [];
   const flying: { el: SVGGElement; z: number }[] = [];
@@ -300,7 +300,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
       const layerEl = p.layer === 'water' ? waterL : undefined;
       const sc = p.scale ?? 1;
       const add = (pos: () => XY) => {
-        items.push({ el: inst, use: p.use, moving: !!behavior, pos, w: e.box.w * sc, h: e.box.h * sc, foot: e.foot, z, minPx: behavior ? 8 : 3, inWorld: !layerEl, shown: true });
+        items.push({ el: inst, key: `${pi}.${i}`, use: p.use, moving: !!behavior, pos, w: e.box.w * sc, h: e.box.h * sc, foot: e.foot, z, minPx: behavior ? 8 : 3, inWorld: !layerEl, shown: true });
         (layerEl ?? worldL).appendChild(inst);
       };
 
@@ -520,10 +520,10 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
   const pickAt = (target: Element): Picked | undefined => {
     const inst = target.closest('.inst');
     const it = inst && items.find((x) => x.el === inst);
-    if (it) return { use: it.use, pos: it.pos, moving: it.moving };
+    if (it) return { use: it.use, pos: it.pos, moving: it.moving, key: it.key };
     const tag = target.closest('.enter-tag');
     const ti = tag && tags.find((x) => x.el === tag);
-    if (ti) return { use: ti.it.use, pos: ti.it.pos, moving: ti.it.moving };
+    if (ti) return { use: ti.it.use, pos: ti.it.pos, moving: ti.it.moving, key: ti.it.key };
     const text = target.closest('text.label');
     const hit = text && labelEls.find((it) => it.t === text);
     if (hit) return { label: hit.lb, pos: () => hit.lb.at, moving: false };

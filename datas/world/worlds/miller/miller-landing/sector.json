@@ -1,0 +1,326 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "interstellar/nature/miller-wave.svg",
+      "at": [
+        250,
+        336
+      ],
+      "scale": 3.1
+    },
+    {
+      "use": "interstellar/nature/miller-wave.svg",
+      "at": [
+        740,
+        300
+      ],
+      "scale": 2.3,
+      "flip": true
+    },
+    {
+      "use": "interstellar/nature/splash.svg",
+      "at": [
+        [
+          120,
+          344
+        ],
+        [
+          300,
+          350
+        ],
+        [
+          420,
+          344
+        ],
+        [
+          620,
+          306
+        ],
+        [
+          840,
+          302
+        ]
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "interstellar/vehicle/ranger.svg",
+      "at": [
+        560,
+        612
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "interstellar/nature/splash.svg",
+      "at": [
+        [
+          500,
+          618
+        ],
+        [
+          612,
+          620
+        ]
+      ],
+      "scale": 1.4
+    },
+    {
+      "use": "interstellar/structure/miller-wreck.svg",
+      "at": [
+        330,
+        648
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "interstellar/structure/beacon.svg",
+      "at": [
+        414,
+        668
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "interstellar/structure/floating-crate.svg",
+      "at": [
+        236,
+        700
+      ],
+      "scale": 2.2,
+      "vars": {
+        "--box": "#f08a3c"
+      }
+    },
+    {
+      "use": "interstellar/structure/floating-crate.svg",
+      "at": [
+        452,
+        720
+      ],
+      "scale": 1.8,
+      "vars": {
+        "--box": "#d6d9de"
+      },
+      "flip": true
+    },
+    {
+      "use": "interstellar/structure/floating-crate.svg",
+      "at": [
+        690,
+        700
+      ],
+      "scale": 2,
+      "vars": {
+        "--box": "#e8c13a"
+      }
+    },
+    {
+      "use": "interstellar/structure/floating-crate.svg",
+      "at": [
+        262,
+        580
+      ],
+      "scale": 1.6,
+      "vars": {
+        "--box": "#9aa1a8"
+      },
+      "flip": true
+    },
+    {
+      "use": "interstellar/structure/floating-crate.svg",
+      "at": [
+        520,
+        506
+      ],
+      "scale": 1.7,
+      "vars": {
+        "--box": "#f6f6f4"
+      }
+    },
+    {
+      "use": "interstellar/nature/splash.svg",
+      "at": [
+        [
+          200,
+          432
+        ],
+        [
+          790,
+          432
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "interstellar/people/amelia.svg",
+      "count": 1,
+      "area": [
+        360,
+        660,
+        120,
+        40
+      ],
+      "scale": 0.68,
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "interstellar/people/doyle.svg",
+      "scale": 0.68,
+      "at": [
+        446,
+        690
+      ]
+    },
+    {
+      "use": "interstellar/people/cooper-suit.svg",
+      "scale": 0.68,
+      "at": [
+        612,
+        640
+      ]
+    },
+    {
+      "use": "interstellar/people/case.svg",
+      "count": 1,
+      "area": [
+        480,
+        640,
+        100,
+        40
+      ],
+      "scale": 0.68,
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "밀러 행성",
+        "en": "Miller's Planet",
+        "zh": "米勒星球"
+      },
+      "at": [
+        480,
+        420
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🌊",
+        "kind": "지명",
+        "title": {
+          "ko": "밀러 행성",
+          "en": "Miller's Planet",
+          "zh": "米勒星球"
+        },
+        "desc": {
+          "ko": "블랙홀 가르강튀아 바로 곁이라 시간이 아주 느리게 흐르는 행성이에요. 여기서의 1시간이 지구에선 7년이라, 잠깐 머문 사이 23년이 흘러 버렸어요.",
+          "en": "A planet so close to the black hole Gargantua that time crawls: one hour here is seven years on Earth. A short stop cost the crew 23 years.",
+          "zh": "离黑洞卡冈图雅极近、时间流逝极慢的行星。这里的1小时等于地球上的7年，短短停留就过去了23年。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "산 같은 물결",
+        "en": "Mountain waves",
+        "zh": "如山的巨浪"
+      },
+      "at": [
+        250,
+        200
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌊",
+        "kind": "지명",
+        "title": {
+          "ko": "산 같은 물결",
+          "en": "Mountain waves",
+          "zh": "如山的巨浪"
+        },
+        "desc": {
+          "ko": "산맥인 줄 알았던 것은 거대한 파도였어요. 블랙홀의 당기는 힘이 바다를 높이 끌어올려 행성을 천천히 돌아요.",
+          "en": "What looked like mountains were giant waves, raised by the black hole's pull and slowly circling the planet.",
+          "zh": "看似山脉的其实是巨浪，被黑洞的引力高高拉起，缓缓绕着行星移动。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "밀러 박사의 착륙선 잔해",
+        "en": "Miller's wrecked lander",
+        "zh": "米勒博士的着陆舱残骸"
+      },
+      "at": [
+        330,
+        740
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "📟",
+        "kind": "지명",
+        "title": {
+          "ko": "밀러 박사의 착륙선 잔해",
+          "en": "Miller's wrecked lander",
+          "zh": "米勒博士的着陆舱残骸"
+        },
+        "desc": {
+          "ko": "먼저 온 탐험가 밀러 박사의 착륙선이 물결에 부서져 반쯤 잠겨 있어요. 신호기는 \"좋은 소식\"을 보내는 줄 알았지만, 여기선 시간이 느려 그 신호는 사고 직후 몇 분 동안의 것이었어요.",
+          "en": "Dr. Miller's lander lies half sunk, smashed by a wave. Its beacon seemed to send good news — but time runs so slowly here that the signal was only minutes old, sent right after the accident.",
+          "zh": "先到的探险家米勒博士的着陆舱被巨浪击毁，半沉在水中。信标似乎在发送“好消息”，但这里时间极慢，那信号只是事故发生几分钟后的。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "1시간 = 지구의 7년",
+        "en": "1 hour = 7 Earth years",
+        "zh": "1小时 = 地球7年"
+      },
+      "at": [
+        700,
+        760
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "⏳",
+        "kind": "지명",
+        "title": {
+          "ko": "1시간 = 지구의 7년",
+          "en": "1 hour = 7 Earth years",
+          "zh": "1小时 = 地球7年"
+        },
+        "desc": {
+          "ko": "강한 중력 곁에서는 시간이 느리게 흘러요(시간 지연). 레인저 밖의 한 걸음 한 걸음이 지구의 가족에겐 몇 달씩이에요.",
+          "en": "Near strong gravity time runs slowly (time dilation). Every step outside the Ranger is months for the families on Earth.",
+          "zh": "在强引力附近时间流逝变慢（时间膨胀）。在“徘徊者号”外走的每一步，对地球上的家人来说都是好几个月。"
+        }
+      }
+    }
+  ]
+}

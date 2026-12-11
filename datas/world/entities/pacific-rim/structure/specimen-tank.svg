@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 26"><style>
+    @keyframes st-glow{0%,100%{opacity:0.6}50%{opacity:0.95}}
+    @keyframes st-float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-0.8px) rotate(3deg)}}
+    @keyframes st-bub{0%{opacity:0;transform:translateY(0)}20%{opacity:1}100%{opacity:0;transform:translateY(-9px)}}
+    .st-glow{animation:st-glow 2.6s ease-in-out infinite}
+    .st-float{transform-box:fill-box;transform-origin:center;animation:st-float 4s ease-in-out infinite}
+    .st-b1{animation:st-bub 3s ease-out infinite}
+    .st-b2{animation:st-bub 3s ease-out 1s infinite}
+    .st-b3{animation:st-bub 3s ease-out 2s infinite}
+  </style>
+  <!-- 카이주 표본 수조 (뉴트의 연구실): 둥근 유리 원통 안 파란 액체에 카이주 뇌 조각이 둥실 떠 있다. 분홍빛 주름에 연두 점,
+       아래서 기포가 보글보글 오른다. 쇠 받침과 뚜껑, 옆에 붙은 손글씨 라벨 -->
+  <ellipse cx="8" cy="25.6" rx="6" ry="0.4" fill="#2a3040" opacity="0.2"/>
+  <g stroke="#3e3a44" stroke-width="0.45" stroke-linejoin="round">
+    <rect x="1.6" y="21.6" width="12.8" height="4" rx="0.8" fill="#6c7682"/>
+    <rect x="2.4" y="3" width="11.2" height="18.8" rx="3" fill="#cfeef2" fill-opacity="0.5"/>
+    <rect x="1.6" y="1.2" width="12.8" height="2.4" rx="0.8" fill="#6c7682"/>
+  </g>
+  <rect x="2.8" y="5.4" width="10.4" height="16" rx="2.6" fill="#3fb8d8" class="st-glow"/>
+  <g class="st-float">
+    <path d="M4.6 13.4 Q4.4 9.8 8 9.6 Q11.6 9.8 11.4 13.2 Q11.2 16 8 16.2 Q4.8 16 4.6 13.4 Z" fill="#f2a0c0" stroke="#a8507a" stroke-width="0.35"/>
+    <path d="M6 11.6 Q7 10.8 8 11.8 Q9 10.8 10 11.6 M5.6 13.4 Q6.6 12.6 7.6 13.6 Q8.6 12.6 9.6 13.4 Q10.2 13 10.6 13.6 M6.4 15 Q7.6 14.2 8.6 15" stroke="#c0688e" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <circle cx="9.4" cy="14.6" r="0.35" fill="#9af06a"/><circle cx="6.4" cy="12.4" r="0.3" fill="#9af06a"/>
+  </g>
+  <circle cx="5" cy="19.6" r="0.4" fill="#e8fbff" class="st-b1"/>
+  <circle cx="10.6" cy="20" r="0.3" fill="#e8fbff" class="st-b2"/>
+  <circle cx="8" cy="20.2" r="0.35" fill="#e8fbff" class="st-b3"/>
+  <path d="M3.6 6 Q3.4 12 3.8 19" stroke="#ffffff" stroke-width="0.5" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <rect x="9.4" y="22.4" width="4" height="2.2" rx="0.3" fill="#fbf6e6" stroke="#3e3a44" stroke-width="0.2"/>
+  <path d="M10 23.2 L12.8 23.2 M10 23.9 L12 23.9" stroke="#3a6ab8" stroke-width="0.25" stroke-linecap="round"/>
+</svg>

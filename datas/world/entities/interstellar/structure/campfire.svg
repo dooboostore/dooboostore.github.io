@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 16"><style>
+    @keyframes fl{0%,100%{transform:scale(1,1);opacity:0.95}35%{transform:scale(0.9,1.12);opacity:0.8}70%{transform:scale(1.08,0.9);opacity:1}}
+    .fl{transform-box:fill-box;transform-origin:50% 100%;animation:fl 1.2s ease-in-out 0s infinite}.fl2{transform-box:fill-box;transform-origin:50% 100%;animation:fl 0.9s ease-in-out -0.4s infinite}
+    @keyframes gw{0%,100%{opacity:0.35}50%{opacity:0.7}}
+    .gw{animation:gw 2s ease-in-out 0s infinite}
+    @keyframes sp{0%{opacity:0;transform:translate(0px,0px)}30%{opacity:1}100%{opacity:0;transform:translate(1.4px,-6px)}}
+    .s1{transform-box:view-box;transform-origin:0 0;animation:sp 1.8s ease-out 0s infinite}.s2{transform-box:view-box;transform-origin:0 0;animation:sp 1.8s ease-out -0.9s infinite}
+  </style>
+  <!-- 모닥불: 둥글게 둘러놓은 사암 돌 테, 잿빛 바닥, 엇갈려 쌓은 장작, 은은하게 일렁이는 작은 불꽃과 날아오르는 불씨, 바닥에 번지는 따뜻한 빛 -->
+  <ellipse cx="11" cy="12" rx="10" ry="3.6" fill="#ffb060" class="gw"/>
+  <!-- 잿빛 바닥 -->
+  <ellipse cx="11" cy="11.6" rx="6.4" ry="2.4" fill="#8a8078" stroke="#5b4636" stroke-width="0.3"/>
+  <g fill="#b8aea4"><circle cx="8.4" cy="11.4" r="0.5"/><circle cx="13.6" cy="12" r="0.6"/><circle cx="11" cy="12.6" r="0.4"/></g>
+  <!-- 뒤쪽 돌 테 -->
+  <g stroke="#8a5040" stroke-width="0.35" stroke-linejoin="round"><ellipse cx="5" cy="10" rx="1.7" ry="1.2" fill="#d4a080"/><ellipse cx="8" cy="8.8" rx="1.6" ry="1.1" fill="#c8906e"/><ellipse cx="11.2" cy="8.5" rx="1.7" ry="1.1" fill="#d4a080"/><ellipse cx="14.4" cy="8.8" rx="1.6" ry="1.1" fill="#c8906e"/><ellipse cx="17.2" cy="10" rx="1.7" ry="1.2" fill="#d4a080"/></g>
+  <!-- 엇갈린 장작 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.6 12.4 L15 9.2 L15.6 10.4 L7.2 13.6 Z" fill="#8a5a3a"/>
+    <path d="M15.4 12.4 L7 9.2 L6.4 10.4 L14.8 13.6 Z" fill="#a06a42"/>
+    <path d="M10.4 13.4 L11.6 8.4 L12.6 8.6 L11.4 13.6 Z" fill="#7a4e32"/>
+  </g>
+  <g fill="#ffe0a0"><ellipse cx="7" cy="13" rx="0.45" ry="0.4"/><ellipse cx="15" cy="13" rx="0.45" ry="0.4"/></g>
+  <!-- 불꽃 -->
+  <path class="fl" d="M11 11.4 Q8 9.4 9.4 6.4 Q10 7.8 10.8 7.6 Q10.2 5 12 3 Q12.2 5.6 13.4 6.4 Q14.4 9.4 11 11.4 Z" fill="#ffa040"/>
+  <path class="fl2" d="M11 11 Q9.8 9.6 10.6 8 Q11 8.8 11.4 8.6 Q11.2 7 12 6.2 Q12.4 7.8 12.8 8.6 Q13 10.2 11 11 Z" fill="#ffe08a"/>
+  <!-- 불씨 -->
+  <circle cx="11.6" cy="4.4" r="0.35" fill="#ffd070" class="s1"/><circle cx="10.4" cy="5.2" r="0.3" fill="#ffb050" class="s2"/>
+  <!-- 앞쪽 돌 테 -->
+  <g stroke="#8a5040" stroke-width="0.35" stroke-linejoin="round"><ellipse cx="4.6" cy="12.6" rx="1.8" ry="1.3" fill="#e0b090"/><ellipse cx="7.6" cy="14" rx="1.8" ry="1.2" fill="#d4a080"/><ellipse cx="11" cy="14.5" rx="1.9" ry="1.2" fill="#e0b090"/><ellipse cx="14.4" cy="14" rx="1.8" ry="1.2" fill="#d4a080"/><ellipse cx="17.4" cy="12.6" rx="1.8" ry="1.3" fill="#e0b090"/></g>
+  <path d="M3.8 12 q0.8 -0.5 1.6 0 M10.2 13.9 q0.8 -0.5 1.6 0" stroke="#f8dcc4" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+</svg>

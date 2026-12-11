@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 30"><style>
+    @keyframes ot-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(0.5px)}}
+    @keyframes ot-glow{0%,100%{opacity:0.55}50%{opacity:1}}
+    @keyframes ot-neck{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-4deg)}}
+    @keyframes ot-wing{0%,100%{transform:scaleY(1)}50%{transform:scaleY(0.88)}}
+    .ot-bob{animation:ot-bob 3.4s ease-in-out infinite}
+    .ot-glow{animation:ot-glow 1.8s ease-in-out infinite}
+    .ot-neck{transform-box:view-box;transform-origin:28px 18px;animation:ot-neck 4s ease-in-out infinite}
+    .ot-wing{transform-box:fill-box;transform-origin:50% 100%;animation:ot-wing 3s ease-in-out infinite}
+  </style>
+  <!-- 오타치 (카테고리 4): 긴 목과 접힌 날개를 가진 용 같은 카이주. 청록·보라빛 비늘, 목 아래 연두빛으로 빛나는 산 주머니,
+       갈퀴 달린 꼬리 끝. 물 위로 목을 들고 주위를 둘러보는 호기심 많은 얼굴 (오른쪽을 향함) -->
+  <ellipse cx="24" cy="25" rx="20" ry="3" fill="#2a6a8a" opacity="0.25"/>
+  <g class="ot-bob">
+    <g stroke="#2a2440" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 갈퀴 꼬리 -->
+      <path d="M8 22.6 Q3.6 20 2.6 15.6 Q4.4 17 6 16.4 Q5.4 14.6 6.6 13.4 Q7.6 16.6 10.6 20 Z" fill="#4a6a8a"/>
+      <!-- 접힌 날개 -->
+      <g class="ot-wing"><path d="M12 16 Q13 8 20 6.4 Q19 10 21.4 12.6 Q22.6 9 26 8.6 Q24.4 12.4 24.6 16 Z" fill="#6a5a9a"/></g>
+      <!-- 몸통 -->
+      <path d="M8.4 24 Q9 15.6 18 14.6 Q26 14 30 18 Q32 20.6 32.6 24 Z" fill="#3f8a8a"/>
+    </g>
+    <path d="M14.4 15.6 Q16 10.6 19.6 8.6 M19.6 15 Q21.4 11.6 24.6 10" stroke="#4a3e78" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+    <!-- 비늘 무늬 -->
+    <g fill="none" stroke="#2e6e6e" stroke-width="0.4" stroke-linecap="round"><path d="M13 20 Q14 19 15 20 M17 19 Q18 18 19 19 M21 19.6 Q22 18.6 23 19.6 M15 22.2 Q16 21.2 17 22.2 M19.4 22 Q20.4 21 21.4 22"/></g>
+    <!-- 긴 목 + 머리 -->
+    <g class="ot-neck">
+      <g stroke="#2a2440" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M26.4 18.6 Q28 11 33 7.4 L36.2 9.6 Q32.4 12.6 31.4 19.6 Z" fill="#3f8a8a"/>
+        <!-- 산 주머니 (목 아래) -->
+        <path d="M31.2 13.4 Q33.6 13.2 33.8 15.6 Q33.2 17.6 31 17.4 Z" fill="#9af06a"/>
+        <!-- 머리 -->
+        <path d="M32 7.8 Q33.4 4.2 38 4.4 Q42.4 4.8 44 7.6 Q44.4 9.4 41.6 10.2 Q37.4 11.2 34.4 10.4 Q32 9.8 32 7.8 Z" fill="#4a9a96"/>
+        <!-- 뿔 볏 -->
+        <path d="M34.4 5.2 L33.2 2.2 L35.8 4.4 Z M36.8 4.6 L36.6 1.6 L38.4 4.4 Z" fill="#6a5a9a"/>
+      </g>
+      <path d="M31.6 14 Q33 14 33.2 15.6 Q32.8 16.8 31.6 16.8 Z" fill="#d8ff9a" class="ot-glow"/>
+      <path d="M30 12.4 L31.4 12.6 M29.6 14.4 L31 14.6 M29.6 16.4 L31 16.4" stroke="#2e6e6e" stroke-width="0.35" stroke-linecap="round"/>
+      <!-- 큰 눈 (호기심) -->
+      <circle cx="38.4" cy="7" r="1.2" fill="#1e2030" stroke="#2a2440" stroke-width="0.3"/>
+      <circle cx="38.4" cy="7" r="0.85" fill="#b8ff8a" class="ot-glow"/>
+      <circle cx="38.8" cy="6.6" r="0.3" fill="#fff"/>
+      <path d="M40 9.4 Q41.8 9.4 43.4 8.4" stroke="#2a2440" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+      <circle cx="42.8" cy="7" r="0.2" fill="#2a2440"/>
+    </g>
+  </g>
+  <path d="M0 24 Q4 22.8 8 24 Q12 25.2 16 24 Q20 22.8 24 24 Q28 25.2 32 24 Q36 22.8 40 24 Q44 25.2 48 24 L48 30 L0 30 Z" fill="#5fa8d0"/>
+  <path d="M6 25.4 Q10 24.4 14 25.4 M26 25.6 Q30 24.6 34 25.6 M40 25.4 Q43 24.6 46 25.4" stroke="#e8f8ff" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <path d="M2 27 Q5 26.2 8 27 M18 27 Q21 26.2 24 27" stroke="#9fd0ea" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+</svg>

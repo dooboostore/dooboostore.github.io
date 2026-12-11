@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 44">
+  <!-- 이매진 피스 타워 (비데이섬): 하얀 돌 우물 모양 받침에서 하늘로 빛기둥이 솟는다 (존 레논을 기리는 등불). 낮엔 희미하고 밤이면 밝게 하늘을 가른다 -->
+  <defs>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="0.6" stop-color="#e6f2ff" stop-opacity="0.5"/><stop offset="1" stop-color="#e6f2ff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <ellipse cx="8" cy="43.2" rx="7" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 빛기둥: 낮엔 옅게, 밤엔 진하게 -->
+  <path d="M5.8 36 L4.6 0 L11.4 0 L10.2 36 Z" fill="url(#beam)" style="opacity: calc(0.18 + var(--night, 0) * 0.82)"/>
+  <path d="M7.2 36 L7 0 L9 0 L8.8 36 Z" fill="#ffffff" style="opacity: calc(0.1 + var(--night, 0) * 0.8)"/>
+  <!-- 우물 받침 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <path d="M2 37.4 L2.4 42.4 Q8 44 13.6 42.4 L14 37.4 Z" fill="#f2f0ea"/>
+    <ellipse cx="8" cy="37.4" rx="6" ry="1.6" fill="#e1ddd4"/>
+    <ellipse cx="8" cy="37.4" rx="4" ry="1" fill="#b9d6ea"/>
+  </g>
+  <!-- 받침 둘레 글씨 자리 (점선) -->
+  <path d="M3 40.4 Q8 41.6 13 40.4" stroke="#9aa3ab" stroke-width="0.5" stroke-dasharray="0.8 0.7" fill="none"/>
+  <path d="M3 38.6 L3.3 41.8" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.8" stroke-linecap="round"/>
+</svg>

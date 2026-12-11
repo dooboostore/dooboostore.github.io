@@ -5,7 +5,7 @@
 //    그 서버는 CORS 를 열어 주지 않아 우리 CORS 프록시(Cloudflare Worker)를 거친다. 키 없음.
 import { SVGNS, Win } from './entity';
 
-const PROXY = 'https://sparkling-dew-b13c.visualkhh.workers.dev/?url=';
+export const PROXY = 'https://sparkling-dew-b13c.visualkhh.workers.dev/?url=';
 const CACHE_KEY = 'world.metro';
 const TTL = 15000; // 같은 노선을 15초 안에 다시 열면 받은 것 그대로
 

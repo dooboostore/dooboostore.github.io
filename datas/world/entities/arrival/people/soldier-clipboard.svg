@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes arvsc_sway{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.13px)}}
+    .arvsc-sway{transform-box:view-box;transform-origin:0 0;animation:arvsc_sway 3.8s ease-in-out infinite}
+    @keyframes arvsc_tail{0%,100%{transform:translate(11.6px,6px) rotate(-6deg) translate(-11.6px,-6px)}50%{transform:translate(11.6px,6px) rotate(6deg) translate(-11.6px,-6px)}}
+    .arvsc-tail{transform-box:view-box;transform-origin:0 0;animation:arvsc_tail 1.9s ease-in-out infinite}
+    @keyframes arvsc_blink{0%,90%,100%{transform:translate(8px,7.7px) scale(1,1) translate(-8px,-7.7px)}94%{transform:translate(8px,7.7px) scale(1,0.1) translate(-8px,-7.7px)}}
+    .arvsc-blink{transform-box:view-box;transform-origin:0 0;animation:arvsc_blink 4.7s linear 1s infinite}
+    @keyframes arvsc_pen{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0.3px,0.1px)}}
+    .arvsc-pen{transform-box:view-box;transform-origin:0 0;animation:arvsc_pen 1.2s ease-in-out infinite}
+  </style>
+  <!-- 기지 통신병 (미 육군, 여성): 짙은 갈색 피부, 전투모 뒤로 묶은 검은 포니테일, 소매를 걷은 OCP 상의 안 갈색 티셔츠,
+       헤드셋 한쪽을 목에 걸고 클립보드에 체크 표시를 하는 중 -->
+  <ellipse cx="8" cy="23.4" rx="4.3" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.9 16.9 L5.7 21.8 Q6.6 22.1 7.6 21.8 L7.7 16.9 Z" fill="#b8ad8a"/><path d="M10.1 16.9 L10.3 21.8 Q9.4 22.1 8.4 21.8 L8.3 16.9 Z" fill="#b8ad8a"/>
+    <path d="M5.4 21.4 L5.2 23 Q5.2 23.4 6 23.4 L7.8 23.4 Q8 22.6 7.7 21.4 Z" fill="#a07a52"/><path d="M10.6 21.4 L10.8 23 Q10.8 23.4 10 23.4 L8.2 23.4 Q8 22.6 8.3 21.4 Z" fill="#a07a52"/>
+  </g>
+  <g fill="#8d9b6e" opacity="0.6"><ellipse cx="6.4" cy="18.6" rx="0.45" ry="0.6"/><ellipse cx="9.7" cy="20" rx="0.5" ry="0.5"/></g>
+  <g class="arvsc-sway">
+    <!-- 포니테일 (전투모 뒤로) -->
+    <g class="arvsc-tail"><path d="M11.4 5.6 Q13.6 6.4 13.2 9.6 Q12.6 10.4 12 9.8 Q12.6 7.6 11 6.6 Z" fill="#2a2421" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/></g>
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.9 11.7 Q8 10.8 11.1 11.7 Q11.6 14.5 11.3 17.4 Q8 18.1 4.7 17.4 Q4.4 14.5 4.9 11.7 Z" fill="#b8ad8a"/>
+      <path d="M6.5 11.3 L9.5 11.3 L8 13.4 Z" fill="#8a6a4e"/>
+    </g>
+    <g opacity="0.6"><ellipse cx="6" cy="14.2" rx="0.7" ry="0.45" fill="#8d9b6e"/><ellipse cx="10.2" cy="16" rx="0.6" ry="0.5" fill="#9a8662"/><ellipse cx="9.8" cy="12.9" rx="0.5" ry="0.35" fill="#8d9b6e"/></g>
+    <path d="M8 13.4 L8 17.9" stroke="#8a7d5e" stroke-width="0.25"/>
+    <!-- 목에 건 헤드셋 -->
+    <path d="M6.4 11.2 Q8 12.6 9.6 11.2" stroke="#3f4440" stroke-width="0.35" fill="none"/>
+    <circle cx="6.3" cy="11.4" r="0.45" fill="#3f4440"/><circle cx="9.7" cy="11.4" r="0.45" fill="#3f4440"/>
+    <!-- 왼팔(맨팔): 클립보드를 받쳐 든다 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.9 11.9 Q3.9 12.6 3.9 13.8 L5.1 13.9 Q5.2 13 5.6 12.6 Z" fill="#b8ad8a"/>
+      <path d="M3.9 13.7 L5.1 13.8 Q6 14.8 6.8 15.3 L6.3 16.1 Q4.6 15.4 4 14.6 Z" fill="#7a4e36"/>
+    </g>
+    <g transform="rotate(-6 7.6 15.4)">
+      <rect x="5.9" y="13.5" width="3.4" height="4" rx="0.3" fill="#a5784a" stroke="#5b4636" stroke-width="0.3"/>
+      <rect x="6.2" y="13.9" width="2.8" height="3.4" fill="#fbf7ee"/>
+      <rect x="7.1" y="13.3" width="1" height="0.5" rx="0.15" fill="#9aa1aa" stroke="#5b4636" stroke-width="0.12"/>
+      <path d="M6.5 14.6 l0.25 0.25 l0.45 -0.45 M6.5 15.5 l0.25 0.25 l0.45 -0.45 M7.5 14.6 h1.2 M7.5 15.5 h1.2 M6.5 16.4 h2.2" stroke="#4f6fa0" stroke-width="0.15" fill="none" stroke-linecap="round"/>
+    </g>
+    <circle cx="6.5" cy="15.8" r="0.58" fill="#7a4e36" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 오른팔: 펜으로 체크 -->
+    <g class="arvsc-pen">
+      <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M11.1 11.9 Q12.1 12.6 12.1 13.8 L10.9 13.9 Q10.8 13 10.4 12.6 Z" fill="#b8ad8a"/>
+        <path d="M12.1 13.7 L10.9 13.8 Q10.2 14.8 9.4 15.4 L9.9 16.1 Q11.4 15.3 12 14.6 Z" fill="#7a4e36"/>
+      </g>
+      <path d="M9.2 15.4 L8.3 16.4" stroke="#2f3a56" stroke-width="0.3" stroke-linecap="round"/>
+      <circle cx="9.5" cy="15.6" r="0.58" fill="#7a4e36" stroke="#5b4636" stroke-width="0.32"/>
+    </g>
+    <rect x="7.2" y="10.1" width="1.6" height="1.3" rx="0.5" fill="#7a4e36" stroke="#5b4636" stroke-width="0.35"/>
+    <!-- 얼굴 · 전투모 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <circle cx="8" cy="6.6" r="4.4" fill="#7a4e36"/>
+      <path d="M3.7 6.4 Q3.6 5 4.1 4.6 L4.8 5.2 L4.7 7.2 Z M12.3 6.4 Q12.4 5 11.9 4.6 L11.2 5.2 L11.3 7.2 Z" fill="#2a2421"/>
+      <path d="M3.9 5.2 Q4 2 8 1.8 Q12 2 12.1 5.2 Q8 4.5 3.9 5.2 Z" fill="#b8ad8a"/>
+      <path d="M3.6 5.3 Q8 4.4 12.4 5.3 Q12.6 6.1 12 6.1 Q8 5.3 4 6.1 Q3.4 6.1 3.6 5.3 Z" fill="#a59a78"/>
+    </g>
+    <g opacity="0.65"><ellipse cx="6.2" cy="3.4" rx="0.8" ry="0.45" fill="#8d9b6e"/><ellipse cx="9.8" cy="3.2" rx="0.7" ry="0.4" fill="#9a8662"/></g>
+    <g class="arvsc-blink"><ellipse cx="6.4" cy="7.7" rx="0.46" ry="0.62" fill="#1e1816"/><ellipse cx="9.6" cy="7.7" rx="0.46" ry="0.62" fill="#1e1816"/><circle cx="6.55" cy="7.5" r="0.17" fill="#fff"/><circle cx="9.75" cy="7.5" r="0.17" fill="#fff"/></g>
+    <path d="M5.6 6.6 Q6.4 6.3 7.1 6.6 M8.9 6.6 Q9.6 6.3 10.4 6.6" stroke="#2a2421" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+    <path d="M5.9 7.1 L5.6 6.95 M10.1 7.1 L10.4 6.95" stroke="#1e1816" stroke-width="0.2" stroke-linecap="round"/>
+    <ellipse cx="5.2" cy="8.8" rx="0.7" ry="0.38" fill="#ff8f8f" opacity="0.3"/><ellipse cx="10.8" cy="8.8" rx="0.7" ry="0.38" fill="#ff8f8f" opacity="0.3"/>
+    <path d="M7.3 9.3 Q8 9.75 8.7 9.3" stroke="#4a2a20" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

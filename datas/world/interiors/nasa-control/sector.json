@@ -1,0 +1,209 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "martian/structure/big-screen.svg",
+      "at": [
+        [
+          480,
+          172
+        ]
+      ],
+      "scale": 6.6
+    },
+    {
+      "use": "martian/structure/control-desk.svg",
+      "at": [
+        [
+          250,
+          292
+        ],
+        [
+          710,
+          292
+        ]
+      ],
+      "scale": 6.4
+    },
+    {
+      "use": "martian/structure/control-desk.svg",
+      "at": [
+        [
+          300,
+          412
+        ],
+        [
+          660,
+          412
+        ]
+      ],
+      "scale": 6.8,
+      "flip": true
+    },
+    {
+      "use": "martian/structure/control-desk.svg",
+      "at": [
+        [
+          480,
+          540
+        ]
+      ],
+      "scale": 7.2
+    },
+    {
+      "use": "martian/people/sanders.svg",
+      "count": 1,
+      "area": [
+        400,
+        215,
+        160,
+        60
+      ],
+      "scale": 2.4,
+      "behavior": {
+        "type": "wander",
+        "speed": 6,
+        "pause": [
+          4,
+          9
+        ]
+      }
+    },
+    {
+      "use": "martian/people/kapoor.svg",
+      "count": 1,
+      "area": [
+        30,
+        300,
+        100,
+        220
+      ],
+      "scale": 2.4,
+      "behavior": {
+        "type": "wander",
+        "speed": 7,
+        "pause": [
+          3,
+          8
+        ]
+      }
+    },
+    {
+      "use": "martian/people/henderson.svg",
+      "count": 1,
+      "area": [
+        830,
+        300,
+        100,
+        220
+      ],
+      "scale": 2.4,
+      "behavior": {
+        "type": "wander",
+        "speed": 7,
+        "pause": [
+          3,
+          8
+        ]
+      }
+    },
+    {
+      "use": "martian/people/purnell.svg",
+      "count": 1,
+      "area": [
+        440,
+        330,
+        80,
+        70
+      ],
+      "scale": 2.4,
+      "behavior": {
+        "type": "wander",
+        "speed": 10,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "martian/people/montrose.svg",
+      "count": 1,
+      "area": [
+        60,
+        460,
+        270,
+        100
+      ],
+      "scale": 2.4,
+      "behavior": {
+        "type": "wander",
+        "speed": 9,
+        "pause": [
+          2,
+          5
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "큰 화면",
+        "en": "Big screen",
+        "zh": "大屏幕"
+      },
+      "at": [
+        260,
+        150
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🗺️",
+        "kind": "지명",
+        "title": {
+          "ko": "큰 화면",
+          "en": "Big screen",
+          "zh": "大屏幕"
+        },
+        "desc": {
+          "ko": "화성 지도 위에 마크의 로버가 가는 길과, 그를 데리러 돌아가는 헤르메스호의 궤도가 떠 있어요.",
+          "en": "A map of Mars showing Mark's rover route, beside the Hermes' orbit as it turns back for him.",
+          "zh": "在火星地图上显示马克火星车的路线，旁边是掉头去接他的赫尔墨斯号轨道。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "관제 책상",
+        "en": "Control desks",
+        "zh": "控制台"
+      },
+      "at": [
+        250,
+        180
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🖥️",
+        "kind": "지명",
+        "title": {
+          "ko": "관제 책상",
+          "en": "Control desks",
+          "zh": "控制台"
+        },
+        "desc": {
+          "ko": "밤낮없이 화성과 헤르메스호를 지켜보는 책상들이에요. 온 세상이 숨죽이고 이 방의 소식을 기다려요.",
+          "en": "Desks that watch Mars and the Hermes day and night, while the whole world waits for news from this room.",
+          "zh": "日夜监视火星和赫尔墨斯号的控制台，全世界都屏息等待这个房间传出的消息。"
+        }
+      }
+    }
+  ]
+}

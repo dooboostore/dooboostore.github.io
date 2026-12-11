@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 12"><style>
+    @keyframes fl{0%,100%{opacity:0.9;transform:translate(0px,0px) scale(1,1)}50%{opacity:0.55;transform:translate(0.3px,0px) scale(0.85,1)}}
+    .fl{transform-box:fill-box;transform-origin:100% 50%;animation:fl 0.5s ease-in-out 0s infinite}
+  </style>
+  <!-- 레인저 (옆모습, 오른쪽을 향함): 행성에 오르내리는 날렵한 우주 비행기. 하얀 윗몸과 까만 열 차폐 타일 아랫배, 길쭉한 조종석 창, 작은 꼬리 날개, 뒤 엔진의 따뜻한 불꽃 -->
+  <ellipse cx="14" cy="11.4" rx="10" ry="0.5" fill="#3b5a2e" opacity="0.18"/>
+  <path d="M1.2 6.2 L-0.8 5.4 Q-1.4 6.6 -0.8 7.6 L1.2 7" fill="#ffb04a" class="fl"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 꼬리 날개 -->
+    <path d="M3 5 L2 1.8 Q2.4 1.4 3 1.8 L6.4 5 Z" fill="#eceae4"/>
+    <!-- 몸체: 앞이 뾰족한 쐐기 -->
+    <path d="M1.4 4.8 Q8 3.2 17 3.8 Q23 4.4 27 7 Q23 8.8 16 9 L1.6 8.6 Q0.8 6.8 1.4 4.8 Z" fill="#f6f5f1"/>
+    <!-- 까만 아랫배 -->
+    <path d="M1.6 7.4 L16 7.8 Q22.6 7.8 27 7 Q23 8.8 16 9 L1.6 8.6 Z" fill="#2c2f35"/>
+    <!-- 조종석 창 -->
+    <path d="M17.2 4.4 Q21 4.6 23.6 5.8 L21.6 6.2 Q19 5.6 17 5.6 Z" fill="#2f3a48"/>
+    <!-- 엔진 구멍 -->
+    <rect x="0.6" y="5.4" width="1.4" height="2.6" rx="0.4" fill="#6a7078"/>
+  </g>
+  <path d="M17.6 4.8 Q19.6 4.9 21 5.3" stroke="#9fd8f0" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <path d="M5 5.6 h9" stroke="#c9cdd2" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M7 6.6 h3 M11 6.6 h1.6" stroke="#3d6cb4" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M3.6 9.1 v1.6 M14 9 v1.6 M18 8.9 v1.6" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M3 10.7 h1.4 M13.3 10.7 h1.4 M17.3 10.7 h1.4" stroke="#5b4636" stroke-width="0.45" stroke-linecap="round"/>
+</svg>

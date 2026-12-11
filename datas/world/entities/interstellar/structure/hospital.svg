@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 34"><style>
+    @keyframes gl{0%,100%{opacity:1}50%{opacity:0.7}}
+    .gl{animation:gl 4s ease-in-out 0s infinite}
+  </style>
+  <!-- 쿠퍼 스테이션 병원: 연한 하늘빛 2층 건물, 지붕의 하얀 원과 초록 십자, 큰 유리 현관과 창가 화분. 늙은 머피가 가족들에 둘러싸여 쿠퍼를 기다린 곳 -->
+  <ellipse cx="24" cy="33.2" rx="23" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="2" y="10" width="44" height="22.8" rx="1" fill="#dcecf2"/>
+    <path d="M1 10.6 L47 10.6 L45 7.6 L3 7.6 Z" fill="#9ab8c8"/>
+    <rect x="18" y="20" width="12" height="12.8" rx="0.6" fill="#bfe2ee"/>
+    <circle cx="24" cy="4.6" r="3.6" fill="#ffffff"/>
+  </g>
+  <path d="M24 2.6 V6.6 M22 4.6 H26" stroke="#4fa36a" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M24 20 V32.8" stroke="#5b4636" stroke-width="0.4"/>
+  <g stroke="#5b4636" stroke-width="0.4" class="gl"><rect x="4.6" y="13" width="5" height="4" rx="0.4" fill="#ffe7a8"/><rect x="11.6" y="13" width="5" height="4" rx="0.4" fill="#ffe7a8"/><rect x="31.4" y="13" width="5" height="4" rx="0.4" fill="#ffe7a8"/><rect x="38.4" y="13" width="5" height="4" rx="0.4" fill="#ffe7a8"/>
+  <rect x="4.6" y="22" width="5" height="4" rx="0.4" fill="#ffe7a8"/><rect x="11.6" y="22" width="5" height="4" rx="0.4" fill="#ffe7a8"/><rect x="31.4" y="22" width="5" height="4" rx="0.4" fill="#ffe7a8"/><rect x="38.4" y="22" width="5" height="4" rx="0.4" fill="#ffe7a8"/></g>
+  <rect x="19.6" y="15.2" width="8.8" height="2.6" rx="0.4" fill="#ffffff" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M21 16.5 h6" stroke="#4fa36a" stroke-width="0.5"/>
+  <g fill="#7cc46a" stroke="#5b4636" stroke-width="0.25"><circle cx="7.1" cy="26.6" r="0.9"/><circle cx="14.1" cy="26.6" r="0.9"/><circle cx="33.9" cy="26.6" r="0.9"/><circle cx="40.9" cy="26.6" r="0.9"/></g>
+  <path d="M19 22 Q21 21 22 23" stroke="#ffffff" stroke-width="0.4" opacity="0.7" fill="none"/>
+</svg>

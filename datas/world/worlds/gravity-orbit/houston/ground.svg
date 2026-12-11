@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720">
+  <!-- 휴스턴 존슨 우주센터 — 넓은 잔디밭 캠퍼스. 가운데 비행 관제센터 앞 광장, 동서로 난 큰길과 남북 길, 주차장,
+       남서쪽 분수 연못, 남동쪽 로켓 공원(새턴 V 쉼터 아래 콘크리트 마당), 북서쪽 나무 울타리를 두른 롱혼 목장, 산책길 -->
+  <defs>
+    <pattern id="grass" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="6" fill="#c9ecac" opacity="0.5"/>
+      <path d="M3 8 l1.2 -2.4 l1.2 2.4 M11 17 l1 -2 l1 2 M17 5 l0.9 -1.8 l0.9 1.8" stroke="#86c069" stroke-width="0.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="8" cy="13" r="0.7" fill="#fff8d6"/><circle cx="19.5" cy="11" r="0.6" fill="#ffc4d6"/>
+    </pattern>
+    <pattern id="pasture" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M5 10 l1.4 -3 l1.4 3 M18 24 l1.2 -2.6 l1.2 2.6 M22 8 l1 -2 l1 2" stroke="#9fc46a" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="12" cy="18" r="1" fill="#f6e27a"/>
+    </pattern>
+    <pattern id="pave" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="18" height="18" fill="#ece4d4"/><path d="M0 9 H18 M9 0 V9 M0 18 H18 M4 9 V18 M13 9 V18" stroke="#d9cfbb" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="760" fill="#b3de92"/>
+  <rect x="-20" y="-20" width="1000" height="760" fill="url(#grass)"/>
+  <!-- 롱혼 목장 (나무 울타리) -->
+  <rect x="30" y="30" width="300" height="270" rx="26" fill="#cfe59a"/>
+  <rect x="30" y="30" width="300" height="270" rx="26" fill="url(#pasture)"/>
+  <rect x="30" y="30" width="300" height="270" rx="26" fill="none" stroke="#a07850" stroke-width="3"/>
+  <rect x="30" y="30" width="300" height="270" rx="26" fill="none" stroke="#c89a6a" stroke-width="1.4" stroke-dasharray="2 14" transform="translate(0 -4)"/>
+  <g fill="#8a6440"><rect x="38" y="24" width="4" height="8" rx="1"/><rect x="38" y="294" width="4" height="8" rx="1"/><rect x="60" y="24" width="4" height="8" rx="1"/><rect x="60" y="294" width="4" height="8" rx="1"/><rect x="82" y="24" width="4" height="8" rx="1"/><rect x="82" y="294" width="4" height="8" rx="1"/><rect x="104" y="24" width="4" height="8" rx="1"/><rect x="104" y="294" width="4" height="8" rx="1"/><rect x="126" y="24" width="4" height="8" rx="1"/><rect x="126" y="294" width="4" height="8" rx="1"/><rect x="148" y="24" width="4" height="8" rx="1"/><rect x="148" y="294" width="4" height="8" rx="1"/><rect x="170" y="24" width="4" height="8" rx="1"/><rect x="170" y="294" width="4" height="8" rx="1"/><rect x="192" y="24" width="4" height="8" rx="1"/><rect x="192" y="294" width="4" height="8" rx="1"/><rect x="214" y="24" width="4" height="8" rx="1"/><rect x="214" y="294" width="4" height="8" rx="1"/><rect x="236" y="24" width="4" height="8" rx="1"/><rect x="236" y="294" width="4" height="8" rx="1"/><rect x="258" y="24" width="4" height="8" rx="1"/><rect x="258" y="294" width="4" height="8" rx="1"/><rect x="280" y="24" width="4" height="8" rx="1"/><rect x="280" y="294" width="4" height="8" rx="1"/><rect x="302" y="24" width="4" height="8" rx="1"/><rect x="302" y="294" width="4" height="8" rx="1"/><rect x="324" y="24" width="4" height="8" rx="1"/><rect x="324" y="294" width="4" height="8" rx="1"/><rect x="28" y="46" width="4" height="8" rx="1"/><rect x="328" y="46" width="4" height="8" rx="1"/><rect x="28" y="68" width="4" height="8" rx="1"/><rect x="328" y="68" width="4" height="8" rx="1"/><rect x="28" y="90" width="4" height="8" rx="1"/><rect x="328" y="90" width="4" height="8" rx="1"/><rect x="28" y="112" width="4" height="8" rx="1"/><rect x="328" y="112" width="4" height="8" rx="1"/><rect x="28" y="134" width="4" height="8" rx="1"/><rect x="328" y="134" width="4" height="8" rx="1"/><rect x="28" y="156" width="4" height="8" rx="1"/><rect x="328" y="156" width="4" height="8" rx="1"/><rect x="28" y="178" width="4" height="8" rx="1"/><rect x="328" y="178" width="4" height="8" rx="1"/><rect x="28" y="200" width="4" height="8" rx="1"/><rect x="328" y="200" width="4" height="8" rx="1"/><rect x="28" y="222" width="4" height="8" rx="1"/><rect x="328" y="222" width="4" height="8" rx="1"/><rect x="28" y="244" width="4" height="8" rx="1"/><rect x="328" y="244" width="4" height="8" rx="1"/><rect x="28" y="266" width="4" height="8" rx="1"/><rect x="328" y="266" width="4" height="8" rx="1"/><rect x="28" y="288" width="4" height="8" rx="1"/><rect x="328" y="288" width="4" height="8" rx="1"/></g>
+  <!-- 길 (큰길·남북 길·주차장 진입로) -->
+  <path d="M-20 392 H980" fill="none" stroke="#9aa1ab" stroke-width="30" stroke-linecap="round" data-zone="road"/>
+  <path d="M300 300 V740" fill="none" stroke="#9aa1ab" stroke-width="30" stroke-linecap="round" data-zone="road"/>
+  <path d="M700 -20 V740" fill="none" stroke="#9aa1ab" stroke-width="30" stroke-linecap="round" data-zone="road"/>
+  <path d="M300 300 Q300 260 340 250 H360" fill="none" stroke="#9aa1ab" stroke-width="30" stroke-linecap="round" data-zone="road"/>
+  <path d="M-20 392 H980" fill="none" stroke="#b9bfc7" stroke-width="24" stroke-linecap="round"/>
+  <path d="M300 300 V740" fill="none" stroke="#b9bfc7" stroke-width="24" stroke-linecap="round"/>
+  <path d="M700 -20 V740" fill="none" stroke="#b9bfc7" stroke-width="24" stroke-linecap="round"/>
+  <path d="M300 300 Q300 260 340 250 H360" fill="none" stroke="#b9bfc7" stroke-width="24" stroke-linecap="round"/>
+  <path d="M-20 392 H980 M300 410 V740 M700 -20 V374 M700 410 V740" fill="none" stroke="#fff6c4" stroke-width="2" stroke-dasharray="14 12"/>
+  <!-- 주차장 -->
+  <rect x="420" y="440" width="230" height="96" rx="10" fill="#b9bfc7" stroke="#9aa1ab" stroke-width="3" data-zone="road"/>
+  <path d="M440 446 V478 M440 498 V530 M466 446 V478 M466 498 V530 M492 446 V478 M492 498 V530 M518 446 V478 M518 498 V530 M544 446 V478 M544 498 V530 M570 446 V478 M570 498 V530 M596 446 V478 M596 498 V530 M622 446 V478 M622 498 V530 M648 446 V478 M648 498 V530" stroke="#ffffff" stroke-width="2"/>
+  <!-- 관제센터 앞 광장 -->
+  <rect x="360" y="190" width="300" height="170" rx="22" fill="url(#pave)" stroke="#d9cfbb" stroke-width="3"/>
+  <circle cx="510" cy="300" r="30" fill="#a8dcef" stroke="#ffffff" stroke-width="4" data-zone="water"/>
+  <circle cx="510" cy="300" r="10" fill="#e9edf1" stroke="#c9cfd6" stroke-width="2"/>
+  <!-- 분수 연못 -->
+  <path d="M282.0 575.0C284.1 580.8 285.1 587.7 283.1 593.5C281.1 599.3 275.9 605.1 270.2 609.7C264.5 614.3 256.2 617.8 249.0 620.9C241.9 624.0 234.3 626.2 227.3 628.5C220.3 630.9 213.9 633.1 207.2 635.0C200.4 636.9 193.6 638.8 186.6 639.9C179.6 640.9 172.2 641.3 165.0 641.4C157.8 641.5 150.7 640.8 143.2 640.4C135.7 639.9 128.4 639.6 120.1 639.0C111.7 638.3 102.3 638.3 93.3 636.6C84.3 635.0 73.6 632.9 66.0 629.1C58.4 625.3 51.1 619.6 47.7 613.7C44.2 607.8 44.0 600.2 45.4 593.7C46.7 587.3 51.9 580.6 55.8 575.0C59.8 569.4 65.2 564.7 69.0 560.0C72.8 555.2 75.6 551.1 78.8 546.6C82.0 542.1 84.2 537.3 88.0 532.9C91.8 528.6 96.3 524.2 101.7 520.6C107.1 517.1 113.8 514.2 120.5 511.6C127.1 509.1 134.4 507.2 141.8 505.3C149.2 503.4 156.9 501.5 165.0 500.4C173.1 499.2 182.1 498.0 190.5 498.5C198.9 499.0 208.0 500.6 215.3 503.4C222.6 506.2 229.1 511.0 234.2 515.5C239.4 520.0 242.5 525.7 246.3 530.6C250.1 535.4 252.9 540.0 256.9 544.7C260.8 549.4 266.0 553.5 270.2 558.6C274.4 563.6 279.8 569.2 282.0 575.0Z" fill="#f2e6c8"/>
+  <path d="M267.9 575.0C269.8 579.9 270.6 585.6 268.9 590.5C267.2 595.3 262.5 600.2 257.5 604.1C252.5 607.9 245.2 610.8 238.9 613.5C232.6 616.1 225.9 617.9 219.8 619.9C213.7 621.8 208.1 623.7 202.1 625.3C196.1 626.8 190.2 628.4 184.0 629.3C177.8 630.2 171.4 630.6 165.0 630.7C158.6 630.7 152.4 630.1 145.8 629.8C139.3 629.4 132.8 629.1 125.5 628.6C118.1 628.1 109.8 628.0 101.9 626.6C94.0 625.2 84.6 623.5 77.9 620.3C71.2 617.1 64.8 612.4 61.8 607.4C58.8 602.5 58.6 596.1 59.8 590.7C61.0 585.3 65.5 579.7 69.0 575.0C72.4 570.3 77.2 566.4 80.5 562.4C83.9 558.4 86.4 554.9 89.2 551.2C92.0 547.4 93.9 543.4 97.3 539.8C100.7 536.1 104.6 532.4 109.3 529.5C114.1 526.5 120.0 524.1 125.8 521.9C131.7 519.8 138.1 518.2 144.6 516.6C151.1 515.1 157.9 513.4 165.0 512.5C172.1 511.5 180.0 510.5 187.4 510.9C194.8 511.3 202.9 512.6 209.3 515.0C215.7 517.4 221.4 521.4 225.9 525.2C230.5 528.9 233.2 533.7 236.5 537.8C239.8 541.9 242.3 545.7 245.8 549.6C249.3 553.5 253.8 557.0 257.5 561.2C261.2 565.5 266.0 570.1 267.9 575.0Z" fill="#7cc4e4" stroke="#ffffff" stroke-opacity="0.8" stroke-width="4" data-zone="water"/>
+  <path d="M267.9 575.0C269.8 579.9 270.6 585.6 268.9 590.5C267.2 595.3 262.5 600.2 257.5 604.1C252.5 607.9 245.2 610.8 238.9 613.5C232.6 616.1 225.9 617.9 219.8 619.9C213.7 621.8 208.1 623.7 202.1 625.3C196.1 626.8 190.2 628.4 184.0 629.3C177.8 630.2 171.4 630.6 165.0 630.7C158.6 630.7 152.4 630.1 145.8 629.8C139.3 629.4 132.8 629.1 125.5 628.6C118.1 628.1 109.8 628.0 101.9 626.6C94.0 625.2 84.6 623.5 77.9 620.3C71.2 617.1 64.8 612.4 61.8 607.4C58.8 602.5 58.6 596.1 59.8 590.7C61.0 585.3 65.5 579.7 69.0 575.0C72.4 570.3 77.2 566.4 80.5 562.4C83.9 558.4 86.4 554.9 89.2 551.2C92.0 547.4 93.9 543.4 97.3 539.8C100.7 536.1 104.6 532.4 109.3 529.5C114.1 526.5 120.0 524.1 125.8 521.9C131.7 519.8 138.1 518.2 144.6 516.6C151.1 515.1 157.9 513.4 165.0 512.5C172.1 511.5 180.0 510.5 187.4 510.9C194.8 511.3 202.9 512.6 209.3 515.0C215.7 517.4 221.4 521.4 225.9 525.2C230.5 528.9 233.2 533.7 236.5 537.8C239.8 541.9 242.3 545.7 245.8 549.6C249.3 553.5 253.8 557.0 257.5 561.2C261.2 565.5 266.0 570.1 267.9 575.0Z" fill="url(#ripple)"/>
+  <circle cx="165" cy="575" r="12" fill="#bfe6ff" opacity="0.8"/><circle cx="165" cy="575" r="5" fill="#ffffff" opacity="0.9"/>
+  <!-- 로켓 공원 콘크리트 마당 -->
+  <rect x="740" y="560" width="210" height="120" rx="16" fill="url(#pave)" stroke="#d9cfbb" stroke-width="3"/>
+  <!-- 산책길 -->
+  <path d="M120 470 C200 430 260 420 300 420" fill="none" stroke="#efe2c2" stroke-width="12" stroke-linecap="round"/>
+  <path d="M330 640 C420 600 560 640 700 610" fill="none" stroke="#efe2c2" stroke-width="12" stroke-linecap="round"/>
+  <path d="M720 470 C780 500 830 520 860 560" fill="none" stroke="#efe2c2" stroke-width="12" stroke-linecap="round"/>
+  <path d="M720 200 C800 180 880 210 940 170" fill="none" stroke="#efe2c2" stroke-width="12" stroke-linecap="round"/>
+</svg>

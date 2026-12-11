@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 11"><style>
+    @keyframes arvsb_sway{0%,100%{transform:translate(8px,10px) rotate(-2deg) translate(-8px,-10px)}50%{transform:translate(8px,10px) rotate(2deg) translate(-8px,-10px)}}
+    .arvsb-sway{transform-box:view-box;transform-origin:0 0;animation:arvsb_sway 4.4s ease-in-out infinite}
+  </style>
+  <!-- 세이지브러시: 몬태나 초원의 은빛 쑥 덤불. 가늘게 갈라진 은녹색 잎 무더기와 비틀린 회갈색 줄기, 끝마다 노란 꽃눈 -->
+  <ellipse cx="8" cy="10.5" rx="6.4" ry="0.5" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#7a6a56" stroke-width="0.45" stroke-linecap="round" fill="none"><path d="M8 10.4 L7.4 7.6 M8 10.4 L9.6 7.8 M7 10.4 L5 8.4 M9 10.4 L11.4 8.6"/></g>
+  <g class="arvsb-sway">
+    <path d="M1.6 8.6 Q1.2 6 3.4 5.6 Q3.8 3.4 6.2 3.6 Q7.6 1.8 9.6 3.2 Q12 2.8 12.6 5 Q14.8 5.6 14.4 8.2 Q12 9.4 8 9.2 Q4 9.4 1.6 8.6 Z" fill="#a9bba0" stroke="#7d9076" stroke-width="0.4" stroke-linejoin="round"/>
+    <g stroke="#c8d6c0" stroke-width="0.35" stroke-linecap="round"><path d="M3.4 6.4 l0.6 -1 M5.6 5 l0.4 -1.1 M8 4.2 l0.1 -1.2 M10.4 4.4 l-0.3 -1.1 M12.4 6 l-0.6 -1 M4.6 7.8 l0.6 -0.8 M7.4 7 l0.2 -1 M10.6 7.2 l-0.4 -1"/></g>
+    <g fill="#e8d36a"><circle cx="4.2" cy="5.2" r="0.35"/><circle cx="8.2" cy="2.8" r="0.35"/><circle cx="12.2" cy="4.8" r="0.35"/><circle cx="6.4" cy="3.6" r="0.3"/></g>
+  </g>
+</svg>

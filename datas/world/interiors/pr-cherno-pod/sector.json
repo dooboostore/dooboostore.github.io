@@ -1,0 +1,72 @@
+{
+ "local": {
+  "size": [
+   960,
+   600
+  ],
+  "ground": "ground.svg"
+ },
+ "placements": [
+  {
+   "use": "pacific-rim/structure/drift-rig.svg",
+   "at": [
+    400,
+    470
+   ],
+   "scale": 3.4
+  },
+  {
+   "use": "pacific-rim/structure/drift-rig.svg",
+   "at": [
+    560,
+    470
+   ],
+   "scale": 3.4
+  },
+  {
+   "use": "pacific-rim/people/sasha.svg",
+   "at": [
+    400,
+    474
+   ],
+   "scale": 2.9
+  },
+  {
+   "use": "pacific-rim/people/aleksis.svg",
+   "at": [
+    560,
+    474
+   ],
+   "scale": 3.1
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "ko": "카이다노프스키 부부의 조종실",
+    "en": "The Kaidonovskys' cockpit",
+    "zh": "凯达诺夫斯基夫妇的驾驶舱"
+   },
+   "at": [
+    480,
+    580
+   ],
+   "size": 16,
+   "info": {
+    "emoji": "☢️",
+    "kind": "지명",
+    "title": {
+     "ko": "카이다노프스키 부부의 조종실",
+     "en": "The Kaidonovskys' cockpit",
+     "zh": "凯达诺夫斯基夫妇的驾驶舱"
+    },
+    "desc": {
+     "ko": "체르노 알파는 가장 오래된 예거라 조종실도 바늘 계기와 굵은 레버투성이예요. 사샤와 알렉시스 부부는 말없이 눈빛만으로 통하는 단짝이랍니다.",
+     "en": "Cherno Alpha is the oldest Jaeger, so its cockpit is all needle gauges and chunky levers. Sasha and Aleksis are a married pair who understand each other with a glance.",
+     "zh": "切尔诺阿尔法是最古老的机甲，驾驶舱里满是指针仪表和粗大的操纵杆。萨莎和阿列克西斯这对夫妻不用说话，一个眼神就心领神会。"
+    }
+   },
+   "color": "#f2ead8"
+  }
+ ]
+}

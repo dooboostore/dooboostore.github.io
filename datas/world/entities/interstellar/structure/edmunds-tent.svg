@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 22"><style>
+    @keyframes gl{0%,100%{opacity:0.85}50%{opacity:0.55}}
+    .gl{animation:gl 3s ease-in-out 0s infinite}
+  </style>
+  <!-- 아멜리아의 거주 텐트 (에드먼즈 행성): 바람에 부푼 하얀 반원 천막에 갈비뼈 같은 지지대, 둥근 창 안의 따뜻한 불빛, 입구 차양, 옆엔 태양광 판 -->
+  <ellipse cx="18" cy="21.3" rx="17" ry="0.8" fill="#5a3a2a" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 태양광 판 -->
+    <path d="M28 20.6 L30 16 M32 20.6 L30 16" fill="none"/>
+    <path d="M26 15.4 L34 15.4 L35 11 L27 11 Z" fill="#3d5f9a"/>
+    <!-- 천막 -->
+    <path d="M2 20.8 Q2 5 14 4.6 Q26 5 26 20.8 Z" fill="#f4f1ea"/>
+    <!-- 입구 차양 -->
+    <path d="M9 20.8 L9 14.6 Q14 12.4 19 14.6 L19 20.8 Z" fill="#e6dfd2"/>
+    <rect x="11" y="15.6" width="6" height="5.2" rx="1" fill="#c9774f"/>
+  </g>
+  <g stroke="#c9bfae" stroke-width="0.45" fill="none"><path d="M6 20.6 Q6 9 14 7.6 M22 20.6 Q22 9 14 7.6 M14 4.8 V13"/></g>
+  <g stroke="#9fc4ee" stroke-width="0.2"><path d="M28 13.2 h6.4 M29 11 L28.4 15.4 M31 11 L30.6 15.4 M33 11 L32.8 15.4"/></g>
+  <circle cx="14" cy="10" r="1.8" fill="#ffe7a8" stroke="#5b4636" stroke-width="0.4" class="gl"/>
+  <path d="M13 9.4 Q14 8.8 15 9.4" stroke="#fff" stroke-width="0.3" fill="none"/>
+  <path d="M3.4 20.4 H24.6" stroke="#c9774f" stroke-width="0.8"/>
+</svg>

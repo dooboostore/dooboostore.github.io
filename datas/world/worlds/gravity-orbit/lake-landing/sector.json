@@ -1,0 +1,30 @@
+{
+  "local": {"size": [960, 720], "ground": "ground.svg", "boundary": "boundary.json"},
+  "placements": [
+    {"use": "gravity/nature/red-butte.svg", "at": [[620, 205], [262, 168]], "scale": 3.2, "layer": "water"},
+    {"use": "gravity/nature/red-butte.svg", "at": [[870, 150], [70, 150]], "scale": 2.6},
+    {"use": "gravity/nature/red-boulders.svg", "count": 7, "area": [90, 540, 780, 140], "scale": 1.5, "spacing": 70},
+    {"use": "gravity/nature/red-boulders.svg", "at": [[880, 460], [60, 460]], "scale": 1.8},
+    {"use": "gravity/nature/juniper.svg", "count": 20, "area": [20, 20, 920, 680], "scale": 1.7, "spacing": 60},
+    {"use": "gravity/nature/reeds.svg", "count": 16, "area": [150, 505, 640, 55], "scale": 1.15, "spacing": 24},
+    {"use": "gravity/nature/reeds.svg", "at": [[128, 300], [786, 330], [734, 456], [176, 436], [700, 140], [300, 95], [140, 360], [150, 250], [770, 260], [760, 400], [600, 520], [380, 540], [230, 500]], "scale": 1.2, "layer": "water"},
+    {"use": "gravity/structure/parachute.svg", "at": [372, 470], "scale": 2.6, "layer": "water"},
+    {"use": "gravity/vehicle/shenzhou-capsule.svg", "at": [468, 498], "scale": 2.2, "layer": "water"},
+    {"use": "gravity/people/ryan.svg", "at": [512, 604], "scale": 1.0},
+    {"use": "gravity/animal/frog.svg", "count": 4, "area": [380, 535, 260, 70], "scale": 0.75, "behavior": {"type": "wander", "speed": 5, "pause": [2, 8]}},
+    {"use": "gravity/animal/dragonfly.svg", "count": 1, "scale": 0.7, "layer": "water", "z": 14, "behavior": {"type": "route", "path": "M260 360 C340 300 460 330 540 300 C620 270 680 330 620 380 C540 430 340 430 260 360", "dur": 26}},
+    {"use": "gravity/animal/dragonfly.svg", "count": 1, "scale": 0.6, "layer": "water", "z": 12, "behavior": {"type": "route", "path": "M650 300 C560 240 420 260 380 320 C340 380 500 400 650 300", "dur": 20}},
+    {"use": "usa/animal/ducks.svg", "count": 1, "scale": 0.7, "layer": "water", "behavior": {"type": "route", "path": "M560 330 C620 300 700 330 680 380 C640 420 560 400 560 330", "dur": 60}},
+    {"use": "usa/animal/ducks.svg", "count": 1, "scale": 0.6, "layer": "water", "behavior": {"type": "route", "path": "M220 300 C260 250 340 250 360 300 C340 350 250 350 220 300", "dur": 50}},
+    {"use": "nature/flowers.svg", "count": 22, "area": [40, 540, 880, 170], "scale": 1.2, "spacing": 34},
+    {"use": "nature/flowers.svg", "count": 10, "area": [820, 300, 140, 260], "scale": 1.2, "spacing": 34},
+    {"use": "animal/butterfly", "count": 5, "area": [120, 560, 720, 120], "vars": {"--wing": ["#ffd36e", "#ffffff", "#ffc4e0"]}},
+    {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 120 C240 40 600 180 1020 80", "dur": 60}}
+  ],
+  "labels": [
+    {"text": {"ko": "선저우 캡슐", "en": "Shenzhou capsule", "zh": "神舟返回舱"}, "at": [468, 410], "size": 13, "info": {"emoji": "🛟", "kind": "지명", "title": {"ko": "선저우 캡슐", "en": "Shenzhou capsule", "zh": "神舟返回舱"}, "desc": {"ko": "라이언이 톈궁에서 타고 내려온 중국 귀환 캡슐이에요. 낙하산을 펴고 호수에 내려앉았고, 열린 해치로 빠져나온 라이언은 헤엄쳐 물가에 닿았어요. 아직 따뜻한 몸체에서 김이 살짝 올라요.", "en": "The Chinese return capsule Ryan rode down from Tiangong. It splashed into the lake under its parachute; she slipped out of the open hatch and swam to the shore. Its still-warm hull gives off a little steam.", "zh": "莱恩从天宫乘坐返回的中国返回舱。它在降落伞下溅落湖中，莱恩从打开的舱门钻出，游到了岸边。尚有余温的舱体还冒着淡淡热气。"}}},
+    {"text": {"ko": "첫 발자국", "en": "First footsteps", "zh": "第一串脚印"}, "at": [560, 548], "size": 13, "info": {"emoji": "👣", "kind": "지명", "title": {"ko": "첫 발자국", "en": "First footsteps", "zh": "第一串脚印"}, "desc": {"ko": "긴 시간 무중력에 있다가 처음 딛는 땅이에요. 몸이 무거워 비틀거리지만, 모래를 꾹꾹 누르는 맨발 발자국 하나하나가 \"돌아왔다\"는 인사예요.", "en": "The first ground underfoot after so long without weight. Her body feels heavy and she wobbles, but every barefoot print pressed into the sand says \"I made it home.\"", "zh": "在失重中度过漫长时间后第一次踩到的土地。身体沉重得摇摇晃晃，但沙地上每一个光脚印都在说：\"我回来了。\""}}},
+    {"text": {"ko": "붉은 사암 뷰트", "en": "Red sandstone buttes", "zh": "红砂岩孤丘"}, "at": [300, 212], "size": 13, "info": {"emoji": "🏜️", "kind": "지명", "title": {"ko": "붉은 사암 뷰트", "en": "Red sandstone buttes", "zh": "红砂岩孤丘"}, "desc": {"ko": "호수 위로 우뚝 솟은 층층 붉은 바위예요. 수백만 년 동안 쌓인 모래가 바위가 되고, 물과 바람이 깎아 지금의 모습이 되었어요. 해 질 녘엔 불타듯 붉게 빛나요.", "en": "Layered red rocks rising from the lake. Sand laid down over millions of years turned to stone, and water and wind carved it into these shapes. At sunset they glow like embers.", "zh": "从湖面拔地而起的层层红岩。数百万年堆积的沙变成岩石，又被水和风雕琢成今天的模样。黄昏时会像燃烧般泛红。"}}},
+    {"text": {"ko": "잔잔한 호수", "en": "Calm lake", "zh": "平静的湖"}, "at": [470, 300], "size": 14, "info": {"emoji": "💧", "kind": "지명", "title": {"ko": "잔잔한 호수", "en": "Calm lake", "zh": "平静的湖"}, "desc": {"ko": "붉은 골짜기 사이에 고인 맑은 호수예요. 영화 속 착수 장면은 미국 레이크 파월 근처에서 찍었어요. 개구리가 헤엄치고 잠자리가 수면 위를 스치는, 지구의 평범하고 소중한 오후예요.", "en": "A clear lake cradled between red canyons — the splashdown scene was filmed near Lake Powell in the USA. Frogs swim and dragonflies skim the water: an ordinary, precious afternoon on Earth.", "zh": "静卧在红色峡谷间的清澈湖泊，电影中的溅落场景在美国鲍威尔湖附近拍摄。青蛙在游，蜻蜓掠过水面——地球上平凡而珍贵的午后。"}}}
+  ]
+}

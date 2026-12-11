@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 14"><style>
+    @keyframes arvgb_leaf{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0.2px,-0.15px)}}
+    .arvgb-leaf{transform-box:view-box;transform-origin:0 0;animation:arvgb_leaf 3.4s ease-in-out infinite}
+  </style>
+  <!-- 텃밭 상자: 나무 널로 짠 높은 화단에 상추·당근 잎·방울토마토 지지대, 귀퉁이에 꽂은 이름표와 물뿌리개 -->
+  <ellipse cx="13" cy="13.5" rx="12" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 상자 (앞면 · 윗테) -->
+  <path d="M1.6 8.4 L24.4 8.4 L24 13.2 L2 13.2 Z" fill="#b48a5a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M2 10.8 L24.2 10.8" stroke="#8a6440" stroke-width="0.3"/>
+  <path d="M1.2 7.6 L24.8 7.6 L24.4 8.6 L1.6 8.6 Z" fill="#c49a68" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M2.4 8 L24 8" stroke="#6e4f36" stroke-width="0.2" opacity="0"/>
+  <g class="arvgb-leaf">
+    <!-- 상추 셋 -->
+    <g fill="#9ccc84" stroke="#5e8f52" stroke-width="0.3"><path d="M3 7.8 Q2.4 5.6 4.4 5.2 Q6.4 5.4 6 7.8 Z"/><path d="M7 7.8 Q6.4 5.8 8.4 5.4 Q10.2 5.6 9.8 7.8 Z"/></g>
+    <g fill="#b8de9e"><path d="M3.6 7.6 Q4 6.2 4.8 6 M7.6 7.6 Q8 6.4 8.8 6.2" stroke="#7fb36a" stroke-width="0.25"/></g>
+    <!-- 당근 잎 -->
+    <g stroke="#5e8f52" stroke-width="0.35" stroke-linecap="round"><path d="M12 7.8 l-0.8 -2.6 M12.4 7.8 l0.2 -2.8 M12.8 7.8 l1 -2.4 M15 7.8 l-0.6 -2.4 M15.4 7.8 l0.4 -2.6"/></g>
+    <g fill="#f08a3c"><path d="M11.8 7.8 l0.6 0.6 l0.6 -0.6 Z M14.9 7.8 l0.5 0.6 l0.6 -0.6 Z"/></g>
+    <!-- 방울토마토 지지대 -->
+    <path d="M19 7.8 L19 1.6 M22 7.8 L22 2" stroke="#a87a4a" stroke-width="0.35"/>
+    <g fill="#7fb36a" stroke="#5e8f52" stroke-width="0.25"><ellipse cx="18.4" cy="4" rx="1.2" ry="0.7"/><ellipse cx="19.8" cy="5.6" rx="1.2" ry="0.7"/><ellipse cx="21.4" cy="3.6" rx="1.1" ry="0.6"/><ellipse cx="22.6" cy="5.4" rx="1.2" ry="0.7"/></g>
+    <g fill="#e5564a" stroke="#8a2f28" stroke-width="0.15"><circle cx="18.8" cy="5" r="0.5"/><circle cx="19.4" cy="6.6" r="0.5"/><circle cx="22.2" cy="4.6" r="0.5"/><circle cx="21.6" cy="6.4" r="0.45"/></g>
+  </g>
+  <!-- 이름표 · 물뿌리개 -->
+  <path d="M10.4 7.8 L10.4 6 M9.8 6 L11 6 L11 4.8 L9.8 4.8 Z" stroke="#5b4636" stroke-width="0.25" fill="#fbf7ee"/>
+  <path d="M24.4 13 L24.6 10.8 Q25.6 10.6 25.8 11.4 L25.6 13 Z" fill="#6fa8cc" stroke="#5b4636" stroke-width="0.25"/>
+</svg>

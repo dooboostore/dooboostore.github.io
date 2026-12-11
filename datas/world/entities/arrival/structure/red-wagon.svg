@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 10">
+  <!-- 한나의 빨간 수레: 장난감 곰 인형과 모래 삽을 싣고 손잡이가 앞으로 뻗은 작은 빨간 수레 -->
+  <ellipse cx="8" cy="9.6" rx="6.6" ry="0.4" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 곰 인형 -->
+  <circle cx="5.6" cy="2.6" r="1.3" fill="#c9985e" stroke="#7a5a3a" stroke-width="0.25"/>
+  <circle cx="4.7" cy="1.6" r="0.45" fill="#c9985e" stroke="#7a5a3a" stroke-width="0.2"/><circle cx="6.5" cy="1.6" r="0.45" fill="#c9985e" stroke="#7a5a3a" stroke-width="0.2"/>
+  <circle cx="5.2" cy="2.5" r="0.14" fill="#3a2e28"/><circle cx="6" cy="2.5" r="0.14" fill="#3a2e28"/><ellipse cx="5.6" cy="3" rx="0.4" ry="0.28" fill="#f0d8b8"/>
+  <path d="M8.4 4 L9.6 1.4 L10.4 1.4 L9.4 4 Z" fill="#f2c94c" stroke="#a08a2e" stroke-width="0.2"/>
+  <!-- 수레 상자 -->
+  <path d="M1.6 3.6 L11.4 3.6 L11 7 L2 7 Z" fill="#d9483c" stroke="#8a2f28" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M2 4.6 L11 4.6" stroke="#f6efe2" stroke-width="0.35"/>
+  <!-- 손잡이 -->
+  <path d="M11.2 6 L14.8 3.6" stroke="#5b4636" stroke-width="0.45" stroke-linecap="round"/><circle cx="15" cy="3.5" r="0.45" fill="#2f3a56"/>
+  <!-- 바퀴 -->
+  <g stroke="#2a2a2e" stroke-width="0.3"><circle cx="3.6" cy="8" r="1.2" fill="#3a3a3e"/><circle cx="9.6" cy="8" r="1.2" fill="#3a3a3e"/></g>
+  <g fill="#c9ccd4"><circle cx="3.6" cy="8" r="0.4"/><circle cx="9.6" cy="8" r="0.4"/></g>
+</svg>

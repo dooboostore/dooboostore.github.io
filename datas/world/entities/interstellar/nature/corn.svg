@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 24"><style>
+    @keyframes sw{0%,100%{transform:translate(6px,23px) rotate(-3deg) translate(-6px,-23px)}50%{transform:translate(6px,23px) rotate(3deg) translate(-6px,-23px)}}
+    .sw{transform-box:view-box;transform-origin:0 0;animation:sw 3s ease-in-out 0s infinite}
+  </style>
+  <!-- 옥수수 포기 (셋이 모여 선다): 길게 휘어 늘어진 잎, 꼭대기 수꽃 이삭, 수염 달린 노란 옥수수 자루. 바람에 함께 흔들린다. 잎 색은 변수 leaf 로 -->
+  <ellipse cx="6" cy="23.4" rx="4.6" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g class="sw">
+    <g stroke="#4a6a2e" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 줄기 셋 -->
+      <path d="M3.4 23.2 Q3.2 14 3.8 6 M6.2 23.4 Q6.4 12 6 2.6 M8.8 23.2 Q9 14.6 8.4 7.2" fill="none" stroke="#5b4636" stroke-width="0.85"/>
+      <path d="M3.4 23.2 Q3.2 14 3.8 6 M6.2 23.4 Q6.4 12 6 2.6 M8.8 23.2 Q9 14.6 8.4 7.2" fill="none" stroke="#8fbf5a" stroke-width="0.45"/>
+      <!-- 늘어진 잎 -->
+      <path d="M3.4 17 Q0.6 15.6 0.2 18.6 Q1.6 16.8 3.4 17.8 Z" fill="var(--leaf, #7fb04e)"/>
+      <path d="M3.6 11.4 Q1 9 0.4 11.8 Q2 10.4 3.6 12.2 Z" fill="var(--leaf, #7fb04e)"/>
+      <path d="M6.3 15 Q9.4 12.8 11.6 14.6 Q9 14.2 6.3 15.8 Z" fill="var(--leaf, #7fb04e)"/>
+      <path d="M6.2 9.4 Q3.4 7 2.2 8.8 Q4.2 8.4 6.2 10.2 Z" fill="var(--leaf, #7fb04e)"/>
+      <path d="M8.9 19 Q11.6 17.4 11.8 20.2 Q10.6 18.6 8.9 19.8 Z" fill="var(--leaf, #7fb04e)"/>
+      <path d="M8.6 11.6 Q11 9.8 11.8 11.6 Q10 11.2 8.6 12.4 Z" fill="var(--leaf, #7fb04e)"/>
+      <path d="M6.3 20 Q4.4 18.6 3.6 20.2 Q5 19.6 6.3 20.8 Z" fill="var(--leaf, #7fb04e)"/>
+      <!-- 옥수수 자루 (껍질 사이로 노란 알) -->
+      <path d="M6.4 13 Q7.8 11.4 8 9.4 Q7 10.4 6.4 12 Z" fill="#a8c46a"/>
+      <ellipse cx="7.3" cy="10.9" rx="0.55" ry="1.3" fill="#f2d24a" transform="rotate(25 7.3 10.9)"/>
+      <path d="M3.6 15 Q2.4 13.6 2.4 11.6 Q3.2 12.8 3.7 14 Z" fill="#a8c46a"/>
+      <ellipse cx="2.95" cy="13.1" rx="0.45" ry="1.1" fill="#f2d24a" transform="rotate(-20 2.95 13.1)"/>
+    </g>
+    <path d="M7.9 9.3 q0.3 -0.6 0.7 -0.4 M2.5 11.5 q-0.2 -0.6 -0.6 -0.5" stroke="#c98a4a" stroke-width="0.25" fill="none" stroke-linecap="round"/>
+    <!-- 꼭대기 수꽃 이삭 -->
+    <g stroke="#c9a84a" stroke-width="0.35" stroke-linecap="round" fill="none"><path d="M6 2.8 L5 0.8 M6 2.8 L6.1 0.4 M6 2.8 L7 0.9 M3.8 6.2 L3.1 4.6 M3.8 6.2 L4.4 4.5 M8.4 7.4 L7.9 5.8 M8.4 7.4 L9.1 5.9"/></g>
+  </g>
+</svg>

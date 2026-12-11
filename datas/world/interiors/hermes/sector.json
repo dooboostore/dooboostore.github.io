@@ -1,0 +1,260 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "martian/structure/bridge-console.svg",
+      "at": [
+        [
+          140,
+          370
+        ]
+      ],
+      "scale": 6
+    },
+    {
+      "use": "martian/structure/galley-table.svg",
+      "at": [
+        [
+          380,
+          420
+        ]
+      ],
+      "scale": 5
+    },
+    {
+      "use": "martian/structure/treadmill.svg",
+      "at": [
+        [
+          610,
+          400
+        ]
+      ],
+      "scale": 5.2
+    },
+    {
+      "use": "martian/structure/sleep-pod.svg",
+      "at": [
+        [
+          790,
+          330
+        ],
+        [
+          860,
+          334
+        ],
+        [
+          930,
+          342
+        ]
+      ],
+      "scale": 4.4
+    },
+    {
+      "use": "martian/people/lewis.svg",
+      "count": 1,
+      "area": [
+        70,
+        400,
+        200,
+        110
+      ],
+      "scale": 2.6,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          7
+        ]
+      }
+    },
+    {
+      "use": "martian/people/martinez.svg",
+      "count": 1,
+      "area": [
+        120,
+        430,
+        240,
+        90
+      ],
+      "scale": 2.6,
+      "behavior": {
+        "type": "wander",
+        "speed": 9,
+        "pause": [
+          2,
+          6
+        ]
+      }
+    },
+    {
+      "use": "martian/people/johanssen.svg",
+      "count": 1,
+      "area": [
+        300,
+        440,
+        180,
+        80
+      ],
+      "scale": 2.6,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          7
+        ]
+      }
+    },
+    {
+      "use": "martian/people/vogel.svg",
+      "count": 1,
+      "area": [
+        360,
+        450,
+        200,
+        80
+      ],
+      "scale": 2.6,
+      "behavior": {
+        "type": "wander",
+        "speed": 7,
+        "pause": [
+          3,
+          8
+        ]
+      }
+    },
+    {
+      "use": "martian/people/beck.svg",
+      "count": 1,
+      "area": [
+        560,
+        440,
+        330,
+        90
+      ],
+      "scale": 2.6,
+      "behavior": {
+        "type": "wander",
+        "speed": 9,
+        "pause": [
+          2,
+          6
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "조종석",
+        "en": "Bridge",
+        "zh": "驾驶舱"
+      },
+      "at": [
+        140,
+        208
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🛸",
+        "kind": "지명",
+        "title": {
+          "ko": "조종석",
+          "en": "Bridge",
+          "zh": "驾驶舱"
+        },
+        "desc": {
+          "ko": "헤르메스호를 모는 곳이에요. 루이스 선장과 조종사 마르티네스가 지구와 화성 사이의 긴 궤도를 따라가요.",
+          "en": "Where the Hermes is flown. Commander Lewis and pilot Martinez follow the long path between Earth and Mars.",
+          "zh": "驾驶赫尔墨斯号的地方，刘易斯指挥官和飞行员马丁内斯沿着地火之间的漫长轨道航行。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "식당",
+        "en": "Galley",
+        "zh": "餐厅"
+      },
+      "at": [
+        375,
+        196
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🍽️",
+        "kind": "지명",
+        "title": {
+          "ko": "식당",
+          "en": "Galley",
+          "zh": "餐厅"
+        },
+        "desc": {
+          "ko": "대원들이 모여 밥을 먹고 이야기를 나누는 곳이에요. 긴 여행 동안 가족 같은 자리가 돼요.",
+          "en": "Where the crew gather to eat and talk — a family table on the long voyage.",
+          "zh": "队员们聚在一起吃饭聊天的地方，是漫长旅途中像家一样的角落。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "운동 구역",
+        "en": "Gym",
+        "zh": "健身区"
+      },
+      "at": [
+        611,
+        196
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🏃",
+        "kind": "지명",
+        "title": {
+          "ko": "운동 구역",
+          "en": "Gym",
+          "zh": "健身区"
+        },
+        "desc": {
+          "ko": "링이 돌아 생기는 중력 덕분에 여기서 달리기를 할 수 있어요. 매일 운동해야 지구에 돌아가서도 튼튼해요.",
+          "en": "Thanks to the gravity from the spinning ring, the crew can run here — daily exercise keeps them strong for home.",
+          "zh": "多亏旋转环产生的重力，大家可以在这里跑步，每天锻炼回到地球才能身体结实。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "개인 침실",
+        "en": "Crew quarters",
+        "zh": "个人舱室"
+      },
+      "at": [
+        835,
+        206
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "😴",
+        "kind": "지명",
+        "title": {
+          "ko": "개인 침실",
+          "en": "Crew quarters",
+          "zh": "个人舱室"
+        },
+        "desc": {
+          "ko": "벽에 붙은 작은 침실 칸들이에요. 저마다 가족사진과 독서등을 붙여 아늑하게 꾸몄어요.",
+          "en": "Little sleeping nooks along the wall, each made cosy with family photos and a reading lamp.",
+          "zh": "沿墙排列的小睡舱，每个人都贴上家人照片和阅读灯，布置得很温馨。"
+        }
+      }
+    }
+  ]
+}

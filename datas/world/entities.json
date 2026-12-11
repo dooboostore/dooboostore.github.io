@@ -47,7 +47,8 @@
         "ko": "느긋하게 동네를 걷는 산책객이에요. 서두를 것 없이 바람을 느끼며 걷다 보면, 익숙한 길에서도 새로운 풍경이 하나씩 눈에 들어온답니다.",
         "en": "A walker strolling leisurely around the neighborhood. With no need to hurry, just feeling the breeze as you go, you start to notice new sights one by one, even on a familiar path.",
         "zh": "这是一位在小区里悠闲散步的人。不慌不忙地感受着微风走着走着，就算是熟悉的路，也会一点点发现新的风景。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "animal/pigeon",
@@ -172,7 +173,33 @@
         "ko": "한강을 천천히 오가는 유람선이에요. 강 위에서 바라보는 서울의 다리와 빌딩은 땅에서와는 또 다른 얼굴이에요. 해 질 녘에 타면 노을이 특히 예뻐요.",
         "en": "A cruise boat slowly traveling up and down the Han River. Seen from the river, Seoul's bridges and buildings show a different face than from land. If you ride at sunset, the glow is especially pretty.",
         "zh": "这是在汉江上慢慢往返的游船。从江上看首尔的桥和大楼，和在陆地上看到的样子完全不同。如果在黄昏时乘坐，晚霞格外美丽。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 2.5,
+          "filter": 300,
+          "gain": 0.4
+        },
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "F2+C3",
+              1.1
+            ],
+            [
+              "-",
+              0.2
+            ],
+            [
+              "F2+C3",
+              0.7
+            ]
+          ],
+          "gain": 0.45
+        }
+      ]
     },
     {
       "id": "nature/round-tree.svg",
@@ -442,7 +469,9 @@
         "ko": "고운 한복을 입은 여성이에요. 한복은 저고리와 치마의 넉넉한 곡선이 특징이에요. 요즘은 한복을 입고 고궁을 거닐면 경복궁 같은 궁궐에 무료로 들어갈 수 있어 인기가 많답니다.",
         "en": "A woman wearing a lovely hanbok. Hanbok is known for the generous curves of its jeogori (jacket) and chima (skirt). These days, if you stroll the old palaces in hanbok, you can enter palaces like Gyeongbokgung for free, so it's very popular.",
         "zh": "这是一位穿着漂亮韩服的女子。韩服的特点是短上衣（赤古里）和裙子（契玛）宽松柔和的曲线。如今穿着韩服逛古宫，可以免费进入景福宫等宫殿，所以很受欢迎。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "korea/people/hanbok-man",
@@ -462,7 +491,9 @@
         "ko": "한복 입은 남자",
         "en": "Man in hanbok",
         "zh": "穿韩服的男子"
-      }
+      },
+      "fake": true,
+      "gender": "male"
     },
     {
       "id": "korea/people/student",
@@ -477,7 +508,8 @@
         "ko": "교복을 입은 고등학생이에요. 가방은 무겁고 시험도 많지만, 친구들과 떡볶이 한 접시에 깔깔 웃는 시간이 있어 오늘도 힘을 내요.",
         "en": "A high school student in school uniform. The bag is heavy and there are lots of exams, but there's time to giggle with friends over a plate of tteokbokki (spicy rice cakes), so today, too, they keep going.",
         "zh": "这是一位穿着校服的高中生。书包很重，考试也很多，但有和朋友们围着一盘炒年糕（辣炒年糕）哈哈大笑的时光，所以今天也继续加油。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "korea/people/office-worker",
@@ -492,7 +524,8 @@
         "ko": "한 손에 커피를 든 직장인이에요. 한국은 카페가 정말 많은 나라라 출근길 커피 한 잔이 하루의 시작을 알리는 작은 의식이 되었답니다.",
         "en": "An office worker holding a coffee in one hand. Korea is a country with so many cafés that a cup of coffee on the way to work has become a little ritual marking the start of the day.",
         "zh": "这是一只手拿着咖啡的上班族。韩国的咖啡馆特别多，上班路上的一杯咖啡，已经成了宣告一天开始的小小仪式。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "korea/people/hiker",
@@ -507,7 +540,8 @@
         "ko": "알록달록 등산복을 갖춰 입은 어르신이에요. 서울은 북한산·관악산처럼 도심 가까이에 산이 많아 주말마다 산에 오르는 분들이 많아요. 정상에서 먹는 김밥이 꿀맛이래요.",
         "en": "An elderly person dressed in colorful hiking gear. Seoul has many mountains close to the city, like Bukhansan and Gwanaksan, so lots of people climb them every weekend. They say gimbap eaten at the summit tastes amazing.",
         "zh": "这是一位穿着五颜六色登山服的长辈。首尔离市区很近的地方就有北汉山、冠岳山等许多山，所以每到周末都有很多人去爬山。听说在山顶吃的紫菜包饭特别香。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "korea/people/ajumma",
@@ -522,7 +556,9 @@
         "ko": "장바구니를 끌고 시장으로 향하는 아주머니예요. 단골 가게 사장님과 안부를 나누고 덤도 챙기는, 동네 정을 잘 아는 분이랍니다.",
         "en": "An ajumma (middle-aged lady) pulling her shopping cart toward the market. She chats with the owners of her favorite shops and gets a little extra thrown in — she really knows the warmth of the neighborhood.",
         "zh": "这是一位拉着购物车去市场的大婶（阿珠妈）。她会和常去的店老板寒暄几句，还能拿到点小赠品，是很懂邻里人情的人。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "korea/people/kid-balloon",
@@ -537,7 +573,8 @@
         "ko": "풍선을 꼭 쥔 아이예요. 바람에 풍선이 흔들릴 때마다 까르르 웃음이 터져요. 놓치지 않게 손을 꼭 잡고 있답니다. 풍선 색깔은 오늘 아이가 제일 좋아하는 색이래요.",
         "en": "A child holding a balloon tight. Every time the wind sways the balloon, giggles burst out. The child holds on tight so it won't fly away. The balloon's color is the child's favorite color today.",
         "zh": "这是一个紧紧握着气球的小孩。每当风吹得气球摇来摇去，就会咯咯地笑出声。小孩紧紧抓着，不让气球飞走。听说气球的颜色，是小孩今天最喜欢的颜色。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "korea/vehicle/taxi.svg",
@@ -693,7 +730,40 @@
         "ko": "혹등고래",
         "en": "Humpback whale",
         "zh": "座头鲸"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 3.8,
+          "filter": 300,
+          "gain": 0.5
+        },
+        {
+          "wave": "sine",
+          "notes": [
+            [
+              "C3>G3",
+              1.2
+            ],
+            [
+              "G3>D3",
+              1.4
+            ],
+            [
+              "-",
+              0.2
+            ],
+            [
+              "E3>A3",
+              1.0
+            ]
+          ],
+          "vibrato": [
+            3,
+            20
+          ]
+        }
+      ]
     },
     {
       "id": "animal/dolphins.svg",
@@ -773,7 +843,8 @@
         "ko": "직장인",
         "en": "Office worker",
         "zh": "上班族"
-      }
+      },
+      "fake": true
     },
     {
       "id": "usa/people/jogger",
@@ -788,7 +859,8 @@
         "ko": "공원과 강변을 달리는 조깅객이에요. 워싱턴과 뉴욕에는 넓은 공원과 강변길이 많아 아침저녁으로 달리는 사람들을 자주 볼 수 있어요.",
         "en": "A jogger running through parks and along the riverside. Washington and New York have lots of wide parks and riverside paths, so you often see people running in the mornings and evenings.",
         "zh": "这是在公园和河边跑步的慢跑者。华盛顿和纽约有很多宽阔的公园和河滨步道，所以早晚常常能看到跑步的人。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "usa/people/tourist",
@@ -808,7 +880,8 @@
         "ko": "관광객",
         "en": "Tourist",
         "zh": "游客"
-      }
+      },
+      "fake": true
     },
     {
       "id": "usa/people/ranger",
@@ -823,7 +896,8 @@
         "ko": "공원을 지키고 안내하는 레인저예요. 미국 국립공원관리청은 1916년에 생겼고, 워싱턴의 내셔널 몰도 이곳 레인저들이 돌보고 있어요. 챙 넓은 모자가 트레이드마크랍니다.",
         "en": "A ranger who protects the park and guides visitors. The U.S. National Park Service was founded in 1916, and its rangers also look after the National Mall in Washington. The wide-brimmed hat is their trademark.",
         "zh": "这是守护公园、为游客引路的护林员。美国国家公园管理局成立于1916年，华盛顿的国家广场也由这里的护林员照看。宽檐帽是他们的标志。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "usa/people/student",
@@ -843,7 +917,8 @@
         "ko": "대학생",
         "en": "College student",
         "zh": "大学生"
-      }
+      },
+      "fake": true
     },
     {
       "id": "usa/people/kid",
@@ -858,7 +933,8 @@
         "ko": "풍선을 든 아이예요. 박물관 구경을 마치고 받은 풍선일지도 몰라요. 신이 나서 폴짝폴짝 걷고 있답니다. 풍선이 날아가지 않게 손목에 줄을 꼭 묶어 두었어요.",
         "en": "A child holding a balloon. Maybe they got it after visiting a museum. They're hopping along happily. The string is tied tight around their wrist so the balloon won't fly away.",
         "zh": "这是一个拿着气球的小孩。说不定是参观完博物馆后得到的气球呢。小孩开心得一蹦一跳地走着。为了不让气球飞走，绳子紧紧地系在手腕上。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "usa/landmark/capitol.svg",
@@ -1223,7 +1299,39 @@
         "ko": "연못을 둥둥 떠다니는 청둥오리 가족이에요. 수컷은 초록빛 머리가 반짝이고, 엄마 뒤를 졸졸 따르는 새끼 오리들은 보기만 해도 미소가 지어져요.",
         "en": "A mallard family floating around the pond. The male's green head shimmers, and the ducklings following right behind their mom will make you smile just looking at them.",
         "zh": "这是在池塘里漂来漂去的绿头鸭一家。雄鸭的绿色脑袋闪闪发亮，紧紧跟在妈妈身后的小鸭子们，光是看着就让人忍不住微笑。"
-      }
+      },
+      "voice": [
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "F4>E4",
+              0.15
+            ],
+            [
+              "-",
+              0.08
+            ],
+            [
+              "F4>D4",
+              0.18
+            ],
+            [
+              "-",
+              0.12
+            ],
+            [
+              "G4>E4",
+              0.15
+            ]
+          ],
+          "vibrato": [
+            25,
+            30
+          ],
+          "gain": 0.45
+        }
+      ]
     },
     {
       "id": "uk/landmark/parliament",
@@ -1508,7 +1616,9 @@
         "ko": "빨간 상의와 높은 곰털모자를 쓴 왕실 근위병이에요. 근무 중에는 꼼짝하지 않는 것으로 유명하지만, 사실은 실제 임무를 맡은 정예 군인들이랍니다.",
         "en": "A royal guard in a red tunic and a tall bearskin hat. They are famous for standing perfectly still on duty, but they are actually elite soldiers with real duties.",
         "zh": "身穿红色上衣、头戴高高熊皮帽的皇家卫兵。他们以执勤时一动不动而闻名，其实他们是承担真正任务的精锐士兵哦。"
-      }
+      },
+      "fake": true,
+      "gender": "male"
     },
     {
       "id": "uk/people/gentleman",
@@ -1523,7 +1633,9 @@
         "ko": "모자를 쓰고 우산을 든 신사예요. 런던 날씨는 변덕스러워서 우산은 늘 챙겨 다니지요. 오후엔 따뜻한 홍차 한 잔을 즐길 거예요.",
         "en": "A gentleman with a hat and an umbrella. London weather is so changeable that he always carries his umbrella. In the afternoon he'll enjoy a warm cup of tea.",
         "zh": "戴着帽子、拿着雨伞的绅士。伦敦的天气变化多端，所以雨伞总是随身带着。下午他要享受一杯热红茶。"
-      }
+      },
+      "fake": true,
+      "gender": "male"
     },
     {
       "id": "uk/people/trench-coat",
@@ -1538,7 +1650,9 @@
         "ko": "트렌치코트를 입은 여성이에요. 트렌치코트는 제1차 세계대전 참호(트렌치)에서 입던 방수 코트에서 이름이 왔어요. 지금은 런던 패션의 상징이 되었지요.",
         "en": "A woman wearing a trench coat. The trench coat got its name from the waterproof coats worn in the trenches of World War I. Today it's a symbol of London fashion.",
         "zh": "一位穿着风衣的女士。风衣（trench coat）的名字来自第一次世界大战时在战壕（trench）里穿的防水外套。如今它已成为伦敦时尚的象征。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "uk/people/schoolkid",
@@ -1553,7 +1667,8 @@
         "ko": "블레이저 교복을 입은 학생이에요. 영국에서는 많은 학교가 교복을 입어요. 넥타이를 살짝 느슨하게 맨 채 친구들과 하교하는 중이랍니다.",
         "en": "A student in a blazer uniform. Many schools in the UK have uniforms. With a slightly loosened tie, this student is heading home from school with friends.",
         "zh": "穿着西装外套校服的学生。在英国，很多学校都穿校服。他把领带稍稍松开，正和朋友们一起放学回家呢。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "uk/people/punk",
@@ -1568,7 +1683,8 @@
         "ko": "뾰족한 머리 모양이 멋진 펑크족이에요. 펑크는 1970년대 후반 런던에서 크게 꽃피운 음악과 패션 문화예요. 개성을 당당하게 표현하는 멋쟁이랍니다.",
         "en": "A punk with a cool spiky hairstyle. Punk is a music and fashion culture that really blossomed in London in the late 1970s. Punks proudly show off who they are!",
         "zh": "留着酷酷尖刺发型的朋克青年。朋克是20世纪70年代后期在伦敦蓬勃兴起的音乐和时尚文化。他们是大方展现个性的潮人哦。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "uk/people/jogger",
@@ -1583,7 +1699,8 @@
         "ko": "공원을 달리는 런던의 조깅객이에요. 하이드 파크나 리젠트 파크는 아침마다 달리는 사람들로 활기가 넘쳐요. 가끔 공원 다람쥐와 나란히 달리기도 해요.",
         "en": "A London jogger running through the park. Hyde Park and Regent's Park are full of runners every morning. Sometimes they even run side by side with the park squirrels.",
         "zh": "在公园里跑步的伦敦慢跑者。海德公园和摄政公园每天早上都挤满了跑步的人，热闹极了。有时还会和公园里的松鼠并肩奔跑呢。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "uk/people/tourist",
@@ -1598,7 +1715,8 @@
         "ko": "카메라를 든 관광객이에요. 빨간 2층 버스와 빅벤을 한 장에 담으려고 자리를 고르는 중이에요. 오늘의 마지막 일정은 펍에서 따뜻한 저녁 식사래요.",
         "en": "A tourist with a camera, looking for the perfect spot to fit a red double-decker bus and Big Ben into one photo. Today's last plan is a warm dinner at a pub.",
         "zh": "拿着相机的游客，正在找位置，想把红色双层巴士和大本钟拍进同一张照片里。今天的最后一站是在酒吧吃一顿暖暖的晚餐。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "uk/vehicle/double-decker.svg",
@@ -1643,7 +1761,33 @@
         "ko": "템스강을 오가는 리버보트예요. 강을 따라 웨스트민스터, 타워 브리지, 그리니치까지 이어져 출퇴근길에도 여행길에도 쓰여요. 창밖으로 런던 아이와 국회의사당이 지나가는 멋진 출근길이지요.",
         "en": "A river boat traveling up and down the Thames. It runs along the river to Westminster, Tower Bridge and Greenwich, carrying both commuters and travelers. What a lovely commute, with the London Eye and the Houses of Parliament passing by the window!",
         "zh": "往返于泰晤士河上的河船。它沿着河一路开到威斯敏斯特、塔桥和格林尼治，上下班和旅行都能用。窗外伦敦眼和国会大厦一一掠过，真是美妙的通勤路。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 2.5,
+          "filter": 300,
+          "gain": 0.4
+        },
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "F2+C3",
+              1.1
+            ],
+            [
+              "-",
+              0.2
+            ],
+            [
+              "F2+C3",
+              0.7
+            ]
+          ],
+          "gain": 0.45
+        }
+      ]
     },
     {
       "id": "uk/animal/swan.svg",
@@ -2003,7 +2147,8 @@
         "ko": "파란 줄무늬 마리니에르를 입은 파리지앵이에요. 원래 프랑스 해군의 셔츠였는데 코코 샤넬 등의 손을 거쳐 프렌치 시크의 상징이 되었어요.",
         "en": "A Parisian wearing a blue-striped marinière. It was originally a French Navy shirt, but thanks to Coco Chanel and others it became a symbol of French chic.",
         "zh": "穿着蓝色条纹海魂衫的巴黎人。它原本是法国海军的衬衫，经过可可·香奈儿等人之手，成了法式优雅的象征。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "france/people/trench",
@@ -2018,7 +2163,8 @@
         "ko": "트렌치코트를 걸치고 센강변을 산책하는 사람이에요. 서두르지 않고 천천히 걷는 것, 그게 파리를 즐기는 가장 좋은 방법이래요. 발길 닿는 대로 걷다 보면 예쁜 골목과 서점을 우연히 만나게 돼요.",
         "en": "Someone in a trench coat strolling along the Seine. Walking slowly, without hurrying, is said to be the best way to enjoy Paris. Wander wherever your feet take you, and you'll stumble upon pretty alleys and bookshops.",
         "zh": "披着风衣在塞纳河畔散步的人。据说不慌不忙地慢慢走，是享受巴黎的最好方式。随意漫步，就会偶遇漂亮的小巷和书店。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "france/people/baguette",
@@ -2033,7 +2179,8 @@
         "ko": "갓 산 바게트를 품에 안고 가는 사람이에요. 프랑스에서는 매일 아침 동네 빵집에서 바게트를 사는 게 자연스러운 일상이랍니다. 집에 도착하기 전에 끝부분이 살짝 사라지는 건 비밀이에요.",
         "en": "Someone carrying a freshly bought baguette. In France, buying a baguette from the neighborhood bakery every morning is a natural part of daily life. It's a secret that the end goes missing before they get home.",
         "zh": "抱着刚买的法棍走路的人。在法国，每天早上去街坊面包店买法棍是再自然不过的日常。到家之前法棍头悄悄不见了，这可是秘密哦。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "france/people/lady",
@@ -2048,7 +2195,9 @@
         "ko": "모자를 쓴 우아한 숙녀예요. 공원 벤치에서 책을 읽다가 카페에 들러 커피 한 잔을 할 계획이에요. 모자에 꽂은 작은 꽃이 오늘의 기분을 말해 줘요.",
         "en": "An elegant lady in a hat. She plans to read a book on a park bench and then stop by a café for a cup of coffee. The little flower on her hat tells you her mood today.",
         "zh": "一位戴着帽子的优雅淑女。她打算先在公园长椅上看书，再去咖啡馆喝杯咖啡。帽子上插的小花透露了她今天的好心情。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "france/people/jogger",
@@ -2063,7 +2212,8 @@
         "ko": "센강변과 공원을 달리는 조깅객이에요. 불로뉴 숲이나 튈르리 정원은 파리 사람들이 즐겨 찾는 달리기 코스예요. 달리다 보면 에펠탑이 나무 사이로 살짝살짝 보여요.",
         "en": "A jogger running along the Seine and through the parks. The Bois de Boulogne and the Tuileries Garden are favorite running routes for Parisians. As you run, the Eiffel Tower peeks out between the trees.",
         "zh": "在塞纳河畔和公园里跑步的慢跑者。布洛涅森林和杜乐丽花园是巴黎人最爱的跑步路线。跑着跑着，埃菲尔铁塔就会从树丛间若隐若现。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "france/people/tourist",
@@ -2078,7 +2228,8 @@
         "ko": "에펠탑을 배경으로 사진을 찍는 관광객이에요. 파리는 세계에서 여행자가 가장 많이 찾는 도시 가운데 하나랍니다. 오늘은 크루아상으로 아침을 먹고 미술관에 갈 계획이에요.",
         "en": "A tourist taking photos with the Eiffel Tower in the background. Paris is one of the most visited cities in the world. Today's plan: a croissant for breakfast, then off to the art museum.",
         "zh": "以埃菲尔铁塔为背景拍照的游客。巴黎是世界上游客最多的城市之一。今天的计划是早餐吃可颂，然后去美术馆。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "france/people/kid",
@@ -2093,7 +2244,8 @@
         "ko": "풍선을 든 꼬마예요. 공원 회전목마를 타고 나와서 기분이 최고예요. 풍선 줄을 손목에 꼭 감아 두었답니다. 다음엔 크레프 가게에 들르자고 엄마를 조르는 중이에요.",
         "en": "A little kid holding a balloon, in the best mood after riding the park carousel. The balloon string is wrapped tightly around their wrist. Now they're begging Mom to stop at the crêpe shop next.",
         "zh": "拿着气球的小朋友。刚坐完公园的旋转木马，心情好极了，还把气球绳紧紧缠在手腕上。现在正缠着妈妈，下次要去可丽饼店呢。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "france/people/painter.svg",
@@ -2108,7 +2260,8 @@
         "ko": "이젤 앞에서 그림을 그리는 화가예요. 몽마르트르 테르트르 광장에서는 지금도 화가들이 풍경화와 초상화를 그리고 있어요. 붓끝에서 파리가 다시 태어나요.",
         "en": "A painter painting at an easel. At Place du Tertre in Montmartre, painters still paint landscapes and portraits today. Paris is reborn at the tip of the brush.",
         "zh": "在画架前作画的画家。在蒙马特的小丘广场，如今仍有画家在画风景画和肖像画。巴黎在笔尖下重生。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "france/vehicle/car.svg",
@@ -2198,7 +2351,39 @@
         "ko": "연못가를 줄지어 걷는 오리 가족이에요. 엄마 오리 뒤를 아기 오리들이 뒤뚱뒤뚱 따라가는 모습에 지나가는 사람들도 미소 지어요.",
         "en": "A duck family walking in a line along the pond. Passersby can't help smiling at the ducklings waddling along behind their mother.",
         "zh": "沿着池塘边排成一队走路的鸭子一家。小鸭子们摇摇摆摆地跟在鸭妈妈身后，路过的人看了都会露出微笑。"
-      }
+      },
+      "voice": [
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "G4>F4",
+              0.14
+            ],
+            [
+              "-",
+              0.1
+            ],
+            [
+              "G4>E4",
+              0.17
+            ],
+            [
+              "-",
+              0.1
+            ],
+            [
+              "A4>F4",
+              0.14
+            ]
+          ],
+          "vibrato": [
+            25,
+            30
+          ],
+          "gain": 0.45
+        }
+      ]
     },
     {
       "id": "japan/landmark/tokyo-tower.svg",
@@ -2483,7 +2668,9 @@
         "ko": "양복을 입은 일본의 회사원, 샐러리맨이에요. 붐비는 전철로 출근하는 바쁜 하루지만, 퇴근길 동료들과의 저녁 한 끼가 작은 행복이랍니다.",
         "en": "A Japanese office worker in a suit, called a 'salaryman'. It's a busy day that starts with a commute on a crowded train, but dinner with coworkers on the way home is a small joy.",
         "zh": "穿着西装的日本公司职员，“salaryman”。坐着拥挤的电车上班，一天忙忙碌碌，下班路上和同事一起吃顿晚饭就是小小的幸福。"
-      }
+      },
+      "fake": true,
+      "gender": "male"
     },
     {
       "id": "japan/people/schoolgirl",
@@ -2498,7 +2685,9 @@
         "ko": "세일러복 교복을 입은 여학생이에요. 세일러복은 일본에서 오래 사랑받아 온 교복 스타일이에요. 친구와 편의점 간식을 나눠 먹으며 하교하는 중이에요.",
         "en": "A schoolgirl in a sailor-style uniform. The sailor uniform is a school uniform style that has been loved in Japan for a long time. She's heading home from school, sharing convenience-store snacks with a friend.",
         "zh": "穿着水手服校服的女学生。水手服是在日本长久受欢迎的校服款式。她正和朋友分享便利店的零食，一起放学回家。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "japan/people/kimono",
@@ -2513,7 +2702,9 @@
         "ko": "기모노를 입은 여성이에요. 요즘은 축제나 성인식, 결혼식 같은 특별한 날에 주로 입어요. 아사쿠사에서는 기모노를 빌려 입고 산책하는 여행자도 많아요.",
         "en": "A woman wearing a kimono. These days kimonos are mostly worn on special days like festivals, Coming-of-Age Day and weddings. In Asakusa, many travelers rent kimonos and go for a stroll.",
         "zh": "穿着和服的女士。如今和服主要在节日、成人礼、婚礼等特别的日子穿。在浅草，也有很多游客租和服穿着散步。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "japan/people/elder",
@@ -2528,7 +2719,8 @@
         "ko": "지팡이를 짚고 산책하는 어르신이에요. 일본은 장수하는 분들이 많은 나라예요. 동네 신사에 들러 인사하고 천천히 집으로 돌아가는 길이에요.",
         "en": "An elderly person out for a walk with a cane. Japan is a country where many people live long lives. They've stopped by the neighborhood shrine to pay respects and are slowly heading home.",
         "zh": "拄着拐杖散步的老人。日本是长寿老人很多的国家。他顺路去街坊神社拜了拜，正慢慢走回家。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "japan/people/tourist",
@@ -2543,7 +2735,8 @@
         "ko": "커다란 배낭을 멘 여행자예요. 지도 앱과 전철 노선도를 번갈아 보며 다음 목적지를 찾고 있어요. 도쿄의 전철은 복잡하지만 정확해서 믿음직해요.",
         "en": "A traveler with a big backpack, switching between a map app and the train map to find the next destination. Tokyo's trains are complicated, but they're so punctual you can count on them.",
         "zh": "背着大背包的旅行者。一边看地图应用，一边看电车线路图，正在寻找下一个目的地。东京的电车虽然复杂，但非常准时，很靠得住。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "japan/people/schoolkid",
@@ -2558,7 +2751,8 @@
         "ko": "등에 '란도셀'을 멘 초등학생이에요. 란도셀은 튼튼한 가죽 책가방으로, 입학할 때 장만해 6년 내내 메는 경우가 많아요. 몸집보다 큰 가방이 귀여워요.",
         "en": "An elementary school student carrying a 'randoseru' on their back. A randoseru is a sturdy leather school bag, often bought when starting school and carried for all six years. The bag bigger than the kid is so cute!",
         "zh": "背着“randoseru”的小学生。randoseru是结实的皮革书包，很多孩子在入学时买好，一直背满六年。比身体还大的书包真可爱。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "japan/vehicle/taxi.svg",
@@ -2618,7 +2812,49 @@
         "ko": "도쿄를 달리는 전철이에요. 주황색 줄의 주오선은 도심을 가로지르고, 연두색 야마노테선은 도심을 동그랗게 도는 순환선이에요. 정시 운행으로 유명하지요.",
         "en": "Trains running through Tokyo. The orange-striped Chūō Line cuts across the city center, and the light-green Yamanote Line is a loop line that goes round the center in a circle. They're famous for running on time.",
         "zh": "在东京奔驰的电车。橙色条纹的中央线横穿市中心，黄绿色的山手线是绕着市中心转圈的环线。它们以准点运行而闻名。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 1.8,
+          "filter": 500,
+          "gain": 0.7
+        },
+        {
+          "wave": "square",
+          "notes": [
+            [
+              "A2",
+              0.06
+            ],
+            [
+              "-",
+              0.18
+            ],
+            [
+              "A2",
+              0.06
+            ],
+            [
+              "-",
+              0.4
+            ],
+            [
+              "A2",
+              0.06
+            ],
+            [
+              "-",
+              0.18
+            ],
+            [
+              "A2",
+              0.06
+            ]
+          ],
+          "gain": 0.4
+        }
+      ]
     },
     {
       "id": "japan/vehicle/water-bus.svg",
@@ -2903,7 +3139,9 @@
         "ko": "산소통 없이 바다에 들어가 소라와 전복, 미역을 캐는 제주의 해녀예요. 서로를 지키며 함께 물질하는 공동체 문화로, 2016년 유네스코 인류무형문화유산에 올랐어요. '숨비소리'가 그들의 숨결이에요.",
         "en": "Jeju's haenyeo, women divers who go into the sea without oxygen tanks to gather turban shells, abalone and seaweed. Their community culture of diving together and looking out for one another was inscribed as UNESCO Intangible Cultural Heritage in 2016. The 'sumbisori', the whistle they make when surfacing, is the sound of their breath.",
         "zh": "不带氧气瓶潜入海中采集海螺、鲍鱼和海带的济州海女。她们彼此守护、一起下海作业的共同体文化，于2016年被列入联合国教科文组织人类非物质文化遗产。“sumbisori（浮出水面时的换气声）”就是她们的呼吸。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "korea/structure/squid-racks.svg",
@@ -2963,7 +3201,33 @@
         "ko": "섬과 육지를 잇는 여객선이에요. 울릉도와 독도, 제주로 가는 사람들을 태우고 푸른 바다를 가르며 나아가요. 갑판에서 맞는 바닷바람이 상쾌해요.",
         "en": "A passenger ferry connecting the islands and the mainland. It carries people to Ulleungdo, Dokdo and Jeju, cutting through the blue sea. The sea breeze on deck feels so refreshing.",
         "zh": "连接岛屿和陆地的客轮。它载着前往郁陵岛、独岛和济州的人们，劈开蔚蓝的大海前进。在甲板上吹着海风，神清气爽。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 2.5,
+          "filter": 300,
+          "gain": 0.4
+        },
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "F2+C3",
+              1.1
+            ],
+            [
+              "-",
+              0.2
+            ],
+            [
+              "F2+C3",
+              0.7
+            ]
+          ],
+          "gain": 0.45
+        }
+      ]
     },
     {
       "id": "korea/animal/horse.svg",
@@ -2978,7 +3242,41 @@
         "ko": "몸집이 작고 튼튼한 제주의 토종 말, 제주마예요. 천연기념물로 지정되어 보호받고 있어요. 오름 아래 초원에서 한가롭게 풀을 뜯는 모습이 참 평화로워요.",
         "en": "The Jeju horse, a small and sturdy native horse of Jeju. It is designated a Natural Monument and is protected. Watching it graze leisurely in the meadows below the oreum (small volcanic hills) is so peaceful.",
         "zh": "体型小巧、结实健壮的济州本土马——济州马。它被指定为天然纪念物，受到保护。在小火山丘（oreum）下的草原上悠闲吃草的样子十分安详。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 0.35,
+          "filter": 600,
+          "gain": 0.6
+        },
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "-",
+              0.3
+            ],
+            [
+              "A5>D6",
+              0.22
+            ],
+            [
+              "D6>B5",
+              0.45
+            ],
+            [
+              "B5>F5",
+              0.35
+            ]
+          ],
+          "vibrato": [
+            11,
+            60
+          ],
+          "gain": 0.45
+        }
+      ]
     },
     {
       "id": "italy/landmark/colosseum.svg",
@@ -3218,7 +3516,8 @@
         "ko": "빨강·노랑 옷을 입은 해변 구조대원이에요. 호주에는 자원봉사로 해변을 지키는 서프 라이프 세이빙 문화가 오래전부터 이어져 왔어요. 바다를 즐기는 모두의 든든한 수호자예요.",
         "en": "This is a beach lifeguard dressed in red and yellow. Australia has a long tradition of surf life saving, where volunteers look after the beaches. They are trusty guardians for everyone who enjoys the sea.",
         "zh": "这是穿着红黄色衣服的海滩救生员。澳大利亚很早以前就有志愿者守护海滩的冲浪救生文化。他们是所有享受大海的人可靠的守护者。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "australia/people/surfer",
@@ -3233,7 +3532,8 @@
         "ko": "서핑보드를 든 서퍼예요. 시드니의 본다이 비치나 맨리 비치는 파도를 타러 오는 사람들로 늘 활기가 넘쳐요. 좋은 파도를 기다리는 시간도 서핑의 일부래요.",
         "en": "This is a surfer holding a surfboard. Sydney's Bondi Beach and Manly Beach are always lively with people coming to ride the waves. They say waiting for a good wave is part of surfing too.",
         "zh": "这是抱着冲浪板的冲浪者。悉尼的邦迪海滩和曼利海滩总是挤满来冲浪的人，热闹非凡。据说等待好浪的时间也是冲浪的一部分呢。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "australia/structure/surf-lifesaver-flag.svg",
@@ -3263,7 +3563,33 @@
         "ko": "초록과 노랑 옷을 입은 시드니 페리예요. 서큘러 키에서 출발해 항구 곳곳을 이어 주어요. 오페라 하우스와 하버 브리지를 바다 위에서 감상할 수 있는 최고의 방법이랍니다.",
         "en": "This is a Sydney ferry dressed in green and yellow. It leaves from Circular Quay and connects places all around the harbour. It's the best way to admire the Opera House and the Harbour Bridge from the water.",
         "zh": "这是穿着绿黄色外衣的悉尼渡轮。它从环形码头出发，连接港湾各处。从海上欣赏歌剧院和海港大桥，乘渡轮是最好的方式啦。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 2.5,
+          "filter": 300,
+          "gain": 0.4
+        },
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "F2+C3",
+              1.1
+            ],
+            [
+              "-",
+              0.2
+            ],
+            [
+              "F2+C3",
+              0.7
+            ]
+          ],
+          "gain": 0.45
+        }
+      ]
     },
     {
       "id": "brazil/building/colorful-house.svg",
@@ -3323,7 +3649,8 @@
         "ko": "코파카바나 해변을 걷는 산책객이에요. 리우 사람들에게 해변은 운동도 하고 친구도 만나는 동네 광장 같은 곳이랍니다. 물결무늬 보도를 따라 느긋하게 걸어요.",
         "en": "This is someone strolling along Copacabana Beach. For people in Rio, the beach is like a neighborhood square where they exercise and meet friends. They walk along the wavy-patterned sidewalk at an easy pace.",
         "zh": "这是在科帕卡巴纳海滩散步的人。对里约人来说，海滩就像社区广场，可以运动，也可以见朋友。他们沿着波浪花纹的人行道悠闲地散步。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "brazil/people/samba",
@@ -3338,7 +3665,8 @@
         "ko": "화려한 의상으로 춤추는 삼바 댄서예요. 삼바는 아프리카계 브라질 문화에서 꽃핀 음악과 춤으로, 리우 카니발 때면 거리와 삼바드로무가 흥겨운 리듬으로 가득 차요.",
         "en": "This is a samba dancer dancing in a dazzling costume. Samba is music and dance that blossomed from Afro-Brazilian culture, and during the Rio Carnival the streets and the Sambadrome are filled with joyful rhythms.",
         "zh": "这是穿着华丽服装跳舞的桑巴舞者。桑巴是在非裔巴西文化中绽放的音乐和舞蹈，每到里约狂欢节，街道和桑巴大道都充满了欢快的节奏。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "brazil/structure/kiosk.svg",
@@ -3443,7 +3771,8 @@
         "ko": "체육복 스타일 교복을 입은 중국 학생이에요. 중국의 많은 학교에서는 편안한 운동복을 교복으로 입어요. 친구들과 길거리 간식을 사 먹으며 집으로 가는 길이에요.",
         "en": "This is a Chinese student in a tracksuit-style school uniform. Many schools in China use comfortable sportswear as their uniform. The student is heading home, buying street snacks with friends along the way.",
         "zh": "这是穿着运动服式校服的中国学生。中国很多学校都把舒适的运动服当作校服。他正和朋友们一边买街头小吃，一边走在回家的路上。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "china/people/taichi-elder",
@@ -3458,7 +3787,8 @@
         "ko": "공원에서 태극권을 하는 어르신이에요. 천천히 흐르는 물처럼 움직이는 태극권은 2020년 유네스코 인류무형문화유산이 되었어요. 아침 공원에서 함께 수련하는 모습을 볼 수 있어요.",
         "en": "This is an elder practicing tai chi in the park. Tai chi, which moves slowly like flowing water, became a UNESCO Intangible Cultural Heritage of Humanity in 2020. In the morning you can see people practicing together in the park.",
         "zh": "这是在公园里打太极拳的老人。像缓缓流水一样运动的太极拳，在2020年被列入联合国教科文组织人类非物质文化遗产。早晨的公园里，常能看到大家一起练习的身影。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "china/structure/lantern-pole.svg",
@@ -3743,7 +4073,9 @@
         "ko": "헐렁한 전통 의상 갈라베야를 입은 아저씨예요. 길고 품이 넉넉한 옷이라 더운 날씨에도 바람이 잘 통해요. 찻집에서 달콤한 차 한 잔과 함께 이웃과 이야기를 나눠요.",
         "en": "This man is wearing a galabeya, a loose traditional robe. Because it's long and roomy, air flows through it nicely even in hot weather. He's chatting with his neighbors over a cup of sweet tea at a teahouse.",
         "zh": "这位大叔穿着宽松的传统服装加拉比亚长袍。长袍又长又宽大，即使天气炎热也很通风。他正在茶馆里一边喝着甜茶，一边和邻居聊天。"
-      }
+      },
+      "fake": true,
+      "gender": "male"
     },
     {
       "id": "egypt/people/hijab-woman",
@@ -3758,7 +4090,9 @@
         "ko": "히잡을 쓴 이집트 여성이에요. 히잡은 머리를 감싸는 스카프로, 색과 두르는 방식이 저마다 달라 개성이 드러나요. 시장에 들러 저녁거리를 고르는 중이에요.",
         "en": "This is an Egyptian woman wearing a hijab. A hijab is a scarf that wraps around the head, and everyone's color and way of wearing it is different, showing their own style. She's stopping by the market to pick out food for dinner.",
         "zh": "这是戴着希贾布头巾的埃及女性。希贾布是包裹头发的围巾，每个人选的颜色和围法都不一样，展现出各自的个性。她正在市场挑选晚餐的食材。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "egypt/vehicle/felucca.svg",
@@ -3878,7 +4212,8 @@
         "ko": "젤라토를 든 아이예요. 이탈리아의 젤라토는 공기가 덜 들어가 쫀득하고 진한 맛이 특징이에요. 녹기 전에 얼른 먹으려고 바쁘답니다.",
         "en": "This child is holding a gelato. Italian gelato has less air whipped in, so it's chewy and rich in flavor. The kid is busy eating it quickly before it melts.",
         "zh": "这是拿着意式冰淇淋的孩子。意大利的冰淇淋打入的空气较少，口感绵密，味道浓郁。孩子正忙着趁它融化前赶快吃掉呢。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "italy/people/nonna",
@@ -3893,7 +4228,9 @@
         "ko": "이탈리아 할머니, 논나예요. 일요일이면 가족을 위해 정성껏 파스타를 빚고, 손주들에게 더 먹으라고 권하는 다정한 분이랍니다. 할머니 손맛이 담긴 소스 냄새가 골목까지 퍼져 나간답니다.",
         "en": "This is an Italian grandma, a nonna. On Sundays she lovingly makes pasta by hand for the family, and she's a sweet lady who keeps telling her grandchildren to eat more. The smell of her homemade sauce drifts all the way down the alley.",
         "zh": "这是意大利奶奶——诺娜。每到星期天，她都会为家人用心地手工做意大利面，是一位总劝孙子孙女们多吃点的慈祥老人。奶奶亲手做的酱汁香味一直飘到小巷里。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "italy/vehicle/fiat500.svg",
@@ -4103,7 +4440,8 @@
         "ko": "나보나 광장에 이젤을 펴고 앉아 로마 풍경을 그리는 화가예요. 오늘은 콜로세움을 그리고 있대요.",
         "en": "A painter with an easel in Piazza Navona, capturing Roman scenes. Today it is the Colosseum.",
         "zh": "在纳沃纳广场支起画架描绘罗马风景的画家。今天画的是斗兽场。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "italy/people/accordion.svg",
@@ -4118,7 +4456,8 @@
         "ko": "골목 모퉁이에서 아코디언으로 옛 이탈리아 노래를 연주해요. 발치의 모자에 동전이 하나둘 쌓여요.",
         "en": "On a street corner, old Italian songs drift from an accordion. Coins slowly collect in the hat at his feet.",
         "zh": "在街角用手风琴演奏意大利老歌。脚边的帽子里，硬币一枚枚多了起来。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "turkey/animal/cat",
@@ -4133,7 +4472,34 @@
         "ko": "이스탄불 골목의 길고양이예요. 이스탄불 사람들은 길고양이를 함께 돌보며 밥과 쉼터를 챙겨 줘요. 가게 문 앞이나 계단에서 느긋하게 낮잠을 즐기곤 하지요.",
         "en": "This is a street cat in an Istanbul alley. The people of Istanbul look after street cats together, giving them food and shelter. The cats often enjoy a lazy nap in front of shop doors or on steps.",
         "zh": "这是伊斯坦布尔小巷里的流浪猫。伊斯坦布尔人会一起照顾流浪猫，给它们准备食物和小窝。它们常常在店门口或台阶上悠闲地睡午觉。"
-      }
+      },
+      "voice": [
+        {
+          "wave": "triangle",
+          "notes": [
+            [
+              "A5>D6",
+              0.15
+            ],
+            [
+              "D6>F5",
+              0.4
+            ],
+            [
+              "-",
+              0.25
+            ],
+            [
+              "B5>E5",
+              0.3
+            ]
+          ],
+          "vibrato": [
+            7,
+            15
+          ]
+        }
+      ]
     },
     {
       "id": "turkey/building/ottoman-house.svg",
@@ -4193,7 +4559,9 @@
         "ko": "이스탄불의 동네 아저씨예요. 작은 튤립 모양 유리잔에 담긴 홍차 '차이'를 하루에도 여러 잔 마시며 이웃과 담소를 나누는 게 일상이랍니다.",
         "en": "This is a neighborhood man from Istanbul. Drinking many glasses a day of 'çay', black tea served in small tulip-shaped glasses, while chatting with neighbors is part of everyday life.",
         "zh": "这是伊斯坦布尔的街坊大叔。用郁金香形状的小玻璃杯一天喝好几杯红茶“çay（恰伊）”，和邻居聊聊天，就是他的日常。"
-      }
+      },
+      "fake": true,
+      "gender": "male"
     },
     {
       "id": "turkey/people/simitci",
@@ -4208,7 +4576,8 @@
         "ko": "시밋을 파는 장수예요. 쟁반을 머리에 이고 거리를 다니기도 해요. 시밋은 참깨를 듬뿍 묻힌 고리 모양 빵으로, 이스탄불 사람들의 아침이에요.",
         "en": "This is a vendor selling simit. Sometimes they walk the streets carrying a tray on their head. Simit is a ring-shaped bread covered in lots of sesame seeds, and it's breakfast for the people of Istanbul.",
         "zh": "这是卖西米特的小贩。有时他们会把托盘顶在头上走街串巷。西米特是裹满芝麻的圆环形面包，是伊斯坦布尔人的早餐。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "turkey/structure/simit-cart.svg",
@@ -4473,7 +4842,8 @@
         "ko": "두툼한 방한복을 입은 극지 연구원이에요. 얼음과 바다, 동물을 관찰하며 지구의 변화를 기록해요. 추위 속에서도 동료들과 따뜻한 차 한 잔을 나누며 힘을 낸답니다.",
         "en": "This is a polar researcher in thick, warm winter gear. They observe the ice, the sea and the animals, and record how the Earth is changing. Even in the cold, they share a warm cup of tea with their colleagues to keep their spirits up.",
         "zh": "这是穿着厚厚防寒服的极地研究员。他们观察冰、海洋和动物，记录地球的变化。即使在严寒中，也会和同事们分享一杯热茶，互相打气。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "polar/vehicle/snowmobile.svg",
@@ -5194,7 +5564,8 @@
         "ko": "백팩을 메고 버블티 한 잔을 든 타이베이 젊은이예요. 지하철 MRT를 타고 학교나 회사에 가고, 저녁에는 친구들과 야시장에 들르곤 해요.",
         "en": "A young person in Taipei with a backpack and a cup of bubble tea. They ride the MRT subway to school or work, and in the evening often stop by a night market with friends.",
         "zh": "这是背着双肩包、手拿一杯珍珠奶茶的台北年轻人。他们坐捷运（MRT）去上学或上班，晚上常常和朋友们一起去逛夜市。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "taiwan/people/elder",
@@ -5209,7 +5580,8 @@
         "ko": "동그란 부채를 부치며 산책하는 타이베이 어르신이에요. 아침 공원에서 체조를 하고, 사원 앞 그늘에서 이웃과 차를 마시며 하루를 시작해요.",
         "en": "A Taipei elder taking a stroll while fanning with a round fan. They start the day doing exercises in the park in the morning and sipping tea with neighbors in the shade in front of the temple.",
         "zh": "这是一边摇着圆扇子一边散步的台北长辈。他们早上在公园里做体操，在寺庙前的树荫下和邻居喝茶，开始新的一天。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "russia/landmark/st-basils.svg",
@@ -5314,7 +5686,8 @@
         "ko": "귀덮개가 달린 털모자 우샨카를 쓴 모스크바 사람이에요. 추운 날엔 귀덮개를 내려 귀를 감싸고, 덜 추우면 위로 올려 묶어요. 긴 코트와 목도리로 겨울을 따뜻하게 나요.",
         "en": "A Muscovite wearing an ushanka, a fur hat with ear flaps. On cold days the flaps come down to wrap the ears, and when it's less cold they're tied up on top. A long coat and scarf keep them warm through the winter.",
         "zh": "这是戴着护耳毛皮帽（乌山卡）的莫斯科人。天冷时把护耳放下来包住耳朵，不太冷时就往上翻起系好。长大衣和围巾让他们暖暖和和地过冬。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "russia/people/babushka",
@@ -5329,7 +5702,9 @@
         "ko": "'바부슈카'는 러시아어로 할머니라는 뜻이에요. 꽃무늬 머릿수건 플라토크를 턱 밑에 묶고, 그물 장바구니에 과일을 담아 시장에서 돌아오는 길이에요.",
         "en": "'Babushka' means grandmother in Russian. She has a flowery headscarf called a platok tied under her chin and is on her way home from the market with fruit in a string shopping bag.",
         "zh": "“巴布什卡”在俄语里是奶奶的意思。她把印花头巾（普拉托克）系在下巴底下，正提着装满水果的网兜从市场回家。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "iran/landmark/azadi-tower.svg",
@@ -5464,7 +5839,9 @@
         "ko": "재킷을 입은 테헤란 아저씨예요. 아침마다 빵집에 들러, 뜨거운 자갈 위에서 구운 길쭉한 빵 '상약'을 사서 팔에 걸치고 돌아와요.",
         "en": "A Tehran gentleman in a jacket. Every morning he stops by the bakery, buys 'sangak', a long bread baked on hot pebbles, drapes it over his arm and heads home.",
         "zh": "这是穿着夹克的德黑兰大叔。他每天早上都去面包店，买在热石子上烤出来的长条面包“桑加克”，搭在胳膊上带回家。"
-      }
+      },
+      "fake": true,
+      "gender": "male"
     },
     {
       "id": "iran/people/chador-woman",
@@ -5479,7 +5856,9 @@
         "ko": "차도르를 두른 테헤란 여성이에요. 차도르는 머리부터 발끝까지 감싸는 큰 천으로, 앞을 손으로 여며 입어요.",
         "en": "A Tehran woman wearing a chador. A chador is a large cloth that wraps from head to toe, held closed at the front by hand.",
         "zh": "这是披着查多尔的德黑兰女性。查多尔是一块从头包到脚的大布，用手在前面拢住穿着。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "iran/vehicle/paykan.svg",
@@ -5614,7 +5993,9 @@
         "ko": "발목까지 오는 흰 옷 토브를 입은 리야드 아저씨예요. 머리에는 빨강·흰 체크 무늬 슈막을 두르고, 검은 고리 이칼로 고정해요. 뜨거운 햇볕을 막아 주는 실용적인 옷차림이에요.",
         "en": "A Riyadh gentleman wearing a thobe, a white robe that reaches the ankles. On his head he wears a red-and-white checkered shemagh, held in place with a black cord ring called an agal. It's practical clothing that blocks the hot sun.",
         "zh": "这是穿着长及脚踝的白色长袍“托布”的利雅得大叔。他头上围着红白格子头巾“谢马格”，再用黑色头箍“阿格尔”固定。这是一身能挡住炎热阳光的实用打扮。"
-      }
+      },
+      "fake": true,
+      "gender": "male"
     },
     {
       "id": "saudi/people/abaya",
@@ -5629,7 +6010,9 @@
         "ko": "검은 아바야와 머릿수건 샤일라를 두른 리야드 여성이에요. 아바야는 옷 위에 걸치는 긴 겉옷으로, 소매 끝 자수나 무늬로 멋을 내기도 해요.",
         "en": "A Riyadh woman wearing a black abaya and a headscarf called a shayla. An abaya is a long outer robe worn over clothes, sometimes made stylish with embroidery or patterns at the cuffs.",
         "zh": "这是穿着黑色阿拜亚、披着头巾“沙伊拉”的利雅得女性。阿拜亚是披在衣服外面的长外袍，有时会在袖口绣上花或加上图案来装饰。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "india/landmark/taj-mahal.svg",
@@ -5764,7 +6147,9 @@
         "ko": "바느질하지 않은 긴 천 한 장을 허리에 두르고 어깨로 넘겨 입는 인도 전통 옷 사리예요. 지역마다 두르는 방법과 천의 무늬가 달라요.",
         "en": "The sari is a traditional Indian garment: a single long, unsewn cloth wrapped around the waist and draped over the shoulder. How it's wrapped and the patterns on the cloth differ from region to region.",
         "zh": "纱丽是印度的传统服装，把一整块不经缝制的长布围在腰间，再搭过肩膀穿着。不同地区的围法和布料花纹都不一样。"
-      }
+      },
+      "fake": true,
+      "gender": "female"
     },
     {
       "id": "india/people/kurta",
@@ -5779,7 +6164,8 @@
         "ko": "무릎까지 내려오는 헐렁한 윗옷 쿠르타를 입은 사람이에요. 더운 날씨에 바람이 잘 통해서 평소에도, 명절에도 즐겨 입어요.",
         "en": "A person wearing a kurta, a loose top that reaches the knees. It lets the breeze through in hot weather, so people love wearing it every day as well as on holidays.",
         "zh": "这是穿着长及膝盖的宽松上衣“库尔塔”的人。天热时很透气，所以平时和节日里大家都爱穿。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "germany/landmark/brandenburg-gate.svg",
@@ -5929,7 +6315,8 @@
         "ko": "쌀쌀한 바람이 부는 날 두툼한 목도리를 두르고 천 가방을 든 베를린 사람이에요. 베를린 사람들은 장바구니로 천 가방을 즐겨 들어요.",
         "en": "A Berliner wearing a thick scarf on a chilly, windy day and carrying a cloth bag. Berliners love using cloth bags as shopping bags.",
         "zh": "这是在寒风习习的日子里围着厚围巾、拎着布袋的柏林人。柏林人很喜欢用布袋当购物袋。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "thailand/landmark/wat-arun.svg",
@@ -6079,7 +6466,9 @@
         "ko": "주황빛 가사를 두르고 머리를 정갈하게 민 태국 스님이에요. 이른 아침이면 발우를 들고 맨발이나 샌들 차림으로 동네를 돌며 탁발을 해요.",
         "en": "A Thai monk wrapped in an orange robe with a neatly shaven head. Early in the morning he carries his alms bowl and walks around the neighborhood barefoot or in sandals, collecting alms.",
         "zh": "这是披着橙色袈裟、剃着整洁光头的泰国僧侣。一大早，他捧着钵，赤脚或穿着凉鞋在街坊间走动化缘。"
-      }
+      },
+      "fake": true,
+      "gender": "male"
     },
     {
       "id": "thailand/people/local",
@@ -6094,7 +6483,8 @@
         "ko": "재스민과 장미 꽃송이를 엮은 화환 풍 말라이를 든 방콕 사람이에요. 이 화환은 사원이나 정령의 집에 올리기도 하고, 고마운 사람에게 선물하기도 해요.",
         "en": "A Bangkok local holding a phuang malai, a garland strung from jasmine and rose blossoms. These garlands are offered at temples and spirit houses, and are also given as gifts to people they're grateful to.",
         "zh": "这是拿着用茉莉花和玫瑰花串成的花环“普昂玛来”的曼谷人。这种花环会献给寺庙或神灵屋，也会送给想感谢的人。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "russia/landmark/hermitage.svg",
@@ -6169,7 +6559,33 @@
         "ko": "운하가 많아 '북쪽의 베네치아'라고 불리는 상트페테르부르크의 유람선이에요. 낮은 다리 밑을 지나도록 납작하게 만들어서, 고개를 숙이면 다리 아래로 쏙 빠져나가요.",
         "en": "A tour boat in Saint Petersburg, called the 'Venice of the North' for its many canals. It's built flat to pass under low bridges, so if you duck your head, it slips right under.",
         "zh": "这是圣彼得堡的游船，这座城市因运河众多被称为“北方威尼斯”。游船造得扁扁的，好从低矮的桥下通过，低下头就能从桥底下嗖地钻过去。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 2.5,
+          "filter": 300,
+          "gain": 0.4
+        },
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "F2+C3",
+              1.1
+            ],
+            [
+              "-",
+              0.2
+            ],
+            [
+              "F2+C3",
+              0.7
+            ]
+          ],
+          "gain": 0.45
+        }
+      ]
     },
     {
       "id": "northkorea/landmark/ryugyong.svg",
@@ -6304,7 +6720,8 @@
         "ko": "수수한 점퍼 차림으로 작은 가방을 들고 길을 가는 평양 사람이에요. 출퇴근길에는 전차와 무궤도전차 정류장이 붐벼요.",
         "en": "A Pyongyang resident walking down the street in a plain jacket, carrying a small bag. During commuting hours, tram and trolleybus stops get crowded.",
         "zh": "这是穿着朴素夹克、拎着小包走在路上的平壤人。上下班时间，有轨电车和无轨电车的车站十分拥挤。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "northkorea/people/student",
@@ -6319,7 +6736,8 @@
         "ko": "흰 셔츠에 남색 치마를 입고 주황 책가방을 멘 학생이에요. 수업이 끝나면 친구들과 함께 강가 길을 따라 집으로 돌아가요.",
         "en": "A student in a white shirt and navy skirt with an orange school bag. After classes, she walks home with friends along the riverside path.",
         "zh": "这是穿着白衬衫、深蓝色裙子，背着橙色书包的学生。放学后，她和朋友们一起沿着河边小路回家。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "mexico/landmark/cathedral.svg",
@@ -6499,7 +6917,9 @@
         "ko": "은빛 단추를 단 차로 정장과 챙 넓은 솜브레로를 갖춰 입고 바이올린·트럼펫·기타로 노래하는 악단이에요. 가리발디 광장에 가면 밤늦게까지 마리아치의 노래가 울려 퍼지고, 마리아치는 2011년 유네스코 인류무형문화유산이 되었어요.",
         "en": "A band that plays violins, trumpets and guitars while dressed in charro suits with silver buttons and wide-brimmed sombreros. At Plaza Garibaldi, mariachi songs ring out late into the night, and mariachi was inscribed on UNESCO's Intangible Cultural Heritage list in 2011.",
         "zh": "他们穿着缀有银扣的查罗服装，戴着宽檐草帽，用小提琴、小号和吉他边弹边唱。在加里波第广场，马里亚奇的歌声一直响到深夜；2011年，马里亚奇被列入联合国教科文组织人类非物质文化遗产。"
-      }
+      },
+      "fake": true,
+      "gender": "male"
     },
     {
       "id": "mexico/people/local",
@@ -6514,7 +6934,8 @@
         "ko": "어깨에 줄무늬 레보소를 두른 멕시코시티 사람이에요. 레보소는 햇볕과 추위를 막아 주고 아기를 업거나 짐을 나를 때도 쓰는 긴 숄로, 지역마다 짜는 무늬가 달라요.",
         "en": "A Mexico City local with a striped rebozo around the shoulders. The rebozo is a long shawl that keeps off sun and cold and is also used to carry a baby or goods, and each region weaves its own patterns.",
         "zh": "这位墨西哥城市民肩上披着条纹的雷博索披肩。雷博索是一种长披肩，能遮阳挡寒，也用来背婴儿或搬东西，各地编织的花纹都不一样。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "spain/landmark/sagrada-familia.svg",
@@ -6754,7 +7175,33 @@
         "ko": "미시시피강을 다니는 하얀 증기선이에요. 뒤의 빨간 외륜이 첨벙첨벙 물을 차요.",
         "en": "A white steamboat on the Mississippi River. The red paddle wheel at the back splashes along.",
         "zh": "行驶在密西西比河上的白色汽船。船尾的红色明轮哗哗地打着水。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 2.5,
+          "filter": 300,
+          "gain": 0.4
+        },
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "F2+C3",
+              1.1
+            ],
+            [
+              "-",
+              0.2
+            ],
+            [
+              "F2+C3",
+              0.7
+            ]
+          ],
+          "gain": 0.45
+        }
+      ]
     },
     {
       "id": "usa/animal/condor.svg",
@@ -7324,7 +7771,49 @@
         "ko": "빨간 산악열차예요. 톱니바퀴로 가파른 산을 올라가요.",
         "en": "A red mountain train. It climbs steep slopes on cogwheels.",
         "zh": "红色山地火车。靠齿轮爬上陡峭的山。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 1.8,
+          "filter": 500,
+          "gain": 0.7
+        },
+        {
+          "wave": "square",
+          "notes": [
+            [
+              "A2",
+              0.06
+            ],
+            [
+              "-",
+              0.18
+            ],
+            [
+              "A2",
+              0.06
+            ],
+            [
+              "-",
+              0.4
+            ],
+            [
+              "A2",
+              0.06
+            ],
+            [
+              "-",
+              0.18
+            ],
+            [
+              "A2",
+              0.06
+            ]
+          ],
+          "gain": 0.4
+        }
+      ]
     },
     {
       "id": "new-zealand/animal/kiwi.svg",
@@ -7504,7 +7993,8 @@
         "ko": "원뿔 모자 논라를 쓰고 어깨 장대에 바구니 두 개를 멘 하노이 행상이에요. 과일과 꽃을 싣고 구시가 골목을 사뿐사뿐 누빈답니다.",
         "en": "A Hanoi street vendor in a conical nón lá hat, carrying two baskets on a shoulder pole. She glides through the Old Quarter lanes with fruit and flowers.",
         "zh": "戴着斗笠、肩挑两只竹筐的河内小贩。她挑着水果和鲜花，轻快地穿梭在老城区的小巷里。"
-      }
+      },
+      "fake": true
     },
     {
       "id": "vietnam/vehicle/train.svg",
@@ -7519,7 +8009,49 @@
         "ko": "파란 디젤기관차가 객차를 끌고 하노이 한복판을 지나가요. 집 앞마당 바로 옆을 스치듯 지나가는 '기찻길 마을'로 유명하답니다.",
         "en": "A blue diesel locomotive pulls its coaches right through the middle of Hanoi. It's famous for 'Train Street,' where it squeezes past people's front doors.",
         "zh": "蓝色内燃机车拉着车厢穿过河内市中心。以几乎擦着家门口驶过的“火车街”而闻名。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 1.8,
+          "filter": 500,
+          "gain": 0.7
+        },
+        {
+          "wave": "square",
+          "notes": [
+            [
+              "A2",
+              0.06
+            ],
+            [
+              "-",
+              0.18
+            ],
+            [
+              "A2",
+              0.06
+            ],
+            [
+              "-",
+              0.4
+            ],
+            [
+              "A2",
+              0.06
+            ],
+            [
+              "-",
+              0.18
+            ],
+            [
+              "A2",
+              0.06
+            ]
+          ],
+          "gain": 0.4
+        }
+      ]
     },
     {
       "id": "kenya/animal/wildebeest.svg",
@@ -7579,7 +8111,31 @@
         "ko": "뉴질랜드에는 사람보다 양이 훨씬 많아요. 몽실몽실한 털 뭉치들이 퀸스타운 언덕의 푸른 풀밭 위에서 느긋하게 풀을 뜯어요.",
         "en": "New Zealand has far more sheep than people. Fluffy woolly bundles graze lazily on the green hills around Queenstown.",
         "zh": "新西兰的羊比人多得多。毛茸茸的羊群在皇后镇周围的绿色山坡上悠闲地吃草。"
-      }
+      },
+      "voice": [
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "D4",
+              0.5
+            ],
+            [
+              "-",
+              0.15
+            ],
+            [
+              "C4",
+              0.6
+            ]
+          ],
+          "vibrato": [
+            9,
+            45
+          ],
+          "gain": 0.45
+        }
+      ]
     },
     {
       "id": "switzerland/building/chalet.svg",
@@ -8974,7 +9530,24 @@
         "ko": "길이가 수백 미터나 되는 사막의 거대한 벌레예요. 프레멘은 \"사막의 할아버지\"라 부르며 존경해요.",
         "en": "A giant desert worm hundreds of metres long, revered by the Fremen as the \"Old Man of the Desert.\"",
         "zh": "长达数百米的沙漠巨虫，被弗雷曼人尊称为“沙漠老人”。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 3.5,
+          "filter": 120
+        },
+        {
+          "wave": "sine",
+          "notes": [
+            [
+              "D1>A0",
+              3.5
+            ]
+          ],
+          "gain": 0.8
+        }
+      ]
     },
     {
       "id": "dune/vehicle/harvester.svg",
@@ -9019,7 +9592,18 @@
         "ko": "잠자리처럼 날개를 파닥이며 나는 비행기예요. 아라키스에서 사막을 건너는 가장 빠른 방법이랍니다.",
         "en": "An aircraft that flies by flapping its wings like a dragonfly — the fastest way across the deserts of Arrakis.",
         "zh": "像蜻蜓一样扇动翅膀飞行的飞机，是穿越厄拉科斯沙漠最快的方式。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 2.5,
+          "filter": 900,
+          "wobble": [
+            14,
+            0.8
+          ]
+        }
+      ]
     },
     {
       "id": "dune/vehicle/ornithopter-top.svg",
@@ -9034,7 +9618,18 @@
         "ko": "위에서 본 오니솝터예요. 네 장의 날개를 파닥이며 아라킨과 카르타그 사이를 오가요.",
         "en": "An ornithopter seen from above, flapping its four wings as it flies between Arrakeen and Carthag.",
         "zh": "俯视角度的扑翼机，扇动四片翅膀往返于厄拉奇恩与卡塔格之间。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 2.5,
+          "filter": 900,
+          "wobble": [
+            14,
+            0.8
+          ]
+        }
+      ]
     },
     {
       "id": "dune/structure/thumper.svg",
@@ -9319,7 +9914,26 @@
         "ko": "노스트로모호에 함께 사는 주황 줄무늬 고양이예요. 리플리의 품에 안겨 긴 여행을 함께해요.",
         "en": "The orange tabby who lives aboard the Nostromo, sharing the long voyage curled in Ripley's arms.",
         "zh": "住在诺史莫号上的橘色虎斑猫，依偎在蕾普莉怀里度过漫长旅程。"
-      }
+      },
+      "voice": [
+        {
+          "wave": "triangle",
+          "notes": [
+            [
+              "G5>C6",
+              0.18
+            ],
+            [
+              "C6>E5",
+              0.45
+            ]
+          ],
+          "vibrato": [
+            7,
+            15
+          ]
+        }
+      ]
     },
     {
       "id": "alien/people/newt.svg",
@@ -9740,7 +10354,38 @@
         "en": "A commercial towing ship hauling a huge refinery back to Earth, with seven crew and one cat aboard.",
         "zh": "拖着巨大炼油平台返回地球的商用拖船，船上有七名船员和一只猫。"
       },
-      "enter": "interiors/nostromo"
+      "enter": "interiors/nostromo",
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 3,
+          "filter": 180,
+          "wobble": [
+            0.6,
+            0.4
+          ]
+        },
+        {
+          "wave": "sine",
+          "notes": [
+            [
+              "A1",
+              3
+            ]
+          ],
+          "gain": 0.6
+        },
+        {
+          "wave": "triangle",
+          "notes": [
+            [
+              "E2",
+              3
+            ]
+          ],
+          "gain": 0.25
+        }
+      ]
     },
     {
       "id": "alien/vehicle/sulaco.svg",
@@ -10132,7 +10777,46 @@
         "ko": "에리드에서 온 에리디언 공학자예요. 눈 대신 소리로 세상을 보고 화음으로 말하며, 손재주가 좋아 무엇이든 척척 만들어요. 그레이스에게 처음 생긴 우주 친구랍니다.",
         "en": "An Eridian engineer from Erid. He sees the world through sound, speaks in chords and can build almost anything with his clever hands. He is Grace's first friend from the stars.",
         "zh": "来自埃里德的埃里迪安工程师。他用声音“看”世界、用和弦说话，手很巧，什么都能做出来。他是格雷斯在宇宙中交到的第一个朋友。"
-      }
+      },
+      "voice": [
+        {
+          "wave": "triangle",
+          "notes": [
+            [
+              "E4+G#4+B4",
+              0.22
+            ],
+            [
+              "-",
+              0.05
+            ],
+            [
+              "F#4+A#4+C#5",
+              0.18
+            ],
+            [
+              "A4+C#5+E5",
+              0.3
+            ],
+            [
+              "-",
+              0.06
+            ],
+            [
+              "D5+F#5",
+              0.14
+            ],
+            [
+              "B4+D#5+F#5",
+              0.45
+            ]
+          ],
+          "vibrato": [
+            5,
+            6
+          ]
+        }
+      ]
     },
     {
       "id": "hailmary/people/eridian.svg",
@@ -11125,7 +11809,31 @@
         "ko": "할렐루야 산에 사는 하늘 짐승이에요. 전사는 성인식에서 자신을 고른 이크란과 평생 단 한 번 교감해요.",
         "en": "A flying creature of the Hallelujah Mountains. In a rite of passage, a warrior bonds once and for life with the ikran that chooses them.",
         "zh": "居住在哈利路亚山的飞兽。战士在成年礼上与选择自己的伊卡兰建立一生唯一的连结。"
-      }
+      },
+      "voice": [
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "E6>B5",
+              0.2
+            ],
+            [
+              "B5>G6",
+              0.35
+            ],
+            [
+              "G6>D6",
+              0.4
+            ]
+          ],
+          "vibrato": [
+            18,
+            50
+          ],
+          "gain": 0.4
+        }
+      ]
     },
     {
       "id": "avatar/animal/toruk.svg",
@@ -11681,7 +12389,38 @@
         "ko": "친구들을 지키고 쓰러진 그루트가 작은 가지에서 다시 자라난 모습이에요. 음악만 나오면 화분 속에서 신나게 춤을 춘답니다.",
         "en": "Groot regrown from a tiny twig after he sacrificed himself to protect his friends. Whenever music plays, he dances happily in his little pot.",
         "zh": "为保护朋友倒下的格鲁特，从一根小树枝重新长出来的样子。只要音乐一响，他就在小花盆里开心地跳舞。"
-      }
+      },
+      "voice": [
+        {
+          "wave": "triangle",
+          "notes": [
+            [
+              "E5>D5",
+              0.16
+            ],
+            [
+              "-",
+              0.05
+            ],
+            [
+              "F5>E5",
+              0.18
+            ],
+            [
+              "-",
+              0.06
+            ],
+            [
+              "G5>C5",
+              0.42
+            ]
+          ],
+          "vibrato": [
+            5,
+            10
+          ]
+        }
+      ]
     },
     {
       "id": "gotg/people/teen-groot.svg",
@@ -11696,7 +12435,38 @@
         "ko": "쑥쑥 자라 사춘기가 된 그루트예요. 게임기에서 눈을 떼지 못해 어른들의 잔소리를 듣지만, 할 줄 아는 말은 여전히 \"나는 그루트다\"뿐이에요.",
         "en": "Groot grown into a moody teenager. He can't take his eyes off his handheld game, much to the grown-ups' dismay — and all he ever says is still \"I am Groot.\"",
         "zh": "长成青春期少年的格鲁特。他整天盯着游戏机，被大人们念叨，会说的话却依然只有“我是格鲁特”。"
-      }
+      },
+      "voice": [
+        {
+          "wave": "triangle",
+          "notes": [
+            [
+              "C4>B3",
+              0.2
+            ],
+            [
+              "-",
+              0.05
+            ],
+            [
+              "D4>C4",
+              0.2
+            ],
+            [
+              "-",
+              0.05
+            ],
+            [
+              "E4>A3",
+              0.5
+            ]
+          ],
+          "vibrato": [
+            5,
+            10
+          ]
+        }
+      ]
     },
     {
       "id": "gotg/people/yondu.svg",
@@ -13466,7 +14236,32 @@
         "ko": "북슬북슬한 털로 덮인 커다란 고래예요. 차가운 바다를 천천히 헤엄치다 가끔 숨구멍으로 물을 뿜어요. 후속 프리퀄 소설에서 랑키벨 어부들이 잡던 고래예요.",
         "en": "A huge whale covered in shaggy fur. It swims slowly through the cold sea, now and then puffing a spout. The Lankiveil fishers hunt it in the later prequel novels.",
         "zh": "浑身毛茸茸的大鲸鱼，在冰冷的海里慢慢游，偶尔从气孔喷出水柱。后来的前传小说中兰基维尔渔民捕猎的就是它。"
-      }
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 3.5,
+          "filter": 220,
+          "gain": 0.6
+        },
+        {
+          "wave": "sine",
+          "notes": [
+            [
+              "A2>E3",
+              1.3
+            ],
+            [
+              "E3>G2",
+              1.6
+            ]
+          ],
+          "vibrato": [
+            2.5,
+            25
+          ]
+        }
+      ]
     },
     {
       "id": "dune/lankiveil/fisher-hut.svg",
@@ -18314,6 +19109,4092 @@
         "ko": "피오리나 161 지하 폐광으로 바람을 불어 넣는 낡은 콘크리트 탑이에요. 옆구리 환풍기가 천천히 돌고, 꼭대기 쇠망 너머로 하얀 김이 피어올라요.",
         "en": "An old concrete tower that blows air into Fiorina 161's abandoned mine. A fan turns slowly on its side and white steam rises through the grille at the top.",
         "zh": "往菲奥里纳161地下废矿送风的旧混凝土塔。侧面的风扇缓缓转动，顶部铁网后冒出白色蒸汽。"
+      }
+    },
+    {
+      "id": "iceland/landmark/harpa.svg",
+      "name": {
+        "ko": "하르파 콘서트홀",
+        "en": "Harpa Concert Hall",
+        "zh": "哈帕音乐厅"
+      },
+      "emoji": "🎼",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "옛 항구 물가에 선 유리 콘서트홀이에요. 벌집 같은 유리 칸들이 바다와 하늘빛을 머금고, 밤이면 칸마다 알록달록 불이 켜져요.",
+        "en": "A glass concert hall by the old harbor. Its honeycomb panes catch the colors of sea and sky, and at night each pane lights up in a different color.",
+        "zh": "坐落在旧港口水边的玻璃音乐厅。蜂巢般的玻璃格映着海和天空的颜色，夜里每一格都会亮起不同的彩光。"
+      }
+    },
+    {
+      "id": "iceland/landmark/sun-voyager.svg",
+      "name": {
+        "ko": "해의 항해자",
+        "en": "Sun Voyager",
+        "zh": "太阳航海者"
+      },
+      "emoji": "⛵",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "바닷가 산책로에 놓인 은빛 뼈대 배 조각이에요. 해가 지는 쪽을 바라보며 꿈과 희망, 미지의 땅으로 떠나는 마음을 노래해요.",
+        "en": "A silver skeleton-ship sculpture on the seaside path. Facing the setting sun, it sings of dreams, hope and setting out for unknown lands.",
+        "zh": "海滨步道上的银色骨架船雕塑。它面朝日落的方向，歌颂梦想、希望和驶向未知之地的心。"
+      }
+    },
+    {
+      "id": "iceland/landmark/perlan.svg",
+      "name": {
+        "ko": "펄란",
+        "en": "Perlan",
+        "zh": "珍珠楼"
+      },
+      "emoji": "🔮",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "언덕 위 온수 탱크 여섯 개에 유리 돔을 얹은 '진주'예요. 땅속 뜨거운 물을 담아 도시를 데우고, 돔 전망대에선 레이캬비크가 한눈에 보여요.",
+        "en": "\"The Pearl\": a glass dome set on six hot-water tanks on a hill. The tanks hold hot water from underground to warm the city, and from the dome you can see all of Reykjavik.",
+        "zh": "山丘上六个热水罐顶着玻璃穹顶的“珍珠”。罐里装着地下的热水为城市供暖，从穹顶观景台能把雷克雅未克尽收眼底。"
+      }
+    },
+    {
+      "id": "iceland/building/hofdi.svg",
+      "name": {
+        "ko": "회프디 하우스",
+        "en": "Höfði House",
+        "zh": "霍夫迪楼"
+      },
+      "emoji": "🏛️",
+      "kind": "건물",
+      "desc": {
+        "ko": "바닷가에 홀로 선 하얀 목조집이에요. 1986년 미국과 소련 정상이 여기서 만나 냉전을 끝내는 이야기를 시작했어요.",
+        "en": "A white wooden house standing alone by the sea. In 1986 the leaders of the US and the Soviet Union met here and began the talks that helped end the Cold War.",
+        "zh": "独自立在海边的白色木屋。1986年美苏两国领导人在这里会面，开启了结束冷战的对话。"
+      }
+    },
+    {
+      "id": "iceland/building/tin-house-gable.svg",
+      "name": {
+        "ko": "골함석 집 (박공)",
+        "en": "Corrugated-iron house (gabled)",
+        "zh": "波纹铁皮房（山墙）"
+      },
+      "emoji": "🏠",
+      "kind": "건물",
+      "desc": {
+        "ko": "나무집에 골함석을 덧대 바닷바람과 비를 막은 레이캬비크 옛 집이에요. 빨강·파랑·노랑으로 칠해 긴 겨울에도 거리가 환해요.",
+        "en": "An old Reykjavik wooden house clad in corrugated iron against sea wind and rain. Painted red, blue or yellow, they keep the streets bright through the long winter.",
+        "zh": "用波纹铁皮包住的雷克雅未克老木屋，可以挡住海风和雨。漆成红、蓝、黄色，让漫长的冬天街道也明亮起来。"
+      }
+    },
+    {
+      "id": "iceland/building/tin-house-long.svg",
+      "name": {
+        "ko": "골함석 집 (지붕창)",
+        "en": "Corrugated-iron house (dormer)",
+        "zh": "波纹铁皮房（老虎窗）"
+      },
+      "emoji": "🏡",
+      "kind": "건물",
+      "desc": {
+        "ko": "긴 지붕 가운데 작은 지붕창이 난 아담한 함석집이에요. 창가 화분의 꽃이 짧은 여름을 한껏 즐겨요.",
+        "en": "A cozy corrugated-iron house with a little dormer in the middle of its long roof. The flowers in the window box make the most of the short summer.",
+        "zh": "长屋顶中间开着小老虎窗的小巧铁皮房。窗台花盆里的花尽情享受短暂的夏天。"
+      }
+    },
+    {
+      "id": "iceland/building/tin-house-tall.svg",
+      "name": {
+        "ko": "골함석 집 (3층)",
+        "en": "Corrugated-iron house (tall)",
+        "zh": "波纹铁皮房（三层）"
+      },
+      "emoji": "🏘️",
+      "kind": "건물",
+      "desc": {
+        "ko": "좁은 땅에 높이 올린 3층 함석집이에요. 옆으로 불룩 나온 퇴창으로 바다를 내다보고, 바깥 계단으로 드나들어요.",
+        "en": "A narrow three-storey iron-clad house. A bay window bulges out to look at the sea, and an outside stair leads to the door.",
+        "zh": "在窄地上盖高的三层铁皮房。向外凸出的凸窗可以眺望大海，从屋外的楼梯进出。"
+      }
+    },
+    {
+      "id": "iceland/building/tin-house-shop.svg",
+      "name": {
+        "ko": "라우가베귀르 가게집",
+        "en": "Laugavegur shop house",
+        "zh": "劳加维格街小店"
+      },
+      "emoji": "🥐",
+      "kind": "건물",
+      "desc": {
+        "ko": "레이캬비크 큰길 라우가베귀르의 가게집이에요. 아래층은 줄무늬 차양을 친 빵집·카페, 위층엔 사람이 살아요.",
+        "en": "A shop house on Laugavegur, Reykjavik's main street: a bakery-café under a striped awning downstairs, a home upstairs.",
+        "zh": "雷克雅未克主街劳加维格街上的店铺房。楼下是挂着条纹遮阳篷的面包店兼咖啡馆，楼上住着人。"
+      }
+    },
+    {
+      "id": "iceland/building/church-small.svg",
+      "name": {
+        "ko": "시골 교회",
+        "en": "Country church",
+        "zh": "乡村教堂"
+      },
+      "emoji": "⛪",
+      "kind": "건물",
+      "desc": {
+        "ko": "하얀 벽에 빨간 지붕을 얹은 작은 루터교 교회예요. 아이슬란드 들판 어디서나 이런 교회가 마을을 지켜요.",
+        "en": "A small Lutheran church with white walls and a red roof. Churches like this watch over villages all across Iceland's countryside.",
+        "zh": "白墙红顶的小路德教堂。在冰岛的田野上，到处都有这样的教堂守护着村庄。"
+      }
+    },
+    {
+      "id": "iceland/building/turf-house.svg",
+      "name": {
+        "ko": "잔디 지붕 집",
+        "en": "Turf house",
+        "zh": "草皮屋"
+      },
+      "emoji": "🛖",
+      "kind": "건물",
+      "desc": {
+        "ko": "흙과 돌로 두껍게 쌓은 벽에 풀이 자라는 지붕을 덮은 옛 아이슬란드 집이에요. 나무가 귀한 섬에서 추위를 막는 지혜였어요.",
+        "en": "An old Icelandic house with thick earth-and-stone walls and a roof of growing grass — a clever way to keep warm on an island with few trees.",
+        "zh": "用泥土和石头厚厚砌墙、屋顶长着草的冰岛老房子。在缺少木材的岛上，这是抵御寒冷的智慧。"
+      }
+    },
+    {
+      "id": "iceland/building/greenhouse.svg",
+      "name": {
+        "ko": "지열 온실",
+        "en": "Geothermal greenhouse",
+        "zh": "地热温室"
+      },
+      "emoji": "🍅",
+      "kind": "건물",
+      "desc": {
+        "ko": "땅속 뜨거운 물로 데우는 유리 온실이에요. 추운 나라에서도 토마토와 오이가 빨갛고 푸르게 자라요. 밤엔 생장등이 주황빛으로 빛나요.",
+        "en": "A glass greenhouse heated by hot water from underground. Tomatoes and cucumbers grow red and green even in a cold country, and at night the grow lights glow orange.",
+        "zh": "用地下热水加温的玻璃温室。即使在寒冷的国家，番茄和黄瓜也长得又红又绿。夜里补光灯发出橙色的光。"
+      }
+    },
+    {
+      "id": "iceland/building/farm.svg",
+      "name": {
+        "ko": "셸라르네스 농가",
+        "en": "Kjalarnes farm",
+        "zh": "克亚拉内斯农场"
+      },
+      "emoji": "🚜",
+      "kind": "건물",
+      "desc": {
+        "ko": "에샤산 기슭 들판의 농가예요. 하얀 집 옆 둥근 지붕 헛간에 겨울 동안 양과 말이 먹을 건초를 쌓아 둬요.",
+        "en": "A farm in the fields at the foot of Mount Esja. The round-roofed barn beside the white house stores hay for the sheep and horses through winter.",
+        "zh": "埃夏山脚下田野里的农场。白房子旁的圆顶谷仓里堆着羊和马过冬要吃的干草。"
+      }
+    },
+    {
+      "id": "iceland/landmark/imagine-peace-tower.svg",
+      "name": {
+        "ko": "이매진 피스 타워",
+        "en": "Imagine Peace Tower",
+        "zh": "想象和平塔"
+      },
+      "emoji": "🕊️",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "비데이섬의 하얀 우물에서 하늘로 솟는 빛기둥이에요. 존 레논을 기리며 해마다 생일부터 기일까지 밤하늘을 밝혀요.",
+        "en": "A column of light rising into the sky from a white well on Viðey island. In memory of John Lennon, it lights the night sky each year from his birthday to the day he died.",
+        "zh": "从维泽岛的白色井台射向天空的光柱。为纪念约翰·列侬，每年从他的生日到忌日照亮夜空。"
+      }
+    },
+    {
+      "id": "iceland/structure/harbor-light.svg",
+      "name": {
+        "ko": "항구 등대",
+        "en": "Harbor beacon",
+        "zh": "港口灯塔"
+      },
+      "emoji": "🚨",
+      "kind": "구조물",
+      "desc": {
+        "ko": "옛 항구 입구 방파제 끝의 작은 등대예요. 빨간 등대와 초록 등대가 짝을 지어 배들에게 들어오는 길을 알려줘요.",
+        "en": "A little beacon at the end of the old harbor's breakwater. A red one and a green one stand as a pair to show boats the way in.",
+        "zh": "旧港口入口防波堤尽头的小灯塔。红灯塔和绿灯塔成对站着，为船只指引进港的路。"
+      }
+    },
+    {
+      "id": "iceland/structure/geothermal-pool.svg",
+      "name": {
+        "ko": "지열 수영장",
+        "en": "Geothermal swimming pool",
+        "zh": "地热泳池"
+      },
+      "emoji": "🏊",
+      "kind": "구조물",
+      "desc": {
+        "ko": "땅속 뜨거운 물을 끌어온 동네 야외 수영장이에요. 눈 오는 날에도 따뜻한 온탕에 모여 수다를 떠는 게 아이슬란드 사람들의 일상이에요.",
+        "en": "A neighborhood outdoor pool fed by hot water from underground. Even on snowy days, chatting in the warm hot pots is part of everyday life in Iceland.",
+        "zh": "引来地下热水的社区露天泳池。即使下雪天，泡在暖暖的温泉池里聊天也是冰岛人的日常。"
+      }
+    },
+    {
+      "id": "iceland/animal/icelandic-horse.svg",
+      "name": {
+        "ko": "아이슬란드 말",
+        "en": "Icelandic horse",
+        "zh": "冰岛马"
+      },
+      "emoji": "🐴",
+      "kind": "동물",
+      "desc": {
+        "ko": "작지만 튼튼하고 갈기가 풍성한 아이슬란드 말이에요. 천 년 넘게 다른 말과 섞이지 않았고, 다른 말에겐 없는 사뿐한 걸음 '퇼트'로 걸어요.",
+        "en": "The small, sturdy Icelandic horse with a flowing mane. It has not mixed with other horses for over a thousand years, and it walks with a smooth gait called the tölt that other horses don't have.",
+        "zh": "冰岛马个子小但很结实，鬃毛浓密。一千多年来没有和别的马混血，还会一种别的马没有的轻快步伐“托尔特步”。"
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 0.35,
+          "filter": 600,
+          "gain": 0.6
+        },
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "-",
+              0.3
+            ],
+            [
+              "G5>C6",
+              0.25
+            ],
+            [
+              "C6>A5",
+              0.5
+            ],
+            [
+              "A5>E5",
+              0.35
+            ]
+          ],
+          "vibrato": [
+            11,
+            60
+          ],
+          "gain": 0.45
+        }
+      ]
+    },
+    {
+      "id": "iceland/animal/icelandic-sheep.svg",
+      "name": {
+        "ko": "아이슬란드 양",
+        "en": "Icelandic sheep",
+        "zh": "冰岛羊"
+      },
+      "emoji": "🐑",
+      "kind": "동물",
+      "desc": {
+        "ko": "두툼한 털로 추위를 이기는 아이슬란드 양이에요. 여름엔 산과 들을 마음껏 돌아다니다가 가을에 마을 사람들이 다 같이 모아 데려와요.",
+        "en": "Icelandic sheep beat the cold with thick wool. In summer they roam freely over hills and fields, and in autumn the whole village rounds them up together.",
+        "zh": "冰岛羊靠厚厚的羊毛抵御寒冷。夏天在山野间自由游荡，秋天全村人一起把它们赶回来。"
+      },
+      "voice": [
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "E4",
+              0.45
+            ],
+            [
+              "-",
+              0.2
+            ],
+            [
+              "D4",
+              0.65
+            ]
+          ],
+          "vibrato": [
+            8,
+            50
+          ],
+          "gain": 0.45
+        }
+      ]
+    },
+    {
+      "id": "iceland/animal/puffin.svg",
+      "name": {
+        "ko": "퍼핀",
+        "en": "Puffin",
+        "zh": "海鹦"
+      },
+      "emoji": "🐧",
+      "kind": "동물",
+      "desc": {
+        "ko": "알록달록 세모 부리를 가진 바닷새 퍼핀이에요. 여름이면 레이캬비크 앞 작은 섬에 둥지를 틀고, 부리 가득 물고기를 물고 날아와요.",
+        "en": "The puffin, a seabird with a colorful triangle beak. In summer they nest on the little islands off Reykjavik and fly home with beaks full of fish.",
+        "zh": "长着彩色三角形嘴巴的海鸟——海鹦。夏天它们在雷克雅未克外的小岛上筑巢，嘴里叼满了鱼飞回来。"
+      },
+      "voice": [
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "A2>G2",
+              0.5
+            ],
+            [
+              "-",
+              0.1
+            ],
+            [
+              "A2>F2",
+              0.45
+            ]
+          ],
+          "vibrato": [
+            14,
+            40
+          ],
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "id": "iceland/animal/puffin-float.svg",
+      "name": {
+        "ko": "물에 뜬 퍼핀",
+        "en": "Floating puffin",
+        "zh": "浮在水上的海鹦"
+      },
+      "emoji": "🐧",
+      "kind": "동물",
+      "desc": {
+        "ko": "바다 위에 동동 떠서 쉬는 퍼핀이에요. 물속으로 쏙 들어가 작은 물고기를 잡는 잠수 선수랍니다.",
+        "en": "A puffin bobbing on the sea for a rest. It's a diving champion that pops underwater to catch little fish.",
+        "zh": "浮在海面上休息的海鹦。它是潜水高手，一下子钻进水里抓小鱼。"
+      },
+      "voice": [
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "B2>G2",
+              0.45
+            ],
+            [
+              "-",
+              0.12
+            ],
+            [
+              "A2>F2",
+              0.4
+            ]
+          ],
+          "vibrato": [
+            14,
+            40
+          ],
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "id": "iceland/animal/whale.svg",
+      "name": {
+        "ko": "혹등고래",
+        "en": "Humpback whale",
+        "zh": "座头鲸"
+      },
+      "emoji": "🐋",
+      "kind": "동물",
+      "desc": {
+        "ko": "숨을 쉬러 떠오른 혹등고래예요. 물줄기를 뿜고 둥근 등을 보인 뒤, 하트 모양 꼬리를 들고 다시 깊이 잠수해요.",
+        "en": "A humpback whale coming up to breathe. It blows a spout, shows its round back, then lifts its heart-shaped tail and dives deep again.",
+        "zh": "浮上来换气的座头鲸。它喷出水柱、露出圆圆的背，然后翘起心形的尾巴再次潜入深处。"
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 3.8,
+          "filter": 300,
+          "gain": 0.5
+        },
+        {
+          "wave": "sine",
+          "notes": [
+            [
+              "D3>A3",
+              1.1
+            ],
+            [
+              "A3>E3",
+              1.3
+            ],
+            [
+              "-",
+              0.2
+            ],
+            [
+              "F3>C4",
+              1.1
+            ]
+          ],
+          "vibrato": [
+            3,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iceland/vehicle/whale-watch-boat.svg",
+      "name": {
+        "ko": "고래 관광선",
+        "en": "Whale-watching boat",
+        "zh": "观鲸船"
+      },
+      "emoji": "🛥️",
+      "kind": "탈것",
+      "desc": {
+        "ko": "옛 항구에서 떠나는 고래 관광선이에요. 따뜻한 방한복을 입은 사람들이 갑판에서 고래와 퍼핀을 기다려요.",
+        "en": "A whale-watching boat leaving from the old harbor. People in warm overalls wait on deck to spot whales and puffins.",
+        "zh": "从旧港口出发的观鲸船。穿着保暖连体服的人们在甲板上等着看鲸鱼和海鹦。"
+      },
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 2.5,
+          "filter": 300,
+          "gain": 0.4
+        },
+        {
+          "wave": "sawtooth",
+          "notes": [
+            [
+              "F2+C3",
+              1.1
+            ],
+            [
+              "-",
+              0.2
+            ],
+            [
+              "F2+C3",
+              0.7
+            ]
+          ],
+          "gain": 0.45
+        }
+      ]
+    },
+    {
+      "id": "iceland/vehicle/trawler.svg",
+      "name": {
+        "ko": "트롤 어선",
+        "en": "Fishing trawler",
+        "zh": "拖网渔船"
+      },
+      "emoji": "🚢",
+      "kind": "탈것",
+      "desc": {
+        "ko": "대구를 잡으러 먼바다로 나가는 아이슬란드 트롤 어선이에요. 고물의 주황 크레인으로 큰 그물을 끌어올리고, 갈매기들이 졸졸 따라와요.",
+        "en": "An Icelandic trawler heading out to sea for cod. The orange crane at the stern hauls up the big net, and seagulls follow close behind.",
+        "zh": "出远海捕鳕鱼的冰岛拖网渔船。船尾的橙色吊架拉起大网，海鸥一路跟着飞。"
+      }
+    },
+    {
+      "id": "iceland/nature/steam-vent.svg",
+      "name": {
+        "ko": "지열 분기공",
+        "en": "Steam vent",
+        "zh": "地热喷气孔"
+      },
+      "emoji": "♨️",
+      "kind": "자연",
+      "desc": {
+        "ko": "땅속 뜨거운 기운이 하얀 김으로 솟아오르는 구멍이에요. 둘레 흙이 유황으로 노랗게 물들었어요.",
+        "en": "A hole where underground heat rises as white steam. The soil around it is stained yellow with sulfur.",
+        "zh": "地下的热气化作白色蒸汽冒出来的孔。周围的泥土被硫磺染成了黄色。"
+      }
+    },
+    {
+      "id": "iceland/nature/lava-rock.svg",
+      "name": {
+        "ko": "이끼 낀 용암 바위",
+        "en": "Mossy lava rock",
+        "zh": "长苔藓的熔岩"
+      },
+      "emoji": "🪨",
+      "kind": "자연",
+      "desc": {
+        "ko": "오래전 흘러내린 용암이 굳은 바위에 두꺼운 이끼가 방석처럼 덮였어요. 이끼는 아주 천천히 자라니 밟지 말고 눈으로만 봐요.",
+        "en": "Thick moss covers old hardened lava like a cushion. Moss grows very slowly, so look but don't step on it.",
+        "zh": "很久以前流出的熔岩凝固成岩石，上面像垫子一样盖着厚厚的苔藓。苔藓长得很慢，只用眼睛看，不要踩。"
+      }
+    },
+    {
+      "id": "iceland/nature/lupine.svg",
+      "name": {
+        "ko": "루피너스",
+        "en": "Nootka lupine",
+        "zh": "鲁冰花"
+      },
+      "emoji": "💜",
+      "kind": "자연",
+      "desc": {
+        "ko": "초여름 들판을 보랏빛으로 물들이는 루피너스예요. 메마른 땅을 살리려고 심었는데, 이제는 섬 곳곳으로 퍼졌어요.",
+        "en": "Lupines turn the early-summer fields purple. They were planted to bring life back to bare land, and now they've spread all over the island.",
+        "zh": "初夏把田野染成紫色的鲁冰花。原本是为了让贫瘠的土地恢复生机而种下的，现在已经遍布全岛。"
+      }
+    },
+    {
+      "id": "iceland/nature/birch.svg",
+      "name": {
+        "ko": "아이슬란드 자작나무",
+        "en": "Icelandic birch",
+        "zh": "冰岛桦树"
+      },
+      "emoji": "🌳",
+      "kind": "자연",
+      "desc": {
+        "ko": "거센 바람 때문에 키가 작고 줄기가 구불구불한 자작나무예요. 아이슬란드에선 이런 나무 몇 그루만 모여도 숲이라고 부른대요.",
+        "en": "A birch kept short and twisty by strong winds. In Iceland, they say even a few of these trees together count as a forest.",
+        "zh": "因为强风而长得矮小、枝干弯弯曲曲的桦树。听说在冰岛，只要几棵这样的树聚在一起就叫森林。"
+      }
+    },
+    {
+      "id": "iceland/nature/hay-bales.svg",
+      "name": {
+        "ko": "건초 뭉치",
+        "en": "Hay bales",
+        "zh": "干草卷"
+      },
+      "emoji": "🌾",
+      "kind": "자연",
+      "desc": {
+        "ko": "여름에 벤 풀을 비닐로 꽁꽁 싸 둔 둥근 건초예요. 들판에 굴러다니는 모양이 커다란 알 같다고 '트랙터 알'이라고도 불러요.",
+        "en": "Round bales of summer grass wrapped tight in plastic. Rolled across the fields, they look like giant eggs, so people call them \"tractor eggs.\"",
+        "zh": "把夏天割下的草用塑料膜紧紧裹起来的圆干草卷。散落在田野里的样子像大蛋，所以也叫“拖拉机蛋”。"
+      }
+    },
+    {
+      "id": "iceland/people/lopapeysa",
+      "name": {
+        "ko": "로파페이사 입은 사람",
+        "en": "Person in a lopapeysa",
+        "zh": "穿冰岛毛衣的人"
+      },
+      "emoji": "🧶",
+      "kind": "사람",
+      "desc": {
+        "ko": "어깨를 두른 무늬 띠가 있는 털 스웨터 '로파페이사'를 입은 레이캬비크 사람이에요. 아이슬란드 양털로 떠서 비바람에도 따뜻해요.",
+        "en": "A Reykjavik local in a lopapeysa, the wool sweater with a patterned yoke around the shoulders. Knitted from Icelandic wool, it stays warm even in wind and rain.",
+        "zh": "穿着肩部有一圈花纹的冰岛毛衣“洛帕佩萨”的雷克雅未克人。用冰岛羊毛织成，风雨中也很暖和。"
+      },
+      "fake": true
+    },
+    {
+      "id": "iceland/people/fisherman.svg",
+      "name": {
+        "ko": "항구 어부",
+        "en": "Harbor fisherman",
+        "zh": "港口渔夫"
+      },
+      "emoji": "🎣",
+      "kind": "사람",
+      "desc": {
+        "ko": "노란 방수복과 챙 넓은 모자를 쓴 어부예요. 막 잡아 온 대구를 자랑스럽게 들어 보여요. 아이슬란드는 오래전부터 고기잡이로 살아온 나라예요.",
+        "en": "A fisherman in a yellow oilskin and a wide-brimmed hat, proudly holding up a freshly caught cod. Iceland has lived from fishing for a very long time.",
+        "zh": "穿着黄色防水服、戴着宽檐帽的渔夫，骄傲地举起刚捕到的鳕鱼。冰岛自古以来就靠捕鱼生活。"
+      },
+      "fake": true,
+      "gender": "male"
+    },
+    {
+      "id": "iceland/animal/whooper-swan.svg",
+      "name": {
+        "ko": "큰고니",
+        "en": "Whooper swan",
+        "zh": "大天鹅"
+      },
+      "emoji": "🦢",
+      "kind": "동물",
+      "desc": {
+        "ko": "노랑·검정 부리를 가진 하얀 큰고니예요. 트요르닌 연못에 모여 아이들이 던져 주는 빵을 기다리고, 겨울엔 따뜻한 물이 흘러드는 쪽에 옹기종기 모여요.",
+        "en": "A white whooper swan with a yellow-and-black bill. They gather on Tjörnin pond waiting for bread from children, and in winter huddle where warm water flows in.",
+        "zh": "长着黄黑相间嘴巴的白色大天鹅。它们聚在托宁湖等孩子们扔面包，冬天挤在有温水流入的地方。"
+      }
+    },
+    {
+      "id": "martian/people/watney.svg",
+      "name": {
+        "ko": "마크 와트니",
+        "en": "Mark Watney",
+        "zh": "马克·沃特尼"
+      },
+      "emoji": "🥔",
+      "kind": "사람",
+      "desc": {
+        "ko": "아레스 3 탐사대의 식물학자이자 기계 담당이에요. 모래폭풍 속에 홀로 남겨졌지만, 감자를 키우고 물을 만들며 \"과학으로 해결해 버리겠어\"라고 씩 웃어요.",
+        "en": "The Ares 3 crew's botanist and engineer. Left behind alone in a dust storm, he grows potatoes, makes water and grins, \"I'm going to have to science the heck out of this.\"",
+        "zh": "阿瑞斯3号的植物学家兼工程师。他在沙尘暴中被独自留下，却种土豆、造水，还笑着说：“我要用科学把这事搞定。”"
+      }
+    },
+    {
+      "id": "martian/people/watney-suit.svg",
+      "name": {
+        "ko": "마크 와트니 (우주복)",
+        "en": "Mark Watney (spacesuit)",
+        "zh": "马克·沃特尼（宇航服）"
+      },
+      "emoji": "🧑‍🚀",
+      "kind": "사람",
+      "desc": {
+        "ko": "화성 밖으로 나갈 때 입는 우주복 차림이에요. 금이 간 헬멧은 덕트 테이프로 붙였어요 — 덕트 테이프는 무엇이든 고쳐 주니까요.",
+        "en": "Mark in his spacesuit for going outside on Mars. The cracked helmet is patched with duct tape — because duct tape fixes everything.",
+        "zh": "马克在火星上外出时穿的宇航服。头盔裂了，就用胶带粘好——毕竟胶带什么都能修。"
+      }
+    },
+    {
+      "id": "martian/people/lewis.svg",
+      "name": {
+        "ko": "멜리사 루이스 선장",
+        "en": "Commander Melissa Lewis",
+        "zh": "梅丽莎·刘易斯指挥官"
+      },
+      "emoji": "👩‍✈️",
+      "kind": "사람",
+      "desc": {
+        "ko": "아레스 3 탐사대 선장이자 지질학자예요. 늘 침착하게 대원들을 이끌고, 70년대 디스코 음악을 아주 좋아해요 — 덕분에 마크는 화성에서 디스코만 듣게 돼요.",
+        "en": "Commander and geologist of the Ares 3 crew. Always calm at the helm, she loves 1970s disco — which is why Mark ends up listening to nothing but disco on Mars.",
+        "zh": "阿瑞斯3号的指挥官兼地质学家。她总是冷静地带领队员，还特别喜欢70年代迪斯科——所以马克在火星上只能听迪斯科。"
+      }
+    },
+    {
+      "id": "martian/people/martinez.svg",
+      "name": {
+        "ko": "릭 마르티네스",
+        "en": "Rick Martinez",
+        "zh": "里克·马丁内斯"
+      },
+      "emoji": "👨‍✈️",
+      "kind": "사람",
+      "desc": {
+        "ko": "헤르메스호와 MAV 를 모는 조종사예요. 장난기 많고 유쾌해서, 마크와 서로 농담을 주고받으며 힘든 여행을 웃음으로 채워요.",
+        "en": "The pilot who flies the Hermes and the MAV. Playful and cheerful, he trades jokes with Mark and fills the hard journey with laughter.",
+        "zh": "驾驶赫尔墨斯号和火星上升器的飞行员。他爱开玩笑、性格开朗，和马克互相打趣，让艰难的旅程充满笑声。"
+      }
+    },
+    {
+      "id": "martian/people/johanssen.svg",
+      "name": {
+        "ko": "베스 요한슨",
+        "en": "Beth Johanssen",
+        "zh": "贝丝·约翰森"
+      },
+      "emoji": "👩‍💻",
+      "kind": "사람",
+      "desc": {
+        "ko": "헤르메스호의 컴퓨터와 시스템을 맡은 대원이에요. 대원 중 가장 막내지만, 우주선 프로그램이라면 누구보다 잘 알아요.",
+        "en": "The crew member in charge of the Hermes' computers and systems. The youngest of the crew, she knows the ship's software better than anyone.",
+        "zh": "负责赫尔墨斯号电脑和系统的队员。她是队里最年轻的，但对飞船程序比谁都熟悉。"
+      }
+    },
+    {
+      "id": "martian/people/beck.svg",
+      "name": {
+        "ko": "크리스 벡",
+        "en": "Chris Beck",
+        "zh": "克里斯·贝克"
+      },
+      "emoji": "👨‍⚕️",
+      "kind": "사람",
+      "desc": {
+        "ko": "탐사대의 의사이자 우주 유영 전문가예요. 다정한 성격으로 대원들의 건강을 챙기고, 마지막 구조 때 직접 밧줄에 매달려 나가요.",
+        "en": "The crew's doctor and spacewalk specialist. Kind-hearted, he looks after everyone's health — and goes out on a tether himself for the final rescue.",
+        "zh": "队里的医生兼太空行走专家。他性格温和，照顾大家的健康，最后救援时还亲自系着绳索出舱。"
+      }
+    },
+    {
+      "id": "martian/people/vogel.svg",
+      "name": {
+        "ko": "알렉스 포겔",
+        "en": "Alex Vogel",
+        "zh": "亚历克斯·沃格尔"
+      },
+      "emoji": "👨‍🔬",
+      "kind": "사람",
+      "desc": {
+        "ko": "독일에서 온 화학자예요. 헤르메스호의 항법과 화학 실험을 맡고, 차분하고 꼼꼼해서 위험한 계획도 차근차근 계산해요.",
+        "en": "A chemist from Germany who handles navigation and chemistry aboard the Hermes. Calm and careful, he works through even risky plans step by step.",
+        "zh": "来自德国的化学家，负责赫尔墨斯号的导航和化学实验。他沉着细心，再危险的计划也会一步步算清楚。"
+      }
+    },
+    {
+      "id": "martian/people/sanders.svg",
+      "name": {
+        "ko": "테디 샌더스",
+        "en": "Teddy Sanders",
+        "zh": "泰迪·桑德斯"
+      },
+      "emoji": "👔",
+      "kind": "사람",
+      "desc": {
+        "ko": "NASA 국장이에요. 늘 진지한 얼굴로 무거운 결정을 내려야 하지만, 마크를 집으로 데려오고 싶은 마음은 누구 못지않아요.",
+        "en": "The director of NASA. He always has heavy decisions to make with a serious face, but wants to bring Mark home as much as anyone.",
+        "zh": "美国宇航局局长。他总是一脸严肃地做出沉重的决定，但想带马克回家的心一点也不比别人少。"
+      }
+    },
+    {
+      "id": "martian/people/kapoor.svg",
+      "name": {
+        "ko": "빈센트 카푸어",
+        "en": "Vincent Kapoor",
+        "zh": "文森特·卡普尔"
+      },
+      "emoji": "🛰️",
+      "kind": "사람",
+      "desc": {
+        "ko": "화성 임무 책임자예요. 위성 사진 속 움직이는 태양광 패널을 보고 마크가 살아 있다는 걸 알아챈 사람 중 하나예요.",
+        "en": "Director of Mars missions — one of the people who realised Mark was alive after spotting solar panels being moved in satellite photos.",
+        "zh": "火星任务负责人。他是从卫星照片里移动过的太阳能板发现马克还活着的人之一。"
+      }
+    },
+    {
+      "id": "martian/people/henderson.svg",
+      "name": {
+        "ko": "미치 헨더슨",
+        "en": "Mitch Henderson",
+        "zh": "米奇·亨德森"
+      },
+      "emoji": "🎧",
+      "kind": "사람",
+      "desc": {
+        "ko": "아레스 탐사의 비행 책임자예요. 대원들을 가족처럼 아껴서, 헤르메스호에 마크를 데리러 돌아가는 계획을 몰래 전해 줘요.",
+        "en": "Flight director of the Ares missions. He cares for the crew like family, and quietly passes them the plan to turn the Hermes around for Mark.",
+        "zh": "阿瑞斯任务的飞行主管。他把队员当家人一样爱护，还悄悄把让赫尔墨斯号回头接马克的计划告诉了他们。"
+      }
+    },
+    {
+      "id": "martian/people/purnell.svg",
+      "name": {
+        "ko": "리치 퍼넬",
+        "en": "Rich Purnell",
+        "zh": "里奇·珀内尔"
+      },
+      "emoji": "🧮",
+      "kind": "사람",
+      "desc": {
+        "ko": "천체역학을 계산하는 젊은 천재예요. 밤새 계산해서 헤르메스호가 지구를 한 바퀴 돌아 다시 화성으로 가는 \"퍼넬 기동\"을 찾아내요.",
+        "en": "A young genius of orbital mechanics. Working through the night, he finds the \"Rich Purnell Manoeuvre\" that swings the Hermes around Earth and back to Mars.",
+        "zh": "计算天体力学的年轻天才。他通宵演算，找到了让赫尔墨斯号绕地球一圈再返回火星的“珀内尔机动”。"
+      }
+    },
+    {
+      "id": "martian/people/montrose.svg",
+      "name": {
+        "ko": "애니 몬트로즈",
+        "en": "Annie Montrose",
+        "zh": "安妮·蒙特罗斯"
+      },
+      "emoji": "📱",
+      "kind": "사람",
+      "desc": {
+        "ko": "NASA 홍보 책임자예요. 전화가 쉴 새 없이 울리지만, 온 세상 사람들에게 마크의 소식을 차분하게 전해요.",
+        "en": "NASA's director of media relations. Her phone never stops ringing, but she calmly tells the whole world how Mark is doing.",
+        "zh": "美国宇航局的公关主管。她的电话响个不停，但她总能冷静地把马克的消息告诉全世界。"
+      }
+    },
+    {
+      "id": "martian/vehicle/hermes.svg",
+      "name": {
+        "ko": "헤르메스호",
+        "en": "Hermes",
+        "zh": "赫尔墨斯号"
+      },
+      "emoji": "🚀",
+      "kind": "탈것",
+      "desc": {
+        "ko": "지구와 화성을 오가는 이온 엔진 우주선이에요. 가운데 링이 빙글빙글 돌아 중력을 만들어서, 대원들은 그 안에서 걷고 자고 운동해요.",
+        "en": "The ion-engine ship that travels between Earth and Mars. Its central ring spins to make gravity, so the crew can walk, sleep and exercise inside.",
+        "zh": "往返于地球和火星之间的离子引擎飞船。中间的环一直旋转制造重力，队员们可以在里面走路、睡觉和锻炼。"
+      },
+      "enter": "interiors/hermes"
+    },
+    {
+      "id": "martian/vehicle/rover.svg",
+      "name": {
+        "ko": "아레스 3 로버",
+        "en": "Ares 3 rover",
+        "zh": "阿瑞斯3号火星车"
+      },
+      "emoji": "🚙",
+      "kind": "탈것",
+      "desc": {
+        "ko": "사람이 타고 다니는 가압 로버예요. 마크는 배터리와 히터를 손봐서 이 로버로 3,200킬로미터를 달려요 — 화성 위의 작은 캠핑카예요.",
+        "en": "A pressurised rover people can ride in. Mark tinkers with its batteries and heater and drives it 3,200 km — a little camper van on Mars.",
+        "zh": "可以载人的加压火星车。马克改装了电池和加热器，开着它跑了3200公里——简直是火星上的小房车。"
+      }
+    },
+    {
+      "id": "martian/vehicle/mav.svg",
+      "name": {
+        "ko": "아레스 4 MAV",
+        "en": "Ares 4 MAV",
+        "zh": "阿瑞斯4号火星上升器"
+      },
+      "emoji": "🚀",
+      "kind": "탈것",
+      "desc": {
+        "ko": "화성 땅에서 우주로 올라가는 작은 로켓(화성 상승선)이에요. 다음 탐사대를 위해 스키아파렐리에 미리 내려와 있어서, 마크의 집으로 가는 마지막 계단이 돼요.",
+        "en": "The little Mars Ascent Vehicle that lifts off from the ground into orbit. Sent ahead to Schiaparelli for the next crew, it becomes Mark's last step home.",
+        "zh": "从火星地面升入太空的小火箭（火星上升器）。它为下一批队员提前降落在斯基亚帕雷利，成了马克回家的最后一级台阶。"
+      }
+    },
+    {
+      "id": "martian/vehicle/sojourner.svg",
+      "name": {
+        "ko": "소저너 로버",
+        "en": "Sojourner rover",
+        "zh": "旅居者号火星车"
+      },
+      "emoji": "🤖",
+      "kind": "탈것",
+      "desc": {
+        "ko": "1997년 패스파인더와 함께 내린, 전자레인지만 한 첫 화성 로버예요. 조용히 패스파인더 곁을 지키고 있어요.",
+        "en": "The first Mars rover, about the size of a microwave, which landed with Pathfinder in 1997. It still sits quietly beside Pathfinder.",
+        "zh": "1997年随探路者号一起着陆的第一辆火星车，大小像一台微波炉。它仍静静地守在探路者号旁边。"
+      }
+    },
+    {
+      "id": "martian/structure/hab.svg",
+      "name": {
+        "ko": "아레스 3 허브",
+        "en": "Ares 3 Hab",
+        "zh": "阿瑞斯3号居住舱"
+      },
+      "emoji": "🏠",
+      "kind": "구조물",
+      "desc": {
+        "ko": "아레스 3 대원들이 살던 하얀 천막 집이에요. 마크는 이 안에 화성 흙을 깔고 감자를 심어, 화성에서 처음으로 농사를 지은 사람이 돼요.",
+        "en": "The white inflatable home of the Ares 3 crew. Mark spreads Martian soil inside and plants potatoes, becoming the first person ever to farm on Mars.",
+        "zh": "阿瑞斯3号队员居住的白色充气房屋。马克在里面铺上火星土种土豆，成了第一个在火星上种地的人。"
+      },
+      "enter": "interiors/ares3-hab"
+    },
+    {
+      "id": "martian/structure/solar-panel.svg",
+      "name": {
+        "ko": "태양광 패널",
+        "en": "Solar panel",
+        "zh": "太阳能板"
+      },
+      "emoji": "🔆",
+      "kind": "구조물",
+      "desc": {
+        "ko": "허브와 로버에 전기를 대 주는 패널이에요. 모래폭풍이 지나가면 먼지를 털어 줘야 다시 반짝반짝 일해요.",
+        "en": "A panel that powers the Hab and the rover. After a dust storm it needs brushing off before it can sparkle back to work.",
+        "zh": "给居住舱和火星车供电的太阳能板。沙尘暴过后要把灰尘扫掉，它才能重新闪闪发光地工作。"
+      }
+    },
+    {
+      "id": "martian/structure/solar-panel-row.svg",
+      "name": {
+        "ko": "태양광 패널 줄",
+        "en": "Solar array",
+        "zh": "太阳能板阵列"
+      },
+      "emoji": "🔆",
+      "kind": "구조물",
+      "desc": {
+        "ko": "여러 장을 길게 이어 붙인 태양광 패널 배열이에요. NASA 는 위성 사진에서 이 패널들이 닦여 있는 걸 보고 마크가 살아 있다는 걸 알았어요.",
+        "en": "A long row of joined solar panels. NASA realised Mark was alive when satellite photos showed these panels had been cleaned.",
+        "zh": "由许多块太阳能板连成的长阵列。美国宇航局从卫星照片里看到这些板子被擦干净了，才知道马克还活着。"
+      }
+    },
+    {
+      "id": "martian/structure/comms-dish.svg",
+      "name": {
+        "ko": "통신 안테나 · NASA 관제실",
+        "en": "Comms dish · NASA mission control",
+        "zh": "通信天线 · 美国宇航局控制中心"
+      },
+      "emoji": "📡",
+      "kind": "구조물",
+      "desc": {
+        "ko": "지구와 이야기하던 접시 안테나예요. 모래폭풍 날 부러져 마크를 다치게 했지만, 지금은 다시 세워져 NASA 관제실과 이어 줘요.",
+        "en": "The dish that once talked to Earth. It snapped in the storm and hurt Mark, but now it stands again, linking the Hab to NASA mission control.",
+        "zh": "曾经和地球通话的碟形天线。它在沙尘暴中折断弄伤了马克，现在重新立了起来，把居住舱和美国宇航局控制中心连在一起。"
+      },
+      "enter": "interiors/nasa-control"
+    },
+    {
+      "id": "martian/structure/pathfinder.svg",
+      "name": {
+        "ko": "마스 패스파인더",
+        "en": "Mars Pathfinder",
+        "zh": "火星探路者号"
+      },
+      "emoji": "🛰️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "1997년에 내린 오래된 착륙선이에요. 마크가 로버로 파내어 허브로 싣고 와서, 카메라를 돌려 글자를 하나씩 가리키며 지구와 다시 대화했어요.",
+        "en": "An old lander that touched down in 1997. Mark dug it up, hauled it to the Hab, and talked with Earth again by turning its camera to point at letters one by one.",
+        "zh": "1997年着陆的老着陆器。马克开车把它挖出来运回居住舱，靠转动它的相机逐个指字母，重新和地球对上了话。"
+      }
+    },
+    {
+      "id": "martian/structure/supply-pod.svg",
+      "name": {
+        "ko": "보급 캡슐",
+        "en": "Supply pod",
+        "zh": "补给舱"
+      },
+      "emoji": "📦",
+      "kind": "구조물",
+      "desc": {
+        "ko": "다음 탐사대를 위해 먼저 내려 보낸 화물 캡슐이에요. 안에는 상자들이, 옆에는 내려올 때 쓴 주황 낙하산이 늘어져 있어요.",
+        "en": "A cargo pod sent down ahead for the next crew, with boxes inside and the orange parachute it landed with spread beside it.",
+        "zh": "为下一批队员提前送下来的货运舱，里面装着箱子，旁边摊着降落时用的橙色降落伞。"
+      }
+    },
+    {
+      "id": "martian/structure/potato-bed.svg",
+      "name": {
+        "ko": "감자 밭",
+        "en": "Potato bed",
+        "zh": "土豆田"
+      },
+      "emoji": "🥔",
+      "kind": "구조물",
+      "desc": {
+        "ko": "화성 흙에 거름과 물을 섞어 만든 밭이에요. 추수감사절 저녁에 남겨 둔 감자를 잘라 심었더니, 화성에서 초록 싹이 돋았어요.",
+        "en": "A bed of Martian soil mixed with fertiliser and water. Mark cut up the potatoes saved for Thanksgiving dinner and planted them — and green sprouts came up on Mars.",
+        "zh": "用火星土混合肥料和水做成的田。马克把留着过感恩节的土豆切块种下，火星上竟长出了绿芽。"
+      }
+    },
+    {
+      "id": "martian/structure/bunk.svg",
+      "name": {
+        "ko": "허브 침상",
+        "en": "Hab bunk",
+        "zh": "居住舱床铺"
+      },
+      "emoji": "🛏️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "대원들이 자던 낮은 침대예요. 머리맡 사물함엔 저마다의 물건과 가족사진이 들어 있어요.",
+        "en": "The low beds the crew slept on, each with a locker for personal things and family photos.",
+        "zh": "队员们睡觉的矮床，床头柜里放着各自的物品和家人的照片。"
+      }
+    },
+    {
+      "id": "martian/structure/workbench.svg",
+      "name": {
+        "ko": "작업대",
+        "en": "Workbench",
+        "zh": "工作台"
+      },
+      "emoji": "🔧",
+      "kind": "구조물",
+      "desc": {
+        "ko": "공구가 가득한 작업대예요. 마크는 여기서 로버를 고치고, 물을 만들 장치를 조립하고, 무엇이든 덕트 테이프로 붙여요.",
+        "en": "A workbench full of tools, where Mark fixes the rover, builds his water-making gear and tapes everything together with duct tape.",
+        "zh": "摆满工具的工作台。马克在这里修火星车、组装造水装置，什么东西都用胶带粘起来。"
+      }
+    },
+    {
+      "id": "martian/structure/oxygenator.svg",
+      "name": {
+        "ko": "산소 발생기",
+        "en": "Oxygenator",
+        "zh": "制氧机"
+      },
+      "emoji": "🫧",
+      "kind": "구조물",
+      "desc": {
+        "ko": "이산화탄소를 쪼개 숨 쉴 산소를 만드는 기계예요. 이 기계가 있어야 허브 안 공기가 늘 맑게 유지돼요.",
+        "en": "The machine that splits carbon dioxide to make breathable oxygen. It keeps the air inside the Hab fresh.",
+        "zh": "把二氧化碳分解成可呼吸氧气的机器，有了它，居住舱里的空气才能一直保持清新。"
+      }
+    },
+    {
+      "id": "martian/structure/water-reclaimer.svg",
+      "name": {
+        "ko": "물 재생기",
+        "en": "Water reclaimer",
+        "zh": "水回收器"
+      },
+      "emoji": "💧",
+      "kind": "구조물",
+      "desc": {
+        "ko": "물을 깨끗하게 걸러 다시 쓰는 장치예요. 감자밭에 줄 물이 모자라자, 마크는 로켓 연료로 물을 직접 만들어 냈어요.",
+        "en": "A device that filters water clean to use again. When the potato field needed more water, Mark made it himself out of rocket fuel.",
+        "zh": "把水过滤干净再利用的装置。土豆田缺水时，马克干脆用火箭燃料自己造出了水。"
+      }
+    },
+    {
+      "id": "martian/structure/galley-table.svg",
+      "name": {
+        "ko": "식탁",
+        "en": "Galley table",
+        "zh": "餐桌"
+      },
+      "emoji": "🍽️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "우주 식량 봉지와 머그가 놓인 둥근 식탁이에요. 아껴 먹는 케첩 한 병이 감자 요리의 비밀이에요.",
+        "en": "A round table with space-food pouches and a mug. A carefully rationed bottle of ketchup is the secret to every potato dish.",
+        "zh": "放着太空食品袋和马克杯的圆桌，一瓶舍不得多用的番茄酱是每道土豆料理的秘诀。"
+      }
+    },
+    {
+      "id": "martian/structure/comms-console.svg",
+      "name": {
+        "ko": "통신 책상",
+        "en": "Comms desk",
+        "zh": "通信桌"
+      },
+      "emoji": "💬",
+      "kind": "구조물",
+      "desc": {
+        "ko": "패스파인더와 이어진 노트북 책상이에요. 16진수 표를 보며 카메라 방향으로 한 글자씩 메시지를 주고받았어요.",
+        "en": "The laptop desk wired to Pathfinder. Using a hexadecimal chart, Mark swapped messages one letter at a time through the camera's direction.",
+        "zh": "连着探路者号的笔记本电脑桌。马克对照十六进制表，靠相机转动的方向一个字母一个字母地收发消息。"
+      }
+    },
+    {
+      "id": "martian/structure/bridge-console.svg",
+      "name": {
+        "ko": "헤르메스 조종석",
+        "en": "Hermes bridge",
+        "zh": "赫尔墨斯号驾驶台"
+      },
+      "emoji": "🛸",
+      "kind": "구조물",
+      "desc": {
+        "ko": "헤르메스호를 모는 둥근 계기판이에요. 화면에는 지구와 화성, 그리고 되돌아가는 긴 궤도가 떠 있어요.",
+        "en": "The curved console that flies the Hermes, its screens showing Earth, Mars and the long trajectory back.",
+        "zh": "驾驶赫尔墨斯号的弧形控制台，屏幕上显示着地球、火星和返航的漫长轨道。"
+      }
+    },
+    {
+      "id": "martian/structure/treadmill.svg",
+      "name": {
+        "ko": "러닝머신",
+        "en": "Treadmill",
+        "zh": "跑步机"
+      },
+      "emoji": "🏃",
+      "kind": "구조물",
+      "desc": {
+        "ko": "우주에서 오래 지내도 뼈와 근육이 약해지지 않도록 대원들이 매일 달리는 기계예요.",
+        "en": "The machine the crew run on every day so their bones and muscles stay strong on the long voyage.",
+        "zh": "队员们每天跑步用的机器，这样在太空待久了骨骼和肌肉也不会变弱。"
+      }
+    },
+    {
+      "id": "martian/structure/sleep-pod.svg",
+      "name": {
+        "ko": "개인 침실",
+        "en": "Sleep pod",
+        "zh": "个人睡舱"
+      },
+      "emoji": "😴",
+      "kind": "구조물",
+      "desc": {
+        "ko": "벽에 세워 붙인 작은 침낭 칸이에요. 독서등과 가족사진 몇 장이 붙어 있는 아늑한 나만의 자리예요.",
+        "en": "A little sleeping nook built into the wall, with a reading lamp and a few family photos — a cosy spot of one's own.",
+        "zh": "嵌在墙上的小睡袋隔间，贴着阅读灯和几张家人照片，是属于自己的温馨角落。"
+      }
+    },
+    {
+      "id": "martian/structure/control-desk.svg",
+      "name": {
+        "ko": "관제실 책상",
+        "en": "Mission control desk",
+        "zh": "控制中心工作台"
+      },
+      "emoji": "🖥️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "NASA 관제실의 긴 책상이에요. 모니터마다 궤도와 로버 위치, 통신 신호가 떠 있고, 밤새 식은 커피가 놓여 있어요.",
+        "en": "A long desk in NASA mission control, its monitors showing orbits, the rover's position and comms signals — next to a cup of coffee gone cold overnight.",
+        "zh": "美国宇航局控制中心的长桌，每台显示器上都是轨道、火星车位置和通信信号，旁边放着一杯放凉了的咖啡。"
+      }
+    },
+    {
+      "id": "martian/structure/big-screen.svg",
+      "name": {
+        "ko": "관제실 큰 화면",
+        "en": "Mission control big screen",
+        "zh": "控制中心大屏幕"
+      },
+      "emoji": "🗺️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "관제실 앞벽의 큰 화면이에요. 화성 지도 위에 마크의 로버가 가는 길이 그려지고, 옆에는 헤르메스호의 궤도가 보여요.",
+        "en": "The big screen on the front wall of mission control, tracing Mark's rover route across a map of Mars beside the Hermes' orbit.",
+        "zh": "控制中心前墙上的大屏幕，在火星地图上描出马克火星车的路线，旁边显示着赫尔墨斯号的轨道。"
+      }
+    },
+    {
+      "id": "martian/nature/mesa.svg",
+      "name": {
+        "ko": "화성의 언덕",
+        "en": "Martian mesa",
+        "zh": "火星平顶丘"
+      },
+      "emoji": "⛰️",
+      "kind": "자연",
+      "desc": {
+        "ko": "꼭대기가 판판한 둥근 흙 언덕이에요. 층층이 쌓인 줄무늬가 아주 오래전 화성의 이야기를 품고 있어요.",
+        "en": "A round, flat-topped hill of red earth whose layered stripes hold stories of Mars from long, long ago.",
+        "zh": "顶部平坦的圆形土丘，一层层的条纹里藏着很久很久以前火星的故事。"
+      }
+    },
+    {
+      "id": "gravity/people/ryan-eva.svg",
+      "name": {
+        "ko": "라이언 스톤 박사 (우주유영)",
+        "en": "Dr. Ryan Stone (spacewalk)",
+        "zh": "瑞安·斯通博士（太空行走）"
+      },
+      "emoji": "👩‍🚀",
+      "kind": "사람",
+      "desc": {
+        "ko": "첫 우주 임무에 나선 의공학자예요. 허블 망원경에 새 장치를 다는 일을 맡았어요. 처음엔 무중력이 낯설어 속이 울렁거리지만, 끝까지 포기하지 않고 스스로 길을 찾아내요.",
+        "en": "A medical engineer on her first space mission, sent to install new equipment on Hubble. Zero gravity makes her queasy at first, but she never gives up and finds her own way home.",
+        "zh": "首次执行太空任务的医学工程师，负责为哈勃安装新设备。起初不适应失重而反胃，但她始终没有放弃，最终自己找到了回家的路。"
+      }
+    },
+    {
+      "id": "gravity/people/ryan.svg",
+      "name": {
+        "ko": "라이언 스톤 박사 (호숫가)",
+        "en": "Dr. Ryan Stone (lakeshore)",
+        "zh": "瑞安·斯通博士（湖岸）"
+      },
+      "emoji": "🧍‍♀️",
+      "kind": "사람",
+      "desc": {
+        "ko": "캡슐에서 빠져나와 헤엄쳐 물가에 닿은 라이언이에요. 무거워진 몸으로 비틀비틀 일어나 맨발로 모래를 딛고, 바람과 햇살을 느끼며 미소 지어요. \"고마워\" 하고 속삭이면서요.",
+        "en": "Ryan after swimming from the capsule to the shore. She wobbles to her feet with a body that suddenly feels heavy, steps barefoot onto the sand, and smiles at the breeze and sunshine — whispering \"thank you.\"",
+        "zh": "从返回舱游到岸边的莱恩。她用突然变沉的身体摇摇晃晃地站起，光脚踩在沙地上，感受着微风和阳光微笑——轻声说着\"谢谢\"。"
+      }
+    },
+    {
+      "id": "gravity/people/ryan-float.svg",
+      "name": {
+        "ko": "라이언 스톤 박사 (정거장 안)",
+        "en": "Dr. Ryan Stone (in the station)",
+        "zh": "瑞安·斯通博士（空间站内）"
+      },
+      "emoji": "🫧",
+      "kind": "사람",
+      "desc": {
+        "ko": "우주복을 벗고 정거장 안에 둥실 떠서 무릎을 끌어안은 라이언이에요. 숨 가쁜 하루 끝에 찾아온 잠깐의 고요 — 엄마 배 속 아기처럼 웅크려 쉬어요.",
+        "en": "Ryan out of her spacesuit, floating inside the station with her knees hugged close. A moment of stillness after a breathless day — curled up like a baby before birth.",
+        "zh": "脱下宇航服、在空间站里抱膝飘浮的莱恩。在惊心动魄的一天之后迎来片刻宁静——像母腹中的婴儿一样蜷缩着休息。"
+      }
+    },
+    {
+      "id": "gravity/people/kowalski.svg",
+      "name": {
+        "ko": "맷 코왈스키",
+        "en": "Matt Kowalski",
+        "zh": "马特·科瓦尔斯키"
+      },
+      "emoji": "🧑‍🚀",
+      "kind": "사람",
+      "desc": {
+        "ko": "이번이 마지막 임무인 베테랑 우주비행사예요. 등에 멘 제트팩으로 우주를 자유롭게 날아다니며 컨트리 음악을 틀고 옛날이야기를 늘어놓아요. 겁먹은 동료를 웃게 만드는 따뜻한 사람이에요.",
+        "en": "A veteran astronaut on his final mission. He zips around with the jetpack on his back, playing country music and telling old stories — a warm soul who makes frightened crewmates laugh.",
+        "zh": "执行最后一次任务的老练宇航员。背着喷气背包在太空自由飞行，放着乡村音乐讲着往事——总能逗笑害怕的队友的温暖之人。"
+      }
+    },
+    {
+      "id": "gravity/people/shariff.svg",
+      "name": {
+        "ko": "샤리프",
+        "en": "Shariff",
+        "zh": "沙里夫"
+      },
+      "emoji": "🔧",
+      "kind": "사람",
+      "desc": {
+        "ko": "허블 수리를 함께하는 동료 우주비행사예요. 헬멧 카메라를 켜 두고 노란 전동 드라이버로 나사를 조이며 흥얼흥얼 노래를 불러요. 우주에서도 늘 신나는 사람이에요.",
+        "en": "A fellow astronaut on the Hubble repair. With his helmet camera rolling, he hums while tightening bolts with a yellow power driver — always cheerful, even in space.",
+        "zh": "一同修理哈勃的宇航员。开着头盔摄像机，用黄色电动螺丝刀拧螺丝，一边哼着歌——在太空里也总是兴高采烈。"
+      }
+    },
+    {
+      "id": "gravity/people/houston.svg",
+      "name": {
+        "ko": "휴스턴 관제사",
+        "en": "Houston flight controller",
+        "zh": "休斯敦飞行管制员"
+      },
+      "emoji": "🎧",
+      "kind": "사람",
+      "desc": {
+        "ko": "\"휴스턴, 들리나요?\" — 무전 너머 목소리로만 들리던 관제사예요. 헤드셋을 쓰고 커피잔을 든 채 화면 속 우주선들을 지켜보며, 우주비행사들에게 차분하게 다음 할 일을 알려 줘요.",
+        "en": "\"Houston, do you copy?\" — the flight controller heard only as a voice over the radio. Headset on and coffee in hand, he watches the spacecraft on his screens and calmly tells the astronauts what to do next.",
+        "zh": "\"休斯敦，听到吗？\"——只在无线电里出现的管制员。他戴着耳机、端着咖啡注视屏幕上的飞船，冷静地告诉宇航员下一步该做什么。"
+      }
+    },
+    {
+      "id": "gravity/vehicle/explorer.svg",
+      "name": {
+        "ko": "우주왕복선 익스플로러",
+        "en": "Space Shuttle Explorer",
+        "zh": "探索者号航天飞机"
+      },
+      "emoji": "🚀",
+      "kind": "탈것",
+      "desc": {
+        "ko": "라이언과 코왈스키, 샤리프가 타고 온 우주왕복선이에요. 화물칸 문을 활짝 열고 로봇팔로 허블 망원경을 붙잡아 고치는 중이에요. 들어가 보면 조종석과 화물칸이 보여요.",
+        "en": "The space shuttle that carried Ryan, Kowalski and Shariff. Its payload bay doors are wide open, and the robotic arm holds Hubble for repairs. Step inside to see the flight deck and payload bay.",
+        "zh": "载着莱恩、科瓦尔斯基和沙里夫的航天飞机。货舱门大开，机械臂正抓着哈勃进行维修。进去看看驾驶舱和货舱吧。"
+      },
+      "enter": "interiors/gravity-explorer",
+      "voice": [
+        {
+          "noise": "brown",
+          "dur": 3.5,
+          "filter": 400
+        },
+        {
+          "noise": "white",
+          "dur": 3.5,
+          "filter": 2500,
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "id": "gravity/space/hubble.svg",
+      "name": {
+        "ko": "허블 우주망원경",
+        "en": "Hubble Space Telescope",
+        "zh": "哈勃空间望远镜"
+      },
+      "emoji": "🔭",
+      "kind": "하늘",
+      "desc": {
+        "ko": "지구 위를 돌며 먼 우주를 찍는 망원경이에요. 대기에 가리지 않아 별과 은하를 또렷하게 볼 수 있어요. 고장 나면 우주비행사들이 직접 날아가 고쳐 줘요.",
+        "en": "A telescope circling Earth and photographing the distant universe. With no air in the way it sees stars and galaxies crisply — and when it breaks, astronauts fly up to fix it.",
+        "zh": "绕地球运行、拍摄遥远宇宙的望远镜。没有大气遮挡，能清晰看见恒星和星系。坏了的话，宇航员会亲自飞上去修理。"
+      }
+    },
+    {
+      "id": "gravity/space/iss.svg",
+      "name": {
+        "ko": "국제우주정거장 ISS",
+        "en": "International Space Station",
+        "zh": "国际空间站"
+      },
+      "emoji": "🛰️",
+      "kind": "탈것",
+      "desc": {
+        "ko": "여러 나라가 힘을 모아 지은 우주의 집이에요. 축구장만 한 금빛 태양전지판을 펼치고 90분마다 지구를 한 바퀴 돌아요. 들어가 보면 둥둥 떠다니는 정거장 안이 보여요.",
+        "en": "A home in space built by many nations together. It spreads golden solar arrays as big as a football field and circles Earth every 90 minutes. Step inside to float around the station.",
+        "zh": "多国合力建造的太空之家。展开足球场大小的金色太阳能板，每90分钟绕地球一圈。进去看看飘浮的空间站内部吧。"
+      },
+      "enter": "interiors/gravity-iss"
+    },
+    {
+      "id": "gravity/space/tiangong.svg",
+      "name": {
+        "ko": "톈궁 우주정거장",
+        "en": "Tiangong space station",
+        "zh": "天宫空间站"
+      },
+      "emoji": "🛰️",
+      "kind": "탈것",
+      "desc": {
+        "ko": "중국의 우주정거장이에요. 이름은 '하늘의 궁전'이라는 뜻이에요. 라이언은 이곳에 붙어 있던 선저우 귀환선을 타고 지구로 돌아와요. 들어가 보면 붉은 줄과 한자 이름판이 보여요.",
+        "en": "China's space station — its name means \"Heavenly Palace.\" Ryan returns to Earth in the Shenzhou craft docked here. Step inside to see the red trim and the Chinese nameplate.",
+        "zh": "中国的空间站，名字意为\"天上的宫殿\"。莱恩乘坐停靠在这里的神舟返回舱回到地球。进去看看红色饰条和汉字铭牌吧。"
+      },
+      "enter": "interiors/gravity-tiangong"
+    },
+    {
+      "id": "gravity/vehicle/soyuz.svg",
+      "name": {
+        "ko": "소유즈",
+        "en": "Soyuz",
+        "zh": "联盟号"
+      },
+      "emoji": "🚀",
+      "kind": "탈것",
+      "desc": {
+        "ko": "국제우주정거장에 붙어 있는 러시아 우주선이에요. 앞쪽 둥근 생활 모듈, 가운데 종 모양 귀환 모듈, 뒤쪽 기계 모듈로 나뉘어요. 비상시 우주비행사들의 구명보트예요.",
+        "en": "The Russian spacecraft docked to the ISS: a round orbital module in front, a bell-shaped descent module in the middle and a service module at the back. It's the astronauts' lifeboat in an emergency.",
+        "zh": "停靠在国际空间站的俄罗斯飞船，分为前部圆形轨道舱、中部钟形返回舱和后部服务舱。紧急时是宇航员的救生艇。"
+      }
+    },
+    {
+      "id": "gravity/space/debris.svg",
+      "name": {
+        "ko": "반짝이는 파편 구름",
+        "en": "Glittering debris cloud",
+        "zh": "闪烁的碎片云"
+      },
+      "emoji": "✨",
+      "kind": "하늘",
+      "desc": {
+        "ko": "부서진 인공위성 조각들이 궤도를 따라 흘러가요. 영화에선 큰 위험이었지만, 멀리서 보면 햇빛에 반짝이는 별가루 같아요. 우주를 깨끗하게 지키는 일이 왜 중요한지 알려 줘요.",
+        "en": "Pieces of broken satellites drifting along their orbit. In the film they were a great danger, but from afar they glitter in the sunlight like stardust — a reminder of why keeping space clean matters.",
+        "zh": "破碎的卫星碎片沿着轨道漂流。电影里它们非常危险，但远远望去就像在阳光下闪烁的星尘——提醒我们保持太空清洁的重要性。"
+      }
+    },
+    {
+      "id": "gravity/vehicle/shenzhou-capsule.svg",
+      "name": {
+        "ko": "선저우 귀환 캡슐",
+        "en": "Shenzhou return capsule",
+        "zh": "神舟返回舱"
+      },
+      "emoji": "🛟",
+      "kind": "탈것",
+      "desc": {
+        "ko": "라이언을 태우고 대기권을 뚫고 내려온 종 모양 캡슐이에요. 바닥의 열 방패가 그을려 갈색이 되었어요. 호수에 둥실 떠서 열린 해치로 김이 살짝 올라요.",
+        "en": "The bell-shaped capsule that carried Ryan down through the atmosphere. Its heat shield is scorched brown. It bobs on the lake, a little steam rising from the open hatch.",
+        "zh": "载着莱恩穿越大气层落下的钟形返回舱，底部的防热罩被烧成了褐色。它漂浮在湖面上，敞开的舱门冒出淡淡热气。"
+      }
+    },
+    {
+      "id": "gravity/structure/parachute.svg",
+      "name": {
+        "ko": "물에 뜬 낙하산",
+        "en": "Floating parachute",
+        "zh": "漂在水上的降落伞"
+      },
+      "emoji": "🪂",
+      "kind": "구조물",
+      "desc": {
+        "ko": "캡슐을 살포시 내려 준 주황·하양 줄무늬 낙하산이에요. 이제 호수 위에 넓게 펼쳐져 물결 따라 출렁여요.",
+        "en": "The orange-and-white striped parachute that set the capsule down gently, now spread across the lake and swaying with the ripples.",
+        "zh": "让返回舱轻轻落下的橙白条纹降落伞，如今在湖面上铺开，随波起伏。"
+      }
+    },
+    {
+      "id": "gravity/animal/frog.svg",
+      "name": {
+        "ko": "호숫가 개구리",
+        "en": "Lakeside frog",
+        "zh": "湖边的青蛙"
+      },
+      "emoji": "🐸",
+      "kind": "동물",
+      "desc": {
+        "ko": "라이언이 땅에 돌아와 처음 만난 생명이에요. 물가에서 헤엄치다 올라와 앉아, 가끔 목 주머니를 부풀려 개굴! 하고 인사해요.",
+        "en": "The first living thing Ryan meets back on Earth. It swims up to the shore, sits down, and now and then puffs its throat to say \"ribbit!\"",
+        "zh": "莱恩回到地球后遇见的第一个生命。它从水里游上岸坐下，时不时鼓起鸣囊\"呱\"地打招呼。"
+      },
+      "voice": [
+        {
+          "wave": "square",
+          "notes": [
+            [
+              "A3",
+              0.06
+            ],
+            [
+              "-",
+              0.04
+            ],
+            [
+              "A3",
+              0.08
+            ],
+            [
+              "-",
+              0.25
+            ],
+            [
+              "C4",
+              0.06
+            ],
+            [
+              "-",
+              0.04
+            ],
+            [
+              "C4",
+              0.09
+            ]
+          ],
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "id": "gravity/nature/reeds.svg",
+      "name": {
+        "ko": "부들 갈대",
+        "en": "Cattail reeds",
+        "zh": "香蒲芦苇"
+      },
+      "emoji": "🌾",
+      "kind": "자연",
+      "desc": {
+        "ko": "물가에 모여 자라는 부들이에요. 갈색 소시지 같은 이삭이 바람에 살랑살랑 흔들려요.",
+        "en": "Cattails growing in clumps at the water's edge, their brown sausage-shaped heads swaying in the breeze.",
+        "zh": "成丛生长在水边的香蒲，褐色香肠般的穗子在风中轻轻摇摆。"
+      }
+    },
+    {
+      "id": "gravity/animal/dragonfly.svg",
+      "name": {
+        "ko": "잠자리",
+        "en": "Dragonfly",
+        "zh": "蜻蜓"
+      },
+      "emoji": "🪰",
+      "kind": "동물",
+      "desc": {
+        "ko": "투명한 날개를 파르르 떨며 수면 위를 스치는 청록색 잠자리예요. 커다란 겹눈으로 사방을 한꺼번에 볼 수 있어요.",
+        "en": "A teal dragonfly skimming the water on shimmering wings. Its huge compound eyes see in every direction at once.",
+        "zh": "振动着透明翅膀掠过水面的青绿色蜻蜓，巨大的复眼能同时看向四面八方。"
+      }
+    },
+    {
+      "id": "gravity/nature/juniper.svg",
+      "name": {
+        "ko": "사막 향나무",
+        "en": "Desert juniper",
+        "zh": "荒漠刺柏"
+      },
+      "emoji": "🌲",
+      "kind": "자연",
+      "desc": {
+        "ko": "붉은 바위 사이에서 낮게 자라는 향나무예요. 비가 적어도 꿋꿋이 버티고, 하늘빛 작은 열매를 맺어요.",
+        "en": "A low juniper growing among the red rocks. It hangs on through dry spells and bears little sky-blue berries.",
+        "zh": "生长在红岩间的低矮刺柏，即使少雨也顽强生存，结出天蓝色的小果。"
+      }
+    },
+    {
+      "id": "gravity/nature/red-butte.svg",
+      "name": {
+        "ko": "붉은 사암 뷰트",
+        "en": "Red sandstone butte",
+        "zh": "红砂岩孤丘"
+      },
+      "emoji": "🏜️",
+      "kind": "자연",
+      "desc": {
+        "ko": "층층이 쌓인 붉은 사암이 비바람에 깎여 탑처럼 남은 바위예요. 꼭대기의 하얀 바위층이 모자처럼 아래를 지켜 줘요.",
+        "en": "Layered red sandstone carved by wind and rain into a tower. The pale cap rock on top protects the layers below like a hat.",
+        "zh": "层层红砂岩被风雨雕成的塔状岩石，顶部的浅色岩层像帽子一样保护着下面的岩层。"
+      }
+    },
+    {
+      "id": "gravity/nature/red-boulders.svg",
+      "name": {
+        "ko": "둥근 붉은 바위",
+        "en": "Round red boulders",
+        "zh": "圆圆的红岩"
+      },
+      "emoji": "🪨",
+      "kind": "자연",
+      "desc": {
+        "ko": "물가 모래밭에 굴러온 매끈한 사암 바위예요. 햇볕에 따뜻해져서 개구리들이 올라앉아 쉬어요.",
+        "en": "Smooth sandstone boulders rolled onto the sandy shore. Warmed by the sun, they make a nice resting spot for frogs.",
+        "zh": "滚落到湖边沙滩上的光滑砂岩，被太阳晒得暖暖的，青蛙们喜欢爬上去休息。"
+      }
+    },
+    {
+      "id": "gravity/building/mission-control.svg",
+      "name": {
+        "ko": "비행 관제센터",
+        "en": "Mission Control Center",
+        "zh": "飞行控制中心"
+      },
+      "emoji": "🏢",
+      "kind": "건물",
+      "desc": {
+        "ko": "우주비행사들과 무전으로 이야기하는 관제실이 있는 건물이에요. 큰 유리창 너머로 세계지도 화면과 콘솔 불빛이 보여요.",
+        "en": "The building that houses the control room where staff talk with astronauts by radio. Through its big windows you can see the world-map screen and glowing consoles.",
+        "zh": "设有与宇航员无线电通话的控制室的大楼，透过大玻璃窗能看到世界地图屏幕和闪烁的控制台。"
+      }
+    },
+    {
+      "id": "gravity/building/office.svg",
+      "name": {
+        "ko": "우주센터 연구동",
+        "en": "Space center lab building",
+        "zh": "航天中心研究楼"
+      },
+      "emoji": "🏢",
+      "kind": "건물",
+      "desc": {
+        "ko": "우주복과 로켓 부품을 연구하는 사람들이 일하는 건물이에요. 창 몇 칸에 은은한 불빛이 켜져 있어요.",
+        "en": "A building where people research spacesuits and rocket parts. A few windows glow softly from within.",
+        "zh": "研究宇航服和火箭零件的人们工作的大楼，几扇窗里透出柔和的灯光。"
+      }
+    },
+    {
+      "id": "gravity/landmark/saturn-v.svg",
+      "name": {
+        "ko": "새턴 V 로켓",
+        "en": "Saturn V rocket",
+        "zh": "土星五号火箭"
+      },
+      "emoji": "🚀",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "아폴로 우주비행사들을 달까지 보낸 가장 큰 로켓이에요. 높이가 30층 건물보다 높아서, 누워 있어도 끝에서 끝까지 한참 걸어야 해요.",
+        "en": "The giant rocket that sent the Apollo astronauts to the Moon. It's taller than a 30-storey building — even lying down, it takes a while to walk from end to end.",
+        "zh": "把阿波罗宇航员送上月球的巨型火箭，比30层楼还高，即使躺着，从头走到尾也要好一会儿。"
+      }
+    },
+    {
+      "id": "gravity/structure/antenna-dish.svg",
+      "name": {
+        "ko": "위성 추적 안테나",
+        "en": "Tracking antenna",
+        "zh": "卫星跟踪天线"
+      },
+      "emoji": "📡",
+      "kind": "구조물",
+      "desc": {
+        "ko": "하늘을 지나가는 우주선을 따라 천천히 고개를 돌리며 신호를 주고받는 하얀 접시 안테나예요.",
+        "en": "A white dish antenna that slowly turns to follow spacecraft across the sky, sending and receiving signals.",
+        "zh": "缓缓转动跟随掠过天空的飞船、收发信号的白色碟形天线。"
+      }
+    },
+    {
+      "id": "gravity/animal/longhorn.svg",
+      "name": {
+        "ko": "텍사스 롱혼",
+        "en": "Texas longhorn",
+        "zh": "得州长角牛"
+      },
+      "emoji": "🐂",
+      "kind": "동물",
+      "desc": {
+        "ko": "양옆으로 활처럼 길게 뻗은 뿔이 멋진 텍사스 소예요. 존슨 우주센터 목장에서 로켓 옆 풀밭을 한가로이 거닐어요.",
+        "en": "A Texas cow with splendid horns sweeping out like a bow. At the Johnson Space Center pasture it ambles through the grass right beside the rockets.",
+        "zh": "角像弓一样向两侧长长伸展的得州牛，在约翰逊航天中心的牧场里、火箭旁的草地上悠闲漫步。"
+      }
+    },
+    {
+      "id": "interiors/gravity-iss/float-pen.svg",
+      "name": {
+        "ko": "떠다니는 볼펜",
+        "en": "Floating pen",
+        "zh": "飘浮的圆珠笔"
+      },
+      "emoji": "🖊️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "누군가 놓친 볼펜이 빙글빙글 돌며 떠다녀요. 우주에서는 물건을 꼭 벨크로에 붙여 둬야 해요.",
+        "en": "A pen someone let go of, slowly spinning through the air. In space, everything has to be stuck down with Velcro.",
+        "zh": "不知谁松手的圆珠笔在空中慢慢打转。在太空里，东西都得用魔术贴固定好。"
+      }
+    },
+    {
+      "id": "interiors/gravity-iss/float-bolt.svg",
+      "name": {
+        "ko": "떠다니는 볼트",
+        "en": "Floating bolt",
+        "zh": "飘浮的螺栓"
+      },
+      "emoji": "🔩",
+      "kind": "구조물",
+      "desc": {
+        "ko": "수리하다 놓친 볼트와 너트예요. 햇빛을 받으면 반짝 빛나요.",
+        "en": "A bolt and nut that slipped away during repairs, glinting when the sunlight catches them.",
+        "zh": "维修时脱手的螺栓和螺母，被阳光照到时会一闪一闪。"
+      }
+    },
+    {
+      "id": "interiors/gravity-iss/float-plush.svg",
+      "name": {
+        "ko": "우주인 곰 인형",
+        "en": "Astronaut teddy bear",
+        "zh": "宇航员小熊"
+      },
+      "emoji": "🧸",
+      "kind": "구조물",
+      "desc": {
+        "ko": "우주복을 입은 작은 곰 인형이에요. 둥실 떠오르면 무중력에 들어왔다는 신호예요.",
+        "en": "A little teddy bear in a spacesuit. When it starts to float, you know you've reached zero gravity.",
+        "zh": "穿着宇航服的小熊玩偶，它一飘起来，就说明进入失重状态了。"
+      }
+    },
+    {
+      "id": "interiors/gravity-tiangong/ping-pong.svg",
+      "name": {
+        "ko": "떠다니는 탁구공",
+        "en": "Floating ping-pong balls",
+        "zh": "飘浮的乒乓球"
+      },
+      "emoji": "🏓",
+      "kind": "구조물",
+      "desc": {
+        "ko": "톈궁 안을 둥둥 떠다니다 벽에 닿으면 톡 튕겨 나와요. 무중력에서는 탁구공도 한참을 날아가요.",
+        "en": "They drift around Tiangong and bounce gently off the walls. In zero gravity even a ping-pong ball flies for ages.",
+        "zh": "在天宫里飘来飘去，碰到墙就轻轻弹回。在失重环境里，连乒乓球也能飞很久。"
+      }
+    },
+    {
+      "id": "interiors/gravity-tiangong/tea-pouch.svg",
+      "name": {
+        "ko": "우주 차 주머니",
+        "en": "Space tea pouch",
+        "zh": "太空茶袋"
+      },
+      "emoji": "🍵",
+      "kind": "구조물",
+      "desc": {
+        "ko": "빨대가 달린 은박 차 봉지예요. 우주에서는 컵에 따르면 물방울이 둥둥 떠다니니까 봉지에 담아 쪽쪽 마셔요.",
+        "en": "A foil tea pouch with a straw. Pour tea into a cup in space and it floats away in blobs, so you sip it from a pouch.",
+        "zh": "带吸管的铝箔茶袋。在太空里倒进杯子的茶会变成水珠飘走，所以要装在袋子里吸着喝。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/raleigh.svg",
+      "name": {
+        "ko": "롤리 베킷",
+        "en": "Raleigh Becket",
+        "zh": "罗利·贝克特"
+      },
+      "emoji": "🧑‍✈️",
+      "kind": "사람",
+      "desc": {
+        "ko": "집시 데인저의 조종사예요. 형 얀시와 함께 예거를 몰다 앵커리지 바다에서 형을 잃었어요. 장벽 공사장에서 일하던 그는 펜테코스트의 부름에 다시 돌아와, 새 짝 마코와 마음을 이어 집시 데인저를 다시 깨워요.",
+        "en": "The pilot of Gipsy Danger. He lost his brother Yancy at sea off Anchorage and left to build the Wall. Called back by Pentecost, he links minds with his new partner Mako and brings Gipsy Danger back to life.",
+        "zh": "危险流浪者的驾驶员。他在安克雷奇海域失去了哥哥扬西，之后去修筑海墙。在潘特考斯特的召唤下他重新回归，与新搭档真子心意相通，让危险流浪者再次苏醒。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/mako.svg",
+      "name": {
+        "ko": "모리 마코",
+        "en": "Mako Mori",
+        "zh": "森真子"
+      },
+      "emoji": "💙",
+      "kind": "사람",
+      "desc": {
+        "ko": "섀터돔의 연구원이자 집시 데인저를 다시 고친 사람이에요. 어린 시절 도쿄에서 카이주에게 가족을 잃고 펜테코스트에게 구조되었어요. 머리끝의 파란 물이 트레이드마크! 롤리와 함께 집시 데인저의 공동 조종사가 돼요.",
+        "en": "A Shatterdome researcher who rebuilt Gipsy Danger. As a child she lost her family to a kaiju in Tokyo and was rescued by Pentecost. Her blue-tipped hair is her trademark — she becomes Gipsy Danger's co-pilot alongside Raleigh.",
+        "zh": "破碎穹顶的研究员，也是修复危险流浪者的人。小时候她在东京因怪兽失去家人，被潘特考斯特救下。发梢的蓝色是她的标志！她和罗利一起成为危险流浪者的搭档驾驶员。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/mako-child.svg",
+      "name": {
+        "ko": "어린 마코",
+        "en": "Young Mako",
+        "zh": "小真子"
+      },
+      "emoji": "👠",
+      "kind": "사람",
+      "desc": {
+        "ko": "도쿄의 기억 속 어린 마코예요. 무너진 거리에서 빨간 구두 한 짝을 꼭 쥐고 있던 아이 — 그날 그녀를 구한 예거가 그녀의 꿈이 되었어요.",
+        "en": "Young Mako in her memory of Tokyo: a little girl in a ruined street, clutching one red shoe. The Jaeger that saved her that day became her dream.",
+        "zh": "东京记忆里的小真子：在倒塌的街道上紧紧攥着一只红鞋的小女孩。那天救下她的机甲，成了她的梦想。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/pentecost.svg",
+      "name": {
+        "ko": "스태커 펜테코스트",
+        "en": "Stacker Pentecost",
+        "zh": "斯泰克·潘特考斯特"
+      },
+      "emoji": "🎖️",
+      "kind": "사람",
+      "desc": {
+        "ko": "예거 계획을 이끄는 원수예요. 엄하지만 누구보다 사람들을 아끼고, 마코에게는 아버지 같은 사람이에요. 모두 포기하려 할 때 '우리는 오늘 종말을 취소한다!'고 외치며 마지막 작전을 이끌어요.",
+        "en": "The Marshal who leads the Jaeger program — stern, yet cares for his people more than anyone, and a father to Mako. When everyone is ready to give up, he leads the final mission declaring, \"Today we are cancelling the apocalypse!\"",
+        "zh": "领导机甲计划的元帅。他很严厉，却比谁都珍惜身边的人，对真子来说就像父亲。当大家都想放弃时，他喊出“今天我们要取消末日！”，带领最后的行动。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/newt.svg",
+      "name": {
+        "ko": "뉴턴 가이즐러 박사",
+        "en": "Dr. Newton Geiszler",
+        "zh": "纽顿·盖斯勒博士"
+      },
+      "emoji": "🦎",
+      "kind": "사람",
+      "desc": {
+        "ko": "카이주를 너무 좋아하는 생물학자예요. 두 팔 가득 카이주 문신을 새겼을 정도! 카이주 뇌 조각과 '드리프트'하는 무모한 실험으로 카이주가 어디서 왜 오는지 알아내요.",
+        "en": "A biologist who loves kaiju so much his arms are covered in kaiju tattoos. Through a reckless experiment — drifting with a piece of kaiju brain — he discovers where the kaiju come from and why.",
+        "zh": "超级喜欢怪兽的生物学家，两条手臂上都纹满了怪兽！他冒险和怪兽脑碎片进行“神经元同步”，弄清了怪兽从哪里来、为什么来。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/hermann.svg",
+      "name": {
+        "ko": "허먼 고틀립 박사",
+        "en": "Dr. Hermann Gottlieb",
+        "zh": "赫尔曼·戈特利布博士"
+      },
+      "emoji": "🧮",
+      "kind": "사람",
+      "desc": {
+        "ko": "숫자로 세상을 이해하는 수학자예요. 지팡이를 짚고 칠판 앞에서 카이주가 나타날 때를 계산해요. 뉴트와 늘 티격태격하지만, 마지막엔 함께 드리프트해 결정적인 답을 찾아요.",
+        "en": "A mathematician who understands the world through numbers, leaning on his cane at the chalkboard to calculate when kaiju will appear. He and Newt bicker endlessly, but in the end they drift together and find the crucial answer.",
+        "zh": "用数字理解世界的数学家，拄着手杖在黑板前计算怪兽出现的时间。他和纽特总是吵个不停，最后却一起同步，找到了关键答案。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/herc.svg",
+      "name": {
+        "ko": "허크 핸슨",
+        "en": "Herc Hansen",
+        "zh": "赫克·汉森"
+      },
+      "emoji": "🦘",
+      "kind": "사람",
+      "desc": {
+        "ko": "스트라이커 유레카의 베테랑 조종사이자 척의 아버지예요. 무뚝뚝해 보여도 아들과 동료를 깊이 아껴요. 불도그 맥스의 목줄을 늘 손에 감고 다녀요.",
+        "en": "Striker Eureka's veteran pilot and Chuck's father. Gruff on the outside, he cares deeply for his son and his comrades — and always has bulldog Max's leash wrapped around his hand.",
+        "zh": "尤里卡突袭者的老牌驾驶员，查克的父亲。看起来冷淡，其实深爱儿子和战友。他总是把斗牛犬马克斯的牵绳缠在手上。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/chuck.svg",
+      "name": {
+        "ko": "척 핸슨",
+        "en": "Chuck Hansen",
+        "zh": "查克·汉森"
+      },
+      "emoji": "😏",
+      "kind": "사람",
+      "desc": {
+        "ko": "스트라이커 유레카의 젊은 조종사예요. 자신만만하고 툭툭 쏘는 말투지만, 마지막 작전에선 아버지와 동료들을 위해 용기를 내요.",
+        "en": "Striker Eureka's young pilot — cocky and sharp-tongued, yet in the final mission he finds the courage to protect his father and friends.",
+        "zh": "尤里卡突袭者的年轻驾驶员。自信满满、说话带刺，但在最后的行动中，他为了父亲和伙伴鼓起了勇气。"
+      }
+    },
+    {
+      "id": "pacific-rim/animal/max.svg",
+      "name": {
+        "ko": "맥스",
+        "en": "Max",
+        "zh": "马克斯"
+      },
+      "emoji": "🐶",
+      "kind": "동물",
+      "desc": {
+        "ko": "핸슨 부자의 잉글리시 불도그예요. 혀를 내밀고 침을 흘리며 섀터돔을 누비는 모두의 귀염둥이랍니다. 아빠 허크와 척 사이를 이어 주는 다정한 친구예요.",
+        "en": "The Hansens' English bulldog, the whole Shatterdome's darling, trotting around with his tongue out and drooling — a gentle bridge between father Herc and son Chuck.",
+        "zh": "汉森父子的英国斗牛犬，伸着舌头、流着口水在破碎穹顶里到处跑，是大家的开心果，也是连接赫克和查克的温柔小伙伴。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/tendo.svg",
+      "name": {
+        "ko": "텐도 최",
+        "en": "Tendo Choi",
+        "zh": "崔天童"
+      },
+      "emoji": "🎧",
+      "kind": "사람",
+      "desc": {
+        "ko": "섀터돔 관제실(록센트)의 관제 책임자예요. 나비넥타이와 멜빵, 높이 빗어 올린 머리가 멋쟁이 포인트! 헤드셋 너머로 조종사들에게 침착하게 상황을 알려 줘요.",
+        "en": "Head of the Shatterdome's control room (LOCCENT). Bow tie, suspenders and a towering pompadour are his style — over the headset he calmly talks the pilots through every moment.",
+        "zh": "破碎穹顶指挥中心的主管。领结、背带裤和高高梳起的头发是他的潮流标志！他在耳机那头冷静地为驾驶员报告战况。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/hannibal.svg",
+      "name": {
+        "ko": "한니발 차우",
+        "en": "Hannibal Chau",
+        "zh": "汉尼拔·周"
+      },
+      "emoji": "💰",
+      "kind": "사람",
+      "desc": {
+        "ko": "홍콩 뼈 골목에서 카이주 부위를 사고파는 상인이에요. 금테 빨간 선글라스와 금니, 화려한 진홍색 정장이 트레이드마크. 겉으론 무서워 보여도 결국 뉴트를 도와 세상을 구하는 데 한몫해요.",
+        "en": "A dealer in kaiju parts in Hong Kong's Bone Slums, known for his gold-rimmed red glasses, gold tooth and flamboyant crimson suit. He looks fearsome, but in the end he helps Newt save the world.",
+        "zh": "在香港骨贫民窟买卖怪兽部件的商人。金框红墨镜、金牙和艳丽的深红西装是他的招牌。看上去很吓人，最后却帮纽特一起拯救了世界。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/mechanic.svg",
+      "name": {
+        "ko": "섀터돔 정비공",
+        "en": "Shatterdome mechanic",
+        "zh": "破碎穹顶维修工"
+      },
+      "emoji": "🔧",
+      "kind": "사람",
+      "desc": {
+        "ko": "예거가 싸우고 돌아오면 밤새 고치는 사람들이에요. 노란 안전모와 커다란 렌치, 뺨의 기름 얼룩이 훈장이랍니다.",
+        "en": "The crews who repair the Jaegers through the night after every fight. Yellow hard hats, giant wrenches and grease-smudged cheeks are their badges of honour.",
+        "zh": "机甲每次作战回来，他们都通宵维修。黄色安全帽、大扳手和脸上的油污就是他们的勋章。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/welder.svg",
+      "name": {
+        "ko": "섀터돔 용접공",
+        "en": "Shatterdome welder",
+        "zh": "破碎穹顶焊工"
+      },
+      "emoji": "⚡",
+      "kind": "사람",
+      "desc": {
+        "ko": "용접 마스크를 머리 위로 젖히고 예거의 갑옷을 이어 붙이는 정비공이에요. 손끝에서 파란 불꽃과 불티가 톡톡 튀어요.",
+        "en": "A mechanic who welds the Jaegers' armour plates, mask flipped up on her head, blue flame and sparks dancing from her torch.",
+        "zh": "把焊接面罩推到头顶、焊接机甲装甲板的维修工，焊枪尖端蓝色火焰和火星不停跳动。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/signal-crew.svg",
+      "name": {
+        "ko": "헬기장 유도 요원",
+        "en": "Helipad signal crew",
+        "zh": "停机坪引导员"
+      },
+      "emoji": "🚦",
+      "kind": "사람",
+      "desc": {
+        "ko": "주황 유도봉을 흔들어 점퍼 헬기가 예거를 내려놓을 자리를 알려 주는 사람이에요. 커다란 귀마개로 헬기 소리를 막아요.",
+        "en": "Waves orange batons to guide the Jumper helicopters to where they should set a Jaeger down, wearing big ear defenders against the rotor noise.",
+        "zh": "挥舞橙色指挥棒，引导跳跃直升机把机甲放到指定位置的人，戴着大大的耳罩挡住旋翼声。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/wall-worker.svg",
+      "name": {
+        "ko": "장벽 공사 인부",
+        "en": "Wall builder",
+        "zh": "海墙工人"
+      },
+      "emoji": "👷",
+      "kind": "사람",
+      "desc": {
+        "ko": "시드니 해안에 생명의 장벽을 쌓는 사람들이에요. 롤리도 한때 이들과 함께 철근을 메고 일했어요.",
+        "en": "The builders raising the Wall of Life along the Sydney coast. Raleigh once carried rebar alongside them.",
+        "zh": "在悉尼海岸修筑生命之墙的工人。罗利也曾和他们一起扛钢筋干活。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/bone-vendor.svg",
+      "name": {
+        "ko": "뼈 골목 상인",
+        "en": "Bone Slums vendor",
+        "zh": "骨贫民窟摊贩"
+      },
+      "emoji": "🧓",
+      "kind": "사람",
+      "desc": {
+        "ko": "카이주 뼈 가루와 비늘 조각을 파는 뼈 골목의 할아버지 상인이에요. 파랗게 빛나는 병을 자랑스레 내밀며 '좋은 물건 있어요!' 하고 손님을 불러요.",
+        "en": "An old vendor in the Bone Slums selling kaiju bone powder and scale fragments, proudly holding up a glowing blue jar to call in customers.",
+        "zh": "在骨贫民窟卖怪兽骨粉和鳞片的老爷爷，得意地举起发着蓝光的瓶子招呼客人：“好东西哦！”"
+      }
+    },
+    {
+      "id": "pacific-rim/people/umbrella-walker.svg",
+      "name": {
+        "ko": "비 오는 밤의 행인",
+        "en": "Rainy-night passer-by",
+        "zh": "雨夜行人"
+      },
+      "emoji": "☂️",
+      "kind": "사람",
+      "desc": {
+        "ko": "비닐우산을 쓰고 국수 봉지를 든 채 네온 거리를 걷는 홍콩 사람이에요. 우산 위로 분홍·청록 불빛이 어려요.",
+        "en": "A Hong Kong local walking the neon street under a clear umbrella with a bag of takeaway noodles, pink and teal light shimmering on the umbrella.",
+        "zh": "撑着透明伞、提着外卖面条走在霓虹街上的香港人，伞面映着粉色和青色的光。"
+      }
+    },
+    {
+      "id": "pacific-rim/jaeger/gipsy-danger.svg",
+      "name": {
+        "ko": "집시 데인저",
+        "en": "Gipsy Danger",
+        "zh": "危险流浪者"
+      },
+      "emoji": "🤖",
+      "kind": "탈것",
+      "desc": {
+        "ko": "미국의 마크 3 예거예요. 가슴 한가운데 주황빛으로 도는 핵 소용돌이 터빈이 심장이에요. 오래된 기체지만 롤리와 마코가 함께 타서 마지막까지 싸웠어요. 누르면 머리 속 조종실(콘포드)에 들어가 볼 수 있어요.",
+        "en": "America's Mark-3 Jaeger, with the orange-glowing nuclear vortex turbine at its heart. An old machine, yet with Raleigh and Mako aboard it fought to the very end. Tap to step into its head — the Conn-Pod.",
+        "zh": "美国的马克3型机甲，胸口旋转着橙光的核涡轮就是它的心脏。虽然是老机体，罗利和真子一起驾驶它战斗到了最后。点一下就能进入头部的驾驶舱看看。"
+      },
+      "enter": "interiors/pr-conn-pod"
+    },
+    {
+      "id": "pacific-rim/jaeger/striker-eureka.svg",
+      "name": {
+        "ko": "스트라이커 유레카",
+        "en": "Striker Eureka",
+        "zh": "尤里卡突袭者"
+      },
+      "emoji": "🚀",
+      "kind": "탈것",
+      "desc": {
+        "ko": "호주의 마크 5 예거로, 가장 빠르고 강한 예거예요. 가슴의 미사일 상자와 팔뚝 속 접이식 칼날이 특징이에요. 허크와 척 부자가 함께 몰아요. 누르면 머리 속 조종실에 들어가 볼 수 있어요.",
+        "en": "Australia's Mark-5 — the fastest and strongest Jaeger of all, with a chest missile launcher and folding blades in its forearms. Father and son Herc and Chuck pilot it together. Tap to step into its Conn-Pod.",
+        "zh": "澳大利亚的马克5型机甲，最快也最强。胸前的导弹箱和前臂里的折叠刀刃是它的特色，由赫克和查克父子一起驾驶。点一下就能进入头部的驾驶舱看看。"
+      },
+      "enter": "interiors/pr-striker-pod"
+    },
+    {
+      "id": "pacific-rim/jaeger/crimson-typhoon.svg",
+      "name": {
+        "ko": "크림슨 타이푼",
+        "en": "Crimson Typhoon",
+        "zh": "暴风赤红"
+      },
+      "emoji": "🌀",
+      "kind": "탈것",
+      "desc": {
+        "ko": "중국의 마크 4 예거로, 팔이 셋이에요! 세쌍둥이 웨이 형제가 함께 타고, 세 손끝의 톱날 '썬더클라우드'를 빙글빙글 돌리며 싸워요. 누르면 머리 속 조종실에 들어가 볼 수 있어요.",
+        "en": "China's Mark-4 Jaeger — with three arms! Piloted by the Wei triplets, it fights by spinning the 'Thundercloud' saw-blades on all three hands. Tap to step into its Conn-Pod.",
+        "zh": "中国的马克4型机甲，有三条手臂！由魏氏三胞胎共同驾驶，三只手上的“雷云”锯刃飞速旋转作战。点一下就能进入头部的驾驶舱看看。"
+      },
+      "enter": "interiors/pr-crimson-pod"
+    },
+    {
+      "id": "pacific-rim/jaeger/cherno-alpha.svg",
+      "name": {
+        "ko": "체르노 알파",
+        "en": "Cherno Alpha",
+        "zh": "切尔诺阿尔法"
+      },
+      "emoji": "☢️",
+      "kind": "탈것",
+      "desc": {
+        "ko": "러시아의 마크 1 예거로, 가장 오래되고 가장 묵직해요. 냉각탑 같은 원통형 머리와 쇠망치 같은 주먹이 특징이에요. 카이다노프스키 부부가 함께 몰아요. 누르면 머리 속 조종실에 들어가 볼 수 있어요.",
+        "en": "Russia's Mark-1, the oldest and heaviest Jaeger, with a cooling-tower head and sledgehammer fists. Husband-and-wife team the Kaidonovskys pilot it. Tap to step into its Conn-Pod.",
+        "zh": "俄罗斯的马克1型机甲，最古老也最沉重。冷却塔一样的圆筒脑袋和铁锤般的拳头是它的特征，由凯达诺夫斯基夫妇共同驾驶。点一下就能进入头部的驾驶舱看看。"
+      },
+      "enter": "interiors/pr-cherno-pod"
+    },
+    {
+      "id": "pacific-rim/kaiju/knifehead.svg",
+      "name": {
+        "ko": "나이프헤드",
+        "en": "Knifehead",
+        "zh": "刀锋头"
+      },
+      "emoji": "🔪",
+      "kind": "동물",
+      "desc": {
+        "ko": "머리가 칼날처럼 앞으로 길게 뻗은 카테고리 3 카이주예요. 2020년 앵커리지 바다에서 집시 데인저와 싸웠어요. 여기선 브리치를 떠나 태평양을 천천히 헤엄쳐요.",
+        "en": "A Category-3 kaiju whose head stretches forward like a blade. It fought Gipsy Danger off Anchorage in 2020. Here it simply swims the Pacific, far from the Breach.",
+        "zh": "头部像刀刃一样向前伸长的3级怪兽。2020年在安克雷奇海域与危险流浪者交战。在这里，它离开虫洞，在太平洋里慢慢游着。"
+      }
+    },
+    {
+      "id": "pacific-rim/kaiju/leatherback.svg",
+      "name": {
+        "ko": "레더백",
+        "en": "Leatherback",
+        "zh": "皮革背"
+      },
+      "emoji": "🦍",
+      "kind": "동물",
+      "desc": {
+        "ko": "고릴라처럼 등이 굽은 카테고리 4 카이주예요. 등에 매단 기관에서 전자기파(EMP)를 내뿜어 기계를 멈춰요. 파랗게 맥박치는 등 주머니가 특징이에요.",
+        "en": "A hunched, gorilla-like Category-4 kaiju. The organ on its back releases an electromagnetic pulse that stops machines — look for its softly pulsing blue back sac.",
+        "zh": "像大猩猩一样弓着背的4级怪兽。背上的器官能释放电磁脉冲让机器停摆，背囊会发出一跳一跳的蓝光。"
+      }
+    },
+    {
+      "id": "pacific-rim/kaiju/otachi.svg",
+      "name": {
+        "ko": "오타치",
+        "en": "Otachi",
+        "zh": "尾立"
+      },
+      "emoji": "🐉",
+      "kind": "동물",
+      "desc": {
+        "ko": "긴 목과 날개를 가진 용 같은 카테고리 4 카이주예요. 목 아래 주머니에서 산을 뿜고, 날개를 펴 하늘을 날기도 해요. 여기선 호기심 어린 눈으로 바다를 둘러봐요.",
+        "en": "A dragon-like Category-4 kaiju with a long neck and wings. It sprays acid from a pouch under its throat and can even unfold its wings to fly. Here it gazes around the sea with curious eyes.",
+        "zh": "长着长脖子和翅膀、像龙一样的4级怪兽。它能从喉下的囊里喷出酸液，还能展开翅膀飞翔。在这里，它用好奇的眼睛环顾大海。"
+      }
+    },
+    {
+      "id": "pacific-rim/kaiju/slattern.svg",
+      "name": {
+        "ko": "슬래턴",
+        "en": "Slattern",
+        "zh": "斯拉特恩"
+      },
+      "emoji": "👑",
+      "kind": "동물",
+      "desc": {
+        "ko": "지금까지 나타난 카이주 가운데 가장 큰 유일한 카테고리 5예요. 머리에 세 갈래 망치 모양 볏이 솟아 있어요. 브리치를 지키는 마지막 카이주였어요.",
+        "en": "The largest kaiju ever seen and the only Category 5, with a three-pronged hammer crest on its head — the last kaiju guarding the Breach.",
+        "zh": "迄今出现过最大的怪兽，也是唯一的5级怪兽，头上长着三叉锤形的冠，是守护虫洞的最后一只怪兽。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/gantry.svg",
+      "name": {
+        "ko": "예거 정비대",
+        "en": "Jaeger gantry",
+        "zh": "机甲维修架"
+      },
+      "emoji": "🏗️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "예거 한 대를 세워 두고 고치는 거대한 철골 틀이에요. 층마다 발판이 있어 정비공들이 예거의 머리부터 발끝까지 손볼 수 있어요.",
+        "en": "The giant steel frame a Jaeger stands in for repairs, with platforms at every level so mechanics can reach it from head to toe.",
+        "zh": "让机甲站在里面维修的巨大钢架，每层都有平台，维修工能从头到脚检修机甲。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/war-clock.svg",
+      "name": {
+        "ko": "전쟁 시계",
+        "en": "War Clock",
+        "zh": "战争时钟"
+      },
+      "emoji": "⏱️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "섀터돔 벽에 걸린 커다란 시계예요. 카이주가 나타나면 다시 0부터 시작해, 다음 공격까지의 시간을 모두에게 알려 줘요.",
+        "en": "The big clock on the Shatterdome wall. It resets to zero each time a kaiju attacks, showing everyone the time since the last one.",
+        "zh": "挂在破碎穹顶墙上的大钟。怪兽每出现一次就归零重新计时，让所有人都知道距离上次袭击过了多久。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/ppdc-crates.svg",
+      "name": {
+        "ko": "정비 부품 상자",
+        "en": "Parts crates",
+        "zh": "零件箱"
+      },
+      "emoji": "📦",
+      "kind": "구조물",
+      "desc": {
+        "ko": "예거를 고칠 볼트와 부품이 담긴 PPDC 상자들이에요.",
+        "en": "PPDC crates full of bolts and parts for fixing Jaegers.",
+        "zh": "装着修理机甲用的螺栓和零件的环太平洋防卫军箱子。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/breach.svg",
+      "name": {
+        "ko": "브리치",
+        "en": "The Breach",
+        "zh": "虫洞"
+      },
+      "emoji": "🌀",
+      "kind": "구조물",
+      "desc": {
+        "ko": "태평양 깊은 바다 밑, 우리 세계와 카이주의 세계를 잇는 틈이에요. 물 위에서 보면 보랏빛·청록빛이 숨 쉬듯 맥동해요.",
+        "en": "The rift at the bottom of the Pacific joining our world to the kaiju's. Seen from the surface, violet and teal light pulses like breathing.",
+        "zh": "太平洋深海海底连接我们世界和怪兽世界的裂缝。从水面上看，紫色和青色的光像呼吸一样起伏。"
+      }
+    },
+    {
+      "id": "pacific-rim/vehicle/jumper-heli.svg",
+      "name": {
+        "ko": "점퍼 헬기",
+        "en": "Jumper helicopter",
+        "zh": "跳跃直升机"
+      },
+      "emoji": "🚁",
+      "kind": "탈것",
+      "desc": {
+        "ko": "앞뒤로 회전날개가 달린 대형 수송 헬기예요. 여러 대가 힘을 합쳐 예거를 줄로 매달고 바다까지 날라요.",
+        "en": "A big twin-rotor transport helicopter. Several of them work together to carry a Jaeger out to sea on cables.",
+        "zh": "前后各有旋翼的大型运输直升机，好几架一起用缆绳把机甲吊到海上。"
+      }
+    },
+    {
+      "id": "pacific-rim/vehicle/jumper-airlift.svg",
+      "name": {
+        "ko": "점퍼 편대",
+        "en": "Jumper airlift",
+        "zh": "跳跃直升机编队"
+      },
+      "emoji": "🛩️",
+      "kind": "탈것",
+      "desc": {
+        "ko": "헬기 네 대가 집시 데인저를 매달고 바다 위를 날아가요. 줄 아래서 흔들리는 예거의 가슴이 주황빛으로 빛나요.",
+        "en": "Four helicopters carry Gipsy Danger over the sea, the Jaeger's chest glowing orange as it sways beneath the cables.",
+        "zh": "四架直升机吊着危险流浪者飞越大海，缆绳下摇晃的机甲胸口闪着橙光。"
+      }
+    },
+    {
+      "id": "pacific-rim/vehicle/patrol-boat.svg",
+      "name": {
+        "ko": "해안 순찰선",
+        "en": "Coastal patrol boat",
+        "zh": "海岸巡逻艇"
+      },
+      "emoji": "🚤",
+      "kind": "탈것",
+      "desc": {
+        "ko": "카이주가 다가오는지 바다를 살피는 PPDC 순찰선이에요. 경광등이 파랑·빨강으로 번갈아 반짝여요.",
+        "en": "A PPDC patrol boat watching the sea for approaching kaiju, its beacon flashing blue and red.",
+        "zh": "巡视海面、留意怪兽靠近的环太平洋防卫军巡逻艇，警灯蓝红交替闪烁。"
+      }
+    },
+    {
+      "id": "pacific-rim/building/kaiju-lab.svg",
+      "name": {
+        "ko": "카이주 연구동",
+        "en": "K-Science Lab",
+        "zh": "怪兽研究室"
+      },
+      "emoji": "🧪",
+      "kind": "건물",
+      "desc": {
+        "ko": "뉴트와 허먼의 연구실이에요. 창 너머로 빛나는 표본 통과 칠판이 보여요. 누르면 안으로 들어가 볼 수 있어요.",
+        "en": "Newt and Hermann's lab, with glowing specimen tanks and a chalkboard visible through the window. Tap to go inside.",
+        "zh": "纽特和赫尔曼的研究室，透过窗户能看到发光的标本罐和黑板。点一下就能进去看看。"
+      },
+      "enter": "interiors/pr-kaiju-lab"
+    },
+    {
+      "id": "pacific-rim/building/bone-temple.svg",
+      "name": {
+        "ko": "뼈 사원",
+        "en": "Bone Temple",
+        "zh": "骨庙"
+      },
+      "emoji": "💀",
+      "kind": "건물",
+      "desc": {
+        "ko": "쓰러진 카이주의 머리뼈 안에 꾸민 한니발 차우의 가게예요. 눈구멍은 창이 되고, 이빨 사이가 입구가 되었어요.",
+        "en": "Hannibal Chau's shop, built inside the skull of a fallen kaiju — the eye sockets became windows and the gap between the teeth became the door.",
+        "zh": "汉尼拔·周的店，开在倒下的怪兽头骨里：眼窝成了窗户，牙缝成了门。"
+      }
+    },
+    {
+      "id": "pacific-rim/building/hk-tenement.svg",
+      "name": {
+        "ko": "구룡 아파트",
+        "en": "Kowloon tenement",
+        "zh": "九龙唐楼"
+      },
+      "emoji": "🏢",
+      "kind": "건물",
+      "desc": {
+        "ko": "좁고 높은 홍콩의 옛 아파트예요. 창마다 에어컨 실외기가 튀어나오고, 장대엔 빨래가 살랑여요.",
+        "en": "A narrow, tall old Hong Kong apartment block, air-conditioners sticking out of every window and laundry fluttering on poles.",
+        "zh": "又窄又高的香港老唐楼，每扇窗都伸出空调外机，竹竿上晾着衣服随风飘动。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/rib-arch.svg",
+      "name": {
+        "ko": "갈비뼈 대문",
+        "en": "Rib gateway",
+        "zh": "肋骨大门"
+      },
+      "emoji": "🦴",
+      "kind": "구조물",
+      "desc": {
+        "ko": "카이주 갈비뼈 두 개가 맞닿아 생긴 뼈 골목의 대문이에요. 등롱이 흔들리는 동네 입구랍니다.",
+        "en": "Two kaiju ribs meeting overhead form the gateway to the Bone Slums, lanterns swaying beneath.",
+        "zh": "两根怪兽肋骨在头顶相接，形成骨贫民窟的大门，灯笼在下面轻轻摇晃。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/market-stall.svg",
+      "name": {
+        "ko": "뼈 골목 노점",
+        "en": "Bone Slums stall",
+        "zh": "骨贫民窟小摊"
+      },
+      "emoji": "🏮",
+      "kind": "구조물",
+      "desc": {
+        "ko": "빛나는 카이주 피 병과 비늘 조각, 이빨 목걸이를 파는 노점이에요.",
+        "en": "A stall selling glowing jars of kaiju blood, scale fragments and tooth necklaces.",
+        "zh": "卖发光的怪兽血瓶、鳞片和牙齿项链的小摊。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/neon-noodle.svg",
+      "name": {
+        "ko": "국수집 네온 간판",
+        "en": "Noodle shop neon",
+        "zh": "面馆霓虹招牌"
+      },
+      "emoji": "🍜",
+      "kind": "구조물",
+      "desc": {
+        "ko": "'麵'(국수) 글자가 분홍 네온으로 빛나는 세로 간판이에요.",
+        "en": "A vertical sign glowing pink with the character 麵 — noodles.",
+        "zh": "“麵”字闪着粉色霓虹的竖招牌。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/neon-pharmacy.svg",
+      "name": {
+        "ko": "약방 네온 간판",
+        "en": "Pharmacy neon",
+        "zh": "药房霓虹招牌"
+      },
+      "emoji": "💊",
+      "kind": "구조물",
+      "desc": {
+        "ko": "초록 십자와 '藥房'(약방) 글자가 청록으로 빛나는 간판이에요.",
+        "en": "A sign with a green cross and the characters 藥房 — pharmacy — glowing teal.",
+        "zh": "绿色十字和“藥房”二字闪着青光的招牌。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/neon-kaiju.svg",
+      "name": {
+        "ko": "카이주 네온 간판",
+        "en": "Kaiju neon",
+        "zh": "怪兽霓虹招牌"
+      },
+      "emoji": "👾",
+      "kind": "구조물",
+      "desc": {
+        "ko": "노란 네온으로 그린 귀여운 카이주 얼굴과 '怪獸'(괴수) 글자. 뼈 골목 기념품 가게 간판이에요.",
+        "en": "A cute kaiju face drawn in yellow neon with the characters 怪獸 — the sign of a Bone Slums souvenir shop.",
+        "zh": "用黄色霓虹画的可爱怪兽脸和“怪獸”二字，是骨贫民窟纪念品店的招牌。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/wall-segment.svg",
+      "name": {
+        "ko": "생명의 장벽 구간",
+        "en": "Wall of Life section",
+        "zh": "生命之墙墙段"
+      },
+      "emoji": "🧱",
+      "kind": "구조물",
+      "desc": {
+        "ko": "해안을 막는 거대한 콘크리트 판 벽이에요. 판마다 번호가 적혀 있고, 덜 올린 칸엔 철골과 비계가 드러나 있어요.",
+        "en": "A section of the giant concrete wall along the coast. Each panel is numbered; the unfinished bay still shows its steel frame and scaffolding.",
+        "zh": "沿海岸修筑的巨大混凝土墙段，每块墙板都编了号，没完工的部分还露着钢架和脚手架。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/tower-crane.svg",
+      "name": {
+        "ko": "타워 크레인",
+        "en": "Tower crane",
+        "zh": "塔吊"
+      },
+      "emoji": "🏗️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "장벽 판을 들어 올리는 노란 타워 크레인이에요. 긴 팔이 천천히 좌우로 흔들려요.",
+        "en": "A yellow tower crane lifting wall panels, its long jib swinging slowly from side to side.",
+        "zh": "吊起墙板的黄色塔吊，长长的吊臂慢慢左右摆动。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/specimen-tank.svg",
+      "name": {
+        "ko": "카이주 표본 수조",
+        "en": "Kaiju specimen tank",
+        "zh": "怪兽标本罐"
+      },
+      "emoji": "🧠",
+      "kind": "구조물",
+      "desc": {
+        "ko": "파란 액체 속에 카이주 뇌 조각이 둥실 떠 있는 수조예요. 뉴트는 이 조각과 드리프트해 카이주의 비밀을 알아내요.",
+        "en": "A tank where a piece of kaiju brain floats in blue liquid. Newt drifts with it to learn the kaiju's secret.",
+        "zh": "蓝色液体里漂着怪兽脑碎片的标本罐。纽特和它同步，弄清了怪兽的秘密。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/chalkboard.svg",
+      "name": {
+        "ko": "허먼의 칠판",
+        "en": "Hermann's chalkboard",
+        "zh": "赫尔曼的黑板"
+      },
+      "emoji": "📐",
+      "kind": "구조물",
+      "desc": {
+        "ko": "카이주 출현 주기를 계산한 수식과 그래프가 가득한 칠판이에요. 구석의 작은 카이주 낙서는 뉴트가 몰래 그렸대요.",
+        "en": "A chalkboard crammed with the equations and graph predicting kaiju arrivals. The little kaiju doodle in the corner was sneaked in by Newt.",
+        "zh": "写满预测怪兽出现周期的公式和图表的黑板。角落里的小怪兽涂鸦据说是纽特偷偷画的。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/lab-desk.svg",
+      "name": {
+        "ko": "뉴트의 연구 책상",
+        "en": "Newt's desk",
+        "zh": "纽特的书桌"
+      },
+      "emoji": "🔬",
+      "kind": "구조물",
+      "desc": {
+        "ko": "현미경과 모니터, 서류 더미, 카이주 피규어, 그리고 전선이 주렁주렁한 드리프트 헬멧까지 — 어질러진 뉴트의 책상이에요.",
+        "en": "Newt's messy desk: microscope, monitor, stacks of papers, a kaiju figure — and a drift helmet trailing wires.",
+        "zh": "纽特乱糟糟的书桌：显微镜、显示器、成堆的文件、怪兽手办，还有拖着电线的同步头盔。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/drift-rig.svg",
+      "name": {
+        "ko": "드리프트 조종 장치",
+        "en": "Drift rig",
+        "zh": "同步驾驶装置"
+      },
+      "emoji": "🧠",
+      "kind": "구조물",
+      "desc": {
+        "ko": "조종사가 서서 몸을 고정하고 예거와 신경을 잇는 장치예요. 두 조종사가 나란히 서서 함께 걸으면 예거도 함께 걸어요.",
+        "en": "The rig a pilot stands in, strapped in and neurally linked to the Jaeger. When two pilots walk side by side, the Jaeger walks with them.",
+        "zh": "驾驶员站立固定身体、与机甲神经相连的装置。两名驾驶员并肩迈步，机甲也跟着迈步。"
+      }
+    },
+    {
+      "id": "pacific-rim/structure/holo-panel.svg",
+      "name": {
+        "ko": "홀로그램 화면",
+        "en": "Holo display",
+        "zh": "全息屏幕"
+      },
+      "emoji": "📡",
+      "kind": "구조물",
+      "desc": {
+        "ko": "콘포드 안 공중에 떠 있는 청록 화면이에요. 예거의 몸 상태와 레이더, 두 조종사의 신경 연결을 보여 줘요.",
+        "en": "A teal screen floating in the Conn-Pod, showing the Jaeger's status, radar and the pilots' neural link.",
+        "zh": "悬浮在驾驶舱里的青色屏幕，显示机甲状态、雷达和两名驾驶员的神经连接。"
+      }
+    },
+    {
+      "id": "arrival/people/louise.svg",
+      "name": {
+        "ko": "루이스 뱅크스",
+        "en": "Louise Banks",
+        "zh": "路易丝·班克斯"
+      },
+      "emoji": "📓",
+      "kind": "사람",
+      "desc": {
+        "ko": "언어학자예요. 헵타포드의 둥근 문자를 하나씩 받아 적으며 그들과 말하는 법을 배워 가요. 그 언어를 익힐수록, 시간이 전혀 다르게 보이기 시작해요.",
+        "en": "A linguist who learns to speak with the heptapods by copying down their round letters one by one. The more she learns their language, the differently she begins to see time.",
+        "zh": "语言学家。她把七肢桶的圆形文字一个个记下来，慢慢学会与它们交流。越是掌握这种语言，她看待时间的方式就越是不同。"
+      }
+    },
+    {
+      "id": "arrival/people/louise-board.svg",
+      "name": {
+        "ko": "루이스 뱅크스 (셸 안에서)",
+        "en": "Louise Banks (inside the shell)",
+        "zh": "路易丝·班克斯（外星舱内）"
+      },
+      "emoji": "🪧",
+      "kind": "사람",
+      "desc": {
+        "ko": "방호복 두건을 벗고 얼굴을 보여 준 루이스예요. \"HUMAN\"이라고 쓴 보드를 들어 헵타포드에게 처음으로 자기를 소개해요.",
+        "en": "Louise, having taken off her hazmat hood to show her face. She holds up a board reading \"HUMAN\" to introduce herself to the heptapods for the first time.",
+        "zh": "摘下防护服头罩、露出面孔的路易丝。她举起写着“HUMAN”的白板，第一次向七肢桶介绍自己。"
+      }
+    },
+    {
+      "id": "arrival/people/ian.svg",
+      "name": {
+        "ko": "이안 도널리",
+        "en": "Ian Donnelly",
+        "zh": "伊恩·唐纳利"
+      },
+      "emoji": "🧮",
+      "kind": "사람",
+      "desc": {
+        "ko": "이론물리학자예요. 수식으로 세상을 보는 사람이지만, 루이스와 함께 헵타포드의 문자를 풀며 언어의 놀라움을 알게 돼요.",
+        "en": "A theoretical physicist who sees the world in equations — until, decoding the heptapod letters with Louise, he discovers the wonder of language.",
+        "zh": "理论物理学家，习惯用公式看世界。和路易丝一起破解七肢桶文字的过程中，他发现了语言的奇妙。"
+      }
+    },
+    {
+      "id": "arrival/people/ian-board.svg",
+      "name": {
+        "ko": "이안 도널리 (셸 안에서)",
+        "en": "Ian Donnelly (inside the shell)",
+        "zh": "伊恩·唐纳利（外星舱内）"
+      },
+      "emoji": "👋",
+      "kind": "사람",
+      "desc": {
+        "ko": "방호복 차림으로 \"IAN\"이라고 쓴 보드를 들고 헵타포드에게 손을 흔드는 이안이에요. 두 헵타포드에게 애벗과 코스텔로라는 별명을 붙여 준 것도 이안이에요.",
+        "en": "Ian in his hazmat suit, holding a board that says \"IAN\" and waving at the heptapods. He is the one who nicknamed the two of them Abbott and Costello.",
+        "zh": "穿着防护服、举着写有“IAN”的白板向七肢桶挥手的伊恩。给两只七肢桶起外号“阿伯特”和“科斯特洛”的也是他。"
+      }
+    },
+    {
+      "id": "arrival/people/weber.svg",
+      "name": {
+        "ko": "웨버 대령",
+        "en": "Colonel Weber",
+        "zh": "韦伯上校"
+      },
+      "emoji": "📻",
+      "kind": "사람",
+      "desc": {
+        "ko": "몬태나 기지를 맡은 미 육군 대령이에요. 무뚝뚝해 보여도, 루이스를 직접 찾아가 이 일을 부탁한 사람이에요.",
+        "en": "The US Army colonel in charge of the Montana base. Gruff on the outside, he is the one who personally asked Louise to take on the job.",
+        "zh": "负责蒙大拿基地的美国陆军上校。外表严肃，却是亲自登门请路易丝接下这项任务的人。"
+      }
+    },
+    {
+      "id": "arrival/people/halpern.svg",
+      "name": {
+        "ko": "핼펀 요원",
+        "en": "Agent Halpern",
+        "zh": "哈尔彭探员"
+      },
+      "emoji": "🗂️",
+      "kind": "사람",
+      "desc": {
+        "ko": "기지에 파견된 CIA 요원이에요. 늘 서류철을 끼고 다니며 걱정이 많지만, 그만큼 조심스러운 사람이에요.",
+        "en": "The CIA agent sent to the base. He always has a folder under his arm and worries a lot — but that is because he is careful.",
+        "zh": "派驻基地的中央情报局探员。总夹着文件夹、忧心忡忡，但也正因为他行事谨慎。"
+      }
+    },
+    {
+      "id": "arrival/people/shang.svg",
+      "name": {
+        "ko": "샹 장군",
+        "en": "General Shang",
+        "zh": "尚将军"
+      },
+      "emoji": "⭐",
+      "kind": "사람",
+      "desc": {
+        "ko": "상하이 착륙지를 맡은 중국 인민해방군 장군이에요. 그의 결정 하나가 세계를 바꾸게 되는데, 그 열쇠는 아내의 마지막 말이었어요.",
+        "en": "The PLA general in charge of the Shanghai site. One decision of his changes the world — and the key to it was his wife's last words.",
+        "zh": "负责上海着陆点的中国人民解放军将军。他的一个决定改变了世界，而关键正是他妻子的临终遗言。"
+      }
+    },
+    {
+      "id": "arrival/people/hannah.svg",
+      "name": {
+        "ko": "한나",
+        "en": "Hannah",
+        "zh": "汉娜"
+      },
+      "emoji": "🖍️",
+      "kind": "사람",
+      "desc": {
+        "ko": "루이스의 딸이에요. 크레용으로 그린 \"엄마랑 나\" 그림을 보여 주길 좋아하는, 호기심 많고 밝은 아이예요. 이름 Hannah는 앞으로 읽어도 뒤로 읽어도 같아요.",
+        "en": "Louise's daughter — a bright, curious girl who loves showing off her crayon drawing of \"Mum and me\". Her name, Hannah, reads the same forwards and backwards.",
+        "zh": "路易丝的女儿，开朗又好奇，喜欢展示自己用蜡笔画的“妈妈和我”。她的名字 Hannah 正着读倒着读都一样。"
+      }
+    },
+    {
+      "id": "arrival/people/heptapod-abbott.svg",
+      "name": {
+        "ko": "애벗 (헵타포드)",
+        "en": "Abbott (heptapod)",
+        "zh": "阿伯特（七肢桶）"
+      },
+      "emoji": "🌀",
+      "kind": "사람",
+      "desc": {
+        "ko": "일곱 개의 다리로 서 있는 외계 생명체 헵타포드예요. 이안이 붙여 준 별명이 애벗이에요. 유리벽 너머 안개 속에서 천천히 다가와 사람을 바라봐요.",
+        "en": "A seven-limbed alien called a heptapod; Ian nicknamed this one Abbott. It drifts slowly out of the mist behind the glass to look at the humans.",
+        "zh": "用七条腿站立的外星生命“七肢桶”，伊恩给它起名叫阿伯特。它会从玻璃墙后的雾中慢慢靠近，看着人类。"
+      }
+    },
+    {
+      "id": "arrival/people/heptapod-costello.svg",
+      "name": {
+        "ko": "코스텔로 (헵타포드)",
+        "en": "Costello (heptapod)",
+        "zh": "科斯特洛（七肢桶）"
+      },
+      "emoji": "🖋️",
+      "kind": "사람",
+      "desc": {
+        "ko": "애벗의 짝꿍 헵타포드예요. 손바닥 같은 발끝에서 먹물을 뿜어 허공에 둥근 문자를 그려요. 시작도 끝도 없는 동그라미 하나에 문장 전체가 담겨 있어요.",
+        "en": "Abbott's companion. It sprays ink from the palm-like tip of a limb to paint round letters in the air — a whole sentence in a single circle with no start or end.",
+        "zh": "阿伯特的伙伴七肢桶。它从手掌般的肢端喷出墨汁，在空中画出圆形文字——一个没有起点和终点的圆，就装下一整句话。"
+      }
+    },
+    {
+      "id": "arrival/people/soldier.svg",
+      "name": {
+        "ko": "기지 병사",
+        "en": "Base Soldier",
+        "zh": "基地士兵"
+      },
+      "emoji": "☕",
+      "kind": "사람",
+      "desc": {
+        "ko": "몬태나 기지를 지키는 병사예요. 긴 밤 근무 사이 따뜻한 커피 한 잔으로 몸을 녹여요.",
+        "en": "A soldier guarding the Montana base, warming up with a cup of hot coffee between long night shifts.",
+        "zh": "守卫蒙大拿基地的士兵，漫长夜班的间隙用一杯热咖啡暖暖身子。"
+      }
+    },
+    {
+      "id": "arrival/people/soldier-clipboard.svg",
+      "name": {
+        "ko": "기지 통신병",
+        "en": "Base Signaller",
+        "zh": "基地通信兵"
+      },
+      "emoji": "📋",
+      "kind": "사람",
+      "desc": {
+        "ko": "헤드셋을 목에 건 통신병이에요. 세계 곳곳의 다른 셸 기지와 오가는 소식을 클립보드에 꼼꼼히 적어요.",
+        "en": "A signaller with a headset round her neck, carefully noting on her clipboard the news passing between the shell sites around the world.",
+        "zh": "脖子上挂着耳机的通信兵，把世界各地外星舱基地之间往来的消息一一记在写字板上。"
+      }
+    },
+    {
+      "id": "arrival/people/hazmat-canary.svg",
+      "name": {
+        "ko": "방호복 연구원",
+        "en": "Hazmat Researcher",
+        "zh": "防护服研究员"
+      },
+      "emoji": "🐤",
+      "kind": "사람",
+      "desc": {
+        "ko": "셸 안에 함께 들어가는 연구원이에요. 공기가 괜찮은지 알려 줄 카나리아를 새장에 담아 조심스레 들고 가요.",
+        "en": "A researcher who goes into the shell with the team, carefully carrying a canary in a cage to show whether the air is safe.",
+        "zh": "和大家一起进入外星舱的研究员，小心地提着装有金丝雀的鸟笼，用来判断空气是否安全。"
+      }
+    },
+    {
+      "id": "arrival/people/hazmat-scanner.svg",
+      "name": {
+        "ko": "방호복 측정 요원",
+        "en": "Hazmat Surveyor",
+        "zh": "防护服测量员"
+      },
+      "emoji": "📟",
+      "kind": "사람",
+      "desc": {
+        "ko": "측정봉을 이리저리 흔들며 계측기 눈금을 살피는 요원이에요. 방사선도, 낯선 병균도 없다는 걸 확인해 줘요.",
+        "en": "A surveyor sweeping a probe around and watching the meter — checking there is no radiation and no strange germs.",
+        "zh": "挥动探测棒、盯着仪表读数的测量员，负责确认没有辐射，也没有陌生的病菌。"
+      }
+    },
+    {
+      "id": "arrival/people/pla-soldier.svg",
+      "name": {
+        "ko": "중국군 병사",
+        "en": "PLA Soldier",
+        "zh": "解放军士兵"
+      },
+      "emoji": "🔭",
+      "kind": "사람",
+      "desc": {
+        "ko": "상하이 착륙지를 지키는 인민해방군 병사예요. 가끔 쌍안경을 들어 하늘의 셸을 올려다봐요.",
+        "en": "A PLA soldier guarding the Shanghai site, now and then lifting binoculars to look up at the shell.",
+        "zh": "守卫上海着陆点的解放军士兵，时不时举起望远镜仰望天上的外星舱。"
+      }
+    },
+    {
+      "id": "arrival/vehicle/shell.svg",
+      "name": {
+        "ko": "셸 (헵타포드 우주선)",
+        "en": "Shell (heptapod ship)",
+        "zh": "外星舱（七肢桶飞船）"
+      },
+      "emoji": "🥚",
+      "kind": "탈것",
+      "desc": {
+        "ko": "어느 날 지구 열두 곳에 동시에 나타난 매끈한 검은 우주선이에요. 18시간마다 아래쪽 문이 열려요. 안으로 들어가면 헵타포드를 만나는 대면실이 있어요.",
+        "en": "Smooth black ships that appeared over twelve places on Earth at once. Every 18 hours a door opens at the bottom — and inside is the room where you meet the heptapods.",
+        "zh": "某天同时出现在地球十二个地方的光滑黑色飞船。每隔18小时底部的门就会打开，里面是与七肢桶见面的房间。"
+      },
+      "enter": "interiors/arrival-shell"
+    },
+    {
+      "id": "arrival/vehicle/helicopter.svg",
+      "name": {
+        "ko": "군용 헬리콥터",
+        "en": "Army Helicopter",
+        "zh": "军用直升机"
+      },
+      "emoji": "🚁",
+      "kind": "탈것",
+      "desc": {
+        "ko": "기지와 셸 사이, 그리고 먼 도시를 오가는 헬리콥터예요. 루이스도 이걸 타고 처음 몬태나에 왔어요.",
+        "en": "The helicopter that shuttles between the base, the shell and faraway cities. Louise first came to Montana aboard one.",
+        "zh": "往返于基地、外星舱和远方城市之间的直升机，路易丝就是乘它第一次来到蒙大拿的。"
+      }
+    },
+    {
+      "id": "arrival/vehicle/satellite-truck.svg",
+      "name": {
+        "ko": "위성 중계 트럭",
+        "en": "Satellite Uplink Truck",
+        "zh": "卫星转播车"
+      },
+      "emoji": "📡",
+      "kind": "탈것",
+      "desc": {
+        "ko": "지붕의 접시 안테나로 세계 곳곳의 셸 기지와 이야기를 나누는 트럭이에요.",
+        "en": "A truck whose roof dish lets the base talk with the other shell sites around the world.",
+        "zh": "车顶的碟形天线让基地能与世界各地的外星舱基地通话。"
+      }
+    },
+    {
+      "id": "arrival/vehicle/humvee.svg",
+      "name": {
+        "ko": "군용 지프",
+        "en": "Army Jeep",
+        "zh": "军用吉普"
+      },
+      "emoji": "🚙",
+      "kind": "탈것",
+      "desc": {
+        "ko": "흙길을 따라 기지와 착륙지를 털털 오가는 군용 지프예요.",
+        "en": "An army jeep that rattles along the dirt road between the base and the landing site.",
+        "zh": "沿着土路在基地和着陆点之间颠簸往返的军用吉普。"
+      }
+    },
+    {
+      "id": "arrival/vehicle/scissor-lift.svg",
+      "name": {
+        "ko": "가위 리프트",
+        "en": "Scissor Lift",
+        "zh": "剪叉式升降台"
+      },
+      "emoji": "🏗️",
+      "kind": "탈것",
+      "desc": {
+        "ko": "셸 아래 입구까지 사람을 천천히 실어 올리는 노란 작업대예요.",
+        "en": "The yellow platform that slowly lifts people up to the door at the bottom of the shell.",
+        "zh": "把人慢慢送到外星舱底部入口的黄色升降台。"
+      }
+    },
+    {
+      "id": "arrival/vehicle/pla-truck.svg",
+      "name": {
+        "ko": "중국군 수송 트럭",
+        "en": "PLA Transport Truck",
+        "zh": "解放军运输卡车"
+      },
+      "emoji": "🚚",
+      "kind": "탈것",
+      "desc": {
+        "ko": "상하이 착륙지로 천막과 장비를 실어 나르는 트럭이에요.",
+        "en": "A truck carrying tents and equipment to the Shanghai site.",
+        "zh": "为上海着陆点运送帐篷和装备的卡车。"
+      }
+    },
+    {
+      "id": "arrival/structure/command-tent.svg",
+      "name": {
+        "ko": "지휘 천막",
+        "en": "Command Tent",
+        "zh": "指挥帐篷"
+      },
+      "emoji": "⛺",
+      "kind": "구조물",
+      "desc": {
+        "ko": "웨버 대령이 회의를 여는 커다란 천막이에요. 지도 탁자와 모니터가 밤새 불을 밝혀요.",
+        "en": "The big tent where Colonel Weber holds his meetings; its map table and monitors glow all night.",
+        "zh": "韦伯上校开会的大帐篷，地图桌和显示器整夜亮着。"
+      }
+    },
+    {
+      "id": "arrival/structure/decon-tent.svg",
+      "name": {
+        "ko": "제독 천막",
+        "en": "Decontamination Tent",
+        "zh": "消毒帐篷"
+      },
+      "emoji": "🧼",
+      "kind": "구조물",
+      "desc": {
+        "ko": "셸에 다녀온 사람이 방호복째로 씻는 하얀 공기 천막이에요.",
+        "en": "A white inflatable tent where people coming back from the shell wash down in their hazmat suits.",
+        "zh": "从外星舱回来的人穿着防护服在这里冲洗的白色充气帐篷。"
+      }
+    },
+    {
+      "id": "arrival/structure/generator.svg",
+      "name": {
+        "ko": "이동식 발전기",
+        "en": "Mobile Generator",
+        "zh": "移动发电机"
+      },
+      "emoji": "🔌",
+      "kind": "구조물",
+      "desc": {
+        "ko": "기지의 불빛과 모니터에 전기를 대는 발전기예요. 웅웅 떨리며 하얀 김을 퐁퐁 내뿜어요.",
+        "en": "The generator that powers the base lights and monitors, humming and puffing little clouds of steam.",
+        "zh": "为基地的灯光和显示器供电的发电机，嗡嗡作响，噗噗冒着白汽。"
+      }
+    },
+    {
+      "id": "arrival/structure/light-tower.svg",
+      "name": {
+        "ko": "조명탑",
+        "en": "Light Tower",
+        "zh": "照明塔"
+      },
+      "emoji": "💡",
+      "kind": "구조물",
+      "desc": {
+        "ko": "밤이 되면 안개 낀 기지를 포근하게 밝히는 이동식 조명탑이에요.",
+        "en": "A mobile light tower that softly lights the foggy base at night.",
+        "zh": "入夜后柔和照亮雾中基地的移动照明塔。"
+      }
+    },
+    {
+      "id": "arrival/structure/pla-tent.svg",
+      "name": {
+        "ko": "중국군 지휘 천막",
+        "en": "PLA Command Tent",
+        "zh": "解放军指挥帐篷"
+      },
+      "emoji": "🏕️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "붉은 별 표지와 붉은 등이 걸린 지휘 천막이에요. 샹 장군이 이곳에서 셸과의 대화를 고민해요.",
+        "en": "A command tent hung with a red star and red lanterns, where General Shang ponders how to talk with the shell.",
+        "zh": "挂着红星标志和红灯笼的指挥帐篷，尚将军在这里思考如何与外星舱对话。"
+      }
+    },
+    {
+      "id": "arrival/structure/logogram-1.svg",
+      "name": {
+        "ko": "헵타포드 문자 · 인사",
+        "en": "Heptapod Logogram · Greeting",
+        "zh": "七肢桶文字 · 问候"
+      },
+      "emoji": "⭕",
+      "kind": "구조물",
+      "desc": {
+        "ko": "헵타포드가 먹물로 허공에 그리는 둥근 문자예요. 시작도 끝도 없는 고리 하나에 문장 전체가 담겨요. 이 문자는 처음 나눈 인사예요.",
+        "en": "A round letter a heptapod paints in the air with ink — a whole sentence in one ring with no start or end. This one is their first greeting.",
+        "zh": "七肢桶用墨在空中画出的圆形文字，一个没有起点和终点的圆环装下一整句话。这一个是最初的问候。"
+      }
+    },
+    {
+      "id": "arrival/structure/logogram-2.svg",
+      "name": {
+        "ko": "헵타포드 문자 · 시간",
+        "en": "Heptapod Logogram · Time",
+        "zh": "七肢桶文字 · 时间"
+      },
+      "emoji": "⭕",
+      "kind": "구조물",
+      "desc": {
+        "ko": "\"시간\"을 담은 헵타포드 문자예요. 이 언어를 익히면 시간을 한 줄이 아니라 한 바퀴로 보게 된대요.",
+        "en": "A heptapod logogram about time. Learn this language, they say, and you see time not as a line but as a circle.",
+        "zh": "表达“时间”的七肢桶文字。据说学会这种语言后，看待时间就不再是一条线，而是一个圆。"
+      }
+    },
+    {
+      "id": "arrival/structure/logogram-3.svg",
+      "name": {
+        "ko": "헵타포드 문자 · 선물",
+        "en": "Heptapod Logogram · Gift",
+        "zh": "七肢桶文字 · 礼物"
+      },
+      "emoji": "⭕",
+      "kind": "구조물",
+      "desc": {
+        "ko": "\"선물\"을 담은 헵타포드 문자예요. 헵타포드가 지구에 온 까닭이 이 한 단어에 있어요.",
+        "en": "A heptapod logogram meaning \"gift\" — the reason the heptapods came to Earth lies in this one word.",
+        "zh": "表达“礼物”的七肢桶文字，七肢桶来到地球的原因就在这个词里。"
+      }
+    },
+    {
+      "id": "arrival/building/lake-house.svg",
+      "name": {
+        "ko": "루이스의 호숫가 집",
+        "en": "Louise's Lake House",
+        "zh": "路易丝的湖边小屋"
+      },
+      "emoji": "🏡",
+      "kind": "건물",
+      "desc": {
+        "ko": "통유리 창으로 호수가 한눈에 보이는 낮은 집이에요. 영화는 이 집 창가에서 시작해 이 집 창가에서 끝나요.",
+        "en": "A low house whose glass walls look out over the lake. The film begins and ends at its window.",
+        "zh": "透过落地玻璃窗能把湖景尽收眼底的低矮房子，电影在这扇窗前开始，也在这里结束。"
+      }
+    },
+    {
+      "id": "arrival/animal/angus-cow.svg",
+      "name": {
+        "ko": "앵거스 소",
+        "en": "Angus Cow",
+        "zh": "安格斯牛"
+      },
+      "emoji": "🐄",
+      "kind": "동물",
+      "desc": {
+        "ko": "몬태나 목장의 새까만 앵거스 소예요. 하늘에 셸이 떠 있어도 아랑곳없이 풀을 뜯어요.",
+        "en": "A jet-black Angus cow from a Montana ranch, grazing away without a care, shell in the sky or not.",
+        "zh": "蒙大拿牧场里乌黑的安格斯牛，天上悬着外星舱也照样悠闲吃草。"
+      }
+    },
+    {
+      "id": "arrival/nature/swing-tree.svg",
+      "name": {
+        "ko": "그네 나무",
+        "en": "Swing Tree",
+        "zh": "秋千树"
+      },
+      "emoji": "🌳",
+      "kind": "자연",
+      "desc": {
+        "ko": "한나가 가장 좋아하는 큰 단풍나무예요. 길게 뻗은 가지에 밧줄 그네가 매달려 바람에 흔들흔들해요.",
+        "en": "Hannah's favourite big maple. A rope swing hangs from its long branch, swaying in the breeze.",
+        "zh": "汉娜最喜欢的大枫树，长长的树枝上挂着绳秋千，随风轻轻摇晃。"
+      }
+    },
+    {
+      "id": "arrival/structure/picnic-blanket.svg",
+      "name": {
+        "ko": "피크닉 담요",
+        "en": "Picnic Blanket",
+        "zh": "野餐毯"
+      },
+      "emoji": "🧺",
+      "kind": "구조물",
+      "desc": {
+        "ko": "빨강·크림 체크무늬 피크닉 담요예요. 루이스와 한나가 나란히 앉아 호수를 바라보던 자리예요.",
+        "en": "A red-and-cream gingham picnic blanket — where Louise and Hannah sat side by side looking out at the lake.",
+        "zh": "红白格子野餐毯，路易丝和汉娜曾并肩坐在这里眺望湖面。"
+      }
+    },
+    {
+      "id": "arrival/structure/picnic-basket.svg",
+      "name": {
+        "ko": "피크닉 바구니",
+        "en": "Picnic Basket",
+        "zh": "野餐篮"
+      },
+      "emoji": "🥖",
+      "kind": "구조물",
+      "desc": {
+        "ko": "버들가지로 엮은 바구니에 바게트와 사과가 담겨 있어요.",
+        "en": "A woven willow basket holding a baguette and an apple.",
+        "zh": "柳条编的篮子里装着法棍和苹果。"
+      }
+    },
+    {
+      "id": "arrival/nature/lupines.svg",
+      "name": {
+        "ko": "루핀 꽃",
+        "en": "Lupines",
+        "zh": "鲁冰花"
+      },
+      "emoji": "💜",
+      "kind": "자연",
+      "desc": {
+        "ko": "층층이 달린 종 모양 꽃이 예쁜 들꽃이에요. 몬태나 호숫가에 보라·분홍·흰빛으로 무리 지어 피어요.",
+        "en": "Wildflowers with tiers of little bell-shaped blooms, growing in purple, pink and white clumps along Montana lakes.",
+        "zh": "一串串钟形小花层层绽放的野花，在蒙大拿的湖边开成紫色、粉色和白色的花丛。"
+      }
+    },
+    {
+      "id": "arrival/nature/huckleberry-bush.svg",
+      "name": {
+        "ko": "허클베리 덤불",
+        "en": "Huckleberry Bush",
+        "zh": "越橘丛"
+      },
+      "emoji": "🫐",
+      "kind": "자연",
+      "desc": {
+        "ko": "몬태나 숲가의 낮은 덤불이에요. 보랏빛 동그란 열매는 사람도 곰도 좋아해요.",
+        "en": "A low bush from the Montana woods. People and bears alike love its round purple berries.",
+        "zh": "蒙大拿林边的矮灌木，紫色的圆浆果人和熊都爱吃。"
+      }
+    },
+    {
+      "id": "arrival/nature/lake-rock.svg",
+      "name": {
+        "ko": "호숫가 바위",
+        "en": "Lakeside Rocks",
+        "zh": "湖边岩石"
+      },
+      "emoji": "🪨",
+      "kind": "자연",
+      "desc": {
+        "ko": "물에 둥글게 깎인 회색 화강암 바위예요. 위쪽엔 이끼가 끼고 운모가 반짝여요.",
+        "en": "Grey granite boulders worn round by the water, mossy on top and glittering with mica.",
+        "zh": "被湖水磨圆的灰色花岗岩，顶上长着青苔，云母闪闪发亮。"
+      }
+    },
+    {
+      "id": "arrival/structure/rail-fence.svg",
+      "name": {
+        "ko": "통나무 울타리",
+        "en": "Split-Rail Fence",
+        "zh": "原木栅栏"
+      },
+      "emoji": "🪵",
+      "kind": "구조물",
+      "desc": {
+        "ko": "쪼갠 통나무로 엮은 시골 울타리예요. 마당과 숲의 경계를 느슨하게 그어 줘요.",
+        "en": "A country fence of split logs, loosely marking where the yard ends and the woods begin.",
+        "zh": "用劈开的原木搭成的乡村栅栏，松松地划出院子和森林的边界。"
+      }
+    },
+    {
+      "id": "arrival/structure/mailbox.svg",
+      "name": {
+        "ko": "우체통",
+        "en": "Mailbox",
+        "zh": "邮箱"
+      },
+      "emoji": "📮",
+      "kind": "구조물",
+      "desc": {
+        "ko": "진입로 입구의 시골 우체통이에요. 편지가 오면 빨간 깃발이 번쩍 서요.",
+        "en": "A country mailbox at the end of the drive. When a letter arrives, the red flag pops up.",
+        "zh": "车道入口的乡村邮箱，来信时红旗就会竖起来。"
+      }
+    },
+    {
+      "id": "arrival/structure/fire-pit.svg",
+      "name": {
+        "ko": "모닥불 자리",
+        "en": "Fire Pit",
+        "zh": "篝火坑"
+      },
+      "emoji": "🔥",
+      "kind": "구조물",
+      "desc": {
+        "ko": "둥근 돌을 둘러 쌓은 호숫가 모닥불 자리예요. 밤이면 불빛이 물가를 따뜻하게 밝혀요.",
+        "en": "A ring of round stones by the lake. At night its glow warms the shore.",
+        "zh": "湖边用圆石围成的篝火坑，夜里火光温暖地照亮岸边。"
+      }
+    },
+    {
+      "id": "arrival/structure/adirondack-chair.svg",
+      "name": {
+        "ko": "애디론댁 의자",
+        "en": "Adirondack Chair",
+        "zh": "阿迪朗达克椅"
+      },
+      "emoji": "🪑",
+      "kind": "구조물",
+      "desc": {
+        "ko": "호숫가 별장에 빠지지 않는 낮고 깊은 나무 의자예요. 앉으면 저절로 몸이 뒤로 기대져요.",
+        "en": "The low, deep wooden chair every lake house has — sit down and you just lean back.",
+        "zh": "湖畔小屋必备的低矮深座木椅，一坐下就自然往后靠。"
+      }
+    },
+    {
+      "id": "arrival/vehicle/rowboat.svg",
+      "name": {
+        "ko": "노 젓는 보트",
+        "en": "Rowboat",
+        "zh": "划艇"
+      },
+      "emoji": "🚣",
+      "kind": "탈것",
+      "desc": {
+        "ko": "잔교 끝에 매어 둔 작은 나무 보트예요. 물결 따라 살랑살랑 흔들려요.",
+        "en": "A little wooden rowboat tied at the end of the jetty, rocking gently on the ripples.",
+        "zh": "系在栈桥尽头的小木划艇，随着水波轻轻摇晃。"
+      }
+    },
+    {
+      "id": "arrival/structure/woodpile.svg",
+      "name": {
+        "ko": "장작 더미",
+        "en": "Woodpile",
+        "zh": "柴堆"
+      },
+      "emoji": "🪵",
+      "kind": "구조물",
+      "desc": {
+        "ko": "집 옆에 가지런히 쌓아 둔 겨울 장작이에요. 그루터기에는 도끼가 꽂혀 있어요.",
+        "en": "Winter firewood stacked neatly beside the house, with an axe resting in the chopping stump.",
+        "zh": "整整齐齐码在房子旁的过冬木柴，树桩上插着一把斧头。"
+      }
+    },
+    {
+      "id": "arrival/structure/hammock.svg",
+      "name": {
+        "ko": "해먹",
+        "en": "Hammock",
+        "zh": "吊床"
+      },
+      "emoji": "🛏️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "기둥 둘 사이에 매단 줄무늬 해먹이에요. 쿠션과 읽다 만 책이 그대로 놓여 있어요.",
+        "en": "A striped hammock slung between two posts, a cushion and a half-read book still inside.",
+        "zh": "挂在两根柱子之间的条纹吊床，里面还放着靠垫和读到一半的书。"
+      }
+    },
+    {
+      "id": "arrival/structure/garden-bed.svg",
+      "name": {
+        "ko": "텃밭 상자",
+        "en": "Garden Bed",
+        "zh": "菜园箱"
+      },
+      "emoji": "🥕",
+      "kind": "구조물",
+      "desc": {
+        "ko": "나무 상자 텃밭에 상추와 당근, 방울토마토가 자라요. 한나가 물 주는 걸 제일 좋아해요.",
+        "en": "Lettuce, carrots and cherry tomatoes grow in the wooden raised bed. Hannah loves watering it most of all.",
+        "zh": "木箱菜园里长着生菜、胡萝卜和小番茄，汉娜最喜欢给它们浇水。"
+      }
+    },
+    {
+      "id": "arrival/structure/red-wagon.svg",
+      "name": {
+        "ko": "빨간 수레",
+        "en": "Red Wagon",
+        "zh": "红色小拖车"
+      },
+      "emoji": "🧸",
+      "kind": "구조물",
+      "desc": {
+        "ko": "한나의 장난감 수레예요. 곰 인형과 모래 삽을 싣고 마당 여기저기를 다녀요.",
+        "en": "Hannah's toy wagon, carrying her teddy bear and sand spade all around the yard.",
+        "zh": "汉娜的玩具小拖车，载着小熊玩偶和沙铲在院子里到处跑。"
+      }
+    },
+    {
+      "id": "arrival/structure/bird-feeder.svg",
+      "name": {
+        "ko": "새 모이통",
+        "en": "Bird Feeder",
+        "zh": "喂鸟器"
+      },
+      "emoji": "🐦",
+      "kind": "구조물",
+      "desc": {
+        "ko": "기둥 위 작은 집 모양 모이통이에요. 박새들이 하루 종일 콩콩 드나들어요.",
+        "en": "A little house-shaped feeder on a post, with chickadees hopping in and out all day.",
+        "zh": "柱子上的小房子形喂鸟器，山雀整天蹦蹦跳跳地进进出出。"
+      }
+    },
+    {
+      "id": "arrival/building/red-barn.svg",
+      "name": {
+        "ko": "빨간 헛간",
+        "en": "Red Barn",
+        "zh": "红色谷仓"
+      },
+      "emoji": "🛖",
+      "kind": "건물",
+      "desc": {
+        "ko": "몬태나 목장의 빨간 헛간이에요. 다락 창에서 건초가 삐져나오고, 지붕 위 수탉 풍향계가 바람을 알려 줘요.",
+        "en": "The red barn of a Montana ranch. Hay pokes out of the loft window, and a rooster weathervane on the roof tells which way the wind blows.",
+        "zh": "蒙大拿牧场的红色谷仓，阁楼窗口露出干草，屋顶的公鸡风向标指示着风向。"
+      }
+    },
+    {
+      "id": "arrival/nature/hay-bale.svg",
+      "name": {
+        "ko": "둥근 건초 더미",
+        "en": "Round Hay Bale",
+        "zh": "圆草捆"
+      },
+      "emoji": "🌾",
+      "kind": "자연",
+      "desc": {
+        "ko": "돌돌 말아 둔 겨울 소 먹이예요.",
+        "en": "Hay rolled up into a bale to feed the cattle through winter.",
+        "zh": "卷成圆捆、留给牛过冬的干草。"
+      }
+    },
+    {
+      "id": "arrival/nature/sagebrush.svg",
+      "name": {
+        "ko": "세이지브러시",
+        "en": "Sagebrush",
+        "zh": "山艾"
+      },
+      "emoji": "🌿",
+      "kind": "자연",
+      "desc": {
+        "ko": "몬태나 초원 곳곳에 자라는 은빛 쑥 덤불이에요. 비가 오면 상쾌한 향이 퍼져요.",
+        "en": "Silvery sage shrubs that grow all over the Montana grassland. After rain they fill the air with a fresh scent.",
+        "zh": "遍布蒙大拿草原的银色艾草丛，雨后会飘出清新的香气。"
+      }
+    },
+    {
+      "id": "arrival/structure/supply-crates.svg",
+      "name": {
+        "ko": "보급 상자",
+        "en": "Supply Crates",
+        "zh": "补给箱"
+      },
+      "emoji": "📦",
+      "kind": "구조물",
+      "desc": {
+        "ko": "기지로 실어 온 장비와 식량 상자예요.",
+        "en": "Crates of equipment and food brought in for the base.",
+        "zh": "运到基地的装备和食物箱。"
+      }
+    },
+    {
+      "id": "arrival/structure/sandbags.svg",
+      "name": {
+        "ko": "모래주머니 벽",
+        "en": "Sandbag Wall",
+        "zh": "沙袋墙"
+      },
+      "emoji": "🧱",
+      "kind": "구조물",
+      "desc": {
+        "ko": "기지 둘레에 쌓은 모래주머니예요. 이 세계에선 병사들이 기대어 쉬는 자리예요.",
+        "en": "Sandbags stacked around the base — in this world, a place for soldiers to lean and rest.",
+        "zh": "堆在基地四周的沙袋，在这个世界里是士兵们靠着歇息的地方。"
+      }
+    },
+    {
+      "id": "arrival/structure/traffic-cone.svg",
+      "name": {
+        "ko": "안전 고깔",
+        "en": "Safety Cone",
+        "zh": "安全锥"
+      },
+      "emoji": "🚧",
+      "kind": "구조물",
+      "desc": {
+        "ko": "셸 아래 안전선을 따라 둔 주황 고깔이에요.",
+        "en": "Orange cones set along the safety line beneath the shell.",
+        "zh": "沿着外星舱下方安全线摆放的橙色锥筒。"
+      }
+    },
+    {
+      "id": "arrival/nature/rice-sheaf.svg",
+      "name": {
+        "ko": "볏단",
+        "en": "Rice Sheaf",
+        "zh": "稻捆"
+      },
+      "emoji": "🌾",
+      "kind": "자연",
+      "desc": {
+        "ko": "추수한 벼를 묶어 세워 말리는 볏단이에요. 셸이 내려온 들판은 원래 논이었어요.",
+        "en": "Harvested rice tied in bundles and stood up to dry — the field where the shell came down was a rice paddy.",
+        "zh": "收割后捆起来立着晾晒的稻捆，外星舱降临的田野原本是稻田。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/sasha.svg",
+      "name": {
+        "ko": "사샤 카이다노프스키",
+        "en": "Sasha Kaidonovsky",
+        "zh": "萨莎·凯达诺夫斯基"
+      },
+      "emoji": "❄️",
+      "kind": "사람",
+      "desc": {
+        "ko": "체르노 알파의 조종사이자 알렉시스의 아내예요. 턱선에서 딱 자른 은백색 단발과 짙은 눈매가 인상적이에요. 무표정해 보여도 남편과는 눈빛만으로 통해요.",
+        "en": "Cherno Alpha's pilot and Aleksis's wife, with a sharp platinum bob and bold eyes. She looks stern, but she and her husband understand each other with a glance.",
+        "zh": "切尔诺阿尔法的驾驶员，也是阿列克西斯的妻子。齐下巴的银白短发和深邃的眼妆令人印象深刻。看着冷淡，和丈夫却一个眼神就懂。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/aleksis.svg",
+      "name": {
+        "ko": "알렉시스 카이다노프스키",
+        "en": "Aleksis Kaidonovsky",
+        "zh": "阿列克西斯·凯达诺夫斯基"
+      },
+      "emoji": "🐻",
+      "kind": "사람",
+      "desc": {
+        "ko": "체르노 알파의 조종사이자 사샤의 남편이에요. 산처럼 커다란 덩치에 위가 평평한 짧은 금발. 말수는 적지만 순한 눈을 가진 든든한 사람이에요.",
+        "en": "Cherno Alpha's pilot and Sasha's husband — built like a mountain, with a flat-top blond crew cut. A man of few words, with gentle eyes and a steady heart.",
+        "zh": "切尔诺阿尔法的驾驶员，萨莎的丈夫。身材像山一样魁梧，留着平头短金发。话不多，眼神却很温和，是个可靠的人。"
+      }
+    },
+    {
+      "id": "pacific-rim/people/wei-triplet.svg",
+      "name": {
+        "ko": "웨이 세쌍둥이",
+        "en": "The Wei triplets",
+        "zh": "魏氏三胞胎"
+      },
+      "emoji": "✌️",
+      "kind": "사람",
+      "desc": {
+        "ko": "크림슨 타이푼을 함께 모는 똑같이 생긴 세 형제 청·후·진이에요. 장난기 많은 웃음까지 똑같아서, 팔에 감은 띠 색으로만 구분할 수 있어요.",
+        "en": "Cheung, Hu and Jin — identical brothers who pilot Crimson Typhoon together. Even their mischievous grins match, so the only way to tell them apart is the colour of their armbands.",
+        "zh": "共同驾驶暴风赤红的三兄弟：魏成、魏虎、魏金。连调皮的笑容都一模一样，只能靠臂章颜色来分辨。"
+      }
+    },
+    {
+      "id": "interstellar/people/cooper.svg",
+      "name": {
+        "ko": "쿠퍼",
+        "en": "Cooper",
+        "zh": "库珀"
+      },
+      "emoji": "👨‍🌾",
+      "kind": "사람",
+      "desc": {
+        "ko": "전직 NASA 시험 비행사였던 농부예요. 먼지 폭풍 속에서도 아이들에게 하늘을 보라고 가르치는 아빠이고, 결국 인류의 새 집을 찾아 인듀어런스호를 몰고 떠나요.",
+        "en": "A former NASA test pilot turned farmer. A dad who teaches his kids to look up even through the dust storms, he finally flies the Endurance to find humanity a new home.",
+        "zh": "前NASA试飞员，后来成了农民。即使在沙尘暴中也教孩子们仰望天空的父亲，最终驾驶“永恒号”去为人类寻找新家园。"
+      }
+    },
+    {
+      "id": "interstellar/people/cooper-suit.svg",
+      "name": {
+        "ko": "쿠퍼 (우주복)",
+        "en": "Cooper (spacesuit)",
+        "zh": "库珀（宇航服）"
+      },
+      "emoji": "👨‍🚀",
+      "kind": "사람",
+      "desc": {
+        "ko": "인듀어런스호의 조종사가 된 쿠퍼예요. 웜홀을 지나 세 행성을 돌고, 블랙홀 가르강튀아 안으로 떨어져 테서랙트에서 딸 머피에게 메시지를 보내요.",
+        "en": "Cooper as pilot of the Endurance. He crosses the wormhole, visits three planets, falls into the black hole Gargantua and sends his daughter Murph a message from the tesseract.",
+        "zh": "成为“永恒号”驾驶员的库珀。他穿过虫洞、造访三颗行星，坠入黑洞卡冈图雅，并在超立方体中给女儿墨菲传递讯息。"
+      }
+    },
+    {
+      "id": "interstellar/people/murph-young.svg",
+      "name": {
+        "ko": "어린 머피",
+        "en": "Young Murph",
+        "zh": "小墨菲"
+      },
+      "emoji": "👧",
+      "kind": "사람",
+      "desc": {
+        "ko": "쿠퍼의 딸, 열 살. 책장에서 책이 떨어지는 걸 \"유령\"이라 부르며 꼼꼼히 기록해요. 아빠를 닮아 호기심이 많고 고집도 세답니다.",
+        "en": "Cooper's ten-year-old daughter. She calls the books falling from her shelf a \"ghost\" and records it carefully — curious and stubborn, just like her dad.",
+        "zh": "库珀十岁的女儿。她把书架上掉落的书称作“幽灵”，并认真记录下来——像爸爸一样好奇又倔强。"
+      }
+    },
+    {
+      "id": "interstellar/people/murph-adult.svg",
+      "name": {
+        "ko": "어른 머피",
+        "en": "Murph (adult)",
+        "zh": "成年墨菲"
+      },
+      "emoji": "👩‍🔬",
+      "kind": "사람",
+      "desc": {
+        "ko": "NASA 과학자가 된 머피예요. 브랜드 교수의 중력 방정식을 끝까지 붙들고, 아빠가 보낸 시계 초침의 신호로 마침내 인류를 우주로 띄울 답을 찾아요.",
+        "en": "Murph grown up, now a NASA scientist. She never lets go of Professor Brand's gravity equation, and with the signal her father sends through a watch's second hand she finally finds how to lift humanity into space.",
+        "zh": "成为NASA科学家的墨菲。她始终坚持破解布兰德教授的引力方程，最终凭借父亲通过手表秒针传来的信号，找到了让人类飞向太空的答案。"
+      }
+    },
+    {
+      "id": "interstellar/people/murph-old.svg",
+      "name": {
+        "ko": "늙은 머피",
+        "en": "Old Murph",
+        "zh": "年老的墨菲"
+      },
+      "emoji": "👵",
+      "kind": "사람",
+      "desc": {
+        "ko": "쿠퍼 스테이션에서 가족에 둘러싸인 할머니 머피예요. 시간이 다르게 흐른 탓에 아직 젊은 아빠를 다시 만나고, \"이제 아멜리아에게 가 보세요\"라고 웃으며 배웅해요.",
+        "en": "Murph as a grandmother on Cooper Station, surrounded by family. Because time ran differently for them, she meets her still-young father again — and smiling, sends him off to find Amelia.",
+        "zh": "在库珀空间站被家人环绕的老奶奶墨菲。因为时间流逝不同，她再次见到仍然年轻的父亲，并微笑着送他去找艾米莉亚。"
+      }
+    },
+    {
+      "id": "interstellar/people/tom.svg",
+      "name": {
+        "ko": "톰",
+        "en": "Tom",
+        "zh": "汤姆"
+      },
+      "emoji": "🧢",
+      "kind": "사람",
+      "desc": {
+        "ko": "쿠퍼의 아들이에요. 공부보다 농사가 좋아 아빠의 농장을 이어받아 먼지 속에서도 옥수수를 키워요.",
+        "en": "Cooper's son. He prefers farming to school and takes over his father's farm, growing corn even through the dust.",
+        "zh": "库珀的儿子。比起读书更喜欢种地，接手了父亲的农场，在尘土中继续种玉米。"
+      }
+    },
+    {
+      "id": "interstellar/people/donald.svg",
+      "name": {
+        "ko": "도널드 할아버지",
+        "en": "Donald",
+        "zh": "唐纳德外公"
+      },
+      "emoji": "👴",
+      "kind": "사람",
+      "desc": {
+        "ko": "쿠퍼의 장인, 아이들의 할아버지예요. 현관에서 커피를 마시며 옛날엔 매일 새로운 발명이 쏟아졌다고 이야기해 줘요.",
+        "en": "Cooper's father-in-law and the children's grandfather. Sipping coffee on the porch, he tells them how in the old days there was something new to invent every day.",
+        "zh": "库珀的岳父、孩子们的外公。他在门廊喝着咖啡，讲起从前每天都有新发明的日子。"
+      }
+    },
+    {
+      "id": "interstellar/people/amelia.svg",
+      "name": {
+        "ko": "아멜리아 브랜드",
+        "en": "Amelia Brand",
+        "zh": "艾米莉亚·布兰德"
+      },
+      "emoji": "👩‍🚀",
+      "kind": "사람",
+      "desc": {
+        "ko": "생물학자이자 인듀어런스호 대원, 브랜드 교수의 딸이에요. \"사랑은 시간과 공간을 넘어서는 유일한 것\"이라 믿고, 끝내 에드먼즈 행성에 첫 캠프를 세워요.",
+        "en": "Biologist, Endurance crew member and Professor Brand's daughter. She believes \"love is the one thing that transcends time and space,\" and in the end builds the first camp on Edmunds' planet.",
+        "zh": "生物学家、“永恒号”船员，布兰德教授的女儿。她相信“爱是唯一能超越时间与空间的东西”，最终在埃德蒙兹星球上建起了第一座营地。"
+      }
+    },
+    {
+      "id": "interstellar/people/prof-brand.svg",
+      "name": {
+        "ko": "브랜드 교수",
+        "en": "Professor Brand",
+        "zh": "布兰德教授"
+      },
+      "emoji": "👨‍🏫",
+      "kind": "사람",
+      "desc": {
+        "ko": "NASA 의 늙은 물리학자예요. 인류를 통째로 옮길 중력 방정식을 평생 붙들고, 딜런 토머스의 시 \"순순히 어두운 밤을 받아들이지 마오\"를 되뇌어요.",
+        "en": "NASA's elderly physicist. He spends his life on the gravity equation that would move all of humanity, and recites Dylan Thomas: \"Do not go gentle into that good night.\"",
+        "zh": "NASA的老物理学家。他毕生钻研能把全人类迁走的引力方程，常念狄兰·托马斯的诗：“不要温和地走进那个良夜。”"
+      }
+    },
+    {
+      "id": "interstellar/people/romilly.svg",
+      "name": {
+        "ko": "로밀리",
+        "en": "Romilly",
+        "zh": "罗米利"
+      },
+      "emoji": "🎧",
+      "kind": "사람",
+      "desc": {
+        "ko": "인듀어런스호의 물리학자예요. 밀러 행성에서 동료들을 기다리며 홀로 23년을 보냈고, 헤드폰으로 빗소리 녹음을 들으며 마음을 달래요.",
+        "en": "The Endurance's physicist. He waited alone for 23 years while his crewmates were on Miller's planet, calming himself by listening to recordings of rain.",
+        "zh": "“永恒号”的物理学家。同伴们在米勒星球时，他独自等待了23年，靠耳机里的雨声录音安抚自己。"
+      }
+    },
+    {
+      "id": "interstellar/people/doyle.svg",
+      "name": {
+        "ko": "도일",
+        "en": "Doyle",
+        "zh": "道尔"
+      },
+      "emoji": "🪖",
+      "kind": "사람",
+      "desc": {
+        "ko": "인듀어런스호의 지구과학자예요. 말수는 적지만 침착하고 성실하게 밀러 행성 탐사를 함께해요.",
+        "en": "The Endurance's earth scientist. Quiet but calm and dependable, he joins the expedition to Miller's planet.",
+        "zh": "“永恒号”的地球科学家。话不多，但冷静可靠，一同前往米勒星球探索。"
+      }
+    },
+    {
+      "id": "interstellar/people/mann.svg",
+      "name": {
+        "ko": "만 박사",
+        "en": "Dr. Mann",
+        "zh": "曼恩博士"
+      },
+      "emoji": "🧊",
+      "kind": "사람",
+      "desc": {
+        "ko": "라자루스 계획의 첫 탐험가 중 가장 뛰어나다 불리던 과학자예요. 얼음 행성에서 오랜 외로움을 견디며 구조를 기다렸어요.",
+        "en": "Said to be the finest of the first Lazarus explorers, he endured long years of loneliness on an ice planet waiting to be rescued.",
+        "zh": "据说是“拉撒路计划”首批探险者中最出色的科学家。他在冰冻星球上忍受漫长的孤独，等待救援。"
+      }
+    },
+    {
+      "id": "interstellar/people/tars.svg",
+      "name": {
+        "ko": "TARS",
+        "en": "TARS",
+        "zh": "塔斯"
+      },
+      "emoji": "🤖",
+      "kind": "사람",
+      "desc": {
+        "ko": "네 장의 금속 판으로 된 해병 로봇이에요. 판을 돌려 걷고 구르며, 유머 설정 75%짜리 농담으로 동료들을 웃겨요. 블랙홀 안까지 쿠퍼와 함께 가요.",
+        "en": "An ex-Marine robot made of four metal slabs. It walks and rolls by turning its slabs and cheers the crew with jokes at a humour setting of 75%. It goes with Cooper all the way into the black hole.",
+        "zh": "由四块金属板组成的前海军陆战队机器人。它转动金属板行走、翻滚，用“幽默设定75%”的玩笑逗乐队友，一直陪库珀进入黑洞。"
+      }
+    },
+    {
+      "id": "interstellar/people/case.svg",
+      "name": {
+        "ko": "CASE",
+        "en": "CASE",
+        "zh": "凯斯"
+      },
+      "emoji": "🤖",
+      "kind": "사람",
+      "desc": {
+        "ko": "TARS 와 같은 모양의 로봇 동료예요. 말수는 적지만 믿음직해서, 밀러 행성의 거대한 물결 앞에서 아멜리아를 들어 레인저로 옮겨요.",
+        "en": "A robot crewmate shaped like TARS. Quiet but dependable, it carries Amelia back to the Ranger before the giant wave on Miller's planet.",
+        "zh": "与塔斯同型的机器人队友。话不多却很可靠，在米勒星球的巨浪前把艾米莉亚抱回了“徘徊者号”。"
+      }
+    },
+    {
+      "id": "interstellar/vehicle/endurance.svg",
+      "name": {
+        "ko": "인듀어런스호",
+        "en": "Endurance",
+        "zh": "永恒号"
+      },
+      "emoji": "💫",
+      "kind": "탈것",
+      "desc": {
+        "ko": "열두 모듈이 고리로 이어진 우주선이에요. 천천히 돌며 안에 중력을 만들고, 토성 곁 웜홀을 지나 새 행성들을 찾아가요.",
+        "en": "A spacecraft of twelve modules joined in a ring. It turns slowly to make gravity inside, and passes through the wormhole near Saturn to search for new worlds.",
+        "zh": "由十二个舱段连成环形的飞船。它缓缓旋转在舱内产生重力，穿过土星附近的虫洞去寻找新行星。"
+      },
+      "enter": "interiors/endurance"
+    },
+    {
+      "id": "interstellar/vehicle/ranger.svg",
+      "name": {
+        "ko": "레인저",
+        "en": "Ranger",
+        "zh": "徘徊者号"
+      },
+      "emoji": "🛩️",
+      "kind": "탈것",
+      "desc": {
+        "ko": "행성 표면과 우주를 오가는 날렵한 우주 비행기예요. 쿠퍼가 조종간을 잡아요.",
+        "en": "A sleek spaceplane that shuttles between planet surfaces and orbit. Cooper is at the controls.",
+        "zh": "往返于行星表面与太空的轻巧太空飞机，由库珀驾驶。"
+      }
+    },
+    {
+      "id": "interstellar/vehicle/lander.svg",
+      "name": {
+        "ko": "랜더",
+        "en": "Lander",
+        "zh": "着陆舱"
+      },
+      "emoji": "📦",
+      "kind": "탈것",
+      "desc": {
+        "ko": "인듀어런스호의 짐과 장비를 행성에 내려놓는 네모난 착륙선이에요.",
+        "en": "The boxy lander that carries the Endurance's cargo and equipment down to the planets.",
+        "zh": "把“永恒号”的货物和设备运到行星上的方形着陆舱。"
+      }
+    },
+    {
+      "id": "interstellar/vehicle/pickup.svg",
+      "name": {
+        "ko": "쿠퍼의 픽업트럭",
+        "en": "Cooper's pickup",
+        "zh": "库珀的皮卡"
+      },
+      "emoji": "🛻",
+      "kind": "탈것",
+      "desc": {
+        "ko": "먼지를 뒤집어쓴 낡은 트럭이에요. 옥수수밭을 가로질러 드론을 쫓기도 하고, 숨겨진 NASA 기지까지 달려가요.",
+        "en": "A dusty old truck. It tears through the cornfields chasing a drone and drives all the way to the hidden NASA base.",
+        "zh": "满是尘土的旧卡车。它曾穿过玉米地追逐无人机，也一路开到了隐秘的NASA基地。"
+      }
+    },
+    {
+      "id": "interstellar/vehicle/drone.svg",
+      "name": {
+        "ko": "태양광 정찰 드론",
+        "en": "Solar surveillance drone",
+        "zh": "太阳能侦察无人机"
+      },
+      "emoji": "🛰️",
+      "kind": "탈것",
+      "desc": {
+        "ko": "인도 공군이 띄운 뒤 십 년 넘게 혼자 하늘을 떠돌던 드론이에요. 쿠퍼와 머피가 옥수수밭을 달려 붙잡아 농장 일에 쓰기로 해요.",
+        "en": "Launched by the Indian Air Force, this drone drifted alone in the sky for over ten years — until Cooper and Murph chased it down through the corn to put it to work on the farm.",
+        "zh": "印度空军放飞后在天空独自飘荡了十多年的无人机。库珀和墨菲穿过玉米地把它截住，用来干农活。"
+      }
+    },
+    {
+      "id": "interstellar/vehicle/combine.svg",
+      "name": {
+        "ko": "자율 콤바인",
+        "en": "Self-driving combine",
+        "zh": "自动联合收割机"
+      },
+      "emoji": "🚜",
+      "kind": "탈것",
+      "desc": {
+        "ko": "사람 없이 스스로 움직이는 수확 기계예요. 고장 나서 길을 잃은 콤바인들이 쿠퍼네 마당으로 모여들기도 해요.",
+        "en": "A harvester that drives itself. Malfunctioning combines sometimes wander, lost, into the Coopers' yard.",
+        "zh": "无人驾驶的收割机。出故障迷路的收割机有时会聚到库珀家的院子里。"
+      }
+    },
+    {
+      "id": "interstellar/structure/farmhouse.svg",
+      "name": {
+        "ko": "쿠퍼네 농가",
+        "en": "The Cooper farmhouse",
+        "zh": "库珀家的农舍"
+      },
+      "emoji": "🏡",
+      "kind": "건물",
+      "desc": {
+        "ko": "하얀 나무판 벽의 2층 집이에요. 2층 머피의 방 책장 너머에서 이상한 일이 일어나고, 그 방이 나중에 모든 비밀의 열쇠가 돼요.",
+        "en": "A two-storey house with white clapboard walls. Strange things happen behind the bookshelf in Murph's upstairs room — a room that later turns out to hold the key to everything.",
+        "zh": "白色木板墙的两层小楼。二楼墨菲房间的书架后面发生着怪事，而那个房间后来成了解开一切秘密的钥匙。"
+      }
+    },
+    {
+      "id": "interstellar/structure/barn.svg",
+      "name": {
+        "ko": "붉은 헛간",
+        "en": "Red barn",
+        "zh": "红色谷仓"
+      },
+      "emoji": "🛖",
+      "kind": "건물",
+      "desc": {
+        "ko": "농기계와 건초를 넣어 두는 헛간이에요. 먼지 폭풍이 오면 온 가족이 창을 막느라 바빠져요.",
+        "en": "A barn for machinery and hay. When a dust storm comes, the whole family hurries to seal the windows.",
+        "zh": "存放农机和干草的谷仓。沙尘暴来时，全家人忙着把窗户封好。"
+      }
+    },
+    {
+      "id": "interstellar/structure/fence.svg",
+      "name": {
+        "ko": "나무 울타리",
+        "en": "Wooden fence",
+        "zh": "木栅栏"
+      },
+      "emoji": "🪵",
+      "kind": "구조물",
+      "desc": {
+        "ko": "먼지에 바랜 낡은 나무 울타리예요.",
+        "en": "An old wooden fence, bleached by dust.",
+        "zh": "被尘土褪了色的旧木栅栏。"
+      }
+    },
+    {
+      "id": "interstellar/nature/corn.svg",
+      "name": {
+        "ko": "옥수수",
+        "en": "Corn",
+        "zh": "玉米"
+      },
+      "emoji": "🌽",
+      "kind": "자연",
+      "desc": {
+        "ko": "병충해로 다른 작물이 다 사라진 뒤, 마지막까지 남은 작물이에요. 하지만 옥수수도 점점 버티기 어려워져요.",
+        "en": "The last crop still standing after blight wiped out the others — though even corn is starting to fail.",
+        "zh": "在病害让其他作物都消失后，最后还剩下的作物。但连玉米也渐渐撑不住了。"
+      }
+    },
+    {
+      "id": "interstellar/structure/bunker.svg",
+      "name": {
+        "ko": "NASA 비밀 기지 입구",
+        "en": "Hidden NASA base",
+        "zh": "NASA秘密基地入口"
+      },
+      "emoji": "🚪",
+      "kind": "구조물",
+      "desc": {
+        "ko": "세상이 NASA 가 없어진 줄 알던 때, 산속에 숨어 인류를 옮길 계획을 준비하던 기지의 방폭문이에요.",
+        "en": "The blast door of the base where, while the world believed NASA was gone, it hid in the mountains preparing to move humanity.",
+        "zh": "当世人以为NASA已不复存在时，它藏在山中筹备迁移人类的计划，这是那座基地的防爆门。"
+      }
+    },
+    {
+      "id": "interstellar/structure/rocket.svg",
+      "name": {
+        "ko": "발사 로켓",
+        "en": "Launch rocket",
+        "zh": "发射火箭"
+      },
+      "emoji": "🚀",
+      "kind": "구조물",
+      "desc": {
+        "ko": "레인저를 맨 위에 싣고 하늘로 올라가는 커다란 로켓이에요. 쿠퍼는 이걸 타고 인듀어런스호로 떠나요.",
+        "en": "The great rocket that carries the Ranger on top into the sky. Cooper rides it up to the Endurance.",
+        "zh": "顶端载着“徘徊者号”飞上天空的大型火箭。库珀乘它前往“永恒号”。"
+      }
+    },
+    {
+      "id": "interstellar/structure/dish.svg",
+      "name": {
+        "ko": "전파 안테나",
+        "en": "Radio dish",
+        "zh": "射电天线"
+      },
+      "emoji": "📡",
+      "kind": "구조물",
+      "desc": {
+        "ko": "웜홀 너머 탐험가들이 보내는 신호를 기다리는 안테나예요.",
+        "en": "An antenna listening for signals from the explorers beyond the wormhole.",
+        "zh": "等待虫洞彼端探险者发来信号的天线。"
+      }
+    },
+    {
+      "id": "interstellar/structure/beacon.svg",
+      "name": {
+        "ko": "밀러 박사의 신호기",
+        "en": "Miller's beacon",
+        "zh": "米勒博士的信标"
+      },
+      "emoji": "📟",
+      "kind": "구조물",
+      "desc": {
+        "ko": "먼저 이 행성에 온 밀러 박사가 남긴 신호기예요. 여기선 시간이 아주 느리게 흘러, 신호는 사고가 난 지 몇 분 뒤의 것이었어요.",
+        "en": "The beacon left by Dr. Miller, who came here first. Time runs so slowly here that its signal was sent only minutes after the accident.",
+        "zh": "先到这颗星球的米勒博士留下的信标。这里时间流逝极慢，信号其实是事故发生几分钟后发出的。"
+      }
+    },
+    {
+      "id": "interstellar/structure/miller-wreck.svg",
+      "name": {
+        "ko": "밀러의 부서진 착륙선",
+        "en": "Miller's wrecked lander",
+        "zh": "米勒的着陆舱残骸"
+      },
+      "emoji": "🛟",
+      "kind": "구조물",
+      "desc": {
+        "ko": "먼저 온 밀러 박사의 착륙선이 거대한 물결에 부서져 반쯤 잠긴 모습이에요. 휘어진 안테나 끝 신호등은 아직도 깜빡여요.",
+        "en": "Dr. Miller's lander, smashed by a giant wave and half sunk. The light on its bent antenna is still blinking.",
+        "zh": "先到的米勒博士的着陆舱被巨浪击毁，半沉在水中，弯折天线顶端的信号灯仍在闪烁。"
+      }
+    },
+    {
+      "id": "interstellar/structure/floating-crate.svg",
+      "name": {
+        "ko": "떠다니는 장비 상자",
+        "en": "Floating gear crate",
+        "zh": "漂浮的设备箱"
+      },
+      "emoji": "📦",
+      "kind": "구조물",
+      "desc": {
+        "ko": "부서진 착륙선에서 떨어져 나와 물 위를 떠다니는 장비 상자와 케이블이에요.",
+        "en": "Gear crates and cables broken off the wrecked lander, bobbing on the water.",
+        "zh": "从残骸上脱落、漂在水面上的设备箱和电缆。"
+      }
+    },
+    {
+      "id": "interstellar/nature/splash.svg",
+      "name": {
+        "ko": "물보라",
+        "en": "Spray",
+        "zh": "浪花"
+      },
+      "emoji": "💦",
+      "kind": "자연",
+      "desc": {
+        "ko": "물결이 부딪히는 곳마다 하얀 물보라가 퐁퐁 튀어 올라요.",
+        "en": "White spray bursts up wherever the water strikes.",
+        "zh": "海水拍打之处，白色浪花不断溅起。"
+      }
+    },
+    {
+      "id": "interstellar/structure/supply-crates.svg",
+      "name": {
+        "ko": "보급 상자",
+        "en": "Supply crates",
+        "zh": "补给箱"
+      },
+      "emoji": "📦",
+      "kind": "구조물",
+      "desc": {
+        "ko": "행성에 내려놓은 식량·장비 상자 더미예요. 얼음 행성에선 위에 눈이 소복이 쌓여요.",
+        "en": "A stack of food and equipment crates set down on a planet — on the ice world, snow piles on top.",
+        "zh": "卸到行星上的食物和设备箱。在冰冻星球上，箱子上积满了雪。"
+      }
+    },
+    {
+      "id": "interstellar/people/kipp.svg",
+      "name": {
+        "ko": "KIPP",
+        "en": "KIPP",
+        "zh": "基普"
+      },
+      "emoji": "🤖",
+      "kind": "사람",
+      "desc": {
+        "ko": "만 박사와 함께 온 로봇 동료예요. 지금은 판을 접고 누운 채 꺼져 있어요.",
+        "en": "The robot crewmate who came with Dr. Mann, now folded flat and switched off.",
+        "zh": "与曼恩博士同行的机器人队友，现在折叠着躺在地上，处于关机状态。"
+      }
+    },
+    {
+      "id": "interstellar/nature/ice-spire.svg",
+      "name": {
+        "ko": "얼음 첨탑",
+        "en": "Ice spires",
+        "zh": "冰尖塔"
+      },
+      "emoji": "🧊",
+      "kind": "자연",
+      "desc": {
+        "ko": "추위와 바람이 빚은 푸른 얼음 기둥이에요. 꼭대기 결정이 반짝여요.",
+        "en": "Blue ice pillars carved by cold and wind, their tips glinting.",
+        "zh": "寒冷与风塑造的蓝色冰柱，顶端的晶体闪闪发亮。"
+      }
+    },
+    {
+      "id": "interstellar/nature/moss-tuft.svg",
+      "name": {
+        "ko": "이끼 덤불",
+        "en": "Moss tuft",
+        "zh": "苔藓丛"
+      },
+      "emoji": "🌿",
+      "kind": "자연",
+      "desc": {
+        "ko": "에드먼즈 행성 바위틈에 몽글몽글 자란 이끼예요. 이 행성에 생명이 살 수 있다는 첫 신호예요.",
+        "en": "Soft moss growing in the rock cracks of Edmunds' planet — the first sign that life can live here.",
+        "zh": "在埃德蒙兹星球岩缝中生长的柔软苔藓，是这里能孕育生命的第一个信号。"
+      }
+    },
+    {
+      "id": "interstellar/structure/flagstone.svg",
+      "name": {
+        "ko": "징검돌 판석",
+        "en": "Flagstone",
+        "zh": "石板"
+      },
+      "emoji": "🪨",
+      "kind": "구조물",
+      "desc": {
+        "ko": "캠프 마당에 깐 납작한 사암 판석이에요. 비가 와도 진흙에 발이 빠지지 않아요.",
+        "en": "Flat sandstone slabs laid across the camp yard so feet stay out of the mud when it rains.",
+        "zh": "铺在营地院子里的扁平砂岩石板，下雨时脚也不会陷进泥里。"
+      }
+    },
+    {
+      "id": "interstellar/structure/campfire.svg",
+      "name": {
+        "ko": "모닥불",
+        "en": "Campfire",
+        "zh": "篝火"
+      },
+      "emoji": "🔥",
+      "kind": "구조물",
+      "desc": {
+        "ko": "사암 돌을 둥글게 둘러 피운 모닥불이에요. 엇갈린 장작 위로 작은 불꽃이 일렁이고 불씨가 날아올라요.",
+        "en": "A fire ringed with sandstone; small flames flicker over crossed logs and sparks drift up.",
+        "zh": "用砂岩围成一圈的篝火，交叉的木柴上小火苗摇曳，火星向上飞舞。"
+      }
+    },
+    {
+      "id": "interstellar/structure/telescope.svg",
+      "name": {
+        "ko": "망원경",
+        "en": "Telescope",
+        "zh": "望远镜"
+      },
+      "emoji": "🔭",
+      "kind": "구조물",
+      "desc": {
+        "ko": "아멜리아가 밤마다 지구가 있는 쪽 하늘을 살피는 망원경이에요.",
+        "en": "The telescope Amelia uses every night to watch the sky in the direction of home.",
+        "zh": "艾米莉亚每晚用来观察地球方向天空的望远镜。"
+      }
+    },
+    {
+      "id": "interstellar/structure/weather-station.svg",
+      "name": {
+        "ko": "기상 측정기",
+        "en": "Weather station",
+        "zh": "气象站"
+      },
+      "emoji": "🌬️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "바람과 온도, 공기를 재는 장비예요. 이 행성의 공기가 숨 쉬기 좋다는 걸 날마다 기록해요.",
+        "en": "Measures wind, temperature and air — logging every day that this planet’s air is good to breathe.",
+        "zh": "测量风、温度和空气的仪器，每天记录这里的空气适合呼吸。"
+      }
+    },
+    {
+      "id": "interstellar/structure/water-drum.svg",
+      "name": {
+        "ko": "물통",
+        "en": "Water drum",
+        "zh": "水桶"
+      },
+      "emoji": "🛢️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "샘에서 길어 온 물을 담아 두는 파란 드럼통이에요.",
+        "en": "A blue drum holding water fetched from the spring.",
+        "zh": "装着从泉边打来的水的蓝色水桶。"
+      }
+    },
+    {
+      "id": "interstellar/structure/camp-chair.svg",
+      "name": {
+        "ko": "접이의자",
+        "en": "Folding chair",
+        "zh": "折叠椅"
+      },
+      "emoji": "🪑",
+      "kind": "구조물",
+      "desc": {
+        "ko": "모닥불 곁에 펴 둔 접이의자예요. 팔걸이에 컵이 꽂혀 있어요.",
+        "en": "A folding chair set up by the fire, a cup tucked in its armrest.",
+        "zh": "摆在篝火旁的折叠椅，扶手上插着一个杯子。"
+      }
+    },
+    {
+      "id": "interstellar/structure/work-table.svg",
+      "name": {
+        "ko": "작업대",
+        "en": "Work table",
+        "zh": "工作台"
+      },
+      "emoji": "🗺️",
+      "kind": "구조물",
+      "desc": {
+        "ko": "탐사 지도를 펼쳐 둔 작업대예요. 샘과 바위 언덕, 다음에 가 볼 곳이 표시돼 있어요.",
+        "en": "A table with the survey map spread out — the spring, the rocky hills and the next places to explore are marked.",
+        "zh": "摊开勘测地图的工作台，上面标着泉水、岩丘和下一个要去的地方。"
+      }
+    },
+    {
+      "id": "interstellar/structure/camp-clothesline.svg",
+      "name": {
+        "ko": "캠프 빨랫줄",
+        "en": "Camp clothesline",
+        "zh": "营地晾衣绳"
+      },
+      "emoji": "👕",
+      "kind": "구조물",
+      "desc": {
+        "ko": "우주복 속옷과 수건, 셔츠가 바람에 살랑이는 빨랫줄이에요. 여기서의 평범한 하루를 보여 줘요.",
+        "en": "A clothesline of spacesuit undershirts, towels and a shirt fluttering in the breeze — an ordinary day here.",
+        "zh": "晾着宇航服内衣、毛巾和衬衫的晾衣绳，在风中轻轻摆动——这里平凡的一天。"
+      }
+    },
+    {
+      "id": "interstellar/structure/harvest-basket.svg",
+      "name": {
+        "ko": "첫 수확 바구니",
+        "en": "First harvest basket",
+        "zh": "第一篮收获"
+      },
+      "emoji": "🧺",
+      "kind": "구조물",
+      "desc": {
+        "ko": "텃밭에서 처음 거둔 토마토·당근·상추를 담은 바구니예요.",
+        "en": "A basket of the first tomatoes, carrots and lettuce harvested from the garden.",
+        "zh": "装着菜圃里第一次收获的番茄、胡萝卜和生菜的篮子。"
+      }
+    },
+    {
+      "id": "interstellar/structure/pebbles.svg",
+      "name": {
+        "ko": "자갈 무리",
+        "en": "Pebbles",
+        "zh": "卵石"
+      },
+      "emoji": "🪨",
+      "kind": "자연",
+      "desc": {
+        "ko": "크기가 다른 둥근 사암 돌과 자갈이에요. 틈에 이끼가 자라요.",
+        "en": "Rounded sandstone stones and pebbles of different sizes, with moss in the gaps.",
+        "zh": "大小不一的圆形砂岩石块和卵石，缝隙里长着苔藓。"
+      }
+    },
+    {
+      "id": "interstellar/structure/mann-module.svg",
+      "name": {
+        "ko": "만 박사의 기지",
+        "en": "Mann's habitat",
+        "zh": "曼恩博士的基地"
+      },
+      "emoji": "🏠",
+      "kind": "구조물",
+      "desc": {
+        "ko": "얼음 벌판에 세운 만 박사의 거주 모듈이에요. 지붕엔 눈이 쌓이고, 꼭대기 안테나에서 좋은 소식을 알리는 신호가 깜빡여요.",
+        "en": "Dr. Mann's habitat modules on the ice plain. Snow piles on the roofs while the antenna on top blinks out its hopeful signal.",
+        "zh": "曼恩博士建在冰原上的居住舱。屋顶积着雪，顶端天线闪烁着报告好消息的信号。"
+      }
+    },
+    {
+      "id": "interstellar/structure/edmunds-tent.svg",
+      "name": {
+        "ko": "아멜리아의 캠프",
+        "en": "Amelia's camp",
+        "zh": "艾米莉亚的营地"
+      },
+      "emoji": "⛺",
+      "kind": "구조물",
+      "desc": {
+        "ko": "에드먼즈 행성에 처음 세운 사람의 집이에요. 둥근 창에 불이 켜지고, 곁의 태양광 판이 햇빛을 모아요.",
+        "en": "The first human home on Edmunds' planet. A light glows in its round window while the solar panel beside it gathers sunlight.",
+        "zh": "埃德蒙兹星球上建起的第一座人类居所。圆窗亮着灯，旁边的太阳能板收集着阳光。"
+      }
+    },
+    {
+      "id": "interstellar/structure/explorer-flag.svg",
+      "name": {
+        "ko": "탐사 깃발",
+        "en": "Expedition flag",
+        "zh": "探险旗"
+      },
+      "emoji": "🚩",
+      "kind": "구조물",
+      "desc": {
+        "ko": "사람이 이곳에 왔다는 표시예요. 인듀어런스호의 고리 모양이 그려져 있어요.",
+        "en": "A sign that people have come here, marked with the ring of the Endurance.",
+        "zh": "表示人类来过这里的标志，上面画着“永恒号”的环形。"
+      }
+    },
+    {
+      "id": "interstellar/structure/sprout-bed.svg",
+      "name": {
+        "ko": "첫 텃밭",
+        "en": "The first garden bed",
+        "zh": "第一块菜圃"
+      },
+      "emoji": "🌱",
+      "kind": "구조물",
+      "desc": {
+        "ko": "에드먼즈 행성 흙에서 처음 싹튼 지구의 새싹들이에요. 인류의 새 시작이 여기서 자라요.",
+        "en": "The first sprouts from Earth to grow in the soil of Edmunds' planet — humanity's new beginning, growing here.",
+        "zh": "在埃德蒙兹星球土壤中第一次发芽的地球幼苗——人类的新开始在这里生长。"
+      }
+    },
+    {
+      "id": "interstellar/structure/cairn.svg",
+      "name": {
+        "ko": "에드먼즈의 돌무덤",
+        "en": "Edmunds' cairn",
+        "zh": "埃德蒙兹的石冢"
+      },
+      "emoji": "🪨",
+      "kind": "구조물",
+      "desc": {
+        "ko": "먼저 이 행성을 찾아온 탐험가 에드먼즈를 기리는 돌무더기예요. 아멜리아가 꽃 한 송이를 놓아두었어요.",
+        "en": "A pile of stones honouring Edmunds, the explorer who found this planet first. Amelia has left a single flower.",
+        "zh": "纪念最先来到这颗星球的探险家埃德蒙兹的石堆。艾米莉亚在上面放了一朵花。"
+      }
+    },
+    {
+      "id": "interstellar/structure/tesseract.svg",
+      "name": {
+        "ko": "테서랙트",
+        "en": "The Tesseract",
+        "zh": "超立方体"
+      },
+      "emoji": "🧊",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "블랙홀 안에서 쿠퍼를 받아 준 5차원의 방이에요. 미래의 인류(\"그들\")가 만들어, 머피 방의 모든 시간이 격자로 펼쳐져 있어요.",
+        "en": "The five-dimensional room that caught Cooper inside the black hole. Built by future humans (\"they\"), it lays out every moment of Murph's bedroom as a lattice.",
+        "zh": "在黑洞里接住库珀的五维空间。由未来的人类（“他们”）建造，墨菲房间的每一个时刻都铺展成了网格。"
+      },
+      "enter": "interiors/tesseract"
+    },
+    {
+      "id": "interstellar/structure/station-house.svg",
+      "name": {
+        "ko": "스테이션의 집",
+        "en": "Station house",
+        "zh": "空间站民居"
+      },
+      "emoji": "🏠",
+      "kind": "건물",
+      "desc": {
+        "ko": "쿠퍼 스테이션 사람들이 사는 아담한 집이에요. 집마다 지붕과 벽 색이 달라요.",
+        "en": "A cosy home on Cooper Station; every house has its own roof and wall colours.",
+        "zh": "库珀空间站居民住的小房子，每家的屋顶和墙壁颜色都不一样。"
+      }
+    },
+    {
+      "id": "interstellar/structure/station-house2.svg",
+      "name": {
+        "ko": "스테이션의 2층 집",
+        "en": "Station two-storey house",
+        "zh": "空间站两层民居"
+      },
+      "emoji": "🏘️",
+      "kind": "건물",
+      "desc": {
+        "ko": "지붕 위에 작은 텃밭을 가꾸는 2층 집이에요. 발코니 차양 색이 집마다 달라요.",
+        "en": "A two-storey home with a tiny garden on its flat roof; every balcony awning is a different colour.",
+        "zh": "平顶上种着小菜园的两层民居，每家阳台遮阳篷的颜色都不一样。"
+      }
+    },
+    {
+      "id": "interstellar/structure/hospital.svg",
+      "name": {
+        "ko": "스테이션 병원",
+        "en": "Station hospital",
+        "zh": "空间站医院"
+      },
+      "emoji": "🏥",
+      "kind": "건물",
+      "desc": {
+        "ko": "늙은 머피가 가족들과 함께 아빠를 기다린 병원이에요.",
+        "en": "The hospital where old Murph waited for her father with her family.",
+        "zh": "年老的墨菲和家人一起等待父亲的医院。"
+      }
+    },
+    {
+      "id": "interstellar/structure/bleachers.svg",
+      "name": {
+        "ko": "야구장 관람석",
+        "en": "Ballpark bleachers",
+        "zh": "棒球场看台"
+      },
+      "emoji": "⚾",
+      "kind": "구조물",
+      "desc": {
+        "ko": "스테이션의 야구장이에요. 휘어 올라간 땅 덕분에 높이 뜬 공이 머리 위 동네 지붕에 떨어지기도 해요.",
+        "en": "The station ballpark — thanks to the curving ground, a high fly ball can land on a roof in the neighbourhood overhead.",
+        "zh": "空间站的棒球场。因为地面向上弯曲，高飞球有时会落到头顶那片街区的屋顶上。"
+      }
+    },
+    {
+      "id": "interstellar/nature/miller-wave.svg",
+      "name": {
+        "ko": "산 같은 물결",
+        "en": "The mountain wave",
+        "zh": "如山的巨浪"
+      },
+      "emoji": "🌊",
+      "kind": "자연",
+      "desc": {
+        "ko": "밀러 행성의 거대한 물결이에요. 멀리서 보면 산맥인 줄 알았는데, 천천히 다가오는 파도였어요.",
+        "en": "The giant wave of Miller's planet. From afar it looked like a mountain range — but it was a wave, slowly rolling closer.",
+        "zh": "米勒星球上的巨浪。远看还以为是山脉，其实是缓缓逼近的海浪。"
+      }
+    },
+    {
+      "id": "interstellar/nature/frozen-cloud.svg",
+      "name": {
+        "ko": "얼어붙은 구름",
+        "en": "Frozen cloud",
+        "zh": "冻结的云"
+      },
+      "emoji": "☁️",
+      "kind": "자연",
+      "desc": {
+        "ko": "만 행성의 하늘에 굳은 채 떠 있는 얼음 구름이에요. 레인저가 부딪힐까 조심조심 지나가야 해요.",
+        "en": "Ice clouds hanging frozen in the sky of Mann's planet. The Ranger has to steer carefully to avoid hitting them.",
+        "zh": "冻结着悬在曼恩星球天空中的冰云。“徘徊者号”得小心翼翼地避开它们。"
+      }
+    },
+    {
+      "id": "interstellar/nature/edmunds-rock.svg",
+      "name": {
+        "ko": "장밋빛 바위",
+        "en": "Rose sandstone",
+        "zh": "玫瑰色砂岩"
+      },
+      "emoji": "🪨",
+      "kind": "자연",
+      "desc": {
+        "ko": "에드먼즈 행성의 사암 바위예요. 틈새엔 작은 이끼가 자라 생명이 살 수 있다는 걸 알려 줘요.",
+        "en": "Sandstone boulders of Edmunds' planet; tiny mosses in the cracks show that life can grow here.",
+        "zh": "埃德蒙兹星球的砂岩，缝隙里长着小苔藓，说明这里可以孕育生命。"
       }
     }
   ]

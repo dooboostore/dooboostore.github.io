@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 973">
+  <!-- 브리치 상공 (마리아나 해구 위 태평양 한가운데) — 끝없는 바다. 가운데로 갈수록 물빛이 깊어지고,
+       바다 밑 균열의 보랏빛이 물 위로 은은하게 번진다. 가장자리엔 바람 무늬와 물결, 작은 산호 바위섬 하나 -->
+  <defs>
+    <radialGradient id="deep" cx="50%" cy="58%" r="65%">
+      <stop offset="0" stop-color="#2e4a8a"/><stop offset="0.45" stop-color="#3a6aa8"/><stop offset="1" stop-color="#5aa0d2"/>
+    </radialGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#b88aff" stop-opacity="0.45"/><stop offset="0.6" stop-color="#5fe0d8" stop-opacity="0.15"/><stop offset="1" stop-color="#5fe0d8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="1013" fill="url(#deep)" data-zone="water"/>
+  <rect x="-20" y="-20" width="1000" height="1013" fill="url(#ripple)"/>
+  <ellipse cx="480" cy="560" rx="420" ry="280" fill="url(#aura)"/>
+  <!-- 바람 무늬 (긴 물결 줄) -->
+  <g stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.35">
+    <path d="M40 120 Q140 100 240 120 Q340 140 440 118"/><path d="M560 90 Q660 72 760 92 Q860 110 940 92"/>
+    <path d="M30 880 Q130 862 230 882 Q330 900 430 880"/><path d="M600 900 Q700 880 800 900 Q880 916 940 900"/>
+    <path d="M20 400 Q80 388 140 402"/><path d="M820 300 Q880 288 940 302"/>
+  </g>
+  <!-- 작은 산호 바위섬 (오른쪽 위) -->
+  <ellipse cx="820" cy="190" rx="70" ry="34" fill="#f2e2b0" stroke="#ffffff" stroke-width="4"/>
+  <ellipse cx="820" cy="186" rx="50" ry="22" fill="#b8a888"/>
+  <path d="M790 178 Q800 164 812 176 M826 174 Q840 160 852 176" stroke="#7a9a6a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <g fill="#7ab070"><circle cx="806" cy="172" r="8"/><circle cx="840" cy="170" r="7"/></g>
+</svg>

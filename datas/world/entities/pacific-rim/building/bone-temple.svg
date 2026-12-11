@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40"><style>
+    @keyframes bt-lantern{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+    @keyframes bt-glow{0%,100%{opacity:0.6}50%{opacity:1}}
+    @keyframes bt-smoke{0%{opacity:0;transform:translateY(0)}30%{opacity:0.6}100%{opacity:0;transform:translateY(-4px)}}
+    .bt-lan{transform-box:fill-box;transform-origin:50% 0;animation:bt-lantern 3s ease-in-out infinite}
+    .bt-lan2{transform-box:fill-box;transform-origin:50% 0;animation:bt-lantern 3s ease-in-out 1.5s infinite}
+    .bt-glow{animation:bt-glow 2.4s ease-in-out infinite}
+    .bt-smoke{animation:bt-smoke 3.2s ease-out infinite}
+  </style>
+  <!-- 뼈 사원 (한니발 차우의 가게): 오래전 쓰러진 카이주의 커다란 머리뼈 안에 꾸민 가게. 둥근 해골 지붕 위에 초록 기와 처마,
+       눈구멍엔 둥근 창, 앞니 사이가 입구. 빨간 등롱이 흔들리고 '骨' 금색 간판, 향로 연기. 무섭지 않게 아늑한 골동품 가게 느낌 -->
+  <ellipse cx="24" cy="39.2" rx="21" ry="0.8" fill="#2a3040" opacity="0.18"/>
+  <g stroke="#4a3e34" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 머리뼈 (둥근 돔) -->
+    <path d="M5 38 Q3 22 12 13 Q24 4 36 13 Q45 22 43 38 Z" fill="#efe4cc"/>
+    <!-- 광대 · 아래턱 줄 -->
+    <path d="M6 30 Q14 27 20 29.4 M42 30 Q34 27 28 29.4" fill="none" stroke-width="0.5"/>
+    <!-- 눈구멍 = 둥근 창 -->
+    <path d="M11 24 Q11 18 17 18 Q22 18.4 21.6 23.6 Q21 27.6 16 27.4 Q11 27 11 24 Z" fill="#5a3a2e"/>
+    <path d="M37 24 Q37 18 31 18 Q26 18.4 26.4 23.6 Q27 27.6 32 27.4 Q37 27 37 24 Z" fill="#5a3a2e"/>
+    <!-- 이빨 사이 입구 -->
+    <path d="M18.4 38 L18.4 31.6 Q24 29.4 29.6 31.6 L29.6 38 Z" fill="#6a4632"/>
+    <path d="M14 31 L16 35 L17.4 31 M30.6 31 L32 35 L34 31" fill="#fbf6e6"/>
+  </g>
+  <!-- 창 안 따뜻한 불빛 + 격자 -->
+  <path d="M12.4 24 Q12.6 19.4 17 19.4 Q20.6 19.8 20.2 23.6 Q19.8 26.2 16 26.2 Q12.4 26 12.4 24 Z" fill="#ffcf6a" class="bt-glow"/>
+  <path d="M35.6 24 Q35.4 19.4 31 19.4 Q27.4 19.8 27.8 23.6 Q28.2 26.2 32 26.2 Q35.6 26 35.6 24 Z" fill="#ffcf6a" class="bt-glow"/>
+  <path d="M16.4 19.6 L16.4 26 M12.6 22.8 L20.2 22.8 M31.6 19.6 L31.6 26 M27.8 22.8 L35.4 22.8" stroke="#8a4a2e" stroke-width="0.4"/>
+  <!-- 입구 발 · 문턱 -->
+  <path d="M19 32.6 L29 32.6 L29 35.6 Q24 36.6 19 35.6 Z" fill="#c8303a" opacity="0.9"/>
+  <path d="M20.6 32.6 L20.6 35.8 M22.4 32.6 L22.4 36 M24.2 32.6 L24.2 36.1 M26 32.6 L26 36 M27.6 32.6 L27.6 35.8" stroke="#8e1e26" stroke-width="0.3"/>
+  <!-- 금 간 자국 · 뼈 결 -->
+  <path d="M24 6.8 L23 10 L24.6 12.4 L23.6 14.6" stroke="#c9b898" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <path d="M8 34 Q9 32.4 10.6 33" stroke="#d6c8aa" stroke-width="0.4" fill="none"/>
+  <!-- 초록 기와 처마 (머리뼈 위) -->
+  <g stroke="#2e4a3a" stroke-width="0.5" stroke-linejoin="round">
+    <path d="M8 15.4 Q24 9.6 40 15.4 L43 14.6 Q24 6.4 5 14.6 Z" fill="#4a9a7a"/>
+    <path d="M14 7.6 Q24 3.4 34 7.6 L36.4 7 Q24 0.8 11.6 7 Z" fill="#4a9a7a"/>
+  </g>
+  <path d="M5 14.6 Q4 13.4 4.4 12.6 M43 14.6 Q44 13.4 43.6 12.6 M11.6 7 Q10.6 5.8 11 5 M36.4 7 Q37.4 5.8 37 5" stroke="#2e4a3a" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <path d="M9 14 Q24 8.6 39 14" stroke="#7cc8a6" stroke-width="0.4" fill="none"/>
+  <!-- '骨' 금색 간판 -->
+  <rect x="20.4" y="9.4" width="7.2" height="5" rx="0.6" fill="#8e1e26" stroke="#4a3e34" stroke-width="0.4"/>
+  <text x="24" y="13.4" font-size="4" text-anchor="middle" font-weight="700" fill="#f2c84a">骨</text>
+  <!-- 흔들리는 빨간 등롱 -->
+  <g class="bt-lan"><path d="M9 15.4 L9 17.6" stroke="#4a3e34" stroke-width="0.3"/><ellipse cx="9" cy="19.2" rx="1.5" ry="1.8" fill="#e8443c" stroke="#8e1e26" stroke-width="0.3"/><path d="M8.4 21 L9.6 21" stroke="#f2c84a" stroke-width="0.4"/></g>
+  <g class="bt-lan2"><path d="M39 15.4 L39 17.6" stroke="#4a3e34" stroke-width="0.3"/><ellipse cx="39" cy="19.2" rx="1.5" ry="1.8" fill="#e8443c" stroke="#8e1e26" stroke-width="0.3"/><path d="M38.4 21 L39.6 21" stroke="#f2c84a" stroke-width="0.4"/></g>
+  <!-- 입구 옆 향로 · 연기 -->
+  <path d="M31.6 38 L31.8 36.4 L34.2 36.4 L34.4 38 Z" fill="#b8902e" stroke="#4a3e34" stroke-width="0.3"/>
+  <path d="M33 36.2 Q32.4 34.6 33.4 33.4" stroke="#e8e4dc" stroke-width="0.4" fill="none" stroke-linecap="round" class="bt-smoke"/>
+</svg>

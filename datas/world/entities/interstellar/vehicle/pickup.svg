@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 14">
+  <!-- 쿠퍼의 낡은 픽업트럭 (옆모습, 오른쪽을 향함): 먼지 앉은 청회색 차체, 둥근 앞코와 크롬 범퍼, 짐칸엔 건초 더미와 공구 상자, 바퀴 휠은 하얗게 -->
+  <ellipse cx="14" cy="13.3" rx="12" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 짐칸 위 건초 · 공구 상자 -->
+    <path d="M2.6 6.2 Q4 4.6 6.4 5 Q8.4 4.4 10 5.6 L10 6.6 L2.6 6.6 Z" fill="#e8cf7a"/>
+    <rect x="7.6" y="4.8" width="2.6" height="1.8" rx="0.3" fill="#c8323a"/>
+    <!-- 차체 -->
+    <path d="M1.4 6.4 L11.6 6.4 L12.4 3.2 Q12.8 2.4 13.8 2.4 L18.6 2.4 Q19.6 2.4 20.2 3.4 L21.8 6 Q25.6 6.2 26.4 7.4 Q26.8 9 26.2 10.6 L1.6 10.6 Q1 8.4 1.4 6.4 Z" fill="#6f8f96"/>
+    <!-- 창 -->
+    <path d="M13.4 3.2 L18.4 3.2 Q19.2 3.2 19.6 3.8 L20.8 6 L12.8 6 Z" fill="#cfe4ea"/>
+    <path d="M16.6 3.2 V6" fill="none"/>
+    <!-- 크롬 범퍼 -->
+    <rect x="25.2" y="9.4" width="1.8" height="1.2" rx="0.4" fill="#d6d9de"/>
+    <rect x="0.8" y="9.4" width="1.6" height="1.2" rx="0.4" fill="#d6d9de"/>
+    <!-- 바퀴 -->
+    <circle cx="6.4" cy="10.8" r="2.2" fill="#2c2f35"/><circle cx="21.4" cy="10.8" r="2.2" fill="#2c2f35"/>
+    <circle cx="6.4" cy="10.8" r="0.95" fill="#eceae4"/><circle cx="21.4" cy="10.8" r="0.95" fill="#eceae4"/>
+  </g>
+  <!-- 먼지 · 문 손잡이 · 전조등 -->
+  <path d="M2 9.6 Q8 8.6 14 9.8 Q20 8.8 25.6 9.8" stroke="#c9b48a" stroke-width="0.6" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <path d="M14.4 7.2 h1.2" stroke="#5b4636" stroke-width="0.35" stroke-linecap="round"/>
+  <circle cx="25.8" cy="7.6" r="0.5" fill="#fff3c4" stroke="#5b4636" stroke-width="0.25"/>
+  <path d="M14 2.6 Q16 2.4 18 2.6" stroke="#fff" stroke-width="0.3" opacity="0.4" fill="none"/>
+</svg>

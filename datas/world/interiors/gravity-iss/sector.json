@@ -1,0 +1,15 @@
+{
+  "local": {"size": [960, 600], "ground": "ground.svg"},
+  "placements": [
+    {"use": "gravity/people/ryan-float.svg", "at": [450, 380], "scale": 5.2},
+    {"use": "interiors/gravity-iss/float-pen.svg", "at": [[340, 320]], "scale": 3.6},
+    {"use": "interiors/gravity-iss/float-bolt.svg", "at": [[650, 330], [700, 420]], "scale": 3.4},
+    {"use": "interiors/gravity-iss/float-plush.svg", "at": [[740, 300]], "scale": 4.0}
+  ],
+  "labels": [
+    {"text": {"ko": "큐폴라 창", "en": "Cupola window", "zh": "穹顶舱窗"}, "at": [230, 330], "size": 12, "info": {"emoji": "🪟", "kind": "지명", "title": {"ko": "큐폴라 창", "en": "Cupola window", "zh": "穹顶舱窗"}, "desc": {"ko": "일곱 장의 창이 둥글게 모인 전망창이에요. 발아래로 지구가 천천히 돌아가고, 하루에 열여섯 번 해돋이를 볼 수 있어요.", "en": "A dome of seven windows. The Earth turns slowly beneath your feet, and you can watch sixteen sunrises a day.", "zh": "由七扇窗组成的圆形观景窗。地球在脚下缓缓转动，一天能看十六次日出。"}}},
+    {"text": {"ko": "채소 상자", "en": "Veggie garden", "zh": "蔬菜盒"}, "at": [625, 186], "size": 12, "info": {"emoji": "🥬", "kind": "지명", "title": {"ko": "채소 상자", "en": "Veggie garden", "zh": "蔬菜盒"}, "desc": {"ko": "분홍빛 LED 아래에서 상추가 자라요. 우주비행사들은 직접 키운 상추를 처음 맛보고 \"지구 맛이 난다\"고 했어요.", "en": "Lettuce grows under pink LEDs. The astronauts who first tasted their own space lettuce said it \"tasted like Earth.\"", "zh": "生菜在粉色LED灯下生长。第一次尝到自己种的太空生菜的宇航员说：\"有地球的味道。\""}}},
+    {"text": {"ko": "소유즈 해치", "en": "Soyuz hatch", "zh": "联盟号舱门"}, "at": [880, 432], "size": 12, "info": {"emoji": "🚪", "kind": "지명", "title": {"ko": "소유즈 해치", "en": "Soyuz hatch", "zh": "联盟号舱门"}, "desc": {"ko": "정거장에 붙어 있는 소유즈 우주선으로 이어지는 둥근 문이에요. 비상시엔 여기로 들어가 지구로 돌아가요.", "en": "The round hatch into the Soyuz docked to the station — the way home to Earth in an emergency.", "zh": "通往停靠在空间站的联盟号飞船的圆形舱门，紧急时从这里返回地球。"}}},
+    {"text": {"ko": "침낭", "en": "Sleeping bags", "zh": "睡袋"}, "at": [806, 236], "size": 11, "info": {"emoji": "😴", "kind": "지명", "title": {"ko": "침낭", "en": "Sleeping bags", "zh": "睡袋"}, "desc": {"ko": "벽에 걸어 둔 침낭에 쏙 들어가 지퍼를 올리면 침대 완성! 무중력이라 베개는 필요 없어요.", "en": "Slip into a sleeping bag hung on the wall, zip up, and that's your bed! No pillow needed without gravity.", "zh": "钻进挂在墙上的睡袋拉上拉链，床就铺好了！没有重力，也就不需要枕头。"}}}
+  ]
+}

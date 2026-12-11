@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><style>
+    @keyframes ja-rotor{0%,100%{transform:scaleX(1)}50%{transform:scaleX(0.2)}}
+    @keyframes ja-sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+    @keyframes ja-core{0%,100%{opacity:0.7}50%{opacity:1}}
+    .ja-r{transform-box:fill-box;transform-origin:center;animation:ja-rotor 0.25s linear infinite}
+    .ja-sway{transform-box:view-box;transform-origin:20px 11px;animation:ja-sway 3s ease-in-out infinite}
+    .ja-core{animation:ja-core 1.6s ease-in-out infinite}
+  </style>
+  <!-- 점퍼 편대: 헬기 네 대가 굵은 줄로 예거(집시 데인저)를 매달고 바다 위를 날아간다. 예거는 줄 아래서 살짝 흔들리고
+       가슴의 주황 원자로가 빛난다. 지구본 위를 날아다니는 교통 그림 -->
+  <!-- 헬기 넷 (작은 옆모습) -->
+  <g stroke="#2e3238" stroke-width="0.35" stroke-linejoin="round">
+    <path d="M2 5 Q2 3.6 3.6 3.6 L10 3.6 Q11.6 3.8 11.6 5.2 Q11.4 6.4 10.2 6.4 L3 6.4 Q2 6.2 2 5 Z" fill="#7f8670"/>
+    <path d="M28.4 5 Q28.4 3.6 30 3.6 L36.4 3.6 Q38 3.8 38 5.2 Q37.8 6.4 36.6 6.4 L29.4 6.4 Q28.4 6.2 28.4 5 Z" fill="#7f8670"/>
+    <path d="M9 8.6 Q9 7.2 10.6 7.2 L16 7.2 Q17.6 7.4 17.6 8.8 Q17.4 10 16.2 10 L10 10 Q9 9.8 9 8.6 Z" fill="#8a917a"/>
+    <path d="M22.4 8.6 Q22.4 7.2 24 7.2 L29.4 7.2 Q31 7.4 31 8.8 Q30.8 10 29.6 10 L23.4 10 Q22.4 9.8 22.4 8.6 Z" fill="#8a917a"/>
+  </g>
+  <g class="ja-r" stroke="#3a3e48" stroke-width="0.5" stroke-linecap="round"><path d="M1 2.8 L12.6 2.8 M27.4 2.8 L39 2.8 M8 6.4 L18.6 6.4 M21.4 6.4 L32 6.4"/></g>
+  <g fill="#a8d4ec"><rect x="9.8" y="4" width="1.4" height="1" rx="0.3"/><rect x="36.2" y="4" width="1.4" height="1" rx="0.3"/><rect x="16" y="7.6" width="1.2" height="0.9" rx="0.3"/><rect x="29.4" y="7.6" width="1.2" height="0.9" rx="0.3"/></g>
+  <g class="ja-sway">
+    <!-- 줄 넷 -->
+    <path d="M6.8 6.4 L16.8 14.4 M13.4 10 L18.2 14.4 M26.6 10 L21.8 14.4 M33.2 6.4 L23.2 14.4" stroke="#3a3e48" stroke-width="0.4" fill="none"/>
+    <!-- 매달린 예거 (집시 데인저 작게) -->
+    <g stroke="#2c3348" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M17.4 31 L19.6 31 L19.4 37.6 L17 37.6 Z M20.4 31 L22.6 31 L23 37.6 L20.6 37.6 Z" fill="#4f7fb8"/>
+      <path d="M14.4 17.6 Q20 15.8 25.6 17.6 Q26 22.6 24 26.6 L23.6 31.4 Q20 32.2 16.4 31.4 L16 26.6 Q14 22.6 14.4 17.6 Z" fill="#4f7fb8"/>
+      <path d="M12 19 L14.6 19 L14.4 27.6 L12.2 27.6 Z M25.4 19 L28 19 L27.8 27.6 L25.6 27.6 Z" fill="#3f6aa6"/>
+      <path d="M10.6 18.8 Q10.6 15.8 13.6 15.8 Q15.6 16 15.4 18.2 Q15 19.8 13 19.8 Q10.6 19.8 10.6 18.8 Z M29.4 18.8 Q29.4 15.8 26.4 15.8 Q24.4 16 24.6 18.2 Q25 19.8 27 19.8 Q29.4 19.8 29.4 18.8 Z" fill="#5a8bc6"/>
+      <path d="M17.6 16.2 Q17.4 12.6 20 12.6 Q22.6 12.6 22.4 16.2 Q20 16.8 17.6 16.2 Z" fill="#5a8bc6"/>
+    </g>
+    <rect x="18.2" y="14.2" width="3.6" height="0.8" rx="0.4" fill="#fff2a8"/>
+    <circle cx="20" cy="21" r="2" fill="#ff8a2a" stroke="#2c3348" stroke-width="0.35" class="ja-core"/>
+    <circle cx="20" cy="21" r="0.9" fill="#ffd27a"/>
+  </g>
+</svg>

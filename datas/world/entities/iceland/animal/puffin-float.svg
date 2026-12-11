@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 9">
+  <!-- 물에 동동 뜬 퍼핀 (오른쪽을 향함): 물결 위로 검은 등 · 하얀 얼굴 · 알록달록 세모 부리만. 천천히 까딱 -->
+  <style>@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(0.5px)}}.b{animation:bob 2.6s ease-in-out infinite}</style>
+  <g class="b">
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M1.4 6.8 Q1.2 4.4 3.4 4 L7 4 Q8.6 4.4 8.4 6.8 Z" fill="#2a2a30"/>
+      <circle cx="7" cy="3.4" r="2.3" fill="#2a2a30"/>
+      <path d="M6.8 2.6 Q8 1.8 9 2.6 Q9.5 3.6 9.2 4.8 Q8.2 5.4 7.2 5 Q6.5 4 6.8 2.6 Z" fill="#f2f0ea"/>
+      <path d="M9 2.6 Q11.4 3.1 11.6 4.3 Q11 5.2 9 5 Z" fill="#e5574a"/>
+      <path d="M9 2.6 Q9.8 2.8 10.2 2.9 L10.2 5.1 Q9.6 5.1 9 5 Z" fill="#7f8b96"/>
+    </g>
+    <path d="M10.4 3 L10.4 5" stroke="#f6c944" stroke-width="0.35"/>
+    <circle cx="8.1" cy="3.3" r="0.36" fill="#1e1a18"/><circle cx="8.2" cy="3.2" r="0.12" fill="#fff"/>
+  </g>
+  <!-- 물결 테두리 -->
+  <path d="M0.4 6.9 Q2 6.2 3.6 6.9 Q5.2 7.6 6.8 6.9 Q8.4 6.2 10 6.9" stroke="#ffffff" stroke-width="0.6" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <ellipse cx="5" cy="7.6" rx="4.6" ry="0.8" fill="#2f6f9a" opacity="0.25"/>
+</svg>

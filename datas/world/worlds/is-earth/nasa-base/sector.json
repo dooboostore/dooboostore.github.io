@@ -1,0 +1,272 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "interstellar/structure/bunker.svg",
+      "at": [
+        482,
+        196
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "interstellar/structure/rocket.svg",
+      "at": [
+        780,
+        512
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "interstellar/structure/dish.svg",
+      "at": [
+        [
+          318,
+          262
+        ],
+        [
+          640,
+          262
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "interstellar/vehicle/pickup.svg",
+      "at": [
+        568,
+        650
+      ],
+      "scale": 1.3
+    },
+    {
+      "use": "interstellar/vehicle/lander.svg",
+      "at": [
+        580,
+        380
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "interstellar/structure/fence.svg",
+      "at": [
+        [
+          300,
+          700
+        ],
+        [
+          660,
+          700
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "interstellar/people/prof-brand.svg",
+      "scale": 0.68,
+      "at": [
+        430,
+        560
+      ]
+    },
+    {
+      "use": "interstellar/people/murph-adult.svg",
+      "scale": 0.68,
+      "count": 1,
+      "area": [
+        400,
+        240,
+        160,
+        50
+      ],
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "interstellar/people/amelia.svg",
+      "scale": 0.68,
+      "count": 1,
+      "area": [
+        360,
+        500,
+        180,
+        100
+      ],
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "interstellar/people/doyle.svg",
+      "scale": 0.68,
+      "count": 1,
+      "area": [
+        560,
+        520,
+        120,
+        80
+      ],
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "interstellar/people/romilly.svg",
+      "scale": 0.68,
+      "at": [
+        560,
+        420
+      ]
+    },
+    {
+      "use": "interstellar/people/cooper-suit.svg",
+      "scale": 0.68,
+      "at": [
+        690,
+        560
+      ]
+    },
+    {
+      "use": "interstellar/people/murph-young.svg",
+      "scale": 0.68,
+      "at": [
+        608,
+        660
+      ]
+    },
+    {
+      "use": "interstellar/people/tars.svg",
+      "scale": 0.68,
+      "count": 1,
+      "area": [
+        440,
+        580,
+        160,
+        70
+      ],
+      "spacing": 8,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "interstellar/people/case.svg",
+      "scale": 0.68,
+      "at": [
+        330,
+        600
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "NASA 비밀 기지",
+        "en": "Hidden NASA Base",
+        "zh": "NASA秘密基地"
+      },
+      "at": [
+        480,
+        300
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🛰️",
+        "kind": "지명",
+        "title": {
+          "ko": "NASA 비밀 기지",
+          "en": "Hidden NASA Base",
+          "zh": "NASA秘密基地"
+        },
+        "desc": {
+          "ko": "세상 사람들은 NASA 가 사라진 줄 알았지만, 산속 골짜기에서 몰래 인류를 옮길 \"라자루스 계획\"을 준비하고 있었어요. 쿠퍼와 머피는 이진수 좌표를 따라 이곳을 찾아왔어요.",
+          "en": "The world thought NASA was gone, but in a mountain valley it was secretly preparing the Lazarus missions to move humanity. Cooper and Murph found it by following the binary coordinates.",
+          "zh": "世人以为NASA已经消失，它却在山谷中秘密筹备迁移人类的“拉撒路计划”。库珀和墨菲顺着二进制坐标找到了这里。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "라자루스 계획 본부",
+        "en": "Lazarus mission HQ",
+        "zh": "拉撒路计划总部"
+      },
+      "at": [
+        482,
+        70
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🚪",
+        "kind": "지명",
+        "title": {
+          "ko": "라자루스 계획 본부",
+          "en": "Lazarus mission HQ",
+          "zh": "拉撒路计划总部"
+        },
+        "desc": {
+          "ko": "방폭문 안 지하엔 사람들을 싣고 떠날 거대한 원통 정거장이 지어지고 있어요. 언젠가 쿠퍼 스테이션이 될 그 정거장이에요.",
+          "en": "Behind the blast door, a giant cylindrical station is being built to carry people away — the station that will one day become Cooper Station.",
+          "zh": "防爆门后的地下，正在建造载人离开的巨大圆柱空间站——那就是日后的库珀空间站。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "발사대",
+        "en": "Launch pad",
+        "zh": "发射台"
+      },
+      "at": [
+        780,
+        600
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🚀",
+        "kind": "지명",
+        "title": {
+          "ko": "발사대",
+          "en": "Launch pad",
+          "zh": "发射台"
+        },
+        "desc": {
+          "ko": "쿠퍼가 인듀어런스호로 떠난 발사대예요. 머피는 끝내 배웅하러 나오지 않았어요.",
+          "en": "The pad Cooper launched from to reach the Endurance. Murph never came out to say goodbye.",
+          "zh": "库珀出发前往“永恒号”的发射台。墨菲终究没有出来送行。"
+        }
+      }
+    }
+  ]
+}

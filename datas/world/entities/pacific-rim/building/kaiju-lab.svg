@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 26"><style>
+    @keyframes kl-glow{0%,100%{opacity:0.6}50%{opacity:1}}
+    @keyframes kl-bub{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(-2.4px)}}
+    .kl-glow{animation:kl-glow 2.2s ease-in-out infinite}
+    .kl-b1{animation:kl-bub 2.4s ease-out infinite}
+    .kl-b2{animation:kl-bub 2.4s ease-out 1.2s infinite}
+  </style>
+  <!-- 카이주 연구실 (섀터돔 안): 철제 벽에 덧대 지은 작은 연구동. 큰 창 너머로 파랗게 빛나는 표본 통과 칠판이 보이고,
+       문 위 'K-SCIENCE' 간판, 창가에 기댄 표본 병, 지붕의 환풍기. 누르면 들어가 볼 수 있다 -->
+  <ellipse cx="18" cy="25.6" rx="17" ry="0.4" fill="#2a3040" opacity="0.18"/>
+  <g stroke="#3e3a44" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="1" y="5" width="34" height="20.6" rx="0.8" fill="#8a96a2"/>
+    <rect x="0.4" y="3.6" width="35.2" height="2" rx="0.5" fill="#6c7682"/>
+    <!-- 큰 창 -->
+    <rect x="3" y="8" width="17" height="10" rx="0.8" fill="#1e3240"/>
+    <!-- 문 -->
+    <rect x="24" y="10" width="7.6" height="15.6" rx="0.6" fill="#5a6672"/>
+    <rect x="25.4" y="12" width="4.8" height="4" rx="0.5" fill="#1e3240"/>
+    <!-- 환풍기 -->
+    <rect x="6" y="1.2" width="5" height="2.4" rx="0.4" fill="#a8b0b8"/>
+  </g>
+  <!-- 창 안: 표본 통 · 칠판 -->
+  <rect x="4" y="9" width="5.4" height="8" rx="1.4" fill="#4fd0e8" opacity="0.7" class="kl-glow"/>
+  <path d="M5.2 13.6 Q6.6 11.4 8.2 13 Q7.6 15 6 14.8 Z" fill="#e88ab8" opacity="0.8"/>
+  <circle cx="5.6" cy="11" r="0.3" fill="#e8fbff" class="kl-b1"/><circle cx="7.8" cy="11.6" r="0.25" fill="#e8fbff" class="kl-b2"/>
+  <rect x="11" y="9.4" width="8" height="5.6" fill="#2e4a3a" stroke="#8a6446" stroke-width="0.4"/>
+  <path d="M12 10.8 L14.6 10.8 M12 12 L16.4 12 M12.4 13.2 L15 13.2 M16.6 10.6 Q17.6 10 18.2 11" stroke="#e8f0e8" stroke-width="0.25" fill="none" stroke-linecap="round"/>
+  <path d="M3 13 L20 13" stroke="#3e3a44" stroke-width="0.3" opacity="0.3"/>
+  <!-- 창가 표본 병 -->
+  <path d="M15.4 17.6 L16.8 17.6 L17 16 L15.2 16 Z" fill="#9af06a" stroke="#3e3a44" stroke-width="0.25"/>
+  <path d="M17.6 17.6 L18.8 17.6 L19 15.6 L17.4 15.6 Z" fill="#b88aff" stroke="#3e3a44" stroke-width="0.25"/>
+  <rect x="2.6" y="17.6" width="17.8" height="1" fill="#6c7682" stroke="#3e3a44" stroke-width="0.3"/>
+  <!-- 간판 -->
+  <rect x="23" y="6.4" width="9.6" height="2.6" rx="0.4" fill="#3f6fb8" stroke="#3e3a44" stroke-width="0.3"/>
+  <text x="27.8" y="8.3" font-size="1.7" text-anchor="middle" font-family="sans-serif" font-weight="700" fill="#f2f6ff">K-SCIENCE</text>
+  <!-- 문 손잡이 · 경고 줄 · 리벳 -->
+  <circle cx="30.6" cy="19" r="0.4" fill="#f2c43a"/>
+  <g stroke="#2a2a30" stroke-width="0.6"><path d="M24 25 L25 23.8 M26 25 L27 23.8 M28 25 L29 23.8 M30 25 L31 23.8"/></g>
+  <g fill="#c9d2da"><circle cx="2" cy="6.6" r="0.3"/><circle cx="34" cy="6.6" r="0.3"/><circle cx="2" cy="24.4" r="0.3"/><circle cx="22" cy="24.4" r="0.3"/></g>
+  <path d="M7 1.6 L10 1.6 M7 2.4 L10 2.4 M7 3.2 L10 3.2" stroke="#6c7682" stroke-width="0.25"/>
+</svg>

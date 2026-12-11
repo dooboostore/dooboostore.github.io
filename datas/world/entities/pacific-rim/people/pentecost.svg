@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes pc-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.16px)}}
+    @keyframes pc-blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(0.1)}}
+    .pc-body{animation:pc-bob 4s ease-in-out infinite}
+    .pc-eye{transform-box:fill-box;transform-origin:center;animation:pc-blink 5s linear infinite}
+  </style>
+  <!-- 스태커 펜테코스트 원수: 예거 계획의 지휘관. 짧게 민 머리, 다듬은 턱수염, 무릎까지 오는 짙은 회색 사령관 코트
+       (어깨 금색 견장, 깃에 PPDC 휘장), 흰 셔츠와 검은 넥타이. 두 손을 등 뒤로 모으고 곧게 서서 모두를 지켜본다 -->
+  <ellipse cx="8" cy="23.3" rx="4.8" ry="0.6" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#3e3236" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6 20 L5.9 22 L7.7 22 L7.8 20 Z" fill="#2c2e36"/>
+    <path d="M8.2 20 L8.3 22 L10.1 22 L10 20 Z" fill="#2c2e36"/>
+    <path d="M5.3 22.9 Q5.4 21.8 6.8 21.8 Q7.9 21.8 7.9 22.9 Q6.6 23.2 5.3 22.9 Z" fill="#1e1c22"/>
+    <path d="M10.7 22.9 Q10.6 21.8 9.2 21.8 Q8.1 21.8 8.1 22.9 Q9.4 23.2 10.7 22.9 Z" fill="#1e1c22"/>
+  </g>
+  <path d="M5.8 22.2 Q6.2 22 6.6 22.1 M9.4 22.1 Q9.8 22 10.2 22.2" stroke="#6a6874" stroke-width="0.16" fill="none" stroke-linecap="round"/>
+  <g class="pc-body">
+    <g stroke="#3e3236" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 등 뒤로 모은 팔 (어깨에서 뒤로 살짝 보임) -->
+      <path d="M4.2 11.6 Q3.4 12.8 3.6 15 L4.6 15.4 L4.9 12.6 Z M11.8 11.6 Q12.6 12.8 12.4 15 L11.4 15.4 L11.1 12.6 Z" fill="#3a3d48"/>
+      <!-- 긴 사령관 코트 -->
+      <path d="M4.2 11.4 Q8 10.1 11.8 11.4 Q12.4 13.6 12.1 16 L12.6 20.4 Q8 21.2 3.4 20.4 L3.9 16 Q3.6 13.6 4.2 11.4 Z" fill="#3a3d48"/>
+      <!-- 흰 셔츠 · 넥타이 -->
+      <path d="M6.7 10.9 L8 13.4 L9.3 10.9 Q8 10.6 6.7 10.9 Z" fill="#f4f2ec"/>
+      <path d="M7.7 11.5 L8 13.4 L8.3 11.5 Q8 11.3 7.7 11.5 Z" fill="#1e1c22"/>
+      <!-- 넓은 깃 -->
+      <path d="M6.7 10.9 L5.6 13.6 L4.8 11.5 Z M9.3 10.9 L10.4 13.6 L11.2 11.5 Z" fill="#474b58"/>
+    </g>
+    <!-- 금색 견장 · 깃 휘장 · 단추 두 줄 · 허리띠 -->
+    <path d="M3.9 11.6 L5.4 11 L5.6 11.6 L4.1 12.2 Z M12.1 11.6 L10.6 11 L10.4 11.6 L11.9 12.2 Z" fill="#d9b85a" stroke="#3e3236" stroke-width="0.16"/>
+    <circle cx="5.4" cy="12.6" r="0.28" fill="#d9b85a"/><circle cx="10.6" cy="12.6" r="0.28" fill="#d9b85a"/>
+    <g fill="#c9c2b0"><circle cx="7" cy="14.4" r="0.2"/><circle cx="9" cy="14.4" r="0.2"/><circle cx="7" cy="15.8" r="0.2"/><circle cx="9" cy="15.8" r="0.2"/><circle cx="7" cy="17.2" r="0.2"/><circle cx="9" cy="17.2" r="0.2"/></g>
+    <path d="M3.9 16.4 Q8 17.1 12.1 16.4" stroke="#24262e" stroke-width="0.55" fill="none"/>
+    <rect x="7.4" y="16.3" width="1.2" height="0.7" rx="0.15" fill="#c9c2b0" stroke="#3e3236" stroke-width="0.14"/>
+    <path d="M8 17.4 L8 20.6" stroke="#24262e" stroke-width="0.22"/>
+    <path d="M11 12.4 Q11.8 14.4 11.6 16.4 L12 20.2 L12.6 20.4 L12.1 16 Q12.4 13.6 11.8 11.4 Z" fill="#000" opacity="0.2"/>
+    <!-- 목 (굵고 곧음) -->
+    <path d="M6.9 8.9 L6.9 10.9 Q8 11.4 9.1 10.9 L9.1 8.9 Z" fill="#7a4f36" stroke="#3e3236" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M6.9 9.6 Q8 10.1 9.1 9.6 L9.1 10.1 Q8 10.6 6.9 10.1 Z" fill="#5e3a28" opacity="0.6"/>
+    <!-- 머리: 민머리 -->
+    <path d="M4.7 6 Q4.6 2.4 8 2.3 Q11.4 2.4 11.3 6 Q11.4 8.6 10 9.4 Q8 10.3 6 9.4 Q4.6 8.6 4.7 6 Z" fill="#875a3e" stroke="#3e3236" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M4.8 6.2 Q4 6.1 4.1 6.9 Q4.2 7.6 4.9 7.4 M11.2 6.2 Q12 6.1 11.9 6.9 Q11.8 7.6 11.1 7.4" fill="#7a4f36" stroke="#3e3236" stroke-width="0.3"/>
+    <!-- 짧게 민 머리 그늘 · 정수리 빛 -->
+    <path d="M4.8 5.2 Q4.9 2.6 8 2.5 Q11.1 2.6 11.2 5.2 Q10.6 3.8 8 3.7 Q5.4 3.8 4.8 5.2 Z" fill="#3a2a24" opacity="0.55"/>
+    <path d="M6.6 3.1 Q8 2.7 9.4 3" stroke="#c99a76" stroke-width="0.3" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <!-- 다듬은 턱수염 · 콧수염 -->
+    <path d="M5.6 8 Q6 9.6 8 9.9 Q10 9.6 10.4 8 Q10.1 9.3 9.2 9.4 Q8 9.3 6.8 9.4 Q5.9 9.3 5.6 8 Z" fill="#2a2224"/>
+    <path d="M7 8.1 Q8 7.7 9 8.1 L8.8 8.4 Q8 8.15 7.2 8.4 Z" fill="#2a2224"/>
+    <!-- 눈 · 굵은 눈썹 · 코 · 입 (잔잔한 미소) -->
+    <path d="M5.8 5.1 Q6.6 4.8 7.4 5.1 M8.6 5.1 Q9.4 4.8 10.2 5.1" stroke="#1e1a1c" stroke-width="0.46" fill="none" stroke-linecap="round"/>
+    <path d="M5.9 6.4 Q6.65 6.1 7.4 6.4 M8.6 6.4 Q9.35 6.1 10.1 6.4" fill="#f4ece2"/>
+    <g fill="#1e1a1c">
+      <ellipse class="pc-eye" cx="6.65" cy="6.3" rx="0.36" ry="0.42"/>
+      <ellipse class="pc-eye" cx="9.35" cy="6.3" rx="0.36" ry="0.42"/>
+    </g>
+    <circle cx="6.78" cy="6.16" r="0.12" fill="#fff"/><circle cx="9.48" cy="6.16" r="0.12" fill="#fff"/>
+    <path d="M7.7 6.6 Q7.5 7.5 8 7.6 Q8.5 7.5 8.3 6.6" stroke="#5e3a28" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+    <path d="M7.3 8.75 Q8 9.05 8.7 8.75" stroke="#c98a7a" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

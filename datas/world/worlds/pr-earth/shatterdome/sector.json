@@ -1,0 +1,513 @@
+{
+ "local": {
+  "size": [
+   960,
+   945
+  ],
+  "ground": "ground.svg",
+  "boundary": "boundary.json"
+ },
+ "placements": [
+  {
+   "use": "pacific-rim/structure/gantry.svg",
+   "at": [
+    130,
+    416
+   ],
+   "scale": 2.65
+  },
+  {
+   "use": "pacific-rim/structure/gantry.svg",
+   "at": [
+    330,
+    416
+   ],
+   "scale": 2.65
+  },
+  {
+   "use": "pacific-rim/structure/gantry.svg",
+   "at": [
+    530,
+    416
+   ],
+   "scale": 2.65
+  },
+  {
+   "use": "pacific-rim/structure/gantry.svg",
+   "at": [
+    730,
+    416
+   ],
+   "scale": 2.65
+  },
+  {
+   "use": "pacific-rim/jaeger/gipsy-danger.svg",
+   "at": [
+    130,
+    420
+   ],
+   "scale": 2.65
+  },
+  {
+   "use": "pacific-rim/jaeger/striker-eureka.svg",
+   "at": [
+    330,
+    420
+   ],
+   "scale": 2.65
+  },
+  {
+   "use": "pacific-rim/jaeger/crimson-typhoon.svg",
+   "at": [
+    530,
+    420
+   ],
+   "scale": 2.5
+  },
+  {
+   "use": "pacific-rim/jaeger/cherno-alpha.svg",
+   "at": [
+    730,
+    420
+   ],
+   "scale": 2.6
+  },
+  {
+   "use": "pacific-rim/structure/war-clock.svg",
+   "at": [
+    430,
+    128
+   ],
+   "scale": 3
+  },
+  {
+   "use": "alien/structure/warning-light.svg",
+   "at": [
+    [
+     222,
+     458
+    ],
+    [
+     422,
+     458
+    ],
+    [
+     622,
+     458
+    ],
+    [
+     822,
+     458
+    ]
+   ],
+   "scale": 1.8
+  },
+  {
+   "use": "pacific-rim/structure/ppdc-crates.svg",
+   "at": [
+    [
+     440,
+     612
+    ],
+    [
+     770,
+     626
+    ],
+    [
+     96,
+     604
+    ],
+    [
+     410,
+     880
+    ]
+   ],
+   "scale": 2.2
+  },
+  {
+   "use": "pacific-rim/vehicle/jumper-heli.svg",
+   "at": [
+    232,
+    792
+   ],
+   "scale": 3.4
+  },
+  {
+   "use": "pacific-rim/vehicle/jumper-heli.svg",
+   "count": 1,
+   "scale": 3.2,
+   "z": 170,
+   "behavior": {
+    "type": "route",
+    "path": "M1010 300 C760 260 520 320 300 300 C140 286 40 250 -60 230",
+    "dur": 38
+   }
+  },
+  {
+   "use": "pacific-rim/building/kaiju-lab.svg",
+   "at": [
+    570,
+    800
+   ],
+   "scale": 4
+  },
+  {
+   "use": "pacific-rim/vehicle/patrol-boat.svg",
+   "count": 1,
+   "scale": 2.2,
+   "layer": "water",
+   "behavior": {
+    "type": "route",
+    "path": "M920 180 C935 400 905 600 935 760 C900 860 820 900 720 930",
+    "dur": 40
+   }
+  },
+  {
+   "use": "animal/birds.svg",
+   "count": 2,
+   "z": 120,
+   "behavior": {
+    "type": "route",
+    "path": "M990 200 C700 170 400 240 -40 200",
+    "dur": 60
+   }
+  },
+  {
+   "use": "pacific-rim/people/pentecost.svg",
+   "at": [
+    470,
+    522
+   ],
+   "scale": 0.95
+  },
+  {
+   "use": "pacific-rim/people/tendo.svg",
+   "at": [
+    520,
+    528
+   ],
+   "scale": 0.9
+  },
+  {
+   "use": "pacific-rim/people/raleigh.svg",
+   "count": 1,
+   "area": [
+    70,
+    470,
+    180,
+    50
+   ],
+   "scale": 0.92,
+   "behavior": {
+    "type": "wander",
+    "speed": 3,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/people/mako.svg",
+   "count": 1,
+   "area": [
+    70,
+    470,
+    180,
+    50
+   ],
+   "scale": 0.88,
+   "behavior": {
+    "type": "wander",
+    "speed": 3,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/people/herc.svg",
+   "count": 1,
+   "area": [
+    270,
+    470,
+    120,
+    40
+   ],
+   "scale": 0.92,
+   "behavior": {
+    "type": "wander",
+    "speed": 2,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/animal/max.svg",
+   "count": 1,
+   "area": [
+    270,
+    478,
+    140,
+    40
+   ],
+   "scale": 0.75,
+   "behavior": {
+    "type": "wander",
+    "speed": 4,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/people/chuck.svg",
+   "at": [
+    384,
+    476
+   ],
+   "scale": 0.92
+  },
+  {
+   "use": "pacific-rim/people/newt.svg",
+   "count": 1,
+   "area": [
+    480,
+    812,
+    180,
+    40
+   ],
+   "scale": 0.9,
+   "behavior": {
+    "type": "wander",
+    "speed": 4,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/people/hermann.svg",
+   "count": 1,
+   "area": [
+    480,
+    812,
+    180,
+    40
+   ],
+   "scale": 0.9,
+   "behavior": {
+    "type": "wander",
+    "speed": 1.5,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/people/mechanic.svg",
+   "count": 6,
+   "area": [
+    60,
+    560,
+    760,
+    60
+   ],
+   "scale": 0.9,
+   "spacing": 40,
+   "behavior": {
+    "type": "wander",
+    "speed": 4,
+    "pause": [
+     2,
+     9
+    ]
+   },
+   "vars": {
+    "--suit": [
+     "#e8873a",
+     "#3f6fb8",
+     "#6f7a4a",
+     "#e8873a"
+    ],
+    "--hat": [
+     "#f2c43a",
+     "#f4f2ec",
+     "#ff8a3a"
+    ],
+    "--skin": [
+     "#d9a07a",
+     "#f0c6a2",
+     "#8a5a3e",
+     "#c88a5e"
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/people/welder.svg",
+   "at": [
+    [
+     186,
+     426
+    ],
+    [
+     606,
+     426
+    ]
+   ],
+   "scale": 0.9
+  },
+  {
+   "use": "pacific-rim/people/mechanic.svg",
+   "at": [
+    [
+     262,
+     426
+    ],
+    [
+     786,
+     426
+    ]
+   ],
+   "scale": 0.9,
+   "vars": {
+    "--suit": [
+     "#e8873a",
+     "#3f6fb8"
+    ],
+    "--skin": [
+     "#f0c6a2",
+     "#8a5a3e"
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/people/signal-crew.svg",
+   "at": [
+    [
+     340,
+     700
+    ],
+    [
+     120,
+     836
+    ]
+   ],
+   "scale": 0.9
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "ko": "섀터돔 격납고",
+    "en": "Shatterdome Hangar",
+    "zh": "破碎穹顶机库"
+   },
+   "at": [
+    600,
+    182
+   ],
+   "size": 16,
+   "info": {
+    "emoji": "🛠️",
+    "kind": "지명",
+    "title": {
+     "ko": "섀터돔 격납고",
+     "en": "Shatterdome Hangar",
+     "zh": "破碎穹顶机库"
+    },
+    "desc": {
+     "ko": "예거들이 쉬고 고쳐지는 거대한 둥근 지붕의 격납고예요. 홍콩 섀터돔은 마지막까지 남은 기지라, 남은 예거 네 대가 나란히 서서 정비를 받아요. 용접 불티와 크레인 소리가 그치지 않는 곳이랍니다.",
+     "en": "A vast domed hangar where the Jaegers rest and are repaired. Hong Kong is the last Shatterdome standing, so the final four Jaegers stand side by side here, always surrounded by welding sparks and the hum of cranes.",
+     "zh": "机甲休整和维修的巨大圆顶机库。香港破碎穹顶是坚持到最后的基地，剩下的四台机甲并排站着接受检修，焊接的火花和吊车声从不停歇。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "점퍼 헬기장",
+    "en": "Jumper Helipad",
+    "zh": "跳跃直升机停机坪"
+   },
+   "at": [
+    230,
+    628
+   ],
+   "size": 13,
+   "info": {
+    "emoji": "🚁",
+    "kind": "지명",
+    "title": {
+     "ko": "점퍼 헬기장",
+     "en": "Jumper Helipad",
+     "zh": "跳跃直升机停机坪"
+    },
+    "desc": {
+     "ko": "예거는 너무 무거워서 바다까지 걸어가지 않고, 커다란 수송 헬기 여러 대가 줄로 매달아 날라요. 이 헬기들을 '점퍼'라고 불러요.",
+     "en": "Jaegers are far too heavy to walk out to sea, so a team of big transport helicopters carries them on cables. These helicopters are called Jumpers.",
+     "zh": "机甲太重，没法走到海上，于是由好几架大型运输直升机用缆绳吊着运送。这些直升机被称为“跳跃者”。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "바다 문",
+    "en": "Sea Gate",
+    "zh": "海门"
+   },
+   "at": [
+    900,
+    420
+   ],
+   "size": 12,
+   "color": "#2e5a86",
+   "info": {
+    "emoji": "🌊",
+    "kind": "지명",
+    "title": {
+     "ko": "바다 문",
+     "en": "Sea Gate",
+     "zh": "海门"
+    },
+    "desc": {
+     "ko": "격납고 한쪽 벽 전체가 열리는 커다란 문이에요. 출동 명령이 떨어지면 이 문이 열리고, 점퍼가 예거를 매달아 바다로 나가요.",
+     "en": "An entire wall of the hangar slides open here. When the order to launch comes, this gate opens and the Jumpers carry the Jaeger out to sea.",
+     "zh": "机库的一整面墙都能打开的巨门。出击命令一下，大门打开，跳跃直升机吊着机甲飞向大海。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "빅토리아 항",
+    "en": "Victoria Harbour",
+    "zh": "维多利亚港"
+   },
+   "at": [
+    800,
+    905
+   ],
+   "size": 13,
+   "color": "#2e5a86",
+   "info": {
+    "emoji": "⚓",
+    "kind": "지명",
+    "title": {
+     "ko": "빅토리아 항",
+     "en": "Victoria Harbour",
+     "zh": "维多利亚港"
+    },
+    "desc": {
+     "ko": "홍콩 섬과 구룡 사이의 바다예요. 영화에서 집시 데인저가 이 항구로 걸어 들어와 카이주를 막아 냈어요.",
+     "en": "The water between Hong Kong Island and Kowloon. In the film, Gipsy Danger waded into this harbour to stop the kaiju.",
+     "zh": "香港岛与九龙之间的海湾。电影里，危险流浪者走进这片港湾，挡住了怪兽。"
+    }
+   }
+  }
+ ]
+}

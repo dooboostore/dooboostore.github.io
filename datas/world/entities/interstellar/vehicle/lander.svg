@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 16"><style>
+    @keyframes bl{0%,100%{opacity:1}50%{opacity:0.25}}
+    .bl{animation:bl 1.4s ease-in-out 0s infinite}
+  </style>
+  <!-- 랜더 (옆모습): 인듀어런스호의 짐꾼. 네모난 하얀 몸체에 네 귀퉁이 추진기 통, 앞 유리창 줄, 회색 짐칸 문, 접는 착륙 다리 -->
+  <ellipse cx="11" cy="15.4" rx="9" ry="0.55" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 11.6 L3 14.8 M18 11.6 L19 14.8 M8.4 12 L8 14.8 M13.6 12 L14 14.8" fill="none"/>
+    <path d="M2.2 14.8 h1.8 M18.2 14.8 h1.8 M7.3 14.8 h1.4 M13.4 14.8 h1.4" fill="none" stroke-width="0.6"/>
+    <rect x="3" y="4.2" width="16" height="7.8" rx="1.4" fill="#eceae4"/>
+    <!-- 위쪽 짙은 판 · 앞 창 -->
+    <path d="M3.6 4.4 h14.8 v1.6 h-14.8 Z" fill="#c4c9ce"/>
+    <rect x="14.2" y="6.4" width="4.2" height="1.5" rx="0.5" fill="#2f3a48"/>
+    <!-- 짐칸 문 -->
+    <rect x="5" y="6.6" width="6.6" height="4.4" rx="0.5" fill="#b9bfc6"/>
+    <path d="M8.3 6.6 v4.4" fill="none"/>
+    <!-- 네 귀퉁이 추진기 통 -->
+    <rect x="1" y="3.2" width="3.2" height="2.6" rx="1" fill="#9aa1a8"/>
+    <rect x="17.8" y="3.2" width="3.2" height="2.6" rx="1" fill="#9aa1a8"/>
+    <rect x="1" y="9.8" width="3.2" height="2.6" rx="1" fill="#9aa1a8"/>
+    <rect x="17.8" y="9.8" width="3.2" height="2.6" rx="1" fill="#9aa1a8"/>
+  </g>
+  <path d="M14.6 6.8 h1.6" stroke="#9fd8f0" stroke-width="0.3" stroke-linecap="round"/>
+  <g fill="#5b4636"><circle cx="2.6" cy="4.5" r="0.4"/><circle cx="19.4" cy="4.5" r="0.4"/><circle cx="2.6" cy="11.1" r="0.4"/><circle cx="19.4" cy="11.1" r="0.4"/></g>
+  <circle cx="11" cy="5.2" r="0.4" fill="#ff8a6a" class="bl"/>
+  <path d="M5.4 7.4 h1.6" stroke="#e8b84a" stroke-width="0.4"/>
+</svg>

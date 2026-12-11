@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes breathe{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,-0.25px)}}
+    @keyframes hair{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-7deg)}}
+    .b{animation:breathe 2.6s ease-in-out infinite}
+    .h{transform-box:fill-box;transform-origin:100% 100%;animation:hair 2.2s ease-in-out infinite}
+  </style>
+  <!-- 라이언 스톤 박사 (호숫가): 캡슐에서 나와 맨발로 다시 땅을 딛은 모습. 짧게 자른 짙은 갈색 머리(젖은 앞머리가 바람에 살랑),
+       까만 민소매 셔츠, 회색 반바지, 맨발. 두 팔을 살짝 벌려 손바닥으로 바람과 햇살을 느끼며 하늘을 올려다보는 안도의 미소 -->
+  <ellipse cx="6" cy="17.5" rx="3.2" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g class="b">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 다리 · 맨발 -->
+      <path d="M4.3 17 L4.4 14.4 L5.8 14.4 L5.7 17 Z M6.3 17 L6.2 14.4 L7.6 14.4 L7.7 17 Z" fill="#f2d3bb"/>
+      <ellipse cx="4.9" cy="17.15" rx="0.95" ry="0.42" fill="#f2d3bb"/><ellipse cx="7.1" cy="17.15" rx="0.95" ry="0.42" fill="#f2d3bb"/>
+      <!-- 회색 반바지 -->
+      <path d="M3.9 13.2 L8.1 13.2 L8.2 15 L6.3 15 L6 14.2 L5.7 15 L3.8 15 Z" fill="#8a8f98"/>
+      <!-- 팔: 몸에서 조금 벌려 손바닥을 앞으로 -->
+      <path d="M3.7 10.8 C2.8 11.6 2.3 12.6 2.1 13.6" fill="none" stroke-width="1.5"/><path d="M3.7 10.8 C2.8 11.6 2.3 12.6 2.1 13.6" fill="none" stroke="#f2d3bb" stroke-width="0.85"/>
+      <path d="M8.3 10.8 C9.2 11.6 9.7 12.6 9.9 13.6" fill="none" stroke-width="1.5"/><path d="M8.3 10.8 C9.2 11.6 9.7 12.6 9.9 13.6" fill="none" stroke="#f2d3bb" stroke-width="0.85"/>
+      <path d="M1.5 13.4 Q1.6 14.5 2.3 14.5 Q2.9 14.3 2.7 13.5 Z" fill="#f2d3bb"/>
+      <path d="M10.5 13.4 Q10.4 14.5 9.7 14.5 Q9.1 14.3 9.3 13.5 Z" fill="#f2d3bb"/>
+      <!-- 까만 민소매 셔츠 (어깨끈) -->
+      <path d="M4 13.5 C3.7 11.6 4.1 10.4 4.7 10.2 L5.2 10.2 Q6 11 6.8 10.2 L7.3 10.2 C7.9 10.4 8.3 11.6 8 13.5 Q6 14 4 13.5 Z" fill="#3a3a40"/>
+      <!-- 목 -->
+      <path d="M5.3 9.4 L6.7 9.4 L6.8 10.4 Q6 11 5.2 10.4 Z" fill="#f2d3bb"/>
+      <!-- 머리(얼굴) -->
+      <circle cx="6" cy="5.8" r="4.3" fill="#f2d3bb"/>
+      <!-- 짧은 머리: 뒤통수·옆은 짧게, 정수리에서 이마로 쓸어내린 앞머리 -->
+      <path d="M1.75 6.6 C1.3 3.2 3.4 1.2 6 1.2 C8.7 1.2 10.8 3.2 10.25 6.6 C9.9 5.2 9.2 4.2 8.3 3.9 C7.2 4.8 5.4 5 3.8 4.6 C2.9 5 2.2 5.6 1.75 6.6 Z" fill="#5a3e2e"/>
+      <path d="M1.75 6.6 Q1.6 7.6 2 8.4 L2.4 6.8 Z M10.25 6.6 Q10.4 7.6 10 8.4 L9.6 6.8 Z" fill="#5a3e2e"/>
+    </g>
+    <!-- 바람에 살랑이는 젖은 앞머리 한 가닥 -->
+    <path class="h" d="M8.3 3.9 C8 5.1 7.3 5.6 6.4 5.8" stroke="#5a3e2e" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+    <path d="M3.4 2.6 Q4.6 1.8 6 2" stroke="#8a6a52" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+    <!-- 얼굴: 살짝 위를 보는 눈, 안도의 미소, 볼 홍조 -->
+    <g fill="#3d2b22"><ellipse cx="4.5" cy="6.6" rx="0.42" ry="0.6"/><ellipse cx="7.5" cy="6.6" rx="0.42" ry="0.6"/></g>
+    <g fill="#fff"><circle cx="4.62" cy="6.3" r="0.17"/><circle cx="7.62" cy="6.3" r="0.17"/></g>
+    <path d="M3.8 5.55 Q4.4 5.3 5 5.5 M7 5.5 Q7.6 5.3 8.2 5.55" stroke="#5a3e2e" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <g fill="#f4a08a" opacity="0.65"><ellipse cx="3.4" cy="7.8" rx="0.7" ry="0.4"/><ellipse cx="8.6" cy="7.8" rx="0.7" ry="0.4"/></g>
+    <path d="M5.1 8.3 Q6 9.1 6.9 8.3" stroke="#b5544a" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+    <!-- 어깨 햇살 하이라이트 -->
+    <path d="M4.5 11.2 Q6 10.8 7.5 11.2" stroke="#fff" stroke-opacity="0.2" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

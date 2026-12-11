@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 테디 샌더스 (NASA 국장): 단정하게 빗어 넘긴 은회색 머리, 짙은 회색 정장에 빨간 넥타이·NASA 배지, 옆구리에 서류철 — 차분하고 진지한 얼굴 -->
+  <ellipse cx="6" cy="17.5" rx="3.4" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 17.3 L4.1 14.6 L5.7 14.6 L5.6 17.3 Z M6.4 17.3 L6.3 14.6 L7.9 14.6 L8 17.3 Z" fill="#4a4e57"/>
+    <rect x="3.4" y="16.6" width="2.4" height="1" rx="0.5" fill="#2a2421"/><rect x="6.2" y="16.6" width="2.4" height="1" rx="0.5" fill="#2a2421"/>
+    <path d="M3.1 15 C2.8 12 3.8 10.4 6 10.4 C8.2 10.4 9.2 12 8.9 15 Q6 15.6 3.1 15 Z" fill="#575c68"/>
+    <!-- 셔츠 V · 넥타이 · 옷깃 -->
+    <path d="M4.9 10.5 L6 13.2 L7.1 10.5 Z" fill="#f4f4f2" stroke-width="0.3"/>
+    <path d="M5.75 10.9 L6.25 10.9 L6.4 12.6 L6 13.1 L5.6 12.6 Z" fill="#c9443c" stroke-width="0.25"/>
+    <path d="M4.9 10.5 L5.6 12.6 L4.4 11.6 Z M7.1 10.5 L6.4 12.6 L7.6 11.6 Z" fill="#4a4e57" stroke-width="0.3"/>
+    <circle cx="6.4" cy="14.1" r="0.18" fill="#2a2421" stroke="none"/>
+    <!-- 왼팔 -->
+    <path d="M3.4 11.2 C2.4 11.8 2.2 12.8 2.5 13.7" fill="none" stroke-width="1.5"/><path d="M3.4 11.2 C2.4 11.8 2.2 12.8 2.5 13.7" fill="none" stroke="#575c68" stroke-width="0.8"/>
+    <circle cx="2.6" cy="13.9" r="0.62" fill="#f2d3bd"/>
+    <!-- 오른팔: 서류철을 끼고 -->
+    <path d="M8.6 11.2 C9.5 11.8 9.7 12.8 9.5 13.6" fill="none" stroke-width="1.5"/><path d="M8.6 11.2 C9.5 11.8 9.7 12.8 9.5 13.6" fill="none" stroke="#575c68" stroke-width="0.8"/>
+    <rect x="8.6" y="11.8" width="2.4" height="3" rx="0.25" fill="#3f6fb8" transform="rotate(8 9.8 13.3)"/>
+    <circle cx="9.4" cy="13.8" r="0.6" fill="#f2d3bd"/>
+  </g>
+  <!-- NASA 배지 -->
+  <circle cx="7.6" cy="11.9" r="0.42" fill="#2f5aa8" stroke="#5b4636" stroke-width="0.15"/><path d="M7.3 12 Q7.6 11.7 7.9 11.8" stroke="#e8453c" stroke-width="0.15" fill="none"/>
+  <!-- 머리 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <circle cx="6" cy="6.2" r="4.5" fill="#f2d3bd"/>
+    <path d="M1.4 6.4 A4.7 4.7 0 1 1 10.6 6.4 C10.4 5 9.6 4.2 8.6 4.2 C7 4.4 5.2 4.2 3.8 3.6 C3 4.2 2.6 4.6 2.2 5.2 C1.8 5.6 1.5 6 1.4 6.4 Z" fill="#c7c5c0"/>
+  </g>
+  <path d="M4.2 3 Q6.2 2.2 8.2 3" stroke="#e8e6e2" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  <path d="M4.4 3.8 Q6.4 4.6 8.6 4.2" stroke="#a3a19b" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <!-- 이마 주름 · 눈썹 · 눈 -->
+  <path d="M4.6 5.2 Q6 5 7.4 5.2" stroke="#d9b39a" stroke-width="0.25" fill="none" stroke-linecap="round"/>
+  <path d="M3.9 6.1 L5.2 6 M6.8 6 L8.1 6.1" stroke="#8f8c86" stroke-width="0.45" stroke-linecap="round"/>
+  <g fill="#3d2b22"><ellipse cx="4.6" cy="7.2" rx="0.4" ry="0.52"/><ellipse cx="7.4" cy="7.2" rx="0.4" ry="0.52"/></g>
+  <g fill="#fff"><circle cx="4.73" cy="7" r="0.14"/><circle cx="7.53" cy="7" r="0.14"/></g>
+  <g fill="#f4a08a" opacity="0.45"><ellipse cx="3.4" cy="8.4" rx="0.6" ry="0.35"/><ellipse cx="8.6" cy="8.4" rx="0.6" ry="0.35"/></g>
+  <path d="M5.2 9 Q6 9.3 6.8 9" stroke="#8a4f3f" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+</svg>

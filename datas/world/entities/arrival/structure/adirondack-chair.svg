@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 14">
+  <!-- 애디론댁 의자: 호숫가 별장의 낮고 깊은 나무 의자. 부채처럼 펼친 등받이 널 다섯, 넓은 팔걸이, 비스듬히 누운 앉음판.
+       색은 seat 변수(기본 하늘색) — 배치마다 다른 색으로 둔다 -->
+  <ellipse cx="6" cy="13.4" rx="5" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round" fill="var(--seat, #8fc4dc)">
+    <!-- 등받이 널 다섯 (위가 둥글게 퍼짐) -->
+    <path d="M2.6 8.6 L1.6 2.4 Q2 1.6 2.8 2 L3.8 8.4 Z"/>
+    <path d="M3.8 8.4 L3.4 1.4 Q4 0.8 4.8 1.2 L5 8.3 Z"/>
+    <path d="M5 8.3 L5.4 0.8 Q6 0.4 6.6 0.8 L6.4 8.3 Z"/>
+    <path d="M6.4 8.3 L7.4 1.2 Q8 0.8 8.6 1.4 L7.6 8.4 Z"/>
+    <path d="M7.6 8.4 L9.2 2 Q10 1.6 10.4 2.4 L8.8 8.6 Z"/>
+    <!-- 앉음판 · 팔걸이 · 다리 -->
+    <path d="M2 9.6 L10 9.6 L10.8 11.2 L1.2 11.2 Z"/>
+    <path d="M0.4 7.6 L3.4 7.2 L3.4 8.2 L0.6 8.6 Z M8.6 7.2 L11.6 7.6 L11.4 8.6 L8.6 8.2 Z"/>
+    <path d="M1.4 8.6 L1.6 13 M10.6 8.6 L10.4 13 M2 11.2 L2.2 13.2 M10 11.2 L9.8 13.2" fill="none"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="0.3" opacity="0.4" stroke-linecap="round"><path d="M2.4 3 L3 7 M5.8 1.4 L5.7 7 M9.3 2.8 L8.6 7"/></g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 16"><style>
+    @keyframes swell{0%,100%{transform:scale(1,1)}50%{transform:scale(1.02,0.94)}}
+    .w{transform-box:fill-box;transform-origin:50% 100%;animation:swell 5s ease-in-out infinite}
+  </style>
+  <!-- 물 위에 펼쳐진 낙하산: 캡슐을 내려 준 주황·하양 줄무늬 낙하산이 호수 위에 넓게 떠서 물결 따라 부드럽게 출렁인다. 캡슐 쪽으로 이어진 줄들 -->
+  <path d="M2 13.6 Q20 16.4 38 13.6" stroke="#7fb0c8" stroke-width="0.6" fill="none" opacity="0.6"/>
+  <g class="w">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M3 13 Q4 6 12 4.4 Q20 3 28 4.4 Q36 6 37 13 Q20 15 3 13 Z" fill="#f6f3ec"/>
+      <path d="M6.6 13.4 Q7.4 7.6 12 4.4 L15.4 3.7 Q11.6 8 11.4 13.9 Z" fill="#e8793f"/>
+      <path d="M19 14.1 Q18.6 8.4 20.6 3.5 L24.4 3.8 Q22.8 8.6 23.4 14.1 Z" fill="#e8793f"/>
+      <path d="M30.2 13.8 Q30.4 8.4 28 4.4 L31.6 5.4 Q34.6 9 34.4 13.4 Z" fill="#e8793f"/>
+    </g>
+    <path d="M8 6.6 Q14 4.8 20 4.6" stroke="#fff" stroke-opacity="0.6" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 낙하산 줄 (캡슐 쪽으로) -->
+  <path d="M3 13.2 L0.4 15 M10 14 L0.4 15 M20 14.4 L0.4 15" stroke="#5b4636" stroke-width="0.2" opacity="0.5"/>
+</svg>

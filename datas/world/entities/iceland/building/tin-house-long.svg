@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 20">
+  <!-- 레이캬비크 골함석 집 (처마가 길 쪽인 1층 반): 긴 지붕 가운데 지붕창(도머), 창 셋과 가운데 문, 처마 밑 하얀 띠, 굴뚝. 벽·지붕·창틀 색은 변수 -->
+  <ellipse cx="13" cy="19.2" rx="12" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="18.6" y="2.6" width="2" height="4.2" rx="0.4" fill="#c9c3b8"/>
+    <rect x="2.4" y="16.6" width="21.2" height="2.4" rx="0.5" fill="#d8d3ca"/>
+    <rect x="2.4" y="9.6" width="21.2" height="7.4" rx="0.5" fill="var(--wall, #f2c94c)"/>
+    <!-- 긴 지붕 -->
+    <path d="M1 10.4 L5.4 4.6 Q5.8 4.2 6.4 4.2 L19.6 4.2 Q20.2 4.2 20.6 4.6 L25 10.4 Z" fill="var(--roof, #c2453a)"/>
+    <!-- 지붕창 -->
+    <path d="M10.4 8.6 L10.4 5.6 L13 3.4 L15.6 5.6 L15.6 8.6 Z" fill="var(--wall, #f2c94c)"/>
+    <path d="M9.8 6 L13 3 L16.2 6" fill="none" stroke-width="0.9" stroke="var(--roof, #c2453a)"/>
+    <path d="M9.8 6 L13 3 L16.2 6" fill="none" stroke-width="0.35"/>
+    <rect x="11.8" y="5.4" width="2.4" height="2.4" rx="0.3" fill="#cfe1ea" stroke="var(--trim, #ffffff)" stroke-width="0.5"/>
+    <!-- 처마 밑 띠 -->
+    <rect x="2.2" y="9.6" width="21.6" height="0.9" rx="0.3" fill="var(--trim, #ffffff)" stroke-width="0.3"/>
+    <!-- 창 셋 + 문 -->
+    <g fill="#cfe1ea" stroke="var(--trim, #ffffff)" stroke-width="0.6">
+      <rect x="4" y="11.6" width="3" height="3.4" rx="0.3"/><rect x="16" y="11.6" width="3" height="3.4" rx="0.3"/><rect x="19.8" y="11.6" width="2.4" height="3.4" rx="0.3"/>
+    </g>
+    <path d="M11.6 17 L11.6 12 Q13 11 14.4 12 L14.4 17 Z" fill="var(--door, #3e5c76)"/>
+    <rect x="11" y="17" width="4" height="1.2" rx="0.3" fill="#c9c3b8" stroke-width="0.3"/>
+  </g>
+  <!-- 화분 (창가) -->
+  <g stroke="#5b4636" stroke-width="0.25"><rect x="4.2" y="14.6" width="2.6" height="0.8" rx="0.3" fill="#b9714a"/><circle cx="4.9" cy="14.3" r="0.45" fill="#e5574a"/><circle cx="6.1" cy="14.3" r="0.45" fill="#f29bb8"/></g>
+  <g stroke="#000" stroke-opacity="0.12" stroke-width="0.3"><path d="M3.4 10.6 L3.4 16.6 M8.4 10.6 L8.4 16.6 M9.6 10.6 L9.6 16.6 M10.8 10.6 L10.8 16.6 M15.2 10.6 L15.2 16.6 M23 10.6 L23 16.6"/></g>
+  <path d="M4 9.4 L6.2 5.6 M7.4 9.4 L8.8 7 M17.6 9.4 L16.6 7 M21.4 9.4 L19.8 5.6" stroke="#000" stroke-opacity="0.14" stroke-width="0.35"/>
+  <path d="M5.8 4.9 L19.8 4.9" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.5" stroke-linecap="round"/>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="4.4" y="12" width="2.2" height="2.6" rx="0.2"/><rect x="16.4" y="12" width="2.2" height="2.6" rx="0.2"/><rect x="12.2" y="5.8" width="1.6" height="1.6" rx="0.2"/></g>
+</svg>

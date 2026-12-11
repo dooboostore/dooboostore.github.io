@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6"><style>
+    @keyframes spin{0%{transform:translate(0px,0px) rotate(0deg)}50%{transform:translate(0.6px,-0.6px) rotate(180deg)}100%{transform:translate(0px,0px) rotate(360deg)}}
+    .s{transform-box:fill-box;transform-origin:50% 50%;animation:spin 16s linear infinite}
+  </style>
+  <!-- 떠다니는 볼펜: 무중력에서 누가 놓친 파란 볼펜이 천천히 빙글빙글 돌며 떠간다 -->
+  <g class="s" stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1.4 3 L2.6 2.3 L9.4 2.3 L9.4 3.7 L2.6 3.7 Z" fill="#5b8fd0"/>
+    <rect x="9.4" y="2.1" width="1.4" height="1.8" rx="0.4" fill="#3f5f86"/>
+    <path d="M7.4 2.3 L8 1.4 L8.6 1.4 L8.4 2.3" fill="#c9cfd6"/>
+    <path d="M1.4 3 L0.6 3" stroke-width="0.4"/>
+    <path d="M3.2 2.7 L8.6 2.7" stroke="#fff" stroke-opacity="0.5" stroke-width="0.3"/>
+  </g>
+</svg>

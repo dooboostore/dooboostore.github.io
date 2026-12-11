@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30"><style>
+    @keyframes br-pulse{0%,100%{opacity:0.55}50%{opacity:1}}
+    @keyframes br-ring{0%{transform:scale(0.6);opacity:0.28}100%{transform:scale(1.5);opacity:0}}
+    @keyframes br-mote{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(-6px)}}
+    .br-pulse{animation:br-pulse 2.8s ease-in-out infinite}
+    .br-ring{transform-box:fill-box;transform-origin:center;animation:br-ring 4s ease-out infinite}
+    .br-ring2{transform-box:fill-box;transform-origin:center;animation:br-ring 4s ease-out 2s infinite}
+    .br-m1{animation:br-mote 3.6s ease-out infinite}
+    .br-m2{animation:br-mote 3.6s ease-out 1.2s infinite}
+    .br-m3{animation:br-mote 3.6s ease-out 2.4s infinite}
+  </style>
+  <!-- 브리치: 태평양 깊은 바다 밑 두 세계를 잇는 균열. 물 위에서 내려다보면 길쭉한 틈에서 보라·청록 빛이 숨 쉬듯 맥동하고,
+       동그란 빛 고리가 퍼져 나가며 반짝이는 빛 알갱이가 떠오른다. 무섭기보다 신비로운 바다 속 오로라 -->
+  <ellipse cx="30" cy="15" rx="26" ry="9" fill="#7a5ad8" opacity="0.18" class="br-ring"/>
+  <ellipse cx="30" cy="15" rx="26" ry="9" fill="#3fd8d0" opacity="0.14" class="br-ring2"/>
+  <ellipse cx="30" cy="15" rx="22" ry="7" fill="#2a3a7a" opacity="0.35"/>
+  <!-- 균열 (지그재그 틈) -->
+  <path d="M8 15 L14 13.4 L18 15.6 L23 12.6 L27 15.4 L31 12.8 L35 15.8 L40 13 L44 15.4 L52 14.6 L44 16.6 L40 16.2 L35 17.6 L31 15.4 L27 17.4 L23 15.2 L18 17.4 L14 15.6 Z" fill="#1a1a3a" stroke="#4a3a8a" stroke-width="0.6" stroke-linejoin="round"/>
+  <path d="M10 15 L14 14.2 L18 16.2 L23 13.6 L27 16.2 L31 13.8 L35 16.6 L40 14 L44 16 L50 14.8" stroke="#b88aff" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round" class="br-pulse"/>
+  <path d="M12 15 L14 14.6 L18 16.4 L23 14 L27 16.4 L31 14.2 L35 16.8 L40 14.4 L44 16 L48 15" stroke="#8ffff0" stroke-width="0.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- 떠오르는 빛 알갱이 -->
+  <circle cx="20" cy="13" r="0.6" fill="#d8c8ff" class="br-m1"/>
+  <circle cx="33" cy="12.6" r="0.5" fill="#8ffff0" class="br-m2"/>
+  <circle cx="42" cy="13.4" r="0.6" fill="#d8c8ff" class="br-m3"/>
+  <circle cx="26" cy="14" r="0.4" fill="#ffffff" class="br-m2"/>
+  <!-- 물결 테두리 -->
+  <path d="M6 9 Q10 7.6 14 9 M44 21 Q48 22.4 52 21 M4 19 Q7 20 10 19 M48 9.4 Q51 8.4 54 9.4" stroke="#e8f8ff" stroke-width="0.5" fill="none" stroke-linecap="round" opacity="0.7"/>
+</svg>

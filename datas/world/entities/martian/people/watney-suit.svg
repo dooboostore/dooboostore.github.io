@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <style>
+    @keyframes wave { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-16deg); } }
+    @keyframes bob { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(0, -0.25px); } }
+    .bob { animation: bob 1.6s ease-in-out infinite; }
+    .wave { transform-box: view-box; transform-origin: 8.8px 11px; animation: wave 1.8s ease-in-out infinite; }
+  </style>
+  <!-- 마크 와트니 (화성 우주복): 크림색 우주복에 주황 어깨·무릎 덧댐, 등에 생명 유지 배낭, 투명한 둥근 헬멧(금이 간 자리에 덕트 테이프!) 안에서 손 흔들며 웃는다 -->
+  <ellipse cx="6" cy="17.5" rx="3.8" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g class="bob">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 생명 유지 배낭 (몸 뒤로 양옆이 보인다) -->
+      <rect x="2.1" y="10.4" width="7.8" height="4.6" rx="1.2" fill="#d9d2c4"/>
+      <!-- 다리: 통통한 우주복, 주황 무릎, 회색 장화 -->
+      <path d="M3.8 17.2 L3.9 14.4 L5.8 14.4 L5.7 17.2 Z M6.3 17.2 L6.2 14.4 L8.1 14.4 L8.2 17.2 Z" fill="#f4efe4"/>
+      <rect x="3.95" y="15.1" width="1.75" height="0.8" rx="0.3" fill="#f08a3c" stroke-width="0.3"/><rect x="6.3" y="15.1" width="1.75" height="0.8" rx="0.3" fill="#f08a3c" stroke-width="0.3"/>
+      <rect x="3.3" y="16.5" width="2.7" height="1.1" rx="0.5" fill="#8f8a84"/><rect x="6" y="16.5" width="2.7" height="1.1" rx="0.5" fill="#8f8a84"/>
+      <!-- 몸통 -->
+      <path d="M2.9 14.8 C2.6 11.8 3.6 10.2 6 10.2 C8.4 10.2 9.4 11.8 9.1 14.8 Q6 15.6 2.9 14.8 Z" fill="#f4efe4"/>
+      <rect x="2.85" y="13.5" width="6.3" height="0.8" rx="0.3" fill="#c9c1b2"/>
+      <!-- 가슴 조절판 -->
+      <rect x="4.6" y="11.3" width="2.8" height="1.6" rx="0.4" fill="#7e8b99"/>
+      <!-- 왼팔 (주황 어깨) -->
+      <path d="M3.2 11.1 C2.2 11.8 1.9 12.8 2.2 13.8" fill="none" stroke-width="1.9"/><path d="M3.2 11.1 C2.2 11.8 1.9 12.8 2.2 13.8" fill="none" stroke="#f4efe4" stroke-width="1.1"/>
+      <path d="M3.3 11 C2.7 11.2 2.4 11.6 2.3 12" fill="none" stroke="#f08a3c" stroke-width="1.1"/>
+      <circle cx="2.2" cy="14.1" r="0.75" fill="#8f8a84"/>
+    </g>
+    <!-- 성조기 · 아레스 3 패치 -->
+    <rect x="3.3" y="11.2" width="1" height="0.7" fill="#ffffff" stroke="#5b4636" stroke-width="0.15"/><path d="M3.3 11.45 L4.3 11.45 M3.3 11.7 L4.3 11.7" stroke="#d65a4a" stroke-width="0.12"/><rect x="3.3" y="11.2" width="0.45" height="0.35" fill="#3f5e8c"/>
+    <circle cx="8.2" cy="11.7" r="0.55" fill="#f08a3c" stroke="#5b4636" stroke-width="0.2"/>
+    <g fill="#f4d27a"><circle cx="4.9" cy="11.8" r="0.2"/><circle cx="5.6" cy="11.8" r="0.2"/></g><circle cx="6.4" cy="11.8" r="0.2" fill="#8fd17a"/><rect x="4.8" y="12.25" width="2.4" height="0.35" rx="0.15" fill="#c6d3df"/>
+    <!-- 얼굴 (헬멧 안) -->
+    <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+      <circle cx="6" cy="6.4" r="3.9" fill="#f1cfb2"/>
+      <path d="M2.2 6.2 A3.9 3.9 0 1 1 9.8 6.2 C9.2 4.6 8.2 4 7.2 4.1 C6.6 3.5 5.2 3.4 4.4 4.1 C3.4 4.2 2.6 5 2.2 6.2 Z" fill="#7a5236"/>
+    </g>
+    <path d="M3.2 8.2 Q3.8 10 6 10.2 Q8.2 10 8.8 8.2 Q7.8 9.4 6 9.5 Q4.2 9.4 3.2 8.2 Z" fill="#a37a5c" fill-opacity="0.4"/>
+    <g fill="#3d2b22"><ellipse cx="4.7" cy="7" rx="0.4" ry="0.56"/><ellipse cx="7.3" cy="7" rx="0.4" ry="0.56"/></g>
+    <g fill="#fff"><circle cx="4.84" cy="6.78" r="0.15"/><circle cx="7.44" cy="6.78" r="0.15"/></g>
+    <g fill="#f4a08a" opacity="0.65"><ellipse cx="3.6" cy="8" rx="0.6" ry="0.35"/><ellipse cx="8.4" cy="8" rx="0.6" ry="0.35"/></g>
+    <path d="M5 8.4 Q6 9.4 7 8.4 Z" fill="#c0504a" stroke="#5b4636" stroke-width="0.22" stroke-linejoin="round"/>
+    <!-- 헬멧: 투명 유리 + 목 링 + 빛 반사 + 덕트 테이프 -->
+    <rect x="3.4" y="9.8" width="5.2" height="1.1" rx="0.5" fill="#c9c1b2" stroke="#5b4636" stroke-width="0.4"/>
+    <circle cx="6" cy="6.2" r="4.9" fill="#d8f0ff" fill-opacity="0.12" stroke="#5b4636" stroke-width="0.45"/>
+    <path d="M2.6 4.8 Q3.4 2.6 5.6 2" stroke="#ffffff" stroke-width="0.6" fill="none" stroke-linecap="round" opacity="0.85"/>
+    <path d="M8.9 3.6 L10.3 4.9" stroke="#9a978f" stroke-width="0.9" stroke-linecap="round"/>
+    <path d="M9.1 3.8 L10.1 4.7" stroke="#b8b5ad" stroke-width="0.3" stroke-linecap="round"/>
+    <!-- 오른팔: 장갑 낀 손을 흔든다 -->
+    <g class="wave">
+      <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M8.6 11 C9.9 10.7 10.8 10.1 11 9.2" fill="none" stroke-width="1.9"/><path d="M8.6 11 C9.9 10.7 10.8 10.1 11 9.2" fill="none" stroke="#f4efe4" stroke-width="1.1"/>
+        <path d="M8.7 11 C9.3 10.9 9.8 10.7 10.2 10.4" fill="none" stroke="#f08a3c" stroke-width="1.1"/>
+        <circle cx="11" cy="8.9" r="0.78" fill="#8f8a84"/>
+      </g>
+    </g>
+  </g>
+</svg>

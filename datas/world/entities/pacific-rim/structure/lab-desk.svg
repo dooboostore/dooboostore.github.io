@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 18"><style>
+    @keyframes ld-screen{0%,100%{opacity:0.75}50%{opacity:1}}
+    @keyframes ld-steam{0%{opacity:0;transform:translateY(0)}40%{opacity:0.7}100%{opacity:0;transform:translateY(-2px)}}
+    .ld-screen{animation:ld-screen 2.6s ease-in-out infinite}
+    .ld-steam{animation:ld-steam 2.4s ease-out infinite}
+  </style>
+  <!-- 뉴트의 연구 책상: 어지러운 철제 책상 위 현미경, 카이주 해부도가 뜬 모니터, 쌓인 서류와 공책, 카이주 피규어,
+       식은 커피와 '드리프트' 장비(헬멧에 전선이 주렁주렁). 책상 아래엔 상자와 엉킨 케이블 -->
+  <ellipse cx="15" cy="17.6" rx="14" ry="0.4" fill="#2a3040" opacity="0.18"/>
+  <g stroke="#3e3a44" stroke-width="0.45" stroke-linejoin="round">
+    <rect x="1" y="8.6" width="28" height="1.6" rx="0.4" fill="#8a96a2"/>
+    <rect x="2" y="10.2" width="1.2" height="7.4" fill="#6c7682"/><rect x="26.8" y="10.2" width="1.2" height="7.4" fill="#6c7682"/>
+    <!-- 모니터 -->
+    <rect x="12" y="1" width="9" height="6.4" rx="0.6" fill="#3a3e48"/>
+    <rect x="15.8" y="7.4" width="1.4" height="1.2" fill="#3a3e48"/>
+    <!-- 현미경 -->
+    <path d="M4 8.6 L7 8.6 L6.6 7.8 L5.6 7.8 L5.6 6 L7 3.4 L6.2 3 L4.8 5.6 L4.6 7.8 Z" fill="#e8ecf0"/>
+    <!-- 상자 -->
+    <rect x="18" y="13" width="6" height="4.6" rx="0.4" fill="#c49a6a"/>
+  </g>
+  <rect x="12.8" y="1.8" width="7.4" height="4.8" rx="0.3" fill="#2a8fa8" class="ld-screen"/>
+  <path d="M14 5.4 Q14.4 2.8 16.4 2.6 Q18.6 2.6 19 4.6 L18 4.4 L17.8 5.6 Z" fill="none" stroke="#bff4ff" stroke-width="0.3" stroke-linejoin="round"/>
+  <circle cx="17.6" cy="3.4" r="0.25" fill="#bff4ff"/>
+  <!-- 서류 더미 · 공책 -->
+  <g stroke="#3e3a44" stroke-width="0.25"><rect x="8" y="7.2" width="3.4" height="1.4" fill="#fbf6e6"/><rect x="8.4" y="6.6" width="3.2" height="0.7" fill="#f4eedc" transform="rotate(-6 10 7)"/><rect x="22" y="7.4" width="3" height="1.2" fill="#e8605a"/></g>
+  <!-- 카이주 피규어 -->
+  <path d="M25.6 8.6 Q25.4 6.8 26.8 6.6 L27 5.8 L27.4 6.6 Q28.4 6.8 28.4 7.8 L28.4 8.6 Z" fill="#4a9a96" stroke="#3e3a44" stroke-width="0.25"/>
+  <circle cx="27.6" cy="7.4" r="0.18" fill="#9ff4ff"/>
+  <!-- 커피 -->
+  <path d="M10.6 8.6 L10.8 7 L12 7 L12 8.6 Z" fill="#f4f2ec" stroke="#3e3a44" stroke-width="0.25"/>
+  <path d="M11.2 6.6 Q11 6 11.4 5.6" stroke="#fff" stroke-width="0.2" fill="none" class="ld-steam"/>
+  <!-- 드리프트 헬멧 (책상 아래 상자 위) -->
+  <path d="M19 13 Q19 10.6 21 10.6 Q23 10.6 23 13 Z" fill="#c9d2da" stroke="#3e3a44" stroke-width="0.35"/>
+  <path d="M21 10.6 Q22.6 9.8 24.4 11.4 Q26 13 24 14.8 M20 11.4 Q17.6 11 16.4 13.4 Q15.8 15.4 13 15" stroke="#e8443c" stroke-width="0.3" fill="none"/>
+  <path d="M21.6 11.2 Q24 12 25 15 Q25.8 16.6 23.6 17.4" stroke="#3f86e0" stroke-width="0.3" fill="none"/>
+  <!-- 엉킨 케이블 -->
+  <path d="M4 17.4 Q6 15 8 16.6 Q10 18 12 16 Q13 15.4 14 16.4" stroke="#3a3e48" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 40"><style>
+    @keyframes ws-lamp{0%,100%{opacity:0.4}50%{opacity:1}}
+    @keyframes ws-lamp2{0%,100%{opacity:1}50%{opacity:0.4}}
+    .ws-lamp{animation:ws-lamp 1.6s ease-in-out infinite}
+    .ws-lamp2{animation:ws-lamp2 1.6s ease-in-out infinite}
+  </style>
+  <!-- 생명의 장벽 한 줄 (시드니 해안): 해변을 따라 길게 이어지는 콘크리트 판 벽. 판마다 번호(A-01부터),
+       판 색이 조금씩 다르고, 가운데와 오른쪽 두 칸은 아직 철골·비계만 서 있다. 바다 쪽 아래 물때 자국, 꼭대기 노란 난간과 깜빡이는 경고등 -->
+  <ellipse cx="120" cy="39.6" rx="119" ry="0.4" fill="#2a3040" opacity="0.16"/>
+  <g stroke="#3e3a44" stroke-width="0.55" stroke-linejoin="round">
+    <!-- 완성된 판 (색이 조금씩 다름) -->
+    <rect x="0" y="6" width="18" height="33.6" fill="#c9c4bc"/><rect x="18" y="6" width="18" height="33.6" fill="#d4cfc6"/><rect x="36" y="6" width="18" height="33.6" fill="#c4bfb6"/>
+    <rect x="54" y="6" width="18" height="33.6" fill="#cfcac1"/><rect x="72" y="6" width="18" height="33.6" fill="#c6c1b8"/><rect x="90" y="8" width="18" height="31.6" fill="#d2cdc4"/>
+    <rect x="144" y="6" width="18" height="33.6" fill="#c9c4bc"/><rect x="162" y="6" width="18" height="33.6" fill="#d0cbc2"/><rect x="180" y="6" width="18" height="33.6" fill="#c4bfb6"/>
+    <rect x="198" y="10" width="18" height="29.6" fill="#cdc8bf"/>
+    <!-- 덜 올린 칸: 가운데 둘 (108~144) · 오른쪽 끝 (216~240) -->
+    <rect x="108" y="20" width="36" height="19.6" fill="#b8b2a8"/>
+    <rect x="216" y="26" width="24" height="13.6" fill="#b8b2a8"/>
+    <!-- 꼭대기 갓돌 (완성된 곳만) -->
+    <rect x="-0.4" y="4.4" width="90.8" height="2.4" rx="0.4" fill="#a8a29a"/>
+    <rect x="143.6" y="4.4" width="54.8" height="2.4" rx="0.4" fill="#a8a29a"/>
+  </g>
+  <!-- 판 이음새 · 번호 -->
+  <path d="M18 6 V39.6 M36 6 V39.6 M54 6 V39.6 M72 6 V39.6 M90 6 V39.6 M108 8 V39.6 M162 6 V39.6 M180 6 V39.6 M198 6 V39.6 M216 10 V39.6" stroke="#6c7682" stroke-width="0.9"/>
+  <g font-family="sans-serif" font-weight="700" font-size="3.2" fill="#8a847a" text-anchor="middle">
+    <text x="9" y="16">A-01</text><text x="27" y="16">A-02</text><text x="45" y="16">A-03</text><text x="63" y="16">A-04</text><text x="81" y="16">A-05</text><text x="99" y="18">A-06</text>
+    <text x="153" y="16">A-09</text><text x="171" y="16">A-10</text><text x="189" y="16">A-11</text><text x="207" y="20">A-12</text>
+  </g>
+  <!-- 물때 · 금 · 낙서 하나 (하트) -->
+  <path d="M0 34 Q30 33 60 34.4 Q90 33.2 108 34 L108 39.6 L0 39.6 Z M144 34 Q170 33.2 198 34.2 Q208 33.6 216 34 L216 39.6 L144 39.6 Z" fill="#8a9a8a" opacity="0.35"/>
+  <path d="M4 24 L8 25 M40 28 L44 27 M76 22 L80 23.4 M166 26 L170 25 M186 30 L190 31" stroke="#a8a29a" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M60 29 Q60 27.6 61.2 27.6 Q62 27.6 62 28.6 Q62 27.6 62.8 27.6 Q64 27.6 64 29 Q64 30.4 62 31.6 Q60 30.4 60 29 Z" fill="#e8605a" opacity="0.7"/>
+  <!-- 덜 올린 칸의 철골 · 비계 -->
+  <g stroke="#6c7682" stroke-width="0.6"><path d="M108 6 L144 6 M120 6 L120 20 M132 6 L132 20 M108 13 L144 13 M108 6 L120 13 M120 6 L132 13 M132 6 L144 13 M216 10 L240 10 M228 10 L228 26 M216 18 L240 18 M216 10 L228 18 M228 10 L240 18"/></g>
+  <g stroke="#8a6446" stroke-width="0.5"><path d="M109 20 V39.6 M126 20 V39.6 M143 20 V39.6 M109 26 H143 M109 32 H143 M217 26 V39.6 M239 26 V39.6 M217 32 H239"/></g>
+  <path d="M108.4 24.6 H143.6 M108.4 30.6 H143.6 M216.4 30 H239.6" stroke="#f2c43a" stroke-width="0.6"/>
+  <!-- 꼭대기 노란 난간 -->
+  <path d="M0 2.6 H90 M144 2.6 H198 M4 2.6 V4.4 M14 2.6 V4.4 M24 2.6 V4.4 M34 2.6 V4.4 M44 2.6 V4.4 M54 2.6 V4.4 M64 2.6 V4.4 M74 2.6 V4.4 M84 2.6 V4.4 M148 2.6 V4.4 M158 2.6 V4.4 M168 2.6 V4.4 M178 2.6 V4.4 M188 2.6 V4.4 M196 2.6 V4.4" stroke="#f2c43a" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- 경고등 -->
+  <circle cx="36" cy="3.2" r="0.9" fill="#ff8a3a" stroke="#3e3a44" stroke-width="0.3" class="ws-lamp"/>
+  <circle cx="90" cy="3.2" r="0.9" fill="#ff8a3a" stroke="#3e3a44" stroke-width="0.3" class="ws-lamp2"/>
+  <circle cx="144" cy="3.2" r="0.9" fill="#ff8a3a" stroke="#3e3a44" stroke-width="0.3" class="ws-lamp"/>
+  <circle cx="198" cy="3.2" r="0.9" fill="#ff8a3a" stroke="#3e3a44" stroke-width="0.3" class="ws-lamp2"/>
+</svg>

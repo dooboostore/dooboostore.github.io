@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <style>
+    @keyframes glow { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    .g { animation: glow 1.4s ease-in-out infinite; }
+  </style>
+  <!-- 리치 퍼넬 (천체역학 천재): 뭉게뭉게 큰 곱슬머리, 짙은 갈색 피부, 헐렁한 회색 후드티에 끈, 한 손에 지구-화성 궤도(헤르메스 되돌아가기 경로)가 빛나는 노트북 — 신나서 눈이 반짝 -->
+  <ellipse cx="6" cy="17.5" rx="3.4" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 17.3 L4.1 14.6 L5.7 14.6 L5.6 17.3 Z M6.4 17.3 L6.3 14.6 L7.9 14.6 L8 17.3 Z" fill="#3f5e8c"/>
+    <rect x="3.4" y="16.6" width="2.4" height="1" rx="0.5" fill="#f0ece4"/><rect x="6.2" y="16.6" width="2.4" height="1" rx="0.5" fill="#f0ece4"/>
+    <path d="M3 15 C2.6 12 3.6 10.3 6 10.3 C8.4 10.3 9.4 12 9 15 Q6 15.7 3 15 Z" fill="#a7abb3"/>
+    <!-- 후드 · 끈 · 주머니 -->
+    <path d="M3.8 10.8 Q6 12.4 8.2 10.8" fill="none" stroke-width="0.35"/>
+    <path d="M5.3 11.6 L5.2 12.8 M6.7 11.6 L6.8 12.8" stroke="#f0ece4" stroke-width="0.3"/>
+    <path d="M4.2 13.4 Q6 13 7.8 13.4 L7.6 14.6 Q6 14.9 4.4 14.6 Z" fill="#989ca5" stroke-width="0.3"/>
+    <!-- 왼팔 -->
+    <path d="M3.3 11.2 C2.3 11.8 2.1 12.8 2.4 13.8" fill="none" stroke-width="1.6"/><path d="M3.3 11.2 C2.3 11.8 2.1 12.8 2.4 13.8" fill="none" stroke="#a7abb3" stroke-width="0.9"/>
+    <circle cx="2.5" cy="14" r="0.62" fill="#6e4430"/>
+    <!-- 오른팔: 노트북을 펼쳐 들고 -->
+    <path d="M8.7 11.2 C9.6 11.6 10 12.2 10 12.9" fill="none" stroke-width="1.6"/><path d="M8.7 11.2 C9.6 11.6 10 12.2 10 12.9" fill="none" stroke="#a7abb3" stroke-width="0.9"/>
+    <rect x="8.4" y="9.9" width="3.3" height="2.4" rx="0.25" fill="#3d4250"/>
+    <rect x="8.7" y="10.2" width="2.7" height="1.8" rx="0.15" fill="#1d2a3a" stroke-width="0.2"/>
+    <circle cx="10" cy="13.1" r="0.58" fill="#6e4430"/>
+  </g>
+  <!-- 화면: 태양·지구·화성과 노란 궤도 -->
+  <circle cx="9.3" cy="11.1" r="0.25" fill="#f2c14e"/>
+  <path class="g" d="M9.3 11.1 m-0.8 0 a0.8 0.55 0 1 0 1.6 0 a0.8 0.55 0 1 0 -1.6 0 M10.9 10.5 Q10.3 11.9 9 11.7" stroke="#f2c14e" stroke-width="0.15" fill="none"/>
+  <circle cx="10.9" cy="10.5" r="0.16" fill="#e57a4a"/><circle cx="8.6" cy="11.4" r="0.15" fill="#6aa7d8"/>
+  <!-- 머리: 큰 곱슬머리 (뒤) → 얼굴 → 앞 곱슬 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <path d="M1 6.4 C0.2 4.6 1.2 2.4 2.8 2 C3.4 0.6 5.4 0.2 6.4 1 C7.6 0.2 9.4 0.8 9.8 2.2 C11.2 2.8 11.8 4.6 11 6.4 C11.2 7.6 10.4 8 10 7.4 L2 7.4 C1.6 8 0.8 7.6 1 6.4 Z" fill="#231a17"/>
+    <circle cx="6" cy="6.6" r="4.3" fill="#6e4430"/>
+    <path d="M1.9 5.6 C2.2 3.8 3.4 3.2 4.4 3.6 C5 2.8 6.6 2.8 7.2 3.6 C8.4 3.2 9.8 3.8 10.1 5.6 C9.4 4.8 8.6 4.6 8 5 C7.4 4.3 6.4 4.3 6 4.9 C5.4 4.3 4.4 4.4 4 5 C3.4 4.6 2.6 4.8 1.9 5.6 Z" fill="#231a17"/>
+  </g>
+  <g fill="#3a2c26"><circle cx="2.6" cy="3.2" r="0.35"/><circle cx="5.2" cy="1.6" r="0.35"/><circle cx="8.6" cy="1.8" r="0.35"/><circle cx="10.4" cy="4" r="0.3"/></g>
+  <path d="M4 6.2 Q4.6 5.8 5.2 6.1 M6.8 6.1 Q7.4 5.8 8 6.2" stroke="#231a17" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <g fill="#231a17"><ellipse cx="4.6" cy="7.4" rx="0.46" ry="0.64"/><ellipse cx="7.4" cy="7.4" rx="0.46" ry="0.64"/></g>
+  <g fill="#fff"><circle cx="4.76" cy="7.14" r="0.18"/><circle cx="7.56" cy="7.14" r="0.18"/><circle cx="4.45" cy="7.6" r="0.08"/><circle cx="7.25" cy="7.6" r="0.08"/></g>
+  <path d="M4.8 8.9 Q6 10.1 7.2 8.9 Z" fill="#8a3a34" stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round"/>
+  <path d="M5.1 8.95 L6.9 8.95" stroke="#fff" stroke-width="0.3"/>
+</svg>

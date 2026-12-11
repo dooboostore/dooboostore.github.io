@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 18"><style>
+    @keyframes bl{0%,100%{opacity:1}50%{opacity:0.15}}
+    .bl{animation:bl 1.2s ease-in-out 0s infinite}
+    @keyframes rp{0%{transform:scale(0.4);opacity:0.6}100%{transform:scale(1.8);opacity:0}}
+    .rp{transform-box:fill-box;transform-origin:50% 50%;animation:rp 2.4s ease-out 0s infinite}
+  </style>
+  <!-- 밀러 박사의 신호기: 얕은 물에 반쯤 잠긴 주황 신호기 몸체와 휜 안테나, 아직도 깜빡이는 빛, 둘레에 퍼지는 물결 -->
+  <ellipse cx="7" cy="16.4" rx="5" ry="1.2" fill="none" stroke="#ffffff" stroke-width="0.4" class="rp"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M7 8 Q7.4 4 9.6 1.6" fill="none"/>
+    <path d="M3.4 16.4 L4 9 Q7 7.6 10 9 L10.6 16.4 Z" fill="#f08a3c"/>
+    <path d="M3.8 11.2 Q7 10 10.2 11.2" fill="none" stroke="#f6f6f4" stroke-width="0.6"/>
+    <rect x="5.8" y="12.6" width="2.4" height="1.6" rx="0.3" fill="#2f3a48"/>
+  </g>
+  <circle cx="9.6" cy="1.6" r="0.7" fill="#ff5a4a" class="bl"/>
+  <path d="M2.6 16.2 Q7 17.2 11.4 16.2" stroke="#7fc8d8" stroke-width="0.6" fill="none" opacity="0.8"/>
+</svg>

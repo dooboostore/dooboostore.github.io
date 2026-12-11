@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 16">
+  <!-- 작업대: 공구가 걸린 판, 그 아래 탁자 위 드라이버·렌치·덕트 테이프 한 롤, 반쯤 분해한 장비 — "과학으로 해결해 버리겠어" -->
+  <ellipse cx="13" cy="15.4" rx="12" ry="0.6" fill="#5b3a2e" opacity="0.15"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="3" y="1" width="20" height="6.4" rx="0.6" fill="#d9cfbd"/>
+    <g fill="none" stroke-width="0.35"><path d="M6 2.6 L6 5.8 M5.2 2.6 L6.8 2.6"/><path d="M9.4 2.4 L9.4 6 M8.8 2.4 Q9.4 1.8 10 2.4"/><path d="M19 2.4 L21 5.6"/></g>
+    <circle cx="13" cy="3.4" r="0.5" fill="#8f8a84"/><circle cx="15.6" cy="3.4" r="0.5" fill="#8f8a84"/>
+    <rect x="1" y="8" width="24" height="2.2" rx="0.6" fill="#b48a5c"/>
+    <path d="M3 10.2 L3 15 M23 10.2 L23 15 M3 13 L23 13" fill="none"/>
+    <!-- 덕트 테이프 · 분해한 장비 · 렌치 -->
+    <ellipse cx="6" cy="7.4" rx="1.8" ry="0.9" fill="#a8adb4"/><ellipse cx="6" cy="7.4" rx="0.7" ry="0.35" fill="#5b4636" stroke="none"/>
+    <rect x="10.6" y="5.6" width="6" height="2.4" rx="0.4" fill="#7e8b99"/>
+    <circle cx="12" cy="6.8" r="0.45" fill="#7be08a" stroke-width="0.25"/>
+    <path d="M18.6 7.6 L22.4 7" fill="none" stroke-width="0.6"/>
+  </g>
+</svg>

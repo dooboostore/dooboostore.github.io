@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 18"><style>
+    @keyframes arvhm_sway{0%,100%{transform:translate(17px,4px) rotate(-2.4deg) translate(-17px,-4px)}50%{transform:translate(17px,4px) rotate(2.4deg) translate(-17px,-4px)}}
+    .arvhm-sway{transform-box:view-box;transform-origin:0 0;animation:arvhm_sway 4.2s ease-in-out infinite}
+  </style>
+  <!-- 해먹: 나무 기둥 둘 사이에 매단 줄무늬 천 해먹, 바람에 살랑. 안에는 쿠션 하나와 읽다 둔 책 -->
+  <ellipse cx="17" cy="17.4" rx="15" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
+    <path d="M2 17.4 L2.4 2.4 Q3 1.6 3.6 2.4 L4 17.4 Z" fill="#8a6644"/>
+    <path d="M30 17.4 L30.4 2.4 Q31 1.6 31.6 2.4 L32 17.4 Z" fill="#8a6644"/>
+  </g>
+  <g class="arvhm-sway">
+    <path d="M3.4 4 L8 9 M30.6 4 L26 9" stroke="#c9a874" stroke-width="0.4"/>
+    <!-- 늘어진 천 (빨강·크림·하늘 줄무늬) -->
+    <path d="M7.4 8.6 Q17 16.4 26.6 8.6 Q17 12.4 7.4 8.6 Z" fill="#f4efe2" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M9 10 Q17 15.4 25 10" stroke="#d9544a" stroke-width="0.8" fill="none"/>
+    <path d="M10.4 11.2 Q17 15.8 23.6 11.2" stroke="#6fa8cc" stroke-width="0.7" fill="none"/>
+    <!-- 쿠션 · 책 -->
+    <ellipse cx="11.4" cy="10.6" rx="2" ry="1" fill="#f2c94c" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M19 11.4 L22.4 10.6 L22.6 11.4 L19.2 12.2 Z" fill="#4f6fa0" stroke="#5b4636" stroke-width="0.25"/>
+  </g>
+</svg>

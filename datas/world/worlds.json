@@ -3282,6 +3282,872 @@
           ]
         }
       ]
+    },
+    "martian": {
+      "name": {
+        "ko": "마션",
+        "en": "The Martian",
+        "zh": "火星救援"
+      },
+      "icon": "🥔",
+      "desc": {
+        "ko": "앤디 위어의 소설 『마션』(2011)과 리들리 스콧 감독의 영화(2015) 속 화성이에요. 모래폭풍 속에 홀로 남은 식물학자 마크 와트니가 감자를 키우고, 과학과 유머로 하루하루를 버티며 집으로 돌아갈 길을 찾아요.",
+        "en": "The Mars of Andy Weir's novel The Martian (2011) and Ridley Scott's film (2015). Left alone in a dust storm, botanist Mark Watney grows potatoes and gets through each day with science and humour, finding his way home.",
+        "zh": "安迪·威尔小说《火星救援》（2011）和雷德利·斯科特导演电影（2015）中的火星。被独自留在沙尘暴里的植物学家马克·沃特尼种土豆，用科学和幽默熬过每一天，寻找回家的路。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 『마션』 © Andy Weir (원작 소설) · 영화 © 20th Century Studios / Disney · 그림은 이 세계 그림체로 새로 그렸어요 · 위험한 순간보다 하루하루 살아 내는 즐거움을 담았어요",
+        "en": "Unofficial fan guide · The Martian © Andy Weir (novel) · film © 20th Century Studios / Disney · All art is newly drawn in this world's style · Focused on the joy of getting through each day rather than the dangers",
+        "zh": "非官方粉丝导览 · 《火星救援》© 安迪·威尔（原著小说）· 电影 © 20th Century Studios / Disney · 所有图画均以本世界画风重新绘制 · 比起危险时刻，更多呈现一天天活下去的乐趣"
+      },
+      "people": [
+        {
+          "book": {
+            "ko": "마션 (2015)",
+            "en": "The Martian (2015)",
+            "zh": "火星救援（2015）"
+          },
+          "list": [
+            {
+              "use": "martian/people/watney.svg",
+              "world": "martian"
+            },
+            {
+              "use": "martian/people/watney-suit.svg",
+              "world": "martian"
+            },
+            {
+              "use": "martian/people/lewis.svg",
+              "world": "martian"
+            },
+            {
+              "use": "martian/people/martinez.svg",
+              "world": "martian"
+            },
+            {
+              "use": "martian/people/johanssen.svg",
+              "world": "martian"
+            },
+            {
+              "use": "martian/people/beck.svg",
+              "world": "martian"
+            },
+            {
+              "use": "martian/people/vogel.svg",
+              "world": "martian"
+            },
+            {
+              "use": "martian/people/sanders.svg",
+              "world": "martian"
+            },
+            {
+              "use": "martian/people/kapoor.svg",
+              "world": "martian"
+            },
+            {
+              "use": "martian/people/henderson.svg",
+              "world": "martian"
+            },
+            {
+              "use": "martian/people/purnell.svg",
+              "world": "martian"
+            },
+            {
+              "use": "martian/people/montrose.svg",
+              "world": "martian"
+            }
+          ]
+        }
+      ],
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "마션 (소설, 2011)",
+                "en": "The Martian (novel, 2011)",
+                "zh": "火星救援（小说，2011）"
+              },
+              "desc": {
+                "ko": "앤디 위어가 블로그에 한 장씩 올리던 이야기가 책이 되었어요. 마크의 일지로 쓰여 있어서, 화성에서의 하루하루를 옆에서 듣는 것 같아요.",
+                "en": "Andy Weir first posted it chapter by chapter on his blog before it became a book. Written as Mark's log, it feels like hearing about each day on Mars right beside him.",
+                "zh": "安迪·威尔最初在博客上一章章连载，后来出版成书。全书以马克的日志写成，就像在他身边听他讲火星上的每一天。"
+              }
+            },
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "마션 (영화, 2015)",
+                "en": "The Martian (film, 2015)",
+                "zh": "火星救援（电影，2015）"
+              },
+              "desc": {
+                "ko": "리들리 스콧 감독, 맷 데이먼 주연의 영화예요. 붉은 화성 풍경과 디스코 음악, 그리고 온 세상이 한 사람을 집으로 데려오려 힘을 모으는 이야기예요.",
+                "en": "Directed by Ridley Scott and starring Matt Damon — red Martian landscapes, disco music, and the whole world pulling together to bring one person home.",
+                "zh": "雷德利·斯科特执导、马特·达蒙主演。红色的火星风光、迪斯科音乐，还有全世界齐心协力把一个人带回家的故事。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to Know",
+            "zh": "值得了解"
+          },
+          "items": [
+            {
+              "icon": "☀️",
+              "name": {
+                "ko": "솔 (Sol)",
+                "en": "Sol",
+                "zh": "火星日（Sol）"
+              },
+              "desc": {
+                "ko": "화성의 하루예요. 지구보다 약 40분 길어요. 마크의 일지는 \"솔 6\", \"솔 549\"처럼 화성 날짜로 적혀요.",
+                "en": "A day on Mars — about 40 minutes longer than Earth's. Mark's log entries are dated in sols, like \"Sol 6\" or \"Sol 549\".",
+                "zh": "火星上的一天，比地球长约40分钟。马克的日志都用火星日来记，比如“第6火星日”“第549火星日”。"
+              }
+            },
+            {
+              "icon": "🥔",
+              "name": {
+                "ko": "화성 감자 농사",
+                "en": "Farming potatoes on Mars",
+                "zh": "火星种土豆"
+              },
+              "desc": {
+                "ko": "화성 흙에 거름을 섞고, 로켓 연료로 물을 만들어 감자를 키워요. 화성에서 처음 농사를 지은 사람은 \"이제 이 행성을 개척했다\"고 말해요.",
+                "en": "Mixing fertiliser into Martian soil and making water from rocket fuel, Mark grows potatoes — and declares he has \"colonised\" the planet.",
+                "zh": "把肥料混进火星土、用火箭燃料造水来种土豆。第一个在火星种地的人宣布：“我已经开拓了这颗星球。”"
+              }
+            },
+            {
+              "icon": "🔢",
+              "name": {
+                "ko": "16진수 대화",
+                "en": "Talking in hexadecimal",
+                "zh": "十六进制对话"
+              },
+              "desc": {
+                "ko": "패스파인더 카메라가 둥글게 늘어놓은 16진수 카드를 가리키면, 두 글자가 알파벳 하나가 돼요. 그렇게 지구와 다시 이야기했어요.",
+                "en": "Pointing Pathfinder's camera at hexadecimal cards laid in a circle, two characters make one letter — and that's how Mark talked with Earth again.",
+                "zh": "让探路者号的相机指向围成一圈的十六进制卡片，两个字符就组成一个字母——马克就这样重新和地球对上了话。"
+              }
+            },
+            {
+              "icon": "🔄",
+              "name": {
+                "ko": "리치 퍼넬 기동",
+                "en": "The Rich Purnell Manoeuvre",
+                "zh": "里奇·珀内尔机动"
+              },
+              "desc": {
+                "ko": "헤르메스호가 지구 옆을 휙 돌아 속도를 얻고 다시 화성으로 가는 길이에요. 젊은 천재 리치 퍼넬이 밤새 계산해 찾아냈어요.",
+                "en": "The route that slings the Hermes around Earth to gain speed and head back to Mars, worked out overnight by young genius Rich Purnell.",
+                "zh": "让赫尔墨斯号掠过地球借力加速、再次飞向火星的路线，由年轻天才里奇·珀内尔通宵算出。"
+              }
+            },
+            {
+              "icon": "🪩",
+              "name": {
+                "ko": "디스코 음악",
+                "en": "Disco",
+                "zh": "迪斯科音乐"
+              },
+              "desc": {
+                "ko": "루이스 선장이 두고 간 음악은 온통 70년대 디스코뿐이에요. 마크는 투덜대면서도 그 노래들과 함께 화성을 건너요.",
+                "en": "Commander Lewis left nothing but 1970s disco behind. Mark grumbles — but crosses Mars with those songs all the same.",
+                "zh": "刘易斯指挥官留下的音乐全是70年代迪斯科。马克一边抱怨，一边还是听着这些歌穿越了火星。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "gravity": {
+      "name": {
+        "ko": "그래비티",
+        "en": "Gravity",
+        "zh": "地心引力"
+      },
+      "icon": "🛰️",
+      "desc": {
+        "ko": "알폰소 쿠아론 감독의 영화 「그래비티」(2013) 속 지구 궤도예요. 허블 망원경을 고치던 라이언과 코왈스키가 우주에서 길을 잃고, 라이언이 끝내 스스로 집으로 돌아오는 이야기예요.",
+        "en": "The Earth orbit of Alfonso Cuarón's film Gravity (2013). While repairing Hubble, Ryan and Kowalski are cast adrift — and Ryan finds her own way back home.",
+        "zh": "阿方索·卡隆执导的电影《地心引力》（2013）中的地球轨道。在维修哈勃时，莱恩和科瓦尔斯基在太空中失去方向，最终莱恩靠自己回到了家。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 「그래비티」 © Warner Bros. Pictures · 그림은 이 세계 그림체로 새로 그렸어요 · 긴장되는 장면 대신 고요한 우주와 귀환의 기쁨을 담았어요",
+        "en": "Unofficial fan guide · Gravity © Warner Bros. Pictures · All art is newly drawn in this world's style · Focused on the quiet of space and the joy of coming home rather than the peril",
+        "zh": "非官方粉丝导览 · 《地心引力》© 华纳兄弟影业 · 所有图画均以本世界画风重新绘制 · 着重呈现太空的宁静与归来的喜悦，而非紧张场面"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "그래비티 (영화, 2013)",
+                "en": "Gravity (film, 2013)",
+                "zh": "地心引力（电影，2013）"
+              },
+              "desc": {
+                "ko": "알폰소 쿠아론 감독이 만든 영화예요. 지구 위 600km에서 일어나는 일을 마치 그 자리에 떠 있는 것처럼 보여 줘서 많은 상을 받았어요.",
+                "en": "Directed by Alfonso Cuarón, the film shows events 600 km above Earth as if you were floating right there — and won many awards for it.",
+                "zh": "阿方索·卡隆执导的电影，仿佛让观众亲身飘浮在地球上空600公里处，因此获得了众多奖项。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to Know",
+            "zh": "值得了解"
+          },
+          "items": [
+            {
+              "icon": "🎒",
+              "name": {
+                "ko": "제트팩 (MMU)",
+                "en": "Jetpack (MMU)",
+                "zh": "喷气背包（MMU）"
+              },
+              "desc": {
+                "ko": "우주비행사가 줄 없이 우주를 날아다닐 수 있게 해 주는 등짐이에요. 질소 가스를 칙칙 내뿜어 방향을 바꿔요.",
+                "en": "A backpack that lets an astronaut fly untethered. Little puffs of nitrogen gas steer it around.",
+                "zh": "让宇航员不系绳索也能在太空飞行的背包，靠喷出氮气改变方向。"
+              }
+            },
+            {
+              "icon": "🌅",
+              "name": {
+                "ko": "90분마다 해돋이",
+                "en": "A sunrise every 90 minutes",
+                "zh": "每90分钟一次日出"
+              },
+              "desc": {
+                "ko": "지구 낮은 궤도의 우주선은 90분 만에 지구를 한 바퀴 돌아요. 그래서 하루에 해돋이를 열여섯 번이나 볼 수 있어요.",
+                "en": "Spacecraft in low Earth orbit circle the planet in 90 minutes, so the crew can see sixteen sunrises a day.",
+                "zh": "近地轨道上的飞船90分钟绕地球一圈，所以一天能看到十六次日出。"
+              }
+            },
+            {
+              "icon": "✨",
+              "name": {
+                "ko": "우주 쓰레기",
+                "en": "Space debris",
+                "zh": "太空垃圾"
+              },
+              "desc": {
+                "ko": "고장 난 인공위성과 부서진 조각들이 궤도에 남아 빠르게 돌아요. 작은 조각도 위험해서, 지금은 우주를 깨끗이 하는 방법을 여러 나라가 함께 연구해요.",
+                "en": "Broken satellites and fragments keep whizzing around in orbit. Even tiny pieces are dangerous, so many countries now work together on ways to clean up space.",
+                "zh": "坏掉的卫星和碎片留在轨道上高速运行。即使小碎片也很危险，如今多国正合作研究清理太空的方法。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "그래비티",
+            "en": "Gravity",
+            "zh": "地心引力"
+          },
+          "list": [
+            {
+              "use": "gravity/people/ryan-eva.svg",
+              "world": "gravity-orbit"
+            },
+            {
+              "use": "gravity/people/kowalski.svg",
+              "world": "gravity-orbit"
+            },
+            {
+              "use": "gravity/people/shariff.svg",
+              "world": "gravity-orbit"
+            },
+            {
+              "use": "gravity/people/houston.svg",
+              "world": "gravity-orbit"
+            },
+            {
+              "use": "gravity/people/ryan-float.svg",
+              "world": "gravity-orbit"
+            },
+            {
+              "use": "gravity/people/ryan.svg",
+              "world": "gravity-orbit"
+            }
+          ]
+        }
+      ]
+    },
+    "arrival": {
+      "name": {
+        "ko": "컨택트",
+        "en": "Arrival",
+        "zh": "降临"
+      },
+      "icon": "🌀",
+      "desc": {
+        "ko": "드니 빌뇌브 감독의 영화 「컨택트」(Arrival, 2016)와 테드 창의 소설 「네 인생의 이야기」 속 이야기예요. 어느 날 지구 열두 곳에 나타난 외계 우주선 셸, 그리고 그들의 둥근 문자를 배우며 시간을 다르게 보게 되는 언어학자 루이스의 이야기랍니다.",
+        "en": "The story of Denis Villeneuve's film Arrival (2016) and Ted Chiang's novella Story of Your Life — twelve alien shells appear over the Earth one day, and linguist Louise, learning their round written language, comes to see time differently.",
+        "zh": "丹尼斯·维伦纽瓦导演的电影《降临》（2016）与特德·姜的小说《你一生的故事》。某天地球上十二个地方同时出现了外星飞船，语言学家路易丝在学习它们圆形文字的过程中，开始以全新的方式看待时间。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 「컨택트」 © Paramount Pictures · 원작 「네 인생의 이야기」 © Ted Chiang · 그림은 이 세계 그림체로 새로 그렸어요 · 결말 스포일러는 최대한 줄였어요",
+        "en": "Unofficial fan guide · Arrival © Paramount Pictures · based on Story of Your Life © Ted Chiang · All art is newly drawn in this world's style · Ending spoilers kept to a minimum",
+        "zh": "非官方粉丝导览 · 《降临》© 派拉蒙影业 · 原著《你一生的故事》© 特德·姜 · 所有图画均以本世界画风重新绘制 · 尽量减少结局剧透"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "컨택트 (영화, 2016)",
+                "en": "Arrival (film, 2016)",
+                "zh": "降临（电影，2016）"
+              },
+              "desc": {
+                "ko": "드니 빌뇌브 감독, 에이미 애덤스·제레미 레너 주연. 외계인과 싸우는 대신 대화하는 법을 찾는 조용한 SF 영화예요.",
+                "en": "Directed by Denis Villeneuve, starring Amy Adams and Jeremy Renner — a quiet science-fiction film about learning to talk with aliens instead of fighting them.",
+                "zh": "丹尼斯·维伦纽瓦执导，艾米·亚当斯、杰瑞米·雷纳主演。一部不与外星人交战、而是寻找对话之道的安静科幻片。"
+              }
+            },
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "네 인생의 이야기 (소설, 1998)",
+                "en": "Story of Your Life (novella, 1998)",
+                "zh": "你一生的故事（中篇小说，1998）"
+              },
+              "desc": {
+                "ko": "테드 창의 중편 소설이에요. 영화의 바탕이 된 이야기로, 언어가 생각을 바꾼다는 생각을 아름답게 그려요.",
+                "en": "Ted Chiang's novella on which the film is based — a beautiful take on the idea that language can change the way we think.",
+                "zh": "特德·姜的中篇小说，电影的原著，优美地描绘了“语言会改变思维”的想法。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to Know",
+            "zh": "值得了解"
+          },
+          "items": [
+            {
+              "icon": "🥚",
+              "name": {
+                "ko": "셸",
+                "en": "The Shells",
+                "zh": "外星舱"
+              },
+              "desc": {
+                "ko": "지구 열두 곳에 동시에 나타난 높이 450미터의 우주선이에요. 18시간마다 문이 열려요.",
+                "en": "Twelve 450-metre ships that appeared at once around the Earth. Their doors open every 18 hours.",
+                "zh": "同时出现在地球十二个地方、高约450米的飞船，每隔18小时开一次门。"
+              }
+            },
+            {
+              "icon": "⭕",
+              "name": {
+                "ko": "표어문자 (로고그램)",
+                "en": "Logograms",
+                "zh": "表意文字"
+              },
+              "desc": {
+                "ko": "헵타포드가 먹물로 그리는 둥근 글자예요. 말소리와 상관없이, 한 문장을 동그라미 하나로 한 번에 써요.",
+                "en": "The round letters the heptapods paint in ink — unrelated to speech, each writes a whole sentence at once in a single circle.",
+                "zh": "七肢桶用墨画出的圆形文字，与发音无关，一个圆就一次写完整句话。"
+              }
+            },
+            {
+              "icon": "🐤",
+              "name": {
+                "ko": "카나리아",
+                "en": "The Canary",
+                "zh": "金丝雀"
+              },
+              "desc": {
+                "ko": "옛날 광부들처럼, 공기가 안전한지 알아보려고 셸 안에 데려가는 작은 새예요.",
+                "en": "Like miners of old, the team carries a little canary into the shell to check that the air is safe.",
+                "zh": "像过去的矿工一样，团队带着小金丝雀进入外星舱，检验空气是否安全。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "컨택트 (2016)",
+            "en": "Arrival (2016)",
+            "zh": "降临（2016）"
+          },
+          "list": [
+            {
+              "use": "arrival/people/louise.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/ian.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/hannah.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/weber.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/halpern.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/shang.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/heptapod-abbott.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/heptapod-costello.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/louise-board.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/ian-board.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/soldier.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/soldier-clipboard.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/hazmat-canary.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/hazmat-scanner.svg",
+              "world": "arrival-earth"
+            },
+            {
+              "use": "arrival/people/pla-soldier.svg",
+              "world": "arrival-earth"
+            }
+          ]
+        }
+      ]
+    },
+    "interstellar": {
+      "name": {
+        "ko": "인터스텔라",
+        "en": "Interstellar",
+        "zh": "星际穿越"
+      },
+      "icon": "🕳️",
+      "desc": {
+        "ko": "크리스토퍼 놀란 감독의 영화 『인터스텔라』(2014) 속 우주예요. 먼지 폭풍에 지쳐 가는 지구를 떠나, 토성 곁 웜홀 너머 블랙홀 가르강튀아 둘레의 행성들에서 인류의 새 집을 찾아요.",
+        "en": "The universe of Christopher Nolan's film Interstellar (2014). Leaving a dust-choked Earth, explorers pass through a wormhole near Saturn to search the planets around the black hole Gargantua for humanity's new home.",
+        "zh": "克里斯托弗·诺兰电影《星际穿越》（2014）中的宇宙。人们离开被沙尘困扰的地球，穿过土星附近的虫洞，在黑洞卡冈图雅周围的行星中为人类寻找新家园。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 『인터스텔라』 © Paramount Pictures / Warner Bros. / Legendary Pictures · 그림은 이 세계 그림체로 새로 그렸어요",
+        "en": "Unofficial fan guide · Interstellar © Paramount Pictures / Warner Bros. / Legendary Pictures · All art is newly drawn in this world's style",
+        "zh": "非官方粉丝导览 · 《星际穿越》© 派拉蒙影业 / 华纳兄弟 / 传奇影业 · 所有图画均以本世界画风重新绘制"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "🎬",
+              "name": {
+                "ko": "인터스텔라 (영화, 2014)",
+                "en": "Interstellar (film, 2014)",
+                "zh": "星际穿越（电影，2014）"
+              },
+              "desc": {
+                "ko": "병충해와 먼지 폭풍으로 지구가 메말라 가자, 전직 조종사 쿠퍼는 딸 머피를 남겨 두고 인듀어런스호에 올라요. 웜홀 너머 세 행성을 돌며 인류가 살 곳을 찾고, 블랙홀 안에서 시간을 넘어 딸에게 답을 보내요.",
+                "en": "As blight and dust storms wither the Earth, former pilot Cooper leaves his daughter Murph behind to board the Endurance. Beyond a wormhole he visits three planets in search of a new home — and from inside a black hole, sends his daughter the answer across time.",
+                "zh": "病害和沙尘暴让地球日渐枯竭，前飞行员库珀告别女儿墨菲，登上“永恒号”。他穿过虫洞造访三颗行星寻找人类新家，并在黑洞中跨越时间把答案传给女儿。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to Know",
+            "zh": "值得了解"
+          },
+          "items": [
+            {
+              "icon": "🌀",
+              "name": {
+                "ko": "웜홀",
+                "en": "Wormhole",
+                "zh": "虫洞"
+              },
+              "desc": {
+                "ko": "토성 곁에 나타난 공 모양의 통로예요. 누군가 일부러 열어 둔 지름길로, 아주 먼 은하로 단숨에 건너갈 수 있어요.",
+                "en": "A spherical passage that appeared near Saturn — a shortcut someone opened on purpose, leading in one leap to a faraway galaxy.",
+                "zh": "出现在土星旁的球形通道，是有人特意打开的捷径，可一步跨到遥远的星系。"
+              }
+            },
+            {
+              "icon": "⏳",
+              "name": {
+                "ko": "시간 지연",
+                "en": "Time dilation",
+                "zh": "时间膨胀"
+              },
+              "desc": {
+                "ko": "강한 중력 곁에서는 시간이 느리게 흘러요. 그래서 밀러 행성의 1시간이 지구의 7년이 되고, 아빠보다 딸이 먼저 늙어요.",
+                "en": "Time runs slower near strong gravity — so an hour on Miller's planet is seven years on Earth, and the daughter grows older than her father.",
+                "zh": "在强引力附近时间流逝更慢，所以米勒星球的1小时等于地球7年，女儿比爸爸先老去。"
+              }
+            },
+            {
+              "icon": "🧊",
+              "name": {
+                "ko": "테서랙트",
+                "en": "Tesseract",
+                "zh": "超立方体"
+              },
+              "desc": {
+                "ko": "블랙홀 안에 만들어진 5차원의 방이에요. 시간이 공간처럼 펼쳐져 있어, 쿠퍼는 중력으로 과거의 머피에게 신호를 보낼 수 있었어요.",
+                "en": "A five-dimensional room built inside the black hole, where time is laid out like space — letting Cooper signal the Murph of the past through gravity.",
+                "zh": "在黑洞中建造的五维空间，时间像空间一样展开，库珀得以用引力向过去的墨菲发出信号。"
+              }
+            },
+            {
+              "icon": "🌽",
+              "name": {
+                "ko": "라자루스 계획",
+                "en": "The Lazarus missions",
+                "zh": "拉撒路计划"
+              },
+              "desc": {
+                "ko": "웜홀 너머 행성들로 열두 명의 탐험가를 먼저 보낸 계획이에요. 살 만한 곳을 찾으면 신호를 보내고 기다리기로 했어요.",
+                "en": "Twelve explorers sent ahead through the wormhole to different planets; if one found somewhere habitable, they would signal and wait.",
+                "zh": "先派十二名探险者穿过虫洞前往不同行星的计划。若找到宜居之地，就发出信号等待。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "인터스텔라 (2014)",
+            "en": "Interstellar (2014)",
+            "zh": "星际穿越（2014）"
+          },
+          "list": [
+            {
+              "use": "interstellar/people/cooper.svg",
+              "world": "is-earth"
+            },
+            {
+              "use": "interstellar/people/cooper-suit.svg",
+              "world": "gargantua"
+            },
+            {
+              "use": "interstellar/people/murph-young.svg",
+              "world": "is-earth"
+            },
+            {
+              "use": "interstellar/people/murph-adult.svg",
+              "world": "is-earth"
+            },
+            {
+              "use": "interstellar/people/murph-old.svg",
+              "world": "cooper-station"
+            },
+            {
+              "use": "interstellar/people/tom.svg",
+              "world": "is-earth"
+            },
+            {
+              "use": "interstellar/people/donald.svg",
+              "world": "is-earth"
+            },
+            {
+              "use": "interstellar/people/amelia.svg",
+              "world": "edmunds"
+            },
+            {
+              "use": "interstellar/people/prof-brand.svg",
+              "world": "is-earth"
+            },
+            {
+              "use": "interstellar/people/romilly.svg",
+              "world": "miller"
+            },
+            {
+              "use": "interstellar/people/doyle.svg",
+              "world": "miller"
+            },
+            {
+              "use": "interstellar/people/mann.svg",
+              "world": "mann"
+            },
+            {
+              "use": "interstellar/people/tars.svg",
+              "world": "gargantua"
+            },
+            {
+              "use": "interstellar/people/case.svg",
+              "world": "edmunds"
+            }
+          ]
+        }
+      ]
+    },
+    "pacific-rim": {
+      "name": {
+        "ko": "퍼시픽 림",
+        "en": "Pacific Rim",
+        "zh": "环太平洋"
+      },
+      "icon": "🤖",
+      "desc": {
+        "ko": "길예르모 델 토로 감독의 영화 『퍼시픽 림』(2013) 속 2025년 지구예요. 태평양 바다 밑 틈 '브리치'에서 거대 괴수 카이주가 올라오자, 사람들은 두 조종사가 마음을 이어 움직이는 거대 로봇 '예거'를 만들어 함께 맞서요.",
+        "en": "The Earth of 2025 in Guillermo del Toro's film Pacific Rim (2013). When giant kaiju rise from the Breach beneath the Pacific, humanity builds giant robots — Jaegers — piloted by two people whose minds are linked, and faces them together.",
+        "zh": "吉尔莫·德尔·托罗执导的电影《环太平洋》（2013）中2025年的地球。当巨大怪兽从太平洋海底的裂缝“虫洞”中爬出，人类造出由两名心意相通的驾驶员共同操控的巨型机器人“机甲”，一起迎战。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · Pacific Rim (2013) © Legendary Pictures / Warner Bros. · 그림은 이 세계 그림체로 새로 그렸고, 영화 장면·음악은 싣지 않았어요",
+        "en": "Unofficial fan guide · Pacific Rim (2013) © Legendary Pictures / Warner Bros. · All art is newly drawn in this world's style; no film footage or music is included",
+        "zh": "非官方粉丝导览 · 环太平洋（2013）© 传奇影业 / 华纳兄弟 · 所有图画均以本世界画风重新绘制，不含电影画面和音乐"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "🌊",
+              "name": {
+                "ko": "브리치가 열리다",
+                "en": "The Breach opens",
+                "zh": "虫洞开启"
+              },
+              "desc": {
+                "ko": "2013년, 태평양 바다 밑에 다른 세계로 이어진 틈이 열리고 첫 카이주가 샌프란시스코에 나타나요. 나라들은 힘을 모아 예거를 만들어요.",
+                "en": "In 2013 a rift to another world opens beneath the Pacific and the first kaiju appears in San Francisco. Nations join forces to build the Jaegers.",
+                "zh": "2013年，太平洋海底开启了通往另一个世界的裂缝，第一只怪兽出现在旧金山。各国联手造出了机甲。"
+              }
+            },
+            {
+              "icon": "🤝",
+              "name": {
+                "ko": "드리프트",
+                "en": "The Drift",
+                "zh": "神经元同步"
+              },
+              "desc": {
+                "ko": "예거는 한 사람의 머리로는 너무 무거워서, 두 조종사가 기억과 마음을 이어 함께 움직여요. 서로를 믿을수록 예거는 더 잘 걸어요.",
+                "en": "A Jaeger is too much for one mind, so two pilots share memories and move it together. The more they trust each other, the better it walks.",
+                "zh": "机甲对一个人的大脑来说太沉重，于是两名驾驶员共享记忆、一起操控。彼此越信任，机甲走得越稳。"
+              }
+            },
+            {
+              "icon": "🧱",
+              "name": {
+                "ko": "생명의 장벽",
+                "en": "The Wall of Life",
+                "zh": "生命之墙"
+              },
+              "desc": {
+                "ko": "예거 대신 해안에 거대한 벽을 쌓자는 계획이 세워지지만, 카이주는 벽을 뚫고 말아요. 남은 예거 넷이 홍콩 섀터돔에 모여요.",
+                "en": "A plan to wall off the coasts replaces the Jaegers — but the kaiju break through. The last four Jaegers gather at the Hong Kong Shatterdome.",
+                "zh": "人们打算用海岸巨墙取代机甲，可怪兽冲破了墙。剩下的四台机甲聚集到香港破碎穹顶。"
+              }
+            },
+            {
+              "icon": "🌅",
+              "name": {
+                "ko": "종말을 취소하다",
+                "en": "Cancelling the apocalypse",
+                "zh": "取消末日"
+              },
+              "desc": {
+                "ko": "롤리와 마코는 집시 데인저를 타고 브리치로 내려가 틈을 닫아요. 모두가 힘을 모은 덕분에 바다는 다시 고요해져요.",
+                "en": "Raleigh and Mako take Gipsy Danger down into the Breach and seal it. Because everyone pulled together, the sea grows calm again.",
+                "zh": "罗利和真子驾驶危险流浪者潜入虫洞，把它封上。正因为大家齐心协力，大海重归平静。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "예거",
+            "en": "Jaegers",
+            "zh": "机甲"
+          },
+          "items": [
+            {
+              "icon": "🔵",
+              "name": {
+                "ko": "집시 데인저 (미국)",
+                "en": "Gipsy Danger (USA)",
+                "zh": "危险流浪者（美国）"
+              },
+              "desc": {
+                "ko": "가슴의 주황 핵 터빈이 빛나는 파란 예거. 롤리와 마코가 몰아요.",
+                "en": "The blue Jaeger with a glowing orange nuclear turbine in its chest, piloted by Raleigh and Mako.",
+                "zh": "胸口橙色核涡轮发光的蓝色机甲，由罗利和真子驾驶。"
+              }
+            },
+            {
+              "icon": "⚪",
+              "name": {
+                "ko": "스트라이커 유레카 (호주)",
+                "en": "Striker Eureka (Australia)",
+                "zh": "尤里卡突袭者（澳大利亚）"
+              },
+              "desc": {
+                "ko": "가장 빠른 은회색 예거. 핸슨 부자가 몰아요.",
+                "en": "The fastest Jaeger, in silver-grey, piloted by the Hansens.",
+                "zh": "最快的银灰色机甲，由汉森父子驾驶。"
+              }
+            },
+            {
+              "icon": "🔴",
+              "name": {
+                "ko": "크림슨 타이푼 (중국)",
+                "en": "Crimson Typhoon (China)",
+                "zh": "暴风赤红（中国）"
+              },
+              "desc": {
+                "ko": "팔이 셋인 빨간 예거. 세쌍둥이가 함께 몰아요.",
+                "en": "The red three-armed Jaeger piloted by triplets.",
+                "zh": "有三条手臂的红色机甲，由三胞胎驾驶。"
+              }
+            },
+            {
+              "icon": "🟤",
+              "name": {
+                "ko": "체르노 알파 (러시아)",
+                "en": "Cherno Alpha (Russia)",
+                "zh": "切尔诺阿尔法（俄罗斯）"
+              },
+              "desc": {
+                "ko": "냉각탑 머리의 묵직한 첫 세대 예거.",
+                "en": "The heavy first-generation Jaeger with a cooling-tower head.",
+                "zh": "长着冷却塔脑袋的沉重第一代机甲。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "영화 퍼시픽 림 (2013)",
+            "en": "Pacific Rim (2013 film)",
+            "zh": "电影《环太平洋》（2013）"
+          },
+          "list": [
+            {
+              "use": "pacific-rim/people/raleigh.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/mako.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/mako-child.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/pentecost.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/newt.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/hermann.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/herc.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/chuck.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/animal/max.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/tendo.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/hannibal.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/sasha.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/aleksis.svg",
+              "world": "pr-earth"
+            },
+            {
+              "use": "pacific-rim/people/wei-triplet.svg",
+              "world": "pr-earth"
+            }
+          ]
+        }
+      ]
     }
   },
   "worlds": [
@@ -20926,6 +21792,1074 @@
             ]
           ],
           "local": true
+        }
+      ]
+    },
+    {
+      "id": "martian",
+      "name": {
+        "ko": "화성 (마션)",
+        "en": "Mars (The Martian)",
+        "zh": "火星（火星救援）"
+      },
+      "icon": "🥔",
+      "system": "martian",
+      "source": "film",
+      "desc": {
+        "ko": "영화 마션의 화성이에요. 아키달리아 평원의 아레스 3 허브에서 패스파인더를 거쳐 스키아파렐리 크레이터까지, 마크가 로버로 달린 길이 지구본 위에 그려져 있어요. (실제 화성은 태양계 묶음에 있어요.)",
+        "en": "The Mars of The Martian. Mark's rover route is drawn on the globe — from the Ares 3 Hab on Acidalia Planitia, past Pathfinder, all the way to Schiaparelli crater. (The real Mars is in the Solar System group.)",
+        "zh": "电影《火星救援》里的火星。地球仪上画着马克开火星车走过的路线——从阿西达利亚平原的阿瑞斯3号居住舱，经过探路者号，一直到斯基亚帕雷利陨击坑。（真实的火星在太阳系分组里。）"
+      },
+      "sectors": [
+        {
+          "id": "ares-3",
+          "name": {
+            "ko": "아레스 3 허브",
+            "en": "Ares 3 Hab",
+            "zh": "阿瑞斯3号居住舱"
+          },
+          "desc": {
+            "ko": "아키달리아 평원의 아레스 3 기지예요. 하얀 허브 안에서 감자가 자라고, 태양광 패널이 반짝이며, 마크의 로버가 그 사이를 오가요.",
+            "en": "The Ares 3 base on Acidalia Planitia. Potatoes grow inside the white Hab, solar panels sparkle, and Mark's rover trundles between them.",
+            "zh": "阿西达利亚平原上的阿瑞斯3号基地。白色居住舱里长着土豆，太阳能板闪闪发光，马克的火星车在其间来来往往。"
+          },
+          "geo": {
+            "lat": 31.2,
+            "lon": -28.5
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -28.51186,
+              31.18986
+            ],
+            [
+              -28.48814,
+              31.21014
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -28.4888,
+              31.2
+            ],
+            [
+              -28.4902,
+              31.1961
+            ],
+            [
+              -28.4918,
+              31.1941
+            ],
+            [
+              -28.4972,
+              31.1911
+            ],
+            [
+              -28.501,
+              31.1904
+            ],
+            [
+              -28.5055,
+              31.1918
+            ],
+            [
+              -28.5085,
+              31.1939
+            ],
+            [
+              -28.5096,
+              31.1962
+            ],
+            [
+              -28.5107,
+              31.2016
+            ],
+            [
+              -28.5095,
+              31.2047
+            ],
+            [
+              -28.5065,
+              31.2079
+            ],
+            [
+              -28.5038,
+              31.209
+            ],
+            [
+              -28.4991,
+              31.2089
+            ],
+            [
+              -28.4955,
+              31.2083
+            ],
+            [
+              -28.4918,
+              31.2059
+            ],
+            [
+              -28.4893,
+              31.2033
+            ],
+            [
+              -28.4888,
+              31.2
+            ]
+          ]
+        },
+        {
+          "id": "pathfinder",
+          "name": {
+            "ko": "패스파인더 착륙지",
+            "en": "Pathfinder landing site",
+            "zh": "探路者号着陆点"
+          },
+          "desc": {
+            "ko": "아레스 계곡에 1997년 내린 패스파인더와 소저너가 잠든 곳이에요. 마크는 여기까지 로버를 몰고 와 흙 속에서 패스파인더를 파냈어요.",
+            "en": "Where Pathfinder and Sojourner have slept in Ares Vallis since 1997. Mark drove all the way here and dug Pathfinder out of the dust.",
+            "zh": "1997年降落在阿瑞斯谷的探路者号和旅居者号沉睡的地方。马克一路开车来到这里，把探路者号从尘土里挖了出来。"
+          },
+          "geo": {
+            "lat": 19.13,
+            "lon": -33.22
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -33.22895,
+              19.12155
+            ],
+            [
+              -33.21105,
+              19.13845
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -33.2115,
+              19.13
+            ],
+            [
+              -33.2126,
+              19.1268
+            ],
+            [
+              -33.2138,
+              19.1251
+            ],
+            [
+              -33.2179,
+              19.1226
+            ],
+            [
+              -33.2207,
+              19.122
+            ],
+            [
+              -33.2242,
+              19.1232
+            ],
+            [
+              -33.2264,
+              19.1249
+            ],
+            [
+              -33.2273,
+              19.1268
+            ],
+            [
+              -33.2281,
+              19.1314
+            ],
+            [
+              -33.2272,
+              19.1339
+            ],
+            [
+              -33.2249,
+              19.1366
+            ],
+            [
+              -33.2229,
+              19.1375
+            ],
+            [
+              -33.2193,
+              19.1375
+            ],
+            [
+              -33.2166,
+              19.1369
+            ],
+            [
+              -33.2138,
+              19.1349
+            ],
+            [
+              -33.212,
+              19.1328
+            ],
+            [
+              -33.2115,
+              19.13
+            ]
+          ]
+        },
+        {
+          "id": "schiaparelli",
+          "name": {
+            "ko": "스키아파렐리 크레이터",
+            "en": "Schiaparelli crater",
+            "zh": "斯基亚帕雷利陨击坑"
+          },
+          "desc": {
+            "ko": "커다란 스키아파렐리 크레이터 안, 아레스 4 MAV 가 기다리는 곳이에요. 3,200킬로미터를 달려온 마크의 여행이 여기서 하늘로 이어져요.",
+            "en": "Inside the great Schiaparelli crater, where the Ares 4 MAV waits. After 3,200 km, Mark's journey turns skyward here.",
+            "zh": "在巨大的斯基亚帕雷利陨击坑里，阿瑞斯4号火星上升器在这里等待。开了3200公里的马克，从这里飞向天空。"
+          },
+          "geo": {
+            "lat": -2.7,
+            "lon": 16.7
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              16.68646,
+              -2.71352
+            ],
+            [
+              16.71354,
+              -2.68648
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              16.7128,
+              -2.7
+            ],
+            [
+              16.7112,
+              -2.7052
+            ],
+            [
+              16.7094,
+              -2.7079
+            ],
+            [
+              16.7032,
+              -2.7119
+            ],
+            [
+              16.6989,
+              -2.7129
+            ],
+            [
+              16.6937,
+              -2.7109
+            ],
+            [
+              16.6903,
+              -2.7081
+            ],
+            [
+              16.689,
+              -2.7051
+            ],
+            [
+              16.6877,
+              -2.6978
+            ],
+            [
+              16.6891,
+              -2.6937
+            ],
+            [
+              16.6926,
+              -2.6894
+            ],
+            [
+              16.6956,
+              -2.688
+            ],
+            [
+              16.701,
+              -2.6881
+            ],
+            [
+              16.7052,
+              -2.6889
+            ],
+            [
+              16.7094,
+              -2.6921
+            ],
+            [
+              16.7122,
+              -2.6956
+            ],
+            [
+              16.7128,
+              -2.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gravity-orbit",
+      "name": {
+        "ko": "그래비티의 지구 궤도",
+        "en": "Earth Orbit of Gravity",
+        "zh": "地心引力的地球轨道"
+      },
+      "icon": "🌍",
+      "desc": {
+        "ko": "허블 수리 임무부터 호숫가 귀환까지, 우주에서 바라본 지구와 다시 딛는 땅",
+        "en": "From the Hubble repair mission to the lakeside homecoming — Earth seen from orbit, and ground underfoot again",
+        "zh": "从哈勃维修任务到湖边归来——从太空眺望的地球，与再次踏上的大地"
+      },
+      "system": "gravity",
+      "source": "film",
+      "sectors": [
+        {
+          "id": "lake-landing",
+          "name": {
+            "ko": "라이언이 내려앉은 호숫가",
+            "en": "Ryan's lakeside landing",
+            "zh": "莱恩降落的湖边"
+          },
+          "desc": {
+            "ko": "선저우 캡슐이 내려앉은 붉은 골짜기의 호수예요. 라이언이 헤엄쳐 나와 맨발로 다시 땅을 딛은 곳이에요.",
+            "en": "The red-canyon lake where the Shenzhou capsule splashed down — where Ryan swam ashore and stood barefoot on solid ground again.",
+            "zh": "神舟返回舱溅落的红色峡谷湖泊——莱恩游上岸、光脚重新踏上大地的地方。"
+          },
+          "geo": {
+            "lat": 37.07,
+            "lon": -111.25
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -111.33,
+              37.022
+            ],
+            [
+              -111.17,
+              37.118
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "houston",
+          "name": {
+            "ko": "휴스턴 존슨 우주센터",
+            "en": "Johnson Space Center, Houston",
+            "zh": "休斯敦约翰逊航天中心"
+          },
+          "desc": {
+            "ko": "\"휴스턴, 들리나요?\"의 그 휴스턴이에요. 관제센터와 로켓 공원, 롱혼 소가 사는 목장이 있는 넓은 잔디밭 캠퍼스예요.",
+            "en": "The Houston of \"Houston, do you copy?\" — a wide green campus with Mission Control, Rocket Park and a pasture of longhorn cattle.",
+            "zh": "\"休斯敦，听到吗？\"里的那个休斯敦——拥有飞行控制中心、火箭公园和长角牛牧场的宽阔草坪园区。"
+          },
+          "geo": {
+            "lat": 29.558,
+            "lon": -95.093
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -95.173,
+              29.506
+            ],
+            [
+              -95.013,
+              29.61
+            ]
+          ],
+          "local": true
+        }
+      ]
+    },
+    {
+      "id": "pr-earth",
+      "name": {
+        "ko": "퍼시픽 림의 지구 2025",
+        "en": "Pacific Rim Earth, 2025",
+        "zh": "环太平洋的地球 2025"
+      },
+      "icon": "🤖",
+      "system": "pacific-rim",
+      "source": "film",
+      "desc": {
+        "ko": "브리치에서 올라오는 카이주와 예거가 맞선 2025년의 태평양 — 홍콩 섀터돔·구룡 뼈 골목·시드니 장벽·브리치",
+        "en": "The Pacific of 2025, where Jaegers face kaiju rising from the Breach — Hong Kong Shatterdome, Kowloon Bone Slums, the Sydney Wall and the Breach",
+        "zh": "2025年的太平洋，机甲迎战从虫洞爬出的怪兽——香港破碎穹顶、九龙骨贫民窟、悉尼海墙与虫洞"
+      },
+      "sectors": [
+        {
+          "id": "shatterdome",
+          "name": {
+            "ko": "홍콩 섀터돔",
+            "en": "Hong Kong Shatterdome",
+            "zh": "香港破碎穹顶"
+          },
+          "desc": {
+            "ko": "마지막으로 남은 예거 기지예요. 거대한 격납고에 예거 넷이 나란히 서서 정비를 받고, 점퍼 헬기가 바다 문으로 드나들어요. 집시 데인저를 누르면 조종실에, 연구동을 누르면 카이주 연구실에 들어가 볼 수 있어요.",
+            "en": "The last remaining Jaeger base. Four Jaegers stand side by side in the vast hangar for repairs while Jumper helicopters come and go through the sea gate. Tap Gipsy Danger to enter its Conn-Pod, or the lab to visit the kaiju lab.",
+            "zh": "最后仅存的机甲基地。四台机甲并排站在巨大机库里接受维修，跳跃直升机从海门进进出出。点危险流浪者可以进入驾驶舱，点研究室可以参观怪兽研究室。"
+          },
+          "geo": {
+            "lat": 22.307,
+            "lon": 114.214
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              114.202,
+              22.296
+            ],
+            [
+              114.226,
+              22.318
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "kowloon",
+          "name": {
+            "ko": "구룡 뼈 골목",
+            "en": "Kowloon Bone Slums",
+            "zh": "九龙骨贫民窟"
+          },
+          "desc": {
+            "ko": "쓰러진 카이주의 뼈 위에 생긴 홍콩 동네예요. 비 갠 밤 네온이 물웅덩이에 비치고, 한니발 차우의 뼈 사원과 카이주 부위 노점들이 골목을 채워요.",
+            "en": "A Hong Kong neighbourhood built over the bones of a fallen kaiju. On clear nights after rain, neon glimmers in the puddles, and Hannibal Chau's Bone Temple and kaiju-parts stalls fill the alleys.",
+            "zh": "建在倒下怪兽骨头上的香港街区。雨后的夜晚霓虹倒映在水洼里，汉尼拔·周的骨庙和卖怪兽部件的小摊挤满小巷。"
+          },
+          "geo": {
+            "lat": 22.312,
+            "lon": 114.171
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              114.163,
+              22.305
+            ],
+            [
+              114.179,
+              22.319
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "sydney-wall",
+          "name": {
+            "ko": "시드니 생명의 장벽",
+            "en": "Sydney Wall of Life",
+            "zh": "悉尼生命之墙"
+          },
+          "desc": {
+            "ko": "본다이 해변을 따라 올라가는 해안 장벽 공사장이에요. 크레인이 콘크리트 판을 올리고 인부들이 바쁘게 오가는 앞바다에서 서퍼들은 여전히 파도를 타요.",
+            "en": "The coastal wall rising along Bondi Beach. Cranes hoist concrete panels and builders hurry about, while out on the waves the surfers ride on as ever.",
+            "zh": "沿邦迪海滩修建的海岸墙工地。吊车吊起混凝土墙板，工人们忙来忙去，海上的冲浪者依旧在乘风破浪。"
+          },
+          "geo": {
+            "lat": -33.891,
+            "lon": 151.276
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              151.262,
+              -33.902
+            ],
+            [
+              151.29,
+              -33.88
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "breach",
+          "name": {
+            "ko": "브리치 상공",
+            "en": "Above the Breach",
+            "zh": "虫洞上空"
+          },
+          "desc": {
+            "ko": "태평양 한가운데, 바다 밑 틈이 보랏빛으로 숨 쉬는 곳이에요. 카이주들이 그 곁을 천천히 헤엄치고, 점퍼 편대가 집시 데인저를 매달고 지나가요.",
+            "en": "In the middle of the Pacific, where the rift beneath the sea breathes violet light. Kaiju swim slowly nearby while a Jumper flight passes over carrying Gipsy Danger.",
+            "zh": "太平洋正中央，海底裂缝闪着紫光的地方。怪兽在附近慢慢游动，跳跃直升机编队吊着危险流浪者从上空飞过。"
+          },
+          "geo": {
+            "lat": 11.35,
+            "lon": 142.2
+          },
+          "zoom": [
+            0.9,
+            400
+          ],
+          "bounds": [
+            [
+              142.15,
+              11.3
+            ],
+            [
+              142.25,
+              11.4
+            ]
+          ],
+          "local": true
+        }
+      ]
+    },
+    {
+      "id": "arrival-earth",
+      "name": {
+        "ko": "컨택트의 지구",
+        "en": "Earth of Arrival",
+        "zh": "降临中的地球"
+      },
+      "icon": "🌀",
+      "system": "arrival",
+      "source": "film",
+      "desc": {
+        "ko": "셸 열두 척이 떠 있는 2016년의 지구예요. 몬태나 착륙지와 상하이 착륙지, 루이스의 호숫가 집에 가 볼 수 있어요.",
+        "en": "Earth in 2016, with twelve shells hovering over it. Visit the Montana and Shanghai landing sites and Louise's lake house.",
+        "zh": "十二艘外星舱悬浮其上的2016年地球。可以去蒙大拿着陆点、上海着陆点和路易丝的湖边小屋看看。"
+      },
+      "sectors": [
+        {
+          "id": "montana",
+          "name": {
+            "ko": "몬태나 착륙지",
+            "en": "Montana Landing Site",
+            "zh": "蒙大拿着陆点"
+          },
+          "desc": {
+            "ko": "안개 낀 몬태나 초원 위에 셸이 떠 있고, 그 아래 임시 기지가 세워졌어요. 루이스와 이안이 18시간마다 열리는 셸의 문으로 들어가 헵타포드를 만나요.",
+            "en": "A shell hovers above the misty Montana grassland, with a temporary base set up beneath it. Every 18 hours its door opens, and Louise and Ian go inside to meet the heptapods.",
+            "zh": "一艘外星舱悬浮在雾气弥漫的蒙大拿草原上空，下方建起了临时基地。每隔18小时舱门打开一次，路易丝和伊恩便进去与七肢桶见面。"
+          },
+          "geo": {
+            "lat": 47.6,
+            "lon": -108.9
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -108.988981,
+              47.54
+            ],
+            [
+              -108.811019,
+              47.66
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "lake-house",
+          "name": {
+            "ko": "루이스의 호숫가 집",
+            "en": "Louise's Lake House",
+            "zh": "路易丝的湖边小屋"
+          },
+          "desc": {
+            "ko": "숲속 호숫가의 유리창 큰 집이에요. 루이스가 딸 한나와 함께한 시간을 떠올리는 곳 — 영화는 이 집 창가에서 시작해 이 집 창가에서 끝나요.",
+            "en": "A house of big windows on a lake in the woods, where Louise remembers the days with her daughter Hannah. The film begins and ends at its window.",
+            "zh": "林中湖畔一座有大玻璃窗的房子，路易丝在这里回想与女儿汉娜共度的时光。电影在这扇窗前开始，也在这里结束。"
+          },
+          "geo": {
+            "lat": 47.88,
+            "lon": -114.05
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -114.139461,
+              47.82
+            ],
+            [
+              -113.960539,
+              47.94
+            ]
+          ],
+          "local": true
+        },
+        {
+          "id": "shanghai",
+          "name": {
+            "ko": "상하이 착륙지",
+            "en": "Shanghai Landing Site",
+            "zh": "上海着陆点"
+          },
+          "desc": {
+            "ko": "상하이 외곽 들판 위에 떠 있는 셸이에요. 샹 장군이 이끄는 중국군이 지휘소를 차렸고, 멀리 안개 너머로 루자쭈이 마천루가 보여요.",
+            "en": "A shell hovering over the fields outside Shanghai. General Shang's forces have set up a command post, and Lujiazui's skyscrapers show through the mist in the distance.",
+            "zh": "悬浮在上海郊外田野上空的外星舱。尚将军率领的军队在此设立了指挥所，远处的雾中可以看到陆家嘴的摩天楼。"
+          },
+          "geo": {
+            "lat": 31.35,
+            "lon": 121.2
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              121.129743,
+              31.29
+            ],
+            [
+              121.270257,
+              31.41
+            ]
+          ],
+          "local": true
+        }
+      ]
+    },
+    {
+      "id": "gargantua",
+      "name": {
+        "ko": "가르강튀아",
+        "en": "Gargantua",
+        "zh": "卡冈图雅"
+      },
+      "icon": "🕳️",
+      "system": "interstellar",
+      "source": "film",
+      "desc": {
+        "ko": "빛의 고리를 두른 거대한 블랙홀 — 행성들이 그 곁을 돌아요",
+        "en": "A giant black hole ringed with light — the planets circle beside it",
+        "zh": "环绕着光环的巨大黑洞——行星们在它身旁运行"
+      },
+      "sectors": [
+        {
+          "id": "slingshot",
+          "name": {
+            "ko": "가르강튀아 곁 · 슬링샷",
+            "en": "Beside Gargantua · Slingshot",
+            "zh": "卡冈图雅旁 · 弹弓效应"
+          },
+          "desc": {
+            "ko": "인듀어런스호가 블랙홀 곁을 스치며 속도를 얻고, 쿠퍼와 TARS 가 사건의 지평선 너머로 떨어지는 곳이에요(인터스텔라).",
+            "en": "Where the Endurance swings past the black hole for speed, and Cooper and TARS fall beyond the event horizon (Interstellar).",
+            "zh": "“永恒号”掠过黑洞借力加速、库珀和塔斯坠入事件视界的地方（《星际穿越》）。"
+          },
+          "geo": {
+            "lat": 10,
+            "lon": 20
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              19.939074,
+              9.94
+            ],
+            [
+              20.060926,
+              10.06
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              20.0554,
+              10.0
+            ],
+            [
+              20.0554,
+              10.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miller",
+      "name": {
+        "ko": "밀러 행성",
+        "en": "Miller's Planet",
+        "zh": "米勒星球"
+      },
+      "icon": "🌊",
+      "system": "interstellar",
+      "source": "film",
+      "desc": {
+        "ko": "1시간이 지구의 7년 — 산 같은 물결이 도는 얕은 바다 행성",
+        "en": "One hour is seven Earth years — a shallow ocean world of mountain waves",
+        "zh": "1小时等于地球7年——巨浪环绕的浅海行星"
+      },
+      "sectors": [
+        {
+          "id": "miller-landing",
+          "name": {
+            "ko": "밀러 행성 착륙 지점",
+            "en": "Miller landing site",
+            "zh": "米勒星球着陆点"
+          },
+          "desc": {
+            "ko": "무릎 깊이 바다 위에 레인저가 내려앉은 곳이에요. 밀러 박사의 신호기를 찾는 사이 산 같은 물결이 다가와요(인터스텔라).",
+            "en": "Where the Ranger set down in knee-deep water. While they search for Miller's beacon, a mountain of a wave rolls closer (Interstellar).",
+            "zh": "“徘徊者号”降落在齐膝深的海面上。寻找米勒博士信标时，如山的巨浪正在逼近（《星际穿越》）。"
+          },
+          "geo": {
+            "lat": 8,
+            "lon": -20
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -20.06059,
+              7.94
+            ],
+            [
+              -19.93941,
+              8.06
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -19.9408,
+              8.0
+            ],
+            [
+              -19.9408,
+              8.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mann",
+      "name": {
+        "ko": "만 행성",
+        "en": "Mann's Planet",
+        "zh": "曼恩星球"
+      },
+      "icon": "🧊",
+      "system": "interstellar",
+      "source": "film",
+      "desc": {
+        "ko": "구름마저 얼어붙은 얼음 행성",
+        "en": "An ice planet where even the clouds are frozen",
+        "zh": "连云都冻结的冰冻星球"
+      },
+      "sectors": [
+        {
+          "id": "mann-base",
+          "name": {
+            "ko": "만 박사의 기지",
+            "en": "Dr. Mann's base",
+            "zh": "曼恩博士的基地"
+          },
+          "desc": {
+            "ko": "얼음 벌판 위, 만 박사가 홀로 구조를 기다리던 기지예요. 머리 위엔 얼어붙은 구름이 떠 있어요(인터스텔라).",
+            "en": "The base on the ice plain where Dr. Mann waited alone for rescue, frozen clouds hanging overhead (Interstellar).",
+            "zh": "冰原上曼恩博士独自等待救援的基地，头顶悬着冻结的云（《星际穿越》）。"
+          },
+          "geo": {
+            "lat": 20,
+            "lon": 30
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              29.936149,
+              19.94
+            ],
+            [
+              30.063851,
+              20.06
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              30.0583,
+              20.0
+            ],
+            [
+              30.0583,
+              20.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edmunds",
+      "name": {
+        "ko": "에드먼즈 행성",
+        "en": "Edmunds' Planet",
+        "zh": "埃德蒙兹星球"
+      },
+      "icon": "🌅",
+      "system": "interstellar",
+      "source": "film",
+      "desc": {
+        "ko": "숨 쉴 수 있는 공기와 따뜻한 햇빛 — 인류의 마지막 희망",
+        "en": "Breathable air and warm sunlight — humanity's last hope",
+        "zh": "可呼吸的空气与温暖阳光——人类最后的希望"
+      },
+      "sectors": [
+        {
+          "id": "edmunds-camp",
+          "name": {
+            "ko": "아멜리아의 캠프",
+            "en": "Amelia's camp",
+            "zh": "艾米莉亚的营地"
+          },
+          "desc": {
+            "ko": "아멜리아가 홀로 텐트를 치고 첫 씨앗을 심은 곳이에요. 곁엔 먼저 온 에드먼즈의 돌무덤이 있어요(인터스텔라).",
+            "en": "Where Amelia pitched her tent alone and planted the first seeds, beside the cairn of Edmunds who came before (Interstellar).",
+            "zh": "艾米莉亚独自搭起帐篷、种下第一批种子的地方，旁边是先到的埃德蒙兹的石冢（《星际穿越》）。"
+          },
+          "geo": {
+            "lat": -6,
+            "lon": 40
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              39.93967,
+              -6.06
+            ],
+            [
+              40.06033,
+              -5.94
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              40.0576,
+              -6.0
+            ],
+            [
+              40.0576,
+              -6.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "is-earth",
+      "name": {
+        "ko": "먼지의 지구",
+        "en": "Dusty Earth",
+        "zh": "尘土中的地球"
+      },
+      "icon": "🌽",
+      "system": "interstellar",
+      "source": "film",
+      "desc": {
+        "ko": "병충해와 먼지 폭풍에 지쳐 가는 미래의 지구 (인터스텔라)",
+        "en": "A future Earth worn down by blight and dust storms (Interstellar)",
+        "zh": "被病害与沙尘暴折磨的未来地球（《星际穿越》）"
+      },
+      "sectors": [
+        {
+          "id": "cooper-farm",
+          "name": {
+            "ko": "쿠퍼네 농장",
+            "en": "The Cooper Farm",
+            "zh": "库珀家的农场"
+          },
+          "desc": {
+            "ko": "옥수수밭 한가운데 쿠퍼 가족의 농가가 있는 곳이에요. 머피의 방 책장에서 모든 수수께끼가 시작돼요(인터스텔라).",
+            "en": "The Cooper family farmhouse in the middle of the cornfields — where the mystery of Murph's bookshelf begins (Interstellar).",
+            "zh": "玉米地中央库珀一家的农舍，墨菲书架之谜从这里开始（《星际穿越》）。"
+          },
+          "geo": {
+            "lat": 39.4,
+            "lon": -97.6
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -97.677646,
+              39.34
+            ],
+            [
+              -97.522354,
+              39.46
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -97.5311,
+              39.4
+            ],
+            [
+              -97.5311,
+              39.4
+            ]
+          ]
+        },
+        {
+          "id": "nasa-base",
+          "name": {
+            "ko": "NASA 비밀 기지",
+            "en": "Hidden NASA Base",
+            "zh": "NASA秘密基地"
+          },
+          "desc": {
+            "ko": "산속 골짜기에 숨어 인류를 옮길 라자루스 계획을 준비하던 NASA 기지예요(인터스텔라).",
+            "en": "The NASA base hidden in a mountain valley, preparing the Lazarus missions to move humanity (Interstellar).",
+            "zh": "藏在山谷中、筹备迁移人类的“拉撒路计划”的NASA基地（《星际穿越》）。"
+          },
+          "geo": {
+            "lat": 38.75,
+            "lon": -104.85
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -104.926934,
+              38.69
+            ],
+            [
+              -104.773066,
+              38.81
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -104.7803,
+              38.75
+            ],
+            [
+              -104.7803,
+              38.75
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cooper-station",
+      "name": {
+        "ko": "쿠퍼 스테이션",
+        "en": "Cooper Station",
+        "zh": "库珀空间站"
+      },
+      "icon": "🛰️",
+      "system": "interstellar",
+      "source": "film",
+      "desc": {
+        "ko": "토성 곁을 도는 거대한 원통 정거장 — 지구를 떠난 사람들의 새 집",
+        "en": "A giant cylinder station near Saturn — the new home of those who left Earth",
+        "zh": "绕土星运行的巨大圆柱空间站——离开地球的人们的新家"
+      },
+      "sectors": [
+        {
+          "id": "station-town",
+          "name": {
+            "ko": "쿠퍼 스테이션 마을",
+            "en": "Cooper Station town",
+            "zh": "库珀空间站小镇"
+          },
+          "desc": {
+            "ko": "원통 안쪽에 펼쳐진 마을이에요. 땅이 하늘로 휘어 올라가 머리 위로 이어지고, 쿠퍼 농가 기념관과 늙은 머피가 있는 병원이 있어요(인터스텔라).",
+            "en": "A town spread over the inside of the cylinder, the ground curving up overhead — with the Cooper farmhouse museum and the hospital where old Murph waits (Interstellar).",
+            "zh": "铺展在圆柱内侧的小镇，地面向上弯曲延伸到头顶，有库珀农舍纪念馆和年老的墨菲所在的医院（《星际穿越》）。"
+          },
+          "geo": {
+            "lat": 12,
+            "lon": 0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -0.06134,
+              11.94
+            ],
+            [
+              0.06134,
+              12.06
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              0.0595,
+              12.0
+            ],
+            [
+              0.0595,
+              12.0
+            ]
+          ]
         }
       ]
     }

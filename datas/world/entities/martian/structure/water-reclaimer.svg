@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 16">
+  <style>
+    @keyframes drip { 0% { transform: translate(0, 0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate(0, 3px); opacity: 0; } }
+    .d { animation: drip 1.6s ease-in infinite; }
+  </style>
+  <!-- 물 재생기: 둥근 물탱크 두 개와 관, 수도꼭지에서 똑똑 떨어지는 물방울 — 하이드라진을 태워 물을 만든 마크의 대모험 뒤로 가득 찼다 -->
+  <ellipse cx="10" cy="15.4" rx="9" ry="0.6" fill="#5b3a2e" opacity="0.15"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="1" y="3" width="8" height="12" rx="3" fill="#e8e1d3"/>
+    <rect x="11" y="5" width="8" height="10" rx="3" fill="#e8e1d3"/>
+    <rect x="2.4" y="7" width="5.2" height="6.6" rx="2" fill="#8fd0ef"/>
+    <rect x="12.4" y="8.6" width="5.2" height="5" rx="2" fill="#8fd0ef"/>
+    <path d="M9 6 L11 6 M9 10 L11 10" fill="none" stroke-width="0.7"/>
+    <path d="M15 5 L15 2.6 L17.4 2.6 L17.4 3.6" fill="none" stroke-width="0.6"/>
+  </g>
+  <path d="M3.4 8 Q4.2 7.6 5 8" stroke="#fff" stroke-width="0.4" fill="none"/>
+  <path class="d" d="M17.4 4.2 Q17.9 4.9 17.4 5.2 Q16.9 4.9 17.4 4.2 Z" fill="#8fd0ef"/>
+</svg>

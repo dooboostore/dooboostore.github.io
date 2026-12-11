@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 34"><style>
+    @keyframes arvlt_glow{0%,100%{opacity:0.7}50%{opacity:1}}
+    .arvlt-glow{animation:arvlt_glow 3s ease-in-out infinite}
+  </style>
+  <!-- 이동식 조명탑: 노란 받침 트레일러에서 늘인 기둥 끝에 네모난 등 넷. 밤이 되면(night 변수) 둥근 빛무리가 짙어져
+       안개 낀 초원의 기지를 포근하게 밝힌다 -->
+  <ellipse cx="8" cy="33.2" rx="7" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 빛무리 -->
+  <g style="opacity: calc(0.3 + var(--night, 0) * 0.7)"><circle class="arvlt-glow" cx="8" cy="4.6" r="6.6" fill="#fff4c4"/></g>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 받침 다리 (펼친 지지대) -->
+    <path d="M3.4 30.6 L0.8 33 M12.6 30.6 L15.2 33" fill="none"/>
+    <rect x="0.2" y="32.6" width="1.4" height="0.6" rx="0.2" fill="#4a4f48"/><rect x="14.4" y="32.6" width="1.4" height="0.6" rx="0.2" fill="#4a4f48"/>
+    <!-- 트레일러 몸체 -->
+    <rect x="3" y="27" width="10" height="4.6" rx="0.7" fill="#f2c94c"/>
+    <!-- 기둥 (두 마디) -->
+    <rect x="7.2" y="9" width="1.6" height="18.2" rx="0.4" fill="#b8bdc4"/>
+    <rect x="7.5" y="6.4" width="1" height="3" rx="0.3" fill="#9aa1aa"/>
+    <!-- 등 넷 -->
+    <rect x="2.6" y="2.6" width="10.8" height="1" rx="0.3" fill="#6c737d"/>
+    <rect x="3" y="3.4" width="2.4" height="2.2" rx="0.4" fill="#fffbe2"/><rect x="5.8" y="3.4" width="2" height="2.2" rx="0.4" fill="#fffbe2"/>
+    <rect x="8.2" y="3.4" width="2" height="2.2" rx="0.4" fill="#fffbe2"/><rect x="10.6" y="3.4" width="2.4" height="2.2" rx="0.4" fill="#fffbe2"/>
+  </g>
+  <path d="M4.4 28.4 h7.2" stroke="#c99a2e" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M4.4 30 h3" stroke="#5b4636" stroke-width="0.35" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="0.35"><circle cx="5" cy="32" r="0.9" fill="#3a3a3e"/><circle cx="11" cy="32" r="0.9" fill="#3a3a3e"/></g>
+</svg>

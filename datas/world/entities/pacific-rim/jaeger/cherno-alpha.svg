@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 64"><style>
+    @keyframes ca-glow{0%,100%{opacity:0.6}50%{opacity:1}}
+    @keyframes ca-smoke{0%{opacity:0;transform:translateY(0) scale(0.6)}30%{opacity:0.7}100%{opacity:0;transform:translateY(-3px) scale(1.4)}}
+    @keyframes ca-sway{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.25px)}}
+    .ca-glow{animation:ca-glow 2.2s ease-in-out infinite}
+    .ca-smoke{transform-box:fill-box;transform-origin:center;animation:ca-smoke 3s ease-out infinite}
+    .ca-smoke2{transform-box:fill-box;transform-origin:center;animation:ca-smoke 3s ease-out 1.5s infinite}
+    .ca-up{animation:ca-sway 4.4s ease-in-out infinite}
+  </style>
+  <!-- 체르노 알파 (마크 1, 러시아): 가장 오래되고 가장 묵직한 예거. 원자력 발전소 냉각탑 같은 원통형 머리(노란 띠, 꼭대기 김),
+       흑갈색 두꺼운 장갑판과 리벳, 붉은 별, 쇠망치 같은 커다란 주먹, 굵은 기둥 다리. 느리지만 든든하다 -->
+  <ellipse cx="22" cy="62.8" rx="15" ry="1.2" fill="#2a3040" opacity="0.24"/>
+  <g stroke="#2a2420" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 굵은 기둥 다리 -->
+    <path d="M12.6 40 L20 40 L20 58.6 L12.2 58.6 Z" fill="#4a4038"/>
+    <path d="M24 40 L31.4 40 L31.8 58.6 L24 58.6 Z" fill="#4a4038"/>
+    <path d="M10.4 62 Q10.2 57.8 13.2 57.8 L19.8 57.8 Q21.4 58.2 21.2 62 Z" fill="#2e2824"/>
+    <path d="M33.6 62 Q33.8 57.8 30.8 57.8 L24.2 57.8 Q22.6 58.2 22.8 62 Z" fill="#2e2824"/>
+    <rect x="12.4" y="47" width="7.8" height="2.6" rx="0.6" fill="#6a5c50"/>
+    <rect x="23.8" y="47" width="7.8" height="2.6" rx="0.6" fill="#6a5c50"/>
+  </g>
+  <g fill="#8a7a6a"><circle cx="13.6" cy="42" r="0.4"/><circle cx="18.8" cy="42" r="0.4"/><circle cx="13.6" cy="55" r="0.4"/><circle cx="18.8" cy="55" r="0.4"/><circle cx="25.2" cy="42" r="0.4"/><circle cx="30.4" cy="42" r="0.4"/><circle cx="25.2" cy="55" r="0.4"/><circle cx="30.4" cy="55" r="0.4"/></g>
+  <path d="M11 60.6 L20.6 60.6 M23.4 60.6 L33 60.6" stroke="#e8b83a" stroke-width="0.6"/>
+  <g class="ca-up">
+    <g stroke="#2a2420" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M12 35.6 L32 35.6 L31.4 41 Q22 42 12.6 41 Z" fill="#2e2824"/>
+      <!-- 네모진 두꺼운 몸통 -->
+      <path d="M9.6 20.4 L34.4 20.4 Q35.4 28 32.6 36.2 Q22 37.6 11.4 36.2 Q8.6 28 9.6 20.4 Z" fill="#4a4038"/>
+      <path d="M12.4 22 L31.6 22 L30.8 29.6 L13.2 29.6 Z" fill="#5e5246"/>
+    </g>
+    <!-- 장갑판 줄 · 리벳 · 붉은 별 · 경고 띠 -->
+    <path d="M10.6 31.4 L33.4 31.4 M11 33.8 L33 33.8" stroke="#2e2824" stroke-width="0.6"/>
+    <g fill="#8a7a6a"><circle cx="13.4" cy="23.2" r="0.4"/><circle cx="30.6" cy="23.2" r="0.4"/><circle cx="14" cy="28.4" r="0.4"/><circle cx="30" cy="28.4" r="0.4"/><circle cx="16" cy="32.6" r="0.35"/><circle cx="22" cy="32.6" r="0.35"/><circle cx="28" cy="32.6" r="0.35"/></g>
+    <path d="M22 22.8 L22.9 24.9 L25.2 25 L23.4 26.4 L24 28.6 L22 27.3 L20 28.6 L20.6 26.4 L18.8 25 L21.1 24.9 Z" fill="#d6403a" stroke="#2a2420" stroke-width="0.3" stroke-linejoin="round"/>
+    <g stroke="#2a2420" stroke-width="0.7"><path d="M12 36.2 L13 34.8 M14.4 36.4 L15.4 35 M16.8 36.6 L17.8 35.2 M19.2 36.6 L20.2 35.2 M21.6 36.6 L22.6 35.2 M24 36.6 L25 35.2 M26.4 36.6 L27.4 35.2 M28.8 36.4 L29.8 35 M31.2 36.2 L32 35"/></g>
+    <path d="M11.6 35.4 Q22 36.8 32.4 35.4" stroke="#e8b83a" stroke-width="0.5" fill="none" opacity="0.6"/>
+    <!-- 굵은 팔 + 쇠망치 주먹 -->
+    <g stroke="#2a2420" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.4 23 L10 23 L9.8 32.4 L4.6 32.4 Z" fill="#3e3630"/>
+      <path d="M34 23 L39.6 23 L39.4 32.4 L34.2 32.4 Z" fill="#3e3630"/>
+      <path d="M3.8 33 L10.6 33 L10.8 39.6 L3.6 39.6 Z" fill="#4a4038"/>
+      <path d="M33.4 33 L40.2 33 L40.4 39.6 L33.2 39.6 Z" fill="#4a4038"/>
+      <!-- 쇠망치 같은 큰 주먹 -->
+      <rect x="2" y="39.4" width="10.6" height="7.6" rx="2" fill="#6a5c50"/>
+      <rect x="31.4" y="39.4" width="10.6" height="7.6" rx="2" fill="#6a5c50"/>
+      <!-- 둥근 어깨 탱크 -->
+      <path d="M2.2 23.8 Q2 17.6 8 17.4 Q12.4 17.6 12.4 21.6 Q12 24.8 7.6 25 Q2.4 25 2.2 23.8 Z" fill="#5e5246"/>
+      <path d="M41.8 23.8 Q42 17.6 36 17.4 Q31.6 17.6 31.6 21.6 Q32 24.8 36.4 25 Q41.6 25 41.8 23.8 Z" fill="#5e5246"/>
+    </g>
+    <path d="M2.4 43.2 L12.2 43.2 M31.8 43.2 L41.6 43.2" stroke="#e8b83a" stroke-width="0.7"/>
+    <path d="M2.6 43.2 L12 43.2 M32 43.2 L41.4 43.2" stroke="#2a2420" stroke-width="0.25" stroke-dasharray="0.8 0.8"/>
+    <g fill="#8a7a6a"><circle cx="3.6" cy="40.8" r="0.4"/><circle cx="11" cy="40.8" r="0.4"/><circle cx="33" cy="40.8" r="0.4"/><circle cx="40.4" cy="40.8" r="0.4"/></g>
+    <path d="M3.4 20.4 Q7 18.8 11 19.6 M40.6 20.4 Q37 18.8 33 19.6" stroke="#8a7a6a" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+    <!-- 냉각탑 머리: 아래로 퍼진 원통 + 노란 띠 + 둥근 조종창 -->
+    <path d="M14.6 21 Q15.6 14 16.4 6 L27.6 6 Q28.4 14 29.4 21 Q22 22.6 14.6 21 Z" fill="#5e5246" stroke="#2a2420" stroke-width="0.6" stroke-linejoin="round"/>
+    <ellipse cx="22" cy="6" rx="5.6" ry="1.3" fill="#3e3630" stroke="#2a2420" stroke-width="0.5"/>
+    <ellipse cx="22" cy="6" rx="4.2" ry="0.8" fill="#2a2420"/>
+    <path d="M15.4 14.6 Q22 15.8 28.6 14.6 L28.8 16.4 Q22 17.6 15.2 16.4 Z" fill="#e8b83a" stroke="#2a2420" stroke-width="0.35"/>
+    <path d="M16.2 9 Q22 10 27.8 9" stroke="#3e3630" stroke-width="0.5" fill="none"/>
+    <circle cx="22" cy="12" r="1.9" fill="#26303e" stroke="#2a2420" stroke-width="0.45"/>
+    <circle cx="22" cy="12" r="1.3" fill="#ffd27a" class="ca-glow"/>
+    <circle cx="21.5" cy="11.5" r="0.35" fill="#fff"/>
+    <!-- 꼭대기에서 오르는 김 -->
+    <circle cx="20.6" cy="3.6" r="1.3" fill="#f0ece6" class="ca-smoke"/>
+    <circle cx="23.2" cy="3" r="1.1" fill="#f0ece6" class="ca-smoke2"/>
+  </g>
+</svg>

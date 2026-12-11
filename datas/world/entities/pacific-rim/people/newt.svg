@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes nw-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.35px)}}
+    @keyframes nw-blink{0%,84%,100%{transform:scaleY(1)}88%{transform:scaleY(0.1)}}
+    @keyframes nw-arm{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-14deg)}}
+    @keyframes nw-glow{0%,100%{opacity:0.55}50%{opacity:1}}
+    .nw-body{animation:nw-bob 1.6s ease-in-out infinite}
+    .nw-eye{transform-box:fill-box;transform-origin:center;animation:nw-blink 3s linear infinite}
+    .nw-arm{transform-box:fill-box;transform-origin:20% 90%;animation:nw-arm 1.6s ease-in-out infinite}
+    .nw-glow{animation:nw-glow 1.6s ease-in-out infinite}
+  </style>
+  <!-- 뉴턴 가이즐러 박사: 카이주에 푹 빠진 생물학자. 까만 뿔테 안경, 위로 뻗친 갈색 머리, 소매를 걷은 하늘색 셔츠에 느슨한 검은 넥타이,
+       팔뚝 가득 카이주 문신(청록·주황). 한 손에 파랗게 빛나는 카이주 표본 병을 번쩍 들고 신나서 들썩인다 -->
+  <ellipse cx="8" cy="23.3" rx="4.4" ry="0.58" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6 18.4 L5.9 22 L7.6 22 L7.8 18.4 Z" fill="#2e2c34"/>
+    <path d="M8.2 18.4 L8.4 22 L10.1 22 L10 18.4 Z" fill="#2e2c34"/>
+    <path d="M5.4 22.9 Q5.5 21.9 6.7 21.9 Q7.7 21.9 7.8 22.9 Q6.6 23.2 5.4 22.9 Z" fill="#f4f2ec"/>
+    <path d="M10.6 22.9 Q10.5 21.9 9.3 21.9 Q8.3 21.9 8.2 22.9 Q9.4 23.2 10.6 22.9 Z" fill="#f4f2ec"/>
+  </g>
+  <path d="M5.6 22.6 L7.6 22.6 M8.4 22.6 L10.4 22.6" stroke="#2e2c34" stroke-width="0.24"/>
+  <g class="nw-body">
+    <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 하늘색 셔츠 (바지에 넣음) -->
+      <path d="M4.6 11.4 Q8 10.4 11.4 11.4 Q11.9 13.6 11.6 16 L11.6 18.8 Q8 19.3 4.4 18.8 L4.4 16 Q4.1 13.6 4.6 11.4 Z" fill="#a9cbe8"/>
+      <path d="M6.7 10.9 L8 12.2 L9.3 10.9 Q8 10.6 6.7 10.9 Z" fill="#c4dcf0"/>
+      <!-- 느슨하게 풀린 넥타이 -->
+      <path d="M7.5 11.6 L8.5 11.6 L8.7 12.4 L8.4 16.4 L8 17 L7.6 16.4 L7.4 12.4 Z" fill="#2a2a32"/>
+    </g>
+    <path d="M4.4 18.2 Q8 18.8 11.6 18.2" stroke="#3a3440" stroke-width="0.5" fill="none"/>
+    <path d="M10.6 12 Q11.3 14 11.1 16 L11.2 18.6 L11.6 18.8 L11.6 16 Q11.9 13.6 11.4 11.4 Z" fill="#000" opacity="0.14"/>
+    <path d="M5.6 13 L6.4 13.6 M5.4 15 L6.2 15.4" stroke="#87aacc" stroke-width="0.2" stroke-linecap="round"/>
+    <!-- 왼팔: 걷은 소매 + 문신 팔뚝, 허리춤 -->
+    <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.6 11.5 Q3.4 12.2 3.3 14 L4.7 14.2 L5 12.6 Z" fill="#a9cbe8"/>
+      <path d="M3.3 13.9 Q3 15.6 3.6 17.2 L4.8 17 Q4.5 15.6 4.7 14.1 Z" fill="#efc9a6"/>
+      <path d="M3.5 17 Q3.3 18.2 4.3 18.2 Q5.1 18 4.9 16.9 Z" fill="#efc9a6"/>
+    </g>
+    <path d="M3.2 14 Q4 14.4 4.8 14.1" stroke="#87aacc" stroke-width="0.4" fill="none"/>
+    <path d="M3.6 14.8 Q4.2 15.2 4.4 14.7 M3.7 15.9 Q4.1 16.4 4.6 16" stroke="#3fa59a" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    <circle cx="4.1" cy="15.4" r="0.24" fill="#e8893a"/>
+    <!-- 오른팔: 표본 병을 번쩍 -->
+    <g transform="translate(11.4 11.4) scale(0.85) translate(-11.4 -11.4)"><g class="nw-arm">
+      <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M11.4 11.5 Q12.6 11.4 13 10 L11.9 9.6 Q11.6 10.6 11 10.9 Z" fill="#a9cbe8"/>
+        <path d="M12.9 10.1 Q13.4 8.4 13.2 7.2 L12.1 7.2 Q12.2 8.4 11.8 9.7 Z" fill="#efc9a6"/>
+        <!-- 표본 병 -->
+        <path d="M11.4 3.8 L13.8 3.8 L13.8 4.4 L14.2 4.8 L14.2 7.4 Q12.6 8 11 7.4 L11 4.8 L11.4 4.4 Z" fill="#cfeef2" fill-opacity="0.8"/>
+        <rect x="11.3" y="3.2" width="2.6" height="0.8" rx="0.2" fill="#8e949c"/>
+      </g>
+      <path d="M11.4 5.6 Q12.6 5.2 13.8 5.6 L13.8 7.3 Q12.6 7.7 11.4 7.3 Z" fill="#4fd0e8" class="nw-glow"/>
+      <path d="M12 6.4 Q12.5 5.8 13.1 6.3 Q12.8 7 12.2 6.9 Z" fill="#2a8fa8"/>
+      <circle cx="12.9" cy="5.1" r="0.18" fill="#e8fbff"/><circle cx="12.2" cy="4.9" r="0.12" fill="#e8fbff"/>
+      <path d="M12.1 7.2 Q12.3 6.8 12.7 7 Q13.2 7.2 13.1 7.7 Q12.6 8 12.2 7.8 Z" fill="#efc9a6" stroke="#5b4636" stroke-width="0.3"/>
+      <path d="M12.4 8.6 Q12.8 8.9 13 8.5 M12.3 9.4 Q12.7 9.8 13 9.3" stroke="#3fa59a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    </g></g>
+    <!-- 목 -->
+    <path d="M7.1 8.9 L7.1 10.9 Q8 11.3 8.9 10.9 L8.9 8.9 Z" fill="#efc9a6" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M7.1 9.6 Q8 10.1 8.9 9.6 L8.9 10.1 Q8 10.6 7.1 10.1 Z" fill="#d6a882" opacity="0.7"/>
+    <!-- 머리 -->
+    <path d="M4.8 6.2 Q4.7 3 8 2.9 Q11.3 3 11.2 6.2 Q11.3 8.6 9.9 9.4 Q8 10.2 6.1 9.4 Q4.7 8.6 4.8 6.2 Z" fill="#f2cdaa" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M4.9 6.4 Q4.1 6.3 4.2 7.1 Q4.3 7.8 5 7.6 M11.1 6.4 Q11.9 6.3 11.8 7.1 Q11.7 7.8 11 7.6" fill="#e8bf9a" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 위로 뻗친 갈색 머리 -->
+    <path d="M4.6 5.8 Q4 3.6 5 2.6 L5.6 3.2 L5.8 1.6 L6.9 2.6 L7.4 0.9 L8.4 2.4 L9.2 1 L9.8 2.6 L11 1.8 L10.9 3.2 Q12 3.6 11.4 5.8 Q10.6 4.4 8 4.4 Q5.4 4.4 4.6 5.8 Z" fill="#6e4a32" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M6.6 3 L7 3.9 M8.4 2.8 L8.3 3.9 M9.8 3 L9.5 3.9" stroke="#8f6646" stroke-width="0.24" stroke-linecap="round"/>
+    <!-- 까만 뿔테 안경 + 큰 눈 + 활짝 웃는 입 -->
+    <g fill="#2a2228">
+      <ellipse class="nw-eye" cx="6.6" cy="6.4" rx="0.38" ry="0.46"/>
+      <ellipse class="nw-eye" cx="9.4" cy="6.4" rx="0.38" ry="0.46"/>
+    </g>
+    <circle cx="6.74" cy="6.24" r="0.13" fill="#fff"/><circle cx="9.54" cy="6.24" r="0.13" fill="#fff"/>
+    <rect x="5.5" y="5.5" width="2.3" height="1.8" rx="0.6" fill="#ffffff" fill-opacity="0.18" stroke="#1e1a1c" stroke-width="0.34"/>
+    <rect x="8.2" y="5.5" width="2.3" height="1.8" rx="0.6" fill="#ffffff" fill-opacity="0.18" stroke="#1e1a1c" stroke-width="0.34"/>
+    <path d="M7.8 6.1 L8.2 6.1 M5.5 6.1 L4.8 5.9 M10.5 6.1 L11.2 5.9" stroke="#1e1a1c" stroke-width="0.26"/>
+    <path d="M5.7 5 Q6.6 4.6 7.4 4.9 M8.6 4.9 Q9.4 4.6 10.3 5" stroke="#4a3426" stroke-width="0.34" fill="none" stroke-linecap="round"/>
+    <path d="M8 7.2 Q8.4 7.8 8 8" stroke="#d29c78" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+    <path d="M6.9 8.4 Q8 9.5 9.1 8.4 Q8 8.8 6.9 8.4 Z" fill="#8a3a3a" stroke="#5b4636" stroke-width="0.22" stroke-linejoin="round"/>
+    <path d="M7.2 8.5 Q8 8.75 8.8 8.5" stroke="#fff" stroke-width="0.22" fill="none"/>
+  </g>
+</svg>

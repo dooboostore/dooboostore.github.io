@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes uw-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.24px)}}
+    @keyframes uw-drip{0%{opacity:0;transform:translateY(0)}20%{opacity:0.9}100%{opacity:0;transform:translateY(2.4px)}}
+    @keyframes uw-blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(0.1)}}
+    .uw-body{animation:uw-bob 2s ease-in-out infinite}
+    .uw-d1{animation:uw-drip 1.2s linear infinite}
+    .uw-d2{animation:uw-drip 1.2s linear 0.6s infinite}
+    .uw-eye{transform-box:fill-box;transform-origin:center;animation:uw-blink 3.8s linear infinite}
+  </style>
+  <!-- 홍콩 비 오는 밤의 행인: 투명 비닐우산 아래 노란 비옷(후드), 손에 든 포장 국수 봉지, 장화.
+       네온 불빛을 받아 우산에 분홍·청록 반사가 어린다. 비옷·우산 색은 coat / brolly 변수 -->
+  <ellipse cx="8" cy="23.3" rx="4.2" ry="0.56" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6 19 L5.9 22 L7.7 22 L7.8 19 Z" fill="#3a3e4a"/>
+    <path d="M8.2 19 L8.3 22 L10.1 22 L10 19 Z" fill="#3a3e4a"/>
+    <path d="M5.5 22.9 Q5.5 21.4 6.8 21.4 Q7.9 21.4 7.9 22.9 Q6.7 23.2 5.5 22.9 Z" fill="#2e6aa8"/>
+    <path d="M10.5 22.9 Q10.5 21.4 9.2 21.4 Q8.1 21.4 8.1 22.9 Q9.3 23.2 10.5 22.9 Z" fill="#2e6aa8"/>
+  </g>
+  <g class="uw-body">
+    <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 노란 비옷 (아래로 퍼짐) -->
+      <path d="M5 11.4 Q8 10.4 11 11.4 Q11.4 14 12 19.8 Q8 20.6 4 19.8 Q4.6 14 5 11.4 Z" fill="var(--coat, #f2c43a)"/>
+    </g>
+    <circle cx="8" cy="13.4" r="0.24" fill="#fff" opacity="0.8"/><circle cx="8" cy="15.2" r="0.24" fill="#fff" opacity="0.8"/><circle cx="8" cy="17" r="0.24" fill="#fff" opacity="0.8"/>
+    <path d="M10.4 12 Q10.9 15 11.4 19.6 L12 19.8 Q11.4 14 11 11.4 Z" fill="#000" opacity="0.14"/>
+    <!-- 왼손: 국수 봉지 -->
+    <g stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M5 11.6 Q3.8 12.6 3.8 15 L4.9 15.2 Q5 13.6 5.6 12.8 Z" fill="var(--coat, #f2c43a)"/>
+      <path d="M3.7 15 Q3.6 15.9 4.4 16 Q5 15.8 4.9 15.1 Z" fill="#f0c8a2"/>
+      <path d="M3.4 16 L5.2 16 L5.4 18.4 Q4.3 18.8 3.2 18.4 Z" fill="#fbf8f0"/>
+    </g>
+    <path d="M3.6 16.8 Q4.3 17.2 5.2 16.8" stroke="#d6403a" stroke-width="0.24" fill="none"/>
+    <circle cx="4.3" cy="17.6" r="0.28" fill="#d6403a"/>
+    <!-- 오른손: 우산대 -->
+    <path d="M11 12 Q12.4 12.4 12.4 13.8" stroke="#5b4636" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <path d="M11 12 Q12.4 12.4 12.4 13.8" stroke="var(--coat, #f2c43a)" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+    <path d="M12.4 13.4 L12.4 4" stroke="#5b4636" stroke-width="0.34"/>
+    <path d="M12.4 14.2 Q12.4 15 11.8 14.9" stroke="#5b4636" stroke-width="0.34" fill="none" stroke-linecap="round"/>
+    <circle cx="12.4" cy="13.6" r="0.5" fill="#f0c8a2" stroke="#5b4636" stroke-width="0.28"/>
+    <!-- 목 · 머리 (후드 속 얼굴) -->
+    <path d="M7.2 9 L7.2 10.9 Q8 11.3 8.8 10.9 L8.8 9 Z" fill="#f0c8a2" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M4.6 7 Q4.4 3.6 8 3.5 Q11.6 3.6 11.4 7 Q11.6 9.6 10.4 10.6 Q8 11.4 5.6 10.6 Q4.4 9.6 4.6 7 Z" fill="var(--coat, #f2c43a)" stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round"/>
+    <path d="M5.4 7 Q5.3 4.6 8 4.5 Q10.7 4.6 10.6 7 Q10.7 8.9 9.6 9.6 Q8 10.3 6.4 9.6 Q5.3 8.9 5.4 7 Z" fill="#f4d0ac" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M5.4 6.2 Q6 5 8 5 Q10 5 10.6 6.2 Q9.6 5.6 8 5.7 Q6.4 5.6 5.4 6.2 Z" fill="#2a2228"/>
+    <g fill="#2a2228">
+      <ellipse class="uw-eye" cx="6.9" cy="7.2" rx="0.32" ry="0.38"/>
+      <ellipse class="uw-eye" cx="9.1" cy="7.2" rx="0.32" ry="0.38"/>
+    </g>
+    <circle cx="7" cy="7.06" r="0.1" fill="#fff"/><circle cx="9.2" cy="7.06" r="0.1" fill="#fff"/>
+    <path d="M7.5 8.7 Q8 9 8.5 8.7" stroke="#b05a52" stroke-width="0.22" fill="none" stroke-linecap="round"/>
+    <ellipse cx="6.2" cy="8.2" rx="0.4" ry="0.26" fill="#f29a8a" opacity="0.4"/><ellipse cx="9.8" cy="8.2" rx="0.4" ry="0.26" fill="#f29a8a" opacity="0.4"/>
+  </g>
+  <!-- 투명 비닐우산 (네온 반사) -->
+  <path d="M5.6 4.6 Q6 0.8 12.4 0.6 Q15.8 0.9 15.8 4.6 Q14.9 4 14.1 4.6 Q13.2 4 12.4 4.6 Q11.5 4 10.6 4.6 Q9.6 4 8.8 4.6 Q7.8 4 7 4.6 Q6.2 4 5.6 4.6 Z" fill="var(--brolly, #e8f4f8)" fill-opacity="0.55" stroke="#8aa8b4" stroke-width="0.28" stroke-linejoin="round"/>
+  <path d="M7 4.6 Q8 1.6 12.4 0.7 M10.6 4.6 Q11 1.6 12.4 0.7 M14.1 4.6 Q13.8 1.6 12.4 0.7" stroke="#8aa8b4" stroke-width="0.18" fill="none"/>
+  <path d="M7.4 2.6 Q8.6 1.6 10 1.4" stroke="#ff8ac8" stroke-width="0.3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M14.2 1.8 Q15.2 2.4 15.4 3.4" stroke="#5fe0d8" stroke-width="0.3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="12.4" cy="0.5" r="0.24" fill="#8aa8b4"/>
+  <!-- 우산 끝에서 떨어지는 빗방울 -->
+  <path d="M5.6 4.9 L5.6 5.5" class="uw-d1" stroke="#9fd0e8" stroke-width="0.2" stroke-linecap="round"/>
+  <path d="M15.8 4.9 L15.8 5.5" class="uw-d2" stroke="#9fd0e8" stroke-width="0.2" stroke-linecap="round"/>
+</svg>

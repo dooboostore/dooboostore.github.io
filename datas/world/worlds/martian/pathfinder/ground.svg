@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960">
+  <!-- 패스파인더 착륙지 지면 — tools/build-site.py 로 생성. 로컬 좌표 = bounds [[-33.22895,19.12155],[-33.21105,19.13845]] 등장방형,
+       이름 있는 지형은 착륙 지점 기준 실제 거리(m). 1 단위 = 1.04 m -->
+  <defs>
+    <pattern id="regolith" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="17" cy="15" r="6" fill="#efbd9b" opacity="0.5"/>
+      <circle cx="5" cy="6" r="0.9" fill="#d99b75"/><circle cx="12" cy="20" r="0.7" fill="#d99b75"/><circle cx="21" cy="4" r="0.6" fill="#d99b75"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="1000" fill="#e8ad88"/>
+  <rect x="-20" y="-20" width="1000" height="1000" fill="url(#regolith)"/>
+  <!-- 크레이터 -->
+  <g>
+    <g><circle cx="796.8" cy="768.0" r="32.3" fill="#f4cbad" opacity="0.9"/><circle cx="796.8" cy="768.0" r="28.8" fill="#d69672" stroke="#a26b4f" stroke-width="0.86" stroke-opacity="0.5"/><circle cx="800.3" cy="771.5" r="23.0" fill="#c48461" opacity="0.35"/><circle cx="791.6" cy="762.8" r="15.8" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="134.4" cy="796.8" r="26.9" fill="#f4cbad" opacity="0.9"/><circle cx="134.4" cy="796.8" r="24.0" fill="#d69672" stroke="#a26b4f" stroke-width="0.72" stroke-opacity="0.5"/><circle cx="137.3" cy="799.7" r="19.2" fill="#c48461" opacity="0.35"/><circle cx="130.1" cy="792.5" r="13.2" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="844.8" cy="172.8" r="21.5" fill="#f4cbad" opacity="0.9"/><circle cx="844.8" cy="172.8" r="19.2" fill="#d69672" stroke="#a26b4f" stroke-width="0.58" stroke-opacity="0.5"/><circle cx="847.1" cy="175.1" r="15.4" fill="#c48461" opacity="0.35"/><circle cx="841.3" cy="169.3" r="10.6" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="931.8" cy="228.6" r="9.5" fill="#f4cbad" opacity="0.9"/><circle cx="931.8" cy="228.6" r="8.5" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="932.8" cy="229.6" r="6.8" fill="#c48461" opacity="0.35"/><circle cx="930.3" cy="227.1" r="4.7" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="341.5" cy="487.7" r="11.8" fill="#f4cbad" opacity="0.9"/><circle cx="341.5" cy="487.7" r="10.5" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="342.8" cy="489.0" r="8.4" fill="#c48461" opacity="0.35"/><circle cx="339.6" cy="485.8" r="5.8" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="945.9" cy="164.8" r="7.0" fill="#f4cbad" opacity="0.9"/><circle cx="945.9" cy="164.8" r="6.3" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="946.7" cy="165.6" r="5.0" fill="#c48461" opacity="0.35"/><circle cx="944.8" cy="163.7" r="3.4" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="498.0" cy="744.3" r="3.2" fill="#f4cbad" opacity="0.9"/><circle cx="498.0" cy="744.3" r="2.9" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="498.3" cy="744.6" r="2.3" fill="#c48461" opacity="0.35"/><circle cx="497.5" cy="743.8" r="1.6" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="153.9" cy="204.1" r="4.9" fill="#f4cbad" opacity="0.9"/><circle cx="153.9" cy="204.1" r="4.4" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="154.4" cy="204.6" r="3.5" fill="#c48461" opacity="0.35"/><circle cx="153.1" cy="203.3" r="2.4" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="540.3" cy="592.3" r="2.9" fill="#f4cbad" opacity="0.9"/><circle cx="540.3" cy="592.3" r="2.6" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="540.6" cy="592.6" r="2.0" fill="#c48461" opacity="0.35"/><circle cx="539.8" cy="591.8" r="1.4" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="328.9" cy="444.5" r="9.6" fill="#f4cbad" opacity="0.9"/><circle cx="328.9" cy="444.5" r="8.5" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="329.9" cy="445.5" r="6.8" fill="#c48461" opacity="0.35"/><circle cx="327.4" cy="443.0" r="4.7" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="278.8" cy="409.7" r="9.7" fill="#f4cbad" opacity="0.9"/><circle cx="278.8" cy="409.7" r="8.6" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="279.8" cy="410.7" r="6.9" fill="#c48461" opacity="0.35"/><circle cx="277.2" cy="408.1" r="4.7" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="166.0" cy="702.5" r="7.6" fill="#f4cbad" opacity="0.9"/><circle cx="166.0" cy="702.5" r="6.8" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="166.8" cy="703.3" r="5.5" fill="#c48461" opacity="0.35"/><circle cx="164.8" cy="701.3" r="3.8" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="13.1" cy="239.3" r="6.7" fill="#f4cbad" opacity="0.9"/><circle cx="13.1" cy="239.3" r="6.0" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="13.8" cy="240.0" r="4.8" fill="#c48461" opacity="0.35"/><circle cx="12.0" cy="238.2" r="3.3" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="869.4" cy="949.4" r="3.0" fill="#f4cbad" opacity="0.9"/><circle cx="869.4" cy="949.4" r="2.7" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="869.7" cy="949.7" r="2.2" fill="#c48461" opacity="0.35"/><circle cx="868.9" cy="948.9" r="1.5" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="543.1" cy="860.8" r="8.9" fill="#f4cbad" opacity="0.9"/><circle cx="543.1" cy="860.8" r="7.9" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="544.1" cy="861.8" r="6.3" fill="#c48461" opacity="0.35"/><circle cx="541.7" cy="859.4" r="4.4" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="685.5" cy="329.0" r="4.9" fill="#f4cbad" opacity="0.9"/><circle cx="685.5" cy="329.0" r="4.4" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="686.0" cy="329.5" r="3.5" fill="#c48461" opacity="0.35"/><circle cx="684.7" cy="328.2" r="2.4" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="790.3" cy="497.7" r="6.0" fill="#f4cbad" opacity="0.9"/><circle cx="790.3" cy="497.7" r="5.3" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="790.9" cy="498.3" r="4.3" fill="#c48461" opacity="0.35"/><circle cx="789.3" cy="496.7" r="2.9" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="616.8" cy="111.7" r="3.0" fill="#f4cbad" opacity="0.9"/><circle cx="616.8" cy="111.7" r="2.7" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="617.1" cy="112.0" r="2.1" fill="#c48461" opacity="0.35"/><circle cx="616.3" cy="111.2" r="1.5" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="509.9" cy="329.5" r="7.5" fill="#f4cbad" opacity="0.9"/><circle cx="509.9" cy="329.5" r="6.7" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="510.7" cy="330.3" r="5.3" fill="#c48461" opacity="0.35"/><circle cx="508.7" cy="328.3" r="3.7" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="392.5" cy="630.6" r="7.4" fill="#f4cbad" opacity="0.9"/><circle cx="392.5" cy="630.6" r="6.6" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="393.3" cy="631.4" r="5.3" fill="#c48461" opacity="0.35"/><circle cx="391.3" cy="629.4" r="3.6" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="951.7" cy="929.2" r="8.6" fill="#f4cbad" opacity="0.9"/><circle cx="951.7" cy="929.2" r="7.6" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="952.6" cy="930.1" r="6.1" fill="#c48461" opacity="0.35"/><circle cx="950.3" cy="927.8" r="4.2" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="548.0" cy="804.1" r="19.1" fill="#f4cbad" opacity="0.9"/><circle cx="548.0" cy="804.1" r="17.0" fill="#d69672" stroke="#a26b4f" stroke-width="0.51" stroke-opacity="0.5"/><circle cx="550.0" cy="806.1" r="13.6" fill="#c48461" opacity="0.35"/><circle cx="544.9" cy="801.0" r="9.4" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="888.4" cy="882.5" r="5.4" fill="#f4cbad" opacity="0.9"/><circle cx="888.4" cy="882.5" r="4.8" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="889.0" cy="883.1" r="3.9" fill="#c48461" opacity="0.35"/><circle cx="887.5" cy="881.6" r="2.7" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="225.0" cy="684.5" r="4.3" fill="#f4cbad" opacity="0.9"/><circle cx="225.0" cy="684.5" r="3.8" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="225.5" cy="685.0" r="3.0" fill="#c48461" opacity="0.35"/><circle cx="224.3" cy="683.8" r="2.1" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="35.6" cy="387.1" r="3.6" fill="#f4cbad" opacity="0.9"/><circle cx="35.6" cy="387.1" r="3.2" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="36.0" cy="387.5" r="2.5" fill="#c48461" opacity="0.35"/><circle cx="35.0" cy="386.5" r="1.7" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="132.2" cy="28.7" r="8.4" fill="#f4cbad" opacity="0.9"/><circle cx="132.2" cy="28.7" r="7.5" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="133.1" cy="29.6" r="6.0" fill="#c48461" opacity="0.35"/><circle cx="130.9" cy="27.4" r="4.1" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="270.6" cy="578.0" r="7.6" fill="#f4cbad" opacity="0.9"/><circle cx="270.6" cy="578.0" r="6.8" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="271.4" cy="578.8" r="5.4" fill="#c48461" opacity="0.35"/><circle cx="269.4" cy="576.8" r="3.7" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="763.0" cy="694.0" r="4.7" fill="#f4cbad" opacity="0.9"/><circle cx="763.0" cy="694.0" r="4.2" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="763.5" cy="694.5" r="3.3" fill="#c48461" opacity="0.35"/><circle cx="762.3" cy="693.3" r="2.3" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="465.3" cy="925.6" r="7.0" fill="#f4cbad" opacity="0.9"/><circle cx="465.3" cy="925.6" r="6.3" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="466.1" cy="926.4" r="5.0" fill="#c48461" opacity="0.35"/><circle cx="464.2" cy="924.5" r="3.5" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="899.4" cy="333.1" r="6.3" fill="#f4cbad" opacity="0.9"/><circle cx="899.4" cy="333.1" r="5.6" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="900.1" cy="333.8" r="4.5" fill="#c48461" opacity="0.35"/><circle cx="898.4" cy="332.1" r="3.1" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="827.5" cy="655.7" r="6.3" fill="#f4cbad" opacity="0.9"/><circle cx="827.5" cy="655.7" r="5.7" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="828.2" cy="656.4" r="4.5" fill="#c48461" opacity="0.35"/><circle cx="826.5" cy="654.7" r="3.1" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="326.4" cy="441.2" r="6.4" fill="#f4cbad" opacity="0.9"/><circle cx="326.4" cy="441.2" r="5.7" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="327.1" cy="441.9" r="4.6" fill="#c48461" opacity="0.35"/><circle cx="325.4" cy="440.2" r="3.1" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="684.3" cy="724.0" r="6.3" fill="#f4cbad" opacity="0.9"/><circle cx="684.3" cy="724.0" r="5.6" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="685.0" cy="724.7" r="4.5" fill="#c48461" opacity="0.35"/><circle cx="683.3" cy="723.0" r="3.1" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="684.3" cy="332.2" r="2.5" fill="#f4cbad" opacity="0.9"/><circle cx="684.3" cy="332.2" r="2.2" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="684.6" cy="332.5" r="1.8" fill="#c48461" opacity="0.35"/><circle cx="683.9" cy="331.8" r="1.2" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="943.5" cy="339.5" r="3.3" fill="#f4cbad" opacity="0.9"/><circle cx="943.5" cy="339.5" r="3.0" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="943.9" cy="339.9" r="2.4" fill="#c48461" opacity="0.35"/><circle cx="943.0" cy="339.0" r="1.6" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="534.1" cy="572.4" r="6.9" fill="#f4cbad" opacity="0.9"/><circle cx="534.1" cy="572.4" r="6.1" fill="#d69672" stroke="#a26b4f" stroke-width="0.40" stroke-opacity="0.5"/><circle cx="534.8" cy="573.1" r="4.9" fill="#c48461" opacity="0.35"/><circle cx="533.0" cy="571.3" r="3.4" fill="#f4cbad" opacity="0.25"/></g>
+    <g><circle cx="852.2" cy="661.0" r="18.8" fill="#f4cbad" opacity="0.9"/><circle cx="852.2" cy="661.0" r="16.8" fill="#d69672" stroke="#a26b4f" stroke-width="0.50" stroke-opacity="0.5"/><circle cx="854.2" cy="663.0" r="13.4" fill="#c48461" opacity="0.35"/><circle cx="849.2" cy="658.0" r="9.2" fill="#f4cbad" opacity="0.25"/></g>
+  </g>
+
+  <!-- ==== 장식 (손으로) ==== -->
+  <!-- 트윈 피크스: 북쪽 지평선의 쌍둥이 봉우리 (실제 패스파인더 사진에 보이는 언덕) — 둥근 봉우리, 오른쪽 그늘, 층 줄, 기슭 자갈 -->
+  <g stroke="#a26b4f" stroke-width="2" stroke-linejoin="round">
+    <path d="M240 256 C286 220 318 132 352 126 C388 128 424 214 478 256 Z" fill="#e2a37f"/>
+    <path d="M352 126 C388 128 424 214 478 256 L400 256 C408 200 384 140 352 126 Z" fill="#c98764" stroke="none"/>
+    <path d="M436 256 C484 226 516 160 548 154 C584 158 614 226 660 256 Z" fill="#e8ad88"/>
+    <path d="M548 154 C584 158 614 226 660 256 L594 256 C600 206 576 164 548 154 Z" fill="#cf8d6a" stroke="none"/>
+    <path d="M300 206 Q352 192 410 204 M488 220 Q548 206 610 218" fill="none" stroke="#c98764" stroke-width="1.6"/>
+    <path d="M336 140 Q348 132 360 136 M534 166 Q546 158 558 162" fill="none" stroke="#f3c4a4" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g fill="#c98764" stroke="#a26b4f" stroke-width="1"><ellipse cx="262" cy="258" rx="7" ry="3"/><ellipse cx="456" cy="260" rx="6" ry="2.6"/><ellipse cx="646" cy="259" rx="7" ry="3"/></g>
+  <!-- 홍수가 쓸고 간 자갈 벌판: 남서쪽으로 흐른 물길 자국 -->
+  <g fill="none" stroke="#d99b75" stroke-width="10" stroke-linecap="round" opacity="0.35">
+    <path d="M760 280 Q620 420 480 470 Q300 540 160 720"/><path d="M820 420 Q700 560 560 640 Q420 720 300 850"/>
+  </g>
+  <!-- 마크가 판 자리: 착륙선 둘레로 퍼낸 흙 둔덕 -->
+  <ellipse cx="470" cy="560" rx="120" ry="44" fill="#c98764" opacity="0.45"/>
+  <!-- 퍼낸 흙 더미 (둥글게 쌓이고 위쪽이 밝다) -->
+  <g stroke="#a26b4f" stroke-width="1.4">
+    <path d="M338 574 Q352 540 384 544 Q402 560 392 578 Z" fill="#d99b75"/><path d="M350 556 Q362 548 376 550" fill="none" stroke="#f0c0a0" stroke-width="2" stroke-linecap="round"/>
+    <path d="M602 574 Q588 540 556 544 Q538 560 548 578 Z" fill="#d99b75"/><path d="M590 556 Q578 548 564 550" fill="none" stroke="#f0c0a0" stroke-width="2" stroke-linecap="round"/>
+    <path d="M380 606 Q394 588 414 604 Z" fill="#d99b75"/><path d="M548 608 Q566 590 584 606 Z" fill="#d99b75"/>
+  </g>
+  <!-- 땅에 꽂아 둔 삽 -->
+  <g stroke="#5b4636" stroke-width="1.4" stroke-linecap="round"><path d="M408 552 L418 520" /><path d="M404 552 L412 552 L410 562 L402 560 Z" fill="#8f8a84"/><path d="M414 520 L422 521" /></g>
+  <!-- 로버 바퀴 자국: 북동쪽 아레스 3 허브에서 왔다 -->
+  <g fill="none" stroke="#c98764" stroke-width="2.2" stroke-dasharray="3 5" stroke-linecap="round" opacity="0.75">
+    <path d="M940 120 Q780 300 640 420 Q520 520 340 640"/><path d="M952 130 Q792 310 652 430 Q532 530 352 650"/>
+  </g>
+  <!-- 발자국: 로버 → 착륙선 -->
+  <g fill="#b97a54" opacity="0.6"><ellipse cx="370" cy="626" rx="2.2" ry="1.3"/><ellipse cx="384" cy="616" rx="2.2" ry="1.3"/><ellipse cx="398" cy="608" rx="2.2" ry="1.3"/><ellipse cx="412" cy="600" rx="2.2" ry="1.3"/><ellipse cx="426" cy="594" rx="2.2" ry="1.3"/></g>
+</svg>

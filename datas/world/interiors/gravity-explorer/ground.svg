@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <style>
+    @keyframes dawnglow{0%,100%{opacity:0.55}50%{opacity:1}}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+    @keyframes drift{0%{transform:translateX(0px)}100%{transform:translateX(-60px)}}
+    .dawn{animation:dawnglow 9s ease-in-out infinite}
+    .bl{animation:blink 1.6s linear infinite}
+    .bl2{animation-delay:0.8s}
+  </style>
+  <!-- 우주왕복선 익스플로러 단면 (허블 수리 중): 왼쪽 기수 안쪽 위층 조종석(창 너머 지구)과 아래층 중간 갑판(사물함·침낭·조리대),
+       가운데 둥근 해치 에어록, 오른쪽 활짝 열린 화물칸 — 허블 망원경이 받침대에 누워 있고 로봇팔이 동료를 들어 올린다.
+       뒤로는 꼬리날개와 엔진, 아래로는 해가 떠오르는 푸른 지구 -->
+  <defs>
+    <radialGradient id="atm" cx="0.5" cy="0.5" r="0.5"><stop offset="0.93" stop-color="#9fd3ff" stop-opacity="0"/><stop offset="0.97" stop-color="#9fd3ff" stop-opacity="0.7"/><stop offset="1" stop-color="#9fd3ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="dawn" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffb36b" stop-opacity="0.95"/><stop offset="0.5" stop-color="#ffe08a" stop-opacity="0.5"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></linearGradient>
+    <clipPath id="earthclip"><circle cx="480" cy="1290" r="780"/></clipPath>
+    <pattern id="locker" width="34" height="26" patternUnits="userSpaceOnUse"><rect width="34" height="26" fill="#eceef0"/><rect x="2" y="2" width="30" height="22" rx="2" fill="#f6f7f8" stroke="#c9cfd6" stroke-width="1"/><rect x="14" y="10" width="6" height="2.4" rx="1" fill="#9aa1ab"/></pattern>
+    <pattern id="rad" width="30" height="12" patternUnits="userSpaceOnUse"><rect width="30" height="12" fill="#f4f6f8"/><path d="M0 6 H30" stroke="#d6dbe1" stroke-width="1.4"/></pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="640" fill="#1d2444"/>
+  <g><circle cx="598" cy="445" r="0.7" fill="#fff" opacity="0.81"/><circle cx="745" cy="149" r="0.7" fill="#fff" opacity="0.85"/><circle cx="109" cy="281" r="1" fill="#fff" opacity="0.56"/><circle cx="98" cy="150" r="1" fill="#fff" opacity="0.57"/><circle cx="175" cy="520" r="1.8" fill="#fff" opacity="0.44"/><circle cx="765" cy="83" r="1.8" fill="#fff" opacity="0.42"/><circle cx="2" cy="523" r="1" fill="#fff" opacity="0.78"/><circle cx="922" cy="100" r="1" fill="#fff" opacity="0.51"/><circle cx="923" cy="324" r="1" fill="#fff" opacity="0.45"/><circle cx="930" cy="118" r="1.8" fill="#fff" opacity="0.51"/><circle cx="347" cy="100" r="1" fill="#fff" opacity="0.50"/><circle cx="319" cy="490" r="0.7" fill="#fff" opacity="0.68"/><circle cx="679" cy="40" r="1.3" fill="#fff" opacity="0.80"/><circle cx="462" cy="189" r="1.8" fill="#fff" opacity="0.61"/><circle cx="169" cy="154" r="0.7" fill="#fff" opacity="0.87"/><circle cx="343" cy="243" r="1.8" fill="#fff" opacity="0.55"/><circle cx="555" cy="5" r="0.7" fill="#fff" opacity="0.74"/><circle cx="599" cy="573" r="0.7" fill="#fff" opacity="0.77"/><circle cx="892" cy="565" r="1.3" fill="#fff" opacity="0.63"/><circle cx="857" cy="151" r="1.8" fill="#fff" opacity="0.41"/><circle cx="718" cy="478" r="1.3" fill="#fff" opacity="0.37"/><circle cx="908" cy="55" r="1.3" fill="#fff" opacity="0.63"/><circle cx="348" cy="89" r="1.3" fill="#fff" opacity="0.86"/><circle cx="523" cy="187" r="1.3" fill="#fff" opacity="0.52"/><circle cx="767" cy="376" r="1.3" fill="#fff" opacity="0.90"/><circle cx="155" cy="29" r="1.8" fill="#fff" opacity="0.37"/><circle cx="711" cy="206" r="1.3" fill="#fff" opacity="0.60"/><circle cx="405" cy="33" r="0.7" fill="#fff" opacity="0.79"/><circle cx="321" cy="124" r="1" fill="#fff" opacity="0.70"/><circle cx="756" cy="64" r="1.8" fill="#fff" opacity="0.56"/><circle cx="56" cy="252" r="1" fill="#fff" opacity="0.60"/><circle cx="959" cy="511" r="1.8" fill="#fff" opacity="0.88"/><circle cx="661" cy="191" r="1.3" fill="#fff" opacity="0.51"/><circle cx="388" cy="88" r="1.8" fill="#fff" opacity="0.80"/><circle cx="510" cy="108" r="1.8" fill="#fff" opacity="0.83"/><circle cx="173" cy="295" r="1.3" fill="#fff" opacity="0.38"/><circle cx="763" cy="213" r="0.7" fill="#fff" opacity="0.77"/><circle cx="349" cy="423" r="1.3" fill="#fff" opacity="0.81"/><circle cx="254" cy="589" r="1.3" fill="#fff" opacity="0.88"/><circle cx="326" cy="107" r="0.7" fill="#fff" opacity="0.61"/><circle cx="743" cy="196" r="1.3" fill="#fff" opacity="0.60"/><circle cx="784" cy="388" r="1.3" fill="#fff" opacity="0.54"/><circle cx="618" cy="443" r="1.8" fill="#fff" opacity="0.54"/><circle cx="809" cy="522" r="1.8" fill="#fff" opacity="0.89"/><circle cx="918" cy="311" r="1" fill="#fff" opacity="0.46"/><circle cx="348" cy="512" r="1.3" fill="#fff" opacity="0.73"/><circle cx="691" cy="438" r="1" fill="#fff" opacity="0.69"/><circle cx="899" cy="310" r="1.8" fill="#fff" opacity="0.52"/><circle cx="531" cy="520" r="1.3" fill="#fff" opacity="0.75"/><circle cx="27" cy="96" r="1.8" fill="#fff" opacity="0.69"/><circle cx="174" cy="455" r="1" fill="#fff" opacity="0.70"/><circle cx="40" cy="283" r="1" fill="#fff" opacity="0.44"/><circle cx="856" cy="66" r="1" fill="#fff" opacity="0.62"/><circle cx="526" cy="249" r="1.3" fill="#fff" opacity="0.56"/><circle cx="587" cy="354" r="1" fill="#fff" opacity="0.74"/><circle cx="359" cy="210" r="1.3" fill="#fff" opacity="0.82"/><circle cx="832" cy="413" r="1.3" fill="#fff" opacity="0.88"/><circle cx="528" cy="181" r="1.3" fill="#fff" opacity="0.65"/><circle cx="326" cy="349" r="1.3" fill="#fff" opacity="0.80"/><circle cx="402" cy="488" r="1.3" fill="#fff" opacity="0.61"/><circle cx="151" cy="230" r="1.8" fill="#fff" opacity="0.88"/><circle cx="929" cy="365" r="1.3" fill="#fff" opacity="0.80"/><circle cx="635" cy="229" r="1.3" fill="#fff" opacity="0.66"/><circle cx="591" cy="84" r="1.8" fill="#fff" opacity="0.59"/><circle cx="938" cy="296" r="1.8" fill="#fff" opacity="0.88"/><circle cx="365" cy="577" r="1" fill="#fff" opacity="0.68"/><circle cx="249" cy="589" r="1.8" fill="#fff" opacity="0.49"/><circle cx="19" cy="567" r="1.3" fill="#fff" opacity="0.62"/><circle cx="275" cy="286" r="0.7" fill="#fff" opacity="0.71"/><circle cx="922" cy="147" r="0.7" fill="#fff" opacity="0.78"/><circle cx="794" cy="8" r="1.3" fill="#fff" opacity="0.48"/><circle cx="455" cy="22" r="1.8" fill="#fff" opacity="0.50"/><circle cx="149" cy="593" r="1.3" fill="#fff" opacity="0.62"/><circle cx="953" cy="311" r="0.7" fill="#fff" opacity="0.36"/><circle cx="121" cy="169" r="1.3" fill="#fff" opacity="0.69"/><circle cx="702" cy="16" r="1.3" fill="#fff" opacity="0.55"/><circle cx="715" cy="354" r="0.7" fill="#fff" opacity="0.35"/><circle cx="531" cy="411" r="0.7" fill="#fff" opacity="0.84"/><circle cx="524" cy="9" r="1.8" fill="#fff" opacity="0.68"/><circle cx="661" cy="572" r="1.8" fill="#fff" opacity="0.82"/><circle cx="808" cy="285" r="1" fill="#fff" opacity="0.84"/><circle cx="446" cy="455" r="1.3" fill="#fff" opacity="0.81"/><circle cx="667" cy="260" r="1.3" fill="#fff" opacity="0.71"/><circle cx="454" cy="187" r="1" fill="#fff" opacity="0.61"/><circle cx="527" cy="299" r="1.3" fill="#fff" opacity="0.65"/><circle cx="409" cy="325" r="0.7" fill="#fff" opacity="0.39"/><circle cx="221" cy="492" r="0.7" fill="#fff" opacity="0.71"/><circle cx="25" cy="434" r="0.7" fill="#fff" opacity="0.90"/><circle cx="673" cy="29" r="0.7" fill="#fff" opacity="0.47"/><circle cx="620" cy="571" r="1" fill="#fff" opacity="0.90"/></g>
+
+  <!-- 아래로 보이는 푸른 지구: 바다, 연둣빛 땅, 하얀 구름 띠, 가장자리 대기 빛, 왼쪽 가장자리를 따라 해가 뜨는 주황빛 -->
+  <circle cx="480" cy="1290" r="806" fill="url(#atm)"/>
+  <g clip-path="url(#earthclip)">
+    <circle cx="480" cy="1290" r="780" fill="#5fb0e0"/>
+    <ellipse cx="220" cy="570" rx="120" ry="34" fill="#c8eaa6"/>
+    <ellipse cx="520" cy="600" rx="150" ry="40" fill="#c8eaa6"/>
+    <ellipse cx="780" cy="560" rx="90" ry="26" fill="#c8eaa6"/>
+    <ellipse cx="420" cy="660" rx="90" ry="30" fill="#c8eaa6"/>
+    <path d="M20 540 q30.0 -16 60.0 -4 q30.0 -18 60.0 0 q30.0 10 60.0 2 q-72.0 16 -180.0 2 Z" fill="#ffffff" opacity="0.85"/>
+    <path d="M200 554 q40.0 -16 80.0 -4 q40.0 -18 80.0 0 q40.0 10 80.0 2 q-96.0 16 -240.0 2 Z" fill="#ffffff" opacity="0.85"/>
+    <path d="M480 538 q35.0 -16 70.0 -4 q35.0 -18 70.0 0 q35.0 10 70.0 2 q-84.0 16 -210.0 2 Z" fill="#ffffff" opacity="0.85"/>
+    <path d="M720 580 q30.0 -16 60.0 -4 q30.0 -18 60.0 0 q30.0 10 60.0 2 q-72.0 16 -180.0 2 Z" fill="#ffffff" opacity="0.85"/>
+    <path d="M270 620 q45.0 -16 90.0 -4 q45.0 -18 90.0 0 q45.0 10 90.0 2 q-108.0 16 -270.0 2 Z" fill="#ffffff" opacity="0.85"/>
+    <path d="M580 640 q35.0 -16 70.0 -4 q35.0 -18 70.0 0 q35.0 10 70.0 2 q-84.0 16 -210.0 2 Z" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g class="dawn" fill="none" stroke-linecap="round"><path d="M118 595 A784 784 0 0 1 330 520" stroke="#ffb36b" stroke-width="18" opacity="0.4"/><path d="M118 595 A784 784 0 0 1 330 520" stroke="#ffe08a" stroke-width="5" opacity="0.85"/></g>
+
+  <!-- 꼬리날개 · 궤도 조종 엔진 · 주 엔진 -->
+  <g stroke="#5b4636" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M840 300 L880 110 Q886 96 900 100 L930 108 L912 300 Z" fill="#f4f4f0"/>
+    <path d="M880 110 Q886 96 900 100 L930 108 L926 128 L884 120 Z" fill="#3e4348"/>
+    <rect x="850" y="312" width="80" height="34" rx="16" fill="#f4f4f0"/>
+    <path d="M930 352 L962 340 L962 392 L930 380 Z M930 392 L962 384 L962 432 L930 420 Z" fill="#6b7280"/>
+  </g>
+  <!-- 열린 화물칸 문 (하얀 방열판, 위로 젖혀짐) -->
+  <g stroke="#5b4636" stroke-width="3" stroke-linejoin="round">
+    <path d="M318 300 L300 196 L836 196 L852 300 Z" fill="url(#rad)" opacity="0.95"/>
+  </g>
+  <path d="M318 300 L300 196 M852 300 L836 196" stroke="#5b4636" stroke-width="3"/>
+  <!-- 동체 -->
+  <g stroke="#5b4636" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M150 250 Q60 252 34 330 Q46 412 150 424 L900 424 Q936 424 936 400 L936 330 Q936 300 900 300 L310 300 L310 250 Z" fill="#f4f4f0"/>
+    <!-- 검은 기수와 날개 앞전 아래 -->
+    <path d="M86 268 Q46 290 36 330 Q44 372 80 398 Q66 330 86 268 Z" fill="#3e4348"/>
+    <path d="M160 424 L900 424 L900 438 Q520 452 160 438 Z" fill="#3e4348"/>
+  </g>
+  <!-- 조종석 (위층) -->
+  <g stroke="#5b4636" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="100" y="262" width="196" height="76" rx="12" fill="#e2e6ea"/>
+    <path d="M108 270 L170 270 L160 300 L104 300 Z M176 270 L236 270 L232 300 L166 300 Z" fill="#5f9fd0"/>
+    <path d="M114 292 Q140 284 160 292 M180 292 Q206 284 228 292" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2" fill="none"/>
+    <rect x="244" y="270" width="44" height="58" rx="6" fill="#4a4f5a"/>
+    <path d="M150 336 L150 316 Q150 306 160 306 L178 306 Q186 306 186 316 L186 336 Z M200 336 L200 316 Q200 306 210 306 L228 306 Q236 306 236 316 L236 336 Z" fill="#8a7a6e"/>
+  </g>
+  <g class="bl"><circle cx="254" cy="282" r="3" fill="#7fe0a0"/><circle cx="270" cy="296" r="3" fill="#ffe08a"/></g>
+  <g class="bl bl2"><circle cx="278" cy="282" r="3" fill="#ff8a6a"/><circle cx="256" cy="312" r="3" fill="#9fe6ff"/></g>
+  <!-- 중간 갑판 (아래층): 사물함 벽, 걸어 둔 침낭, 조리대 -->
+  <g stroke="#5b4636" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="100" y="344" width="196" height="72" rx="12" fill="url(#locker)"/>
+    <rect x="112" y="352" width="26" height="56" rx="10" fill="#e07a5a"/>
+    <rect x="144" y="352" width="26" height="56" rx="10" fill="#5b8fd0"/>
+    <rect x="236" y="372" width="52" height="36" rx="6" fill="#dfe3e8"/>
+  </g>
+  <path d="M118 362 L132 362 M150 362 L164 362" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
+  <!-- 에어록 해치 -->
+  <g stroke="#5b4636" stroke-width="3" stroke-linejoin="round">
+    <rect x="296" y="300" width="24" height="122" fill="#dfe3e8"/>
+    <circle cx="308" cy="362" r="22" fill="#c9cfd6"/><circle cx="308" cy="362" r="12" fill="#9aa1ab"/>
+  </g>
+  <!-- 화물칸 안: 받침대와 누운 허블 망원경 -->
+  <g stroke="#5b4636" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="326" y="304" width="520" height="116" rx="6" fill="#d6dbe1"/>
+    <path d="M380 420 L400 340 M520 420 L500 340 M640 420 L660 340 M780 420 L760 340" stroke="#9aa1ab" stroke-width="5"/>
+    <!-- 허블: 은박 경통, 금빛 띠, 열린 뚜껑 -->
+    <rect x="420" y="250" width="320" height="92" rx="40" fill="#e9edf1"/>
+    <rect x="420" y="250" width="110" height="92" rx="40" fill="#d6dbe1"/>
+    <rect x="512" y="250" width="18" height="92" fill="#e8c46a"/>
+    <path d="M740 262 L790 232 L796 244 L752 272 Z" fill="#c9cfd6"/>
+    <ellipse cx="738" cy="296" rx="12" ry="40" fill="#3e4348"/>
+    <!-- 위로 펼친 태양전지판 -->
+    <path d="M560 250 L560 150 M680 250 L680 150" stroke="#8f99a3" stroke-width="4"/>
+    <rect x="520" y="70" width="80" height="80" rx="4" fill="#4b4f9a"/>
+    <rect x="640" y="70" width="80" height="80" rx="4" fill="#4b4f9a"/>
+    <path d="M540 70 V150 M560 70 V150 M580 70 V150 M520 110 H600 M660 70 V150 M680 70 V150 M700 70 V150 M640 110 H720" stroke="#8f93d8" stroke-width="1.6"/>
+  </g>
+  <path d="M440 266 Q560 258 720 266" stroke="#ffffff" stroke-width="4" opacity="0.7" fill="none" stroke-linecap="round"/>
+  <!-- 로봇팔: 화물칸 앞쪽에서 위로 꺾여 올라 발판을 받친다 -->
+  <g stroke="#5b4636" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M336 300 L360 200 L420 150" stroke-width="12"/>
+    <path d="M336 300 L360 200 L420 150" stroke="#f6f7f8" stroke-width="6"/>
+    <circle cx="360" cy="200" r="7" fill="#9aa1ab"/>
+    <rect x="404" y="140" width="44" height="12" rx="4" fill="#9aa1ab"/>
+  </g>
+  <circle cx="912" cy="300" r="5" fill="#4ade80" class="bl"/>
+</svg>

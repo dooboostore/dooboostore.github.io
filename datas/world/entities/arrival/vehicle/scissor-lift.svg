@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 44"><style>
+    @keyframes arvsl_up{0%,12%{transform:translate(0px,0px)}42%,62%{transform:translate(0px,-14px)}92%,100%{transform:translate(0px,0px)}}
+    .arvsl-up{transform-box:view-box;transform-origin:0 0;animation:arvsl_up 22s ease-in-out infinite}
+    @keyframes arvsl_x{0%,12%{transform:translate(10px,40px) scale(1,1) translate(-10px,-40px)}42%,62%{transform:translate(10px,40px) scale(1,2.6) translate(-10px,-40px)}92%,100%{transform:translate(10px,40px) scale(1,1) translate(-10px,-40px)}}
+    .arvsl-x{transform-box:view-box;transform-origin:0 0;animation:arvsl_x 22s ease-in-out infinite}
+    @keyframes arvsl_beacon{0%,70%,100%{opacity:0.25}80%{opacity:1}}
+    .arvsl-beacon{animation:arvsl_beacon 1.4s linear infinite}
+  </style>
+  <!-- 가위 리프트: 셸 아래 입구까지 사람을 실어 올리는 노란 작업대. X자 받침이 쭉 늘어나며 천천히 올라갔다가
+       한참 머문 뒤 내려온다. 난간 안에는 방호복 둘이 조심스레 서 있다 -->
+  <ellipse cx="10" cy="43.2" rx="9" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <!-- 늘어나는 X 받침 (바닥 기준으로 세로로 늘인다) -->
+  <g class="arvsl-x">
+    <g stroke="#c99a2e" stroke-width="0.9" stroke-linecap="round" fill="none"><path d="M3.6 40 L16.4 34.6 M16.4 40 L3.6 34.6"/></g>
+    <g fill="#5b4636"><circle cx="10" cy="37.3" r="0.45"/></g>
+  </g>
+  <!-- 바닥 차체 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="1.6" y="39.6" width="16.8" height="2.6" rx="0.6" fill="#f2c94c"/>
+  </g>
+  <path d="M3 40.6 h14" stroke="#c99a2e" stroke-width="0.35"/>
+  <g stroke="#5b4636" stroke-width="0.35"><circle cx="4.4" cy="42.6" r="0.9" fill="#3a3a3e"/><circle cx="15.6" cy="42.6" r="0.9" fill="#3a3a3e"/></g>
+  <!-- 올라가는 작업대 + 난간 + 방호복 두 사람 -->
+  <g class="arvsl-up">
+    <!-- 사람 둘 (작게, 주황 방호복) -->
+    <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round">
+      <path d="M4.6 33.6 L4.6 29.8 Q4.6 28.6 6 28.6 Q7.4 28.6 7.4 29.8 L7.4 33.6 Z" fill="#f0893c"/>
+      <circle cx="6" cy="27.4" r="1.6" fill="#f0893c"/><circle cx="6" cy="27.5" r="1" fill="#f2d4bb"/>
+      <path d="M12.6 33.6 L12.6 29.8 Q12.6 28.6 14 28.6 Q15.4 28.6 15.4 29.8 L15.4 33.6 Z" fill="#ec8236"/>
+      <circle cx="14" cy="27.4" r="1.6" fill="#ec8236"/><circle cx="14" cy="27.5" r="1" fill="#b5835e"/>
+    </g>
+    <g fill="#2a2421"><circle cx="5.65" cy="27.4" r="0.15"/><circle cx="6.35" cy="27.4" r="0.15"/><circle cx="13.65" cy="27.4" r="0.15"/><circle cx="14.35" cy="27.4" r="0.15"/></g>
+    <!-- 난간 -->
+    <g stroke="#c99a2e" stroke-width="0.5" stroke-linecap="round" fill="none"><path d="M2 33.8 L2 30 L18 30 L18 33.8 M2 32 L18 32 M10 30 L10 33.8"/></g>
+    <rect x="1.2" y="33.6" width="17.6" height="1.4" rx="0.4" fill="#f2c94c" stroke="#5b4636" stroke-width="0.45"/>
+    <circle class="arvsl-beacon" cx="17.6" cy="29.6" r="0.45" fill="#f08a3c"/>
+  </g>
+</svg>

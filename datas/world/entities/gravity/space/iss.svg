@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17 -13 34 26" data-foot="0.5 0.5"><style>
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0.15}}
+    @keyframes glint{0%,75%,100%{opacity:0}85%{opacity:0.85}}
+    .l{animation:blink 1.5s linear infinite}
+    .g{animation:glint 7s ease-in-out infinite}
+  </style>
+  <!-- 국제우주정거장 ISS (위에서 본 모습): 가로로 길게 뻗은 은빛 트러스, 양 끝마다 위아래로 펼친 금빛 태양전지판 네 쌍,
+       가운데 하얀 원통 모듈들이 세로로 이어지고 하얀 방열판이 옆으로. 앞쪽 도킹부에 소유즈가 붙어 있다 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 태양전지판 (양 끝 위아래) -->
+    <g fill="#e0a84a">
+      <rect x="-16" y="-12" width="2.6" height="10" rx="0.3"/><rect x="-12.6" y="-12" width="2.6" height="10" rx="0.3"/>
+      <rect x="-16" y="2" width="2.6" height="10" rx="0.3"/><rect x="-12.6" y="2" width="2.6" height="10" rx="0.3"/>
+      <rect x="10" y="-12" width="2.6" height="10" rx="0.3"/><rect x="13.4" y="-12" width="2.6" height="10" rx="0.3"/>
+      <rect x="10" y="2" width="2.6" height="10" rx="0.3"/><rect x="13.4" y="2" width="2.6" height="10" rx="0.3"/>
+    </g>
+    <path d="M-16 -9.5 L-10 -9.5 M-16 -7 L-10 -7 M-16 -4.5 L-10 -4.5 M-16 4.5 L-10 4.5 M-16 7 L-10 7 M-16 9.5 L-10 9.5 M10 -9.5 L16 -9.5 M10 -7 L16 -7 M10 -4.5 L16 -4.5 M10 4.5 L16 4.5 M10 7 L16 7 M10 9.5 L16 9.5" stroke="#f6d48a" stroke-width="0.25"/>
+    <!-- 트러스 -->
+    <rect x="-15" y="-1.1" width="30" height="2.2" rx="0.5" fill="#c9cfd6"/>
+    <path d="M-13 -1.1 L-11 1.1 L-9 -1.1 L-7 1.1 L-5 -1.1 M5 -1.1 L7 1.1 L9 -1.1 L11 1.1 L13 -1.1" stroke-width="0.25" opacity="0.6" fill="none"/>
+    <!-- 방열판 -->
+    <rect x="-7" y="2.4" width="3.2" height="5" rx="0.3" fill="#f6f7f8"/><rect x="3.8" y="2.4" width="3.2" height="5" rx="0.3" fill="#f6f7f8"/>
+    <!-- 모듈: 세로로 이어진 하얀 원통 -->
+    <rect x="-1.6" y="-9" width="3.2" height="18" rx="1.4" fill="#f4f4f0"/>
+    <rect x="-4.6" y="-5.4" width="3" height="2.6" rx="1" fill="#f4f4f0"/><rect x="1.6" y="-5.4" width="3" height="2.6" rx="1" fill="#f4f4f0"/>
+    <path d="M-1.6 -5 L1.6 -5 M-1.6 -2 L1.6 -2 M-1.6 3 L1.6 3 M-1.6 6 L1.6 6" stroke-width="0.25" opacity="0.5"/>
+    <!-- 도킹된 소유즈 (앞쪽 끝) -->
+    <rect x="-1" y="-11.4" width="2" height="2.6" rx="0.8" fill="#b9c3a8"/>
+    <path d="M-1 -10.2 L-3 -10.2 M1 -10.2 L3 -10.2" stroke="#4b4f9a" stroke-width="0.8"/>
+  </g>
+  <circle cx="0" cy="9.4" r="0.5" fill="#ff5a4a" class="l"/>
+  <path d="M-15.6 -11 L-10.4 -3 M10.4 3 L15.6 11" stroke="#fff" stroke-width="0.6" stroke-linecap="round" class="g"/>
+</svg>

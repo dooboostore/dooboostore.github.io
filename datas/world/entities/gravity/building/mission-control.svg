@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 30"><style>
+    @keyframes scr{0%,100%{opacity:0.55}50%{opacity:1}}
+    @keyframes dot{0%{transform:translateX(0px)}100%{transform:translateX(9px)}}
+    .s{animation:scr 2.6s ease-in-out infinite}
+    .s2{animation-delay:1.3s}
+    .d{animation:dot 6s linear infinite}
+  </style>
+  <!-- 비행 관제센터: 낮고 넓은 3층 건물. 위층 큰 유리창 너머로 관제실 — 앞 벽의 커다란 세계지도 화면 위로 궤도를 그리며 움직이는 점,
+       줄지은 콘솔 화면들이 은은히 깜빡인다. 옥상의 작은 안테나, 현관 차양과 화분 -->
+  <ellipse cx="22" cy="29.3" rx="21" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 옥상 안테나 -->
+    <path d="M34 6 L34 2.4 M32.6 3.4 L35.4 3.4" stroke-width="0.4"/>
+    <path d="M31.4 6 Q33 4 35.6 5.2 L34.6 6 Z" fill="#eef3f6"/>
+    <!-- 건물 몸체 -->
+    <rect x="2" y="6" width="40" height="23.2" rx="1.2" fill="#e9e3d6"/>
+    <rect x="1.4" y="5.2" width="41.2" height="1.6" rx="0.6" fill="#cfc6b4"/>
+    <!-- 위층: 관제실 유리창 -->
+    <rect x="5" y="8.4" width="34" height="8.4" rx="0.8" fill="#2f3f5c"/>
+    <!-- 앞 벽 큰 지도 화면 -->
+    <rect x="13" y="9.2" width="18" height="4.4" rx="0.4" fill="#3f6a8a"/>
+    <path d="M14.4 11.6 Q17 10 19 11.4 Q21 12.6 23 11 Q25.6 9.8 29.6 11.6" stroke="#7fe0a0" stroke-width="0.35" fill="none"/>
+    <path d="M15 10.4 Q16 10 17 10.6 M24 12.6 Q25.4 12.2 26.4 12.8" stroke="#a9d8a0" stroke-width="0.6" fill="none"/>
+    <!-- 콘솔 줄 -->
+    <rect x="6.4" y="14.2" width="31.2" height="1.8" rx="0.4" fill="#5a6273"/>
+    <!-- 아래층 창문 줄 -->
+    <g fill="#bfe0f0"><rect x="5" y="19" width="5" height="3.4" rx="0.4"/><rect x="11.6" y="19" width="5" height="3.4" rx="0.4"/><rect x="27.4" y="19" width="5" height="3.4" rx="0.4"/><rect x="34" y="19" width="5" height="3.4" rx="0.4"/></g>
+    <!-- 현관 · 차양 -->
+    <rect x="18.6" y="20.2" width="6.8" height="9" rx="0.4" fill="#7fb0c8"/>
+    <path d="M17.4 20.2 L26.6 20.2 L25.8 18.6 L18.2 18.6 Z" fill="#5b8fd0"/>
+    <path d="M22 20.4 L22 29.2" stroke-width="0.35"/>
+    <!-- 화분 -->
+    <path d="M15.6 29.2 L15.4 27.2 L17.4 27.2 L17.2 29.2 Z M26.8 29.2 L26.6 27.2 L28.6 27.2 L28.4 29.2 Z" fill="#c8794a"/>
+    <circle cx="16.4" cy="26.4" r="1.3" fill="#7cbf5a"/><circle cx="27.6" cy="26.4" r="1.3" fill="#7cbf5a"/>
+  </g>
+  <!-- 콘솔 화면 불빛 -->
+  <g class="s" fill="#9fe6ff"><rect x="7.2" y="14.6" width="2.4" height="1" rx="0.2"/><rect x="13.2" y="14.6" width="2.4" height="1" rx="0.2"/><rect x="19.2" y="14.6" width="2.4" height="1" rx="0.2"/><rect x="25.2" y="14.6" width="2.4" height="1" rx="0.2"/><rect x="31.2" y="14.6" width="2.4" height="1" rx="0.2"/></g>
+  <g class="s s2" fill="#ffe08a"><rect x="10.2" y="14.6" width="2.4" height="1" rx="0.2"/><rect x="16.2" y="14.6" width="2.4" height="1" rx="0.2"/><rect x="22.2" y="14.6" width="2.4" height="1" rx="0.2"/><rect x="28.2" y="14.6" width="2.4" height="1" rx="0.2"/><rect x="34.2" y="14.6" width="2.4" height="1" rx="0.2"/></g>
+  <!-- 지도 위 궤도 점 -->
+  <circle class="d" cx="15" cy="11.2" r="0.45" fill="#fff6a0"/>
+  <!-- 창 반사 -->
+  <path d="M6 9.4 L9 9.4 M6.4 17.6 L5 18.4" stroke="#fff" stroke-opacity="0.35" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M5.6 19.4 L7.6 19.4 M12.2 19.4 L14.2 19.4 M28 19.4 L30 19.4 M34.6 19.4 L36.6 19.4" stroke="#fff" stroke-opacity="0.6" stroke-width="0.35" stroke-linecap="round"/>
+</svg>

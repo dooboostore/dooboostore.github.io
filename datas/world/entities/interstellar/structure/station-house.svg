@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 26">
+  <!-- 쿠퍼 스테이션의 집: 지붕 색 roof · 벽 색 wall 이 집마다 다른 아담한 단층집. 하얀 창틀, 작은 현관 지붕과 화분, 우체통 -->
+  <ellipse cx="15" cy="25.3" rx="14" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="21" y="4.6" width="2.6" height="5.4" fill="#c9c6bc"/>
+    <rect x="4" y="11.6" width="22" height="13.2" fill="var(--wall, #f4e6cc)"/>
+    <path d="M1.6 12.6 L15 3 L28.4 12.6 Z" fill="var(--roof, #d9573f)"/>
+    <rect x="12.4" y="16" width="5.2" height="8.8" rx="0.6" fill="#8a5a3a"/>
+    <path d="M11.2 16.2 L15 13.4 L18.8 16.2 Z" fill="var(--roof, #d9573f)"/>
+    <rect x="6" y="15" width="4.6" height="4" rx="0.4" fill="#ffe7a8"/>
+    <rect x="19.4" y="15" width="4.6" height="4" rx="0.4" fill="#ffe7a8"/>
+  </g>
+  <path d="M6 17 h4.6 M8.3 15 v4 M19.4 17 h4.6 M21.7 15 v4" stroke="#f6f6f4" stroke-width="0.4"/>
+  <circle cx="16.8" cy="20.6" r="0.35" fill="#d8b25a"/>
+  <path d="M2 12 L15 2.8 L28 12" stroke="#ffffff" stroke-width="0.4" opacity="0.4" fill="none"/>
+  <g stroke="#5b4636" stroke-width="0.35"><rect x="5.6" y="21.6" width="2.4" height="1.8" fill="#c9774f"/><rect x="22" y="21.6" width="2.4" height="1.8" fill="#c9774f"/></g>
+  <circle cx="6.8" cy="21" r="1" fill="#7cc46a"/><circle cx="23.2" cy="21" r="1" fill="#e8a0c0"/>
+</svg>

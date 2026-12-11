@@ -1,0 +1,98 @@
+{
+ "local": {
+  "size": [
+   960,
+   600
+  ],
+  "ground": "ground.svg"
+ },
+ "placements": [
+  {
+   "use": "pacific-rim/structure/drift-rig.svg",
+   "at": [
+    330,
+    420
+   ],
+   "scale": 3
+  },
+  {
+   "use": "pacific-rim/structure/drift-rig.svg",
+   "at": [
+    630,
+    420
+   ],
+   "scale": 3
+  },
+  {
+   "use": "pacific-rim/structure/drift-rig.svg",
+   "at": [
+    480,
+    510
+   ],
+   "scale": 3.2
+  },
+  {
+   "use": "pacific-rim/people/wei-triplet.svg",
+   "at": [
+    330,
+    424
+   ],
+   "scale": 2.8,
+   "vars": {
+    "--band": "#f2c43a"
+   }
+  },
+  {
+   "use": "pacific-rim/people/wei-triplet.svg",
+   "at": [
+    630,
+    424
+   ],
+   "scale": 2.8,
+   "vars": {
+    "--band": "#ffffff"
+   },
+   "flip": true
+  },
+  {
+   "use": "pacific-rim/people/wei-triplet.svg",
+   "at": [
+    480,
+    514
+   ],
+   "scale": 3,
+   "vars": {
+    "--band": "#e8443c"
+   }
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "ko": "세쌍둥이의 드리프트",
+    "en": "The triplets' Drift",
+    "zh": "三胞胎同步"
+   },
+   "at": [
+    480,
+    588
+   ],
+   "size": 16,
+   "info": {
+    "emoji": "🌀",
+    "kind": "지명",
+    "title": {
+     "ko": "세쌍둥이의 드리프트",
+     "en": "The triplets' Drift",
+     "zh": "三胞胎同步"
+    },
+    "desc": {
+     "ko": "팔이 셋인 크림슨 타이푼은 조종사도 셋이에요. 똑같이 생긴 웨이 세쌍둥이가 팔 하나씩 맡아 '썬더클라우드' 톱날을 돌려요. 셋을 구분하는 건 팔에 감은 띠 색뿐!",
+     "en": "Three arms means three pilots: the identical Wei triplets each take one arm and spin the 'Thundercloud' saw-blades. The only way to tell them apart is the colour of their armbands!",
+     "zh": "有三条手臂的暴风赤红，驾驶员也是三个人。长得一模一样的魏氏三胞胎各负责一条手臂，转动“雷云”锯刃。分辨他们只能看臂章颜色！"
+    }
+   },
+   "color": "#fff2c8"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 30">
+  <!-- 아이슬란드 시골 루터교 교회: 하얀 판자벽, 빨간 함석 지붕, 앞쪽 네모 종탑 위 뾰족 첨탑과 십자가, 끝이 둥근 아치 창, 낮은 돌담 -->
+  <ellipse cx="12" cy="29.2" rx="11" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 본당 (뒤로 길게) -->
+    <path d="M9 28.6 L9 16 L21.6 16 L21.6 28.6 Z" fill="#f6f4ee"/>
+    <path d="M8 16.6 L11.6 11.4 L22.4 11.4 L23 16.6 Z" fill="var(--roof, #c2453a)"/>
+    <!-- 종탑 -->
+    <rect x="4" y="12.6" width="7.4" height="16" rx="0.5" fill="#f6f4ee"/>
+    <path d="M3.4 13 L7.7 4.4 L12 13 Z" fill="var(--roof, #c2453a)"/>
+    <path d="M7.7 4.4 L7.7 1 M6.5 2.2 L8.9 2.2" fill="none" stroke-width="0.55"/>
+    <!-- 종창 · 시계 -->
+    <path d="M6.6 17.4 L6.6 15.6 Q7.7 14.6 8.8 15.6 L8.8 17.4 Z" fill="#6f7d88"/>
+    <!-- 문 -->
+    <path d="M6.2 28.6 L6.2 23.6 Q7.7 22 9.2 23.6 L9.2 28.6 Z" fill="#8a5a3f"/>
+    <!-- 아치 창 (본당) -->
+    <g fill="#bcd3df"><path d="M12.6 24.6 L12.6 19.8 Q13.6 18.6 14.6 19.8 L14.6 24.6 Z"/><path d="M16.4 24.6 L16.4 19.8 Q17.4 18.6 18.4 19.8 L18.4 24.6 Z"/></g>
+  </g>
+  <path d="M7.7 5.6 L4.6 12" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.5" stroke-linecap="round"/>
+  <path d="M10.6 14.2 L10.6 27.6" stroke="#000" stroke-opacity="0.08" stroke-width="0.8"/>
+  <path d="M9.4 19 L21.2 19 M9.4 22 L21.2 22 M9.4 25.4 L21.2 25.4" stroke="#dcd8ce" stroke-width="0.3"/>
+  <!-- 돌담 -->
+  <g stroke="#5b4636" stroke-width="0.3"><ellipse cx="2" cy="28.4" rx="1.4" ry="0.7" fill="#a7a29d"/><ellipse cx="22.6" cy="28.4" rx="1.3" ry="0.7" fill="#a7a29d"/></g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><path d="M12.9 24.3 L12.9 20 Q13.6 19.2 14.3 20 L14.3 24.3 Z"/><path d="M16.7 24.3 L16.7 20 Q17.4 19.2 18.1 20 L18.1 24.3 Z"/></g>
+</svg>

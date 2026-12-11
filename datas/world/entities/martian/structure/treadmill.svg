@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+  <style>
+    @keyframes belt { to { stroke-dashoffset: -3; } }
+    .belt { animation: belt 0.6s linear infinite; }
+  </style>
+  <!-- 러닝머신: 우주에서 뼈와 근육이 약해지지 않게 매일 달리는 기계, 손잡이와 작은 화면, 굴러가는 벨트 -->
+  <ellipse cx="11" cy="13.4" rx="10" ry="0.6" fill="#5b3a2e" opacity="0.15"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M17 11 L18.6 3 L20.4 3 L19.4 11" fill="#a89f90"/>
+    <rect x="16.8" y="1.6" width="4.6" height="2.4" rx="0.4" fill="#3d4250"/>
+    <rect x="1.4" y="9.4" width="18.4" height="3" rx="1.4" fill="#5a5f6a"/>
+  </g>
+  <path class="belt" d="M3 10.2 L18.4 10.2" stroke="#8f99a3" stroke-width="0.5" stroke-dasharray="1.5 1.5"/>
+  <rect x="17.4" y="2.2" width="3.4" height="1.2" rx="0.2" fill="#7be08a" opacity="0.8"/>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 20"><style>
+    @keyframes bob{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,-0.4px)}}
+    @keyframes tool{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes blink{0%,100%{opacity:0.2}50%{opacity:1}}
+    .b{animation:bob 3s ease-in-out infinite}
+    .w{transform-box:fill-box;transform-origin:0% 100%;animation:tool 2.4s ease-in-out infinite}
+    .l{animation:blink 1.6s ease-in-out infinite}
+  </style>
+  <!-- 샤리프 (우주유영 차림): 허블 망원경을 고치는 동료 우주비행사. 하얀 우주복에 파란 팔띠, 헬멧 위 작은 카메라(빨간 불이 깜빡),
+       오른손에 노란 전동 드라이버를 들고 흥얼흥얼. 헬멧 너머 까만 곱슬머리, 짙은 눈썹, 단정한 콧수염, 갈색 피부의 환한 웃음 -->
+  <defs>
+    <radialGradient id="visor" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffffff" stop-opacity="0.4"/><stop offset="0.7" stop-color="#cfeaf4" stop-opacity="0.08"/><stop offset="1" stop-color="#7fb0c8" stop-opacity="0.3"/></radialGradient>
+  </defs>
+  <ellipse cx="7" cy="19.5" rx="4.2" ry="0.6" fill="#3b5a2e" opacity="0.15"/>
+  <g class="b">
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="2.3" y="9.4" width="9.4" height="6.6" rx="1.6" fill="#dfe3e8"/>
+    <rect x="4" y="15.4" width="2.6" height="3.4" rx="1" fill="#f6f5f0"/><rect x="7.4" y="15.4" width="2.6" height="3.4" rx="1" fill="#f6f5f0"/>
+    <path d="M3.7 18.3 Q5.3 19.7 6.8 18.5 L6.8 19.3 L3.7 19.3 Z" fill="#c9ced6"/><path d="M7.2 18.5 Q8.7 19.7 10.3 18.3 L10.3 19.3 L7.2 19.3 Z" fill="#c9ced6"/>
+    <path d="M3 16 C2.4 12.4 4 10.4 7 10.4 C10 10.4 11.6 12.4 11 16 C9.4 16.8 4.6 16.8 3 16 Z" fill="#f6f5f0"/>
+    <!-- 왼팔: 허리 공구 주머니 쪽으로 -->
+    <path d="M3.2 11.4 C1.8 12.2 1.4 13.8 1.8 15" fill="none" stroke-width="2.6"/><path d="M3.2 11.4 C1.8 12.2 1.4 13.8 1.8 15" fill="none" stroke="#f6f5f0" stroke-width="1.7"/>
+    <path d="M2.2 12.1 L2.9 12.9" stroke="#3f7fc0" stroke-width="0.6"/>
+    <circle cx="1.9" cy="15.4" r="0.95" fill="#9aa1ab"/>
+    <!-- 허리 공구 주머니 -->
+    <rect x="2.6" y="15.3" width="2.2" height="1.8" rx="0.5" fill="#8f99a3"/>
+    <!-- 가슴 조작 상자 · 허리 띠 -->
+    <rect x="4.9" y="12" width="4.2" height="2.3" rx="0.5" fill="#eceef0"/>
+    <rect x="3.3" y="15" width="7.4" height="0.7" rx="0.3" fill="#d4d8de" stroke-width="0.3"/>
+    <ellipse cx="7" cy="10.3" rx="3.8" ry="0.9" fill="#c9ccd2"/>
+    <!-- 헬멧 · 헬멧 카메라 -->
+    <circle cx="7" cy="5.9" r="5.4" fill="#f6f5f0"/>
+    <rect x="9.6" y="0.4" width="2.2" height="1.4" rx="0.4" fill="#6b7280"/>
+    <circle cx="7" cy="6.2" r="4.1" fill="#c98e62"/>
+    <!-- 까만 곱슬머리 -->
+    <path d="M2.95 6.8 C2.6 4 4.4 2.2 7 2.2 C9.6 2.2 11.4 4 11.05 6.8 C10.6 5.6 10 5 9.2 4.8 Q8.6 5.4 7.8 4.9 Q7.2 5.5 6.4 4.9 Q5.6 5.5 4.9 4.9 C4 5.2 3.3 5.8 2.95 6.8 Z" fill="#2b2220"/>
+  </g>
+  <circle cx="11.2" cy="1.1" r="0.3" fill="#ff5a4a" class="l"/>
+  <!-- 오른팔 + 노란 전동 드라이버 (위아래로 살짝 돌리며 일하는 중) -->
+  <g class="w">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M10.8 11.4 C12.2 11.6 12.8 12.4 12.8 13.4" fill="none" stroke-width="2.6"/><path d="M10.8 11.4 C12.2 11.6 12.8 12.4 12.8 13.4" fill="none" stroke="#f6f5f0" stroke-width="1.7"/>
+      <path d="M11.2 11.5 L11.6 12.4" stroke="#3f7fc0" stroke-width="0.6"/>
+      <rect x="12.2" y="12.6" width="1.6" height="2.4" rx="0.4" fill="#f2c14e"/>
+      <rect x="12.5" y="11" width="1" height="1.8" rx="0.3" fill="#f2c14e"/>
+      <path d="M13 11 L13 9.9" stroke="#8f99a3" stroke-width="0.4"/>
+      <circle cx="12.6" cy="13.6" r="0.95" fill="#9aa1ab"/>
+    </g>
+  </g>
+  <!-- 조작 상자 단추 -->
+  <g fill="#f2c14e"><circle cx="5.8" cy="12.9" r="0.33"/></g><g fill="#7fe0a0"><circle cx="7" cy="12.9" r="0.33"/></g><g fill="#e0703a"><circle cx="8.2" cy="12.9" r="0.33"/></g>
+  <rect x="5.6" y="13.5" width="2.8" height="0.4" rx="0.2" fill="#9aa1ab"/>
+  <!-- 얼굴: 짙은 눈썹, 환한 웃음, 단정한 콧수염 -->
+  <g fill="#2b2220"><ellipse cx="5.6" cy="7.1" rx="0.43" ry="0.55"/><ellipse cx="8.4" cy="7.1" rx="0.43" ry="0.55"/></g><g fill="#fff"><circle cx="5.75" cy="6.9" r="0.16"/><circle cx="8.55" cy="6.9" r="0.16"/></g>
+  <path d="M4.7 6.1 Q5.4 5.75 6.2 6 M7.8 6 Q8.6 5.75 9.3 6.1" stroke="#2b2220" stroke-width="0.42" fill="none" stroke-linecap="round"/>
+  <g fill="#e07a6a" opacity="0.35"><ellipse cx="4.6" cy="8.2" rx="0.7" ry="0.38"/><ellipse cx="9.4" cy="8.2" rx="0.7" ry="0.38"/></g>
+  <path d="M5.9 8.5 Q6.5 8.2 7 8.5 Q7.5 8.2 8.1 8.5 Q7.6 8.9 7 8.7 Q6.4 8.9 5.9 8.5 Z" fill="#2b2220"/>
+  <path d="M6.2 9.2 Q7 9.9 7.8 9.2" stroke="#8a3f36" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+  <!-- 헬멧 유리 · 햇빛 가리개 · 헬멧등 -->
+  <circle cx="7" cy="6.2" r="4.1" fill="url(#visor)" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M3.2 2.6 A5.4 5.4 0 0 1 10.8 2.6 Q7 1.5 3.2 2.6 Z" fill="#e8c46a" stroke="#5b4636" stroke-width="0.35"/>
+  <rect x="0.9" y="5.4" width="1.3" height="1.6" rx="0.4" fill="#dfe3e8" stroke="#5b4636" stroke-width="0.3"/>
+  <circle cx="1.55" cy="6.2" r="0.35" fill="#fff6c4"/>
+  <path d="M4 11.9 Q7 11 10 11.9" stroke="#fff" stroke-opacity="0.4" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

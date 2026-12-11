@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <style>
+    @keyframes thumb { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-10deg); } }
+    .thumb { transform-box: view-box; transform-origin: 8.6px 11.2px; animation: thumb 1.6s ease-in-out infinite; }
+  </style>
+  <!-- 릭 마르티네스 (조종사): 짧은 검은 머리, 콧수염, 햇볕에 그을린 피부, 하늘색 조종사 셔츠(소매 걷음·날개 배지), 머리에 헤드셋 — 엄지 척 하며 활짝 웃는다 -->
+  <ellipse cx="6" cy="17.5" rx="3.4" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 17.3 L4.1 14.6 L5.7 14.6 L5.6 17.3 Z M6.4 17.3 L6.3 14.6 L7.9 14.6 L8 17.3 Z" fill="#4a4f5c"/>
+    <rect x="3.4" y="16.6" width="2.4" height="1" rx="0.5" fill="#3d3530"/><rect x="6.2" y="16.6" width="2.4" height="1" rx="0.5" fill="#3d3530"/>
+    <path d="M3.2 14.8 C2.9 12 3.8 10.4 6 10.4 C8.2 10.4 9.1 12 8.8 14.8 Q6 15.5 3.2 14.8 Z" fill="#8ec2e6"/>
+    <path d="M5 10.5 L6 11.6 L7 10.5" fill="#6fa6cf" stroke-width="0.3"/>
+    <rect x="3.1" y="13.6" width="5.8" height="0.8" rx="0.3" fill="#3d3530"/>
+    <rect x="5.6" y="13.65" width="0.8" height="0.7" rx="0.15" fill="#d9c27a" stroke-width="0.2"/>
+    <!-- 왼팔 (걷은 소매) -->
+    <path d="M3.4 11.2 C2.4 11.8 2.2 12.8 2.5 13.7" fill="none" stroke-width="1.5"/><path d="M3.4 11.2 C2.6 11.6 2.4 12.1 2.35 12.5" fill="none" stroke="#8ec2e6" stroke-width="0.8"/><path d="M2.35 12.6 C2.3 13 2.4 13.4 2.5 13.7" fill="none" stroke="#d9a47c" stroke-width="0.8"/>
+    <circle cx="2.6" cy="13.9" r="0.65" fill="#d9a47c"/>
+  </g>
+  <!-- 오른팔: 엄지 척 -->
+  <g class="thumb" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8.6 11.2 C9.6 10.8 10.1 10.2 10.2 9.6" fill="none" stroke-width="1.5"/><path d="M8.6 11.2 C9.3 10.9 9.7 10.6 9.9 10.2" fill="none" stroke="#8ec2e6" stroke-width="0.8"/><path d="M9.95 10.1 C10.1 9.9 10.2 9.7 10.2 9.6" fill="none" stroke="#d9a47c" stroke-width="0.8"/>
+    <rect x="9.6" y="8.6" width="1.3" height="1.2" rx="0.5" fill="#d9a47c"/>
+    <rect x="10" y="7.5" width="0.6" height="1.4" rx="0.3" fill="#d9a47c"/>
+  </g>
+  <!-- 조종사 날개 배지 -->
+  <path d="M3.9 11.8 Q4.5 11.4 5.1 11.8 Q4.5 11.6 3.9 11.8 Z M4.5 11.6 L4.5 12" stroke="#c9a43c" stroke-width="0.3" fill="#f2c14e" stroke-linecap="round"/>
+  <!-- 머리 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <circle cx="6" cy="6.2" r="4.6" fill="#d9a47c"/>
+    <path d="M1.4 6.4 A4.75 4.75 0 1 1 10.6 6.4 C10.2 5 9.4 4.4 8.4 4.5 C7.6 3.9 6.4 3.8 5.4 4.3 C4.4 3.9 3.2 4.2 2.6 4.9 C1.9 5.2 1.6 5.7 1.4 6.4 Z" fill="#2d2421"/>
+  </g>
+  <!-- 헤드셋: 머리띠 + 귀덮개 + 마이크 -->
+  <path d="M1.6 6 Q6 -2.4 10.4 6" stroke="#5b4636" stroke-width="1.1" fill="none"/><path d="M1.6 6 Q6 -2.4 10.4 6" stroke="#6b6f7a" stroke-width="0.5" fill="none"/>
+  <rect x="0.9" y="5.6" width="1.4" height="2.2" rx="0.6" fill="#4a4f5c" stroke="#5b4636" stroke-width="0.4"/>
+  <rect x="9.7" y="5.6" width="1.4" height="2.2" rx="0.6" fill="#4a4f5c" stroke="#5b4636" stroke-width="0.4"/>
+  <path d="M1.7 7.6 Q2 9.6 4 9.8" stroke="#4a4f5c" stroke-width="0.35" fill="none" stroke-linecap="round"/><circle cx="4.1" cy="9.8" r="0.3" fill="#2d2421"/>
+  <!-- 얼굴 -->
+  <path d="M3.9 5.9 L5.1 5.6 M6.9 5.6 L8.1 5.9" stroke="#2d2421" stroke-width="0.45" stroke-linecap="round"/>
+  <g fill="#2d2421"><ellipse cx="4.6" cy="7" rx="0.42" ry="0.58"/><ellipse cx="7.4" cy="7" rx="0.42" ry="0.58"/></g>
+  <g fill="#fff"><circle cx="4.74" cy="6.78" r="0.15"/><circle cx="7.54" cy="6.78" r="0.15"/></g>
+  <g fill="#e57f6a" opacity="0.5"><ellipse cx="3.3" cy="8.2" rx="0.65" ry="0.38"/><ellipse cx="8.7" cy="8.2" rx="0.65" ry="0.38"/></g>
+  <path d="M4.6 8.2 Q5.3 7.8 6 8.15 Q6.7 7.8 7.4 8.2 Q6.8 8.6 6 8.45 Q5.2 8.6 4.6 8.2 Z" fill="#2d2421"/>
+  <path d="M4.8 8.8 Q6 10 7.2 8.8 Z" fill="#c0504a" stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round"/>
+  <path d="M5.1 8.85 L6.9 8.85" stroke="#fff" stroke-width="0.3"/>
+</svg>

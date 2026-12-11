@@ -1,0 +1,252 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "martian/structure/potato-bed.svg",
+      "at": [
+        [
+          260,
+          170
+        ],
+        [
+          480,
+          165
+        ],
+        [
+          700,
+          170
+        ]
+      ],
+      "scale": 4.2
+    },
+    {
+      "use": "martian/structure/potato-bed.svg",
+      "at": [
+        [
+          300,
+          262
+        ],
+        [
+          540,
+          258
+        ]
+      ],
+      "scale": 4.6,
+      "flip": true
+    },
+    {
+      "use": "martian/structure/potato-bed.svg",
+      "at": [
+        [
+          760,
+          262
+        ]
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "martian/structure/bunk.svg",
+      "at": [
+        [
+          150,
+          400
+        ],
+        [
+          150,
+          470
+        ]
+      ],
+      "scale": 4.4
+    },
+    {
+      "use": "martian/structure/bunk.svg",
+      "at": [
+        [
+          150,
+          535
+        ]
+      ],
+      "scale": 4.4,
+      "flip": true
+    },
+    {
+      "use": "martian/structure/galley-table.svg",
+      "at": [
+        470,
+        450
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "martian/structure/workbench.svg",
+      "at": [
+        [
+          640,
+          520
+        ]
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "martian/structure/oxygenator.svg",
+      "at": [
+        [
+          820,
+          380
+        ]
+      ],
+      "scale": 4.4
+    },
+    {
+      "use": "martian/structure/water-reclaimer.svg",
+      "at": [
+        [
+          800,
+          500
+        ]
+      ],
+      "scale": 4.4
+    },
+    {
+      "use": "martian/structure/comms-console.svg",
+      "at": [
+        [
+          330,
+          535
+        ]
+      ],
+      "scale": 4.4
+    },
+    {
+      "use": "martian/people/watney.svg",
+      "count": 1,
+      "area": [
+        260,
+        330,
+        460,
+        160
+      ],
+      "scale": 2.6,
+      "behavior": {
+        "type": "wander",
+        "speed": 10,
+        "pause": [
+          2,
+          6
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "감자 밭",
+        "en": "Potato farm",
+        "zh": "土豆田"
+      },
+      "at": [
+        480,
+        108
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🥔",
+        "kind": "지명",
+        "title": {
+          "ko": "감자 밭",
+          "en": "Potato farm",
+          "zh": "土豆田"
+        },
+        "desc": {
+          "ko": "허브 바닥의 절반을 흙으로 덮어 만든 밭이에요. 식물 조명 아래에서 감자 싹이 줄지어 자라요.",
+          "en": "Half the Hab floor covered with soil to make a farm. Rows of potato sprouts grow under the plant lights.",
+          "zh": "把居住舱一半的地板铺上土做成的田，土豆苗在补光灯下一排排地长着。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "침실",
+        "en": "Bunks",
+        "zh": "卧铺"
+      },
+      "at": [
+        150,
+        352
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🛏️",
+        "kind": "지명",
+        "title": {
+          "ko": "침실",
+          "en": "Bunks",
+          "zh": "卧铺"
+        },
+        "desc": {
+          "ko": "대원 여섯이 쓰던 침상이에요. 지금은 마크 혼자 써요.",
+          "en": "The bunks the six crew used. Now only Mark sleeps here.",
+          "zh": "六名队员用过的床铺，现在只剩马克一个人睡。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "생명 유지 장치",
+        "en": "Life support",
+        "zh": "生命维持装置"
+      },
+      "at": [
+        812,
+        318
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🫧",
+        "kind": "지명",
+        "title": {
+          "ko": "생명 유지 장치",
+          "en": "Life support",
+          "zh": "生命维持装置"
+        },
+        "desc": {
+          "ko": "산소 발생기와 물 재생기예요. 허브 안의 공기와 물을 언제나 깨끗하게 지켜 줘요.",
+          "en": "The oxygenator and water reclaimer, keeping the Hab's air and water clean.",
+          "zh": "制氧机和水回收器，让居住舱里的空气和水一直保持干净。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "솔 표",
+        "en": "Sol tally",
+        "zh": "火星日记录"
+      },
+      "at": [
+        380,
+        320
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "📅",
+        "kind": "지명",
+        "title": {
+          "ko": "솔 표",
+          "en": "Sol tally",
+          "zh": "火星日记录"
+        },
+        "desc": {
+          "ko": "지나간 화성 날(솔)을 벽에 줄 그어 세어 두었어요.",
+          "en": "Sols gone by, counted in tally marks on the wall.",
+          "zh": "把过去的火星日一笔一笔划在墙上数着。"
+        }
+      }
+    }
+  ]
+}

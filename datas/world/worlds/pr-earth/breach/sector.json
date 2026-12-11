@@ -1,0 +1,143 @@
+{
+ "local": {
+  "size": [
+   960,
+   973
+  ],
+  "ground": "ground.svg",
+  "boundary": "boundary.json"
+ },
+ "placements": [
+  {
+   "use": "pacific-rim/structure/breach.svg",
+   "at": [
+    480,
+    650
+   ],
+   "scale": 11,
+   "layer": "water"
+  },
+  {
+   "use": "pacific-rim/kaiju/slattern.svg",
+   "count": 1,
+   "scale": 5,
+   "layer": "water",
+   "behavior": {
+    "type": "route",
+    "path": "M260 330 C420 300 600 310 720 340 C600 370 420 370 260 330",
+    "dur": 180
+   }
+  },
+  {
+   "use": "pacific-rim/kaiju/knifehead.svg",
+   "count": 1,
+   "scale": 3.6,
+   "layer": "water",
+   "behavior": {
+    "type": "route",
+    "path": "M80 780 C300 740 560 800 880 760",
+    "dur": 120
+   }
+  },
+  {
+   "use": "pacific-rim/kaiju/otachi.svg",
+   "count": 1,
+   "scale": 3.6,
+   "layer": "water",
+   "flip": true,
+   "behavior": {
+    "type": "route",
+    "path": "M880 880 C640 860 400 900 110 870",
+    "dur": 140
+   }
+  },
+  {
+   "use": "pacific-rim/vehicle/jumper-airlift.svg",
+   "count": 1,
+   "scale": 4.4,
+   "z": 260,
+   "behavior": {
+    "type": "route",
+    "path": "M-120 240 C200 180 600 260 1080 200",
+    "dur": 70
+   }
+  },
+  {
+   "use": "pacific-rim/vehicle/patrol-boat.svg",
+   "count": 2,
+   "scale": 2.4,
+   "layer": "water",
+   "behavior": {
+    "type": "route",
+    "path": "M120 170 C300 130 520 160 700 120 C820 100 860 160 880 220",
+    "dur": 60
+   }
+  },
+  {
+   "use": "animal/birds.svg",
+   "count": 2,
+   "z": 200,
+   "behavior": {
+    "type": "route",
+    "path": "M1000 60 C700 40 300 90 -40 60",
+    "dur": 44
+   }
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "ko": "브리치",
+    "en": "The Breach",
+    "zh": "虫洞"
+   },
+   "at": [
+    480,
+    520
+   ],
+   "size": 17,
+   "color": "#f2e8ff",
+   "info": {
+    "emoji": "🌀",
+    "kind": "지명",
+    "title": {
+     "ko": "브리치",
+     "en": "The Breach",
+     "zh": "虫洞"
+    },
+    "desc": {
+     "ko": "태평양 깊은 바다 밑, 우리 세계와 카이주의 세계를 잇는 틈이에요. 카이주는 모두 이 틈을 지나 올라왔어요. 영화 마지막에 집시 데인저가 이 틈 속으로 들어가 문을 닫았답니다. 여기선 바다 밑 오로라처럼 보랏빛으로 조용히 숨 쉬어요.",
+     "en": "A rift at the bottom of the Pacific linking our world to the kaiju's. Every kaiju came up through it, and at the end of the film Gipsy Danger went inside and closed it. Here it breathes quietly in violet, like an aurora under the sea.",
+     "zh": "位于太平洋深海海底、连接我们的世界和怪兽世界的裂缝。所有怪兽都是从这里钻出来的。电影最后，危险流浪者钻进裂缝把它关上了。在这里，它像海底极光一样静静地闪着紫光。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "마리아나 해구 위",
+    "en": "Above the Mariana Trench",
+    "zh": "马里亚纳海沟上方"
+   },
+   "at": [
+    300,
+    60
+   ],
+   "size": 13,
+   "color": "#e8f4ff",
+   "info": {
+    "emoji": "🌊",
+    "kind": "지명",
+    "title": {
+     "ko": "마리아나 해구 위",
+     "en": "Above the Mariana Trench",
+     "zh": "马里亚纳海沟上方"
+    },
+    "desc": {
+     "ko": "지구에서 가장 깊은 바다예요. 깊이가 11킬로미터나 돼요. 그 아래 어딘가에 브리치가 열려 있어요.",
+     "en": "The deepest place in Earth's oceans, nearly 11 kilometres down. Somewhere beneath lies the Breach.",
+     "zh": "地球上最深的海，深达近11公里。虫洞就开在它下面的某个地方。"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 34">
+  <!-- 하르파 콘서트홀: 항구 물가의 비스듬한 유리 건물. 앞면(서쪽)은 벌집 모양 유리 칸(올라퍼 엘리아손 파사드), 옆면은 좀 더 짙은 유리.
+       지붕선이 왼쪽에서 오른쪽으로 비스듬히 올라갔다 떨어진다. 칸마다 노랑·초록·청록 빛이 섞이고, 밤엔 칸들이 무지개빛으로 켜진다 -->
+  <defs>
+    <pattern id="hex" width="4.2" height="2.425" patternUnits="userSpaceOnUse">
+      <path d="M0 1.21 L0.7 0 L2.1 0 L2.8 1.21 L2.1 2.425 L0.7 2.425 Z M2.8 1.21 L4.2 1.21" fill="none" stroke="#f4fbfb" stroke-width="0.32" stroke-opacity="0.85"/>
+    </pattern>
+    <linearGradient id="glassA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d7ecea"/><stop offset="0.5" stop-color="#a6d0d2"/><stop offset="1" stop-color="#83b7c0"/></linearGradient>
+    <linearGradient id="glassB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8db3c0"/><stop offset="1" stop-color="#6c98a8"/></linearGradient>
+    <clipPath id="faceA"><path d="M4 31 L4 16.4 L42 7.2 L42 31 Z"/></clipPath>
+  </defs>
+  <ellipse cx="32" cy="32.6" rx="30" ry="1.3" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 옆면 (동쪽, 짙은 유리) -->
+    <path d="M42 31 L42 7.2 Q43 6.9 43.8 7.4 L58.6 15.8 Q60 16.6 60 18 L60 31 Z" fill="url(#glassB)"/>
+    <!-- 앞면 (벌집 유리) -->
+    <path d="M4 31 L4 17.6 Q4 16.6 5 16.3 L42 7.2 L42 31 Z" fill="url(#glassA)"/>
+  </g>
+  <!-- 벌집 칸 무늬 + 빛 머금은 칸들 -->
+  <g clip-path="url(#faceA)">
+    <rect x="4" y="6" width="38" height="26" fill="url(#hex)"/>
+    <g opacity="0.75">
+      <path d="M12.4 22.2 L13.1 21 L14.5 21 L15.2 22.2 L14.5 23.4 L13.1 23.4 Z" fill="#e8f1a6"/>
+      <path d="M20.8 18.6 L21.5 17.4 L22.9 17.4 L23.6 18.6 L22.9 19.8 L21.5 19.8 Z" fill="#9fe0d4"/>
+      <path d="M29.2 15 L29.9 13.8 L31.3 13.8 L32 15 L31.3 16.2 L29.9 16.2 Z" fill="#e8f1a6"/>
+      <path d="M33.4 20.8 L34.1 19.6 L35.5 19.6 L36.2 20.8 L35.5 22 L34.1 22 Z" fill="#c6e9b4"/>
+      <path d="M8.2 26.4 L8.9 25.2 L10.3 25.2 L11 26.4 L10.3 27.6 L8.9 27.6 Z" fill="#9fe0d4"/>
+      <path d="M25 24.4 L25.7 23.2 L27.1 23.2 L27.8 24.4 L27.1 25.6 L25.7 25.6 Z" fill="#e8f1a6"/>
+      <path d="M37.6 12.6 L38.3 11.4 L39.7 11.4 L40.4 12.6 L39.7 13.8 L38.3 13.8 Z" fill="#b9e3f0"/>
+    </g>
+    <!-- 비치는 하늘 (사선 반사) -->
+    <path d="M8 31 L24 12 L28 12 L12 31 Z" fill="#ffffff" opacity="0.22"/>
+    <path d="M26 31 L38 15 L40 15 L28 31 Z" fill="#ffffff" opacity="0.16"/>
+    <!-- 밤: 칸마다 무지개빛 -->
+    <g style="opacity: var(--night, 0)">
+      <rect x="4" y="6" width="38" height="26" fill="#2b3a5c" opacity="0.35"/>
+      <path d="M12.4 22.2 L13.1 21 L14.5 21 L15.2 22.2 L14.5 23.4 L13.1 23.4 Z M25 24.4 L25.7 23.2 L27.1 23.2 L27.8 24.4 L27.1 25.6 L25.7 25.6 Z" fill="#ff7aa8"/>
+      <path d="M20.8 18.6 L21.5 17.4 L22.9 17.4 L23.6 18.6 L22.9 19.8 L21.5 19.8 Z M8.2 26.4 L8.9 25.2 L10.3 25.2 L11 26.4 L10.3 27.6 L8.9 27.6 Z" fill="#7ad6ff"/>
+      <path d="M29.2 15 L29.9 13.8 L31.3 13.8 L32 15 L31.3 16.2 L29.9 16.2 Z M33.4 20.8 L34.1 19.6 L35.5 19.6 L36.2 20.8 L35.5 22 L34.1 22 Z" fill="#ffd166"/>
+      <path d="M37.6 12.6 L38.3 11.4 L39.7 11.4 L40.4 12.6 L39.7 13.8 L38.3 13.8 Z M16.6 20.4 L17.3 19.2 L18.7 19.2 L19.4 20.4 L18.7 21.6 L17.3 21.6 Z" fill="#a8f08a"/>
+    </g>
+  </g>
+  <!-- 옆면 세로 유리틀 -->
+  <path d="M46 9.6 L46 31 M50 11.9 L50 31 M54 14.2 L54 31 M57.6 16.2 L57.6 31" stroke="#5f8796" stroke-width="0.45" fill="none"/>
+  <path d="M42 16 L60 22 M42 24 L60 27.4" stroke="#5f8796" stroke-width="0.4" fill="none"/>
+  <!-- 1층: 어두운 유리 입구 띠 + 문 -->
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round">
+    <rect x="4" y="28.4" width="56" height="2.8" rx="0.6" fill="#3e5560"/>
+    <rect x="18" y="28.6" width="4" height="2.6" rx="0.4" fill="#e9d9a8"/>
+    <rect x="23" y="28.6" width="4" height="2.6" rx="0.4" fill="#e9d9a8"/>
+  </g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="18.4" y="28.9" width="3.2" height="2" rx="0.3"/><rect x="23.4" y="28.9" width="3.2" height="2" rx="0.3"/><rect x="44" y="29" width="14" height="1.6" rx="0.4" opacity="0.7"/></g>
+  <!-- 지붕 모서리 빛 -->
+  <path d="M5 16.3 L42 7.2 L58.6 15.8" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.6" fill="none" stroke-linecap="round" transform="translate(0 0.8)"/>
+</svg>

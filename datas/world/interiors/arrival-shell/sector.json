@@ -1,0 +1,167 @@
+{
+ "local": {
+  "size": [
+   960,
+   600
+  ],
+  "ground": "ground.svg"
+ },
+ "labels": [
+  {
+   "text": {
+    "ko": "대면실",
+    "en": "The Meeting Room",
+    "zh": "会面室"
+   },
+   "at": [
+    620,
+    470
+   ],
+   "size": 13,
+   "info": {
+    "emoji": "🪟",
+    "kind": "지명",
+    "title": {
+     "ko": "대면실",
+     "en": "The Meeting Room",
+     "zh": "会面室"
+    },
+    "desc": {
+     "ko": "셸 안 깊은 곳, 하얗게 빛나는 큰 유리벽 하나만 있는 방이에요. 유리 너머 짙은 안개 속에서 헵타포드가 다가와 먹물로 둥근 글자를 그려 보여 줘요.",
+     "en": "Deep inside the shell is a room with nothing but a huge, glowing white glass wall. In the thick mist beyond it the heptapods come close and draw round letters in ink.",
+     "zh": "外星舱深处有个房间，只有一面发着白光的巨大玻璃墙。玻璃另一边的浓雾里，七肢桶靠近过来，用墨画出圆形的文字。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "중력이 꺾이는 통로",
+    "en": "The Tilted-Gravity Shaft",
+    "zh": "重力转向的通道"
+   },
+   "at": [
+    136,
+    500
+   ],
+   "size": 12,
+   "info": {
+    "emoji": "🌀",
+    "kind": "지명",
+    "title": {
+     "ko": "중력이 꺾이는 통로",
+     "en": "The Tilted-Gravity Shaft",
+     "zh": "重力转向的通道"
+    },
+    "desc": {
+     "ko": "셸 입구에서 대면실로 가는 네모난 통로예요. 한 걸음 들어서면 중력이 옆으로 꺾여서, 벽을 바닥처럼 딛고 걸어 올라가요.",
+     "en": "The square shaft from the shell’s door to the meeting room. One step inside and gravity turns sideways, so you walk up the wall as if it were the floor.",
+     "zh": "从外星舱入口通往会面室的方形通道。一踏进去重力就转向一侧，人可以把墙当地面走上去。"
+    }
+   }
+  }
+ ],
+ "placements": [
+  {
+   "use": "arrival/people/heptapod-abbott.svg",
+   "at": [
+    520,
+    412
+   ],
+   "scale": 4.4
+  },
+  {
+   "use": "arrival/people/heptapod-costello.svg",
+   "at": [
+    770,
+    416
+   ],
+   "scale": 4.1
+  },
+  {
+   "use": "arrival/structure/logogram-1.svg",
+   "at": [
+    640,
+    236
+   ],
+   "scale": 2.8
+  },
+  {
+   "use": "arrival/structure/logogram-2.svg",
+   "at": [
+    395,
+    196
+   ],
+   "scale": 2.1
+  },
+  {
+   "use": "arrival/structure/logogram-3.svg",
+   "at": [
+    880,
+    150
+   ],
+   "scale": 1.6
+  },
+  {
+   "use": "arrival/people/louise-board.svg",
+   "at": [
+    520,
+    548
+   ],
+   "scale": 2.6
+  },
+  {
+   "use": "arrival/people/ian-board.svg",
+   "at": [
+    690,
+    556
+   ],
+   "scale": 2.6
+  },
+  {
+   "use": "arrival/people/hazmat-canary.svg",
+   "count": 1,
+   "area": [
+    330,
+    500,
+    110,
+    50
+   ],
+   "scale": 2.4,
+   "behavior": {
+    "type": "wander",
+    "speed": 6,
+    "pause": [
+     3,
+     9
+    ],
+    "avoid": [
+     "water",
+     "road"
+    ]
+   }
+  },
+  {
+   "use": "arrival/people/hazmat-scanner.svg",
+   "count": 1,
+   "area": [
+    780,
+    500,
+    100,
+    40
+   ],
+   "scale": 2.4,
+   "behavior": {
+    "type": "wander",
+    "speed": 6,
+    "pause": [
+     3,
+     9
+    ],
+    "avoid": [
+     "water",
+     "road"
+    ]
+   }
+  }
+ ]
+}

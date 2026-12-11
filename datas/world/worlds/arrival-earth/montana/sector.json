@@ -1,0 +1,636 @@
+{
+ "local": {
+  "size": [
+   960,
+   960
+  ],
+  "ground": "ground.svg",
+  "boundary": "boundary.json"
+ },
+ "placements": [
+  {
+   "use": "arrival/vehicle/shell.svg",
+   "at": [
+    482,
+    486
+   ],
+   "scale": 5
+  },
+  {
+   "use": "arrival/vehicle/scissor-lift.svg",
+   "at": [
+    482,
+    520
+   ],
+   "scale": 1.6
+  },
+  {
+   "use": "arrival/structure/traffic-cone.svg",
+   "at": [
+    [
+     600,
+     492
+    ],
+    [
+     577,
+     516
+    ],
+    [
+     518,
+     530
+    ],
+    [
+     446,
+     530
+    ],
+    [
+     387,
+     516
+    ],
+    [
+     364,
+     492
+    ],
+    [
+     387,
+     468
+    ],
+    [
+     446,
+     454
+    ],
+    [
+     518,
+     454
+    ],
+    [
+     577,
+     468
+    ]
+   ],
+   "scale": 1.3
+  },
+  {
+   "use": "arrival/building/red-barn.svg",
+   "at": [
+    712,
+    282
+   ],
+   "scale": 2
+  },
+  {
+   "use": "arrival/nature/hay-bale.svg",
+   "at": [
+    [
+     880,
+     470
+    ],
+    [
+     904,
+     488
+    ],
+    [
+     776,
+     330
+    ],
+    [
+     660,
+     300
+    ]
+   ],
+   "scale": 1.2
+  },
+  {
+   "use": "arrival/structure/supply-crates.svg",
+   "at": [
+    [
+     540,
+     600
+    ],
+    [
+     700,
+     720
+    ],
+    [
+     372,
+     720
+    ]
+   ],
+   "scale": 1.1
+  },
+  {
+   "use": "arrival/structure/sandbags.svg",
+   "at": [
+    [
+     420,
+     580
+    ],
+    [
+     620,
+     590
+    ],
+    [
+     560,
+     830
+    ]
+   ],
+   "scale": 1.1
+  },
+  {
+   "use": "arrival/nature/sagebrush.svg",
+   "count": 22,
+   "area": [
+    180,
+    300,
+    560,
+    250
+   ],
+   "scale": 1.2,
+   "spacing": 30,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "arrival/nature/sagebrush.svg",
+   "count": 10,
+   "area": [
+    740,
+    540,
+    200,
+    300
+   ],
+   "scale": 1.2,
+   "spacing": 30,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "arrival/nature/lupines.svg",
+   "count": 10,
+   "area": [
+    180,
+    300,
+    560,
+    250
+   ],
+   "scale": 1,
+   "spacing": 30,
+   "avoid": [
+    "water",
+    "road"
+   ],
+   "vars": {
+    "--petal": [
+     "#8f7ad6",
+     "#a28be0",
+     "#7c8fe0"
+    ],
+    "--petal2": [
+     "#e78fb8",
+     "#f4c4dc",
+     "#ffffff"
+    ]
+   }
+  },
+  {
+   "use": "arrival/nature/lake-rock.svg",
+   "count": 6,
+   "area": [
+    160,
+    320,
+    600,
+    240
+   ],
+   "scale": 1.2,
+   "spacing": 60,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "arrival/structure/command-tent.svg",
+   "at": [
+    440,
+    712
+   ],
+   "scale": 2.2
+  },
+  {
+   "use": "arrival/structure/decon-tent.svg",
+   "at": [
+    600,
+    640
+   ],
+   "scale": 1.9
+  },
+  {
+   "use": "arrival/vehicle/satellite-truck.svg",
+   "at": [
+    348,
+    636
+   ],
+   "scale": 1.5
+  },
+  {
+   "use": "arrival/vehicle/helicopter.svg",
+   "at": [
+    690,
+    640
+   ],
+   "scale": 1.4
+  },
+  {
+   "use": "arrival/vehicle/humvee.svg",
+   "at": [
+    640,
+    808
+   ],
+   "scale": 1.3
+  },
+  {
+   "use": "arrival/structure/generator.svg",
+   "at": [
+    330,
+    790
+   ],
+   "scale": 1.4
+  },
+  {
+   "use": "arrival/structure/light-tower.svg",
+   "at": [
+    [
+     372,
+     566
+    ],
+    [
+     592,
+     562
+    ],
+    [
+     700,
+     800
+    ],
+    [
+     316,
+     826
+    ]
+   ],
+   "scale": 1.4
+  },
+  {
+   "use": "arrival/vehicle/humvee.svg",
+   "count": 1,
+   "scale": 1.3,
+   "behavior": {
+    "type": "route",
+    "path": "M470 1000 C474 940 480 900 486 846 C490 800 470 760 520 720",
+    "dur": 24
+   }
+  },
+  {
+   "use": "arrival/vehicle/helicopter.svg",
+   "count": 1,
+   "scale": 1.3,
+   "z": 70,
+   "behavior": {
+    "type": "route",
+    "path": "M690 600 C760 420 640 300 480 300 C320 300 260 440 360 560 C440 640 600 660 690 600",
+    "dur": 46
+   }
+  },
+  {
+   "use": "arrival/people/weber.svg",
+   "count": 1,
+   "area": [
+    400,
+    730,
+    100,
+    50
+   ],
+   "scale": 0.8,
+   "behavior": {
+    "type": "wander",
+    "speed": 2.5,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "arrival/people/louise.svg",
+   "count": 1,
+   "area": [
+    540,
+    670,
+    100,
+    50
+   ],
+   "scale": 0.8,
+   "behavior": {
+    "type": "wander",
+    "speed": 3,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "arrival/people/ian.svg",
+   "count": 1,
+   "area": [
+    480,
+    660,
+    90,
+    50
+   ],
+   "scale": 0.8,
+   "behavior": {
+    "type": "wander",
+    "speed": 3,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "arrival/people/halpern.svg",
+   "count": 1,
+   "area": [
+    340,
+    660,
+    90,
+    50
+   ],
+   "scale": 0.8,
+   "behavior": {
+    "type": "wander",
+    "speed": 2.5,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "arrival/people/soldier.svg",
+   "count": 5,
+   "area": [
+    320,
+    600,
+    400,
+    220
+   ],
+   "scale": 0.8,
+   "spacing": 30,
+   "behavior": {
+    "type": "wander",
+    "speed": 3,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "arrival/people/soldier-clipboard.svg",
+   "count": 3,
+   "area": [
+    320,
+    600,
+    400,
+    220
+   ],
+   "scale": 0.8,
+   "spacing": 30,
+   "behavior": {
+    "type": "wander",
+    "speed": 3,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "arrival/people/hazmat-canary.svg",
+   "count": 1,
+   "area": [
+    430,
+    500,
+    110,
+    40
+   ],
+   "scale": 0.8,
+   "behavior": {
+    "type": "wander",
+    "speed": 2,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "arrival/people/hazmat-scanner.svg",
+   "count": 2,
+   "area": [
+    380,
+    470,
+    200,
+    70
+   ],
+   "scale": 0.8,
+   "spacing": 30,
+   "behavior": {
+    "type": "wander",
+    "speed": 2.5,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "arrival/animal/angus-cow.svg",
+   "count": 7,
+   "area": [
+    770,
+    330,
+    160,
+    170
+   ],
+   "scale": 1,
+   "spacing": 26,
+   "behavior": {
+    "type": "wander",
+    "speed": 1.5,
+    "pause": [
+     4,
+     14
+    ],
+    "avoid": [
+     "water",
+     "road"
+    ]
+   }
+  },
+  {
+   "use": "nature/pine.svg",
+   "count": 14,
+   "area": [
+    20,
+    320,
+    260,
+    620
+   ],
+   "scale": 1.3,
+   "spacing": 40,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "switzerland/nature/spruce.svg",
+   "count": 12,
+   "area": [
+    20,
+    320,
+    260,
+    620
+   ],
+   "scale": 1.3,
+   "spacing": 40,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "switzerland/nature/spruce.svg",
+   "count": 10,
+   "area": [
+    760,
+    560,
+    180,
+    360
+   ],
+   "scale": 1.3,
+   "spacing": 36,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "nature/flowers.svg",
+   "count": 6,
+   "area": [
+    200,
+    360,
+    560,
+    180
+   ],
+   "scale": 1,
+   "spacing": 60
+  },
+  {
+   "use": "animal/birds.svg",
+   "count": 1,
+   "z": 50,
+   "behavior": {
+    "type": "route",
+    "path": "M-60 240 C240 180 620 300 1020 200",
+    "dur": 70
+   }
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "ko": "임시 기지",
+    "en": "Base Camp",
+    "zh": "临时基地"
+   },
+   "at": [
+    530,
+    878
+   ],
+   "size": 14,
+   "info": {
+    "emoji": "⛺",
+    "kind": "지명",
+    "title": {
+     "ko": "임시 기지",
+     "en": "Base Camp",
+     "zh": "临时基地"
+    },
+    "desc": {
+     "ko": "미군이 셸 아래에 서둘러 세운 기지예요. 지휘 천막, 제독 천막, 위성 트럭과 헬기장이 있고, 밤새 조명탑이 안개를 밝혀요.",
+     "en": "The base the US Army hurried to build beneath the shell — a command tent, decontamination tents, satellite trucks and a helipad, with light towers glowing through the fog all night.",
+     "zh": "美军在外星舱下方匆忙搭建的基地，有指挥帐篷、消毒帐篷、卫星车和直升机停机坪，照明塔整夜照亮雾气。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "이웃 목장",
+    "en": "Neighbouring Ranch",
+    "zh": "邻近牧场"
+   },
+   "at": [
+    846,
+    560
+   ],
+   "size": 13,
+   "info": {
+    "emoji": "🐄",
+    "kind": "지명",
+    "title": {
+     "ko": "이웃 목장",
+     "en": "Neighbouring Ranch",
+     "zh": "邻近牧场"
+    },
+    "desc": {
+     "ko": "기지 옆 목장의 앵거스 소들은 하늘에 무엇이 떠 있든 오늘도 한가롭게 풀을 뜯어요.",
+     "en": "The Angus cattle on the ranch next to the base graze peacefully as ever, whatever may be hanging in the sky.",
+     "zh": "基地旁牧场里的安格斯牛，不管天上悬着什么，今天依旧悠闲地吃着草。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "로키 산맥",
+    "en": "Rocky Mountains",
+    "zh": "落基山脉"
+   },
+   "at": [
+    480,
+    30
+   ],
+   "size": 12,
+   "info": {
+    "emoji": "🏔️",
+    "kind": "지명",
+    "title": {
+     "ko": "로키 산맥",
+     "en": "Rocky Mountains",
+     "zh": "落基山脉"
+    },
+    "desc": {
+     "ko": "몬태나 서쪽을 가로지르는 눈 덮인 산줄기예요. 맑은 날엔 기지에서도 하얀 봉우리가 보여요.",
+     "en": "The snowy range that runs across western Montana. On clear days its white peaks can be seen from the base.",
+     "zh": "横贯蒙大拿西部的雪山山脉，晴天时从基地也能看见白色的山峰。"
+    }
+   }
+  }
+ ]
+}

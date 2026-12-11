@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <style>
+    @keyframes steam { 0% { transform: translate(0, 0); opacity: 0; } 30% { opacity: 0.8; } 100% { transform: translate(0.3px, -1.4px); opacity: 0; } }
+    .st { animation: steam 2s ease-out infinite; }
+  </style>
+  <!-- 미치 헨더슨 (비행 책임자): 뒤로 넘긴 회갈색 머리와 희끗한 수염, 남색 폴로셔츠에 헤드셋, 손엔 김 나는 커피 머그 — 밤새 관제실을 지킨 얼굴 -->
+  <ellipse cx="6" cy="17.5" rx="3.4" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 17.3 L4.1 14.6 L5.7 14.6 L5.6 17.3 Z M6.4 17.3 L6.3 14.6 L7.9 14.6 L8 17.3 Z" fill="#c9b48e"/>
+    <rect x="3.4" y="16.6" width="2.4" height="1" rx="0.5" fill="#6b4a35"/><rect x="6.2" y="16.6" width="2.4" height="1" rx="0.5" fill="#6b4a35"/>
+    <path d="M3.2 14.8 C2.9 12 3.8 10.4 6 10.4 C8.2 10.4 9.1 12 8.8 14.8 Q6 15.5 3.2 14.8 Z" fill="#2f4566"/>
+    <path d="M5 10.5 L6 11.8 L7 10.5 Z" fill="#2f4566" stroke-width="0.3"/><path d="M6 10.6 L6 12" stroke-width="0.3"/>
+    <rect x="3.1" y="13.6" width="5.8" height="0.8" rx="0.3" fill="#5b4636"/>
+    <!-- 왼팔 -->
+    <path d="M3.4 11.2 C2.4 11.8 2.2 12.8 2.5 13.7" fill="none" stroke-width="1.5"/><path d="M3.4 11.2 C2.4 11.8 2.2 12.8 2.5 13.7" fill="none" stroke="#2f4566" stroke-width="0.8"/>
+    <circle cx="2.6" cy="13.9" r="0.62" fill="#f0cdb4"/>
+    <!-- 오른팔: 커피 머그 -->
+    <path d="M8.6 11.2 C9.5 11.6 9.9 12.2 9.9 12.8" fill="none" stroke-width="1.5"/><path d="M8.6 11.2 C9.5 11.6 9.9 12.2 9.9 12.8" fill="none" stroke="#2f4566" stroke-width="0.8"/>
+    <path d="M9.1 12 L11 12 L10.8 13.9 Q10.05 14.3 9.3 13.9 Z" fill="#f4efe4"/>
+    <path d="M11 12.4 Q11.8 12.6 11.6 13.2 Q11.4 13.6 10.85 13.5" fill="none" stroke-width="0.35"/>
+    <path d="M9.4 12.7 L10.7 12.7" stroke="#e0574a" stroke-width="0.35"/>
+    <circle cx="9.6" cy="13.5" r="0.58" fill="#f0cdb4"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-width="0.3" stroke-linecap="round" opacity="0.9"><path class="st" d="M9.8 11.6 Q9.5 11.1 9.9 10.6"/></g>
+  <!-- 머리 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <circle cx="6" cy="6.2" r="4.5" fill="#f0cdb4"/>
+    <path d="M1.4 6.6 A4.7 4.7 0 1 1 10.6 6.6 C10.5 5.4 10 4.4 9 3.9 Q7 3.2 5 3.6 Q3.4 3.8 2.6 4.6 C2 5.2 1.6 5.8 1.4 6.6 Z" fill="#8a7564"/>
+    <!-- 희끗한 수염 -->
+    <path d="M2.4 7.6 Q2.7 10.7 6 10.8 Q9.3 10.7 9.6 7.6 Q8.8 9.2 7.5 9.2 Q6.8 9.9 6 9.9 Q5.2 9.9 4.5 9.2 Q3.2 9.2 2.4 7.6 Z" fill="#b9aea3"/>
+  </g>
+  <path d="M3.4 4.6 Q5.4 3.8 8.4 4.4 M3 5.4 Q5 4.6 7 4.8" stroke="#a89584" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <!-- 헤드셋 -->
+  <path d="M1.5 6.2 Q6 -2.8 10.5 6.2" stroke="#5b4636" stroke-width="1" fill="none"/><path d="M1.5 6.2 Q6 -2.8 10.5 6.2" stroke="#3d3530" stroke-width="0.45" fill="none"/>
+  <rect x="0.8" y="5.7" width="1.3" height="2" rx="0.55" fill="#3d3530" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M1.6 7.6 Q2 9.4 3.8 9.6" stroke="#3d3530" stroke-width="0.32" fill="none" stroke-linecap="round"/><circle cx="3.9" cy="9.6" r="0.28" fill="#3d3530"/>
+  <path d="M3.9 6.2 L5.2 6.1 M6.8 6.1 L8.1 6.2" stroke="#6b5a4c" stroke-width="0.45" stroke-linecap="round"/>
+  <g fill="#3d2b22"><ellipse cx="4.6" cy="7.2" rx="0.4" ry="0.5"/><ellipse cx="7.4" cy="7.2" rx="0.4" ry="0.5"/></g>
+  <g fill="#fff"><circle cx="4.73" cy="7" r="0.14"/><circle cx="7.53" cy="7" r="0.14"/></g>
+  <path d="M3.9 7.9 Q4.6 8.1 5.2 7.9 M6.8 7.9 Q7.4 8.1 8.1 7.9" stroke="#d9a88e" stroke-width="0.22" fill="none" stroke-linecap="round"/>
+  <path d="M5.3 8.7 Q6 9.1 6.7 8.7" stroke="#6b4a3c" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+</svg>

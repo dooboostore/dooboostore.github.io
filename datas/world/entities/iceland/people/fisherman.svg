@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 18">
+  <!-- 항구 어부: 노란 방수 외투와 챙 넓은 방수 모자(사우웨스터), 검은 장화, 덥수룩한 수염. 한 손에 막 잡은 대구를 들고 있다 -->
+  <ellipse cx="6.5" cy="17.4" rx="4.6" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 장화 -->
+    <path d="M3.8 17.4 L3.9 15 L5.8 15 L5.9 17.4 Z M7.1 17.4 L7.2 15 L9.1 15 L9.2 17.4 Z" fill="#2f3236"/>
+    <!-- 외투 (길게) -->
+    <path d="M3.2 15.6 C2.8 13.2 3.4 10.6 6.5 10.4 C9.6 10.6 10.2 13.2 9.8 15.6 Q6.5 16.4 3.2 15.6 Z" fill="#f2c230"/>
+    <!-- 팔 (왼쪽은 내리고, 오른쪽은 물고기를 든다) -->
+    <ellipse cx="2.9" cy="12.8" rx="0.95" ry="1.7" fill="#f2c230" transform="rotate(12 2.9 12.8)"/>
+    <path d="M9.4 11.2 Q11 11.2 11.6 12.4 L10.8 13 Q10.2 12.2 9.4 12.4 Z" fill="#f2c230"/>
+    <circle cx="2.6" cy="14.6" r="0.6" fill="#eac3a2"/>
+    <circle cx="11.4" cy="12.9" r="0.6" fill="#eac3a2"/>
+    <!-- 대구 (꼬리를 잡아 늘어뜨림) -->
+    <path d="M11.4 13.4 L10.8 14.2 L12 14.2 Z" fill="#a7b0a0"/>
+    <path d="M11.4 14 C10.6 14.6 10.6 16.4 11.4 17 C12.2 16.4 12.2 14.6 11.4 14 Z" fill="#b8c0ae"/>
+    <!-- 머리 -->
+    <circle cx="6.5" cy="6.6" r="4.4" fill="#eac3a2"/>
+    <!-- 수염 -->
+    <path d="M3 7.6 Q3.4 11 6.5 11.2 Q9.6 11 10 7.6 Q9 9 8 8.6 Q6.5 9.6 5 8.6 Q4 9 3 7.6 Z" fill="#a8794e"/>
+    <!-- 사우웨스터 (뒤가 길게 내려오는 챙) -->
+    <path d="M1.4 6 C1.6 2.6 3.8 1.2 6.5 1.2 C9.2 1.2 11.4 2.6 11.6 6 Z" fill="#f2c230"/>
+    <path d="M0.4 6.4 Q6.5 4.6 12.6 6.4 Q12.8 7.4 11.6 7.2 Q6.5 5.8 1.4 7.2 Q0.2 7.4 0.4 6.4 Z" fill="#e5b324"/>
+  </g>
+  <!-- 외투 단추 · 주름 -->
+  <g fill="#5b4636"><circle cx="6.5" cy="12.4" r="0.25"/><circle cx="6.5" cy="13.8" r="0.25"/></g>
+  <path d="M6.5 11.2 L6.5 15.8" stroke="#c99a1c" stroke-width="0.35"/>
+  <path d="M4.4 12 Q4 13.6 4.4 15.2" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <!-- 물고기 눈 · 아가미 -->
+  <circle cx="11.4" cy="16.4" r="0.2" fill="#1e1a18"/><path d="M10.9 15.9 Q11.4 15.6 11.9 15.9" stroke="#5b4636" stroke-width="0.2" fill="none"/>
+  <!-- 얼굴 -->
+  <ellipse cx="5" cy="7.4" rx="0.45" ry="0.62" fill="#3d2b22"/>
+  <ellipse cx="8" cy="7.4" rx="0.45" ry="0.62" fill="#3d2b22"/>
+  <circle cx="5.14" cy="7.2" r="0.16" fill="#fff"/><circle cx="8.14" cy="7.2" r="0.16" fill="#fff"/>
+  <ellipse cx="6.5" cy="8.3" rx="0.6" ry="0.45" fill="#d99a7e"/>
+  <ellipse cx="3.9" cy="8.4" rx="0.6" ry="0.35" fill="#ff9e9e" opacity="0.5"/><ellipse cx="9.1" cy="8.4" rx="0.6" ry="0.35" fill="#ff9e9e" opacity="0.5"/>
+  <path d="M3.4 4.6 Q4.6 2.8 6.5 2.6" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+</svg>

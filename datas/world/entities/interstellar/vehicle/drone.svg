@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 14"><style>
+    @keyframes bl{0%,100%{opacity:1}50%{opacity:0.2}}
+    .bl{animation:bl 1s ease-in-out 0s infinite}
+  </style>
+  <!-- 인도 공군의 태양광 정찰 드론 (위에서): 아주 긴 날개 전체가 파란 태양전지판, 가느다란 몸체와 꼬리, 날개 끝 빨간 불빛. 십 년째 혼자 하늘을 떠돌다 쿠퍼와 머피에게 붙잡힌다 -->
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1 5.6 Q20 4.2 39 5.6 L39 7.8 Q20 7 1 7.8 Z" fill="#eceae4"/>
+    <path d="M2 5.9 Q20 4.7 38 5.9 L38 7.4 Q20 6.7 2 7.4 Z" fill="#3d5f9a"/>
+    <path d="M18.8 1.4 Q20 0.6 21.2 1.4 L21 12.4 Q20 13.2 19 12.4 Z" fill="#eceae4"/>
+    <path d="M17 11.6 Q20 10.8 23 11.6 L23 12.6 L17 12.6 Z" fill="#eceae4"/>
+  </g>
+  <g stroke="#9fc4ee" stroke-width="0.2"><path d="M5 5.6 v2 M9 5.4 v2 M13 5.2 v2 M17 5.1 v2 M23 5.1 v2 M27 5.2 v2 M31 5.4 v2 M35 5.6 v2"/></g>
+  <circle cx="20" cy="2.2" r="0.5" fill="#2f3a48"/>
+  <circle cx="1.6" cy="6.7" r="0.45" fill="#e05a4f" class="bl"/><circle cx="38.4" cy="6.7" r="0.45" fill="#7fd6a0" class="bl"/>
+</svg>

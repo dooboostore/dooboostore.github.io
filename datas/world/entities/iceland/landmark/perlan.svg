@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 36">
+  <!-- 펄란(진주): 언덕 위 은빛 온수 탱크 여섯 개가 둥글게 서고, 그 위에 삼각 격자 유리 돔을 얹었다. 돔 꼭대기 작은 첨탑, 탱크 사이엔 유리 벽. 밤엔 돔이 은은하게 빛난다 -->
+  <defs>
+    <linearGradient id="tank" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9ea9b3"/><stop offset="0.35" stop-color="#e8edf1"/><stop offset="0.7" stop-color="#c2ccd4"/><stop offset="1" stop-color="#8f9aa5"/></linearGradient>
+    <linearGradient id="dome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6f3f8"/><stop offset="1" stop-color="#a9cad8"/></linearGradient>
+    <clipPath id="domeC"><path d="M7 19 C7 9.6 14 4.2 23 4.2 C32 4.2 39 9.6 39 19 Z"/></clipPath>
+  </defs>
+  <ellipse cx="23" cy="34.6" rx="21" ry="1.3" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 탱크 사이 유리 벽 (뒤) -->
+    <rect x="6" y="19" width="34" height="14.6" rx="1" fill="#8fb4c4"/>
+    <!-- 탱크 네 개 (앞에 보이는 것) -->
+    <rect x="3" y="18" width="8.6" height="16" rx="2.6" fill="url(#tank)"/>
+    <rect x="13.2" y="18.6" width="8.6" height="15.4" rx="2.6" fill="url(#tank)"/>
+    <rect x="24.2" y="18.6" width="8.6" height="15.4" rx="2.6" fill="url(#tank)"/>
+    <rect x="34.4" y="18" width="8.6" height="16" rx="2.6" fill="url(#tank)"/>
+    <!-- 탱크 띠 (이음매) -->
+    <path d="M3.4 23 L11.2 23 M13.6 23.4 L21.4 23.4 M24.6 23.4 L32.4 23.4 M34.8 23 L42.6 23 M3.4 28.6 L11.2 28.6 M13.6 28.8 L21.4 28.8 M24.6 28.8 L32.4 28.8 M34.8 28.6 L42.6 28.6" fill="none" stroke="#7d8893" stroke-width="0.4"/>
+    <!-- 돔 받침 링 -->
+    <rect x="4.6" y="17.4" width="36.8" height="2.4" rx="1.1" fill="#cfd8df"/>
+    <!-- 유리 돔 -->
+    <path d="M7 19 C7 9.6 14 4.2 23 4.2 C32 4.2 39 9.6 39 19 Z" fill="url(#dome)"/>
+  </g>
+  <!-- 돔 삼각 격자 -->
+  <g clip-path="url(#domeC)" fill="none" stroke="#6f8f9e" stroke-width="0.4">
+    <path d="M23 4.2 L23 19 M23 4.2 C18 8 15 13 14 19 M23 4.2 C28 8 31 13 32 19 M23 4.2 C15 7 10 12 8.6 19 M23 4.2 C31 7 36 12 37.4 19"/>
+    <path d="M9.4 13.6 C15 12.4 31 12.4 36.6 13.6 M12.6 9 C17 8 29 8 33.4 9 M7.4 17 C14 16.2 32 16.2 38.6 17"/>
+    <path d="M11 13.4 L14.6 9 L18 13 L21 8.4 L23 12.8 L25 8.4 L28 13 L31.4 9 L35 13.4 M8 16.8 L11 13.4 L14.4 16.6 L18 13 L21 16.4 L23 12.8 L25 16.4 L28 13 L31.6 16.6 L35 13.4 L38 16.8"/>
+  </g>
+  <path d="M11 15 C12 10 16 7 21 6" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.6" fill="none" stroke-linecap="round"/>
+  <!-- 첨탑 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linecap="round"><path d="M23 4.2 L23 1"/><circle cx="23" cy="0.9" r="0.6" fill="#e8edf1"/></g>
+  <!-- 탱크 반짝임 -->
+  <g stroke="#ffffff" stroke-width="0.6" stroke-linecap="round" stroke-opacity="0.75"><path d="M5.4 20 L5.4 32"/><path d="M15.6 20.6 L15.6 32"/><path d="M26.6 20.6 L26.6 32"/><path d="M36.8 20 L36.8 32"/></g>
+  <!-- 밤: 돔·유리벽 빛 -->
+  <g style="opacity: var(--night, 0)">
+    <path d="M8 18.6 C8 10.4 14.4 5.2 23 5.2 C31.6 5.2 38 10.4 38 18.6 Z" fill="#ffe7a0" opacity="0.55"/>
+    <rect x="11.8" y="20" width="1.2" height="12" fill="#ffd77a"/><rect x="22.6" y="20" width="1.2" height="12" fill="#ffd77a"/><rect x="33" y="20" width="1.2" height="12" fill="#ffd77a"/>
+  </g>
+</svg>

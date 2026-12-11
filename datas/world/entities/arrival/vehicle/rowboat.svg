@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 12"><style>
+    @keyframes arvrb_bob{0%,100%{transform:translate(15px,8px) rotate(-1.6deg) translate(-15px,-8px)}50%{transform:translate(15px,8px) rotate(1.6deg) translate(-15px,-8px)}}
+    .arvrb-bob{transform-box:view-box;transform-origin:0 0;animation:arvrb_bob 3.6s ease-in-out infinite}
+    @keyframes arvrb_ring{0%{transform:translate(15px,10.2px) scale(0.8,0.8) translate(-15px,-10.2px);opacity:0.6}100%{transform:translate(15px,10.2px) scale(1.25,1.25) translate(-15px,-10.2px);opacity:0}}
+    .arvrb-ring{transform-box:view-box;transform-origin:0 0;animation:arvrb_ring 3.6s ease-out infinite}
+  </style>
+  <!-- 노 젓는 나무 보트: 잔교 끝에 매어 둔 크림색 작은 배, 빨간 뱃전 띠, 가로 앉음판 둘, 배 안에 걸쳐 둔 노 한 쌍,
+       뱃머리에서 잔교로 이어진 밧줄. 물결 따라 살랑 흔들리고 둘레로 잔물결 고리가 퍼진다 -->
+  <ellipse class="arvrb-ring" cx="15" cy="10.2" rx="14" ry="1.8" fill="none" stroke="#ffffff" stroke-width="0.4"/>
+  <g class="arvrb-bob">
+    <!-- 선체 -->
+    <path d="M1 5.6 Q15 4 29 5 Q27.6 9.6 22 10.4 L8 10.4 Q2.6 9.6 1 5.6 Z" fill="#f2ead8" stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round"/>
+    <path d="M1.6 6.6 Q15 5.2 28.4 6 L28 7 Q15 6.2 2 7.6 Z" fill="#d4594a"/>
+    <!-- 배 안 (위에서 비스듬히 보이는 바닥) -->
+    <path d="M3.4 5.6 Q15 4.6 26.8 5.2 Q25 6.4 15 6.4 Q6 6.4 3.4 5.6 Z" fill="#b48a5a" stroke="#7a5a3a" stroke-width="0.3"/>
+    <path d="M10 4.8 L10.6 6.4 M19.4 4.8 L19.8 6.4" stroke="#8a6440" stroke-width="0.8" stroke-linecap="round"/>
+    <!-- 노 한 쌍 -->
+    <path d="M6 6.2 L23 4.4 M7 6.6 L24.4 5.2" stroke="#c49a68" stroke-width="0.5" stroke-linecap="round"/>
+    <path d="M22.4 4 L25.6 3.6 L25.8 4.6 L22.6 5 Z" fill="#c49a68" stroke="#7a5a3a" stroke-width="0.25"/>
+    <path d="M3 9 Q8 9.8 14 9.8" stroke="#ffffff" stroke-width="0.4" opacity="0.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 매어 둔 밧줄 -->
+  <path d="M1.2 5.8 Q-0.4 6.6 -1.2 4.6" stroke="#a89070" stroke-width="0.35" fill="none"/>
+</svg>

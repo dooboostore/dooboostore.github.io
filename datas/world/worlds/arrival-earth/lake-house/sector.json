@@ -1,0 +1,649 @@
+{
+ "local": {
+  "size": [
+   960,
+   960
+  ],
+  "ground": "ground.svg",
+  "boundary": "boundary.json"
+ },
+ "placements": [
+  {
+   "use": "arrival/building/lake-house.svg",
+   "at": [
+    330,
+    478
+   ],
+   "scale": 2.4
+  },
+  {
+   "use": "arrival/vehicle/rowboat.svg",
+   "at": [
+    636,
+    400
+   ],
+   "scale": 1.8,
+   "layer": "water"
+  },
+  {
+   "use": "arrival/structure/fire-pit.svg",
+   "at": [
+    512,
+    540
+   ],
+   "scale": 1.3
+  },
+  {
+   "use": "arrival/structure/adirondack-chair.svg",
+   "at": [
+    492,
+    530
+   ],
+   "scale": 1.3,
+   "vars": {
+    "--seat": "#8fc4dc"
+   }
+  },
+  {
+   "use": "arrival/structure/adirondack-chair.svg",
+   "at": [
+    534,
+    532
+   ],
+   "scale": 1.3,
+   "flip": true,
+   "vars": {
+    "--seat": "#f2c94c"
+   }
+  },
+  {
+   "use": "arrival/nature/swing-tree.svg",
+   "at": [
+    196,
+    548
+   ],
+   "scale": 1.6
+  },
+  {
+   "use": "arrival/structure/picnic-blanket.svg",
+   "at": [
+    300,
+    590
+   ],
+   "scale": 1.15
+  },
+  {
+   "use": "arrival/structure/picnic-basket.svg",
+   "at": [
+    338,
+    594
+   ],
+   "scale": 0.85
+  },
+  {
+   "use": "arrival/nature/lupines.svg",
+   "at": [
+    [
+     262,
+     494
+    ],
+    [
+     286,
+     498
+    ],
+    [
+     376,
+     496
+    ],
+    [
+     404,
+     512
+    ],
+    [
+     148,
+     470
+    ],
+    [
+     456,
+     560
+    ],
+    [
+     560,
+     600
+    ],
+    [
+     470,
+     640
+    ],
+    [
+     180,
+     650
+    ],
+    [
+     418,
+     680
+    ]
+   ],
+   "scale": 1.05,
+   "vars": {
+    "--petal": [
+     "#8f7ad6",
+     "#a28be0",
+     "#e78fb8",
+     "#7c8fe0"
+    ],
+    "--petal2": [
+     "#e78fb8",
+     "#f4c4dc",
+     "#ffffff",
+     "#c9a6f0"
+    ]
+   }
+  },
+  {
+   "use": "arrival/structure/mailbox.svg",
+   "at": [
+    346,
+    830
+   ],
+   "scale": 1.1
+  },
+  {
+   "use": "arrival/structure/woodpile.svg",
+   "at": [
+    232,
+    480
+   ],
+   "scale": 1.1
+  },
+  {
+   "use": "arrival/structure/hammock.svg",
+   "at": [
+    430,
+    632
+   ],
+   "scale": 1.2
+  },
+  {
+   "use": "arrival/structure/garden-bed.svg",
+   "at": [
+    176,
+    660
+   ],
+   "scale": 1.2
+  },
+  {
+   "use": "arrival/structure/red-wagon.svg",
+   "at": [
+    250,
+    616
+   ],
+   "scale": 0.9
+  },
+  {
+   "use": "arrival/structure/bird-feeder.svg",
+   "at": [
+    446,
+    520
+   ],
+   "scale": 1.1
+  },
+  {
+   "use": "arrival/structure/rail-fence.svg",
+   "at": [
+    [
+     170,
+     720
+    ],
+    [
+     200,
+     720
+    ],
+    [
+     230,
+     720
+    ],
+    [
+     370,
+     740
+    ],
+    [
+     400,
+     740
+    ],
+    [
+     430,
+     740
+    ],
+    [
+     460,
+     740
+    ]
+   ],
+   "scale": 1
+  },
+  {
+   "use": "arrival/nature/huckleberry-bush.svg",
+   "at": [
+    [
+     132,
+     430
+    ],
+    [
+     520,
+     610
+    ],
+    [
+     470,
+     700
+    ],
+    [
+     110,
+     640
+    ],
+    [
+     240,
+     370
+    ],
+    [
+     440,
+     360
+    ]
+   ],
+   "scale": 1.2
+  },
+  {
+   "use": "arrival/nature/lake-rock.svg",
+   "at": [
+    [
+     488,
+     420
+    ],
+    [
+     536,
+     400
+    ],
+    [
+     700,
+     580
+    ],
+    [
+     480,
+     260
+    ],
+    [
+     452,
+     150
+    ]
+   ],
+   "scale": 1.3
+  },
+  {
+   "use": "nature/flowers.svg",
+   "count": 14,
+   "area": [
+    120,
+    340,
+    520,
+    400
+   ],
+   "scale": 0.6,
+   "spacing": 36,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "arrival/nature/lupines.svg",
+   "count": 10,
+   "area": [
+    540,
+    430,
+    200,
+    240
+   ],
+   "scale": 1,
+   "spacing": 26,
+   "avoid": [
+    "water",
+    "road"
+   ],
+   "vars": {
+    "--petal": [
+     "#8f7ad6",
+     "#a28be0",
+     "#e78fb8",
+     "#7c8fe0"
+    ],
+    "--petal2": [
+     "#e78fb8",
+     "#f4c4dc",
+     "#ffffff",
+     "#c9a6f0"
+    ]
+   }
+  },
+  {
+   "use": "arrival/nature/huckleberry-bush.svg",
+   "count": 4,
+   "area": [
+    560,
+    560,
+    160,
+    120
+   ],
+   "scale": 1.1,
+   "spacing": 40,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "arrival/people/louise.svg",
+   "count": 1,
+   "area": [
+    250,
+    600,
+    100,
+    40
+   ],
+   "scale": 0.8,
+   "behavior": {
+    "type": "wander",
+    "speed": 2.5,
+    "pause": [
+     3,
+     10
+    ]
+   }
+  },
+  {
+   "use": "arrival/people/hannah.svg",
+   "count": 1,
+   "area": [
+    200,
+    560,
+    160,
+    80
+   ],
+   "scale": 0.8,
+   "behavior": {
+    "type": "wander",
+    "speed": 4,
+    "pause": [
+     1,
+     5
+    ]
+   }
+  },
+  {
+   "use": "arrival/people/ian.svg",
+   "count": 1,
+   "area": [
+    520,
+    400,
+    50,
+    20
+   ],
+   "scale": 0.8,
+   "behavior": {
+    "type": "wander",
+    "speed": 2,
+    "pause": [
+     3,
+     12
+    ]
+   }
+  },
+  {
+   "use": "usa/vehicle/kayak.svg",
+   "count": 1,
+   "scale": 0.9,
+   "behavior": {
+    "type": "route",
+    "path": "M600 120 C720 90 880 140 900 300 C920 460 780 520 700 420 C620 320 560 200 600 120",
+    "dur": 90
+   }
+  },
+  {
+   "use": "usa/animal/ducks.svg",
+   "count": 1,
+   "scale": 0.8,
+   "behavior": {
+    "type": "route",
+    "path": "M660 300 C740 260 830 340 790 420 C750 500 660 460 640 380 C630 340 640 310 660 300",
+    "dur": 60
+   }
+  },
+  {
+   "use": "switzerland/nature/spruce.svg",
+   "count": 30,
+   "area": [
+    10,
+    10,
+    440,
+    320
+   ],
+   "scale": 1.4,
+   "spacing": 30,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "nature/pine.svg",
+   "count": 6,
+   "area": [
+    10,
+    60,
+    420,
+    260
+   ],
+   "scale": 1.4,
+   "spacing": 40,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "switzerland/nature/spruce.svg",
+   "count": 18,
+   "area": [
+    10,
+    330,
+    100,
+    620
+   ],
+   "scale": 1.4,
+   "spacing": 30,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "switzerland/nature/spruce.svg",
+   "count": 14,
+   "area": [
+    100,
+    760,
+    180,
+    200
+   ],
+   "scale": 1.4,
+   "spacing": 30,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "russia/nature/birch.svg",
+   "count": 16,
+   "area": [
+    380,
+    760,
+    560,
+    200
+   ],
+   "scale": 1.2,
+   "spacing": 34,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "russia/nature/birch.svg",
+   "count": 6,
+   "area": [
+    600,
+    620,
+    200,
+    140
+   ],
+   "scale": 1.2,
+   "spacing": 34,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "arrival/nature/huckleberry-bush.svg",
+   "count": 10,
+   "area": [
+    10,
+    10,
+    440,
+    320
+   ],
+   "scale": 1.1,
+   "spacing": 30,
+   "avoid": [
+    "water",
+    "road"
+   ]
+  },
+  {
+   "use": "animal/birds.svg",
+   "count": 1,
+   "z": 50,
+   "behavior": {
+    "type": "route",
+    "path": "M-60 300 C300 200 640 360 1020 220",
+    "dur": 80
+   }
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "ko": "루이스의 집",
+    "en": "Louise's House",
+    "zh": "路易丝的家"
+   },
+   "at": [
+    330,
+    372
+   ],
+   "size": 15,
+   "info": {
+    "emoji": "🏡",
+    "kind": "지명",
+    "title": {
+     "ko": "루이스의 집",
+     "en": "Louise's House",
+     "zh": "路易丝的家"
+    },
+    "desc": {
+     "ko": "낮게 누운 평지붕에 바닥까지 내려오는 통유리 창이 있는 집이에요. 창밖으로 호수가 한눈에 보이고, 밤이면 스탠드 불빛이 물 위로 번져요.",
+     "en": "A low house with a flat roof and floor-to-ceiling windows. The whole lake is visible from inside, and at night the lamplight spills across the water.",
+     "zh": "低矮的平顶房屋，落地玻璃窗直通地面。从屋里能把整个湖尽收眼底，夜里台灯的光会洒到水面上。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "호수",
+    "en": "The Lake",
+    "zh": "湖"
+   },
+   "at": [
+    760,
+    260
+   ],
+   "size": 16,
+   "info": {
+    "emoji": "🌊",
+    "kind": "지명",
+    "title": {
+     "ko": "호수",
+     "en": "The Lake",
+     "zh": "湖"
+    },
+    "desc": {
+     "ko": "숲으로 둘러싸인 잔잔한 호수예요. 물에 숲이 비치고, 오리 가족과 카약이 천천히 지나가요.",
+     "en": "A calm lake ringed by forest. The trees are mirrored in the water, and a family of ducks and a kayak drift slowly by.",
+     "zh": "被森林环绕的平静湖泊，水面倒映着树林，鸭子一家和皮划艇缓缓划过。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "잔교",
+    "en": "The Jetty",
+    "zh": "栈桥"
+   },
+   "at": [
+    540,
+    470
+   ],
+   "size": 12,
+   "info": {
+    "emoji": "🛶",
+    "kind": "지명",
+    "title": {
+     "ko": "잔교",
+     "en": "The Jetty",
+     "zh": "栈桥"
+    },
+    "desc": {
+     "ko": "잔디밭에서 호수 안으로 뻗은 나무 잔교예요. 끝에 작은 배가 매여 있어요.",
+     "en": "A wooden jetty reaching from the lawn out into the lake, with a little boat tied at the end.",
+     "zh": "从草坪伸向湖中的木栈桥，尽头系着一条小船。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "그네 나무",
+    "en": "The Swing Tree",
+    "zh": "秋千树"
+   },
+   "at": [
+    196,
+    446
+   ],
+   "size": 12,
+   "info": {
+    "emoji": "🌳",
+    "kind": "지명",
+    "title": {
+     "ko": "그네 나무",
+     "en": "The Swing Tree",
+     "zh": "秋千树"
+    },
+    "desc": {
+     "ko": "한나가 가장 좋아하는 큰 나무예요. 가지에 매단 나무 그네가 바람에 살랑살랑 흔들려요.",
+     "en": "Hannah's favourite big tree. The wooden swing hung from its branch sways gently in the breeze.",
+     "zh": "汉娜最喜欢的大树，挂在树枝上的木秋千随风轻轻摇晃。"
+    }
+   }
+  }
+ ]
+}

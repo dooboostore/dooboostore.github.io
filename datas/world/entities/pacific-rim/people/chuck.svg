@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes ck-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.2px)}}
+    @keyframes ck-blink{0%,88%,100%{transform:scaleY(1)}92%{transform:scaleY(0.1)}}
+    .ck-body{animation:ck-bob 2.8s ease-in-out infinite}
+    .ck-eye{transform-box:fill-box;transform-origin:center;animation:ck-blink 3.6s linear infinite}
+  </style>
+  <!-- 척 핸슨: 스트라이커 유레카의 젊은 조종사. 짧게 세운 적갈색 머리, 한쪽 입꼬리만 올린 자신만만한 표정,
+       스트라이커 유레카 표지(노랑·빨강 줄무늬 원)가 박힌 올리브색 티셔츠, 검은 바지. 팔짱을 꼈다 -->
+  <ellipse cx="8" cy="23.3" rx="4.6" ry="0.6" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.8 18.4 L5.6 22 L7.6 22 L7.8 18.4 Z" fill="#2c2c34"/>
+    <path d="M8.2 18.4 L8.4 22 L10.4 22 L10.2 18.4 Z" fill="#2c2c34"/>
+    <path d="M5.1 22.9 Q5.2 21.8 6.5 21.8 Q7.8 21.8 7.9 22.9 Q6.5 23.2 5.1 22.9 Z" fill="#3a3026"/>
+    <path d="M10.9 22.9 Q10.8 21.8 9.5 21.8 Q8.2 21.8 8.1 22.9 Q9.5 23.2 10.9 22.9 Z" fill="#3a3026"/>
+  </g>
+  <g class="ck-body">
+    <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 올리브 티셔츠 -->
+      <path d="M4.4 11.4 Q8 10.4 11.6 11.4 Q12.2 13.6 11.8 16 L11.8 18.8 Q8 19.3 4.2 18.8 L4.2 16 Q3.8 13.6 4.4 11.4 Z" fill="#6f7a4a"/>
+      <path d="M6.7 10.9 Q8 12 9.3 10.9 Q8 10.6 6.7 10.9 Z" fill="#5c6640"/>
+    </g>
+    <!-- 스트라이커 표지 -->
+    <circle cx="8" cy="13.2" r="1.05" fill="#e9c24a" stroke="#5b4636" stroke-width="0.2"/>
+    <path d="M7.1 12.8 L8.9 12.8 M7 13.3 L9 13.3 M7.1 13.8 L8.9 13.8" stroke="#c8443c" stroke-width="0.26"/>
+    <path d="M10.8 12 Q11.5 14 11.3 16 L11.4 18.6 L11.8 18.8 L11.8 16 Q12.2 13.6 11.6 11.4 Z" fill="#000" opacity="0.16"/>
+    <path d="M4.2 18.3 Q8 18.9 11.8 18.3" stroke="#2c2c34" stroke-width="0.55" fill="none"/>
+    <!-- 팔짱: 두 팔이 가슴 앞에서 겹침 -->
+    <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.4 11.5 Q3.2 12.4 3.4 14.4 Q3.8 15.8 5.4 15.6 L10.6 15 L10.4 14 L5.4 14.2 Q5 13.2 5.4 12.4 Z" fill="#6f7a4a"/>
+      <path d="M11.6 11.5 Q12.8 12.4 12.6 14.4 Q12.2 15.8 10.6 15.8 L5.6 16.2 L5.6 15.2 L10.6 14.8 Q11 13.6 10.6 12.6 Z" fill="#6f7a4a"/>
+      <path d="M10.4 14 Q11.4 13.8 11.5 14.5 Q11.3 15.1 10.5 15 Z" fill="#f0c6a2"/>
+      <path d="M5.6 15.2 Q4.7 15.1 4.6 15.8 Q4.8 16.4 5.6 16.2 Z" fill="#f0c6a2"/>
+    </g>
+    <path d="M5.4 14.8 L10.4 14.4" stroke="#56603a" stroke-width="0.2"/>
+    <!-- 목 -->
+    <path d="M7 8.9 L7 10.9 Q8 11.4 9 10.9 L9 8.9 Z" fill="#f0c6a2" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M7 9.6 Q8 10.1 9 9.6 L9 10.1 Q8 10.6 7 10.1 Z" fill="#d8a682" opacity="0.7"/>
+    <!-- 머리 -->
+    <path d="M4.8 6.1 Q4.7 3 8 2.9 Q11.3 3 11.2 6.1 Q11.3 8.6 9.9 9.4 Q8 10.2 6.1 9.4 Q4.7 8.6 4.8 6.1 Z" fill="#f4cba6" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M4.9 6.3 Q4.1 6.2 4.2 7 Q4.3 7.7 5 7.5 M11.1 6.3 Q11.9 6.2 11.8 7 Q11.7 7.7 11 7.5" fill="#eabd98" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 주근깨 -->
+    <g fill="#d08a5a" opacity="0.6"><circle cx="5.7" cy="7.3" r="0.12"/><circle cx="6.1" cy="7.6" r="0.1"/><circle cx="10.3" cy="7.3" r="0.12"/><circle cx="9.9" cy="7.6" r="0.1"/></g>
+    <!-- 한쪽 눈썹 올리고, 한쪽 입꼬리만 씩 -->
+    <path d="M5.8 5.3 Q6.6 5.1 7.4 5.4 M8.6 5 Q9.4 4.6 10.2 4.9" stroke="#a8582e" stroke-width="0.38" fill="none" stroke-linecap="round"/>
+    <g fill="#2a3448">
+      <ellipse class="ck-eye" cx="6.65" cy="6.4" rx="0.36" ry="0.36"/>
+      <ellipse class="ck-eye" cx="9.35" cy="6.3" rx="0.36" ry="0.42"/>
+    </g>
+    <circle cx="6.78" cy="6.28" r="0.12" fill="#fff"/><circle cx="9.48" cy="6.16" r="0.12" fill="#fff"/>
+    <path d="M8 6.5 Q8.5 7.3 8 7.6" stroke="#d29c78" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+    <path d="M7.1 8.5 Q8.2 8.6 9.1 8" stroke="#9a5a4a" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+    <!-- 짧게 세운 적갈색 머리 -->
+    <path d="M4.6 5.8 Q4.3 3.2 5.6 2.6 L6 2 L6.8 2.4 L7.6 1.6 L8.4 2.3 L9.4 1.7 L10 2.5 L10.8 2.4 Q11.8 3.4 11.4 5.8 Q10.8 4.2 8 4.2 Q5.2 4.2 4.6 5.8 Z" fill="#b9653a" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M6.4 3 L6.8 3.8 M8 2.8 L8.1 3.7 M9.6 2.9 L9.3 3.8" stroke="#d68a5a" stroke-width="0.24" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 16">
+  <!-- 해의 항해자(Sólfar): 바닷가 화강암 받침 위 스테인리스 뼈대 배. 양 끝이 길고 뾰족하게 솟고, 가운데 갈비뼈 같은 노가 줄지어 선다 -->
+  <ellipse cx="18" cy="15" rx="16" ry="1" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 화강암 받침 -->
+  <path d="M3 13.2 Q3 11.6 6 11.4 L30 11.4 Q33 11.6 33 13.2 Q33 14.6 30 14.8 L6 14.8 Q3 14.6 3 13.2 Z" fill="#b9b3aa" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M6 12.4 L30 12.4" stroke="#d6d1c8" stroke-width="0.5" stroke-linecap="round"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 갈비뼈(노): 용골에서 위로 -->
+    <g stroke="#5b4636" stroke-width="0.95">
+      <path d="M10 10.4 L9.4 5.6 M12.6 10.4 L12.2 5 M15.2 10.4 L15 4.6 M17.8 10.4 L17.8 4.4 M20.4 10.4 L20.6 4.6 M23 10.4 L23.4 5 M25.6 10.4 L26.2 5.6"/>
+    </g>
+    <g stroke="#dfe6eb" stroke-width="0.5">
+      <path d="M10 10.4 L9.4 5.6 M12.6 10.4 L12.2 5 M15.2 10.4 L15 4.6 M17.8 10.4 L17.8 4.4 M20.4 10.4 L20.6 4.6 M23 10.4 L23.4 5 M25.6 10.4 L26.2 5.6"/>
+    </g>
+    <!-- 용골 + 양 끝 솟은 뱃머리·고물 -->
+    <path d="M2.6 2.4 C3.6 5.2 4.6 8.4 7.6 10.2 C10 11 26 11 28.4 10.2 C31.4 8.4 32.4 5.2 33.4 2.4" stroke="#5b4636" stroke-width="1.6"/>
+    <path d="M2.6 2.4 C3.6 5.2 4.6 8.4 7.6 10.2 C10 11 26 11 28.4 10.2 C31.4 8.4 32.4 5.2 33.4 2.4" stroke="#e3e9ee" stroke-width="0.9"/>
+    <!-- 윗 난간 (노 끝을 잇는 가는 선) -->
+    <path d="M6.2 7.4 C10 5 26 5 29.8 7.4" stroke="#5b4636" stroke-width="0.8"/>
+    <path d="M6.2 7.4 C10 5 26 5 29.8 7.4" stroke="#cfd7de" stroke-width="0.4"/>
+  </g>
+  <!-- 금속 반짝임 -->
+  <circle cx="3.2" cy="3.6" r="0.35" fill="#ffffff"/>
+  <path d="M12 10.6 L24 10.6" stroke="#ffffff" stroke-width="0.35" stroke-linecap="round" opacity="0.8"/>
+</svg>

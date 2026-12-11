@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 16">
+  <style>
+    @keyframes led { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    .l1 { animation: led 1.5s ease-in-out infinite; } .l2 { animation: led 1.5s ease-in-out 0.7s infinite; }
+  </style>
+  <!-- 관제실 책상: 길게 이어진 나무 책상에 모니터 셋(궤도·로버 위치·통신 신호), 자판과 전화기, 누군가 두고 간 커피 -->
+  <ellipse cx="17" cy="15.4" rx="16" ry="0.6" fill="#5b3a2e" opacity="0.15"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="1" y="8.6" width="32" height="2.4" rx="0.6" fill="#b48a5c"/>
+    <rect x="1.6" y="11" width="30.8" height="4" rx="0.4" fill="#9a7450"/>
+    <path d="M9 11 L9 15 M17 11 L17 15 M25 11 L25 15" fill="none" stroke="#7d5c3e" stroke-width="0.35"/>
+    <rect x="3" y="2" width="8" height="5.6" rx="0.5" fill="#3d4250"/><rect x="13" y="1.4" width="8" height="6.2" rx="0.5" fill="#3d4250"/><rect x="23" y="2" width="8" height="5.6" rx="0.5" fill="#3d4250"/>
+    <rect x="3.6" y="2.6" width="6.8" height="4.4" rx="0.3" fill="#1d2a3a" stroke-width="0.25"/><rect x="13.6" y="2" width="6.8" height="5" rx="0.3" fill="#1d2a3a" stroke-width="0.25"/><rect x="23.6" y="2.6" width="6.8" height="4.4" rx="0.3" fill="#1d2a3a" stroke-width="0.25"/>
+    <path d="M6.6 7.6 L6.6 8.6 M17 7.6 L17 8.6 M27 7.6 L27 8.6" fill="none"/>
+    <rect x="12" y="8.8" width="10" height="0.8" rx="0.3" fill="#c8ccd2"/>
+    <rect x="28.4" y="6.6" width="2" height="2.2" rx="0.4" fill="#f4efe4"/>
+  </g>
+  <path d="M4.4 5.6 Q7 3 9.6 5" stroke="#f2c14e" stroke-width="0.25" fill="none"/>
+  <circle cx="17" cy="4.5" r="1.4" fill="#e8a07a"/><circle class="l1" cx="17.6" cy="4" r="0.35" fill="#7be08a"/>
+  <path d="M24.2 5 L25.4 3.6 L26.6 5.4 L27.8 3.4 L29 5.6 L29.8 4.4" stroke="#7be08a" stroke-width="0.25" fill="none"/>
+  <circle class="l2" cx="3" cy="9.8" r="0.35" fill="#ff7a5a"/>
+</svg>

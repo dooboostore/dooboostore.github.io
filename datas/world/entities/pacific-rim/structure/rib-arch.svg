@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 30"><style>
+    @keyframes ra-lan{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+    @keyframes ra-glow{0%,100%{opacity:0.7}50%{opacity:1}}
+    .ra-lan{transform-box:fill-box;transform-origin:50% 0;animation:ra-lan 3.2s ease-in-out infinite}
+    .ra-lan2{transform-box:fill-box;transform-origin:50% 0;animation:ra-lan 3.2s ease-in-out 1.6s infinite}
+    .ra-glow{animation:ra-glow 2s ease-in-out infinite}
+  </style>
+  <!-- 카이주 갈비뼈 아치 (뼈 골목 입구): 옛 카이주의 휘어진 갈비뼈 두 개가 골목 위로 맞닿아 문이 되었다.
+       뼈 사이로 줄 등롱이 걸리고, 뼈 마디엔 이끼와 작은 화분. 무섭지 않은 동네 대문 -->
+  <ellipse cx="20" cy="29.6" rx="19" ry="0.4" fill="#2a3040" opacity="0.16"/>
+  <g stroke="#4a3e34" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 왼 갈비뼈 -->
+    <path d="M3 29.6 Q1.6 12 18.6 3.4 Q19.8 3 20 4.2 Q5.8 12.4 6.6 29.6 Z" fill="#efe4cc"/>
+    <!-- 오른 갈비뼈 -->
+    <path d="M37 29.6 Q38.4 12 21.4 3.4 Q20.2 3 20 4.2 Q34.2 12.4 33.4 29.6 Z" fill="#e6d9be"/>
+    <!-- 바닥 받침돌 -->
+    <rect x="1.6" y="27.6" width="6.4" height="2" rx="0.5" fill="#9a9a96"/>
+    <rect x="32" y="27.6" width="6.4" height="2" rx="0.5" fill="#9a9a96"/>
+  </g>
+  <!-- 뼈 마디 줄 · 이끼 -->
+  <path d="M4.2 22 Q5.4 21.4 6.6 22 M4.6 15.6 Q6 15 7.2 15.8 M8.4 10 Q9.6 9.6 10.6 10.6 M35.8 22 Q34.6 21.4 33.4 22 M35.4 15.6 Q34 15 32.8 15.8 M31.6 10 Q30.4 9.6 29.4 10.6" stroke="#c9b898" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <path d="M3.4 26 Q4.6 25 6.4 25.6 Q5 26.6 3.4 26 Z M36.6 26 Q35.4 25 33.6 25.6 Q35 26.6 36.6 26 Z" fill="#8ac07a"/>
+  <!-- 꼭대기 맞닿은 곳 · 빨간 리본 -->
+  <path d="M18.4 3.6 L21.6 3.6 L20.8 6 L19.2 6 Z" fill="#c8303a" stroke="#4a3e34" stroke-width="0.3"/>
+  <path d="M19.4 6 L18.6 8 M20.6 6 L21.4 8" stroke="#c8303a" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- 줄 등롱 -->
+  <path d="M8 14 Q20 20 32 14" stroke="#3a3436" stroke-width="0.25" fill="none"/>
+  <g class="ra-lan"><ellipse cx="12" cy="17.6" rx="1.2" ry="1.4" fill="#e8443c" stroke="#8e1e26" stroke-width="0.25"/></g>
+  <g class="ra-lan2"><ellipse cx="20" cy="19.2" rx="1.2" ry="1.4" fill="#f2c43a" stroke="#a8802a" stroke-width="0.25"/></g>
+  <g class="ra-lan"><ellipse cx="28" cy="17.6" rx="1.2" ry="1.4" fill="#e8443c" stroke="#8e1e26" stroke-width="0.25"/></g>
+  <g fill="#fff2b0" class="ra-glow"><circle cx="12" cy="17.6" r="0.4"/><circle cx="20" cy="19.2" r="0.4"/><circle cx="28" cy="17.6" r="0.4"/></g>
+  <!-- 작은 화분 -->
+  <path d="M2.4 27.6 L3 26.4 L5 26.4 L5.4 27.6 Z" fill="#c8704a" stroke="#4a3e34" stroke-width="0.25"/>
+  <circle cx="4" cy="25.8" r="0.8" fill="#6aaa5a"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 18"><style>
+    @keyframes tail{0%,100%{transform:rotate(0deg)}50%{transform:rotate(18deg)}}
+    @keyframes chew{0%,100%{transform:translateY(0px)}50%{transform:translateY(0.25px)}}
+    .t{transform-box:fill-box;transform-origin:50% 0%;animation:tail 2.2s ease-in-out infinite}
+    .c{animation:chew 0.9s ease-in-out infinite}
+  </style>
+  <!-- 텍사스 롱혼 소 (오른쪽을 향함): 존슨 우주센터 목장에서 한가로이 풀을 뜯는 소. 양옆으로 활처럼 길게 뻗은 뿔,
+       얼룩 무늬 털(coat/spot 변수), 꼬리 끝 술을 휘휘, 고개를 들고 오물오물 되새김질 -->
+  <ellipse cx="13" cy="17.4" rx="11" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 먼 쪽 다리 -->
+    <path d="M7.6 12 L7.8 16.4 L9.4 16.4 L9.6 12 Z M17.4 12 L17.6 16.4 L19.2 16.4 L19.4 12 Z" fill="var(--coat, #c8834e)"/>
+    <path d="M7.6 12 L7.8 16.4 L9.4 16.4 L9.6 12 Z M17.4 12 L17.6 16.4 L19.2 16.4 L19.4 12 Z" fill="#000" fill-opacity="0.15" stroke="none"/>
+    <!-- 꼬리 -->
+    <g class="t"><path d="M4.6 7.6 Q3.4 9.4 3.6 12.6" fill="none" stroke-width="0.5"/><path d="M3.2 12.4 Q3.6 13.8 4 12.4 Q3.6 11.8 3.2 12.4 Z" fill="#4a3a2e"/></g>
+    <!-- 가까운 쪽 다리 -->
+    <path d="M5.6 11.6 Q5.4 14 5.8 16.4 L7.6 16.4 L8.2 12.4 Z M15.4 12 L15.6 16.4 L17.4 16.4 L17.6 11.8 Z" fill="var(--coat, #c8834e)"/>
+    <g fill="#4a3a2e"><rect x="5.6" y="16" width="2.2" height="0.8" rx="0.3"/><rect x="15.4" y="16" width="2.2" height="0.8" rx="0.3"/><rect x="7.7" y="16" width="1.9" height="0.8" rx="0.3"/><rect x="17.5" y="16" width="1.9" height="0.8" rx="0.3"/></g>
+    <!-- 몸통 -->
+    <path d="M4.6 9.4 Q4.4 6.4 7.6 6 L17.6 6 Q20.4 6.2 20.6 8.8 Q20.8 12 18.2 12.6 Q12 13.6 7 12.8 Q4.8 12.4 4.6 9.4 Z" fill="var(--coat, #c8834e)"/>
+    <!-- 얼룩 -->
+    <path d="M9 6.2 Q11 8.4 13.4 6.6 Q13.2 6.1 12.6 6 Z M14.4 9.8 Q16.6 8.6 18.4 10.4 Q17 12.4 14.8 12 Q13.6 11 14.4 9.8 Z" fill="var(--spot, #f3e6d6)" stroke="none"/>
+    <!-- 목 · 머리 (고개를 들고 되새김질) -->
+    <path d="M18.4 6.4 Q20.6 5.4 22 6.6 L23 9.6 L20.4 11.4 L19.4 9.6 Z" fill="var(--coat, #c8834e)"/>
+    <!-- 긴 뿔: 정수리에서 양옆으로 활처럼 (뒤쪽 뿔은 살짝 흐리게) -->
+    <path d="M21.6 6.4 Q18.6 6.6 16.8 3.4 Q17.4 3.6 17.8 3.8 Q19.4 5.6 21.8 5.6 Z" fill="#e6dcc6"/>
+    <path d="M22.4 6.2 Q25.8 6.4 27.4 3 Q27.2 2.8 26.8 3.2 Q25.2 5.2 22.4 5.4 Z" fill="#f3ead6"/>
+    <path d="M16.8 3.4 Q17.2 3.5 17.6 3.8 M27.4 3 Q27.1 3.1 26.9 3.3" stroke="#6b5a48" stroke-width="0.6"/>
+    <g class="c">
+      <path d="M21.2 6.6 Q22.8 5.6 24.2 7 L25.6 10.4 Q25.8 11.8 24.4 12 Q23 12.2 22.4 11 L20.8 8.2 Z" fill="var(--spot, #f3e6d6)"/>
+      <ellipse cx="24.8" cy="11.4" rx="1" ry="0.65" fill="#e8b5a0"/>
+      <circle cx="24.5" cy="11.3" r="0.18" fill="#5b4636" stroke="none"/><circle cx="25.2" cy="11.4" r="0.18" fill="#5b4636" stroke="none"/>
+    </g>
+    <!-- 귀 -->
+    <path d="M21.2 7.2 L19.4 7.6 L20.8 8.2 Z" fill="var(--coat, #c8834e)"/>
+  </g>
+  <circle cx="22.9" cy="8.2" r="0.38" fill="#2a2421"/><circle cx="23" cy="8.1" r="0.12" fill="#fff"/>
+  <path d="M8 6.8 Q11 6.2 14 6.6" stroke="#fff" stroke-opacity="0.35" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+</svg>

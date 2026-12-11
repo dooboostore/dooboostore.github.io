@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 19">
+  <!-- 아이슬란드 말 (오른쪽을 향함): 키 작고 통통한 몸, 짧고 튼튼한 다리, 목 양쪽으로 풍성하게 물결치며 늘어진 긴 갈기,
+       눈을 덮을 만큼 덥수룩한 앞머리, 땅에 닿을 듯 긴 꼬리. 겨울털이라 몸 윤곽이 보송보송. 털·갈기 색은 변수 -->
+  <ellipse cx="13" cy="18.2" rx="10.5" ry="0.8" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 먼 쪽 다리 -->
+    <path d="M7.8 12.4 L7.9 16.6 L9.5 16.6 L9.7 12.6 Z" fill="var(--coat, #b97f55)"/>
+    <path d="M7.8 12.4 L7.9 16.6 L9.5 16.6 L9.7 12.6 Z" fill="#000" fill-opacity="0.18" stroke="none"/>
+    <path d="M16.2 12.4 L16.3 16.6 L17.9 16.6 L18.1 12.2 Z" fill="var(--coat, #b97f55)"/>
+    <path d="M16.2 12.4 L16.3 16.6 L17.9 16.6 L18.1 12.2 Z" fill="#000" fill-opacity="0.18" stroke="none"/>
+    <rect x="7.8" y="16.2" width="1.9" height="1" rx="0.3" fill="#4a3a2e"/>
+    <rect x="16.2" y="16.2" width="1.9" height="1" rx="0.3" fill="#4a3a2e"/>
+    <!-- 꼬리: 엉덩이에서 땅 가까이까지 길고 풍성하게 -->
+    <path d="M5.4 8 Q2.4 8 1.8 11.4 Q1.4 14.4 2.4 17 Q3.2 17.4 3.6 16.6 Q3.4 14 4.2 12.2 Q4.8 10.8 5.8 10.2 Z" fill="var(--mane, #f1e6d2)"/>
+    <path d="M3.2 10.4 Q2.6 13 3 16" fill="none" stroke-width="0.3" opacity="0.6"/>
+    <!-- 몸통: 둥글고 깊은 가슴, 겨울털 보송한 배 -->
+    <path d="M4.8 9.8 Q4.8 6.6 8.4 6.4 L15.4 6.4 Q18.4 6.4 19.2 8.8 Q19.8 11.6 18 12.8 Q17 13.2 16.2 13 Q15.6 13.6 14.6 13.2 Q12.6 13.8 10.6 13.4 Q9.6 13.8 8.8 13.2 Q5 12.8 4.8 9.8 Z" fill="var(--coat, #b97f55)"/>
+    <!-- 가까운 쪽 다리 (짧고 굵게, 발목 털) -->
+    <path d="M5.4 10.6 Q5.1 13.4 5.8 16.6 L7.7 16.6 L8.6 12.8 Z" fill="var(--coat, #b97f55)"/>
+    <path d="M14.4 12.4 L14.5 16.6 L16.4 16.6 L16.8 12.2 Z" fill="var(--coat, #b97f55)"/>
+    <rect x="5.7" y="16.2" width="2.1" height="1" rx="0.3" fill="#4a3a2e"/>
+    <rect x="14.4" y="16.2" width="2.1" height="1" rx="0.3" fill="#4a3a2e"/>
+    <!-- 목: 짧고 두껍게 -->
+    <path d="M15 7.2 Q16 4.6 18.8 3.4 L21.2 5.4 Q19.6 7 19 9.8 Z" fill="var(--coat, #b97f55)"/>
+    <!-- 머리: 작고 둥근 주둥이 -->
+    <path d="M18.6 3.6 Q20 2.2 21.8 2.6 L24.4 5.6 Q25.2 7 24 7.6 Q22.8 7.9 21.8 7 L19.8 5.8 Z" fill="var(--coat, #b97f55)"/>
+    <path d="M23 5.8 Q24.6 5.6 24.8 6.7 Q24.6 7.5 23.6 7.5 Q22.8 7.3 22.7 6.5 Z" fill="#fff" fill-opacity="0.3" stroke="none"/>
+    <!-- 귀 (갈기에 반쯤 묻힘) -->
+    <path d="M19.8 3 L20 1.2 L21 2.6 Z" fill="var(--coat, #b97f55)"/>
+    <!-- 갈기: 목 위에서 양쪽으로 물결치며 어깨 아래까지 늘어진다 -->
+    <path d="M20.4 2.4 Q17.4 2.4 15.6 4.6 Q14.2 6.4 14 8.6 Q14.6 10 15.4 10.4 Q15.2 8.8 15.8 7.6 Q16.2 9.4 17.2 9.8 Q16.8 8 17.4 6.8 Q17.8 8.4 18.8 8.6 Q18.4 6.8 19 5.6 Q19.6 4.4 20.8 3.8 Z" fill="var(--mane, #f1e6d2)"/>
+    <!-- 앞머리: 이마를 덮어 눈 위로 -->
+    <path d="M20.2 2.4 Q21.6 1.6 22.6 2.6 Q23 3.8 22.4 4.6 Q22 3.8 21.4 3.8 Q21.2 4.6 20.6 4.8 Q20.6 3.6 20.2 2.4 Z" fill="var(--mane, #f1e6d2)"/>
+  </g>
+  <!-- 갈기 결 -->
+  <path d="M19.4 3.6 Q17.6 4.4 16.6 6.4 M18.6 4.8 Q17.6 6.4 17.8 8.2" stroke="#5b4636" stroke-width="0.25" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <!-- 눈 · 콧구멍 · 입 -->
+  <ellipse cx="22.2" cy="4.6" rx="0.4" ry="0.46" fill="#3e4348"/>
+  <circle cx="22.34" cy="4.45" r="0.14" fill="#fff"/>
+  <circle cx="24.3" cy="6.5" r="0.22" fill="#4a3a2e"/>
+  <path d="M23.4 7.2 Q23.9 7.4 24.4 7.2" stroke="#5b4636" stroke-width="0.25" fill="none" stroke-linecap="round"/>
+  <!-- 겨울털 보송 (배 아래 짧은 털) -->
+  <path d="M9.4 13.4 l0.3 0.5 M11.4 13.6 l0.2 0.5 M13.2 13.4 l0.2 0.5" stroke="#5b4636" stroke-width="0.3" stroke-linecap="round" opacity="0.6"/>
+  <path d="M8.6 7 Q11 6.2 13.6 6.6" stroke="#fff" stroke-opacity="0.35" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+</svg>

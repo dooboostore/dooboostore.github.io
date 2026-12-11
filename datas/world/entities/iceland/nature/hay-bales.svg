@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 10">
+  <!-- 건초 뭉치: 비닐로 싸 둔 둥근 건초 셋 (아이슬란드 들판의 '트랙터 알'). 눕혀 쌓은 원기둥 — 둥근 면이 왼쪽을 보고 몸통은 오른쪽으로.
+       앞 둘 위에 하나를 얹은 피라미드. 대부분 하양, 가끔 분홍·연두 (변수 wrap) -->
+  <ellipse cx="11" cy="9.4" rx="10" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+    <!-- 뒤 위 (앞 둘 사이에 얹힘) -->
+    <path d="M8.6 0.6 L13.4 0.6 Q15 0.6 15 3.3 Q15 6 13.4 6 L8.6 6 Z" fill="var(--wrap, #f7f6f2)"/>
+    <path d="M8.6 0.6 L13.4 0.6 Q15 0.6 15 3.3 Q15 6 13.4 6 L8.6 6 Z" fill="#000" fill-opacity="0.08" stroke="none"/>
+    <ellipse cx="8.6" cy="3.3" rx="2.2" ry="2.7" fill="var(--wrap, #f7f6f2)"/>
+    <!-- 앞 왼쪽 -->
+    <path d="M3.6 3.6 L8.4 3.6 Q10 3.6 10 6.4 Q10 9.2 8.4 9.2 L3.6 9.2 Z" fill="var(--wrap, #f7f6f2)"/>
+    <ellipse cx="3.6" cy="6.4" rx="2.3" ry="2.8" fill="var(--wrap, #f7f6f2)"/>
+    <!-- 앞 오른쪽 -->
+    <path d="M12.6 3.6 L17.4 3.6 Q19 3.6 19 6.4 Q19 9.2 17.4 9.2 L12.6 9.2 Z" fill="var(--wrap, #f7f6f2)"/>
+    <ellipse cx="12.6" cy="6.4" rx="2.3" ry="2.8" fill="var(--wrap, #f7f6f2)"/>
+  </g>
+  <!-- 둥근 면의 감긴 결 (소용돌이) · 몸통의 비닐 이음 줄 -->
+  <g stroke="#5b4636" stroke-width="0.28" fill="none" opacity="0.4" stroke-linecap="round">
+    <ellipse cx="8.6" cy="3.3" rx="1.2" ry="1.5"/><ellipse cx="8.6" cy="3.3" rx="0.4" ry="0.5"/>
+    <ellipse cx="3.6" cy="6.4" rx="1.3" ry="1.6"/><ellipse cx="3.6" cy="6.4" rx="0.4" ry="0.5"/>
+    <ellipse cx="12.6" cy="6.4" rx="1.3" ry="1.6"/><ellipse cx="12.6" cy="6.4" rx="0.4" ry="0.5"/>
+    <path d="M11 1.8 L14.2 1.8 M11 4.6 L14.4 4.6"/>
+    <path d="M6 5 L9.2 5 M6 7.9 L9.4 7.9"/>
+    <path d="M15 5 L18.2 5 M15 7.9 L18.4 7.9"/>
+  </g>
+  <!-- 비닐 윤기 -->
+  <g fill="#ffffff" opacity="0.75">
+    <ellipse cx="7.8" cy="1.8" rx="0.7" ry="0.35"/><ellipse cx="2.8" cy="4.8" rx="0.8" ry="0.35"/><ellipse cx="11.8" cy="4.8" rx="0.8" ry="0.35"/>
+    <rect x="10.4" y="1" width="2.6" height="0.5" rx="0.25"/><rect x="5.4" y="4" width="2.6" height="0.5" rx="0.25"/><rect x="14.4" y="4" width="2.6" height="0.5" rx="0.25"/>
+  </g>
+</svg>

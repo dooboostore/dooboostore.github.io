@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <!-- 셸 안 대면실 — 왼쪽: 들어오는 길. 중력이 옆으로 꺾여 벽이 바닥이 되는 네모난 통로가 저 멀리 빛나는 입구까지 이어진다
+       (벽을 딛고 선 작은 사람 그림자). 오른쪽: 방 하나를 꽉 채운 하얗게 빛나는 유리벽, 그 너머로 우유빛 안개가 천천히 흐르고
+       헵타포드 둘이 그 안개 속에 서 있다. 유리 앞은 짙은 청회색 돌바닥 — 사람은 여기까지만 (유리 안은 지나갈 수 없는 구역) -->
+  <defs>
+    <linearGradient id="dark" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3e4350"/><stop offset="1" stop-color="#4d5262"/></linearGradient>
+    <radialGradient id="glass" cx="0.55" cy="0.45" r="0.75"><stop offset="0" stop-color="#fffdf6"/><stop offset="0.7" stop-color="#f3efe4"/><stop offset="1" stop-color="#e2ddd0"/></radialGradient>
+    <linearGradient id="shaft" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2f333d"/><stop offset="1" stop-color="#454a58"/></linearGradient>
+    <radialGradient id="door"><stop offset="0" stop-color="#fff8e0"/><stop offset="1" stop-color="#f6e7b8" stop-opacity="0.2"/></radialGradient>
+    <clipPath id="glassclip"><rect x="300" y="30" width="640" height="396" rx="6"/></clipPath>
+    <pattern id="stone" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="14" r="10" fill="#ffffff" opacity="0.012"/><circle cx="30" cy="30" r="7" fill="#000000" opacity="0.025"/><path d="M4 30 l6 -2 M24 8 l5 2" stroke="#2f333d" stroke-width="0.8" opacity="0.4"/>
+    </pattern>
+    <style>
+      @keyframes fogA { 0%, 100% { transform: translate(-30px, 0px); opacity: 0.55; } 50% { transform: translate(34px, -8px); opacity: 0.9; } }
+      .fogA { animation: fogA 22s ease-in-out infinite; }
+      .fogB { animation: fogA 30s ease-in-out -11s infinite; }
+      .fogC { animation: fogA 26s ease-in-out -19s infinite; }
+      @keyframes breathe { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+      .breathe { animation: breathe 6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <!-- 방 전체: 어두운 돌 -->
+  <rect x="-20" y="-20" width="1000" height="640" fill="url(#dark)"/>
+  <rect x="-20" y="-20" width="1000" height="640" fill="url(#stone)"/>
+
+  <!-- 중력이 꺾이는 통로 (원근: 바깥 큰 네모 → 안쪽 작은 네모, 끝에 빛나는 입구) -->
+  <g stroke="#2a2d35" stroke-width="2" stroke-linejoin="round">
+    <path d="M20 60 L250 60 L250 470 L20 470 Z" fill="url(#shaft)"/>
+    <path d="M20 60 L96 150 L178 150 L250 60 Z" fill="#3a3e4a"/>
+    <path d="M20 470 L96 380 L178 380 L250 470 Z" fill="#52576a"/>
+    <path d="M20 60 L96 150 L96 380 L20 470 Z" fill="#4a4f60"/>
+    <path d="M250 60 L178 150 L178 380 L250 470 Z" fill="#363a46"/>
+  </g>
+  <!-- 통로 결 (깊이감 고리) -->
+  <g fill="none" stroke="#5c6275" stroke-width="1.4" opacity="0.6"><path d="M44 89 L226 89 L226 441 L44 441 Z"/><path d="M70 120 L200 120 L200 410 L70 410 Z"/></g>
+  <!-- 끝의 입구 빛 -->
+  <rect class="breathe" x="96" y="150" width="82" height="230" fill="url(#door)"/>
+  <rect x="112" y="200" width="50" height="130" rx="4" fill="#fffbe9" opacity="0.85"/>
+  <!-- 옆벽을 딛고 선 작은 사람 그림자 (중력이 옆으로) -->
+  <g fill="#f0893c" stroke="#2a2d35" stroke-width="1.2" opacity="0.9" transform="rotate(90 112 270)">
+    <path d="M106 266 Q106 262 112 262 Q118 262 118 266 L118 276 L106 276 Z"/><path d="M107 276 L107 286 L111 286 L111 276 M113 276 L113 286 L117 286 L117 276"/><circle cx="112" cy="255" r="7"/><ellipse cx="112" cy="255.5" rx="4.6" ry="4.4" fill="#f2d4bb"/><circle cx="110.4" cy="255" r="0.8" fill="#2a2421" stroke="none"/><circle cx="113.6" cy="255" r="0.8" fill="#2a2421" stroke="none"/><path d="M106 268 L102 274 M118 268 L122 272"/>
+  </g>
+  <!-- 통로 입구 테 (방과 이어지는 곳) -->
+  <path d="M250 60 L274 40 L274 494 L250 470" fill="#2f333d" stroke="#2a2d35" stroke-width="2"/>
+
+  <!-- 유리벽: 하얗게 빛나는 큰 창 (사람이 못 들어가는 구역 — 'road' 구역을 막힌 곳으로 쓴다) -->
+  <rect x="300" y="30" width="640" height="396" rx="6" fill="url(#glass)" stroke="#9aa0ad" stroke-width="3" data-zone="road"/>
+  <!-- 유리 너머 안개: 천천히 흐르는 우유빛 덩어리 -->
+  <g fill="#ffffff" clip-path="url(#glassclip)">
+    <ellipse class="fogA" cx="480" cy="140" rx="200" ry="60" opacity="0.7"/>
+    <ellipse class="fogB" cx="760" cy="260" rx="220" ry="70" opacity="0.7"/>
+    <ellipse class="fogC" cx="600" cy="370" rx="260" ry="50" opacity="0.8"/>
+    <ellipse class="fogB" cx="380" cy="300" rx="120" ry="50" opacity="0.6"/>
+  </g>
+  <g fill="#d8d2c4" opacity="0.35" clip-path="url(#glassclip)"><ellipse class="fogC" cx="700" cy="110" rx="160" ry="34"/><ellipse class="fogA" cx="420" cy="410" rx="140" ry="20"/></g>
+  <!-- 유리 표면 빛 줄 · 테두리 -->
+  <path d="M320 60 L400 50 M330 90 L372 84" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <rect x="300" y="30" width="640" height="396" rx="6" fill="none" stroke="#c9ccd4" stroke-width="2" opacity="0.7" transform="translate(6 6) scale(0.987)"/>
+  <!-- 유리 아래 문턱 -->
+  <path d="M292 426 L948 426 L960 446 L280 446 Z" fill="#5d6274" stroke="#2a2d35" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M300 432 L940 432" stroke="#8d93a6" stroke-width="2" opacity="0.6"/>
+
+  <!-- 바닥: 유리에서 번져 나온 빛 · 사람이 선 자리 -->
+  <ellipse cx="620" cy="470" rx="330" ry="40" fill="#fffdf2" opacity="0.12"/>
+  <ellipse cx="620" cy="540" rx="300" ry="40" fill="#fffdf2" opacity="0.06"/>
+  <!-- 바닥에 둔 장비: 노트북 상자 · 카나리아 새장 받침 -->
+  <g stroke="#2a2d35" stroke-width="1.6" stroke-linejoin="round"><rect x="852" y="520" width="58" height="34" rx="4" fill="#6c737d"/><rect x="858" y="526" width="46" height="8" rx="2" fill="#f2c94c"/><path d="M852 536 L910 536" stroke="#4a4f58"/></g>
+</svg>

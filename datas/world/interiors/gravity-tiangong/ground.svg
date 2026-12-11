@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <style>
+    @keyframes dawnglow{0%,100%{opacity:0.55}50%{opacity:1}}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+    @keyframes drift{0%{transform:translateX(0px)}100%{transform:translateX(-60px)}}
+    .dawn{animation:dawnglow 9s ease-in-out infinite}
+    .bl{animation:blink 1.6s linear infinite}
+    .bl2{animation-delay:0.8s}
+  </style>
+  <!-- 톈궁 정거장 안 (단면): 상아색 벽에 붉은 줄, 한자 '天宫' 이름판과 빨강·노랑 단추가 가득한 조종판, 둥근 창 셋 너머 지구,
+       오른쪽 침실 칸의 붉은 커튼과 매듭 장식, 왼쪽 끝 둥근 해치 너머 선저우 캡슐 — 라이언이 집으로 돌아갈 배 -->
+  <defs>
+    <radialGradient id="atm" cx="0.5" cy="0.5" r="0.5"><stop offset="0.93" stop-color="#9fd3ff" stop-opacity="0"/><stop offset="0.97" stop-color="#9fd3ff" stop-opacity="0.7"/><stop offset="1" stop-color="#9fd3ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="dawn" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffb36b" stop-opacity="0.95"/><stop offset="0.5" stop-color="#ffe08a" stop-opacity="0.5"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></linearGradient>
+    <clipPath id="earthclip"><rect x="0" y="0" width="960" height="600"/></clipPath>
+    <pattern id="ivory" width="36" height="36" patternUnits="userSpaceOnUse"><rect width="36" height="36" fill="#f6f1e6"/><path d="M0 0 H36 V36" fill="none" stroke="#e6dcc8" stroke-width="1.4"/></pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="640" fill="#1d2444"/>
+  <g><circle cx="669" cy="479" r="1" fill="#fff" opacity="0.50"/><circle cx="473" cy="149" r="1" fill="#fff" opacity="0.79"/><circle cx="847" cy="531" r="0.7" fill="#fff" opacity="0.58"/><circle cx="301" cy="451" r="0.7" fill="#fff" opacity="0.84"/><circle cx="628" cy="456" r="0.7" fill="#fff" opacity="0.59"/><circle cx="784" cy="393" r="0.7" fill="#fff" opacity="0.75"/><circle cx="673" cy="161" r="1.8" fill="#fff" opacity="0.66"/><circle cx="308" cy="184" r="1" fill="#fff" opacity="0.49"/><circle cx="649" cy="171" r="0.7" fill="#fff" opacity="0.65"/><circle cx="709" cy="17" r="0.7" fill="#fff" opacity="0.38"/><circle cx="125" cy="214" r="1.3" fill="#fff" opacity="0.87"/><circle cx="588" cy="139" r="1.8" fill="#fff" opacity="0.42"/><circle cx="193" cy="215" r="1" fill="#fff" opacity="0.67"/><circle cx="794" cy="436" r="0.7" fill="#fff" opacity="0.50"/><circle cx="582" cy="378" r="1" fill="#fff" opacity="0.60"/><circle cx="901" cy="477" r="0.7" fill="#fff" opacity="0.53"/><circle cx="428" cy="137" r="1.8" fill="#fff" opacity="0.44"/><circle cx="46" cy="401" r="1" fill="#fff" opacity="0.64"/><circle cx="931" cy="358" r="0.7" fill="#fff" opacity="0.42"/><circle cx="816" cy="411" r="1" fill="#fff" opacity="0.89"/><circle cx="32" cy="346" r="1.8" fill="#fff" opacity="0.74"/><circle cx="340" cy="279" r="1" fill="#fff" opacity="0.50"/><circle cx="193" cy="337" r="1.3" fill="#fff" opacity="0.77"/><circle cx="754" cy="220" r="1" fill="#fff" opacity="0.80"/><circle cx="637" cy="545" r="0.7" fill="#fff" opacity="0.69"/><circle cx="385" cy="86" r="1" fill="#fff" opacity="0.62"/><circle cx="36" cy="102" r="0.7" fill="#fff" opacity="0.76"/><circle cx="270" cy="553" r="1.3" fill="#fff" opacity="0.61"/><circle cx="451" cy="320" r="0.7" fill="#fff" opacity="0.79"/><circle cx="361" cy="6" r="1" fill="#fff" opacity="0.80"/><circle cx="21" cy="407" r="1.3" fill="#fff" opacity="0.63"/><circle cx="481" cy="327" r="1.8" fill="#fff" opacity="0.60"/><circle cx="756" cy="348" r="0.7" fill="#fff" opacity="0.65"/><circle cx="767" cy="218" r="0.7" fill="#fff" opacity="0.72"/><circle cx="501" cy="171" r="0.7" fill="#fff" opacity="0.37"/><circle cx="743" cy="366" r="1.8" fill="#fff" opacity="0.52"/><circle cx="892" cy="165" r="1" fill="#fff" opacity="0.39"/><circle cx="723" cy="402" r="1.3" fill="#fff" opacity="0.84"/><circle cx="660" cy="503" r="1" fill="#fff" opacity="0.62"/><circle cx="88" cy="73" r="1.3" fill="#fff" opacity="0.89"/><circle cx="522" cy="236" r="0.7" fill="#fff" opacity="0.72"/><circle cx="363" cy="450" r="1" fill="#fff" opacity="0.85"/><circle cx="589" cy="232" r="0.7" fill="#fff" opacity="0.81"/><circle cx="854" cy="413" r="1.3" fill="#fff" opacity="0.49"/><circle cx="96" cy="176" r="1.3" fill="#fff" opacity="0.79"/><circle cx="75" cy="570" r="0.7" fill="#fff" opacity="0.70"/><circle cx="736" cy="135" r="0.7" fill="#fff" opacity="0.66"/><circle cx="601" cy="384" r="1.8" fill="#fff" opacity="0.58"/><circle cx="408" cy="317" r="1" fill="#fff" opacity="0.52"/><circle cx="270" cy="363" r="1.3" fill="#fff" opacity="0.45"/></g>
+
+  <g stroke="#5b4636" stroke-width="3.4" stroke-linejoin="round">
+    <rect x="70" y="80" width="860" height="440" rx="120" fill="url(#ivory)"/>
+  </g>
+  <!-- 붉은 줄 -->
+  <path d="M130 140 H870 M130 460 H870" stroke="#d8443a" stroke-width="8" stroke-linecap="round"/>
+  <!-- 이름판 天宫 -->
+  <g stroke="#5b4636" stroke-width="2.4"><rect x="400" y="96" width="160" height="40" rx="8" fill="#d8443a"/></g>
+  <text x="480" y="126" text-anchor="middle" font-size="26" font-weight="700" fill="#ffe08a" font-family="serif">天宫</text>
+  <!-- 조종판: 빨강·노랑 단추와 화면 -->
+  <g stroke="#5b4636" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="180" y="170" width="250" height="120" rx="12" fill="#e9e3d6"/>
+    <rect x="196" y="184" width="90" height="56" rx="6" fill="#3f6a8a"/>
+    <rect x="300" y="184" width="116" height="92" rx="6" fill="#dfe3e8"/>
+  </g>
+  <path d="M204 222 Q224 200 244 216 Q262 230 278 206" stroke="#7fe0a0" stroke-width="2" fill="none"/>
+  <g stroke="#5b4636" stroke-width="1.4"><circle cx="316" cy="200" r="6" fill="#d8443a"/><circle cx="336" cy="200" r="6" fill="#f2c14e"/><circle cx="356" cy="200" r="6" fill="#d8443a"/><circle cx="376" cy="200" r="6" fill="#7fe0a0"/><circle cx="396" cy="200" r="6" fill="#f2c14e"/><circle cx="316" cy="222" r="6" fill="#d8443a"/><circle cx="336" cy="222" r="6" fill="#f2c14e"/><circle cx="356" cy="222" r="6" fill="#d8443a"/><circle cx="376" cy="222" r="6" fill="#7fe0a0"/><circle cx="396" cy="222" r="6" fill="#f2c14e"/><circle cx="316" cy="244" r="6" fill="#d8443a"/><circle cx="336" cy="244" r="6" fill="#f2c14e"/><circle cx="356" cy="244" r="6" fill="#d8443a"/><circle cx="376" cy="244" r="6" fill="#7fe0a0"/><circle cx="396" cy="244" r="6" fill="#f2c14e"/></g>
+  <g class="bl"><circle cx="212" cy="256" r="5" fill="#ffe08a"/></g><g class="bl bl2"><circle cx="232" cy="256" r="5" fill="#ff8a6a"/></g>
+  <text x="240" y="282" text-anchor="middle" font-size="13" fill="#8a3f36" font-family="sans-serif">控制</text>
+  <!-- 둥근 창 셋 (지구) -->
+
+  <g stroke="#5b4636" stroke-width="4"><circle cx="520" cy="230" r="48" fill="#d6dbe1"/><circle cx="520" cy="230" r="38" fill="#5fb0e0"/></g>
+  <path d="M482 238 q20 -14 40 -4 q20 -10 36 2 L558 268 L482 268 Z" fill="#c8eaa6" opacity="0.9"/>
+  <path d="M490 214 q12 -8 24 -2 q14 -6 26 2" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="520" cy="230" r="38" fill="none" stroke="#5b4636" stroke-width="3"/>
+  <path d="M498 206 Q508 198 518 198" stroke="#ffffff" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="4"><circle cx="640" cy="230" r="48" fill="#d6dbe1"/><circle cx="640" cy="230" r="38" fill="#5fb0e0"/></g>
+  <path d="M602 238 q20 -14 40 -4 q20 -10 36 2 L678 268 L602 268 Z" fill="#c8eaa6" opacity="0.9"/>
+  <path d="M610 214 q12 -8 24 -2 q14 -6 26 2" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="640" cy="230" r="38" fill="none" stroke="#5b4636" stroke-width="3"/>
+  <path d="M618 206 Q628 198 638 198" stroke="#ffffff" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="4"><circle cx="760" cy="230" r="48" fill="#d6dbe1"/><circle cx="760" cy="230" r="38" fill="#5fb0e0"/></g>
+  <path d="M722 238 q20 -14 40 -4 q20 -10 36 2 L798 268 L722 268 Z" fill="#c8eaa6" opacity="0.9"/>
+  <path d="M730 214 q12 -8 24 -2 q14 -6 26 2" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="760" cy="230" r="38" fill="none" stroke="#5b4636" stroke-width="3"/>
+  <path d="M738 206 Q748 198 758 198" stroke="#ffffff" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <!-- 침실 칸: 붉은 커튼, 매듭 장식, 작은 차 탁자 -->
+  <g stroke="#5b4636" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="700" y="320" width="150" height="130" rx="14" fill="#f2e6cc"/>
+    <path d="M700 330 Q730 380 712 450 L700 450 Z M850 330 Q820 380 838 450 L850 450 Z" fill="#d8443a"/>
+    <rect x="740" y="356" width="70" height="80" rx="16" fill="#e8b04a"/>
+  </g>
+  <g stroke="#8a2f26" stroke-width="1.6"><path d="M775 300 L775 318" /><rect x="767" y="318" width="16" height="16" rx="3" transform="rotate(45 775 326)" fill="#d8443a"/><path d="M771 336 L769 350 M779 336 L781 350" stroke="#d8443a" stroke-width="2"/></g>
+  <!-- 사물함 줄 · 손잡이 -->
+  <g stroke="#5b4636" stroke-width="2.2" stroke-linejoin="round">
+    <rect x="200" y="380" width="440" height="60" rx="10" fill="#ece4d4"/>
+    <path d="M288 380 V440 M376 380 V440 M464 380 V440 M552 380 V440" />
+  </g>
+  <g fill="#f2c14e" stroke="#5b4636" stroke-width="2"><rect x="250" y="350" width="40" height="9" rx="4"/><rect x="450" y="350" width="40" height="9" rx="4"/><rect x="560" y="300" width="40" height="9" rx="4"/></g>
+  <!-- 선저우 해치 (왼쪽 끝) -->
+  <g stroke="#5b4636" stroke-width="3.4" stroke-linejoin="round">
+    <circle cx="90" cy="320" r="86" fill="#b9a487"/>
+    <circle cx="90" cy="320" r="66" fill="#e6dcc6"/>
+    <path d="M60 300 L120 300 L130 350 L50 350 Z" fill="#8a7a6e"/>
+    <circle cx="90" cy="320" r="86" fill="none" stroke="#c9cfd6" stroke-width="12"/>
+  </g>
+  <text x="90" y="290" text-anchor="middle" font-size="14" font-weight="700" fill="#8a3f36" font-family="serif">神舟</text>
+</svg>

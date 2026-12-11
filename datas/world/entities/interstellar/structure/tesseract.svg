@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><style>
+    @keyframes gl{0%,100%{opacity:0.45}50%{opacity:1}}
+    .gl{animation:gl 3s ease-in-out 0s infinite}.gl2{animation:gl 3s ease-in-out -1s infinite}.gl3{animation:gl 3s ease-in-out -2s infinite}
+    @keyframes fl{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,-1px)}}
+    .fl{transform-box:view-box;transform-origin:0 0;animation:fl 6s ease-in-out 0s infinite}
+  </style>
+  <!-- 테서랙트: 가르강튀아 깊은 곳, '그들'이 접어 놓은 5차원 방. 겹겹이 이어진 빛의 정육면체 격자 사이로 머피 방 책장의 시간이 줄처럼 흐른다. 들어가면 그 안이 보인다 -->
+  <ellipse cx="20" cy="38.6" rx="14" ry="1" fill="#ffd8a0" opacity="0.25"/>
+  <g class="fl">
+    <!-- 뒤 정육면체 -->
+    <g stroke="#ffcf7a" stroke-width="0.7" fill="none" class="gl2"><rect x="11" y="6" width="22" height="22" rx="1"/></g>
+    <!-- 앞 정육면체 + 모서리 잇기 -->
+    <rect x="5" y="12" width="22" height="22" rx="1" fill="#3a2a40" fill-opacity="0.55" stroke="#ffe2a8" stroke-width="0.9"/>
+    <g stroke="#ffcf7a" stroke-width="0.6" class="gl"><path d="M5 12 L11 6 M27 12 L33 6 M5 34 L11 28 M27 34 L33 28"/></g>
+    <!-- 안의 격자 (책장 칸) -->
+    <g stroke="#ffd890" stroke-width="0.35" opacity="0.8"><path d="M5 19.3 H27 M5 26.6 H27 M12.3 12 V34 M19.6 12 V34"/></g>
+    <!-- 칸마다 작은 책 등 (시간의 순간들) -->
+    <g opacity="0.9"><rect x="6.2" y="13.4" width="1" height="4.6" fill="#d9573f"/><rect x="7.6" y="13.8" width="0.9" height="4.2" fill="#3d6cb4"/><rect x="8.9" y="13.2" width="1" height="4.8" fill="#e8c13a"/>
+    <rect x="13.6" y="20.8" width="1" height="4.4" fill="#4f9a4a"/><rect x="15" y="21" width="0.9" height="4.2" fill="#f4f1ea"/><rect x="16.3" y="20.6" width="1" height="4.6" fill="#7a6a8c"/>
+    <rect x="21" y="28" width="1" height="4.6" fill="#c8323a"/><rect x="22.4" y="28.3" width="0.9" height="4.3" fill="#e8b84a"/><rect x="23.7" y="27.9" width="1" height="4.7" fill="#3d6cb4"/></g>
+    <!-- 흐르는 빛 줄 -->
+    <g stroke="#fff3c4" stroke-width="0.5" fill="none" stroke-linecap="round" class="gl3"><path d="M2 23 Q16 21 38 17 M3 30 Q18 27 37 24 M6 9 Q18 12 36 12"/></g>
+    <!-- 가운데 작은 손목시계 (초침이 신호를 보낸다) -->
+    <circle cx="16" cy="23" r="2.2" fill="#f4efe2" stroke="#8a6a2a" stroke-width="0.5"/>
+    <path d="M16 23 V21.4 M16 23 L17.2 23.6" stroke="#5b4636" stroke-width="0.35" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 22">
+  <!-- 잔디 지붕 집 (아르바이르 옛 마을): 두꺼운 흙·돌 벽 위에 풀이 자란 지붕이 셋 나란히, 앞면은 하얀·검은 나무 박공과 작은 창·문. 지붕엔 들꽃 몇 송이 -->
+  <ellipse cx="19" cy="21.2" rx="18" ry="0.8" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 흙·돌 담 (낮고 두껍게) -->
+    <path d="M1.4 20.6 L1.6 13.6 Q2 12.6 3 12.4 L35 12.4 Q36 12.6 36.4 13.6 L36.6 20.6 Z" fill="#a89a80"/>
+    <!-- 풀 지붕 셋 (둥근 봉우리) -->
+    <path d="M1 14 C1.4 9 4.4 5.2 7.6 5.2 C10.8 5.2 13.4 9 13.8 13.4 Z" fill="#8fb86a"/>
+    <path d="M12.4 13.6 C12.8 8.4 15.8 4.4 19 4.4 C22.2 4.4 25.2 8.4 25.6 13.6 Z" fill="#9cc274"/>
+    <path d="M24.2 14 C24.6 9 27.2 5.2 30.4 5.2 C33.6 5.2 36.6 9 37 14 Z" fill="#8fb86a"/>
+    <!-- 박공 앞면 (하양 · 검정 · 하양) -->
+    <path d="M4.2 20.6 L4.2 12.4 L7.6 9 L11 12.4 L11 20.6 Z" fill="#f6f4ee"/>
+    <path d="M15.6 20.6 L15.6 11.8 L19 8.2 L22.4 11.8 L22.4 20.6 Z" fill="#3f3a36"/>
+    <path d="M27 20.6 L27 12.4 L30.4 9 L33.8 12.4 L33.8 20.6 Z" fill="#f6f4ee"/>
+    <!-- 창 · 문 -->
+    <rect x="6.4" y="13.4" width="2.4" height="2.2" rx="0.3" fill="#cfe1ea"/>
+    <path d="M17.8 20.6 L17.8 16.4 Q19 15.4 20.2 16.4 L20.2 20.6 Z" fill="#8a5a3f"/>
+    <rect x="18" y="12" width="2" height="1.8" rx="0.3" fill="#cfe1ea"/>
+    <rect x="29.2" y="13.4" width="2.4" height="2.2" rx="0.3" fill="#cfe1ea"/>
+  </g>
+  <!-- 판자 결 -->
+  <g stroke="#000" stroke-opacity="0.12" stroke-width="0.3"><path d="M5.6 12 L5.6 20.4 M9.6 12 L9.6 20.4 M28.4 12 L28.4 20.4 M32.4 12 L32.4 20.4"/></g>
+  <path d="M16.8 11.6 L16.8 20.4 M21.2 11.6 L21.2 20.4" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.3"/>
+  <!-- 담 돌 무늬 -->
+  <g fill="#8f846e" opacity="0.7"><ellipse cx="2.8" cy="16" rx="0.9" ry="0.5"/><ellipse cx="13.2" cy="17.6" rx="1" ry="0.5"/><ellipse cx="2.8" cy="19" rx="0.8" ry="0.45"/><ellipse cx="24.8" cy="16.4" rx="0.9" ry="0.5"/><ellipse cx="35.2" cy="18.4" rx="0.9" ry="0.5"/><ellipse cx="13.6" cy="15" rx="0.7" ry="0.4"/></g>
+  <!-- 지붕 풀결 · 들꽃 -->
+  <g stroke="#6f9a4e" stroke-width="0.35" fill="none" stroke-linecap="round"><path d="M4 9 q0.6 -1 1.2 0 M9.6 8 q0.6 -1 1.2 0 M16 7 q0.6 -1 1.2 0 M21 6.6 q0.6 -1 1.2 0 M28 8 q0.6 -1 1.2 0 M33 9.4 q0.6 -1 1.2 0"/></g>
+  <g stroke="#5b4636" stroke-width="0.2"><circle cx="6" cy="7.4" r="0.45" fill="#fff8d6"/><circle cx="19.6" cy="5.8" r="0.45" fill="#f6c944"/><circle cx="31.6" cy="7.2" r="0.45" fill="#c9a6f2"/><circle cx="23.4" cy="9.6" r="0.4" fill="#fff8d6"/></g>
+  <path d="M3 10 C4 7 6 5.8 8 5.8" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="6.7" y="13.7" width="1.8" height="1.6" rx="0.2"/><rect x="18.2" y="12.2" width="1.6" height="1.4" rx="0.2"/><rect x="29.5" y="13.7" width="1.8" height="1.6" rx="0.2"/></g>
+</svg>

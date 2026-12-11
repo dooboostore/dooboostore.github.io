@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes arvsg_sway{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.12px)}}
+    .arvsg-sway{transform-box:view-box;transform-origin:0 0;animation:arvsg_sway 4.6s ease-in-out infinite}
+    @keyframes arvsg_blink{0%,90%,100%{transform:translate(8px,7.7px) scale(1,1) translate(-8px,-7.7px)}94%{transform:translate(8px,7.7px) scale(1,0.1) translate(-8px,-7.7px)}}
+    .arvsg-blink{transform-box:view-box;transform-origin:0 0;animation:arvsg_blink 5.8s linear 0.9s infinite}
+  </style>
+  <!-- 샹 장군 (중국 인민해방군): 짙은 올리브색 정복에 금단추, 붉은 깃 휘장, 금빛 견장, 가슴의 약장 세 줄,
+       붉은 띠·금빛 오각별 휘장의 정모. 귀밑이 하얗게 센 머리, 두 손을 뒤로 모은 꼿꼿한 자세, 온화한 눈 -->
+  <ellipse cx="8" cy="23.4" rx="4.5" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.9 17 L5.8 22.4 Q6.7 22.7 7.6 22.4 L7.7 17 Z" fill="#4b5a3c"/><path d="M10.1 17 L10.2 22.4 Q9.3 22.7 8.4 22.4 L8.3 17 Z" fill="#4b5a3c"/>
+    <path d="M5.4 22.2 Q5 23.3 5.9 23.4 L7.8 23.4 Q8 22.8 7.7 22.2 Z" fill="#1f2020"/><path d="M10.6 22.2 Q11 23.3 10.1 23.4 L8.2 23.4 Q8 22.8 8.3 22.2 Z" fill="#1f2020"/>
+  </g>
+  <!-- 바지 옆 붉은 줄 -->
+  <path d="M5.95 17.4 L5.85 22.1 M10.05 17.4 L10.15 22.1" stroke="#b8453a" stroke-width="0.24"/>
+  <g class="arvsg-sway">
+    <!-- 뒤로 모은 팔 (몸 뒤로 살짝 보이는 팔꿈치) -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M4.7 12 Q3.9 13.6 4.4 15.6 L5.4 15.4 L5.4 12.8 Z M11.3 12 Q12.1 13.6 11.6 15.6 L10.6 15.4 L10.6 12.8 Z" fill="#55663f"/></g>
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 정복 상의 -->
+      <path d="M4.9 11.6 Q8 10.6 11.1 11.6 Q11.6 14.4 11.4 17.6 Q8 18.3 4.6 17.6 Q4.4 14.4 4.9 11.6 Z" fill="#55663f"/>
+    </g>
+    <!-- 앞여밈 · 금단추 넷 · 허리 주머니 · 띠 -->
+    <path d="M8 11.4 L8 18" stroke="#3f4d2e" stroke-width="0.25"/>
+    <g fill="#e8c25a" stroke="#a0822e" stroke-width="0.1"><circle cx="8" cy="13" r="0.24"/><circle cx="8" cy="14.4" r="0.24"/><circle cx="8" cy="15.8" r="0.24"/><circle cx="8" cy="17.1" r="0.24"/></g>
+    <g fill="none" stroke="#3f4d2e" stroke-width="0.22"><path d="M5.2 15.8 L7.2 15.7 M10.8 15.8 L8.8 15.7"/></g>
+    <!-- 약장 세 줄 (빨강·노랑·초록·파랑) -->
+    <g><rect x="5.3" y="12.6" width="0.6" height="0.32" fill="#c0463c"/><rect x="5.9" y="12.6" width="0.6" height="0.32" fill="#e8c25a"/><rect x="6.5" y="12.6" width="0.6" height="0.32" fill="#3f8f5a"/>
+      <rect x="5.3" y="12.95" width="0.6" height="0.32" fill="#3f6fb8"/><rect x="5.9" y="12.95" width="0.6" height="0.32" fill="#c0463c"/><rect x="6.5" y="12.95" width="0.6" height="0.32" fill="#e8c25a"/>
+      <rect x="5.6" y="13.3" width="0.6" height="0.32" fill="#e8c25a"/><rect x="6.2" y="13.3" width="0.6" height="0.32" fill="#c0463c"/></g>
+    <!-- 견장 (금빛, 별) -->
+    <g stroke="#a0822e" stroke-width="0.15"><path d="M4.6 11.8 L6.4 11.3 L6.6 11.9 L4.9 12.5 Z" fill="#e8c25a"/><path d="M11.4 11.8 L9.6 11.3 L9.4 11.9 L11.1 12.5 Z" fill="#e8c25a"/></g>
+    <circle cx="5.5" cy="11.85" r="0.16" fill="#c0463c"/><circle cx="10.5" cy="11.85" r="0.16" fill="#c0463c"/>
+    <!-- 목 · 붉은 깃 휘장 -->
+    <rect x="7.2" y="10.1" width="1.6" height="1.3" rx="0.5" fill="#f0d0b0" stroke="#5b4636" stroke-width="0.35"/>
+    <path d="M6.4 11.2 L8 12.4 L9.6 11.2 L9.2 10.6 L8 11.4 L6.8 10.6 Z" fill="#55663f" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M6.7 11.1 L7.4 11.6 L7.2 11.9 Z M9.3 11.1 L8.6 11.6 L8.8 11.9 Z" fill="#c0463c"/>
+    <path d="M7.7 11.4 L8 11.9 L8.3 11.4" fill="#f4f4ee"/>
+    <!-- 얼굴 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <circle cx="8" cy="6.7" r="4.4" fill="#f0d0b0"/>
+      <!-- 하얗게 센 귀밑머리 -->
+      <path d="M3.7 7.4 Q3.5 5.8 4 5 L4.9 5.3 L4.8 7.6 Z M12.3 7.4 Q12.5 5.8 12 5 L11.1 5.3 L11.2 7.6 Z" fill="#c8c6c0"/>
+      <!-- 정모: 올리브 윗면, 붉은 띠, 검은 챙 -->
+      <path d="M2.8 4.2 Q3 1.4 8 1.2 Q13 1.4 13.2 4.2 Q8 4.9 2.8 4.2 Z" fill="#55663f"/>
+      <path d="M3.6 4.1 L12.4 4.1 L12.3 5.3 Q8 5.8 3.7 5.3 Z" fill="#b8453a"/>
+      <path d="M3.9 5.3 Q8 5.9 12.1 5.3 Q12.3 6.1 11.5 6.2 Q8 6.6 4.5 6.2 Q3.7 6.1 3.9 5.3 Z" fill="#1f2020"/>
+    </g>
+    <!-- 모자 휘장: 금빛 원 안의 붉은 별 -->
+    <circle cx="8" cy="3.6" r="0.75" fill="#e8c25a" stroke="#a0822e" stroke-width="0.12"/>
+    <path d="M8 3 L8.18 3.45 L8.65 3.47 L8.28 3.76 L8.42 4.2 L8 3.95 L7.58 4.2 L7.72 3.76 L7.35 3.47 L7.82 3.45 Z" fill="#c0463c"/>
+    <path d="M4.2 2.6 Q6 1.8 8 1.8" stroke="#fff" stroke-width="0.5" opacity="0.2" fill="none" stroke-linecap="round"/>
+    <!-- 눈 (조금 가늘고 온화하게) · 눈썹 · 미소 · 주름 -->
+    <g class="arvsg-blink"><ellipse cx="6.4" cy="7.7" rx="0.46" ry="0.5" fill="#2a2421"/><ellipse cx="9.6" cy="7.7" rx="0.46" ry="0.5" fill="#2a2421"/><circle cx="6.54" cy="7.55" r="0.15" fill="#fff"/><circle cx="9.74" cy="7.55" r="0.15" fill="#fff"/></g>
+    <path d="M5.6 6.9 Q6.4 6.6 7.1 6.8 M8.9 6.8 Q9.6 6.6 10.4 6.9" stroke="#8a8680" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    <path d="M5.1 8.3 Q5.4 8.5 5.7 8.3 M10.3 8.3 Q10.6 8.5 10.9 8.3" stroke="#c9a68c" stroke-width="0.18" fill="none" stroke-linecap="round"/>
+    <path d="M7.3 9.5 Q8 9.85 8.7 9.5" stroke="#8a4f3f" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="5.2" cy="8.9" rx="0.7" ry="0.38" fill="#ff9e9e" opacity="0.3"/><ellipse cx="10.8" cy="8.9" rx="0.7" ry="0.38" fill="#ff9e9e" opacity="0.3"/>
+  </g>
+</svg>

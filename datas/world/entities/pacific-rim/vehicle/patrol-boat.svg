@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 14"><style>
+    @keyframes pb-light{0%,100%{fill:#4a8aff}50%{fill:#ff4a5a}}
+    @keyframes pb-bob{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+    .pb-light{animation:pb-light 1s steps(1) infinite}
+    .pb-bob{transform-box:fill-box;transform-origin:50% 100%;animation:pb-bob 2.6s ease-in-out infinite}
+  </style>
+  <!-- 해안 순찰선: 카이주가 다가오는지 살피는 PPDC 순찰정. 흰 선체에 주황 띠, 조타실 위 탐조등과 파랑·빨강 경광등,
+       뱃머리의 레이더 기둥. 물결에 살랑 흔들리며 하얀 물보라를 끈다 (오른쪽을 향함) -->
+  <g class="pb-bob">
+    <g stroke="#34384a" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M2 8.6 L27.4 8.6 Q26.4 11.6 23.6 12 L5.4 12 Q3 11.6 2 8.6 Z" fill="#f4f2ec"/>
+      <path d="M8 8.6 L8 5.2 Q8 4.4 8.8 4.4 L17 4.4 Q18.6 4.6 19.4 6.4 L20.2 8.6 Z" fill="#eef0f2"/>
+      <rect x="11" y="2.6" width="4" height="1.8" rx="0.4" fill="#d6dadf"/>
+    </g>
+    <path d="M2.4 9.8 L27 9.8" stroke="#ff8a2a" stroke-width="0.9"/>
+    <g fill="#3e5a76"><rect x="9.2" y="5.4" width="2" height="1.6" rx="0.3"/><rect x="12" y="5.4" width="2" height="1.6" rx="0.3"/><rect x="14.8" y="5.4" width="2" height="1.6" rx="0.3"/><path d="M17.4 5.4 L18.6 5.4 L19.2 7 L17.4 7 Z"/></g>
+    <path d="M13 2.6 L13 1" stroke="#34384a" stroke-width="0.4"/>
+    <circle cx="13" cy="0.9" r="0.6" class="pb-light"/>
+    <path d="M14.6 2.8 L16.4 2.2" stroke="#34384a" stroke-width="0.6" stroke-linecap="round"/>
+    <path d="M22 8.6 L22 4.6 M21 5 L23 5" stroke="#34384a" stroke-width="0.4" stroke-linecap="round"/>
+    <text x="5" y="11.6" font-size="1.4" font-family="sans-serif" font-weight="700" fill="#3f6fb8">PPDC</text>
+  </g>
+  <!-- 물보라 -->
+  <path d="M0 12.4 Q2 11.4 4 12.4 Q6 13.2 8 12.4 M26 11.6 Q28 11 29.6 12" stroke="#ffffff" stroke-width="0.6" fill="none" stroke-linecap="round" opacity="0.9"/>
+</svg>

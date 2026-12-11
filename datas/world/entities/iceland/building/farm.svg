@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 26">
+  <!-- 셸라르네스 농가: 하얀 살림집(빨간 지붕·굴뚝) 옆에 크고 둥근 지붕의 건초 헛간(함석), 그 옆 작은 사일로. 지붕 색은 변수 -->
+  <ellipse cx="23" cy="25.2" rx="22" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 사일로 -->
+    <rect x="40" y="8.6" width="4.4" height="16" rx="1.6" fill="#d8d3ca"/>
+    <path d="M40 9.4 Q42.2 6.4 44.4 9.4 Z" fill="var(--barn, #3e7d6a)"/>
+    <!-- 헛간 (둥근 지붕) -->
+    <rect x="20" y="13" width="20.6" height="11.8" rx="0.6" fill="#ebe6da"/>
+    <path d="M19 13.6 C19 7.6 24 5.2 30.3 5.2 C36.6 5.2 41.6 7.6 41.6 13.6 Z" fill="var(--barn, #3e7d6a)"/>
+    <path d="M27.4 24.8 L27.4 16.4 L33.2 16.4 L33.2 24.8" fill="#8a5a3f"/>
+    <path d="M27.4 16.4 L33.2 24.8 M33.2 16.4 L27.4 24.8" fill="none" stroke-width="0.4"/>
+    <!-- 살림집 -->
+    <rect x="3" y="12.4" width="16" height="12.4" rx="0.6" fill="#f6f4ee"/>
+    <rect x="13" y="4.6" width="2" height="4.4" rx="0.4" fill="#c9c3b8"/>
+    <path d="M1.4 13.2 L6.2 7.4 Q6.6 7 7.2 7 L14.8 7 Q15.4 7 15.8 7.4 L20.6 13.2 Z" fill="var(--roof, #c2453a)"/>
+    <g fill="#cfe1ea" stroke="#ffffff" stroke-width="0.55"><rect x="5" y="15" width="3" height="3.2" rx="0.3"/><rect x="14" y="15" width="3" height="3.2" rx="0.3"/></g>
+    <path d="M9.6 24.8 L9.6 19.4 Q11 18.4 12.4 19.4 L12.4 24.8 Z" fill="#3e5c76"/>
+  </g>
+  <!-- 함석 골 -->
+  <g stroke="#000" stroke-opacity="0.13" stroke-width="0.35" fill="none">
+    <path d="M22.4 12.6 C22.6 9 24.4 6.6 26 6 M26 13 C26 9 27 6.4 28.2 5.6 M30.3 13 L30.3 5.4 M34.6 13 C34.6 9 33.6 6.4 32.4 5.6 M38.2 12.6 C38 9 36.2 6.6 34.6 6"/>
+    <path d="M21 14 L21 24.4 M23 14 L23 24.4 M25 14 L25 24.4 M35 14 L35 24.4 M37 14 L37 24.4 M39 14 L39 24.4"/>
+  </g>
+  <path d="M20.6 12 C21.4 8.4 24.6 6.2 29 5.8" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <path d="M2.8 13 L6.8 8" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- 건초 더미 (헛간 문 앞) -->
+  <g stroke="#5b4636" stroke-width="0.3"><ellipse cx="36.6" cy="24.2" rx="2" ry="1" fill="#e6c870"/><path d="M35.2 24 q0.6 -0.8 1.2 0 M36.8 23.8 q0.6 -0.8 1.2 0" fill="none" stroke="#b8962e"/></g>
+  <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="5.4" y="15.4" width="2.2" height="2.4" rx="0.2"/><rect x="14.4" y="15.4" width="2.2" height="2.4" rx="0.2"/></g>
+</svg>

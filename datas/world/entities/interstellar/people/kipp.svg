@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 14"><style>
+    @keyframes bl{0%,100%{opacity:0.15}50%{opacity:0.9}}
+    .bl{animation:bl 3s ease-in-out 0s infinite}
+  </style>
+  <!-- KIPP: 만 박사와 함께 온 로봇. 네 판을 접은 채 옆으로 눕혀 꺼 두었고, 노랑·검정 경고 띠가 둘려 있다. 화면엔 희미한 불빛만 -->
+  <ellipse cx="12" cy="13.3" rx="11" ry="0.7" fill="#3b5a6e" opacity="0.22"/>
+  <g stroke="#4a4f56" stroke-width="0.4" stroke-linejoin="round">
+    <rect x="1.4" y="3" width="21" height="2.4" rx="0.5" fill="#9aa1a8"/>
+    <rect x="1.4" y="5.5" width="21" height="2.4" rx="0.5" fill="#a7aeb5"/>
+    <rect x="1.4" y="8" width="21" height="2.4" rx="0.5" fill="#9aa1a8"/>
+    <rect x="1.4" y="10.5" width="21" height="2.4" rx="0.5" fill="#8d949b"/>
+  </g>
+  <path d="M7 3 V12.9 M15 3 V12.9" stroke="#4a4f56" stroke-width="0.3"/>
+  <!-- 경고 띠 -->
+  <g><rect x="10" y="2.8" width="2.2" height="10.3" fill="#f2c14e"/><path d="M10 3.6 l2.2 -0.6 M10 5.4 l2.2 -0.6 M10 7.2 l2.2 -0.6 M10 9 l2.2 -0.6 M10 10.8 l2.2 -0.6 M10 12.6 l2.2 -0.6" stroke="#2c2f35" stroke-width="0.6"/></g>
+  <rect x="17" y="5.8" width="3.6" height="1.8" rx="0.3" fill="#2c3238"/>
+  <path d="M17.4 6.7 h2" stroke="#7fe0a0" stroke-width="0.3" class="bl"/>
+  <path d="M2 3.6 h7" stroke="#c9cfd5" stroke-width="0.3"/>
+</svg>

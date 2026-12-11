@@ -1,0 +1,269 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "martian/structure/pathfinder.svg",
+      "at": [
+        470,
+        560
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "mars/nature/mars-rock.svg",
+      "at": [
+        650,
+        540
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "mars/nature/mars-rock.svg",
+      "at": [
+        566,
+        620
+      ],
+      "scale": 1.7,
+      "flip": true
+    },
+    {
+      "use": "martian/vehicle/sojourner.svg",
+      "at": [
+        612,
+        578
+      ],
+      "scale": 1.5,
+      "flip": true
+    },
+    {
+      "use": "martian/vehicle/rover.svg",
+      "at": [
+        330,
+        650
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "martian/people/watney-suit.svg",
+      "count": 1,
+      "area": [
+        360,
+        580,
+        240,
+        90
+      ],
+      "scale": 1.0,
+      "behavior": {
+        "type": "wander",
+        "speed": 7,
+        "pause": [
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "use": "mars/nature/mars-rock.svg",
+      "count": 16,
+      "area": [
+        140,
+        280,
+        680,
+        200
+      ],
+      "scale": 0.9,
+      "spacing": 40
+    },
+    {
+      "use": "mars/nature/mars-rock.svg",
+      "count": 12,
+      "area": [
+        160,
+        680,
+        640,
+        180
+      ],
+      "scale": 1.0,
+      "spacing": 40
+    },
+    {
+      "use": "mars/nature/mars-rock.svg",
+      "count": 6,
+      "area": [
+        120,
+        480,
+        180,
+        160
+      ],
+      "scale": 1.2,
+      "spacing": 50
+    },
+    {
+      "use": "mars/nature/mars-rock.svg",
+      "count": 6,
+      "area": [
+        700,
+        440,
+        160,
+        220
+      ],
+      "scale": 1.1,
+      "spacing": 50
+    },
+    {
+      "use": "mars/nature/dust-devil",
+      "count": 1,
+      "area": [
+        600,
+        300,
+        240,
+        220
+      ],
+      "scale": 1.0
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "패스파인더",
+        "en": "Pathfinder",
+        "zh": "探路者号"
+      },
+      "at": [
+        470,
+        470
+      ],
+      "size": 13,
+      "color": "#6f6a7a",
+      "info": {
+        "emoji": "🛰️",
+        "kind": "지명",
+        "title": {
+          "ko": "패스파인더 착륙선",
+          "en": "Pathfinder lander",
+          "zh": "探路者号着陆器"
+        },
+        "desc": {
+          "ko": "1997년 에어백을 튕기며 내려앉은 착륙선이에요. 마크는 흙에 반쯤 묻힌 이 착륙선을 파내 로버에 싣고 허브로 데려갔어요.",
+          "en": "The lander that bounced down on airbags in 1997. Mark dug it out of the half-burying dust and carried it back to the Hab on his rover.",
+          "zh": "1997年靠气囊弹跳着陆的着陆器。马克把半埋在土里的它挖出来，装上火星车运回了居住舱。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "트윈 피크스",
+        "en": "Twin Peaks",
+        "zh": "双峰"
+      },
+      "at": [
+        450,
+        108
+      ],
+      "size": 12,
+      "color": "#8a6a5a",
+      "info": {
+        "emoji": "⛰️",
+        "kind": "지명",
+        "title": {
+          "ko": "트윈 피크스",
+          "en": "Twin Peaks",
+          "zh": "双峰"
+        },
+        "desc": {
+          "ko": "패스파인더가 보낸 사진 속 지평선에 나란히 솟은 쌍둥이 언덕이에요. 착륙선에서 1킬로미터쯤 떨어져 있어요.",
+          "en": "The pair of hills side by side on the horizon in Pathfinder's photos, about a kilometre from the lander.",
+          "zh": "探路者号传回的照片里，地平线上并肩耸立的一对小山，离着陆器大约一公里。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "요기 바위",
+        "en": "Yogi rock",
+        "zh": "约吉岩"
+      },
+      "at": [
+        668,
+        486
+      ],
+      "size": 11,
+      "color": "#6f6a7a",
+      "info": {
+        "emoji": "🪨",
+        "kind": "지명",
+        "title": {
+          "ko": "요기 바위",
+          "en": "Yogi rock",
+          "zh": "约吉岩"
+        },
+        "desc": {
+          "ko": "소저너가 다가가 살펴본 커다란 바위예요. 곰 만화 주인공 이름을 따서 붙였어요.",
+          "en": "A big rock that Sojourner drove up to and studied, named after a cartoon bear.",
+          "zh": "旅居者号开过去研究的大石头，名字取自卡通熊。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "바너클 빌",
+        "en": "Barnacle Bill",
+        "zh": "藤壶比尔"
+      },
+      "at": [
+        560,
+        664
+      ],
+      "size": 11,
+      "color": "#6f6a7a",
+      "info": {
+        "emoji": "🪨",
+        "kind": "지명",
+        "title": {
+          "ko": "바너클 빌",
+          "en": "Barnacle Bill",
+          "zh": "藤壶比尔"
+        },
+        "desc": {
+          "ko": "소저너가 처음으로 성분을 잰 바위예요. 울퉁불퉁한 겉모습 때문에 따개비 할아버지라는 별명이 붙었어요.",
+          "en": "The first rock Sojourner measured. Its bumpy surface earned it a nickname like an old sailor covered in barnacles.",
+          "zh": "旅居者号第一块测量成分的岩石，表面坑坑洼洼，因此得了个“藤壶比尔”的外号。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "아레스 계곡",
+        "en": "Ares Vallis",
+        "zh": "阿瑞斯谷"
+      },
+      "at": [
+        230,
+        820
+      ],
+      "size": 12,
+      "color": "#8a6a5a",
+      "info": {
+        "emoji": "🌊",
+        "kind": "지명",
+        "title": {
+          "ko": "아레스 계곡",
+          "en": "Ares Vallis",
+          "zh": "阿瑞斯谷"
+        },
+        "desc": {
+          "ko": "아주 먼 옛날 큰물이 휩쓸고 지나간 골짜기예요. 그래서 크고 작은 돌이 이렇게 잔뜩 흩어져 있어요.",
+          "en": "A valley swept by great floods long, long ago — which is why stones big and small lie scattered everywhere.",
+          "zh": "很久很久以前被大洪水冲刷过的山谷，所以到处散落着大大小小的石头。"
+        }
+      }
+    }
+  ]
+}

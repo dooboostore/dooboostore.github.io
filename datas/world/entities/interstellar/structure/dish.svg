@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 24"><style>
+    @keyframes tl{0%,100%{transform:translate(10px,11px) rotate(-6deg) translate(-10px,-11px)}50%{transform:translate(10px,11px) rotate(6deg) translate(-10px,-11px)}}
+    .tl{transform-box:view-box;transform-origin:0 0;animation:tl 8s ease-in-out 0s infinite}
+  </style>
+  <!-- 전파 안테나 접시: 하늘을 향해 천천히 고개를 돌리는 하얀 접시와 가운데 수신 막대, 받침대 -->
+  <ellipse cx="10" cy="23.4" rx="6" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8 23 L9 13 L11 13 L12 23 Z" fill="#c9cdd2"/>
+    <rect x="6" y="21.6" width="8" height="1.6" rx="0.4" fill="#9aa1a8"/>
+  </g>
+  <g class="tl">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M2 6 Q10 16 18 6 Q10 9 2 6 Z" fill="#f4f3ee"/>
+      <path d="M10 10.6 L10 3.4 M6 7.4 L10 3.4 L14 7.4" fill="none"/>
+      <circle cx="10" cy="3.2" r="0.7" fill="#e8c13a"/>
+    </g>
+    <path d="M4 7.4 Q10 12 16 7.4" stroke="#d9d6cc" stroke-width="0.4" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 12">
+  <!-- 둥근 건초 더미: 돌돌 만 건초 원통을 옆에서 본 모습. 단면에 소용돌이 결, 몸통엔 짚 결과 묶은 끈, 발치에 흩어진 지푸라기 -->
+  <ellipse cx="8" cy="11.5" rx="7.2" ry="0.5" fill="#3b5a2e" opacity="0.22"/>
+  <!-- 몸통 (원통) -->
+  <path d="M5 1.2 L12.4 1.2 Q15.6 1.2 15.6 6 Q15.6 10.8 12.4 10.8 L5 10.8 Z" fill="#e2bf6c" stroke="#a07a3a" stroke-width="0.45" stroke-linejoin="round"/>
+  <g stroke="#c9a24e" stroke-width="0.3" stroke-linecap="round" fill="none"><path d="M7 2 l3 0.3 M8 4 l4 -0.2 M9 6 l4.6 0.2 M8 8 l4 0.2 M7 10 l3.6 -0.2 M12 3 l1.4 0.6 M12.6 9 l1.6 -0.6"/></g>
+  <path d="M10.6 1.2 Q11.4 6 10.6 10.8" stroke="#b58a3e" stroke-width="0.5" fill="none"/>
+  <!-- 단면 (앞) -->
+  <ellipse cx="5" cy="6" rx="4.4" ry="4.8" fill="#efd088" stroke="#a07a3a" stroke-width="0.45"/>
+  <g fill="none" stroke="#c9a24e" stroke-width="0.35"><path d="M5 6 m-0.6 0 a0.6 0.7 0 1 1 1.2 0 a1.3 1.5 0 1 1 -2.6 0.2 a2.1 2.4 0 1 1 4.2 -0.2 a2.9 3.3 0 1 1 -5.8 0.3 a3.6 4 0 1 1 7.2 -0.3"/></g>
+  <!-- 흩어진 지푸라기 -->
+  <g stroke="#d9b45e" stroke-width="0.3" stroke-linecap="round"><path d="M1 11.2 l1.4 -0.4 M13 11.4 l1.6 -0.2 M3.4 11.6 l0.8 0.2"/></g>
+</svg>

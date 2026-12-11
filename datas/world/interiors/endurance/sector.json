@@ -1,0 +1,225 @@
+{
+  "local": {
+    "size": [
+      960,
+      660
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "interstellar/people/cooper-suit.svg",
+      "count": 1,
+      "scale": 1.5,
+      "behavior": {
+        "type": "route",
+        "path": "M244 352 A236 236 0 1 1 716 352 A236 236 0 1 1 244 352 Z",
+        "dur": 70
+      }
+    },
+    {
+      "use": "interstellar/people/amelia.svg",
+      "at": [
+        684,
+        234
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "interstellar/people/doyle.svg",
+      "at": [
+        716,
+        352
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "interstellar/people/tars.svg",
+      "at": [
+        666,
+        470
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "interstellar/people/case.svg",
+      "at": [
+        702,
+        476
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "interstellar/people/romilly.svg",
+      "at": [
+        598,
+        556
+      ],
+      "scale": 1.5
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "조종실",
+        "en": "Cockpit",
+        "zh": "驾驶舱"
+      },
+      "at": [
+        480,
+        50
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🕹️",
+        "kind": "지명",
+        "title": {
+          "ko": "조종실",
+          "en": "Cockpit",
+          "zh": "驾驶舱"
+        },
+        "desc": {
+          "ko": "쿠퍼가 앉는 조종석과 계기판이 있는 방이에요. 창밖으로 별이 천천히 돌아요.",
+          "en": "Where Cooper sits at the controls; stars wheel slowly past the window.",
+          "zh": "库珀坐的驾驶座和仪表盘所在的舱室，窗外星星缓缓旋转。"
+        }
+      },
+      "color": "#3f464c"
+    },
+    {
+      "text": {
+        "ko": "동면실",
+        "en": "Hypersleep bay",
+        "zh": "休眠舱"
+      },
+      "at": [
+        598,
+        70
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🛌",
+        "kind": "지명",
+        "title": {
+          "ko": "동면실",
+          "en": "Hypersleep bay",
+          "zh": "休眠舱"
+        },
+        "desc": {
+          "ko": "긴 항해 동안 대원들이 잠드는 동면 캡슐이에요. 잠들어 있는 동안엔 나이를 거의 먹지 않아요.",
+          "en": "Cryo pods where the crew sleep through the long voyages, barely ageing.",
+          "zh": "漫长航行中船员们沉睡的休眠舱，睡着时几乎不会变老。"
+        }
+      },
+      "color": "#3f464c"
+    },
+    {
+      "text": {
+        "ko": "수경 재배실",
+        "en": "Hydroponics",
+        "zh": "水培室"
+      },
+      "at": [
+        684,
+        156
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌱",
+        "kind": "지명",
+        "title": {
+          "ko": "수경 재배실",
+          "en": "Hydroponics",
+          "zh": "水培室"
+        },
+        "desc": {
+          "ko": "흙 없이 물로 채소를 기르는 방이에요. 새 행성에 심을 씨앗도 여기 있어요.",
+          "en": "Vegetables grown in water instead of soil — and the seeds for a new world are kept here.",
+          "zh": "不用土、用水种菜的舱室，准备在新行星播种的种子也存放在这里。"
+        }
+      },
+      "color": "#3f464c"
+    },
+    {
+      "text": {
+        "ko": "식당",
+        "en": "Galley",
+        "zh": "餐厅"
+      },
+      "at": [
+        716,
+        274
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🍽️",
+        "kind": "지명",
+        "title": {
+          "ko": "식당",
+          "en": "Galley",
+          "zh": "餐厅"
+        },
+        "desc": {
+          "ko": "대원들이 모여 밥을 먹고 지구에서 온 영상 편지를 보는 곳이에요.",
+          "en": "Where the crew eat together and watch video letters from home.",
+          "zh": "船员们一起吃饭、观看地球寄来的视频信的地方。"
+        }
+      },
+      "color": "#3f464c"
+    },
+    {
+      "text": {
+        "ko": "로봇 보관실",
+        "en": "Robot bay",
+        "zh": "机器人舱"
+      },
+      "at": [
+        684,
+        388
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🤖",
+        "kind": "지명",
+        "title": {
+          "ko": "로봇 보관실",
+          "en": "Robot bay",
+          "zh": "机器人舱"
+        },
+        "desc": {
+          "ko": "TARS 와 CASE 가 쉬는 자리예요. 둘은 농담도 하고 대원들의 짐도 들어 줘요.",
+          "en": "Where TARS and CASE rest between jobs — telling jokes and carrying the crew's gear.",
+          "zh": "塔斯和凯斯休息的地方，它们会讲笑话，也帮船员搬东西。"
+        }
+      },
+      "color": "#3f464c"
+    },
+    {
+      "text": {
+        "ko": "실험실",
+        "en": "Laboratory",
+        "zh": "实验室"
+      },
+      "at": [
+        598,
+        478
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🔬",
+        "kind": "지명",
+        "title": {
+          "ko": "실험실",
+          "en": "Laboratory",
+          "zh": "实验室"
+        },
+        "desc": {
+          "ko": "로밀리가 블랙홀을 연구하는 실험실이에요.",
+          "en": "Romilly's lab, where he studies the black hole.",
+          "zh": "罗米利研究黑洞的实验室。"
+        }
+      },
+      "color": "#3f464c"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}
+    .br{transform-box:view-box;transform-origin:0 0;animation:br 2.2s ease-in-out 0s infinite}
+    @keyframes ball{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,-1.4px)}}
+    .ball{transform-box:view-box;transform-origin:0 0;animation:ball 1.4s ease-in-out 0s infinite}
+  </style>
+  <!-- 톰 (쿠퍼의 아들, 십대): 빨간 트럭커 모자 아래로 삐져나온 밝은 갈색 머리, 하얀 티셔츠 위에 풀어 입은 빨강·검정 체크 셔츠, 무릎이 해진 청바지와 운동화. 왼손엔 야구 글러브, 오른손으로 공을 툭툭 던진다 -->
+  <ellipse cx="8" cy="23.4" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.7 17.4 L5.6 21.3 L7.6 21.3 L7.7 17.4 Z" fill="#6a8fbc"/>
+    <path d="M10.3 17.4 L10.4 21.3 L8.4 21.3 L8.3 17.4 Z" fill="#6a8fbc"/>
+    <path d="M5.2 21 Q4.9 23.4 5.9 23.4 L7.9 23.4 Q8.1 22.4 7.8 21 Z" fill="#f2f0ea"/>
+    <path d="M10.8 21 Q11.1 23.4 10.1 23.4 L8.1 23.4 Q7.9 22.4 8.2 21 Z" fill="#f2f0ea"/>
+  </g>
+  <path d="M5.2 22.8 h2.6 M10.8 22.8 h-2.6" stroke="#3a6ab0" stroke-width="0.3"/>
+  <path d="M6 19.6 h1.2 M9 19.9 h1.1" stroke="#c9d6e6" stroke-width="0.3" stroke-linecap="round"/>
+  <g class="br">
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.7 11.6 Q8 10.6 11.3 11.6 L11.4 17.6 Q8 18.2 4.6 17.6 Z" fill="#b8323a"/>
+      <!-- 안의 하얀 티 -->
+      <path d="M6.8 11.1 Q8 11.6 9.2 11.1 L9.4 17.8 Q8 18 6.6 17.8 Z" fill="#f6f4ee"/>
+    </g>
+    <!-- 체크 무늬 -->
+    <g stroke="#2a2224" stroke-width="0.4" opacity="0.6"><path d="M5.6 11.5 V17.6 M10.4 11.5 V17.6 M4.8 13.2 H6.6 M9.4 13.2 H11.2 M4.7 15.4 H6.6 M9.4 15.4 H11.3"/></g>
+    <!-- 왼팔: 야구 글러브 -->
+    <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M4.8 11.9 Q3.7 13.4 3.8 15.4" stroke-width="1.6"/>
+      <path d="M4.8 11.9 Q3.7 13.4 3.8 15.4" stroke="#b8323a" stroke-width="0.85"/>
+    </g>
+    <path d="M2.4 15.2 Q2.2 16.9 3.6 17.4 Q5 17.2 5.1 15.8 Q5 14.6 4.2 14.9 L3.9 14.2 Q3.2 14 3.1 14.8 Q2.6 14.6 2.4 15.2 Z" fill="#a8683e" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M3 15.6 Q3.8 16.4 4.6 15.8" stroke="#6a4024" stroke-width="0.2" fill="none"/>
+    <!-- 오른팔: 공 던지기 -->
+    <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M11.2 11.9 Q12.6 12.8 12.7 14.4" stroke-width="1.6"/>
+      <path d="M11.2 11.9 Q12.6 12.8 12.7 14.4" stroke="#b8323a" stroke-width="0.85"/>
+    </g>
+    <circle cx="12.7" cy="14.7" r="0.58" fill="#f1d0b0" stroke="#5b4636" stroke-width="0.3"/>
+    <g class="ball"><circle cx="12.9" cy="13.1" r="0.6" fill="#ffffff" stroke="#5b4636" stroke-width="0.25"/><path d="M12.5 12.7 Q12.8 13.1 12.5 13.5 M13.3 12.7 Q13 13.1 13.3 13.5" stroke="#d9573f" stroke-width="0.15" fill="none"/></g>
+    <rect x="7.3" y="9.8" width="1.4" height="1.5" rx="0.45" fill="#e8c4a2" stroke="#5b4636" stroke-width="0.32"/>
+    <g transform="translate(0 -0.5)">
+      <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+        <circle cx="3.75" cy="7.6" r="0.75" fill="#f1d0b0"/><circle cx="12.25" cy="7.6" r="0.75" fill="#f1d0b0"/>
+        <circle cx="8" cy="6.8" r="4.2" fill="#f1d0b0"/>
+        <!-- 모자 아래 삐져나온 머리 -->
+        <path d="M3.8 7.2 Q3.6 5.6 4.4 4.8 L11.6 4.8 Q12.4 5.6 12.2 7.2 Q11.8 6.2 11.2 6.4 L11 5.8 L10.2 6.3 L9.8 5.6 L4.9 5.8 L4.6 6.6 Q4.2 6.4 3.8 7.2 Z" fill="#a87a50"/>
+        <!-- 빨간 트럭커 모자 (앞 흰 망사판 · 챙) -->
+        <path d="M3.9 5.4 C3.8 2.6 5.6 1.4 8 1.4 C10.4 1.4 12.2 2.6 12.1 5.4 Z" fill="#c8323a"/>
+        <path d="M5.4 5.3 C5.4 3.2 6.6 2 8 2 C9.4 2 10.6 3.2 10.6 5.3 Z" fill="#f6f4ee"/>
+        <path d="M3.4 5.3 Q8 4.3 12.8 5.6 Q12.6 6.3 12 6.1 Q8 5.2 4 6 Q3.3 6 3.4 5.3 Z" fill="#a82a32"/>
+      </g>
+      <circle cx="8" cy="1.5" r="0.3" fill="#c8323a" stroke="#5b4636" stroke-width="0.2"/>
+      <path d="M7 3.6 h2" stroke="#3a6ab0" stroke-width="0.35" stroke-linecap="round"/>
+      <path d="M5.4 6.8 Q6.1 6.5 6.8 6.7 M9.2 6.7 Q9.9 6.5 10.6 6.8" stroke="#7a5434" stroke-width="0.36" fill="none" stroke-linecap="round"/>
+      <ellipse cx="6.2" cy="8" rx="0.45" ry="0.62" fill="#3a2a20"/><ellipse cx="9.8" cy="8" rx="0.45" ry="0.62" fill="#3a2a20"/>
+      <circle cx="6.35" cy="7.78" r="0.17" fill="#fff"/><circle cx="9.95" cy="7.78" r="0.17" fill="#fff"/>
+      <path d="M8 8.3 Q8.4 9 7.9 9.2" stroke="#c99a78" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+      <!-- 한쪽 입꼬리를 올린 장난스러운 웃음 -->
+      <path d="M7 9.9 Q8 10.4 9.1 9.6" stroke="#8a4f3f" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+      <g fill="#f0a08a" opacity="0.5"><ellipse cx="5" cy="9.1" rx="0.65" ry="0.36"/><ellipse cx="11" cy="9.1" rx="0.65" ry="0.36"/></g>
+    </g>
+  </g>
+</svg>

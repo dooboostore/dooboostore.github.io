@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 30"><style>
+    @keyframes kh-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(0.6px)}}
+    @keyframes kh-glow{0%,100%{opacity:0.55}50%{opacity:1}}
+    @keyframes kh-ring{0%{transform:scale(0.7);opacity:0.3}100%{transform:scale(1.25);opacity:0}}
+    .kh-bob{animation:kh-bob 3.2s ease-in-out infinite}
+    .kh-glow{animation:kh-glow 2.4s ease-in-out infinite}
+    .kh-ring{transform-box:fill-box;transform-origin:center;animation:kh-ring 3.2s ease-out infinite}
+  </style>
+  <!-- 나이프헤드 (카테고리 3): 머리가 납작한 칼날처럼 앞으로 길게 뻗은 카이주. 여기선 바다 위로 몸을 반쯤 내놓고 천천히 헤엄친다.
+       청회색 등에 줄지은 뿔, 파랗게 빛나는 동그란 눈과 아가미 틈, 물결에 흔들리는 커다란 몸 (오른쪽을 향함) -->
+  <ellipse cx="24" cy="25" rx="21" ry="3.2" fill="#2a6a8a" opacity="0.25" class="kh-ring"/>
+  <g class="kh-bob">
+    <g stroke="#2a3446" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 꼬리 끝 (뒤에서 물 밖으로) -->
+      <path d="M4 22 Q1.4 17.6 3.4 15.4 Q5 17.8 7.6 20.4 Z" fill="#5a7488"/>
+      <!-- 몸통 (물에 반쯤) -->
+      <path d="M6 24 Q7 16 16 14.2 Q24 13 30 15.6 Q33 17 34 24 Z" fill="#6f8aa0"/>
+      <!-- 칼날 머리 (앞으로 길고 납작) -->
+      <path d="M28 17.4 Q30 12.6 36 12.4 L46.6 11.8 Q47.4 12.4 46.6 13.2 L38.4 16.6 Q36 19.4 33.6 21.4 Q30.6 21.6 28 17.4 Z" fill="#7f9ab0"/>
+    </g>
+    <!-- 등뼈 뿔 줄 -->
+    <g fill="#4a6276" stroke="#2a3446" stroke-width="0.35" stroke-linejoin="round">
+      <path d="M11 15.6 L12 12.8 L13.4 15.2 Z"/><path d="M15 14.4 L16.2 11.2 L17.6 14 Z"/><path d="M19.4 13.8 L20.8 10.6 L22.2 13.6 Z"/><path d="M24 13.8 L25.2 11 L26.6 14 Z"/>
+    </g>
+    <!-- 칼날 머리 윗선 · 아랫배 밝은 부분 -->
+    <path d="M32 13.6 Q38 12.6 46 12.2" stroke="#b8cede" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+    <path d="M9 23.4 Q18 19.6 30 21.4" stroke="#a8c0d2" stroke-width="0.6" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <!-- 아가미 틈 (빛남) -->
+    <path d="M26 16.6 Q25.6 18.4 26.2 20 M24.4 17 Q24 18.6 24.6 20.2" stroke="#5fe0ff" stroke-width="0.5" fill="none" stroke-linecap="round" class="kh-glow"/>
+    <!-- 동그란 눈 (순하게) -->
+    <circle cx="33.6" cy="15.8" r="1.4" fill="#1e2a3a" stroke="#2a3446" stroke-width="0.3"/>
+    <circle cx="33.6" cy="15.8" r="1" fill="#7ff0ff" class="kh-glow"/>
+    <circle cx="34" cy="15.4" r="0.35" fill="#fff"/>
+    <!-- 입 (살짝 벌린 미소, 안쪽 파란빛) -->
+    <path d="M34.6 18.4 Q37.4 18 39.8 16.4" stroke="#2a3446" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+    <path d="M35.4 18.4 Q37.2 18.2 38.8 17.2 L38.6 17.8 Q37 18.8 35.6 18.8 Z" fill="#5fe0ff" class="kh-glow"/>
+  </g>
+  <!-- 물 (몸 아래를 덮는 물결) -->
+  <path d="M0 24 Q4 22.8 8 24 Q12 25.2 16 24 Q20 22.8 24 24 Q28 25.2 32 24 Q36 22.8 40 24 Q44 25.2 48 24 L48 30 L0 30 Z" fill="#5fa8d0"/>
+  <path d="M2 25.4 Q6 24.4 10 25.4 M20 25.6 Q24 24.6 28 25.6 M36 25.4 Q40 24.4 44 25.4" stroke="#e8f8ff" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+  <path d="M5 26.8 Q8 26 11 26.8 M30 27 Q33 26.2 36 27" stroke="#9fd0ea" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+</svg>

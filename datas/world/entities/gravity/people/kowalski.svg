@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 20"><style>
+    @keyframes bob{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,-0.45px)}}
+    @keyframes puff{0%,60%,100%{opacity:0;transform:scale(0.4)}70%{opacity:0.9;transform:scale(1)}90%{opacity:0;transform:scale(1.5)}}
+    .b{animation:bob 2.8s ease-in-out infinite}
+    .p{transform-box:fill-box;transform-origin:50% 50%;animation:puff 3.6s ease-out infinite}
+    .p2{animation-delay:1.8s}
+  </style>
+  <!-- 맷 코왈스키 (우주유영 차림): 베테랑 우주비행사. 팔·다리에 지휘관을 뜻하는 빨간 띠가 있는 하얀 우주복,
+       등에 의자처럼 앞으로 팔걸이가 나온 제트팩(MMU) — 두 손으로 양쪽 조종 손잡이를 쥐고, 네 모서리 분사구에서 가끔 '칙' 하고 김이 나온다.
+       헬멧 너머 희끗한 짧은 머리, 까슬한 수염, 한쪽 눈썹을 올린 넉살 좋은 웃음 -->
+  <defs>
+    <radialGradient id="visor" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffffff" stop-opacity="0.4"/><stop offset="0.7" stop-color="#cfeaf4" stop-opacity="0.08"/><stop offset="1" stop-color="#7fb0c8" stop-opacity="0.3"/></radialGradient>
+  </defs>
+  <ellipse cx="8" cy="19.5" rx="5" ry="0.6" fill="#3b5a2e" opacity="0.15"/>
+  <g class="b">
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 제트팩 몸체 (등 뒤, 어깨 너머로 보인다) · 분사구 -->
+    <rect x="1.6" y="8.6" width="12.8" height="7.8" rx="1.4" fill="#d9dde3"/>
+    <path d="M2.2 10.2 L13.8 10.2" stroke-width="0.3" opacity="0.5"/>
+    <rect x="0.7" y="8.9" width="1.3" height="1.3" rx="0.3" fill="#9aa1ab"/><rect x="14" y="8.9" width="1.3" height="1.3" rx="0.3" fill="#9aa1ab"/>
+    <rect x="0.7" y="14.6" width="1.3" height="1.3" rx="0.3" fill="#9aa1ab"/><rect x="14" y="14.6" width="1.3" height="1.3" rx="0.3" fill="#9aa1ab"/>
+    <!-- 다리 · 장화 (빨간 띠) -->
+    <rect x="5" y="15.4" width="2.6" height="3.4" rx="1" fill="#f6f5f0"/><rect x="8.4" y="15.4" width="2.6" height="3.4" rx="1" fill="#f6f5f0"/>
+    <rect x="5" y="16.2" width="2.6" height="0.7" fill="#d8443a" stroke-width="0.25"/><rect x="8.4" y="16.2" width="2.6" height="0.7" fill="#d8443a" stroke-width="0.25"/>
+    <path d="M4.7 18.3 Q6.3 19.7 7.8 18.5 L7.8 19.3 L4.7 19.3 Z" fill="#c9ced6"/><path d="M8.2 18.5 Q9.7 19.7 11.3 18.3 L11.3 19.3 L8.2 19.3 Z" fill="#c9ced6"/>
+    <!-- 몸통 -->
+    <path d="M4 16 C3.4 12.4 5 10.4 8 10.4 C11 10.4 12.6 12.4 12 16 C10.4 16.8 5.6 16.8 4 16 Z" fill="#f6f5f0"/>
+    <!-- 제트팩 팔걸이: 몸 양옆으로 앞으로 나온 막대와 조종 손잡이 -->
+    <path d="M1.4 13.8 L3.6 13.8 M12.4 13.8 L14.6 13.8" stroke-width="1.3"/>
+    <path d="M1.4 13.8 L3.6 13.8 M12.4 13.8 L14.6 13.8" stroke="#b8bec7" stroke-width="0.6"/>
+    <rect x="0.9" y="12.6" width="1.4" height="2.2" rx="0.5" fill="#6b7280"/><rect x="13.7" y="12.6" width="1.4" height="2.2" rx="0.5" fill="#6b7280"/>
+    <!-- 팔: 굵은 소매(빨간 띠) → 손잡이를 쥔 장갑 -->
+    <path d="M4.2 11.4 C2.8 11.8 2 12.6 1.8 13.2" fill="none" stroke-width="2.6"/><path d="M4.2 11.4 C2.8 11.8 2 12.6 1.8 13.2" fill="none" stroke="#f6f5f0" stroke-width="1.7"/>
+    <path d="M11.8 11.4 C13.2 11.8 14 12.6 14.2 13.2" fill="none" stroke-width="2.6"/><path d="M11.8 11.4 C13.2 11.8 14 12.6 14.2 13.2" fill="none" stroke="#f6f5f0" stroke-width="1.7"/>
+    <path d="M3 11.6 L3.3 12.5 M13 11.6 L12.7 12.5" stroke="#d8443a" stroke-width="0.6"/>
+    <circle cx="1.7" cy="13.3" r="0.95" fill="#9aa1ab"/><circle cx="14.3" cy="13.3" r="0.95" fill="#9aa1ab"/>
+    <!-- 가슴 조작 상자 · 허리 띠 -->
+    <rect x="5.9" y="12" width="4.2" height="2.3" rx="0.5" fill="#eceef0"/>
+    <rect x="4.3" y="15" width="7.4" height="0.7" rx="0.3" fill="#d4d8de" stroke-width="0.3"/>
+    <ellipse cx="8" cy="10.3" rx="3.8" ry="0.9" fill="#c9ccd2"/>
+    <!-- 헬멧 -->
+    <circle cx="8" cy="5.9" r="5.4" fill="#f6f5f0"/>
+    <circle cx="8" cy="6.2" r="4.1" fill="#f2c9a4"/>
+    <!-- 희끗한 짧은 머리 (옆은 회색, 위는 짙은 회갈색) -->
+    <path d="M3.95 6.6 C3.6 3.8 5.4 2.2 8 2.2 C10.6 2.2 12.4 3.8 12.05 6.6 C11.7 5.4 11 4.6 10 4.4 C9 4.9 7 4.9 6 4.4 C5 4.6 4.3 5.4 3.95 6.6 Z" fill="#6e6259"/>
+    <path d="M3.95 6.6 C3.9 7.2 4 7.8 4.2 8.2 L4.7 6.8 Z M12.05 6.6 C12.1 7.2 12 7.8 11.8 8.2 L11.3 6.8 Z" fill="#b9b2aa"/>
+  </g>
+  <!-- 조작 상자 단추 -->
+  <g fill="#e0703a"><circle cx="6.8" cy="12.9" r="0.33"/></g><g fill="#7fe0a0"><circle cx="8" cy="12.9" r="0.33"/></g><g fill="#5fb0e0"><circle cx="9.2" cy="12.9" r="0.33"/></g>
+  <rect x="6.6" y="13.5" width="2.8" height="0.4" rx="0.2" fill="#9aa1ab"/>
+  <!-- 분사구 김 -->
+  <circle cx="0.4" cy="9.5" r="0.6" fill="#ffffff" class="p"/><circle cx="15.6" cy="15.3" r="0.6" fill="#ffffff" class="p p2"/>
+  <!-- 얼굴: 한쪽 눈썹을 올리고 이를 드러낸 넉살 좋은 웃음, 턱의 까슬한 수염 -->
+  <g fill="#3d2b22"><ellipse cx="6.6" cy="7.1" rx="0.42" ry="0.52"/><ellipse cx="9.4" cy="7.1" rx="0.42" ry="0.52"/></g><g fill="#fff"><circle cx="6.75" cy="6.9" r="0.15"/><circle cx="9.55" cy="6.9" r="0.15"/></g>
+  <path d="M5.8 6.2 L7.1 6.05 M8.9 5.75 Q9.6 5.4 10.3 5.8" stroke="#6e6259" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+  <path d="M5.8 7.7 Q5.6 7.9 5.9 8.05 M10.2 7.7 Q10.4 7.9 10.1 8.05" stroke="#c98e6a" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+  <g fill="#ff9e9e" opacity="0.4"><ellipse cx="5.5" cy="8.1" rx="0.7" ry="0.38"/><ellipse cx="10.5" cy="8.1" rx="0.7" ry="0.38"/></g>
+  <path d="M6.7 8.6 Q8 9.9 9.4 8.6 Z" fill="#fff" stroke="#9a5a4a" stroke-width="0.25" stroke-linejoin="round"/>
+  <g fill="#8a7a6e" opacity="0.55"><circle cx="6.6" cy="9.5" r="0.12"/><circle cx="7.2" cy="9.85" r="0.12"/><circle cx="8" cy="9.95" r="0.12"/><circle cx="8.8" cy="9.85" r="0.12"/><circle cx="9.4" cy="9.5" r="0.12"/><circle cx="7.6" cy="10.2" r="0.11"/><circle cx="8.4" cy="10.2" r="0.11"/></g>
+  <!-- 헬멧 유리 · 금빛 햇빛 가리개 · 헬멧등 -->
+  <circle cx="8" cy="6.2" r="4.1" fill="url(#visor)" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M4.2 2.6 A5.4 5.4 0 0 1 11.8 2.6 Q8 1.5 4.2 2.6 Z" fill="#e8c46a" stroke="#5b4636" stroke-width="0.35"/>
+  <rect x="1.9" y="5.4" width="1.3" height="1.6" rx="0.4" fill="#dfe3e8" stroke="#5b4636" stroke-width="0.3"/><rect x="12.8" y="5.4" width="1.3" height="1.6" rx="0.4" fill="#dfe3e8" stroke="#5b4636" stroke-width="0.3"/>
+  <circle cx="2.55" cy="6.2" r="0.35" fill="#fff6c4"/><circle cx="13.45" cy="6.2" r="0.35" fill="#fff6c4"/>
+  <path d="M5 11.9 Q8 11 11 11.9" stroke="#fff" stroke-opacity="0.4" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

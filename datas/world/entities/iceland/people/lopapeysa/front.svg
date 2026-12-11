@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
+  <!-- 로파페이사 스웨터 입은 레이캬비크 사람: 어깨를 둥글게 두른 무늬 띠(요크)의 털 스웨터, 손목·밑단에도 같은 띠, 방울 달린 털모자, 청바지와 장화 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="4.6" cy="17" rx="1.25" ry="0.75" fill="#4a3a2e"/>
+    <ellipse cx="7.4" cy="17" rx="1.25" ry="0.75" fill="#4a3a2e"/>
+    <path d="M3.8 16.6 L4.1 14 L7.9 14 L8.2 16.6 Z" fill="var(--pants, #3d4a6b)"/>
+    <!-- 소매 + 손 -->
+    <ellipse cx="2.8" cy="12.4" rx="0.95" ry="1.7" fill="var(--sweater, #efe6d2)" transform="rotate(12 2.8 12.4)"/>
+    <ellipse cx="9.2" cy="12.4" rx="0.95" ry="1.7" fill="var(--sweater, #efe6d2)" transform="rotate(-12 9.2 12.4)"/>
+    <circle cx="2.5" cy="14.2" r="0.6" fill="var(--skin, #f4d6bd)"/>
+    <circle cx="9.5" cy="14.2" r="0.6" fill="var(--skin, #f4d6bd)"/>
+    <!-- 몸통 -->
+    <path d="M3.4 14.4 C3 12.6 3.6 10.4 6 10.3 C8.4 10.4 9 12.6 8.6 14.4 Q6 14.9 3.4 14.4 Z" fill="var(--sweater, #efe6d2)"/>
+    <!-- 요크 (어깨 무늬 띠) -->
+    <path d="M3.5 11.8 C4 10.7 4.9 10.3 6 10.3 C7.1 10.3 8 10.7 8.5 11.8 Q6 12.9 3.5 11.8 Z" fill="var(--yoke, #6b4a35)"/>
+    <!-- 머리 -->
+    <circle cx="6" cy="6.3" r="4.6" fill="var(--skin, #f4d6bd)"/>
+    <!-- 모자 아래 삐져나온 머리카락 -->
+    <path d="M1.5 6.8 Q1.6 8.6 2.4 9.2 Q2.6 7.8 2.4 6.6 Z M10.5 6.8 Q10.4 8.6 9.6 9.2 Q9.4 7.8 9.6 6.6 Z" fill="var(--hair, #c9a46a)"/>
+    <!-- 털모자 + 접은 단 + 방울 -->
+    <path d="M1.3 6.4 C1.4 3 3.4 1.4 6 1.4 C8.6 1.4 10.6 3 10.7 6.4 Z" fill="var(--hat, #d6453d)"/>
+    <rect x="1.1" y="5.2" width="9.8" height="1.8" rx="0.9" fill="var(--hat, #d6453d)"/>
+    <circle cx="6" cy="1.2" r="1.1" fill="#fffaf0"/>
+  </g>
+  <!-- 요크 무늬: 작은 세모 · 점 (스웨터 바탕색) -->
+  <g fill="var(--sweater, #efe6d2)">
+    <path d="M4.4 11.3 L4.8 10.8 L5.2 11.3 Z M5.6 11.5 L6 11 L6.4 11.5 Z M6.8 11.3 L7.2 10.8 L7.6 11.3 Z"/>
+    <circle cx="4.2" cy="11.9" r="0.2"/><circle cx="5" cy="12.1" r="0.2"/><circle cx="6" cy="12.2" r="0.2"/><circle cx="7" cy="12.1" r="0.2"/><circle cx="7.8" cy="11.9" r="0.2"/>
+  </g>
+  <!-- 손목 · 밑단 띠 -->
+  <path d="M3.5 13.9 Q6 14.4 8.5 13.9" stroke="var(--yoke, #6b4a35)" stroke-width="0.55" fill="none" stroke-linecap="round"/>
+  <path d="M2 13.4 L3.2 13.6 M8.8 13.6 L10 13.4" stroke="var(--yoke, #6b4a35)" stroke-width="0.5" stroke-linecap="round"/>
+  <!-- 모자 골 -->
+  <path d="M3.4 5.4 L3.6 6.8 M4.8 5.3 L4.8 6.9 M6 5.2 L6 6.9 M7.2 5.3 L7.2 6.9 M8.6 5.4 L8.4 6.8" stroke="#000" stroke-opacity="0.15" stroke-width="0.3"/>
+  <path d="M3 3.8 Q4.4 2.4 6 2.4" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <!-- 얼굴 -->
+  <ellipse cx="4.3" cy="8.2" rx="0.5" ry="0.7" fill="#3d2b22"/>
+  <ellipse cx="7.7" cy="8.2" rx="0.5" ry="0.7" fill="#3d2b22"/>
+  <circle cx="4.46" cy="7.98" r="0.18" fill="#fff"/>
+  <circle cx="7.86" cy="7.98" r="0.18" fill="#fff"/>
+  <ellipse cx="3.1" cy="9.3" rx="0.8" ry="0.45" fill="#ff9e9e" opacity="0.65"/>
+  <ellipse cx="8.9" cy="9.3" rx="0.8" ry="0.45" fill="#ff9e9e" opacity="0.65"/>
+  <path d="M5.4 9.5 Q6 10 6.6 9.5" stroke="#c0504a" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+</svg>

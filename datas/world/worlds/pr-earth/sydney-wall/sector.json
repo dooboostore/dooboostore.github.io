@@ -1,0 +1,384 @@
+{
+ "local": {
+  "size": [
+   960,
+   903
+  ],
+  "ground": "ground.svg",
+  "boundary": "boundary.json"
+ },
+ "placements": [
+  {
+   "use": "pacific-rim/kaiju/leatherback.svg",
+   "count": 1,
+   "scale": 3.6,
+   "layer": "water",
+   "behavior": {
+    "type": "route",
+    "path": "M880 96 C700 64 420 120 90 84",
+    "dur": 160
+   }
+  },
+  {
+   "use": "pacific-rim/vehicle/patrol-boat.svg",
+   "count": 2,
+   "scale": 2.2,
+   "layer": "water",
+   "behavior": {
+    "type": "route",
+    "path": "M90 196 C300 176 640 224 880 188",
+    "dur": 44
+   }
+  },
+  {
+   "use": "animal/birds.svg",
+   "count": 2,
+   "z": 140,
+   "behavior": {
+    "type": "route",
+    "path": "M-40 360 C300 300 700 380 1000 330",
+    "dur": 40
+   }
+  },
+  {
+   "use": "australia/structure/surf-lifesaver-flag.svg",
+   "at": [
+    [
+     120,
+     336
+    ],
+    [
+     840,
+     336
+    ]
+   ],
+   "scale": 2.2
+  },
+  {
+   "use": "australia/people/surfer",
+   "count": 3,
+   "area": [
+    60,
+    300,
+    840,
+    50
+   ],
+   "scale": 1.2,
+   "spacing": 60,
+   "behavior": {
+    "type": "wander",
+    "speed": 3,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "use": "australia/people/lifesaver",
+   "at": [
+    [
+     480,
+     352
+    ]
+   ],
+   "scale": 1.2
+  },
+  {
+   "use": "pacific-rim/structure/wall-segment.svg",
+   "at": [
+    480,
+    522
+   ],
+   "scale": 4
+  },
+  {
+   "use": "pacific-rim/structure/tower-crane.svg",
+   "at": [
+    [
+     250,
+     638
+    ],
+    [
+     760,
+     640
+    ]
+   ],
+   "scale": 4
+  },
+  {
+   "use": "pacific-rim/structure/ppdc-crates.svg",
+   "at": [
+    [
+     560,
+     600
+    ],
+    [
+     880,
+     628
+    ]
+   ],
+   "scale": 2.2
+  },
+  {
+   "use": "pacific-rim/people/wall-worker.svg",
+   "count": 8,
+   "area": [
+    40,
+    540,
+    880,
+    90
+   ],
+   "scale": 0.9,
+   "spacing": 40,
+   "behavior": {
+    "type": "wander",
+    "speed": 3,
+    "pause": [
+     2,
+     9
+    ]
+   },
+   "vars": {
+    "--hat": [
+     "#f4f2ec",
+     "#f2c43a",
+     "#f4f2ec"
+    ],
+    "--vest": [
+     "#ff8a2a",
+     "#d8ef3a",
+     "#ff8a2a"
+    ]
+   }
+  },
+  {
+   "use": "pacific-rim/people/raleigh.svg",
+   "at": [
+    [
+     520,
+     582
+    ]
+   ],
+   "scale": 0.92
+  },
+  {
+   "use": "vehicle/bus.svg",
+   "count": 1,
+   "scale": 2.6,
+   "behavior": {
+    "type": "route",
+    "path": "M-60 668 L1020 668",
+    "dur": 30
+   }
+  },
+  {
+   "use": "australia/building/terrace-house.svg",
+   "at": [
+    [
+     100,
+     780
+    ],
+    [
+     160,
+     780
+    ],
+    [
+     220,
+     780
+    ],
+    [
+     380,
+     780
+    ],
+    [
+     440,
+     780
+    ],
+    [
+     500,
+     780
+    ],
+    [
+     560,
+     780
+    ],
+    [
+     620,
+     780
+    ],
+    [
+     740,
+     780
+    ],
+    [
+     800,
+     780
+    ],
+    [
+     860,
+     780
+    ]
+   ],
+   "scale": 2
+  },
+  {
+   "use": "australia/building/terrace-house.svg",
+   "at": [
+    [
+     240,
+     862
+    ],
+    [
+     380,
+     862
+    ],
+    [
+     440,
+     862
+    ],
+    [
+     500,
+     862
+    ],
+    [
+     560,
+     862
+    ],
+    [
+     620,
+     862
+    ],
+    [
+     740,
+     862
+    ]
+   ],
+   "scale": 2
+  },
+  {
+   "use": "australia/nature/eucalyptus.svg",
+   "at": [
+    [
+     300,
+     820
+    ],
+    [
+     680,
+     830
+    ],
+    [
+     60,
+     760
+    ],
+    [
+     900,
+     760
+    ]
+   ],
+   "scale": 3
+  },
+  {
+   "use": "australia/animal/cockatoo.svg",
+   "count": 3,
+   "area": [
+    80,
+    700,
+    800,
+    40
+   ],
+   "scale": 1.6,
+   "spacing": 80,
+   "behavior": {
+    "type": "wander",
+    "speed": 5,
+    "pause": [
+     2,
+     9
+    ]
+   }
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "ko": "생명의 장벽",
+    "en": "Wall of Life",
+    "zh": "生命之墙"
+   },
+   "at": [
+    480,
+    350
+   ],
+   "size": 16,
+   "info": {
+    "emoji": "🧱",
+    "kind": "지명",
+    "title": {
+     "ko": "생명의 장벽",
+     "en": "Wall of Life",
+     "zh": "生命之墙"
+    },
+    "desc": {
+     "ko": "예거 대신 태평양 해안 전체를 거대한 콘크리트 벽으로 막자는 계획이에요. 롤리는 집시 데인저를 잃은 뒤 이곳에서 벽을 쌓는 인부로 일했어요. 하지만 영화에서 카이주는 이 벽을 단숨에 뚫고 말아요 — 결국 사람들을 지킨 건 벽이 아니라 함께 싸운 사람들이었죠.",
+     "en": "A plan to wall off the whole Pacific coast instead of building Jaegers. After losing Gipsy Danger, Raleigh worked here as a builder. In the film a kaiju breaks straight through — in the end it was people standing together, not walls, that kept everyone safe.",
+     "zh": "用巨大混凝土墙封住整个太平洋海岸、以取代机甲的计划。失去危险流浪者后，罗利在这里当筑墙工人。但电影里怪兽一下子就冲破了墙——最终守护人们的不是墙，而是并肩作战的人。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "본다이 해변",
+    "en": "Bondi Beach",
+    "zh": "邦迪海滩"
+   },
+   "at": [
+    260,
+    320
+   ],
+   "size": 13,
+   "color": "#7a5a2a",
+   "info": {
+    "emoji": "🏄",
+    "kind": "지명",
+    "title": {
+     "ko": "본다이 해변",
+     "en": "Bondi Beach",
+     "zh": "邦迪海滩"
+    },
+    "desc": {
+     "ko": "시드니에서 가장 유명한 해변이에요. 공사장 바로 앞에서도 서퍼들은 파도를 타고, 빨강·노랑 깃발 사이에서만 헤엄치라고 구조대원이 지켜봐요.",
+     "en": "Sydney's most famous beach. Even right in front of the building site, surfers catch waves while lifesavers watch that swimmers stay between the red-and-yellow flags.",
+     "zh": "悉尼最有名的海滩。即使就在工地前，冲浪者照样冲浪，救生员看着大家只在红黄旗之间游泳。"
+    }
+   }
+  },
+  {
+   "text": {
+    "ko": "태평양",
+    "en": "Pacific Ocean",
+    "zh": "太平洋"
+   },
+   "at": [
+    480,
+    40
+   ],
+   "size": 14,
+   "color": "#e8f4ff",
+   "info": {
+    "emoji": "🌊",
+    "kind": "지명",
+    "title": {
+     "ko": "태평양",
+     "en": "Pacific Ocean",
+     "zh": "太平洋"
+    },
+    "desc": {
+     "ko": "카이주가 올라오는 바다예요. 멀리 수평선 근처에 커다란 등이 천천히 지나가요 — 오늘은 해변까지 오지 않고 그냥 헤엄만 치는 모양이에요.",
+     "en": "The ocean the kaiju rise from. A great back glides slowly near the horizon — today it seems content just to swim, never coming near the beach.",
+     "zh": "怪兽出没的海洋。远处地平线附近，一个巨大的背脊缓缓游过——今天它似乎只想游泳，不打算靠近海滩。"
+    }
+   }
+  }
+ ]
+}

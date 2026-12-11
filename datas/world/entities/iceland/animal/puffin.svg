@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 16">
+  <!-- 퍼핀 (서 있는, 오른쪽을 향함): 검은 등과 머리, 하얀 얼굴 가면과 배, 크고 납작한 세모 부리(회청색 밑동 · 노랑 줄 · 주황빨강 끝), 주황 발. 눈가에 작은 무늬 -->
+  <ellipse cx="6" cy="15.3" rx="4" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 발 -->
+    <path d="M4.4 13.6 L4 15 L5.8 15 L5.4 13.6 Z M6.6 13.6 L6.4 15 L8.2 15 L7.6 13.6 Z" fill="#f29a3a"/>
+    <!-- 몸 (검은 등 · 꼬리) -->
+    <path d="M2.4 9.6 Q2 6 4.2 4.6 Q6.4 3.6 8 5 Q9.2 6.6 9 9.6 Q8.8 13.2 6 13.8 Q3 13.6 2.4 9.6 Z" fill="#2a2a30"/>
+    <!-- 하얀 배 -->
+    <path d="M5.4 7.4 Q8.4 7.6 8.6 10 Q8.4 13 6.2 13.4 Q4.6 13.2 4.6 10.6 Q4.6 8.4 5.4 7.4 Z" fill="#f8f6f0"/>
+    <!-- 날개 -->
+    <path d="M3 8 Q2.4 11.6 4.6 12.6 Q4.2 10 4.4 8.2 Z" fill="#3a3a42"/>
+    <!-- 머리 -->
+    <circle cx="6.6" cy="4.4" r="2.7" fill="#2a2a30"/>
+    <!-- 하얀 얼굴 가면 -->
+    <path d="M6.2 3.4 Q7.6 2.4 8.8 3.4 Q9.4 4.6 9 6 Q7.8 6.8 6.6 6.2 Q5.8 5 6.2 3.4 Z" fill="#f2f0ea"/>
+    <!-- 부리: 세모, 세 색 띠 -->
+    <path d="M8.8 3.4 Q11.6 4 11.8 5.4 Q11.2 6.4 8.8 6.2 Z" fill="#e5574a"/>
+    <path d="M8.8 3.4 Q9.8 3.6 10.2 3.8 L10.2 6.3 Q9.4 6.3 8.8 6.2 Z" fill="#7f8b96"/>
+  </g>
+  <path d="M10.4 3.9 L10.4 6.2" stroke="#f6c944" stroke-width="0.4"/>
+  <path d="M10.9 4.3 Q11.4 4.8 11.4 5.4" stroke="#f29a3a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <!-- 눈 + 눈 위 작은 세모 무늬 -->
+  <circle cx="7.9" cy="4.2" r="0.42" fill="#1e1a18"/><circle cx="8" cy="4.1" r="0.13" fill="#fff"/>
+  <path d="M7.4 3.5 L8.2 3.6 L7.9 3.9 Z" fill="#7f8b96"/>
+  <path d="M7.8 4.8 Q8.4 5.2 8.8 5" stroke="#5b4636" stroke-width="0.25" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <path d="M4.2 5.4 Q5.2 4.4 6.2 4.4" stroke="#ffffff" stroke-opacity="0.25" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+</svg>

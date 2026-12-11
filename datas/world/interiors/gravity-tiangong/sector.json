@@ -1,0 +1,15 @@
+{
+  "local": {"size": [960, 600], "ground": "ground.svg"},
+  "placements": [
+    {"use": "gravity/people/ryan-eva.svg", "at": [600, 380], "scale": 4.4},
+    {"use": "interiors/gravity-tiangong/ping-pong.svg", "at": [[470, 330], [650, 440]], "scale": 4.2},
+    {"use": "interiors/gravity-tiangong/tea-pouch.svg", "at": [[300, 345], [845, 300]], "scale": 3.6},
+    {"use": "interiors/gravity-iss/float-bolt.svg", "at": [[540, 250]], "scale": 3.2}
+  ],
+  "labels": [
+    {"text": {"ko": "천궁 조종판", "en": "Tiangong control panel", "zh": "天宫控制面板"}, "at": [305, 160], "size": 12, "info": {"emoji": "🎛️", "kind": "지명", "title": {"ko": "천궁 조종판", "en": "Tiangong control panel", "zh": "天宫控制面板"}, "desc": {"ko": "빨강·노랑 단추가 줄지어 있는 조종판이에요. 글씨는 모두 중국어지만, 라이언은 소유즈 교본을 떠올리며 하나씩 눌러 선저우를 깨워요.", "en": "A panel lined with red and yellow buttons. Every label is in Chinese, but Ryan recalls her Soyuz training and wakes the Shenzhou one button at a time.", "zh": "排满红黄按钮的控制面板。标签全是中文，莱恩回想着联盟号的训练，一个按钮一个按钮地唤醒了神舟。"}}},
+    {"text": {"ko": "둥근 창", "en": "Round windows", "zh": "圆窗"}, "at": [640, 166], "size": 12, "info": {"emoji": "🌍", "kind": "지명", "title": {"ko": "둥근 창", "en": "Round windows", "zh": "圆窗"}, "desc": {"ko": "창 셋 너머로 푸른 지구가 가까이 보여요. 톈궁은 지구에 가장 가까운 궤도로 천천히 내려가는 중이에요.", "en": "Through three round windows the blue Earth looks close. Tiangong is slowly sinking toward the lowest orbit.", "zh": "透过三扇圆窗，蓝色的地球近在眼前。天宫正缓缓下降到更低的轨道。"}}},
+    {"text": {"ko": "선저우 해치", "en": "Shenzhou hatch", "zh": "神舟舱门"}, "at": [90, 212], "size": 12, "info": {"emoji": "🛟", "kind": "지명", "title": {"ko": "선저우 해치", "en": "Shenzhou hatch", "zh": "神舟舱门"}, "desc": {"ko": "정거장에 붙은 선저우 귀환선으로 이어지는 문이에요. 라이언이 마지막으로 탄 배 — 이 문을 지나면 집으로 가요.", "en": "The hatch to the Shenzhou return craft docked at the station — Ryan's last ride. Through this door lies the way home.", "zh": "通往停靠在空间站的神舟返回舱的舱门——莱恩最后乘坐的飞船。穿过这扇门，就是回家的路。"}}},
+    {"text": {"ko": "침실 칸", "en": "Sleeping nook", "zh": "卧铺"}, "at": [775, 470], "size": 11, "info": {"emoji": "🧧", "kind": "지명", "title": {"ko": "침실 칸", "en": "Sleeping nook", "zh": "卧铺"}, "desc": {"ko": "붉은 커튼과 매듭 장식이 달린 아늑한 침실 칸이에요. 떠다니는 차 주머니와 탁구공이 무중력의 장난을 보여 줘요.", "en": "A cozy sleeping nook with red curtains and a knot ornament. Floating tea pouches and ping-pong balls show off zero gravity's playful side.", "zh": "挂着红帘和中国结的温馨卧铺。飘浮的茶包和乒乓球展示着失重的俏皮一面。"}}}
+  ]
+}

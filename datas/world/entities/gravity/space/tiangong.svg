@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -11 30 22" data-foot="0.5 0.5"><style>
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0.15}}
+    @keyframes glint{0%,78%,100%{opacity:0}88%{opacity:0.85}}
+    .l{animation:blink 1.7s linear infinite}
+    .g{animation:glint 6.5s ease-in-out infinite}
+  </style>
+  <!-- 톈궁 우주정거장 (위에서 본 모습): T 자로 이어진 세 모듈 — 가운데 핵심 모듈(앞쪽에 둥근 연결부), 양옆 실험 모듈.
+       실험 모듈 끝마다 길게 펼친 짙은 남색 태양전지 날개, 핵심 모듈 옆의 작은 전지판, 하얀 바탕에 붉은 줄 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 긴 태양전지 날개 (실험 모듈 끝) -->
+    <rect x="-14.4" y="-10" width="3" height="20" rx="0.4" fill="#2f4a8a"/>
+    <rect x="11.4" y="-10" width="3" height="20" rx="0.4" fill="#2f4a8a"/>
+    <path d="M-14.4 -6 L-11.4 -6 M-14.4 -2 L-11.4 -2 M-14.4 2 L-11.4 2 M-14.4 6 L-11.4 6 M11.4 -6 L14.4 -6 M11.4 -2 L14.4 -2 M11.4 2 L14.4 2 M11.4 6 L14.4 6" stroke="#6f8fd0" stroke-width="0.25"/>
+    <path d="M-12.9 -10 L-12.9 10 M12.9 -10 L12.9 10" stroke="#6f8fd0" stroke-width="0.25"/>
+    <!-- 실험 모듈 (가로) -->
+    <rect x="-11.6" y="-1.6" width="9" height="3.2" rx="1.4" fill="#f4f4f0"/>
+    <rect x="2.6" y="-1.6" width="9" height="3.2" rx="1.4" fill="#f4f4f0"/>
+    <path d="M-9 -1.6 L-9 1.6 M-6 -1.6 L-6 1.6 M6 -1.6 L6 1.6 M9 -1.6 L9 1.6" stroke-width="0.25" opacity="0.5"/>
+    <!-- 핵심 모듈 (세로) · 작은 전지판 -->
+    <path d="M-1 6 L-4.6 6 M1 6 L4.6 6" stroke-width="0.5"/>
+    <rect x="-7.4" y="4.6" width="2.8" height="2.8" rx="0.3" fill="#2f4a8a"/><rect x="4.6" y="4.6" width="2.8" height="2.8" rx="0.3" fill="#2f4a8a"/>
+    <rect x="-2" y="-6" width="4" height="15" rx="1.6" fill="#f4f4f0"/>
+    <path d="M-2 4 L2 4" stroke="#d8443a" stroke-width="0.6"/>
+    <!-- 앞쪽 둥근 연결부와 도킹 포트 -->
+    <circle cx="0" cy="-1.6" r="2.4" fill="#eceef0"/>
+    <rect x="-0.9" y="-9" width="1.8" height="3.4" rx="0.6" fill="#dfe3e8"/>
+    <circle cx="0" cy="-9" r="0.8" fill="#9aa1ab"/>
+  </g>
+  <circle cx="0" cy="8.6" r="0.5" fill="#ff5a4a" class="l"/>
+  <path d="M-13.8 -8 L-12 -3 M12 3 L13.8 8" stroke="#fff" stroke-width="0.6" stroke-linecap="round" class="g"/>
+</svg>

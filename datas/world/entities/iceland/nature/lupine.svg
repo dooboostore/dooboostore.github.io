@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 14">
+  <!-- 루피너스 덤불: 초여름 들판을 보라로 물들이는 꽃. 손바닥 모양 잎 위로 꽃대가 탑처럼 솟고, 위로 갈수록 작은 꽃 (꽃 색 변수) -->
+  <ellipse cx="8" cy="13.4" rx="7.4" ry="0.6" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 잎 덤불 -->
+    <path d="M1 13.2 C0.8 11 2.4 9.6 4.4 10 C5 8.6 7 8.4 8 9.4 C9.2 8.4 11.2 8.6 11.8 10 C13.6 9.6 15.2 11 15 13.2 Z" fill="#86b56a"/>
+    <!-- 꽃대 셋 -->
+    <path d="M4.4 10.4 L4.4 5 M8 9.6 L8 2 M11.6 10.4 L11.6 4.4" fill="none" stroke="#4f7d3c" stroke-width="0.5"/>
+  </g>
+  <!-- 꽃: 아래 크고 위로 작게 -->
+  <g stroke="#5b4636" stroke-width="0.25" fill="var(--bloom, #8f7ad6)">
+    <ellipse cx="3.6" cy="9.2" rx="0.8" ry="0.55"/><ellipse cx="5.2" cy="9.2" rx="0.8" ry="0.55"/><ellipse cx="3.8" cy="8" rx="0.7" ry="0.5"/><ellipse cx="5" cy="8" rx="0.7" ry="0.5"/><ellipse cx="4" cy="6.9" rx="0.6" ry="0.45"/><ellipse cx="4.8" cy="6.9" rx="0.6" ry="0.45"/><ellipse cx="4.4" cy="5.9" rx="0.55" ry="0.45"/>
+    <ellipse cx="7.2" cy="8.6" rx="0.85" ry="0.6"/><ellipse cx="8.8" cy="8.6" rx="0.85" ry="0.6"/><ellipse cx="7.3" cy="7.3" rx="0.8" ry="0.55"/><ellipse cx="8.7" cy="7.3" rx="0.8" ry="0.55"/><ellipse cx="7.4" cy="6" rx="0.7" ry="0.5"/><ellipse cx="8.6" cy="6" rx="0.7" ry="0.5"/><ellipse cx="7.6" cy="4.8" rx="0.6" ry="0.45"/><ellipse cx="8.4" cy="4.8" rx="0.6" ry="0.45"/><ellipse cx="8" cy="3.7" rx="0.55" ry="0.45"/><ellipse cx="8" cy="2.7" rx="0.45" ry="0.4"/>
+    <ellipse cx="10.8" cy="9.2" rx="0.8" ry="0.55"/><ellipse cx="12.4" cy="9.2" rx="0.8" ry="0.55"/><ellipse cx="11" cy="7.9" rx="0.7" ry="0.5"/><ellipse cx="12.2" cy="7.9" rx="0.7" ry="0.5"/><ellipse cx="11.2" cy="6.7" rx="0.6" ry="0.45"/><ellipse cx="12" cy="6.7" rx="0.6" ry="0.45"/><ellipse cx="11.6" cy="5.4" rx="0.55" ry="0.45"/>
+  </g>
+  <!-- 꽃 빛 -->
+  <g fill="#ffffff" opacity="0.45"><circle cx="7.1" cy="8.4" r="0.25"/><circle cx="3.5" cy="9" r="0.22"/><circle cx="10.7" cy="9" r="0.22"/><circle cx="7.3" cy="5.9" r="0.2"/></g>
+  <!-- 손바닥 잎 결 -->
+  <g stroke="#4f7d3c" stroke-width="0.3" fill="none" stroke-linecap="round"><path d="M2.6 12.4 l1 -1.2 M3.6 12.4 l0.2 -1.4 M12.4 12.4 l-1 -1.2 M13.4 12.6 l-0.2 -1.4"/></g>
+</svg>

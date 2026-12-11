@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 12"><style>
+    @keyframes mx-wag{0%,100%{transform:rotate(-20deg)}50%{transform:rotate(25deg)}}
+    @keyframes mx-pant{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.35)}}
+    @keyframes mx-blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(0.1)}}
+    .mx-tail{transform-box:fill-box;transform-origin:100% 100%;animation:mx-wag 0.5s ease-in-out infinite}
+    .mx-tongue{transform-box:fill-box;transform-origin:50% 0;animation:mx-pant 0.7s ease-in-out infinite}
+    .mx-eye{transform-box:fill-box;transform-origin:center;animation:mx-blink 3.6s linear infinite}
+  </style>
+  <!-- 맥스: 핸슨 부자의 잉글리시 불도그. 넓적하고 주름진 얼굴, 아래턱이 쏙 나온 입, 축 처진 볼, 흰 몸에 황갈색 얼룩,
+       짧고 굵은 다리, 빨간 목줄. 혀를 내밀고 헥헥, 동그란 꼬리를 쉴 새 없이 흔든다 (오른쪽을 향함) -->
+  <ellipse cx="8" cy="11.4" rx="5.6" ry="0.5" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 꼬리 -->
+    <g class="mx-tail"><path d="M3 6.4 Q2 5.6 2.4 4.8 Q3.2 5.2 3.6 6 Z" fill="#f6f0e6"/></g>
+    <!-- 먼 쪽 다리 -->
+    <path d="M4.4 8.6 L4.4 10.8 L5.6 10.8 L5.8 8.8 Z" fill="#e2d8c8"/>
+    <path d="M10 8.6 L10.2 10.8 L11.4 10.8 L11.4 8.6 Z" fill="#e2d8c8"/>
+    <!-- 통통한 몸 -->
+    <path d="M3 7 Q3 4.8 5.6 4.6 L10 4.6 Q12.4 4.8 12.4 7.2 Q12.4 9.2 10.6 9.4 L5 9.4 Q3 9.2 3 7 Z" fill="#f6f0e6"/>
+    <!-- 가까운 다리 (짧고 굵음, 앞다리는 휜 듯) -->
+    <path d="M3.6 8.4 Q3.4 9.8 3.8 10.9 L5.2 10.9 L5.4 8.8 Z" fill="#f6f0e6"/>
+    <path d="M9.2 8.6 Q9 9.8 9.4 10.9 L10.8 10.9 Q11 9.8 10.8 8.6 Z" fill="#f6f0e6"/>
+  </g>
+  <!-- 황갈색 얼룩 · 등 그늘 -->
+  <path d="M5.4 4.7 Q7 4.4 8 5.4 Q7.6 6.8 6 6.6 Q5 6.2 5.4 4.7 Z" fill="#d9a46a"/>
+  <path d="M3.4 8.2 Q8 9.6 12 8.2 L12 8.8 Q8 10 3.6 8.8 Z" fill="#000" opacity="0.08"/>
+  <path d="M3.9 10.6 L4.3 10.9 M4.5 10.6 L4.7 10.9 M9.6 10.6 L9.9 10.9 M10.2 10.6 L10.4 10.9" stroke="#b8ad9c" stroke-width="0.14"/>
+  <!-- 빨간 목줄 -->
+  <path d="M10.4 4.8 Q11 6.8 10.6 8" stroke="#c8443c" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <circle cx="10.8" cy="7.4" r="0.28" fill="#e9c24a" stroke="#5b4636" stroke-width="0.12"/>
+  <!-- 머리: 넓적하고 주름진 얼굴 -->
+  <g stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10.6 4.6 Q10.4 1.8 12.8 1.6 Q15.4 1.6 15.4 4.4 Q15.6 6.6 14.4 7.4 Q12.8 8 11.4 7.4 Q10.4 6.6 10.6 4.6 Z" fill="#f6f0e6"/>
+    <!-- 접힌 귀 -->
+    <path d="M10.9 2.6 Q10.2 2 10.4 3.2 Q10.8 3.6 11.2 3.2 Z M14.8 2.4 Q15.6 1.9 15.4 3 Q15 3.4 14.6 3 Z" fill="#d9a46a"/>
+    <!-- 축 처진 볼 + 아래턱 -->
+    <path d="M11.6 5.6 Q11.2 7.2 12.4 7.6 Q13 7.2 13 6.4 Q13.6 7.2 14.2 7.6 Q15.2 7 14.8 5.6 Q13.2 5 11.6 5.6 Z" fill="#efe6d8"/>
+  </g>
+  <!-- 이마 주름 · 눈 위 얼룩 -->
+  <path d="M12 3.2 Q13 2.9 14 3.2 M12.2 3.7 Q13 3.5 13.8 3.7" stroke="#c9bca8" stroke-width="0.18" fill="none" stroke-linecap="round"/>
+  <ellipse cx="14.2" cy="4.4" rx="0.8" ry="0.6" fill="#d9a46a"/>
+  <g fill="#2a2228">
+    <ellipse class="mx-eye" cx="12" cy="4.5" rx="0.32" ry="0.34"/>
+    <ellipse class="mx-eye" cx="14.2" cy="4.5" rx="0.32" ry="0.34"/>
+  </g>
+  <circle cx="12.1" cy="4.4" r="0.1" fill="#fff"/><circle cx="14.3" cy="4.4" r="0.1" fill="#fff"/>
+  <!-- 납작한 코 · 쏙 나온 아래 이 · 혀 -->
+  <path d="M12.6 5.2 Q13.1 4.9 13.6 5.2 Q13.4 5.7 13.1 5.7 Q12.8 5.7 12.6 5.2 Z" fill="#2a2228"/>
+  <path d="M13.1 5.7 L13.1 6.2" stroke="#5b4636" stroke-width="0.2"/>
+  <g class="mx-tongue"><path d="M12.8 6.6 Q12.8 7.6 13.2 7.7 Q13.6 7.6 13.6 6.6 Z" fill="#f08a9a" stroke="#5b4636" stroke-width="0.18"/></g>
+  <path d="M12.3 6.5 L12.4 6.2 M13.9 6.5 L13.8 6.2" stroke="#fff" stroke-width="0.24" stroke-linecap="round"/>
+  <!-- 침 한 방울 -->
+  <path d="M14.5 7.3 Q14.6 7.9 14.4 8.1 Q14.2 7.9 14.3 7.4" fill="#cfeef2" stroke="#8fc8d8" stroke-width="0.1"/>
+</svg>

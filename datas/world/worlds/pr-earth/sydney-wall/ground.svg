@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 903">
+  <!-- 시드니 생명의 장벽 공사장 (본다이 해변) — 위쪽은 태평양과 하얀 파도, 그 아래 금빛 모래사장,
+       해변을 따라 가로로 올라가는 콘크리트 장벽의 기초, 장벽 뒤 자갈 공사 마당(자재 더미·트럭 길), 큰길, 아래쪽 붉은 지붕 마을과 유칼립투스 -->
+  <defs>
+    <pattern id="grass" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="#b6dc94"/>
+      <circle cx="16" cy="16" r="6" fill="#c6e8a6" opacity="0.5"/>
+      <path d="M3 8 l1.2 -2.4 l1.2 2.4 M11 17 l1 -2 l1 2" stroke="#8cc06e" stroke-width="0.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </pattern>
+    <pattern id="gravel" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="18" height="18" fill="#d6cdb8"/>
+      <circle cx="4" cy="5" r="1.2" fill="#c2b8a0"/><circle cx="13" cy="11" r="1" fill="#bfb49c"/><circle cx="9" cy="15" r="0.8" fill="#e2dac8"/>
+    </pattern>
+    <pattern id="sand" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#f2dfaa"/>
+      <circle cx="5" cy="6" r="0.8" fill="#e6cf92"/><circle cx="14" cy="14" r="0.7" fill="#fbecc4"/>
+    </pattern>
+    <pattern id="ripple" width="30" height="22" patternUnits="userSpaceOnUse">
+      <path d="M4 8 q3 -2.4 6 0 q3 2.4 6 0 M17 18 q2.4 -2 4.8 0 q2.4 2 4.8 0" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect x="-20" y="-20" width="1000" height="943" fill="#b6dc94"/>
+  <rect x="-20" y="-20" width="1000" height="943" fill="url(#grass)"/>
+
+  <!-- 바다 → 모래 경계 (물거품) -->
+  <rect x="-20" y="-20" width="1000" height="540" fill="url(#sand)"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-20 -20 L980 -20 L980 286 Q880 300 780 284 Q660 266 540 290 Q420 312 300 290 Q180 270 80 292 Q20 302 -20 290 Z" fill="#4f9ad0" stroke="#ffffff" stroke-width="1.6" data-zone="water"/>
+    <path d="M-20 -20 L980 -20 L980 286 Q880 300 780 284 Q660 266 540 290 Q420 312 300 290 Q180 270 80 292 Q20 302 -20 290 Z" fill="url(#ripple)"/>
+  </g>
+  <!-- 깊은 바다 띠 · 하얀 파도 줄 -->
+  <path d="M-20 -20 H980 V120 Q700 140 480 118 Q240 98 -20 124 Z" fill="#3f84bc" opacity="0.6"/>
+  <g stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M40 250 Q120 236 200 252 Q280 266 340 250"/><path d="M420 262 Q500 244 580 260 Q650 272 720 256"/><path d="M780 248 Q850 236 930 250"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6">
+    <path d="M100 200 Q180 188 260 202"/><path d="M500 196 Q580 184 660 198"/><path d="M820 206 Q880 196 940 206"/>
+  </g>
+  <!-- 모래 위 물기 자국 -->
+  <path d="M-20 304 Q180 290 300 306 Q420 324 540 304 Q660 284 780 300 Q880 312 980 300" stroke="#e8cf8e" stroke-width="6" fill="none" opacity="0.7"/>
+
+  <!-- 장벽 기초 (콘크리트 띠) -->
+  <rect x="-20" y="500" width="1000" height="32" fill="#b8b2a8"/>
+  <path d="M-20 500 H980" stroke="#8a847a" stroke-width="3"/>
+  <!-- 자갈 공사 마당 -->
+  <rect x="-20" y="532" width="1000" height="110" fill="url(#gravel)"/>
+  <!-- 트럭 바퀴 자국 -->
+  <path d="M-20 604 Q300 588 600 608 Q800 620 980 598 M-20 616 Q300 600 600 620 Q800 632 980 610" stroke="#bfb49c" stroke-width="4" fill="none"/>
+  <!-- 자재 더미: 철근 묶음 · 콘크리트 블록 -->
+  <g stroke="#6c665c" stroke-width="2">
+    <rect x="96" y="566" width="80" height="26" rx="3" fill="#c9c4bc"/><rect x="104" y="548" width="64" height="20" rx="3" fill="#d4cfc6"/>
+    <rect x="690" y="572" width="70" height="24" rx="3" fill="#c9c4bc"/>
+  </g>
+  <g stroke="#7a5a4a" stroke-width="3" stroke-linecap="round"><path d="M380 576 L470 566 M380 584 L470 574 M380 592 L470 582"/></g>
+  <!-- 큰길 -->
+  <rect x="-20" y="642" width="1000" height="52" fill="#8e8a94" data-zone="road"/>
+  <path d="M-20 668 H980" stroke="#f2e6b0" stroke-width="3" stroke-dasharray="24 18"/>
+  <!-- 마을 골목길 -->
+  <path d="M300 694 L300 923 M680 694 L680 923" stroke="#d8d2c6" stroke-width="26"/>
+  <!-- 바다 쪽 수영 구역 깃발 줄 · 구조대 망루 자리 -->
+  <path d="M120 336 L840 336" stroke="#e8605a" stroke-width="2" stroke-dasharray="8 10" opacity="0.6"/>
+</svg>

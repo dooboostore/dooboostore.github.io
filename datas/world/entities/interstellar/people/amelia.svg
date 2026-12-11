@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>
+    @keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.2px)}}
+    .br{transform-box:view-box;transform-origin:0 0;animation:br 2.4s ease-in-out 0s infinite}
+    @keyframes lf{0%,100%{transform:translate(8px,13.6px) rotate(-6deg) translate(-8px,-13.6px)}50%{transform:translate(8px,13.6px) rotate(6deg) translate(-8px,-13.6px)}}
+    .lf{transform-box:view-box;transform-origin:0 0;animation:lf 3.2s ease-in-out 0s infinite}
+  </style>
+  <!-- 아멜리아 브랜드: 짙은 갈색 머리를 낮게 묶은 쪽머리(잔머리 몇 가닥), 큰 눈과 환한 미소, 회백색 우주복에 청록 줄(생물학자 색) · 헬멧 고리. 두 손으로 새싹 화분을 안고 있다 (에드먼즈 행성의 희망) -->
+  <ellipse cx="8" cy="23.4" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.7 17.6 L5.6 21 L7.7 21 L7.8 17.6 Z" fill="#e4e2db"/>
+    <path d="M10.3 17.6 L10.4 21 L8.3 21 L8.2 17.6 Z" fill="#e4e2db"/>
+    <path d="M5.3 20.5 Q5 23.4 6 23.4 L7.9 23.4 Q8.1 22 7.9 20.5 Z" fill="#f4f3ee"/>
+    <path d="M10.7 20.5 Q11 23.4 10 23.4 L8.1 23.4 Q7.9 22 8.1 20.5 Z" fill="#f4f3ee"/>
+  </g>
+  <path d="M5.3 22.7 h2.5 M10.7 22.7 h-2.5" stroke="#4fb3a9" stroke-width="0.35"/>
+  <g class="br">
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.8 11.8 Q8 10.8 11.2 11.8 L11.3 17.9 Q8 18.5 4.7 17.9 Z" fill="#eceae3"/>
+    </g>
+    <path d="M4.8 16.6 Q8 17.2 11.2 16.6" stroke="#9aa1a8" stroke-width="0.45" fill="none"/>
+    <path d="M4.9 12.4 Q5.6 14.6 4.8 17.6 M11.1 12.4 Q10.4 14.6 11.2 17.6" stroke="#c4c9ce" stroke-width="0.6" fill="none"/>
+    <!-- 청록 어깨줄 -->
+    <path d="M4.9 12.3 Q6.2 11.6 7 11.5 M11.1 12.3 Q9.8 11.6 9 11.5" stroke="#4fb3a9" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+    <!-- 새싹 화분: 두 손으로 배 앞에 -->
+    <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M6.6 14.6 L9.4 14.6 L9 16.8 Q8 17.2 7 16.8 Z" fill="#c9774f"/>
+      <path d="M6.5 14.5 h3" stroke-width="0.5"/>
+    </g>
+    <g class="lf">
+      <path d="M8 14.4 Q8 13 8.1 12.3" stroke="#4f8a3a" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+      <path d="M8.05 13.1 Q6.7 12.2 6.6 13.3 Q7.4 13.6 8.05 13.1 Z" fill="#7cc46a" stroke="#4f8a3a" stroke-width="0.2"/>
+      <path d="M8.1 12.6 Q9.6 11.7 9.6 12.9 Q8.8 13.2 8.1 12.6 Z" fill="#8fd47a" stroke="#4f8a3a" stroke-width="0.2"/>
+    </g>
+    <!-- 팔: 양쪽에서 화분을 감싼다 -->
+    <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M4.9 12.1 Q3.6 13.8 4.4 15.4 Q5.4 16.1 6.6 15.6" stroke-width="1.8"/>
+      <path d="M4.9 12.1 Q3.6 13.8 4.4 15.4 Q5.4 16.1 6.6 15.6" stroke="#eceae3" stroke-width="1"/>
+      <path d="M11.1 12.1 Q12.4 13.8 11.6 15.4 Q10.6 16.1 9.4 15.6" stroke-width="1.8"/>
+      <path d="M11.1 12.1 Q12.4 13.8 11.6 15.4 Q10.6 16.1 9.4 15.6" stroke="#eceae3" stroke-width="1"/>
+    </g>
+    <path d="M3.9 13.3 L4.7 13.5 M12.1 13.3 L11.3 13.5" stroke="#4fb3a9" stroke-width="0.45"/>
+    <circle cx="6.8" cy="15.6" r="0.6" fill="#9aa1a8" stroke="#5b4636" stroke-width="0.3"/>
+    <circle cx="9.2" cy="15.6" r="0.6" fill="#9aa1a8" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 헬멧 고리 · 목 -->
+    <path d="M5.8 10.9 Q8 12.1 10.2 10.9 L10 10.1 Q8 11 6 10.1 Z" fill="#a9b0b7" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+    <rect x="7.35" y="9.4" width="1.3" height="1.3" rx="0.45" fill="#efcdb4" stroke="#5b4636" stroke-width="0.32"/>
+    <g transform="translate(0 -0.6)">
+      <!-- 뒤로 묶은 쪽머리 (머리 뒤, 목덜미 쪽) -->
+      <circle cx="11.6" cy="9.4" r="1.4" fill="#3e2a20" stroke="#5b4636" stroke-width="0.4"/>
+      <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+        <circle cx="8" cy="6.6" r="4.3" fill="#f3d5bf"/>
+        <!-- 가운데 가르마에서 양옆으로 매끈하게 넘긴 머리, 귀를 덮는다 -->
+        <path d="M3.6 8.6 C2.8 3.8 5 1.7 8 1.7 C11 1.7 13.2 3.8 12.4 8.6 Q12 8.9 11.7 8.4 C11.8 6.4 11.2 4.8 10.2 4.2 Q9 3.6 8 3.4 Q7 3.6 5.8 4.2 C4.8 4.8 4.2 6.4 4.3 8.4 Q4 8.9 3.6 8.6 Z" fill="#3e2a20"/>
+      </g>
+      <path d="M8 1.9 L8 3.4" stroke="#5a3e2e" stroke-width="0.25"/>
+      <path d="M4.4 8.3 Q4.25 8.9 4.5 9.3 M11.6 8.3 Q11.75 8.9 11.5 9.3" stroke="#3e2a20" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+      <path d="M5.4 2.8 Q6.6 2.1 7.6 2.1" stroke="#fff" stroke-width="0.45" opacity="0.25" fill="none" stroke-linecap="round"/>
+      <!-- 큰 눈 · 가는 눈썹 · 환한 미소 -->
+      <path d="M5.3 6.3 Q6.1 5.9 6.9 6.2 M9.1 6.2 Q9.9 5.9 10.7 6.3" stroke="#3e2a20" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+      <ellipse cx="6.2" cy="7.7" rx="0.52" ry="0.72" fill="#3a2a20"/><ellipse cx="9.8" cy="7.7" rx="0.52" ry="0.72" fill="#3a2a20"/>
+      <circle cx="6.38" cy="7.45" r="0.2" fill="#fff"/><circle cx="9.98" cy="7.45" r="0.2" fill="#fff"/>
+      <path d="M5.6 7 l-0.35 -0.25 M10.4 7 l0.35 -0.25" stroke="#3a2a20" stroke-width="0.18" stroke-linecap="round"/>
+      <g fill="#f4a08a" opacity="0.55"><ellipse cx="5" cy="9" rx="0.72" ry="0.4"/><ellipse cx="11" cy="9" rx="0.72" ry="0.4"/></g>
+      <path d="M6.8 9.3 Q8 10.6 9.2 9.3 Z" fill="#c9605a" stroke="#8a4f3f" stroke-width="0.25" stroke-linejoin="round"/>
+      <path d="M7.1 9.4 h1.8" stroke="#fff" stroke-width="0.22"/>
+    </g>
+  </g>
+</svg>

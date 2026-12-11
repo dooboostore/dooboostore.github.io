@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11 -19 22 38" data-foot="0.5 0.5"><style>
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0.15}}
+    @keyframes arm{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-14deg)}}
+    .l{animation:blink 1.4s linear infinite}
+    .l2{animation-delay:0.7s}
+    .a{transform-box:fill-box;transform-origin:50% 100%;animation:arm 9s ease-in-out infinite}
+  </style>
+  <!-- 우주왕복선 익스플로러 (위에서 본 모습, 기수가 위): 하얀 동체와 검은 기수·날개 앞전, 활짝 연 화물칸 문(안쪽 하얀 방열판),
+       화물칸 가장자리의 로봇팔이 천천히 움직이고, 꼬리의 궤도 조종 엔진 두 개와 주 엔진 세 개. 날개 끝 항법등이 깜빡인다 -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 삼각 날개 (검은 앞전) -->
+    <path d="M-2.6 -2 L-10 11 Q-10 13 -8 13 L-2.6 13 Z" fill="#f4f4f0"/>
+    <path d="M2.6 -2 L10 11 Q10 13 8 13 L2.6 13 Z" fill="#f4f4f0"/>
+    <path d="M-2.6 -2 L-10 11 L-9 11.6 L-2.6 0.6 Z M2.6 -2 L10 11 L9 11.6 L2.6 0.6 Z" fill="#3e4348"/>
+    <path d="M-8.6 12.4 L-3.4 12.4 M8.6 12.4 L3.4 12.4" stroke-width="0.3" opacity="0.5"/>
+    <!-- 동체 -->
+    <path d="M0 -18 Q3.2 -16 3.2 -10 L3.2 14 Q3.2 15.4 2 15.4 L-2 15.4 Q-3.2 15.4 -3.2 14 L-3.2 -10 Q-3.2 -16 0 -18 Z" fill="#f4f4f0"/>
+    <path d="M0 -18 Q2.4 -16.6 2.9 -14 L-2.9 -14 Q-2.4 -16.6 0 -18 Z" fill="#3e4348"/>
+    <!-- 조종석 창 -->
+    <path d="M-1.8 -12.8 Q0 -13.6 1.8 -12.8 L1.6 -11.6 L-1.6 -11.6 Z" fill="#7fb0c8"/>
+    <!-- 열린 화물칸 문 (양옆으로 펼친 방열판) -->
+    <rect x="-7.4" y="-8.6" width="4.6" height="16" rx="0.6" fill="#eef3f6"/>
+    <rect x="2.8" y="-8.6" width="4.6" height="16" rx="0.6" fill="#eef3f6"/>
+    <path d="M-6.6 -6 L-3.6 -6 M-6.6 -2 L-3.6 -2 M-6.6 2 L-3.6 2 M-6.6 6 L-3.6 6 M3.6 -6 L6.6 -6 M3.6 -2 L6.6 -2 M3.6 2 L6.6 2 M3.6 6 L6.6 6" stroke-width="0.25" opacity="0.55"/>
+    <!-- 화물칸 안: 실험 장비 상자 -->
+    <rect x="-2.6" y="-8.6" width="5.2" height="16" rx="0.4" fill="#c9cfd6"/>
+    <rect x="-1.8" y="-6.8" width="3.6" height="3.4" rx="0.5" fill="#e8c46a"/>
+    <rect x="-1.8" y="-1.8" width="3.6" height="2.6" rx="0.5" fill="#dfe3e8"/>
+    <circle cx="0" cy="4.2" r="1.4" fill="#9aa1ab"/>
+    <!-- 꼬리: 궤도 조종 엔진 두 개, 수직 꼬리날개(위에서 보면 선) -->
+    <rect x="-3.4" y="10.6" width="2" height="4.4" rx="0.9" fill="#f4f4f0"/>
+    <rect x="1.4" y="10.6" width="2" height="4.4" rx="0.9" fill="#f4f4f0"/>
+    <path d="M0 8 L0 16.8" stroke-width="0.9"/>
+    <!-- 주 엔진 세 개 -->
+    <circle cx="-1.3" cy="16.3" r="0.8" fill="#6b7280"/><circle cx="1.3" cy="16.3" r="0.8" fill="#6b7280"/><circle cx="0" cy="17.3" r="0.8" fill="#6b7280"/>
+  </g>
+  <!-- 로봇팔: 화물칸 왼쪽 가장자리에서 천천히 접었다 폈다 -->
+  <g class="a"><path d="M-2.4 6 L-2.4 -1.6 L-0.6 -4.4" stroke="#5b4636" stroke-width="0.9" fill="none" stroke-linecap="round"/><path d="M-2.4 6 L-2.4 -1.6 L-0.6 -4.4" stroke="#fff" stroke-width="0.4" fill="none" stroke-linecap="round"/></g>
+  <!-- 날개 끝 항법등 (빨강·초록) -->
+  <circle cx="-9.2" cy="12" r="0.55" fill="#ff5a4a" class="l"/><circle cx="9.2" cy="12" r="0.55" fill="#4ade80" class="l l2"/>
+  <path d="M-1 -16 Q0 -16.8 1 -16" stroke="#fff" stroke-opacity="0.6" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 12"><style>
+    @keyframes bb{0%,100%{transform:translate(0px,0px) rotate(-3deg)}50%{transform:translate(0px,0.6px) rotate(3deg)}}
+    .bb{transform-box:view-box;transform-origin:8px 7px;animation:bb 3.2s ease-in-out 0s infinite}
+    @keyframes rp{0%{transform:scale(0.5);opacity:0.7}100%{transform:scale(1.5);opacity:0}}
+    .rp{transform-box:fill-box;transform-origin:50% 50%;animation:rp 2.8s ease-out 0s infinite}
+  </style>
+  <!-- 물 위에 떠다니는 장비 상자: 잔해에서 떨어져 나온 상자(색 box)와 늘어진 케이블 고리, 둘레에 퍼지는 잔물결 -->
+  <ellipse cx="8" cy="9" rx="7" ry="2" fill="none" stroke="#ffffff" stroke-width="0.5" class="rp"/>
+  <path d="M12 8.4 Q15 6.4 17 8.6 Q19 10.4 21 8.6" stroke="#3a3f46" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+  <g class="bb">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round">
+      <rect x="3" y="2.4" width="10" height="6.4" rx="1" fill="var(--box, #f08a3c)"/>
+      <path d="M3 4.4 H13" fill="none"/>
+    </g>
+    <rect x="6.6" y="5.6" width="2.8" height="1.6" rx="0.3" fill="#f6f6f4" stroke="#5b4636" stroke-width="0.25"/>
+  </g>
+  <path d="M1.6 8.8 Q8 10.2 14.4 8.8" stroke="#6fbccc" stroke-width="1.4" fill="none" opacity="0.9"/>
+  <path d="M2.4 8.6 Q5 8 7.6 8.6" stroke="#ffffff" stroke-width="0.4" fill="none"/>
+</svg>

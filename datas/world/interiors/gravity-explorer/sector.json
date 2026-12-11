@@ -1,0 +1,17 @@
+{
+  "local": {"size": [960, 600], "ground": "ground.svg"},
+  "placements": [
+    {"use": "gravity/people/kowalski.svg", "at": [200, 180], "scale": 3.2},
+    {"use": "gravity/people/shariff.svg", "at": [426, 146], "scale": 3.0},
+    {"use": "gravity/people/ryan-eva.svg", "at": [620, 252], "scale": 3.0},
+    {"use": "interiors/gravity-iss/float-plush.svg", "at": [214, 330], "scale": 2.6},
+    {"use": "interiors/gravity-iss/float-pen.svg", "at": [[132, 318]], "scale": 2.6},
+    {"use": "interiors/gravity-iss/float-bolt.svg", "at": [[520, 190], [700, 180]], "scale": 2.6}
+  ],
+  "labels": [
+    {"text": {"ko": "조종석", "en": "Flight deck", "zh": "驾驶舱"}, "at": [200, 240], "size": 12, "info": {"emoji": "🧑‍✈️", "kind": "지명", "title": {"ko": "조종석", "en": "Flight deck", "zh": "驾驶舱"}, "desc": {"ko": "우주왕복선을 모는 위층 조종석이에요. 앞 창 너머로 둥근 지구가 가득 보이고, 계기판 불빛이 반짝여요. 곰 인형이 둥실 떠 있으면 무중력이라는 표시예요.", "en": "The upper flight deck where the shuttle is flown. The round Earth fills the front windows and the panel lights blink. A floating teddy bear is the sign you're weightless.", "zh": "驾驶航天飞机的上层驾驶舱。前窗外满是圆圆的地球，仪表灯闪烁。小熊玩偶飘起来，就说明处于失重状态。"}}},
+    {"text": {"ko": "중간 갑판", "en": "Mid-deck", "zh": "中层甲板"}, "at": [200, 432], "size": 12, "info": {"emoji": "🛏️", "kind": "지명", "title": {"ko": "중간 갑판", "en": "Mid-deck", "zh": "中层甲板"}, "desc": {"ko": "조종석 아래층이에요. 사물함이 빼곡하고 벽에 침낭을 걸어 두고 자요. 무중력에선 서서 자도, 거꾸로 자도 똑같이 편해요.", "en": "The level below the flight deck, lined with lockers, with sleeping bags hung on the wall. In zero gravity, sleeping upright or upside down feels the same.", "zh": "驾驶舱下面一层，摆满储物柜，睡袋挂在墙上。在失重环境里，站着睡和倒着睡都一样舒服。"}}},
+    {"text": {"ko": "허블 망원경", "en": "Hubble Space Telescope", "zh": "哈勃空间望远镜"}, "at": [580, 360], "size": 13, "info": {"emoji": "🔭", "kind": "지명", "title": {"ko": "허블 망원경", "en": "Hubble Space Telescope", "zh": "哈勃空间望远镜"}, "desc": {"ko": "화물칸 받침대에 눕혀 둔 허블 망원경이에요. 라이언과 샤리프가 새 부품을 끼우는 중이에요. 고친 허블은 다시 우주로 나가 먼 은하의 사진을 보내 줘요.", "en": "The Hubble Space Telescope resting on its cradle in the payload bay. Ryan and Shariff are fitting new parts; once fixed, Hubble will go back to sending pictures of faraway galaxies.", "zh": "安放在货舱支架上的哈勃望远镜。莱恩和沙里夫正在装新零件，修好后它会回到太空，继续寄回遥远星系的照片。"}}},
+    {"text": {"ko": "해 뜨는 지구", "en": "Sunrise over Earth", "zh": "地球上的日出"}, "at": [150, 520], "size": 12, "info": {"emoji": "🌅", "kind": "지명", "title": {"ko": "해 뜨는 지구", "en": "Sunrise over Earth", "zh": "地球上的日出"}, "desc": {"ko": "우주에서는 90분마다 해가 떠요. 지구 가장자리가 주황빛으로 물들고, 구름 위로 첫 햇살이 번져요. 코왈스키가 제일 좋아하던 풍경이에요.", "en": "In orbit the Sun rises every 90 minutes. The Earth's rim turns orange and the first light spreads over the clouds — Kowalski's favourite view.", "zh": "在轨道上每90分钟就有一次日出。地球边缘染成橙色，第一缕阳光在云层上铺开——这是科瓦尔斯基最爱的风景。"}}}
+  ]
+}

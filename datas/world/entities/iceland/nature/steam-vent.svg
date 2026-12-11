@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 24">
+  <!-- 지열 분기공: 노랗게 유황이 낀 흙 둔덕 가운데 구멍에서 하얀 김이 뭉게뭉게 올라간다. 둘레엔 주황·회색 돌, 작게 부글거리는 진흙 웅덩이 -->
+  <style>
+    @keyframes rise{0%{transform:translate(0,0) scale(0.5);opacity:0}20%{opacity:0.9}100%{transform:translate(1px,-13px) scale(1.4);opacity:0}}
+    .p1,.p2,.p3{transform-box:fill-box;transform-origin:center}
+    .p1{animation:rise 4.5s ease-out infinite}.p2{animation:rise 4.5s ease-out 1.5s infinite}.p3{animation:rise 4.5s ease-out 3s infinite}
+  </style>
+  <ellipse cx="9" cy="23" rx="8.4" ry="0.9" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 유황 둔덕 -->
+    <path d="M1.4 22.6 C2 19.6 4.6 17.6 9 17.4 C13.4 17.6 16 19.6 16.6 22.6 Z" fill="#d9c37a"/>
+    <path d="M4 22.6 C4.6 20.6 6.6 19.4 9 19.4 C11.4 19.4 13.4 20.6 14 22.6 Z" fill="#e9d98e"/>
+    <!-- 구멍 -->
+    <ellipse cx="9" cy="19.6" rx="2" ry="0.9" fill="#6b5a44"/>
+    <!-- 둘레 돌 -->
+    <ellipse cx="3.6" cy="21.8" rx="1.4" ry="0.8" fill="#9b9384"/><ellipse cx="14.6" cy="21.6" rx="1.2" ry="0.7" fill="#c8884f"/><ellipse cx="12.4" cy="22.6" rx="1" ry="0.5" fill="#9b9384"/>
+    <!-- 진흙 웅덩이 -->
+    <ellipse cx="6" cy="22.4" rx="1.6" ry="0.5" fill="#8a7a66"/>
+  </g>
+  <circle cx="5.6" cy="22.3" r="0.3" fill="#b9a98f"/>
+  <!-- 김 (세 덩이가 번갈아 올라감) -->
+  <g fill="#ffffff">
+    <ellipse cx="9" cy="16" rx="2.6" ry="1.8" class="p1"/>
+    <ellipse cx="8.6" cy="16" rx="2.4" ry="1.7" class="p2"/>
+    <ellipse cx="9.4" cy="16" rx="2.8" ry="1.9" class="p3"/>
+  </g>
+  <path d="M7 18.6 C6.4 16 7.6 13.6 7 11 M10.8 18.6 C11.6 16.4 10.6 14 11.4 12" stroke="#ffffff" stroke-width="0.8" fill="none" stroke-linecap="round" opacity="0.5"/>
+</svg>

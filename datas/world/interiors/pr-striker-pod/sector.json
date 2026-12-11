@@ -1,0 +1,94 @@
+{
+ "local": {
+  "size": [
+   960,
+   600
+  ],
+  "ground": "ground.svg"
+ },
+ "placements": [
+  {
+   "use": "pacific-rim/structure/drift-rig.svg",
+   "at": [
+    380,
+    470
+   ],
+   "scale": 3.4
+  },
+  {
+   "use": "pacific-rim/structure/drift-rig.svg",
+   "at": [
+    580,
+    470
+   ],
+   "scale": 3.4
+  },
+  {
+   "use": "pacific-rim/people/herc.svg",
+   "at": [
+    380,
+    474
+   ],
+   "scale": 3
+  },
+  {
+   "use": "pacific-rim/people/chuck.svg",
+   "at": [
+    580,
+    474
+   ],
+   "scale": 3
+  },
+  {
+   "use": "pacific-rim/animal/max.svg",
+   "at": [
+    480,
+    540
+   ],
+   "scale": 2.4
+  },
+  {
+   "use": "pacific-rim/structure/holo-panel.svg",
+   "at": [
+    [
+     220,
+     380
+    ],
+    [
+     740,
+     380
+    ]
+   ],
+   "scale": 4
+  }
+ ],
+ "labels": [
+  {
+   "text": {
+    "ko": "아버지와 아들의 드리프트",
+    "en": "Father and son in the Drift",
+    "zh": "父子同步"
+   },
+   "at": [
+    480,
+    580
+   ],
+   "size": 16,
+   "info": {
+    "emoji": "🦘",
+    "kind": "지명",
+    "title": {
+     "ko": "아버지와 아들의 드리프트",
+     "en": "Father and son in the Drift",
+     "zh": "父子同步"
+    },
+    "desc": {
+     "ko": "허크와 척은 아버지와 아들이에요. 서로에게 툭툭거리지만, 드리프트로 마음을 이으면 가장 빠른 예거를 한 몸처럼 움직여요. 발판 앞엔 맥스도 함께예요!",
+     "en": "Herc and Chuck are father and son. They snap at each other, but linked in the Drift they move the fastest Jaeger as one body — with Max right there at their feet!",
+     "zh": "赫克和查克是父子。平时总是互相顶嘴，可一旦同步，就能像一个人一样操控最快的机甲。脚边还有马克斯陪着！"
+    }
+   },
+   "color": "#f4f6ea"
+  }
+ ]
+}

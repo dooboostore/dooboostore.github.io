@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 12"><style>
+    @keyframes np-flick{0%,100%{opacity:1}40%{opacity:1}42%{opacity:0.4}44%{opacity:1}80%{opacity:0.9}}
+    @keyframes np-cross{0%,100%{opacity:0.7}50%{opacity:1}}
+    .np-on{animation:np-flick 5.2s linear infinite}
+    .np-cross{animation:np-cross 1.6s ease-in-out infinite}
+  </style>
+  <!-- 가로 네온 간판 '藥房' (약방): 벽에서 튀어나온 쇠팔에 매단 판. 청록 글자와 초록 십자가 번갈아 빛난다 -->
+  <path d="M0 2 L2 2 M0 10 L2 10" stroke="#4a4e58" stroke-width="0.7"/>
+  <rect x="2" y="0.8" width="19" height="10.4" rx="1.4" fill="#1e2a32" stroke="#2e4a52" stroke-width="0.5"/>
+  <g class="np-on">
+    <rect x="2.8" y="1.6" width="17.4" height="8.8" rx="1" fill="none" stroke="#3fe0d0" stroke-width="0.5"/>
+    <text x="14.2" y="8.1" font-size="4.4" text-anchor="middle" font-weight="700" fill="#c8fff8" stroke="#3fe0d0" stroke-width="0.25">藥房</text>
+  </g>
+  <g class="np-cross"><path d="M5.4 4.2 L5.4 7.8 M3.6 6 L7.2 6" stroke="#6aff8a" stroke-width="1.1" stroke-linecap="round"/></g>
+</svg>

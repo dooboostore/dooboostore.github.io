@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 22"><style>
+    @keyframes ms-glow{0%,100%{opacity:0.55}50%{opacity:1}}
+    @keyframes ms-bulb{0%,100%{opacity:0.75}50%{opacity:1}}
+    .ms-glow{animation:ms-glow 2.2s ease-in-out infinite}
+    .ms-glow2{animation:ms-glow 2.2s ease-in-out 1.1s infinite}
+    .ms-bulb{animation:ms-bulb 1.8s ease-in-out infinite}
+  </style>
+  <!-- 뼈 골목 노점: 줄무늬 천막 아래 나무 진열대. 파랗게 빛나는 카이주 피 병, 비늘 조각 바구니, 이빨 목걸이, 둥근 뼈 장식,
+       천막 끝에 매단 알전구. 가격표는 손글씨. 천막 색은 awning 변수 -->
+  <ellipse cx="14" cy="21.5" rx="13" ry="0.5" fill="#2a3040" opacity="0.18"/>
+  <g stroke="#4a3e34" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 기둥 -->
+    <rect x="2" y="5" width="1" height="16" fill="#8a6446"/>
+    <rect x="25" y="5" width="1" height="16" fill="#8a6446"/>
+    <!-- 진열대 -->
+    <rect x="1" y="13" width="26" height="8" rx="0.6" fill="#a87a50"/>
+    <rect x="1" y="12.2" width="26" height="1.4" rx="0.4" fill="#c49a6a"/>
+    <!-- 천막 -->
+    <path d="M0.4 5.6 L27.6 5.6 L26.4 1.4 L1.6 1.4 Z" fill="var(--awning, #3fa59a)"/>
+  </g>
+  <!-- 천막 줄무늬 · 물결 끝 -->
+  <path d="M5 1.4 L4.4 5.6 M9 1.4 L8.6 5.6 M13 1.4 L12.8 5.6 M17 1.4 L17.2 5.6 M21 1.4 L21.4 5.6 M25 1.4 L25.6 5.6" stroke="#fbf6e6" stroke-width="1.2" opacity="0.8"/>
+  <path d="M0.4 5.6 Q2 7 3.6 5.6 Q5.2 7 6.8 5.6 Q8.4 7 10 5.6 Q11.6 7 13.2 5.6 Q14.8 7 16.4 5.6 Q18 7 19.6 5.6 Q21.2 7 22.8 5.6 Q24.4 7 26 5.6 Q27 6.6 27.6 5.6" fill="var(--awning, #3fa59a)" stroke="#4a3e34" stroke-width="0.4" stroke-linejoin="round"/>
+  <!-- 알전구 줄 -->
+  <path d="M2.4 7 Q8 8.4 14 7 Q20 8.4 25.6 7" stroke="#3a3436" stroke-width="0.25" fill="none"/>
+  <g fill="#ffe08a" class="ms-bulb"><circle cx="5" cy="7.6" r="0.45"/><circle cx="9.6" cy="7.9" r="0.45"/><circle cx="14" cy="7.1" r="0.45"/><circle cx="18.4" cy="7.9" r="0.45"/><circle cx="23" cy="7.6" r="0.45"/></g>
+  <!-- 진열 물건: 빛나는 병 셋 -->
+  <g stroke="#4a3e34" stroke-width="0.3">
+    <path d="M3.4 9.4 L5.4 9.4 L5.6 12.4 L3.2 12.4 Z" fill="#cfeef2" fill-opacity="0.85"/>
+    <path d="M6.2 10 L7.8 10 L8 12.4 L6 12.4 Z" fill="#cfeef2" fill-opacity="0.85"/>
+    <path d="M8.6 9 L10.8 9 L11 12.4 L8.4 12.4 Z" fill="#cfeef2" fill-opacity="0.85"/>
+  </g>
+  <path d="M3.4 10.6 L5.5 10.6 L5.6 12.3 L3.3 12.3 Z" fill="#4fd0e8" class="ms-glow"/>
+  <path d="M6.1 11 L7.9 11 L8 12.3 L6 12.3 Z" fill="#9af06a" class="ms-glow2"/>
+  <path d="M8.5 10.2 L10.9 10.2 L11 12.3 L8.4 12.3 Z" fill="#b88aff" class="ms-glow"/>
+  <rect x="3.2" y="8.9" width="2.4" height="0.6" fill="#8a6446"/><rect x="6" y="9.5" width="2" height="0.6" fill="#8a6446"/><rect x="8.4" y="8.5" width="2.6" height="0.6" fill="#8a6446"/>
+  <!-- 비늘 조각 바구니 -->
+  <path d="M12.4 12.4 Q12.6 10.6 15.4 10.6 Q18.2 10.6 18.4 12.4 Z" fill="#c49a6a" stroke="#4a3e34" stroke-width="0.3"/>
+  <g fill="#5fa8c8" stroke="#2e5a76" stroke-width="0.2"><path d="M13.4 10.8 Q14 9.8 14.6 10.8 Z"/><path d="M14.8 10.6 Q15.4 9.4 16 10.6 Z"/><path d="M16.2 10.8 Q16.8 9.8 17.4 10.8 Z"/></g>
+  <!-- 이빨 목걸이 · 둥근 뼈 장식 -->
+  <path d="M19.4 9 Q21 11.4 22.6 9" stroke="#8a6446" stroke-width="0.25" fill="none"/>
+  <g fill="#fbf6e6" stroke="#4a3e34" stroke-width="0.2"><path d="M20 10 L20.3 11 L20.6 10 Z"/><path d="M20.8 10.4 L21 11.5 L21.3 10.4 Z"/><path d="M21.6 10 L21.9 11 L22.2 10 Z"/></g>
+  <path d="M23.4 12.4 Q23.2 11 24.2 11 Q24.6 10.2 25.2 10.8 Q25.8 11.4 25.2 12.4 Z" fill="#efe4cc" stroke="#4a3e34" stroke-width="0.3"/>
+  <!-- 손글씨 가격표 -->
+  <rect x="11.6" y="14.4" width="5" height="2.6" rx="0.3" fill="#fbf6e6" stroke="#4a3e34" stroke-width="0.25"/>
+  <path d="M12.4 15.4 L15.6 15.4 M12.4 16.2 L14.6 16.2" stroke="#c8443c" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M1.4 17 L26.6 17" stroke="#8a6446" stroke-width="0.3"/>
+</svg>
