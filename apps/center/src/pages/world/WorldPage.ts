@@ -1,8 +1,8 @@
 import { attribute, elementDefine, event, eventDelegate, innerHtml, onConnectedAfter, onConnectedBefore, onConnectedBodyShadow, onDisconnected, query, requestAnimationFrame, resizeObserver, setInterval } from '@dooboostore/simple-web-component';
 import { Router } from '@dooboostore/core-web';
-import { geoArea, geoCentroid, geoInterpolate, geoCircle, geoContains, geoDistance, geoGraticule10, geoOrthographic, geoPath, geoRotation } from 'd3-geo';
+import { geoInterpolate, geoCircle, geoContains, geoDistance, geoGraticule10, geoOrthographic, geoPath, geoRotation } from 'd3-geo';
 import { EntityRegistry, SVGNS, Win } from './entity';
-import { mountScene, Picked, Scene } from './scene';
+import { mountScene, Picked, Scene, SectorJson } from './scene';
 import { getLang, isLang, LANGS, setLang, t, Text, tKind, tr } from './i18n';
 import { Aurora, auroraAt, cityLights, Light, liveAurora, liveClouds, liveIss, liveQuakes, liveSea, liveStorms, liveSunspots, liveWeather } from './live';
 import { distanceKm, Station, stationsNear } from './radio';
@@ -103,6 +103,8 @@ type WeatherMode = Weather | 'random' | 'live'; // live: 화면 중심의 지금
 const ENV_KEY = 'world.env';
 const LANG_KEY = 'world.lang';
 const ENV_SHUFFLE_MS = 30000; // 랜덤 시간·날씨가 바뀌는 간격
+// 지역에 내려앉을 때 사람 키 = 화면 폭 × 이 값 (화면 폭 1280 → 약 19px, 휴대폰 390 → 6px: 예전 '지역 전체가 꼭 차는' 줌의 보통 크기)
+const PERSON_PX = 0.015;
 const TOUR_STAY_MS = 25000; // 자동 여행: 한 지역에 머무는 시간
 // 가만히 둘 때 지구본이 도는 빠르기 = world.json 의 spin × 배율. 슬라이더 0~100 → 배율 0~3 (제곱: 느린 쪽을 섬세하게)
 const spinX = (v: number) => 3 * (v / 100) ** 2;
@@ -1049,20 +1051,24 @@ export default (win: Window) => {
       this.mounted.delete(id);
     }
 
-    // bounds 전체가 화면에 들어오는 줌
-    private fitK([[w0, s0], [e0, n0]]: Bounds) {
+    // bounds 의 화면 폭·높이 (k=1)
+    private boundsPx([[w0, s0], [e0, n0]]: Bounds): [number, number] {
       const rad = Math.PI / 180;
-      const wpx = (e0 - w0) * rad * this.R0 * Math.cos(((s0 + n0) / 2) * rad);
-      const hpx = (n0 - s0) * rad * this.R0;
+      return [(e0 - w0) * rad * this.R0 * Math.cos(((s0 + n0) / 2) * rad), (n0 - s0) * rad * this.R0];
+    }
+    // bounds 전체가 화면에 들어오는 줌
+    private fitK(b: Bounds) {
+      const [wpx, hpx] = this.boundsPx(b);
       return Math.min(this.W / wpx, this.H / hpx) * 0.92;
     }
 
-    private flyTo(s: Sector, ratio = 1) {
+    // k: 줌을 정해서 갈 때 (없으면 지역 전체가 꼭 차게)
+    private flyTo(s: Sector, k?: number) {
       this.wantId = s.local ? s.id : undefined;
       const b = s.focus ?? s.bounds;
       if (b) {
         const [[w0, s0], [e0, n0]] = b;
-        this.target = { lon: (w0 + e0) / 2, lat: (s0 + n0) / 2, k: clamp(this.fitK(b) * ratio, K_MIN, K_MAX) };
+        this.target = { lon: (w0 + e0) / 2, lat: (s0 + n0) / 2, k: clamp(k ?? this.fitK(b), K_MIN, K_MAX) };
       } else {
         this.target = { lon: s.geo.lon, lat: s.geo.lat, k: clamp(s.zoom[0] * 3, K_MIN, K_MAX) };
       }
@@ -1527,7 +1533,7 @@ export default (win: Window) => {
       // 마커(나라·지역 이름)가 먼저
       const marker = root.elementFromPoint(x, y)?.closest('.marker');
       const ms = marker && this.sectors.find((it) => it.id === marker.getAttribute('data-id'));
-      if (ms) return void this.flyTo(ms);
+      if (ms) return void this.goRegion(this.worldId, ms.id);
       for (const [dx, dy] of [[0, 0], [7, 0], [-7, 0], [0, 7], [0, -7], [10, 10], [-10, 10], [10, -10], [-10, -10]]) {
         // WebKit(iOS) 의 elementsFromPoint 는 <use> 를 빼고 돌려준다 → 맨 위 하나(elementFromPoint)를 먼저 본다
         const top = root.elementFromPoint(x + dx, y + dy);
@@ -2094,17 +2100,27 @@ export default (win: Window) => {
         : `<div class="st-empty">${esc(t('noRegion', this.searchInputEl.value))}</div>`;
     }
 
-    // keepZoom: 자동·무작위 이동은 지금 확대 정도를 이어 간다.
-    //   지역마다 크기가 달라(독도 ↔ 도쿄) 줌 숫자 대신 '지역 전체가 꼭 차는 줌'에 대한 배율로 옮긴다. 지구본에서 출발하면 기본(지역 전체)
+    // 지역으로 갈 때 줌의 기준은 '사람 키가 화면에서 몇 px' — 어느 지역이든 사람이 같은 크기로 보인다 (난쟁이 지역·거인 지역 없음).
+    //   지역마다 실제 크기도(독도 ↔ 도쿄) 장면에 그린 사람 키도(8 ~ 48 단위) 달라서 지구본 줌 숫자로는 맞출 수 없다.
+    //   keepZoom(자동·무작위 이동): 지금 보는 장면의 사람 크기를 이어 간다. 아니면(지역 누르기·검색) 기본 크기 PERSON_PX
+    //   사람이 없는 장면이 끼면: 이어 갈 때는 장면 단위끼리, 처음 갈 때는 지역 전체가 꼭 차게
     private goToken = 0;
-    private async goRegion(worldId: string, sectorId: string, keepZoom = false) {
-      const ratio = keepZoom ? this.zoomRatio() : 1;
+    private async goRegion(worldId: string, sectorId: string, keepZoom = false, from = keepZoom ? this.viewing() : undefined) {
+      const fromInfo = from && (await this.sceneScale(this.worldId, from.s.id));
       const moved = worldId !== this.worldId;
       const token = ++this.goToken;
       if (moved) await this.travelToWorld(worldId);
-      if (token !== this.goToken) return; // 가는 도중 다른 곳(🎲 등)을 골랐다
       const s = this.sectors.find((it) => it.id === sectorId);
-      if (s) this.flyTo(s, ratio);
+      const to = s?.local && s.bounds ? await this.sceneScale(worldId, sectorId) : undefined;
+      if (token !== this.goToken) return; // 가는 도중 다른 곳(🎲 등)을 골랐다
+      let k: number | undefined;
+      if (to && s?.bounds) {
+        const toPx = (px: number) => (px * to.sw) / this.boundsPx(s.bounds!)[0]; // 장면 1 단위를 화면 px 로 → 줌
+        const fromUnitPx = from && fromInfo ? (from.k * this.boundsPx(from.s.bounds!)[0]) / fromInfo.sw : undefined;
+        if (to.personH) k = toPx((fromUnitPx && fromInfo!.personH ? fromUnitPx * fromInfo!.personH : this.W * PERSON_PX) / to.personH);
+        else if (fromUnitPx) k = toPx(fromUnitPx);
+      }
+      if (s) this.flyTo(s, k);
       if (moved && this.flight) this.flight.dur = Math.min(this.flight.dur, 1800); // 세계를 건너왔으면 내려앉기는 짧게
     }
 
@@ -2126,12 +2142,29 @@ export default (win: Window) => {
       await new Promise((r) => w.setTimeout(r, 150));
     }
 
-    // 지금 보고 있는 지역 기준 확대 배율 (지역 밖이면 1)
-    private zoomRatio() {
-      const id = [...this.mounted.keys()].find((it) => this.sceneOpacity(it) > 0.5);
-      const s = id && this.sectors.find((it) => it.id === id);
-      const b = s && (s.focus ?? s.bounds);
-      return b ? clamp(this.k / this.fitK(b), 0.6, 12) : 1;
+    // 지금 보고 있는 장면과 줌 (날아가는 중이면 도착할 줌). 장면 밖이면 undefined
+    private viewing() {
+      const fid = this.flight ? this.wantId : undefined;
+      const id = fid ?? [...this.mounted.keys()].find((it) => this.sceneOpacity(it) > 0.5);
+      const s = id ? this.sectors.find((it) => it.id === id) : undefined;
+      return s?.bounds ? { s, k: fid ? this.flight!.k1 : this.k } : undefined;
+    }
+    // 장면의 로컬 폭과 그 장면 사람들의 키(중앙값, 로컬 단위). sector.json·개체는 장면을 붙일 때 어차피 받는 것들
+    private scaleCache = new Map<string, Promise<{ sw: number; personH?: number } | undefined>>();
+    private sceneScale(worldId: string, sectorId: string) {
+      const key = `${worldId}/${sectorId}`;
+      let p = this.scaleCache.get(key);
+      if (!p) {
+        p = (async () => {
+          const j: SectorJson = await (await w.fetch(`${DATA}worlds/${key}/sector.json`)).json();
+          const dex = await this.loadDex();
+          const hs = await Promise.all(j.placements.filter((it) => dex.get(it.use)?.kind === '사람').map(async (it) => (await this.registry!.load(it.use)).box.h * (it.scale ?? 1)));
+          hs.sort((a, b) => a - b);
+          return { sw: j.local.size[0], personH: hs.length ? hs[hs.length >> 1] : undefined };
+        })().catch(() => undefined);
+        this.scaleCache.set(key, p);
+      }
+      return p;
     }
 
     @event('#btn-search', 'click')
@@ -2182,28 +2215,14 @@ export default (win: Window) => {
 
     @event('#btn-random', 'click')
     async onRandom() {
-      // 이동 중이어도 새로 고른 곳으로: 진행 중인 비행·세계 건너가기를 끊는다
+      // 이동 중이어도 새로 고른 곳으로: 진행 중인 비행·세계 건너가기를 끊는다 (끊기 전에 지금 보는 줌은 기억)
+      const from = this.viewing();
       this.goToken++;
       this.flight = undefined;
-      // 현재 세계 안에서: 만들어진 마을(가중치 높게) · 준비 중 마커 · 나라(지구) / 이름 있는 지형(달·화성)
+      // 현재 세계 안에서 만들어진 곳만: 장면이 있는 지역 · 들어갈 수 있는 실내
       type Dest = { key: string; name: string; go: () => void };
-      const dests: Dest[] = [];
-      for (const s of this.sectors) {
-        const d = { key: `${this.worldId}/${s.id}`, name: tr(s.name), go: () => this.flyTo(s) };
-        dests.push(d);
-        if (s.local) dests.push(d, d, d);
-      }
-      this.countries
-        .filter((c) => geoArea(c) > 0.002)
-        .forEach((c) => {
-          const [lon, lat] = geoCentroid(c);
-          dests.push({ key: c.properties.iso, name: `${flagOf(c.properties.iso)} ${tr(c.properties.name)}`, go: () => (this.target = { lon, lat, k: clamp(1.4 / Math.sqrt(geoArea(c)), 3, 14) }) });
-        });
-      this.feats
-        .filter(({ f }) => f.name && f.circle)
-        .forEach(({ f }) => dests.push({ key: ko(f.name), name: tr(f.name), go: () => (this.target = { lon: f.circle![0], lat: f.circle![1], k: clamp(40 / f.circle![2], 2, 20) }) }));
-      // 이 세계 하늘을 도는 것 중 들어갈 수 있는 것 (실내)
-      for (const it of await this.interiors()) if (it.world === this.worldId) dests.push(...Array(3).fill({ key: it.key, name: `🚪 ${tr(it.name)}`, go: () => this.goInterior(it) }));
+      const dests: Dest[] = this.sectors.filter((s) => s.local).map((s) => ({ key: `${this.worldId}/${s.id}`, name: tr(s.name), go: () => void this.goRegion(this.worldId, s.id, true, from) }));
+      for (const it of await this.interiors()) if (it.world === this.worldId) dests.push({ key: it.key, name: `🚪 ${tr(it.name)}`, go: () => this.goInterior(it) });
       const d = this.pickNew(dests, (it) => it.key);
       if (!d) return;
       d.go();
