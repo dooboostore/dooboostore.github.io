@@ -3893,13 +3893,17 @@ export default (win: Window) => {
             .fab { width: 42px; height: 42px; font-size: 19px; }
             #soon { bottom: calc(60px + env(safe-area-inset-bottom, 0px)); font-size: 13px; padding: 8px 10px; gap: 8px; }
             #toast { top: calc(60px + env(safe-area-inset-top, 0px)); font-size: 13px; }
-            /* 책장·책은 아래 버튼줄(언어·📍, 높이 ~94px) 위에서 멈추고 위 버튼줄도 가리지 않는다.
-               dvh: 휴대폰 크롬은 vh 가 주소창이 숨은 높이라 88vh 로 잡으면 머리(‹ 책장·📌·✕)가 화면 위로 잘렸다 */
-            #worlds, #system { bottom: calc(104px + env(safe-area-inset-bottom, 0px)); max-height: calc(100dvh - 174px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); box-sizing: border-box; }
-            /* 휴대폰: 고정한 책은 아래쪽 판 (버튼줄 바로 위, 위쪽은 화면) */
-            #system.pinned { left: 0; right: 0; width: auto; top: auto; height: 40dvh; max-height: 40dvh; }
+            /* 책장·책은 아래까지 붙이고, 아래 버튼(언어·📍·📻·🔗)은 그 위에 떠 있게 — 버튼줄만큼 공간을 버리지 않는다.
+               dvh: 휴대폰 크롬은 vh 가 주소창이 숨은 높이라 vh 로 잡으면 머리(‹ 책장·📌·✕)가 화면 위로 잘렸다 */
+            #worlds, #system { bottom: 0; max-height: calc(100dvh - 70px - env(safe-area-inset-top, 0px)); box-sizing: border-box; }
+            /* 휴대폰: 고정한 책은 아래쪽 판 (위쪽은 화면) */
+            #system.pinned { left: 0; right: 0; width: auto; top: auto; height: 46dvh; max-height: 46dvh; }
             /* 도감은 고정한 책 바로 위에 (아래 여백·그림자까지 띄워) */
-            .wrap:has(#system.pinned.show) .sheet:not(#system):not(#worlds) { left: 0; right: 0; width: auto; box-sizing: border-box; bottom: calc(40dvh + 114px + env(safe-area-inset-bottom, 0px)); max-height: calc(60dvh - 184px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); border-radius: 20px; }
+            .wrap:has(#system.pinned.show) .sheet:not(#system):not(#worlds) { left: 0; right: 0; width: auto; box-sizing: border-box; bottom: calc(46dvh + 10px); max-height: calc(54dvh - 80px - env(safe-area-inset-top, 0px)); border-radius: 20px; }
+            /* 시트가 열려 있으면 아래 버튼은 시트 위에 떠 있고(장소 이름표는 숨김), 글은 버튼 밑에 깔리지 않게 끝에 여백 */
+            .wrap:has(.sheet.show) .hud, .wrap:has(.sheet.show) .fabs { z-index: 12; }
+            .wrap:has(.sheet.show) #place { display: none; }
+            .sheet > .sheet-body { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
             .book-open { grid-template-columns: minmax(0, 1fr); }
             .shelf { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
             .sheet { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 62dvh; border-radius: 20px 20px 0 0; border-bottom: 0;
