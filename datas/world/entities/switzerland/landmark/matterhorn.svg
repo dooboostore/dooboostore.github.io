@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><style>
-    @keyframes sm0r4x_0{0%{transform:translate(0px, 0px)}50%{transform:translate(6px, -0.6px)}100%{transform:translate(0px, 0px)}}
+    @keyframes sm0r4x_0{0%{transform:translate(0px, 0px)}50%{transform:translate(calc(6px * min(var(--wind, 0.15) / 0.15, 4)), -0.6px)}100%{transform:translate(0px, 0px)}}
     .sm0r4xe1{transform-box:view-box;transform-origin:0 0;animation:sm0r4x_0 12s linear 0s infinite}
   </style>
   <!-- 마터호른: 한쪽으로 살짝 꺾인 뿔 모양 봉우리, 눈 덮인 능선과 바위 면, 꼭대기에 깃발구름이 흘러간다. 밑단은 초원과 전나무로 둥글게 땅에 앉는다 -->

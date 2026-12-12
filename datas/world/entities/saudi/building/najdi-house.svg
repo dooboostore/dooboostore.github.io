@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 28">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 28"><style>
+    .wxx .wxs{opacity:var(--snow, 0)}
+    .wxx .wxs2{opacity:min(var(--snow, 0), clamp(0, (0.7 - var(--r, 1)) * 1000, 1))}
+    .wxx .wxw{opacity:calc(var(--rain, 0) * 0.55)}
+    @keyframes wxdf{0%{transform:translateY(0px);opacity:0}12%{opacity:1}78%{opacity:1}100%{transform:translateY(3.78px);opacity:0}}
+    .wxd1{animation:wxdf 1.7s ease-in 0s infinite}
+    .wxd2{animation:wxdf 2.1s ease-in -0.8s infinite}
+    .wxd3{animation:wxdf 1.9s ease-in -1.3s infinite}
+  </style>
   <!-- 나즈드 전통 흙집(디리야 앗투라이프 양식): 흙벽돌 벽(wall 변수), 둥글게 다듬은 톱니 지붕선과 흰 테두리, 줄지어 뚫린 세모 환기창, 알록달록 기하무늬 나무 문, 나무 물받이 -->
   <ellipse cx="13" cy="27.2" rx="12.4" ry="0.9" fill="#3b5a2e" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" fill="var(--wall, #d6ad78)">
@@ -22,4 +30,5 @@
   <g stroke="#000" stroke-opacity="0.07" stroke-width="0.35"><path d="M2.4 12.6 L10.6 12.6 M15.4 12.6 L23.6 12.6 M2.4 22.6 L4.4 22.6 M8.2 22.6 L9.8 22.6 M16.2 22.6 L17.8 22.6 M21.6 22.6 L23.6 22.6"/></g>
   <circle cx="14.8" cy="22.6" r="0.3" fill="#e8b64a"/>
   <g fill="#ffd77a" style="opacity: var(--night, 0)"><rect x="11.4" y="10" width="3.2" height="3.2" rx="0.4"/><rect x="5" y="21.8" width="2.6" height="2" rx="0.3"/></g>
+<g class="wxx"><path class="wxs" d="M12.04 5.38C12.13 5.25 12.42 4.79 12.61 4.61C12.8 4.42 12.99 4.25 13.17 4.28C13.36 4.3 13.55 4.71 13.74 4.78C13.93 4.85 14.12 4.81 14.31 4.7C14.5 4.6 14.69 4.16 14.88 4.17C15.06 4.18 15.27 4.55 15.44 4.75C15.61 4.95 15.82 5.28 15.89 5.38C15.96 5.48 15.96 5.35 15.89 5.38C15.82 5.41 15.61 5.54 15.44 5.58C15.27 5.62 15.06 5.55 14.88 5.62C14.69 5.7 14.5 5.95 14.31 6.04C14.12 6.12 13.93 6.18 13.74 6.13C13.55 6.07 13.36 5.8 13.17 5.7C12.99 5.59 12.8 5.54 12.61 5.49C12.42 5.44 12.13 5.4 12.04 5.38C11.95 5.36 11.95 5.51 12.04 5.38Z" fill="#fbfdff" stroke="#5b4636" stroke-width="0.19" stroke-linejoin="round"/><path class="wxs" d="M12.04 5.38C12.13 5.36 12.42 5.19 12.61 5.15C12.8 5.11 12.99 5.05 13.17 5.13C13.36 5.21 13.55 5.56 13.74 5.63C13.93 5.7 14.12 5.65 14.31 5.56C14.5 5.47 14.69 5.13 14.88 5.08C15.06 5.04 15.27 5.23 15.44 5.28C15.61 5.33 15.82 5.38 15.89 5.38C15.96 5.38 15.96 5.27 15.89 5.28C15.82 5.3 15.61 5.45 15.44 5.49C15.27 5.53 15.06 5.45 14.88 5.53C14.69 5.6 14.5 5.86 14.31 5.94C14.12 6.03 13.93 6.09 13.74 6.03C13.55 5.97 13.36 5.71 13.17 5.6C12.99 5.49 12.8 5.44 12.61 5.39C12.42 5.34 12.13 5.29 12.04 5.28C11.95 5.28 11.95 5.4 12.04 5.38Z" fill="#d3e6f5"/><path class="wxw" d="M12.61 5.22L13.17 5.08L13.74 5.61L14.31 5.56L14.88 5.04L15.44 5.37" fill="none" stroke="#f2faff" stroke-width="0.24" stroke-linecap="round" stroke-dasharray="2.77 1.39"/><g style="opacity: calc(var(--rain, 0) * 1.8)"><g class="wxd1"><path d="M12.04 5.58C12.09 5.75 12.25 5.88 12.25 6.01A0.21 0.21 0 0 1 11.83 6.01C11.83 5.88 11.99 5.75 12.04 5.58Z" fill="#a8d3ef" stroke="#5b4636" stroke-width="0.14"/></g></g><g style="opacity: clamp(0, (var(--rain, 0) - var(--r, 1) * 0.75) * 1000, 1)"><g class="wxd2"><path d="M15.89 5.58C15.94 5.75 16.1 5.88 16.1 6.01A0.21 0.21 0 0 1 15.68 6.01C15.68 5.88 15.84 5.75 15.89 5.58Z" fill="#a8d3ef" stroke="#5b4636" stroke-width="0.14"/></g></g></g>
 </svg>

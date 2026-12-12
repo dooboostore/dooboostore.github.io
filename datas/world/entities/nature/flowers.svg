@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6"><style>
-    @keyframes s1s61w6i_0{0%{transform:skewX(-4deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:skewX(4deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewX(-4deg)}}
-    .s1s61w6ie1{transform-box:view-box;transform-origin:0 0;animation:s1s61w6i_0 5s linear 0s infinite}
+    @keyframes s1s61w6i_0{0%{transform:skewX(calc(-4deg * min(var(--wind, 0.15) / 0.15, 2.2)));animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:skewX(calc(4deg * min(var(--wind, 0.15) / 0.15, 2.2)));animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewX(calc(-4deg * min(var(--wind, 0.15) / 0.15, 2.2)))}}
+    .s1s61w6ie1{transform-box:view-box;transform-origin:0 6px;animation:s1s61w6i_0 5s linear 0s infinite}
   </style>
   <!-- 작은 꽃밭: 바람에 살랑. CSS 변수 petal 로 색 변주 -->
   <g class="s1s61w6ie1">

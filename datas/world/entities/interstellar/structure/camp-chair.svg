@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12"><style>
+    .wxx .wxs{opacity:var(--snow, 0)}
+    .wxx .wxs2{opacity:min(var(--snow, 0), clamp(0, (0.49 - var(--r, 1)) * 1000, 1))}
+    .wxx .wxw{opacity:calc(var(--rain, 0) * 0.55)}
+    @keyframes wxdf{0%{transform:translateY(0px);opacity:0}12%{opacity:1}78%{opacity:1}100%{transform:translateY(1.62px);opacity:0}}
+    .wxd1{animation:wxdf 1.7s ease-in 0s infinite}
+    .wxd2{animation:wxdf 2.1s ease-in -0.8s infinite}
+    .wxd3{animation:wxdf 1.9s ease-in -1.3s infinite}
+  </style>
   <!-- 접이의자: X 자 다리, 청록 천 등받이와 앉는 자리, 팔걸이에 꽂힌 컵 -->
   <ellipse cx="6" cy="11.5" rx="4.6" ry="0.5" fill="#5a3a2a" opacity="0.22"/>
   <g stroke="#5b4636" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round">
@@ -9,4 +17,5 @@
     <rect x="9" y="4.4" width="1.4" height="1.6" rx="0.3" fill="#f4f1ea"/>
   </g>
   <path d="M3.4 3.4 H7.8 M3.6 4.8 H8" stroke="#8fd8cc" stroke-width="0.35"/>
+<g class="wxx"><path class="wxs" d="M8.76 4.44C8.8 4.38 8.92 4.19 9 4.1C9.08 4.02 9.17 3.96 9.25 3.93C9.33 3.9 9.41 3.92 9.49 3.92C9.57 3.91 9.65 3.92 9.73 3.92C9.81 3.93 9.89 3.92 9.98 3.93C10.06 3.95 10.14 3.96 10.22 4.01C10.3 4.05 10.4 4.15 10.46 4.22C10.52 4.28 10.57 4.37 10.59 4.4C10.61 4.43 10.61 4.38 10.59 4.4C10.57 4.42 10.52 4.49 10.46 4.51C10.4 4.53 10.3 4.53 10.22 4.53C10.14 4.52 10.06 4.47 9.98 4.47C9.89 4.47 9.81 4.52 9.73 4.54C9.65 4.55 9.57 4.56 9.49 4.55C9.41 4.54 9.33 4.48 9.25 4.47C9.17 4.46 9.08 4.52 9 4.52C8.92 4.51 8.8 4.45 8.76 4.44C8.72 4.42 8.72 4.49 8.76 4.44Z" fill="#fbfdff" stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round"/><path class="wxs" d="M8.76 4.44C8.8 4.44 8.92 4.39 9 4.36C9.08 4.34 9.17 4.29 9.25 4.28C9.33 4.27 9.41 4.3 9.49 4.3C9.57 4.31 9.65 4.3 9.73 4.3C9.81 4.29 9.89 4.27 9.98 4.27C10.06 4.28 10.14 4.3 10.22 4.32C10.3 4.34 10.4 4.39 10.46 4.4C10.52 4.41 10.57 4.42 10.59 4.4C10.61 4.38 10.61 4.27 10.59 4.27C10.57 4.27 10.52 4.37 10.46 4.39C10.4 4.41 10.3 4.41 10.22 4.4C10.14 4.4 10.06 4.34 9.98 4.34C9.89 4.35 9.81 4.4 9.73 4.41C9.65 4.43 9.57 4.44 9.49 4.43C9.41 4.42 9.33 4.35 9.25 4.35C9.17 4.34 9.08 4.4 9 4.39C8.92 4.39 8.8 4.31 8.76 4.31C8.72 4.32 8.72 4.43 8.76 4.44Z" fill="#d3e6f5"/><path class="wxw" d="M9 4.39L9.25 4.29L9.49 4.28L9.73 4.28L9.98 4.28L10.22 4.31L10.46 4.45" fill="none" stroke="#f2faff" stroke-width="0.32" stroke-linecap="round" stroke-dasharray="1.19 0.59"/><g style="opacity: calc(var(--rain, 0) * 1.8)"><g class="wxd1"><path d="M8.76 4.26C8.82 4.46 9.01 4.6 9.01 4.75A0.25 0.25 0 0 1 8.51 4.75C8.51 4.6 8.7 4.46 8.76 4.26Z" fill="#a8d3ef" stroke="#5b4636" stroke-width="0.18"/></g></g><g style="opacity: clamp(0, (var(--rain, 0) - var(--r, 1) * 0.75) * 1000, 1)"><g class="wxd2"><path d="M10.59 4.22C10.65 4.42 10.84 4.57 10.84 4.71A0.25 0.25 0 0 1 10.34 4.71C10.34 4.57 10.53 4.42 10.59 4.22Z" fill="#a8d3ef" stroke="#5b4636" stroke-width="0.18"/></g></g></g>
 </svg>

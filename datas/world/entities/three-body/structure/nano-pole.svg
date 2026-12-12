@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 13 50"><style>
+    .wxx .wxs{opacity:var(--snow, 0)}
+    .wxx .wxs2{opacity:min(var(--snow, 0), clamp(0, (0.64 - var(--r, 1)) * 1000, 1))}
+    .wxx .wxw{opacity:calc(var(--rain, 0) * 0.55)}
+    @keyframes wxdf{0%{transform:translateY(0px);opacity:0}12%{opacity:1}78%{opacity:1}100%{transform:translateY(3.6px);opacity:0}}
+    .wxd1{animation:wxdf 1.7s ease-in 0s infinite}
+    .wxd2{animation:wxdf 2.1s ease-in -0.8s infinite}
+    .wxd3{animation:wxdf 1.9s ease-in -1.3s infinite}
+  </style><style>
     @keyframes tbb5db70a_0{0%,100%{opacity:0.1}50%{opacity:0.9}}
     .tbb5db70a0{animation:tbb5db70a_0 2.2s ease-in-out 0s infinite}
     @keyframes tbb5db70a_1{0%,100%{opacity:0.1}50%{opacity:0.9}}
@@ -17,4 +25,5 @@
     <g class="tbb5db70a1"><path d="M6 17 L12 17.6 M6 33 L12 33.6"/></g></g>
   <g class="tbb5db70a2" fill="#fff"><circle cx="9" cy="9.3" r="0.25"/><circle cx="10.4" cy="25.4" r="0.25"/><circle cx="8.6" cy="33.3" r="0.22"/></g>
   <rect x="4.6" y="1" width="2.8" height="1.6" rx="0.6" fill="#d84a3a" stroke="#5b4636" stroke-width="0.3"/>
+<g class="wxx"><path class="wxs" d="M4.5 1.03C4.59 0.94 4.86 0.63 5.04 0.5C5.22 0.37 5.4 0.29 5.58 0.24C5.76 0.19 5.94 0.2 6.12 0.22C6.3 0.24 6.48 0.27 6.66 0.36C6.84 0.45 7.08 0.65 7.2 0.76C7.32 0.87 7.35 0.99 7.38 1.03C7.4 1.08 7.4 0.98 7.38 1.03C7.35 1.08 7.32 1.25 7.2 1.33C7.08 1.42 6.84 1.51 6.66 1.54C6.48 1.57 6.3 1.47 6.12 1.49C5.94 1.51 5.76 1.67 5.58 1.68C5.4 1.68 5.22 1.62 5.04 1.51C4.86 1.4 4.59 1.11 4.5 1.03C4.41 0.95 4.41 1.12 4.5 1.03Z" fill="#fbfdff" stroke="#5b4636" stroke-width="0.17" stroke-linejoin="round"/><path class="wxs" d="M4.5 1.03C4.59 1.06 4.86 1.1 5.04 1.12C5.22 1.14 5.4 1.16 5.58 1.16C5.76 1.15 5.94 1.1 6.12 1.09C6.3 1.08 6.48 1.1 6.66 1.11C6.84 1.11 7.08 1.13 7.2 1.12C7.32 1.1 7.35 1.06 7.38 1.03C7.4 1 7.4 0.91 7.38 0.95C7.35 0.99 7.32 1.17 7.2 1.25C7.08 1.34 6.84 1.43 6.66 1.46C6.48 1.48 6.3 1.38 6.12 1.41C5.94 1.43 5.76 1.59 5.58 1.59C5.4 1.6 5.22 1.53 5.04 1.43C4.86 1.32 4.59 1.01 4.5 0.95C4.41 0.88 4.41 1 4.5 1.03Z" fill="#d3e6f5"/><g style="opacity: calc(var(--rain, 0) * 1.8)"><g class="wxd1"><path d="M4.5 1.22C4.55 1.39 4.7 1.51 4.7 1.63A0.2 0.2 0 0 1 4.3 1.63C4.3 1.51 4.45 1.39 4.5 1.22Z" fill="#a8d3ef" stroke="#5b4636" stroke-width="0.12"/></g></g></g>
 </svg>

@@ -49,12 +49,23 @@ export type Scene = { relabel: () => void; pick: (target: Element) => Picked | u
 const DEFAULT_AVOID = ['water'];
 const DEFAULT_ALLOW = ['bridge'];
 const rand = (a: number, b: number) => a + Math.random() * (b - a);
-const pick = <T>(v: T | T[]) => (Array.isArray(v) ? v[Math.floor(Math.random() * v.length)] : v);
+const pick = <T>(v: T | T[], r = Math.random) => (Array.isArray(v) ? v[Math.floor(r() * v.length)] : v);
+// seed 로 정해지는 난수: 같은 seed·장면·개체면 늘 같은 값 (공유받은 사람도 같은 옷 색·같은 우산 판단)
+const seeded = (key: string) => {
+  let h = 2166136261;
+  for (let i = 0; i < key.length; i++) h = Math.imul(h ^ key.charCodeAt(i), 16777619);
+  return () => {
+    h = (h + 0x6d2b79f5) | 0; // mulberry32
+    let t = Math.imul(h ^ (h >>> 15), 1 | h);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+};
 
 // parent 에 먼저 붙인다: 지형 비트맵을 구울 때 getCTM·계산된 스타일(fill/stroke-width)은 문서에 붙은 요소에서만 정확하다
 // bounds: 색인의 경위도 사각형 — 경계(경위도)를 로컬 좌표로 펴서 '경계 안' 판정에 쓴다
 // enter: 들어갈 수 있는 엔티티 id → 이름 (entities.json 의 enter). 그런 개체엔 지역 마커처럼 '점 + 이름' 표시가 붙는다
-export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPrefix: string, parent: SVGGElement, bounds?: [XY, XY], enter?: Map<string, Text>): Promise<Scene> {
+export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPrefix: string, parent: SVGGElement, bounds?: [XY, XY], enter?: Map<string, Text>, seed = ''): Promise<Scene> {
   const doc = w.document;
   const g = (cls?: string) => {
     const el = doc.createElementNS(SVGNS, 'g');
@@ -235,7 +246,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
 
   const entities = await Promise.all(sector.placements.map((p) => reg.load(p.use)));
   // 모든 배치 개체: 현재 발 위치(pos)와 크기 — 화면 밖·너무 작게 보이는 것은 숨기고(컬링·LOD), 보이는 것만 깊이 정렬한다
-  type Item = { el: SVGGElement; key: string; use: string; moving: boolean; pos: () => XY; w: number; h: number; foot: XY; z: number; minPx: number; inWorld: boolean; shown: boolean; lodKey?: string; img?: SVGImageElement; walks?: boolean };
+  type Item = { el: SVGGElement; key: string; use: string; moving: boolean; pos: () => XY; w: number; h: number; foot: XY; z: number; minPx: number; inWorld: boolean; shown: boolean; lodKey?: string; img?: SVGImageElement; walks?: boolean; dice?: boolean };
   const items: Item[] = [];
   const issues: string[] = [];
   const flying: { el: SVGGElement; z: number }[] = [];
@@ -270,7 +281,10 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
 
     pts.forEach(([x, y], i) => {
       const inst = g('inst');
-      Object.entries(p.vars ?? {}).forEach(([k, v]) => inst.style.setProperty(k, pick(v)));
+      // 개체마다 seed 로 정한 주사위 --r (0~1): 그림이 날씨 세기와 견줘 우산·모자 등을 고른다 — clamp(0, (var(--rain) - var(--r)) * 1000, 1)
+      const rnd = seeded(`${seed}|${idPrefix}|${pi}.${i}`);
+      inst.style.setProperty('--r', (Math.floor(rnd() * 20) / 20).toFixed(2)); // 0.05 칸 — 구운 비트맵을 20가지로만 나눠 쓰게
+      Object.entries(p.vars ?? {}).forEach(([k, v]) => inst.style.setProperty(k, pick(v, rnd)));
       const flip = g();
       if (p.flip) flip.setAttribute('transform', 'scale(-1 1)');
       // 움직이는 것은 가는 쪽을 보게: 옆모습 그림은 오른쪽을 보고 그린다(전조등·물살이 오른쪽 앞). left/right view 가 없으면 좌우 반전으로
@@ -300,7 +314,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
       const layerEl = p.layer === 'water' ? waterL : undefined;
       const sc = p.scale ?? 1;
       const add = (pos: () => XY) => {
-        items.push({ el: inst, key: `${pi}.${i}`, use: p.use, moving: !!behavior, pos, w: e.box.w * sc, h: e.box.h * sc, foot: e.foot, z, minPx: behavior ? 8 : 3, inWorld: !layerEl, shown: true, walks: !!behavior && e.walks });
+        items.push({ el: inst, key: `${pi}.${i}`, use: p.use, moving: !!behavior, pos, w: e.box.w * sc, h: e.box.h * sc, foot: e.foot, z, minPx: behavior ? 8 : 3, inWorld: !layerEl, shown: true, walks: !!behavior && e.walks, dice: e.dice });
         (layerEl ?? worldL).appendChild(inst);
       };
 
@@ -434,7 +448,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
       if (want) {
         const cs = w.getComputedStyle(it.el);
         const night = Math.round(Number(cs.getPropertyValue('--night') || 0) * 4) / 4;
-        style = [...it.el.style].filter((k) => k.startsWith('--')).map((k) => `${k}:${it.el.style.getPropertyValue(k)}`).concat(`--night:${night}`, `--aurora:${cs.getPropertyValue('--aurora') || 0}`).join(';');
+        style = [...it.el.style].filter((k) => k.startsWith('--') && (k !== '--r' || it.dice)) /* --r 은 쓰는 그림만 — 개체마다 달라 굽기 캐시가 갈린다 */.map((k) => `${k}:${it.el.style.getPropertyValue(k)}`).concat(`--night:${night}`, `--aurora:${cs.getPropertyValue('--aurora') || 0}`, ...['--rain', '--snow', '--wind'].map((k) => `${k}:${cs.getPropertyValue(k) || 0}`)).join(';');
         hPx = Math.min(256, 2 ** Math.ceil(Math.log2(Math.max(8, onPx * dpr))));
         key = `${u.getAttribute('href')}|${style}|${hPx}`;
       }

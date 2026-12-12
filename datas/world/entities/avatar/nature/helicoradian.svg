@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 30"><style>
-    @keyframes s1axgnwz_0{0%{transform:translate(7px, 29px) rotate(-2deg) translate(-7px, -29px)}50%{transform:translate(7px, 29px) rotate(2deg) translate(-7px, -29px)}100%{transform:translate(7px, 29px) rotate(-2deg) translate(-7px, -29px)}}
+    @keyframes s1axgnwz_0{0%{transform:translate(7px, 29px) rotate(calc(-2deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-7px, -29px)}50%{transform:translate(7px, 29px) rotate(calc(2deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-7px, -29px)}100%{transform:translate(7px, 29px) rotate(calc(-2deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-7px, -29px)}}
     @keyframes s1axgnwz_1{0%{transform:scale(1, 1)}40%{transform:scale(1, 1)}55%{transform:scale(0.34, 1)}80%{transform:scale(0.34, 1)}100%{transform:scale(1, 1)}}
     .s1axgnwze2{transform-box:view-box;transform-origin:0 0;animation:s1axgnwz_0 5s linear 0s infinite}
     .s1axgnwze3{transform-box:view-box;transform-origin:0 0;animation:s1axgnwz_1 12s linear 0s infinite}

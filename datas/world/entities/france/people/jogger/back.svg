@@ -12,4 +12,6 @@
     <circle cx="6" cy="6" r="4.7" fill="var(--hair, #4a3329)"/>
     <path d="M1.4 4.8 Q6 3 10.6 4.8 L10.6 6 Q6 4.2 1.4 6 Z" fill="var(--band, #ff8a7a)"/>
   </g>
+  <!-- 날씨 차림 (비·눈, 개체 주사위 r 변수로 사람마다 다르게) -->
+  <style>.w9f9580{opacity:clamp(0, (var(--rain, 0) * 0.25 - var(--r, 1)) * 1000, 1)}.w9f9581{opacity:min(clamp(0, (var(--snow, 0) * 0.7 - var(--r, 1)) * 1000, 1), clamp(0, (var(--r, 1) - var(--snow, 0) * 0.1) * 1000 + 1, 1))}.w9f958T{transform:rotate(calc(var(--wind, 0) * 9deg))}.w9f958TN{transform:rotate(calc(var(--wind, 0) * -9deg))}</style><g class="w9f9580"><path d="M1.3 5.6 C1.3 2 3.4 0.9 6 0.9 C8.6 0.9 10.7 2 10.7 5.6 Q6 6.4 1.3 5.6 Z" fill="#fbf8f0" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/><path d="M4.8 5.5 Q6 4.6 7.2 5.5" fill="var(--hair, #4a3329)" stroke="#5b4636" stroke-width="0.3"/><circle cx="6" cy="1" r="0.35" fill="#fbf8f0" stroke="#5b4636" stroke-width="0.25"/></g><g class="w9f9581"><circle cx="2.45" cy="13.95" r="0.72" fill="#f4a6b8" stroke="#5b4636" stroke-width="0.4"/><path d="M1.9 13.5 Q2.45 13.75 3 13.5" stroke="#fff" stroke-opacity="0.5" stroke-width="0.25" fill="none"/><circle cx="9.55" cy="13.95" r="0.72" fill="#f4a6b8" stroke="#5b4636" stroke-width="0.4"/><path d="M9 13.5 Q9.55 13.75 10.1 13.5" stroke="#fff" stroke-opacity="0.5" stroke-width="0.25" fill="none"/></g>
 </svg>

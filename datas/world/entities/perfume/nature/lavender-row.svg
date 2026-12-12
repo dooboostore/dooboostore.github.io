@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 8"><style>
-    @keyframes pflr_w{0%,100%{transform:skewX(0)}50%{transform:skewX(-5deg)}}
+    @keyframes pflr_w{0%,100%{transform:skewX(0)}50%{transform:skewX(calc(-5deg * min(var(--wind, 0.15) / 0.15, 2.2)))}}
     .pflr-w{transform-origin:0 6px;animation:pflr_w 4s ease-in-out infinite}
   </style>
   <!-- 라벤더 고랑: 둥글게 다듬은 라벤더 포기가 한 줄로 늘어서 바람에 살랑여요. 6~7월이면 들판이 온통 보랏빛, 꿀벌이 윙윙. 색은 vars -->

@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 70">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 70"><style>
+    .wxx .wxs{opacity:var(--snow, 0)}
+    .wxx .wxs2{opacity:min(var(--snow, 0), clamp(0, (0.46 - var(--r, 1)) * 1000, 1))}
+    .wxx .wxw{opacity:calc(var(--rain, 0) * 0.55)}
+    @keyframes wxdf{0%{transform:translateY(0px);opacity:0}12%{opacity:1}78%{opacity:1}100%{transform:translateY(5.4px);opacity:0}}
+    .wxd1{animation:wxdf 1.7s ease-in 0s infinite}
+    .wxd2{animation:wxdf 2.1s ease-in -0.8s infinite}
+    .wxd3{animation:wxdf 1.9s ease-in -1.3s infinite}
+  </style>
   <!-- 크렘린 스파스카야 탑: 붉은 벽돌 탑과 흰 돌 장식, 금빛 바늘의 검은 시계, 초록 천막 지붕 위 빨간 별. 밤엔 별과 시계가 환하다 -->
   <ellipse cx="13" cy="68.8" rx="12.6" ry="1.1" fill="#3b5a2e" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round">
@@ -28,4 +36,5 @@
   <rect x="12.7" y="4.4" width="0.6" height="2.4" rx="0.3" fill="#e8b64a" stroke="#5b4636" stroke-width="0.2"/>
   <path d="M13 0.9 L13.75 2.6 L15.6 2.75 L14.2 3.95 L14.6 5.75 L13 4.8 L11.4 5.75 L11.8 3.95 L10.4 2.75 L12.25 2.6 Z" fill="#d8342c" stroke="#e8b64a" stroke-width="0.45" stroke-linejoin="round"/>
   <g style="opacity: var(--night, 0)"><path d="M13 0.9 L13.75 2.6 L15.6 2.75 L14.2 3.95 L14.6 5.75 L13 4.8 L11.4 5.75 L11.8 3.95 L10.4 2.75 L12.25 2.6 Z" fill="#ff6b5e"/><circle cx="13" cy="29.4" r="3.2" fill="#ffd77a" opacity="0.35"/><path d="M10.8 68 L10.8 61 C10.8 58.2 15.2 58.2 15.2 61 L15.2 68 Z" fill="#ffd77a" opacity="0.6"/></g>
+<g class="wxx"><path class="wxs" d="M10.15 2.48C10.29 2.38 10.69 1.99 10.96 1.83C11.23 1.68 11.5 1.73 11.77 1.53C12.04 1.34 12.31 0.76 12.58 0.66C12.85 0.56 13.12 0.76 13.39 0.93C13.66 1.1 13.93 1.49 14.2 1.66C14.47 1.83 14.78 1.81 15.01 1.94C15.24 2.07 15.48 2.36 15.58 2.45C15.67 2.53 15.67 2.32 15.58 2.45C15.48 2.57 15.24 3.04 15.01 3.19C14.78 3.34 14.47 3.45 14.2 3.34C13.93 3.23 13.66 2.67 13.39 2.55C13.12 2.43 12.85 2.48 12.58 2.62C12.31 2.75 12.04 3.24 11.77 3.34C11.5 3.43 11.23 3.33 10.96 3.19C10.69 3.04 10.29 2.6 10.15 2.48C10.02 2.37 10.02 2.59 10.15 2.48Z" fill="#fbfdff" stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round"/><path class="wxs" d="M10.15 2.48C10.29 2.54 10.69 2.68 10.96 2.71C11.23 2.73 11.5 2.78 11.77 2.63C12.04 2.49 12.31 1.94 12.58 1.82C12.85 1.71 13.12 1.8 13.39 1.94C13.66 2.08 13.93 2.54 14.2 2.67C14.47 2.8 14.78 2.75 15.01 2.71C15.24 2.67 15.48 2.51 15.58 2.45C15.67 2.38 15.67 2.22 15.58 2.32C15.48 2.43 15.24 2.92 15.01 3.07C14.78 3.22 14.47 3.33 14.2 3.22C13.93 3.11 13.66 2.55 13.39 2.42C13.12 2.3 12.85 2.36 12.58 2.49C12.31 2.62 12.04 3.12 11.77 3.21C11.5 3.31 11.23 3.21 10.96 3.06C10.69 2.92 10.29 2.46 10.15 2.36C10.02 2.26 10.02 2.43 10.15 2.48Z" fill="#d3e6f5"/><path class="wxw" d="M10.96 2.81L11.77 2.61L12.58 1.76L13.39 1.97L14.2 2.67L15.01 2.81" fill="none" stroke="#f2faff" stroke-width="0.32" stroke-linecap="round" stroke-dasharray="3.96 1.98"/><g style="opacity: calc(var(--rain, 0) * 1.8)"><g class="wxd1"><path d="M10.15 2.77C10.23 3.02 10.46 3.2 10.46 3.38A0.31 0.31 0 0 1 9.84 3.38C9.84 3.2 10.07 3.02 10.15 2.77Z" fill="#a8d3ef" stroke="#5b4636" stroke-width="0.18"/></g></g><g style="opacity: clamp(0, (var(--rain, 0) - var(--r, 1) * 0.75) * 1000, 1)"><g class="wxd2"><path d="M15.58 2.74C15.65 2.98 15.88 3.17 15.88 3.35A0.31 0.31 0 0 1 15.27 3.35C15.27 3.17 15.5 2.98 15.58 2.74Z" fill="#a8d3ef" stroke="#5b4636" stroke-width="0.18"/></g></g></g>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -17 16 38" data-foot="0.5 0.45"><style>
     @keyframes pfts_w{0%,100%{opacity:.9}50%{opacity:.2}}
     .pfts-w{animation:pfts_w 1.8s linear infinite}.pfts-w2{animation:pfts_w 1.8s linear .9s infinite}
-    @keyframes pfts_f{0%,100%{transform:skewX(-6deg)}50%{transform:skewX(6deg)}}
+    @keyframes pfts_f{0%,100%{transform:skewX(calc(-6deg * min(var(--wind, 0.15) / 0.15, 2.2)))}50%{transform:skewX(calc(6deg * min(var(--wind, 0.15) / 0.15, 2.2)))}}
     .pfts-f{transform-box:fill-box;transform-origin:left center;animation:pfts_f 1.4s ease-in-out infinite}
   </style>
   <!-- 18세기 상선 (위에서 본 모습, 뱃머리가 위쪽): 그라스의 향수·올리브유와 프로방스 비누를 싣고 지중해를 오가던 세 돛대 범선. 부푼 흰 돛, 갑판의 짐 상자, 고물의 백합 깃발, 뒤로 흰 물결 -->

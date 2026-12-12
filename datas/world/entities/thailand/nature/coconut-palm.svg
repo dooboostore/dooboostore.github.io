@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 40"><style>
-    @keyframes s1550thg_0{0%{transform:translate(11px, 8.4px) rotate(-2.5deg) translate(-11px, -8.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(11px, 8.4px) rotate(2.5deg) translate(-11px, -8.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(11px, 8.4px) rotate(-2.5deg) translate(-11px, -8.4px)}}
+    @keyframes s1550thg_0{0%{transform:translate(11px, 8.4px) rotate(calc(-2.5deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-11px, -8.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(11px, 8.4px) rotate(calc(2.5deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-11px, -8.4px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(11px, 8.4px) rotate(calc(-2.5deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-11px, -8.4px)}}
     .s1550thge1{transform-box:view-box;transform-origin:0 0;animation:s1550thg_0 5s linear 0s infinite}
   </style>
   <!-- 태국 코코넛 야자: 고리 마디가 촘촘한 곧은 줄기가 살짝 왼쪽으로 기울고, 사방으로 둥글게 늘어진 연둣빛 잎 왕관 아래 주황빛 킹 코코넛 송이. 바람에 살랑 -->

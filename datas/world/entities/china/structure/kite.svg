@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 2 14 24" data-foot="0.5 1"><style>
-    @keyframes s1wco33x_0{0%{transform:translate(7px, 13px) rotate(-7deg) translate(-7px, -13px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(7px, 13px) rotate(7deg) translate(-7px, -13px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(7px, 13px) rotate(-7deg) translate(-7px, -13px)}}
-    @keyframes s1wco33x_1{0%{transform:translate(7px, 13px) rotate(-10deg) translate(-7px, -13px)}50%{transform:translate(7px, 13px) rotate(10deg) translate(-7px, -13px)}100%{transform:translate(7px, 13px) rotate(-10deg) translate(-7px, -13px)}}
+    @keyframes s1wco33x_0{0%{transform:translate(7px, 13px) rotate(calc(-7deg * min(var(--wind, 0.15) / 0.15, 2.86))) translate(-7px, -13px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(7px, 13px) rotate(calc(7deg * min(var(--wind, 0.15) / 0.15, 2.86))) translate(-7px, -13px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(7px, 13px) rotate(calc(-7deg * min(var(--wind, 0.15) / 0.15, 2.86))) translate(-7px, -13px)}}
+    @keyframes s1wco33x_1{0%{transform:translate(7px, 13px) rotate(calc(-10deg * min(var(--wind, 0.15) / 0.15, 2))) translate(-7px, -13px)}50%{transform:translate(7px, 13px) rotate(calc(10deg * min(var(--wind, 0.15) / 0.15, 2))) translate(-7px, -13px)}100%{transform:translate(7px, 13px) rotate(calc(-10deg * min(var(--wind, 0.15) / 0.15, 2))) translate(-7px, -13px)}}
     .s1wco33xe2{transform-box:view-box;transform-origin:0 0;animation:s1wco33x_0 4.2s linear 0s infinite}
     .s1wco33xe3{transform-box:view-box;transform-origin:0 0;animation:s1wco33x_1 1.6s linear 0s infinite}
   </style>

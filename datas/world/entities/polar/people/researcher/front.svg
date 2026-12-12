@@ -26,4 +26,6 @@
   <path d="M5.4 8.4 Q6 9 6.6 8.4" stroke="#b0453e" stroke-width="0.35" fill="none" stroke-linecap="round"/>
   <ellipse cx="3.6" cy="1.8" rx="1.2" ry="0.4" fill="#fff" opacity="0.35" transform="rotate(-25 3.6 1.8)"/>
   <g fill="#f6c944" stroke="#5b4636" stroke-width="0.2"><rect x="7" y="11" width="1.4" height="0.9" rx="0.3"/></g>
+  <!-- 날씨 차림 (비·눈, 개체 주사위 r 변수로 사람마다 다르게) -->
+  <style>.wed97f0{opacity:clamp(0, (var(--snow, 0) * 1.3 - var(--r, 1)) * 1000, 1)}.wed97fT{transform:rotate(calc(var(--wind, 0) * 9deg))}.wed97fTN{transform:rotate(calc(var(--wind, 0) * -9deg))}</style><g class="wed97f0"><path d="M1.8 2.9 C2.64 0.45 9.36 0.45 10.2 2.9 Q9.15 2.2 8.1 2.7 Q7.05 2 6 2.55 Q4.95 2 3.9 2.7 Q2.85 2.2 1.8 2.9 Z" fill="#fdfdfb" stroke="#b9cbd4" stroke-width="0.25" stroke-linejoin="round"/><path d="M3.9 1.3 Q5.58 0.9 7.26 1.15" stroke="#fff" stroke-width="0.35" fill="none" stroke-linecap="round"/></g>
 </svg>

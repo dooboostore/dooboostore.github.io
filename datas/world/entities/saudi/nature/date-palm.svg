@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 38"><style>
-    @keyframes s1ii2k6e_0{0%{transform:translate(13px, 10px) rotate(-1.5deg) translate(-13px, -10px)}50%{transform:translate(13px, 10px) rotate(1.5deg) translate(-13px, -10px)}100%{transform:translate(13px, 10px) rotate(-1.5deg) translate(-13px, -10px)}}
+    @keyframes s1ii2k6e_0{0%{transform:translate(13px, 10px) rotate(calc(-1.5deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-13px, -10px)}50%{transform:translate(13px, 10px) rotate(calc(1.5deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-13px, -10px)}100%{transform:translate(13px, 10px) rotate(calc(-1.5deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-13px, -10px)}}
     .s1ii2k6ee1{transform-box:view-box;transform-origin:0 0;animation:s1ii2k6e_0 6s linear 0s infinite}
   </style>
   <!-- 대추야자: 곧게 선 굵은 줄기에 마름모꼴 잎자루 무늬, 분수처럼 사방으로 늘어진 회청록 깃털 잎, 잎 아래 주렁주렁 달린 주황 대추 송이. 열매색은 fruit 변수 -->

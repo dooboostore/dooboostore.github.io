@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 12"><style>
-    @keyframes arvrs_sway{0%,100%{transform:translate(5px,11px) rotate(-2deg) translate(-5px,-11px)}50%{transform:translate(5px,11px) rotate(2deg) translate(-5px,-11px)}}
+    @keyframes arvrs_sway{0%,100%{transform:translate(5px,11px) rotate(calc(-2deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-5px,-11px)}50%{transform:translate(5px,11px) rotate(calc(2deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-5px,-11px)}}
     .arvrs-sway{transform-box:view-box;transform-origin:0 0;animation:arvrs_sway 3.6s ease-in-out infinite}
   </style>
   <!-- 볏단: 추수한 벼를 한 아름씩 묶어 세워 말리는 볏가리. 허리를 짚으로 묶고, 위로 고개 숙인 누런 이삭 -->

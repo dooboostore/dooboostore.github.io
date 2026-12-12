@@ -99,6 +99,15 @@ const WEATHERS: Record<Weather, { icon: string; label: string }> = {
   snow: { icon: '❄️', label: 'snow' },
   fog: { icon: '🌫️', label: 'fog' },
 };
+// 날씨 → 그림 안 변수 세기 (0~1). 이슬비면 일부만 우산, 폭풍이면 거의 모두 — 개체마다 --r 과 견준다
+const WX_VARS: Record<Weather, { rain: number; snow: number; wind: number }> = {
+  clear: { rain: 0, snow: 0, wind: 0.15 },
+  cloudy: { rain: 0, snow: 0, wind: 0.35 },
+  rain: { rain: 0.55, snow: 0, wind: 0.35 },
+  storm: { rain: 0.95, snow: 0, wind: 0.95 },
+  snow: { rain: 0, snow: 0.8, wind: 0.25 },
+  fog: { rain: 0, snow: 0, wind: 0 },
+};
 const PHASES: Record<Phase, { tint: string; op: number; night: number; icon: string; label: string }> = {
   dawn: { tint: '#ffb38a', op: 0.2, night: 0.4, icon: '🌅', label: 'dawn' },
   morning: { tint: '#ffe6b0', op: 0.1, night: 0, icon: '🌤️', label: 'morning' },
@@ -1367,7 +1376,7 @@ export default (win: Window) => {
         // 이 나라 가상 이름도 미리 받아 둔다 (누르자마자 이름이 뜨게)
         const fl = FAKE_LOCALE[s.country ?? ''];
         if (fl) for (const g of [undefined, 'female', 'male'] as const) this.fakePool(fl, g);
-        p = this.enterNames().then((en) => mountScene(w, this.registry!, dir, slug, wrapEl, s.bounds, en)).then((scene) => {
+        p = this.enterNames().then((en) => mountScene(w, this.registry!, dir, slug, wrapEl, s.bounds, en, String(this.fakeSeed))).then((scene) => {
           if (this.scenes.get(s.id) !== p) {
             scene.stop(); // 로딩 중에 멀어짐
             wrapEl.remove();
@@ -2406,10 +2415,12 @@ export default (win: Window) => {
       const g = ns('g') as SVGGElement;
       svg.append(defs, g);
       svg.style.setProperty('--night', this.scenesEl.style.getPropertyValue('--night') || '0'); // 밖과 같은 시간대 불빛
+      // 날씨는 바깥 장면(worlds/…)으로 들어온 때만 — 실내는 비·눈·바람 0
+      for (const k of ['--rain', '--snow', '--wind']) svg.style.setProperty(k, top.path.startsWith('worlds/') ? this.scenesEl.style.getPropertyValue(k) || '0' : '0');
       // 세계 지역 장면(worlds/<세계>/<지역>)이면 그 bounds 로 경계 안 판정·잘라내기, 실내(interiors/…)는 장면 전체
       const [, wid, ...rest] = top.path.split('/');
       const bounds = top.path.startsWith('worlds/') ? this.worlds.find((it) => it.id === wid)?.sectors.find((it) => it.id === rest.join('/'))?.bounds : undefined;
-      const scene = await mountScene(w, this.registry!, `${DATA}${top.path}/`, 'in-' + top.path.replace(/[^a-z0-9]/gi, '-'), g, bounds, await this.enterNames());
+      const scene = await mountScene(w, this.registry!, `${DATA}${top.path}/`, 'in-' + top.path.replace(/[^a-z0-9]/gi, '-'), g, bounds, await this.enterNames(), String(this.fakeSeed));
       if (this.inside[this.inside.length - 1] !== top) return scene.stop(); // 그 사이 나갔다
       top.scene = scene;
       const [sw, sh] = scene.size;
@@ -2442,6 +2453,19 @@ export default (win: Window) => {
       const fit = Math.min((this.insideBodyEl.clientWidth - 8) / sw, (this.insideBodyEl.clientHeight - 8) / sh);
       this.insideSvgEl.setAttribute('width', String(Math.round(sw * fit * this.insideZ)));
       this.insideSvgEl.setAttribute('height', String(Math.round(sh * fit * this.insideZ)));
+      // 둘레 여백 = 보이는 칸의 절반: 실내 가장자리에 있는 인물도 화면 가운데로 끌어올 수 있게 (여백은 실내 바탕색으로 이어진다)
+      this.insideSvgEl.style.margin = `${Math.round(this.insideBodyEl.clientHeight / 2)}px ${Math.round(this.insideBodyEl.clientWidth / 2)}px`;
+    }
+    // 실내 칸에서 실제로 보이는 곳: 고정한 책이 덮은 쪽(휴대폰 아래·PC 오른쪽)은 뺀다 — 따라가기·링크 이동은 여기 가운데로
+    private insideView() {
+      const b = this.insideBodyEl.getBoundingClientRect();
+      let { left, top, right, bottom } = b;
+      if (this.bookPinned && this.systemEl.classList.contains('show')) {
+        const r = this.systemEl.getBoundingClientRect();
+        if (r.top > top + b.height * 0.3) bottom = Math.min(bottom, r.top);
+        else if (r.left > left + b.width * 0.3) right = Math.min(right, r.left);
+      }
+      return { cx: (left + right) / 2, cy: (top + bottom) / 2 };
     }
 
     // 실내 제목 → 이 실내로 들어오는 개체(우주선·건물)의 도감
@@ -2477,17 +2501,17 @@ export default (win: Window) => {
     private insideFollow?: Picked;
     private insideFollowStart(p: Picked) {
       this.insideFollow = p;
-      const r = this.insideBodyEl.getBoundingClientRect();
-      if (this.insideZ < 2) this.insideZoomAt(r.left + r.width / 2, r.top + r.height / 2, 3 / this.insideZ); // 막 들어왔으면 실내 맞춤의 3배로 다가가고, 이미 당겨 보고 있으면 그 줌 그대로
+      const v = this.insideView();
+      if (this.insideZ < 2) this.insideZoomAt(v.cx, v.cy, 3 / this.insideZ); // 막 들어왔으면 실내 맞춤의 3배로 다가가고, 이미 당겨 보고 있으면 그 줌 그대로
     }
     private insideFollowStep(dt: number) {
       const s = this.inside[this.inside.length - 1]?.scene;
       if (!s || !this.inside.length) return void (this.insideFollow = undefined);
       const [x, y] = this.insideFollow!.pos();
-      const sv = this.insideSvgEl.getBoundingClientRect(), b = this.insideBodyEl.getBoundingClientRect();
+      const sv = this.insideSvgEl.getBoundingClientRect(), v = this.insideView();
       const a = 1 - Math.exp(-dt * 4);
-      this.insideBodyEl.scrollLeft += (sv.left + (x / s.size[0]) * sv.width - (b.left + b.width / 2)) * a;
-      this.insideBodyEl.scrollTop += (sv.top + (y / s.size[1]) * sv.height - (b.top + b.height / 2)) * a;
+      this.insideBodyEl.scrollLeft += (sv.left + (x / s.size[0]) * sv.width - v.cx) * a;
+      this.insideBodyEl.scrollTop += (sv.top + (y / s.size[1]) * sv.height - v.cy) * a;
     }
 
     // 줌·끌기: 지하철 화면과 같은 방식 (휠·핀치·＋/－, 마우스 끌기)
@@ -2723,12 +2747,18 @@ export default (win: Window) => {
       this.meetWant = want;
       this.toast(`📍 ${t('goingTo', m.home.name)}`);
       const top = this.inside[this.inside.length - 1];
+      // 다른 곳의 인물이면 지금 보던 실내는 닫는다 (실내 따라가기·화살표도 함께) — 같은 실내 안의 인물만 그대로 둔다
+      const leaving = this.inside.length > 0 && !(m.home.inside && top?.path === m.home.inside.path);
+      if (leaving) {
+        this.insideFollow = undefined;
+        this.pointer = undefined;
+      }
       if (m.home.inside && top?.path === m.home.inside.path && top.scene) {
         want.ready = true; // 이미 그 실내 안: 다시 들어가지 않고 그 자리에서 옮겨 간다 (깜빡임·초기화 없이)
       } else if (m.home.inside) {
         // 실내라도 바깥부터: 그 세계로 날아가 실내가 달린 곳(지역 장면의 건물·우주선)을 비춘 뒤 거기서 들어간다
         void this.enterVia(m.home.inside, use).then(() => (want.ready = true));
-      } else if (this.worldId === m.home.world && this.sceneOpacity(m.home.sector!) > 0.5) {
+      } else if (!leaving && this.worldId === m.home.world && this.sceneOpacity(m.home.sector!) > 0.5) {
         want.ready = true; // 이미 그 장면: 날지 않고 그 자리에서 찾아 다가간다 (줌 아웃 없이)
         want.direct = true;
       } else void this.goRegion(m.home.world, m.home.sector!, false, undefined, LINK_CLOSER * MEET_CLOSER).then(() => (want.ready = true)); // 처음부터 인물 크기로 내려앉는다
@@ -2843,8 +2873,10 @@ export default (win: Window) => {
     // closer: 기본 사람 크기보다 이만큼 더 다가간다 (책 속 링크·장소로 갈 때 — 장소를 '보러' 가는 것이라 조금 가깝게)
     //   링크·만나기·따라가기(closer ≠ 1)는 지금 장면을 보고 있으면 그 줌(사람이 화면에 보이는 크기)을 무조건 그대로 지킨다. 지구본에서 출발할 때만 closer 배 크기로
     private async goRegion(worldId: string, sectorId: string, keepZoom = false, from = keepZoom ? this.viewing() : undefined, closer = 1) {
+      const wasInside = this.inside.length > 0;
       this.closeInsideAll(); // 실내에 있었으면 나와서 간다 (🎲·검색·자동 여행 모두 여기로)
-      const curPx = closer !== 1 ? await this.personPxNow() : undefined;
+      // 사용자 줌 지키기: 단, 실내에서 나왔으면 바깥 줌은 들어가기 전 것이라 '지금 보던 줌'이 아니다 → 인물 크기로 내려앉는다
+      const curPx = closer !== 1 && !wasInside ? await this.personPxNow() : undefined;
       const fromInfo = from && (await this.sceneScale(this.worldId, from.s.id));
       const moved = worldId !== this.worldId;
       const token = ++this.goToken;
@@ -3354,6 +3386,11 @@ export default (win: Window) => {
       tint.setAttribute('fill', ph.tint);
       tint.style.opacity = String(ph.op * near);
       this.scenesEl.style.setProperty('--night', String(ph.night));
+      // 날씨 세기를 그림 안으로 (--night 처럼 상속): 그림은 개체 주사위 --r 과 견줘 우산·쌓인 눈·흔들림을 고른다. 대기 없는 세계는 0
+      const wv = air ? WX_VARS[weather] : WX_VARS.fog;
+      this.scenesEl.style.setProperty('--rain', String(wv.rain));
+      this.scenesEl.style.setProperty('--snow', String(wv.snow));
+      this.scenesEl.style.setProperty('--wind', String(air ? wv.wind : 0));
       // 실시간(📡)일 때만: 연무 = PM2.5, 물 위 흔들림 = 파고, 장면 하늘 오로라 = 그 자리 오로라 세기
       const sea = this.weather === 'live' ? this.sea : undefined;
       this.weatherEl.style.setProperty('--haze', String(sea?.pm25 != null ? clamp((sea.pm25 - 15) / 80, 0, 0.45) : 0));

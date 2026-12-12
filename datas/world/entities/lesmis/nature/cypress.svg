@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 30"><style>
-    @keyframes s1xv885l_0{0%{transform:skewX(-3deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:skewX(3deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewX(-3deg)}}
+    @keyframes s1xv885l_0{0%{transform:skewX(calc(-3deg * min(var(--wind, 0.15) / 0.15, 2.2)));animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:skewX(calc(3deg * min(var(--wind, 0.15) / 0.15, 2.2)));animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewX(calc(-3deg * min(var(--wind, 0.15) / 0.15, 2.2)))}}
     .s1xv885le1{transform-box:view-box;transform-origin:0 0;animation:s1xv885l_0 6s linear 0s infinite}
   </style>
   <!-- 프로방스 사이프러스: 불꽃처럼 위로 좁게 솟은 짙은 초록 나무, 잎 덩어리 결이 겹겹이 소용돌이, 해 드는 쪽 밝은 초록. 끝이 바람에 천천히 휜다 -->

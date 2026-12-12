@@ -25,6 +25,7 @@ export type Entity = {
   z?: number;
   behavior?: Behavior;
   walks?: boolean; // 그림 안에 걸음 애니메이션(var(--walk)) 이 있다 — 걷는 동안은 비트맵으로 굽지 않는다
+  dice?: boolean; // 그림이 개체 주사위 var(--r) 를 쓴다 — 비트맵으로 구울 때 그 값을 넣는다
 };
 
 const symbolId = (id: string) => 'e-' + id.replace(/[^a-zA-Z0-9]/g, '-');
@@ -105,7 +106,7 @@ export class EntityRegistry {
       const text = await this.fetchText(this.base + id);
       const svg = parseSvg(this.w, prefixIds(text, sid + '_'));
       this.addSymbol(sid, svg.box, [], svg.root, []);
-      return { id, views: { front: sid }, box: svg.box, foot: svg.foot ?? [0.5, 1], walks: text.includes('var(--walk') };
+      return { id, views: { front: sid }, box: svg.box, foot: svg.foot ?? [0.5, 1], walks: text.includes('var(--walk'), dice: text.includes('var(--r') };
     }
 
     const dir = this.base + id + '/';
@@ -119,6 +120,7 @@ export class EntityRegistry {
       const vid = `${sid}--${name}`;
       const text = await this.fetchText(dir + view.svg);
       if (text.includes('var(--walk')) result.walks = true;
+      if (text.includes('var(--r')) result.dice = true;
       const svg = parseSvg(this.w, prefixIds(text, vid + '_'));
       const parts = [...(json.parts ?? []), ...(view.parts ?? [])];
       const loaded = await Promise.all(parts.map((p) => this.load(p.use, stack)));

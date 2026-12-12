@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 8"><style>
-    @keyframes s1etdzik_0{0%{transform:skewX(-2deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:skewX(2deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewX(-2deg)}}
+    @keyframes s1etdzik_0{0%{transform:skewX(calc(-2deg * min(var(--wind, 0.15) / 0.15, 2.2)));animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:skewX(calc(2deg * min(var(--wind, 0.15) / 0.15, 2.2)));animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewX(calc(-2deg * min(var(--wind, 0.15) / 0.15, 2.2)))}}
     .s1etdzike1{transform-box:view-box;transform-origin:0 0;animation:s1etdzik_0 6s linear 0s infinite}
   </style>
   <!-- 장미 화단: 둥근 흙 테두리, 동글동글 덤불 위 장미꽃. CSS 변수 rose 로 꽃 색 -->

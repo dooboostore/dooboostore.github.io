@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 24">
   <!-- 지열 분기공: 노랗게 유황이 낀 흙 둔덕 가운데 구멍에서 하얀 김이 뭉게뭉게 올라간다. 둘레엔 주황·회색 돌, 작게 부글거리는 진흙 웅덩이 -->
   <style>
-    @keyframes rise{0%{transform:translate(0,0) scale(0.5);opacity:0}20%{opacity:0.9}100%{transform:translate(1px,-13px) scale(1.4);opacity:0}}
+    @keyframes rise{0%{transform:translate(0,0) scale(0.5);opacity:0}20%{opacity:0.9}100%{transform:translate(calc(1px * min(var(--wind, 0.15) / 0.15, 4)), -13px) scale(1.4);opacity:0}}
     .p1,.p2,.p3{transform-box:fill-box;transform-origin:center}
     .p1{animation:rise 4.5s ease-out infinite}.p2{animation:rise 4.5s ease-out 1.5s infinite}.p3{animation:rise 4.5s ease-out 3s infinite}
   </style>

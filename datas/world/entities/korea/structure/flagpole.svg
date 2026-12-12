@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 32"><style>
-    @keyframes s1caqmov_0{0%{transform:skewY(0deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}30%{transform:skewY(4deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}55%{transform:skewY(-1deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}80%{transform:skewY(3deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewY(0deg)}}
+    @keyframes s1caqmov_0{0%{transform:skewY(0deg);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}30%{transform:skewY(calc(4deg * min(var(--wind, 0.15) / 0.15, 2.2)));animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}55%{transform:skewY(calc(-1deg * min(var(--wind, 0.15) / 0.15, 2.2)));animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}80%{transform:skewY(calc(3deg * min(var(--wind, 0.15) / 0.15, 2.2)));animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:skewY(0deg)}}
     .s1caqmove1{transform-box:view-box;transform-origin:0 0;animation:s1caqmov_0 5s linear 0s infinite}
   </style>
   <!-- 태극기 게양대: 흰 바탕, 위 빨강 아래 파랑의 태극(두 반원으로 된 S자), 건(왼쪽 위)·곤(오른쪽 아래)·감(오른쪽 위)·리(왼쪽 아래) 네 괘. 깃발 전체가 살짝 기울며 펄럭인다 -->

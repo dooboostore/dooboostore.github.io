@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 19">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 19"><style>
+    .wxx .wxs{opacity:var(--snow, 0)}
+    .wxx .wxs2{opacity:min(var(--snow, 0), clamp(0, (0.44 - var(--r, 1)) * 1000, 1))}
+    .wxx .wxw{opacity:calc(var(--rain, 0) * 0.55)}
+    @keyframes wxdf{0%{transform:translateY(0px);opacity:0}12%{opacity:1}78%{opacity:1}100%{transform:translateY(2.57px);opacity:0}}
+    .wxd1{animation:wxdf 1.7s ease-in 0s infinite}
+    .wxd2{animation:wxdf 2.1s ease-in -0.8s infinite}
+    .wxd3{animation:wxdf 1.9s ease-in -1.3s infinite}
+  </style>
   <!-- 빅토리아풍 검은 가로등: 둥근 받침, 가는 기둥, 등롱. 밤이면 노란 가스등 불빛 -->
   <circle cx="4" cy="4.4" r="4" fill="#ffd98a" style="opacity: calc(var(--night, 0) * 0.45)"/>
   <ellipse cx="4" cy="18.3" rx="2" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
@@ -14,4 +22,5 @@
   <line x1="4" y1="3.4" x2="4" y2="6.6" stroke="#2f2c33" stroke-width="0.3"/>
   <path d="M2.8 2.8 Q3.6 2 4.6 2.1" stroke="#fff" stroke-opacity="0.3" stroke-width="0.35" fill="none" stroke-linecap="round"/>
   <rect x="3.6" y="8" width="0.3" height="8" rx="0.15" fill="#fff" opacity="0.2"/>
+<g class="wxx"><path class="wxs" d="M4.37 1.74C4.43 1.7 4.63 1.54 4.76 1.5C4.88 1.47 5.01 1.48 5.14 1.53C5.27 1.58 5.4 1.68 5.52 1.83C5.65 1.97 5.8 2.23 5.91 2.39C6.02 2.55 6.13 2.74 6.18 2.81C6.22 2.88 6.22 2.8 6.18 2.81C6.13 2.82 6.02 2.92 5.91 2.88C5.8 2.84 5.65 2.62 5.52 2.55C5.4 2.48 5.27 2.5 5.14 2.45C5.01 2.39 4.88 2.34 4.76 2.22C4.63 2.1 4.43 1.82 4.37 1.74C4.31 1.66 4.31 1.78 4.37 1.74Z" fill="#fbfdff" stroke="#5b4636" stroke-width="0.19" stroke-linejoin="round"/><path class="wxs" d="M4.37 1.74C4.43 1.79 4.63 1.89 4.76 1.95C4.88 2.01 5.01 2.06 5.14 2.12C5.27 2.18 5.4 2.2 5.52 2.29C5.65 2.39 5.8 2.6 5.91 2.68C6.02 2.77 6.13 2.8 6.18 2.81C6.22 2.81 6.22 2.72 6.18 2.71C6.13 2.71 6.02 2.83 5.91 2.79C5.8 2.74 5.65 2.53 5.52 2.46C5.4 2.38 5.27 2.41 5.14 2.35C5.01 2.3 4.88 2.24 4.76 2.12C4.63 2.01 4.43 1.71 4.37 1.65C4.31 1.58 4.31 1.69 4.37 1.74Z" fill="#d3e6f5"/><g style="opacity: calc(var(--rain, 0) * 1.8)"><g class="wxd1"><path d="M6.18 2.87C6.22 3.02 6.37 3.14 6.37 3.25A0.19 0.19 0 0 1 5.98 3.25C5.98 3.14 6.13 3.02 6.18 2.87Z" fill="#a8d3ef" stroke="#5b4636" stroke-width="0.14"/></g></g></g>
 </svg>

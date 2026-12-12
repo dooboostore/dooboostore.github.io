@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 16"><style>
-    @keyframes sw{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+    @keyframes sw{0%,100%{transform:rotate(calc(-4deg * min(var(--wind, 0.15) / 0.15, 5)))}50%{transform:rotate(calc(4deg * min(var(--wind, 0.15) / 0.15, 5)))}}
     .sw{transform-box:fill-box;transform-origin:50% 0%;animation:sw 2.8s ease-in-out 0s infinite}.sw2{transform-box:fill-box;transform-origin:50% 0%;animation:sw 3.4s ease-in-out -1s infinite}
   </style>
   <!-- 캠프 빨랫줄: 은색 장대 둘 사이 줄에 걸린 우주복 속옷(하늘색), 수건, 양말, 청록 셔츠가 바람에 살랑인다 -->

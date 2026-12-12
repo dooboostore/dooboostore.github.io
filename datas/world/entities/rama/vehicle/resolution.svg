@@ -2,7 +2,7 @@
     @keyframes smbgr0t_0{0%{transform:translate(13px, 10px) rotate(-1.5deg) translate(-13px, -10px)}50%{transform:translate(13px, 10px) rotate(1.5deg) translate(-13px, -10px)}100%{transform:translate(13px, 10px) rotate(-1.5deg) translate(-13px, -10px)}}
     @keyframes smbgr0t_1{0%{opacity:0.9}50%{opacity:0.2}100%{opacity:0.9}}
     @keyframes smbgr0t_2{0%{opacity:0.2}50%{opacity:0.9}100%{opacity:0.2}}
-    @keyframes smbgr0t_3{0%{transform:skewY(0deg)}50%{transform:skewY(6deg)}100%{transform:skewY(0deg)}}
+    @keyframes smbgr0t_3{0%{transform:skewY(0deg)}50%{transform:skewY(calc(6deg * min(var(--wind, 0.15) / 0.15, 2.2)))}100%{transform:skewY(0deg)}}
     .smbgr0te4{transform-box:view-box;transform-origin:0 0;animation:smbgr0t_0 2.6s linear 0s infinite}
     .smbgr0te5{animation:smbgr0t_1 1s linear 0s infinite}
     .smbgr0te6{animation:smbgr0t_2 1s linear 0s infinite}

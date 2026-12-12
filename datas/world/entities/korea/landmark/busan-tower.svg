@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 80">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 80"><style>
+    .wxx .wxs{opacity:var(--snow, 0)}
+    .wxx .wxs2{opacity:min(var(--snow, 0), clamp(0, (0.43 - var(--r, 1)) * 1000, 1))}
+    .wxx .wxw{opacity:calc(var(--rain, 0) * 0.55)}
+    @keyframes wxdf{0%{transform:translateY(0px);opacity:0}12%{opacity:1}78%{opacity:1}100%{transform:translateY(6px);opacity:0}}
+    .wxd1{animation:wxdf 1.7s ease-in 0s infinite}
+    .wxd2{animation:wxdf 2.1s ease-in -0.8s infinite}
+    .wxd3{animation:wxdf 1.9s ease-in -1.3s infinite}
+  </style>
   <!-- 부산타워 (용두산): 둥근 전망대와 기둥, 아래 공원 언덕. 밤엔 전망대 고리가 빛난다 -->
   <ellipse cx="13" cy="78.2" rx="12.2" ry="1.5" fill="#3b5a2e" opacity="0.22"/>
   <ellipse cx="13" cy="76" rx="11.4" ry="3" fill="#8fcb72" stroke="#5b4636" stroke-width="0.4"/>
@@ -24,4 +32,5 @@
   </g>
   <path d="M10.2 30.6 L11.6 70" stroke="#fff" stroke-opacity="0.55" stroke-width="0.7"/>
   <g fill="#7cc36a"><circle cx="5" cy="74.4" r="1.4"/><circle cx="20.6" cy="74.6" r="1.2"/><circle cx="8" cy="76.2" r="0.9"/></g>
+<g class="wxx"><path class="wxs" d="M12.8 18.2C12.95 18.07 13.4 17.61 13.7 17.45C14 17.28 14.3 17.19 14.6 17.21C14.9 17.22 15.2 17.38 15.5 17.52C15.8 17.66 16.18 17.88 16.4 18.06C16.62 18.23 16.73 18.48 16.8 18.56C16.87 18.64 16.87 18.47 16.8 18.56C16.73 18.65 16.62 18.97 16.4 19.11C16.18 19.26 15.8 19.41 15.5 19.42C15.2 19.43 14.9 19.22 14.6 19.18C14.3 19.13 14 19.31 13.7 19.15C13.4 18.98 12.95 18.36 12.8 18.2C12.65 18.04 12.65 18.33 12.8 18.2Z" fill="#fbfdff" stroke="#5b4636" stroke-width="0.28" stroke-linejoin="round"/><path class="wxs" d="M12.8 18.2C12.95 18.28 13.4 18.47 13.7 18.53C14 18.59 14.3 18.52 14.6 18.54C14.9 18.57 15.2 18.66 15.5 18.69C15.8 18.71 16.18 18.71 16.4 18.69C16.62 18.67 16.73 18.6 16.8 18.56C16.87 18.52 16.87 18.35 16.8 18.42C16.73 18.49 16.62 18.83 16.4 18.97C16.18 19.12 15.8 19.28 15.5 19.29C15.2 19.3 14.9 19.08 14.6 19.04C14.3 18.99 14 19.17 13.7 19.01C13.4 18.85 12.95 18.2 12.8 18.06C12.65 17.93 12.65 18.12 12.8 18.2Z" fill="#d3e6f5"/><g style="opacity: calc(var(--rain, 0) * 1.8)"><g class="wxd1"><path d="M16.8 18.88C16.89 19.15 17.14 19.36 17.14 19.56A0.34 0.34 0 0 1 16.46 19.56C16.46 19.36 16.72 19.15 16.8 18.88Z" fill="#a8d3ef" stroke="#5b4636" stroke-width="0.2"/></g></g></g>
 </svg>

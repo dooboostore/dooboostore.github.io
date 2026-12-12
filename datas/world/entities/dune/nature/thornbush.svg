@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 12"><style>
-    @keyframes s1krvvjk_0{0%{transform:translate(8px, 11px) rotate(0deg) translate(-8px, -11px)}33.333%{transform:translate(8px, 11px) rotate(3deg) translate(-8px, -11px)}66.667%{transform:translate(8px, 11px) rotate(-1.5deg) translate(-8px, -11px)}100%{transform:translate(8px, 11px) rotate(0deg) translate(-8px, -11px)}}
-    @keyframes s1krvvjk_1{0%{transform:translate(0px, 0px)}100%{transform:translate(3px, 7px)}}
+    @keyframes s1krvvjk_0{0%{transform:translate(8px, 11px) rotate(0deg) translate(-8px, -11px)}33.333%{transform:translate(8px, 11px) rotate(calc(3deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-8px, -11px)}66.667%{transform:translate(8px, 11px) rotate(calc(-1.5deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-8px, -11px)}100%{transform:translate(8px, 11px) rotate(0deg) translate(-8px, -11px)}}
+    @keyframes s1krvvjk_1{0%{transform:translate(0px, 0px)}100%{transform:translate(calc(3px * min(var(--wind, 0.15) / 0.15, 4)), 7px)}}
     @keyframes s1krvvjk_2{0%{opacity:0}10%{opacity:1}80%{opacity:1}100%{opacity:0}}
     .s1krvvjke3{transform-box:view-box;transform-origin:0 0;animation:s1krvvjk_0 3.4s linear 0s infinite}
     .s1krvvjke4{transform-box:view-box;transform-origin:0 0;animation:s1krvvjk_1 6s linear 0s infinite,s1krvvjk_2 6s linear 0s infinite}

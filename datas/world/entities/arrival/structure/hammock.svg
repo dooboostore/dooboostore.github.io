@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 18"><style>
-    @keyframes arvhm_sway{0%,100%{transform:translate(17px,4px) rotate(-2.4deg) translate(-17px,-4px)}50%{transform:translate(17px,4px) rotate(2.4deg) translate(-17px,-4px)}}
+    @keyframes arvhm_sway{0%,100%{transform:translate(17px,4px) rotate(calc(-2.4deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-17px,-4px)}50%{transform:translate(17px,4px) rotate(calc(2.4deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-17px,-4px)}}
     .arvhm-sway{transform-box:view-box;transform-origin:0 0;animation:arvhm_sway 4.2s ease-in-out infinite}
   </style>
   <!-- 해먹: 나무 기둥 둘 사이에 매단 줄무늬 천 해먹, 바람에 살랑. 안에는 쿠션 하나와 읽다 둔 책 -->

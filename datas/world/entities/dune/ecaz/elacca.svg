@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 30"><style>
-    @keyframes ece_s{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+    @keyframes ece_s{0%,100%{transform:rotate(calc(-1.6deg * min(var(--wind, 0.15) / 0.15, 6.33)))}50%{transform:rotate(calc(1.6deg * min(var(--wind, 0.15) / 0.15, 6.33)))}}
     .ece-s{transform-box:fill-box;transform-origin:50% 100%;animation:ece_s 5.6s ease-in-out infinite}
   </style>
   <!-- 엘라카 나무: 에카즈의 숲에 자라는 나무. 붉은 결이 핏줄처럼 흐르는 적갈색 줄기, 뿌리가 땅 위로 둥글게 드러나고, 우듬지는 짙은 초록·적동색 잎이 층층이 우거졌다. 바람에 천천히 흔들린다 -->

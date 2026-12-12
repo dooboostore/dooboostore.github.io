@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 32"><style>
-    @keyframes ecf_m{0%{transform:translateX(-2px);opacity:0}40%{opacity:.6}100%{transform:translateX(3px);opacity:0}}
-    @keyframes ecf_s{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+    @keyframes ecf_m{0%{transform:translateX(calc(-2px * min(var(--wind, 0.15) / 0.15, 4)));opacity:0}40%{opacity:.6}100%{transform:translateX(calc(3px * min(var(--wind, 0.15) / 0.15, 4)));opacity:0}}
+    @keyframes ecf_s{0%,100%{transform:rotate(calc(-1.4deg * min(var(--wind, 0.15) / 0.15, 6.33)))}50%{transform:rotate(calc(1.4deg * min(var(--wind, 0.15) / 0.15, 6.33)))}}
     @keyframes ecf_g{0%,100%{opacity:.35}50%{opacity:.8}}
     .ecf-m{animation:ecf_m 7s ease-in-out infinite}.ecf-m2{animation-delay:3.5s}
     .ecf-s{transform-box:fill-box;transform-origin:50% 100%;animation:ecf_s 6s ease-in-out infinite}

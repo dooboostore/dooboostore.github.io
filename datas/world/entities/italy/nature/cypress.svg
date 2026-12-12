@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 28"><style>
-    @keyframes s1po61t7_0{0%{transform:translate(5px, 26px) rotate(-1.6deg) translate(-5px, -26px)}50%{transform:translate(5px, 26px) rotate(1.6deg) translate(-5px, -26px)}100%{transform:translate(5px, 26px) rotate(-1.6deg) translate(-5px, -26px)}}
+    @keyframes s1po61t7_0{0%{transform:translate(5px, 26px) rotate(calc(-1.6deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-5px, -26px)}50%{transform:translate(5px, 26px) rotate(calc(1.6deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-5px, -26px)}100%{transform:translate(5px, 26px) rotate(calc(-1.6deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-5px, -26px)}}
     .s1po61t7e1{transform-box:view-box;transform-origin:0 0;animation:s1po61t7_0 5.5s linear 0s infinite}
   </style>
   <!-- 사이프러스: 이탈리아 언덕길의 가늘고 긴 불꽃 모양 상록수. 짙은 초록 잎 덩어리 세 겹, 둥근 끝, 짧은 갈색 줄기. 바람에 끝이 살랑 -->

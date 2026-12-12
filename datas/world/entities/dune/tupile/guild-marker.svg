@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 22"><style>
+    .wxx .wxs{opacity:var(--snow, 0)}
+    .wxx .wxs2{opacity:min(var(--snow, 0), clamp(0, (0.53 - var(--r, 1)) * 1000, 1))}
+    .wxx .wxw{opacity:calc(var(--rain, 0) * 0.55)}
+    @keyframes wxdf{0%{transform:translateY(0px);opacity:0}12%{opacity:1}78%{opacity:1}100%{transform:translateY(2.97px);opacity:0}}
+    .wxd1{animation:wxdf 1.7s ease-in 0s infinite}
+    .wxd2{animation:wxdf 2.1s ease-in -0.8s infinite}
+    .wxd3{animation:wxdf 1.9s ease-in -1.3s infinite}
+  </style><style>
     @keyframes tpg_r{to{transform:rotate(360deg)}}
     @keyframes tpg_g{0%,100%{opacity:.4}50%{opacity:.9}}
     .tpg-r{transform-box:fill-box;transform-origin:center;animation:tpg_r 12s linear infinite}
@@ -21,4 +29,5 @@
   <circle cx="2.4" cy="19.8" r="0.4" fill="#fff2b0" stroke="#5b4636" stroke-width="0.15"/><circle cx="9.8" cy="19.9" r="0.35" fill="#ff9eb8" stroke="#5b4636" stroke-width="0.15"/>
   <path d="M4.6 19 L5 11" stroke="#fff" stroke-width="0.35" opacity="0.4"/>
   <circle cx="6" cy="5" r="3" fill="#ffd77a" style="opacity: calc(var(--night, 0) * 0.4)"/>
+<g class="wxx"><path class="wxs" d="M2.81 9.04C2.88 8.96 3.1 8.65 3.25 8.52C3.4 8.39 3.55 8.32 3.7 8.28C3.84 8.25 3.99 8.28 4.14 8.3C4.29 8.32 4.44 8.37 4.59 8.42C4.74 8.47 4.94 8.56 5.03 8.62C5.13 8.69 5.15 8.77 5.17 8.8C5.19 8.83 5.19 8.76 5.17 8.8C5.15 8.84 5.13 8.99 5.03 9.06C4.94 9.13 4.74 9.16 4.59 9.23C4.44 9.31 4.29 9.46 4.14 9.5C3.99 9.54 3.84 9.53 3.7 9.48C3.55 9.44 3.4 9.31 3.25 9.23C3.1 9.16 2.88 9.08 2.81 9.04C2.73 9.01 2.73 9.13 2.81 9.04Z" fill="#fbfdff" stroke="#5b4636" stroke-width="0.17" stroke-linejoin="round"/><path class="wxs" d="M2.81 9.04C2.88 9.05 3.1 9 3.25 9C3.4 9 3.55 9.03 3.7 9.04C3.84 9.05 3.99 9.06 4.14 9.04C4.29 9.03 4.44 8.98 4.59 8.95C4.74 8.93 4.94 8.92 5.03 8.89C5.13 8.87 5.15 8.83 5.17 8.8C5.19 8.77 5.19 8.69 5.17 8.72C5.15 8.75 5.13 8.91 5.03 8.98C4.94 9.05 4.74 9.08 4.59 9.15C4.44 9.22 4.29 9.37 4.14 9.41C3.99 9.46 3.84 9.45 3.7 9.4C3.55 9.36 3.4 9.22 3.25 9.15C3.1 9.08 2.88 8.98 2.81 8.96C2.73 8.94 2.73 9.04 2.81 9.04Z" fill="#d3e6f5"/><path class="wxs" d="M6.77 8.8C6.84 8.74 7.06 8.51 7.21 8.42C7.36 8.33 7.51 8.28 7.66 8.26C7.8 8.24 7.95 8.25 8.1 8.28C8.25 8.31 8.4 8.36 8.55 8.44C8.7 8.53 8.9 8.71 8.99 8.81C9.09 8.9 9.11 8.99 9.13 9.03C9.15 9.06 9.15 9 9.13 9.03C9.11 9.05 9.09 9.12 8.99 9.18C8.9 9.24 8.7 9.32 8.55 9.37C8.4 9.42 8.25 9.5 8.1 9.49C7.95 9.47 7.8 9.33 7.66 9.29C7.51 9.26 7.36 9.36 7.21 9.28C7.06 9.2 6.84 8.88 6.77 8.8C6.69 8.72 6.69 8.86 6.77 8.8Z" fill="#fbfdff" stroke="#5b4636" stroke-width="0.17" stroke-linejoin="round"/><path class="wxs" d="M6.77 8.8C6.84 8.84 7.06 8.94 7.21 8.97C7.36 9 7.51 8.96 7.66 8.97C7.8 8.98 7.95 9.03 8.1 9.04C8.25 9.05 8.4 9.01 8.55 9.01C8.7 9.01 8.9 9.04 8.99 9.04C9.09 9.05 9.11 9.04 9.13 9.03C9.15 9.01 9.15 8.93 9.13 8.95C9.11 8.96 9.09 9.04 8.99 9.1C8.9 9.15 8.7 9.24 8.55 9.29C8.4 9.34 8.25 9.42 8.1 9.4C7.95 9.39 7.8 9.24 7.66 9.21C7.51 9.17 7.36 9.28 7.21 9.2C7.06 9.11 6.84 8.78 6.77 8.72C6.69 8.65 6.69 8.76 6.77 8.8Z" fill="#d3e6f5"/><g style="opacity: calc(var(--rain, 0) * 1.8)"><g class="wxd1"><path d="M2.81 9.2C2.85 9.34 2.97 9.44 2.97 9.54A0.17 0.17 0 0 1 2.64 9.54C2.64 9.44 2.76 9.34 2.81 9.2Z" fill="#a8d3ef" stroke="#5b4636" stroke-width="0.12"/></g></g><g style="opacity: clamp(0, (var(--rain, 0) - var(--r, 1) * 0.75) * 1000, 1)"><g class="wxd2"><path d="M9.13 9.19C9.17 9.32 9.3 9.42 9.3 9.52A0.17 0.17 0 0 1 8.96 9.52C8.96 9.42 9.09 9.32 9.13 9.19Z" fill="#a8d3ef" stroke="#5b4636" stroke-width="0.12"/></g></g></g>
 </svg>

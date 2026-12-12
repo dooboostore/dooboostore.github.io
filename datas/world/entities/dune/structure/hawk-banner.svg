@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 26"><style>
-    @keyframes xw0{0%,100%{transform:none}50%{transform:skewY(-6deg) scaleX(0.95)}}
+    @keyframes xw0{0%,100%{transform:none}50%{transform:skewY(calc(-6deg * min(var(--wind, 0.15) / 0.15, 2.2))) scaleX(0.95)}}
     .xw0{transform-box:view-box;transform-origin:3.3px 6.5px;animation:xw0 2.8s ease-in-out infinite}
   </style>
   <!-- 아트레이데스 깃발: 높은 장대에 걸린 녹색 깃발과 금빛 매 문장. 바람에 펄럭인다 -->

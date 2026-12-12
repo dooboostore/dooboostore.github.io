@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 0 46 40"><style>
-    @keyframes s3lej2l_0{0%{transform:translate(22px, 34px) rotate(-2deg) translate(-22px, -34px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(22px, 34px) rotate(2deg) translate(-22px, -34px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(22px, 34px) rotate(-2deg) translate(-22px, -34px)}}
+    @keyframes s3lej2l_0{0%{transform:translate(22px, 34px) rotate(calc(-2deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-22px, -34px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}50%{transform:translate(22px, 34px) rotate(calc(2deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-22px, -34px);animation-timing-function:cubic-bezier(0.45, 0, 0.55, 1)}100%{transform:translate(22px, 34px) rotate(calc(-2deg * min(var(--wind, 0.15) / 0.15, 6.33))) translate(-22px, -34px)}}
     @keyframes s3lej2l_1{0%{transform:scale(1, 1)}50%{transform:scale(1.05, 1)}100%{transform:scale(1, 1)}}
-    @keyframes s3lej2l_2{0%{transform:skewY(-8deg)}50%{transform:skewY(8deg)}100%{transform:skewY(-8deg)}}
-    @keyframes s3lej2l_3{0%{transform:skewY(6deg)}50%{transform:skewY(-6deg)}100%{transform:skewY(6deg)}}
+    @keyframes s3lej2l_2{0%{transform:skewY(calc(-8deg * min(var(--wind, 0.15) / 0.15, 2.2)))}50%{transform:skewY(calc(8deg * min(var(--wind, 0.15) / 0.15, 2.2)))}100%{transform:skewY(calc(-8deg * min(var(--wind, 0.15) / 0.15, 2.2)))}}
+    @keyframes s3lej2l_3{0%{transform:skewY(calc(6deg * min(var(--wind, 0.15) / 0.15, 2.2)))}50%{transform:skewY(calc(-6deg * min(var(--wind, 0.15) / 0.15, 2.2)))}100%{transform:skewY(calc(6deg * min(var(--wind, 0.15) / 0.15, 2.2)))}}
     .s3lej2le4{transform-box:view-box;transform-origin:0 0;animation:s3lej2l_0 4.2s linear 0s infinite}
     .s3lej2le5{transform-box:view-box;transform-origin:0 0;animation:s3lej2l_1 3.4s linear 0s infinite}
     .s3lej2le6{transform-box:view-box;transform-origin:0 0;animation:s3lej2l_2 1.2s linear 0s infinite}
