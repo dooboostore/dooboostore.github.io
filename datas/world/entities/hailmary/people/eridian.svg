@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 18"><style>
     @keyframes seqhuxu_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.25px)}100%{transform:translate(0px, 0px)}}
-    @keyframes seqhuxu_1_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes seqhuxu_1_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
-    .seqhuxu_1_0{animation:seqhuxu_1_0 1.3s linear 0s infinite}
-    .seqhuxu_1_1{animation:seqhuxu_1_1 1.3s linear 0s infinite}
+    @keyframes lgw{0%,50%,100%{transform:rotate(0)}25%{transform:rotate(7deg)}75%{transform:rotate(-7deg)}}
+    .lgw{transform-box:view-box;animation:lgw 0.8s linear infinite;animation-play-state:var(--walk,paused)}
+    .lgw1{transform-origin:6.6px 7.6px}.lgw2{transform-origin:19.4px 7.6px}
+    .lgw3{transform-origin:9px 12.6px;animation-delay:-0.4s}.lgw4{transform-origin:17px 12.6px;animation-delay:-0.4s}
     .seqhuxue2{transform-box:view-box;transform-origin:0 0;animation:seqhuxu_0 1.3s linear 0s infinite}
   </style>
   <!-- 에리디언 마을 사람: 로키와 같은 종족(얼굴·눈 없는 오각 갑각, 다섯 다리, 세 손가락 손)이지만 몸집이 더 크고 납작한 어른. 모래빛 갑각에 짙은 얼룩 무늬, 갑각 위에 제노나이트 그릇을 얹고 다섯 다리로 느긋하게 걸어요. 갑각 색은 변수 shell -->
@@ -12,9 +12,8 @@
     
     <g fill="none" stroke-linecap="round" stroke-linejoin="round">
       
-      <path d="M11.4 6 Q13 1.4 14.6 6" stroke="#5b4636" stroke-width="2.4"/><path d="M11.4 6 Q13 1.4 14.6 6" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/><path d="M6.6 7.6 Q3 4.8 2.4 7.6 L2 15.4" stroke="#5b4636" stroke-width="2.4"/><path d="M6.6 7.6 Q3 4.8 2.4 7.6 L2 15.4" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/>
-      <path d="M19.4 7.6 Q23 4.8 23.6 7.6 L24 15.4" stroke="#5b4636" stroke-width="2.4"/><path d="M19.4 7.6 Q23 4.8 23.6 7.6 L24 15.4" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/>
-      <path d="M2 15.4 L0.8 16.6 M2 15.4 L2 17 M2 15.4 L3.2 16.6 M24 15.4 L22.8 16.6 M24 15.4 L24 17 M24 15.4 L25.2 16.6" stroke="#5b4636" stroke-width="1.2"/><path d="M2 15.4 L0.8 16.6 M2 15.4 L2 17 M2 15.4 L3.2 16.6 M24 15.4 L22.8 16.6 M24 15.4 L24 17 M24 15.4 L25.2 16.6" stroke="var(--shell, #b39a7a)" stroke-width="0.6"/>
+      <path d="M11.4 6 Q13 1.4 14.6 6" stroke="#5b4636" stroke-width="2.4"/><path d="M11.4 6 Q13 1.4 14.6 6" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/><g class="lgw lgw1"><path d="M6.6 7.6 Q3 4.8 2.4 7.6 L2 15.4" stroke="#5b4636" stroke-width="2.4"/><path d="M6.6 7.6 Q3 4.8 2.4 7.6 L2 15.4" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/><path d="M2 15.4 L0.8 16.6 M2 15.4 L2 17.0 M2 15.4 L3.2 16.6" stroke="#5b4636" stroke-width="1.2"/><path d="M2 15.4 L0.8 16.6 M2 15.4 L2 17.0 M2 15.4 L3.2 16.6" stroke="var(--shell, #b39a7a)" stroke-width="0.6"/></g>
+      <g class="lgw lgw2"><path d="M19.4 7.6 Q23 4.8 23.6 7.6 L24 15.4" stroke="#5b4636" stroke-width="2.4"/><path d="M19.4 7.6 Q23 4.8 23.6 7.6 L24 15.4" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/><path d="M24 15.4 L22.8 16.6 M24 15.4 L24 17.0 M24 15.4 L25.2 16.6" stroke="#5b4636" stroke-width="1.2"/><path d="M24 15.4 L22.8 16.6 M24 15.4 L24 17.0 M24 15.4 L25.2 16.6" stroke="var(--shell, #b39a7a)" stroke-width="0.6"/></g>
     </g>
     <g stroke="#5b4636" stroke-width="0.55" stroke-linejoin="round">
       <path d="M6.40 8.40 Q6.4 8.0 6.97 8.92 L8.43 11.28 Q9.0 12.2 10.76 12.20 L15.24 12.20 Q17.0 12.2 17.57 11.28 L19.03 8.92 Q19.6 8.0 19.60 8.40 L19.60 9.40 Q19.6 9.8 19.07 10.72 L17.73 13.08 Q17.2 14.0 15.35 14.00 L10.65 14.00 Q8.8 14.0 8.27 13.08 L6.93 10.72 Q6.4 9.8 6.40 9.40 Z" fill="#7a6a58"/>
@@ -25,10 +24,8 @@
     <!-- 갑각 위 제노나이트 그릇 -->
     <circle cx="13" cy="3.7" r="0.8" fill="var(--shell, #b39a7a)" stroke="#5b4636" stroke-width="0.35"/><g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"><path d="M10.6 6.6 Q13 9.4 15.4 6.6 Z" fill="#e8b45a" fill-opacity="0.85"/><ellipse cx="13" cy="6.6" rx="2.4" ry="0.6" fill="#f4cf86"/></g>
     <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M9 12.6 Q6.6 11 5.8 13 L5.6 16" class="seqhuxu_1_0"/><path d="M9 12.6 Q6.8 10.4 6.2 12.4 L6.2 15.6" class="seqhuxu_1_1"/>
-      <path d="M9 12.6 Q6.6 11 5.8 13 L5.6 16" stroke="#5b4636" stroke-width="2.4"/><path d="M9 12.6 Q6.6 11 5.8 13 L5.6 16" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/>
-      <path d="M17 12.6 Q19.4 11 20.2 13 L20.4 16" stroke="#5b4636" stroke-width="2.4"/><path d="M17 12.6 Q19.4 11 20.2 13 L20.4 16" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/>
-      <path d="M5.6 16 L4.4 17.2 M5.6 16 L5.6 17.6 M5.6 16 L6.8 17.2 M20.4 16 L19.2 17.2 M20.4 16 L20.4 17.6 M20.4 16 L21.6 17.2" stroke="#5b4636" stroke-width="1.2"/><path d="M5.6 16 L4.4 17.2 M5.6 16 L5.6 17.6 M5.6 16 L6.8 17.2 M20.4 16 L19.2 17.2 M20.4 16 L20.4 17.6 M20.4 16 L21.6 17.2" stroke="var(--shell, #b39a7a)" stroke-width="0.6"/>
+      <g class="lgw lgw3"><path d="M9 12.6 Q6.6 11 5.8 13 L5.6 16" stroke="#5b4636" stroke-width="2.4"/><path d="M9 12.6 Q6.6 11 5.8 13 L5.6 16" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/><path d="M5.6 16 L4.4 17.2 M5.6 16 L5.6 17.6 M5.6 16 L6.8 17.2" stroke="#5b4636" stroke-width="1.2"/><path d="M5.6 16 L4.4 17.2 M5.6 16 L5.6 17.6 M5.6 16 L6.8 17.2" stroke="var(--shell, #b39a7a)" stroke-width="0.6"/></g>
+      <g class="lgw lgw4"><path d="M17 12.6 Q19.4 11 20.2 13 L20.4 16" stroke="#5b4636" stroke-width="2.4"/><path d="M17 12.6 Q19.4 11 20.2 13 L20.4 16" stroke="var(--shell, #b39a7a)" stroke-width="1.4"/><path d="M20.4 16 L19.2 17.2 M20.4 16 L20.4 17.6 M20.4 16 L21.6 17.2" stroke="#5b4636" stroke-width="1.2"/><path d="M20.4 16 L19.2 17.2 M20.4 16 L20.4 17.6 M20.4 16 L21.6 17.2" stroke="var(--shell, #b39a7a)" stroke-width="0.6"/></g>
     </g>
     <path d="M9.4 13.6 Q13 14.4 16.6 13.6" stroke="#000" stroke-opacity="0.15" stroke-width="0.5" fill="none" stroke-linecap="round"/>
   </g>
