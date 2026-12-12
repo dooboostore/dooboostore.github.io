@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 18"><style>
+    @keyframes xw0{0%,100%{transform:none}50%{transform:rotate(-23deg) scale(0.86)}}
+    .xw0{transform-box:view-box;transform-origin:5.8px 9px;animation:xw0 0.9s ease-in-out infinite}
     @keyframes s11g486x_0{0%{transform:translate(7px, 15.2px) rotate(0deg) translate(-7px, -15.2px)}100%{transform:translate(7px, 15.2px) rotate(360deg) translate(-7px, -15.2px)}}
-    @keyframes s11g486x_1_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes s11g486x_1_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
-    .s11g486x_1_0{animation:s11g486x_1_0 0.9s linear 0s infinite}
-    .s11g486x_1_1{animation:s11g486x_1_1 0.9s linear 0s infinite}
     .s11g486xe2{transform-box:view-box;transform-origin:0 0;animation:s11g486x_0 0.9s linear 0s infinite}
   </style>
   <style>@keyframes whspin{to{transform:rotate(360deg)}}</style>
@@ -26,9 +24,7 @@
     <g stroke-width="0.4" class="s11g486xe2">
       <path d="M7 15.2 L7 13.4" fill="none" stroke="#3d3d44" stroke-width="0.5"/>
     </g>
-    <path d="M5.8 9 L7.6 12.4 L7 14.6" fill="none" stroke="var(--pants, #5d6f94)" stroke-width="1.1" class="s11g486x_1_0">
-      
-    </path><path d="M5.8 9 L8.4 11 L8.6 13" fill="none" stroke="var(--pants, #5d6f94)" stroke-width="1.1" class="s11g486x_1_1">
+    <path d="M5.8 9 L7.6 12.4 L7 14.6" fill="none" stroke="var(--pants, #5d6f94)" stroke-width="1.1" class="xw0">
       
     </path>
   </g>

@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -9 10 22" data-foot="0.5 0.42"><style>
+    @keyframes xw0{0%,100%{transform:none}50%{transform:skewY(8deg) scaleX(0.87)}}
+    .xw0{transform-box:view-box;transform-origin:0px -4px;animation:xw0 1.4s ease-in-out infinite}
     @keyframes s1yt6tc_0{0%{opacity:0.9}50%{opacity:0.2}100%{opacity:0.9}}
     @keyframes s1yt6tc_1{0%{opacity:0.9}50%{opacity:0.2}100%{opacity:0.9}}
-    @keyframes s1yt6tc_2_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes s1yt6tc_2_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
-    .s1yt6tc_2_0{animation:s1yt6tc_2_0 1.4s linear 0s infinite}
-    .s1yt6tc_2_1{animation:s1yt6tc_2_1 1.4s linear 0s infinite}
     .s1yt6tce3{animation:s1yt6tc_0 1.4s linear 0s infinite}
     .s1yt6tce4{animation:s1yt6tc_1 1.4s linear 0s infinite}
   </style>
@@ -19,5 +17,5 @@
   <rect x="-1.2" y="-1" width="2.4" height="0.9" rx="0.4" fill="#8fb4cf"/>
   <ellipse cx="0" cy="4.6" rx="1.8" ry="1.4" fill="#e9b25a" stroke="#5b4636" stroke-width="0.3"/>
   <path d="M-1.2 4.2 h2.4 M-1.4 5 h2.8" stroke="#a8742c" stroke-width="0.25" stroke-linecap="round"/>
-  <path d="M0 -4.6 L2.2 -4 L0 -3.4 Z" fill="#ef6a5e" class="s1yt6tc_2_0"/><path d="M0 -4.6 L1.9 -3.7 L0 -3.4 Z" fill="#ef6a5e" class="s1yt6tc_2_1"/>
+  <path d="M0 -4.6 L2.2 -4 L0 -3.4 Z" fill="#ef6a5e" class="xw0"/>
 </svg>

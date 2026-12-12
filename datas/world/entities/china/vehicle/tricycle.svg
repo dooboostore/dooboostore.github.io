@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 18"><style>
+    @keyframes xw0{0%,100%{transform:none}50%{transform:rotate(-23deg) scale(0.86)}}
+    .xw0{transform-box:view-box;transform-origin:14.4px 9px;animation:xw0 0.9s ease-in-out infinite}
     @keyframes s1brf0j4_0{0%{transform:translate(15.6px, 15.2px) rotate(0deg) translate(-15.6px, -15.2px)}100%{transform:translate(15.6px, 15.2px) rotate(360deg) translate(-15.6px, -15.2px)}}
-    @keyframes s1brf0j4_1_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes s1brf0j4_1_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
     @keyframes s1brf0j4_2{0%{transform:translate(2px, 9.8px) rotate(-6deg) translate(-2px, -9.8px)}50%{transform:translate(2px, 9.8px) rotate(6deg) translate(-2px, -9.8px)}100%{transform:translate(2px, 9.8px) rotate(-6deg) translate(-2px, -9.8px)}}
-    .s1brf0j4_1_0{animation:s1brf0j4_1_0 0.9s linear 0s infinite}
-    .s1brf0j4_1_1{animation:s1brf0j4_1_1 0.9s linear 0s infinite}
     .s1brf0j4e3{transform-box:view-box;transform-origin:0 0;animation:s1brf0j4_0 0.9s linear 0s infinite}
     .s1brf0j4e4{transform-box:view-box;transform-origin:0 0;animation:s1brf0j4_2 2.4s linear 0s infinite}
   </style>
@@ -31,9 +29,7 @@
     <g stroke-width="0.4" class="s1brf0j4e3">
       <path d="M15.6 15.2 L15.6 13.4" fill="none" stroke="#3d3d44" stroke-width="0.5"/>
     </g>
-    <path d="M14.4 9 L16.2 12.4 L15.6 14.6" fill="none" stroke="var(--pants, #3d4a6b)" stroke-width="1.1" class="s1brf0j4_1_0">
-      
-    </path><path d="M14.4 9 L17 11 L17.2 13" fill="none" stroke="var(--pants, #3d4a6b)" stroke-width="1.1" class="s1brf0j4_1_1">
+    <path d="M14.4 9 L16.2 12.4 L15.6 14.6" fill="none" stroke="var(--pants, #3d4a6b)" stroke-width="1.1" class="xw0">
       
     </path>
   </g>

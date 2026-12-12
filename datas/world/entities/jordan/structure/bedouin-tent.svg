@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 22"><style>
+    @keyframes xw0{0%,100%{transform:none}50%{transform:rotate(-6deg)}}
+    .xw0{transform-box:view-box;transform-origin:36px 9px;animation:xw0 2.6s ease-in-out infinite}
     @keyframes s1khs6dt_0{0%{opacity:1}50%{opacity:0.4}100%{opacity:1}}
-    @keyframes s1khs6dt_1_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes s1khs6dt_1_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
-    .s1khs6dt_1_0{animation:s1khs6dt_1_0 2.6s linear 0s infinite}
-    .s1khs6dt_1_1{animation:s1khs6dt_1_1 2.6s linear 0s infinite}
     .s1khs6dte2{animation:s1khs6dt_0 1.3s linear 0s infinite}
   </style>
   <!-- 베두인 천막 (베이트 알샤르): 검은 염소털 천을 가로 띠로 이어 낮고 길게 쳤다(직물 결 줄무늬). 앞을 걷어 올린 그늘 아래 붉은·노란 무늬 카펫과 쿠션, 숯불 위 놋쇠 커피 주전자(달라)와 작은 잔, 밧줄과 말뚝, 천 끝이 바람에 살랑. 밤엔 안쪽 등불 -->
@@ -35,9 +33,7 @@
   <!-- 숯불 -->
   <circle cx="31.6" cy="19.6" r="0.35" fill="#ff8a4a" class="s1khs6dte2"/>
   <!-- 펄럭이는 천 끝 -->
-  <path d="M36 9 Q38 10.4 37.6 12" stroke="#3e3633" stroke-width="0.9" fill="none" stroke-linecap="round" class="s1khs6dt_1_0">
-    
-  </path><path d="M36 9 Q37.2 10.8 38.2 11.6" stroke="#3e3633" stroke-width="0.9" fill="none" stroke-linecap="round" class="s1khs6dt_1_1">
+  <path d="M36 9 Q38 10.4 37.6 12" stroke="#3e3633" stroke-width="0.9" fill="none" stroke-linecap="round" class="xw0">
     
   </path>
   <path d="M5 9.4 Q13 7.4 19 7.4" stroke="#fff" stroke-opacity="0.16" stroke-width="0.8" fill="none" stroke-linecap="round"/>

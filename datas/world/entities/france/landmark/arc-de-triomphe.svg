@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 28"><style>
+    @keyframes xw0{0%,100%{transform:none}50%{transform:skewX(4deg) scaleY(1.14)}}
+    .xw0{transform-box:view-box;transform-origin:16px 25.8px;animation:xw0 0.8s ease-in-out infinite}
     @keyframes s1cx35c4_0{0%{transform:skewX(0deg)}25%{transform:skewX(3deg)}50%{transform:skewX(0deg)}75%{transform:skewX(-3deg)}100%{transform:skewX(0deg)}}
-    @keyframes s1cx35c4_1_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes s1cx35c4_1_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
-    .s1cx35c4_1_0{animation:s1cx35c4_1_0 0.8s linear 0s infinite}
-    .s1cx35c4_1_1{animation:s1cx35c4_1_1 0.8s linear 0s infinite}
     .s1cx35c4e2{transform-box:view-box;transform-origin:0 0;animation:s1cx35c4_0 3.4s linear 0s infinite}
   </style>
   <!-- 개선문: 둥근 모서리 석조 아치, 아치 안은 그늘로 메우고 삼색기가 걸려 펄럭인다. 밤엔 무명용사의 불꽃과 조명 -->
@@ -32,7 +30,7 @@
   <g stroke="#cdb991" stroke-width="0.35" stroke-linecap="round" fill="none"><path d="M5.6 14 L7.8 14 M5.6 15.6 L7.8 15.6 M24.2 14 L26.4 14 M24.2 15.6 L26.4 15.6"/><path d="M6 21 L6 24.6 M26 21 L26 24.6"/></g>
   <g fill="#e3d3b0" stroke="#5b4636" stroke-width="0.3"><circle cx="7" cy="5" r="0.55"/><circle cx="11.6" cy="5" r="0.55"/><circle cx="16" cy="5" r="0.55"/><circle cx="20.4" cy="5" r="0.55"/><circle cx="25" cy="5" r="0.55"/></g>
   <g style="opacity: var(--night, 0)">
-    <path d="M15.2 25.8 C15 24.6 15.8 24 16 23 C16.4 24 17 24.6 16.8 25.8 Z" fill="#ffb347" class="s1cx35c4_1_0"/><path d="M15.2 25.8 C15 24.4 16.2 23.8 15.8 22.6 C16.6 23.8 17 24.6 16.8 25.8 Z" fill="#ffb347" class="s1cx35c4_1_1"/>
+    <path d="M15.2 25.8 C15 24.6 15.8 24 16 23 C16.4 24 17 24.6 16.8 25.8 Z" fill="#ffb347" class="xw0"/>
     <rect x="3.4" y="6" width="25.2" height="20" rx="1.4" fill="#ffd77a" opacity="0.18"/>
   </g>
 </svg>

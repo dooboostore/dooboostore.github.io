@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 22"><style>
-    @keyframes seslui7_0_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes seslui7_0_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes xw0{0%,100%{transform:none}50%{transform:rotate(5deg)}}
+    .xw0{transform-box:view-box;transform-origin:8.6px 5.4px;animation:xw0 5s ease-in-out infinite}
     @keyframes seslui7_1{0%{rx:3px}50%{rx:4.6px}100%{rx:3px}}
     @keyframes seslui7_2{0%{rx:4.4px}50%{rx:3px}100%{rx:4.4px}}
-    .seslui7_0_0{animation:seslui7_0_0 5s linear 0s infinite}
-    .seslui7_0_1{animation:seslui7_0_1 5s linear 0s infinite}
     .seslui7e3{animation:seslui7_1 3.2s linear 0s infinite}
     .seslui7e4{animation:seslui7_2 3.2s linear 0s infinite}
   </style>
@@ -25,10 +23,10 @@
   <!-- 이끼와 덩굴 -->
   <g fill="#6f9a5a"><ellipse cx="6" cy="2.8" rx="2.2" ry="0.9"/><ellipse cx="21.6" cy="2.4" rx="2.6" ry="1"/><ellipse cx="2.8" cy="11" rx="0.9" ry="1.6"/><ellipse cx="25.2" cy="15" rx="0.8" ry="1.4"/></g>
   <g fill="none" stroke="#5a8a4a" stroke-width="0.4" stroke-linecap="round">
-    <g class="seslui7_0_0"><path d="M8.6 5.4 Q8.2 8 8.8 10.4"/></g><g class="seslui7_0_1"><path d="M8.6 5.4 Q9 8 8.4 10.4"/></g>
+    <g class="xw0"><path d="M8.6 5.4 Q8.2 8 8.8 10.4"/></g>
     <path d="M19.6 5.2 Q20 7.4 19.4 9.2"/><path d="M17.4 4.6 Q17.6 6 17.2 7"/>
   </g>
-  <g fill="#7fb86a"><circle cx="8.8" cy="7" r="0.35"/><circle cx="8.6" cy="9" r="0.35"/><circle cx="19.8" cy="6.6" r="0.35"/><circle cx="17.4" cy="6.2" r="0.3"/></g>
+  <g fill="#7fb86a"><circle cx="8.8" cy="7" r="0.35" class="xw0"/><circle cx="8.6" cy="9" r="0.35" class="xw0"/><circle cx="19.8" cy="6.6" r="0.35"/><circle cx="17.4" cy="6.2" r="0.3"/></g>
   <path d="M4 3.4 Q8 1.8 12 1.8" stroke="#fff" stroke-width="0.6" opacity="0.35" fill="none" stroke-linecap="round"/>
   <g fill="none" stroke="#ffffff" stroke-width="0.35" opacity="0.7">
     <ellipse cx="4.8" cy="20.4" rx="3.6" ry="0.7" class="seslui7e3"/>

@@ -1,17 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 16"><style>
+    @keyframes xw0{0%,100%{transform:none}50%{transform:skewX(-4deg) scaleY(1.1)}}
+    .xw0{transform-box:view-box;transform-origin:9.6px 12.4px;animation:xw0 0.9s ease-in-out infinite}
+    @keyframes xw1{0%,100%{transform:none}50%{transform:skewX(-3deg) scaleY(1.11)}}
+    .xw1{transform-box:view-box;transform-origin:9.8px 12.2px;animation:xw1 0.7s ease-in-out infinite}
     @keyframes sczivg_0{0%{opacity:0.18}25%{opacity:0.32}50%{opacity:0.2}75%{opacity:0.3}100%{opacity:0.18}}
-    @keyframes sczivg_1_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes sczivg_1_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
-    @keyframes sczivg_2_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes sczivg_2_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
     @keyframes sczivg_3{0%{cy:6px}100%{cy:1.4px}}
     @keyframes sczivg_4{0%{opacity:1}100%{opacity:0}}
     @keyframes sczivg_5{0%{cy:6.6px}100%{cy:2px}}
     @keyframes sczivg_6{0%{opacity:1}100%{opacity:0}}
-    .sczivg_1_0{animation:sczivg_1_0 0.9s linear 0s infinite}
-    .sczivg_1_1{animation:sczivg_1_1 0.9s linear 0s infinite}
-    .sczivg_2_0{animation:sczivg_2_0 0.7s linear 0s infinite}
-    .sczivg_2_1{animation:sczivg_2_1 0.7s linear 0s infinite}
     .sczivge7{animation:sczivg_0 1.6s linear 0s infinite}
     .sczivge8{animation:sczivg_3 1.4s linear 0s infinite,sczivg_4 1.4s linear 0s infinite}
     .sczivge9{animation:sczivg_5 1.9s linear 0.6s infinite,sczivg_6 1.9s linear 0.6s infinite}
@@ -28,14 +24,10 @@
   </g>
   <path d="M16.6 11.4 Q16.4 10.8 16.8 10.6 Q16.8 11 17.1 11 Q17 11.6 16.6 11.4 Z" fill="#e6b33a"/>
   <g stroke-linejoin="round">
-    <g class="sczivg_1_0"><path d="M9.2 12.4 C6.6 11.4 7 8 8.4 6.4 C8.6 8 9.6 8.4 9.6 6.6 C10.6 7.4 12 9.6 10.8 12 Z" fill="#ff8a3a" stroke="#d9572a" stroke-width="0.35">
-      
-    </path></g><g class="sczivg_1_1"><path d="M9.2 12.4 C6.4 11.2 7.4 7.4 8.8 5.8 C8.8 7.6 9.8 7.8 10 6.2 C11 7.2 12.2 9.8 10.8 12 Z" fill="#ff8a3a" stroke="#d9572a" stroke-width="0.35">
+    <g class="xw0"><path d="M9.2 12.4 C6.6 11.4 7 8 8.4 6.4 C8.6 8 9.6 8.4 9.6 6.6 C10.6 7.4 12 9.6 10.8 12 Z" fill="#ff8a3a" stroke="#d9572a" stroke-width="0.35">
       
     </path></g>
-    <g class="sczivg_2_0"><path d="M9.4 12.2 C8.2 11.6 8.4 9.8 9.2 8.8 C9.4 9.8 10 10 10.2 9 C10.8 9.8 11 11.2 10.4 12 Z" fill="#ffd25a">
-      
-    </path></g><g class="sczivg_2_1"><path d="M9.4 12.2 C8 11.4 8.6 9.4 9.4 8.4 C9.6 9.4 10.2 9.6 10.4 8.6 C11 9.6 11 11.2 10.4 12 Z" fill="#ffd25a">
+    <g class="xw1"><path d="M9.4 12.2 C8.2 11.6 8.4 9.8 9.2 8.8 C9.4 9.8 10 10 10.2 9 C10.8 9.8 11 11.2 10.4 12 Z" fill="#ffd25a">
       
     </path></g>
   </g>

@@ -1,13 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 20" data-foot="0.5 0.9"><style>
-    @keyframes s39unkk_0_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes s39unkk_0_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+    @keyframes xw0{0%,100%{transform:none}50%{transform:skewY(8deg)}}
+    .xw0{transform-box:view-box;transform-origin:14.6px 7.25px;animation:xw0 1.6s ease-in-out infinite}
     @keyframes s39unkk_1{0%{transform:translate(0px, 0px)}50%{transform:translate(2.4px, 3.6px)}100%{transform:translate(2.6px, 7px)}}
     @keyframes s39unkk_2{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
     @keyframes s39unkk_3{0%{transform:translate(0px, 0px)}50%{transform:translate(-2px, 3.2px)}100%{transform:translate(-2.6px, 6.6px)}}
     @keyframes s39unkk_4{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
     @keyframes s39unkk_5{0%{transform:translate(0px, 6px)}25%{transform:translate(0px, 6px)}45%{transform:translate(0px, 0px)}55%{transform:translate(0px, 0.6px)}65%{transform:translate(0px, 0px)}100%{transform:translate(0px, 6px)}}
-    .s39unkk_0_0{animation:s39unkk_0_0 1.6s linear 0s infinite}
-    .s39unkk_0_1{animation:s39unkk_0_1 1.6s linear 0s infinite}
     .s39unkke6{transform-box:view-box;transform-origin:0 0;animation:s39unkk_1 2.2s linear 0s infinite,s39unkk_2 2.2s linear 0s infinite}
     .s39unkke7{transform-box:view-box;transform-origin:0 0;animation:s39unkk_3 2.6s linear 0.9s infinite,s39unkk_4 2.6s linear 0.9s infinite}
     .s39unkke8{transform-box:view-box;transform-origin:0 0;animation:s39unkk_5 5s linear 0s infinite}
@@ -40,9 +38,7 @@
   <path d="M10.4 16.4 h1 v-0.5 h0.9 v-0.5 h0.9" stroke="#c99a62" stroke-width="0.3" fill="none"/>
   <!-- 막대 바람덫 + 천 깃발 -->
   <path d="M14.4 16.4 L14.6 6.4" stroke="#8a6446" stroke-width="0.5" stroke-linecap="round"/>
-  <g class="s39unkk_0_0"><path d="M14.6 6.6 L16.6 7.2 L14.6 7.9 Z" fill="#c4453a" stroke="#5b4636" stroke-width="0.2" stroke-linejoin="round">
-    
-  </path></g><g class="s39unkk_0_1"><path d="M14.6 6.6 Q15.8 6.6 16.8 7.5 L14.6 7.9 Z" fill="#c4453a" stroke="#5b4636" stroke-width="0.2" stroke-linejoin="round">
+  <g class="xw0"><path d="M14.6 6.6 L16.6 7.2 L14.6 7.9 Z" fill="#c4453a" stroke="#5b4636" stroke-width="0.2" stroke-linejoin="round">
     
   </path></g>
   <!-- 꼭대기에서 흘러내리는 모래알 -->

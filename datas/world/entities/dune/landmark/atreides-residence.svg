@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64"><style>
-    @keyframes sybhpo2_0_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes sybhpo2_0_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
-    .sybhpo2_0_0{animation:sybhpo2_0_0 3s linear 0s infinite}
-    .sybhpo2_0_1{animation:sybhpo2_0_1 3s linear 0s infinite}
+    @keyframes xw0{0%,100%{transform:none}50%{transform:skewY(-5deg) scaleX(0.95)}}
+    .xw0{transform-box:view-box;transform-origin:48.3px -0.5px;animation:xw0 3s ease-in-out infinite}
   </style>
   <!-- 아라킨 저택 (아트레이데스): 두꺼운 모래빛 벽이 계단처럼 층층이 오르는 성채, 가운데 큰 홀의 길쭉한 창, 안뜰 온실의 야자, 지붕의 녹색 매 깃발. 밤엔 창마다 불빛 -->
   <ellipse cx="48" cy="62" rx="44" ry="2.2" fill="#3b5a2e" opacity="0.2"/>
@@ -28,12 +26,10 @@
     <path d="M48 6 L48 -2" fill="none"/>
   </g>
   <g>
-    <path d="M48.3 -2 Q53 -3 57 -1.6 Q53 0.2 48.3 1 Z" fill="#4f7a4a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" class="sybhpo2_0_0">
-      
-    </path><path d="M48.3 -2 Q53 -1 57 -2.4 Q53 1 48.3 1 Z" fill="#4f7a4a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" class="sybhpo2_0_1">
+    <path d="M48.3 -2 Q53 -3 57 -1.6 Q53 0.2 48.3 1 Z" fill="#4f7a4a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" class="xw0">
       
     </path>
-    <path d="M51 -1 L52.3 0 L53.6 -1" stroke="#e8c66a" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+    <path d="M51 -1 L52.3 0 L53.6 -1" stroke="#e8c66a" stroke-width="0.45" fill="none" stroke-linecap="round" class="xw0"/>
   </g>
   <!-- 안뜰 온실 야자 (지붕 너머로 보이는 초록) -->
   <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">

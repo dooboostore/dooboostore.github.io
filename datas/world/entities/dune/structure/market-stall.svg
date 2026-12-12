@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 24"><style>
+    @keyframes xw0{0%,100%{transform:none}50%{transform:rotate(-12deg)}}
+    .xw0{transform-box:view-box;transform-origin:1.6px 11.4px;animation:xw0 2.6s ease-in-out infinite}
     @keyframes s12g8nxg_0{0%{transform:translate(15px, 9px) rotate(0deg) translate(-15px, -9px)}25%{transform:translate(15px, 9px) rotate(1.4deg) translate(-15px, -9px)}50%{transform:translate(15px, 9px) rotate(0deg) translate(-15px, -9px)}75%{transform:translate(15px, 9px) rotate(-1deg) translate(-15px, -9px)}100%{transform:translate(15px, 9px) rotate(0deg) translate(-15px, -9px)}}
-    @keyframes s12g8nxg_1_0{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
-    @keyframes s12g8nxg_1_1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
     @keyframes s12g8nxg_2{0%{transform:translate(27px, 8.6px) rotate(-6deg) translate(-27px, -8.6px)}50%{transform:translate(27px, 8.6px) rotate(6deg) translate(-27px, -8.6px)}100%{transform:translate(27px, 8.6px) rotate(-6deg) translate(-27px, -8.6px)}}
-    .s12g8nxg_1_0{animation:s12g8nxg_1_0 2.6s linear 0s infinite}
-    .s12g8nxg_1_1{animation:s12g8nxg_1_1 2.6s linear 0s infinite}
     .s12g8nxge3{transform-box:view-box;transform-origin:0 0;animation:s12g8nxg_0 2.2s linear 0s infinite}
     .s12g8nxge4{transform-box:view-box;transform-origin:0 0;animation:s12g8nxg_2 3s linear 0s infinite}
   </style>
@@ -30,9 +28,7 @@
   <g fill="#8a4a2e"><circle cx="5.4" cy="18.4" r="0.45"/><circle cx="6.6" cy="18.2" r="0.45"/><circle cx="7.8" cy="18.4" r="0.45"/></g>
   <path d="M4.4 12.4 L5.2 12 M9.4 12.8 L10 12.4 M14 13 L14.6 12.6" stroke="#fff" stroke-opacity="0.5" stroke-width="0.4" stroke-linecap="round"/>
   <g fill="#c9644a" opacity="0.8"><path d="M12 19.4 l1 1.2 l-1 1.2 l-1 -1.2 Z"/><path d="M17 19.4 l1 1.2 l-1 1.2 l-1 -1.2 Z"/><path d="M22 19.4 l1 1.2 l-1 1.2 l-1 -1.2 Z"/></g>
-  <path d="M1.6 11.4 Q2.2 13.2 1.2 14.4" stroke="#c9644a" stroke-width="0.8" fill="none" stroke-linecap="round" class="s12g8nxg_1_0">
-    
-  </path><path d="M1.6 11.4 Q0.8 13.2 1.8 14.4" stroke="#c9644a" stroke-width="0.8" fill="none" stroke-linecap="round" class="s12g8nxg_1_1">
+  <path d="M1.6 11.4 Q2.2 13.2 1.2 14.4" stroke="#c9644a" stroke-width="0.8" fill="none" stroke-linecap="round" class="xw0">
     
   </path>
   <path d="M27 8.4 V9.6" stroke="#5b4636" stroke-width="0.35"/>
