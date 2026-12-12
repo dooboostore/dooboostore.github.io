@@ -712,6 +712,11 @@ export default (win: Window) => {
       }
       this.mounted.forEach((m) => m.scene.relabel());
       this.renderWorldMenu();
+      if (this.bookOpen && this.systemEl.classList.contains('show')) {
+        // 펼친 책도 새 언어로 (요약·내용 탭, 줄거리) — 읽던 자리는 비율로 지킨다 (언어마다 글 길이가 달라서)
+        const el = this.systemBodyEl, f = el.scrollTop / Math.max(1, el.scrollHeight - el.clientHeight);
+        void this.openSystem(this.bookOpen).then(() => (el.scrollTop = f * (el.scrollHeight - el.clientHeight)));
+      }
       this.btnTourEl.title = this.touring ? t('tourOff') : t('tourOn');
       this.btnChaseEl.title = this.chasing ? t('chaseOff') : t('chaseOn');
       this.sheetKey = '';
@@ -3888,14 +3893,16 @@ export default (win: Window) => {
             .fab { width: 42px; height: 42px; font-size: 19px; }
             #soon { bottom: calc(60px + env(safe-area-inset-bottom, 0px)); font-size: 13px; padding: 8px 10px; gap: 8px; }
             #toast { top: calc(60px + env(safe-area-inset-top, 0px)); font-size: 13px; }
-            #worlds, #system { max-height: 88vh; }
-            /* 휴대폰: 고정한 책은 아래쪽 판 (위쪽 절반은 화면) */
-            #system.pinned { left: 0; right: 0; width: auto; top: auto; height: 46vh; max-height: 46vh; box-sizing: border-box; }
+            /* 책장·책은 아래 버튼줄(언어·📍, 높이 ~94px) 위에서 멈추고 위 버튼줄도 가리지 않는다.
+               dvh: 휴대폰 크롬은 vh 가 주소창이 숨은 높이라 88vh 로 잡으면 머리(‹ 책장·📌·✕)가 화면 위로 잘렸다 */
+            #worlds, #system { bottom: calc(104px + env(safe-area-inset-bottom, 0px)); max-height: calc(100dvh - 174px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); box-sizing: border-box; }
+            /* 휴대폰: 고정한 책은 아래쪽 판 (버튼줄 바로 위, 위쪽은 화면) */
+            #system.pinned { left: 0; right: 0; width: auto; top: auto; height: 40dvh; max-height: 40dvh; }
             /* 도감은 고정한 책 바로 위에 (아래 여백·그림자까지 띄워) */
-            .wrap:has(#system.pinned.show) .sheet:not(#system):not(#worlds) { left: 0; right: 0; width: auto; box-sizing: border-box; bottom: calc(46vh + 26px); max-height: calc(54vh - 90px - env(safe-area-inset-top, 0px)); border-radius: 20px; }
+            .wrap:has(#system.pinned.show) .sheet:not(#system):not(#worlds) { left: 0; right: 0; width: auto; box-sizing: border-box; bottom: calc(40dvh + 114px + env(safe-area-inset-bottom, 0px)); max-height: calc(60dvh - 184px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); border-radius: 20px; }
             .book-open { grid-template-columns: minmax(0, 1fr); }
             .shelf { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
-            .sheet { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 62vh; border-radius: 20px 20px 0 0; border-bottom: 0;
+            .sheet { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 62dvh; border-radius: 20px 20px 0 0; border-bottom: 0;
               padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); box-shadow: 0 -6px 24px rgba(20,26,48,0.25); }
             .st { min-height: 48px; font-size: 14px; }
             .chip { height: 38px; font-size: 14px; }
