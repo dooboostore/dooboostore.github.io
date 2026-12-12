@@ -1,0 +1,195 @@
+{
+  "local": {
+    "size": [
+      720,
+      495
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "hitchhiker/structure/happy-door.svg",
+      "at": [
+        [
+          84,
+          210
+        ],
+        [
+          636,
+          210
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "hitchhiker/structure/hog-console.svg",
+      "at": [
+        360,
+        228
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "hitchhiker/structure/hog-console.svg",
+      "at": [
+        [
+          226,
+          246
+        ],
+        [
+          494,
+          246
+        ]
+      ],
+      "scale": 2.3
+    },
+    {
+      "use": "hitchhiker/structure/zaphod-chair.svg",
+      "at": [
+        360,
+        296
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/structure/improbability-drive.svg",
+      "at": [
+        128,
+        340
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "hitchhiker/structure/nutrimatic.svg",
+      "at": [
+        606,
+        318
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "hitchhiker/structure/fish-tank.svg",
+      "at": [
+        628,
+        430
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/structure/round-sofa.svg",
+      "at": [
+        360,
+        440
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "hitchhiker/structure/whale-hologram.svg",
+      "at": [
+        236,
+        410
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/people/zaphod.svg",
+      "at": [
+        404,
+        318
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/people/trillian.svg",
+      "at": [
+        300,
+        290
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/people/arthur.svg",
+      "at": [
+        560,
+        336
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/people/marvin.svg",
+      "at": [
+        470,
+        452
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/people/ford.svg",
+      "count": 1,
+      "area": [
+        200,
+        340,
+        320,
+        60
+      ],
+      "scale": 2.6,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/animal/babel-fish.svg",
+      "count": 4,
+      "area": [
+        150,
+        170,
+        420,
+        230
+      ],
+      "scale": 2.4,
+      "spacing": 40,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.4,
+        "pause": [
+          0,
+          3
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "황금의 심장호 함교",
+        "en": "Heart of Gold bridge",
+        "zh": "黄金之心号舰桥"
+      },
+      "at": [
+        360,
+        484
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "👟",
+        "kind": "지명",
+        "title": {
+          "ko": "황금의 심장호 함교",
+          "en": "Heart of Gold bridge",
+          "zh": "黄金之心号舰桥"
+        },
+        "desc": {
+          "ko": "자포드가 출항식 날 훔친 최신 우주선의 함교예요. 컴퓨터 에디는 지나치게 명랑하고, 문들은 열릴 때마다 \"고맙습니다!\" 하고 행복한 한숨을 쉬어요. 마빈은 그게 제일 싫대요.",
+          "en": "The bridge of the brand-new ship Zaphod stole at its launch. Eddie the computer is far too cheerful, and every door sighs happily \"Thank you!\" as it opens — which Marvin hates most of all.",
+          "zh": "赞福德在首航礼上偷来的新飞船的舰桥。电脑艾迪开朗过头，每扇门打开时都会幸福地叹一声“谢谢！”——马文最讨厌这个了。"
+        }
+      }
+    }
+  ]
+}

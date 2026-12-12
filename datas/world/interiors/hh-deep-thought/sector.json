@@ -1,0 +1,100 @@
+{
+  "local": {
+    "size": [
+      960,
+      660
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "hitchhiker/structure/deep-thought.svg",
+      "at": [
+        480,
+        320
+      ],
+      "scale": 3.8
+    },
+    {
+      "use": "hitchhiker/people/lunkwill.svg",
+      "at": [
+        400,
+        420
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/people/fook.svg",
+      "at": [
+        560,
+        420
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/people/benjy.svg",
+      "at": [
+        300,
+        560
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "hitchhiker/people/frankie.svg",
+      "at": [
+        660,
+        560
+      ],
+      "scale": 2.2,
+      "flip": true
+    },
+    {
+      "use": "hitchhiker/people/benjy.svg",
+      "count": 1,
+      "area": [
+        200,
+        450,
+        560,
+        160
+      ],
+      "scale": 2.2,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.2,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "딥 소트의 방",
+        "en": "Chamber of Deep Thought",
+        "zh": "深思之室"
+      },
+      "at": [
+        480,
+        640
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🖥️",
+        "kind": "지명",
+        "title": {
+          "ko": "딥 소트의 방",
+          "en": "Chamber of Deep Thought",
+          "zh": "深思之室"
+        },
+        "desc": {
+          "ko": "렁크윌과 푹이 \"삶과 우주와 모든 것에 대한 궁극적인 질문의 답\"을 물은 방이에요. 750만 년 뒤 컴퓨터는 아주 조심스럽게 말했어요 — \"42\". 그러고는 질문부터 제대로 알아야 한다며 지구를 설계해 줘요.",
+          "en": "The chamber where Lunkwill and Fook asked for the Answer to the Ultimate Question of Life, the Universe and Everything. Seven and a half million years later the computer said, very carefully: \"42\" — and then designed the Earth to work out what the Question was.",
+          "zh": "伦克维尔和福克询问“生命、宇宙以及一切的终极问题的答案”的房间。七百五十万年后，电脑小心翼翼地说：“42”。然后它说得先弄清问题是什么，于是设计了地球。"
+        }
+      }
+    }
+  ]
+}

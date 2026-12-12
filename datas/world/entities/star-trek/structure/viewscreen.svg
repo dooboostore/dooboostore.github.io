@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 28"><style>@keyframes pl{0%{transform:translateX(-1.5px)}100%{transform:translateX(1.5px)}}.pl{animation:pl 6s ease-in-out infinite alternate}</style>
+  <!-- 함교 뷰스크린: 큰 화면 속 별들 사이로 천천히 도는 푸른 행성, 화면 둘레의 금속 틀 -->
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.6">
+    <rect x="1" y="1" width="58" height="26" rx="3" fill="#4a4a55"/>
+    <rect x="3.4" y="3.2" width="53.2" height="21.6" rx="1.6" fill="#141a2e"/>
+  </g>
+  <g fill="#fff"><circle cx="8" cy="7" r="0.4" opacity="0.9"/><circle cx="15" cy="18" r="0.3" opacity="0.7"/><circle cx="22" cy="9" r="0.5" opacity="1"/><circle cx="46" cy="6" r="0.35" opacity="0.8"/><circle cx="52" cy="17" r="0.45" opacity="0.9"/><circle cx="40" cy="21" r="0.3" opacity="0.6"/><circle cx="12" cy="13" r="0.25" opacity="0.6"/><circle cx="48" cy="12" r="0.25" opacity="0.7"/></g>
+  <circle cx="32" cy="15" r="7.2" fill="#5fa8e0"/>
+  <path class="pl" d="M25.6 13 Q30 11 34 13.6 Q37 15 38.6 14 M26 17.6 Q30 16.4 33 18 Q36 19.4 38 18" stroke="#8fd0a0" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M27 10.6 Q30 8.6 33 9" stroke="#fff" stroke-width="0.7" opacity="0.5" fill="none" stroke-linecap="round"/>
+  <circle cx="32" cy="15" r="7.2" fill="none" stroke="#bfe6ff" stroke-width="0.4" opacity="0.6"/>
+</svg>

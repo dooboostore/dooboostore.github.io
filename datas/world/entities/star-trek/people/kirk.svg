@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}</style>
+  <!-- 커크 선장(TOS): 금색 지휘 상의(소매 금줄 둘·델타 휘장), 옆으로 넘긴 갈색 머리, 자신만만한 한쪽 웃음. 한 손은 허리, 한 손은 열린 통신기 -->
+  <ellipse cx="8.0" cy="23.4" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.7 17.6 L5.6000000000000005 21 L7.7 21 L7.8 17.6 Z" fill="#383844"/>
+    <path d="M10.3 17.6 L10.4 21 L8.3 21 L8.2 17.6 Z" fill="#383844"/>
+    <path d="M5.5 20.5 L5.45 22.4 Q4.45 22.5 4.45 23.05 Q4.5 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.5 Z" fill="#1f1f24"/>
+    <path d="M10.5 20.5 L10.55 22.4 Q11.55 22.5 11.55 23.05 Q11.5 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.5 Z" fill="#1f1f24"/>
+  </g>
+  <path d="M5.6 21.3 Q5.5 21.9 5.6 22.3 M10.4 21.3 Q10.5 21.9 10.4 22.3" stroke="#fff" stroke-width="0.3" opacity="0.3" fill="none" stroke-linecap="round"/>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#efcbaa" stroke="#5b4636" stroke-width="0.32"/>
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.5 17.9 Q8 18.6 4.5 17.9 Z" fill="#e8b84a"/>
+    </g>
+    <path d="M4.9 12.6 Q5.5 15 4.7 17.6" stroke="#c99a34" stroke-width="0.5" fill="none" opacity="0.5"/>
+    <path d="M5.9 11.4 Q8 12.3 10.1 11.4" stroke="#2b2b33" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+    <path d="M9.85 12.95 L10.25 14.45 L10.65 12.95 Q10.25 13.25 9.85 12.95 Z" fill="#f2cf6a" stroke="#5b4636" stroke-width="0.2" stroke-linejoin="round"/>
+    <path d="M10.25 13.25 l0.1 0.22 l0.24 0.03 l-0.18 0.16 l0.05 0.24 l-0.21 -0.12 l-0.21 0.12 l0.05 -0.24 l-0.18 -0.16 l0.24 -0.03 Z" fill="#2b2b33"/>
+    <!-- 왼팔은 허리에 척, 오른팔로 열린 통신기를 들어 올림 -->
+    <path d="M4.9 12.1 Q3.6 14 4.6 15.6 Q5.4 16.2 5.9 15.7" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.9 12.1 Q3.6 14 4.6 15.6 Q5.4 16.2 5.9 15.7" fill="none" stroke="#e8b84a" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="5.9" cy="15.6" r="0.62" fill="#efcbaa" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M11.1 12.1 Q12.9 12.6 12.6 10.6" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.1 12.1 Q12.9 12.6 12.6 10.6" fill="none" stroke="#e8b84a" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round"><rect x="11.9" y="8.7" width="1.5" height="2.1" rx="0.3" fill="#2b2b33"/><path d="M11.85 8.75 L13.45 8.75 L13.7 7.5 L12.1 7.5 Z" fill="#e8c55a"/></g>
+    <circle cx="12.65" cy="9.9" r="0.22" fill="#7fe07a"/>
+    <circle cx="12.6" cy="10.5" r="0.62" fill="#efcbaa" stroke="#5b4636" stroke-width="0.3"/>
+    <g transform="translate(0 0.35)"><circle cx="8" cy="6.0" r="4.3" fill="#efcbaa" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 옆으로 넘긴 갈색 머리, 이마로 흘러내린 웨이브 -->
+    <path d="M3.8 6.6 C3.2 2.6 5.4 1.1 8.2 1.1 C11.2 1.1 13 2.9 12.3 6.4 Q11.9 6.8 11.7 6.1 C11.7 4.6 11 3.5 9.7 3.3 Q8.3 3.9 6.6 3.3 Q5.1 3.6 4.7 4.9 C4.4 5.6 4.5 6.2 4.4 6.6 Q4.1 7 3.8 6.6 Z" fill="#8a5a34" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M6.4 3.4 Q7.6 2.4 9.6 3.0" stroke="#b07a48" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+    <path d="M5.3 5.5 Q6.1 5.1 6.9 5.4 M9.1 5.4 Q9.9 5.1 10.7 5.5" stroke="#6b4426" stroke-width="0.34" fill="none" stroke-linecap="round"/>
+    <ellipse cx="6.2" cy="6.9" rx="0.5" ry="0.7" fill="#3a2a20"/><ellipse cx="9.8" cy="6.9" rx="0.5" ry="0.7" fill="#3a2a20"/><circle cx="6.37" cy="6.66" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.66" r="0.19" fill="#fff"/>
+    <g fill="#f4a08a" opacity="0.5"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <!-- 자신만만한 한쪽 웃음 -->
+    <path d="M6.6 8.7 Q8.2 9.9 9.6 8.4" stroke="#8a4f3f" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    <path d="M7.95 7.5 q0.25 0.5 0 0.8" stroke="#c99a7a" stroke-width="0.25" fill="none" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

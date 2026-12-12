@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 28"><!-- 정글 마을 오두막: 기둥 위에 올린 엮은 대나무 집. 두툼한 초가 지붕, 처마에 매단 바나나 송이, 사다리. 밤엔 문틈으로 불빛이 샌다 -->
+  <ellipse cx="15.0" cy="27.2" rx="12.6" ry="0.7" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 기둥 위 오두막: 두툼한 초가 지붕, 엮은 대나무 벽, 사다리 -->
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.4" fill="#8a5a34"><rect x="5" y="19" width="1.6" height="8" rx="0.5"/><rect x="23.4" y="19" width="1.6" height="8" rx="0.5"/><rect x="14.2" y="19" width="1.6" height="8" rx="0.5"/></g>
+  <path d="M3 19.4 H27" stroke="#5b4636" stroke-width="1.6" stroke-linecap="round"/><path d="M3 19.4 H27" stroke="#a8784e" stroke-width="1.0" stroke-linecap="round"/>
+  <rect x="5" y="10" width="20" height="9.4" rx="0.6" fill="#d8b878" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.45"/>
+  <path d="M5.4 12 H24.6 M5.4 14 H24.6 M5.4 16 H24.6 M5.4 18 H24.6" stroke="#b89858" stroke-width="0.3"/>
+  <path d="M8 10.4 V19 M11 10.4 V19 M19 10.4 V19 M22 10.4 V19" stroke="#c8a868" stroke-width="0.35"/>
+  <path d="M12.6 19.2 V13.4 Q12.6 12.2 15 12.2 Q17.4 12.2 17.4 13.4 V19.2 Z" fill="#5a3a24" stroke="#5b4636" stroke-width="0.35"/>
+  <path d="M12.6 19.2 V13.4 Q12.6 12.2 15 12.2 Q17.4 12.2 17.4 13.4 V19.2 Z" fill="#ffc86a" style="opacity:calc(var(--night,0)*0.9)"/>
+  <rect x="7.0" y="12.4" width="2.8" height="2.8" rx="0.4" fill="#5a3a24" stroke="#5b4636" stroke-width="0.35"/><rect x="7.0" y="12.4" width="2.8" height="2.8" rx="0.4" fill="#ffd77a" style="opacity:calc(var(--night,0)*0.9)"/><path d="M7.5 14.6 l0.98 -1.40" stroke="#fff" stroke-width="0.3" opacity="0.5"/><rect x="6.6" y="15.1" width="3.5999999999999996" height="0.7" rx="0.3" fill="#fbf6ea" stroke="#5b4636" stroke-width="0.25"/><rect x="20.2" y="12.4" width="2.8" height="2.8" rx="0.4" fill="#5a3a24" stroke="#5b4636" stroke-width="0.35"/><rect x="20.2" y="12.4" width="2.8" height="2.8" rx="0.4" fill="#ffd77a" style="opacity:calc(var(--night,0)*0.9)"/><path d="M20.7 14.6 l0.98 -1.40" stroke="#fff" stroke-width="0.3" opacity="0.5"/><rect x="19.8" y="15.1" width="3.5999999999999996" height="0.7" rx="0.3" fill="#fbf6ea" stroke="#5b4636" stroke-width="0.25"/>
+  <!-- 초가 지붕 (처마 끝이 둥글다) -->
+  <path d="M1.4 11.2 Q8 2.0 15 1.2 Q22 2.0 28.6 11.2 Q29 12.2 28 12.0 Q15 9.8 2.0 12.0 Q1.0 12.2 1.4 11.2 Z" fill="#d8b45a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.5"/>
+  <path d="M4 9.6 Q15 7.4 26 9.6 M6.6 6.8 Q15 4.8 23.4 6.8 M10 4.0 Q15 2.8 20 4.0" stroke="#b8943a" stroke-width="0.4" fill="none"/>
+  <path d="M3 11.6 l-0.2 1 M6 11.2 l-0.1 1.1 M9 10.9 v1.1 M12 10.7 v1.1 M18 10.7 v1.1 M21 10.9 v1.1 M24 11.2 l0.1 1.1 M27 11.6 l0.2 1" stroke="#b8943a" stroke-width="0.35" stroke-linecap="round"/>
+  <!-- 사다리 -->
+  <path d="M17.6 19.6 L19.4 27 M20.6 19.6 L22.4 27" stroke="#5b4636" stroke-width="0.7" stroke-linecap="round"/><path d="M17.6 19.6 L19.4 27 M20.6 19.6 L22.4 27" stroke="#a8784e" stroke-width="0.35" stroke-linecap="round"/>
+  <path d="M18.1 21.6 h3 M18.6 23.6 h3 M19.1 25.6 h3" stroke="#8a5a34" stroke-width="0.45" stroke-linecap="round"/>
+  <!-- 처마에 매단 바나나 송이와 화분 -->
+  <path d="M4 12 v1.4" stroke="#5b4636" stroke-width="0.25"/><path d="M3.2 13.4 Q4 15.6 4.8 13.4 Z" fill="#f6d24a" stroke="#5b4636" stroke-width="0.22"/>
+  <ellipse cx="9" cy="27" rx="1.6" ry="0.6" fill="#6fa64a"/>
+</svg>

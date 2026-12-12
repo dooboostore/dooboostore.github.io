@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 14"><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 14"><style>/* 걸음: 움직일 때만 (--walk) 다리가 엉덩이·어깨 관절을 축으로 흔들린다 */
+  .lgw1,.lgw2,.lgw3,.lgw4{transform-box:view-box;animation:lgw 0.6s linear infinite;animation-play-state:var(--walk,paused)}
+  .lgw1{transform-origin:5.4px 9.8px}
+  .lgw2{transform-origin:7px 9.9px;animation-delay:-0.3s}
+  .lgw3{transform-origin:12.4px 9.9px;animation-delay:-0.3s}
+  .lgw4{transform-origin:14px 9.8px}
+  @keyframes lgw{0%,50%,100%{transform:rotate(0)}25%{transform:rotate(12deg)}75%{transform:rotate(-12deg)}}
+</style><style>
     @keyframes pfdk_e{0%,90%,100%{transform:rotate(0)}94%{transform:rotate(-14deg)}}
     .pfdk-e{transform-box:fill-box;transform-origin:bottom center;animation:pfdk_e 4s ease-in-out infinite}
     @keyframes pfdk_t{0%,100%{transform:rotate(10deg)}50%{transform:rotate(-12deg)}}
@@ -7,7 +14,7 @@
   <!-- 꽃밭 당나귀 (왼쪽을 봄): 회갈색 털에 하얀 주둥이, 긴 귀를 쫑긋. 등 양옆 버들 광주리엔 갓 딴 라벤더와 장미 꽃잎이 가득. 꼬리를 살랑 -->
   <ellipse cx="9" cy="13.5" rx="7" ry="0.5" fill="#3b2e24" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M5.4 9.6 L5.2 13.2 M7 9.8 L7.2 13.2 M12.4 9.8 L12.2 13.2 M14 9.6 L14.4 13.2" fill="none" stroke="#8a7e72" stroke-width="1"/>
+    <path class="lgw1" d="M5.4 9.6 L5.2 13.2" fill="none" stroke="#8a7e72" stroke-width="1"/><path class="lgw2" d="M7 9.8 L7.2 13.2" fill="none" stroke="#8a7e72" stroke-width="1"/><path class="lgw3" d="M12.4 9.8 L12.2 13.2" fill="none" stroke="#8a7e72" stroke-width="1"/><path class="lgw4" d="M14 9.6 L14.4 13.2" fill="none" stroke="#8a7e72" stroke-width="1"/>
     <path d="M4.4 7 Q4.6 5.2 7 5 L13 5 Q15.2 5.2 15 7.8 Q14.8 10 12.6 10.2 L6.6 10.2 Q4.4 10 4.4 7 Z" fill="#9a8e80"/>
     <path d="M5.2 6.4 Q3.6 5 3.2 3 L4.8 2.4 Q5.6 4.2 6.8 5.2 Z" fill="#9a8e80"/>
     <path d="M3.4 2.6 Q1.6 2.8 0.8 4.4 Q0.6 5.6 1.8 5.6 Q3 5.4 4.6 4 Z" fill="#9a8e80"/>
@@ -25,5 +32,5 @@
   <circle cx="2.8" cy="3.4" r="0.22" fill="#2e2220"/><circle cx="2.86" cy="3.32" r="0.07" fill="#fff"/>
   <circle cx="1" cy="4.8" r="0.12" fill="#5b4636"/>
   <ellipse cx="2.6" cy="4.4" rx="0.4" ry="0.22" fill="#f2a9a0" opacity="0.5"/>
-  <g fill="#3a3430"><rect x="4.8" y="12.8" width="0.9" height="0.5" rx="0.2"/><rect x="6.7" y="12.8" width="0.9" height="0.5" rx="0.2"/><rect x="11.7" y="12.8" width="0.9" height="0.5" rx="0.2"/><rect x="13.9" y="12.8" width="0.9" height="0.5" rx="0.2"/></g>
+  <g fill="#3a3430"><rect class="lgw1" x="4.8" y="12.8" width="0.9" height="0.5" rx="0.2"/><rect class="lgw2" x="6.7" y="12.8" width="0.9" height="0.5" rx="0.2"/><rect class="lgw3" x="11.7" y="12.8" width="0.9" height="0.5" rx="0.2"/><rect class="lgw4" x="13.9" y="12.8" width="0.9" height="0.5" rx="0.2"/></g>
 </svg>

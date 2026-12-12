@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}@keyframes bl{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(0.12)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 4.6s infinite}</style>
+  <!-- 스펜서 (2017): 걱정 많은 게임광 고등학생. 회색 후드티에 가방 끈, 부스스한 검은 곱슬머리. 창고에서 찾은 오래된 게임 팩(쥬만지 카트리지)을 두 손으로 들었다 -->
+  <ellipse cx="8.0" cy="23.5" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M5.7 17.6 L5.6 21.0 L7.7 21.0 L7.8 17.6 Z" fill="#4f6f9a"/><path d="M10.3 17.6 L10.4 21.0 L8.3 21.0 L8.2 17.6 Z" fill="#4f6f9a"/><path d="M5.5 20.6 L5.45 22.4 Q4.4 22.5 4.4 23.05 Q4.45 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.6 Z" fill="#f4f1ea"/><path d="M4.55 23.2 Q4.9 23.6 5.6 23.6 L7.55 23.6" fill="none" stroke="#7a8494" stroke-width="0.32"/><path d="M10.5 20.6 L10.55 22.4 Q11.6 22.5 11.6 23.05 Q11.55 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.6 Z" fill="#f4f1ea"/><path d="M11.45 23.2 Q11.1 23.6 10.4 23.6 L8.45 23.6" fill="none" stroke="#7a8494" stroke-width="0.32"/></g>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 회색 후드티 (끈), 등에 멘 가방 끈 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round"><path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.5 17.9 Q8 18.599999999999998 4.5 17.9 Z" fill="#9aa0aa"/></g>
+    <path d="M5.6 15.6 Q8 16.2 10.4 15.6 L10.2 17.4 Q8 17.8 5.8 17.4 Z" fill="#878d98" stroke="#5b4636" stroke-width="0.25"/>
+    <path d="M5.6 11.6 Q8 13.6 10.4 11.6" fill="none" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M7.2 12.4 v1.8 M8.8 12.4 v1.8" stroke="#f6f0e4" stroke-width="0.25" stroke-linecap="round"/>
+    <path d="M5.0 11.9 Q5.6 14.6 5.2 17.4 M11.0 11.9 Q10.4 14.6 10.8 17.4" stroke="#3a5a8a" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+    <!-- 두 손에 오래된 게임 팩 (쥬만지 카트리지) -->
+    <path d="M5 12.1 Q3.8 14.2 4.8 15.6 Q6 16.1 6.8 15.4" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12.1 Q3.8 14.2 4.8 15.6 Q6 16.1 6.8 15.4" fill="none" stroke="#9aa0aa" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M11 12.1 Q12.2 14.2 11.2 15.6 Q10 16.1 9.2 15.4" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 12.1 Q12.2 14.2 11.2 15.6 Q10 16.1 9.2 15.4" fill="none" stroke="#9aa0aa" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#5b4636" stroke-width="0.24" stroke-linejoin="round"><path d="M6.6 13.2 L9.4 13.2 L9.4 16.0 L6.6 16.0 Z" fill="#2b2b33"/><rect x="6.95" y="13.5" width="2.1" height="1.6" rx="0.15" fill="#3a7a3a"/></g>
+    <path d="M7.2 14.2 h1.6" stroke="#e8c24a" stroke-width="0.3"/>
+    <circle cx="6.8" cy="15.4" r="0.56" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/><circle cx="9.2" cy="15.4" r="0.56" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/>
+    <g transform="translate(0 0.35)">
+    <g fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"><ellipse cx="3.75" cy="6.9" rx="0.6" ry="0.85"/><ellipse cx="12.25" cy="6.9" rx="0.6" ry="0.85"/></g><circle cx="8" cy="6.0" r="4.3" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 부스스한 검은 곱슬머리 -->
+    <path d="M3.5 6.6 C2.6 2.2 5.2 0.6 8 0.6 C10.8 0.6 13.4 2.2 12.5 6.6 Q12.1 7 11.8 6.3 Q11.8 4.6 10.8 3.9 Q10.4 4.6 9.6 4.2 Q9 4.9 8 4.3 Q7 4.9 6.4 4.2 Q5.6 4.6 5.2 3.9 Q4.2 4.6 4.2 6.3 Q3.9 7 3.5 6.6 Z" fill="#2b1f1a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M4.4 2.6 q0.6 -0.8 1.6 -0.6 M7 1.5 q0.9 -0.5 1.9 -0.2 M10 1.9 q0.8 0 1.4 0.8" stroke="#5a4438" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <!-- 걱정 많은 눈썹, 조심스러운 입 -->
+    <path d="M5.2 5.8 Q6.1 5.3 6.9 5.5 M9.1 5.5 Q9.9 5.3 10.8 5.8" stroke="#2b1f1a" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    <g class="bl"><ellipse cx="6.2" cy="7.0" rx="0.5" ry="0.7" fill="#3a2a20"/><ellipse cx="9.8" cy="7.0" rx="0.5" ry="0.7" fill="#3a2a20"/><circle cx="6.37" cy="6.76" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.76" r="0.19" fill="#fff"/></g>
+    <g fill="#f4a08a" opacity="0.4"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <path d="M7.2 8.9 Q8 8.6 8.8 8.9" stroke="#b8504a" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

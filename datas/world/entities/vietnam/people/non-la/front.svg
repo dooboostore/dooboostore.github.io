@@ -1,19 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
-  <!-- 하노이 행상: 원뿔 밀짚모자 논라를 쓰고 어깨 장대 양쪽 바구니에 과일을 담아 다닌다 (몸은 방콕 사람 그림을 바탕으로) (front) -->
-  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round"><path d="M1.6 6 C1.2 9 1.6 11 2.6 11.8 L9.4 11.8 C10.4 11 10.8 9 10.4 6 Z" fill="var(--hair, #2a211d)"/><ellipse cx="4.6" cy="17" rx="1.1" ry="0.55" fill="#c98d5a"/><ellipse cx="7.4" cy="17" rx="1.1" ry="0.55" fill="#c98d5a"/><path d="M3.4 13.2 C3.1 14.6 3.1 15.8 3.3 16.6 L8.7 16.6 C8.9 15.8 8.9 14.6 8.6 13.2 Z" fill="var(--skirt, #7a4a8a)"/><ellipse cx="2.9" cy="12.6" rx="0.9" ry="1.4" fill="var(--shirt, #f6efe0)" transform="rotate(14 2.9 12.6)"/><ellipse cx="9.1" cy="12.6" rx="0.9" ry="1.4" fill="var(--shirt, #f6efe0)" transform="rotate(-14 9.1 12.6)"/><path d="M3.2 14 C3 11.6 3.8 10.2 6 10.2 C8.2 10.2 9 11.6 8.8 14 Z" fill="var(--shirt, #f6efe0)"/><circle cx="2.4" cy="13.8" r="0.6" fill="var(--skin, #e8b890)"/><circle cx="9.6" cy="13.8" r="0.6" fill="var(--skin, #e8b890)"/><circle cx="6" cy="6" r="4.7" fill="var(--skin, #e8b890)"/><path d="M1.15 7.2 A4.95 4.95 0 1 1 10.85 7.2 C10.2 5.4 9.6 4.8 8.8 4.6 C8.2 5.4 7 5.6 6 5 C5 5.6 3.6 5.4 3 4.6 C2.2 4.9 1.7 5.6 1.4 6.6 Z" fill="var(--hair, #2a211d)"/></g>
-  <g fill="#f2a7c4"><circle cx="4.4" cy="11.6" r="0.35"/><circle cx="7.4" cy="12.4" r="0.35"/><circle cx="5.8" cy="12.8" r="0.3"/></g><g stroke="#5b4636" stroke-width="0.15"><circle cx="9.8" cy="14.2" r="0.38" fill="#fbf6ea"/><circle cx="10.5" cy="14.7" r="0.38" fill="#fbf6ea"/><circle cx="10.68" cy="15.2" r="0.38" fill="#fbf6ea"/><circle cx="10.18" cy="15.7" r="0.38" fill="#fbf6ea"/><circle cx="9.8" cy="16.4" r="0.45" fill="#e9574a"/><circle cx="9.8" cy="17.1" r="0.35" fill="#f6c944"/></g>
-  <path d="M3.4 15.8 L8.6 15.8" stroke="#f2c14e" stroke-width="0.6"/><path d="M3.3 16.3 L8.7 16.3" stroke="#e9574a" stroke-width="0.3"/>
-  <ellipse cx="4.2" cy="7" rx="0.55" ry="0.75" fill="#3d2b22"/><ellipse cx="7.8" cy="7" rx="0.55" ry="0.75" fill="#3d2b22"/><circle cx="4.38" cy="6.75" r="0.2" fill="#fff"/><circle cx="7.98" cy="6.75" r="0.2" fill="#fff"/><ellipse cx="3.1" cy="8.3" rx="0.85" ry="0.5" fill="#ff9e9e" opacity="0.55"/><ellipse cx="8.9" cy="8.3" rx="0.85" ry="0.5" fill="#ff9e9e" opacity="0.55"/><path d="M5.3 8.5 Q6 9.2 6.7 8.5" stroke="#8a4f3f" stroke-width="0.35" fill="none" stroke-linecap="round"/><ellipse cx="4.3" cy="3.4" rx="1.6" ry="0.6" fill="#fff" opacity="0.25" transform="rotate(-20 4.3 3.4)"/>
-  <!-- 장대 바구니 (어깨에 멘 꽝가잉) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.6 0 17.2 18">
+  <!-- 하노이 행상: 원뿔 밀짚모자 논라, 아오바바(단추 달린 헐렁한 윗옷)와 검은 바지. 어깨에 멘 장대(돈가인) 양쪽 바구니에 과일, 두 손으로 장대를 잡는다 (front) -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round"><path d="M1.6 6 C1.2 9 1.6 11 2.6 11.8 L9.4 11.8 C10.4 11 10.8 9 10.4 6 Z" fill="var(--hair, #2a211d)"/></g>
   <g stroke="#5b4636" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M-3.2 10.6 Q6 9.4 15.2 10.6" stroke="#a5714d" stroke-width="0.6" fill="none"/>
-    <path d="M-2.6 10.6 L-3.4 13.6 M-1.4 10.5 L-0.6 13.6 M13.4 10.5 L12.6 13.6 M14.6 10.6 L15.4 13.6" fill="none"/>
-    <path d="M-4 13.6 H0 Q0 16.2 -2 16.2 Q-4 16.2 -4 13.6 Z" fill="#d8b066"/>
-    <path d="M12 13.6 H16 Q16 16.2 14 16.2 Q12 16.2 12 13.6 Z" fill="#d8b066"/>
-    <circle cx="-2.9" cy="13.2" r="0.7" fill="#f29a3a"/><circle cx="-1.4" cy="13.1" r="0.6" fill="#8cc63f"/>
-    <circle cx="13.2" cy="13.2" r="0.6" fill="#e9574a"/><circle cx="14.7" cy="13.1" r="0.7" fill="#f6d55c"/>
+    <path d="M-1 11 L-2.2 14 M-1 11 L0.2 14 M13 11 L11.8 14 M13 11 L14.2 14" fill="none"/>
+    <path d="M-1.8 11.1 Q6 10.2 13.8 11.1" stroke="#5b4636" stroke-width="0.95" fill="none"/>
+    <path d="M-1.8 11.1 Q6 10.2 13.8 11.1" stroke="#c48a5a" stroke-width="0.5" fill="none"/>
+    <circle cx="-1.8" cy="13.6" r="0.7" fill="#f29a3a"/><circle cx="-0.3" cy="13.6" r="0.6" fill="#8cc63f"/><circle cx="-1" cy="13.2" r="0.55" fill="#e9574a"/>
+    <circle cx="12.3" cy="13.6" r="0.6" fill="#e9574a"/><circle cx="13.8" cy="13.6" r="0.7" fill="#f6d55c"/><circle cx="13" cy="13.2" r="0.55" fill="#8cc63f"/>
+    <path d="M-2.5 13.9 H0.5 Q0.5 16.8 -1 16.8 Q-2.5 16.8 -2.5 13.9 Z" fill="#d8b066"/>
+    <path d="M11.5 13.9 H14.5 Q14.5 16.8 13 16.8 Q11.5 16.8 11.5 13.9 Z" fill="#d8b066"/>
+    <path d="M-2.3 15 H0.3 M-2 16 H0" stroke="#b08a48" stroke-width="0.25" fill="none"/>
+    <path d="M11.7 15 H14.3 M12 16 H14" stroke="#b08a48" stroke-width="0.25" fill="none"/>
   </g>
-  <!-- 논라 (원뿔 밀짚모자) -->
+  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="4.5" cy="17" rx="1.1" ry="0.55" fill="#c98d5a"/><ellipse cx="7.5" cy="17" rx="1.1" ry="0.55" fill="#c98d5a"/><path d="M3.5 13.6 L3.3 16.7 L5.7 16.7 L6 15 L6.3 16.7 L8.7 16.7 L8.5 13.6 Z" fill="var(--skirt, #2f2a28)"/><path d="M3.2 14.4 C3 11.6 3.8 10.2 6 10.2 C8.2 10.2 9 11.6 8.8 14.4 Q6 14.9 3.2 14.4 Z" fill="var(--shirt, #f6efe0)"/><ellipse cx="2.7" cy="12" rx="0.85" ry="1.35" fill="var(--shirt, #f6efe0)" transform="rotate(-28 2.7 12)"/><ellipse cx="9.3" cy="12" rx="0.85" ry="1.35" fill="var(--shirt, #f6efe0)" transform="rotate(28 9.3 12)"/><circle cx="2.1" cy="10.9" r="0.6" fill="var(--skin, #e8b890)"/><circle cx="9.9" cy="10.9" r="0.6" fill="var(--skin, #e8b890)"/><circle cx="6" cy="6" r="4.7" fill="var(--skin, #e8b890)"/><path d="M1.15 7.2 A4.95 4.95 0 1 1 10.85 7.2 C10.2 5.4 9.6 4.8 8.8 4.6 C8.2 5.4 7 5.6 6 5 C5 5.6 3.6 5.4 3 4.6 C2.2 4.9 1.7 5.6 1.4 6.6 Z" fill="var(--hair, #2a211d)"/></g>
+  <g fill="#fbf8f0" stroke="#5b4636" stroke-width="0.15"><circle cx="6" cy="11.6" r="0.22"/><circle cx="6" cy="12.6" r="0.22"/><circle cx="6" cy="13.6" r="0.22"/></g>
+  <path d="M6 11 V14.4" stroke="#000" stroke-opacity="0.12" stroke-width="0.3"/>
+  <ellipse cx="4.2" cy="7" rx="0.55" ry="0.75" fill="#3d2b22"/><ellipse cx="7.8" cy="7" rx="0.55" ry="0.75" fill="#3d2b22"/><circle cx="4.38" cy="6.75" r="0.2" fill="#fff"/><circle cx="7.98" cy="6.75" r="0.2" fill="#fff"/><ellipse cx="3.1" cy="8.3" rx="0.85" ry="0.5" fill="#ff9e9e" opacity="0.55"/><ellipse cx="8.9" cy="8.3" rx="0.85" ry="0.5" fill="#ff9e9e" opacity="0.55"/><path d="M5.3 8.5 Q6 9.2 6.7 8.5" stroke="#8a4f3f" stroke-width="0.35" fill="none" stroke-linecap="round"/>
   <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round">
     <path d="M-0.8 4.6 Q6 -2.6 12.8 4.6 Q6 6 -0.8 4.6 Z" fill="#f1dfa6"/>
     <path d="M2 3.2 Q6 4 10 3.2 M3.8 1.4 Q6 2 8.2 1.4" fill="none" stroke="#c9ad6a" stroke-width="0.3"/>

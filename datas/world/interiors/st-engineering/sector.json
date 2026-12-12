@@ -1,0 +1,177 @@
+{
+  "local": {
+    "size": [
+      960,
+      660
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "star-trek/structure/warp-core.svg",
+      "at": [
+        480,
+        512
+      ],
+      "scale": 7.0
+    },
+    {
+      "use": "star-trek/structure/master-table.svg",
+      "at": [
+        480,
+        650
+      ],
+      "scale": 6.0
+    },
+    {
+      "use": "star-trek/structure/lcars-panel.svg",
+      "at": [
+        [
+          180,
+          300
+        ],
+        [
+          780,
+          300
+        ]
+      ],
+      "scale": 5.0
+    },
+    {
+      "use": "star-trek/people/data.svg",
+      "at": [
+        800,
+        344
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/people/laforge.svg",
+      "count": 1,
+      "area": [
+        300,
+        540,
+        360,
+        50
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/cadet.svg",
+      "count": 1,
+      "area": [
+        120,
+        380,
+        260,
+        200
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/cadet-woman.svg",
+      "count": 1,
+      "area": [
+        600,
+        380,
+        260,
+        200
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/cadet.svg",
+      "count": 1,
+      "area": [
+        600,
+        380,
+        260,
+        200
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/cadet-woman.svg",
+      "count": 1,
+      "area": [
+        120,
+        380,
+        260,
+        200
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "기관실",
+        "en": "Main Engineering",
+        "zh": "轮机舱"
+      },
+      "at": [
+        180,
+        620
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "💠",
+        "kind": "지명",
+        "title": {
+          "ko": "기관실",
+          "en": "Main Engineering",
+          "zh": "轮机舱"
+        },
+        "desc": {
+          "ko": "푸른 빛으로 맥동하는 워프 코어가 있는 곳이에요. 조디와 기관 대원들이 함선의 심장을 돌봐요.",
+          "en": "Home of the pulsing blue warp core, where Geordi and his engineers tend the heart of the ship.",
+          "zh": "脉动着蓝光的曲速核心所在地，乔迪和轮机人员在这里照料飞船的心脏。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 17"><style>@keyframes w1{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-38deg)}}.w1{transform-box:view-box;transform-origin:12px 8.2px;animation:w1 0.9s ease-in-out infinite}@keyframes w2{0%,100%{transform:rotate(0deg)}50%{transform:rotate(30deg)}}.w2{transform-box:view-box;transform-origin:11.6px 7.6px;animation:w2 0.9s ease-in-out infinite}@keyframes bl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(0.1)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 5s infinite}</style>
+  <!-- 펠리컨 (1995): 쥬만지 상자를 부리 주머니에 물고 달아난 펠리컨. 하얀 깃털, 날개 끝은 까맣고, 커다란 주황 부리 주머니 속에 나무 상자가 보인다. 퍼덕퍼덕 난다 -->
+  <ellipse cx="14.0" cy="16.4" rx="10.1" ry="0.6" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 먼 날개 -->
+  <g class="w2"><path d="M11.6 7.6 Q8.4 2.6 3.4 1.2 Q5.2 3.6 6.0 5.8 Q8.0 7.4 11.6 7.6 Z" fill="#dcd8d0" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.35"/>
+  <path d="M3.4 1.2 Q4.6 2.4 5.2 3.6" stroke="#4a4450" stroke-width="0.7" stroke-linecap="round"/></g>
+  <!-- 몸 (하얀 깃털, 뒤로 뻗은 주황 발) -->
+  <path d="M4.2 9.6 Q3.0 9.8 1.8 10.6 Q3.0 10.8 4.4 10.6 Z" fill="#f0a040" stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round"/>
+  <path d="M15.4 8.0 C12.4 6.8 7.6 7.2 4.8 8.6 Q3.4 9.6 4.8 10.6 C8.0 11.8 12.6 11.4 15.6 10.2 Z" fill="#fbfaf6" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.42"/>
+  <path d="M6 10.2 Q10 11.2 14.6 10.0" stroke="#e6e2da" stroke-width="0.5" fill="none"/>
+  <!-- 목과 머리, 큰 주황 부리 주머니 (쥬만지 상자를 물고 간다) -->
+  <path d="M14.8 8.2 Q16.6 6.4 16.4 4.2 Q16.6 2.6 18.0 2.6 Q19.4 2.8 19.2 4.2 Q19.0 5.4 17.6 6.6 Q16.8 8.4 15.8 9.8 Z" fill="#fbfaf6" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.4"/>
+  <path d="M18.6 3.2 L26.2 4.6 Q26.6 4.9 26.0 5.2 L19.0 4.6 Z" fill="#f2b84a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.3"/>
+  <path d="M19.0 4.6 L26.0 5.2 Q24.6 8.6 21.2 8.4 Q19.0 8.0 18.6 5.6 Z" fill="#f4c46a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.32"/>
+  <rect x="20.2" y="5.6" width="2.6" height="1.8" rx="0.3" fill="#6b4226" stroke="#5b4636" stroke-width="0.22" transform="rotate(-8 21.5 6.5)"/>
+  <path d="M20.4 6.4 h2.3" stroke="#e4b84a" stroke-width="0.25" transform="rotate(-8 21.5 6.5)"/>
+  <path d="M17.6 2.6 Q18.2 1.6 19.2 2.0" stroke="#f2d27a" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  <g class="bl"><ellipse cx="18.2" cy="3.6" rx="0.31" ry="0.36" fill="#2a1d16"/><circle cx="18.31" cy="3.47" r="0.13" fill="#fff"/></g>
+  <!-- 가까운 날개 (퍼덕퍼덕) -->
+  <g class="w1"><path d="M12.4 8.0 Q9.4 13.2 3.4 15.6 Q5.8 12.6 6.4 10.4 Q8.8 8.4 12.4 8.0 Z" fill="#f2f0ea" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.38"/>
+  <path d="M3.4 15.6 Q4.8 14.6 5.6 13.4 M5.0 14.4 Q5.6 13.6 6.4 12.8" stroke="#4a4450" stroke-width="0.7" stroke-linecap="round"/>
+  <path d="M7.6 11.2 Q9.2 10.4 10.6 9.0" stroke="#dcd8d0" stroke-width="0.35" fill="none"/></g>
+</svg>

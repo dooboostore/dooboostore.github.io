@@ -1,0 +1,396 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "jumanji/structure/waterfall.svg",
+      "at": [
+        480,
+        176
+      ],
+      "scale": 3.6,
+      "layer": "water"
+    },
+    {
+      "use": "jumanji/structure/rope-bridge.svg",
+      "at": [
+        481,
+        446
+      ],
+      "scale": 3.0,
+      "layer": "water"
+    },
+    {
+      "use": "jumanji/building/alan-hideout.svg",
+      "at": [
+        210,
+        470
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "jumanji/animal/hippo.svg",
+      "at": [
+        484,
+        664
+      ],
+      "scale": 0.75,
+      "layer": "water"
+    },
+    {
+      "use": "jumanji/animal/crocodile.svg",
+      "at": [
+        482,
+        860
+      ],
+      "scale": 0.75,
+      "layer": "water"
+    },
+    {
+      "use": "jumanji/vehicle/jeep.svg",
+      "count": 1,
+      "scale": 1.6,
+      "behavior": {
+        "type": "route",
+        "path": "M670 350 C760 320 840 350 860 450 C880 580 830 720 770 760 C700 790 650 730 650 640 C650 540 630 410 670 350 Z",
+        "dur": 26
+      }
+    },
+    {
+      "use": "jumanji/animal/rhino.svg",
+      "count": 3,
+      "scale": 0.75,
+      "behavior": {
+        "type": "route",
+        "path": "M670 350 C760 320 840 350 860 450 C880 580 830 720 770 760 C700 790 650 730 650 640 C650 540 630 410 670 350 Z",
+        "dur": 26
+      }
+    },
+    {
+      "use": "jumanji/nature/jungle-palm.svg",
+      "at": [
+        [
+          142,
+          289
+        ],
+        [
+          300,
+          230
+        ],
+        [
+          700,
+          220
+        ],
+        [
+          809,
+          274
+        ],
+        [
+          143,
+          673
+        ],
+        [
+          338,
+          841
+        ],
+        [
+          608,
+          846
+        ],
+        [
+          761,
+          748
+        ],
+        [
+          340,
+          620
+        ]
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "jumanji/nature/banana-tree.svg",
+      "at": [
+        [
+          110,
+          420
+        ],
+        [
+          320,
+          340
+        ],
+        [
+          150,
+          600
+        ],
+        [
+          747,
+          761
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "jumanji/nature/monstera.svg",
+      "at": [
+        [
+          280,
+          520
+        ],
+        [
+          217,
+          765
+        ],
+        [
+          360,
+          760
+        ],
+        [
+          600,
+          340
+        ],
+        [
+          597,
+          850
+        ],
+        [
+          340,
+          300
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "jumanji/people/alan.svg",
+      "count": 1,
+      "area": [
+        120,
+        480,
+        220,
+        120
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          3,
+          10
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/bravestone.svg",
+      "count": 1,
+      "area": [
+        240,
+        380,
+        120,
+        100
+      ],
+      "scale": 0.82,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/mouse.svg",
+      "count": 1,
+      "area": [
+        240,
+        380,
+        120,
+        100
+      ],
+      "scale": 0.66,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/animal/elephant.svg",
+      "count": 1,
+      "area": [
+        80,
+        640,
+        260,
+        160
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.0,
+        "pause": [
+          6,
+          14
+        ]
+      }
+    },
+    {
+      "use": "jumanji/animal/monkey.svg",
+      "count": 3,
+      "area": [
+        60,
+        200,
+        300,
+        600
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 4.4,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "animal/butterfly",
+      "count": 4,
+      "area": [
+        100,
+        200,
+        300,
+        600
+      ],
+      "scale": 0.6,
+      "z": 20,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          0,
+          2
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "정글 폭포",
+        "en": "Jungle falls",
+        "zh": "丛林瀑布"
+      },
+      "at": [
+        480,
+        60
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "💦",
+        "kind": "지형",
+        "title": {
+          "ko": "정글 폭포",
+          "en": "Jungle falls",
+          "zh": "丛林瀑布"
+        },
+        "desc": {
+          "ko": "북쪽 절벽에서 쏟아지는 폭포예요. 이 물이 협곡을 따라 남쪽으로 흘러가요.",
+          "en": "Falls pouring from the northern cliffs; the water runs south down the canyon.",
+          "zh": "从北边悬崖倾泻而下的瀑布，水沿着峡谷向南流去。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "협곡의 강",
+        "en": "Canyon river",
+        "zh": "峡谷之河"
+      },
+      "at": [
+        560,
+        860
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🏞️",
+        "kind": "지형",
+        "title": {
+          "ko": "협곡의 강",
+          "en": "Canyon river",
+          "zh": "峡谷之河"
+        },
+        "desc": {
+          "ko": "깎아지른 협곡 바닥을 흐르는 강이에요. 하마와 악어가 살아요. 건너려면 밧줄 다리로!",
+          "en": "A river at the bottom of a sheer canyon, home to hippos and crocodiles. Cross by the rope bridge!",
+          "zh": "在陡峭峡谷底部流淌的河，住着河马和鳄鱼。要过河请走吊桥！"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "코뿔소 들판",
+        "en": "Rhino plain",
+        "zh": "犀牛原野"
+      },
+      "at": [
+        800,
+        300
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🦏",
+        "kind": "지형",
+        "title": {
+          "ko": "코뿔소 들판",
+          "en": "Rhino plain",
+          "zh": "犀牛原野"
+        },
+        "desc": {
+          "ko": "2017년 코뿔소 떼가 지프를 쫓아 달린 흙 들판이에요.",
+          "en": "The dusty plain where the rhino herd chased the jeep in 2017.",
+          "zh": "2017年犀牛群追着吉普车狂奔的土原野。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "앨런의 은신처",
+        "en": "Alan's hideout",
+        "zh": "艾伦的藏身处"
+      },
+      "at": [
+        210,
+        300
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌳",
+        "kind": "건물",
+        "title": {
+          "ko": "앨런의 은신처",
+          "en": "Alan's hideout",
+          "zh": "艾伦的藏身处"
+        },
+        "desc": {
+          "ko": "어린 앨런이 정글에서 26년을 버틴 나무 밑동 오두막이에요.",
+          "en": "The tree-trunk shelter where young Alan held out for twenty-six years.",
+          "zh": "少年艾伦在丛林里坚持了二十六年的树洞小屋。"
+        }
+      }
+    }
+  ]
+}

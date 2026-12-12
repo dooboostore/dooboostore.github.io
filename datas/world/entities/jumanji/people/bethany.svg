@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}@keyframes bl{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(0.12)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 4.6s infinite}</style>
+  <!-- 베서니 (2017): 셀카를 좋아하는 인기 많은 고등학생. 하얀 티에 분홍 카디건, 연청바지, 등까지 내려오는 긴 금발. 휴대전화를 높이 들고 활짝 웃는다 -->
+  <ellipse cx="8.0" cy="23.5" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M5.7 17.6 L5.6 21.0 L7.7 21.0 L7.8 17.6 Z" fill="#9cc0e0"/><path d="M10.3 17.6 L10.4 21.0 L8.3 21.0 L8.2 17.6 Z" fill="#9cc0e0"/><path d="M5.5 20.6 L5.45 22.4 Q4.4 22.5 4.4 23.05 Q4.45 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.6 Z" fill="#f4f1ea"/><path d="M4.55 23.2 Q4.9 23.6 5.6 23.6 L7.55 23.6" fill="none" stroke="#e88aa8" stroke-width="0.32"/><path d="M10.5 20.6 L10.55 22.4 Q11.6 22.5 11.6 23.05 Q11.55 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.6 Z" fill="#f4f1ea"/><path d="M11.45 23.2 Q11.1 23.6 10.4 23.6 L8.45 23.6" fill="none" stroke="#e88aa8" stroke-width="0.32"/></g>
+  <g class="br">
+    <!-- 등까지 내려오는 긴 금발 (뒤) -->
+    <path d="M2.8 8.6 C2 4.2 4.2 0.9 8 0.9 C11.8 0.9 14 4.2 13.2 8.6 L13.4 13.6 Q12.6 14.4 11.4 13.8 L11.2 10.8 L4.8 10.8 L4.6 13.8 Q3.4 14.4 2.6 13.6 Z" fill="#f2d27a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M3.2 9.6 Q3.6 11.6 3.2 13.2 M12.8 9.6 Q12.4 11.6 12.8 13.2" stroke="#d8ae4e" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 하얀 티 위에 분홍 카디건 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round"><path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.5 17.9 Q8 18.599999999999998 4.5 17.9 Z" fill="#fbf6f0"/></g>
+    <path d="M4.7 11.8 Q5.6 11.2 6.8 11.3 L7.1 17.9 Q5.6 18.3 4.5 17.9 Z M11.3 11.8 Q10.4 11.2 9.2 11.3 L8.9 17.9 Q10.4 18.3 11.5 17.9 Z" fill="#f2a0bc" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M7.4 13.4 l0.6 0.6 l0.6 -0.6 Q8.6 12.9 8 13.2 Q7.4 12.9 7.4 13.4 Z" fill="#f2a0bc"/>
+    <path d="M4.9 16.6 h1.9 M9.2 16.6 h1.9" stroke="#e07a9a" stroke-width="0.25"/>
+    <path d="M4.9 12.1 Q3.9 14.2 4.6 16.4" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.9 12.1 Q3.9 14.2 4.6 16.4" fill="none" stroke="#f2a0bc" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="4.6" cy="16.5" r="0.58" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 휴대전화로 셀카 -->
+    <path d="M11.1 12.1 Q13.4 11.8 13.4 9.4" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.1 12.1 Q13.4 11.8 13.4 9.4" fill="none" stroke="#f2a0bc" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="13.4" cy="9.2" r="0.58" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/>
+    <g stroke="#5b4636" stroke-width="0.24" stroke-linejoin="round"><rect x="12.7" y="6.6" width="1.6" height="2.7" rx="0.3" fill="#f6b6cc"/><rect x="12.9" y="6.9" width="1.2" height="2.0" rx="0.15" fill="#3a3a4a"/></g>
+    <circle cx="13.5" cy="7.2" r="0.12" fill="#7ad0f0"/>
+    <g transform="translate(0 0.35)">
+    <circle cx="8" cy="6.0" r="4.3" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 옆가르마로 넘긴 앞머리 -->
+    <path d="M3.8 6.8 C3.4 2.8 5.4 1.3 8 1.3 C10.6 1.3 12.6 2.8 12.2 6.8 Q11.8 4.2 10.2 3.6 Q7 3.4 5.0 5.2 Q4.2 5.8 3.8 6.8 Z" fill="#f2d27a" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M5.6 2.6 Q7.6 1.8 9.8 2.4" stroke="#fff6d0" stroke-width="0.42" fill="none" stroke-linecap="round"/>
+    <path d="M5.3 5.7 Q6.1 5.3 6.9 5.6 M9.1 5.6 Q9.9 5.3 10.7 5.7" stroke="#b88a3a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <g class="bl"><ellipse cx="6.2" cy="7.0" rx="0.5" ry="0.72" fill="#3a2a20"/><ellipse cx="9.8" cy="7.0" rx="0.5" ry="0.72" fill="#3a2a20"/><circle cx="6.37" cy="6.76" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.76" r="0.19" fill="#fff"/></g>
+    <path d="M5.5 6.4 l-0.42 -0.3 M5.8 6.25 l-0.3 -0.35 M10.5 6.4 l0.42 -0.3 M10.2 6.25 l0.3 -0.35" stroke="#3a2a20" stroke-width="0.2" stroke-linecap="round"/>
+    <g fill="#f4a08a" opacity="0.6"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <!-- 셀카용 오리 입 대신 활짝 웃음 -->
+    <path d="M6.9 8.6 Q8 9.7 9.1 8.6 Z" fill="#e0707a" stroke="#a84a50" stroke-width="0.24" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

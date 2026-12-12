@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}</style>
+  <!-- 스타플릿 아카데미 생도(남): 회색·빨강 생도복과 높은 깃, 삐죽한 금발과 주근깨, 옆구리에 교재 패드 -->
+  <ellipse cx="8.0" cy="23.4" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.7 17.6 L5.6000000000000005 21 L7.7 21 L7.8 17.6 Z" fill="#383844"/>
+    <path d="M10.3 17.6 L10.4 21 L8.3 21 L8.2 17.6 Z" fill="#383844"/>
+    <path d="M5.5 20.5 L5.45 22.4 Q4.45 22.5 4.45 23.05 Q4.5 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.5 Z" fill="#1f1f24"/>
+    <path d="M10.5 20.5 L10.55 22.4 Q11.55 22.5 11.55 23.05 Q11.5 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.5 Z" fill="#1f1f24"/>
+  </g>
+  <path d="M5.6 21.3 Q5.5 21.9 5.6 22.3 M10.4 21.3 Q10.5 21.9 10.4 22.3" stroke="#fff" stroke-width="0.3" opacity="0.3" fill="none" stroke-linecap="round"/>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 아카데미 생도복: 회색 몸판, 붉은 어깨, 높은 깃 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round">
+      <path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.5 17.9 Q8 18.6 4.5 17.9 Z" fill="#9aa1ab"/>
+      <path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.35 13.5 Q8 14.2 4.65 13.5 Z" fill="#c8403c"/>
+    </g>
+    <path d="M6.4 11.2 L6.6 12.0 Q8 12.5 9.4 12.0 L9.6 11.2" fill="#c8403c" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <g stroke="#5b4636" stroke-width="0.18"><ellipse cx="9.95" cy="12.95" rx="0.5" ry="0.3" fill="#e8c55a"/></g>
+    <!-- 교재 패드를 옆구리에 끼었다 -->
+    <path d="M4.9 12.1 Q3.6 14.2 4.5 16.0" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.9 12.1 Q3.6 14.2 4.5 16.0" fill="none" stroke="#9aa1ab" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#5b4636" stroke-width="0.25"><rect x="2.6" y="14.2" width="1.6" height="2.4" rx="0.25" fill="#2b2b33"/><rect x="2.85" y="14.45" width="1.1" height="1.6" rx="0.1" fill="#7fd6f0" stroke="none"/></g>
+    <circle cx="4.5" cy="16.1" r="0.62" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M11.1 12.1 Q12.4 14.4 11.7 16.4" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.1 12.1 Q12.4 14.4 11.7 16.4" fill="none" stroke="#9aa1ab" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="11.7" cy="16.5" r="0.62" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/>
+    <g transform="translate(0 0.35)"><circle cx="8" cy="6.0" r="4.3" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.42"/>
+    <path d="M3.8 6.2 C3.4 2.6 5.4 1.2 8 1.2 C10.8 1.2 12.6 2.6 12.2 6.2 Q11.9 6.5 11.7 5.9 Q11.4 3.8 9.4 3.4 L8.6 4.2 L8 3.4 L7.2 4.1 L6.4 3.4 Q4.6 3.8 4.4 6.0 Q4.1 6.5 3.8 6.2 Z" fill="#c9a04a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M5.3 5.5 Q6.1 5.1 6.9 5.4 M9.1 5.4 Q9.9 5.1 10.7 5.5" stroke="#9a7a3a" stroke-width="0.34" fill="none" stroke-linecap="round"/>
+    <ellipse cx="6.2" cy="6.95" rx="0.5" ry="0.7" fill="#3a5a7a"/><ellipse cx="9.8" cy="6.95" rx="0.5" ry="0.7" fill="#3a5a7a"/><circle cx="6.37" cy="6.71" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.71" r="0.19" fill="#fff"/>
+    <g fill="#c9884a" opacity="0.6"><circle cx="5.2" cy="8.2" r="0.15"/><circle cx="5.7" cy="8.5" r="0.15"/><circle cx="10.8" cy="8.2" r="0.15"/><circle cx="10.3" cy="8.5" r="0.15"/></g>
+    <path d="M6.8 8.7 Q8 9.9 9.2 8.7 Z" fill="#c9605a" stroke="#8a4f3f" stroke-width="0.25" stroke-linejoin="round"/>
+  </g>
+  </g>
+</svg>

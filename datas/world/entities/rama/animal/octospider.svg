@@ -1,4 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 18"><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 18"><style>/* 걸음: 움직일 때만 (--walk) 다리가 엉덩이·어깨 관절을 축으로 흔들린다 */
+  .lgw1,.lgw2,.lgw3,.lgw4,.lgw5,.lgw6,.lgw7,.lgw8{transform-box:view-box;animation:lgw 0.6s linear infinite;animation-play-state:var(--walk,paused)}
+  .lgw1{transform-origin:8.2px 10.6px}
+  .lgw2{transform-origin:13.8px 10.6px;animation-delay:-0.3s}
+  .lgw3{transform-origin:9.2px 11.2px;animation-delay:-0.3s}
+  .lgw4{transform-origin:12.8px 11.2px}
+  .lgw5{transform-origin:9.8px 11.6px}
+  .lgw6{transform-origin:12.2px 11.6px;animation-delay:-0.3s}
+  .lgw7{transform-origin:10.6px 11.8px;animation-delay:-0.3s}
+  .lgw8{transform-origin:11.4px 11.8px}
+  @keyframes lgw{0%,50%,100%{transform:rotate(0)}25%{transform:rotate(6deg)}75%{transform:rotate(-6deg)}}
+</style><style>
     @keyframes s16tnvcl_0{0%{transform:translate(0px, 0px)}50%{transform:translate(0px, -0.35px)}100%{transform:translate(0px, 0px)}}
     @keyframes s16tnvcl_1{0%{transform:skewX(0deg)}25%{transform:skewX(3deg)}50%{transform:skewX(0deg)}75%{transform:skewX(-3deg)}100%{transform:skewX(0deg)}}
     @keyframes s16tnvcl_2{0%{fill:#e05a4a}16.667%{fill:#f2a03a}33.333%{fill:#f2d84a}50%{fill:#5fd08a}66.667%{fill:#4aa8f0}83.333%{fill:#a070e0}100%{fill:#e05a4a}}
@@ -12,26 +23,26 @@
     
     <g stroke="#2a2a3a" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round" fill="none">
       <!-- 뒤쪽 촉수 넷 -->
-      <path d="M8.2 10.6 C6 11.6 3.6 12.4 2.2 14.8 Q1.8 16 2.8 15.8" stroke-width="1.6"/>
-      <path d="M8.2 10.6 C6 11.6 3.6 12.4 2.2 14.8 Q1.8 16 2.8 15.8" stroke="#3a4a6a" stroke-width="0.85"/>
-      <path d="M13.8 10.6 C16 11.6 18.4 12.4 19.8 14.8 Q20.2 16 19.2 15.8" stroke-width="1.6"/>
-      <path d="M13.8 10.6 C16 11.6 18.4 12.4 19.8 14.8 Q20.2 16 19.2 15.8" stroke="#3a4a6a" stroke-width="0.85"/>
-      <path d="M9.2 11.2 C7.8 12.6 5.8 13.6 5.2 16 Q5.2 17 6.1 16.6" stroke-width="1.6"/>
-      <path d="M9.2 11.2 C7.8 12.6 5.8 13.6 5.2 16 Q5.2 17 6.1 16.6" stroke="#3a4a6a" stroke-width="0.85"/>
-      <path d="M12.8 11.2 C14.2 12.6 16.2 13.6 16.8 16 Q16.8 17 15.9 16.6" stroke-width="1.6"/>
-      <path d="M12.8 11.2 C14.2 12.6 16.2 13.6 16.8 16 Q16.8 17 15.9 16.6" stroke="#3a4a6a" stroke-width="0.85"/>
+      <path class="lgw1" d="M8.2 10.6 C6 11.6 3.6 12.4 2.2 14.8 Q1.8 16 2.8 15.8" stroke-width="1.6"/>
+      <path class="lgw1" d="M8.2 10.6 C6 11.6 3.6 12.4 2.2 14.8 Q1.8 16 2.8 15.8" stroke="#3a4a6a" stroke-width="0.85"/>
+      <path class="lgw2" d="M13.8 10.6 C16 11.6 18.4 12.4 19.8 14.8 Q20.2 16 19.2 15.8" stroke-width="1.6"/>
+      <path class="lgw2" d="M13.8 10.6 C16 11.6 18.4 12.4 19.8 14.8 Q20.2 16 19.2 15.8" stroke="#3a4a6a" stroke-width="0.85"/>
+      <path class="lgw3" d="M9.2 11.2 C7.8 12.6 5.8 13.6 5.2 16 Q5.2 17 6.1 16.6" stroke-width="1.6"/>
+      <path class="lgw3" d="M9.2 11.2 C7.8 12.6 5.8 13.6 5.2 16 Q5.2 17 6.1 16.6" stroke="#3a4a6a" stroke-width="0.85"/>
+      <path class="lgw4" d="M12.8 11.2 C14.2 12.6 16.2 13.6 16.8 16 Q16.8 17 15.9 16.6" stroke-width="1.6"/>
+      <path class="lgw4" d="M12.8 11.2 C14.2 12.6 16.2 13.6 16.8 16 Q16.8 17 15.9 16.6" stroke="#3a4a6a" stroke-width="0.85"/>
     </g>
     <!-- 앞쪽 촉수 넷: 물결 -->
     <g stroke="#2a2a3a" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round" fill="none" class="s16tnvcle4">
       
-      <path d="M9.8 11.6 C9 13.4 7.6 14.6 7.9 16.6 Q8.4 17.4 9 16.6" stroke-width="1.7"/>
-      <path d="M9.8 11.6 C9 13.4 7.6 14.6 7.9 16.6 Q8.4 17.4 9 16.6" stroke="#4a5c82" stroke-width="0.95"/>
-      <path d="M12.2 11.6 C13 13.4 14.4 14.6 14.1 16.6 Q13.6 17.4 13 16.6" stroke-width="1.7"/>
-      <path d="M12.2 11.6 C13 13.4 14.4 14.6 14.1 16.6 Q13.6 17.4 13 16.6" stroke="#4a5c82" stroke-width="0.95"/>
-      <path d="M10.6 11.8 C10.4 13.6 10 15.4 10.6 17 Q11 17.4 11.2 16.9" stroke-width="1.6"/>
-      <path d="M10.6 11.8 C10.4 13.6 10 15.4 10.6 17 Q11 17.4 11.2 16.9" stroke="#55689a" stroke-width="0.85"/>
-      <path d="M11.4 11.8 C11.8 13.4 12.6 15 12 16.8" stroke-width="1.5"/>
-      <path d="M11.4 11.8 C11.8 13.4 12.6 15 12 16.8" stroke="#55689a" stroke-width="0.75"/>
+      <path class="lgw5" d="M9.8 11.6 C9 13.4 7.6 14.6 7.9 16.6 Q8.4 17.4 9 16.6" stroke-width="1.7"/>
+      <path class="lgw5" d="M9.8 11.6 C9 13.4 7.6 14.6 7.9 16.6 Q8.4 17.4 9 16.6" stroke="#4a5c82" stroke-width="0.95"/>
+      <path class="lgw6" d="M12.2 11.6 C13 13.4 14.4 14.6 14.1 16.6 Q13.6 17.4 13 16.6" stroke-width="1.7"/>
+      <path class="lgw6" d="M12.2 11.6 C13 13.4 14.4 14.6 14.1 16.6 Q13.6 17.4 13 16.6" stroke="#4a5c82" stroke-width="0.95"/>
+      <path class="lgw7" d="M10.6 11.8 C10.4 13.6 10 15.4 10.6 17 Q11 17.4 11.2 16.9" stroke-width="1.6"/>
+      <path class="lgw7" d="M10.6 11.8 C10.4 13.6 10 15.4 10.6 17 Q11 17.4 11.2 16.9" stroke="#55689a" stroke-width="0.85"/>
+      <path class="lgw8" d="M11.4 11.8 C11.8 13.4 12.6 15 12 16.8" stroke-width="1.5"/>
+      <path class="lgw8" d="M11.4 11.8 C11.8 13.4 12.6 15 12 16.8" stroke="#55689a" stroke-width="0.75"/>
     </g>
     <g fill="#8aa0c8" opacity="0.7"><circle cx="8.2" cy="14.6" r="0.18"/><circle cx="8" cy="15.4" r="0.16"/><circle cx="13.8" cy="14.6" r="0.18"/><circle cx="14" cy="15.4" r="0.16"/><circle cx="10.3" cy="15" r="0.16"/></g>
     <!-- 머리 몸통 -->

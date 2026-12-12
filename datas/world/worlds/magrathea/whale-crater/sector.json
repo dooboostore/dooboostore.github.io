@@ -1,0 +1,216 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "hitchhiker/animal/sperm-whale.svg",
+      "at": [
+        490,
+        566
+      ],
+      "scale": 4.4
+    },
+    {
+      "use": "hitchhiker/animal/sperm-whale.svg",
+      "count": 1,
+      "scale": 3.4,
+      "z": 120,
+      "behavior": {
+        "type": "route",
+        "path": "M180 120 C260 220 360 320 480 420",
+        "dur": 14
+      }
+    },
+    {
+      "use": "hitchhiker/structure/petunias.svg",
+      "at": [
+        254,
+        696
+      ],
+      "scale": 1.2
+    },
+    {
+      "use": "hitchhiker/structure/petunias.svg",
+      "count": 1,
+      "scale": 1.4,
+      "z": 120,
+      "behavior": {
+        "type": "route",
+        "path": "M120 200 C160 380 210 520 250 680",
+        "dur": 12
+      }
+    },
+    {
+      "use": "hitchhiker/vehicle/heart-of-gold.svg",
+      "at": [
+        700,
+        730
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "hitchhiker/people/marvin.svg",
+      "at": [
+        590,
+        740
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/zaphod.svg",
+      "at": [
+        800,
+        730
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/trillian.svg",
+      "count": 1,
+      "area": [
+        600,
+        760,
+        220,
+        60
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/arthur.svg",
+      "count": 1,
+      "area": [
+        300,
+        640,
+        300,
+        80
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/ford.svg",
+      "count": 1,
+      "area": [
+        300,
+        640,
+        300,
+        80
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/magrathean.svg",
+      "count": 6,
+      "area": [
+        260,
+        360,
+        480,
+        300
+      ],
+      "scale": 0.75,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/structure/dont-panic.svg",
+      "at": [
+        480,
+        860
+      ],
+      "scale": 1.1
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "고래가 떨어진 곳",
+        "en": "Where the whale landed",
+        "zh": "鲸落之处"
+      },
+      "at": [
+        490,
+        470
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🐋",
+        "kind": "지명",
+        "title": {
+          "ko": "고래가 떨어진 곳",
+          "en": "Where the whale landed",
+          "zh": "鲸落之处"
+        },
+        "desc": {
+          "ko": "마그라테아가 쏜 미사일 두 발이 불가능 추진기 때문에 향유고래 한 마리와 피튜니아 화분이 되어 떨어진 자리예요. 고래는 떨어지는 동안 세상의 모든 걸 처음 보며 즐거워했대요.",
+          "en": "Where two missiles fired by Magrathea, transformed by the Improbability Drive, fell as a sperm whale and a bowl of petunias. The whale enjoyed seeing everything for the very first time all the way down.",
+          "zh": "马格拉西亚射来的两枚导弹，因非概率驱动变成一头抹香鲸和一盆矮牵牛掉下来的地方。鲸一路往下掉，第一次看到世上一切，开心极了。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "황금의 심장호 착륙지",
+        "en": "Heart of Gold landing site",
+        "zh": "黄金之心号着陆点"
+      },
+      "at": [
+        700,
+        790
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👟",
+        "kind": "지명",
+        "title": {
+          "ko": "황금의 심장호 착륙지",
+          "en": "Heart of Gold landing site",
+          "zh": "黄金之心号着陆点"
+        },
+        "desc": {
+          "ko": "자포드 일행이 전설의 행성 마그라테아에 내려앉은 곳이에요. 마빈은 \"기다리라고요? 좋아요, 늘 그렇죠\" 하며 배 옆을 지켜요.",
+          "en": "Where Zaphod and friends landed on the legendary planet Magrathea. Marvin guards the ship: \"Wait here? Fine. I always do.\"",
+          "zh": "赞福德一行人降落在传说中的行星马格拉西亚的地方。马文守在船边：“在这儿等？好吧，我一直都这样。”"
+        }
+      }
+    }
+  ]
+}

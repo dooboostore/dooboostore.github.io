@@ -1,0 +1,740 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "hitchhiker/structure/universe-end.svg",
+      "at": [
+        480,
+        296
+      ],
+      "scale": 6.6
+    },
+    {
+      "use": "hitchhiker/structure/show-stage.svg",
+      "at": [
+        480,
+        410
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "hitchhiker/people/max-quordlepleen.svg",
+      "at": [
+        470,
+        414
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/structure/booth.svg",
+      "at": [
+        [
+          132,
+          352
+        ],
+        [
+          188,
+          343
+        ],
+        [
+          244,
+          336
+        ],
+        [
+          300,
+          330
+        ],
+        [
+          356,
+          326
+        ],
+        [
+          604,
+          326
+        ],
+        [
+          660,
+          330
+        ],
+        [
+          716,
+          336
+        ],
+        [
+          772,
+          343
+        ],
+        [
+          828,
+          352
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "hitchhiker/structure/dining-table.svg",
+      "at": [
+        [
+          311,
+          453
+        ],
+        [
+          393,
+          439
+        ],
+        [
+          569,
+          441
+        ],
+        [
+          639,
+          452
+        ],
+        [
+          277,
+          504
+        ],
+        [
+          371,
+          501
+        ],
+        [
+          584,
+          497
+        ],
+        [
+          676,
+          505
+        ],
+        [
+          422,
+          523
+        ],
+        [
+          543,
+          523
+        ],
+        [
+          239,
+          469
+        ],
+        [
+          726,
+          467
+        ]
+      ],
+      "scale": 1.2
+    },
+    {
+      "use": "hitchhiker/structure/gargle-bar.svg",
+      "at": [
+        216,
+        600
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "hitchhiker/structure/dining-table.svg",
+      "at": [
+        [
+          152,
+          644
+        ],
+        [
+          278,
+          646
+        ],
+        [
+          216,
+          652
+        ]
+      ],
+      "scale": 0.95
+    },
+    {
+      "use": "hitchhiker/structure/long-table.svg",
+      "at": [
+        [
+          744,
+          600
+        ],
+        [
+          744,
+          642
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "hitchhiker/structure/host-stand.svg",
+      "at": [
+        446,
+        700
+      ],
+      "scale": 1.3
+    },
+    {
+      "use": "hitchhiker/structure/velvet-rope.svg",
+      "at": [
+        526,
+        724
+      ],
+      "scale": 1.2
+    },
+    {
+      "use": "hitchhiker/people/robot-waiter.svg",
+      "at": [
+        432,
+        704
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/vehicle/heart-of-gold.svg",
+      "at": [
+        320,
+        840
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "hitchhiker/vehicle/hotblack-ship.svg",
+      "at": [
+        640,
+        840
+      ],
+      "scale": 3.8
+    },
+    {
+      "use": "hitchhiker/people/marvin.svg",
+      "at": [
+        480,
+        830
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/zaphod.svg",
+      "at": [
+        378,
+        445
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/ford.svg",
+      "at": [
+        408,
+        445
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/arthur.svg",
+      "at": [
+        569,
+        503
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/trillian.svg",
+      "at": [
+        599,
+        503
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/animal/dish-of-the-day.svg",
+      "count": 1,
+      "area": [
+        300,
+        520,
+        160,
+        30
+      ],
+      "scale": 1.1,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.2,
+        "pause": [
+          3,
+          10
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/robot-waiter.svg",
+      "count": 2,
+      "area": [
+        452,
+        430,
+        56,
+        260
+      ],
+      "scale": 0.75,
+      "spacing": 40,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.8,
+        "pause": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/robot-waiter.svg",
+      "count": 2,
+      "area": [
+        260,
+        420,
+        440,
+        110
+      ],
+      "scale": 0.75,
+      "spacing": 40,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/robot-waiter.svg",
+      "count": 1,
+      "area": [
+        120,
+        384,
+        260,
+        36
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/robot-waiter.svg",
+      "count": 1,
+      "area": [
+        580,
+        384,
+        260,
+        36
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/structure/dont-panic.svg",
+      "at": [
+        580,
+        700
+      ],
+      "scale": 1.1
+    },
+    {
+      "use": "hitchhiker/people/diner-blue.svg",
+      "at": [
+        [
+          237,
+          339
+        ],
+        [
+          252,
+          341
+        ],
+        [
+          345,
+          329
+        ],
+        [
+          819,
+          354
+        ],
+        [
+          291,
+          511
+        ],
+        [
+          408,
+          530
+        ],
+        [
+          728,
+          475
+        ],
+        [
+          773,
+          646
+        ]
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/diner-green.svg",
+      "at": [
+        [
+          311,
+          335
+        ],
+        [
+          364,
+          329
+        ],
+        [
+          597,
+          329
+        ],
+        [
+          612,
+          331
+        ],
+        [
+          669,
+          332
+        ],
+        [
+          782,
+          348
+        ],
+        [
+          554,
+          448
+        ],
+        [
+          622,
+          458
+        ],
+        [
+          662,
+          510
+        ],
+        [
+          438,
+          529
+        ],
+        [
+          222,
+          477
+        ],
+        [
+          228,
+          657
+        ],
+        [
+          776,
+          607
+        ],
+        [
+          716,
+          649
+        ],
+        [
+          790,
+          640
+        ]
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/diner-purple.svg",
+      "at": [
+        [
+          181,
+          346
+        ],
+        [
+          652,
+          333
+        ],
+        [
+          764,
+          347
+        ],
+        [
+          296,
+          458
+        ],
+        [
+          280,
+          515
+        ],
+        [
+          385,
+          507
+        ],
+        [
+          194,
+          604
+        ],
+        [
+          237,
+          602
+        ],
+        [
+          163,
+          650
+        ],
+        [
+          269,
+          651
+        ],
+        [
+          289,
+          651
+        ],
+        [
+          716,
+          605
+        ],
+        [
+          745,
+          606
+        ],
+        [
+          702,
+          600
+        ],
+        [
+          699,
+          643
+        ]
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/diner-furry.svg",
+      "at": [
+        [
+          140,
+          354
+        ],
+        [
+          290,
+          332
+        ],
+        [
+          324,
+          459
+        ],
+        [
+          528,
+          531
+        ],
+        [
+          711,
+          474
+        ],
+        [
+          223,
+          604
+        ],
+        [
+          143,
+          649
+        ],
+        [
+          758,
+          647
+        ],
+        [
+          469,
+          709
+        ],
+        [
+          492,
+          719
+        ]
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/diner-fish.svg",
+      "at": [
+        [
+          709,
+          338
+        ],
+        [
+          725,
+          338
+        ],
+        [
+          264,
+          512
+        ],
+        [
+          253,
+          477
+        ],
+        [
+          728,
+          605
+        ],
+        [
+          728,
+          647
+        ],
+        [
+          469,
+          733
+        ]
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/diner-starlet.svg",
+      "at": [
+        [
+          123,
+          354
+        ],
+        [
+          837,
+          357
+        ],
+        [
+          586,
+          446
+        ],
+        [
+          654,
+          460
+        ],
+        [
+          354,
+          509
+        ],
+        [
+          206,
+          657
+        ],
+        [
+          757,
+          607
+        ],
+        [
+          786,
+          599
+        ],
+        [
+          743,
+          646
+        ],
+        [
+          492,
+          743
+        ]
+      ],
+      "scale": 0.75
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "밀리웨이즈",
+        "en": "Milliways",
+        "zh": "宇宙尽头餐馆"
+      },
+      "at": [
+        480,
+        620
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🍽️",
+        "kind": "지명",
+        "title": {
+          "ko": "밀리웨이즈",
+          "en": "Milliways",
+          "zh": "宇宙尽头餐馆"
+        },
+        "desc": {
+          "ko": "우주가 끝나는 순간을 보며 저녁을 먹는 레스토랑이에요. 시간 거품 속에 있어서, 매일 밤 똑같은 마지막 순간이 되풀이돼요. 같은 사람이 원하는 만큼 몇 번이고 올 수 있지만, 자기 자신과 마주치지 않게 조심해야 해요.",
+          "en": "The restaurant where you dine while watching the universe end. Sealed in a time bubble, the same final moment repeats every night. You can come as often as you like — just try not to bump into yourself.",
+          "zh": "边吃晚饭边看宇宙终结的餐馆。它被封在时间泡里，同样的最后时刻每晚重演。想来多少次都行，只是小心别撞见你自己。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "우주의 끝",
+        "en": "The End of the Universe",
+        "zh": "宇宙的尽头"
+      },
+      "at": [
+        480,
+        70
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🎆",
+        "kind": "지명",
+        "title": {
+          "ko": "우주의 끝",
+          "en": "The End of the Universe",
+          "zh": "宇宙的尽头"
+        },
+        "desc": {
+          "ko": "창 너머로 별과 은하가 마지막 빛을 뿜으며 사라져요. 손님들은 박수를 치고 디저트를 들어요.",
+          "en": "Beyond the window, stars and galaxies blaze out their last light and vanish. The diners applaud and pick up their dessert spoons.",
+          "zh": "窗外，恒星和星系迸发最后的光芒后消失。客人们鼓掌，拿起甜点勺。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "주차장",
+        "en": "Car park",
+        "zh": "停车场"
+      },
+      "at": [
+        480,
+        890
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🅿️",
+        "kind": "지명",
+        "title": {
+          "ko": "주차장",
+          "en": "Car park",
+          "zh": "停车场"
+        },
+        "desc": {
+          "ko": "손님들이 타고 온 우주선이 서 있는 곳이에요. 마빈은 여기서 아주아주 오래 기다렸어요.",
+          "en": "Where the diners' ships are parked — and where Marvin waited a very, very long time.",
+          "zh": "客人们的飞船停放的地方，马文在这里等了非常非常久。"
+        }
+      }
+    }
+  ]
+}

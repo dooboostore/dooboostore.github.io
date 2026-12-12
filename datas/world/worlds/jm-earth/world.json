@@ -1,0 +1,54 @@
+{
+  "radiusKm": 6371,
+  "surface": [
+    "#9fdcf5",
+    "#5fb0e0"
+  ],
+  "glow": "#9fd3ff",
+  "countries": "../earth/countries.json",
+  "land": [
+    "#d6e6a6",
+    "#cfe09c",
+    "#e2e8ae",
+    "#e8d8a0",
+    "#d0e2a2"
+  ],
+  "border": "#a8b676",
+  "spin": 2.5,
+  "radio": false,
+  "atmosphere": true,
+  "traffic": [
+    {
+      "use": "jumanji/animal/pelican.svg",
+      "kind": "air",
+      "z": 3,
+      "upright": true,
+      "size": 18,
+      "name": {
+        "ko": "쥬만지를 문 펠리컨",
+        "en": "Pelican with Jumanji",
+        "zh": "叼着游戏的鹈鹕"
+      },
+      "dur": 60,
+      "pingpong": true,
+      "path": [
+        [
+          -72.6,
+          43.05
+        ],
+        [
+          -72.45,
+          43.0
+        ],
+        [
+          -72.3,
+          42.94
+        ],
+        [
+          -72.1,
+          42.9
+        ]
+      ]
+    }
+  ]
+}

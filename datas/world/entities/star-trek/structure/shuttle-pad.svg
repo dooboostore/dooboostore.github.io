@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 16"><style>@keyframes lp{0%,100%{opacity:1}50%{opacity:0.2}}.l0{animation:lp 1.5s infinite}.l1{animation:lp 1.5s 0.5s infinite}.l2{animation:lp 1.5s 1s infinite}</style>
+  <!-- 셔틀 착륙장: 비스듬히 본 둥근 착륙판, 가장자리 유도등(돌아가며 깜빡임), 가운데 델타 표시 -->
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.45">
+    <ellipse cx="20" cy="9.6" rx="18" ry="5.4" fill="#c9ced6"/>
+    <ellipse cx="20" cy="9.0" rx="17" ry="5.0" fill="#dfe3e8"/>
+    <ellipse cx="20" cy="9.0" rx="11" ry="3.2" fill="none" stroke="#f2cf6a" stroke-width="0.6" stroke-dasharray="1.2 0.8"/>
+  </g>
+  <path d="M20 7.2 L22.2 10.6 Q20 9.8 17.8 10.6 Z" fill="#f2cf6a" stroke="#5b4636" stroke-width="0.3"/>
+  <g><circle class="l0" cx="36.4" cy="9.0" r="0.6" fill="#7fe0ff"/><circle class="l1" cx="31.601167614342074" cy="12.32207835119522" r="0.6" fill="#7fe0ff"/><circle class="l2" cx="20.013059758056027" cy="13.699998509779622" r="0.6" fill="#7fe0ff"/><circle class="l0" cx="8.417309024951914" cy="12.327369270647631" r="0.6" fill="#7fe0ff"/><circle class="l1" cx="3.6000207996683535" cy="9.007485468707488" r="0.6" fill="#7fe0ff"/><circle class="l2" cx="8.380385173246728" cy="5.683220994858159" r="0.6" fill="#7fe0ff"/><circle class="l0" cx="19.960820758958583" cy="4.300013411977726" r="0.6" fill="#7fe0ff"/><circle class="l1" cx="31.564184955738135" cy="5.667348249921581" r="0.6" fill="#7fe0ff"/></g>
+</svg>

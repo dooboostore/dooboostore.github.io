@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.4 0 12.4 7"><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.4 0 12.4 7"><style>/* 걸음: 움직일 때만 (--walk) 다리가 엉덩이·어깨 관절을 축으로 흔들린다 */
+  .lgw1,.lgw2{transform-box:view-box;animation:lgw 0.3s linear infinite;animation-play-state:var(--walk,paused)}
+  .lgw1{transform-origin:4.2px 5.9px}
+  .lgw2{transform-origin:7px 5.9px;animation-delay:-0.15s}
+  @keyframes lgw{0%,50%,100%{transform:rotate(0)}25%{transform:rotate(30deg)}75%{transform:rotate(-30deg)}}
+</style><style>
     @keyframes sit1rue_0{0%{transform:translate(8.6px, 5px) rotate(-10deg) translate(-8.6px, -5px)}50%{transform:translate(8.6px, 5px) rotate(10deg) translate(-8.6px, -5px)}100%{transform:translate(8.6px, 5px) rotate(-10deg) translate(-8.6px, -5px)}}
     @keyframes sit1rue_1{0%{transform:translate(3px, 4.6px) rotate(0deg) translate(-3px, -4.6px)}25%{transform:translate(3px, 4.6px) rotate(-4deg) translate(-3px, -4.6px)}50%{transform:translate(3px, 4.6px) rotate(0deg) translate(-3px, -4.6px)}75%{transform:translate(3px, 4.6px) rotate(3deg) translate(-3px, -4.6px)}100%{transform:translate(3px, 4.6px) rotate(0deg) translate(-3px, -4.6px)}}
     .sit1ruee2{transform-box:view-box;transform-origin:0 0;animation:sit1rue_0 1.6s linear 0s infinite}
@@ -20,5 +25,5 @@
     <circle cx="1.95" cy="4.22" r="0.07" fill="#fff"/>
     <path d="M0.8 4.6 L-0.2 4.2 M0.8 4.9 L-0.2 5.1" stroke="#3a3436" stroke-width="0.08"/>
   </g>
-  <path d="M4.2 6.2 L4.2 6.5 M7 6.2 L7 6.5" stroke="#e8a8a8" stroke-width="0.3" stroke-linecap="round"/>
+  <path class="lgw1" d="M4.2 6.2 L4.2 6.5" stroke="#e8a8a8" stroke-width="0.3" stroke-linecap="round"/><path class="lgw2" d="M7 6.2 L7 6.5" stroke="#e8a8a8" stroke-width="0.3" stroke-linecap="round"/>
 </svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 14"><style>@keyframes bl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(0.1)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 5s infinite}@keyframes tl{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-14deg)}}.tl{transform-box:view-box;transform-origin:5px 12.4px;animation:tl 1.6s ease-in-out 0s infinite}@keyframes hd{0%,100%{transform:rotate(0deg)}50%{transform:rotate(8deg)}}.hd{transform-box:view-box;transform-origin:7.3px 6.6px;animation:hd 2.2s ease-in-out 0s infinite}@keyframes hp{0%,100%{transform:translateY(0px)}50%{transform:translateY(-1.6px)}}.hp{animation:hp 0.36s ease-out infinite;animation-play-state:var(--walk,paused)}</style>
+  <!-- 원숭이: 쥬만지에서 튀어나온 장난꾸러기 원숭이. 크림색 얼굴과 배, 둥근 귀, 길게 말린 꼬리. 쪼그려 앉아 두 손으로 바나나를 쥐고 고개를 갸웃한다 -->
+  <ellipse cx="6.0" cy="13.4" rx="4.3" ry="0.6" fill="#3b5a2e" opacity="0.18"/>
+  <g class="hp"><!-- 걸을 때는 깡충깡충 (엔진이 걸음 변수를 켠다) -->
+  <!-- 길고 곱슬한 꼬리 -->
+  <g class="tl"><path d="M5.0 12.4 Q1.0 12.6 1.0 9.0 Q1.0 6.4 2.8 6.6 Q3.8 7.0 3.2 8.0" fill="none" stroke="#5b4636" stroke-width="1.0" stroke-linecap="round"/>
+  <path d="M5.0 12.4 Q1.0 12.6 1.0 9.0 Q1.0 6.4 2.8 6.6 Q3.8 7.0 3.2 8.0" fill="none" stroke="#8a5a34" stroke-width="0.5" stroke-linecap="round"/></g>
+  <g class="br">
+    <!-- 쪼그려 앉은 몸 -->
+    <path d="M4.6 9.0 C4.2 7.0 5.6 6.0 7.2 6.0 C8.8 6.0 10.0 7.2 9.8 9.2 L10.2 12.4 Q7.4 13.4 4.2 12.4 Z" fill="#8a5a34" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.4"/>
+    <path d="M5.8 8.6 Q7.2 8.0 8.6 8.6 L8.8 11.8 Q7.2 12.4 5.6 11.8 Z" fill="#e8c49a"/>
+    <!-- 접은 다리와 발 -->
+    <path d="M4.4 10.6 Q3.4 12.6 4.8 13.2 L6.6 13.2 Q6.8 12.4 6.0 12.2 Q5.6 11.2 5.8 10.4 Z" fill="#7a4a2a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.34"/>
+    <path d="M10.0 10.6 Q11.0 12.6 9.6 13.2 L7.8 13.2 Q7.6 12.4 8.4 12.2 Q8.8 11.2 8.6 10.4 Z" fill="#7a4a2a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.34"/>
+    <!-- 두 손으로 바나나 -->
+    <path d="M5.2 8.0 Q4.4 9.6 6.2 10.2" fill="none" stroke="#5b4636" stroke-width="0.95" stroke-linecap="round"/><path d="M5.2 8.0 Q4.4 9.6 6.2 10.2" fill="none" stroke="#8a5a34" stroke-width="0.45" stroke-linecap="round"/>
+    <path d="M9.4 8.0 Q10.2 9.6 8.4 10.2" fill="none" stroke="#5b4636" stroke-width="0.95" stroke-linecap="round"/><path d="M9.4 8.0 Q10.2 9.6 8.4 10.2" fill="none" stroke="#8a5a34" stroke-width="0.45" stroke-linecap="round"/>
+    <path d="M6.0 10.6 Q7.4 11.4 9.4 9.2 Q9.6 9.0 9.8 9.2 Q8.6 11.8 6.2 11.2 Z" fill="#f6d24a" stroke="#5b4636" stroke-width="0.24" stroke-linejoin="round"/>
+    <circle cx="6.3" cy="10.3" r="0.42" fill="#e8c49a" stroke="#5b4636" stroke-width="0.2"/><circle cx="8.4" cy="10.2" r="0.42" fill="#e8c49a" stroke="#5b4636" stroke-width="0.2"/>
+  </g>
+  <!-- 머리: 크림색 얼굴, 둥근 귀, 장난기 어린 눈 -->
+  <g class="hd">
+    <circle cx="4.5" cy="4.0" r="0.95" fill="#e8c49a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.3"/><circle cx="10.1" cy="4.0" r="0.95" fill="#e8c49a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.3"/>
+    <circle cx="7.3" cy="3.8" r="2.9" fill="#8a5a34" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.4"/>
+    <path d="M5.0 4.2 C5.0 2.8 6.0 2.6 7.3 3.2 C8.6 2.6 9.6 2.8 9.6 4.2 C9.6 5.8 8.6 6.4 7.3 6.4 C6.0 6.4 5.0 5.8 5.0 4.2 Z" fill="#f2d4ac"/>
+    <path d="M6.2 1.2 q0.6 -0.6 1.2 -0.2 q0.4 -0.6 1.0 -0.1" stroke="#5b4636" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <g class="bl"><ellipse cx="6.4" cy="4.0" rx="0.36" ry="0.42" fill="#2a1d16"/><circle cx="6.53" cy="3.85" r="0.15" fill="#fff"/></g><g class="bl"><ellipse cx="8.2" cy="4.0" rx="0.36" ry="0.42" fill="#2a1d16"/><circle cx="8.33" cy="3.85" r="0.15" fill="#fff"/></g>
+    <ellipse cx="7.3" cy="5.0" rx="0.35" ry="0.22" fill="#5a3a2a"/>
+    <path d="M6.6 5.6 Q7.3 6.2 8.0 5.5" stroke="#5b4636" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+  </g></g>
+</svg>

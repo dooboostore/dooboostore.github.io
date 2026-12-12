@@ -1,0 +1,502 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "jumanji/structure/market-stall.svg",
+      "at": [
+        [
+          287,
+          437
+        ],
+        [
+          362,
+          348
+        ],
+        [
+          480,
+          315
+        ],
+        [
+          598,
+          348
+        ],
+        [
+          673,
+          437
+        ],
+        [
+          673,
+          563
+        ],
+        [
+          312,
+          606
+        ]
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--awn": [
+          "#e0584a",
+          "#4a8ad6",
+          "#f2b84a",
+          "#6fbf6a",
+          "#c86ab8"
+        ]
+      }
+    },
+    {
+      "use": "jumanji/structure/market-stall.svg",
+      "at": [
+        [
+          400,
+          610
+        ],
+        [
+          570,
+          400
+        ],
+        [
+          560,
+          640
+        ]
+      ],
+      "scale": 2.3,
+      "vars": {
+        "--awn": [
+          "#e0584a",
+          "#4a8ad6",
+          "#f2b84a",
+          "#6fbf6a",
+          "#c86ab8"
+        ]
+      }
+    },
+    {
+      "use": "jumanji/building/jungle-hut.svg",
+      "at": [
+        [
+          260,
+          300
+        ],
+        [
+          720,
+          260
+        ],
+        [
+          772,
+          735
+        ],
+        [
+          250,
+          760
+        ],
+        [
+          856,
+          386
+        ],
+        [
+          640,
+          820
+        ]
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "jumanji/vehicle/jeep.svg",
+      "at": [
+        770,
+        548
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "jumanji/vehicle/motorbike.svg",
+      "count": 1,
+      "scale": 1.4,
+      "behavior": {
+        "type": "route",
+        "path": "M480 270 C700 270 730 500 730 540 C720 720 600 740 480 740 C320 740 240 660 240 500 C240 330 320 270 480 270 Z",
+        "dur": 26
+      }
+    },
+    {
+      "use": "jumanji/nature/jungle-palm.svg",
+      "at": [
+        [
+          206,
+          206
+        ],
+        [
+          330,
+          180
+        ],
+        [
+          640,
+          190
+        ],
+        [
+          759,
+          210
+        ],
+        [
+          827,
+          306
+        ],
+        [
+          190,
+          640
+        ],
+        [
+          846,
+          610
+        ],
+        [
+          346,
+          844
+        ],
+        [
+          680,
+          813
+        ],
+        [
+          761,
+          747
+        ]
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "jumanji/nature/banana-tree.svg",
+      "at": [
+        [
+          240,
+          420
+        ],
+        [
+          720,
+          360
+        ],
+        [
+          700,
+          680
+        ],
+        [
+          300,
+          620
+        ],
+        [
+          860,
+          520
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "jumanji/nature/monstera.svg",
+      "at": [
+        [
+          200,
+          520
+        ],
+        [
+          831,
+          314
+        ],
+        [
+          820,
+          640
+        ],
+        [
+          380,
+          820
+        ],
+        [
+          579,
+          855
+        ],
+        [
+          600,
+          160
+        ],
+        [
+          380,
+          160
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "jumanji/people/nigel.svg",
+      "count": 1,
+      "area": [
+        700,
+        520,
+        120,
+        70
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          4,
+          12
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/shelly.svg",
+      "count": 1,
+      "area": [
+        380,
+        420,
+        200,
+        160
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/ruby.svg",
+      "count": 1,
+      "area": [
+        380,
+        420,
+        200,
+        160
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/villager-woman.svg",
+      "count": 5,
+      "area": [
+        300,
+        320,
+        360,
+        360
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/villager-man.svg",
+      "count": 5,
+      "area": [
+        300,
+        320,
+        360,
+        360
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/animal/monkey.svg",
+      "count": 4,
+      "area": [
+        300,
+        300,
+        380,
+        400
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 4.4,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "jumanji/animal/elephant.svg",
+      "count": 1,
+      "area": [
+        600,
+        760,
+        220,
+        80
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.0,
+        "pause": [
+          6,
+          14
+        ]
+      }
+    },
+    {
+      "use": "animal/butterfly",
+      "count": 5,
+      "area": [
+        200,
+        200,
+        600,
+        600
+      ],
+      "scale": 0.6,
+      "z": 20,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          0,
+          2
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "정글 시장",
+        "en": "Jungle bazaar",
+        "zh": "丛林集市"
+      },
+      "at": [
+        480,
+        290
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🍍",
+        "kind": "지명",
+        "title": {
+          "ko": "정글 시장",
+          "en": "Jungle bazaar",
+          "zh": "丛林集市"
+        },
+        "desc": {
+          "ko": "쥬만지 정글의 마을 시장이에요. 2017년 아바타들이 수수께끼의 다음 조각을 찾아 이 골목을 누볐어요.",
+          "en": "The village market of the Jumanji jungle. In 2017 the avatars searched its lanes for the next piece of the puzzle.",
+          "zh": "丛林里的村庄集市。2017年角色们在这些小巷里寻找下一块谜题。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "돌 우물",
+        "en": "Stone well",
+        "zh": "石井"
+      },
+      "at": [
+        480,
+        556
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🪣",
+        "kind": "구조물",
+        "title": {
+          "ko": "돌 우물",
+          "en": "Stone well",
+          "zh": "石井"
+        },
+        "desc": {
+          "ko": "시장 한가운데의 우물이에요. 마을 사람들이 물을 길어 장대에 매달고 가요.",
+          "en": "The well at the heart of the market, where villagers draw water to carry off on their poles.",
+          "zh": "集市正中的水井，村民们在这里打水挑走。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "개울 다리",
+        "en": "Stream bridge",
+        "zh": "溪桥"
+      },
+      "at": [
+        118,
+        440
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌉",
+        "kind": "구조물",
+        "title": {
+          "ko": "개울 다리",
+          "en": "Stream bridge",
+          "zh": "溪桥"
+        },
+        "desc": {
+          "ko": "서쪽 개울을 건너는 나무 다리예요.",
+          "en": "A wooden bridge over the western stream.",
+          "zh": "横跨西边小溪的木桥。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "쥬만지",
+        "en": "Jumanji",
+        "zh": "勇敢者的游戏"
+      },
+      "at": [
+        480,
+        60
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🌴",
+        "kind": "지명",
+        "title": {
+          "ko": "쥬만지",
+          "en": "Jumanji",
+          "zh": "勇敢者的游戏"
+        },
+        "desc": {
+          "ko": "게임 속 정글 세계예요. 모든 길은 재규어 신전으로 이어져요.",
+          "en": "The jungle world inside the game. Every path leads to the Jaguar shrine.",
+          "zh": "游戏里的丛林世界，所有的路都通向美洲豹神殿。"
+        }
+      }
+    }
+  ]
+}

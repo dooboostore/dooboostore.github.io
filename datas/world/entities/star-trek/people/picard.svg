@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}@keyframes stm{0%{opacity:0;transform:translateY(0.4px)}40%{opacity:0.8}100%{opacity:0;transform:translateY(-0.8px)}}.stm{animation:stm 2.4s ease-out infinite}</style>
+  <!-- 피카드 선장(TNG): 빨강·검정 지휘 근무복(계급 핍 넷), 반짝이는 대머리와 옆머리, 차분한 미소. 김 오르는 얼 그레이 찻잔을 받침째 들었다 -->
+  <ellipse cx="8.0" cy="23.4" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.7 17.6 L5.6000000000000005 21 L7.7 21 L7.8 17.6 Z" fill="#383844"/>
+    <path d="M10.3 17.6 L10.4 21 L8.3 21 L8.2 17.6 Z" fill="#383844"/>
+    <path d="M5.5 20.5 L5.45 22.4 Q4.45 22.5 4.45 23.05 Q4.5 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.5 Z" fill="#1f1f24"/>
+    <path d="M10.5 20.5 L10.55 22.4 Q11.55 22.5 11.55 23.05 Q11.5 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.5 Z" fill="#1f1f24"/>
+  </g>
+  <path d="M5.6 21.3 Q5.5 21.9 5.6 22.3 M10.4 21.3 Q10.5 21.9 10.4 22.3" stroke="#fff" stroke-width="0.3" opacity="0.3" fill="none" stroke-linecap="round"/>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.32"/>
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.5 17.9 Q8 18.6 4.5 17.9 Z" fill="#c8403c"/>
+      <path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.35 13.9 Q8 14.6 4.65 13.9 Z" fill="#2b2b33"/>
+    </g>
+    <path d="M6.2 11.3 Q8 12.0 9.8 11.3" stroke="#4a4a55" stroke-width="0.4" fill="none"/>
+    <circle cx="10.4" cy="11.85" r="0.2" fill="#f2cf6a" stroke="#5b4636" stroke-width="0.1"/><circle cx="9.85" cy="11.85" r="0.2" fill="#f2cf6a" stroke="#5b4636" stroke-width="0.1"/><circle cx="9.3" cy="11.85" r="0.2" fill="#f2cf6a" stroke="#5b4636" stroke-width="0.1"/><circle cx="8.75" cy="11.85" r="0.2" fill="#f2cf6a" stroke="#5b4636" stroke-width="0.1"/>
+    <g stroke="#5b4636" stroke-width="0.18"><ellipse cx="9.95" cy="12.95" rx="0.55" ry="0.34" fill="#e8c55a"/><path d="M9.6 13.45 L9.95 12.25 L10.3 13.45 Q9.95 13.2 9.6 13.45 Z" fill="#f6dc85"/></g>
+    <!-- 찻잔: 받침을 든 손 + 잔을 든 손, 김이 오른다 (얼 그레이, 뜨겁게) -->
+    <path d="M4.9 12.1 Q3.8 14.2 5 15.3 Q6.2 15.6 7.0 15.0" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.9 12.1 Q3.8 14.2 5 15.3 Q6.2 15.6 7.0 15.0" fill="none" stroke="#c8403c" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M11.1 12.1 Q12.3 14 11.2 15.1 Q10.2 15.4 9.4 14.6" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.1 12.1 Q12.3 14 11.2 15.1 Q10.2 15.4 9.4 14.6" fill="none" stroke="#c8403c" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round"><ellipse cx="8.2" cy="15.2" rx="1.6" ry="0.35" fill="#f4f1ea"/><path d="M7.2 13.6 L9.2 13.6 L9 15 Q8.2 15.3 7.4 15 Z" fill="#f4f1ea"/><path d="M9.2 13.9 q0.6 0.1 0.4 0.7 q-0.2 0.2 -0.45 0.1" fill="none"/></g>
+    <path d="M7.2 13.6 h2" stroke="#b9774a" stroke-width="0.3"/>
+    <g class="stm" fill="none" stroke="#fff" stroke-width="0.3" stroke-linecap="round" opacity="0.8"><path d="M7.8 13.1 q-0.3 -0.5 0.1 -1 q0.3 -0.4 0 -0.9"/><path d="M8.7 13.1 q0.3 -0.5 -0.1 -1"/></g>
+    <circle cx="7.1" cy="15.0" r="0.62" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/><circle cx="9.3" cy="14.5" r="0.62" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/>
+    <g transform="translate(0 0.35)"><circle cx="8" cy="6.0" r="4.3" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 대머리 (정수리 광택) + 옆·뒤로만 남은 짧은 회갈색 머리 -->
+    <path d="M3.8 7.4 Q3.6 5.6 4.3 4.6 L4.8 5.2 Q4.5 6.3 4.6 7.6 Z M12.2 7.4 Q12.4 5.6 11.7 4.6 L11.2 5.2 Q11.5 6.3 11.4 7.6 Z" fill="#9a8a7a" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M6 2.6 Q7.6 1.9 9.4 2.3" stroke="#fff" stroke-width="0.55" opacity="0.45" fill="none" stroke-linecap="round"/>
+    <path d="M5.3 5.7 Q6.1 5.3 6.9 5.6 M9.1 5.6 Q9.9 5.3 10.7 5.7" stroke="#7a6a5a" stroke-width="0.34" fill="none" stroke-linecap="round"/>
+    <ellipse cx="6.2" cy="7.0" rx="0.5" ry="0.62" fill="#3a2a20"/><ellipse cx="9.8" cy="7.0" rx="0.5" ry="0.62" fill="#3a2a20"/><circle cx="6.37" cy="6.76" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.76" r="0.19" fill="#fff"/>
+    <path d="M5.2 7.9 q0.5 0.25 1 0.1 M10.8 7.9 q-0.5 0.25 -1 0.1" stroke="#c99a7a" stroke-width="0.2" fill="none"/>
+    <g fill="#f4a08a" opacity="0.35"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <path d="M6.9 8.9 Q8 9.6 9.1 8.9" stroke="#8a4f3f" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

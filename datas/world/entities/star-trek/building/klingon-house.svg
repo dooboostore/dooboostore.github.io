@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 28"><!-- 클링온 집: 비스듬한 짙은 돌벽과 뾰족한 지붕 끝, 붉게 빛나는 좁은 창, 문 위의 금빛 문장. 돌 색은 stone 변수 -->
+  <ellipse cx="17.0" cy="27.5" rx="14.28" ry="0.84" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.5">
+    <path d="M3 27 L5 12 L17 5 L29 12 L31 27 Z" fill="var(--stone, #6e605a)"/>
+    <path d="M5 12 L17 5 L29 12 L27 13 L17 7.4 L7 13 Z" fill="#4a403c"/>
+    <path d="M17 5 L17 1" stroke-width="0.7"/>
+    <path d="M14 27 L14 20 Q17 17.4 20 20 L20 27 Z" fill="#8a2e2a"/>
+  </g>
+  <g fill="#ff8a4a" stroke="#5b4636" stroke-width="0.3"><path d="M8 16 L10 16 L9.6 21 L8.4 21 Z"/><path d="M24 16 L26 16 L25.6 21 L24.4 21 Z"/></g>
+  <path d="M17 13.4 L18.2 15.6 L17 17.6 L15.8 15.6 Z" fill="#c9a04a" stroke="#5b4636" stroke-width="0.25"/>
+  <path d="M7 24 h20" stroke="#000" stroke-width="0.4" opacity="0.15"/>
+</svg>

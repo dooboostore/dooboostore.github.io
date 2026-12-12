@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}@keyframes bl{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(0.12)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 4.6s infinite}</style>
+  <!-- 닥터 스몰더 브레이브스톤 (2017, 스펜서의 게임 속 모습): 반짝이는 민머리, 근육질 팔, 딱 붙는 올리브색 민소매에 카키 바지와 탐험 장화. 주먹을 허리에 얹고 한쪽 눈썹을 치켜 올린 "불타는 눈빛" -->
+  <ellipse cx="8.0" cy="23.5" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M5.7 17.6 L5.6 21.0 L7.7 21.0 L7.8 17.6 Z" fill="#b8a072"/><path d="M10.3 17.6 L10.4 21.0 L8.3 21.0 L8.2 17.6 Z" fill="#b8a072"/><path d="M5.5 20.6 L5.45 22.4 Q4.4 22.5 4.4 23.05 Q4.45 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.6 Z" fill="#7a5432"/><path d="M4.55 23.2 Q4.9 23.6 5.6 23.6 L7.55 23.6" fill="none" stroke="#4a3020" stroke-width="0.32"/><path d="M10.5 20.6 L10.55 22.4 Q11.6 22.5 11.6 23.05 Q11.55 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.6 Z" fill="#7a5432"/><path d="M11.45 23.2 Q11.1 23.6 10.4 23.6 L8.45 23.6" fill="none" stroke="#4a3020" stroke-width="0.32"/></g>
+  <path d="M5.65 19.4 h2.1 M8.25 19.4 h2.1" stroke="#8a7044" stroke-width="0.25"/>
+  <path d="M5.7 18.3 h1.2 v1 h-1.2 Z M9.1 18.3 h1.2 v1 h-1.2 Z" fill="#a89062" stroke="#5b4636" stroke-width="0.2"/>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.5" y="9.4" width="3.0" height="3.0" rx="0.8" fill="#b88358" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 딱 붙는 올리브색 민소매, 탄탄한 어깨 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round"><path d="M3.7 12.0 Q4.4 10.9 6.3 11.0 Q8 11.7 9.7 11.0 Q11.6 10.9 12.3 12.0 L11.8 17.9 Q8 18.6 4.2 17.9 Z" fill="#6f7a44"/></g>
+    <path d="M6.3 11.0 Q8 13.2 9.7 11.0" fill="#b88358" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M6.2 14.6 Q8 15.2 9.8 14.6 M8 13.0 V17.4" stroke="#5a6436" stroke-width="0.3" fill="none"/>
+    <path d="M4.1 17.0 Q8 17.8 11.9 17.0" stroke="#6b4a2a" stroke-width="0.75" fill="none"/>
+    <rect x="7.4" y="16.8" width="1.2" height="0.8" rx="0.15" fill="#c9a24a" stroke="#5b4636" stroke-width="0.15"/>
+    <rect x="9.6" y="16.9" width="1.4" height="1.2" rx="0.25" fill="#8a6a3a" stroke="#5b4636" stroke-width="0.2"/>
+    <!-- 굵은 팔: 주먹을 허리에 얹은 영웅 자세 -->
+    <path d="M4.0 11.9 Q2.2 12.3 2.0 14.2 L4.5 16.3" fill="none" stroke="#5b4636" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M4.0 11.9 Q2.2 12.3 2.0 14.2 L4.5 16.3" fill="none" stroke="#b88358" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.0 11.9 Q13.8 12.3 14.0 14.2 L11.5 16.3" fill="none" stroke="#5b4636" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.0 11.9 Q13.8 12.3 14.0 14.2 L11.5 16.3" fill="none" stroke="#b88358" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M2.5 12.9 q0.7 -0.5 1.4 0.1 M13.5 12.9 q-0.7 -0.5 -1.4 0.1 M2.6 14.6 l0.6 0.5 M13.4 14.6 l-0.6 0.5" stroke="#9a6a44" stroke-width="0.25" fill="none" stroke-linecap="round"/>
+    <circle cx="4.6" cy="16.3" r="0.78" fill="#b88358" stroke="#5b4636" stroke-width="0.3"/><circle cx="11.4" cy="16.3" r="0.78" fill="#b88358" stroke="#5b4636" stroke-width="0.3"/>
+    <g transform="translate(0 0.35)">
+    <g fill="#b88358" stroke="#5b4636" stroke-width="0.3"><ellipse cx="3.75" cy="6.9" rx="0.6" ry="0.85"/><ellipse cx="12.25" cy="6.9" rx="0.6" ry="0.85"/></g><circle cx="8" cy="6.1" r="4.1" fill="#b88358" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 반짝이는 민머리 -->
+    <path d="M5.6 2.6 Q7 1.9 8.6 2.0" stroke="#fff" stroke-width="0.55" opacity="0.45" fill="none" stroke-linecap="round"/>
+    <!-- 한쪽만 치켜 올린 눈썹 ('불타는 눈빛') -->
+    <path d="M5.0 5.7 Q6.0 5.2 6.9 5.7" stroke="#2b1d16" stroke-width="0.48" fill="none" stroke-linecap="round"/>
+    <path d="M9.1 5.5 Q10 4.6 10.9 5.0" stroke="#2b1d16" stroke-width="0.48" fill="none" stroke-linecap="round"/>
+    <g class="bl"><ellipse cx="6.2" cy="7.0" rx="0.5" ry="0.6" fill="#3a2a20"/><ellipse cx="9.8" cy="7.0" rx="0.5" ry="0.6" fill="#3a2a20"/><circle cx="6.37" cy="6.76" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.76" r="0.19" fill="#fff"/></g>
+    <path d="M6.4 9.1 Q8 9.6 9.6 8.8" stroke="#6b3a2c" stroke-width="0.34" fill="none" stroke-linecap="round"/>
+    <path d="M7.9 7.4 q0.3 0.55 0 0.9" stroke="#8a5a3a" stroke-width="0.25" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

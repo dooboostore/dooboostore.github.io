@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}@keyframes wv{0%,100%{transform:rotate(0deg)}50%{transform:rotate(14deg)}}.wv{transform-box:view-box;transform-origin:13px 9.6px;animation:wv 1.4s ease-in-out infinite}</style>
+  <!-- 체코프(TOS): 금색 항법 상의, 귀를 덮는 덥수룩한 바가지 머리, 동그란 큰 눈과 활짝 연 입. 반갑게 손을 흔든다 (가장 어린 대원) -->
+  <ellipse cx="8.0" cy="23.4" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.7 17.6 L5.6000000000000005 21 L7.7 21 L7.8 17.6 Z" fill="#383844"/>
+    <path d="M10.3 17.6 L10.4 21 L8.3 21 L8.2 17.6 Z" fill="#383844"/>
+    <path d="M5.5 20.5 L5.45 22.4 Q4.45 22.5 4.45 23.05 Q4.5 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.5 Z" fill="#1f1f24"/>
+    <path d="M10.5 20.5 L10.55 22.4 Q11.55 22.5 11.55 23.05 Q11.5 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.5 Z" fill="#1f1f24"/>
+  </g>
+  <path d="M5.6 21.3 Q5.5 21.9 5.6 22.3 M10.4 21.3 Q10.5 21.9 10.4 22.3" stroke="#fff" stroke-width="0.3" opacity="0.3" fill="none" stroke-linecap="round"/>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.32"/>
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.5 17.9 Q8 18.6 4.5 17.9 Z" fill="#e8b84a"/>
+    </g>
+    <path d="M4.9 12.6 Q5.5 15 4.7 17.6" stroke="#c99a34" stroke-width="0.5" fill="none" opacity="0.5"/>
+    <path d="M5.9 11.4 Q8 12.3 10.1 11.4" stroke="#2b2b33" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+    <path d="M9.85 12.95 L10.25 14.45 L10.65 12.95 Q10.25 13.25 9.85 12.95 Z" fill="#f2cf6a" stroke="#5b4636" stroke-width="0.2" stroke-linejoin="round"/>
+    <path d="M10.25 13.25 l0.1 0.22 l0.24 0.03 l-0.18 0.16 l0.05 0.24 l-0.21 -0.12 l-0.21 0.12 l0.05 -0.24 l-0.18 -0.16 l0.24 -0.03 Z" fill="#2b2b33"/>
+    <path d="M4.9 12.1 Q3.9 14.4 4.6 16.6" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.9 12.1 Q3.9 14.4 4.6 16.6" fill="none" stroke="#e8b84a" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="4.6" cy="16.7" r="0.62" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 반갑게 흔드는 손 -->
+    <path d="M11.1 12.1 Q13.2 11.6 13.4 9.2" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.1 12.1 Q13.2 11.6 13.4 9.2" fill="none" stroke="#e8b84a" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="wv"><circle cx="13.4" cy="8.8" r="0.7" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/><path d="M13 8.1 l-0.1 -0.6 M13.5 8 v-0.65 M14 8.2 l0.2 -0.55" stroke="#5b4636" stroke-width="0.25" stroke-linecap="round"/></g>
+    <g transform="translate(0 0.35)"><circle cx="8" cy="6.0" r="4.3" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 귀를 덮는 덥수룩한 바가지 머리 (앞머리 들쑥날쑥) -->
+    <path d="M3.5 7.8 C2.8 3 5 1.0 8 1.0 C11 1.0 13.2 3 12.5 7.8 Q12 8.2 11.7 7.5 L11.6 5.2 L10.8 5.6 L10.2 4.6 L9.4 5.4 L8.6 4.4 L7.8 5.3 L7 4.4 L6.2 5.3 L5.6 4.5 L5 5.5 L4.4 5.1 L4.3 7.5 Q4 8.2 3.5 7.8 Z" fill="#8a5a34" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M5.2 2.4 Q6.8 1.6 8.6 1.7" stroke="#b07a48" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+    <!-- 동그란 큰 눈, 활짝 연 입 (어린 항해사) -->
+    <ellipse cx="6.2" cy="7.1" rx="0.5" ry="0.78" fill="#3a2a20"/><ellipse cx="9.8" cy="7.1" rx="0.5" ry="0.78" fill="#3a2a20"/><circle cx="6.37" cy="6.859999999999999" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.859999999999999" r="0.19" fill="#fff"/>
+    <g fill="#f4a08a" opacity="0.55"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <path d="M6.9 8.8 Q8 10.3 9.1 8.8 Z" fill="#c9605a" stroke="#8a4f3f" stroke-width="0.25" stroke-linejoin="round"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,304 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "hitchhiker/building/vogon-office.svg",
+      "at": [
+        480,
+        500
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "hitchhiker/vehicle/vogon-ship.svg",
+      "at": [
+        480,
+        216
+      ],
+      "scale": 6.4
+    },
+    {
+      "use": "hitchhiker/structure/filing-cabinet.svg",
+      "at": [
+        [
+          340,
+          560
+        ],
+        [
+          352,
+          562
+        ],
+        [
+          364,
+          564
+        ],
+        [
+          600,
+          560
+        ],
+        [
+          612,
+          562
+        ],
+        [
+          376,
+          566
+        ],
+        [
+          624,
+          564
+        ]
+      ],
+      "scale": 0.9
+    },
+    {
+      "use": "hitchhiker/people/vogon-jeltz.svg",
+      "at": [
+        480,
+        590
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/vogon.svg",
+      "count": 8,
+      "area": [
+        320,
+        400,
+        320,
+        200
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.4,
+        "pause": [
+          4,
+          12
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/vogon.svg",
+      "count": 4,
+      "area": [
+        420,
+        620,
+        120,
+        340
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.4,
+        "pause": [
+          4,
+          12
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/animal/vogsphere-crab.svg",
+      "count": 16,
+      "area": [
+        60,
+        160,
+        840,
+        700
+      ],
+      "scale": 1.0,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/nature/swamp-reed.svg",
+      "at": [
+        [
+          126,
+          308
+        ],
+        [
+          352,
+          312
+        ],
+        [
+          200.0,
+          368
+        ],
+        [
+          290.0,
+          366
+        ],
+        [
+          596,
+          278
+        ],
+        [
+          842,
+          282
+        ],
+        [
+          676.0,
+          342
+        ],
+        [
+          775.0,
+          340
+        ],
+        [
+          116,
+          698
+        ],
+        [
+          342,
+          702
+        ],
+        [
+          190.0,
+          758
+        ],
+        [
+          280.0,
+          756
+        ],
+        [
+          626,
+          708
+        ],
+        [
+          832,
+          712
+        ],
+        [
+          694.0,
+          762
+        ],
+        [
+          775.0,
+          760
+        ],
+        [
+          476,
+          828
+        ],
+        [
+          642,
+          832
+        ],
+        [
+          532.0,
+          868
+        ],
+        [
+          595.0,
+          866
+        ]
+      ],
+      "scale": 1.4
+    },
+    {
+      "use": "hitchhiker/structure/dont-panic.svg",
+      "at": [
+        560,
+        690
+      ],
+      "scale": 1.1
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "보곤 계획국",
+        "en": "Vogon planning office",
+        "zh": "沃贡规划局"
+      },
+      "at": [
+        480,
+        380
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🏢",
+        "kind": "건물",
+        "title": {
+          "ko": "보곤 계획국",
+          "en": "Vogon planning office",
+          "zh": "沃贡规划局"
+        },
+        "desc": {
+          "ko": "보곤들은 일을 서류로만 해요. 은하 우회 고속도로를 낼 행성이 정해지면 계획서를 이런 사무소에 붙여 두고, 50년 뒤 철거하러 떠나요.",
+          "en": "Vogons do everything by paperwork. Once a planet is chosen for a hyperspace bypass, the plans go up in an office like this — and fifty years later the fleet sets off to demolish it.",
+          "zh": "沃贡人凡事只靠文件。一旦选定某颗行星修超空间绕行快速路，计划书就贴在这样的办公楼里，五十年后舰队出发去拆除。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "보곤 함선 착륙판",
+        "en": "Vogon landing slab",
+        "zh": "沃贡飞船起降台"
+      },
+      "at": [
+        480,
+        272
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🟨",
+        "kind": "지명",
+        "title": {
+          "ko": "보곤 함선 착륙판",
+          "en": "Vogon landing slab",
+          "zh": "沃贡飞船起降台"
+        },
+        "desc": {
+          "ko": "보곤 건설 함선이 내려앉는 콘크리트 판이에요. 누르면 함선 안으로 들어가요.",
+          "en": "The concrete slab where Vogon constructor ships set down. Tap the ship to go inside.",
+          "zh": "沃贡施工飞船降落的混凝土台。点击飞船即可进入。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "보고스피어 늪",
+        "en": "Vogsphere swamps",
+        "zh": "沃贡星沼泽"
+      },
+      "at": [
+        230,
+        390
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌫️",
+        "kind": "지명",
+        "title": {
+          "ko": "보고스피어 늪",
+          "en": "Vogsphere swamps",
+          "zh": "沃贡星沼泽"
+        },
+        "desc": {
+          "ko": "보곤들이 처음 진화해 나온 진흙 늪이에요. 보석 게들이 진흙 위를 종종 다녀요.",
+          "en": "The muddy swamps from which the Vogons first crawled. Jewelled crabs scuttle across the mud.",
+          "zh": "沃贡人最初演化出来的泥沼，宝石蟹在泥地上小步穿行。"
+        }
+      }
+    }
+  ]
+}

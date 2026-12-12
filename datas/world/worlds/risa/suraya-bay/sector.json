@@ -1,0 +1,554 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "star-trek/landmark/horgahn.svg",
+      "at": [
+        380,
+        486
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "star-trek/nature/palm.svg",
+      "at": [
+        [
+          612,
+          150
+        ],
+        [
+          646,
+          300
+        ],
+        [
+          598,
+          440
+        ],
+        [
+          640,
+          560
+        ],
+        [
+          606,
+          700
+        ],
+        [
+          650,
+          840
+        ]
+      ],
+      "scale": 2.9
+    },
+    {
+      "use": "star-trek/nature/palm.svg",
+      "at": [
+        [
+          668,
+          210
+        ],
+        [
+          620,
+          380
+        ],
+        [
+          668,
+          640
+        ],
+        [
+          610,
+          860
+        ]
+      ],
+      "scale": 2.4,
+      "flip": true
+    },
+    {
+      "use": "star-trek/nature/palm.svg",
+      "at": [
+        [
+          90,
+          360
+        ],
+        [
+          290,
+          840
+        ],
+        [
+          470,
+          250
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "star-trek/structure/lounger.svg",
+      "at": [
+        [
+          680,
+          270
+        ],
+        [
+          672,
+          420
+        ],
+        [
+          690,
+          520
+        ],
+        [
+          676,
+          760
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "star-trek/structure/lounger.svg",
+      "at": [
+        [
+          660,
+          340
+        ],
+        [
+          682,
+          690
+        ]
+      ],
+      "scale": 2.0,
+      "flip": true
+    },
+    {
+      "use": "star-trek/structure/tiki-bar.svg",
+      "at": [
+        636,
+        616
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "star-trek/building/risa-bungalow.svg",
+      "at": [
+        210,
+        340
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "star-trek/building/risa-bungalow.svg",
+      "at": [
+        180,
+        640
+      ],
+      "scale": 2.4,
+      "flip": true
+    },
+    {
+      "use": "star-trek/building/risa-bungalow.svg",
+      "at": [
+        430,
+        800
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "star-trek/building/risa-bungalow.svg",
+      "at": [
+        [
+          520,
+          330
+        ],
+        [
+          240,
+          470
+        ]
+      ],
+      "scale": 2.3
+    },
+    {
+      "use": "star-trek/structure/lounger.svg",
+      "at": [
+        [
+          400,
+          250
+        ],
+        [
+          270,
+          200
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "star-trek/structure/hot-spring.svg",
+      "at": [
+        330,
+        220
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "star-trek/structure/hot-spring.svg",
+      "at": [
+        470,
+        660
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "star-trek/structure/risa-pier.svg",
+      "at": [
+        810,
+        488
+      ],
+      "scale": 3.0,
+      "layer": "water"
+    },
+    {
+      "use": "star-trek/people/risan.svg",
+      "count": 2,
+      "area": [
+        140,
+        520,
+        200,
+        260
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "usa/nature/hibiscus.svg",
+      "count": 18,
+      "area": [
+        60,
+        260,
+        480,
+        620
+      ],
+      "scale": 2.2,
+      "spacing": 34
+    },
+    {
+      "use": "nature/flowers.svg",
+      "at": [
+        [
+          330,
+          420
+        ],
+        [
+          430,
+          420
+        ],
+        [
+          330,
+          520
+        ],
+        [
+          430,
+          520
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "vehicle/sailboat.svg",
+      "count": 2,
+      "scale": 2.8,
+      "layer": "water",
+      "behavior": {
+        "type": "route",
+        "path": "M800 120 C900 220 900 520 820 700 C760 840 860 900 900 820 C960 600 940 260 800 120 Z",
+        "dur": 90,
+        "rotate": "auto"
+      }
+    },
+    {
+      "use": "animal/dolphins.svg",
+      "count": 1,
+      "scale": 2.0,
+      "layer": "water",
+      "behavior": {
+        "type": "route",
+        "path": "M860 300 C920 400 900 560 840 600 C800 520 820 380 860 300 Z",
+        "dur": 26,
+        "rotate": "auto"
+      }
+    },
+    {
+      "use": "star-trek/people/risan.svg",
+      "count": 3,
+      "area": [
+        300,
+        400,
+        180,
+        160
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/vacationer.svg",
+      "count": 3,
+      "area": [
+        600,
+        240,
+        90,
+        560
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          4,
+          12
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/vacationer.svg",
+      "count": 2,
+      "area": [
+        260,
+        520,
+        200,
+        200
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/riker.svg",
+      "count": 1,
+      "area": [
+        600,
+        400,
+        90,
+        240
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/picard.svg",
+      "count": 1,
+      "area": [
+        600,
+        260,
+        80,
+        200
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.4,
+        "pause": [
+          6,
+          16
+        ]
+      }
+    },
+    {
+      "use": "star-trek/animal/tribble.svg",
+      "count": 2,
+      "area": [
+        320,
+        430,
+        120,
+        90
+      ],
+      "scale": 0.8,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 0.7,
+        "pause": [
+          3,
+          9
+        ]
+      },
+      "vars": {
+        "--fur": [
+          "#c99a6a",
+          "#f2e2c4",
+          "#e8a060",
+          "#b8b0a8",
+          "#8a6a4a",
+          "#f0c8a0"
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "수라야 만",
+        "en": "Suraya Bay",
+        "zh": "苏拉亚湾"
+      },
+      "at": [
+        840,
+        470
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🏖️",
+        "kind": "바다",
+        "title": {
+          "ko": "수라야 만",
+          "en": "Suraya Bay",
+          "zh": "苏拉亚湾"
+        },
+        "desc": {
+          "ko": "리사에서 가장 아름다운 해변이에요. 행성 전체의 날씨를 다스려 늘 맑고 따뜻해요.",
+          "en": "Risa's loveliest beach. Weather control across the whole planet keeps it always sunny and warm.",
+          "zh": "瑞莎最美的海滩。整颗星球都有天气调控，这里永远晴朗温暖。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "호르가 광장",
+        "en": "Horga'hn Plaza",
+        "zh": "霍尔干广场"
+      },
+      "at": [
+        380,
+        384
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🗿",
+        "kind": "지명",
+        "title": {
+          "ko": "호르가 광장",
+          "en": "Horga'hn Plaza",
+          "zh": "霍尔干广场"
+        },
+        "desc": {
+          "ko": "리사의 상징 호르가 조각이 서 있는 꽃잎 모양 광장이에요. \"쉬러 왔다\"는 인사가 오가요.",
+          "en": "A petal-patterned plaza around the Horga'hn carving, Risa's symbol, where everyone greets each other with \"I'm here to rest.\"",
+          "zh": "矗立着瑞莎象征霍尔干雕像的花瓣形广场，人们互相问候“我是来休息的”。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "리사 온천",
+        "en": "Risan hot springs",
+        "zh": "瑞莎温泉"
+      },
+      "at": [
+        330,
+        150
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "♨️",
+        "kind": "구조물",
+        "title": {
+          "ko": "리사 온천",
+          "en": "Risan hot springs",
+          "zh": "瑞莎温泉"
+        },
+        "desc": {
+          "ko": "정원 속 따뜻한 온천이에요. 긴 임무에 지친 몸이 스르르 풀려요.",
+          "en": "Warm springs tucked in the garden, where bodies tired from long missions melt into calm.",
+          "zh": "藏在花园里的温泉，长期任务带来的疲惫在这里慢慢消散。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "해변 과일 바",
+        "en": "Beach fruit bar",
+        "zh": "海滩果汁吧"
+      },
+      "at": [
+        636,
+        636
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🍹",
+        "kind": "구조물",
+        "title": {
+          "ko": "해변 과일 바",
+          "en": "Beach fruit bar",
+          "zh": "海滩果汁吧"
+        },
+        "desc": {
+          "ko": "초가지붕 아래 열대 과일 음료를 내주는 바예요.",
+          "en": "A thatched bar serving tropical fruit drinks.",
+          "zh": "茅草屋顶下供应热带果汁的吧台。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "바닷가 방갈로",
+        "en": "Seaside bungalows",
+        "zh": "海边小屋"
+      },
+      "at": [
+        200,
+        400
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🛖",
+        "kind": "건물",
+        "title": {
+          "ko": "바닷가 방갈로",
+          "en": "Seaside bungalows",
+          "zh": "海边小屋"
+        },
+        "desc": {
+          "ko": "꽃 정원 속 초가지붕 방갈로들이에요. 창문을 열면 파도 소리가 들려요.",
+          "en": "Thatched bungalows among the flower gardens; open a window and the waves drift in.",
+          "zh": "花园中的茅草小屋，一开窗就能听见海浪声。"
+        }
+      }
+    }
+  ]
+}

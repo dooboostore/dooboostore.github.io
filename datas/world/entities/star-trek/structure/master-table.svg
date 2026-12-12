@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 18"><style>@keyframes b{0%,100%{opacity:1}50%{opacity:0.25}}.b0{animation:b 1s infinite}.b1{animation:b 1.6s 0.5s infinite}</style>
+  <!-- 기관실 상황판 탁자: 위에서 빛나는 투명 판 위에 엔터프라이즈 도면과 깜빡이는 표시 -->
+  <ellipse cx="18.0" cy="17.5" rx="15.12" ry="0.54" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.5">
+    <path d="M4 17.4 L6 10 L30 10 L32 17.4 Z" fill="#6a6a76"/>
+    <path d="M2 10 L34 10 L32 4 L4 4 Z" fill="#1f2a3a"/>
+  </g>
+  <ellipse cx="13" cy="7" rx="5" ry="1.6" fill="none" stroke="#7fd6ff" stroke-width="0.4"/>
+  <path d="M17 7 L26 6.6 M17 7.4 L26 7.8 M20 6.8 L22 5.4 L28 5.4 M20 7.2 L22 8.6 L28 8.6" stroke="#7fd6ff" stroke-width="0.35" fill="none"/>
+  <circle class="b0" cx="13" cy="7" r="0.6" fill="#f2b04a"/><circle class="b1" cx="27" cy="5.4" r="0.45" fill="#e85a4a"/>
+</svg>

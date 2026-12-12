@@ -8,6 +8,8 @@
     .s3lej2le6{transform-box:view-box;transform-origin:0 0;animation:s3lej2l_2 1.2s linear 0s infinite}
     .s3lej2le7{transform-box:view-box;transform-origin:0 0;animation:s3lej2l_3 1.5s linear 0s infinite}
   </style>
+  <!-- 뱃머리가 오른쪽을 보게 좌우 뒤집음 (옆모습 그림은 오른쪽이 기본, 왼쪽으로 갈 땐 엔진이 뒤집는다) -->
+  <g transform="translate(42 0) scale(-1 1)">
   <!-- 1810~30년대 프랑스 프리깃함: 바람을 머금은 흰 돛 세 돛대(가로돛 두 단 + 삼각 앞돛), 검정 선체에 흰 포열 띠, 선미의 흰 왕정기·삼색기, 돛대 꼭대기 깃발. 돛이 부풀었다 줄고 깃발이 펄럭이며, 물결을 타고 기울어진다 -->
   <ellipse cx="22" cy="37.4" rx="17" ry="1.4" fill="#2f5a72" opacity="0.3"/>
   <g class="s3lej2le4">
@@ -57,4 +59,5 @@
     <path d="M6 30.4 Q22 31 38 29.6" stroke="#fff" stroke-width="0.4" opacity="0.2" fill="none"/>
   </g>
   <path d="M4 36.6 Q8 35.8 12 36.6 M30 36.6 Q34 35.8 38 36.6" stroke="#fff" stroke-width="0.5" opacity="0.6" fill="none" stroke-linecap="round"/>
+</g>
 </svg>

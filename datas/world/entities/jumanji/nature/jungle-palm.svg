@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 37"><style>@keyframes fr{0%,100%{transform:rotate(0deg)}50%{transform:rotate(3deg)}}.fr{transform-box:view-box;transform-origin:16.4px 11px;animation:fr 3.6s ease-in-out 0s infinite}</style>
+  <!-- 정글 야자수: 살짝 휘어 오른 마디 줄기, 바람에 살랑이는 여러 겹 야자 잎, 꼭대기에 매달린 코코넛 셋 -->
+  <ellipse cx="16.0" cy="36.2" rx="13.4" ry="0.9" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 휘어진 줄기 (마디 무늬) -->
+  <path d="M10.6 36 Q10.0 26 12.4 18 Q13.6 13.6 15.8 10.6 L17.2 11.4 Q15.2 14.4 14.2 18.6 Q12.2 26 13.0 36 Z" fill="#a8845a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.42"/>
+  <path d="M10.6 33 q1 0.6 2.2 0.2" stroke="#8a6a44" stroke-width="0.3" fill="none"/><path d="M10.4 30 q1 0.6 2.2 0.2" stroke="#8a6a44" stroke-width="0.3" fill="none"/><path d="M10.6 27 q1 0.6 2.2 0.2" stroke="#8a6a44" stroke-width="0.3" fill="none"/><path d="M11.0 24 q1 0.6 2.2 0.2" stroke="#8a6a44" stroke-width="0.3" fill="none"/><path d="M11.6 21 q1 0.6 2.2 0.2" stroke="#8a6a44" stroke-width="0.3" fill="none"/><path d="M12.4 18 q1 0.6 2.2 0.2" stroke="#8a6a44" stroke-width="0.3" fill="none"/><path d="M13.4 15.4 q1 0.6 2.2 0.2" stroke="#8a6a44" stroke-width="0.3" fill="none"/><path d="M14.6 13 q1 0.6 2.2 0.2" stroke="#8a6a44" stroke-width="0.3" fill="none"/>
+  <!-- 야자 잎 (살랑) -->
+  <g class="fr">
+    <path d="M16.4 10.6 Q10 6.6 2.6 9.6 Q8.6 9.4 12.6 11.4 Q14.6 11.6 16.4 10.6 Z" fill="#5f9a3e" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.35"/>
+    <path d="M16.4 10.6 Q22.6 6.0 30.0 8.6 Q24.0 8.8 20.2 11.2 Q18.2 11.6 16.4 10.6 Z" fill="#5f9a3e" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.35"/>
+    <path d="M16.4 10.6 Q12.6 3.0 6.0 1.8 Q11.0 4.4 13.6 9.0 Z" fill="#77b04e" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.35"/>
+    <path d="M16.4 10.6 Q20.6 2.8 27.6 2.2 Q22.2 4.6 19.4 9.4 Z" fill="#77b04e" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.35"/>
+    <path d="M16.4 10.6 Q16.6 3.6 15.0 0.6 Q18.6 3.8 17.8 10.2 Z" fill="#86b45a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.35"/>
+    <path d="M16.4 10.6 Q11.0 12.4 7.6 17.6 Q12.0 14.0 16.8 12.0 Z" fill="#6fa64a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.35"/>
+    <path d="M16.4 10.6 Q22.4 12.0 25.6 17.2 Q21.0 13.8 16.4 12.0 Z" fill="#6fa64a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.35"/>
+    <path d="M15.6 10.4 Q10 7.8 4.4 9.4 M17.0 10.4 Q22.6 7.4 28.2 8.6 M16.0 10 Q12.8 4.6 7.6 2.6 M17.0 10 Q20.6 4.4 26.0 2.8" stroke="#4f8a34" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 코코넛 -->
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.3" fill="#8a5a34"><circle cx="15.4" cy="12.0" r="1.1"/><circle cx="17.2" cy="12.4" r="1.0"/><circle cx="16.2" cy="13.4" r="0.95"/></g>
+  <circle cx="15.1" cy="11.7" r="0.3" fill="#a8784e"/>
+</svg>

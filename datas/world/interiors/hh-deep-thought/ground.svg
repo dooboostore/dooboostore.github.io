@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660"><!-- 딥 소트의 방 -->
+  <!-- 딥 소트의 방: 높은 회색 돌 방, 가운데 계단 위 딥 소트, 바닥엔 둥근 무늬, 양옆 기둥과 깃발. 질문을 들으러 모인 자리 -->
+  <rect width="960" height="660" fill="#bfc4d0"/>
+  <rect width="960" height="250" fill="#a8aebe"/>
+  <path d="M0 250 H960" stroke="#8e94a4" stroke-width="5"/>
+  <g fill="#c8ccd8" stroke="#8e94a4" stroke-width="4"><rect x="40" y="0" width="56" height="250" rx="10"/><rect x="180" y="0" width="56" height="250" rx="10"/><rect x="724" y="0" width="56" height="250" rx="10"/><rect x="864" y="0" width="56" height="250" rx="10"/></g>
+  <g fill="#5b6aa0" stroke="#5b4636" stroke-width="3"><path d="M106 30 h44 v90 l-22 -16 l-22 16 Z"/><path d="M246 30 h44 v90 l-22 -16 l-22 16 Z"/><path d="M650 30 h44 v90 l-22 -16 l-22 16 Z"/><path d="M790 30 h44 v90 l-22 -16 l-22 16 Z"/></g>
+  <g fill="#e8b83a"><circle cx="128" cy="66" r="9"/><circle cx="268" cy="66" r="9"/><circle cx="672" cy="66" r="9"/><circle cx="812" cy="66" r="9"/></g>
+  <!-- 계단 단 -->
+  <rect x="250" y="250" width="460" height="40" rx="10" fill="#d4d8e2" stroke="#8e94a4" stroke-width="4"/>
+  <rect x="210" y="290" width="540" height="40" rx="10" fill="#dde0e8" stroke="#8e94a4" stroke-width="4"/>
+  <ellipse cx="480" cy="500" rx="300" ry="110" fill="none" stroke="#9aa0b0" stroke-width="4"/>
+  <ellipse cx="480" cy="500" rx="200" ry="70" fill="none" stroke="#e8b83a" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="480" y="512" text-anchor="middle" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-weight="900" font-size="40" fill="#a8aebe">42</text>
+</svg>

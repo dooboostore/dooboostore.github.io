@@ -1,0 +1,149 @@
+{
+  "local": {
+    "size": [
+      960,
+      660
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "hitchhiker/structure/poetry-chair.svg",
+      "at": [
+        400,
+        420
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "hitchhiker/structure/poetry-chair.svg",
+      "at": [
+        560,
+        420
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "hitchhiker/structure/airlock.svg",
+      "at": [
+        840,
+        400
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "hitchhiker/structure/filing-cabinet.svg",
+      "at": [
+        [
+          110,
+          380
+        ],
+        [
+          140,
+          382
+        ],
+        [
+          170,
+          384
+        ],
+        [
+          200,
+          386
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "hitchhiker/people/vogon-jeltz.svg",
+      "at": [
+        480,
+        520
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/people/arthur.svg",
+      "at": [
+        400,
+        432
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/people/ford.svg",
+      "at": [
+        560,
+        432
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/people/vogon.svg",
+      "count": 3,
+      "area": [
+        180,
+        470,
+        600,
+        120
+      ],
+      "scale": 2.6,
+      "spacing": 80,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.2,
+        "pause": [
+          4,
+          12
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/animal/babel-fish.svg",
+      "count": 1,
+      "area": [
+        300,
+        300,
+        360,
+        160
+      ],
+      "scale": 2.4,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.4,
+        "pause": [
+          0,
+          3
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "보곤 함선 안",
+        "en": "Aboard the Vogon ship",
+        "zh": "沃贡飞船内"
+      },
+      "at": [
+        480,
+        650
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🟨",
+        "kind": "지명",
+        "title": {
+          "ko": "보곤 함선 안",
+          "en": "Aboard the Vogon ship",
+          "zh": "沃贡飞船内"
+        },
+        "desc": {
+          "ko": "지구가 사라지기 직전, 포드와 아서가 몰래 얻어 탄 보곤 함선이에요. 들키자 젤츠 함장은 둘을 시 감상 의자에 앉혀 자작시를 읽어 주고, 그다음 에어로크로 내보내요.",
+          "en": "The Vogon ship Ford and Arthur hitch a ride on moments before Earth vanishes. When they're found, Captain Jeltz straps them into the poetry chairs, reads them his verse — and then shows them the airlock.",
+          "zh": "地球消失前一刻，福特和阿瑟偷偷搭上的沃贡飞船。被发现后，杰尔茨舰长把两人绑在诗歌鉴赏椅上念自作诗，然后把他们送出了气闸。"
+        }
+      }
+    }
+  ]
+}

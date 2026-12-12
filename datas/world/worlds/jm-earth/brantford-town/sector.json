@@ -1,0 +1,776 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "jumanji/building/shoe-factory.svg",
+      "at": [
+        240,
+        432
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "jumanji/building/brantford-high.svg",
+      "at": [
+        708,
+        794
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "usa/building/painted-lady.svg",
+      "at": [
+        [
+          580,
+          462
+        ],
+        [
+          636,
+          466
+        ],
+        [
+          692,
+          468
+        ],
+        [
+          748,
+          468
+        ],
+        [
+          804,
+          466
+        ],
+        [
+          860,
+          462
+        ],
+        [
+          868,
+          460
+        ]
+      ],
+      "scale": 1.7,
+      "vars": {
+        "--wall": [
+          "#f3b8c6",
+          "#b7d4e8",
+          "#f6dc8c",
+          "#c8e4b8",
+          "#e3c4ec",
+          "#f7c9a0"
+        ],
+        "--roof": [
+          "#6b5a8a",
+          "#4f6f8a",
+          "#8a5f7a",
+          "#5e7a5a"
+        ],
+        "--trim": [
+          "#fbf3e1",
+          "#ffffff"
+        ],
+        "--door": [
+          "#8a5a3f",
+          "#4f6fb0",
+          "#c2523f"
+        ],
+        "--flower": [
+          "#f08fb0",
+          "#e9785a",
+          "#f2c641"
+        ]
+      }
+    },
+    {
+      "use": "usa/building/rowhouse.svg",
+      "at": [
+        [
+          600,
+          250
+        ],
+        [
+          632,
+          250
+        ],
+        [
+          664,
+          250
+        ],
+        [
+          696,
+          250
+        ],
+        [
+          796,
+          255
+        ],
+        [
+          806,
+          269
+        ],
+        [
+          814,
+          282
+        ]
+      ],
+      "scale": 1.8,
+      "vars": {
+        "--wall": [
+          "#c9644e",
+          "#b8574a",
+          "#d8b47a",
+          "#c8d8e0",
+          "#e8d8b8"
+        ],
+        "--door": [
+          "#2f4a3a",
+          "#5a3a2a",
+          "#3a5a8a"
+        ],
+        "--trim": [
+          "#fbf3e1"
+        ]
+      }
+    },
+    {
+      "use": "usa/building/federal.svg",
+      "at": [
+        [
+          300,
+          180
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "usa/building/painted-lady.svg",
+      "at": [
+        [
+          171,
+          246
+        ],
+        [
+          380,
+          120
+        ]
+      ],
+      "scale": 1.7,
+      "vars": {
+        "--wall": [
+          "#f3b8c6",
+          "#b7d4e8",
+          "#f6dc8c",
+          "#c8e4b8",
+          "#e3c4ec",
+          "#f7c9a0"
+        ],
+        "--roof": [
+          "#6b5a8a",
+          "#4f6f8a",
+          "#8a5f7a",
+          "#5e7a5a"
+        ],
+        "--trim": [
+          "#fbf3e1",
+          "#ffffff"
+        ],
+        "--door": [
+          "#8a5a3f",
+          "#4f6fb0",
+          "#c2523f"
+        ],
+        "--flower": [
+          "#f08fb0",
+          "#e9785a",
+          "#f2c641"
+        ]
+      }
+    },
+    {
+      "use": "jumanji/vehicle/police-car.svg",
+      "at": [
+        372,
+        578
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "usa/nature/red-maple.svg",
+      "at": [
+        [
+          126,
+          639
+        ],
+        [
+          380,
+          680
+        ],
+        [
+          206,
+          754
+        ],
+        [
+          400,
+          860
+        ],
+        [
+          214,
+          198
+        ],
+        [
+          349,
+          115
+        ],
+        [
+          640,
+          140
+        ],
+        [
+          758,
+          209
+        ],
+        [
+          620,
+          650
+        ],
+        [
+          842,
+          620
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "usa/nature/oak.svg",
+      "at": [
+        [
+          225,
+          690
+        ],
+        [
+          190,
+          738
+        ],
+        [
+          330,
+          830
+        ],
+        [
+          720,
+          330
+        ],
+        [
+          843,
+          344
+        ],
+        [
+          580,
+          360
+        ],
+        [
+          560,
+          700
+        ],
+        [
+          580,
+          820
+        ],
+        [
+          470,
+          760
+        ]
+      ],
+      "scale": 2.5
+    },
+    {
+      "use": "structure/street-lamp.svg",
+      "at": [
+        [
+          100,
+          476
+        ],
+        [
+          300,
+          476
+        ],
+        [
+          560,
+          610
+        ],
+        [
+          760,
+          610
+        ],
+        [
+          853,
+          586
+        ],
+        [
+          200,
+          610
+        ],
+        [
+          430,
+          300
+        ],
+        [
+          530,
+          300
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "nature/flowers.svg",
+      "at": [
+        [
+          170,
+          713
+        ],
+        [
+          290,
+          730
+        ],
+        [
+          157,
+          695
+        ],
+        [
+          330,
+          700
+        ],
+        [
+          650,
+          700
+        ],
+        [
+          822,
+          663
+        ],
+        [
+          640,
+          800
+        ],
+        [
+          789,
+          715
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "jumanji/animal/elephant.svg",
+      "count": 2,
+      "scale": 0.75,
+      "behavior": {
+        "type": "route",
+        "path": "M-80 528 L1040 528",
+        "dur": 30
+      }
+    },
+    {
+      "use": "jumanji/animal/rhino.svg",
+      "count": 2,
+      "scale": 0.75,
+      "behavior": {
+        "type": "route",
+        "path": "M-80 528 L1040 528",
+        "dur": 24
+      }
+    },
+    {
+      "use": "jumanji/animal/zebra.svg",
+      "count": 3,
+      "scale": 0.75,
+      "behavior": {
+        "type": "route",
+        "path": "M-80 528 L1040 528",
+        "dur": 20
+      }
+    },
+    {
+      "use": "jumanji/animal/pelican.svg",
+      "count": 1,
+      "scale": 1.0,
+      "behavior": {
+        "type": "route",
+        "path": "M-60 200 C200 120 500 260 700 160 C860 80 980 160 1040 120",
+        "dur": 22
+      },
+      "z": 110
+    },
+    {
+      "use": "jumanji/animal/monkey.svg",
+      "count": 4,
+      "area": [
+        560,
+        380,
+        380,
+        100
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 4.4,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/alan-young.svg",
+      "count": 1,
+      "area": [
+        300,
+        440,
+        120,
+        30
+      ],
+      "scale": 0.62,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/carl.svg",
+      "count": 1,
+      "area": [
+        200,
+        440,
+        200,
+        30
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          4,
+          10
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/spencer.svg",
+      "count": 1,
+      "area": [
+        660,
+        640,
+        200,
+        80
+      ],
+      "scale": 0.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/fridge.svg",
+      "count": 1,
+      "area": [
+        660,
+        640,
+        200,
+        80
+      ],
+      "scale": 0.8,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/bethany.svg",
+      "count": 1,
+      "area": [
+        680,
+        650,
+        180,
+        70
+      ],
+      "scale": 0.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/martha.svg",
+      "count": 1,
+      "area": [
+        680,
+        650,
+        180,
+        70
+      ],
+      "scale": 0.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "usa/people/business",
+      "count": 2,
+      "area": [
+        0,
+        600,
+        960,
+        20
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "usa/people/student",
+      "count": 3,
+      "area": [
+        620,
+        760,
+        300,
+        60
+      ],
+      "scale": 0.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "usa/people/kid",
+      "count": 3,
+      "area": [
+        80,
+        660,
+        300,
+        240
+      ],
+      "scale": 0.62,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "usa/people/tourist",
+      "count": 2,
+      "area": [
+        540,
+        470,
+        400,
+        20
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "usa/animal/squirrel",
+      "count": 2,
+      "area": [
+        60,
+        640,
+        340,
+        260
+      ],
+      "scale": 0.6,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "use": "animal/pigeon",
+      "count": 3,
+      "area": [
+        600,
+        610,
+        300,
+        20
+      ],
+      "scale": 0.6,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "큰길",
+        "en": "Main Street",
+        "zh": "主街"
+      },
+      "at": [
+        820,
+        520
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🦓",
+        "kind": "지명",
+        "title": {
+          "ko": "큰길",
+          "en": "Main Street",
+          "zh": "主街"
+        },
+        "desc": {
+          "ko": "1995년 쥬만지에서 쏟아져 나온 코끼리·코뿔소·얼룩말 떼가 우르르 달려간 길이에요.",
+          "en": "The road down which the elephants, rhinos and zebras from Jumanji stampeded in 1995.",
+          "zh": "1995年从游戏里涌出的大象、犀牛和斑马群奔腾而过的街道。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "패리시 신발 공장",
+        "en": "Parrish Shoes",
+        "zh": "帕里什鞋厂"
+      },
+      "at": [
+        240,
+        250
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🏭",
+        "kind": "건물",
+        "title": {
+          "ko": "패리시 신발 공장",
+          "en": "Parrish Shoes",
+          "zh": "帕里什鞋厂"
+        },
+        "desc": {
+          "ko": "1969년 어린 앨런과 칼이 처음 만난 곳이에요.",
+          "en": "Where young Alan and Carl first met in 1969.",
+          "zh": "1969年少年艾伦和卡尔初次相遇的地方。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "브랜트퍼드 고등학교",
+        "en": "Brantford High",
+        "zh": "布兰特福德高中"
+      },
+      "at": [
+        770,
+        732
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🏫",
+        "kind": "건물",
+        "title": {
+          "ko": "브랜트퍼드 고등학교",
+          "en": "Brantford High",
+          "zh": "布兰特福德高中"
+        },
+        "desc": {
+          "ko": "2017년, 지하 창고에서 쥬만지 게임기가 발견된 학교예요.",
+          "en": "The school where the Jumanji console was found in the basement in 2017.",
+          "zh": "2017年在地下室发现游戏机的学校。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "마을 공원",
+        "en": "Town green",
+        "zh": "小镇公园"
+      },
+      "at": [
+        225,
+        650
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌳",
+        "kind": "지명",
+        "title": {
+          "ko": "마을 공원",
+          "en": "Town green",
+          "zh": "小镇公园"
+        },
+        "desc": {
+          "ko": "단풍나무가 둘러싼 작은 공원이에요. 가운데 분수가 퐁퐁.",
+          "en": "A little park ringed with maples, its fountain bubbling in the middle.",
+          "zh": "红枫环绕的小公园，中间的喷泉咕嘟咕嘟冒着水。"
+        }
+      }
+    }
+  ]
+}

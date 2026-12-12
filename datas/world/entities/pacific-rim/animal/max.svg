@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 12"><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 12"><style>/* 걸음: 움직일 때만 (--walk) 다리가 엉덩이·어깨 관절을 축으로 흔들린다 */
+  .lgw1,.lgw2,.lgw3,.lgw4{transform-box:view-box;animation:lgw 0.4s linear infinite;animation-play-state:var(--walk,paused)}
+  .lgw1{transform-origin:5.1px 9.0px}
+  .lgw2{transform-origin:10.7px 9.0px;animation-delay:-0.2s}
+  .lgw3{transform-origin:4.5px 9.0px;animation-delay:-0.2s}
+  .lgw4{transform-origin:10.0px 9.0px}
+  @keyframes lgw{0%,50%,100%{transform:rotate(0)}25%{transform:rotate(14deg)}75%{transform:rotate(-14deg)}}
+</style><style>
     @keyframes mx-wag{0%,100%{transform:rotate(-20deg)}50%{transform:rotate(25deg)}}
     @keyframes mx-pant{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.35)}}
     @keyframes mx-blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(0.1)}}
@@ -13,18 +20,18 @@
     <!-- 꼬리 -->
     <g class="mx-tail"><path d="M3 6.4 Q2 5.6 2.4 4.8 Q3.2 5.2 3.6 6 Z" fill="#f6f0e6"/></g>
     <!-- 먼 쪽 다리 -->
-    <path d="M4.4 8.6 L4.4 10.8 L5.6 10.8 L5.8 8.8 Z" fill="#e2d8c8"/>
-    <path d="M10 8.6 L10.2 10.8 L11.4 10.8 L11.4 8.6 Z" fill="#e2d8c8"/>
+    <path class="lgw1" d="M4.4 8.6 L4.4 10.8 L5.6 10.8 L5.8 8.8 Z" fill="#e2d8c8"/>
+    <path class="lgw2" d="M10 8.6 L10.2 10.8 L11.4 10.8 L11.4 8.6 Z" fill="#e2d8c8"/>
     <!-- 통통한 몸 -->
     <path d="M3 7 Q3 4.8 5.6 4.6 L10 4.6 Q12.4 4.8 12.4 7.2 Q12.4 9.2 10.6 9.4 L5 9.4 Q3 9.2 3 7 Z" fill="#f6f0e6"/>
     <!-- 가까운 다리 (짧고 굵음, 앞다리는 휜 듯) -->
-    <path d="M3.6 8.4 Q3.4 9.8 3.8 10.9 L5.2 10.9 L5.4 8.8 Z" fill="#f6f0e6"/>
-    <path d="M9.2 8.6 Q9 9.8 9.4 10.9 L10.8 10.9 Q11 9.8 10.8 8.6 Z" fill="#f6f0e6"/>
+    <path class="lgw3" d="M3.6 8.4 Q3.4 9.8 3.8 10.9 L5.2 10.9 L5.4 8.8 Z" fill="#f6f0e6"/>
+    <path class="lgw4" d="M9.2 8.6 Q9 9.8 9.4 10.9 L10.8 10.9 Q11 9.8 10.8 8.6 Z" fill="#f6f0e6"/>
   </g>
   <!-- 황갈색 얼룩 · 등 그늘 -->
   <path d="M5.4 4.7 Q7 4.4 8 5.4 Q7.6 6.8 6 6.6 Q5 6.2 5.4 4.7 Z" fill="#d9a46a"/>
   <path d="M3.4 8.2 Q8 9.6 12 8.2 L12 8.8 Q8 10 3.6 8.8 Z" fill="#000" opacity="0.08"/>
-  <path d="M3.9 10.6 L4.3 10.9 M4.5 10.6 L4.7 10.9 M9.6 10.6 L9.9 10.9 M10.2 10.6 L10.4 10.9" stroke="#b8ad9c" stroke-width="0.14"/>
+  <path class="lgw3" d="M3.9 10.6 L4.3 10.9 M4.5 10.6 L4.7 10.9" stroke="#b8ad9c" stroke-width="0.14"/><path class="lgw4" d="M9.6 10.6 L9.9 10.9 M10.2 10.6 L10.4 10.9" stroke="#b8ad9c" stroke-width="0.14"/>
   <!-- 빨간 목줄 -->
   <path d="M10.4 4.8 Q11 6.8 10.6 8" stroke="#c8443c" stroke-width="0.6" fill="none" stroke-linecap="round"/>
   <circle cx="10.8" cy="7.4" r="0.28" fill="#e9c24a" stroke="#5b4636" stroke-width="0.12"/>

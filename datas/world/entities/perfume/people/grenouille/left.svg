@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
-    @keyframes pfgl_w{0%{transform:translate(-2.4px,.6px);opacity:0}30%{opacity:.9}100%{transform:translate(0,0);opacity:0}}
+    @keyframes pfgl_w{0%{transform:translate(-0.3px,1.3px);opacity:0}30%{opacity:.9}100%{transform:translate(0,0);opacity:0}}
     .pfgl-w{animation:pfgl_w 3s ease-in infinite}.pfgl-w2{animation:pfgl_w 3s ease-in 1.5s infinite}
   </style>
   <!-- 그르누이 옆 (왼쪽을 봄): 고개를 살짝 내밀고 코로 냄새를 좇는 자세, 등 뒤로 늘어진 코트 자락 -->
@@ -23,10 +23,10 @@
   <ellipse cx="2.6" cy="6.5" rx="0.45" ry="0.58" fill="#2e2220"/><circle cx="2.72" cy="6.38" r="0.15" fill="#fff"/>
   <path d="M2.1 5.45 L3.2 5.6" stroke="#3a2a20" stroke-width="0.25" stroke-linecap="round"/>
   <path d="M1.3 6.6 Q0.7 7.3 1.3 7.7" stroke="#5b4636" stroke-width="0.32" fill="#f1dcc6" stroke-linecap="round"/>
-  <ellipse cx="2.4" cy="7.9" rx="0.6" ry="0.36" fill="#f2a9a0" opacity="0.4"/>
-  <path d="M1.7 8.8 L2.4 8.85" stroke="#8a4f3f" stroke-width="0.26" stroke-linecap="round"/>
+  <ellipse cx="2.95" cy="7.9" rx="0.6" ry="0.36" fill="#f2a9a0" opacity="0.4"/>
+  <path d="M2.9 8.75 L3.6 8.8" stroke="#8a4f3f" stroke-width="0.26" stroke-linecap="round"/>
   <g fill="none" stroke-linecap="round" stroke-width="0.3">
-    <path class="pfgl-w" d="M0.9 7.2 q-.5 -.5 -1 0" stroke="#b48ad8"/>
-    <path class="pfgl-w2" d="M1 7.8 q-.5 -.5 -1 0" stroke="#e8b84a"/>
+    <path class="pfgl-w" d="M1.05 6.5 q-.35 -.4 -.7 0" stroke="#b48ad8"/>
+    <path class="pfgl-w2" d="M1.0 7.9 q-.35 -.4 -.7 0" stroke="#e8b84a"/>
   </g>
 </svg>

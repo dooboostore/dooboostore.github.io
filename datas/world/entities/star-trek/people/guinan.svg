@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -1.2 16 25.2"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}</style>
+  <!-- 가이넌(TNG): 텐 포워드의 바텐더. 넓고 둥근 보라 모자, 바닥까지 흐르는 보라·자주 겹옷, 모든 걸 아는 듯 지그시 웃는 눈. 음료 쟁반을 들었다 -->
+  <ellipse cx="8.0" cy="23.4" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round">
+    <!-- 바닥까지 흐르는 보라·자주 겹옷 -->
+    <path d="M4.6 12 Q8 10.9 11.4 12 L12.6 23.1 Q8 23.8 3.4 23.1 Z" fill="#7a3f86"/>
+    <path d="M6.2 12 L5.4 23.3 M9.8 12 L10.6 23.3" stroke="#c46aa0" stroke-width="0.5" fill="none"/>
+  </g>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#6e4630" stroke="#5b4636" stroke-width="0.32"/>
+    <path d="M6.4 11.4 Q8 12.4 9.6 11.4 L9.2 13 Q8 13.6 6.8 13 Z" fill="#e0a83a" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <!-- 음료 쟁반 -->
+    <path d="M4.8 12.2 Q3.4 13.8 4.4 15.0 Q6 15.6 7.6 14.8" fill="none" stroke="#5b4636" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.8 12.2 Q3.4 13.8 4.4 15.0 Q6 15.6 7.6 14.8" fill="none" stroke="#7a3f86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M11.2 12.2 Q12.6 13.8 11.6 15.0 Q10 15.6 8.6 14.8" fill="none" stroke="#5b4636" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.2 12.2 Q12.6 13.8 11.6 15.0 Q10 15.6 8.6 14.8" fill="none" stroke="#7a3f86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#5b4636" stroke-width="0.25" stroke-linejoin="round"><ellipse cx="8" cy="14.6" rx="2.8" ry="0.5" fill="#c9ced6"/><path d="M6.4 13 L7.4 13 L7.2 14.4 L6.6 14.4 Z" fill="#9fd8ef" fill-opacity="0.85"/><path d="M8.6 12.6 L9.6 12.6 L9.4 14.4 L8.8 14.4 Z" fill="#f2b04a" fill-opacity="0.85"/></g>
+    <circle cx="7.6" cy="14.8" r="0.62" fill="#6e4630" stroke="#5b4636" stroke-width="0.3"/><circle cx="8.6" cy="14.8" r="0.62" fill="#6e4630" stroke="#5b4636" stroke-width="0.3"/>
+    <g transform="translate(0 0.35)"><circle cx="8" cy="6.0" r="4.3" fill="#6e4630" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 넓고 둥근 보라 모자 -->
+    <path d="M1.8 4.0 Q8 1.6 14.2 4.0 Q13.6 5.2 12.2 5.0 Q8 3.8 3.8 5.0 Q2.4 5.2 1.8 4.0 Z" fill="#8e4a9a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M4.6 4.2 Q4.6 0.4 8 0.4 Q11.4 0.4 11.4 4.2 Q8 3.4 4.6 4.2 Z" fill="#a85cb2" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M5.8 1.6 Q7 1 8.2 1.1" stroke="#fff" stroke-width="0.35" opacity="0.3" fill="none" stroke-linecap="round"/>
+    <!-- 모든 걸 아는 듯한 지그시 웃는 눈 -->
+    <path d="M5.5 7.0 Q6.2 6.4 6.9 7.0 M9.1 7.0 Q9.8 6.4 10.5 7.0" stroke="#3a2a20" stroke-width="0.38" fill="none" stroke-linecap="round"/>
+    <g fill="#f4a08a" opacity="0.35"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <path d="M6.8 8.6 Q8 9.6 9.2 8.6" stroke="#7a3f33" stroke-width="0.34" fill="none" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>

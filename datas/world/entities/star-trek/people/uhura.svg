@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -1.2 16 25.2"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}</style>
+  <!-- 우후라(TOS): 빨간 미니 원피스, 검은 무릎 부츠, 높이 틀어올린 검은 머리, 금 귀걸이. 한 손을 귀의 은빛 통신 이어피스에 대고 웃는다 -->
+  <ellipse cx="8.0" cy="23.4" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6.3 18.4 L6.2 21 L7.6 21 L7.7 18.4 Z" fill="#a8724f"/><path d="M9.7 18.4 L9.8 21 L8.4 21 L8.3 18.4 Z" fill="#a8724f"/>
+    <path d="M6 19.9 L5.95 22.4 Q4.95 22.5 4.95 23.05 Q5 23.6 6.1 23.6 L7.55 23.6 Q7.85 22.4 7.6 19.9 Z" fill="#1f1f24"/>
+    <path d="M10 19.9 L10.05 22.4 Q11.05 22.5 11.05 23.05 Q11 23.6 9.9 23.6 L8.45 23.6 Q8.15 22.4 8.4 19.9 Z" fill="#1f1f24"/>
+  </g>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#a8724f" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 빨간 미니 원피스 (아래가 살짝 퍼짐) -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round"><path d="M5 11.8 Q8 10.8 11 11.8 L11.6 18.6 Q8 19.3 4.4 18.6 Z" fill="#d9534f"/></g>
+    <path d="M5.9 11.4 Q8 12.3 10.1 11.4" stroke="#2b2b33" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+    <path d="M9.85 12.95 L10.25 14.45 L10.65 12.95 Q10.25 13.25 9.85 12.95 Z" fill="#f2cf6a" stroke="#5b4636" stroke-width="0.2"/>
+    <path d="M9.95 13.95 q0.3 -0.7 0.6 0" fill="none" stroke="#2b2b33" stroke-width="0.2"/>
+    <path d="M5.1 12.1 Q3.9 14.4 4.6 16.4" fill="none" stroke="#5b4636" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.1 12.1 Q3.9 14.4 4.6 16.4" fill="none" stroke="#a8724f" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="4.6" cy="16.5" r="0.55" fill="#a8724f" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 오른손을 귀의 통신 이어피스에 -->
+    <path d="M10.9 12.1 Q12.8 12.4 12.1 9.4" fill="none" stroke="#5b4636" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.9 12.1 Q12.8 12.4 12.1 9.4" fill="none" stroke="#a8724f" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12.0" cy="9.1" r="0.55" fill="#a8724f" stroke="#5b4636" stroke-width="0.3"/>
+    <g transform="translate(0 0.35)"><circle cx="8" cy="6.0" r="4.3" fill="#a8724f" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 높이 올린 검은 머리(둥근 틀어올림) -->
+    <path d="M3.9 7 C3.3 3.6 5 1.6 8 1.6 C11 1.6 12.7 3.6 12.1 7 L11.6 6.6 Q11.6 4.2 9.6 3.6 Q8 4.3 6.2 3.7 Q4.4 4.3 4.4 6.6 Z" fill="#1d1612" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <ellipse cx="8" cy="1.2" rx="3" ry="1.7" fill="#1d1612" stroke="#5b4636" stroke-width="0.4"/>
+    <path d="M6.4 0.7 Q7.6 0.1 8.8 0.3" stroke="#fff" stroke-width="0.35" opacity="0.25" fill="none" stroke-linecap="round"/>
+    <!-- 금 귀걸이 · 은빛 이어피스 -->
+    <circle cx="4.1" cy="8.4" r="0.55" fill="none" stroke="#f2cf6a" stroke-width="0.3"/>
+    <g stroke="#5b4636" stroke-width="0.2"><rect x="11.6" y="6.9" width="0.9" height="1.4" rx="0.3" fill="#c9ced6"/><path d="M12.3 7.2 l0.8 -0.5" stroke="#c9ced6" stroke-width="0.25"/></g>
+    <path d="M5.2 5.6 Q6.1 5.1 7 5.5 M9 5.5 Q9.9 5.1 10.8 5.6" stroke="#1d1612" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    <ellipse cx="6.2" cy="6.9" rx="0.5" ry="0.7" fill="#3a2a20"/><ellipse cx="9.8" cy="6.9" rx="0.5" ry="0.7" fill="#3a2a20"/><circle cx="6.37" cy="6.66" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.66" r="0.19" fill="#fff"/>
+    <path d="M5.5 6.35 l-0.4 -0.3 M10.5 6.35 l0.4 -0.3" stroke="#1d1612" stroke-width="0.2" stroke-linecap="round"/>
+    <g fill="#f4a08a" opacity="0.35"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <path d="M6.8 8.6 Q8 9.9 9.2 8.6 Z" fill="#b8504a" stroke="#7a3f33" stroke-width="0.25" stroke-linejoin="round"/>
+    <path d="M7.1 8.7 h1.8" stroke="#fff" stroke-width="0.2"/>
+  </g>
+  </g>
+</svg>

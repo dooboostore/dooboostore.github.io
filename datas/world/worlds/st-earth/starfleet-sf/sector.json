@@ -1,0 +1,849 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "usa/landmark/golden-gate.svg",
+      "at": [
+        222,
+        190
+      ],
+      "scale": 2.3,
+      "layer": "water"
+    },
+    {
+      "use": "vehicle/sailboat.svg",
+      "count": 2,
+      "scale": 2.6,
+      "layer": "water",
+      "behavior": {
+        "type": "route",
+        "path": "M380 120 C520 80 760 110 900 150 C760 170 520 160 380 120 Z",
+        "dur": 80,
+        "rotate": "auto"
+      }
+    },
+    {
+      "use": "star-trek/building/starfleet-hq.svg",
+      "at": [
+        560,
+        392
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "star-trek/building/academy-hall.svg",
+      "at": [
+        790,
+        608
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "star-trek/structure/shuttle-pad.svg",
+      "at": [
+        300,
+        590
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "star-trek/vehicle/shuttlecraft.svg",
+      "at": [
+        300,
+        593
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "star-trek/vehicle/shuttlecraft.svg",
+      "count": 1,
+      "scale": 2.0,
+      "z": 70,
+      "behavior": {
+        "type": "route",
+        "path": "M300 560 C360 420 620 300 820 380 C900 460 760 640 560 640 C420 640 300 640 300 560 Z",
+        "dur": 40
+      }
+    },
+    {
+      "use": "star-trek/structure/delta-fountain.svg",
+      "at": [
+        560,
+        515
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "star-trek/structure/park-bench.svg",
+      "at": [
+        [
+          478,
+          470
+        ],
+        [
+          642,
+          470
+        ],
+        [
+          478,
+          560
+        ],
+        [
+          642,
+          560
+        ],
+        [
+          860,
+          520
+        ]
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "star-trek/nature/cypress.svg",
+      "at": [
+        [
+          214,
+          360
+        ],
+        [
+          196,
+          452
+        ]
+      ],
+      "scale": 2.3
+    },
+    {
+      "use": "star-trek/nature/cypress.svg",
+      "at": [
+        [
+          214,
+          650
+        ],
+        [
+          236,
+          742
+        ]
+      ],
+      "scale": 2.1,
+      "flip": true
+    },
+    {
+      "use": "star-trek/nature/cypress.svg",
+      "at": [
+        [
+          318,
+          300
+        ],
+        [
+          430,
+          268
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "usa/nature/oak.svg",
+      "at": [
+        [
+          392,
+          660
+        ],
+        [
+          470,
+          728
+        ],
+        [
+          660,
+          470
+        ],
+        [
+          880,
+          440
+        ],
+        [
+          870,
+          660
+        ],
+        [
+          700,
+          740
+        ],
+        [
+          300,
+          700
+        ],
+        [
+          260,
+          470
+        ],
+        [
+          820,
+          300
+        ],
+        [
+          900,
+          360
+        ],
+        [
+          520,
+          700
+        ],
+        [
+          620,
+          760
+        ]
+      ],
+      "scale": 2.3
+    },
+    {
+      "use": "nature/flowers.svg",
+      "at": [
+        [
+          460,
+          425
+        ],
+        [
+          660,
+          425
+        ],
+        [
+          462,
+          586
+        ],
+        [
+          658,
+          586
+        ],
+        [
+          255,
+          650
+        ],
+        [
+          345,
+          650
+        ],
+        [
+          880,
+          600
+        ],
+        [
+          620,
+          700
+        ],
+        [
+          330,
+          760
+        ],
+        [
+          420,
+          740
+        ],
+        [
+          760,
+          480
+        ],
+        [
+          850,
+          400
+        ],
+        [
+          700,
+          330
+        ],
+        [
+          470,
+          330
+        ],
+        [
+          270,
+          420
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "usa/animal/ducks.svg",
+      "at": [
+        400,
+        498
+      ],
+      "scale": 1.4,
+      "layer": "water"
+    },
+    {
+      "use": "usa/people/jogger",
+      "count": 2,
+      "area": [
+        260,
+        300,
+        120,
+        420
+      ],
+      "scale": 0.62,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/cadet.svg",
+      "count": 2,
+      "area": [
+        240,
+        640,
+        260,
+        110
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/cadet-woman.svg",
+      "count": 2,
+      "area": [
+        700,
+        300,
+        200,
+        150
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/animal/tribble.svg",
+      "count": 2,
+      "area": [
+        700,
+        640,
+        180,
+        120
+      ],
+      "scale": 0.8,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 0.7,
+        "pause": [
+          3,
+          9
+        ]
+      },
+      "vars": {
+        "--fur": [
+          "#c99a6a",
+          "#f2e2c4",
+          "#e8a060",
+          "#b8b0a8",
+          "#8a6a4a",
+          "#f0c8a0"
+        ]
+      }
+    },
+    {
+      "use": "structure/street-lamp.svg",
+      "at": [
+        [
+          540,
+          430
+        ],
+        [
+          580,
+          430
+        ],
+        [
+          470,
+          520
+        ],
+        [
+          650,
+          520
+        ],
+        [
+          560,
+          650
+        ],
+        [
+          560,
+          730
+        ],
+        [
+          700,
+          560
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "usa/building/painted-lady.svg",
+      "at": [
+        [
+          352,
+          860
+        ],
+        [
+          394,
+          866
+        ],
+        [
+          436,
+          870
+        ],
+        [
+          478,
+          872
+        ],
+        [
+          520,
+          872
+        ],
+        [
+          562,
+          870
+        ],
+        [
+          604,
+          866
+        ],
+        [
+          646,
+          860
+        ]
+      ],
+      "scale": 1.3,
+      "vars": {
+        "--wall": [
+          "#f3b8c6",
+          "#b7d4e8",
+          "#f6dc8c",
+          "#c8e4b8",
+          "#e3c4ec",
+          "#f7c9a0"
+        ],
+        "--roof": [
+          "#6b5a8a",
+          "#4f6f8a",
+          "#8a5f7a",
+          "#5e7a5a"
+        ],
+        "--trim": [
+          "#fbf3e1",
+          "#ffffff"
+        ],
+        "--door": [
+          "#8a5a3f",
+          "#4f6fb0",
+          "#c2523f"
+        ],
+        "--flower": [
+          "#f08fb0",
+          "#e9785a",
+          "#f2c641"
+        ]
+      }
+    },
+    {
+      "use": "usa/vehicle/cable-car.svg",
+      "count": 1,
+      "scale": 1.6,
+      "behavior": {
+        "type": "route",
+        "path": "M60 806 L900 806",
+        "dur": 36
+      }
+    },
+    {
+      "use": "usa/animal/sealion.svg",
+      "at": [
+        [
+          236,
+          286
+        ],
+        [
+          264,
+          280
+        ],
+        [
+          180,
+          374
+        ]
+      ],
+      "scale": 1.3
+    },
+    {
+      "use": "animal/pigeon",
+      "count": 4,
+      "area": [
+        500,
+        450,
+        120,
+        110
+      ],
+      "scale": 0.6,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/cadet.svg",
+      "count": 4,
+      "area": [
+        420,
+        440,
+        280,
+        160
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/cadet-woman.svg",
+      "count": 3,
+      "area": [
+        440,
+        450,
+        260,
+        150
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/cadet.svg",
+      "count": 2,
+      "area": [
+        660,
+        630,
+        230,
+        130
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/cadet-woman.svg",
+      "count": 2,
+      "area": [
+        660,
+        630,
+        230,
+        130
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/kirk.svg",
+      "count": 1,
+      "area": [
+        500,
+        450,
+        120,
+        100
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/mccoy.svg",
+      "count": 1,
+      "area": [
+        500,
+        450,
+        120,
+        100
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/sulu.svg",
+      "count": 1,
+      "area": [
+        430,
+        400,
+        80,
+        60
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          4,
+          12
+        ]
+      }
+    },
+    {
+      "use": "star-trek/animal/tribble.svg",
+      "count": 3,
+      "area": [
+        470,
+        450,
+        190,
+        130
+      ],
+      "scale": 0.8,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 0.8,
+        "pause": [
+          3,
+          9
+        ]
+      },
+      "vars": {
+        "--fur": [
+          "#c99a6a",
+          "#f2e2c4",
+          "#e8a060",
+          "#b8b0a8",
+          "#8a6a4a",
+          "#f0c8a0"
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "스타플릿 본부",
+        "en": "Starfleet Command",
+        "zh": "星际舰队总部"
+      },
+      "at": [
+        560,
+        238
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🏛️",
+        "kind": "건물",
+        "title": {
+          "ko": "스타플릿 본부",
+          "en": "Starfleet Command",
+          "zh": "星际舰队总部"
+        },
+        "desc": {
+          "ko": "행성연방 우주함대의 본부예요. 탐사·외교·구조 임무를 은하 곳곳으로 보내는 곳이에요.",
+          "en": "Headquarters of the Federation's Starfleet, which sends exploration, diplomatic and rescue missions across the galaxy.",
+          "zh": "星际联邦舰队总部，在这里向银河各地派出探索、外交和救援任务。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "스타플릿 아카데미",
+        "en": "Starfleet Academy",
+        "zh": "星际舰队学院"
+      },
+      "at": [
+        790,
+        486
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🏫",
+        "kind": "건물",
+        "title": {
+          "ko": "스타플릿 아카데미",
+          "en": "Starfleet Academy",
+          "zh": "星际舰队学院"
+        },
+        "desc": {
+          "ko": "4년 동안 함선 조종·과학·의학·외계 언어를 배우는 학교예요. 졸업생은 소위로 임관해 우주로 떠나요.",
+          "en": "A four-year school of starship handling, science, medicine and alien languages; graduates are commissioned as ensigns and head for the stars.",
+          "zh": "学习四年星舰驾驶、科学、医学和外星语言的学校，毕业生以少尉身份奔赴宇宙。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "금문교",
+        "en": "Golden Gate Bridge",
+        "zh": "金门大桥"
+      },
+      "at": [
+        260,
+        92
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🌉",
+        "kind": "랜드마크",
+        "title": {
+          "ko": "금문교",
+          "en": "Golden Gate Bridge",
+          "zh": "金门大桥"
+        },
+        "desc": {
+          "ko": "23세기에도 샌프란시스코 만을 지키는 붉은 다리예요. 생도들은 이 다리를 보며 첫 임무를 꿈꿔요.",
+          "en": "Still guarding San Francisco Bay in the 23rd century, the red bridge where cadets dream of their first mission.",
+          "zh": "到了23世纪仍守护着旧金山湾的红色大桥，学员们望着它憧憬第一次任务。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "셔틀 착륙장",
+        "en": "Shuttle pad",
+        "zh": "穿梭机停机坪"
+      },
+      "at": [
+        300,
+        640
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🛬",
+        "kind": "구조물",
+        "title": {
+          "ko": "셔틀 착륙장",
+          "en": "Shuttle pad",
+          "zh": "穿梭机停机坪"
+        },
+        "desc": {
+          "ko": "궤도의 우주선과 땅을 잇는 셔틀이 내려앉는 곳이에요.",
+          "en": "Where shuttles land, linking ships in orbit with the ground.",
+          "zh": "连接轨道飞船与地面的穿梭机降落处。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "델타 광장",
+        "en": "Delta Plaza",
+        "zh": "三角徽章广场"
+      },
+      "at": [
+        560,
+        610
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "⛲",
+        "kind": "지명",
+        "title": {
+          "ko": "델타 광장",
+          "en": "Delta Plaza",
+          "zh": "三角徽章广场"
+        },
+        "desc": {
+          "ko": "분수와 꽃밭에 둘러싸인 단지의 한가운데예요. 생도와 대원들이 쉬어 가는 만남의 장소예요.",
+          "en": "The heart of the campus, ringed by fountain and flowerbeds — a meeting place where cadets and officers stop to rest.",
+          "zh": "被喷泉和花坛环绕的园区中心，是学员和船员歇脚相聚的地方。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "샌프란시스코 만",
+        "en": "San Francisco Bay",
+        "zh": "旧金山湾"
+      },
+      "at": [
+        760,
+        120
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🌊",
+        "kind": "바다",
+        "title": {
+          "ko": "샌프란시스코 만",
+          "en": "San Francisco Bay",
+          "zh": "旧金山湾"
+        },
+        "desc": {
+          "ko": "본부 앞으로 펼쳐진 바다예요. 하늘엔 셔틀이, 물 위엔 돛단배가 오가요.",
+          "en": "The bay spreading out before headquarters — shuttles in the sky, sailboats on the water.",
+          "zh": "总部前展开的海湾，天上有穿梭机，水面有帆船往来。"
+        }
+      }
+    }
+  ]
+}

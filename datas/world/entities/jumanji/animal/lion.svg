@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 20"><style>@keyframes bl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(0.1)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 5s infinite}@keyframes br{0%,100%{transform:scale(1,1)}50%{transform:scale(1,1.018)}}.br{transform-box:fill-box;transform-origin:50% 100%;animation:br 3.2s ease-in-out infinite}@keyframes tl{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}.tl{transform-box:view-box;transform-origin:6.0px 9.8px;animation:tl 2.6s ease-in-out 0s infinite}@keyframes mn{0%,100%{transform:rotate(0deg)}50%{transform:rotate(2deg)}}.mn{transform-box:view-box;transform-origin:24.6px 13px;animation:mn 4s ease-in-out 0s infinite}@keyframes wkA{0%,100%{transform:rotate(0deg)}25%{transform:rotate(12deg)}75%{transform:rotate(-12deg)}}.wk0{transform-box:view-box;transform-origin:11.4px 12.0px;animation:wkA 0.6s linear infinite;animation-delay:0s;animation-play-state:var(--walk,paused)}.wk1{transform-box:view-box;transform-origin:21.6px 12.0px;animation:wkA 0.6s linear infinite;animation-delay:-0.3s;animation-play-state:var(--walk,paused)}.wk2{transform-box:view-box;transform-origin:8.0px 12.4px;animation:wkA 0.6s linear infinite;animation-delay:-0.3s;animation-play-state:var(--walk,paused)}.wk3{transform-box:view-box;transform-origin:19.8px 12.4px;animation:wkA 0.6s linear infinite;animation-delay:0s;animation-play-state:var(--walk,paused)}</style>
+  <!-- 사자 (1995): 패리시 저택에 나타난 갈기 사자. 두 겹 갈기, 깊은 가슴과 올라간 허리, 끝에 짙은 술이 달린 꼬리, 둥근 발. 느긋하게 숨쉬며 꼬리를 흔든다 -->
+  <ellipse cx="16.0" cy="19.4" rx="11.5" ry="0.6" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 다리: 먼 쪽은 그늘색, 가까운 쪽은 몸색. 몸이 윗부분을 덮는다 -->
+  <g class="wk0"><path d="M10.10 12.00 C9.30 14.79 10.08 15.79 10.40 17.80 L10.15 18.55 Q10.15 18.90 10.75 18.90 L12.75 18.90 Q13.00 18.90 12.80 18.45 L12.40 17.80 C12.56 15.79 13.18 14.79 12.70 12.00 Z" fill="#c9924a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/><path d="M10.93 18.90 v-0.55" stroke="#5b4636" stroke-width="0.2"/><path d="M12.18 18.90 v-0.55" stroke="#5b4636" stroke-width="0.2"/></g>
+  <g class="wk1"><path d="M20.30 12.00 C20.30 14.79 20.55 15.79 20.55 17.80 L20.30 18.55 Q20.30 18.90 20.90 18.90 L23.00 18.90 Q23.25 18.90 23.05 18.45 L22.65 17.80 C22.65 15.79 22.90 14.79 22.90 12.00 Z" fill="#c9924a" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/><path d="M21.10 18.90 v-0.55" stroke="#5b4636" stroke-width="0.2"/><path d="M22.40 18.90 v-0.55" stroke="#5b4636" stroke-width="0.2"/></g>
+  <!-- 꼬리: 끝에 짙은 술 -->
+  <g class="tl"><path d="M6.0 9.8 Q2.6 10.6 2.6 14.0 Q2.6 15.8 1.6 16.4" fill="none" stroke="#5b4636" stroke-width="1.15" stroke-linecap="round"/>
+  <path d="M6.0 9.8 Q2.6 10.6 2.6 14.0 Q2.6 15.8 1.6 16.4" fill="none" stroke="#e2a85a" stroke-width="0.55" stroke-linecap="round"/>
+  <path d="M1.9 15.4 Q0.4 16.0 0.8 17.2 Q1.6 18.0 2.6 17.0 Q2.8 16.0 1.9 15.4 Z" fill="#8a4a22" stroke="#5b4636" stroke-width="0.3"/></g>
+  <g class="br">
+    <g class="wk2"><path d="M6.20 12.40 C4.60 14.97 6.26 15.97 6.90 17.80 L6.65 18.55 Q6.65 18.90 7.25 18.90 L9.45 18.90 Q9.70 18.90 9.50 18.45 L9.10 17.80 C9.42 15.97 10.76 14.97 9.80 12.40 Z" fill="#e8b060" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/><path d="M7.48 18.90 v-0.55" stroke="#5b4636" stroke-width="0.2"/><path d="M8.83 18.90 v-0.55" stroke="#5b4636" stroke-width="0.2"/></g>
+    <g class="wk3"><path d="M18.35 12.40 C18.35 14.97 18.70 15.97 18.70 17.80 L18.45 18.55 Q18.45 18.90 19.05 18.90 L21.25 18.90 Q21.50 18.90 21.30 18.45 L20.90 17.80 C20.90 15.97 21.25 14.97 21.25 12.40 Z" fill="#e8b060" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/><path d="M19.27 18.90 v-0.55" stroke="#5b4636" stroke-width="0.2"/><path d="M20.62 18.90 v-0.55" stroke="#5b4636" stroke-width="0.2"/></g>
+    <!-- 몸: 깊은 가슴, 올라간 허리, 둥근 엉덩이 -->
+    <path d="M22.4 8.2 C17.4 6.8 11.2 6.8 7.6 7.8 C5.0 8.5 4.2 11.4 5.2 13.4 C5.8 14.6 7.4 15.0 8.8 14.4 Q11.4 13.0 14.4 13.4 Q18.0 14.4 20.6 15.0 C23.4 15.4 24.8 12.8 23.8 10.2 Z" fill="#e8b060" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.45"/>
+    <path d="M14.4 13.4 Q18 14.4 20.6 14.9 Q18 13.4 14.4 13.4 Z" fill="#f6d8a0"/>
+    <path d="M8.4 8.4 Q14 7.4 19.8 8.2" stroke="#f6d39a" stroke-width="0.7" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <!-- 허벅지·어깨 근육선 -->
+    <path d="M6.2 9.8 Q9.6 9.8 10.4 13.2" stroke="#c9924a" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+    <path d="M18.6 10.4 Q19.4 12.4 19.0 14.4" stroke="#c9924a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 갈기 (두 겹) + 얼굴 -->
+  <g class="mn">
+    <path d="M30.29 7.65 Q30.90 8.40 30.29 9.15 Q29.69 9.89 29.79 10.85 Q29.90 11.81 28.99 12.11 Q28.07 12.41 27.64 13.27 Q27.22 14.13 26.29 13.89 Q25.35 13.65 24.53 14.14 Q23.70 14.64 23.05 13.93 Q22.40 13.22 21.44 13.19 Q20.47 13.16 20.31 12.21 Q20.14 11.27 19.35 10.72 Q18.56 10.17 18.93 9.29 Q19.30 8.40 18.93 7.51 Q18.56 6.63 19.35 6.08 Q20.14 5.53 20.31 4.59 Q20.47 3.64 21.44 3.61 Q22.40 3.58 23.05 2.87 Q23.70 2.16 24.53 2.66 Q25.35 3.15 26.29 2.91 Q27.22 2.67 27.64 3.53 Q28.07 4.39 28.99 4.69 Q29.90 4.99 29.79 5.95 Q29.69 6.91 30.29 7.65 Z" fill="#a8562a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.42"/>
+    <path d="M29.34 9.11 Q29.58 9.88 28.95 10.38 Q28.31 10.88 28.06 11.64 Q27.80 12.40 26.99 12.44 Q26.19 12.47 25.53 12.93 Q24.87 13.40 24.20 12.95 Q23.53 12.51 22.72 12.50 Q21.92 12.49 21.64 11.73 Q21.36 10.98 20.71 10.49 Q20.07 10.01 20.28 9.24 Q20.50 8.46 20.26 7.69 Q20.02 6.92 20.65 6.42 Q21.29 5.92 21.54 5.16 Q21.80 4.40 22.61 4.36 Q23.41 4.33 24.07 3.87 Q24.73 3.40 25.40 3.85 Q26.07 4.29 26.88 4.30 Q27.68 4.31 27.96 5.07 Q28.24 5.82 28.89 6.31 Q29.53 6.79 29.32 7.56 Q29.10 8.34 29.34 9.11 Z" fill="#c8743a"/>
+    <path d="M20 6 q0.8 -0.4 1.4 0.2 M19.4 9.4 q0.8 -0.2 1.3 0.4 M21.2 12.6 q0.6 -0.6 1.4 -0.4 M23.2 2.8 q0.6 0.4 0.6 1.2" stroke="#8a4220" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  </g>
+  <circle cx="24.0" cy="4.4" r="1.15" fill="#e8b060" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.35"/><circle cx="24.0" cy="4.5" r="0.55" fill="#c98a5a"/>
+  <path d="M22.6 8.8 C22.6 5.8 24.4 4.8 26.2 5.2 C28.6 5.8 29.6 8 29.4 9.8 C29.2 11.8 27.6 12.6 25.8 12.4 C23.8 12.2 22.6 10.8 22.6 8.8 Z" fill="#f0c070" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.42"/>
+  <ellipse cx="27.6" cy="10.2" rx="2.0" ry="1.45" fill="#fbe8c4"/>
+  <path d="M28.4 8.9 Q29.5 8.8 29.4 9.6 L28.8 10.1 Q28.3 9.8 28.4 8.9 Z" fill="#8a4a3a" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M28.8 10.1 Q28.6 11 27.6 11.0 M28.8 10.1 Q29.0 10.9 29.6 10.8" stroke="#5b4636" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+  <g fill="#c99a6a"><circle cx="27.1" cy="10.1" r="0.12"/><circle cx="27.5" cy="10.5" r="0.12"/><circle cx="27.0" cy="10.7" r="0.12"/></g>
+  <path d="M25.6 6.6 Q26.4 6.3 27.1 6.7" stroke="#8a5a2a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <g class="bl"><ellipse cx="26.4" cy="7.7" rx="0.47" ry="0.55" fill="#2a1d16"/><circle cx="26.56" cy="7.51" r="0.19" fill="#fff"/></g>
+  <ellipse cx="25.4" cy="9.6" rx="0.7" ry="0.4" fill="#f4a08a" opacity="0.5"/>
+</svg>

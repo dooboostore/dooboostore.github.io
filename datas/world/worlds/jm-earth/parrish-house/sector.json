@@ -1,0 +1,614 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "jumanji/building/parrish-house.svg",
+      "at": [
+        480,
+        586
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "jumanji/structure/board-game.svg",
+      "at": [
+        700,
+        552
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "jumanji/animal/crocodile.svg",
+      "at": [
+        222,
+        652
+      ],
+      "scale": 0.8,
+      "layer": "water"
+    },
+    {
+      "use": "jumanji/nature/pod-plant.svg",
+      "at": [
+        [
+          690,
+          700
+        ],
+        [
+          803,
+          695
+        ],
+        [
+          700,
+          760
+        ],
+        [
+          782,
+          723
+        ],
+        [
+          612,
+          640
+        ],
+        [
+          843,
+          617
+        ],
+        [
+          372,
+          600
+        ],
+        [
+          588,
+          600
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "jumanji/nature/monstera.svg",
+      "at": [
+        [
+          330,
+          590
+        ],
+        [
+          630,
+          600
+        ],
+        [
+          866,
+          515
+        ],
+        [
+          250,
+          520
+        ],
+        [
+          783,
+          722
+        ],
+        [
+          640,
+          800
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "usa/nature/red-maple.svg",
+      "at": [
+        [
+          128,
+          317
+        ],
+        [
+          200,
+          230
+        ],
+        [
+          760,
+          230
+        ],
+        [
+          840,
+          336
+        ],
+        [
+          92,
+          471
+        ],
+        [
+          866,
+          444
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "usa/nature/oak.svg",
+      "at": [
+        [
+          320,
+          200
+        ],
+        [
+          640,
+          190
+        ],
+        [
+          480,
+          140
+        ],
+        [
+          206,
+          754
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "nature/round-tree.svg",
+      "at": [
+        [
+          250,
+          330
+        ],
+        [
+          400,
+          260
+        ],
+        [
+          560,
+          250
+        ],
+        [
+          700,
+          320
+        ],
+        [
+          170,
+          400
+        ],
+        [
+          800,
+          400
+        ],
+        [
+          380,
+          180
+        ],
+        [
+          580,
+          170
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "usa/nature/red-maple.svg",
+      "at": [
+        [
+          300,
+          420
+        ],
+        [
+          660,
+          410
+        ],
+        [
+          480,
+          300
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "nature/flowers.svg",
+      "at": [
+        [
+          240,
+          280
+        ],
+        [
+          720,
+          270
+        ],
+        [
+          520,
+          210
+        ],
+        [
+          420,
+          350
+        ],
+        [
+          600,
+          350
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "nature/flowers.svg",
+      "at": [
+        [
+          360,
+          640
+        ],
+        [
+          600,
+          640
+        ],
+        [
+          420,
+          700
+        ],
+        [
+          560,
+          720
+        ],
+        [
+          330,
+          800
+        ],
+        [
+          280,
+          790
+        ],
+        [
+          760,
+          450
+        ],
+        [
+          840,
+          470
+        ],
+        [
+          180,
+          470
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "jumanji/people/alan.svg",
+      "count": 1,
+      "area": [
+        400,
+        610,
+        200,
+        110
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/sarah.svg",
+      "count": 1,
+      "area": [
+        540,
+        600,
+        160,
+        90
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/judy.svg",
+      "count": 1,
+      "area": [
+        630,
+        500,
+        150,
+        90
+      ],
+      "scale": 0.62,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/peter.svg",
+      "count": 1,
+      "area": [
+        630,
+        500,
+        150,
+        90
+      ],
+      "scale": 0.62,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          6
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/van-pelt.svg",
+      "count": 1,
+      "area": [
+        60,
+        360,
+        240,
+        140
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          3,
+          10
+        ]
+      }
+    },
+    {
+      "use": "jumanji/animal/lion.svg",
+      "count": 1,
+      "area": [
+        360,
+        720,
+        240,
+        100
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.2,
+        "pause": [
+          6,
+          14
+        ]
+      }
+    },
+    {
+      "use": "jumanji/animal/monkey.svg",
+      "count": 4,
+      "area": [
+        300,
+        480,
+        400,
+        300
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 4.4,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "jumanji/animal/mosquito.svg",
+      "count": 3,
+      "area": [
+        100,
+        300,
+        760,
+        500
+      ],
+      "scale": 0.8,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 5,
+        "pause": [
+          0,
+          2
+        ]
+      },
+      "z": 36
+    },
+    {
+      "use": "usa/animal/squirrel",
+      "count": 2,
+      "area": [
+        80,
+        200,
+        820,
+        200
+      ],
+      "scale": 0.6,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "use": "usa/vehicle/car.svg",
+      "count": 1,
+      "scale": 1.6,
+      "behavior": {
+        "type": "route",
+        "path": "M-60 948 L1020 948",
+        "dur": 24
+      }
+    },
+    {
+      "use": "usa/vehicle/school-bus.svg",
+      "count": 1,
+      "scale": 1.6,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 902 L-60 902",
+        "dur": 30
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "패리시 저택",
+        "en": "Parrish house",
+        "zh": "帕里什大宅"
+      },
+      "at": [
+        480,
+        352
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🏚️",
+        "kind": "건물",
+        "title": {
+          "ko": "패리시 저택",
+          "en": "Parrish house",
+          "zh": "帕里什大宅"
+        },
+        "desc": {
+          "ko": "앨런이 자란 집이에요. 1995년 주디와 피터가 이사 와 다락에서 쥬만지를 찾아냈어요.",
+          "en": "The house Alan grew up in. In 1995 Judy and Peter moved in and found Jumanji in the attic.",
+          "zh": "艾伦长大的房子。1995年朱迪和彼得搬进来，在阁楼里找到了游戏。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "보드게임 데크",
+        "en": "Game deck",
+        "zh": "游戏木台"
+      },
+      "at": [
+        700,
+        476
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎲",
+        "kind": "구조물",
+        "title": {
+          "ko": "보드게임 데크",
+          "en": "Game deck",
+          "zh": "游戏木台"
+        },
+        "desc": {
+          "ko": "나무 데크 위 러그에 쥬만지 보드가 펼쳐져 있어요. 누르면 보드 속으로 들어가요.",
+          "en": "The Jumanji board lies open on a rug on the wooden deck. Tap it to step inside.",
+          "zh": "木台的地毯上摊开着游戏棋盘，点一下就能进去。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "악어 연못",
+        "en": "Crocodile pond",
+        "zh": "鳄鱼池塘"
+      },
+      "at": [
+        222,
+        556
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🐊",
+        "kind": "지형",
+        "title": {
+          "ko": "악어 연못",
+          "en": "Crocodile pond",
+          "zh": "鳄鱼池塘"
+        },
+        "desc": {
+          "ko": "저택에 물난리가 난 뒤로 악어가 눌러앉은 정원 연못이에요.",
+          "en": "The garden pond where a crocodile settled in after the house flooded.",
+          "zh": "大宅发大水后鳄鱼住下来的花园池塘。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "정글이 덮친 텃밭",
+        "en": "Overgrown garden",
+        "zh": "被丛林吞没的菜园"
+      },
+      "at": [
+        765,
+        820
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌺",
+        "kind": "지형",
+        "title": {
+          "ko": "정글이 덮친 텃밭",
+          "en": "Overgrown garden",
+          "zh": "被丛林吞没的菜园"
+        },
+        "desc": {
+          "ko": "놀이가 이어질수록 정글 식물이 텃밭을 뒤덮었어요. 보랏빛 봉오리가 살랑살랑.",
+          "en": "As the game went on, jungle plants smothered the vegetable garden — purple buds sway everywhere.",
+          "zh": "游戏越往下玩，丛林植物越把菜园盖满，紫色花苞随风摇曳。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "브랜트퍼드",
+        "en": "Brantford",
+        "zh": "布兰特福德"
+      },
+      "at": [
+        480,
+        60
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🍁",
+        "kind": "지명",
+        "title": {
+          "ko": "브랜트퍼드",
+          "en": "Brantford",
+          "zh": "布兰特福德"
+        },
+        "desc": {
+          "ko": "미국 뉴햄프셔의 작은 마을이에요. 가을이면 단풍이 곱게 물들어요.",
+          "en": "A small town in New Hampshire, USA, beautiful with maple colours in autumn.",
+          "zh": "美国新罕布什尔州的小镇，秋天红叶格外美丽。"
+        }
+      }
+    }
+  ]
+}

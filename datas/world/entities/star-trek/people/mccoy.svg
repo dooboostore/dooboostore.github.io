@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}</style>
+  <!-- 맥코이(본즈, TOS): 파란 의료 상의(빨간 십자), 가르마 탄 갈색 머리, 걱정스레 모은 눈썹과 투덜대지만 다정한 입. 의료 스캐너를 들었다 -->
+  <ellipse cx="8.0" cy="23.4" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.7 17.6 L5.6000000000000005 21 L7.7 21 L7.8 17.6 Z" fill="#383844"/>
+    <path d="M10.3 17.6 L10.4 21 L8.3 21 L8.2 17.6 Z" fill="#383844"/>
+    <path d="M5.5 20.5 L5.45 22.4 Q4.45 22.5 4.45 23.05 Q4.5 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.5 Z" fill="#1f1f24"/>
+    <path d="M10.5 20.5 L10.55 22.4 Q11.55 22.5 11.55 23.05 Q11.5 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.5 Z" fill="#1f1f24"/>
+  </g>
+  <path d="M5.6 21.3 Q5.5 21.9 5.6 22.3 M10.4 21.3 Q10.5 21.9 10.4 22.3" stroke="#fff" stroke-width="0.3" opacity="0.3" fill="none" stroke-linecap="round"/>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.32"/>
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.5 17.9 Q8 18.6 4.5 17.9 Z" fill="#6fa8d8"/>
+    </g>
+    <path d="M4.9 12.6 Q5.5 15 4.7 17.6" stroke="#4f86b8" stroke-width="0.5" fill="none" opacity="0.5"/>
+    <path d="M5.9 11.4 Q8 12.3 10.1 11.4" stroke="#2b2b33" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+    <path d="M9.85 12.95 L10.25 14.45 L10.65 12.95 Q10.25 13.25 9.85 12.95 Z" fill="#f2cf6a" stroke="#5b4636" stroke-width="0.2" stroke-linejoin="round"/>
+    <path d="M10.25 13.3 v0.5 M10.0 13.55 h0.5" stroke="#c0392b" stroke-width="0.14"/>
+    <path d="M4.9 12.1 Q3.7 14 4.7 15.4 Q6 15.9 7.1 15.2" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.9 12.1 Q3.7 14 4.7 15.4 Q6 15.9 7.1 15.2" fill="none" stroke="#6fa8d8" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="7.2" cy="15.1" r="0.62" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 의료 스캐너 (작은 은빛 원통, 끝에 불빛) -->
+    <g stroke="#5b4636" stroke-width="0.25"><rect x="7.4" y="14.25" width="2.6" height="0.95" rx="0.45" fill="#c9ced6"/><circle cx="10.05" cy="14.72" r="0.42" fill="#7fd6f0"/></g>
+    <path d="M11.1 12.1 Q12.4 14 11.6 16.4" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.1 12.1 Q12.4 14 11.6 16.4" fill="none" stroke="#6fa8d8" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="11.6" cy="16.5" r="0.62" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.3"/>
+    <g transform="translate(0 0.35)"><circle cx="8" cy="6.0" r="4.3" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 가르마 탄 단정한 갈색 머리 -->
+    <path d="M3.8 6.6 C3.3 2.7 5.5 1.3 8.3 1.3 C11.2 1.3 12.9 3 12.3 6.5 Q11.9 6.8 11.7 6.2 C11.7 4.8 11.1 3.8 10 3.4 L6.2 3.4 Q4.8 3.9 4.5 5.4 L4.4 6.6 Q4.1 7 3.8 6.6 Z" fill="#6b4a35" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M6.2 1.6 Q5.6 2.6 6.2 3.4" stroke="#4a3022" stroke-width="0.3" fill="none"/>
+    <!-- 걱정스레 모은 눈썹, 투덜대지만 다정한 입 -->
+    <path d="M5.2 5.5 Q6.2 5.1 7.1 5.6 M8.9 5.6 Q9.8 5.1 10.8 5.5" stroke="#4a3022" stroke-width="0.36" fill="none" stroke-linecap="round"/>
+    <path d="M7.4 5.85 L7.9 5.5 M8.6 5.85 L8.1 5.5" stroke="#4a3022" stroke-width="0.2" stroke-linecap="round"/>
+    <ellipse cx="6.2" cy="7.0" rx="0.5" ry="0.62" fill="#3a2a20"/><ellipse cx="9.8" cy="7.0" rx="0.5" ry="0.62" fill="#3a2a20"/><circle cx="6.37" cy="6.76" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.76" r="0.19" fill="#fff"/>
+    <g fill="#f4a08a" opacity="0.4"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <path d="M6.9 9.0 Q8 8.5 9.1 9.0" stroke="#8a4f3f" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    <path d="M4.6 7.9 q0.4 0.2 0.8 0.1 M11.4 7.9 q-0.4 0.2 -0.8 0.1" stroke="#c99a7a" stroke-width="0.2" fill="none"/>
+  </g>
+  </g>
+</svg>

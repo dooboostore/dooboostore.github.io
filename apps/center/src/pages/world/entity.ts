@@ -24,6 +24,7 @@ export type Entity = {
   foot: [number, number];
   z?: number;
   behavior?: Behavior;
+  walks?: boolean; // 그림 안에 걸음 애니메이션(var(--walk)) 이 있다 — 걷는 동안은 비트맵으로 굽지 않는다
 };
 
 const symbolId = (id: string) => 'e-' + id.replace(/[^a-zA-Z0-9]/g, '-');
@@ -101,9 +102,10 @@ export class EntityRegistry {
   private async build(id: string, stack: string[]): Promise<Entity> {
     const sid = symbolId(id);
     if (id.endsWith('.svg')) {
-      const svg = parseSvg(this.w, prefixIds(await this.fetchText(this.base + id), sid + '_'));
+      const text = await this.fetchText(this.base + id);
+      const svg = parseSvg(this.w, prefixIds(text, sid + '_'));
       this.addSymbol(sid, svg.box, [], svg.root, []);
-      return { id, views: { front: sid }, box: svg.box, foot: svg.foot ?? [0.5, 1] };
+      return { id, views: { front: sid }, box: svg.box, foot: svg.foot ?? [0.5, 1], walks: text.includes('var(--walk') };
     }
 
     const dir = this.base + id + '/';
@@ -115,7 +117,9 @@ export class EntityRegistry {
       if (view.mirror) continue;
       if (!view.svg) throw new Error(`${id}: view "${name}" 에 svg 가 없음`);
       const vid = `${sid}--${name}`;
-      const svg = parseSvg(this.w, prefixIds(await this.fetchText(dir + view.svg), vid + '_'));
+      const text = await this.fetchText(dir + view.svg);
+      if (text.includes('var(--walk')) result.walks = true;
+      const svg = parseSvg(this.w, prefixIds(text, vid + '_'));
       const parts = [...(json.parts ?? []), ...(view.parts ?? [])];
       const loaded = await Promise.all(parts.map((p) => this.load(p.use, stack)));
       const under = parts.map((p, i) => [p, loaded[i]] as const).filter(([p]) => p.under);

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">
   <style>
     @keyframes bob { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(0, -0.3px); } }
-    @keyframes toss { 0%, 100% { transform: translate(0, 0) rotate(0deg); } 45% { transform: translate(0, -2.2px) rotate(160deg); } 55% { transform: translate(0, -2.2px) rotate(200deg); } }
+    @keyframes toss { 0%, 40%, 100% { transform: translate(0, 0) rotate(0deg); } 65% { transform: translate(0, -2.2px) rotate(160deg); } 75% { transform: translate(0, -2.2px) rotate(200deg); } }
     .bob { animation: bob 1.4s ease-in-out infinite; }
     .toss { transform-box: fill-box; transform-origin: center; animation: toss 2.4s ease-in-out infinite; }
   </style>
@@ -22,8 +22,8 @@
     </g>
     <!-- 감자 (눈 몇 개, 흙 묻은 갈색) -->
     <g class="toss">
-      <ellipse cx="10.2" cy="11.6" rx="0.95" ry="0.72" fill="#c49a62" stroke="#5b4636" stroke-width="0.35"/>
-      <g fill="#8a6a40"><circle cx="9.8" cy="11.4" r="0.12"/><circle cx="10.5" cy="11.8" r="0.12"/><circle cx="10.4" cy="11.3" r="0.1"/></g>
+      <ellipse cx="10.2" cy="12.3" rx="0.95" ry="0.72" fill="#c49a62" stroke="#5b4636" stroke-width="0.35"/>
+      <g fill="#8a6a40"><circle cx="9.8" cy="12.1" r="0.12"/><circle cx="10.5" cy="12.5" r="0.12"/><circle cx="10.4" cy="12" r="0.1"/></g>
     </g>
     <!-- 이름표 · 아레스 3 패치 · 지퍼 -->
     <path d="M6 10.6 L6 13.4" stroke="#2f4566" stroke-width="0.35"/>

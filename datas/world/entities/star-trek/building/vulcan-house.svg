@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 24"><!-- 벌컨 집: 두꺼운 흙벽의 낮은 돔 집, 둥근 창과 아치 문, 앞마당 낮은 담. 벽 색은 wall 변수 -->
+  <ellipse cx="17.0" cy="23.5" rx="14.28" ry="0.72" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.5">
+    <path d="M2 23 L2 17 Q2 15.6 3.4 15.6 L9 15.6 L9 23 Z" fill="var(--wall, #e8b88a)" opacity="0.85"/>
+    <path d="M6 23 L6 12 Q6 3 17 3 Q28 3 28 12 L28 23 Z" fill="var(--wall, #e8b88a)"/>
+    <path d="M14 23 L14 17.4 Q17 14.6 20 17.4 L20 23 Z" fill="#b5482e"/>
+    <path d="M25 23 L25 17 Q25 15.6 26.4 15.6 L32 15.6 L32 23 Z" fill="var(--wall, #e8b88a)" opacity="0.85"/>
+  </g>
+  <circle cx="11" cy="12" r="1.8" fill="#ffd59a" stroke="#5b4636" stroke-width="0.4"/><circle cx="23" cy="12" r="1.8" fill="#ffd59a" stroke="#5b4636" stroke-width="0.4"/>
+  <path d="M9 7 Q17 3.6 25 7" stroke="#fff" stroke-width="0.6" opacity="0.35" fill="none" stroke-linecap="round"/>
+  <path d="M6 18 Q17 19.6 28 18" stroke="#000" stroke-width="0.4" opacity="0.12" fill="none"/>
+  <rect x="16" y="1.4" width="2" height="2.2" rx="0.5" fill="#c8844a" stroke="#5b4636" stroke-width="0.3"/>
+</svg>

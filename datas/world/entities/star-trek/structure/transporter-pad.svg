@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 26"><style>@keyframes bm{0%,100%{opacity:0.15}50%{opacity:0.6}}.bm{animation:bm 2.4s ease-in-out infinite}@keyframes sp{0%{transform:translateY(-2px);opacity:0}50%{opacity:1}100%{transform:translateY(3px);opacity:0}}.sp{animation:sp 1.2s linear infinite}</style>
+  <!-- 전송대(오리지널 전송실): 계단 위 여섯 개의 둥근 전송판, 위 천장판, 반짝이며 내려오는 빛 기둥 -->
+  <ellipse cx="20.0" cy="25.5" rx="16.8" ry="0.78" fill="#3b5a2e" opacity="0.18"/>
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.5">
+    <path d="M2 24.6 L38 24.6 L36 21 L4 21 Z" fill="#8a8a96"/>
+    <rect x="5" y="17" width="30" height="4.4" rx="1" fill="#aeb4bd"/>
+    <rect x="5" y="1" width="30" height="3" rx="1" fill="#aeb4bd"/>
+  </g>
+  <g fill="#f2cf6a" stroke="#5b4636" stroke-width="0.3"><ellipse cx="11" cy="18.4" rx="2.6" ry="0.9"/><ellipse cx="20" cy="18.4" rx="2.6" ry="0.9"/><ellipse cx="29" cy="18.4" rx="2.6" ry="0.9"/><ellipse cx="15.4" cy="20" rx="2.6" ry="0.9"/><ellipse cx="24.6" cy="20" rx="2.6" ry="0.9"/></g>
+  <g class="bm" fill="#bfe8ff" opacity="0.5"><rect x="8.8" y="4" width="4.4" height="14.2" rx="2"/><rect x="17.8" y="4" width="4.4" height="14.2" rx="2"/><rect x="26.8" y="4" width="4.4" height="14.2" rx="2"/></g>
+  <g class="sp" fill="#fff"><circle cx="10" cy="8" r="0.4"/><circle cx="12" cy="12" r="0.4"/><circle cx="11" cy="15" r="0.4"/><circle cx="19" cy="6" r="0.4"/><circle cx="21" cy="10" r="0.4"/><circle cx="20" cy="14" r="0.4"/><circle cx="28" cy="9" r="0.4"/><circle cx="30" cy="13" r="0.4"/><circle cx="29" cy="7" r="0.4"/></g>
+</svg>

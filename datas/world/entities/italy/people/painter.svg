@@ -3,7 +3,7 @@
     .se1k0pde1{transform-box:view-box;transform-origin:0 0;animation:se1k0pd_0 3.2s linear 0s infinite}
   </style>
   <!-- 거리의 화가: 빨간 베레모, 줄무늬 셔츠, 작은 접이의자에 앉아 이젤 캔버스에 콜로세움을 그린다. 붓 든 팔이 천천히 오르내린다 -->
-  <ellipse cx="10" cy="17.4" rx="8.4" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <ellipse cx="10" cy="17.4" rx="8.4" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
     <!-- 이젤 -->
     <path d="M14 17.4 L15.4 6.4 L16.8 17.4 M15.4 6.4 V17.4" fill="none" stroke="#8a6446" stroke-width="0.5"/>
@@ -14,8 +14,11 @@
     <rect x="2.8" y="13.6" width="4.4" height="0.9" rx="0.4" fill="#a8784e"/>
     <!-- 몸 (앉은 모습) -->
     <path d="M3 14 C2.8 11.4 3.4 9.8 5 9.6 C6.6 9.8 7.4 11.4 7.2 14 Z" fill="#f4f1e8"/>
+    <rect x="6.5" y="14.8" width="1.3" height="2.1" rx="0.6" fill="#34405e"/>
+    <ellipse cx="7.5" cy="16.95" rx="1" ry="0.5" fill="#2a2525"/>
+    <rect x="7.9" y="14.8" width="1.3" height="2.1" rx="0.6" fill="#3d4a6b"/>
+    <ellipse cx="8.9" cy="16.95" rx="1.05" ry="0.52" fill="#2f2a2a"/>
     <ellipse cx="7" cy="15" rx="2.2" ry="1" fill="#3d4a6b"/>
-    <ellipse cx="8.8" cy="16.8" rx="1" ry="0.6" fill="#2f2a2a"/>
   </g>
   <g stroke="#3f5f8a" stroke-width="0.35" opacity="0.8"><path d="M3.2 11.2 H7 M3.1 12.4 H7.1 M3 13.4 H7.2"/></g>
   <!-- 캔버스 그림: 하늘 · 콜로세움 -->
@@ -35,13 +38,14 @@
   <!-- 붓 든 팔 (오르내림) -->
   <g stroke="#5b4636" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" class="se1k0pde1">
     
-    <path d="M6.4 10.6 Q9 10.4 11 9.6" fill="none" stroke="#f4f1e8" stroke-width="1.3"/>
-    <path d="M6.4 10.6 Q9 10.4 11 9.6" fill="none"/>
-    <circle cx="11.2" cy="9.5" r="0.55" fill="var(--skin, #f4d6bd)"/>
+    <path d="M6.4 10.6 Q9 10.4 11 9.6" fill="none" stroke-width="2"/>
+    <path d="M6.4 10.6 Q9 10.4 11 9.6" fill="none" stroke="#f4f1e8" stroke-width="1.2"/>
+    <circle cx="11.25" cy="9.5" r="0.6" fill="var(--skin, #f4d6bd)"/>
     <path d="M11.4 9.4 L13 8.4" fill="none" stroke="#8a6446" stroke-width="0.35"/>
     <circle cx="13.1" cy="8.3" r="0.3" fill="#e2554a" stroke="none"/>
   </g>
   <!-- 팔레트 -->
   <g stroke="#5b4636" stroke-width="0.3"><ellipse cx="3" cy="11.8" rx="1.6" ry="1" fill="#e3b26a"/></g>
+  <circle cx="4.1" cy="12.3" r="0.55" fill="var(--skin, #f4d6bd)" stroke="#5b4636" stroke-width="0.3"/>
   <g><circle cx="2.4" cy="11.5" r="0.3" fill="#e2554a"/><circle cx="3.2" cy="11.3" r="0.3" fill="#3f7fb8"/><circle cx="3.6" cy="12" r="0.3" fill="#f2c94c"/></g>
 </svg>

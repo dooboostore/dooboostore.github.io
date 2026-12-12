@@ -131,6 +131,23 @@ for (const e of json(join(ROOT, 'entities.json')).entities.filter((it) => it.ent
 }
 
 indexed.forEach((id) => used.has(id) || console.warn(`(경고) 아무 데서도 안 쓰는 entity: ${id}`));
+// 인물(characters.json): 사람 하나 = 유일한 id. looks 는 entities.json 에 있어야 하고, 한 개체가 두 사람에게 들어가면 안 된다
+{
+  const cf = join(ROOT, 'characters.json');
+  if (existsSync(cf)) {
+    const owner = new Map();
+    for (const [cid, c] of Object.entries(json(cf).characters ?? {})) {
+      if (!/^[a-z0-9-]+\/[a-z0-9-]+$/.test(cid)) err(`characters.json: id 형식은 "책/사람" (${cid})`);
+      if (!c.looks?.length) err(`characters.json: ${cid} 에 looks 가 없음`);
+      for (const id of c.looks ?? []) {
+        if (!indexed.has(id)) err(`characters.json: ${cid} 의 모습 "${id}" 가 entities.json 에 없음`);
+        if (owner.has(id)) err(`characters.json: "${id}" 가 ${owner.get(id)} 와 ${cid} 두 사람에게 들어감`);
+        owner.set(id, cid);
+      }
+    }
+  }
+}
+
 if (errors.length) {
   errors.forEach((e) => console.error('✗ ' + e));
   process.exit(1);

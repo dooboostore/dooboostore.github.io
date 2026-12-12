@@ -1,22 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 18">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 18"><style>/* 걸음: 움직일 때만 (--walk) 다리가 엉덩이·어깨 관절을 축으로 흔들린다 */
+  .lgw1,.lgw2,.lgw3,.lgw4{transform-box:view-box;animation:lgw 0.6s linear infinite;animation-play-state:var(--walk,paused)}
+  .lgw1{transform-origin:8.4px 12px}
+  .lgw2{transform-origin:17.4px 12px;animation-delay:-0.3s}
+  .lgw3{transform-origin:6.8px 11.4px;animation-delay:-0.3s}
+  .lgw4{transform-origin:15.8px 12.2px}
+  @keyframes lgw{0%,50%,100%{transform:rotate(0)}25%{transform:rotate(12deg)}75%{transform:rotate(-12deg)}}
+</style>
   <!-- 제주 조랑말 (오른쪽을 향함): 키 작고 다부진 몸, 굵고 짧은 네 다리(먼 쪽 둘은 살짝 어둡게), 목을 따라 난 갈기와 이마 앞머리, 길게 늘어진 꼬리.
        색은 coat(털) / mane(갈기·꼬리) 변수 -->
   <ellipse cx="13" cy="17.2" rx="10.5" ry="0.8" fill="#3b5a2e" opacity="0.18"/>
   <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
     <!-- 먼 쪽 다리 (뒤·앞) -->
-    <path d="M7.4 11.6 L7.6 15.7 L9.2 15.7 L9.4 11.8 Z" fill="var(--coat, #b97f55)"/>
-    <path d="M7.4 11.6 L7.6 15.7 L9.2 15.7 L9.4 11.8 Z" fill="#000" fill-opacity="0.18" stroke="none"/>
-    <path d="M16.4 11.6 L16.6 15.7 L18.2 15.7 L18.4 11.4 Z" fill="var(--coat, #b97f55)"/>
-    <path d="M16.4 11.6 L16.6 15.7 L18.2 15.7 L18.4 11.4 Z" fill="#000" fill-opacity="0.18" stroke="none"/>
-    <rect x="7.5" y="15.3" width="1.8" height="1" rx="0.3" fill="#4a3a2e"/>
-    <rect x="16.5" y="15.3" width="1.8" height="1" rx="0.3" fill="#4a3a2e"/>
+    <path class="lgw1" d="M7.4 11.6 L7.6 15.7 L9.2 15.7 L9.4 11.8 Z" fill="var(--coat, #b97f55)"/>
+    <path class="lgw1" d="M7.4 11.6 L7.6 15.7 L9.2 15.7 L9.4 11.8 Z" fill="#000" fill-opacity="0.18" stroke="none"/>
+    <path class="lgw2" d="M16.4 11.6 L16.6 15.7 L18.2 15.7 L18.4 11.4 Z" fill="var(--coat, #b97f55)"/>
+    <path class="lgw2" d="M16.4 11.6 L16.6 15.7 L18.2 15.7 L18.4 11.4 Z" fill="#000" fill-opacity="0.18" stroke="none"/>
+    <rect class="lgw1" x="7.5" y="15.3" width="1.8" height="1" rx="0.3" fill="#4a3a2e"/>
+    <rect class="lgw2" x="16.5" y="15.3" width="1.8" height="1" rx="0.3" fill="#4a3a2e"/>
     <!-- 꼬리: 엉덩이에서 아래로 풍성하게 -->
     <path d="M5.4 8.2 Q2.8 8.4 2.4 11.4 Q2.2 13.8 3.4 15 Q3.6 12.8 4.4 11.6 Q5 10.6 5.8 10.2 Z" fill="var(--mane, #6b4a35)"/>
     <!-- 가까운 쪽 다리: 뒷다리는 허벅지가 굵게, 앞다리는 곧게 -->
-    <path d="M5.4 10.4 Q5.2 13 5.8 15.7 L7.6 15.7 L8.4 12.4 Z" fill="var(--coat, #b97f55)"/>
-    <path d="M14.6 11.8 L14.8 15.7 L16.6 15.7 L17 11.6 Z" fill="var(--coat, #b97f55)"/>
-    <rect x="5.7" y="15.3" width="2" height="1" rx="0.3" fill="#4a3a2e"/>
-    <rect x="14.7" y="15.3" width="2" height="1" rx="0.3" fill="#4a3a2e"/>
+    <path class="lgw3" d="M5.4 10.4 Q5.2 13 5.8 15.7 L7.6 15.7 L8.4 12.4 Z" fill="var(--coat, #b97f55)"/>
+    <path class="lgw4" d="M14.6 11.8 L14.8 15.7 L16.6 15.7 L17 11.6 Z" fill="var(--coat, #b97f55)"/>
+    <rect class="lgw3" x="5.7" y="15.3" width="2" height="1" rx="0.3" fill="#4a3a2e"/>
+    <rect class="lgw4" x="14.7" y="15.3" width="2" height="1" rx="0.3" fill="#4a3a2e"/>
     <!-- 목: 어깨에서 머리로 비스듬히 -->
     <path d="M15 7.4 Q16.2 4.6 19.2 3.2 L21.4 5.4 Q19.6 6.8 18.8 9.8 Z" fill="var(--coat, #b97f55)"/>
     <!-- 몸통: 둥근 통 모양 (목·다리 윗부분을 덮어 이음선이 안 보이게) -->

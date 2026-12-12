@@ -1,0 +1,137 @@
+{
+  "local": {
+    "size": [
+      960,
+      660
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "jumanji/structure/dice.svg",
+      "at": [
+        [
+          400,
+          470
+        ],
+        [
+          560,
+          474
+        ]
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "jumanji/structure/token.svg",
+      "count": 4,
+      "scale": 2.4,
+      "behavior": {
+        "type": "route",
+        "path": "M150 560 C150 470 260 450 300 380 C340 310 250 240 320 170 C390 110 480 160 480 230 C480 160 570 110 640 170 C710 240 620 310 660 380 C700 450 810 470 810 560 C810 610 720 620 640 600 C560 580 520 520 480 470 C440 520 400 580 320 600 C240 620 150 610 150 560 Z",
+        "dur": 60
+      },
+      "vars": {
+        "--tk": [
+          "#f2e6c8",
+          "#f2a0bc",
+          "#9ad8f0",
+          "#b8e090"
+        ]
+      }
+    },
+    {
+      "use": "jumanji/animal/monkey.svg",
+      "at": [
+        [
+          220,
+          260
+        ],
+        [
+          740,
+          260
+        ]
+      ],
+      "scale": 2.0
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "수수께끼 창",
+        "en": "Riddle window",
+        "zh": "谜语窗"
+      },
+      "at": [
+        480,
+        438
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🔮",
+        "kind": "구조물",
+        "title": {
+          "ko": "수수께끼 창",
+          "en": "Riddle window",
+          "zh": "谜语窗"
+        },
+        "desc": {
+          "ko": "주사위를 굴릴 때마다 초록 소용돌이 속에서 수수께끼가 떠올라요. 그 말대로 정글이 깨어나요.",
+          "en": "Each roll of the dice brings a riddle rising out of the green swirl — and the jungle wakes just as it says.",
+          "zh": "每掷一次骰子，绿色漩涡里就浮现一句谜语，丛林随之苏醒。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "칸 길",
+        "en": "The track",
+        "zh": "格子路"
+      },
+      "at": [
+        160,
+        620
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🐘",
+        "kind": "구조물",
+        "title": {
+          "ko": "칸 길",
+          "en": "The track",
+          "zh": "格子路"
+        },
+        "desc": {
+          "ko": "놀이 말이 굽이굽이 칸을 따라 가운데로 향해요. 먼저 끝에 닿아 \"쥬만지!\"를 외치면 놀이가 끝나요.",
+          "en": "The pieces wind along the squares toward the centre. Reach the end first and call out \"Jumanji!\" to end the game.",
+          "zh": "棋子沿着格子弯弯曲曲地走向中央，先到终点喊出“Jumanji！”游戏就结束了。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "북",
+        "en": "Drums",
+        "zh": "鼓"
+      },
+      "at": [
+        120,
+        380
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🥁",
+        "kind": "구조물",
+        "title": {
+          "ko": "북",
+          "en": "Drums",
+          "zh": "鼓"
+        },
+        "desc": {
+          "ko": "보드가 놀이꾼을 부를 때 울리는 북이에요. 둥, 둥, 둥.",
+          "en": "The drums the board beats to call its players. Boom, boom, boom.",
+          "zh": "棋盘召唤玩家时敲响的鼓，咚、咚、咚。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 11"><style>@keyframes whspin{to{transform:rotate(360deg)}}@keyframes lr{0%,49%{opacity:1}50%,100%{opacity:0.25}}.lr{animation:lr 0.8s steps(1) infinite}.lb{animation:lr 0.8s steps(1) -0.4s infinite}</style>
+  <!-- 브랜트퍼드 경찰차 (1995): 칼 벤틀리 경관이 모는 남색·흰색 경찰차. 문에 금빛 별, 지붕 경광등이 빨강·파랑으로 번갈아 반짝인다 -->
+  <ellipse cx="12.0" cy="10.2" rx="10.1" ry="0.6" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 1995년 브랜트퍼드 경찰차 (오른쪽을 향함): 흰 문에 파란 띠, 지붕 경광등이 빨강·파랑으로 번갈아 반짝 -->
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.5">
+    <path d="M22.6 8.9 L22.6 6.8 Q22.6 5.4 21 5.2 L17.6 4.8 L15.2 2.4 Q14.6 1.8 13.6 1.8 L8.0 1.8 Q7.0 1.8 6.4 2.6 L4.6 4.6 L2.2 5.0 Q1.2 5.3 1.2 6.6 L1.3 8.0 Q1.4 8.9 2.4 8.9 Z" fill="#283a5e"/>
+  </g>
+  <path d="M7.0 4.8 L17.6 4.8 L17.8 8.9 L6.6 8.9 Z" fill="#fbfaf6"/>
+  <path d="M1.3 6.6 H22.6" stroke="#5b8ad6" stroke-width="0.8"/>
+  <g fill="#d8eff9" stroke="#5b4636" stroke-width="0.32"><path d="M16.9 4.7 L14.8 2.6 Q14.4 2.3 13.9 2.3 L12.4 2.3 L12.4 4.7 Z"/><path d="M11.6 4.7 L11.6 2.3 L8.2 2.3 Q7.6 2.3 7.2 2.8 L5.6 4.7 Z"/></g>
+  <path d="M12 4.8 V8.8" stroke="#5b4636" stroke-width="0.25"/>
+  <path d="M9.0 7.6 l0.35 -0.75 l0.35 0.75 l0.8 0.1 l-0.6 0.5 l0.2 0.8 l-0.75 -0.42 l-0.75 0.42 l0.2 -0.8 l-0.6 -0.5 Z" fill="#e8c24a" stroke="#5b4636" stroke-width="0.12"/>
+  <rect x="21.8" y="5.6" width="0.9" height="0.8" rx="0.3" fill="#fff4b8" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M1.3 5.6 L0.5 6.3 L1.2 6.8 Z" fill="#ef6a5e" stroke="#5b4636" stroke-width="0.2"/>
+  <!-- 경광등 -->
+  <rect x="9.0" y="0.6" width="5.6" height="1.3" rx="0.5" fill="#d8dce0" stroke="#5b4636" stroke-width="0.28"/>
+  <rect class="lr" x="9.3" y="0.8" width="2.4" height="0.9" rx="0.35" fill="#ef4a4a"/>
+  <rect class="lb" x="11.9" y="0.8" width="2.4" height="0.9" rx="0.35" fill="#4a7aef"/>
+  <g transform="translate(5.6 9.0)"><g style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin .9s linear infinite;"><circle r="1.7" fill="#3e4348" stroke="#5b4636" stroke-width="0.4"/><circle r="0.85" fill="#d3d8dd"/><rect x="-0.22" y="-0.85" width="0.44" height="1.7" fill="#8b9197"/></g></g><g transform="translate(18.4 9.0)"><g style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin .9s linear infinite;"><circle r="1.7" fill="#3e4348" stroke="#5b4636" stroke-width="0.4"/><circle r="0.85" fill="#d3d8dd"/><rect x="-0.22" y="-0.85" width="0.44" height="1.7" fill="#8b9197"/></g></g>
+</svg>

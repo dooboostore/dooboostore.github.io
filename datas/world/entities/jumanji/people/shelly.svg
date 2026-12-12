@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}@keyframes bl{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(0.12)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 4.6s infinite}</style>
+  <!-- 셸던 "셸리" 오베론 교수 (2017, 베서니의 게임 속 모습): 지도 읽기의 달인인 통통한 지리학자. 베이지 탐험가 재킷, 갈색 가방끈, 동그란 안경과 짧은 턱수염. 낡은 지도를 두 손으로 펼쳐 들었다 -->
+  <ellipse cx="8.0" cy="23.5" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M5.7 17.6 L5.6 21.0 L7.7 21.0 L7.8 17.6 Z" fill="#8a7048"/><path d="M10.3 17.6 L10.4 21.0 L8.3 21.0 L8.2 17.6 Z" fill="#8a7048"/><path d="M5.5 20.6 L5.45 22.4 Q4.4 22.5 4.4 23.05 Q4.45 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.6 Z" fill="#6b4a2e"/><path d="M4.55 23.2 Q4.9 23.6 5.6 23.6 L7.55 23.6" fill="none" stroke="#3a2a1e" stroke-width="0.32"/><path d="M10.5 20.6 L10.55 22.4 Q11.6 22.5 11.6 23.05 Q11.55 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.6 Z" fill="#6b4a2e"/><path d="M11.45 23.2 Q11.1 23.6 10.4 23.6 L8.45 23.6" fill="none" stroke="#3a2a1e" stroke-width="0.32"/></g>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.6" width="2.2" height="3.0" rx="0.8" fill="#f0c8a8" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 통통한 몸에 베이지 탐험가 재킷, 갈색 가방끈 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round"><path d="M4.4 11.8 Q8 10.8 11.6 11.8 Q12.6 14.8 11.8 18.0 Q8 18.8 4.2 18.0 Q3.4 14.8 4.4 11.8 Z" fill="#d8c08e"/></g>
+    <path d="M6.4 11.3 L8 13.0 L9.6 11.3" fill="#f2e8d4" stroke="#5b4636" stroke-width="0.28" stroke-linejoin="round"/>
+    <path d="M8 13 V18.3" stroke="#5b4636" stroke-width="0.22"/>
+    <g fill="#8a6a3a"><circle cx="8.35" cy="14" r="0.16"/><circle cx="8.35" cy="15.3" r="0.16"/><circle cx="8.35" cy="16.6" r="0.16"/></g>
+    <path d="M4.8 15.4 h2 v1.4 h-2 Z M9.4 15.4 h2 v1.4 h-2 Z" fill="#c8ae7a" stroke="#5b4636" stroke-width="0.22"/>
+    <path d="M10.8 11.7 L5.0 17.6" stroke="#5b4636" stroke-width="0.9" stroke-linecap="round"/><path d="M10.8 11.7 L5.0 17.6" stroke="#7a4e2e" stroke-width="0.5" stroke-linecap="round"/>
+    <!-- 펼친 낡은 지도 -->
+    <path d="M4.6 12.1 Q3.2 13.6 4.4 15.0 Q5.4 15.4 6.2 14.8" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.6 12.1 Q3.2 13.6 4.4 15.0 Q5.4 15.4 6.2 14.8" fill="none" stroke="#d8c08e" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M11.4 12.1 Q12.8 13.6 11.6 15.0 Q10.6 15.4 9.8 14.8" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.4 12.1 Q12.8 13.6 11.6 15.0 Q10.6 15.4 9.8 14.8" fill="none" stroke="#d8c08e" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#5b4636" stroke-width="0.24" stroke-linejoin="round"><path d="M5.6 13.0 L10.4 13.0 L10.6 15.6 L5.4 15.6 Z" fill="#f2e2b8"/></g>
+    <path d="M7.2 13.0 L7.1 15.6 M8.8 13.0 L8.9 15.6" stroke="#d4c094" stroke-width="0.2"/>
+    <path d="M5.9 15.0 Q6.6 14 7.6 14.6 Q8.4 13.6 9.6 14.2" stroke="#c0504a" stroke-width="0.24" fill="none" stroke-dasharray="0.35 0.25"/>
+    <path d="M9.6 13.7 l0.3 0.3 M9.9 13.7 l-0.3 0.3" stroke="#c0504a" stroke-width="0.2"/>
+    <circle cx="6.2" cy="14.8" r="0.58" fill="#f0c8a8" stroke="#5b4636" stroke-width="0.3"/><circle cx="9.8" cy="14.8" r="0.58" fill="#f0c8a8" stroke="#5b4636" stroke-width="0.3"/>
+    <g transform="translate(0 0.35)">
+    <g fill="#f0c8a8" stroke="#5b4636" stroke-width="0.3"><ellipse cx="3.75" cy="6.9" rx="0.6" ry="0.85"/><ellipse cx="12.25" cy="6.9" rx="0.6" ry="0.85"/></g><circle cx="8" cy="6.0" r="4.4" fill="#f0c8a8" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 뒤로 넘긴 옅은 갈색 머리, 정수리는 살짝 훤하다 -->
+    <path d="M3.6 6.4 C3.1 3.6 4.3 2.0 5.6 1.8 Q5.0 3.2 4.8 5.2 L4.3 6.6 Q3.9 6.9 3.6 6.4 Z M12.4 6.4 C12.9 3.6 11.7 2.0 10.4 1.8 Q11.0 3.2 11.2 5.2 L11.7 6.6 Q12.1 6.9 12.4 6.4 Z" fill="#9a7450" stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round"/>
+    <path d="M6.4 1.8 q1.6 -0.6 3.2 0" stroke="#9a7450" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+    <!-- 짧은 턱수염 -->
+    <path d="M5.4 9.0 Q8 11.4 10.6 9.0 Q10 10.6 8 10.6 Q6 10.6 5.4 9.0 Z" fill="#9a7450" stroke="#5b4636" stroke-width="0.26" stroke-linejoin="round"/>
+    <!-- 동그란 안경 -->
+    <g fill="#e8f4fa" fill-opacity="0.5" stroke="#6b4a2e" stroke-width="0.3"><circle cx="6.1" cy="7.0" r="1.15"/><circle cx="9.9" cy="7.0" r="1.15"/></g>
+    <path d="M7.25 6.9 Q8 6.5 8.75 6.9 M4.95 6.8 L3.9 6.4 M11.05 6.8 L12.1 6.4" stroke="#6b4a2e" stroke-width="0.3" fill="none"/>
+    <g class="bl"><ellipse cx="6.2" cy="7.05" rx="0.44" ry="0.58" fill="#3a2a20"/><ellipse cx="9.8" cy="7.05" rx="0.44" ry="0.58" fill="#3a2a20"/><circle cx="6.37" cy="6.81" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.81" r="0.19" fill="#fff"/></g>
+    <path d="M5.2 5.4 Q6.1 5.0 6.9 5.4 M9.1 5.4 Q9.9 5.0 10.8 5.4" stroke="#6b4a2e" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    <g fill="#f4a08a" opacity="0.55"><ellipse cx="4.9" cy="8.5" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.5" rx="0.7" ry="0.38"/></g>
+    <path d="M6.9 8.8 Q8 9.6 9.1 8.8" stroke="#8a4f3f" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

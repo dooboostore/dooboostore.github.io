@@ -1,0 +1,217 @@
+{
+  "local": {
+    "size": [
+      960,
+      660
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "star-trek/structure/bar-counter.svg",
+      "at": [
+        262,
+        656
+      ],
+      "scale": 6.0
+    },
+    {
+      "use": "star-trek/people/guinan.svg",
+      "at": [
+        470,
+        659
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/structure/lounge-table.svg",
+      "at": [
+        [
+          520,
+          404
+        ],
+        [
+          732,
+          424
+        ],
+        [
+          380,
+          440
+        ],
+        [
+          610,
+          520
+        ],
+        [
+          810,
+          560
+        ]
+      ],
+      "scale": 4.0
+    },
+    {
+      "use": "star-trek/structure/turbolift-d.svg",
+      "at": [
+        912,
+        392
+      ],
+      "scale": 5.0
+    },
+    {
+      "use": "star-trek/structure/holodeck-arch.svg",
+      "at": [
+        900,
+        640
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "star-trek/people/troi.svg",
+      "at": [
+        570,
+        414
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/people/data.svg",
+      "at": [
+        688,
+        436
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/people/crusher.svg",
+      "at": [
+        656,
+        530
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/people/worf.svg",
+      "at": [
+        566,
+        612
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/people/cadet.svg",
+      "count": 1,
+      "area": [
+        420,
+        460,
+        340,
+        120
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/cadet-woman.svg",
+      "count": 1,
+      "area": [
+        420,
+        460,
+        340,
+        120
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/picard.svg",
+      "at": [
+        340,
+        330
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/people/riker.svg",
+      "count": 1,
+      "area": [
+        380,
+        340,
+        380,
+        160
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/laforge.svg",
+      "count": 1,
+      "area": [
+        560,
+        330,
+        260,
+        140
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "텐 포워드",
+        "en": "Ten Forward",
+        "zh": "十号前厅"
+      },
+      "at": [
+        480,
+        290
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🍸",
+        "kind": "지명",
+        "title": {
+          "ko": "텐 포워드",
+          "en": "Ten Forward",
+          "zh": "十号前厅"
+        },
+        "desc": {
+          "ko": "엔터프라이즈-D 맨 앞의 라운지예요. 워프 속도로 흐르는 별빛을 보며 대원들이 쉬고, 가이넌이 이야기를 들어 줘요.",
+          "en": "The lounge at the very front of the Enterprise-D. Off-duty crew relax watching stars stream by at warp, and Guinan listens to their stories.",
+          "zh": "企业号D最前端的休息室。下班船员看着曲速流过的星光放松，吉南倾听他们的故事。"
+        }
+      }
+    }
+  ]
+}

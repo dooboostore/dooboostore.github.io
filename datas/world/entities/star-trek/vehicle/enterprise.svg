@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 18"><style>@keyframes bl{0%,100%{opacity:1}50%{opacity:0.25}}.bl{animation:bl 1.6s ease-in-out infinite}</style>
+  <!-- USS 엔터프라이즈 NCC-1701 (오리지널) 옆모습: 납작한 원반 선체와 함교 돔, 비스듬한 목, 시가 모양 기관 선체(앞 금빛 디플렉터), 지지대 위로 길게 뻗은 워프 나셀(앞 빨간 버사드). 원반 불빛이 깜빡인다 -->
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.4">
+    <path d="M23.6 4.0 L39 4.0 Q39.8 4.6 39 5.2 L23.6 5.2 Z" fill="#c9ced6"/>
+    <path d="M27.6 11.4 L29 5.4 L30.4 5.4 L29.4 11.6 Z" fill="#d9dde3"/>
+    <rect x="22.4" y="3.6" width="16.6" height="2.6" rx="1.3" fill="#e6e9ee"/>
+    <path d="M13.6 7.4 L16.4 7.2 L21.4 11.2 L19.4 12 Z" fill="#dfe3e8"/>
+    <path d="M17 12.4 Q17 10.6 20 10.5 L31 10.6 Q34 11 34.4 12.4 Q34 13.8 31 14.2 L20 14.3 Q17 14.2 17 12.4 Z" fill="#eef0f3"/>
+    <ellipse cx="11" cy="6.2" rx="10.2" ry="2.3" fill="#eef0f3"/>
+    <ellipse cx="11" cy="4.1" rx="2.8" ry="1.1" fill="#e2e6ea"/>
+    <ellipse cx="11" cy="8.4" rx="2.2" ry="0.7" fill="#d9dde3"/>
+  </g>
+  <circle cx="23.2" cy="4.9" r="1.15" fill="#e85a4a" stroke="#5b4636" stroke-width="0.3"/>
+  <circle cx="17.6" cy="12.4" r="1.0" fill="#f2b04a" stroke="#5b4636" stroke-width="0.3"/>
+  <path d="M25.6 4.4 h12" stroke="#7fb8e8" stroke-width="0.45" stroke-linecap="round" opacity="0.8"/>
+  <path d="M2 6.2 Q11 7.4 20 6.2" stroke="#c9ced6" stroke-width="0.3" fill="none"/>
+  <text x="11" y="6.7" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="1.2" fill="#6a7280">NCC-1701</text>
+  <g class="bl"><circle cx="3.2" cy="6" r="0.32" fill="#ffd56a"/><circle cx="18.8" cy="6" r="0.32" fill="#ffd56a"/><circle cx="11" cy="3" r="0.3" fill="#e85a4a"/></g>
+</svg>

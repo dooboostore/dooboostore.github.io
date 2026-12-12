@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}</style>
+  <!-- 조디 라 포지(TNG): 금색·검정 기관 근무복, 눈을 가로지르는 은빛 바이저(금빛 틈 줄), 짧게 깎은 머리, 환한 웃음. 패드를 들고 설명 중 -->
+  <ellipse cx="8.0" cy="23.4" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.7 17.6 L5.6000000000000005 21 L7.7 21 L7.8 17.6 Z" fill="#383844"/>
+    <path d="M10.3 17.6 L10.4 21 L8.3 21 L8.2 17.6 Z" fill="#383844"/>
+    <path d="M5.5 20.5 L5.45 22.4 Q4.45 22.5 4.45 23.05 Q4.5 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.5 Z" fill="#1f1f24"/>
+    <path d="M10.5 20.5 L10.55 22.4 Q11.55 22.5 11.55 23.05 Q11.5 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.5 Z" fill="#1f1f24"/>
+  </g>
+  <path d="M5.6 21.3 Q5.5 21.9 5.6 22.3 M10.4 21.3 Q10.5 21.9 10.4 22.3" stroke="#fff" stroke-width="0.3" opacity="0.3" fill="none" stroke-linecap="round"/>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#8a5a3e" stroke="#5b4636" stroke-width="0.32"/>
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.5 17.9 Q8 18.6 4.5 17.9 Z" fill="#e0b13c"/>
+      <path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.35 13.9 Q8 14.6 4.65 13.9 Z" fill="#2b2b33"/>
+    </g>
+    <path d="M6.2 11.3 Q8 12.0 9.8 11.3" stroke="#4a4a55" stroke-width="0.4" fill="none"/>
+    <circle cx="10.4" cy="11.85" r="0.2" fill="#f2cf6a" stroke="#5b4636" stroke-width="0.1"/><circle cx="9.85" cy="11.85" r="0.2" fill="#f2cf6a" stroke="#5b4636" stroke-width="0.1"/>
+    <g stroke="#5b4636" stroke-width="0.18"><ellipse cx="9.95" cy="12.95" rx="0.55" ry="0.34" fill="#e8c55a"/><path d="M9.6 13.45 L9.95 12.25 L10.3 13.45 Q9.95 13.2 9.6 13.45 Z" fill="#f6dc85"/></g>
+    <!-- 패드(태블릿) 를 들고 설명 중 -->
+    <path d="M4.9 12.1 Q3.6 14 4.6 15.4 Q5.6 16 6.6 15.4" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.9 12.1 Q3.6 14 4.6 15.4 Q5.6 16 6.6 15.4" fill="none" stroke="#e0b13c" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#5b4636" stroke-width="0.25"><rect x="5.8" y="13.4" width="2.8" height="2.0" rx="0.3" fill="#2b2b33" transform="rotate(-10 7.2 14.4)"/><rect x="6.1" y="13.65" width="2.2" height="1.4" rx="0.15" fill="#f2b04a" transform="rotate(-10 7.2 14.4)" stroke="none"/></g>
+    <circle cx="6.7" cy="15.4" r="0.62" fill="#8a5a3e" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M11.1 12.1 Q13 12.4 12.8 10.6" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.1 12.1 Q13 12.4 12.8 10.6" fill="none" stroke="#e0b13c" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12.8" cy="10.3" r="0.62" fill="#8a5a3e" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M12.3 9.5 l-0.2 -0.6 M12.9 9.4 v-0.65" stroke="#5b4636" stroke-width="0.25" stroke-linecap="round"/>
+    <g transform="translate(0 0.35)"><circle cx="8" cy="6.0" r="4.3" fill="#8a5a3e" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 아주 짧게 깎은 머리 -->
+    <path d="M3.9 5.4 C4.2 2.4 5.8 1.6 8 1.6 C10.2 1.6 11.8 2.4 12.1 5.4 Q11 3.0 8 2.9 Q5 3.0 3.9 5.4 Z" fill="#1d1612" stroke="#5b4636" stroke-width="0.35" stroke-linejoin="round"/>
+    <!-- 바이저: 눈을 가로지르는 은빛 띠, 금빛 틈 줄, 관자놀이의 꽂개 -->
+    <g stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round">
+      <path d="M3.9 6.3 Q8 5.4 12.1 6.3 L12 7.7 Q8 6.9 4.0 7.7 Z" fill="#c9ced6"/>
+      <circle cx="3.9" cy="7" r="0.6" fill="#aeb4bd"/><circle cx="12.1" cy="7" r="0.6" fill="#aeb4bd"/>
+    </g>
+    <path d="M5.2 6.6 L10.8 6.6 M5.3 7.05 L10.7 7.05" stroke="#e8b84a" stroke-width="0.22"/>
+    <path d="M5 6.3 Q6 6.0 7 6.0" stroke="#fff" stroke-width="0.25" opacity="0.7" fill="none"/>
+    <g fill="#f4a08a" opacity="0.3"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <path d="M6.6 8.7 Q8 10.1 9.4 8.7 Z" fill="#b8504a" stroke="#7a3f33" stroke-width="0.25" stroke-linejoin="round"/>
+    <path d="M6.9 8.8 h2.2" stroke="#fff" stroke-width="0.2"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,288 @@
+{
+  "local": {
+    "size": [
+      960,
+      660
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "star-trek/structure/viewscreen.svg",
+      "at": [
+        480,
+        214
+      ],
+      "scale": 7.0
+    },
+    {
+      "use": "star-trek/structure/helm-console.svg",
+      "at": [
+        480,
+        362
+      ],
+      "scale": 6.0
+    },
+    {
+      "use": "star-trek/structure/captain-chair.svg",
+      "at": [
+        480,
+        476
+      ],
+      "scale": 5.5
+    },
+    {
+      "use": "star-trek/structure/science-station.svg",
+      "at": [
+        790,
+        300
+      ],
+      "scale": 5.5
+    },
+    {
+      "use": "star-trek/structure/science-station.svg",
+      "at": [
+        740,
+        520
+      ],
+      "scale": 5.0,
+      "flip": true
+    },
+    {
+      "use": "star-trek/structure/helm-console.svg",
+      "at": [
+        232,
+        500
+      ],
+      "scale": 4.4
+    },
+    {
+      "use": "star-trek/structure/turbolift.svg",
+      "at": [
+        176,
+        300
+      ],
+      "scale": 5.5
+    },
+    {
+      "use": "star-trek/people/spock.svg",
+      "at": [
+        808,
+        336
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/people/sulu.svg",
+      "at": [
+        428,
+        404
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/people/chekov.svg",
+      "at": [
+        532,
+        404
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/people/uhura.svg",
+      "at": [
+        232,
+        552
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/people/scotty.svg",
+      "at": [
+        742,
+        566
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/people/kirk.svg",
+      "count": 1,
+      "area": [
+        420,
+        486,
+        120,
+        50
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          4,
+          12
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/mccoy.svg",
+      "count": 1,
+      "area": [
+        320,
+        420,
+        320,
+        140
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/animal/tribble.svg",
+      "count": 12,
+      "area": [
+        180,
+        240,
+        600,
+        360
+      ],
+      "scale": 2.0,
+      "spacing": 24,
+      "behavior": {
+        "type": "wander",
+        "speed": 0.7,
+        "pause": [
+          2,
+          8
+        ]
+      },
+      "vars": {
+        "--fur": [
+          "#c99a6a",
+          "#f2e2c4",
+          "#e8a060",
+          "#b8b0a8",
+          "#8a6a4a",
+          "#f0c8a0"
+        ]
+      }
+    },
+    {
+      "use": "star-trek/animal/tribble.svg",
+      "at": [
+        [
+          452,
+          488
+        ],
+        [
+          466,
+          494
+        ],
+        [
+          446,
+          498
+        ],
+        [
+          530,
+          330
+        ],
+        [
+          544,
+          336
+        ],
+        [
+          300,
+          560
+        ],
+        [
+          700,
+          600
+        ],
+        [
+          714,
+          606
+        ],
+        [
+          640,
+          230
+        ],
+        [
+          880,
+          420
+        ]
+      ],
+      "scale": 2.0,
+      "vars": {
+        "--fur": [
+          "#c99a6a",
+          "#f2e2c4",
+          "#e8a060",
+          "#b8b0a8",
+          "#8a6a4a",
+          "#f0c8a0"
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "함교",
+        "en": "The bridge",
+        "zh": "舰桥"
+      },
+      "at": [
+        480,
+        600
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🖖",
+        "kind": "지명",
+        "title": {
+          "ko": "함교",
+          "en": "The bridge",
+          "zh": "舰桥"
+        },
+        "desc": {
+          "ko": "엔터프라이즈의 두뇌예요. 함장 의자를 가운데 두고 조타·과학·통신·기관 스테이션이 둘러서 있어요. 오늘은 트리블이 잔뜩 불어났어요!",
+          "en": "The Enterprise's brain — helm, science, communications and engineering stations ring the captain's chair. Today the tribbles have multiplied everywhere!",
+          "zh": "企业号的大脑。舵手、科学、通讯和轮机站环绕舰长座椅。今天毛球兽繁殖得到处都是！"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "뷰스크린",
+        "en": "Viewscreen",
+        "zh": "主视屏"
+      },
+      "at": [
+        480,
+        24
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🖥️",
+        "kind": "구조물",
+        "title": {
+          "ko": "뷰스크린",
+          "en": "Viewscreen",
+          "zh": "主视屏"
+        },
+        "desc": {
+          "ko": "함교 앞의 큰 화면이에요. \"화면에 띄워\"라는 명령이 떨어지면 낯선 세계가 나타나요.",
+          "en": "The great screen at the front of the bridge. \"On screen!\" — and a strange new world appears.",
+          "zh": "舰桥前方的大屏幕，一声“投到屏幕上”，陌生的世界便出现了。"
+        }
+      }
+    }
+  ]
+}

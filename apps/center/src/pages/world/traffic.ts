@@ -11,7 +11,7 @@ import { EntityRegistry, SVGNS, useAt, Win } from './entity';
 import { Text, tr } from './i18n';
 
 type LL = [number, number];
-// upright: 진행 방향으로 돌리지 않고 늘 세워 둔다 (구름). opacity: 그림 자체 투명도
+// upright: 진행 방향으로 돌리지 않고 늘 세워 둔다 (구름·옆모습 배 — 옆모습은 가는 쪽으로 좌우가 바뀐다). opacity: 그림 자체 투명도
 // period: 이 초마다 한 번만 지나간다 (유성처럼 가끔 스치는 것). 지나가는 데는 dur 초, 나머지 시간은 안 보임
 // t0: 실제 시각(유닉스 초)에 맞춰 한 번만 간다 — path 첫 점이 t0, 마지막 점이 t0+dur (실시간 ISS). 끝나면 끝점에 머문다
 export type Route = { use: string; kind: 'sea' | 'air' | 'space'; name?: import('./i18n').Text; upright?: boolean; opacity?: number; period?: number; path: LL[]; dur: number; count?: number; pingpong?: boolean; z?: number; size?: number; vars?: Record<string, string>; orbitR?: number; t0?: number };
@@ -233,9 +233,10 @@ export class Traffic {
         hide();
         continue;
       }
-      if (v.face && Math.abs(q[0] - p[0]) > 0.01 && v.left !== q[0] < p[0]) {
+      // 세워 두는(upright) 것은 가는 쪽을 본다: left/right view 가 있으면 갈아 끼우고, view 가 하나뿐인 옆모습(배·동물)은 좌우로 뒤집는다
+      if (r.upright && Math.abs(q[0] - p[0]) > 0.01 && v.left !== q[0] < p[0]) {
         v.left = q[0] < p[0];
-        v.face(v.left);
+        v.face?.(v.left);
       }
       const ang = r.upright ? 0 : (Math.atan2(q[0] - p[0], -(q[1] - p[1])) * 180) / Math.PI; // 기수(위쪽) 기준 진행 방향
       // 새로 붙은 것은 1.2초에 걸쳐 스르륵 나타난다 (실시간 구름이 팍 튀던 문제)
@@ -252,7 +253,8 @@ export class Traffic {
         }
       }
       const sz = (r.size ?? 26) * scale;
-      const turn = `rotate(${ang.toFixed(1)}) scale(${sz.toFixed(2)})`;
+      const mirror = r.upright && !v.face && v.left; // 옆모습 한 장짜리는 오른쪽을 보고 그려져 있다 → 왼쪽으로 갈 땐 좌우 뒤집기
+      const turn = `rotate(${ang.toFixed(1)}) scale(${(mirror ? -sz : sz).toFixed(2)} ${sz.toFixed(2)})`;
       v.el.setAttribute('transform', `translate(${p[0].toFixed(1)} ${p[1].toFixed(1)})${squash}`);
       if (v.shadow) {
         // 그림자: 땅 위 진짜 위치 (지구 원판으로 잘림). 몸체: 고도 구 위 + 지구본 가운데에서도 떠 보이게 고도만큼 왼쪽 위로 (빛은 왼쪽 위)

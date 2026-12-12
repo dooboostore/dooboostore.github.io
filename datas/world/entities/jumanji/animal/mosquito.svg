@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 13.6"><style>@keyframes wg{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-26deg)}}.wg{transform-box:view-box;transform-origin:7.4px 5.4px;animation:wg 0.12s linear infinite}@keyframes hv{0%,100%{transform:translateY(0px)}50%{transform:translateY(-0.6px)}}.hv{animation:hv 1.3s ease-in-out infinite}@keyframes bl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(0.1)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 5s infinite}</style>
+  <!-- 거대 모기 (1995): 쥬만지에서 날아온 손바닥만 한 모기. 통통한 줄무늬 배, 동그란 빨간 눈, 긴 침, 파르르 떠는 투명 날개 -->
+  <ellipse cx="7.0" cy="13.0" rx="5.0" ry="0.6" fill="#3b5a2e" opacity="0.18"/>
+  <g transform="translate(0 1.4)"><g class="hv"><!-- 투명한 날개 (빠르게 파르르) -->
+  <g class="wg" fill="#e6f4fa" fill-opacity="0.7" stroke="#8ab0c0" stroke-width="0.25">
+    <ellipse cx="6.0" cy="3.0" rx="3.4" ry="1.4" transform="rotate(-24 6 3)"/>
+    <ellipse cx="8.2" cy="2.6" rx="3.0" ry="1.2" transform="rotate(-48 8.2 2.6)"/>
+  </g>
+  <!-- 가는 다리 여섯 -->
+  <g fill="none" stroke="#5b4636" stroke-width="0.32" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.2 7.6 L4.4 9.2 L4.0 11.4 M7.0 7.8 L6.4 9.8 L6.8 11.6 M7.8 7.6 L9.0 9.6 L10.2 11.0 M8.4 7.2 L10.6 8.4 L11.6 10.2 M5.4 7.2 L3.0 8.0 L2.0 9.8"/>
+  </g>
+  <!-- 통통한 줄무늬 배 -->
+  <path d="M5.8 6.2 Q2.4 6.2 1.0 8.2 Q2.4 9.0 5.2 8.2 Z" fill="#9aa86a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.34"/>
+  <path d="M2.6 7.0 l0.3 1.2 M3.8 6.6 l0.3 1.4" stroke="#6a7844" stroke-width="0.35"/>
+  <ellipse cx="7.2" cy="6.4" rx="2.0" ry="1.6" fill="#b4c07a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.38"/>
+  <!-- 큰 머리, 동그란 눈, 긴 침 -->
+  <path d="M10.6 6.6 L13.6 8.4" stroke="#5b4636" stroke-width="0.45" stroke-linecap="round"/><path d="M10.6 6.6 L13.6 8.4" stroke="#c89a6a" stroke-width="0.2" stroke-linecap="round"/>
+  <circle cx="9.8" cy="5.6" r="1.5" fill="#c4cc8a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.36"/>
+  <path d="M9.6 4.2 Q9.8 2.8 10.8 2.4 M10.2 4.3 Q11 3.4 11.8 3.4" stroke="#5b4636" stroke-width="0.25" fill="none" stroke-linecap="round"/>
+  <g class="bl"><circle cx="10.3" cy="5.4" r="0.72" fill="#c03a3a" stroke="#5b4636" stroke-width="0.2"/><circle cx="10.5" cy="5.1" r="0.25" fill="#fff"/></g>
+  <ellipse cx="9.4" cy="6.4" rx="0.4" ry="0.22" fill="#f4a08a" opacity="0.6"/></g></g>
+</svg>

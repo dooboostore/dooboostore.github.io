@@ -1,0 +1,161 @@
+{
+  "local": {
+    "size": [
+      960,
+      660
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "star-trek/structure/holodeck-arch.svg",
+      "at": [
+        130,
+        430
+      ],
+      "scale": 5.0
+    },
+    {
+      "use": "star-trek/nature/palm.svg",
+      "at": [
+        [
+          730,
+          300
+        ],
+        [
+          660,
+          620
+        ]
+      ],
+      "scale": 4.4
+    },
+    {
+      "use": "star-trek/structure/lounger.svg",
+      "at": [
+        730,
+        470
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "star-trek/landmark/horgahn.svg",
+      "at": [
+        600,
+        400
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "star-trek/structure/holo-sparkle.svg",
+      "at": [
+        [
+          490,
+          140
+        ],
+        [
+          474,
+          270
+        ],
+        [
+          512,
+          390
+        ],
+        [
+          540,
+          510
+        ],
+        [
+          530,
+          640
+        ]
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "star-trek/people/riker.svg",
+      "count": 1,
+      "area": [
+        560,
+        330,
+        160,
+        240
+      ],
+      "scale": 1.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/worf.svg",
+      "at": [
+        380,
+        470
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/animal/tribble.svg",
+      "count": 2,
+      "area": [
+        200,
+        220,
+        220,
+        300
+      ],
+      "scale": 2.0,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 0.6,
+        "pause": [
+          2,
+          8
+        ]
+      },
+      "vars": {
+        "--fur": [
+          "#c99a6a",
+          "#f2e2c4",
+          "#e8a060",
+          "#b8b0a8",
+          "#8a6a4a",
+          "#f0c8a0"
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "홀로덱",
+        "en": "Holodeck",
+        "zh": "全息甲板"
+      },
+      "at": [
+        260,
+        120
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🌐",
+        "kind": "지명",
+        "title": {
+          "ko": "홀로덱",
+          "en": "Holodeck",
+          "zh": "全息甲板"
+        },
+        "desc": {
+          "ko": "어떤 세상이든 빛으로 만들어 내는 방이에요. 라이커가 리사 해변 프로그램을 켜는 중이라, 격자 위로 모래와 바다가 스며들고 있어요.",
+          "en": "A room that builds any world out of light. Riker is starting a Risa beach program, and sand and sea are seeping across the grid.",
+          "zh": "用光创造任何世界的房间。莱克正在启动瑞莎海滩程序，沙子和大海正渗入网格。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}@keyframes bl{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(0.12)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 4.6s infinite}@keyframes hr{0%,100%{transform:skewX(0deg)}50%{transform:skewX(-3deg)}}.hr{transform-box:view-box;transform-origin:8px 2px;animation:hr 3s ease-in-out infinite}</style>
+  <!-- 루비 라운드하우스 (2017, 마사의 게임 속 모습): "춤추듯 싸우는" 무술가. 바람에 날리는 긴 빨간 머리, 청록 민소매, 짙은 빨강 반바지와 허리띠, 갈색 부츠. 두 주먹을 앞으로 내밀고 결의에 찬 눈매 -->
+  <ellipse cx="8.0" cy="23.5" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.85 17.6 L5.75 19.2 L7.65 19.2 L7.7 17.6 Z M10.15 17.6 L10.25 19.2 L8.35 19.2 L8.3 17.6 Z" fill="#f3d5bf"/>
+    <path d="M5.5 18.8 L5.45 22.4 Q4.4 22.5 4.4 23.05 Q4.45 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 18.8 Z" fill="#7a4a2e"/><path d="M4.55 23.2 Q4.9 23.6 5.6 23.6 L7.55 23.6" fill="none" stroke="#4a2a16" stroke-width="0.32"/><path d="M10.5 18.8 L10.55 22.4 Q11.6 22.5 11.6 23.05 Q11.55 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 18.8 Z" fill="#7a4a2e"/><path d="M11.45 23.2 Q11.1 23.6 10.4 23.6 L8.45 23.6" fill="none" stroke="#4a2a16" stroke-width="0.32"/>
+  </g>
+  <path d="M5.65 19.6 h2 M8.35 19.6 h2" stroke="#5a3420" stroke-width="0.3"/>
+  <!-- 바람에 날리는 긴 빨간 머리 (뒤) -->
+  <g class="hr"><path d="M3.0 7.6 C2.0 3.8 4.4 0.9 8 0.9 C11.6 0.9 14 3.8 13.0 7.6 Q14.6 10.6 13.6 13.6 Q12.6 14.4 11.8 13.4 L11.2 10.8 L4.8 10.8 L4.2 13.4 Q3.4 14.4 2.4 13.6 Q1.4 10.6 3.0 7.6 Z" fill="#c8482e" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M2.8 10 Q2.6 11.8 3.0 13.2 M13.2 10 Q13.4 11.8 13.0 13.2" stroke="#e8784e" stroke-width="0.3" fill="none" stroke-linecap="round"/></g>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 반바지 + 허리띠, 청록 민소매 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round"><path d="M4.8 15.6 Q8 16.3 11.2 15.6 L11.5 18.0 L8.3 18.2 L8 17.4 L7.7 18.2 L4.5 18.0 Z" fill="#8a3a3a"/></g>
+    <path d="M4.8 15.9 Q8 16.6 11.2 15.9" stroke="#5a3420" stroke-width="0.55" fill="none"/>
+    <rect x="7.5" y="15.8" width="1" height="0.7" rx="0.15" fill="#c9a24a" stroke="#5b4636" stroke-width="0.15"/>
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round"><path d="M5.0 11.8 Q8 10.8 11.0 11.8 L11.0 15.8 Q8 16.4 5.0 15.8 Z" fill="#3aa8a0"/></g>
+    <path d="M6.2 11.3 Q8 12.8 9.8 11.3" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.28"/>
+    <path d="M5.4 14.6 Q8 15.2 10.6 14.6" stroke="#2a8a84" stroke-width="0.3" fill="none"/>
+    <!-- 두 주먹을 앞으로 (춤추듯 싸우는 무술가) -->
+    <path d="M5.0 12.1 Q3.4 13.4 4.6 14.6 L6.2 14.0" fill="none" stroke="#5b4636" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.0 12.1 Q3.4 13.4 4.6 14.6 L6.2 14.0" fill="none" stroke="#f3d5bf" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M11.0 12.1 Q13.2 12.0 12.6 10.4" fill="none" stroke="#5b4636" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.0 12.1 Q13.2 12.0 12.6 10.4" fill="none" stroke="#f3d5bf" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#5b4636" stroke-width="0.28"><circle cx="6.3" cy="13.9" r="0.72" fill="#4a3428"/><circle cx="12.5" cy="10.1" r="0.72" fill="#4a3428"/></g>
+    <path d="M6.0 13.6 h0.6 M12.2 9.8 h0.6" stroke="#f3d5bf" stroke-width="0.25"/>
+    <g transform="translate(0 0.35)">
+    <circle cx="8" cy="6.0" r="4.3" fill="#f3d5bf" stroke="#5b4636" stroke-width="0.42"/>
+    <path d="M3.8 6.8 C3.4 2.8 5.4 1.3 8 1.3 C10.6 1.3 12.6 2.8 12.2 6.8 Q11.6 4.0 9.8 3.4 Q8.2 4.4 6.4 3.4 Q4.4 4.0 3.8 6.8 Z" fill="#c8482e" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M5.6 2.4 Q7 1.8 8.6 2.0" stroke="#f0905e" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+    <!-- 굳게 다문 결의의 눈매 -->
+    <path d="M5.0 5.6 L6.9 5.9 M11.0 5.6 L9.1 5.9" stroke="#8a2e1e" stroke-width="0.36" stroke-linecap="round"/>
+    <g class="bl"><ellipse cx="6.2" cy="7.0" rx="0.5" ry="0.66" fill="#2a5a4a"/><ellipse cx="9.8" cy="7.0" rx="0.5" ry="0.66" fill="#2a5a4a"/><circle cx="6.37" cy="6.76" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.76" r="0.19" fill="#fff"/></g>
+    <g fill="#f4a08a" opacity="0.45"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <path d="M7.0 8.8 Q8 9.4 9.0 8.7" stroke="#b8504a" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

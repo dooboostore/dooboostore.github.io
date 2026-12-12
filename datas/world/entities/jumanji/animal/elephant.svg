@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 36"><style>@keyframes bl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(0.1)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 5s infinite}@keyframes br{0%,100%{transform:scale(1,1)}50%{transform:scale(1,1.018)}}.br{transform-box:fill-box;transform-origin:50% 100%;animation:br 3.2s ease-in-out infinite}@keyframes er{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-9deg)}}.er{transform-box:view-box;transform-origin:32px 14px;animation:er 2.4s ease-in-out 0s infinite}@keyframes tr{0%,100%{transform:rotate(0deg)}50%{transform:rotate(6deg)}}.tr{transform-box:view-box;transform-origin:39.6px 15.6px;animation:tr 3.2s ease-in-out 0s infinite}@keyframes tl{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}.tl{transform-box:view-box;transform-origin:5.4px 15px;animation:tl 2s ease-in-out 0s infinite}@keyframes wkA{0%,100%{transform:rotate(0deg)}25%{transform:rotate(8deg)}75%{transform:rotate(-8deg)}}.wk0{transform-box:view-box;transform-origin:13.4px 22px;animation:wkA 0.9s linear infinite;animation-delay:0s;animation-play-state:var(--walk,paused)}.wk1{transform-box:view-box;transform-origin:29.6px 22px;animation:wkA 0.9s linear infinite;animation-delay:-0.45s;animation-play-state:var(--walk,paused)}.wk2{transform-box:view-box;transform-origin:9.4px 20px;animation:wkA 0.9s linear infinite;animation-delay:-0.45s;animation-play-state:var(--walk,paused)}.wk3{transform-box:view-box;transform-origin:26.4px 21px;animation:wkA 0.9s linear infinite;animation-delay:0s;animation-play-state:var(--walk,paused)}</style>
+  <!-- 코끼리: 쥬만지에서 튀어나와 브랜트퍼드 거리를 달린 코끼리 떼의 하나. 펄럭이는 큰 귀(안쪽은 분홍), 천천히 흔들리는 긴 코, 짧은 상아, 하얀 발톱 -->
+  <ellipse cx="22.0" cy="35.4" rx="15.8" ry="0.6" fill="#3b5a2e" opacity="0.18"/>
+  <g class="wk0"><path d="M11.10 22.00 C11.10 27.93 11.40 28.93 11.40 33.50 L11.15 34.25 Q11.15 34.60 11.75 34.60 L15.75 34.60 Q16.00 34.60 15.80 34.15 L15.40 33.50 C15.40 28.93 15.70 27.93 15.70 22.00 Z" fill="#8e8e9c" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/></g>
+  <g class="wk1"><path d="M27.30 22.00 C27.30 27.93 27.60 28.93 27.60 33.50 L27.35 34.25 Q27.35 34.60 27.95 34.60 L31.95 34.60 Q32.20 34.60 32.00 34.15 L31.60 33.50 C31.60 28.93 31.90 27.93 31.90 22.00 Z" fill="#8e8e9c" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/></g>
+  <!-- 가는 꼬리, 끝에 털 -->
+  <g class="tl"><path d="M5.4 15 Q3.6 18 4.0 22.2" fill="none" stroke="#5b4636" stroke-width="0.9" stroke-linecap="round"/><path d="M5.4 15 Q3.6 18 4.0 22.2" fill="none" stroke="#a8a8b6" stroke-width="0.4" stroke-linecap="round"/>
+  <path d="M3.6 21.8 l-0.3 1.4 M4.0 22.0 v1.5 M4.4 21.9 l0.3 1.4" stroke="#5b4636" stroke-width="0.35" stroke-linecap="round"/></g>
+  <g class="br">
+    <g class="wk2"><path d="M6.60 20.00 C6.60 27.03 7.30 28.03 7.30 33.50 L7.05 34.25 Q7.05 34.60 7.65 34.60 L11.85 34.60 Q12.10 34.60 11.90 34.15 L11.50 33.50 C11.50 28.03 12.20 27.03 12.20 20.00 Z" fill="#a8a8b6" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/><ellipse cx="8.10" cy="34.25" rx="0.55" ry="0.35" fill="#f2ece0" stroke="#5b4636" stroke-width="0.2"/><ellipse cx="9.40" cy="34.25" rx="0.55" ry="0.35" fill="#f2ece0" stroke="#5b4636" stroke-width="0.2"/><ellipse cx="10.70" cy="34.25" rx="0.55" ry="0.35" fill="#f2ece0" stroke="#5b4636" stroke-width="0.2"/></g>
+    <g class="wk3"><path d="M24.00 21.00 C24.00 27.48 24.30 28.48 24.30 33.50 L24.05 34.25 Q24.05 34.60 24.65 34.60 L28.85 34.60 Q29.10 34.60 28.90 34.15 L28.50 33.50 C28.50 28.48 28.80 27.48 28.80 21.00 Z" fill="#a8a8b6" stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round"/><ellipse cx="25.10" cy="34.25" rx="0.55" ry="0.35" fill="#f2ece0" stroke="#5b4636" stroke-width="0.2"/><ellipse cx="26.40" cy="34.25" rx="0.55" ry="0.35" fill="#f2ece0" stroke="#5b4636" stroke-width="0.2"/><ellipse cx="27.70" cy="34.25" rx="0.55" ry="0.35" fill="#f2ece0" stroke="#5b4636" stroke-width="0.2"/></g>
+    <path d="M7.6 30 q1.8 0.5 3.6 0 M24.6 30 q1.8 0.5 3.6 0 M7.8 27 q1.6 0.4 3.2 0" stroke="#8e8e9c" stroke-width="0.3" fill="none"/>
+    <!-- 둥근 등, 볼록한 배 -->
+    <path d="M30 10.4 C24 7.6 13 7.8 8.4 10.4 C5.0 12.4 4.4 18 5.6 21.6 C6.6 24.4 9.6 25.4 12.6 25.0 Q19 25.8 26 25.0 C31.4 25.4 33.4 22.6 33.2 18.4 Z" fill="#a8a8b6" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.5"/>
+    <path d="M10 24.2 Q19 26 28 24.2 Q19 23 10 24.2 Z" fill="#8e8e9c"/>
+    <path d="M10 11.6 Q18 9.2 27 10.8" stroke="#c4c4d0" stroke-width="1.0" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <path d="M12 15 q1 1.6 0.6 3.2 M15 14.4 q0.8 1.4 0.5 2.8 M9 17 q0.6 1 0.4 2 M20 13.8 q0.6 1.2 0.3 2.4" stroke="#8e8e9c" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+    <path d="M6.6 16.4 Q11.4 16.6 12.4 22.6" stroke="#8e8e9c" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 머리 -->
+  <path d="M28.4 12.4 C28.6 7.6 32 5.4 35.6 5.8 C39.6 6.4 41.4 9.6 41.0 13.6 C40.8 16.2 39.6 18.4 38.4 20 L33 20.6 C30.4 19 28.4 16 28.4 12.4 Z" fill="#a8a8b6" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.48"/>
+  <!-- 코: 천천히 흔들리며 끝이 살짝 말린다 -->
+  <g class="tr"><path d="M39.6 15.6 C41.6 18.6 41.4 23.4 40.4 26.6 Q40.0 28.4 41.4 28.6 Q42.6 28.4 42.4 27.2" fill="none" stroke="#5b4636" stroke-width="3.1" stroke-linecap="round"/>
+  <path d="M39.6 15.6 C41.6 18.6 41.4 23.4 40.4 26.6 Q40.0 28.4 41.4 28.6 Q42.6 28.4 42.4 27.2" fill="none" stroke="#a8a8b6" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M40.1 19 h1.4 M40.4 21 h1.3 M40.4 23 h1.2 M40.1 25 h1.1" stroke="#8e8e9c" stroke-width="0.3" stroke-linecap="round"/></g>
+  <path d="M37.2 19.4 Q38.2 22.4 40.6 22.6 Q39.4 21.4 38.8 19.2 Z" fill="#fbf6ea" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+  <!-- 펄럭이는 큰 귀 -->
+  <g class="er"><path d="M31.2 8.4 C26.6 7.8 24.4 11.6 25.0 15.6 C25.6 19.6 28.6 21.4 31.8 20.4 C33.4 18.6 33.6 12.6 31.2 8.4 Z" fill="#b4b4c2" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.45"/>
+  <path d="M30.4 10.2 C27.6 10.4 26.6 13.4 27.0 15.8 C27.6 18.4 29.4 19.4 31.2 18.8 C32.2 16.8 32.2 13 30.4 10.2 Z" fill="#e6b4bc" opacity="0.7"/></g>
+  <path d="M35.6 9.6 Q36.6 9.0 37.6 9.6" stroke="#6e6e7c" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  <g class="bl"><ellipse cx="36.8" cy="11.0" rx="0.51" ry="0.6" fill="#2a1d16"/><circle cx="36.98" cy="10.79" r="0.21" fill="#fff"/></g>
+  <ellipse cx="38.4" cy="13.4" rx="0.9" ry="0.5" fill="#f4a08a" opacity="0.45"/>
+  <path d="M36.0 16.6 Q37.2 17.6 38.2 16.8" stroke="#5b4636" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+</svg>

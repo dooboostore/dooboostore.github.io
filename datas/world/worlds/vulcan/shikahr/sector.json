@@ -1,0 +1,554 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "star-trek/building/vulcan-temple.svg",
+      "at": [
+        480,
+        352
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "star-trek/building/vulcan-spire.svg",
+      "at": [
+        300,
+        372
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "star-trek/building/vulcan-spire.svg",
+      "at": [
+        690,
+        362
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "star-trek/building/vulcan-spire.svg",
+      "at": [
+        244,
+        652
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "star-trek/building/vulcan-spire.svg",
+      "at": [
+        752,
+        668
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "star-trek/building/vulcan-spire.svg",
+      "at": [
+        400,
+        236
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "star-trek/building/vulcan-spire.svg",
+      "at": [
+        590,
+        226
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "star-trek/structure/meditation-garden.svg",
+      "at": [
+        330,
+        760
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "star-trek/structure/meditation-garden.svg",
+      "at": [
+        640,
+        560
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "star-trek/structure/fire-pot.svg",
+      "at": [
+        [
+          450,
+          620
+        ],
+        [
+          510,
+          620
+        ],
+        [
+          450,
+          690
+        ],
+        [
+          510,
+          690
+        ],
+        [
+          450,
+          760
+        ],
+        [
+          510,
+          760
+        ],
+        [
+          450,
+          830
+        ],
+        [
+          510,
+          830
+        ],
+        [
+          380,
+          400
+        ],
+        [
+          580,
+          400
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "star-trek/nature/vulcan-rock.svg",
+      "at": [
+        180,
+        470
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "star-trek/nature/vulcan-rock.svg",
+      "at": [
+        820,
+        470
+      ],
+      "scale": 2.4,
+      "flip": true
+    },
+    {
+      "use": "star-trek/nature/vulcan-rock.svg",
+      "at": [
+        560,
+        862
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "star-trek/building/vulcan-house.svg",
+      "at": [
+        [
+          236,
+          296
+        ],
+        [
+          352,
+          296
+        ],
+        [
+          620,
+          292
+        ],
+        [
+          840,
+          582
+        ],
+        [
+          600,
+          700
+        ],
+        [
+          560,
+          760
+        ],
+        [
+          822,
+          720
+        ],
+        [
+          380,
+          662
+        ],
+        [
+          200,
+          582
+        ],
+        [
+          300,
+          830
+        ],
+        [
+          420,
+          862
+        ],
+        [
+          250,
+          720
+        ],
+        [
+          520,
+          220
+        ]
+      ],
+      "scale": 2.0,
+      "vars": {
+        "--wall": [
+          "#e8b88a",
+          "#f0c8a0",
+          "#dca070",
+          "#f2d2aa",
+          "#e2a878"
+        ]
+      }
+    },
+    {
+      "use": "star-trek/nature/vulcan-cactus.svg",
+      "count": 16,
+      "area": [
+        80,
+        200,
+        800,
+        700
+      ],
+      "scale": 1.9,
+      "spacing": 40,
+      "avoid": [
+        "water",
+        "road"
+      ]
+    },
+    {
+      "use": "star-trek/nature/desert-shrub.svg",
+      "count": 34,
+      "area": [
+        60,
+        200,
+        840,
+        700
+      ],
+      "scale": 1.9,
+      "spacing": 30,
+      "avoid": [
+        "water",
+        "road"
+      ]
+    },
+    {
+      "use": "star-trek/vehicle/vulcan-ship.svg",
+      "at": [
+        672,
+        808
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "star-trek/people/sarek.svg",
+      "count": 1,
+      "area": [
+        420,
+        380,
+        120,
+        60
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.4,
+        "pause": [
+          5,
+          14
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/vulcan-woman.svg",
+      "count": 3,
+      "area": [
+        380,
+        400,
+        200,
+        160
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/vulcan-woman.svg",
+      "count": 2,
+      "area": [
+        440,
+        600,
+        80,
+        260
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/spock.svg",
+      "count": 1,
+      "area": [
+        400,
+        420,
+        160,
+        120
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/animal/sehlat.svg",
+      "count": 2,
+      "area": [
+        380,
+        430,
+        220,
+        160
+      ],
+      "scale": 1.1,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.5,
+        "pause": [
+          4,
+          12
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/vulcan-woman.svg",
+      "count": 2,
+      "area": [
+        560,
+        640,
+        300,
+        160
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/vulcan-woman.svg",
+      "count": 2,
+      "area": [
+        220,
+        260,
+        200,
+        120
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/sarek.svg",
+      "count": 1,
+      "area": [
+        600,
+        600,
+        200,
+        160
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "시카르",
+        "en": "ShiKahr",
+        "zh": "希卡尔"
+      },
+      "at": [
+        480,
+        470
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🖖",
+        "kind": "지명",
+        "title": {
+          "ko": "시카르",
+          "en": "ShiKahr",
+          "zh": "希卡尔"
+        },
+        "desc": {
+          "ko": "벌컨의 도시예요. 돌 광장 바닥엔 \"무한한 다양성의 무한한 조합\"을 뜻하는 IDIC 무늬가 새겨져 있어요.",
+          "en": "A city of Vulcan. The stone plaza bears the IDIC pattern — \"Infinite Diversity in Infinite Combinations\".",
+          "zh": "瓦肯的城市。石头广场上刻着IDIC图案，意为“无限组合中的无限多样性”。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "시카르 사원",
+        "en": "ShiKahr temple",
+        "zh": "希卡尔神殿"
+      },
+      "at": [
+        480,
+        216
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🕌",
+        "kind": "건물",
+        "title": {
+          "ko": "시카르 사원",
+          "en": "ShiKahr temple",
+          "zh": "希卡尔神殿"
+        },
+        "desc": {
+          "ko": "벌컨인들이 감정을 다스리고 논리를 익히는 사원이에요.",
+          "en": "A temple where Vulcans learn to master emotion and practise logic.",
+          "zh": "瓦肯人学习控制情绪、修习逻辑的神殿。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "명상 정원",
+        "en": "Meditation garden",
+        "zh": "冥想庭园"
+      },
+      "at": [
+        330,
+        800
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🪨",
+        "kind": "구조물",
+        "title": {
+          "ko": "명상 정원",
+          "en": "Meditation garden",
+          "zh": "冥想庭园"
+        },
+        "desc": {
+          "ko": "모래 물결과 돌 셋이 놓인 고요한 정원이에요.",
+          "en": "A quiet garden of raked sand ripples and three stones.",
+          "zh": "摆着沙纹和三块石头的宁静庭园。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "벌컨의 대장간 입구",
+        "en": "Vulcan's Forge gate",
+        "zh": "瓦肯熔炉入口"
+      },
+      "at": [
+        180,
+        380
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🏜️",
+        "kind": "지형",
+        "title": {
+          "ko": "벌컨의 대장간 입구",
+          "en": "Vulcan's Forge gate",
+          "zh": "瓦肯熔炉入口"
+        },
+        "desc": {
+          "ko": "뜨거운 사막 \"벌컨의 대장간\"으로 이어지는 바위 아치예요. 옛 벌컨인들은 여기서 수련 여행을 떠났어요.",
+          "en": "A rock arch leading into the scorching desert called Vulcan's Forge, where Vulcans of old set out on trials of discipline.",
+          "zh": "通往炎热沙漠“瓦肯熔炉”的岩石拱门，古代瓦肯人从这里出发踏上修行之旅。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "착륙장",
+        "en": "Landing field",
+        "zh": "着陆场"
+      },
+      "at": [
+        672,
+        856
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🛬",
+        "kind": "구조물",
+        "title": {
+          "ko": "착륙장",
+          "en": "Landing field",
+          "zh": "着陆场"
+        },
+        "desc": {
+          "ko": "벌컨 함선이 내려앉는 둥근 착륙장이에요.",
+          "en": "A round landing field where Vulcan ships set down.",
+          "zh": "瓦肯飞船降落的圆形着陆场。"
+        }
+      }
+    }
+  ]
+}

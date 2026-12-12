@@ -1,0 +1,526 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "hitchhiker/building/arthur-house.svg",
+      "at": [
+        384,
+        470
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "hitchhiker/building/horse-and-groom.svg",
+      "at": [
+        186,
+        484
+      ],
+      "scale": 2.1
+    },
+    {
+      "use": "hitchhiker/structure/mud-puddle.svg",
+      "at": [
+        512,
+        506
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "hitchhiker/vehicle/bulldozer.svg",
+      "at": [
+        [
+          590,
+          474
+        ],
+        [
+          680,
+          430
+        ],
+        [
+          760,
+          392
+        ]
+      ],
+      "scale": 1.5,
+      "flip": true
+    },
+    {
+      "use": "hitchhiker/vehicle/bulldozer.svg",
+      "count": 1,
+      "scale": 1.5,
+      "behavior": {
+        "type": "route",
+        "path": "M940 300 C860 326 790 360 740 392 C800 360 870 324 940 300 Z",
+        "dur": 30
+      }
+    },
+    {
+      "use": "hitchhiker/people/arthur.svg",
+      "at": [
+        520,
+        512
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/prosser.svg",
+      "at": [
+        580,
+        492
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/ford.svg",
+      "count": 1,
+      "area": [
+        240,
+        520,
+        180,
+        70
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/structure/dont-panic.svg",
+      "at": [
+        276,
+        600
+      ],
+      "scale": 1.1
+    },
+    {
+      "use": "uk/building/terraced-house.svg",
+      "at": [
+        [
+          340,
+          850
+        ],
+        [
+          410,
+          850
+        ],
+        [
+          480,
+          850
+        ],
+        [
+          550,
+          850
+        ],
+        [
+          620,
+          850
+        ]
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "uk/structure/phone-box.svg",
+      "at": [
+        700,
+        640
+      ],
+      "scale": 1.4
+    },
+    {
+      "use": "uk/structure/post-box.svg",
+      "at": [
+        [
+          280,
+          520
+        ],
+        [
+          760,
+          640
+        ]
+      ],
+      "scale": 1.3
+    },
+    {
+      "use": "uk/structure/lamp-post.svg",
+      "at": [
+        [
+          90,
+          594
+        ],
+        [
+          470,
+          596
+        ],
+        [
+          840,
+          590
+        ],
+        [
+          300,
+          532
+        ]
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "uk/nature/oak.svg",
+      "at": [
+        [
+          110,
+          400
+        ],
+        [
+          150,
+          300
+        ],
+        [
+          260,
+          330
+        ],
+        [
+          540,
+          300
+        ],
+        [
+          600,
+          640
+        ],
+        [
+          300,
+          660
+        ],
+        [
+          740,
+          740
+        ],
+        [
+          820,
+          660
+        ],
+        [
+          150,
+          660
+        ],
+        [
+          220,
+          760
+        ],
+        [
+          850,
+          500
+        ],
+        [
+          700,
+          600
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "uk/nature/rose-bed.svg",
+      "at": [
+        [
+          330,
+          512
+        ],
+        [
+          440,
+          512
+        ],
+        [
+          360,
+          770
+        ],
+        [
+          600,
+          770
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "nature/flowers.svg",
+      "at": [
+        [
+          110,
+          620
+        ],
+        [
+          220,
+          640
+        ],
+        [
+          640,
+          700
+        ],
+        [
+          700,
+          780
+        ],
+        [
+          300,
+          740
+        ],
+        [
+          520,
+          680
+        ],
+        [
+          260,
+          790
+        ],
+        [
+          560,
+          790
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "uk/animal/swan.svg",
+      "at": [
+        424,
+        716
+      ],
+      "scale": 1.2,
+      "layer": "water"
+    },
+    {
+      "use": "uk/animal/squirrel",
+      "count": 2,
+      "area": [
+        40,
+        280,
+        280,
+        220
+      ],
+      "scale": 0.6,
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "animal/pigeon",
+      "count": 3,
+      "area": [
+        100,
+        440,
+        170,
+        90
+      ],
+      "scale": 0.6,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gentleman",
+      "count": 6,
+      "area": [
+        60,
+        580,
+        840,
+        260
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "uk/people/schoolkid",
+      "count": 4,
+      "area": [
+        300,
+        620,
+        380,
+        200
+      ],
+      "scale": 0.62,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "uk/people/jogger",
+      "count": 1,
+      "area": [
+        40,
+        548,
+        880,
+        24
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "use": "uk/people/tourist",
+      "count": 3,
+      "area": [
+        100,
+        440,
+        180,
+        90
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "아서의 집",
+        "en": "Arthur's house",
+        "zh": "阿瑟的家"
+      },
+      "at": [
+        384,
+        372
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🏡",
+        "kind": "건물",
+        "title": {
+          "ko": "아서의 집",
+          "en": "Arthur's house",
+          "zh": "阿瑟的家"
+        },
+        "desc": {
+          "ko": "어느 목요일 아침, 아서는 집 앞에 불도저가 줄지어 선 걸 보고 진흙 속에 드러누워요. 하지만 그날 진짜 큰일은 하늘에서 오고 있었어요.",
+          "en": "One Thursday morning Arthur finds bulldozers lined up outside and lies down in the mud. But the really big trouble that day was coming from the sky.",
+          "zh": "某个星期四早上，阿瑟看到推土机在门前排成一排，便躺进了泥里。可那天真正的大麻烦正从天上赶来。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "말과 마부 주막",
+        "en": "The Horse and Groom",
+        "zh": "马与马夫酒馆"
+      },
+      "at": [
+        186,
+        384
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🍺",
+        "kind": "건물",
+        "title": {
+          "ko": "말과 마부 주막",
+          "en": "The Horse and Groom",
+          "zh": "马与马夫酒馆"
+        },
+        "desc": {
+          "ko": "포드가 아서에게 맥주 여섯 잔과 땅콩을 사 주며 \"지구가 곧 끝나\"라고 말해 준 펍이에요.",
+          "en": "The pub where Ford buys Arthur six pints and peanuts and tells him the world is about to end.",
+          "zh": "福特请阿瑟喝了六品脱啤酒、吃了花生，并告诉他“地球马上就要完了”的酒馆。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "우회도로 공사장",
+        "en": "Bypass works",
+        "zh": "绕行公路工地"
+      },
+      "at": [
+        800,
+        250
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🚧",
+        "kind": "지명",
+        "title": {
+          "ko": "우회도로 공사장",
+          "en": "Bypass works",
+          "zh": "绕行公路工地"
+        },
+        "desc": {
+          "ko": "아서의 집을 헐고 지나갈 우회도로예요. 몇 분 뒤 보곤 함대가 지구 전체에 같은 말을 하러 와요 — \"은하 우회 고속도로가 지나갑니다.\"",
+          "en": "The bypass meant to run through Arthur's house. Minutes later the Vogon fleet arrives to say the same thing to the whole planet: \"A hyperspace bypass is coming through.\"",
+          "zh": "要拆掉阿瑟的家穿过去的绕行公路。几分钟后，沃贡舰队来对整个地球说了同样的话：“超空间绕行快速路要从这里经过。”"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "마을 잔디밭",
+        "en": "Village green",
+        "zh": "村庄草坪"
+      },
+      "at": [
+        480,
+        630
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌳",
+        "kind": "지명",
+        "title": {
+          "ko": "마을 잔디밭",
+          "en": "Village green",
+          "zh": "村庄草坪"
+        },
+        "desc": {
+          "ko": "연못에 백조가 떠 있고 아이들이 뛰노는 마을의 쉼터예요.",
+          "en": "The village green, with a swan on the pond and children at play.",
+          "zh": "池塘里浮着天鹅、孩子们嬉戏的村庄草坪。"
+        }
+      }
+    }
+  ]
+}

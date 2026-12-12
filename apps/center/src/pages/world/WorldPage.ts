@@ -21,9 +21,10 @@ type Sector = { id: string; name: Text; desc?: Text; geo: LonLat; zoom: [number,
 // system: 이 세계가 속한 묶음 (worlds.json 의 systems — 태양계 solar, 듄 dune …). desc: 묶음 시트의 한 줄 설명
 // around: 이 세계가 도는 세계 (달 → 지구) — 묶음 카드에서 그 옆에 작게. source: 영화(film)·원작 소설(book)에 나오는 세계 (이야기 묶음)
 type WorldMeta = { id: string; name: Text; icon: string; system: string; desc?: Text; around?: string; source?: 'film' | 'book'; sectors: Sector[] };
+// 묶음(세계 모음) = 책장의 책 한 권: mine(내가 쓴 이야기)·이름·아이콘·소개. 줄거리·장(章)은 books/<묶음>.json 에 따로 (펼칠 때 받는다)
 // 묶음(세계 모음): 이름·아이콘·소개 + guide(작품 안내: 제목 있는 칸마다 항목들) + notice(출처·비공식 안내 한 줄)
 // people: 인물 목록 (책별) — 인물 자체(이름·설명)는 entities.json, 여기는 순서와 사는 세계만
-type SystemMeta = { name: Text; icon: string; desc?: Text; notice?: Text; guide?: { title: Text; items: { icon: string; name: Text; desc: Text }[] }[]; people?: { book: Text; list: { use: string; world?: string }[] }[] };
+type SystemMeta = { mine?: boolean; name: Text; icon: string; desc?: Text; notice?: Text; guide?: { title: Text; items: { icon: string; name: Text; desc: Text }[] }[]; people?: { book: Text; list: { use: string; world?: string }[] }[] };
 type Style = { fill?: string; stroke?: string; opacity?: number };
 type WorldJson = {
   radiusKm: number;
@@ -48,6 +49,12 @@ type Feat = { f: FeatureJson; geo: any; el: SVGPathElement };
 // 도감 항목: entities.json 의 개체 항목, sector.json 의 info[지명]
 // 도감 카드 그림 창 바탕 (분류별 파스텔)
 const ART_BG: Record<string, string> = { 랜드마크: '#fbe3c0', 건물: '#f4dccb', 자연: '#d6efc7', 동물: '#fde2cf', 사람: '#fadbe1', 탈것: '#d7e7f7', 구조물: '#e8e1f3', 하늘: '#dbe4fb', 바다: '#cfeef2', 지명: '#efe6d2', 지역: '#efe6d2', 세계: '#e3dcf7', 지형: '#e9e3d6', 흑점: '#fcd9b8' };
+// 책 내용 (books/<묶음>.json): summary = 줄거리(남의 작품은 우리 말로 쓴 요약만), chapters = 내가 쓴 이야기의 장. 글 속 [글자](world:… | place:세계/장소 | person:인물) 는 링크
+// 인물이 사는 곳: 세계 장면(world+sector) 또는 실내(inside). name 은 버튼에 쓰는 장소 이름
+type Home = { world: string; sector?: string; inside?: { key: string; path: string; name: Text; world?: string }; name: string };
+// 인물(characters.json): 사람 하나 = 유일한 id('책/사람'), 이름, 모습들(looks = 개체 id, 이야기 순서). 소설 링크는 이 id 로 사람을 부른다
+type CharJson = { name: Text; looks: string[] };
+type BookJson = { summary?: Text; chapters?: { id: string; title: Text; text: Text }[] };
 type DexEntry = { no?: number; name?: Text; title?: Text; emoji?: string; kind?: string; desc?: Text; metro?: boolean; world?: string; enter?: string; fake?: boolean; gender?: 'female' | 'male'; voice?: Voice }; // voice: 도감 ▶ 로 듣는 소리 재료 (voice.ts) // fake: 특징 없는 보행자 — 지역 나라에 맞는 가상 이름을 붙여도 되는 개체 (gender 는 그 이름의 성별). enter: 안으로 들어가는 장면 폴더 (datas/world 기준, sector 와 같은 형식) // metro: 누르면 그 지역 실시간 지하철로 들어가는 입구. world: 그 세계로 가는 칩 (촬영지 → 아라키스)
 // 누른 것: 장면 개체(use)·지명(label) 또는 지구본 교통(use + place = 항로 이름). geo = 지금 위치
 type Dex = { use?: string; label?: import('./scene').Label; sectorId?: string; place?: Text; moving: boolean; geo?: () => LL | undefined; key?: string };
@@ -113,6 +120,9 @@ const FAKE_LOCALE: Record<string, string> = {
 };
 // 지역에 내려앉을 때 사람 키 = 화면 폭 × 이 값 (화면 폭 1280 → 약 19px, 휴대폰 390 → 6px: 예전 '지역 전체가 꼭 차는' 줌의 보통 크기)
 const PERSON_PX = 0.015;
+// 책 속 링크로 장소에 갈 때 기본보다 더 가까이 / 만나러 간 인물을 따라갈 때 내려앉은 줌의 배수
+const LINK_CLOSER = 1.3;
+const MEET_CLOSER = 2.5;
 const TOUR_STAY_MS = 25000; // 자동 여행: 한 지역에 머무는 시간
 // 가만히 둘 때 지구본이 도는 빠르기 = world.json 의 spin × 배율. 슬라이더 0~100 → 배율 0~3 (제곱: 느린 쪽을 섬세하게)
 const spinX = (v: number) => 3 * (v / 100) ** 2;
@@ -251,10 +261,12 @@ export default (win: Window) => {
     @query('#info-kind') private infoKindEl!: HTMLElement;
     @query('#info-art') private infoArtEl!: HTMLElement;
     @query('#info-desc') private infoDescEl!: HTMLElement;
+    @query('#info-looks') private infoLooksEl!: HTMLElement;
     @query('#btn-follow') private btnFollowEl!: HTMLElement;
     @query('#btn-metro-go') private btnMetroGoEl!: HTMLElement;
     @query('#btn-world-go') private btnWorldGoEl!: HTMLElement;
     @query('#btn-enter') private btnEnterEl!: HTMLElement;
+    @query('#btn-meet') private btnMeetEl!: HTMLElement;
     @query('#inside') private insideEl!: HTMLElement;
     @query('#inside-title') private insideTitleEl!: HTMLElement;
     @query('#inside-body') private insideBodyEl!: HTMLElement;
@@ -288,15 +300,20 @@ export default (win: Window) => {
     @query('.aurora-h', { pick: 'all' }) private auroraEls!: SVGGElement[];
     @query('#weather') private weatherEl!: HTMLElement;
     @query('#world-list') private worldListEl!: HTMLElement;
+    @query('#shelf-q') private shelfQueryEl!: HTMLInputElement;
+    @query('#shelf-tabs') private shelfTabsEl!: HTMLElement;
     @query('#worlds') private worldsEl!: HTMLElement;
     @query('#system') private systemEl!: HTMLElement;
     @query('#system-title') private systemTitleEl!: HTMLElement;
     @query('#system-body') private systemBodyEl!: HTMLElement;
+    @query('#btn-book-pin') private btnBookPinEl!: HTMLElement;
     @query('#search') private searchEl!: HTMLElement;
     @query('#search-input') private searchInputEl!: HTMLInputElement;
     @query('#search-list') private searchListEl!: HTMLElement;
     @query('.title') private titleEl!: HTMLElement;
     @query('.wrap') private wrapEl!: HTMLElement;
+    @query('#pointer') private pointerEl!: HTMLElement;
+    @query('#pointer-ring') private pointerRingEl!: HTMLElement;
     @query('.sheet', { pick: 'all' }) private sheetEls!: HTMLElement[];
 
     @onConnectedAfter
@@ -375,11 +392,38 @@ export default (win: Window) => {
         this.applyLang();
         const id = this.worlds.some((it) => it.id === q.get('w')) ? q.get('w')! : 'earth';
         await this.loadWorld(id, view);
-        if (view) this.lastInteract = now() + 25000; // 공유 링크로 들어왔으면 한동안 자전하지 않고 그 자리를 보여준다
+        if (view) this.lastInteract = now(); // 공유 링크로 들어왔으면 5초(손 뗀 뒤와 같은 대기) 그 자리를 보여 주고 자전
         const ms = this.sectors.find((s) => s.id === q.get('metro') && s.metro);
         if (ms) this.openMetro(ms, q.get('line') ?? undefined); // 지하철 화면을 공유받은 링크
         const inq = q.get('in');
         if (inq) this.openInsideLink(inq.split('|').filter(Boolean)); // 실내를 공유받은 링크
+        // 비추던 것을 공유받은 링크: 인물이면 찾아가 따라가고, 장소면 그 장소를 가리킨다
+        const fq = q.get('focus') ?? '';
+        if (fq.startsWith('person:')) {
+          const use = fq.slice(7);
+          void this.findHome(use).then((home) => home && this.meet(use, home));
+        } else if (fq.startsWith('place:')) {
+          const v = fq.slice(6), j = v.indexOf('/');
+          if (j > 0) w.setTimeout(() => this.pointPlace(v.slice(0, j), v.slice(j + 1)), 800);
+        }
+        // 도감을 공유받은 링크: 그 도감을 연다 (책·장소를 먼저 열고 나서 그 위에)
+        const dq = q.get('dex');
+        if (dq) w.setTimeout(() => void this.loadDex().then((m) => m.has(dq) && this.showInfo({ use: dq, moving: false })), 1200);
+        // 펼친 책을 공유받은 링크: 같은 책·칸·고정·읽던 위치
+        const bk = q.get('book');
+        if (bk && this.systems[bk]) {
+          const [rt, bt] = (q.get('bt') ?? '').split('.');
+          if (rt === 'summary' || rt === 'story') this.readTab = rt;
+          if (bt === 'guide' || bt === 'places' || bt === 'people') this.bookTab = bt;
+          this.bookOpen = bk; // openSystem 이 칸을 처음 상태로 되돌리지 않게
+          if (q.get('pin') === '1') this.setBookPin(true);
+          const bs = num('bs');
+          await this.openSystem(bk);
+          if (bs != null) {
+            const b = this.systemBodyEl;
+            b.scrollTop = clamp(bs, 0, 1) * (b.scrollHeight - b.clientHeight);
+          }
+        }
       } catch (e) {
         console.error('[world] 데이터 로드 실패', e);
         this.setPlace(t('loadFail'));
@@ -497,7 +541,7 @@ export default (win: Window) => {
       const h = Math.hypot(n[0], n[1]);
       const u = h > 1e-6 ? [n[1] / h, -n[0] / h, 0] : [1, 0, 0];
       const v = [n[1] * u[2] - n[2] * u[1], n[2] * u[0] - n[0] * u[2], n[0] * u[1] - n[1] * u[0]];
-      const cx = this.W / 2, cy = this.H / 2;
+      const [cx, cy] = this.camCenter;
       const pt = (s: number, t: number) => `${(cx + R * s * (u[0] * Math.cos(t) + v[0] * Math.sin(t))).toFixed(1)} ${(cy - R * s * (u[1] * Math.cos(t) + v[1] * Math.sin(t))).toFixed(1)}`;
       const half = (r1: number, r2: number, a: number) => {
         const out: string[] = [], inn: string[] = [];
@@ -773,7 +817,7 @@ export default (win: Window) => {
     }
     private srcBadge = (it: WorldMeta) => (it.source ? `<span class="orb-badge ${it.source}">${esc(t(it.source === 'book' ? 'srcBook' : 'srcFilm'))}</span>` : '');
     // 펼친 묶음 카드: 머리(이름·한 줄 설명) + 궤도 줄. 맨 앞 세계가 다른 것보다 훨씬 크면(태양) 왼쪽에 반쯤 걸친 큰 별로
-    private systemCard(sysId: string) {
+    private systemCard(sysId: string, head = true) {
       const sys = this.systems[sysId];
       const ws = this.worlds.filter((it) => it.system === sysId);
       const r = (id: string) => this.worldJsons.get(id)?.radiusKm ?? 0;
@@ -783,7 +827,7 @@ export default (win: Window) => {
         const px = it.around ? 14 : this.ballPx(it.id);
         return `<button class="orb${it.around ? ' sat' : ''}${it.id === this.worldId ? ' on' : ''}" data-world="${it.id}" title="${esc(tr(it.name))}"><span class="orb-ball" style="height:${H + 8}px">${this.planetSvg(it.id, px)}</span><span class="orb-name">${esc(tr(it.name))}</span>${this.srcBadge(it)}</button>`;
       };
-      return `<div class="sys-card"><div class="sys-head"><span class="sys-name">${sys.icon} ${esc(tr(sys.name))}</span>${sys.desc ? `<span class="sys-line">${esc(tr(sys.desc))}</span>` : ''}</div>` +
+      return `<div class="sys-card">${head ? `<div class="sys-head"><span class="sys-name">${sys.icon} ${esc(tr(sys.name))}</span>${sys.desc ? `<span class="sys-line">${esc(tr(sys.desc))}</span>` : ''}</div>` : ''}` +
         `<div class="sys-orbit" style="--orbit-y:${(H + 8) / 2 + 6}px">` +
         (star ? `<button class="orb star${star.id === this.worldId ? ' on' : ''}" data-world="${star.id}" title="${esc(tr(star.name))}"><span class="orb-ball" style="height:${H + 8}px">${this.planetSvg(star.id, 92)}</span><span class="orb-name">${esc(tr(star.name))}</span></button>` : '') +
         ws.filter((it) => it !== star).map(orb).join('') + `</div></div>`;
@@ -795,41 +839,228 @@ export default (win: Window) => {
       const srcs = [...new Set(ws.map((it) => it.source).filter(Boolean))].map((x) => t(x === 'book' ? 'srcBook' : 'srcFilm')).join('·');
       return `<button class="sys-card sys-mini" data-system="${sysId}">${ws[0] ? this.planetSvg(ws[0].id, 44) : ''}<span class="sys-mini-txt"><span class="sys-name">${sys.icon} ${esc(tr(sys.name))}</span><span class="sys-meta">${esc(t('worldsN', ws.length))}${srcs ? ` · ${esc(srcs)}` : ''}</span>${sys.desc ? `<span class="sys-line">${esc(tr(sys.desc))}</span>` : ''}</span><span class="sys-go">›</span></button>`;
     }
+    // ---------------- 📚 책장: 묶음 하나 = 책 한 권 ----------------
+    //   칸(전체·우리 태양계·영화·원작 소설·내가 쓴 이야기) + 찾기(이름·소개·세계·장소·인물), 선반마다 표지.
+    //   표지 → 펼친 책(openSystem): 왼쪽 쪽은 궤도 카드·소개·세계, 오른쪽 쪽은 장소 / 인물 / 이야기(줄거리·장·작품 안내) 칸
+    private shelfTab = 'all';
+    private bookTab = 'guide';
+    private readTab = 'story';
+    private bookOpen = '';
+    private sysKinds(id: string): string[] {
+      if (this.systems[id]?.mine) return ['mine'];
+      if (id === 'solar') return ['solar'];
+      return [...new Set(this.worlds.filter((it) => it.system === id).map((it) => it.source).filter((x): x is NonNullable<typeof x> => !!x))];
+    }
+    private sysCounts(id: string) {
+      const ws = this.worlds.filter((it) => it.system === id);
+      return {
+        worlds: ws.length,
+        places: ws.reduce((n, it) => n + it.sectors.filter((s) => s.local).length, 0),
+        people: (this.systems[id]?.people ?? []).reduce((n, b) => n + b.list.length, 0),
+      };
+    }
+    private kindBadge = (k: string) => `<span class="book-badge ${k}">${esc(t(k === 'solar' ? 'shelfSolarBadge' : k === 'book' ? 'srcBook' : k === 'film' ? 'srcFilm' : 'shelfMine'))}</span>`;
+    // 표지: 대표 세계 셋을 겹친 그림(바탕은 첫 세계 색을 옅게) · 이름 · 크기 · 한 줄 · 배지
+    private bookCover(id: string) {
+      const sys = this.systems[id];
+      const ws = this.worlds.filter((it) => it.system === id);
+      const c = this.sysCounts(id);
+      const tint = this.worldJsons.get(ws[0]?.id ?? '')?.surface?.[0] ?? '#e8dcc4';
+      const art = ws.slice(0, 3).map((it, i) => `<span class="book-p p${i}">${this.planetSvg(it.id, [50, 32, 22][i])}</span>`).join('');
+      const here = ws.some((it) => it.id === this.worldId);
+      return `<button class="cover${here ? ' here' : ''}" data-system="${id}"><span class="book-art" style="--tint:${tint}">${art}${here ? `<span class="book-here">${esc(t('hereNow'))}</span>` : ''}</span>` +
+        `<span class="book-txt"><b class="book-name">${sys.icon} ${esc(tr(sys.name))}</b><span class="book-meta">${esc(t(c.people ? 'bookMeta' : 'bookMetaNoPeople', c.worlds, c.places, c.people))}</span>${sys.desc ? `<span class="book-line">${esc(tr(sys.desc))}</span>` : ''}<span class="book-badges">${this.sysKinds(id).map(this.kindBadge).join('')}</span></span></button>`;
+    }
     private async renderWorldMenu() {
       await this.loadWorldJsons(this.worlds.map((it) => it.id));
       await this.loadWorldFeats(this.worlds.map((it) => it.id));
-      const cur = this.worlds.find((it) => it.id === this.worldId)?.system;
-      this.worldListEl.innerHTML =
-        (cur ? this.systemCard(cur) : '') +
-        (cur && this.systems[cur]?.guide ? `<button class="chip sys-guide" data-system="${cur}">📖 ${esc(t('systemGuide'))}</button>` : '') +
-        Object.keys(this.systems).filter((id) => id !== cur).map((id) => this.systemMini(id)).join('');
+      const dex = await this.loadDex();
+      const q = this.shelfQueryEl.value.trim().toLowerCase();
+      const ids = Object.keys(this.systems);
+      const inTab = (id: string) => this.shelfTab === 'all' || this.sysKinds(id).includes(this.shelfTab);
+      // 찾기: 책 이름·소개 + 그 책의 세계·장소 이름 + 인물 이름 (세 언어 모두)
+      const hay = (id: string) => {
+        const sys = this.systems[id];
+        const ws = this.worlds.filter((it) => it.system === id);
+        const ppl = (sys.people ?? []).flatMap((b) => b.list.map((p) => allText(dex.get(p.use)?.name ?? '')));
+        return [allText(sys.name), allText(sys.desc ?? ''), ...ws.flatMap((w) => [allText(w.name), ...w.sectors.map((s) => allText(s.name))]), ...ppl].join(' ').toLowerCase();
+      };
+      const shown = ids.filter((id) => inTab(id) && (!q || hay(id).includes(q)));
+      this.shelfTabsEl.querySelectorAll<HTMLElement>('[data-shelf-tab]').forEach((b) => {
+        const k = b.dataset.shelfTab!;
+        b.classList.toggle('on', k === this.shelfTab);
+        b.querySelector('.n')!.textContent = String(k === 'all' ? ids.length : ids.filter((id) => this.sysKinds(id).includes(k)).length);
+      });
+      const fresh = (this.shelfTab === 'all' || this.shelfTab === 'mine') && !q ? `<button class="cover cover-new" data-new-story><span class="book-plus" aria-hidden="true">＋</span><b class="book-name">${esc(t('newStory'))}</b><span class="book-line">${esc(t('newStoryLine'))}</span></button>` : '';
+      this.worldListEl.innerHTML = shown.length || fresh ? `<div class="shelf">${shown.map((id) => this.bookCover(id)).join('')}${fresh}</div>` : `<div class="st-empty">${esc(t('shelfEmpty'))}</div>`;
     }
 
-    // 묶음 시트: 같은 궤도 카드 → 작품 안내(칸마다 항목) → 인물(책별, 초상 + 한 줄 + 사는 세계) → 출처 한 줄
+    @eventDelegate('[data-shelf-tab]', 'click')
+    onShelfTab(e: MouseEvent) {
+      this.shelfTab = (e.target as Element).closest<HTMLElement>('[data-shelf-tab]')!.dataset.shelfTab!;
+      void this.renderWorldMenu();
+    }
+    @event('#shelf-q', 'input')
+    onShelfFind() {
+      void this.renderWorldMenu();
+    }
+    @eventDelegate('[data-new-story]', 'click')
+    onNewStory() {
+      this.toast(t('newStorySoon'), 4000);
+    }
+
+    // 책 내용 (books/<묶음>.json): 줄거리 summary(링크 포함) · 장 chapters(내가 쓴 이야기). 없으면 빈 책
+    private books = new Map<string, Promise<BookJson>>();
+    private loadBook(id: string) {
+      let p = this.books.get(id);
+      if (!p) this.books.set(id, (p = w.fetch(`${DATA}books/${id}.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({}))));
+      return p;
+    }
+    // 글 → html: 문단(빈 줄) · 링크 [글자](world:세계 | place:세계/장소 | person:인물)
+    private storyHtml(text: string) {
+      return esc(text)
+        .split(/\n{2,}/)
+        .map((para) => `<p>${para.replace(/\[([^\]]+)\]\((world|place|person):([^)\s]+)\)/g, (_m, label: string, kind: string, target: string) => `<button class="lnk ${kind}" data-link="${kind}:${target}">${label}</button>`).replace(/\n/g, '<br>')}</p>`)
+        .join('');
+    }
+
+    // 펼친 책: 왼쪽 쪽(궤도·소개·세계·떠나기) + 오른쪽 쪽(장소 / 인물 / 이야기)
     private async openSystem(id: string) {
       const sys = this.systems[id];
       if (!sys) return;
       await this.loadWorldJsons(this.worlds.map((it) => it.id));
       await this.loadWorldFeats(this.worlds.map((it) => it.id));
-      this.loadDex();
-      const dex = await this.dex;
-      const img = (use: string) => `${DATA}entities/${use}${use.endsWith('.svg') ? '' : '/front.svg'}`;
-      const wname = (wid?: string) => {
-        const m = this.worlds.find((it) => it.id === wid);
-        return m ? `${m.icon} ${tr(m.name)}` : '';
-      };
+      if (this.bookOpen !== id) {
+        this.bookTab = 'guide';
+        this.readTab = 'story';
+      }
+      this.bookOpen = id;
+      const ws = this.worlds.filter((it) => it.system === id);
+      const c = this.sysCounts(id);
+      const first = ws.find((it) => it.sectors.some((s) => s.local)) ?? ws[0];
       this.systemTitleEl.textContent = `${sys.icon} ${tr(sys.name)}`;
       this.systemBodyEl.innerHTML =
-        this.systemCard(id) +
-        // 세계마다 한 줄 설명 (영화/원작 배지)
-        this.worlds.filter((it) => it.system === id && it.desc).map((it) => `<button class="st sys-world${it.id === this.worldId ? ' on' : ''}" data-world="${it.id}">${this.planetSvg(it.id, 30)}<span class="sys-txt"><b>${it.icon} ${esc(tr(it.name))} ${this.srcBadge(it)}</b><small>${esc(tr(it.desc!))}</small></span></button>`).join('') +
-        (sys.guide ?? []).map((g) => `<h4 class="sys-h">${esc(tr(g.title))}</h4>` + g.items.map((x) => `<div class="sys-item"><span class="sys-ic">${x.icon}</span><span><b>${esc(tr(x.name))}</b><small>${esc(tr(x.desc))}</small></span></div>`).join('')).join('') +
-        (sys.people ?? []).filter((b) => b.list.length).map((b) => `<h4 class="sys-h">👤 ${esc(tr(b.book))}</h4><div class="sys-people">` + b.list.map((p) => {
+        `<div class="book-open"><div class="page left">` +
+        this.systemCard(id, false) + // 이름·소개는 아래에 크게 (궤도 카드에선 뺀다)
+        `<div class="book-badges">${this.sysKinds(id).map(this.kindBadge).join('')}<span class="book-meta">${esc(t(c.people ? 'bookMeta' : 'bookMetaNoPeople', c.worlds, c.places, c.people))}</span></div>` +
+        // 요약(한 줄 소개) | 내용(줄거리 — 세계·장소·인물 링크, 내가 쓴 이야기는 장)
+        `<div class="book-tabs">` + ['summary', 'story'].map((k) => `<button class="chip${k === this.readTab ? ' on' : ''}" data-read-tab="${k}">${esc(t(k === 'summary' ? 'tabSummary' : 'tabStory'))}</button>`).join('') + `</div>` +
+        `<div class="book-read">${await this.readPane(id)}</div>` +
+        `<h4 class="sys-h">${esc(t('bookWorlds', ws.length))}</h4><div class="book-worlds">` +
+        ws.map((it) => `<button class="book-world${it.id === this.worldId ? ' on' : ''}" data-world="${it.id}">${this.planetSvg(it.id, 18)}<span>${esc(tr(it.name))}</span></button>`).join('') +
+        `</div>` +
+        (first ? `<button class="book-go" data-world="${first.id}">${esc(t('bookGo', tr(first.name)))} ›</button>` : '') +
+        `</div><div class="page right"><div class="book-tabs">` +
+        ['guide', 'places', 'people'].map((k) => `<button class="chip${k === this.bookTab ? ' on' : ''}" data-book-tab="${k}">${esc(t(k === 'guide' ? 'tabGuide' : k === 'places' ? 'tabPlaces' : 'tabPeople'))}</button>`).join('') +
+        `</div><div class="book-pane">${await this.bookPane(id)}</div></div></div>`;
+      if (!this.systemEl.classList.contains('show')) this.slideSheet(this.systemEl, 'in-right');
+      this.systemBodyEl.scrollTop = 0; // 책을 펼치거나 칸을 바꾸면 맨 위부터 (보이고 난 뒤에 — 숨은 동안엔 먹지 않는다)
+      this.writeUrl();
+    }
+    private async bookPane(id: string) {
+      const sys = this.systems[id];
+      const ws = this.worlds.filter((it) => it.system === id);
+      if (this.bookTab === 'places') {
+        return ws.filter((it) => it.sectors.some((s) => s.local)).map((it) =>
+          `<div class="book-place"><button class="book-place-w" data-world="${it.id}">${this.planetSvg(it.id, 30)}<b>${it.icon} ${esc(tr(it.name))}</b></button><span class="book-place-s">` +
+          it.sectors.filter((s) => s.local).map((s) => `<button class="chip" data-go="${it.id}|${esc(s.id)}">${esc(tr(s.name))}</button>`).join('') + `</span></div>`).join('') || `<div class="st-empty">${esc(t('storyNone'))}</div>`;
+      }
+      if (this.bookTab === 'people') {
+        const dex = await this.loadDex();
+        const img = (use: string) => `${DATA}entities/${use}${use.endsWith('.svg') ? '' : '/front.svg'}`;
+        const wname = (wid?: string) => {
+          const m = this.worlds.find((it) => it.id === wid);
+          return m ? `${m.icon} ${tr(m.name)}` : '';
+        };
+        const seen = new Set<string>(); // 같은 사람(characters.json)의 여러 모습은 한 번만 — 다른 모습은 카드에서
+        const { of } = await this.loadChars();
+        return (sys.people ?? []).filter((b) => b.list.length).map((b) => `<h4 class="sys-h">👤 ${esc(tr(b.book))}</h4><div class="sys-people">` + b.list.filter((p) => {
+          const c = of.get(p.use);
+          if (!c) return true;
+          if (seen.has(c)) return false;
+          seen.add(c);
+          return true;
+        }).map((p) => {
           const e = dex.get(p.use);
           return `<button class="sys-person" data-person="${esc(p.use)}"><img src="${img(p.use)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span><b>${esc(tr(e?.name ?? p.use))}</b><small>${esc(wname(p.world))}</small></span></button>`;
-        }).join('') + `</div>`).join('') +
-        (sys.notice ? `<p class="sys-notice">${esc(tr(sys.notice))}</p>` : '');
-      this.slideSheet(this.systemEl, 'in-right');
+        }).join('') + `</div>`).join('') || `<div class="st-empty">${esc(t('storyNone'))}</div>`;
+      }
+      // 이야기 안내: 작품 안내(칸마다 항목) → 출처 한 줄
+      return ((sys.guide ?? []).map((g) => `<h4 class="sys-h">${esc(tr(g.title))}</h4>` + g.items.map((x) => `<div class="sys-item"><span class="sys-ic">${x.icon}</span><span><b>${esc(tr(x.name))}</b><small>${esc(tr(x.desc))}</small></span></div>`).join('')).join('') +
+        (sys.notice ? `<p class="sys-notice">${esc(tr(sys.notice))}</p>` : '')) || `<div class="st-empty">${esc(t('storyNone'))}</div>`;
+    }
+    // 왼쪽 쪽 읽기 칸: 요약 = 한 줄 소개, 내용 = 줄거리(링크) → 장(내가 쓴 이야기)
+    private async readPane(id: string) {
+      const sys = this.systems[id];
+      if (this.readTab === 'summary') return sys.desc ? `<p class="book-desc">${esc(tr(sys.desc))}</p>` : `<div class="st-empty">${esc(t('storyNone'))}</div>`;
+      const book = await this.loadBook(id);
+      return (book.summary ? `<div class="book-story">${this.storyHtml(tr(book.summary))}</div>` : '') +
+        (book.chapters ?? []).map((ch, i) => `<details class="book-ch"${i === 0 ? ' open' : ''}><summary>${esc(tr(ch.title))}</summary><div class="book-story">${this.storyHtml(tr(ch.text))}</div></details>`).join('') ||
+        `<div class="st-empty">${esc(t('storyNone'))}</div>`;
+    }
+    @eventDelegate('[data-read-tab]', 'click')
+    onReadTab(e: MouseEvent) {
+      this.readTab = (e.target as Element).closest<HTMLElement>('[data-read-tab]')!.dataset.readTab!;
+      void this.openSystem(this.bookOpen);
+    }
+
+    // 📌 책 고정: 줄거리를 읽으며 링크로 옮겨 다녀도 책이 닫히지 않는다. PC 는 오른쪽에 붙은 좁은 판, 휴대폰은 아래쪽 판 (이야기 쪽만)
+    private bookPinned = false;
+    private setBookPin(on: boolean) {
+      this.bookPinned = on;
+      this.systemEl.classList.toggle('pinned', on);
+      this.btnBookPinEl.classList.toggle('on', on);
+      this.btnBookPinEl.setAttribute('aria-pressed', String(on));
+      this.btnBookPinEl.title = t(on ? 'bookPinOff' : 'bookPinOn');
+      this.btnBookPinEl.querySelector('.pin-txt')!.textContent = t(on ? 'bookPinnedShort' : 'bookPin');
+      this.writeUrl();
+    }
+    @event('#btn-book-pin', 'click')
+    onBookPin() {
+      this.setBookPin(!this.bookPinned);
+      if (this.bookPinned) this.readTab = 'story'; // 고정하면 읽는 쪽(줄거리·장)으로
+      void this.openSystem(this.bookOpen);
+      this.toast(t(this.bookPinned ? 'bookPinned' : 'bookUnpinned'));
+    }
+
+    // 읽던 위치를 주소에 (스크롤이 멈추면 한 번)
+    private bookScrollT = 0;
+    @event('#system-body', 'scroll')
+    onBookScroll() {
+      w.clearTimeout(this.bookScrollT);
+      this.bookScrollT = w.setTimeout(() => this.writeUrl(), 300);
+    }
+
+    @eventDelegate('[data-book-tab]', 'click')
+    onBookTab(e: MouseEvent) {
+      this.bookTab = (e.target as Element).closest<HTMLElement>('[data-book-tab]')!.dataset.bookTab!;
+      void this.openSystem(this.bookOpen);
+    }
+    // 펼친 책의 장소 → 그 지역으로
+    @eventDelegate('#system [data-go]', 'click')
+    onBookGo(e: MouseEvent) {
+      const [wid, sid] = (e.target as Element).closest<HTMLElement>('[data-go]')!.dataset.go!.split('|');
+      this.onSheetClose();
+      void this.goRegion(wid, sid, false, undefined, LINK_CLOSER).then(() => this.pointPlace(wid, sid));
+    }
+    // 줄거리·장 속 링크: 세계 → 그 세계, 장소 → 그 지역, 인물 → 도감
+    @eventDelegate('#system [data-link]', 'click')
+    onStoryLink(e: MouseEvent) {
+      const v = (e.target as Element).closest<HTMLElement>('[data-link]')!.dataset.link!;
+      const i = v.indexOf(':');
+      const kind = v.slice(0, i), target = v.slice(i + 1);
+      // 인물: 그 인물이 있는 장면으로 바로 날아가 따라간다 (못 찾으면 도감).
+      //   person:<개체>@<세계>/<지역> 또는 @interiors/<실내> 로 '그 장면의 그 인물' 을 콕 집을 수 있다 (글 속 맥락: "아키달리아 기지의 와트니")
+      if (kind === 'person') {
+        const [use, at] = target.split('@');
+        void (at ? this.homeAt(at) : this.findHome(use)).then(async (home) => (home ? this.meet(use, home) : this.showInfo({ use: [...(await this.members(use))][0], moving: false })));
+        return;
+      }
+      this.onSheetClose();
+      if (kind === 'world') return void this.goWorld(target);
+      const j = target.indexOf('/');
+      const [wid, sid] = [target.slice(0, j), target.slice(j + 1)];
+      void this.goRegion(wid, sid, false, undefined, LINK_CLOSER).then(() => this.pointPlace(wid, sid));
     }
 
     // 같은 자리 시트를 바꿔 끼우며 미끄러지게 (앞으로 = 오른쪽에서 들어옴, 뒤로 = 왼쪽에서)
@@ -843,7 +1074,8 @@ export default (win: Window) => {
     // 묶음 시트 → 대메뉴(모든 세계)
     @event('#system-back', 'click')
     onSystemBack() {
-      this.renderWorldMenu();
+      this.setBookPin(false);
+      this.renderWorldMenu(); // 책장으로 돌아올 땐 보던 자리 그대로
       this.slideSheet(this.worldsEl, 'in-left');
     }
 
@@ -852,6 +1084,7 @@ export default (win: Window) => {
     onEsc(e: KeyboardEvent) {
       if (e.key !== 'Escape') return;
       if (this.insideEl.classList.contains('show')) return this.exitInside();
+      if (this.systemEl.classList.contains('show') && this.bookPinned) return void (this.systemEl.classList.remove('show'), this.writeUrl()); // 고정한 책은 접어 두기만
       if (this.systemEl.classList.contains('show')) return this.onSystemBack();
       this.onSheetClose();
     }
@@ -880,6 +1113,8 @@ export default (win: Window) => {
     frame(t: number) {
       const dt = Math.min(0.05, (t - (this.last || t)) / 1000);
       this.last = t;
+      this.camStep(dt);
+      this.pointerStep();
       if (this.follow) this.followStep(dt);
       if (this.insideFollow) this.insideFollowStep(dt);
       // 자동 여행: 다음 지역까지 남은 시간을 버튼 테두리 링으로 (1 → 0)
@@ -928,9 +1163,30 @@ export default (win: Window) => {
       return (this.world?.radiusKm ?? 6371) / (0.84 * this.k);
     }
 
+    // 📷 카메라 중심(화면 px): 보통은 화면 가운데. 📌 고정한 책이 화면 일부를 덮으면 남은 곳의 가운데 —
+    //   휴대폰은 아래 판 위쪽(위로), PC 는 오른쪽 판 왼쪽(왼쪽으로). 덮는 판의 실제 크기를 재서 정하고, 바뀔 때 부드럽게 옮긴다
+    private camOff: [number, number] = [0, 0];
+    private camOffWant(): [number, number] {
+      if (!this.bookPinned || !this.systemEl?.classList.contains('show')) return [0, 0];
+      const st = this.stageEl.getBoundingClientRect(), r = this.systemEl.getBoundingClientRect();
+      if (r.top > st.top + st.height * 0.3) return [0, -(st.bottom - r.top) / 2]; // 아래 판 → 위로
+      return [-(st.right - r.left) / 2, 0]; // 오른쪽 판 → 왼쪽으로
+    }
+    private camStep(dt: number) {
+      const [tx, ty] = this.camOffWant();
+      const [x, y] = this.camOff;
+      if (Math.abs(tx - x) < 0.5 && Math.abs(ty - y) < 0.5) return;
+      const a = 1 - Math.exp(-dt * 6);
+      this.camOff = [x + (tx - x) * a, y + (ty - y) * a];
+      this.dirty = true;
+    }
+    private get camCenter(): [number, number] {
+      return [this.W / 2 + this.camOff[0], this.H / 2 + this.camOff[1]];
+    }
+
     private syncProj() {
-      const { W, H, R0, k } = this;
-      this.proj.rotate([-this.lon, -this.lat]).scale(R0 * k).translate([W / 2, H / 2]);
+      const { R0, k, W, H } = this;
+      this.proj.rotate([-this.lon, -this.lat]).scale(R0 * k).translate(this.camCenter);
       this.proj.clipExtent(k > 2 ? [[-20, -20], [W + 20, H + 20]] : null);
     }
 
@@ -942,12 +1198,13 @@ export default (win: Window) => {
       if (this.stageEl.style.backgroundColor !== bg) this.stageEl.style.backgroundColor = bg;
       const surface = this.surfaceEl;
       const r = String(Math.min(R, 4 * Math.hypot(W, H)));
-      surface.setAttribute('cx', String(W / 2));
-      surface.setAttribute('cy', String(H / 2));
+      const [ccx, ccy] = this.camCenter;
+      surface.setAttribute('cx', String(ccx));
+      surface.setAttribute('cy', String(ccy));
       surface.setAttribute('r', r);
       const glow = this.glowEl;
-      glow.setAttribute('cx', String(W / 2));
-      glow.setAttribute('cy', String(H / 2));
+      glow.setAttribute('cx', String(ccx));
+      glow.setAttribute('cy', String(ccy));
       glow.setAttribute('r', String(R * 1.12));
       glow.style.display = k > 3 ? 'none' : '';
       // 태양: 코로나·림라이트 (지구의 구름·경위선 대신)
@@ -956,12 +1213,12 @@ export default (win: Window) => {
       const gran = this.sunGranEl;
       gran.style.display = isSun ? '' : 'none';
       if (isSun) {
-        gran.setAttribute('cx', String(W / 2));
-        gran.setAttribute('cy', String(H / 2));
+        gran.setAttribute('cx', String(ccx));
+        gran.setAttribute('cy', String(ccy));
         gran.setAttribute('r', r);
       }
       this.coronaEl.style.display = isSun ? '' : 'none';
-      if (isSun) this.coronaEl.setAttribute('transform', `translate(${W / 2} ${H / 2}) scale(${R})`);
+      if (isSun) this.coronaEl.setAttribute('transform', `translate(${ccx} ${ccy}) scale(${R})`);
       this.graticuleEl.setAttribute('d', k < 12 && this.world?.graticule !== false ? this.path(geoGraticule10()) ?? '' : '');
       this.countryEls.forEach((el, i) => el.setAttribute('d', this.path(this.countries[i]) ?? ''));
       this.countriesEl.style.strokeWidth = String(clamp(0.6 + Math.log(k) * 0.25, 0.6, 1.6));
@@ -978,8 +1235,8 @@ export default (win: Window) => {
         if (f.line) el.style.strokeWidth = String(Math.max(1, (f.width ?? 1) * pxPerDeg));
       }
       // 지형은 원판 안으로만 (굵은 띠 선이 가장자리 밖으로 삐져나오지 않게)
-      this.diskClipEl.setAttribute('cx', String(W / 2));
-      this.diskClipEl.setAttribute('cy', String(H / 2));
+      this.diskClipEl.setAttribute('cx', String(ccx));
+      this.diskClipEl.setAttribute('cy', String(ccy));
       this.diskClipEl.setAttribute('r', r);
       this.renderRings(R, k);
 
@@ -1289,6 +1546,27 @@ export default (win: Window) => {
       if (this.weather !== 'live') q.set('wx', this.weather);
       else q.delete('wx');
       q.set('seed', String(this.fakeSeed));
+      // 펼친 책: book=묶음, bt=왼쪽칸.오른쪽칸, pin=1(고정), bs=읽던 위치(스크롤 비율) — 링크를 받은 사람도 같은 책 같은 자리
+      const bookOn = !!this.bookOpen && !!this.systemEl?.classList.contains('show');
+      if (bookOn) {
+        q.set('book', this.bookOpen);
+        q.set('bt', `${this.readTab}.${this.bookTab}`);
+        if (this.bookPinned) q.set('pin', '1');
+        else q.delete('pin');
+        const b = this.systemBodyEl;
+        const max = b.scrollHeight - b.clientHeight;
+        if (max > 0 && b.scrollTop > 2) q.set('bs', (b.scrollTop / max).toFixed(3));
+        else q.delete('bs');
+      } else ['book', 'bt', 'pin', 'bs'].forEach((k) => q.delete(k));
+      // 열어 둔 도감: dex=<개체> — 링크를 받으면 같은 도감이 열린다
+      const dexOn = !!this.infoEl?.classList.contains('show') && !!this.infoPick?.use;
+      if (dexOn) q.set('dex', this.infoPick!.use!);
+      else q.delete('dex');
+      // 지금 비추는 것: focus=person:<개체>(따라가는 인물) | place:<세계>/<지역>(링크로 간 장소) — 링크를 받으면 같은 인물을 찾아 따라간다
+      const fu = this.follow?.dex.sectorId ? this.follow.dex.use : this.insideFollow?.use;
+      if (fu) q.set('focus', `person:${fu}`);
+      else if (this.pointer?.place) q.set('focus', `place:${this.pointer.place}`);
+      else q.delete('focus');
       const url = `${w.location.pathname}?${q.toString()}`;
       if (url === this.lastUrl) return;
       this.lastUrl = url;
@@ -1477,24 +1755,40 @@ export default (win: Window) => {
 
     private onSheetClose() {
       stopVoice(); // 도감을 닫으면 소리도
-      this.sheetEls.forEach((it) => it.classList.remove('show'));
+      this.sheetEls.forEach((it) => it !== this.systemEl || !this.bookPinned ? it.classList.remove('show') : undefined); // 📌 고정한 책은 남는다
+      this.writeUrl(); // 닫은 책·도감은 주소에서도 뺀다
     }
 
     // 닫기 버튼이 시트마다 있다
     @eventDelegate('.sheet-close', 'click')
-    onSheetCloseClick() {
+    onSheetCloseClick(e?: MouseEvent) {
+      // 고정한 책의 ✕ 는 잠깐 접어 두기: 고정은 그대로라 🌏 을 누르면 그 책이 그 자리로 다시 펼쳐진다 (고정 풀기는 📌)
+      if (this.bookPinned && (e?.target as Element | undefined)?.closest('#system')) {
+        this.systemEl.classList.remove('show');
+        this.writeUrl();
+        return;
+      }
       this.onSheetClose();
     }
 
     @event('#btn-world', 'click')
     onWorldMenu() {
+      // 책을 고정해 두었으면 🌏 은 그 책을 접었다 폈다 하는 토글 (책장은 책의 '‹ 책장' 으로)
+      if (this.bookPinned && this.bookOpen) {
+        this.systemEl.classList.toggle('show');
+        return this.writeUrl();
+      }
       this.openSheet(this.worldsEl);
+      this.worldListEl.parentElement!.scrollTop = 0; // 다시 열면 책장 맨 위부터
     }
 
     @eventDelegate('#world-list [data-world]', 'click')
     async onPickWorld(e: MouseEvent) {
       const id = (e.target as Element).closest<HTMLElement>('[data-world]')?.dataset.world;
-      if (!id) return;
+      if (id) await this.goWorld(id);
+    }
+    // 그 세계로 (지금 세계면 전체 보기로 줌 아웃)
+    private async goWorld(id: string) {
       this.onSheetClose();
       this.closeInsideAll(); // 실내에 있었으면 나와서 간다
       // 지금 세계를 다시 누르면 전체 보기로 (줌 아웃)
@@ -1759,11 +2053,36 @@ export default (win: Window) => {
         this.btnWorldGoEl.textContent = `${goW.icon} ${t('goWorld', tr(goW.name))}`;
         this.btnWorldGoEl.dataset.world = goW.id;
       }
-      this.btnEnterEl.style.display = e?.enter ? '' : 'none';
+      this.btnEnterEl.style.display = e?.enter && this.inside[this.inside.length - 1]?.path !== e.enter ? '' : 'none'; // 이미 그 안이면 '들어가기' 없음
+      // 책·인물 목록에서 연 인물(장면 밖에서 연 도감): 그 인물이 사는 장면을 찾아 '만나러 가기'
+      this.btnMeetEl.style.display = 'none';
+      // 같은 사람의 다른 모습 (character 묶음): 작은 초상 줄 — 누르면 그 모습의 도감
+      this.infoLooksEl.innerHTML = '';
+      const chars = d.use ? await this.loadChars() : undefined;
+      const me = d.use ? chars?.byId.get(chars.of.get(d.use) ?? '') : undefined;
+      if (this.infoPick !== d) return;
+      if (me && d.use) {
+        const dexAll = await this.loadDex();
+        const others = me.looks.filter((id) => id !== d.use).map((id) => [id, dexAll.get(id) ?? {}] as const);
+        if (others.length) {
+          const img = (use: string) => `${DATA}entities/${use}${use.endsWith('.svg') ? '' : '/front.svg'}`;
+          this.infoLooksEl.innerHTML = `<span class="looks-h">${esc(t('otherLooks'))}</span>` + others.map(([id, x]) => `<button class="look" data-look="${esc(id)}"><img src="${img(id)}" alt="" loading="lazy"><span>${esc(tr(x.name ?? x.title ?? ''))}</span></button>`).join('');
+        }
+      }
+      this.meetPick = undefined;
+      if (d.use && !d.sectorId) {
+        void this.findHome(d.use).then((home) => {
+          if (!home || this.infoPick !== d) return;
+          this.meetPick = { use: d.use!, home };
+          this.btnMeetEl.textContent = `📍 ${t('meetGo', home.name)}`;
+          this.btnMeetEl.style.display = '';
+        });
+      }
       this.enterPick = e?.enter ? { path: e.enter, name: e.name ?? e.title ?? title } : undefined;
       this.btnFollowEl.textContent = this.follow?.dex === d ? t('unfollow') : t('follow');
       this.onSheetClose();
       this.infoEl.classList.add('show');
+      this.writeUrl();
     }
 
     // ---------------- 🚇 실시간 지하철 (metro.ts) — 입구를 누르거나 🚇 버튼으로 들어간다. 주소 metro=<sector>&line=<호선> ----------------
@@ -1985,6 +2304,50 @@ export default (win: Window) => {
       w.setTimeout(() => this.showInside(), 900);
     }
 
+    // 🚪 바깥에서부터 실내로: ① 그 사람이 속한 책의 지역 장면 중 이 실내로 들어가는 개체(enter)가 놓인 곳을 찾아 날아가 가리키고 그 자리에서 원이 퍼지며 들어간다
+    //   ② 그런 장면이 없으면(하늘을 도는 우주선 등) 그 세계로 날아가 잠깐 둘러본 뒤 들어간다
+    private async enterVia(it: { path: string; name: Text; world?: string }, who: string) {
+      const dex = await this.loadDex();
+      const hosts = new Set([...dex].filter(([, e]) => e.enter === it.path).map(([id]) => id));
+      const ms = await this.members(who);
+      const sysId = Object.keys(this.systems).find((id) => this.systems[id].people?.some((b) => b.list.some((x) => ms.has(x.use))));
+      const worlds = this.worlds.filter((wm) => (sysId ? wm.system === sysId : wm.id === (it.world ?? this.worldId)));
+      let at: { world: string; sector: string } | undefined;
+      for (const wm of worlds) {
+        for (const sc of wm.sectors.filter((x) => x.local)) {
+          const j: SectorJson | undefined = await w.fetch(`${DATA}worlds/${wm.id}/${sc.id}/sector.json`).then((r) => (r.ok ? r.json() : undefined)).catch(() => undefined);
+          if (j?.placements.some((p) => hosts.has(p.use))) {
+            at = { world: wm.id, sector: sc.id };
+            break;
+          }
+        }
+        if (at) break;
+      }
+      this.closeInsideAll();
+      let from: LL | undefined;
+      if (at) {
+        await this.goRegion(at.world, at.sector, false, undefined, LINK_CLOSER);
+        // 내려앉을 때까지 기다렸다가 그 건물을 찾아 가리킨다
+        for (let i = 0; i < 40 && (this.flight || this.sceneOpacity(at.sector) < 0.5 || !this.mounted.get(at.sector)); i++) await new Promise((r) => w.setTimeout(r, 150));
+        const m = this.mounted.get(at.sector);
+        const el = m && [...m.scene.el.querySelectorAll('.inst')].find((x) => hosts.has(m.scene.pick(x)?.use ?? ''));
+        if (el) {
+          this.pointAt({ el, name: tr(it.name) }, 2500);
+          const r = el.getBoundingClientRect();
+          from = [r.left + r.width / 2, r.top + r.height / 2];
+          await new Promise((r) => w.setTimeout(r, 1300));
+        }
+      } else {
+        const wid = it.world ?? this.worldId;
+        if (wid !== this.worldId) await this.travelToWorld(wid);
+        this.target = { lon: this.lon, lat: 15, k: 1.4 };
+        this.startFlight();
+        await new Promise((r) => w.setTimeout(r, 1400));
+      }
+      this.inside = [{ path: it.path, name: it.name }];
+      this.showInside(from);
+    }
+
     private closeInsideAll() {
       if (!this.inside.length) return;
       this.inside.forEach((x) => x.scene?.stop());
@@ -2076,6 +2439,17 @@ export default (win: Window) => {
       this.insideSvgEl.setAttribute('height', String(Math.round(sh * fit * this.insideZ)));
     }
 
+    // 실내 제목 → 이 실내로 들어오는 개체(우주선·건물)의 도감
+    @event('#inside-title', 'click')
+    async onInsideTitle() {
+      const top = this.inside[this.inside.length - 1];
+      if (!top) return;
+      const dex = await this.loadDex();
+      const hosts = [...dex].filter(([, e]) => e.enter === top.path);
+      const pick = hosts.find(([, e]) => tr(e.name ?? e.title ?? '') === tr(top.name)) ?? hosts[0];
+      if (pick) void this.showInfo({ use: pick[0], place: top.name, moving: false });
+    }
+
     @event('#btn-inside-exit', 'click')
     exitInside() {
       this.inside.pop()?.scene?.stop();
@@ -2099,7 +2473,7 @@ export default (win: Window) => {
     private insideFollowStart(p: Picked) {
       this.insideFollow = p;
       const r = this.insideBodyEl.getBoundingClientRect();
-      this.insideZoomAt(r.left + r.width / 2, r.top + r.height / 2, 2.5 / this.insideZ); // 실내 맞춤의 2.5배로 다가간다
+      if (this.insideZ < 2) this.insideZoomAt(r.left + r.width / 2, r.top + r.height / 2, 3 / this.insideZ); // 막 들어왔으면 실내 맞춤의 3배로 다가가고, 이미 당겨 보고 있으면 그 줌 그대로
     }
     private insideFollowStep(dt: number) {
       const s = this.inside[this.inside.length - 1]?.scene;
@@ -2222,14 +2596,186 @@ export default (win: Window) => {
       draw();
     }
 
+    // 📍 인물이 사는 곳 찾기: 묶음 인물 목록의 '사는 세계' → 그 세계 장면들(sector.json) → 없으면 그 묶음의 다른 세계·실내.
+    //   장면 파일은 장면을 붙일 때 어차피 받는 것이라 브라우저 캐시를 탄다. 따로 만든 색인이 없어 장면을 고쳐도 늘 맞다
+    private homes = new Map<string, Promise<Home | undefined>>();
+    private meetPick?: { use: string; home: Home };
+    // 인물 목록: id → 인물, 개체 id → 그 개체가 모습인 인물 id
+    private charsP?: Promise<{ byId: Map<string, CharJson>; of: Map<string, string> }>;
+    private loadChars() {
+      return (this.charsP ??= w.fetch(DATA + 'characters.json').then((r) => (r.ok ? r.json() : { characters: {} })).catch(() => ({ characters: {} })).then((j: { characters: Record<string, CharJson> }) => {
+        const byId = new Map(Object.entries(j.characters ?? {}));
+        const of = new Map<string, string>();
+        byId.forEach((c, id) => c.looks.forEach((u) => of.set(u, id)));
+        return { byId, of };
+      }));
+    }
+    // 같은 사람의 모든 모습: 개체 id 또는 인물 id → 개체 id 들 (인물에 안 묶인 개체면 자기 하나)
+    private async members(idOrChar: string): Promise<Set<string>> {
+      const { byId, of } = await this.loadChars();
+      const c = byId.get(idOrChar) ?? byId.get(of.get(idOrChar) ?? '');
+      return new Set(c ? c.looks : [idOrChar]);
+    }
+    private findHome(use: string) {
+      let p = this.homes.get(use);
+      if (p) return p;
+      p = (async (): Promise<Home | undefined> => {
+        const ms = await this.members(use);
+        // 이 모습이 있는 장면을 먼저, 없으면 같은 사람의 다른 모습이 있는 장면
+        const has = async (url: string) => {
+          const j: SectorJson | undefined = await w.fetch(url).then((r) => (r.ok ? r.json() : undefined)).catch(() => undefined);
+          return j?.placements.some((it) => it.use === use) ? 2 : j?.placements.some((it) => ms.has(it.use)) ? 1 : 0;
+        };
+        const sysId = Object.keys(this.systems).find((id) => this.systems[id].people?.some((b) => b.list.some((it) => ms.has(it.use))));
+        const lived = sysId ? this.systems[sysId].people!.flatMap((b) => b.list).find((it) => ms.has(it.use))?.world : undefined;
+        const worlds = this.worlds.filter((it) => it.id === lived).concat(sysId ? this.worlds.filter((it) => it.system === sysId && it.id !== lived) : []);
+        let other: Home | undefined;
+        for (const wm of worlds)
+          for (const s of wm.sectors.filter((it) => it.local)) {
+            const h = await has(`${DATA}worlds/${wm.id}/${s.id}/sector.json`);
+            if (h === 2) return { world: wm.id, sector: s.id, name: tr(s.name) };
+            if (h === 1) other ??= { world: wm.id, sector: s.id, name: tr(s.name) };
+          }
+        for (const it of await this.interiors())
+          if (!sysId || worlds.some((wm) => wm.id === it.world)) {
+            const h = await has(`${DATA}${it.path}/sector.json`);
+            if (h === 2) return { world: it.world ?? this.worldId, inside: it, name: tr(it.name) };
+            if (h === 1) other ??= { world: it.world ?? this.worldId, inside: it, name: tr(it.name) };
+          }
+        return other;
+      })();
+      this.homes.set(use, p);
+      return p;
+    }
+    // 👇 링크로 간 곳 표시: 인물이면 그 인물 머리 위, 장소면 그 장소 가운데 위에 통통 튀는 화살표 (몇 초 뒤·손으로 움직이면 사라짐)
+    private pointer?: { el?: Element; ll?: LL; name: string; until: number; place?: string };
+    private pointAt(p: { el?: Element; ll?: LL; name: string; place?: string }, ms = 7000) {
+      this.pointer = { ...p, until: now() + ms };
+      this.pointerEl.querySelector('.pointer-name')!.textContent = p.name;
+      this.pointerEl.style.display = 'none'; // 다시 나타나며 톡 튀어 오르게 (애니메이션 다시)
+    }
+    private pointPlace(worldId: string, sectorId: string) {
+      const s = this.worldId === worldId ? this.sectors.find((it) => it.id === sectorId) : undefined;
+      const b = s?.focus ?? s?.bounds;
+      if (b && s) this.pointAt({ ll: [(b[0][0] + b[1][0]) / 2, (b[0][1] + b[1][1]) / 2], name: tr(s.name), place: `${worldId}/${sectorId}` }, 9000);
+    }
+    private pointerStep() {
+      const p = this.pointer, dom = this.pointerEl, ring = this.pointerRingEl;
+      let top: [number, number] | undefined, foot: [number, number] | undefined;
+      if (p && now() < p.until) {
+        if (p.el?.isConnected) {
+          const r = p.el.getBoundingClientRect(), wr = this.wrapEl.getBoundingClientRect();
+          if (r.width || r.height) {
+            const x = r.left + r.width / 2 - wr.left;
+            top = [x, r.top - wr.top];
+            foot = [x, r.bottom - wr.top - r.height * 0.06];
+          }
+        } else if (p.ll) {
+          const pt = (this.proj(p.ll) as [number, number] | null) ?? undefined;
+          if (pt) [top, foot] = [[pt[0], pt[1] - 6], pt];
+        }
+      }
+      if (!top || !foot) {
+        if (p && (now() >= p.until || (p.el && !p.el.isConnected))) this.pointer = undefined;
+        if (dom.style.display !== 'none') dom.style.display = ring.style.display = 'none';
+        return;
+      }
+      dom.style.display = ring.style.display = '';
+      dom.style.transform = `translate(${top[0].toFixed(1)}px, ${top[1].toFixed(1)}px)`;
+      ring.style.transform = `translate(${foot[0].toFixed(1)}px, ${foot[1].toFixed(1)}px)`;
+    }
+
+    // 링크에 적힌 장소 → Home ('세계/지역' 또는 'interiors/…')
+    private async homeAt(at: string): Promise<Home | undefined> {
+      if (at.startsWith('interiors/')) {
+        const it = (await this.interiors()).find((x) => x.path === at);
+        return it && { world: it.world ?? this.worldId, inside: it, name: tr(it.name) };
+      }
+      const j = at.indexOf('/');
+      const wm = this.worlds.find((x) => x.id === at.slice(0, j));
+      const s = wm?.sectors.find((x) => x.id === at.slice(j + 1));
+      return wm && s ? { world: wm.id, sector: s.id, name: tr(s.name) } : undefined;
+    }
+
+    // 그 장면(또는 실내)으로 바로 가서, 내려앉으면 그 인물을 찾아 따라간다
+    private meetWant?: { use: string; home: Home; at: number; ready?: boolean; direct?: boolean; ms?: Set<string> };
+    // 다른 모습 → 그 모습의 도감 (거기서 '만나러 가기' 로 그 모습이 있는 곳으로)
+    @eventDelegate('[data-look]', 'click')
+    onPickLook(e: MouseEvent) {
+      const use = (e.target as Element).closest<HTMLElement>('[data-look]')!.dataset.look!;
+      void this.showInfo({ use, moving: false });
+    }
+
+    @event('#btn-meet', 'click')
+    onMeet() {
+      if (this.meetPick) this.meet(this.meetPick.use, this.meetPick.home);
+    }
+    private meet(use: string, home: Home) {
+      const m = { use, home };
+      this.onSheetClose();
+      const want: NonNullable<typeof this.meetWant> = { use: m.use, home: m.home, at: now() };
+      void this.members(use).then((ms) => (want.ms = ms)); // 그 장면에 있는 '그 사람의 어떤 모습' 이든 찾는다
+      this.meetWant = want;
+      this.toast(`📍 ${t('goingTo', m.home.name)}`);
+      const top = this.inside[this.inside.length - 1];
+      if (m.home.inside && top?.path === m.home.inside.path && top.scene) {
+        want.ready = true; // 이미 그 실내 안: 다시 들어가지 않고 그 자리에서 옮겨 간다 (깜빡임·초기화 없이)
+      } else if (m.home.inside) {
+        // 실내라도 바깥부터: 그 세계로 날아가 실내가 달린 곳(지역 장면의 건물·우주선)을 비춘 뒤 거기서 들어간다
+        void this.enterVia(m.home.inside, use).then(() => (want.ready = true));
+      } else if (this.worldId === m.home.world && this.sceneOpacity(m.home.sector!) > 0.5) {
+        want.ready = true; // 이미 그 장면: 날지 않고 그 자리에서 찾아 다가간다 (줌 아웃 없이)
+        want.direct = true;
+      } else void this.goRegion(m.home.world, m.home.sector!, false, undefined, LINK_CLOSER * MEET_CLOSER).then(() => (want.ready = true)); // 처음부터 인물 크기로 내려앉는다
+    }
+    @setInterval(700)
+    async onMeetTick() {
+      const mw = this.meetWant;
+      if (!mw?.ready || !mw.ms) return;
+      const isHim = (u?: string) => !!u && mw.ms!.has(u);
+      if (now() - mw.at > 20000) return void (this.meetWant = undefined); // 손으로 움직여 비행이 끊겼다
+      // 이름은 찾은 그 모습 기준: 인물(characters.json)이면 사람 이름(장 발장), 아니면 그 개체 이름
+      const dexAll = await this.loadDex();
+      const chars = await this.loadChars();
+      const label = (u?: string) => {
+        const c = u ? chars.byId.get(chars.of.get(u) ?? '') : undefined;
+        const e = u ? dexAll.get(u) : undefined;
+        return { name: tr(c?.name ?? e?.name ?? e?.title ?? ''), emoji: e?.emoji ?? '' };
+      };
+      if (mw.home.inside) {
+        const top = this.inside[this.inside.length - 1];
+        if (top?.path !== mw.home.inside.path || !top.scene) return;
+        this.meetWant = undefined;
+        const el = [...top.scene.el.querySelectorAll('.inst')].find((it) => isHim(top.scene!.pick(it)?.use));
+        const p = el && top.scene.pick(el);
+        const lb = label(p?.use);
+        if (p) this.insideFollowStart(p);
+        if (el) this.pointAt({ el, name: lb.name });
+        return this.toast(`🎥 ${lb.emoji} ${t('chaseNow', lb.name)}`);
+      }
+      const sid = mw.home.sector!;
+      if (this.worldId !== mw.home.world || this.flight || this.sceneOpacity(sid) < 0.5) return;
+      const m = this.mounted.get(sid);
+      if (!m) return;
+      this.meetWant = undefined;
+      const el = [...m.scene.el.querySelectorAll('.inst')].find((it) => isHim(m.scene.pick(it)?.use));
+      const p = el && m.scene.pick(el);
+      if (!p) return;
+      const lb = label(p.use);
+      this.pointAt({ el, name: lb.name });
+      this.target = null;
+      this.wantId = sid;
+      this.follow = { dex: this.sceneDex(sid, p), k: this.k }; // 보고 있던 줌 그대로 따라간다
+      this.touch();
+      this.toast(`🎥 ${lb.emoji} ${t('chaseNow', lb.name)}`);
+    }
+
     @event('#btn-follow', 'click')
     onFollow() {
       const d = this.infoPick;
       if (!d) return;
       if (this.follow?.dex === d) return this.stopFollow();
-      // 장면 개체는 지역 전체 화면의 4배까지 다가간다. 지구본 교통은 지금 줌 그대로 (이미 더 가까우면 그대로)
-      const b = d.sectorId ? this.sectors.find((s) => s.id === d.sectorId)?.bounds : undefined;
-      this.follow = { dex: d, k: clamp(Math.max(this.k, b ? this.fitK(b) * 4 : this.k), K_MIN, K_MAX) };
+      this.follow = { dex: d, k: this.k }; // 보고 있던 줌 그대로 따라간다 (줌은 사용자가 정한다)
       this.target = null;
       this.wantId = d.sectorId; // 따라가는 동안 장면이 떨어지지 않게
       this.btnFollowEl.textContent = t('unfollow');
@@ -2238,6 +2784,7 @@ export default (win: Window) => {
     }
 
     private stopFollow() {
+      this.pointer = undefined; // 손으로 움직이면 화살표도 치운다
       if (!this.follow) return;
       this.follow = undefined;
       if (this.btnFollowEl) this.btnFollowEl.textContent = t('follow');
@@ -2288,8 +2835,11 @@ export default (win: Window) => {
     //   keepZoom(자동·무작위 이동): 지금 보는 장면의 사람 크기를 이어 간다. 아니면(지역 누르기·검색) 기본 크기 PERSON_PX
     //   사람이 없는 장면이 끼면: 이어 갈 때는 장면 단위끼리, 처음 갈 때는 지역 전체가 꼭 차게
     private goToken = 0;
-    private async goRegion(worldId: string, sectorId: string, keepZoom = false, from = keepZoom ? this.viewing() : undefined) {
+    // closer: 기본 사람 크기보다 이만큼 더 다가간다 (책 속 링크·장소로 갈 때 — 장소를 '보러' 가는 것이라 조금 가깝게)
+    //   링크·만나기·따라가기(closer ≠ 1)는 지금 장면을 보고 있으면 그 줌(사람이 화면에 보이는 크기)을 무조건 그대로 지킨다. 지구본에서 출발할 때만 closer 배 크기로
+    private async goRegion(worldId: string, sectorId: string, keepZoom = false, from = keepZoom ? this.viewing() : undefined, closer = 1) {
       this.closeInsideAll(); // 실내에 있었으면 나와서 간다 (🎲·검색·자동 여행 모두 여기로)
+      const curPx = closer !== 1 ? await this.personPxNow() : undefined;
       const fromInfo = from && (await this.sceneScale(this.worldId, from.s.id));
       const moved = worldId !== this.worldId;
       const token = ++this.goToken;
@@ -2301,7 +2851,7 @@ export default (win: Window) => {
       if (to && s?.bounds) {
         const toPx = (px: number) => (px * to.sw) / this.boundsPx(s.bounds!)[0]; // 장면 1 단위를 화면 px 로 → 줌
         const fromUnitPx = from && fromInfo ? (from.k * this.boundsPx(from.s.bounds!)[0]) / fromInfo.sw : undefined;
-        if (to.personH) k = toPx((fromUnitPx && fromInfo!.personH ? fromUnitPx * fromInfo!.personH : this.W * PERSON_PX) / to.personH);
+        if (to.personH) k = toPx((curPx ?? (fromUnitPx && fromInfo!.personH ? fromUnitPx * fromInfo!.personH : this.W * PERSON_PX) * closer) / to.personH);
         else if (fromUnitPx) k = toPx(fromUnitPx);
       }
       if (s) this.flyTo(s, k);
@@ -2332,6 +2882,12 @@ export default (win: Window) => {
       const id = fid ?? [...this.mounted.keys()].find((it) => this.sceneOpacity(it) > 0.5);
       const s = id ? this.sectors.find((it) => it.id === id) : undefined;
       return s?.bounds ? { s, k: fid ? this.flight!.k1 : this.k } : undefined;
+    }
+    // 지금 보이는 장면에서 사람 키가 화면에서 몇 px 인가 (장면 밖·사람 없는 장면이면 undefined)
+    private async personPxNow() {
+      const v = this.viewing();
+      const sc = v && (await this.sceneScale(this.worldId, v.s.id));
+      return v && sc?.personH ? ((v.k * this.boundsPx(v.s.bounds!)[0]) / sc.sw) * sc.personH : undefined;
     }
     // 장면의 로컬 폭과 그 장면 사람들의 키(중앙값, 로컬 단위). sector.json·개체는 장면을 붙일 때 어차피 받는 것들
     private scaleCache = new Map<string, Promise<{ sw: number; personH?: number } | undefined>>();
@@ -2509,7 +3065,7 @@ export default (win: Window) => {
         const d = this.sceneDex(cw.sector, p);
         this.target = null;
         this.wantId = cw.sector; // 따라가는 동안 장면이 떨어지지 않게
-        this.follow = { dex: d, k: clamp(this.k * 2.5, K_MIN, K_MAX) }; // 사람 키 기준으로 내려앉은 줌에서 조금 더 다가간다
+        this.follow = { dex: d, k: this.k }; // 내려앉은 줌 그대로 (보던 줌을 이어 왔거나, 지구본에서 왔으면 인물 크기)
         this.touch();
         return this.toast(`🎥 ${e.emoji ?? ''} ${t('chaseNow', tr(e.name ?? e.title ?? ''))}`);
       }
@@ -2531,7 +3087,7 @@ export default (win: Window) => {
       this.chaseWant = want;
       this.toast(`🎥 ${r.wm.icon} ${t('goingTo', tr(r.s.name))}`);
       // 사람 키 기본 크기로 내려앉는다 (따라가며 당긴 줌을 이어 가지 않게)
-      void this.goRegion(r.wm.id, r.s.id).then(() => (want.ready = true));
+      void this.goRegion(r.wm.id, r.s.id, false, undefined, LINK_CLOSER * MEET_CLOSER).then(() => (want.ready = true)); // 보던 줌을 지키고, 지구본에서 왔으면 인물 크기
     }
 
     @event('#btn-share', 'click')
@@ -3027,6 +3583,7 @@ export default (win: Window) => {
           #me .dot { fill: #3b82f6; stroke: #fff; stroke-width: 2.5; }
           #me .pulse { fill: #3b82f6; opacity: 0.35; transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out infinite; }
           @keyframes pulse { from { transform: scale(0.6); opacity: 0.5; } to { transform: scale(2.4); opacity: 0; } }
+          .walking { --walk: running; } /* 그림 속 다리: animation-play-state: var(--walk, paused) — <use> 안으로 상속된다 */
           .walking .body { animation: bob 0.44s ease-in-out infinite alternate; }
           .inst.lod .body { animation: none; } /* 비트맵으로 구운(작게 보이는) 개체는 숨쉬기도 멈춘다 — 그 크기에선 안 보이고 다시 그리기만 든다 */
           /* 실시간 파도(Open-Meteo Marine): 물 위 것이 파고만큼 흔들린다 — 1 잔잔 0.5~1.5 m · 2 1.5~3 m · 3 그 이상 */
@@ -3131,6 +3688,13 @@ export default (win: Window) => {
           .info-art .art-play.on { background: #ffe7a8; }
           .info-art .art-wave { position: absolute; left: 50%; bottom: 8px; width: 60%; height: 40px; transform: translateX(-50%); opacity: 0; transition: opacity .2s; pointer-events: none; }
           .info-art .art-wave.on { opacity: 0.85; }
+          /* 같은 사람의 다른 모습: 버튼 줄 아래, 점선으로 나눈 작은 초상 카드들 (행동 버튼과 구분되게 그림자 없이 납작하게) */
+          .info-looks { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; margin-top: 14px; padding-top: 12px; border-top: 1.5px dashed #e3cfaa; }
+          .info-looks:empty { display: none; }
+          .looks-h { width: 100%; font-size: 12px; font-weight: 800; color: #9a7b5c; }
+          .look { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 3px; width: 86px; height: auto; padding: 6px 4px 7px; border-radius: 14px; background: #f7eedd; border: 1.5px solid #ecd9b8; box-shadow: none; font-size: 11.5px; font-weight: 700; line-height: 1.25; text-align: center; color: #5b4636; }
+          .look:hover { background: #fff1d6; }
+          .look img { width: 40px; height: 48px; object-fit: contain; }
           .info-art .art-no { position: absolute; top: 9px; left: 11px; font-size: 11px; font-weight: 800; color: #8a6b4c; background: #fffaf0d8; border-radius: 10px; padding: 2px 9px; letter-spacing: 0.5px; }
           .info-desc { margin: 0 0 12px; font-size: 14px; line-height: 1.65; color: #5b4636; word-break: keep-all; }
           .sheet-head { display: flex; align-items: center; justify-content: space-between; font-weight: 800; font-size: 14px; gap: 8px; }
@@ -3146,7 +3710,60 @@ export default (win: Window) => {
           .st-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
           .st-km { font-size: 12px; color: #9a7b5c; flex: none; }
           /* 세계 메뉴: 묶음 카드 */
-          #worlds, #system { width: min(560px, calc(100vw - 32px)); }
+          /* 📚 책장·펼친 책: 넓은 판 (화면 위 버튼줄 아래 전부) */
+          #worlds, #system { left: 16px; right: 16px; width: auto; max-width: 1180px; margin-left: auto; bottom: 16px; max-height: none; background: #f4ead6; }
+          .shelf-top { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+          .shelf-tabs { display: flex; gap: 6px; flex-wrap: wrap; flex: 1 1 auto; }
+          .shelf-tabs .chip.on, .book-tabs .chip.on { background: #ffe7a8; border-color: #f0c96a; }
+          .shelf-tabs .n { opacity: 0.6; font-size: 12px; }
+          #shelf-q { flex: 0 1 260px; min-width: 160px; height: 38px; box-sizing: border-box; border-radius: 19px; border: 2px solid #e3cfae; background: #fffaf0; padding: 0 14px; font: inherit; font-size: 14px; color: #4a3a2e; }
+          /* 선반: 표지 높이(214) + 줄 간격(28)마다 나무 판이 깔린다 */
+          .shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 28px 14px; padding: 4px 8px 18px;
+            background: repeating-linear-gradient(to bottom, transparent 0 216px, #c79b6a 216px 228px, #a87d50 228px 232px, transparent 232px 242px); }
+          .cover { box-sizing: border-box; width: auto; height: 214px; display: flex; flex-direction: column; align-items: stretch; padding: 0; border-radius: 14px; overflow: hidden; background: #fffaf0; border: 2px solid #e3cfae; box-shadow: 0 3px 0 #dcc39b; text-align: left; color: inherit; cursor: pointer; transition: transform .15s; }
+          .cover:hover { transform: translateY(-3px); }
+          .cover.here { border-color: #f0b45a; }
+          .book-art { position: relative; flex: none; height: 82px; background: color-mix(in srgb, var(--tint) 30%, #fffaf0); }
+          .book-p { position: absolute; display: flex; }
+          .book-p.p0 { left: calc(50% - 46px); top: 14px; } .book-p.p1 { left: calc(50% + 4px); top: 8px; } .book-p.p2 { left: calc(50% + 18px); top: 46px; }
+          .book-here { position: absolute; left: 8px; top: 8px; font-size: 10px; font-weight: 800; padding: 1px 7px; border-radius: 8px; background: #ffe7a8; color: #8a5a20; }
+          .book-txt { display: flex; flex-direction: column; gap: 3px; padding: 8px 10px; min-width: 0; }
+          .book-name { font-size: 14px; font-weight: 800; line-height: 1.25; }
+          .book-meta { font-size: 11px; font-weight: 700; color: #b07a3c; }
+          .book-line { font-size: 11.5px; font-weight: 600; color: #8a6b4c; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+          .book-badges { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+          .book-badge { font-size: 10px; font-weight: 800; padding: 1px 7px; border-radius: 8px; background: #fde2c8; color: #8a5a20; }
+          .book-badge.book { background: #e2f0d0; color: #4f6a35; } .book-badge.solar { background: #d6ecf9; color: #2f5f86; } .book-badge.mine { background: #f3dcef; color: #84467a; }
+          .cover-new { align-items: center; justify-content: center; gap: 6px; border-style: dashed; border-color: #c9ad86; background: #fbf4e6; box-shadow: none; text-align: center; padding: 0 14px; }
+          .book-plus { font-size: 30px; color: #b08a5f; line-height: 1; }
+          /* 펼친 책: 나무 표지 안에 두 쪽 (휴대폰은 위아래) */
+          .book-open { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 10px; padding: 8px; border-radius: 18px; background: #c79b6a; box-shadow: 0 4px 0 #a87d50; }
+          .page { background: #fffaf0; border-radius: 12px; padding: 14px 16px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+          .page .sys-card { margin: 0; }
+          .book-desc { margin: 0; font-size: 13.5px; line-height: 1.6; color: #5b4636; }
+          .book-worlds { display: flex; flex-wrap: wrap; gap: 6px; }
+          .book-world { display: flex; align-items: center; gap: 5px; width: auto; height: 32px; padding: 0 10px 0 6px; border-radius: 16px; font-size: 13px; }
+          .book-world.on { background: #ffe7a8; border-color: #f0c96a; }
+          .book-go { align-self: flex-start; width: auto; height: 42px; padding: 0 18px; border-radius: 21px; background: #ffe7a8; border-color: #f0c96a; font-size: 15px; font-weight: 800; }
+          .book-tabs { display: flex; gap: 6px; }
+          .book-pane { display: flex; flex-direction: column; gap: 8px; }
+          .book-place { display: flex; flex-direction: column; gap: 6px; padding: 8px; border-radius: 12px; background: #f7eedd; }
+          .book-place-w { display: flex; align-items: center; gap: 8px; width: auto; height: auto; padding: 2px 6px; background: none; border: 0; box-shadow: none; font-size: 14px; justify-content: flex-start; }
+          .book-place-s { display: flex; flex-wrap: wrap; gap: 6px; }
+          .book-story p { margin: 0 0 10px; font-size: 14px; line-height: 1.75; color: #4a3a2e; }
+          .lnk { display: inline; width: auto; height: auto; padding: 0 3px; margin: 0 1px; border: 0; border-radius: 6px; box-shadow: none; font: inherit; font-weight: 800; color: #b5652a; background: #fff1d6; cursor: pointer; }
+          .lnk.person { color: #7a4fa0; background: #f1e6fa; } .lnk.place { color: #2f7a6a; background: #e1f3ec; }
+          /* 제목은 가운데를 차지하고, 📌 고정은 ✕ 바로 옆에 */
+          #system-title { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+          .sheet-pin { flex: none; width: auto; height: 30px; padding: 0 12px; border-radius: 15px; font-size: 13px; font-weight: 800; color: #7a5a3f; }
+          .sheet-pin.on { background: #ffe7a8; border-color: #f0c96a; box-shadow: 0 2px 0 #e0b04f; color: #5b4636; }
+          /* 📌 고정한 책: PC 는 오른쪽 세로 버튼(🎲▶️🎥) 옆에 붙은 좁은 판, 이야기 쪽만 */
+          #system.pinned { left: auto; right: 72px; width: 400px; max-width: none; box-sizing: border-box; } /* 안쪽 여백까지 400 — 옆에 여는 도감과 겹치지 않게 */
+          #system.pinned .page.right, #system.pinned .page.left > .sys-card, #system.pinned .page.left > .sys-h, #system.pinned .book-worlds, #system.pinned .book-go { display: none; } /* 고정하면 읽기 칸(요약·내용)만 */
+          #system.pinned .book-open { grid-template-columns: minmax(0, 1fr); padding: 6px; }
+          /* 고정한 책이 있으면 다른 시트(도감·날씨·검색)는 그 왼쪽에 연다 */
+          .wrap:has(#system.pinned.show) .sheet:not(#system):not(#worlds) { right: calc(72px + 400px + 12px); box-sizing: border-box; width: min(400px, calc(100vw - 72px - 400px - 28px)); }
+          .book-ch { border-radius: 12px; background: #f7eedd; padding: 8px 12px; } .book-ch summary { cursor: pointer; font-weight: 800; font-size: 14px; }
           .sheet.in-right { animation: sheetInR 0.28s cubic-bezier(0.2, 0.8, 0.3, 1); }
           .sheet.in-left { animation: sheetInL 0.28s cubic-bezier(0.2, 0.8, 0.3, 1); }
           @keyframes sheetInR { from { transform: translateX(28px); opacity: 0; } to { transform: none; opacity: 1; } }
@@ -3205,9 +3822,24 @@ export default (win: Window) => {
             border-radius: 0; border: 0; background: radial-gradient(circle at 50% 30%, #fffaf0 0%, #fbefd9 100%);
             clip-path: circle(0 at var(--mx, 50%) var(--my, 50%)); visibility: hidden; transition: clip-path .7s cubic-bezier(.4,0,.2,1), visibility 0s .7s; }
           #inside.show { clip-path: circle(150% at var(--mx, 50%) var(--my, 50%)); visibility: visible; transition: clip-path .7s cubic-bezier(.4,0,.2,1); }
-          #inside-title { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+          #inside-title { flex: 1; min-width: 0; width: auto; height: auto; padding: 4px 6px; justify-content: flex-start; text-align: left; background: none; border: 0; box-shadow: none; font: inherit; color: inherit; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; border-radius: 10px; }
+          #inside-title:hover { background: rgba(236, 217, 184, 0.45); }
           #inside-svg { margin: auto; display: block; }
           #info { z-index: 16; } /* 실내·지하철 화면 위에서도 도감이 보이게 */
+          /* 👇 링크로 간 곳을 가리키는 화살표: 그 점(인물 머리 위·장소 가운데) 바로 위에서 통통 */
+          #pointer, #pointer-ring { position: absolute; left: 0; top: 0; z-index: 16; pointer-events: none; width: 0; height: 0; }
+          .pointer-bubble { position: absolute; bottom: 10px; left: 0; transform: translateX(-50%); display: flex; align-items: center; gap: 5px; white-space: nowrap;
+            padding: 5px 12px 5px 9px; border-radius: 16px; background: #fffaf0; border: 2px solid #f0c96a; box-shadow: 0 3px 0 #e0b04f, 0 6px 14px rgba(91,70,54,0.18);
+            font-size: 13px; font-weight: 800; color: #5b4636; animation: pointerFloat 1.8s ease-in-out infinite, pointerIn .35s cubic-bezier(.3,1.6,.5,1); }
+          .pointer-bubble::after { content: ''; position: absolute; left: 50%; bottom: -7px; width: 10px; height: 10px; margin-left: -6px; background: #fffaf0; border-right: 2px solid #f0c96a; border-bottom: 2px solid #f0c96a; transform: rotate(45deg); border-bottom-right-radius: 3px; }
+          .pointer-heart { flex: none; animation: pointerBeat 1.8s ease-in-out infinite; }
+          @keyframes pointerFloat { 50% { translate: 0 -5px; } }
+          @keyframes pointerIn { from { scale: 0.4; opacity: 0; } }
+          @keyframes pointerBeat { 0%, 60%, 100% { scale: 1; } 30% { scale: 1.25; } }
+          /* 발밑 빛 고리: 두 겹이 번갈아 퍼지며 사라진다 */
+          #pointer-ring span { position: absolute; left: -22px; top: -8px; width: 44px; height: 16px; border-radius: 50%; border: 2px solid #ffd27a; box-shadow: 0 0 8px #ffe3a0; animation: pointerRing 2s ease-out infinite; }
+          #pointer-ring span + span { animation-delay: 1s; }
+          @keyframes pointerRing { from { scale: 0.4; opacity: 0.9; } to { scale: 1.6; opacity: 0; } }
           /* 실내 화면에서도 위 버튼줄(🎲·▶️·🎥·⛅·🔍·🌏)은 그대로: 버튼줄을 실내 위로 올리고, 실내는 그 아래에서 시작. 시트(날씨·검색·세계)도 실내 위로 */
           .wrap:has(#inside.show) .bar, .wrap:has(#inside.show) .hud, .wrap:has(#inside.show) .fabs { z-index: 17; } /* 아래 버튼(📍·언어·📻·🔗)도 실내 그림 위에 떠 있게 */
           .wrap:has(#inside.show) .hint { display: none; }
@@ -3256,6 +3888,13 @@ export default (win: Window) => {
             .fab { width: 42px; height: 42px; font-size: 19px; }
             #soon { bottom: calc(60px + env(safe-area-inset-bottom, 0px)); font-size: 13px; padding: 8px 10px; gap: 8px; }
             #toast { top: calc(60px + env(safe-area-inset-top, 0px)); font-size: 13px; }
+            #worlds, #system { max-height: 88vh; }
+            /* 휴대폰: 고정한 책은 아래쪽 판 (위쪽 절반은 화면) */
+            #system.pinned { left: 0; right: 0; width: auto; top: auto; height: 46vh; max-height: 46vh; box-sizing: border-box; }
+            /* 도감은 고정한 책 바로 위에 (아래 여백·그림자까지 띄워) */
+            .wrap:has(#system.pinned.show) .sheet:not(#system):not(#worlds) { left: 0; right: 0; width: auto; box-sizing: border-box; bottom: calc(46vh + 26px); max-height: calc(54vh - 90px - env(safe-area-inset-top, 0px)); border-radius: 20px; }
+            .book-open { grid-template-columns: minmax(0, 1fr); }
+            .shelf { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
             .sheet { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 62vh; border-radius: 20px 20px 0 0; border-bottom: 0;
               padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); box-shadow: 0 -6px 24px rgba(20,26,48,0.25); }
             .st { min-height: 48px; font-size: 14px; }
@@ -3332,8 +3971,7 @@ export default (win: Window) => {
             <g id="rings-front"></g>
             <g id="scenes"></g>
             <g id="boundaries"></g>
-            <g id="traffic"></g>
-            <!-- 밤 지구: 낮밤 경계(지금 해 위치)·도시 불빛(NASA Black Marble)·오로라(NOAA). 지구본에서만, 다가가면 사라진다 -->
+            <!-- 밤 지구: 낮밤 경계(지금 해 위치)·도시 불빛(NASA Black Marble)·오로라(NOAA). 지구본에서만, 다가가면 사라진다. 교통(비행기·우주선)은 하늘에 있으니 이 위에 -->
             <g id="night" style="display:none">
               <path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/>
               <path class="lights"/><path class="lights lights-b"/>
@@ -3341,6 +3979,7 @@ export default (win: Window) => {
               <g class="aurora-h"><path class="aurora-glow"/><path class="aurora-fringe"/><path class="aurora-core"/></g>
               <g class="aurora-h"><path class="aurora-glow"/><path class="aurora-fringe"/><path class="aurora-core"/></g>
             </g>
+            <g id="traffic"></g>
             <rect id="tint" class="tint" x="0" y="0" width="100%" height="100%" style="opacity:0"/>
             <g id="markers"></g>
             <g id="me" style="display:none"><circle class="pulse" r="9"/><circle class="dot" r="6"/></g>
@@ -3377,7 +4016,8 @@ export default (win: Window) => {
               <div id="info-art" class="info-art"></div>
               <div id="info-kind" class="info-kind"></div>
               <p id="info-desc" class="info-desc"></p>
-              <div class="chips"><button id="btn-follow" class="chip" data-t="follow"></button><button id="btn-metro-go" class="chip" data-t="metroGo" style="display:none"></button><button id="btn-world-go" class="chip" style="display:none"></button><button id="btn-enter" class="chip" data-t="insideGo" style="display:none"></button></div>
+              <div class="chips"><button id="btn-follow" class="chip" data-t="follow"></button><button id="btn-metro-go" class="chip" data-t="metroGo" style="display:none"></button><button id="btn-world-go" class="chip" style="display:none"></button><button id="btn-enter" class="chip" data-t="insideGo" style="display:none"></button><button id="btn-meet" class="chip" style="display:none"></button></div>
+              <div id="info-looks" class="info-looks"></div>
             </div>
           </div>
           <div id="env" class="sheet panel">
@@ -3397,10 +4037,14 @@ export default (win: Window) => {
           </div>
           <div id="worlds" class="sheet panel">
             <div class="sheet-head"><span data-t="whereTo"></span><button class="sheet-close" data-t-title="close">✕</button></div>
+            <div class="shelf-top">
+              <div id="shelf-tabs" class="shelf-tabs">${['all', 'solar', 'film', 'book', 'mine'].map((k) => `<button class="chip" data-shelf-tab="${k}"><span data-t="${k === 'all' ? 'shelfAll' : k === 'solar' ? 'shelfSolar' : k === 'film' ? 'shelfFilm' : k === 'book' ? 'shelfBook' : 'shelfMine'}"></span> <span class="n"></span></button>`).join('')}</div>
+              <input id="shelf-q" type="search" data-t-placeholder="shelfFind" autocomplete="off" enterkeyhint="search">
+            </div>
             <div class="sheet-body"><div id="world-list"></div></div>
           </div>
           <div id="system" class="sheet panel">
-            <div class="sheet-head"><button id="system-back" class="sheet-back" data-t="allWorlds"></button><span id="system-title"></span><button class="sheet-close" data-t-title="close">✕</button></div>
+            <div class="sheet-head"><button id="system-back" class="sheet-back" data-t="allWorlds"></button><span id="system-title"></span><button id="btn-book-pin" class="sheet-pin" data-t-title="bookPinOn" aria-pressed="false"><span aria-hidden="true">📌</span> <span class="pin-txt" data-t="bookPin"></span></button><button class="sheet-close" data-t-title="close">✕</button></div>
             <div id="system-body" class="sheet-body"></div>
           </div>
           <div id="stations" class="sheet panel">
@@ -3423,8 +4067,10 @@ export default (win: Window) => {
             <div id="metro-info" class="m-info"></div>
             <div class="m-src" data-t="metroSource"></div>
           </div>
+          <div id="pointer" aria-hidden="true" style="display:none"><span class="pointer-bubble"><svg class="pointer-heart" width="14" height="13" viewBox="0 0 14 13"><path d="M7 12 C2.5 8.6 1 6.6 1 4.4 C1 2.5 2.5 1 4.2 1 C5.4 1 6.4 1.7 7 2.7 C7.6 1.7 8.6 1 9.8 1 C11.5 1 13 2.5 13 4.4 C13 6.6 11.5 8.6 7 12 Z" fill="#ff8fa3" stroke="#d9667e" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="pointer-name"></span></span></div>
+          <div id="pointer-ring" aria-hidden="true" style="display:none"><span></span><span></span></div>
           <div id="inside" class="panel">
-            <div class="m-head"><button id="btn-inside-exit" class="chip" data-t="insideExit"></button><span id="inside-title"></span><button class="i-zoom" data-z="out" aria-label="-">－</button><button class="i-zoom" data-z="in" aria-label="+">＋</button></div>
+            <div class="m-head"><button id="btn-inside-exit" class="chip" data-t="insideExit"></button><button id="inside-title" data-t-title="insideDex"></button><button class="i-zoom" data-z="out" aria-label="-">－</button><button class="i-zoom" data-z="in" aria-label="+">＋</button></div>
             <div id="inside-body" class="m-body"><svg id="inside-svg" xmlns="${SVGNS}"></svg></div>
           </div>
           <div class="fabs">

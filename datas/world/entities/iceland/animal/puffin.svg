@@ -1,9 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 16">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 16"><style>/* 걸음: 움직일 때만 (--walk) 다리가 엉덩이·어깨 관절을 축으로 흔들린다 */
+  .lgw1,.lgw2{transform-box:view-box;animation:lgw 0.45s linear infinite;animation-play-state:var(--walk,paused)}
+  .lgw1{transform-origin:4.9px 13.1px}
+  .lgw2{transform-origin:7.1px 13.1px;animation-delay:-0.225s}
+  @keyframes lgw{0%,50%,100%{transform:rotate(0)}25%{transform:rotate(12deg)}75%{transform:rotate(-12deg)}}
+</style>
   <!-- 퍼핀 (서 있는, 오른쪽을 향함): 검은 등과 머리, 하얀 얼굴 가면과 배, 크고 납작한 세모 부리(회청색 밑동 · 노랑 줄 · 주황빨강 끝), 주황 발. 눈가에 작은 무늬 -->
   <ellipse cx="6" cy="15.3" rx="4" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
   <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
     <!-- 발 -->
-    <path d="M4.4 13.6 L4 15 L5.8 15 L5.4 13.6 Z M6.6 13.6 L6.4 15 L8.2 15 L7.6 13.6 Z" fill="#f29a3a"/>
+    <path class="lgw1" d="M4.4 13.6 L4 15 L5.8 15 L5.4 13.6 Z" fill="#f29a3a"/><path class="lgw2" d="M6.6 13.6 L6.4 15 L8.2 15 L7.6 13.6 Z" fill="#f29a3a"/>
     <!-- 몸 (검은 등 · 꼬리) -->
     <path d="M2.4 9.6 Q2 6 4.2 4.6 Q6.4 3.6 8 5 Q9.2 6.6 9 9.6 Q8.8 13.2 6 13.8 Q3 13.6 2.4 9.6 Z" fill="#2a2a30"/>
     <!-- 하얀 배 -->

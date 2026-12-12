@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}@keyframes bl{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(0.12)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 4.6s infinite}</style>
+  <!-- 어른 앨런 패리시 (1995): 쥬만지 정글에서 26년을 살다 돌아온 모습. 잎을 엮은 옷, 넝쿨 끈 허리띠, 어깨까지 덥수룩한 머리와 수염, 맨발. 어깨에 넝쿨 밧줄을 둘둘 감아 멨다 -->
+  <ellipse cx="8.0" cy="23.5" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.8 18 L5.7 22 L7.6 22 L7.7 18 Z M10.2 18 L10.3 22 L8.4 22 L8.3 18 Z" fill="#e6b58c"/>
+    <path d="M5.7 21.6 Q4.3 22.2 4.5 23.1 Q4.8 23.6 5.8 23.6 L7.5 23.6 Q7.8 22.6 7.6 21.6 Z M10.3 21.6 Q11.7 22.2 11.5 23.1 Q11.2 23.6 10.2 23.6 L8.5 23.6 Q8.2 22.6 8.4 21.6 Z" fill="#e6b58c"/>
+  </g>
+  <path d="M5.1 23.2 v-0.35 M5.7 23.35 v-0.35 M10.9 23.2 v-0.35 M10.3 23.35 v-0.35" stroke="#5b4636" stroke-width="0.2" stroke-linecap="round"/>
+  <!-- 무릎 아래 넝쿨 끈으로 감은 덩굴 -->
+  <path d="M5.75 20.3 l1.9 -0.4 M5.75 20.9 l1.9 -0.4 M10.25 20.3 l-1.9 -0.4 M10.25 20.9 l-1.9 -0.4" stroke="#6b8a3a" stroke-width="0.32" stroke-linecap="round"/>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#e6b58c" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 26년을 정글에서 산 어른 앨런: 잎을 엮어 만든 옷, 허리에 넝쿨 끈 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round"><path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.6 16.6 Q8 17.3 4.4 16.6 Z" fill="#8a6a44"/></g>
+    <path d="M5.2 12.4 Q6.5 14 5.8 16.3 M10.8 12.4 Q9.5 14 10.2 16.3 M7.2 12 L7.6 16.6 M8.8 12 L8.4 16.6" stroke="#6e5234" stroke-width="0.32" fill="none"/>
+    <path d="M6.2 11.3 L8 12.9 L9.8 11.3" fill="#e6b58c" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M5.4 15.6 q0.7 1.2 0 2.1 q-0.7 -0.9 0 -2.1 Z" fill="#6fa64a" stroke="#5b4636" stroke-width="0.22" transform="rotate(-18 5.4 16.6)"/><path d="M6.6 16.0 q0.7 1.2 0 2.1 q-0.7 -0.9 0 -2.1 Z" fill="#88bd5a" stroke="#5b4636" stroke-width="0.22" transform="rotate(-8 6.6 17.0)"/><path d="M7.8 16.1 q0.7 1.2 0 2.1 q-0.7 -0.9 0 -2.1 Z" fill="#5f9a3e" stroke="#5b4636" stroke-width="0.22" transform="rotate(0 7.8 17.1)"/><path d="M9.0 16.0 q0.7 1.2 0 2.1 q-0.7 -0.9 0 -2.1 Z" fill="#88bd5a" stroke="#5b4636" stroke-width="0.22" transform="rotate(8 9.0 17.0)"/><path d="M10.3 15.6 q0.7 1.2 0 2.1 q-0.7 -0.9 0 -2.1 Z" fill="#6fa64a" stroke="#5b4636" stroke-width="0.22" transform="rotate(18 10.3 16.6)"/><path d="M5.0 17.0 q0.7 1.2 0 2.1 q-0.7 -0.9 0 -2.1 Z" fill="#5f9a3e" stroke="#5b4636" stroke-width="0.22" transform="rotate(-22 5.0 18.0)"/><path d="M6.3 17.4 q0.7 1.2 0 2.1 q-0.7 -0.9 0 -2.1 Z" fill="#77b04e" stroke="#5b4636" stroke-width="0.22" transform="rotate(-10 6.3 18.4)"/><path d="M7.6 17.6 q0.7 1.2 0 2.1 q-0.7 -0.9 0 -2.1 Z" fill="#6fa64a" stroke="#5b4636" stroke-width="0.22" transform="rotate(0 7.6 18.6)"/><path d="M8.9 17.5 q0.7 1.2 0 2.1 q-0.7 -0.9 0 -2.1 Z" fill="#5f9a3e" stroke="#5b4636" stroke-width="0.22" transform="rotate(10 8.9 18.5)"/><path d="M10.6 17.0 q0.7 1.2 0 2.1 q-0.7 -0.9 0 -2.1 Z" fill="#77b04e" stroke="#5b4636" stroke-width="0.22" transform="rotate(22 10.6 18.0)"/>
+    <path d="M4.7 15.3 Q8 16.0 11.3 15.3" stroke="#6b8a3a" stroke-width="0.55" fill="none" stroke-linecap="round"/>
+    <path d="M7.6 15.6 l-0.3 1.1 M7.9 15.6 l0.25 1.0" stroke="#6b8a3a" stroke-width="0.3" stroke-linecap="round"/>
+    <!-- 어깨에 둘둘 감아 멘 넝쿨 밧줄 -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M11.4 11.9 Q12.8 14.2 12 16.4 Q10.8 17 10.4 15.6 Q10.2 13.8 11.4 11.9" stroke="#5b4636" stroke-width="1.3"/>
+      <path d="M11.4 11.9 Q12.8 14.2 12 16.4 Q10.8 17 10.4 15.6 Q10.2 13.8 11.4 11.9" stroke="#9cbf5a" stroke-width="0.7"/>
+      <path d="M10.9 12.2 Q13.4 14 12.7 16.9" stroke="#5b4636" stroke-width="1.1"/><path d="M10.9 12.2 Q13.4 14 12.7 16.9" stroke="#86ab48" stroke-width="0.55"/>
+    </g>
+    <path d="M4.9 12.1 Q3.7 14.4 4.5 16.4" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.9 12.1 Q3.7 14.4 4.5 16.4" fill="none" stroke="#e6b58c" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="4.5" cy="16.5" r="0.66" fill="#e6b58c" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M11.1 12.1 Q12.6 13.2 12.1 14.8" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.1 12.1 Q12.6 13.2 12.1 14.8" fill="none" stroke="#e6b58c" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12.1" cy="14.9" r="0.66" fill="#e6b58c" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 어깨까지 덥수룩한 머리 (뒤) -->
+    <path d="M2.6 9 C1.9 4.4 3.8 0.7 8 0.7 C12.2 0.7 14.1 4.4 13.4 9 Q13.8 11 12.6 12 Q11.8 12 11.5 11 L4.5 11 Q4.2 12 3.4 12 Q2.2 11 2.6 9 Z" fill="#6b4a2e" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M3 10.2 q0.4 0.6 0.2 1.3 M13 10.2 q-0.4 0.6 -0.2 1.3" stroke="#4a301c" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <g transform="translate(0 0.35)">
+    <circle cx="8" cy="6.0" r="4.3" fill="#e6b58c" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 덥수룩한 수염 (턱을 감싼다) -->
+    <path d="M4.0 6.8 Q4.1 9.6 6 10.5 Q8 11.4 10 10.5 Q11.9 9.6 12 6.8 Q11.4 8 10.4 8.4 Q8 7.8 5.6 8.4 Q4.6 8 4.0 6.8 Z" fill="#7a5434" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M5.4 9.4 q0.3 0.5 0.1 0.9 M7.2 10.2 q0.2 0.4 0 0.8 M8.8 10.2 q-0.2 0.4 0 0.8 M10.6 9.4 q-0.3 0.5 -0.1 0.9" stroke="#5a3a20" stroke-width="0.22" fill="none" stroke-linecap="round"/>
+    <path d="M6.8 8.6 Q8 9.4 9.2 8.6" stroke="#6b3a2c" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <!-- 들쑥날쑥한 앞머리 -->
+    <path d="M3.7 7.2 C3 2.4 5.3 1.0 8 1.0 C10.7 1.0 13 2.4 12.3 7.2 Q11.9 7.4 11.7 6.8 L11.5 4.4 L10.7 5.2 L10.1 3.9 L9.2 4.8 L8.4 3.6 L7.6 4.8 L6.6 3.8 L6.0 5.0 L5.1 4.2 L4.5 5.4 L4.3 6.9 Q4.0 7.5 3.7 7.2 Z" fill="#7a5434" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M5.4 2.2 Q7 1.4 9 1.6 M6.2 3 q1 -0.6 2 -0.5" stroke="#a87a50" stroke-width="0.38" fill="none" stroke-linecap="round"/>
+    <path d="M5.2 5.7 Q6.1 5.3 6.9 5.7 M9.1 5.7 Q9.9 5.3 10.8 5.7" stroke="#5a3a20" stroke-width="0.4" fill="none" stroke-linecap="round"/>
+    <g class="bl"><ellipse cx="6.2" cy="6.95" rx="0.5" ry="0.66" fill="#3a2a20"/><ellipse cx="9.8" cy="6.95" rx="0.5" ry="0.66" fill="#3a2a20"/><circle cx="6.37" cy="6.71" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.71" r="0.19" fill="#fff"/></g>
+    <g fill="#f4a08a" opacity="0.45"><ellipse cx="5.0" cy="7.8" rx="0.6" ry="0.32"/><ellipse cx="11.0" cy="7.8" rx="0.6" ry="0.32"/></g>
+    </g>
+  </g>
+</svg>

@@ -1,12 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 15">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 15"><style>/* 걸음: 움직일 때만 (--walk) 다리가 엉덩이·어깨 관절을 축으로 흔들린다 */
+  .lgw1,.lgw2,.lgw3,.lgw4{transform-box:view-box;animation:lgw 0.45s linear infinite;animation-play-state:var(--walk,paused)}
+  .lgw1{transform-origin:6.05px 10.9px}
+  .lgw2{transform-origin:12.45px 10.9px;animation-delay:-0.225s}
+  .lgw3{transform-origin:4.7px 11.1px;animation-delay:-0.225s}
+  .lgw4{transform-origin:11.1px 11.1px}
+  @keyframes lgw{0%,50%,100%{transform:rotate(0)}25%{transform:rotate(14deg)}75%{transform:rotate(-14deg)}}
+</style>
   <!-- 아이슬란드 양 (오른쪽을 향함): 몽실몽실한 두꺼운 털, 짧은 다리, 얼굴 색이 다른 친구들, 뿔은 있기도 없기도(변수). 털·얼굴 색도 변수 -->
   <ellipse cx="10" cy="14.2" rx="8" ry="0.7" fill="#3b5a2e" opacity="0.18"/>
   <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
     <!-- 다리 (먼 쪽 둘은 살짝 어둡게) -->
-    <rect x="5.4" y="10.4" width="1.3" height="3.2" rx="0.5" fill="var(--face, #3d3532)" opacity="0.85"/>
-    <rect x="11.8" y="10.4" width="1.3" height="3.2" rx="0.5" fill="var(--face, #3d3532)" opacity="0.85"/>
-    <rect x="4" y="10.6" width="1.4" height="3.2" rx="0.5" fill="var(--face, #3d3532)"/>
-    <rect x="10.4" y="10.6" width="1.4" height="3.2" rx="0.5" fill="var(--face, #3d3532)"/>
+    <rect class="lgw1" x="5.4" y="10.4" width="1.3" height="3.2" rx="0.5" fill="var(--face, #3d3532)" opacity="0.85"/>
+    <rect class="lgw2" x="11.8" y="10.4" width="1.3" height="3.2" rx="0.5" fill="var(--face, #3d3532)" opacity="0.85"/>
+    <rect class="lgw3" x="4" y="10.6" width="1.4" height="3.2" rx="0.5" fill="var(--face, #3d3532)"/>
+    <rect class="lgw4" x="10.4" y="10.6" width="1.4" height="3.2" rx="0.5" fill="var(--face, #3d3532)"/>
     <!-- 털 몸통 (구름 테두리) -->
     <path d="M3 8.6 Q1.6 8.2 2 6.6 Q1.8 5 3.4 4.8 Q3.8 3.2 5.6 3.6 Q6.6 2.2 8.4 3 Q9.6 1.8 11.2 2.8 Q12.8 2.2 13.6 3.8 Q15.4 4 15.4 5.8 Q16.6 7 15.6 8.4 Q16 10.2 14.2 10.6 Q13.6 12 11.6 11.6 Q10.4 12.6 8.6 11.8 Q7 12.6 5.8 11.6 Q3.8 11.8 3.6 10.2 Q2.2 9.8 3 8.6 Z" fill="var(--wool, #f6f1e6)"/>
     <!-- 머리 -->

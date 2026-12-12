@@ -1,0 +1,433 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "hitchhiker/structure/earth-mk2.svg",
+      "at": [
+        480,
+        540
+      ],
+      "scale": 4.0
+    },
+    {
+      "use": "hitchhiker/building/deep-thought-hall.svg",
+      "at": [
+        186,
+        556
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "hitchhiker/structure/fjord-model.svg",
+      "at": [
+        [
+          720,
+          640
+        ],
+        [
+          820,
+          700
+        ],
+        [
+          760,
+          600
+        ]
+      ],
+      "scale": 1.4
+    },
+    {
+      "use": "hitchhiker/vehicle/aircar.svg",
+      "at": [
+        380,
+        664
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "hitchhiker/vehicle/aircar.svg",
+      "count": 1,
+      "scale": 2.2,
+      "z": 60,
+      "behavior": {
+        "type": "route",
+        "path": "M140 300 C320 180 680 180 840 320 C900 460 820 820 480 840 C200 830 80 560 140 300 Z",
+        "dur": 46
+      }
+    },
+    {
+      "use": "hitchhiker/people/slartibartfast.svg",
+      "at": [
+        770,
+        668
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/arthur.svg",
+      "at": [
+        700,
+        690
+      ],
+      "scale": 0.75
+    },
+    {
+      "use": "hitchhiker/people/ford.svg",
+      "count": 1,
+      "area": [
+        560,
+        600,
+        200,
+        80
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/trillian.svg",
+      "count": 1,
+      "area": [
+        110,
+        640,
+        180,
+        80
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/benjy.svg",
+      "count": 1,
+      "area": [
+        400,
+        620,
+        160,
+        40
+      ],
+      "scale": 0.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.2,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/frankie.svg",
+      "count": 1,
+      "area": [
+        400,
+        620,
+        160,
+        40
+      ],
+      "scale": 0.7,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.2,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/structure/dont-panic.svg",
+      "at": [
+        480,
+        360
+      ],
+      "scale": 1.2
+    },
+    {
+      "use": "hitchhiker/structure/planet-model.svg",
+      "at": [
+        [
+          300,
+          300
+        ],
+        [
+          380,
+          240
+        ],
+        [
+          600,
+          240
+        ],
+        [
+          680,
+          300
+        ],
+        [
+          300,
+          800
+        ],
+        [
+          400,
+          860
+        ],
+        [
+          600,
+          840
+        ],
+        [
+          700,
+          780
+        ],
+        [
+          160,
+          420
+        ],
+        [
+          820,
+          420
+        ],
+        [
+          240,
+          700
+        ],
+        [
+          860,
+          560
+        ]
+      ],
+      "scale": 1.4,
+      "vars": {
+        "--pl": [
+          "#f2a8c8",
+          "#9fd47c",
+          "#f6d68a",
+          "#8fd0ee",
+          "#c89ad8",
+          "#f08a6a"
+        ],
+        "--ring": [
+          "#e8b83a",
+          "none",
+          "#fbf6ec",
+          "none"
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/vehicle/aircar.svg",
+      "at": [
+        [
+          120,
+          700
+        ],
+        [
+          250,
+          760
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "hitchhiker/people/slartibartfast.svg",
+      "count": 1,
+      "area": [
+        300,
+        760,
+        360,
+        100
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.2,
+        "pause": [
+          4,
+          12
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/magrathean.svg",
+      "count": 8,
+      "area": [
+        330,
+        548,
+        300,
+        70
+      ],
+      "scale": 0.75,
+      "spacing": 24,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          6
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/magrathean.svg",
+      "count": 4,
+      "area": [
+        100,
+        140,
+        760,
+        150
+      ],
+      "scale": 0.75,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/magrathean.svg",
+      "count": 3,
+      "area": [
+        100,
+        300,
+        240,
+        420
+      ],
+      "scale": 0.75,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "use": "hitchhiker/people/magrathean.svg",
+      "count": 3,
+      "area": [
+        620,
+        300,
+        240,
+        420
+      ],
+      "scale": 0.75,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          1,
+          5
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "지구 2호 작업대",
+        "en": "Earth Mark Two",
+        "zh": "二号地球工作台"
+      },
+      "at": [
+        480,
+        300
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🌍",
+        "kind": "구조물",
+        "title": {
+          "ko": "지구 2호 작업대",
+          "en": "Earth Mark Two",
+          "zh": "二号地球工作台"
+        },
+        "desc": {
+          "ko": "사라진 지구를 똑같이 다시 짓는 곳이에요. 슬라티바트패스트는 이번엔 아프리카 해안선을 맡아 피오르를 넣을까 고민 중이에요.",
+          "en": "Where the lost Earth is being rebuilt exactly as it was. Slartibartfast, assigned Africa this time, is wondering whether to sneak in some fjords.",
+          "zh": "一模一样重建消失地球的地方。这次负责非洲的斯拉蒂巴特法斯特，正琢磨要不要偷偷加些峡湾。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "피오르 작업장",
+        "en": "Fjord workshop",
+        "zh": "峡湾工作坊"
+      },
+      "at": [
+        770,
+        760
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🏆",
+        "kind": "지명",
+        "title": {
+          "ko": "피오르 작업장",
+          "en": "Fjord workshop",
+          "zh": "峡湾工作坊"
+        },
+        "desc": {
+          "ko": "슬라티바트패스트가 상 받은 해안선을 빚는 작업장이에요.",
+          "en": "The workshop where Slartibartfast shapes his award-winning coastlines.",
+          "zh": "斯拉蒂巴特法斯特打造获奖海岸线的工作坊。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "행성 공장",
+        "en": "Planet factory",
+        "zh": "行星工厂"
+      },
+      "at": [
+        480,
+        120
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🪐",
+        "kind": "지명",
+        "title": {
+          "ko": "행성 공장",
+          "en": "Planet factory",
+          "zh": "行星工厂"
+        },
+        "desc": {
+          "ko": "마그라테아인들은 주문만 하면 금으로 된 행성도, 해가 셋인 행성도 지어 주던 행성 건축가였어요. 경기가 나빠져 500만 년을 잠들었다가, 쥐들의 주문으로 다시 깨어났어요.",
+          "en": "The Magratheans built custom planets to order — gold planets, planets with three suns. When the economy collapsed they slept for five million years, then woke for the mice's order.",
+          "zh": "马格拉西亚人曾是按订单造行星的建筑师——黄金行星、三个太阳的行星都能造。经济崩溃后他们沉睡了五百万年，又因老鼠的订单醒来。"
+        }
+      }
+    }
+  ]
+}

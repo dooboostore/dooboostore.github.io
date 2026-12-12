@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24.4 13"><style>@keyframes whspin{to{transform:rotate(360deg)}}</style>
+  <!-- 사파리 지프 (2017): 안내인 나이절이 모는 지붕 없는 올리브색 지프. 앞에 접어 세운 유리창, 뒤에 예비 타이어, 굵은 오프로드 바퀴 -->
+  <ellipse cx="12.2" cy="12.2" rx="10.2" ry="0.6" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 나이절의 사파리 지프 (오른쪽을 향함): 지붕 없는 올리브색 차, 뒤에 예비 타이어, 앞에 접은 유리창 -->
+  <g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.5">
+    <path d="M23.0 10.6 L23.0 7.8 Q23.0 6.6 21.8 6.4 L17.6 5.8 L16.2 5.8 L15.6 7.0 L6.4 7.0 L5.8 5.4 L2.4 5.4 Q1.4 5.4 1.4 6.4 L1.4 9.8 Q1.4 10.6 2.2 10.6 Z" fill="#7a8a4a"/>
+  </g>
+  <path d="M2.0 8.0 H22.8" stroke="#5e6c38" stroke-width="0.4"/>
+  <path d="M9 7.4 V10.4 M14.6 7.4 V10.4" stroke="#5e6c38" stroke-width="0.35"/>
+  <path d="M16.4 5.8 L17.6 2.0" stroke="#5b4636" stroke-width="0.9" stroke-linecap="round"/><path d="M16.4 5.8 L17.6 2.0" stroke="#d8dce0" stroke-width="0.45" stroke-linecap="round"/>
+  <path d="M16.8 5.4 L17.8 2.4 L18.4 2.6 L17.6 5.6 Z" fill="#d8eff9" fill-opacity="0.7" stroke="#5b4636" stroke-width="0.2"/>
+  <!-- 운전석 의자와 핸들 -->
+  <path d="M10.6 7.0 L10.6 4.6 Q10.6 4.0 11.2 4.0 L11.8 4.0 L12.0 7.0 Z" fill="#8a5a34" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.32"/>
+  <path d="M15.0 6.6 L14.2 4.8" stroke="#5b4636" stroke-width="0.4" stroke-linecap="round"/><ellipse cx="14.1" cy="4.6" rx="0.7" ry="0.3" fill="none" stroke="#5b4636" stroke-width="0.35"/>
+  <!-- 예비 타이어 -->
+  <circle cx="1.4" cy="6.8" r="1.6" fill="#3e3a34" stroke="#5b4636" stroke-width="0.4"/><circle cx="1.4" cy="6.8" r="0.7" fill="#7a8a4a"/>
+  <rect x="21.8" y="6.8" width="1.2" height="0.9" rx="0.4" fill="#fff4b8" stroke="#5b4636" stroke-width="0.2"/>
+  <rect x="22.6" y="8.8" width="1.0" height="1.4" rx="0.3" fill="#5e6c38" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M3.4 9.2 h2 M18.2 9.2 h2" stroke="#4a5428" stroke-width="0.4" stroke-linecap="round"/>
+  <g transform="translate(5.2 10.6)"><g style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin 1s linear infinite;"><circle r="2.1" fill="#3e3a34" stroke="#5b4636" stroke-width="0.4"/><circle r="1.0" fill="#c9b07a"/><path d="M-1 0 H1 M0 -1 V1" stroke="#8a7048" stroke-width="0.35"/></g></g><g transform="translate(18.6 10.6)"><g style="transform-box:fill-box;transform-origin:50% 50%;animation:whspin 1s linear infinite;"><circle r="2.1" fill="#3e3a34" stroke="#5b4636" stroke-width="0.4"/><circle r="1.0" fill="#c9b07a"/><path d="M-1 0 H1 M0 -1 V1" stroke="#8a7048" stroke-width="0.35"/></g></g>
+</svg>

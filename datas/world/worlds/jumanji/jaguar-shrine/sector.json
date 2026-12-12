@@ -1,0 +1,375 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "jumanji/building/jaguar-shrine.svg",
+      "at": [
+        480,
+        420
+      ],
+      "scale": 4.2
+    },
+    {
+      "use": "jumanji/structure/jaguar-statue.svg",
+      "at": [
+        480,
+        618
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "jumanji/nature/jungle-palm.svg",
+      "at": [
+        [
+          184,
+          229
+        ],
+        [
+          776,
+          229
+        ],
+        [
+          140,
+          470
+        ],
+        [
+          820,
+          460
+        ],
+        [
+          165,
+          610
+        ],
+        [
+          800,
+          610
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "jumanji/structure/jaguar-statue.svg",
+      "at": [
+        400,
+        420
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "jumanji/structure/jaguar-statue.svg",
+      "at": [
+        560,
+        420
+      ],
+      "scale": 1.5,
+      "flip": true
+    },
+    {
+      "use": "jumanji/nature/banana-tree.svg",
+      "at": [
+        [
+          200,
+          330
+        ],
+        [
+          760,
+          330
+        ],
+        [
+          338,
+          841
+        ],
+        [
+          622,
+          841
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "jumanji/nature/monstera.svg",
+      "at": [
+        [
+          240,
+          420
+        ],
+        [
+          720,
+          420
+        ],
+        [
+          230,
+          600
+        ],
+        [
+          730,
+          610
+        ],
+        [
+          363,
+          850
+        ],
+        [
+          597,
+          850
+        ],
+        [
+          300,
+          180
+        ],
+        [
+          660,
+          180
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "jumanji/people/bravestone.svg",
+      "count": 1,
+      "area": [
+        400,
+        640,
+        160,
+        90
+      ],
+      "scale": 0.82,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/ruby.svg",
+      "count": 1,
+      "area": [
+        380,
+        640,
+        200,
+        100
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/mouse.svg",
+      "count": 1,
+      "area": [
+        400,
+        660,
+        160,
+        80
+      ],
+      "scale": 0.66,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/shelly.svg",
+      "count": 1,
+      "area": [
+        400,
+        660,
+        160,
+        80
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "jumanji/people/van-pelt.svg",
+      "count": 1,
+      "area": [
+        190,
+        700,
+        120,
+        60
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          4,
+          12
+        ]
+      }
+    },
+    {
+      "use": "jumanji/animal/jaguar.svg",
+      "count": 2,
+      "area": [
+        600,
+        680,
+        160,
+        100
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          3,
+          10
+        ]
+      }
+    },
+    {
+      "use": "jumanji/animal/monkey.svg",
+      "count": 3,
+      "area": [
+        200,
+        440,
+        560,
+        360
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 4.4,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "use": "animal/butterfly",
+      "count": 5,
+      "area": [
+        200,
+        420,
+        560,
+        380
+      ],
+      "scale": 0.6,
+      "z": 20,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          0,
+          2
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "재규어 신전",
+        "en": "Jaguar shrine",
+        "zh": "美洲豹神殿"
+      },
+      "at": [
+        480,
+        150
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🛕",
+        "kind": "랜드마크",
+        "title": {
+          "ko": "재규어 신전",
+          "en": "Jaguar shrine",
+          "zh": "美洲豹神殿"
+        },
+        "desc": {
+          "ko": "게임의 마지막 무대예요. 꼭대기 재규어 얼굴의 두 눈이 초록으로 빛나요.",
+          "en": "The final stage of the game. The jaguar face at its top glows with green eyes.",
+          "zh": "游戏的最后一关，顶上美洲豹面孔的双眼闪着绿光。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "재규어의 눈",
+        "en": "The Jaguar's Eye",
+        "zh": "美洲豹之眼"
+      },
+      "at": [
+        480,
+        700
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "💚",
+        "kind": "구조물",
+        "title": {
+          "ko": "재규어의 눈",
+          "en": "The Jaguar's Eye",
+          "zh": "美洲豹之眼"
+        },
+        "desc": {
+          "ko": "보석을 석상에 돌려놓고 모두 함께 \"쥬만지!\"를 외치면 게임이 끝나요.",
+          "en": "Return the gem to the statue and shout \"Jumanji!\" together, and the game is won.",
+          "zh": "把宝石放回石像，大家一起喊“Jumanji！”，游戏就结束了。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "무너진 기둥",
+        "en": "Fallen pillars",
+        "zh": "倒塌的石柱"
+      },
+      "at": [
+        250,
+        420
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏛️",
+        "kind": "구조물",
+        "title": {
+          "ko": "무너진 기둥",
+          "en": "Fallen pillars",
+          "zh": "倒塌的石柱"
+        },
+        "desc": {
+          "ko": "옛 신전 회랑의 기둥이에요. 이끼와 덩굴이 천천히 감싸고 있어요.",
+          "en": "Pillars of an old temple colonnade, slowly wrapped in moss and vines.",
+          "zh": "古神殿回廊的石柱，青苔和藤蔓正慢慢把它们包裹起来。"
+        }
+      }
+    }
+  ]
+}

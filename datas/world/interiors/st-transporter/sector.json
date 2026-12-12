@@ -1,0 +1,193 @@
+{
+  "local": {
+    "size": [
+      960,
+      660
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "star-trek/structure/transporter-pad.svg",
+      "at": [
+        480,
+        400
+      ],
+      "scale": 8.0
+    },
+    {
+      "use": "star-trek/structure/transporter-console.svg",
+      "at": [
+        480,
+        610
+      ],
+      "scale": 5.0
+    },
+    {
+      "use": "star-trek/people/kirk.svg",
+      "at": [
+        400,
+        408
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "star-trek/people/spock.svg",
+      "at": [
+        480,
+        408
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "star-trek/people/mccoy.svg",
+      "at": [
+        560,
+        408
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "star-trek/people/scotty.svg",
+      "at": [
+        392,
+        618
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "star-trek/people/uhura.svg",
+      "count": 1,
+      "area": [
+        620,
+        460,
+        220,
+        160
+      ],
+      "scale": 1.8,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/chekov.svg",
+      "count": 1,
+      "area": [
+        140,
+        460,
+        200,
+        160
+      ],
+      "scale": 1.8,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/animal/tribble.svg",
+      "count": 4,
+      "area": [
+        200,
+        470,
+        560,
+        160
+      ],
+      "scale": 2.0,
+      "spacing": 24,
+      "behavior": {
+        "type": "wander",
+        "speed": 0.7,
+        "pause": [
+          2,
+          8
+        ]
+      },
+      "vars": {
+        "--fur": [
+          "#c99a6a",
+          "#f2e2c4",
+          "#e8a060",
+          "#b8b0a8",
+          "#8a6a4a",
+          "#f0c8a0"
+        ]
+      }
+    },
+    {
+      "use": "star-trek/animal/tribble.svg",
+      "at": [
+        [
+          700,
+          620
+        ],
+        [
+          716,
+          628
+        ],
+        [
+          692,
+          632
+        ],
+        [
+          250,
+          620
+        ],
+        [
+          262,
+          628
+        ]
+      ],
+      "scale": 2.0,
+      "vars": {
+        "--fur": [
+          "#c99a6a",
+          "#f2e2c4",
+          "#e8a060",
+          "#b8b0a8",
+          "#8a6a4a",
+          "#f0c8a0"
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "전송실",
+        "en": "Transporter room",
+        "zh": "传送室"
+      },
+      "at": [
+        480,
+        646
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "✨",
+        "kind": "지명",
+        "title": {
+          "ko": "전송실",
+          "en": "Transporter room",
+          "zh": "传送室"
+        },
+        "desc": {
+          "ko": "\"에너자이즈!\" 스코티가 손잡이를 올리면 일행이 반짝이는 빛이 되어 행성으로 내려가요.",
+          "en": "\"Energize!\" Scotty eases up the sliders and the landing party shimmers down to the planet as light.",
+          "zh": "“启动！”斯科蒂推起滑杆，登陆小队便化作闪光降落到行星上。"
+        }
+      }
+    }
+  ]
+}

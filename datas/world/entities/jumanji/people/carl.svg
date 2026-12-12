@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}@keyframes bl{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(0.12)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 4.6s infinite}</style>
+  <!-- 칼 벤틀리 (1995): 브랜트퍼드의 친절한 경찰관. 남색 모자와 하늘색 셔츠, 금빛 배지. 예전 패리시 신발 공장에서 일할 때 직접 만든 시제품 운동화를 자랑스레 들었다 -->
+  <ellipse cx="8.0" cy="23.5" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M5.7 17.6 L5.6 21.0 L7.7 21.0 L7.8 17.6 Z" fill="#283a5e"/><path d="M10.3 17.6 L10.4 21.0 L8.3 21.0 L8.2 17.6 Z" fill="#283a5e"/><path d="M5.5 20.6 L5.45 22.4 Q4.4 22.5 4.4 23.05 Q4.45 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.6 Z" fill="#1f1f24"/><path d="M4.55 23.2 Q4.9 23.6 5.6 23.6 L7.55 23.6" fill="none" stroke="#55555e" stroke-width="0.32"/><path d="M10.5 20.6 L10.55 22.4 Q11.6 22.5 11.6 23.05 Q11.55 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.6 Z" fill="#1f1f24"/><path d="M11.45 23.2 Q11.1 23.6 10.4 23.6 L8.45 23.6" fill="none" stroke="#55555e" stroke-width="0.32"/></g>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#8a5a3e" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 하늘색 경찰 셔츠, 금빛 배지, 남색 넥타이 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round"><path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.5 17.9 Q8 18.599999999999998 4.5 17.9 Z" fill="#8fb4dc"/></g>
+    <path d="M6.5 11.3 L8 12.9 L9.5 11.3" fill="#dbe8f6" stroke="#5b4636" stroke-width="0.28" stroke-linejoin="round"/>
+    <path d="M7.7 12.6 L8.3 12.6 L8.5 15.6 L8 16.2 L7.5 15.6 Z" fill="#283a5e" stroke="#5b4636" stroke-width="0.22" stroke-linejoin="round"/>
+    <path d="M9.6 12.8 l0.35 0.3 l0.45 -0.1 l-0.1 0.45 l0.3 0.35 l-0.45 0.05 l-0.2 0.4 l-0.2 -0.4 l-0.45 -0.05 l0.3 -0.35 l-0.1 -0.45 l0.45 0.1 Z" fill="#f2cf4a" stroke="#5b4636" stroke-width="0.15"/>
+    <path d="M5.4 13.1 h1.4 v1.1 h-1.4 Z" fill="#7aa0cc" stroke="#5b4636" stroke-width="0.2"/>
+    <path d="M4.4 17.1 Q8 17.8 11.6 17.1" stroke="#1f1f24" stroke-width="0.7" fill="none"/>
+    <rect x="7.6" y="16.9" width="0.8" height="0.6" rx="0.1" fill="#c9ced6" stroke="#5b4636" stroke-width="0.15"/>
+    <path d="M4.9 12.1 Q3.8 14.2 4.5 16.4" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.9 12.1 Q3.8 14.2 4.5 16.4" fill="none" stroke="#8fb4dc" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="4.5" cy="16.5" r="0.62" fill="#8a5a3e" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 직접 만든 시제품 운동화를 자랑스레 들었다 -->
+    <path d="M11.1 12.1 Q12.8 12.7 12.6 11.0" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.1 12.1 Q12.8 12.7 12.6 11.0" fill="none" stroke="#8fb4dc" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12.6" cy="10.8" r="0.62" fill="#8a5a3e" stroke="#5b4636" stroke-width="0.3"/>
+    <g stroke="#5b4636" stroke-width="0.24" stroke-linejoin="round"><path d="M11.4 10.4 Q11.4 8.6 12.6 8.7 L13.2 9.4 Q14.6 9.6 14.8 10.4 Q14.8 10.9 14.2 10.9 L11.8 10.9 Q11.4 10.9 11.4 10.4 Z" fill="#fffdf6"/></g>
+    <path d="M11.5 10.6 H14.7" stroke="#d8483c" stroke-width="0.3"/><path d="M12.6 9.4 l0.3 0.4 M13.1 9.5 l0.2 0.4" stroke="#5b4636" stroke-width="0.15"/>
+    <g transform="translate(0 0.35)">
+    <g fill="#8a5a3e" stroke="#5b4636" stroke-width="0.3"><ellipse cx="3.75" cy="6.9" rx="0.6" ry="0.85"/><ellipse cx="12.25" cy="6.9" rx="0.6" ry="0.85"/></g><circle cx="8" cy="6.0" r="4.3" fill="#8a5a3e" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 남색 경찰 모자 (금빛 모표) -->
+    <path d="M3.5 4.6 C3.4 1.8 5.4 0.7 8 0.7 C10.6 0.7 12.6 1.8 12.5 4.6 Z" fill="#283a5e" stroke="#5b4636" stroke-width="0.38" stroke-linejoin="round"/>
+    <path d="M3.3 4.4 Q8 3.6 12.7 4.4 Q13.0 5.3 12.2 5.5 Q8 4.8 3.8 5.5 Q3.0 5.3 3.3 4.4 Z" fill="#1d2a44" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M7.6 2.0 l0.4 -0.5 l0.4 0.5 l-0.4 0.9 Z" fill="#f2cf4a" stroke="#5b4636" stroke-width="0.15"/>
+    <path d="M4.2 5.6 Q4.1 6.4 4.3 6.9 M11.8 5.6 Q11.9 6.4 11.7 6.9" stroke="#1d1612" stroke-width="0.5" stroke-linecap="round"/>
+    <path d="M5.3 5.9 Q6.1 5.6 6.9 5.9 M9.1 5.9 Q9.9 5.6 10.7 5.9" stroke="#1d1612" stroke-width="0.36" fill="none" stroke-linecap="round"/>
+    <g class="bl"><ellipse cx="6.2" cy="7.0" rx="0.5" ry="0.66" fill="#3a2a20"/><ellipse cx="9.8" cy="7.0" rx="0.5" ry="0.66" fill="#3a2a20"/><circle cx="6.37" cy="6.76" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.76" r="0.19" fill="#fff"/></g>
+    <g fill="#f4a08a" opacity="0.35"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <path d="M6.7 8.6 Q8 9.9 9.3 8.6 Z" fill="#9a4040" stroke="#5a2a20" stroke-width="0.24" stroke-linejoin="round"/>
+    <path d="M7 8.75 h2" stroke="#fff" stroke-width="0.24"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 14"><style>@keyframes gw{0%,100%{opacity:0.55}50%{opacity:1}}.gw{animation:gw 2.4s ease-in-out infinite}@keyframes sw{to{transform:rotate(360deg)}}.sw{transform-box:fill-box;transform-origin:center;animation:sw 6s linear infinite}@keyframes sp{0%,100%{opacity:0;transform:scale(0.4)}50%{opacity:1;transform:scale(1)}}.sp{transform-box:fill-box;transform-origin:center;animation:sp 2.2s ease-in-out infinite}</style>
+  <!-- 쥬만지 보드게임: 펼쳐진 나무 상자 두 판에 구불구불한 정글 길이 그려져 있고, 가운데 둥근 유리 창 속 초록 소용돌이가 숨쉬듯 빛난다. 상아 주사위 둘. 누르면 보드 속으로 들어간다 -->
+  <ellipse cx="12.0" cy="13.2" rx="10.1" ry="0.6" fill="#3b5a2e" opacity="0.18"/>
+  <!-- 열린 쥬만지 나무 상자: 두 판으로 펼쳐진 보드, 가운데 둥근 유리 창에 초록 빛, 옆엔 상아 주사위 둘 -->
+  <path d="M1.4 9.0 Q1.0 10.6 2.6 10.8 L21.4 10.8 Q23.0 10.6 22.6 9.0 L21.2 4.0 Q20.8 3.0 19.8 3.0 L4.2 3.0 Q3.2 3.0 2.8 4.0 Z" fill="#5a3420" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.45"/>
+  <path d="M2.2 8.6 L3.4 4.2 Q3.6 3.6 4.4 3.6 L11.8 3.6 L11.8 10.0 L2.8 10.0 Q2.0 9.8 2.2 8.6 Z" fill="#8a5a34" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.32"/>
+  <path d="M21.8 8.6 L20.6 4.2 Q20.4 3.6 19.6 3.6 L12.2 3.6 L12.2 10.0 L21.2 10.0 Q22.0 9.8 21.8 8.6 Z" fill="#8a5a34" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.32"/>
+  <!-- 판 위에 그려진 정글 길 (구불구불한 칸) -->
+  <path d="M3.6 8.8 Q5.4 5.4 8.2 6.4 Q10.2 7.4 10.6 5.0 M20.4 8.8 Q18.6 5.4 15.8 6.4 Q13.8 7.4 13.4 5.0" stroke="#e8d49a" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-dasharray="0.7 0.35"/>
+  <g fill="#6fa64a" opacity="0.85"><circle cx="5.0" cy="5.0" r="0.6"/><circle cx="9.6" cy="8.8" r="0.55"/><circle cx="19.0" cy="5.0" r="0.6"/><circle cx="14.4" cy="8.8" r="0.55"/></g>
+  <!-- 가장자리 금빛 띠와 상아 조각 장식 -->
+  <path d="M2.4 9.6 H21.6" stroke="#e4b84a" stroke-width="0.35"/>
+  <g fill="#f2e6c8" stroke="#5b4636" stroke-width="0.15"><path d="M4.2 3.3 l0.4 -0.6 l0.4 0.6 Z"/><path d="M19.0 3.3 l0.4 -0.6 l0.4 0.6 Z"/></g>
+  <!-- 가운데 유리 창: 초록 소용돌이가 숨쉰다 -->
+  <ellipse cx="12" cy="6.8" rx="2.7" ry="2.1" fill="#2b3a2a" stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width="0.35"/>
+  <ellipse class="gw" cx="12" cy="6.8" rx="2.2" ry="1.7" fill="#7fe08a"/>
+  <path class="sw" d="M10.6 6.8 Q11.2 5.6 12.4 6.2 Q13.4 6.8 12.6 7.6 Q11.8 8.0 11.6 7.2" stroke="#e8ffd8" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="12" cy="6.8" rx="2.7" ry="2.1" fill="none" stroke="#e4b84a" stroke-width="0.4"/>
+  <!-- 상아 주사위 둘 -->
+  <g stroke="#5b4636" stroke-width="0.24"><rect x="16.4" y="10.6" width="2.2" height="2.2" rx="0.45" fill="#fbf6e6" transform="rotate(-12 17.5 11.7)"/><rect x="19.2" y="11.0" width="2.0" height="2.0" rx="0.45" fill="#fbf6e6" transform="rotate(16 20.2 12)"/></g>
+  <g fill="#3a2a20"><circle cx="17.1" cy="11.4" r="0.2"/><circle cx="17.9" cy="12.1" r="0.2"/><circle cx="19.8" cy="11.6" r="0.18"/><circle cx="20.6" cy="12.4" r="0.18"/><circle cx="20.2" cy="12.0" r="0.18"/></g>
+  <!-- 반짝이 -->
+  <g fill="#fff8c4"><path class="sp" d="M6.0 1.2 l0.25 0.6 l0.6 0.25 l-0.6 0.25 l-0.25 0.6 l-0.25 -0.6 l-0.6 -0.25 l0.6 -0.25 Z"/><path class="sp" style="animation-delay:-1.1s" d="M17.6 0.8 l0.2 0.5 l0.5 0.2 l-0.5 0.2 l-0.2 0.5 l-0.2 -0.5 l-0.5 -0.2 l0.5 -0.2 Z"/></g>
+</svg>

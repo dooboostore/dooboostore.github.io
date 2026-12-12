@@ -1,17 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 22">
-  <!-- 해녀: 검은 잠수복, 오렌지 부이, 물안경, 오리발. 바다에서 숨을 고르는 모습 -->
-  <ellipse cx="10" cy="21.2" rx="8" ry="0.9" fill="#3b5a2e" opacity="0.18"/>
-  <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="10" cy="5.8" r="3.4" fill="#f4d6bd"/>
-    <path d="M6.8 6.2 Q10 1.6 13.2 6.2 Q10 5.2 6.8 6.2 Z" fill="#2a2421"/>
-    <rect x="7.2" y="5.4" width="5.6" height="1.8" rx="0.9" fill="#9fd8ff" opacity="0.8"/>
-    <path d="M7.4 9.4 Q10 8.4 12.6 9.4 L13.6 17.4 Q10 18.6 6.4 17.4 Z" fill="#3e4348"/>
-    <path d="M7 10 L5 13.8 L7.2 14.6 L8.8 11.4 Z" fill="#3e4348"/>
-    <path d="M13 10 L15.2 13.6 L13 14.6 L11.4 11.4 Z" fill="#3e4348"/>
-    <path d="M6.6 17.6 L6 20.2 L8.8 20.2 L8.6 17.8 M11.4 17.8 L11.2 20.2 L14 20.2 L13.4 17.6" fill="#3e4348"/>
-    <circle cx="15.6" cy="12.6" r="2.4" fill="var(--buoy, #f29a3a)"/>
-    <path d="M14.2 12.6 H17" stroke="#fff" stroke-opacity="0.5" stroke-width="0.5"/>
+  <!-- 해녀: 검은 고무 잠수복과 두건, 이마에 올린 물안경, 한 손에 주황 테왁과 그 아래 망사리, 발에 오리발. 물질을 마치고 웃는 모습 -->
+  <ellipse cx="10" cy="21.2" rx="5.5" ry="0.8" fill="#3b5a2e" opacity="0.18"/>
+  <g transform="translate(4 3.6)">
+    <g stroke="#5b4636" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 오리발 -->
+      <path d="M3.6 16.6 Q3.3 17.5 2.4 18 Q4.2 18.4 5.9 18 Q5.2 17.5 5.1 16.6 Z" fill="#3a5f7a"/>
+      <path d="M6.9 16.6 Q6.8 17.5 6.1 18 Q7.8 18.4 9.6 18 Q8.7 17.5 8.4 16.6 Z" fill="#3a5f7a"/>
+      <!-- 다리 · 몸 -->
+      <path d="M3.6 16.8 L4 13.6 L8 13.6 L8.4 16.8 Z" fill="#33373c"/>
+      <path d="M6 14 L6 16.8" fill="none" stroke-width="0.3"/>
+      <ellipse cx="2.9" cy="12.6" rx="0.9" ry="1.4" fill="#33373c" transform="rotate(14 2.9 12.6)"/>
+      <path d="M3.2 14 C3 11.6 3.8 10.2 6 10.2 C8.2 10.2 9 11.6 8.8 14 Z" fill="#33373c"/>
+      <circle cx="2.4" cy="13.9" r="0.6" fill="var(--skin, #e8bf98)"/>
+      <!-- 망사리 (테왁 아래 그물 자루) -->
+      <path d="M9.6 14.5 Q9.2 16.8 10.6 17.1 Q12 16.8 11.6 14.5 Z" fill="#e9d6a8" fill-opacity="0.55"/>
+      <path d="M9.75 15.3 L11.45 15.3 M9.65 16.1 L11.55 16.1 M10.2 14.6 L10.3 17 M11 14.6 L10.9 17" fill="none" stroke-width="0.2"/>
+      <!-- 테왁 잡은 팔 (테왁 뒤로 내려와 손이 테두리를 쥔다) -->
+      <ellipse cx="9.1" cy="12.6" rx="0.9" ry="1.4" fill="#33373c" transform="rotate(-14 9.1 12.6)"/>
+      <!-- 테왁 -->
+      <circle cx="10.6" cy="12.9" r="1.9" fill="var(--buoy, #f29a3a)"/>
+      <path d="M8.8 12.8 Q10.6 13.5 12.4 12.8" fill="none" stroke="#c9671f" stroke-width="0.3"/>
+      <circle cx="9.3" cy="13.8" r="0.6" fill="var(--skin, #e8bf98)"/>
+      <!-- 두건 · 얼굴 -->
+      <circle cx="6" cy="6" r="4.9" fill="#33373c"/>
+      <ellipse cx="6" cy="7" rx="3.5" ry="3.4" fill="var(--skin, #e8bf98)"/>
+      <!-- 이마에 올린 물안경 -->
+      <path d="M1.3 4.2 Q6 2.6 10.7 4.2" fill="none" stroke="#2a2d31" stroke-width="0.5"/>
+      <rect x="2.9" y="2.6" width="6.2" height="2.1" rx="1" fill="#9fd8ff"/>
+      <path d="M6 2.7 V4.6" fill="none" stroke-width="0.3"/>
+    </g>
+    <path d="M3.6 3.1 L4.6 3.1 M7.2 3.1 L8.2 3.1" stroke="#fff" stroke-opacity="0.7" stroke-width="0.3" stroke-linecap="round"/>
+    <path d="M2.6 6.2 Q2.4 4.6 3.6 3.9" stroke="#fff" stroke-opacity="0.18" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="4.3" cy="7.2" rx="0.55" ry="0.75" fill="#3d2b22"/><ellipse cx="7.7" cy="7.2" rx="0.55" ry="0.75" fill="#3d2b22"/>
+    <circle cx="4.48" cy="6.95" r="0.2" fill="#fff"/><circle cx="7.88" cy="6.95" r="0.2" fill="#fff"/>
+    <ellipse cx="3.3" cy="8.5" rx="0.8" ry="0.48" fill="#ff9e9e" opacity="0.55"/><ellipse cx="8.7" cy="8.5" rx="0.8" ry="0.48" fill="#ff9e9e" opacity="0.55"/>
+    <path d="M5.3 8.7 Q6 9.4 6.7 8.7" stroke="#8a4f3f" stroke-width="0.35" fill="none" stroke-linecap="round"/>
   </g>
-  <g fill="#fff" opacity="0.4"><circle cx="8.6" cy="4.8" r="0.45"/><circle cx="11.2" cy="4.8" r="0.45"/></g>
-  <path d="M8.4 6.6 Q10 7.2 11.6 6.6" stroke="#5b4636" stroke-width="0.3" fill="none"/>
 </svg>

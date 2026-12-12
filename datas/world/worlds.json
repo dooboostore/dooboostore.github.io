@@ -4148,6 +4148,610 @@
           ]
         }
       ]
+    },
+    "star-trek": {
+      "name": {
+        "ko": "스타트렉",
+        "en": "Star Trek",
+        "zh": "星际迷航"
+      },
+      "icon": "🖖",
+      "desc": {
+        "ko": "진 로든베리가 만든 『스타트렉』(1966~) 속 우주예요. 행성연방의 우주선 엔터프라이즈호가 \"아무도 가 보지 못한 곳으로\" 떠나며 낯선 이들과 친구가 돼요.",
+        "en": "The universe of Gene Roddenberry's Star Trek (1966–). The Federation starship Enterprise sets out \"to boldly go where no one has gone before\", making friends of strangers along the way.",
+        "zh": "吉恩·罗登贝瑞创作的《星际迷航》（1966—）中的宇宙。星际联邦的企业号“勇踏前人未至之境”，一路与陌生人结为朋友。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 『스타트렉』 © Paramount / CBS Studios · 그림은 이 세계 그림체로 새로 그렸어요",
+        "en": "Unofficial fan guide · Star Trek © Paramount / CBS Studios · All art is newly drawn in this world's style",
+        "zh": "非官方粉丝导览 · 《星际迷航》© 派拉蒙 / CBS影业 · 所有图画均以本世界画风重新绘制"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "🚀",
+              "name": {
+                "ko": "스타트렉 (오리지널 시리즈, 1966~1969)",
+                "en": "Star Trek: The Original Series (1966–1969)",
+                "zh": "星际迷航：原初系列（1966—1969）"
+              },
+              "desc": {
+                "ko": "23세기, 커크 선장과 스팍, 맥코이가 이끄는 엔터프라이즈호가 5년간 우주를 탐사해요. 트리블 소동, 벌컨의 비밀, 클링온과의 줄다리기가 펼쳐져요.",
+                "en": "In the 23rd century, Captain Kirk, Spock and McCoy lead the Enterprise on a five-year mission of exploration — tribble troubles, Vulcan secrets and a long tug-of-war with the Klingons.",
+                "zh": "23世纪，柯克舰长、斯波克和麦考伊率领企业号进行五年探索——毛球兽风波、瓦肯秘密以及与克林贡人的长期角力。"
+              }
+            },
+            {
+              "icon": "🛸",
+              "name": {
+                "ko": "스타트렉: 넥스트 제너레이션 (1987~1994)",
+                "en": "Star Trek: The Next Generation (1987–1994)",
+                "zh": "星际迷航：下一代（1987—1994）"
+              },
+              "desc": {
+                "ko": "100년 뒤, 피카드 선장의 엔터프라이즈-D가 가족과 함께 우주를 누벼요. 안드로이드 데이터는 사람이 되는 법을 배우고, 클링온 워프는 동료가 돼요.",
+                "en": "A century later, Captain Picard's Enterprise-D roams space with families aboard. The android Data learns to be human, and the Klingon Worf becomes a crewmate.",
+                "zh": "一百年后，皮卡德舰长的企业号D载着家属遨游宇宙。仿生人戴塔学习成为人类，克林贡人沃尔夫成了同伴。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to Know",
+            "zh": "值得了解"
+          },
+          "items": [
+            {
+              "icon": "✨",
+              "name": {
+                "ko": "전송기",
+                "en": "Transporter",
+                "zh": "传送机"
+              },
+              "desc": {
+                "ko": "사람을 빛 알갱이로 바꿔 순식간에 다른 곳으로 보내는 장치예요. \"전송해 줘!\"",
+                "en": "A device that turns people into sparkles of light and sends them elsewhere in an instant. \"Beam me up!\"",
+                "zh": "把人变成光粒子瞬间送到别处的装置。“传送我上去！”"
+              }
+            },
+            {
+              "icon": "💠",
+              "name": {
+                "ko": "워프 항법",
+                "en": "Warp drive",
+                "zh": "曲速引擎"
+              },
+              "desc": {
+                "ko": "공간을 접듯 휘어 빛보다 빠르게 나는 방법이에요. 인류가 처음 워프에 성공하자 벌컨인이 인사하러 왔어요.",
+                "en": "A way to fly faster than light by bending space. When humans first achieved warp, the Vulcans came to say hello.",
+                "zh": "弯曲空间、超越光速飞行的方法。人类首次实现曲速后，瓦肯人便来打招呼了。"
+              }
+            },
+            {
+              "icon": "🖖",
+              "name": {
+                "ko": "장수와 번영을",
+                "en": "Live long and prosper",
+                "zh": "生生不息，繁荣昌盛"
+              },
+              "desc": {
+                "ko": "벌컨식 인사예요. 손가락을 둘씩 갈라 V를 만들어요.",
+                "en": "The Vulcan greeting, made by splitting the fingers into a V.",
+                "zh": "瓦肯式问候，把手指两两分开成V字。"
+              }
+            },
+            {
+              "icon": "🧶",
+              "name": {
+                "ko": "트리블",
+                "en": "Tribbles",
+                "zh": "毛球兽"
+              },
+              "desc": {
+                "ko": "먹이를 주면 끝없이 불어나는 털뭉치예요. 엔터프라이즈 함교가 트리블로 뒤덮인 적도 있어요.",
+                "en": "Balls of fur that multiply endlessly when fed — they once buried the Enterprise bridge.",
+                "zh": "一喂就无限繁殖的毛球，曾经把企业号舰桥都淹没了。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "스타트렉 (오리지널 시리즈)",
+            "en": "Star Trek: The Original Series",
+            "zh": "星际迷航：原初系列"
+          },
+          "list": [
+            {
+              "use": "star-trek/people/kirk.svg",
+              "world": "st-earth"
+            },
+            {
+              "use": "star-trek/people/spock.svg",
+              "world": "vulcan"
+            },
+            {
+              "use": "star-trek/people/mccoy.svg",
+              "world": "st-earth"
+            },
+            {
+              "use": "star-trek/people/uhura.svg",
+              "world": "st-earth"
+            },
+            {
+              "use": "star-trek/people/sulu.svg",
+              "world": "st-earth"
+            },
+            {
+              "use": "star-trek/people/chekov.svg",
+              "world": "st-earth"
+            },
+            {
+              "use": "star-trek/people/scotty.svg",
+              "world": "st-earth"
+            },
+            {
+              "use": "star-trek/people/sarek.svg",
+              "world": "vulcan"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "스타트렉: 넥스트 제너레이션",
+            "en": "Star Trek: The Next Generation",
+            "zh": "星际迷航：下一代"
+          },
+          "list": [
+            {
+              "use": "star-trek/people/picard.svg",
+              "world": "risa"
+            },
+            {
+              "use": "star-trek/people/riker.svg",
+              "world": "risa"
+            },
+            {
+              "use": "star-trek/people/data.svg",
+              "world": "st-earth"
+            },
+            {
+              "use": "star-trek/people/worf.svg",
+              "world": "qonos"
+            },
+            {
+              "use": "star-trek/people/troi.svg",
+              "world": "risa"
+            },
+            {
+              "use": "star-trek/people/laforge.svg",
+              "world": "st-earth"
+            },
+            {
+              "use": "star-trek/people/crusher.svg",
+              "world": "st-earth"
+            },
+            {
+              "use": "star-trek/people/guinan.svg",
+              "world": "st-earth"
+            }
+          ]
+        }
+      ]
+    },
+    "hitchhiker": {
+      "name": {
+        "ko": "은하수를 여행하는 히치하이커를 위한 안내서",
+        "en": "The Hitchhiker's Guide to the Galaxy",
+        "zh": "银河系漫游指南"
+      },
+      "icon": "🐬",
+      "desc": {
+        "ko": "더글러스 애덤스의 『은하수를 여행하는 히치하이커를 위한 안내서』(1979~, 2005년 영화) 속 우주예요. 지구가 은하 우회 고속도로 공사로 사라지던 날, 평범한 영국인 아서 덴트는 외계인 친구 포드와 함께 우주로 얻어 타고 떠나요. 당황하지 마세요.",
+        "en": "The universe of Douglas Adams's The Hitchhiker's Guide to the Galaxy (1979–, film 2005). On the day Earth is demolished for a hyperspace bypass, ordinary Englishman Arthur Dent hitches a ride into space with his alien friend Ford. Don't Panic.",
+        "zh": "道格拉斯·亚当斯《银河系漫游指南》（1979—，2005年电影）中的宇宙。地球因修超空间绕行快速路被拆的那天，普通英国人阿瑟·邓特和外星朋友福特搭车去了太空。不要慌。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 『은하수를 여행하는 히치하이커를 위한 안내서』 © Douglas Adams 유산 · 그림은 이 세계 그림체로 새로 그렸어요",
+        "en": "Unofficial fan guide · The Hitchhiker's Guide to the Galaxy © the Estate of Douglas Adams · All art is newly drawn in this world's style",
+        "zh": "非官方粉丝导览 · 《银河系漫游指南》© 道格拉斯·亚当斯遗产 · 所有图画均以本世界画风重新绘制"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "📘",
+              "name": {
+                "ko": "은하수를 여행하는 히치하이커를 위한 안내서 (1979)",
+                "en": "The Hitchhiker's Guide to the Galaxy (1979)",
+                "zh": "银河系漫游指南（1979）"
+              },
+              "desc": {
+                "ko": "지구가 철거되기 직전 아서와 포드는 보곤 함선에 얻어 타고, 황금의 심장호에 건져져 자포드·트릴리언·마빈과 함께 전설의 행성 마그라테아로 가요.",
+                "en": "Moments before Earth is demolished, Arthur and Ford hitch onto a Vogon ship, are rescued by the Heart of Gold, and fly with Zaphod, Trillian and Marvin to the legendary planet Magrathea.",
+                "zh": "地球被拆前一刻，阿瑟和福特搭上沃贡飞船，又被黄金之心号救起，和赞福德、崔莉安、马文一起飞往传说中的行星马格拉西亚。"
+              }
+            },
+            {
+              "icon": "🍽️",
+              "name": {
+                "ko": "우주의 끝에 있는 레스토랑 (1980)",
+                "en": "The Restaurant at the End of the Universe (1980)",
+                "zh": "宇宙尽头的餐馆（1980）"
+              },
+              "desc": {
+                "ko": "배가 고파진 일행은 우주가 끝나는 순간을 보며 저녁을 먹는 레스토랑 밀리웨이즈에 들러요.",
+                "en": "Feeling peckish, the gang drops in at Milliways, where you dine while watching the universe end.",
+                "zh": "饿了的一行人来到宇宙尽头餐馆，边吃饭边看宇宙终结。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to Know",
+            "zh": "值得了解"
+          },
+          "items": [
+            {
+              "icon": "🧣",
+              "name": {
+                "ko": "수건",
+                "en": "Towel",
+                "zh": "毛巾"
+              },
+              "desc": {
+                "ko": "은하를 떠도는 히치하이커에게 가장 쓸모 있는 물건이에요. 자기 수건이 어디 있는지 아는 사람은 믿을 만하대요.",
+                "en": "The most useful thing an interstellar hitchhiker can carry. Anyone who knows where their towel is, is someone to be reckoned with.",
+                "zh": "星际搭车客能带的最有用的东西。知道自己毛巾在哪儿的人，是值得信赖的人。"
+              }
+            },
+            {
+              "icon": "4️⃣",
+              "name": {
+                "ko": "42",
+                "en": "42",
+                "zh": "42"
+              },
+              "desc": {
+                "ko": "삶과 우주와 모든 것에 대한 궁극적인 질문의 답이에요. 문제는 질문이 뭔지 아무도 모른다는 것.",
+                "en": "The Answer to the Ultimate Question of Life, the Universe and Everything. The trouble is, nobody knows what the Question is.",
+                "zh": "生命、宇宙以及一切终极问题的答案。麻烦的是，谁也不知道问题是什么。"
+              }
+            },
+            {
+              "icon": "🐬",
+              "name": {
+                "ko": "안녕, 그리고 물고기는 고마웠어요",
+                "en": "So long, and thanks for all the fish",
+                "zh": "再见，谢谢所有的鱼"
+              },
+              "desc": {
+                "ko": "지구에서 두 번째로 똑똑한 돌고래들이 지구가 사라지기 직전 남긴 인사예요. (가장 똑똑한 건 쥐였어요.)",
+                "en": "The farewell left by the dolphins, Earth's second most intelligent species, just before it was demolished. (The most intelligent were the mice.)",
+                "zh": "地球上第二聪明的物种海豚在地球被拆前留下的告别。（最聪明的是老鼠。）"
+              }
+            },
+            {
+              "icon": "🐟",
+              "name": {
+                "ko": "바벨 피시",
+                "en": "Babel fish",
+                "zh": "巴别鱼"
+              },
+              "desc": {
+                "ko": "귀에 넣으면 어떤 말이든 알아듣게 해 주는 작은 노란 물고기예요.",
+                "en": "A small yellow fish that lets you understand any language once it's in your ear.",
+                "zh": "放进耳朵就能听懂任何语言的黄色小鱼。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "은하수를 여행하는 히치하이커를 위한 안내서",
+            "en": "The Hitchhiker's Guide to the Galaxy",
+            "zh": "银河系漫游指南"
+          },
+          "list": [
+            {
+              "use": "hitchhiker/people/arthur.svg",
+              "world": "hh-earth"
+            },
+            {
+              "use": "hitchhiker/people/ford.svg",
+              "world": "hh-earth"
+            },
+            {
+              "use": "hitchhiker/people/prosser.svg",
+              "world": "hh-earth"
+            },
+            {
+              "use": "hitchhiker/people/zaphod.svg",
+              "world": "magrathea"
+            },
+            {
+              "use": "hitchhiker/people/trillian.svg",
+              "world": "magrathea"
+            },
+            {
+              "use": "hitchhiker/people/marvin.svg",
+              "world": "magrathea"
+            },
+            {
+              "use": "hitchhiker/people/slartibartfast.svg",
+              "world": "magrathea"
+            },
+            {
+              "use": "hitchhiker/people/vogon-jeltz.svg",
+              "world": "vogsphere"
+            },
+            {
+              "use": "hitchhiker/people/vogon.svg",
+              "world": "vogsphere"
+            },
+            {
+              "use": "hitchhiker/people/lunkwill.svg",
+              "world": "magrathea"
+            },
+            {
+              "use": "hitchhiker/people/fook.svg",
+              "world": "magrathea"
+            },
+            {
+              "use": "hitchhiker/people/benjy.svg",
+              "world": "magrathea"
+            },
+            {
+              "use": "hitchhiker/people/frankie.svg",
+              "world": "magrathea"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "우주의 끝에 있는 레스토랑",
+            "en": "The Restaurant at the End of the Universe",
+            "zh": "宇宙尽头的餐馆"
+          },
+          "list": [
+            {
+              "use": "hitchhiker/people/max-quordlepleen.svg",
+              "world": "milliways"
+            },
+            {
+              "use": "hitchhiker/people/robot-waiter.svg",
+              "world": "milliways"
+            },
+            {
+              "use": "hitchhiker/people/diner-blue.svg",
+              "world": "milliways"
+            },
+            {
+              "use": "hitchhiker/people/diner-green.svg",
+              "world": "milliways"
+            }
+          ]
+        }
+      ]
+    },
+    "jumanji": {
+      "name": {
+        "ko": "쥬만지",
+        "en": "Jumanji",
+        "zh": "勇敢者的游戏"
+      },
+      "icon": "🎲",
+      "desc": {
+        "ko": "크리스 반 알스버그의 그림책 『쥬만지』(1981)와 영화 「쥬만지」(1995)·「쥬만지: 새로운 세계」(2017) 속 세계예요. 북소리를 따라 주사위를 굴리면 정글이 현실로 튀어나오고, 끝까지 놀이를 마쳐야 모든 것이 제자리로 돌아와요.",
+        "en": "The world of Chris Van Allsburg's picture book Jumanji (1981) and the films Jumanji (1995) and Jumanji: Welcome to the Jungle (2017). Follow the drums and roll the dice, and the jungle springs into the real world — only by finishing the game does everything return to its place.",
+        "zh": "克里斯·范·奥尔斯堡的绘本《勇敢者的游戏》（1981）与电影《勇敢者的游戏》（1995）、《勇敢者游戏：决战丛林》（2017）中的世界。循着鼓声掷下骰子，丛林就会跳进现实；只有把游戏玩到最后，一切才会恢复原样。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 『쥬만지』 © Chris Van Allsburg (원작 그림책) · 영화 © Columbia Pictures / Sony Pictures · 그림은 이 세계 그림체로 새로 그렸어요 · 무서운 순간보다 함께 놀이를 끝내는 용기를 담았어요",
+        "en": "Unofficial fan guide · Jumanji © Chris Van Allsburg (picture book) · films © Columbia Pictures / Sony Pictures · All art is newly drawn in this world's style · Focused on the courage to finish the game together rather than the scary moments",
+        "zh": "非官方粉丝导览 · 《勇敢者的游戏》© 克里斯·范·奥尔斯堡（原著绘本）· 电影 © Columbia Pictures / Sony Pictures · 所有图画均以本世界画风重新绘制 · 比起惊险时刻，更多呈现一起把游戏玩完的勇气"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "🥁",
+              "name": {
+                "ko": "쥬만지 (1995)",
+                "en": "Jumanji (1995)",
+                "zh": "勇敢者的游戏（1995）"
+              },
+              "desc": {
+                "ko": "1969년 앨런이 놀이를 시작하자마자 정글로 사라지고, 26년 뒤 주디와 피터가 같은 보드를 펼치며 앨런을 다시 불러내요. 사자·원숭이·코끼리 떼가 브랜트퍼드를 휩쓸지만, 넷은 끝까지 주사위를 굴려요.",
+                "en": "In 1969 Alan vanishes into the jungle the moment the game begins; twenty-six years later Judy and Peter open the same board and call him back. Lions, monkeys and stampeding elephants sweep through Brantford — but the four keep rolling to the end.",
+                "zh": "1969年游戏刚开始艾伦就消失在丛林中；二十六年后，朱迪和彼得打开同一个棋盘，把他召了回来。狮子、猴子和象群席卷布兰特福德，但四人坚持掷骰到底。"
+              }
+            },
+            {
+              "icon": "🎮",
+              "name": {
+                "ko": "쥬만지: 새로운 세계 (2017)",
+                "en": "Jumanji: Welcome to the Jungle (2017)",
+                "zh": "勇敢者游戏：决战丛林（2017）"
+              },
+              "desc": {
+                "ko": "보드게임은 게임기로 변하고, 벌칙 청소를 하던 고등학생 넷이 그 속으로 빨려 들어가 전혀 다른 아바타가 돼요. 목숨은 셋뿐, 재규어의 눈을 신전에 돌려놓아야 해요.",
+                "en": "The board game has become a video-game console, and four high-schoolers in detention are pulled inside as completely different avatars. With only three lives each, they must return the Jaguar's Eye to its shrine.",
+                "zh": "棋盘游戏变成了游戏机，四个关禁闭的高中生被吸进去，变成了截然不同的角色。每人只有三条命，必须把美洲豹之眼放回神殿。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to Know",
+            "zh": "值得了解"
+          },
+          "items": [
+            {
+              "icon": "🎲",
+              "name": {
+                "ko": "주사위와 수수께끼",
+                "en": "Dice and riddles",
+                "zh": "骰子与谜语"
+              },
+              "desc": {
+                "ko": "주사위를 굴리면 보드 가운데 수수께끼가 떠오르고, 그 내용이 현실이 돼요.",
+                "en": "Each roll makes a riddle rise in the centre of the board — and whatever it says comes true.",
+                "zh": "每掷一次骰子，棋盘中央就浮现一句谜语，谜语说的事就会成真。"
+              }
+            },
+            {
+              "icon": "🗣️",
+              "name": {
+                "ko": "\"쥬만지!\"",
+                "en": "\"Jumanji!\"",
+                "zh": "“Jumanji！”"
+              },
+              "desc": {
+                "ko": "놀이를 끝내려면 마지막에 게임 이름을 크게 외쳐야 해요.",
+                "en": "To end the game you must call out its name at the very end.",
+                "zh": "要结束游戏，最后必须大声喊出游戏的名字。"
+              }
+            },
+            {
+              "icon": "❤️",
+              "name": {
+                "ko": "목숨 셋",
+                "en": "Three lives",
+                "zh": "三条命"
+              },
+              "desc": {
+                "ko": "2017년 게임 속 아바타는 팔뚝의 줄무늬로 남은 목숨을 보여 줘요.",
+                "en": "In 2017 each avatar shows its remaining lives as stripes on the forearm.",
+                "zh": "2017年游戏里的角色用小臂上的条纹显示剩余的命数。"
+              }
+            },
+            {
+              "icon": "🐒",
+              "name": {
+                "ko": "정글이 현실로",
+                "en": "The jungle gets out",
+                "zh": "丛林跑进现实"
+              },
+              "desc": {
+                "ko": "1995년엔 정글이 보드 밖으로, 2017년엔 아이들이 게임 속으로 — 방향은 달라도 끝까지 함께 해야 돌아와요.",
+                "en": "In 1995 the jungle came out of the board; in 2017 the children went into the game — either way, only finishing together brings them home.",
+                "zh": "1995年丛林跑出了棋盘，2017年孩子们进了游戏——方向不同，但都要一起坚持到底才能回来。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "쥬만지 (1995)",
+            "en": "Jumanji (1995)",
+            "zh": "勇敢者的游戏（1995）"
+          },
+          "list": [
+            {
+              "use": "jumanji/people/alan-young.svg",
+              "world": "jm-earth"
+            },
+            {
+              "use": "jumanji/people/alan.svg",
+              "world": "jm-earth"
+            },
+            {
+              "use": "jumanji/people/judy.svg",
+              "world": "jm-earth"
+            },
+            {
+              "use": "jumanji/people/peter.svg",
+              "world": "jm-earth"
+            },
+            {
+              "use": "jumanji/people/sarah.svg",
+              "world": "jm-earth"
+            },
+            {
+              "use": "jumanji/people/van-pelt.svg",
+              "world": "jm-earth"
+            },
+            {
+              "use": "jumanji/people/carl.svg",
+              "world": "jm-earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "쥬만지: 새로운 세계 (2017)",
+            "en": "Jumanji: Welcome to the Jungle (2017)",
+            "zh": "勇敢者游戏：决战丛林（2017）"
+          },
+          "list": [
+            {
+              "use": "jumanji/people/spencer.svg",
+              "world": "jm-earth"
+            },
+            {
+              "use": "jumanji/people/fridge.svg",
+              "world": "jm-earth"
+            },
+            {
+              "use": "jumanji/people/bethany.svg",
+              "world": "jm-earth"
+            },
+            {
+              "use": "jumanji/people/martha.svg",
+              "world": "jm-earth"
+            },
+            {
+              "use": "jumanji/people/bravestone.svg",
+              "world": "jumanji"
+            },
+            {
+              "use": "jumanji/people/mouse.svg",
+              "world": "jumanji"
+            },
+            {
+              "use": "jumanji/people/shelly.svg",
+              "world": "jumanji"
+            },
+            {
+              "use": "jumanji/people/ruby.svg",
+              "world": "jumanji"
+            },
+            {
+              "use": "jumanji/people/nigel.svg",
+              "world": "jumanji"
+            }
+          ]
+        }
+      ]
     }
   },
   "worlds": [
@@ -22858,6 +23462,1674 @@
             [
               0.0595,
               12.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-earth",
+      "name": {
+        "ko": "스타트렉의 지구",
+        "en": "Earth of Star Trek",
+        "zh": "星际迷航的地球"
+      },
+      "icon": "🌍",
+      "system": "star-trek",
+      "source": "film",
+      "desc": {
+        "ko": "23~24세기의 지구예요. 전쟁과 가난을 이겨 낸 인류가 행성연방을 세우고, 샌프란시스코의 스타플릿 본부에서 우주로 탐사선을 보내요.",
+        "en": "Earth in the 23rd–24th centuries. Having overcome war and poverty, humanity helped found the Federation and sends explorers to the stars from Starfleet Command in San Francisco.",
+        "zh": "23至24世纪的地球。战胜战争与贫困的人类建立了星际联邦，从旧金山的星际舰队总部向宇宙派出探索船。"
+      },
+      "sectors": [
+        {
+          "id": "starfleet-sf",
+          "name": {
+            "ko": "스타플릿 단지 (샌프란시스코)",
+            "en": "Starfleet campus (San Francisco)",
+            "zh": "星际舰队园区（旧金山）"
+          },
+          "desc": {
+            "ko": "금문교가 보이는 샌프란시스코 프레시디오에 스타플릿 본부와 아카데미가 있어요. 생도들이 델타 광장을 오가고, 셔틀이 만 위를 날아요.",
+            "en": "Starfleet Command and the Academy stand in San Francisco's Presidio, in view of the Golden Gate. Cadets cross Delta Plaza while shuttles fly over the bay.",
+            "zh": "星际舰队总部和学院位于能望见金门大桥的旧金山要塞区。学员们穿过三角徽章广场，穿梭机在海湾上空飞翔。"
+          },
+          "geo": {
+            "lat": 37.8,
+            "lon": -122.465
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -122.52,
+              37.756541
+            ],
+            [
+              -122.41,
+              37.843459
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -122.412624,
+              37.797287
+            ],
+            [
+              -122.419493,
+              37.782268
+            ],
+            [
+              -122.431644,
+              37.769946
+            ],
+            [
+              -122.449504,
+              37.763929
+            ],
+            [
+              -122.468346,
+              37.759665
+            ],
+            [
+              -122.487677,
+              37.763665
+            ],
+            [
+              -122.504206,
+              37.772832
+            ],
+            [
+              -122.512652,
+              37.787219
+            ],
+            [
+              -122.513607,
+              37.802517
+            ],
+            [
+              -122.510257,
+              37.817635
+            ],
+            [
+              -122.498369,
+              37.830066
+            ],
+            [
+              -122.482034,
+              37.83965
+            ],
+            [
+              -122.461727,
+              37.839458
+            ],
+            [
+              -122.442917,
+              37.835383
+            ],
+            [
+              -122.42812,
+              37.825556
+            ],
+            [
+              -122.416823,
+              37.812922
+            ],
+            [
+              -122.412624,
+              37.797287
+            ],
+            [
+              -122.412624,
+              37.797287
+            ]
+          ],
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "id": "vulcan",
+      "name": {
+        "ko": "벌컨",
+        "en": "Vulcan",
+        "zh": "瓦肯星"
+      },
+      "icon": "🖖",
+      "system": "star-trek",
+      "source": "film",
+      "desc": {
+        "ko": "붉은 사막과 뜨거운 해가 있는 벌컨인의 고향 행성이에요. 감정을 논리로 다스리는 법을 익혀 오랜 전쟁을 끝냈어요.",
+        "en": "Home of the Vulcans — red deserts under a hot sun. By mastering emotion with logic they ended their ancient wars.",
+        "zh": "瓦肯人的母星，红色沙漠与炽热太阳。他们学会用逻辑控制情绪，结束了古老的战争。"
+      },
+      "sectors": [
+        {
+          "id": "shikahr",
+          "name": {
+            "ko": "시카르",
+            "en": "ShiKahr",
+            "zh": "希卡尔"
+          },
+          "desc": {
+            "ko": "사막 한가운데 첨탑들이 솟은 벌컨의 도시예요. IDIC 무늬가 새겨진 돌 광장과 사원, 명상 정원이 있고 셀랏이 어슬렁거려요.",
+            "en": "A Vulcan city of spires rising from the desert, with an IDIC-patterned stone plaza, a temple and meditation gardens — and sehlats ambling about.",
+            "zh": "沙漠中央尖塔林立的瓦肯城市，有刻着IDIC图案的石广场、神殿和冥想庭园，瑟拉特在其间漫步。"
+          },
+          "geo": {
+            "lat": 18,
+            "lon": 40
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              39.945,
+              17.947692
+            ],
+            [
+              40.055,
+              18.052308
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              40.051134,
+              17.996813
+            ],
+            [
+              40.045807,
+              17.978516
+            ],
+            [
+              40.032324,
+              17.964946
+            ],
+            [
+              40.015864,
+              17.955555
+            ],
+            [
+              39.996618,
+              17.950919
+            ],
+            [
+              39.977287,
+              17.956197
+            ],
+            [
+              39.960862,
+              17.967357
+            ],
+            [
+              39.95396,
+              17.985136
+            ],
+            [
+              39.950151,
+              18.003107
+            ],
+            [
+              39.955043,
+              18.021085
+            ],
+            [
+              39.965598,
+              18.037308
+            ],
+            [
+              39.983334,
+              18.046694
+            ],
+            [
+              40.003236,
+              18.04696
+            ],
+            [
+              40.022047,
+              18.042518
+            ],
+            [
+              40.036948,
+              18.030817
+            ],
+            [
+              40.049789,
+              18.016074
+            ],
+            [
+              40.051134,
+              17.996813
+            ],
+            [
+              40.051134,
+              17.996813
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "risa",
+      "name": {
+        "ko": "리사",
+        "en": "Risa",
+        "zh": "瑞莎星"
+      },
+      "icon": "🏝️",
+      "system": "star-trek",
+      "source": "film",
+      "desc": {
+        "ko": "은하에서 가장 유명한 휴양 행성이에요. 날씨 조절 장치로 늘 따뜻하고, 지친 대원들이 쉬러 찾아와요.",
+        "en": "The galaxy's most famous pleasure planet. Weather control keeps it ever warm, and weary crews come here to rest.",
+        "zh": "银河系最著名的度假星球。天气调控让这里永远温暖，疲惫的船员纷纷前来休息。"
+      },
+      "sectors": [
+        {
+          "id": "suraya-bay",
+          "name": {
+            "ko": "수라야 만",
+            "en": "Suraya Bay",
+            "zh": "苏拉亚湾"
+          },
+          "desc": {
+            "ko": "흰 모래 해변과 청록 바다, 꽃 정원과 온천이 있는 리사의 휴양지예요. 호르가 광장에서 라이커와 피카드도 쉬어 가요.",
+            "en": "Risa's resort of white beaches, turquoise sea, flower gardens and hot springs. Even Riker and Picard stop by Horga'hn Plaza to unwind.",
+            "zh": "拥有白沙滩、碧绿海水、花园和温泉的瑞莎度假地。莱克和皮卡德也在霍尔干广场歇脚。"
+          },
+          "geo": {
+            "lat": -12,
+            "lon": -30
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -30.055,
+              -12.053798
+            ],
+            [
+              -29.945,
+              -11.946202
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -29.947815,
+              -12.003346
+            ],
+            [
+              -29.953948,
+              -12.022214
+            ],
+            [
+              -29.966087,
+              -12.037825
+            ],
+            [
+              -29.984186,
+              -12.045569
+            ],
+            [
+              -30.003213,
+              -12.047947
+            ],
+            [
+              -30.02272,
+              -12.045065
+            ],
+            [
+              -30.038581,
+              -12.033095
+            ],
+            [
+              -30.049596,
+              -12.016468
+            ],
+            [
+              -30.048798,
+              -11.996871
+            ],
+            [
+              -30.044712,
+              -11.978432
+            ],
+            [
+              -30.032813,
+              -11.963402
+            ],
+            [
+              -30.016715,
+              -11.951834
+            ],
+            [
+              -29.996594,
+              -11.94917
+            ],
+            [
+              -29.977961,
+              -11.956285
+            ],
+            [
+              -29.962494,
+              -11.967827
+            ],
+            [
+              -29.953767,
+              -11.984649
+            ],
+            [
+              -29.947815,
+              -12.003346
+            ],
+            [
+              -29.947815,
+              -12.003346
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qonos",
+      "name": {
+        "ko": "크로노스",
+        "en": "Qo'noS",
+        "zh": "克罗诺斯"
+      },
+      "icon": "⚔️",
+      "system": "star-trek",
+      "source": "film",
+      "desc": {
+        "ko": "클링온의 고향 행성이에요. 화산과 용암 강이 흐르는 거친 땅이지만, 클링온들은 노래와 잔치로 가득한 삶을 살아요.",
+        "en": "The Klingon homeworld — rugged land of volcanoes and lava rivers, where Klingons live lives full of song and feasting.",
+        "zh": "克林贡的母星，火山与熔岩河流淌的荒蛮之地，克林贡人却过着充满歌声与宴会的生活。"
+      },
+      "sectors": [
+        {
+          "id": "first-city",
+          "name": {
+            "ko": "첫 도시",
+            "en": "First City",
+            "zh": "第一城"
+          },
+          "desc": {
+            "ko": "크로노스의 수도예요. 대전당 앞 연회 마당에서 클링온 전사들이 술잔을 부딪치고, 타그들이 뛰어다녀요.",
+            "en": "Qo'noS's capital. In the feast yard before the Great Hall, warriors clink mugs and targs scamper about.",
+            "zh": "克罗诺斯的首都。大殿前的宴会庭院里，战士们碰杯畅饮，塔格跑来跑去。"
+          },
+          "geo": {
+            "lat": 30,
+            "lon": 60
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              59.945,
+              29.952369
+            ],
+            [
+              60.055,
+              30.047631
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              60.051132,
+              29.997098
+            ],
+            [
+              60.046104,
+              29.98031
+            ],
+            [
+              60.034275,
+              29.966153
+            ],
+            [
+              60.016164,
+              29.958763
+            ],
+            [
+              59.99682,
+              29.957987
+            ],
+            [
+              59.977607,
+              29.960676
+            ],
+            [
+              59.961891,
+              29.971057
+            ],
+            [
+              59.94986,
+              29.98526
+            ],
+            [
+              59.950149,
+              30.00283
+            ],
+            [
+              59.95534,
+              30.019073
+            ],
+            [
+              59.967549,
+              30.032045
+            ],
+            [
+              59.983634,
+              30.041753
+            ],
+            [
+              60.003439,
+              30.045441
+            ],
+            [
+              60.022367,
+              30.039279
+            ],
+            [
+              60.037977,
+              30.028843
+            ],
+            [
+              60.04569,
+              30.013432
+            ],
+            [
+              60.051132,
+              29.997098
+            ],
+            [
+              60.051132,
+              29.997098
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hh-earth",
+      "name": {
+        "ko": "히치하이커의 지구",
+        "en": "The Hitchhiker's Earth",
+        "zh": "漫游指南的地球"
+      },
+      "icon": "☕",
+      "system": "hitchhiker",
+      "source": "film",
+      "desc": {
+        "ko": "어느 목요일 아침의 지구예요. 아서 덴트의 집은 우회도로 공사로, 지구는 은하 우회 고속도로 공사로 헐릴 참이에요. 하늘엔 노란 보곤 함대가 떠 있어요.",
+        "en": "Earth on one particular Thursday morning. Arthur Dent's house is about to be knocked down for a bypass — and the Earth for a hyperspace bypass. The yellow Vogon fleet hangs in the sky.",
+        "zh": "某个星期四早上的地球。阿瑟·邓特的房子要为绕行公路被拆，地球要为超空间绕行快速路被拆。天上悬着黄色的沃贡舰队。"
+      },
+      "sectors": [
+        {
+          "id": "arthur-village",
+          "name": {
+            "ko": "아서의 마을",
+            "en": "Arthur's village",
+            "zh": "阿瑟的村庄"
+          },
+          "desc": {
+            "ko": "잉글랜드 서부의 조용한 마을이에요. 아서의 집 앞에 불도저가 늘어서 있고, 포드는 아서를 주막으로 데려가요.",
+            "en": "A quiet village in the West Country of England. Bulldozers line up outside Arthur's house, and Ford takes Arthur to the pub.",
+            "zh": "英格兰西部一个宁静的村庄。阿瑟家门前排着推土机，福特把阿瑟带去了酒馆。"
+          },
+          "geo": {
+            "lat": 51.2,
+            "lon": -2.6
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -2.655,
+              51.165537
+            ],
+            [
+              -2.545,
+              51.234463
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -2.547782,
+              51.197855
+            ],
+            [
+              -2.554498,
+              51.18594
+            ],
+            [
+              -2.567802,
+              51.176994
+            ],
+            [
+              -2.583879,
+              51.170243
+            ],
+            [
+              -2.603286,
+              51.168584
+            ],
+            [
+              -2.623452,
+              51.170201
+            ],
+            [
+              -2.637919,
+              51.179163
+            ],
+            [
+              -2.647527,
+              51.189891
+            ],
+            [
+              -2.648765,
+              51.202003
+            ],
+            [
+              -2.645262,
+              51.213986
+            ],
+            [
+              -2.634528,
+              51.22467
+            ],
+            [
+              -2.616409,
+              51.23029
+            ],
+            [
+              -2.596667,
+              51.23186
+            ],
+            [
+              -2.578693,
+              51.227073
+            ],
+            [
+              -2.561833,
+              51.220973
+            ],
+            [
+              -2.551698,
+              51.210274
+            ],
+            [
+              -2.547782,
+              51.197855
+            ],
+            [
+              -2.547782,
+              51.197855
+            ]
+          ],
+          "country": "GBR"
+        }
+      ]
+    },
+    {
+      "id": "magrathea",
+      "name": {
+        "ko": "마그라테아",
+        "en": "Magrathea",
+        "zh": "马格拉西亚"
+      },
+      "icon": "🪐",
+      "system": "hitchhiker",
+      "source": "film",
+      "desc": {
+        "ko": "주문을 받아 행성을 지어 주던 전설의 행성이에요. 500만 년 잠들어 있던 행성 공장에서 지금은 지구 2호를 짓고 있어요.",
+        "en": "The legendary planet that built planets to order. In its factory, asleep for five million years, Earth Mark Two is now under construction.",
+        "zh": "传说中按订单建造行星的星球。沉睡五百万年的行星工厂里，现在正在建造二号地球。"
+      },
+      "sectors": [
+        {
+          "id": "planet-factory",
+          "name": {
+            "ko": "행성 공장",
+            "en": "Planet factory",
+            "zh": "行星工厂"
+          },
+          "desc": {
+            "ko": "마그라테아 지하의 끝없는 행성 공장이에요. 슬라티바트패스트가 에어카로 손님을 안내하고, 딥 소트의 전당도 이곳에 있어요.",
+            "en": "Magrathea's endless underground planet factory. Slartibartfast guides visitors by aircar, and the Hall of Deep Thought stands here too.",
+            "zh": "马格拉西亚地下无边无际的行星工厂。斯拉蒂巴特法斯特开着飞车给客人带路，深思殿堂也在这里。"
+          },
+          "geo": {
+            "lat": 10,
+            "lon": 20
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              19.945,
+              9.945836
+            ],
+            [
+              20.055,
+              10.054164
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              20.051527,
+              9.996674
+            ],
+            [
+              20.046267,
+              9.97753
+            ],
+            [
+              20.031943,
+              9.964129
+            ],
+            [
+              20.016154,
+              9.953134
+            ],
+            [
+              19.996722,
+              9.950741
+            ],
+            [
+              19.976711,
+              9.953492
+            ],
+            [
+              19.961524,
+              9.96677
+            ],
+            [
+              19.953006,
+              9.98429
+            ],
+            [
+              19.950544,
+              10.003192
+            ],
+            [
+              19.955504,
+              10.02161
+            ],
+            [
+              19.965218,
+              10.039059
+            ],
+            [
+              19.983625,
+              10.047507
+            ],
+            [
+              20.00334,
+              10.050189
+            ],
+            [
+              20.02147,
+              10.042876
+            ],
+            [
+              20.03761,
+              10.032482
+            ],
+            [
+              20.048836,
+              10.016325
+            ],
+            [
+              20.051527,
+              9.996674
+            ],
+            [
+              20.051527,
+              9.996674
+            ]
+          ]
+        },
+        {
+          "id": "whale-crater",
+          "name": {
+            "ko": "고래가 떨어진 곳",
+            "en": "Whale crater",
+            "zh": "鲸落之处"
+          },
+          "desc": {
+            "ko": "미사일이 고래와 피튜니아 화분으로 바뀌어 떨어진 쓸쓸한 지표예요. 황금의 심장호가 내려앉아 있어요.",
+            "en": "The lonely surface where missiles fell as a whale and a bowl of petunias. The Heart of Gold has set down nearby.",
+            "zh": "导弹变成鲸和一盆矮牵牛坠落的荒凉地表，黄金之心号停在附近。"
+          },
+          "geo": {
+            "lat": -15,
+            "lon": -40
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -40.055,
+              -15.053126
+            ],
+            [
+              -39.945,
+              -14.946874
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -39.949382,
+              -15.003205
+            ],
+            [
+              -39.954839,
+              -15.021512
+            ],
+            [
+              -39.968172,
+              -15.035056
+            ],
+            [
+              -39.983475,
+              -15.047022
+            ],
+            [
+              -40.00335,
+              -15.049376
+            ],
+            [
+              -40.023093,
+              -15.045233
+            ],
+            [
+              -40.037546,
+              -15.031805
+            ],
+            [
+              -40.046288,
+              -15.015177
+            ],
+            [
+              -40.050365,
+              -14.996811
+            ],
+            [
+              -40.045602,
+              -14.978278
+            ],
+            [
+              -40.034898,
+              -14.961562
+            ],
+            [
+              -40.016005,
+              -14.954458
+            ],
+            [
+              -39.996732,
+              -14.951833
+            ],
+            [
+              -39.978334,
+              -14.957562
+            ],
+            [
+              -39.96146,
+              -14.967353
+            ],
+            [
+              -39.950459,
+              -14.983756
+            ],
+            [
+              -39.949382,
+              -15.003205
+            ],
+            [
+              -39.949382,
+              -15.003205
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vogsphere",
+      "name": {
+        "ko": "보고스피어",
+        "en": "Vogsphere",
+        "zh": "沃贡星"
+      },
+      "icon": "📜",
+      "system": "hitchhiker",
+      "source": "film",
+      "desc": {
+        "ko": "보곤들의 고향 행성이에요. 진흙 늪과 보석 게, 그리고 서류가 가득한 회색 사무소가 있어요.",
+        "en": "Home planet of the Vogons — muddy swamps, jewelled crabs and grey offices full of paperwork.",
+        "zh": "沃贡人的母星，有泥沼、宝石蟹和堆满文件的灰色办公楼。"
+      },
+      "sectors": [
+        {
+          "id": "vogon-swamp",
+          "name": {
+            "ko": "보곤 늪 광장",
+            "en": "Vogon swamp plaza",
+            "zh": "沃贡沼泽广场"
+          },
+          "desc": {
+            "ko": "늪 한가운데 콘크리트를 깐 광장에 보곤 계획국과 함선 착륙판이 있어요. 젤츠 함장이 서류를 들고 서 있어요.",
+            "en": "A concrete plaza in the middle of the swamps, with the Vogon planning office and the ship landing slab. Captain Jeltz stands by with his papers.",
+            "zh": "沼泽中央铺着混凝土的广场，有沃贡规划局和飞船起降台，杰尔茨舰长拿着文件站在那里。"
+          },
+          "geo": {
+            "lat": 20,
+            "lon": 30
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              29.945,
+              19.948317
+            ],
+            [
+              30.055,
+              20.051683
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              30.048489,
+              19.997014
+            ],
+            [
+              30.044711,
+              19.979281
+            ],
+            [
+              30.033351,
+              19.964264
+            ],
+            [
+              30.0167,
+              19.953769
+            ],
+            [
+              29.996602,
+              19.951278
+            ],
+            [
+              29.978283,
+              19.958618
+            ],
+            [
+              29.962425,
+              19.969035
+            ],
+            [
+              29.953293,
+              19.985101
+            ],
+            [
+              29.947506,
+              20.003233
+            ],
+            [
+              29.953948,
+              20.021341
+            ],
+            [
+              29.966625,
+              20.035762
+            ],
+            [
+              29.984171,
+              20.043819
+            ],
+            [
+              30.00322,
+              20.046171
+            ],
+            [
+              30.023043,
+              20.043908
+            ],
+            [
+              30.038511,
+              20.031737
+            ],
+            [
+              30.049123,
+              20.015669
+            ],
+            [
+              30.048489,
+              19.997014
+            ],
+            [
+              30.048489,
+              19.997014
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milliways",
+      "name": {
+        "ko": "밀리웨이즈",
+        "en": "Milliways",
+        "zh": "宇宙尽头餐馆"
+      },
+      "icon": "🍽️",
+      "system": "hitchhiker",
+      "source": "film",
+      "desc": {
+        "ko": "우주 끝 레스토랑이에요. 마그라테아의 폐허 위에 시간 거품으로 감싸 지은 식당이라, 매일 밤 우주가 끝나는 순간을 보며 저녁을 먹을 수 있어요.",
+        "en": "The Restaurant at the End of the Universe, built in a time bubble on the ruins of Magrathea — every night you can dine while watching the universe end.",
+        "zh": "宇宙尽头餐馆，建在马格拉西亚废墟上、被时间泡包裹，每晚都能边吃晚饭边看宇宙终结。"
+      },
+      "sectors": [
+        {
+          "id": "restaurant",
+          "name": {
+            "ko": "우주 끝 레스토랑",
+            "en": "The Restaurant at the End of the Universe",
+            "zh": "宇宙尽头餐馆"
+          },
+          "desc": {
+            "ko": "반짝이는 무대와 둥근 식탁들, 말하는 오늘의 요리, 그리고 창 너머 우주의 마지막 불꽃놀이.",
+            "en": "A glittering stage, round tables, a talking Dish of the Day, and beyond the window the universe's final fireworks.",
+            "zh": "闪亮的舞台、圆形餐桌、会说话的今日菜肴，还有窗外宇宙最后的烟花。"
+          },
+          "geo": {
+            "lat": 0,
+            "lon": 0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -0.055,
+              -0.055
+            ],
+            [
+              0.055,
+              0.055
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              0.05019,
+              -0.00329
+            ],
+            [
+              0.047043,
+              -0.023199
+            ],
+            [
+              0.033629,
+              -0.038347
+            ],
+            [
+              0.016404,
+              -0.048323
+            ],
+            [
+              -0.003152,
+              -0.04809
+            ],
+            [
+              -0.022407,
+              -0.045437
+            ],
+            [
+              -0.038398,
+              -0.033674
+            ],
+            [
+              -0.049455,
+              -0.016788
+            ],
+            [
+              -0.050794,
+              0.003329
+            ],
+            [
+              -0.04372,
+              0.02156
+            ],
+            [
+              -0.033097,
+              0.03774
+            ],
+            [
+              -0.016126,
+              0.047506
+            ],
+            [
+              0.003467,
+              0.052893
+            ],
+            [
+              0.022352,
+              0.045326
+            ],
+            [
+              0.037689,
+              0.033052
+            ],
+            [
+              0.046375,
+              0.015742
+            ],
+            [
+              0.05019,
+              -0.00329
+            ],
+            [
+              0.05019,
+              -0.00329
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jm-earth",
+      "name": {
+        "ko": "쥬만지의 지구",
+        "en": "Earth of Jumanji",
+        "zh": "勇敢者的游戏里的地球"
+      },
+      "icon": "🍁",
+      "system": "jumanji",
+      "source": "film",
+      "desc": {
+        "ko": "뉴햄프셔의 작은 마을 브랜트퍼드예요. 1969년 앨런이 쥬만지를 처음 펼쳤고, 1995년 주디와 피터가 그 놀이를 다시 이어 갔으며, 2017년엔 고등학생 넷이 게임기 속으로 빨려 들어갔어요. (실제 지구는 지구 묶음에 있어요.)",
+        "en": "Brantford, a small town in New Hampshire. Alan first opened Jumanji here in 1969, Judy and Peter picked the game back up in 1995, and in 2017 four high-schoolers were sucked into a video-game console. (The real Earth is in the Earth group.)",
+        "zh": "新罕布什尔州的小镇布兰特福德。1969年艾伦在这里第一次打开游戏，1995年朱迪和彼得接着玩了下去，2017年四个高中生被吸进了游戏机里。（真实的地球在地球分组里。）"
+      },
+      "sectors": [
+        {
+          "id": "parrish-house",
+          "name": {
+            "ko": "패리시 저택",
+            "en": "Parrish house",
+            "zh": "帕里什大宅"
+          },
+          "desc": {
+            "ko": "원뿔 지붕 탑이 있는 패리시 저택과 정원이에요. 1995년 놀이가 이어지며 덩굴이 벽을 타고, 연못엔 악어가, 정원엔 사자와 원숭이가 나타났어요.",
+            "en": "The Parrish house with its turret, and its garden. As the 1995 game went on, vines climbed the walls, a crocodile took the pond, and a lion and monkeys roamed the lawn.",
+            "zh": "有圆锥顶塔楼的帕里什大宅和花园。1995年游戏进行中，藤蔓爬上墙壁，池塘里来了鳄鱼，花园里出现了狮子和猴子。"
+          },
+          "geo": {
+            "lat": 42.99,
+            "lon": -72.42
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -72.475,
+              42.949769
+            ],
+            [
+              -72.365,
+              43.030231
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -72.367467,
+              42.987481
+            ],
+            [
+              -72.374333,
+              42.973527
+            ],
+            [
+              -72.386306,
+              42.961896
+            ],
+            [
+              -72.404471,
+              42.956538
+            ],
+            [
+              -72.423296,
+              42.953217
+            ],
+            [
+              -72.442691,
+              42.956344
+            ],
+            [
+              -72.459048,
+              42.964951
+            ],
+            [
+              -72.468534,
+              42.977949
+            ],
+            [
+              -72.46845,
+              42.992323
+            ],
+            [
+              -72.465097,
+              43.006267
+            ],
+            [
+              -72.453032,
+              43.017551
+            ],
+            [
+              -72.437001,
+              43.026635
+            ],
+            [
+              -72.416677,
+              43.027083
+            ],
+            [
+              -72.397931,
+              43.022735
+            ],
+            [
+              -72.382962,
+              43.013759
+            ],
+            [
+              -72.372705,
+              43.001743
+            ],
+            [
+              -72.367467,
+              42.987481
+            ],
+            [
+              -72.367467,
+              42.987481
+            ]
+          ],
+          "country": "US"
+        },
+        {
+          "id": "brantford-town",
+          "name": {
+            "ko": "브랜트퍼드 시내",
+            "en": "Downtown Brantford",
+            "zh": "布兰特福德市区"
+          },
+          "desc": {
+            "ko": "패리시 신발 공장과 가게 거리, 브랜트퍼드 고등학교가 있는 시내예요. 큰길로는 쥬만지의 코끼리·코뿔소·얼룩말 떼가 우르르 지나가요.",
+            "en": "Downtown, with the Parrish shoe factory, a row of shops and Brantford High. Jumanji's elephants, rhinos and zebras thunder down Main Street.",
+            "zh": "有帕里什鞋厂、商店街和布兰特福德高中的市区。游戏里的大象、犀牛和斑马群在主街上奔腾而过。"
+          },
+          "geo": {
+            "lat": 42.93,
+            "lon": -72.27
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -72.325,
+              42.88973
+            ],
+            [
+              -72.215,
+              42.97027
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -72.220508,
+              42.927625
+            ],
+            [
+              -72.223832,
+              42.91333
+            ],
+            [
+              -72.235401,
+              42.901114
+            ],
+            [
+              -72.253907,
+              42.895289
+            ],
+            [
+              -72.273279,
+              42.893371
+            ],
+            [
+              -72.291456,
+              42.898144
+            ],
+            [
+              -72.308974,
+              42.904974
+            ],
+            [
+              -72.318788,
+              42.917874
+            ],
+            [
+              -72.321492,
+              42.932471
+            ],
+            [
+              -72.314595,
+              42.946102
+            ],
+            [
+              -72.302127,
+              42.956823
+            ],
+            [
+              -72.286437,
+              42.965454
+            ],
+            [
+              -72.26666,
+              42.967309
+            ],
+            [
+              -72.246697,
+              42.964599
+            ],
+            [
+              -72.232888,
+              42.95383
+            ],
+            [
+              -72.222959,
+              42.941692
+            ],
+            [
+              -72.220508,
+              42.927625
+            ],
+            [
+              -72.220508,
+              42.927625
+            ]
+          ],
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "id": "jumanji",
+      "name": {
+        "ko": "쥬만지 정글",
+        "en": "The Jumanji jungle",
+        "zh": "勇敢者的丛林"
+      },
+      "icon": "🌴",
+      "system": "jumanji",
+      "source": "film",
+      "desc": {
+        "ko": "보드게임과 게임기 속에 있는 정글 세계예요. 시장 골목과 깊은 협곡, 폭포를 지나 재규어 신전에 초록 보석을 돌려놓아야 집으로 돌아갈 수 있어요.",
+        "en": "The jungle world inside the board game and the console. Pass through market lanes, a deep canyon and waterfalls, and return the green gem to the Jaguar shrine — only then can you go home.",
+        "zh": "棋盘游戏和游戏机里的丛林世界。穿过集市小巷、深谷和瀑布，把绿宝石放回美洲豹神殿，才能回家。"
+      },
+      "sectors": [
+        {
+          "id": "jungle-bazaar",
+          "name": {
+            "ko": "정글 시장",
+            "en": "Jungle bazaar",
+            "zh": "丛林集市"
+          },
+          "desc": {
+            "ko": "돌 우물을 둘러싼 흙 광장에 줄무늬 노점이 늘어선 마을 시장이에요. 안내인 나이절의 지프가 서 있고, 배달 오토바이가 광장을 돌아요.",
+            "en": "A village market of striped stalls around a stone well in a dusty square. Nigel's jeep is parked nearby, and a delivery motorbike circles the square.",
+            "zh": "围着石井的土广场上摆满条纹摊位的村庄集市。向导奈杰尔的吉普车停在一旁，送货摩托绕着广场转。"
+          },
+          "geo": {
+            "lat": 4,
+            "lon": 18
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              17.945,
+              3.945134
+            ],
+            [
+              18.055,
+              4.054866
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              18.050048,
+              3.996728
+            ],
+            [
+              18.044817,
+              3.977953
+            ],
+            [
+              18.032043,
+              3.963551
+            ],
+            [
+              18.016723,
+              3.950854
+            ],
+            [
+              17.996641,
+              3.948881
+            ],
+            [
+              17.977114,
+              3.953705
+            ],
+            [
+              17.962876,
+              3.967523
+            ],
+            [
+              17.95359,
+              3.984284
+            ],
+            [
+              17.949065,
+              4.00333
+            ],
+            [
+              17.954053,
+              4.022603
+            ],
+            [
+              17.965317,
+              4.039452
+            ],
+            [
+              17.984194,
+              4.04645
+            ],
+            [
+              18.00326,
+              4.049618
+            ],
+            [
+              18.021874,
+              4.044247
+            ],
+            [
+              18.038963,
+              4.034086
+            ],
+            [
+              18.04942,
+              4.016735
+            ],
+            [
+              18.050048,
+              3.996728
+            ],
+            [
+              18.050048,
+              3.996728
+            ]
+          ]
+        },
+        {
+          "id": "canyon-falls",
+          "name": {
+            "ko": "협곡과 폭포",
+            "en": "Canyon falls",
+            "zh": "峡谷与瀑布"
+          },
+          "desc": {
+            "ko": "북쪽 절벽에서 폭포가 떨어져 깊은 협곡을 따라 강이 흘러요. 밧줄 다리를 건너면 앨런의 은신처, 동쪽 들판엔 코뿔소 떼가 지프를 쫓아요.",
+            "en": "Falls drop from the northern cliffs and a river runs down a deep canyon. Cross the rope bridge to Alan's hideout; on the eastern plain the rhinos chase a jeep.",
+            "zh": "瀑布从北边悬崖落下，河水顺着深谷流淌。过了吊桥是艾伦的藏身处，东边原野上犀牛群在追吉普车。"
+          },
+          "geo": {
+            "lat": -10,
+            "lon": 32
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              31.945,
+              -10.054164
+            ],
+            [
+              32.055,
+              -9.945836
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              32.051975,
+              -10.003355
+            ],
+            [
+              32.046617,
+              -10.02264
+            ],
+            [
+              32.033007,
+              -10.037065
+            ],
+            [
+              32.016014,
+              -10.046457
+            ],
+            [
+              31.996809,
+              -10.04794
+            ],
+            [
+              31.976899,
+              -10.046131
+            ],
+            [
+              31.961442,
+              -10.033301
+            ],
+            [
+              31.95109,
+              -10.01635
+            ],
+            [
+              31.950992,
+              -9.996837
+            ],
+            [
+              31.955853,
+              -9.97856
+            ],
+            [
+              31.966281,
+              -9.962136
+            ],
+            [
+              31.983484,
+              -9.952085
+            ],
+            [
+              32.003428,
+              -9.948492
+            ],
+            [
+              32.021659,
+              -9.956747
+            ],
+            [
+              32.037528,
+              -9.967589
+            ],
+            [
+              32.04692,
+              -9.984315
+            ],
+            [
+              32.051975,
+              -10.003355
+            ],
+            [
+              32.051975,
+              -10.003355
+            ]
+          ]
+        },
+        {
+          "id": "jaguar-shrine",
+          "name": {
+            "ko": "재규어 신전",
+            "en": "Jaguar shrine",
+            "zh": "美洲豹神殿"
+          },
+          "desc": {
+            "ko": "정글 한가운데 돌 광장에 계단식 신전이 솟아 있어요. 광장의 재규어 석상에 \"재규어의 눈\"을 돌려놓는 것이 게임의 마지막 임무예요.",
+            "en": "A stepped temple rises over a stone plaza in the heart of the jungle. Returning the Jaguar's Eye to the statue in the plaza is the game's final mission.",
+            "zh": "丛林中央的石头广场上耸立着阶梯式神殿。把“美洲豹之眼”放回广场上的石像，是游戏的最后任务。"
+          },
+          "geo": {
+            "lat": 14,
+            "lon": 46
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              45.945,
+              13.946634
+            ],
+            [
+              46.055,
+              14.053366
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              46.052558,
+              13.996658
+            ],
+            [
+              46.045503,
+              13.978227
+            ],
+            [
+              46.032498,
+              13.964045
+            ],
+            [
+              46.015986,
+              13.954307
+            ],
+            [
+              45.996724,
+              13.9515
+            ],
+            [
+              45.976584,
+              13.953927
+            ],
+            [
+              45.961947,
+              13.96762
+            ],
+            [
+              45.952056,
+              13.984209
+            ],
+            [
+              45.951575,
+              14.00308
+            ],
+            [
+              45.954739,
+              14.021657
+            ],
+            [
+              45.965772,
+              14.03787
+            ],
+            [
+              45.983456,
+              14.04729
+            ],
+            [
+              46.003343,
+              14.049483
+            ],
+            [
+              46.021343,
+              14.041994
+            ],
+            [
+              46.038033,
+              14.032363
+            ],
+            [
+              46.047885,
+              14.015772
+            ],
+            [
+              46.052558,
+              13.996658
+            ],
+            [
+              46.052558,
+              13.996658
             ]
           ]
         }

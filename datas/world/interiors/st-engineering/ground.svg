@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660"><!-- 엔터프라이즈-D 기관실 -->
+  <!-- 엔터프라이즈-D 기관실: 가운데 바닥에서 천장까지 워프 코어, 둘레의 난간과 2층 통로, 뒷벽의 LCARS 띠 -->
+  <rect width="960" height="660" fill="#3e4250"/>
+  <rect x="0" y="0" width="960" height="250" fill="#4a4e5e"/>
+  <path d="M0 250 H960" stroke="#2e3240" stroke-width="5"/>
+  <rect x="40" y="70" width="880" height="20" rx="10" fill="#f2a04a" opacity="0.85"/>
+  <rect x="40" y="100" width="300" height="12" rx="6" fill="#c89ad8" opacity="0.85"/><rect x="620" y="100" width="300" height="12" rx="6" fill="#9fc8f0" opacity="0.85"/>
+  <!-- 2층 통로 -->
+  <rect x="0" y="150" width="960" height="14" fill="#5a5e6e" stroke="#2e3240" stroke-width="2"/>
+  <g stroke="#6a6e7e" stroke-width="3"><path d="M40 164 V250"/><path d="M120 164 V250"/><path d="M200 164 V250"/><path d="M280 164 V250"/><path d="M360 164 V250"/><path d="M440 164 V250"/><path d="M520 164 V250"/><path d="M600 164 V250"/><path d="M680 164 V250"/><path d="M760 164 V250"/><path d="M840 164 V250"/><path d="M920 164 V250"/></g>
+  <!-- 바닥: 코어 둘레의 둥근 난간과 빛 테 -->
+  <ellipse cx="480" cy="500" rx="150" ry="52" fill="#2a3448" stroke="#7fd6ff" stroke-width="3" opacity="0.8"/>
+  <ellipse cx="480" cy="500" rx="190" ry="68" fill="none" stroke="#9a9eae" stroke-width="5"/>
+  <g fill="none" stroke="#4e5262" stroke-width="2"><path d="M0 300 H960"/><path d="M0 360 H960"/><path d="M0 420 H960"/><path d="M0 480 H960"/><path d="M0 540 H960"/><path d="M0 600 H960"/></g>
+</svg>

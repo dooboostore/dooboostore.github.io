@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 24"><style>@keyframes br{0%,100%{transform:translate(0px,0px)}50%{transform:translate(0px,0.22px)}}.br{animation:br 2.6s ease-in-out infinite}@keyframes bl{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(0.12)}}.bl{transform-box:fill-box;transform-origin:center;animation:bl 4.6s infinite}</style>
+  <!-- 마사 (2017): 수줍고 똑똑한 고등학생. 남색 티 위에 긴 베이지 카디건, 단정히 넘겨 묶은 고동색 포니테일. 책 세 권을 두 팔로 꼭 안았다 -->
+  <ellipse cx="8.0" cy="23.5" rx="4.2" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M5.7 17.6 L5.6 21.0 L7.7 21.0 L7.8 17.6 Z" fill="#3a4a6a"/><path d="M10.3 17.6 L10.4 21.0 L8.3 21.0 L8.2 17.6 Z" fill="#3a4a6a"/><path d="M5.5 20.6 L5.45 22.4 Q4.4 22.5 4.4 23.05 Q4.45 23.6 5.6 23.6 L7.55 23.6 Q7.85 22.4 7.6 20.6 Z" fill="#6a4a3a"/><path d="M4.55 23.2 Q4.9 23.6 5.6 23.6 L7.55 23.6" fill="none" stroke="#c9b8a0" stroke-width="0.32"/><path d="M10.5 20.6 L10.55 22.4 Q11.6 22.5 11.6 23.05 Q11.55 23.6 10.4 23.6 L8.45 23.6 Q8.15 22.4 8.4 20.6 Z" fill="#6a4a3a"/><path d="M11.45 23.2 Q11.1 23.6 10.4 23.6 L8.45 23.6" fill="none" stroke="#c9b8a0" stroke-width="0.32"/></g>
+  <g class="br">
+    <!-- 목: 몸통보다 먼저 그려 아랫부분은 몸에 가려진다 --><rect x="6.9" y="9.4" width="2.2" height="3.4" rx="0.8" fill="#e2b48c" stroke="#5b4636" stroke-width="0.32"/>
+    <!-- 남색 티 위에 긴 베이지 카디건 -->
+    <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round"><path d="M4.7 11.8 Q8 10.8 11.3 11.8 L11.5 17.9 Q8 18.599999999999998 4.5 17.9 Z" fill="#2f4a6e"/></g>
+    <path d="M4.7 11.8 Q5.6 11.2 6.7 11.3 L6.9 18.3 Q5.6 18.6 4.4 18.2 Z M11.3 11.8 Q10.4 11.2 9.3 11.3 L9.1 18.3 Q10.4 18.6 11.6 18.2 Z" fill="#d8c4a0" stroke="#5b4636" stroke-width="0.32" stroke-linejoin="round"/>
+    <path d="M5.0 13 v4.6 M5.6 13 v4.8 M10.4 13 v4.8 M11.0 13 v4.6" stroke="#c4ae86" stroke-width="0.2"/>
+    <!-- 두 팔로 책을 꼭 안았다 -->
+    <path d="M4.9 12.1 Q3.9 14 5.2 15.1 Q6.4 15.5 7.4 14.8" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.9 12.1 Q3.9 14 5.2 15.1 Q6.4 15.5 7.4 14.8" fill="none" stroke="#d8c4a0" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#5b4636" stroke-width="0.24" stroke-linejoin="round">
+      <rect x="6.3" y="12.6" width="3.6" height="1.0" rx="0.2" fill="#c0504a"/>
+      <rect x="6.1" y="13.6" width="3.9" height="1.0" rx="0.2" fill="#4a8aa8"/>
+      <rect x="6.4" y="14.6" width="3.5" height="0.9" rx="0.2" fill="#e8c24a"/>
+    </g>
+    <path d="M9.6 12.7 v0.8 M9.7 13.7 v0.8 M9.6 14.7 v0.7" stroke="#fffaf0" stroke-width="0.3"/>
+    <path d="M11.1 12.1 Q12.1 14 10.8 15.1 Q9.6 15.5 8.6 14.8" fill="none" stroke="#5b4636" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.1 12.1 Q12.1 14 10.8 15.1 Q9.6 15.5 8.6 14.8" fill="none" stroke="#d8c4a0" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="7.4" cy="14.8" r="0.56" fill="#e2b48c" stroke="#5b4636" stroke-width="0.3"/><circle cx="8.6" cy="14.8" r="0.56" fill="#e2b48c" stroke="#5b4636" stroke-width="0.3"/>
+    <!-- 뒤로 묶은 고동색 포니테일 -->
+    <path d="M11.8 5.0 Q14.4 5.6 14.0 9.4 Q13.6 11.2 12.4 10.8 Q13.2 8.8 11.6 6.4 Z" fill="#5a3826" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+    <g transform="translate(0 0.35)">
+    <g fill="#e2b48c" stroke="#5b4636" stroke-width="0.3"><ellipse cx="3.75" cy="6.9" rx="0.6" ry="0.85"/><ellipse cx="12.25" cy="6.9" rx="0.6" ry="0.85"/></g><circle cx="8" cy="6.0" r="4.3" fill="#e2b48c" stroke="#5b4636" stroke-width="0.42"/>
+    <!-- 이마를 드러내고 단정히 넘긴 머리 -->
+    <path d="M3.7 6.6 C3.2 2.6 5.4 1.2 8 1.2 C10.6 1.2 12.8 2.6 12.3 6.6 Q12 6.9 11.8 6.3 Q11.4 3.8 9.4 3.3 Q8 3.6 6.6 3.3 Q4.6 3.8 4.2 6.3 Q4.0 6.9 3.7 6.6 Z" fill="#5a3826" stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M8 1.3 V3.4" stroke="#3e2418" stroke-width="0.25"/>
+    <path d="M5.6 2.2 Q6.6 1.7 7.6 1.8 M8.6 1.8 Q9.6 1.7 10.4 2.2" stroke="#8a5e44" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    <rect x="11.6" y="4.6" width="0.9" height="0.6" rx="0.25" fill="#e8c24a" stroke="#5b4636" stroke-width="0.15" transform="rotate(30 12 4.9)"/>
+    <path d="M5.3 5.7 Q6.1 5.4 6.9 5.7 M9.1 5.7 Q9.9 5.4 10.7 5.7" stroke="#3e2418" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <g class="bl"><ellipse cx="6.2" cy="7.0" rx="0.5" ry="0.68" fill="#3a2a20"/><ellipse cx="9.8" cy="7.0" rx="0.5" ry="0.68" fill="#3a2a20"/><circle cx="6.37" cy="6.76" r="0.19" fill="#fff"/><circle cx="9.97" cy="6.76" r="0.19" fill="#fff"/></g>
+    <g fill="#f4a08a" opacity="0.55"><ellipse cx="4.9" cy="8.3" rx="0.7" ry="0.38"/><ellipse cx="11.1" cy="8.3" rx="0.7" ry="0.38"/></g>
+    <!-- 수줍은 작은 미소 -->
+    <path d="M7.3 8.8 Q8 9.3 8.7 8.8" stroke="#a8504a" stroke-width="0.32" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

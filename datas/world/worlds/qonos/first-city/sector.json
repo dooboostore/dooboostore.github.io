@@ -1,0 +1,582 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "star-trek/building/klingon-hall.svg",
+      "at": [
+        480,
+        396
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "star-trek/structure/klingon-banner.svg",
+      "at": [
+        [
+          340,
+          404
+        ],
+        [
+          620,
+          404
+        ],
+        [
+          318,
+          640
+        ],
+        [
+          642,
+          640
+        ],
+        [
+          318,
+          430
+        ],
+        [
+          642,
+          430
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "star-trek/structure/feast-table.svg",
+      "at": [
+        420,
+        520
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "star-trek/structure/feast-table.svg",
+      "at": [
+        560,
+        590
+      ],
+      "scale": 2.4,
+      "flip": true
+    },
+    {
+      "use": "star-trek/structure/brazier.svg",
+      "at": [
+        [
+          350,
+          470
+        ],
+        [
+          610,
+          470
+        ],
+        [
+          350,
+          620
+        ],
+        [
+          610,
+          620
+        ],
+        [
+          480,
+          690
+        ],
+        [
+          200,
+          470
+        ],
+        [
+          700,
+          660
+        ],
+        [
+          130,
+          440
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "star-trek/nature/lava-rock.svg",
+      "at": [
+        [
+          120,
+          610
+        ],
+        [
+          250,
+          780
+        ],
+        [
+          390,
+          880
+        ],
+        [
+          690,
+          210
+        ],
+        [
+          840,
+          300
+        ],
+        [
+          160,
+          300
+        ],
+        [
+          840,
+          560
+        ],
+        [
+          140,
+          760
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "star-trek/vehicle/bird-of-prey.svg",
+      "at": [
+        736,
+        752
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "star-trek/building/klingon-house.svg",
+      "at": [
+        [
+          160,
+          410
+        ],
+        [
+          300,
+          300
+        ],
+        [
+          700,
+          420
+        ],
+        [
+          820,
+          432
+        ],
+        [
+          880,
+          520
+        ],
+        [
+          840,
+          640
+        ],
+        [
+          600,
+          742
+        ],
+        [
+          220,
+          800
+        ],
+        [
+          320,
+          862
+        ],
+        [
+          110,
+          570
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          420,
+          170
+        ],
+        [
+          560,
+          170
+        ]
+      ],
+      "scale": 2.0,
+      "vars": {
+        "--stone": [
+          "#6e605a",
+          "#7a6a62",
+          "#5e5458",
+          "#6a5a5e"
+        ]
+      }
+    },
+    {
+      "use": "star-trek/building/klingon-tower.svg",
+      "at": [
+        [
+          330,
+          206
+        ],
+        [
+          640,
+          204
+        ],
+        [
+          760,
+          572
+        ],
+        [
+          140,
+          512
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "star-trek/structure/batleth-rack.svg",
+      "at": [
+        [
+          332,
+          566
+        ],
+        [
+          628,
+          526
+        ]
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "star-trek/nature/steam-vent.svg",
+      "at": [
+        [
+          240,
+          604
+        ],
+        [
+          560,
+          764
+        ],
+        [
+          860,
+          360
+        ],
+        [
+          700,
+          362
+        ],
+        [
+          400,
+          860
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "star-trek/people/klingon.svg",
+      "count": 2,
+      "area": [
+        100,
+        380,
+        260,
+        220
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/klingon-woman.svg",
+      "count": 2,
+      "area": [
+        680,
+        420,
+        220,
+        220
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/animal/targ.svg",
+      "count": 2,
+      "area": [
+        160,
+        760,
+        220,
+        120
+      ],
+      "scale": 1.2,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "use": "star-trek/vehicle/bird-of-prey.svg",
+      "count": 1,
+      "scale": 2.2,
+      "z": 90,
+      "behavior": {
+        "type": "route",
+        "path": "M120 200 C320 80 700 80 860 220 C900 420 700 520 480 300 C300 160 140 300 120 200 Z",
+        "dur": 34
+      }
+    },
+    {
+      "use": "star-trek/animal/targ.svg",
+      "count": 3,
+      "area": [
+        320,
+        440,
+        320,
+        200
+      ],
+      "scale": 1.2,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/klingon.svg",
+      "count": 4,
+      "area": [
+        330,
+        440,
+        300,
+        190
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/klingon-woman.svg",
+      "count": 2,
+      "area": [
+        330,
+        440,
+        300,
+        190
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/worf.svg",
+      "count": 1,
+      "area": [
+        380,
+        460,
+        200,
+        140
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "use": "star-trek/people/klingon.svg",
+      "count": 1,
+      "area": [
+        640,
+        640,
+        200,
+        140
+      ],
+      "scale": 0.75,
+      "spacing": 10,
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "클링온 대전당",
+        "en": "Great Hall",
+        "zh": "克林贡大殿"
+      },
+      "at": [
+        480,
+        210
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🏯",
+        "kind": "건물",
+        "title": {
+          "ko": "클링온 대전당",
+          "en": "Great Hall",
+          "zh": "克林贡大殿"
+        },
+        "desc": {
+          "ko": "클링온 제국의 최고 의회가 열리는 곳이에요. 명예와 노래로 가득한 제국의 심장이에요.",
+          "en": "Seat of the Klingon High Council — the heart of the Empire, full of honour and song.",
+          "zh": "克林贡帝国最高议会所在地，充满荣誉与歌声的帝国心脏。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "연회 마당",
+        "en": "Feast yard",
+        "zh": "宴会庭院"
+      },
+      "at": [
+        480,
+        650
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🍖",
+        "kind": "지명",
+        "title": {
+          "ko": "연회 마당",
+          "en": "Feast yard",
+          "zh": "宴会庭院"
+        },
+        "desc": {
+          "ko": "화로 둘레로 클링온들이 모여 잔치를 벌이는 마당이에요. 타그들도 뛰어다녀요.",
+          "en": "Where Klingons gather round the braziers to feast — targs scamper about, too.",
+          "zh": "克林贡人围着火盆举办宴会的庭院，塔格也跑来跑去。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "용암 강",
+        "en": "Lava river",
+        "zh": "熔岩河"
+      },
+      "at": [
+        200,
+        700
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌋",
+        "kind": "지형",
+        "title": {
+          "ko": "용암 강",
+          "en": "Lava river",
+          "zh": "熔岩河"
+        },
+        "desc": {
+          "ko": "크로노스의 땅속 열기가 흘러나온 용암 강이에요. 돌다리로만 건너요.",
+          "en": "A river of lava welling up from Qo'noS's inner heat — cross only by the stone bridge.",
+          "zh": "克罗诺斯地热涌出的熔岩河，只能走石桥过去。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "첫 도시",
+        "en": "First City",
+        "zh": "第一城"
+      },
+      "at": [
+        480,
+        120
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "⚔️",
+        "kind": "지명",
+        "title": {
+          "ko": "첫 도시",
+          "en": "First City",
+          "zh": "第一城"
+        },
+        "desc": {
+          "ko": "클링온 고향 행성 크로노스의 수도예요.",
+          "en": "Capital of the Klingon homeworld, Qo'noS.",
+          "zh": "克林贡母星克罗诺斯的首都。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "착륙장",
+        "en": "Landing field",
+        "zh": "着陆场"
+      },
+      "at": [
+        736,
+        800
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🦅",
+        "kind": "구조물",
+        "title": {
+          "ko": "착륙장",
+          "en": "Landing field",
+          "zh": "着陆场"
+        },
+        "desc": {
+          "ko": "버드 오브 프레이가 내려앉는 착륙장이에요.",
+          "en": "The field where Birds-of-Prey set down.",
+          "zh": "猛禽舰降落的着陆场。"
+        }
+      }
+    }
+  ]
+}

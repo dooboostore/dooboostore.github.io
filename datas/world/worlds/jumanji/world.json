@@ -1,0 +1,100 @@
+{
+  "radiusKm": 5200,
+  "surface": [
+    "#8fd0ea",
+    "#3a8ab8"
+  ],
+  "glow": "#c8f0d0",
+  "spin": 1.8,
+  "features": "features.json",
+  "graticule": false,
+  "radio": false,
+  "atmosphere": true,
+  "styles": {
+    "jungle": {
+      "fill": "#5f9f48",
+      "opacity": 0.95
+    },
+    "canopy": {
+      "fill": "#4f8f3e",
+      "opacity": 0.8
+    },
+    "mountain": {
+      "fill": "#9a9a7a",
+      "opacity": 0.85
+    },
+    "river": {
+      "stroke": "#8fd0ea",
+      "opacity": 0.9
+    },
+    "beach": {
+      "fill": "#f4e2b8",
+      "opacity": 0.9
+    }
+  },
+  "traffic": [
+    {
+      "use": "jumanji/animal/pelican.svg",
+      "kind": "air",
+      "z": 3,
+      "upright": true,
+      "size": 18,
+      "name": {
+        "ko": "정글 펠리컨",
+        "en": "Jungle pelican",
+        "zh": "丛林鹈鹕"
+      },
+      "dur": 90,
+      "pingpong": true,
+      "path": [
+        [
+          10,
+          2
+        ],
+        [
+          20,
+          6
+        ],
+        [
+          32,
+          -2
+        ],
+        [
+          44,
+          10
+        ],
+        [
+          52,
+          16
+        ]
+      ]
+    },
+    {
+      "use": "jumanji/animal/mosquito.svg",
+      "kind": "air",
+      "z": 2,
+      "size": 12,
+      "name": {
+        "ko": "거대 모기",
+        "en": "Giant mosquito",
+        "zh": "巨型蚊子"
+      },
+      "dur": 40,
+      "pingpong": true,
+      "path": [
+        [
+          28,
+          -6
+        ],
+        [
+          33,
+          -9
+        ],
+        [
+          36,
+          -12
+        ]
+      ]
+    }
+  ]
+}
