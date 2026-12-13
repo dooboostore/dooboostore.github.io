@@ -1,5 +1,5 @@
 {
-  "story": {"time": "night", "weather": "clear"},
+  "story": {"time": "day", "weather": "clear"},
   "local": {"size": [960, 975], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
     {"use": "nature/pine.svg", "avoid": ["water"], "count": 26, "area": [20, 40, 760, 200], "scale": 1.6, "spacing": 44, "vars": {"--leaf": ["#3f6a4a", "#4a7a52", "#365e44"]}},
