@@ -45,6 +45,7 @@ const UI: Record<string, Record<Lang, string>> = {
   autoLoopOn: { ko: '자동 순환 켜짐 — 30초마다 시간과 날씨가 바뀝니다', en: 'Auto cycle on — time & weather change every 30s', zh: '自动轮播已开启 — 每30秒切换时间和天气' },
   autoLoopOff: { ko: '자동 순환 꺼짐', en: 'Auto cycle off', zh: '自动轮播已关闭' },
   live: { ko: '실시간', en: 'Live', zh: '实时' },
+  storyAir: { ko: '이야기 속 날씨', en: 'Story weather', zh: '故事里的天气' },
   stop: { ko: '멈춤', en: 'Stop', zh: '停止' },
   globeOn: { ko: '지구본 구름·태풍 보임', en: 'Clouds & storms on', zh: '显示云与台风' },
   globeOff: { ko: '지구본 구름·태풍 숨김', en: 'Clouds & storms off', zh: '隐藏云与台风' },

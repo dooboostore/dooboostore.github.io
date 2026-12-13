@@ -38,13 +38,15 @@ export type SectorJson = {
   local: { size: XY; ground: string; boundary?: string };
   placements: Placement[];
   labels?: Label[]; // 지명: 지도(ground.svg) 가 아니라 여기 — 언어마다 다시 그린다
+  story?: StoryAir; // 이야기 속 그 당시 시간·날씨 (영화·소설 세계) — 실시간 모드에서 이 장면을 보면 이것을 쓴다
 };
+export type StoryAir = { time?: 'dawn' | 'morning' | 'day' | 'sunset' | 'dusk' | 'night'; weather?: 'clear' | 'cloudy' | 'rain' | 'storm' | 'snow' | 'fog' };
 // 지명 라벨: 지면 로컬 좌표 at 에 글자 (글자 크기 size, 색 color). info 는 누르면 뜨는 도감
 export type LabelInfo = { emoji?: string; kind?: string; title?: Text; desc?: Text };
 export type Label = { text: Text; at: XY; size?: number; color?: string; info?: LabelInfo };
 // pick: 화면에서 누른 요소 → 무엇인가 (도감 팝업·카메라 따라가기용). 개체면 use, 지면 지명 라벨이면 label. pos 는 로컬 좌표 (움직이면 계속 바뀜)
 export type Picked = { use?: string; label?: Label; pos: () => XY; moving: boolean; key?: string }; // key: 장면 안 개체 하나의 고정 번호 '배치번호.몇째' (다시 붙여도·새로고침해도 같다)
-export type Scene = { relabel: () => void; pick: (target: Element) => Picked | undefined; el: SVGGElement; size: XY; boundary?: any; stop: () => void; issues: string[]; inZone: (x: number, y: number, z: string) => boolean; setCamera: (altitude: number) => void; setView: (view: [number, number, number, number], pxPerUnit: number) => void; walkable: (x: number, y: number, avoid?: string[], allow?: string[]) => boolean };
+export type Scene = { story?: StoryAir; relabel: () => void; pick: (target: Element) => Picked | undefined; el: SVGGElement; size: XY; boundary?: any; stop: () => void; issues: string[]; inZone: (x: number, y: number, z: string) => boolean; setCamera: (altitude: number) => void; setView: (view: [number, number, number, number], pxPerUnit: number) => void; walkable: (x: number, y: number, avoid?: string[], allow?: string[]) => boolean };
 
 const DEFAULT_AVOID = ['water'];
 const DEFAULT_ALLOW = ['bridge'];
@@ -547,6 +549,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
   };
 
   return {
+    story: sector.story,
     relabel,
     pick: pickAt,
     el: root,

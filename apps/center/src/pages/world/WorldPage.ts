@@ -2,7 +2,7 @@ import { attribute, elementDefine, event, eventDelegate, innerHtml, onConnectedA
 import { Router } from '@dooboostore/core-web';
 import { geoInterpolate, geoCircle, geoContains, geoDistance, geoGraticule10, geoOrthographic, geoPath, geoRotation } from 'd3-geo';
 import { EntityRegistry, SVGNS, Win } from './entity';
-import { mountScene, Picked, Scene, SectorJson } from './scene';
+import { mountScene, Picked, Scene, SectorJson, StoryAir } from './scene';
 import { getLang, isLang, LANGS, setLang, t, Text, tKind, tr } from './i18n';
 import { Aurora, auroraAt, cityLights, fakeNames, Light, liveAurora, liveClouds, liveIss, liveQuakes, liveSea, liveStorms, liveSunspots, liveWeather } from './live';
 import { distanceKm, Station, stationsNear } from './radio';
@@ -42,6 +42,7 @@ type WorldJson = {
   // 고리: 자전축 pole([경도, 위도], 기본 북극) 둘레의 띠 [안 반지름, 바깥 반지름 (행성 반지름 배), 색, 불투명도]. 뒤쪽 반은 행성 뒤에, 앞쪽 반은 앞에 그린다 (토성·천왕성·해왕성)
   rings?: { pole?: LL; bands: [number, number, string, number][] };
   traffic?: Route[];
+  story?: StoryAir; // 이 세계 이야기 속 기본 시간·날씨 (장면 sector.json 의 story 가 우선)
 };
 type Country = { type: 'Feature'; properties: { iso: string; name: Text }; geometry: any };
 type FeatureJson = { name?: Text; kind: string; circle?: [number, number, number]; line?: LL[]; width?: number; desc?: Text; drift?: number }; // desc: 누르면 도감. drift: 자전과 따로 경도 방향으로 흐르는 빠르기 °/초 (목성 띠·금성 구름)
@@ -201,6 +202,8 @@ export default (win: Window) => {
     private wantId?: string;
     private me?: LonLat;
     private toastTimer = 0;
+    private storyTime = false; // 지금 시간대가 이야기 속 그 당시 값이다 (📖)
+    private storyWx = false; // 지금 날씨가 이야기 속 그 당시 값이다 (지구 밖 실시간)
     private timeMode: TimeMode = 'auto';
     private weather: WeatherMode = 'live';
     private liveWx?: { key: string; at: number; wx: Weather }; // 실시간 날씨 (1° 칸 · 15분 캐시)
@@ -934,7 +937,12 @@ export default (win: Window) => {
     private storyHtml(text: string) {
       return esc(text)
         .split(/\n{2,}/)
-        .map((para) => `<p>${para.replace(/\[([^\]]+)\]\((world|place|person):([^)\s]+)\)/g, (_m, label: string, kind: string, target: string) => `<button class="lnk ${kind}" data-link="${kind}:${target}">${label}</button>`).replace(/\n/g, '<br>')}</p>`)
+        .map((para) => {
+          // 문단 맨 앞 {{night snow}} = 이 문단이 그리는 때의 시간·날씨 (글에는 안 보이고, 고정한 책을 읽을 때 장면에 적용)
+          const air = /^\{\{([a-z\s]+)\}\}\s*/.exec(para);
+          const body = air ? para.slice(air[0].length) : para;
+          return `<p${air ? ` data-air="${air[1].trim()}"` : ''}>${body.replace(/\[([^\]]+)\]\((world|place|person):([^)\s]+)\)/g, (_m, label: string, kind: string, target: string) => `<button class="lnk ${kind}" data-link="${kind}:${target}">${label}</button>`).replace(/\n/g, '<br>')}</p>`;
+        })
         .join('');
     }
 
@@ -969,6 +977,7 @@ export default (win: Window) => {
         `</div><div class="book-pane">${await this.bookPane(id)}</div></div></div>`;
       if (!this.systemEl.classList.contains('show')) this.slideSheet(this.systemEl, 'in-right');
       this.systemBodyEl.scrollTop = 0; // 책을 펼치거나 칸을 바꾸면 맨 위부터 (보이고 난 뒤에 — 숨은 동안엔 먹지 않는다)
+      this.readAir();
       this.writeUrl();
     }
     private async bookPane(id: string) {
@@ -1032,6 +1041,7 @@ export default (win: Window) => {
     @event('#btn-book-pin', 'click')
     onBookPin() {
       this.setBookPin(!this.bookPinned);
+      this.readAir();
       if (this.bookPinned) this.readTab = 'story'; // 고정하면 읽는 쪽(줄거리·장)으로
       void this.openSystem(this.bookOpen);
       this.toast(t(this.bookPinned ? 'bookPinned' : 'bookUnpinned'));
@@ -1039,8 +1049,25 @@ export default (win: Window) => {
 
     // 읽던 위치를 주소에 (스크롤이 멈추면 한 번)
     private bookScrollT = 0;
+    // 고정한 책을 읽는 중: 지금 맨 위에 보이는 문단의 {{시간 날씨}} 를 장면에 (문단이 없는 곳에선 장면 자신의 story)
+    private bookAir?: StoryAir;
+    private readAir() {
+      let a: StoryAir | undefined;
+      if (this.bookPinned && this.systemEl.classList.contains('show') && this.readTab === 'story') {
+        const top = this.systemBodyEl.getBoundingClientRect().top;
+        const ps = [...this.systemBodyEl.querySelectorAll<HTMLElement>('.book-read p')];
+        const cur = ps.find((p) => p.getBoundingClientRect().bottom > top + 24) ?? ps[ps.length - 1];
+        const air = cur?.closest('.book-read') && cur.dataset.air;
+        if (air) for (const k of air.split(/\s+/)) if (k in PHASES) (a ??= {}).time = k as Phase; else if (k in WEATHERS) (a ??= {}).weather = k as Weather;
+      }
+      if (JSON.stringify(a) !== JSON.stringify(this.bookAir)) {
+        this.bookAir = a;
+        if (this.weatherEl) this.applyTime();
+      }
+    }
     @event('#system-body', 'scroll')
     onBookScroll() {
+      this.readAir();
       w.clearTimeout(this.bookScrollT);
       this.bookScrollT = w.setTimeout(() => this.writeUrl(), 300);
     }
@@ -1515,7 +1542,7 @@ export default (win: Window) => {
         }
         place = here ? `${flagOf(here.properties.iso)} ${tr(here.properties.name)}${sub ? ' · ' + tr(sub.name) : ''}` : t('sea');
         soon = !!here && this.k >= 6 && !sceneShown;
-        if (this.weather === 'live') this.fetchLiveWeather();
+        if (this.weather === 'live' && this.worldId === 'earth') this.fetchLiveWeather();
         if (this.weather === 'live' && sceneShown) this.fetchLiveSea();
         // 1.2초 머문 나라로 라디오를 맞춘다. 같은 나라를 이미 기다리는 중이면 타이머를 다시 걸지 않는다 (계속 갱신돼도 맞춰지게)
         const want = this.radioOn && !this.pinned && here && here.properties.iso !== this.playing?.iso && /^[A-Z]{2}$/.test(here.properties.iso) ? here : undefined;
@@ -1770,6 +1797,7 @@ export default (win: Window) => {
     private onSheetClose() {
       stopVoice(); // 도감을 닫으면 소리도
       this.sheetEls.forEach((it) => it !== this.systemEl || !this.bookPinned ? it.classList.remove('show') : undefined); // 📌 고정한 책은 남는다
+      this.readAir();
       this.writeUrl(); // 닫은 책·도감은 주소에서도 뺀다
     }
 
@@ -1779,6 +1807,7 @@ export default (win: Window) => {
       // 고정한 책의 ✕ 는 잠깐 접어 두기: 고정은 그대로라 🌏 을 누르면 그 책이 그 자리로 다시 펼쳐진다 (고정 풀기는 📌)
       if (this.bookPinned && (e?.target as Element | undefined)?.closest('#system')) {
         this.systemEl.classList.remove('show');
+        this.readAir();
         this.writeUrl();
         return;
       }
@@ -3377,8 +3406,14 @@ export default (win: Window) => {
     // 화면 중심 경도의 현지 시각으로 화면 전체에 색조, 장면에는 --night (불빛). 멀리 볼 때·대기 없는 세계는 색조·날씨 없음
     private applyTime() {
       const h = solarHour(this.lon);
-      const key = this.timeMode === 'auto' ? phaseOf(h) : this.timeMode === 'random' ? this.rndPhase : this.timeMode;
-      const weather = this.weather === 'random' ? this.rndWeather : this.weather === 'live' ? (this.liveWx?.wx ?? 'clear') : this.weather;
+      // 이야기 속 그 당시: 지구가 아닌 세계(영화·소설)는 지금 보는 장면 → 없으면 세계의 story. '현지'·'실시간' 모드일 때만 (직접 고른 시간·날씨가 먼저)
+      const vs = this.worldId !== 'earth' ? this.viewing() : undefined;
+      const story: StoryAir | undefined = this.worldId === 'earth' ? undefined : { ...this.world?.story, ...(vs ? this.mounted.get(vs.s.id)?.scene.story : undefined), ...this.bookAir };
+      this.storyTime = this.timeMode === 'auto' && !!story?.time;
+      this.storyWx = this.weather === 'live' && this.worldId !== 'earth';
+      const key = this.timeMode === 'auto' ? story?.time ?? phaseOf(h) : this.timeMode === 'random' ? this.rndPhase : this.timeMode;
+      // 실시간 날씨는 지구만 — 다른 세계는 그 이야기의 날씨(없으면 맑음). 지구에서 보던 날씨가 따라오지 않게
+      const weather = this.weather === 'random' ? this.rndWeather : this.weather === 'live' ? (this.worldId === 'earth' ? this.liveWx?.wx ?? 'clear' : story?.weather ?? 'clear') : this.weather;
       const ph = PHASES[key];
       const air = this.world?.atmosphere !== false;
       const near = air ? clamp((this.k - 4) / 6, 0, 1) : 0;
@@ -3426,12 +3461,12 @@ export default (win: Window) => {
         return;
       }
       const hm = `${String(Math.floor(h)).padStart(2, '0')}:${String(Math.floor((h % 1) * 60)).padStart(2, '0')}`;
-      const label = (m: TimeMode) => (m === 'auto' ? `🕐 ${t('local')} ${hm} (${PHASES[current].icon})` : m === 'random' ? (this.timeMode === 'random' ? `⏸️ ${t('cycle')} ${PHASES[current].icon}` : `▶️ ${t('cycle')}`) : `${PHASES[m].icon} ${t(PHASES[m].label)}`);
+      const label = (m: TimeMode) => (m === 'auto' ? (this.storyTime ? `📖 ${t('storyAir')} (${PHASES[current].icon})` : `🕐 ${t('local')} ${hm} (${PHASES[current].icon})`) : m === 'random' ? (this.timeMode === 'random' ? `⏸️ ${t('cycle')} ${PHASES[current].icon}` : `▶️ ${t('cycle')}`) : `${PHASES[m].icon} ${t(PHASES[m].label)}`);
       this.envTimeEl.innerHTML = (['auto', 'random', 'dawn', 'morning', 'day', 'sunset', 'dusk', 'night'] as TimeMode[])
         .map((m) => `<button class="chip${this.timeMode === m ? ' on' : ''}" data-time="${m}">${label(m)}</button>`)
         .join('');
       const wl = (k: WeatherMode) =>
-        k === 'live' ? `📡 ${t('live')}${this.weather === 'live' ? ` (${WEATHERS[weather].icon})` : ''}` : k === 'random' ? (this.weather === 'random' ? `⏸️ ${t('cycle')} ${WEATHERS[weather].icon}` : `▶️ ${t('cycle')}`) : `${WEATHERS[k].icon} ${t(WEATHERS[k].label)}`;
+        k === 'live' ? `${this.worldId === 'earth' ? '📡' : '📖'} ${t(this.worldId === 'earth' ? 'live' : 'storyAir')}${this.weather === 'live' ? ` (${WEATHERS[weather].icon})` : ''}` : k === 'random' ? (this.weather === 'random' ? `⏸️ ${t('cycle')} ${WEATHERS[weather].icon}` : `▶️ ${t('cycle')}`) : `${WEATHERS[k].icon} ${t(WEATHERS[k].label)}`;
       this.envWeatherEl.innerHTML = (['live', 'random', ...Object.keys(WEATHERS)] as WeatherMode[])
         .map((k) => `<button class="chip${this.weather === k ? ' on' : ''}" data-weather="${k}">${wl(k)}</button>`)
         .join('');

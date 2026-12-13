@@ -8,6 +8,14 @@ const ROOT = process.argv[2] ?? 'datas/world';
 const errors = [];
 const err = (m) => errors.push(m);
 const json = (p) => JSON.parse(readFileSync(p, 'utf8'));
+const STORY_TIME = ['dawn', 'morning', 'day', 'sunset', 'dusk', 'night'];
+const STORY_WEATHER = ['clear', 'cloudy', 'rain', 'storm', 'snow', 'fog'];
+const storyOk = (where, st, atmosphere) => {
+  if (st == null) return;
+  if (st.time != null && !STORY_TIME.includes(st.time)) err(`${where}: story.time "${st.time}" 는 ${STORY_TIME.join('|')} 중 하나`);
+  if (st.weather != null && !STORY_WEATHER.includes(st.weather)) err(`${where}: story.weather "${st.weather}" 는 ${STORY_WEATHER.join('|')} 중 하나`);
+  if (atmosphere === false) console.warn(`(경고) ${where}: 대기 없는 세계인데 story 가 있음`);
+};
 const viewBoxOk = (p) => {
   if (!existsSync(p)) return err(`파일 없음: ${p}`);
   if (!/<svg[^>]*\bviewBox="[^"]+"/.test(readFileSync(p, 'utf8'))) err(`viewBox 없음: ${p}`);
@@ -68,6 +76,7 @@ for (const world of json(join(ROOT, 'worlds.json')).worlds) {
     continue;
   }
   const wj = json(join(W, 'world.json'));
+  storyOk(`${world.id}/world.json`, wj.story, wj.atmosphere);
   for (const f of [wj.countries, wj.features].filter(Boolean)) if (!existsSync(join(W, f))) err(`${world.id}: 파일 없음 ${f}`);
   if (wj.features) for (const f of json(join(W, wj.features)).features) if (!wj.styles?.[f.kind]) err(`${world.id}: styles 에 kind "${f.kind}" 없음`);
   // 교통: entity 색인 + 배 항로는 육지를 지나면 안 된다 (25km 간격 샘플)
@@ -106,6 +115,7 @@ for (const world of json(join(ROOT, 'worlds.json')).worlds) {
       continue;
     }
     const sec = json(f);
+    storyOk(`${world.id}/${s.id}/sector.json`, sec.story, wj.atmosphere);
     viewBoxOk(join(W, s.id, sec.local.ground));
     if (sec.local.boundary && !existsSync(join(W, s.id, sec.local.boundary))) err(`boundary 없음: ${join(W, s.id, sec.local.boundary)}`);
     sec.placements.forEach((p) => ref(`${world.id}/${s.id}`, p.use));
