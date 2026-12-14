@@ -1,18 +1,63 @@
-<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-2 0 20 20"><style>@keyframes chg_blink{0%,91%,100%{transform:translate(8px,7.6px) scale(1,1) translate(-8px,-7.6px)}95%{transform:translate(8px,7.6px) scale(1,0.1) translate(-8px,-7.6px)}}.chg-blink{transform-box:view-box;transform-origin:0 0;animation:chg_blink 5s linear infinite}.chg-blink2{transform-box:view-box;transform-origin:0 0;animation:chg_blink 6.3s linear 1.4s infinite}</style>
-  <!-- 유전자 치료를 받고 태어난 메타인류 아이 (치료 자체는 소설 설정, 모습은 새로 그림) -->
-  <ellipse cx="8" cy="19.4" rx="4.2" ry="0.6" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M6 16.2 L6 18.4 Q4.8 18.6 5 19.4 L7.6 19.4 L7.7 16.2 Z M10 16.2 L10 18.4 Q11.2 18.6 11 19.4 L8.4 19.4 L8.3 16.2 Z" fill="#c9584a"/>
-    <path d="M5.4 12 Q8 11 10.6 12 L11 16.6 Q8 17.4 5 16.6 Z" fill="#f6efe2"/>
-    <path d="M6 13.4 L10 13.4 L11 16.6 Q8 17.4 5 16.6 Z" fill="#5d86c4"/></g>
-  <path d="M6 13.4 L6 11.6 M10 13.4 L10 11.6" stroke="#5d86c4" stroke-width="0.8" stroke-linecap="round"/><circle cx="6.1" cy="13.6" r="0.25" fill="#f2cf7a"/><circle cx="9.9" cy="13.6" r="0.25" fill="#f2cf7a"/>
-  <g transform="rotate(6 5 15)"><rect x="1.6" y="12.6" width="5.6" height="5" rx="0.4" fill="#fffdf4" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><g fill="none" stroke="#6a5ab0" stroke-width="0.18"><circle cx="4.4" cy="15.1" r="1.8"/><circle cx="4.4" cy="15.1" r="0.9"/><path d="M4.4 13.3 L6 16 L2.8 16 Z M2.6 15.1 h3.6 M4.4 13.3 v3.6"/></g></g>
-  <path d="M5.6 12.2 Q4.2 13.4 4.8 14.6 L6.2 14 Z M10.4 12.2 Q12 13.2 11.4 15 L10 14.2 Z" fill="#f6efe2" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M10.4 15.8 L12.6 13.8" stroke="#5b4636" stroke-width="0.9" stroke-linecap="round"/><path d="M10.4 15.8 L12.6 13.8" stroke="#e0803a" stroke-width="0.55" stroke-linecap="round"/>
-  <circle cx="6.4" cy="14.9" r="0.6" fill="#f6dccb" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="11.2" cy="15.1" r="0.6" fill="#f6dccb" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="8" cy="7.4" r="4.5" fill="#f6dccb" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M3.3 10.4 Q2.6 9 3.1 7.4 A4.95 4.95 0 0 1 12.9 7.4 Q13.4 9 12.7 10.4 Q11.8 10.6 11.6 9.8 L11.7 6.6 Q9.6 5.4 8 5.6 Q6 5.4 4.3 6.6 L4.4 9.8 Q4.2 10.6 3.3 10.4 Z" fill="#3f3230" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M5 4.2 Q6.6 2.9 8.8 3.1" stroke="#fff" stroke-width="0.55" opacity="0.3" fill="none" stroke-linecap="round"/>
-  <g class="chg-blink2"><ellipse cx="6.3" cy="8.4" rx="0.62" ry="0.82" fill="#3a2e28"/><ellipse cx="9.7" cy="8.4" rx="0.62" ry="0.82" fill="#3a2e28"/><circle cx="6.5" cy="8.1" r="0.25" fill="#fff"/><circle cx="9.9" cy="8.1" r="0.25" fill="#fff"/></g>
-  <ellipse cx="5" cy="9.8" rx="0.72" ry="0.4" fill="#ff9e9e" opacity="0.4"/><ellipse cx="11" cy="9.8" rx="0.72" ry="0.4" fill="#ff9e9e" opacity="0.4"/>
-  <path d="M7.5 10.3 h1" stroke="#a5584a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 4 22 20">
+<style>
+@keyframes ch-chiang-child-blink{0%,90%,100%{transform:translate(8px,13px) scale(1,1) translate(-8px,-13px)}94%{transform:translate(8px,13px) scale(1,0.1) translate(-8px,-13px)}}
+@keyframes ch-chiang-child-head{0%,100%{transform:translate(8px,16px) rotate(-5deg) translate(-8px,-16px)}50%{transform:translate(8px,16px) rotate(5deg) translate(-8px,-16px)}}
+@keyframes ch-chiang-child-orbit{0%{transform:translate(14.2px,10px) rotate(0deg) translate(-14.2px,-10px)}100%{transform:translate(14.2px,10px) rotate(360deg) translate(-14.2px,-10px)}}
+@keyframes ch-chiang-child-hop{0%,70%,100%{transform:translate(0,0)}78%{transform:translate(0,-0.6px)}86%{transform:translate(0,0)}}
+.ch-chiang-child-blink{transform-box:view-box;transform-origin:0 0;animation:ch-chiang-child-blink 3.6s linear infinite}
+.ch-chiang-child-head{transform-box:view-box;transform-origin:0 0;animation:ch-chiang-child-head 4.4s ease-in-out infinite}
+.ch-chiang-child-orbit{transform-box:view-box;transform-origin:0 0;animation:ch-chiang-child-orbit 7s linear infinite}
+.ch-chiang-child-hop{animation:ch-chiang-child-hop 4s ease-in-out infinite}
+</style>
+  <!-- 유전자 치료를 받고 태어난 메타인류 아이 (새로 그림): 큰 머리의 꼬마. 삐죽 솟은 머리와 별 머리핀, 커다란 반짝 눈, 멜빵바지와 줄무늬 티, 짝짝이 양말, 손 위에 띄운 다면체 그림, 크레용, 기운 자국 -->
+  <ellipse cx="8" cy="23.35" rx="4.8" ry="0.6" fill="#3b2a22" opacity="0.2"/>
+  <g class="ch-chiang-child-hop">
+    <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M6.2 20.8 L6.1 22.4 L7.4 22.4 L7.5 20.8 Z" fill="#f2cf5a"/><path d="M8.5 20.8 L8.6 22.4 L9.9 22.4 L9.8 20.8 Z" fill="#5fb4a0"/>
+      <path d="M7.6 23.4 Q7.8 22.1 6.6 22 L5.8 22 Q4.4 22.4 4.6 23.4 Z M8.4 23.4 Q8.2 22.1 9.4 22 L10.2 22 Q11.6 22.4 11.4 23.4 Z" fill="#c9584a"/>
+      <path d="M5.4 22.6 h1.6 M9 22.6 h1.6" stroke="#fbf7ee" stroke-width="0.3" fill="none"/>
+      <path d="M5.8 15.4 Q8 14.6 10.2 15.4 L10.6 18.4 L5.4 18.4 Z" fill="#fbf1dc"/>
+      <path d="M6.1 17.2 L9.9 17.2 L10.2 18.4 L10.4 21.2 L8.5 21.3 L8 20 L7.5 21.3 L5.6 21.2 L5.8 18.4 Z" fill="#5d86c4"/>
+    </g>
+    <path d="M5.8 16.2 h4.4 M5.7 17 h0.4 M9.9 17 h0.4" stroke="#e0803a" stroke-width="0.34"/>
+    <path d="M6.3 17.3 L6.2 15.2 M9.7 17.3 L9.8 15.2" stroke="#5d86c4" stroke-width="0.7"/>
+    <circle cx="6.4" cy="17.7" r="0.3" fill="#f2cf5a" stroke="#5b4636" stroke-width="0.14"/><circle cx="9.6" cy="17.7" r="0.3" fill="#f2cf5a" stroke="#5b4636" stroke-width="0.14"/>
+    <path d="M7 18.2 h2 v1.3 q-1 0.6 -2 0 Z" fill="#46699e" stroke="#5b4636" stroke-width="0.2"/>
+    <path d="M8.3 18.4 L8.6 17.2" stroke="#6fb45a" stroke-width="0.42" stroke-linecap="round"/>
+    <path d="M8.8 19.8 h1.3 v1.1 h-1.3 Z" fill="#e8883a" stroke="#fbf7ee" stroke-width="0.14" stroke-dasharray="0.2 0.2"/>
+    <path d="M9.8 17.6 L10.1 21" stroke="#000" opacity="0.14" stroke-width="0.6"/>
+    <!-- 왼팔: 크레용 쥔 손 -->
+    <path d="M6 15.5 Q4.4 15.8 3.8 17.6 L4.9 18.4 Q5.4 17.2 6.3 16.9 Z" fill="#fbf1dc" stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round"/>
+    <path d="M4.3 16.6 L5.3 17.4" stroke="#e0803a" stroke-width="0.34"/>
+    <path d="M3 17.8 L4.4 20" stroke="#5b4636" stroke-width="0.95" stroke-linecap="round"/><path d="M3 17.8 L4.4 20" stroke="#a05ac0" stroke-width="0.6" stroke-linecap="round"/><path d="M3.4 18.4 L4 19.4" stroke="#fbf7ee" stroke-width="0.6"/>
+    <circle cx="4.1" cy="18.4" r="0.8" fill="#f8ddcb" stroke="#5b4636" stroke-width="0.34"/>
+    <!-- 오른팔: 번쩍 들어 그림을 띄운다 -->
+    <path d="M9.9 15.5 Q11.6 15.4 12.6 13.4 L13.6 14 Q12.8 16.6 10.2 17.1 Z" fill="#fbf1dc" stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round"/>
+    <path d="M11.6 14.9 L12.2 15.8" stroke="#e0803a" stroke-width="0.34"/>
+    <path d="M12.4 13.6 Q11.8 12.4 12.6 12.4 L12.9 12.9 Q13.2 12 13.7 12.3 L13.6 12.9 Q14.4 12.4 14.6 13 Q14.4 14.2 13.6 14.3 Q12.8 14.4 12.4 13.6 Z" fill="#f8ddcb" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <!-- 목 -->
+    <path d="M7.3 14.6 L7.3 15.4 Q8 15.8 8.7 15.4 L8.7 14.6 Z" fill="#ecc6b0" stroke="#5b4636" stroke-width="0.28"/>
+    <g class="ch-chiang-child-head">
+      <path d="M3.6 11.4 Q3.6 7.4 8 7.4 Q12.4 7.4 12.4 11.4 Q12.6 14 10.8 15 Q8 16.2 5.2 15 Q3.4 14 3.6 11.4 Z" fill="#f8ddcb" stroke="#5b4636" stroke-width="0.36"/>
+      <path d="M3.7 12 Q2.9 11.8 3 12.9 Q3.2 13.7 4 13.5 M12.3 12 Q13.1 11.8 13 12.9 Q12.8 13.7 12 13.5" fill="#ecc6b0" stroke="#5b4636" stroke-width="0.3"/>
+      <path d="M3.5 12.4 Q2.4 7.2 6.4 6.9 Q6.2 6 7.2 5.6 Q7.2 6.4 8 6.6 Q9 4.8 10.4 5.2 Q9.6 5.8 9.8 6.8 Q13.4 7.6 12.5 12.4 Q11.8 11.8 11.7 10.4 Q10.6 10.6 10 9.2 Q9.4 10.4 8.2 9.6 Q7.4 10.8 6.2 9.8 Q5.6 10.8 4.6 10.4 Q4.2 11.4 3.5 12.4 Z" fill="#443230" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+      <path d="M5 8.4 Q6.2 7.4 7.8 7.5 M9.2 7.6 Q10.8 8 11.4 9.4" stroke="#8a6a60" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+      <path d="M11 7.4 L11.4 8.3 L12.4 8.4 L11.7 9.1 L11.9 10.1 L11 9.6 L10.1 10.1 L10.3 9.1 L9.6 8.4 L10.6 8.3 Z" fill="#f7cf4a" stroke="#5b4636" stroke-width="0.24" stroke-linejoin="round"/>
+      <path d="M5.2 11.3 Q6 10.8 6.8 11.2 M9.2 11.2 Q10 10.8 10.8 11.3" stroke="#443230" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+      <g class="ch-chiang-child-blink">
+        <ellipse cx="6.1" cy="12.9" rx="0.86" ry="1.05" fill="#33262c"/><ellipse cx="9.9" cy="12.9" rx="0.86" ry="1.05" fill="#33262c"/>
+        <ellipse cx="6.1" cy="13.4" rx="0.55" ry="0.4" fill="#6a5ab0"/><ellipse cx="9.9" cy="13.4" rx="0.55" ry="0.4" fill="#6a5ab0"/>
+        <circle cx="6.4" cy="12.4" r="0.34" fill="#fff"/><circle cx="10.2" cy="12.4" r="0.34" fill="#fff"/><circle cx="5.8" cy="13.4" r="0.15" fill="#fff"/><circle cx="9.6" cy="13.4" r="0.15" fill="#fff"/>
+      </g>
+      <path d="M7.9 13.7 Q8.2 14 7.9 14.1" stroke="#c4907a" stroke-width="0.2" fill="none" stroke-linecap="round"/>
+      <path d="M7.3 14.5 Q8 15.4 8.7 14.5 Z" fill="#a5484a" stroke="#8a3a3a" stroke-width="0.2" stroke-linejoin="round"/>
+      <ellipse cx="4.8" cy="14.1" rx="0.75" ry="0.42" fill="#ff8a8a" opacity="0.45"/><ellipse cx="11.2" cy="14.1" rx="0.75" ry="0.42" fill="#ff8a8a" opacity="0.45"/>
+    </g>
+  </g>
+  <!-- 띄운 다면체 그림 -->
+  <circle cx="14.2" cy="10" r="2.6" fill="#b9a8ff" opacity="0.2"/>
+  <g class="ch-chiang-child-orbit" fill="none" stroke="#6a5ab0" stroke-width="0.24" stroke-linejoin="round">
+    <path d="M14.2 8 L15.9 9 L15.9 11 L14.2 12 L12.5 11 L12.5 9 Z M14.2 8 L15.9 11 L12.5 11 Z M12.5 9 L15.9 9 L14.2 12 Z"/>
+    <g fill="#f7cf4a" stroke="#5b4636" stroke-width="0.14"><circle cx="14.2" cy="8" r="0.34"/><circle cx="15.9" cy="11" r="0.34"/><circle cx="12.5" cy="11" r="0.34"/></g>
+  </g>
 </svg>

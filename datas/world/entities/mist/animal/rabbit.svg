@@ -1,4 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 24">
-  <!-- 토끼 -->
-  <ellipse cx="12" cy="22.4" rx="8" ry="1.0" fill="#3b5a2e" opacity="0.2"/><g><circle cx="4.6" cy="17" r="2.6" fill="#fff" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="11" cy="17" rx="7" ry="5" fill="#f4efe4" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M15 9 Q12 1 15 1.6 Q17.6 3 17.4 9 Z M18 9 Q18.4 1.4 20.8 2 Q22.4 4 20 10 Z" fill="#f4efe4" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M15.4 8 Q14 3.6 15.4 3.4 Q16.4 4.6 16.4 8 Z" fill="#ffb8b0"/><circle cx="17.6" cy="13" r="4.4" fill="#f4efe4" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="19" cy="12.4" r="1" fill="#3a2e28"/><circle cx="19.3" cy="12.05" r="0.35" fill="#fff"/><circle cx="21.8" cy="14" r="0.7" fill="#d9786a"/><ellipse cx="9" cy="21.4" rx="3" ry="1.2" fill="#f4efe4" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="17" cy="21.4" rx="2" ry="1.2" fill="#f4efe4" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.2;0 0" dur="1.6s" repeatCount="indefinite"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 24"><style>
+@keyframes ch-mist-rabbit-hop{0%,70%,100%{transform:translate(0,0)}80%{transform:translate(0,-1.6px)}90%{transform:translate(0,0)}94%{transform:translate(0,-.4px)}}
+@keyframes ch-mist-rabbit-ear{0%,50%,100%{transform:translate(16px,10px) rotate(0) translate(-16px,-10px)}58%{transform:translate(16px,10px) rotate(-16deg) translate(-16px,-10px)}66%{transform:translate(16px,10px) rotate(4deg) translate(-16px,-10px)}}
+@keyframes ch-mist-rabbit-nose{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.22px)}}
+@keyframes ch-mist-rabbit-blink{0%,89%,100%{opacity:0}93%{opacity:1}}
+.ch-mist-rabbit-hop{animation:ch-mist-rabbit-hop 3s ease-in-out infinite}
+.ch-mist-rabbit-ear{transform-box:view-box;transform-origin:0 0;animation:ch-mist-rabbit-ear 4.2s ease-in-out infinite}
+.ch-mist-rabbit-nose{animation:ch-mist-rabbit-nose .45s linear infinite}
+.ch-mist-rabbit-blink{animation:ch-mist-rabbit-blink 4.4s linear infinite}
+</style>
+<!-- 토끼: 솜꼬리, 통통한 뒷다리, 가슴털, 분홍 귓속, 앞발에 클로버 -->
+<ellipse cx="13" cy="22.4" rx="9" ry="1" fill="#3b5a2e" opacity=".2"/>
+<g class="ch-mist-rabbit-hop">
+  <g stroke="#5b4636" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.6 14.6 Q3.8 13.4 2.8 15.2 Q1 15.4 1.6 17.2 Q.8 19 2.8 19.6 Q3.8 21 5.6 19.8 Z" fill="#fff"/>
+    <path d="M4 17 Q4 12.4 10 12 Q16 11.6 18 15 Q20 18 18.4 20.6 Q14 22.6 8 21.6 Q4.4 20.4 4 17 Z" fill="#f4efe4"/>
+  </g>
+  <path d="M4.6 18.8 Q6 21 9 21.4 Q14 22 17.8 20.4 Q14 20.6 10 20 Q6.4 20 4.6 18.8 Z" fill="#d8cfbe"/>
+  <path d="M6.4 15.4 Q10 13.6 12.4 17 Q13.6 20 11 21.4 M7 14 q1 -.6 2 -.4" stroke="#5b4636" stroke-width=".4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="9.6" cy="21.4" rx="3.2" ry="1.05" fill="#fbf8f0" stroke="#5b4636" stroke-width=".5"/>
+  <path d="M14.6 15.6 q.8 2 2.4 .8 q.4 1.8 2 .4 l-.4 2.6 q-2.6 1 -4 -3.8 Z" fill="#fff"/>
+  <path d="M15.4 9.6 Q11.4 2.4 13.4 .8 Q16.8 1.4 17.8 8.6 Z" fill="#e4dccc" stroke="#5b4636" stroke-width=".5" stroke-linejoin="round"/>
+  <path d="M15 7.6 Q13 3 14 2.2 Q15.8 3.2 16.4 7.8 Z" fill="#f2a8a0"/>
+  <g class="ch-mist-rabbit-ear"><path d="M17.6 8.8 Q17.8 1.2 20.8 .8 Q23.4 3 20.6 9.8 Z" fill="#f4efe4" stroke="#5b4636" stroke-width=".5" stroke-linejoin="round"/><path d="M18.6 7.8 Q19 3 20.6 2.2 Q21.8 3.8 20 8 Z" fill="#ffb8b0"/></g>
+  <path d="M13 13 Q13 8.2 17.6 8.2 Q22 8.4 22.6 12.6 Q23.6 15 21.6 16.4 Q19 18.4 16 17 Q13 16 13 13 Z" fill="#f4efe4" stroke="#5b4636" stroke-width=".55" stroke-linejoin="round"/>
+  <path d="M16.6 8.6 q.8 -1.2 1.4 0 q.8 -1 1.2 .2 q-1 1 -2.6 -.2 Z" fill="#fff" stroke="#5b4636" stroke-width=".3"/>
+  <ellipse cx="18.6" cy="12" rx=".95" ry="1.15" fill="#3a2e28"/><circle cx="18.95" cy="11.55" r=".38" fill="#fff"/><circle cx="18.3" cy="12.5" r=".16" fill="#fff"/>
+  <path class="ch-mist-rabbit-blink" d="M17.5 12 q1.1 -1.6 2.2 0 q-1.1 1.5 -2.2 0 Z" fill="#f4efe4" stroke="#5b4636" stroke-width=".3" opacity="0"/>
+  <ellipse cx="18" cy="14.4" rx="1.15" ry=".65" fill="#ff8a7a" opacity=".5"/>
+  <g class="ch-mist-rabbit-nose">
+    <path d="M21.6 12.8 q.8 -.3 1.2 .3 q-.4 .9 -.8 .8 q-.5 -.3 -.4 -1.1 Z" fill="#d9786a" stroke="#5b4636" stroke-width=".25"/>
+    <path d="M22 13.9 q-.2 1 -1.2 1" stroke="#5b4636" stroke-width=".3" fill="none" stroke-linecap="round"/>
+    <path d="M21.4 14 l3.6 -.4 M21.2 14.6 l3.2 .8" stroke="#8a7a6a" stroke-width=".18"/>
+  </g>
+  <g stroke="#5b4636" stroke-width=".45" stroke-linejoin="round">
+    <path d="M19.8 19.4 q-.2 -2.4 1 -3" fill="none" stroke="#5f8a3a"/>
+    <g fill="#8cc65c" stroke="#4f7a3a" stroke-width=".25"><circle cx="20.4" cy="16" r=".8"/><circle cx="21.7" cy="16.1" r=".8"/><circle cx="21.1" cy="15" r=".8"/></g>
+    <ellipse cx="17" cy="19.8" rx="1.2" ry="1.7" fill="#fbf8f0" transform="rotate(30 17 19.8)"/>
+    <ellipse cx="19.2" cy="19.6" rx="1.1" ry="1.5" fill="#fbf8f0" transform="rotate(40 19.2 19.6)"/>
+  </g>
+</g>
 </svg>

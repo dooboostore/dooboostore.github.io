@@ -1,4 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 20">
-  <!-- 개구리 -->
-  <ellipse cx="12" cy="18" rx="9" ry="1.0" fill="#3b5a2e" opacity="0.2"/><g><ellipse cx="12" cy="13" rx="9" ry="5.4" fill="#8cc66a" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="7" cy="7" r="3" fill="#8cc66a" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="17" cy="7" r="3" fill="#8cc66a" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="7" cy="6.8" r="1.2" fill="#3a2e28"/><circle cx="7.36" cy="6.38" r="0.42" fill="#fff"/><circle cx="17" cy="6.8" r="1.2" fill="#3a2e28"/><circle cx="17.36" cy="6.38" r="0.42" fill="#fff"/><path d="M8 13 q4 3 8 0" stroke="#3a5a2e" stroke-width="0.8" fill="none" stroke-linecap="round"/><ellipse cx="12" cy="16" rx="5" ry="2" fill="#e8f0c0"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.4;0 0" dur="2s" repeatCount="indefinite"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 20"><style>
+@keyframes ch-mist-frog-throat{0%,45%,100%{transform:translate(12px,13px) scale(.7,.55) translate(-12px,-13px)}55%,65%{transform:translate(12px,13px) scale(1.12,1.15) translate(-12px,-13px)}60%{transform:translate(12px,13px) scale(.9,.8) translate(-12px,-13px)}}
+@keyframes ch-mist-frog-blink{0%,88%,100%{opacity:0}92%{opacity:1}}
+@keyframes ch-mist-frog-ripple{0%{opacity:.8;transform:translate(12px,17px) scale(.8) translate(-12px,-17px)}100%{opacity:0;transform:translate(12px,17px) scale(1.15) translate(-12px,-17px)}}
+.ch-mist-frog-throat{transform-box:view-box;transform-origin:0 0;animation:ch-mist-frog-throat 2.8s ease-in-out infinite}
+.ch-mist-frog-blink{animation:ch-mist-frog-blink 3.6s linear infinite}
+.ch-mist-frog-ripple{transform-box:view-box;transform-origin:0 0;animation:ch-mist-frog-ripple 2.8s ease-out infinite}
+</style>
+<!-- 개구리: 연잎 위에 앉아 울음주머니를 부풀린다. 등 점무늬, 접은 뒷다리, 물갈퀴, 연꽃 봉오리 모자 -->
+<path d="M12 17.4 L21.6 16.3 C19.8 14.6 16.3 15.2 12 15.2 C5.9 15.2 1 16.2 1 17.4 C1 18.6 5.9 19.6 12 19.6 C18.1 19.6 23 18.6 23 17.4 L22.9 17.2 Z" fill="#5f9a55" stroke="#5b4636" stroke-width=".4" stroke-linejoin="round"/>
+<path d="M12 17.4 L3 16.4 M12 17.4 L5 18.8 M12 17.4 L14 19.4 M12 17.4 L19 18.8" stroke="#8cc06a" stroke-width=".25"/>
+<ellipse class="ch-mist-frog-ripple" cx="12" cy="17.4" rx="10.6" ry="2.4" fill="none" stroke="#fff" stroke-width=".25"/>
+<g stroke="#5b4636" stroke-width=".45" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M5.6 11.6 Q1 11 1.4 14.6 Q2 16.6 5 16.4 L8 14.6 Z M18.4 11.6 Q23 11 22.6 14.6 Q22 16.6 19 16.4 L16 14.6 Z" fill="#6fae52"/>
+  <path d="M4.8 15.6 L1.6 17.2 M4.8 15.8 L3.4 17.8 M5.2 16 L5.4 17.8 M19.2 15.6 L22.4 17.2 M19.2 15.8 L20.6 17.8 M18.8 16 L18.6 17.8" stroke="#5f9a42" stroke-width=".65" fill="none"/>
+  <path d="M4 12.4 Q4 6.6 8 7 Q12 9 16 7 Q20 6.6 20 12.4 Q19.4 16.6 12 16.8 Q4.6 16.6 4 12.4 Z" fill="#8cc66a"/>
+</g>
+<circle cx="7" cy="6.8" r="3" fill="#8cc66a" stroke="#5b4636" stroke-width=".45"/><circle cx="17" cy="6.8" r="3" fill="#8cc66a" stroke="#5b4636" stroke-width=".45"/>
+<g fill="#5f9a42"><ellipse cx="6" cy="10.4" rx=".8" ry=".5"/><ellipse cx="18.2" cy="10" rx=".9" ry=".6"/><ellipse cx="10" cy="8.9" rx=".55" ry=".4"/><ellipse cx="13.8" cy="9.2" rx=".4" ry=".3"/><ellipse cx="3.6" cy="13.2" rx=".6" ry=".45"/><ellipse cx="20.6" cy="13.4" rx=".6" ry=".45"/></g>
+<g class="ch-mist-frog-throat"><ellipse cx="12" cy="14.2" rx="4.6" ry="2.6" fill="#f2f4c8" stroke="#5b4636" stroke-width=".35"/><path d="M9.4 14 q.6 1.2 1.8 1.4" stroke="#fff" stroke-width=".45" fill="none" stroke-linecap="round"/></g>
+<circle cx="7" cy="6.6" r="1.9" fill="#fbf8e8" stroke="#5b4636" stroke-width=".3"/><circle cx="17" cy="6.6" r="1.9" fill="#fbf8e8" stroke="#5b4636" stroke-width=".3"/>
+<ellipse cx="7.2" cy="6.7" rx="1.2" ry="1.4" fill="#2e201a"/><ellipse cx="16.8" cy="6.7" rx="1.2" ry="1.4" fill="#2e201a"/>
+<circle cx="7.65" cy="6.1" r=".48" fill="#fff"/><circle cx="17.25" cy="6.1" r=".48" fill="#fff"/><circle cx="6.8" cy="7.3" r=".2" fill="#fff"/><circle cx="16.4" cy="7.3" r=".2" fill="#fff"/>
+<g class="ch-mist-frog-blink" opacity="0" fill="#8cc66a" stroke="#5b4636" stroke-width=".35"><circle cx="7" cy="6.6" r="1.95"/><circle cx="17" cy="6.6" r="1.95"/><path d="M5.4 6.8 q1.6 1 3.2 0 M15.4 6.8 q1.6 1 3.2 0" fill="none"/></g>
+<path d="M11.2 9.8 h.2 M12.7 9.8 h.2" stroke="#3a5a2e" stroke-width=".35" stroke-linecap="round"/>
+<path d="M7.8 11.2 Q9.8 12.8 12 11.8 Q14.2 12.8 16.2 11.2" stroke="#3a5a2e" stroke-width=".45" fill="none" stroke-linecap="round"/>
+<ellipse cx="6.4" cy="11.6" rx="1.2" ry=".65" fill="#ff8a7a" opacity=".55"/><ellipse cx="17.6" cy="11.6" rx="1.2" ry=".65" fill="#ff8a7a" opacity=".55"/>
+<g stroke="#5b4636" stroke-width=".3" stroke-linejoin="round"><path d="M12 8.6 Q9.6 7 9.8 4.8 Q11.6 5.4 12 8.6 Q12.4 5.4 14.2 4.8 Q14.4 7 12 8.6 Z" fill="#f2a0b4"/><path d="M12 8.6 Q10.4 5.6 12 2.8 Q13.6 5.6 12 8.6 Z" fill="#ffc4d0"/></g>
+<g stroke="#5b4636" stroke-width=".45" fill="#8cc66a" stroke-linejoin="round"><path d="M8 14 Q6.6 16.4 7.2 17.4 L9.8 17.4 Q9.2 16 9.8 14.8 Z M16 14 Q17.4 16.4 16.8 17.4 L14.2 17.4 Q14.8 16 14.2 14.8 Z"/></g>
+<path d="M8 17.4 v-.8 M9 17.4 v-.8 M15 17.4 v-.8 M16 17.4 v-.8" stroke="#3a5a2e" stroke-width=".22"/>
 </svg>

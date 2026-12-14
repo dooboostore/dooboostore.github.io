@@ -1,24 +1,87 @@
-<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-2.6 -3.2 21.2 27.2"><style>@keyframes chg_blink{0%,91%,100%{transform:translate(8px,7.6px) scale(1,1) translate(-8px,-7.6px)}95%{transform:translate(8px,7.6px) scale(1,0.1) translate(-8px,-7.6px)}}.chg-blink{transform-box:view-box;transform-origin:0 0;animation:chg_blink 5s linear infinite}.chg-blink2{transform-box:view-box;transform-origin:0 0;animation:chg_blink 6.3s linear 1.4s infinite}</style>
-  <!-- 문헌 해석학자: 메타인류 논문의 번역 인쇄지를 돋보기로 읽는다 -->
-  <ellipse cx="8" cy="23.4" rx="4.6" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M5.8 16.6 L5.6 22.4 L7.5 22.4 L7.8 16.6 Z" fill="#6b5a4a"/><path d="M10.2 16.6 L10.4 22.4 L8.5 22.4 L8.2 16.6 Z" fill="#6b5a4a"/>
-    <path d="M5.6 22.2 Q4.3 22.5 4.5 23.4 L7.6 23.4 L7.6 22.2 Z" fill="#35424f"/><path d="M10.4 22.2 Q11.7 22.5 11.5 23.4 L8.4 23.4 L8.4 22.2 Z" fill="#35424f"/>
-    <path d="M5.2 11.8 Q8 10.6 10.8 11.8 L11.1 17.4 Q8 18.2 4.9 17.4 Z" fill="#8a9a54"/></g>
-  <path d="M5.2 16.4 Q8 17 10.8 16.4" stroke="#6e7d3e" stroke-width="0.5" fill="none"/>
-  <path d="M6.6 11.2 L8 12.6 L9.4 11.2" stroke="#f6efe2" stroke-width="0.5" fill="none" stroke-linecap="round"/>
-  <path d="M5.3 12 Q3.6 13.4 4.2 15 Q5.4 15.8 6.4 14.9 L6.2 13.4 Z" fill="#8a9a54" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M5 13.8 L9.4 14.2 L9.1 19.6 Q9 21.6 11 21.4 Q10.6 22.6 9 22.4 Q7.4 22.2 7.6 20.4 L7.9 18 L4.8 17.8 Z" fill="#fbf7ee" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <g stroke="#8f8fa4" stroke-width="0.2" fill="none" stroke-linecap="round"><path d="M5.5 14.8 h3.2 M5.5 15.6 h2.4 M5.4 16.4 h3.2 M5.4 17.2 h1.8"/><circle cx="8.4" cy="19.2" r="0.6"/><path d="M8 20.6 h0.6"/></g>
-  <circle cx="5.6" cy="15" r="0.66" fill="#e8bf9c" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M10.7 11.9 Q12.6 13 12.4 15 Q11.4 16 10.4 15.2 L10.4 13.4 Z" fill="#8a9a54" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M10.9 15 L10 16" stroke="#8a5a3f" stroke-width="0.7" stroke-linecap="round"/><circle cx="9.2" cy="16.7" r="1.35" fill="#cfeaf6" fill-opacity="0.65" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M8.5 16.3 q0.4 -0.6 1 -0.5" stroke="#fff" stroke-width="0.3" fill="none" stroke-linecap="round"/>
-  <circle cx="11.3" cy="14.9" r="0.66" fill="#e8bf9c" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="7.2" y="10.1" width="1.6" height="1.4" rx="0.5" fill="#e8bf9c" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="8" cy="6.4" r="4.5" fill="#e8bf9c" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M3.3 7.8 Q2.2 6.8 3 5.6 Q2.4 4 4 3.4 Q4.2 1.6 6 1.9 Q7 0.6 8.5 1.5 Q10.2 0.7 11 2.2 Q13 2.2 12.8 4 Q14 5 13 6.2 Q13.6 7.4 12.6 7.8 L12 7.4 Q12 5.8 11 4.8 Q10 5.8 9 4.6 Q7.8 5.8 6.6 4.7 Q5.6 5.8 4.8 5 Q4 6 4.1 7.6 Z" fill="#3b2f2c" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M5 3.2 q0.9 -0.8 1.6 -0.1 M8.4 2.6 q0.9 -0.7 1.7 0.1" stroke="#fff" stroke-width="0.35" opacity="0.3" fill="none" stroke-linecap="round"/>
-  <g class="chg-blink"><ellipse cx="6.4" cy="7.6" rx="0.5" ry="0.68" fill="#3a2e28"/><ellipse cx="9.6" cy="7.6" rx="0.5" ry="0.68" fill="#3a2e28"/><circle cx="6.56" cy="7.36" r="0.19" fill="#fff"/><circle cx="9.76" cy="7.36" r="0.19" fill="#fff"/></g>
-  <path d="M5.8 6.4 Q6.4 6 7.1 6.3 M8.9 6 Q9.6 5.7 10.2 6.1" stroke="#3b2f2c" stroke-width="0.26" fill="none" stroke-linecap="round"/>
-  <ellipse cx="5.1" cy="8.8" rx="0.72" ry="0.4" fill="#ff9e9e" opacity="0.38"/><ellipse cx="10.9" cy="8.8" rx="0.72" ry="0.4" fill="#ff9e9e" opacity="0.38"/>
-  <ellipse cx="8" cy="9.5" rx="0.5" ry="0.35" fill="#a5584a"/>
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-4 -5 24 29">
+<style>
+@keyframes ch-chiang-scholar-blink{0%,90%,100%{transform:translate(8px,5.2px) scale(1,1) translate(-8px,-5.2px)}93%{transform:translate(8px,5.2px) scale(1,0.1) translate(-8px,-5.2px)}}
+@keyframes ch-chiang-scholar-head{0%,100%{transform:translate(8px,8px) rotate(-7deg) translate(-8px,-8px)}50%{transform:translate(8px,8px) rotate(-3deg) translate(-8px,-8px)}}
+@keyframes ch-chiang-scholar-lens{0%,100%{transform:translate(0,0)}30%{transform:translate(-1.2px,0.3px)}65%{transform:translate(0.4px,0.6px)}}
+@keyframes ch-chiang-scholar-paper{0%,100%{transform:translate(8px,14px) skewX(-1.6deg) translate(-8px,-14px)}50%{transform:translate(8px,14px) skewX(1.6deg) translate(-8px,-14px)}}
+@keyframes ch-chiang-scholar-scarf{0%,100%{transform:translate(9px,9px) rotate(-2deg) translate(-9px,-9px)}50%{transform:translate(9px,9px) rotate(4deg) translate(-9px,-9px)}}
+.ch-chiang-scholar-blink{transform-box:view-box;transform-origin:0 0;animation:ch-chiang-scholar-blink 4.2s linear infinite}
+.ch-chiang-scholar-head{transform-box:view-box;transform-origin:0 0;animation:ch-chiang-scholar-head 6s ease-in-out infinite}
+.ch-chiang-scholar-lens{animation:ch-chiang-scholar-lens 4.6s ease-in-out infinite}
+.ch-chiang-scholar-paper{transform-box:view-box;transform-origin:0 0;animation:ch-chiang-scholar-paper 4s ease-in-out infinite}
+.ch-chiang-scholar-scarf{transform-box:view-box;transform-origin:0 0;animation:ch-chiang-scholar-scarf 3.8s ease-in-out infinite}
+</style>
+  <!-- 문헌 해석학자: 호리호리한 청년. 폭발한 곱슬머리에 꽂은 펜, 갸웃한 고개, 긴 줄무늬 목도리, 팔꿈치 덧댄 트위드 재킷과 마름모 조끼, 발치까지 흘러내린 번역 인쇄지, 큰 돋보기, 옆구리의 책 가방 -->
+  <ellipse cx="8" cy="23.35" rx="6.2" ry="0.68" fill="#3b2a22" opacity="0.2"/>
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 살짝 모인 마른 다리, 걷어 올린 바짓단, 줄무늬 양말 -->
+    <path d="M6 15 L8.1 15.2 L7.6 18.2 L6.9 21 L5.4 21 L5.8 18 Z M10.2 15 L8.1 15.2 L8.8 18.2 L9.4 21 L10.9 21 L10.4 18 Z" fill="#5a5468"/>
+    <path d="M5.3 20.3 L7.1 20.4 L7 21.2 L5.3 21.1 Z M11 20.3 L9.2 20.4 L9.3 21.2 L11 21.1 Z" fill="#726a84"/>
+    <path d="M5.6 21.2 L5.6 22.4 L6.8 22.4 L6.9 21.2 Z M10.7 21.2 L10.7 22.4 L9.5 22.4 L9.4 21.2 Z" fill="#e0803a"/>
+    <path d="M7.2 23.4 Q7.3 22.2 6.6 22.1 L5.4 22.1 Q3.6 22.4 3.8 23.4 Z M9.1 23.4 Q9 22.2 9.7 22.1 L10.9 22.1 Q12.7 22.4 12.5 23.4 Z" fill="#35424f"/>
+  </g>
+  <path d="M5.7 21.6 h1.1 M9.5 21.6 h1.1 M5.7 22 h1.1 M9.5 22 h1.1" stroke="#fbf7ee" stroke-width="0.2"/>
+  <!-- 책 가방 -->
+  <path d="M6.2 8.6 L12.6 14" stroke="#8a5a3a" stroke-width="0.55"/>
+  <g stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round">
+    <path d="M11.6 13 L14.2 12.6 L14.6 15 L12 15.4 Z" fill="#c2523f"/><path d="M12.4 12 L13.8 12 L14.2 14 L12.6 14 Z" fill="#46769a"/>
+    <path d="M10.8 14 L15 13.8 L15.2 18 Q13 19 11 18.2 Z" fill="#a8744a"/><path d="M10.8 14 L15 13.8 L14.8 15.8 Q13 16.6 11 16 Z" fill="#8a5a3a"/>
+    <rect x="12.5" y="15.8" width="0.9" height="1.1" rx="0.2" fill="#f2cf7a"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 트위드 재킷 -->
+    <path d="M5.6 8.4 Q8 7.4 10.6 8.4 L10.9 12 L11.2 16 Q8 17 4.9 16 L5.3 12 Z" fill="#7f8a4e"/>
+    <path d="M6.6 8.1 L9.4 8.1 L9.2 14.6 L8 15.4 L6.8 14.6 Z" fill="#c9584a"/>
+    <path d="M7 8 L8 9.8 L9 8 Z" fill="#f6efe2"/>
+    <path d="M6.6 8.1 L5.7 8.8 L6.4 12 L7 11 Z M9.4 8.1 L10.3 8.8 L9.6 12 L9 11 Z" fill="#6c773e"/>
+  </g>
+  <path d="M7 10.6 L8 11.8 L9 10.6 M7 12.8 L8 11.8 L9 12.8 L8 14 Z" stroke="#f2cf7a" stroke-width="0.24" fill="none"/>
+  <path d="M5.6 13 l0.5 0.3 M5.4 14.4 l0.5 0.3 M6 15.2 l0.5 -0.3 M10 13.2 l0.5 -0.3 M10.4 14.6 l-0.5 0.3 M9.6 15.6 l0.5 0.2 M6 12.2 l0.3 0.4" stroke="#b4bd7e" stroke-width="0.18" stroke-linecap="round"/>
+  <path d="M10.1 12.2 L10.6 16.1" stroke="#000" opacity="0.14" stroke-width="0.8"/>
+  <!-- 긴 인쇄지: 손에서 발치까지 흘러 말린다 -->
+  <g class="ch-chiang-scholar-paper">
+    <path d="M2 12.6 L8.2 13.2 Q8.6 17 7.6 19.4 Q6.8 21.6 8.6 22.4 Q10 22.6 10 21.6 Q10.2 23.6 7.6 23.4 Q4.4 22.8 4 20 Q3 17 2 12.6 Z" fill="#fbf7ee" stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round"/>
+    <path d="M7.6 19.4 Q6.8 21.6 8.6 22.4 Q7.2 22.6 6.4 21.4 Z" fill="#ddd4c0"/>
+    <g stroke="#8f8ca8" stroke-width="0.2" fill="none" stroke-linecap="round"><path d="M2.8 13.6 L7.2 14 M3.1 14.5 L5.4 14.7 M6 14.8 L7.4 14.9 M3.4 16.6 L5 16.7 M3.7 17.6 L4.4 17.7 M4.2 19.4 L6.6 19.2 M4.6 20.3 L6 20.2"/></g>
+    <g stroke="#6a5ab0" stroke-width="0.2" fill="none"><circle cx="6.2" cy="17.2" r="1"/><path d="M6.2 16.2 L7 17.8 L5.4 17.8 Z"/></g>
+    <path d="M3.3 15.4 L7.4 15.8" stroke="#f2c14a" stroke-width="0.7" opacity="0.55"/>
+  </g>
+  <!-- 왼팔: 종이를 쥔 손 -->
+  <path d="M5.8 8.6 Q3.4 9 2.4 11 Q1.6 12.6 2.8 13 L4.4 12.4 L4.2 11.6 Q4.8 11 6 10.8 Z" fill="#7f8a4e" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+  <ellipse cx="3" cy="11" rx="0.5" ry="0.8" transform="rotate(45 3 11)" fill="#a8744a" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M1.7 12 Q2.8 11.6 3.6 12.4 Q3.8 13.6 2.8 13.7 Q1.6 13.6 1.7 12 Z" fill="#e8bf9c" stroke="#5b4636" stroke-width="0.32"/>
+  <path d="M2.4 12.7 L3.6 12.8" stroke="#b0806a" stroke-width="0.16"/>
+  <!-- 목도리 -->
+  <path d="M7.2 6.8 L7.2 8.4 L8.8 8.4 L8.8 6.8 Z" fill="#dcae8a" stroke="#5b4636" stroke-width="0.3"/>
+  <g class="ch-chiang-scholar-scarf">
+    <path d="M9.4 9 Q10.8 11 10.4 13 L10.8 15.6 L9 15.8 L8.9 13 Q9 11 8.4 9.4 Z" fill="#e8a23a" stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round"/>
+    <path d="M9.1 11 L10.7 10.9 M9 12.6 L10.5 12.6 M9 14.2 L10.6 14.1" stroke="#46769a" stroke-width="0.6"/>
+    <path d="M9.2 15.8 L9.1 16.8 M9.8 15.8 L9.8 16.8 M10.5 15.7 L10.6 16.6" stroke="#b87a22" stroke-width="0.26" stroke-linecap="round"/>
+  </g>
+  <!-- 머리 -->
+  <g class="ch-chiang-scholar-head">
+    <path d="M5 3.8 Q5 1.2 8 1.2 Q11 1.2 11 3.8 Q11.1 6.4 9.8 7.4 Q8 8.8 6.2 7.4 Q4.9 6.4 5 3.8 Z" fill="#e8bf9c" stroke="#5b4636" stroke-width="0.36"/>
+    <path d="M5.1 4.6 Q4.2 4.4 4.3 5.4 Q4.5 6.3 5.3 6 M10.9 4.6 Q11.8 4.4 11.7 5.4 Q11.5 6.3 10.7 6" fill="#dcae8a" stroke="#5b4636" stroke-width="0.3"/>
+    <path d="M4.8 5 Q3.2 5.2 3.4 3.6 Q2.2 2.6 3.4 1.4 Q2.8 -0.4 4.8 -0.6 Q5 -2.4 7 -2 Q8.4 -3.4 10 -2.2 Q12 -2.8 12.4 -0.8 Q14.2 -0.4 13.2 1.4 Q14.4 2.8 12.8 3.8 Q13 5.2 11.3 5 Q11.4 3.4 10.6 2.6 Q9.8 3.8 8.8 2.4 Q7.8 3.8 6.8 2.4 Q6.2 3.6 5.4 2.8 Q4.8 3.6 4.8 5 Z" fill="#3d2c2a" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M4.2 0.8 q0.8 -1 1.7 -0.4 q0 0.8 -0.7 0.8 M6.8 -1 q1 -0.9 1.9 -0.1 q-0.2 0.9 -0.9 0.6 M10.2 -0.8 q1.1 -0.5 1.6 0.5 q-0.5 0.8 -1 0.3 M3.8 2.8 q0.3 -0.9 1.1 -0.7 M11.4 2 q1 -0.4 1.4 0.6" stroke="#7a5a52" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <path d="M10.4 0.6 L14 -2.6" stroke="#5b4636" stroke-width="0.6" stroke-linecap="round"/><path d="M10.4 0.6 L14 -2.6" stroke="#46769a" stroke-width="0.32" stroke-linecap="round"/><circle cx="14" cy="-2.6" r="0.34" fill="#f2cf7a" stroke="#5b4636" stroke-width="0.16"/>
+    <path d="M5.8 4.2 Q6.6 3.5 7.3 3.9 M8.8 4.4 Q9.6 4.3 10.3 4.6" stroke="#3d2c2a" stroke-width="0.34" fill="none" stroke-linecap="round"/>
+    <g class="ch-chiang-scholar-blink"><ellipse cx="6.6" cy="5.2" rx="0.46" ry="0.6" fill="#33231f"/><ellipse cx="9.5" cy="5.3" rx="0.36" ry="0.46" fill="#33231f"/><circle cx="6.76" cy="4.96" r="0.18" fill="#fff"/><circle cx="9.63" cy="5.12" r="0.14" fill="#fff"/></g>
+    <path d="M8 5.6 Q8.5 6.2 7.9 6.3" stroke="#a9765c" stroke-width="0.24" fill="none" stroke-linecap="round"/>
+    <ellipse cx="7.9" cy="7.2" rx="0.48" ry="0.36" fill="#8a3a34"/>
+    <g fill="#c08060"><circle cx="5.8" cy="6.1" r="0.1"/><circle cx="6.3" cy="6.3" r="0.1"/><circle cx="9.8" cy="6.3" r="0.1"/><circle cx="10.3" cy="6.1" r="0.1"/></g>
+    <ellipse cx="5.8" cy="6.6" rx="0.6" ry="0.34" fill="#ff8a7a" opacity="0.35"/><ellipse cx="10.3" cy="6.6" rx="0.6" ry="0.34" fill="#ff8a7a" opacity="0.35"/>
+  </g>
+  <!-- 목에 두른 목도리 -->
+  <path d="M5.8 7.8 Q8 9.4 10.2 7.8 L10.6 9 Q8 11 5.4 9 Z" fill="#e8a23a" stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round"/>
+  <path d="M6.6 8.5 L6.3 9.6 M8 8.9 L8 10 M9.4 8.5 L9.7 9.6" stroke="#46769a" stroke-width="0.55"/>
+  <!-- 오른팔: 큰 돋보기를 종이 위로 -->
+  <g class="ch-chiang-scholar-lens">
+    <path d="M10.4 8.8 Q12.4 9.6 12.6 12.4 Q12.2 13.8 10.6 13.6 L9.2 13.4 L9.4 12.2 L10.8 12 Q10.8 11 9.9 10.6 Z" fill="#7f8a4e" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M9 12.9 L7.7 14.2" stroke="#5b4636" stroke-width="1" stroke-linecap="round"/><path d="M9 12.9 L7.7 14.2" stroke="#8a5a3f" stroke-width="0.55" stroke-linecap="round"/>
+    <circle cx="6.2" cy="15.6" r="2" fill="#cfeaf6" fill-opacity="0.55" stroke="#c9954a" stroke-width="0.6"/>
+    <circle cx="6.2" cy="15.6" r="2.32" fill="none" stroke="#5b4636" stroke-width="0.2"/>
+    <path d="M4.9 15 Q5.3 14.2 6.2 14.2" stroke="#fff" stroke-width="0.34" fill="none" stroke-linecap="round"/>
+    <path d="M8.6 12.6 Q9.8 12 10.2 13 Q10.2 14.2 9 14 Q8 13.6 8.6 12.6 Z" fill="#e8bf9c" stroke="#5b4636" stroke-width="0.32"/>
+  </g>
 </svg>

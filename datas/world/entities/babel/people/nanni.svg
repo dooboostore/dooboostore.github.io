@@ -1,5 +1,94 @@
-<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-2.6 -3.2 21.2 27.2"><style>@keyframes bb_b{0%,91%,100%{transform:translate(8px,7.6px) scale(1,1) translate(-8px,-7.6px)}95%{transform:translate(8px,7.6px) scale(1,0.1) translate(-8px,-7.6px)}}.bb-b{transform-box:view-box;transform-origin:0 0;animation:bb_b 5.4s linear infinite}</style>
-  <!-- 난니: 힐라룸과 함께 온 엘람 광부 -->
-  <ellipse cx="8" cy="23.4" rx="4.6" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M6.2 16.6 L6 22.8 L7.4 22.8 L7.8 16.6 Z M9.8 16.6 L10 22.8 L8.6 22.8 L8.2 16.6 Z" fill="#c98f66"/><path d="M5.2 22.5 Q4.6 23.4 5.4 23.4 L7.6 23.4 L7.6 22.5 Z M10.8 22.5 Q11.4 23.4 10.6 23.4 L8.4 23.4 L8.4 22.5 Z" fill="#5a3a2a"/></g><path d="M5.2 11.8 Q8 10.8 10.8 11.8 L11.4 18.8 Q8 19.6 4.6 18.8 Z" fill="#7f8a52" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 15.2 Q8 16 11 15.2" stroke="#d9a63a" stroke-width="0.8" fill="none"/><path d="M5.3 12 Q3.4 13.8 4 16.2 L5.6 16.4 L6 13.6 Z M10.7 12 Q12.6 13.8 12 16.2 L10.4 16.4 L10 13.6 Z" fill="#c98f66" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="4.8" cy="16.6" r="0.66" fill="#c98f66" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="11.2" cy="16.6" r="0.66" fill="#c98f66" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><g fill="none" stroke-linecap="round"><ellipse cx="10.4" cy="13.6" rx="2" ry="2.6" transform="rotate(-28 10.4 13.6)" stroke="#5b4636" stroke-width="1.3"/><ellipse cx="10.4" cy="13.6" rx="2" ry="2.6" transform="rotate(-28 10.4 13.6)" stroke="#d9b47a" stroke-width="0.75"/></g><path d="M3.6 16.8 Q2.2 19.8 4.4 20 Q6.4 19.8 5.2 16.8 Z" fill="#a5744c" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><rect x="7.2" y="10.1" width="1.6" height="1.4" rx="0.5" fill="#c98f66" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="6.4" r="4.5" fill="#c98f66" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M3.3 8 Q3 4 5 3 L11 3 Q13 4 12.7 8 L11.9 7.8 L11.8 5.4 L4.2 5.4 L4.1 7.8 Z" fill="#3a2a22" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M3.4 5 Q3.6 0.8 8 0.8 Q12.4 0.8 12.6 5 Q8 4 3.4 5 Z" fill="#c2523f" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 3.1 Q6.6 1.9 8.8 2.1" stroke="#fff" stroke-width="0.55" opacity="0.3" fill="none" stroke-linecap="round"/><g class="bb-b"><ellipse cx="6.4" cy="7.6" rx="0.5" ry="0.68" fill="#3a2e28"/><ellipse cx="9.6" cy="7.6" rx="0.5" ry="0.68" fill="#3a2e28"/><circle cx="6.56" cy="7.36" r="0.19" fill="#fff"/><circle cx="9.76" cy="7.36" r="0.19" fill="#fff"/></g><ellipse cx="5.1" cy="8.8" rx="0.72" ry="0.4" fill="#ff8a7a" opacity="0.38"/><ellipse cx="10.9" cy="8.8" rx="0.72" ry="0.4" fill="#ff8a7a" opacity="0.38"/><path d="M7.2 9.5 Q8 10 8.8 9.5" stroke="#8a4438" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-6 -2 28 26"><style>
+@keyframes ch-babel-nanni-b{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.14px)}}
+@keyframes ch-babel-nanni-h{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2.5deg)}}
+@keyframes ch-babel-nanni-e{0%,92%,100%{ry:.38px}96%{ry:.05px}}
+@keyframes ch-babel-nanni-f{0%,100%{transform:scale(1,1) rotate(-4deg)}33%{transform:scale(.88,1.14) rotate(5deg)}66%{transform:scale(1.08,.92) rotate(-2deg)}}
+.ch-babel-nanni-b{animation:ch-babel-nanni-b 4.2s ease-in-out infinite}
+.ch-babel-nanni-h{transform-box:view-box;transform-origin:8px 11px;animation:ch-babel-nanni-h 6.8s ease-in-out infinite}
+.ch-babel-nanni-e{animation:ch-babel-nanni-e 5.2s linear infinite}
+.ch-babel-nanni-f{transform-box:view-box;transform-origin:2px 14.4px;animation:ch-babel-nanni-f .9s ease-in-out infinite}
+</style>
+<!-- 난니: 힐라룸과 함께 온 늙수그레한 엘람 광부. 땅딸막하고 딱 벌어진 몸, 둥근 펠트 모자, 희끗한 네모 수염, 미심쩍은 눈, 어깨에 둘러멘 밧줄 타래, 손에 든 기름등잔, 허리의 정과 망치 -->
+<ellipse cx="8" cy="23.35" rx="6" ry=".68" fill="#3b2a22" opacity=".2"/>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M4.8 19.6 L4.7 22.4 L7.1 22.4 L7.5 19.6 Z M11.2 19.6 L11.3 22.4 L8.9 22.4 L8.5 19.6 Z" fill="#b97c56"/>
+  <path d="M4.7 20.8 L7.3 20.6 L7.1 22.5 L4.7 22.5 Z M11.3 20.8 L8.7 20.6 L8.9 22.5 L11.3 22.5 Z" fill="#8a7a5a"/>
+  <path d="M4.9 21.2 L7 22 M7 21 L4.9 22.2 M11.1 21.2 L9 22 M9 21 L11.1 22.2" stroke-width=".2" fill="none"/>
+  <path d="M3.9 23.2 Q3.9 22.2 4.8 22.2 L7.2 22.2 Q7.8 22.7 7.4 23.3 L4.3 23.3 Z M12.1 23.2 Q12.1 22.2 11.2 22.2 L8.8 22.2 Q8.2 22.7 8.6 23.3 L11.7 23.3 Z" fill="#5a3f30"/>
+</g>
+<g class="ch-babel-nanni-b">
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 둥글고 두툼한 몸통: 올리브 겉옷 -->
+    <path d="M4.4 11.8 Q8 10.4 11.6 11.8 Q13.1 14.6 12.4 16.6 L12.8 20 Q8 21.2 3.2 20 L3.6 16.6 Q2.9 14.6 4.4 11.8 Z" fill="#7f8a50"/>
+  </g>
+  <path d="M11 12.2 Q12.3 14.8 11.6 16.6 L12.4 19.9 Q11.2 20.4 10.2 20.4 Z" fill="#000" opacity=".14"/>
+  <path d="M4.8 12.6 Q3.9 14.4 4.2 15.8" stroke="#fff" stroke-width=".45" opacity=".22" fill="none" stroke-linecap="round"/>
+  <!-- 여민 앞자락과 누빈 자국·덧댄 천 -->
+  <path d="M6.2 11.6 L10.2 16.4 L10.4 20.6" stroke="#5b4636" stroke-width=".3" fill="none" stroke-linecap="round"/>
+  <path d="M6.6 11.5 L10.6 16.2 L10.8 20.4" stroke="#d8c27a" stroke-width=".42" stroke-dasharray=".5 .35" fill="none"/>
+  <path d="M4.2 17.8 L6.2 17.6 L6.3 19.6 L4.3 19.7 Z" fill="#a8905a" stroke="#5b4636" stroke-width=".2"/>
+  <path d="M4.5 18.1 L5.9 19.3 M5.9 18 L4.6 19.3" stroke="#5b4636" stroke-width=".14"/>
+  <path d="M7.6 17.4 Q7.2 19 7.5 20.4 M11.4 17.4 Q11.2 18.6 11.6 19.8" stroke="#5b4636" stroke-width=".22" fill="none" opacity=".7"/>
+  <path d="M3.3 19.5 Q8 20.8 12.7 19.5" stroke="#d8c27a" stroke-width=".36" fill="none"/>
+  <!-- 넓은 가죽 허리띠 + 정·망치 -->
+  <path d="M3.4 15.6 Q8 17 12.6 15.6 L12.7 17 Q8 18.4 3.3 17 Z" fill="#6e4630" stroke="#5b4636" stroke-width=".32" stroke-linejoin="round"/>
+  <rect x="7.2" y="16.3" width="1.6" height="1.4" rx=".35" fill="#d9a752" stroke="#5b4636" stroke-width=".24"/>
+  <g stroke="#5b4636" stroke-width=".26" stroke-linejoin="round">
+    <path d="M10 16.6 L10.7 16.5 L11 19.4 L10.7 20 L10.4 19.4 Z" fill="#c9924a"/><rect x="9.85" y="16" width="1" height=".7" rx=".2" fill="#e3b25e"/>
+    <path d="M5.3 16.8 L5.9 16.8 L5.8 19.3 L5.2 19.3 Z" fill="#a8784e"/><rect x="4.5" y="18.9" width="2" height="1.2" rx=".3" fill="#9a9690"/>
+  </g>
+  <!-- 팔 -->
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 왼팔: 등잔을 든 손 -->
+    <path d="M4.6 11.9 Q2.8 12.8 2.6 15.4 Q2.8 16.8 4.6 17 L5.2 15.6 L4.4 15 Q4.3 14 5.2 13.2 Z" fill="#7f8a50"/>
+    <path d="M2.8 14.8 L4.6 15.2 L4.6 17 Q3.2 16.8 2.7 16.2 Z" fill="#c98c60"/>
+    <!-- 오른팔: 밧줄을 잡은 손 -->
+    <path d="M11.4 11.9 Q13.4 12.8 13.2 15 Q12.8 16.2 11 16 L10.2 14.6 L11.6 14 Q11.6 13 10.8 12.8 Z" fill="#7f8a50"/>
+    <ellipse cx="10.4" cy="15.2" rx=".95" ry=".8" fill="#c98c60"/>
+  </g>
+  <!-- 밧줄 타래 (오른쪽 어깨에서 가슴으로) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M10.6 11 Q14 12 13.6 15 Q13 17.4 10.8 16.4 Q8.8 14.6 9.6 12.4 Q10 11.2 10.6 11" stroke="#5b4636" stroke-width="1.5"/>
+    <path d="M10.6 11 Q14 12 13.6 15 Q13 17.4 10.8 16.4 Q8.8 14.6 9.6 12.4 Q10 11.2 10.6 11" stroke="#cfa968" stroke-width="1"/>
+    <path d="M10.8 11.6 Q13 12.6 12.8 14.8 Q12.2 16.4 10.9 15.6 Q9.6 14.2 10.2 12.6" stroke="#5b4636" stroke-width="1"/>
+    <path d="M10.8 11.6 Q13 12.6 12.8 14.8 Q12.2 16.4 10.9 15.6 Q9.6 14.2 10.2 12.6" stroke="#e1c488" stroke-width=".6"/>
+    <path d="M12.6 16.2 q.8 1.2 .3 2.6" stroke="#cfa968" stroke-width=".55"/>
+  </g>
+  <ellipse cx="10.5" cy="15.2" rx=".85" ry=".62" fill="#c98c60" stroke="#5b4636" stroke-width=".3"/>
+  <!-- 등잔 -->
+  <g stroke="#5b4636" stroke-width=".3" stroke-linejoin="round">
+    <path d="M.6 16.4 Q.8 18.4 3 18.4 Q5 18.3 5.2 16.4 Q3 15.8 .6 16.4 Z" fill="#c06a44"/>
+    <path d="M.8 16.5 L1.9 14.6 L2.6 14.8 L2.2 16.3 Z" fill="#a85636"/>
+    <path d="M1 17.2 Q3 18 4.9 17.2" stroke="#f0c885" stroke-width=".3" fill="none" stroke-dasharray=".35 .35"/>
+    <ellipse cx="4" cy="16.6" rx="1" ry=".75" fill="#c98c60"/>
+  </g>
+  <circle cx="2" cy="13.4" r="2" fill="#ffd66a" opacity=".22"/>
+  <g class="ch-babel-nanni-f"><path d="M2 12.2 Q1.1 13.4 1.4 14 Q2 14.8 2.6 14 Q3 13.2 2 12.2 Z" fill="#ffb53f" stroke="#e0732e" stroke-width=".16"/><path d="M2 13.2 Q1.6 14 2 14.3 Q2.4 14 2 13.2 Z" fill="#fff2b0"/></g>
+  <g class="ch-babel-nanni-h">
+    <!-- 짧은 목, 귀, 넓적한 얼굴 -->
+    <path d="M3.8 7.2 Q3.7 4.2 8 4.1 Q12.3 4.2 12.2 7.2 Q12.4 10 10.8 11.2 Q8 12.2 5.2 11.2 Q3.6 10 3.8 7.2 Z" fill="#c98c60" stroke="#5b4636" stroke-width=".36"/>
+    <path d="M3.9 7.4 Q2.9 7.2 3.1 8.3 Q3.3 9.2 4.2 9 M12.1 7.4 Q13.1 7.2 12.9 8.3 Q12.7 9.2 11.8 9" fill="#b97c56" stroke="#5b4636" stroke-width=".3"/>
+    <!-- 옆머리 -->
+    <path d="M3.8 6.2 Q3.4 8 4.2 9 L4.9 6.4 Z M12.2 6.2 Q12.6 8 11.8 9 L11.1 6.4 Z" fill="#a9a29a" stroke="#5b4636" stroke-width=".24"/>
+    <!-- 네모난 희끗한 수염 -->
+    <path d="M4.3 8.6 Q4.2 13 5.6 13.6 L6.6 13 L7.4 14.1 L8.4 13.2 L9.4 14 L10.4 13.1 Q11.9 12.6 11.7 8.6 Q10.8 10.2 9.6 10 Q8 9.2 6.4 10 Q5.2 10.2 4.3 8.6 Z" fill="#bdb6ad" stroke="#5b4636" stroke-width=".32" stroke-linejoin="round"/>
+    <path d="M5.6 11 L5.9 12.8 M7.2 11.4 L7.4 13 M8.9 11.4 L8.9 12.8 M10.4 11 L10.2 12.6" stroke="#ece7df" stroke-width=".26" fill="none" stroke-linecap="round"/>
+    <path d="M6.2 9.9 Q8 8.8 9.8 9.9 Q10.4 10.8 9.4 10.7 Q8 9.9 6.6 10.7 Q5.6 10.8 6.2 9.9 Z" fill="#d8d2c9" stroke="#5b4636" stroke-width=".24"/>
+    <path d="M7.4 11 Q8.1 10.7 8.8 11.1" stroke="#8a4438" stroke-width=".28" fill="none" stroke-linecap="round"/>
+    <!-- 둥근 펠트 모자 + 감은 띠 -->
+    <path d="M3.6 6.2 Q3.4 1.6 8 1.5 Q12.6 1.6 12.4 6.2 Q8 4.8 3.6 6.2 Z" fill="#b5503d" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round"/>
+    <path d="M3.5 5.2 Q8 3.8 12.5 5.2 L12.5 6.6 Q8 5.2 3.5 6.6 Z" fill="#8c3a30" stroke="#5b4636" stroke-width=".3" stroke-linejoin="round"/>
+    <path d="M4.6 5.3 L5 6 M6.2 4.8 L6.4 5.6 M8 4.6 L8 5.4 M9.8 4.8 L9.6 5.6 M11.4 5.3 L11 6" stroke="#e9c06a" stroke-width=".24"/>
+    <path d="M4.8 3.4 Q6 2.2 7.8 2.2" stroke="#fff" opacity=".3" stroke-width=".4" fill="none" stroke-linecap="round"/>
+    <circle cx="8" cy="1.6" r=".5" fill="#e9c06a" stroke="#5b4636" stroke-width=".24"/>
+    <!-- 짝짝이 눈썹(미심쩍음)·작은 눈·큰 코 -->
+    <path d="M5.3 7 Q6.4 7.2 7.3 7.7" stroke="#9a938a" stroke-width=".55" fill="none" stroke-linecap="round"/>
+    <path d="M8.8 7.2 Q9.8 6.4 10.8 6.9" stroke="#9a938a" stroke-width=".55" fill="none" stroke-linecap="round"/>
+    <g fill="#33231c"><ellipse cx="6.4" cy="8.3" rx=".38" ry=".38" class="ch-babel-nanni-e"/><ellipse cx="9.7" cy="8.2" rx=".38" ry=".38" class="ch-babel-nanni-e"/></g>
+    <path d="M5.7 7.9 L7.1 8.1 M9 7.9 L10.4 7.8" stroke="#5b4636" stroke-width=".22" fill="none" stroke-linecap="round"/>
+    <path d="M7.6 8 Q7 9.6 8 9.7 Q9 9.6 8.5 8.6" fill="#b97c56" stroke="#8f5a3c" stroke-width=".26" stroke-linecap="round"/>
+    <path d="M4.8 8.6 l.7 .2 M4.8 9.1 l.6 0 M11.2 8.6 l-.7 .2 M11.2 9.1 l-.6 0" stroke="#8f5a3c" stroke-width=".14"/>
+    <ellipse cx="5.4" cy="9.4" rx=".65" ry=".36" fill="#ff6a5a" opacity=".3"/><ellipse cx="10.7" cy="9.4" rx=".65" ry=".36" fill="#ff6a5a" opacity=".3"/>
+  </g>
+</g>
 </svg>

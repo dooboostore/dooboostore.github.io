@@ -1,5 +1,57 @@
-<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3.4 22 27.4"><style>@keyframes bk-mist-byeol{0%,91%,100%{transform:translate(8px,7.6px) scale(1,1) translate(-8px,-7.6px)}95%{transform:translate(8px,7.6px) scale(1,0.1) translate(-8px,-7.6px)}}.bk-mist-byeol{transform-box:view-box;transform-origin:0 0;animation:bk-mist-byeol 5.3s linear infinite}</style>
-  <!-- 별: 별 등을 든 과수원 마을 아이 -->
-  <ellipse cx="8" cy="23.4" rx="4.8" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
-  <path d="M5.3 22.2 Q4.4 23.4 5.4 23.4 L7.6 23.4 L7.6 22.2 Z M10.7 22.2 Q11.6 23.4 10.6 23.4 L8.4 23.4 L8.4 22.2 Z" fill="#6a4a34" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5.2 11.8 Q8 10.8 10.8 11.8 L11.5 20 Q8 21 4.5 20 Z" fill="#f2d870" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M6 11.5 L8 14 L10 11.5" stroke="#c2523f" stroke-width="0.8" fill="none"/><path d="M5.3 12 Q3.5 13.6 4.1 16.2 L5.6 16.4 L6 13.6 Z M10.7 12 Q12.5 13.6 11.9 16.2 L10.4 16.4 L10 13.6 Z" fill="#f2d870" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="4.8" cy="16.7" r="0.68" fill="#f4d4b4" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="11.2" cy="16.7" r="0.68" fill="#f4d4b4" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="6.4" r="4.5" fill="#f4d4b4" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="0.9" r="2" fill="#2a2028" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M3.3 7.6 Q2.6 1.4 8 1.3 Q13.4 1.4 12.7 7.6 Q12.2 5.4 11 4.6 Q9 6 5.4 4.8 Q4 5.6 3.3 7.6 Z" fill="#2a2028" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M6 0.9 h4" stroke="#c2523f" stroke-width="0.6"/><g class="bk-mist-byeol"><ellipse cx="6.4" cy="8" rx="0.5" ry="0.68" fill="#3a2e28"/><ellipse cx="9.6" cy="8" rx="0.5" ry="0.68" fill="#3a2e28"/><circle cx="6.5600000000000005" cy="7.76" r="0.19" fill="#fff"/><circle cx="9.76" cy="7.76" r="0.19" fill="#fff"/></g><ellipse cx="5.1" cy="9.2" rx="0.72" ry="0.4" fill="#ff8a7a" opacity="0.38"/><ellipse cx="10.9" cy="9.2" rx="0.72" ry="0.4" fill="#ff8a7a" opacity="0.38"/><path d="M7.2 9.5 Q8 10.0 8.8 9.5" stroke="#8a4438" stroke-width="0.3" fill="none" stroke-linecap="round"/><path d="M13 16 l0.8 1.8 l2 0.2 l-1.5 1.3 l0.5 2 l-1.8 -1.1 l-1.8 1.1 l0.5 -2 l-1.5 -1.3 l2 -0.2 Z" fill="#ffd45a" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-6 -2 28 26"><style>
+@keyframes ch-mist-byeol-b{0%,70%,100%{transform:translateY(0)}78%{transform:translateY(-.9px)}86%{transform:translateY(0)}92%{transform:translateY(-.4px)}}
+@keyframes ch-mist-byeol-s{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+@keyframes ch-mist-byeol-g{0%,100%{opacity:.2}50%{opacity:.55}}
+@keyframes ch-mist-byeol-e{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.ch-mist-byeol-b{animation:ch-mist-byeol-b 3.2s ease-in-out infinite}
+.ch-mist-byeol-s{transform-box:view-box;transform-origin:13.2px 12.4px;animation:ch-mist-byeol-s 2.4s ease-in-out infinite}
+.ch-mist-byeol-g{animation:ch-mist-byeol-g 1.9s ease-in-out infinite}
+.ch-mist-byeol-e{transform-box:fill-box;transform-origin:center;animation:ch-mist-byeol-e 3.8s linear infinite}</style>
+<!-- 별: 별 등을 든 과수원 마을 아이 (작은 키, 색동 소매, 댕기 땋은 머리, 올려다보는 큰 눈) -->
+<ellipse cx="8" cy="23.3" rx="4.4" ry=".6" fill="#3b4a3a" opacity=".22"/>
+<g class="ch-mist-byeol-b">
+ <!-- 긴 댕기머리 -->
+ <path d="M10.4 12 Q13 15 11.4 18.6 Q10.4 18.2 10.6 17 Q9.6 14.8 9.6 12.6Z" fill="#33231f" stroke="#5b4636" stroke-width=".36"/>
+ <path d="M10.4 13.6 l1.4 .6 M10.6 15.2 l1.4 .5 M10.8 16.8 l1 .2" stroke="#6b4a40" stroke-width=".25"/>
+ <path d="M11.2 17.8 L13.4 20 L12.2 20.4 L11.6 21.4 L10.4 19Z" fill="#d8423e" stroke="#5b4636" stroke-width=".3" stroke-linejoin="round"/>
+ <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M6.3 20.4 L6.2 22.4 L7.6 22.4 L7.6 20.4Z M9.7 20.4 L9.8 22.4 L8.4 22.4 L8.4 20.4Z" fill="#fbf7ee"/>
+  <path d="M5.6 23.2 Q5.4 22 6.8 22.1 L7.8 22.3 L7.8 23.2Z M10.4 23.2 Q10.6 22 9.2 22.1 L8.2 22.3 L8.2 23.2Z" fill="#d8423e"/>
+  <!-- 다홍 치마 -->
+  <path d="M5.9 15.6 Q4.2 18.4 3.8 20.8 Q8 22.4 12.2 20.8 Q11.8 18.4 10.1 15.6Z" fill="#d8526a"/>
+  <path d="M4.1 19.4 Q8 20.9 11.9 19.4 L12.2 20.8 Q8 22.4 3.8 20.8Z" fill="#a8364e"/>
+  <!-- 노랑 저고리 -->
+  <path d="M5.9 13 Q8 12.4 10.1 13 L10.4 16 Q8 16.9 5.6 16Z" fill="#f5d65c"/>
+  <!-- 색동 소매 (들어 올린 왼팔, 내린 오른팔) -->
+  <path d="M6 13.2 Q3.6 13.8 3 16.6 L4.8 17.3 Q5.2 15.6 6.4 15Z" fill="#f5d65c"/>
+  <path d="M4.5 13.9 L5.7 15.4 L5.2 15.9 L3.9 14.4Z" fill="#4f9bc4"/><path d="M3.9 14.5 L5.2 16 L4.9 16.6 L3.4 15.3Z" fill="#62ad6a"/><path d="M3.4 15.4 L4.9 16.6 L4.8 17.3 L3 16.6Z" fill="#d8423e"/>
+  <circle cx="3.7" cy="17.6" r=".65" fill="#f6d0ae"/>
+  <path d="M10 13.2 Q11.6 12.6 13 11.4 L13.8 13 Q12.2 14.6 10.2 15Z" fill="#f5d65c"/>
+  <path d="M11 12.8 L11.8 14.3 L12.4 13.9 L11.6 12.4Z" fill="#62ad6a"/><path d="M11.7 12.3 L12.5 13.8 L13.1 13.4 L12.4 11.9Z" fill="#4f9bc4"/><path d="M12.4 11.9 L13.1 13.4 L13.8 13 L13 11.4Z" fill="#d8423e"/>
+ </g>
+ <path d="M6.9 13 L8.4 15 M9.3 13 L8 14.6" stroke="#fff" stroke-width=".55" fill="none" stroke-linecap="round"/>
+ <path d="M8.2 14.8 q-.8 1.4 -.4 3.4 M8.4 14.8 q.8 1.6 .2 3.6" fill="none" stroke="#c23a3a" stroke-width=".55" stroke-linecap="round"/>
+ <path d="M5.6 17.6 Q5 19 5 20.6 M10.6 17.6 Q11.2 19 11 20.6 M8 18.6 L8 21" stroke="#000" stroke-width=".28" opacity=".22" fill="none" stroke-linecap="round"/>
+ <g fill="#f5d65c"><circle cx="5.6" cy="20.3" r=".2"/><circle cx="7" cy="20.8" r=".2"/><circle cx="9" cy="20.8" r=".2"/><circle cx="10.4" cy="20.3" r=".2"/></g>
+ <!-- 머리 (올려다보듯 큰 머리) -->
+ <path d="M3.8 8.4 Q3.8 4.4 8 4.3 Q12.2 4.4 12.2 8.4 Q12.2 11.4 10.4 12.4 Q8 13.6 5.6 12.4 Q3.8 11.4 3.8 8.4Z" fill="#f8d5b4" stroke="#5b4636" stroke-width=".36"/>
+ <path d="M3.7 9.4 Q2.8 3.6 8 3.4 Q13.2 3.6 12.3 9.4 Q11.8 6.8 10.4 6 Q9.6 7.2 8.4 5.8 L8 4.6 L7.6 5.8 Q6.4 7.2 5.6 6 Q4.2 6.8 3.7 9.4Z" fill="#33231f" stroke="#5b4636" stroke-width=".32" stroke-linejoin="round"/>
+ <path d="M4.8 5.4 Q5.8 4.3 7 4.2 M9 4.2 Q10.4 4.4 11.2 5.6" stroke="#77574a" stroke-width=".3" fill="none" stroke-linecap="round"/>
+ <circle cx="8" cy="4.5" r=".55" fill="#d8423e" stroke="#5b4636" stroke-width=".22"/><circle cx="8" cy="4.5" r=".2" fill="#f5d65c"/>
+ <g fill="#2e1f1a"><ellipse class="ch-mist-byeol-e" cx="6.2" cy="9.2" rx=".68" ry=".82"/><ellipse class="ch-mist-byeol-e" cx="9.8" cy="9.2" rx=".68" ry=".82"/></g>
+ <g fill="#fff"><circle cx="6.45" cy="8.85" r=".27"/><circle cx="10.05" cy="8.85" r=".27"/><circle cx="5.95" cy="9.6" r=".12"/><circle cx="9.55" cy="9.6" r=".12"/></g>
+ <path d="M5.4 7.8 q.7 -.5 1.4 -.2 M9.2 7.6 q.7 -.3 1.4 .2" stroke="#6b4436" stroke-width=".22" fill="none" stroke-linecap="round"/>
+ <ellipse cx="4.9" cy="10.6" rx=".8" ry=".48" fill="#ff7f75" opacity=".5"/><ellipse cx="11.1" cy="10.6" rx=".8" ry=".48" fill="#ff7f75" opacity=".5"/>
+ <ellipse cx="8" cy="11.3" rx=".55" ry=".65" fill="#9a3c40" stroke="#5b4636" stroke-width=".2"/>
+ <!-- 별 등 -->
+ <g class="ch-mist-byeol-s">
+  <path d="M13.3 12.4 L14.6 8.2" stroke="#5b4636" stroke-width=".6" stroke-linecap="round"/><path d="M13.3 12.4 L14.6 8.2" stroke="#b08a5c" stroke-width=".28"/>
+  <path d="M14.6 8.2 L15.2 9.6" stroke="#5b4636" stroke-width=".18"/>
+  <circle class="ch-mist-byeol-g" cx="15.4" cy="12" r="3.4" fill="#ffe680"/>
+  <path d="M15.4 9.4 L16.2 11.1 L18 11.3 L16.7 12.6 L17.1 14.4 L15.4 13.5 L13.7 14.4 L14.1 12.6 L12.8 11.3 L14.6 11.1Z" fill="#ffd648" stroke="#5b4636" stroke-width=".32" stroke-linejoin="round"/>
+  <path d="M15.4 10.6 L15.9 11.7 L16.9 11.9 L15.4 12.6Z" fill="#fff5b8"/>
+  <path d="M15.4 14 L15.4 15.6 M15 15.6 L14.8 16.6 M15.8 15.6 L16 16.6 M15.4 15.6 L15.4 16.8" stroke="#d8423e" stroke-width=".25" stroke-linecap="round"/>
+ </g>
+ <circle cx="13.4" cy="12.3" r=".65" fill="#f6d0ae" stroke="#5b4636" stroke-width=".32"/>
+</g>
 </svg>

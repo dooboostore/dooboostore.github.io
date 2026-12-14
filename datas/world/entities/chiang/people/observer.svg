@@ -1,20 +1,83 @@
-<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-2.6 -3.2 21.2 27.2"><style>@keyframes chg_blink{0%,91%,100%{transform:translate(8px,7.6px) scale(1,1) translate(-8px,-7.6px)}95%{transform:translate(8px,7.6px) scale(1,0.1) translate(-8px,-7.6px)}}.chg-blink{transform-box:view-box;transform-origin:0 0;animation:chg_blink 5s linear infinite}.chg-blink2{transform-box:view-box;transform-origin:0 0;animation:chg_blink 6.3s linear 1.4s infinite}</style>
-  <!-- 원격 관측 담당: 땅속 시설에서 새어 나오는 신호를 듣는다 -->
-  <ellipse cx="8" cy="23.4" rx="4.6" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M5.8 16.8 L5.6 22.4 L7.5 22.4 L7.8 16.8 Z M10.2 16.8 L10.4 22.4 L8.5 22.4 L8.2 16.8 Z" fill="#7a6a52"/>
-    <path d="M5.6 22 Q4.3 22.4 4.5 23.4 L7.6 23.4 L7.6 22 Z M10.4 22 Q11.7 22.4 11.5 23.4 L8.4 23.4 L8.4 22 Z" fill="#5a4030"/>
-    <path d="M5 11.8 Q8 10.6 11 11.8 L11.6 18 Q8 19 4.4 18 Z" fill="#cbb48a"/></g>
-  <path d="M8 12 L8 18.6" stroke="#a48c64" stroke-width="0.35"/><g fill="#bba276" stroke="#5b4636" stroke-width="0.25"><rect x="5.2" y="15.8" width="2" height="1.6" rx="0.3"/><rect x="8.8" y="15.8" width="2" height="1.6" rx="0.3"/></g>
-  <path d="M5.2 12 Q3.4 13.6 4.2 15.6 Q5 16.2 6 15.6 L6 13.6 Z M10.8 12 Q12.6 13.6 11.8 15.6 Q11 16.2 10 15.6 L10 13.6 Z" fill="#cbb48a" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="4.6" y="13.6" width="6.8" height="4.2" rx="0.6" fill="#3f4652" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><rect x="5.2" y="14.2" width="5.6" height="3" rx="0.3" fill="#bfeee0"/>
-  <path d="M5.5 15.8 L6.4 15.8 L6.9 14.8 L7.6 16.8 L8.3 15.2 L8.9 15.8 L10.5 15.8" stroke="#2f8a70" stroke-width="0.25" fill="none" stroke-linejoin="round"/>
-  <circle cx="4.6" cy="16" r="0.66" fill="#f0c8a8" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="11.4" cy="16" r="0.66" fill="#f0c8a8" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="7.2" y="10.1" width="1.6" height="1.4" rx="0.5" fill="#f0c8a8" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="8" cy="6.4" r="4.5" fill="#f0c8a8" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M3.2 7.6 A4.95 4.95 0 1 1 12.8 7.6 L11.9 8 Q11.8 5.4 10.4 4.8 Q8 5.6 5.4 4.8 Q4.2 5.8 4 8 Z" fill="#9a948e" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M1.8 4 Q8 5.6 14.2 4 Q14.4 2.8 11.8 2.6 Q11.6 -0.8 8 -0.8 Q4.4 -0.8 4.2 2.6 Q1.6 2.8 1.8 4 Z" fill="#e2cfa0" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M4.3 2.5 Q8 3.5 11.7 2.5" stroke="#8a6a3a" stroke-width="0.6" fill="none"/><path d="M5.4 0.8 Q6.4 -0.2 8 -0.2" stroke="#fff" stroke-width="0.45" opacity="0.55" fill="none" stroke-linecap="round"/>
-  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><rect x="2.4" y="5.8" width="1.9" height="3" rx="0.9" fill="#c2523f"/><rect x="11.7" y="5.8" width="1.9" height="3" rx="0.9" fill="#c2523f"/></g>
-  <g class="chg-blink"><ellipse cx="6.4" cy="7.6" rx="0.5" ry="0.68" fill="#3a2e28"/><ellipse cx="9.6" cy="7.6" rx="0.5" ry="0.68" fill="#3a2e28"/><circle cx="6.56" cy="7.36" r="0.19" fill="#fff"/><circle cx="9.76" cy="7.36" r="0.19" fill="#fff"/></g><ellipse cx="5.1" cy="8.8" rx="0.72" ry="0.4" fill="#ff9e9e" opacity="0.38"/><ellipse cx="10.9" cy="8.8" rx="0.72" ry="0.4" fill="#ff9e9e" opacity="0.38"/>
-  <path d="M7.3 9.5 h1.4" stroke="#a5584a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-4 -5 24 29">
+<style>
+@keyframes ch-chiang-observer-blink{0%,88%,100%{transform:translate(8px,4.9px) scale(1,1) translate(-8px,-4.9px)}92%{transform:translate(8px,4.9px) scale(1,0.1) translate(-8px,-4.9px)}}
+@keyframes ch-chiang-observer-head{0%,40%,100%{transform:translate(8px,8px) rotate(0deg) translate(-8px,-8px)}55%,80%{transform:translate(8px,8px) rotate(6deg) translate(-8px,-8px)}}
+@keyframes ch-chiang-observer-trace{0%{stroke-dashoffset:8}100%{stroke-dashoffset:0}}
+@keyframes ch-chiang-observer-ant{0%,100%{transform:translate(12.6px,9px) rotate(-3deg) translate(-12.6px,-9px)}50%{transform:translate(12.6px,9px) rotate(4deg) translate(-12.6px,-9px)}}
+@keyframes ch-chiang-observer-ping{0%{opacity:0.9}70%,100%{opacity:0}}
+.ch-chiang-observer-blink{transform-box:view-box;transform-origin:0 0;animation:ch-chiang-observer-blink 5.4s linear infinite}
+.ch-chiang-observer-head{transform-box:view-box;transform-origin:0 0;animation:ch-chiang-observer-head 8s ease-in-out infinite}
+.ch-chiang-observer-trace{animation:ch-chiang-observer-trace 1.6s linear infinite}
+.ch-chiang-observer-ant{transform-box:view-box;transform-origin:0 0;animation:ch-chiang-observer-ant 3s ease-in-out infinite}
+.ch-chiang-observer-ping{animation:ch-chiang-observer-ping 1.8s ease-out infinite}
+</style>
+  <!-- 원격 관측 담당: 마르고 키 큰 노인. 챙 넓은 밀짚모자, 붉은 헤드폰, 흰 그루터기 수염, 주머니 많은 카키 파카와 목수건, 신호 수신기(파형), 안테나 달린 배낭, 긴 장화 -->
+  <ellipse cx="8" cy="23.35" rx="6" ry="0.7" fill="#3b2a22" opacity="0.2"/>
+  <!-- 배낭과 안테나 -->
+  <g class="ch-chiang-observer-ant">
+    <path d="M12.6 9.4 L15.4 -2.6" stroke="#5b4636" stroke-width="0.6" stroke-linecap="round"/><path d="M12.6 9.4 L15.4 -2.6" stroke="#cfd6de" stroke-width="0.28" stroke-linecap="round"/>
+    <circle cx="15.4" cy="-2.7" r="0.55" fill="#d9584a" stroke="#5b4636" stroke-width="0.24"/>
+    <path class="ch-chiang-observer-ping" d="M16.4 -3.8 Q17.4 -2.7 16.4 -1.6 M17.3 -4.6 Q18.9 -2.7 17.3 -0.8" stroke="#d9584a" stroke-width="0.26" fill="none" stroke-linecap="round"/>
+  </g>
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10.4 8.6 Q13.8 8.4 13.9 10.6 L14 15.4 Q13.6 16.6 10.8 16.2 Z" fill="#6e7a52"/>
+    <path d="M11.4 11.6 L13.9 11.8 L13.9 14.4 L11.4 14.2 Z" fill="#5a6442"/>
+    <!-- 길고 마른 다리 -->
+    <path d="M5.9 15 L8.1 15.2 L7.5 19 L7.2 21 L5.4 21 L5.6 18.6 Z M10.1 15 L8.1 15.2 L8.7 19 L9 21 L10.8 21 L10.4 18.6 Z" fill="#7a6c56"/>
+    <path d="M5.2 19.8 L7.4 19.8 L7.4 22.4 Q7.8 22.8 7.5 23.4 L4 23.4 Q3.9 22.4 5.2 22.1 Z M10.8 19.8 L8.8 19.8 L8.8 22.4 Q8.4 22.8 8.7 23.4 L12.2 23.4 Q12.3 22.4 11 22.1 Z" fill="#4f3a2c"/>
+    <path d="M5.1 19.8 L7.5 19.8 L7.5 20.5 L5.1 20.5 Z M10.9 19.8 L8.7 19.8 L8.7 20.5 L10.9 20.5 Z" fill="#7a5a3f"/>
+  </g>
+  <path d="M5.6 21.2 L6.8 21.2 M5.6 21.8 L6.8 21.8 M9.4 21.2 L10.5 21.2 M9.4 21.8 L10.5 21.8 M5.8 17.6 L6.9 17.8 M9.3 17.8 L10.3 17.6" stroke="#c9b08a" stroke-width="0.2" stroke-linecap="round"/>
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 긴 파카 -->
+    <path d="M5.4 8.4 Q8 7.4 10.8 8.4 L11.6 13 L11.9 17 Q10 17.8 8.4 17.2 L8 16.4 L7.6 17.2 Q6 17.8 4.1 17 L4.6 13 Z" fill="#bfa878"/>
+  </g>
+  <path d="M10.2 9 L11.2 13 L11.5 16.9 Q10.6 17.3 9.8 17.3 L9.8 12 Z" fill="#000" opacity="0.12"/>
+  <path d="M5.4 9.6 L4.9 13 L4.7 15" stroke="#fff" stroke-width="0.4" opacity="0.35" fill="none" stroke-linecap="round"/>
+  <path d="M8 9.6 L8 16.4" stroke="#8a744a" stroke-width="0.34"/><path d="M8 9.8 L8 16" stroke="#e2cfa0" stroke-width="0.14" stroke-dasharray="0.2 0.25"/>
+  <path d="M4.6 14.6 Q8 15.6 11.6 14.6" stroke="#8a744a" stroke-width="0.6" fill="none"/>
+  <g fill="#a8915f" stroke="#5b4636" stroke-width="0.24" stroke-linejoin="round">
+    <path d="M5.2 10.2 h2.1 v1.8 h-2.1 Z M8.8 10.2 h2.1 v1.8 h-2.1 Z M4.6 15.2 h2.5 v1.5 h-2.5 Z M9 15.2 h2.5 v1.5 h-2.5 Z"/>
+  </g>
+  <path d="M5.2 10.8 h2.1 M8.8 10.8 h2.1 M4.6 15.7 h2.5 M9 15.7 h2.5" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M5.8 10.2 L5.8 9.3 M6.4 10.2 L6.5 9.1" stroke="#3f6a9a" stroke-width="0.3" stroke-linecap="round"/>
+  <path d="M6.2 8.6 L9 11.6 M10 8.6 L11 9.6" stroke="#4a4438" stroke-width="0.4"/>
+  <!-- 목수건 -->
+  <path d="M6 7.8 Q8 9.2 10 7.8 L10.2 9 Q9 10 8 9.9 L7.2 11.6 L6.6 9.6 Q6 9.2 6 7.8 Z" fill="#c2523f" stroke="#5b4636" stroke-width="0.34" stroke-linejoin="round"/>
+  <g fill="#f4ead6"><circle cx="7" cy="9" r="0.14"/><circle cx="8.6" cy="9.4" r="0.14"/><circle cx="7.1" cy="10.2" r="0.14"/></g>
+  <!-- 팔: 수신기를 두 손으로 -->
+  <g stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.6 8.7 Q3.4 9.6 3 12.4 Q3.2 14.2 4.8 14.4 L6.4 13.8 L5.8 12.4 L4.8 12.6 Q4.8 11.2 6 10.6 Z M10.5 8.7 Q12.6 9.6 13 12.4 Q12.8 14.2 11.2 14.4 L9.6 13.8 L10.2 12.4 L11.2 12.6 Q11.2 11.2 10 10.6 Z" fill="#bfa878"/>
+    <path d="M3.4 10.8 h1.4 v1.2 h-1.6 Z" fill="#c2523f" stroke-width="0.22"/>
+    <rect x="4.7" y="11.7" width="6.6" height="3.8" rx="0.5" fill="#46505e"/>
+    <rect x="5.2" y="12.2" width="4.4" height="2.7" rx="0.3" fill="#123a34"/>
+    <circle cx="10.5" cy="12.8" r="0.42" fill="#e2c070" stroke-width="0.2"/><circle cx="10.5" cy="14.2" r="0.42" fill="#d9584a" stroke-width="0.2"/>
+  </g>
+  <path d="M5.3 13.6 H9.5 M7.4 12.3 V14.8" stroke="#2f6a58" stroke-width="0.12"/>
+  <path class="ch-chiang-observer-trace" d="M5.3 13.6 L6 13.6 L6.4 12.7 L7 14.5 L7.6 13 L8 13.6 L8.6 13.6 L8.9 12.5 L9.2 14 L9.5 13.6" stroke="#7ff0c0" stroke-width="0.28" stroke-dasharray="6 2" fill="none" stroke-linejoin="round"/>
+  <path d="M4.2 13.6 Q5.4 13.2 5.6 14.4 Q5.8 15.7 4.6 15.7 Q3.6 15.4 4.2 13.6 Z M11.8 13.6 Q10.6 13.2 10.4 14.6 Q10.4 15.8 11.6 15.7 Q12.6 15.2 11.8 13.6 Z" fill="#e8c0a0" stroke="#5b4636" stroke-width="0.34"/>
+  <path d="M4.4 14.5 L5.4 14.7 M11.6 14.6 L10.6 14.8" stroke="#b0806a" stroke-width="0.16"/>
+  <path d="M7.3 6.6 L7.2 8.1 Q8 8.6 8.8 8.1 L8.7 6.6 Z" fill="#d6aa8a" stroke="#5b4636" stroke-width="0.3"/>
+  <g class="ch-chiang-observer-head">
+    <path d="M5 3.2 Q5 1 8 1 Q11 1 11 3.2 Q11.2 6 9.8 7.4 Q8 8.8 6.2 7.4 Q4.8 6 5 3.2 Z" fill="#e8c0a0" stroke="#5b4636" stroke-width="0.36"/>
+    <path d="M5.1 5 Q5.4 7 6.6 7.7 Q8 8.5 9.4 7.7 Q10.6 7 10.9 5 Q10.2 6.4 9.4 6.4 Q8 5.8 6.6 6.4 Q5.6 6.4 5.1 5 Z" fill="#cfcac2" opacity="0.75"/>
+    <path d="M6 7 l0.2 0.3 M7 7.6 l0.1 0.3 M8 7.8 l0 0.3 M9 7.6 l-0.1 0.3 M10 7 l-0.2 0.3 M6.6 6.8 l0.1 0.3 M9.4 6.8 l-0.1 0.3" stroke="#8d877e" stroke-width="0.14" stroke-linecap="round"/>
+    <path d="M5 3 Q4 3.6 4.3 5.8 Q5 5.2 5.4 3.4 Z M11 3 Q12 3.6 11.7 5.8 Q11 5.2 10.6 3.4 Z" fill="#cfcac2" stroke="#5b4636" stroke-width="0.3" stroke-linejoin="round"/>
+    <path d="M5.7 4.1 Q6.5 3.6 7.4 4.1 M8.6 4 Q9.6 3.4 10.4 3.9" stroke="#b8b2a8" stroke-width="0.5" fill="none" stroke-linecap="round"/>
+    <g class="ch-chiang-observer-blink"><ellipse cx="6.6" cy="4.9" rx="0.36" ry="0.42" fill="#3d2b22"/><ellipse cx="9.4" cy="4.9" rx="0.36" ry="0.42" fill="#3d2b22"/><circle cx="6.73" cy="4.76" r="0.12" fill="#fff"/><circle cx="9.53" cy="4.76" r="0.12" fill="#fff"/></g>
+    <path d="M5.5 4.9 L5.9 5.1 M10.5 4.9 L10.1 5.1 M6 5.6 Q6.6 5.8 7.1 5.6 M8.9 5.6 Q9.4 5.8 10 5.6" stroke="#b0806a" stroke-width="0.16" fill="none" stroke-linecap="round"/>
+    <path d="M8 4.8 Q8.8 6.2 7.7 6.2" stroke="#a9765c" stroke-width="0.28" fill="none" stroke-linecap="round"/>
+    <path d="M6.9 6.8 Q8 6.4 9.1 6.7" stroke="#8a4a3a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+    <!-- 밀짚모자 -->
+    <path d="M5.2 2.2 Q5 -2 8 -2 Q11 -2 10.8 2.2 Z" fill="#e2c88a" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M1.6 3 Q3 1.2 8 1.2 Q13 1.2 14.4 3 Q12 3.8 8 2.9 Q4 3.8 1.6 3 Z" fill="#e8d096" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+    <path d="M5.2 0.7 Q8 1.4 10.8 0.7 L10.8 1.6 Q8 2.3 5.2 1.6 Z" fill="#6e7a52" stroke="#5b4636" stroke-width="0.24"/>
+    <path d="M6 -1 L7 0.4 M7.4 -1.6 L8.2 0.6 M9 -1.4 L9.8 0.2 M3 2.6 L5 1.8 M13 2.6 L11 1.8" stroke="#b89654" stroke-width="0.18" stroke-linecap="round"/>
+    <path d="M9.8 0.8 Q11.2 -1.6 12.6 -1.8 Q12 -0.2 10.4 1.2 Z" fill="#7fae6a" stroke="#5b4636" stroke-width="0.2"/>
+    <!-- 헤드폰 -->
+    <path d="M4.2 4 Q3.4 1.6 5.4 0.8 M11.8 4 Q12.6 1.6 10.6 0.8" stroke="#4a4450" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+    <g stroke="#5b4636" stroke-width="0.34"><rect x="3.2" y="3.4" width="1.9" height="3" rx="0.9" fill="#c2523f"/><rect x="10.9" y="3.4" width="1.9" height="3" rx="0.9" fill="#c2523f"/></g>
+    <path d="M3.7 4.2 L3.7 5.4 M11.4 4.2 L11.4 5.4" stroke="#f09a8a" stroke-width="0.34" stroke-linecap="round"/>
+    <path d="M4.2 6.4 Q3.6 9.6 5 11.8" stroke="#33292a" stroke-width="0.24" fill="none"/>
+  </g>
 </svg>

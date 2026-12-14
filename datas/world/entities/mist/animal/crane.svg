@@ -1,4 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 44">
-  <!-- 두루미 -->
-  <ellipse cx="16" cy="42" rx="9" ry="1.0" fill="#3b5a2e" opacity="0.2"/><path d="M14 30 L13 42 h3 M19 30 L20 42 h3" stroke="#5b4636" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M4 26 Q2 31 4 32 Q10 30 10 26 Z" fill="#3a3a44" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="15" cy="25" rx="10" ry="6" fill="#fff" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M9 24 q6 5 13 1" stroke="#c9d4da" stroke-width="1" fill="none"/><g><path d="M21 23 Q28 20 25 13 Q23 8 28 7" stroke="#5b4636" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M21 23 Q28 20 25 13 Q23 8 28 7" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="28" cy="7" r="3.2" fill="#fff" stroke="#5b4636" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M26 4.6 Q28 3 30 4.6 Z" fill="#d9483a"/><circle cx="29" cy="6.8" r="0.8" fill="#3a2e28"/><circle cx="29.24" cy="6.52" r="0.27999999999999997" fill="#fff"/><path d="M31 7 L36 9 L30.6 9 Z" fill="#e8b040" stroke="#5b4636" stroke-width="0.4"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -1;0 0" dur="3.6s" repeatCount="indefinite"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 44"><style>
+@keyframes ch-mist-crane-neck{0%,55%,100%{transform:translate(19px,25px) rotate(0) translate(-19px,-25px)}70%,80%{transform:translate(19px,25px) rotate(9deg) translate(-19px,-25px)}}
+@keyframes ch-mist-crane-wing{0%,84%,100%{transform:translate(17px,23px) rotate(0) translate(-17px,-23px)}90%{transform:translate(17px,23px) rotate(-8deg) translate(-17px,-23px)}}
+@keyframes ch-mist-crane-blink{0%,90%,100%{opacity:0}93%{opacity:1}}
+@keyframes ch-mist-crane-ripple{0%{opacity:.7;transform:translate(17px,42px) scale(.6) translate(-17px,-42px)}100%{opacity:0;transform:translate(17px,42px) scale(1.3) translate(-17px,-42px)}}
+.ch-mist-crane-neck{transform-box:view-box;transform-origin:0 0;animation:ch-mist-crane-neck 6s ease-in-out infinite}
+.ch-mist-crane-wing{transform-box:view-box;transform-origin:0 0;animation:ch-mist-crane-wing 4.5s ease-in-out infinite}
+.ch-mist-crane-blink{animation:ch-mist-crane-blink 4s linear infinite}
+.ch-mist-crane-ripple{transform-box:view-box;transform-origin:0 0;animation:ch-mist-crane-ripple 3s ease-out infinite}
+</style>
+<!-- 두루미: 붉은 정수리, 검은 목선, 겹겹 날개깃과 먹빛 꼬리깃, 관절 있는 긴 다리 -->
+<ellipse cx="17" cy="42" rx="9" ry="1.1" fill="#3b5a2e" opacity=".2"/>
+<ellipse class="ch-mist-crane-ripple" cx="17" cy="42" rx="9" ry="1.6" fill="none" stroke="#fff" stroke-width=".4"/>
+<g fill="none" stroke="#5b4636" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 29 L11.6 35.4 L13 41.8 M17.8 29.4 L19.6 35.6 L19 41.8"/></g>
+<g fill="none" stroke="#8a8478" stroke-width=".65" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 29 L11.6 35.4 L13 41.8 M17.8 29.4 L19.6 35.6 L19 41.8"/></g>
+<g fill="none" stroke="#5b4636" stroke-width=".8" stroke-linecap="round"><path d="M13 41.8 h3 M13 41.8 l-2 .2 M13 41.8 l1.8 .6 M19 41.8 h3 M19 41.8 l-2 .2 M19 41.8 l1.8 .6"/></g>
+<circle cx="11.6" cy="35.4" r=".8" fill="#8a8478" stroke="#5b4636" stroke-width=".4"/><circle cx="19.6" cy="35.6" r=".8" fill="#8a8478" stroke="#5b4636" stroke-width=".4"/>
+<g stroke="#5b4636" stroke-width=".65" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 꼬리깃 (먹빛) -->
+  <path d="M8 22 Q3 23 1 30 Q4 29 4.6 27.8 Q4 31 2.8 33.6 Q7 32 8 29 Q7.6 31.6 7.2 33 Q11.4 30.6 12 27 Z" fill="#35343e"/>
+  <!-- 몸 -->
+  <path d="M7 22.6 Q10 18.4 17 19 Q23 19.6 24.6 23 Q25 28 19 30.2 Q12 31.6 7.6 27.6 Q6 25 7 22.6 Z" fill="#fdfcf8"/>
+  <path d="M8 27.4 Q13 31.4 20 29.6 Q23.6 28.2 24.4 25 Q21 29 15 29 Q11 29 8 27.4 Z" fill="#cdd7de" stroke="none"/>
+</g>
+<g class="ch-mist-crane-wing" stroke="#5b4636" stroke-width=".55" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M19.4 21.4 Q13 19.6 8.4 22.4 Q5 25 3.4 28 Q7 27.2 8 26.6 Q7.4 28.4 6.6 29.6 Q11 28.8 12 27.6 Q11.8 29 11.4 29.8 Q19 29 20.6 24 Z" fill="#eef1f2"/>
+  <path d="M17 23.6 Q12 23 8.6 26 M18 25.4 Q14 25.2 11.6 27.6 M15.8 21.8 Q12 21.6 9.4 23.4" stroke="#aab8c2" stroke-width=".4" fill="none"/>
+  <path d="M8.4 26.6 L3.4 28 Q5 25.6 7 23.8 Z M12 27.6 L6.6 29.6 L8 26.6 Z" fill="#4a4954"/>
+</g>
+<g class="ch-mist-crane-neck">
+  <path d="M21 23 Q28 20 25 13.4 Q23 8.6 28 7" stroke="#5b4636" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M21 23 Q28 20 25 13.4 Q23 8.6 28 7" stroke="#fdfcf8" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <path d="M27.4 8.2 Q24.6 9.8 25.4 13 Q27 17 25.6 19.6" stroke="#35343e" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+  <path d="M22.6 22 q-1.6 2 -1 4 q1 -1.8 2.4 -2.4 q-.4 1.4 -.2 2.4 q1.4 -2 1.4 -4" fill="#fdfcf8" stroke="#5b4636" stroke-width=".45" stroke-linejoin="round"/>
+  <path d="M25.4 7.2 Q25.4 4 28.4 3.8 Q31.4 4 31.4 7 Q31.2 9.8 28.4 9.8 Q25.6 9.6 25.4 7.2 Z" fill="#fdfcf8" stroke="#5b4636" stroke-width=".65"/>
+  <path d="M26.4 5 Q28 2.8 30.6 4.8 Q28.6 5.4 26.4 5 Z" fill="#d9483a" stroke="#5b4636" stroke-width=".4" stroke-linejoin="round"/>
+  <path d="M26.2 4.4 q-1.8 -.8 -3 .2 q1.4 .2 2.4 1.2" fill="#35343e" stroke="#5b4636" stroke-width=".3" stroke-linejoin="round"/>
+  <path d="M31 6.6 L35.8 9 L30.8 9 Z" fill="#e8b040" stroke="#5b4636" stroke-width=".45" stroke-linejoin="round"/>
+  <path d="M31 7.8 L34.6 8.6" stroke="#9a6a20" stroke-width=".25"/>
+  <circle cx="29" cy="6.6" r=".85" fill="#3a2e28"/><circle cx="29.28" cy="6.3" r=".3" fill="#fff"/>
+  <path class="ch-mist-crane-blink" d="M28.1 6.6 q.9 -1 1.8 0 q-.9 1 -1.8 0 Z" fill="#fdfcf8" stroke="#5b4636" stroke-width=".3" opacity="0"/>
+  <ellipse cx="27.6" cy="8.2" rx=".8" ry=".45" fill="#ff9a8a" opacity=".55"/>
+</g>
 </svg>

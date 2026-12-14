@@ -37,7 +37,7 @@ export class Traffic {
   private space: SVGGElement;
   private radiusKm = 6371;
 
-  constructor(private w: Win, private reg: EntityRegistry, parent: SVGGElement) {
+  constructor(private w: Win, private reg: EntityRegistry, parent: SVGGElement, aurora: SVGGElement) {
     this.sea = w.document.createElementNS(SVGNS, 'g');
     this.air = w.document.createElementNS(SVGNS, 'g');
     this.wx = w.document.createElementNS(SVGNS, 'g');
@@ -56,7 +56,8 @@ export class Traffic {
     surface.append(this.sea, this.air, this.wx);
     this.sky = w.document.createElementNS(SVGNS, 'g'); // 비행기 몸체: 지구 원판 밖으로도 나간다 (그림자는 air 에서 원판 안으로 잘림)
     this.wxSpace = w.document.createElementNS(SVGNS, 'g'); // 실시간 층 중 우주 것(ISS): 원판에 안 잘리게
-    parent.replaceChildren(shade, clip, surface, this.sky, this.space, this.wxSpace);
+    // 높이 순서: 땅·바다·비행기 → 오로라(고도 100km 위) → 우주 것(ISS·위성)
+    parent.replaceChildren(shade, clip, surface, this.sky, aurora, this.space, this.wxSpace);
   }
   private disk: SVGCircleElement;
   private sky: SVGGElement;

@@ -1,5 +1,58 @@
-<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3.4 22 27.4"><style>@keyframes bk-mist-geoul{0%,91%,100%{transform:translate(8px,7.6px) scale(1,1) translate(-8px,-7.6px)}95%{transform:translate(8px,7.6px) scale(1,0.1) translate(-8px,-7.6px)}}.bk-mist-geoul{transform-box:view-box;transform-origin:0 0;animation:bk-mist-geoul 5.3s linear infinite}</style>
-  <!-- 거울: 소금 통을 든 두 상투 아이 -->
-  <ellipse cx="8" cy="23.4" rx="4.8" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
-  <path d="M6 16.6 L5.8 22.6 L7.5 22.6 L7.8 16.6 Z M10 16.6 L10.2 22.6 L8.5 22.6 L8.2 16.6 Z" fill="#6a6a8a" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5.3 22.2 Q4.4 23.4 5.4 23.4 L7.6 23.4 L7.6 22.2 Z M10.7 22.2 Q11.6 23.4 10.6 23.4 L8.4 23.4 L8.4 22.2 Z" fill="#7a5a3f" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5.2 11.8 Q8 10.8 10.8 11.8 L11.4 18 Q8 19 4.6000000000000005 18 Z" fill="#8ac0d8" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 15.8 Q8 16.8 11 15.8" stroke="#fff" stroke-width="0.95" fill="none"/><path d="M5.3 12 Q3.5 13.6 4.1 16.2 L5.6 16.4 L6 13.6 Z M10.7 12 Q12.5 13.6 11.9 16.2 L10.4 16.4 L10 13.6 Z" fill="#8ac0d8" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="4.8" cy="16.7" r="0.68" fill="#d8a078" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="11.2" cy="16.7" r="0.68" fill="#d8a078" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="6.4" r="4.5" fill="#d8a078" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M3.3 7.6 Q2.6 1.4 8 1.3 Q13.4 1.4 12.7 7.6 Q12.2 5.4 11 4.6 Q9 6 5.4 4.8 Q4 5.6 3.3 7.6 Z" fill="#3a2620" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M6.6 1.6 Q6 -1.8 8.4 -1 Q10.6 -1.6 9.8 1.6 Z" fill="#3a2620" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><g class="bk-mist-geoul"><ellipse cx="6.4" cy="8" rx="0.5" ry="0.68" fill="#3a2e28"/><ellipse cx="9.6" cy="8" rx="0.5" ry="0.68" fill="#3a2e28"/><circle cx="6.5600000000000005" cy="7.76" r="0.19" fill="#fff"/><circle cx="9.76" cy="7.76" r="0.19" fill="#fff"/></g><ellipse cx="5.1" cy="9.2" rx="0.72" ry="0.4" fill="#ff8a7a" opacity="0.38"/><ellipse cx="10.9" cy="9.2" rx="0.72" ry="0.4" fill="#ff8a7a" opacity="0.38"/><path d="M7.2 9.5 Q8 10.0 8.8 9.5" stroke="#8a4438" stroke-width="0.3" fill="none" stroke-linecap="round"/><circle cx="3" cy="3.4" r="1.6" fill="#3a2620" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="13" cy="3.4" r="1.6" fill="#3a2620" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M10.2 16.8 h5.2 l-0.8 4.4 h-3.6 Z" fill="#c29c58" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M10.4 16.8 q2.4 -3 4.8 0" stroke="#5b4636" stroke-width="0.4" fill="none"/><path d="M10.8 17 q2 -1.6 4 0 Z" fill="#fff"/>
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-6 -2 28 26"><style>
+@keyframes ch-mist-geoul-b{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
+@keyframes ch-mist-geoul-t{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes ch-mist-geoul-g{0%,100%{opacity:0}50%{opacity:1}}
+.ch-mist-geoul-b{transform-box:view-box;transform-origin:8px 23px;animation:ch-mist-geoul-b 2.6s ease-in-out infinite}
+.ch-mist-geoul-t{transform-box:view-box;transform-origin:8px 5px;animation:ch-mist-geoul-t 1.3s ease-in-out infinite}
+.ch-mist-geoul-g{animation:ch-mist-geoul-g 2.2s ease-in-out infinite}</style>
+<!-- 거울: 소금 통을 든 두 상투 아이 (통통한 볼, 무거운 통에 뒤로 버티는 자세, 혀 내민 장난꾸러기, 멜빵 바지) -->
+<ellipse cx="8.6" cy="23.3" rx="5.4" ry=".65" fill="#3b4a3a" opacity=".22"/>
+<g class="ch-mist-geoul-b">
+ <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M5 23.2 Q4.4 21.8 6 21.9 L7.2 22.2 L7.2 23.2Z M10.4 23.2 Q11.4 21.9 9.8 21.8 L8.6 22 L8.6 23.2Z" fill="#6b4a38"/>
+  <path d="M5.4 17.2 Q3.8 19.6 5.4 22.2 L7.2 22.2 L8 19.6 L8.8 22.2 L10.6 22 Q11.8 19.6 10.4 17.2Z" fill="#6a6f94"/>
+  <path d="M5.2 21.4 L7.4 21.4 M8.6 21.3 L10.9 21.2" stroke="#e8a24a" stroke-width=".6"/>
+  <!-- 하늘빛 저고리 -->
+  <path d="M5 13.2 Q7.6 12.4 10.4 13 L11 17.6 Q8 18.6 4.8 17.8Z" fill="#8ac6da"/>
+  <path d="M5.8 15 L10.2 14.8 L10.6 18 Q8 18.8 5.2 18.2Z" fill="#54708f"/>
+  <path d="M6 15.2 L5.8 13 M9.8 15 L10 13" fill="none" stroke="#54708f" stroke-width=".8"/>
+ </g>
+ <g fill="#f0c04a"><circle cx="6.2" cy="15.5" r=".3"/><circle cx="9.8" cy="15.3" r=".3"/></g>
+ <path d="M7 16.4 h2 v1.2 q-1 .5 -2 0Z" fill="none" stroke="#dfe8f0" stroke-width=".2"/>
+ <path d="M6.8 12.8 L8.2 14.6 L9.4 12.7" stroke="#fff" stroke-width=".55" fill="none"/>
+ <!-- 머리 -->
+ <g stroke="#5b4636" stroke-width=".36">
+  <path d="M3.4 8 Q3.4 4.2 7.6 4.1 Q11.8 4.2 11.8 8 Q12.4 10.6 10.6 12 Q7.6 13.8 4.6 12 Q2.8 10.6 3.4 8Z" fill="#dc9f74"/>
+  <path d="M3.3 8.4 Q2.8 3.6 7.6 3.5 Q12.4 3.6 11.9 8.4 Q11 6.2 9.6 5.8 Q7.6 6.8 5.6 5.8 Q4.2 6.2 3.3 8.4Z" fill="#3b2822"/>
+ </g>
+ <g class="ch-mist-geoul-t" stroke="#5b4636" stroke-width=".34">
+  <path d="M4.2 4.8 Q1.8 3.6 2.6 1.6 Q3.8 0 5.4 1.4 Q6.4 2.8 5.6 3.9Z" fill="#3b2822"/>
+  <path d="M11 4.8 Q13.4 3.6 12.6 1.6 Q11.4 0 9.8 1.4 Q8.8 2.8 9.6 3.9Z" fill="#3b2822"/>
+  <path d="M4 3.8 L5.8 3.1 M11.2 3.8 L9.4 3.1" stroke="#d8423e" stroke-width=".75" stroke-linecap="round"/>
+  <path d="M4.4 3.8 l-1.4 1.6 M10.8 3.8 l1.4 1.6" stroke="#d8423e" stroke-width=".3"/>
+ </g>
+ <path d="M3.4 2 q.6 -.8 1.4 -.5 M10.4 1.5 q.8 -.3 1.4 .5" stroke="#7a5a4c" stroke-width=".28" fill="none"/>
+ <path d="M5.2 7.6 q.7 -.6 1.5 -.3 M8.6 7.1 q.8 -.4 1.6 .1" stroke="#3b2822" stroke-width=".3" fill="none" stroke-linecap="round"/>
+ <ellipse cx="6" cy="8.8" rx=".52" ry=".66" fill="#2e1f1a"/><circle cx="6.2" cy="8.5" r=".22" fill="#fff"/>
+ <ellipse cx="9.4" cy="8.7" rx=".52" ry=".66" fill="#2e1f1a"/><circle cx="9.6" cy="8.4" r=".22" fill="#fff"/>
+ <path d="M7.4 9.8 q.3 .3 .7 0" stroke="#8a5434" stroke-width=".25" fill="none"/>
+ <path d="M6.4 10.8 Q7.8 11.6 9.2 10.7" stroke="#6e3228" stroke-width=".34" fill="none" stroke-linecap="round"/>
+ <path d="M7.8 11.2 Q7.8 12.4 8.6 12.2 Q9.2 11.9 8.9 11Z" fill="#ee7a80" stroke="#6e3228" stroke-width=".22"/>
+ <ellipse cx="4.6" cy="10.2" rx=".95" ry=".62" fill="#e8605a" opacity=".45"/><ellipse cx="10.8" cy="10.1" rx=".95" ry=".62" fill="#e8605a" opacity=".45"/>
+ <circle cx="4.9" cy="9.8" r=".12" fill="#8a5434"/><circle cx="4.4" cy="10.2" r=".12" fill="#8a5434"/>
+ <!-- 소금 통 -->
+ <path d="M10.2 16.4 Q12.8 13 15.2 16.4" fill="none" stroke="#5b4636" stroke-width=".8"/><path d="M10.2 16.4 Q12.8 13 15.2 16.4" fill="none" stroke="#c9a86a" stroke-width=".35"/>
+ <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round">
+  <path d="M9.6 17 Q10 15.2 11.4 16 Q12.2 14.6 13.4 15.6 Q15.2 15.2 15.8 17Z" fill="#fdfcf8"/>
+  <path d="M9.4 16.6 L16 16.6 L15.2 21.2 Q12.7 22 10.2 21.2Z" fill="#b98a4e"/>
+  <path d="M9.6 17.6 Q12.7 18.4 15.8 17.6 M10 20.2 Q12.7 21 15.4 20.2" fill="none" stroke="#5a5f6e" stroke-width=".55"/>
+  <path d="M11.4 17 L11.6 21.6 M13.8 17 L13.6 21.6" fill="none" stroke="#8a5e30" stroke-width=".22"/>
+ </g>
+ <path class="ch-mist-geoul-g" d="M14.6 13.6 l.25 .7 .7 .25 -.7 .25 -.25 .7 -.25 -.7 -.7 -.25 .7 -.25Z" fill="#fff" stroke="#8fb8d0" stroke-width=".12"/>
+ <g stroke="#5b4636" stroke-width=".36">
+  <path d="M5.2 13.4 Q4.6 16.6 10 17 L10.2 15.6 Q7 15.4 7 13.8Z" fill="#8ac6da"/>
+  <path d="M10.2 13.2 Q12.6 13.2 12.8 15 L11.6 15.8 Q11 14.6 9.8 14.8Z" fill="#8ac6da"/>
+  <circle cx="10.4" cy="16.3" r=".8" fill="#dc9f74"/><circle cx="12.2" cy="15.3" r=".8" fill="#dc9f74"/>
+ </g>
+</g>
 </svg>

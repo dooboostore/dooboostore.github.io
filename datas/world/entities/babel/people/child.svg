@@ -1,5 +1,66 @@
-<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-2 0 20 20"><style>@keyframes bb_h{0%,91%,100%{transform:translate(8px,7.6px) scale(1,1) translate(-8px,-7.6px)}95%{transform:translate(8px,7.6px) scale(1,0.1) translate(-8px,-7.6px)}}.bb-h{transform-box:view-box;transform-origin:0 0;animation:bb_h 5.4s linear infinite}</style>
-  <!-- 탑에서 태어나 땅을 밟아 본 적 없는 아이 -->
-  <ellipse cx="8" cy="19.4" rx="4.6" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
-  <g stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"><path d="M6.2 15.8 L6 18.6 L7.5 18.6 L7.8 15.8 Z M9.8 15.8 L10 18.6 L8.5 18.6 L8.2 15.8 Z" fill="#dfae84"/><path d="M5.2 18.3 Q4.6 19.4 5.4 19.4 L7.6 19.4 L7.6 18.3 Z M10.8 18.3 Q11.4 19.4 10.6 19.4 L8.4 19.4 L8.4 18.3 Z" fill="#7a4a2c"/><path d="M5.6 11.8 Q8 11 10.4 11.8 L11.4 16.6 Q8 17.6 4.6 16.6 Z" fill="#e8b84a"/></g><path d="M5.2 14.6 Q8 15.4 10.8 14.6" stroke="#c2523f" stroke-width="0.6" fill="none"/><path d="M5.6 12 Q3.6 12.6 3 11 L4 10.2 L6 12.8 Z M10.4 12 Q12 13 11.8 15 L10 14.4 Z" fill="#dfae84" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="3.2" cy="10.3" r="0.6" fill="#dfae84" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="11.4" cy="15.2" r="0.6" fill="#dfae84" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="2.6" cy="8.6" r="1.6" fill="none" stroke="#a5744c" stroke-width="0.6"/><rect x="7.2" y="10.1" width="1.6" height="1.4" rx="0.5" fill="#dfae84" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="6.4" r="4.5" fill="#dfae84" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M3.2 7.8 A4.95 4.95 0 1 1 12.8 7.8 L11.9 7.4 L11 5.6 L9.8 6.4 L9 4.8 L7.4 6.2 L6.6 4.8 L5 6.4 L4.6 5.6 L4.1 7.6 Z" fill="#4a2e24" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 3.1 Q6.6 1.9 8.8 2.1" stroke="#fff" stroke-width="0.55" opacity="0.3" fill="none" stroke-linecap="round"/><g class="bb-h"><ellipse cx="6.4" cy="7.6" rx="0.5" ry="0.68" fill="#3a2e28"/><ellipse cx="9.6" cy="7.6" rx="0.5" ry="0.68" fill="#3a2e28"/><circle cx="6.56" cy="7.36" r="0.19" fill="#fff"/><circle cx="9.76" cy="7.36" r="0.19" fill="#fff"/></g><ellipse cx="5.1" cy="8.8" rx="0.72" ry="0.4" fill="#ff8a7a" opacity="0.38"/><ellipse cx="10.9" cy="8.8" rx="0.72" ry="0.4" fill="#ff8a7a" opacity="0.38"/><ellipse cx="8" cy="9.6" rx="0.6" ry="0.5" fill="#a5584a"/>
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 4 22 20"><style>
+@keyframes ch-babel-child-b{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.3px)}}
+@keyframes ch-babel-child-h{0%,45%,100%{transform:rotate(0deg)}60%,80%{transform:rotate(-8deg)}}
+@keyframes ch-babel-child-w{to{transform:rotate(360deg)}}
+@keyframes ch-babel-child-e{0%,92%,100%{ry:.72px}96%{ry:.08px}}
+.ch-babel-child-b{animation:ch-babel-child-b 2.4s ease-in-out infinite}
+.ch-babel-child-h{transform-box:view-box;transform-origin:8px 16px;animation:ch-babel-child-h 6.4s ease-in-out infinite}
+.ch-babel-child-w{transform-box:view-box;transform-origin:14.2px 12.4px;animation:ch-babel-child-w 2.8s linear infinite}
+.ch-babel-child-e{animation:ch-babel-child-e 3.4s linear infinite}
+</style>
+<g transform="translate(8 23.35) scale(.82) translate(-8 -23.35)">
+<!-- 탑에서 태어나 땅을 밟아 본 적 없는 아이. 큰 머리에 삐죽 머리, 맨발, 물려 입어 큰 노란 튜닉. 떨어지지 않게 허리에 맨 안전 밧줄을 벽의 고리에 걸고, 높은 바람에 팔랑개비를 든 채 하늘을 올려다본다 -->
+<ellipse cx="8" cy="23.35" rx="4.6" ry=".6" fill="#3b2a22" opacity=".2"/>
+<!-- 안전 밧줄: 허리에서 땅의 말뚝으로 -->
+<path d="M6 19.4 Q3.6 19 3.4 21 Q3.2 23 1.2 22.4 Q.2 22 .4 20.8" stroke="#5b4636" stroke-width=".85" fill="none" stroke-linecap="round"/>
+<path d="M6 19.4 Q3.6 19 3.4 21 Q3.2 23 1.2 22.4 Q.2 22 .4 20.8" stroke="#d2ad6c" stroke-width=".46" fill="none" stroke-linecap="round"/>
+<g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round"><path d="M-.2 20 L1.2 20 L1 23.2 L0 23.2 Z" fill="#9a6c44"/><circle cx=".5" cy="20.4" r=".8" fill="none" stroke="#c9924a" stroke-width=".4"/></g>
+<!-- 맨발 (살짝 안짱) -->
+<g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" fill="#d99c70">
+  <path d="M6.5 20.6 L6.1 22.5 L7.4 22.6 L7.8 20.6 Z M9.5 20.6 L9.9 22.5 L8.6 22.6 L8.2 20.6 Z"/>
+  <path d="M5.4 23.1 Q5.4 22.2 6.4 22.3 L7.6 22.4 Q7.9 23.3 7 23.3 L5.8 23.3 Z M10.6 23.1 Q10.6 22.2 9.6 22.3 L8.4 22.4 Q8.1 23.3 9 23.3 L10.2 23.3 Z"/>
+</g>
+<g class="ch-babel-child-b">
+  <!-- 큰 튜닉 -->
+  <path d="M5.9 15.8 Q8 15 10.1 15.8 L11.4 21 Q9.8 21.8 8.8 21.2 Q7.4 22 6.2 21.3 Q5.4 21.6 4.6 21 Z" fill="#eab64a" stroke="#5b4636" stroke-width=".34" stroke-linejoin="round"/>
+  <path d="M9.6 16.2 L11.2 20.9 Q10.4 21.4 9.8 21.4 Z" fill="#000" opacity=".12"/>
+  <path d="M6 19.8 Q5.8 20.4 5.6 21 M9 19.8 Q9.2 20.4 9.2 21" stroke="#b8862e" stroke-width=".24" fill="none" stroke-linecap="round"/>
+  <path d="M4.9 20.4 l.7 -.5 .7 .6 .7 -.5 .7 .6 .7 -.5 .7 .5 .7 -.6 .7 .4 .7 -.5" stroke="#c2523f" stroke-width=".3" fill="none" stroke-linejoin="round"/>
+  <path d="M9.4 17 l1 .2 -.2 1 -1 -.2 Z" fill="#6fa8a0" stroke="#5b4636" stroke-width=".18"/>
+  <path d="M5.7 18.6 Q8 19.4 10.4 18.6 L10.6 19.6 Q8 20.5 5.5 19.6 Z" fill="#5f8fb4" stroke="#5b4636" stroke-width=".26" stroke-linejoin="round"/>
+  <circle cx="6.1" cy="19.4" r=".55" fill="#d2ad6c" stroke="#5b4636" stroke-width=".26"/>
+  <!-- 왼팔: 손차양처럼 입가에 -->
+  <g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6.2 16 Q4.8 16.2 4.6 17.6 L5.8 18.4 L6.6 17.2 Z" fill="#eab64a"/>
+    <path d="M4.6 17.6 Q4.2 19 5.2 18.9 L5.9 18.3 Z" fill="#d99c70"/>
+    <circle cx="4.9" cy="18.8" r=".72" fill="#d99c70"/>
+    <!-- 오른팔: 팔랑개비를 높이 -->
+    <path d="M9.8 16 Q11.4 16 12 17 L11.2 18.2 L9.6 17.2 Z" fill="#eab64a"/>
+    <path d="M11.9 17 L13.6 15.6 L14.4 16.4 L11.3 18.1 Z" fill="#d99c70"/>
+    <path d="M14 17.8 L14.2 12.4" stroke-width=".65" fill="none"/><path d="M14 17.8 L14.2 12.4" stroke="#b28052" stroke-width=".32" fill="none"/>
+    <circle cx="14" cy="16" r=".72" fill="#d99c70"/>
+  </g>
+  <g class="ch-babel-child-w" stroke="#5b4636" stroke-width=".26" stroke-linejoin="round">
+    <path d="M14.2 12.4 L14.2 9 Q16.4 9.6 16 11 Z" fill="#e8705a"/><path d="M14.2 12.4 L17.6 12.4 Q17 14.6 15.6 14.2 Z" fill="#6fb0c8"/>
+    <path d="M14.2 12.4 L14.2 15.8 Q12 15.2 12.4 13.8 Z" fill="#8cc06a"/><path d="M14.2 12.4 L10.8 12.4 Q11.4 10.2 12.8 10.6 Z" fill="#f6d86a"/>
+  </g>
+  <circle cx="14.2" cy="12.4" r=".45" fill="#fbf7ea" stroke="#5b4636" stroke-width=".22"/>
+  <g class="ch-babel-child-h">
+    <!-- 큰 머리 -->
+    <path d="M3.8 11 Q3.8 6.8 8 6.7 Q12.2 6.8 12.2 11 Q12.4 13.6 10.8 14.9 Q8 16.8 5.2 14.9 Q3.6 13.6 3.8 11 Z" fill="#e6ab7e" stroke="#5b4636" stroke-width=".36"/>
+    <path d="M3.9 11.6 Q2.8 11.4 3 12.6 Q3.3 13.6 4.2 13.3 M12.1 11.6 Q13.2 11.4 13 12.6 Q12.7 13.6 11.8 13.3" fill="#d99c70" stroke="#5b4636" stroke-width=".3"/>
+    <!-- 삐죽 머리 -->
+    <path d="M3.8 12 Q2.6 9.6 3.6 8.4 L2.8 7.6 L4.6 7.2 L4.6 5.6 L6.4 6.4 L7.4 4.4 L8.6 6 L10.6 5 L10.6 6.6 L12.8 6.8 L11.8 8 Q13.4 9.8 12.2 12 L11.6 9.8 L10.4 10.4 L9.8 8.8 L8.4 10.2 L7.4 8.8 L6 10.2 L5.4 9 L4.4 10 Z" fill="#4a2f25" stroke="#5b4636" stroke-width=".34" stroke-linejoin="round"/>
+    <path d="M5.2 7.8 L5.8 6.8 M7.6 7 L7.8 5.8 M9.6 7.2 L10.4 6.2" stroke="#8a604c" stroke-width=".32" fill="none" stroke-linecap="round"/>
+    <path d="M5.4 10.6 Q6.2 10.1 7 10.5 M9 10.5 Q9.8 10.1 10.6 10.6" stroke="#4a2f25" stroke-width=".28" fill="none" stroke-linecap="round"/>
+    <!-- 동그랗고 큰 눈 -->
+    <g fill="#33231c"><ellipse cx="6.3" cy="12" rx=".62" ry=".72" class="ch-babel-child-e"/><ellipse cx="9.7" cy="12" rx=".62" ry=".72" class="ch-babel-child-e"/></g>
+    <circle cx="6.5" cy="11.7" r=".24" fill="#fff"/><circle cx="9.9" cy="11.7" r=".24" fill="#fff"/><circle cx="6.1" cy="12.35" r=".1" fill="#fff"/><circle cx="9.5" cy="12.35" r=".1" fill="#fff"/>
+    <path d="M7.8 12.8 Q8 13.2 8.3 13" stroke="#a86a48" stroke-width=".22" fill="none" stroke-linecap="round"/>
+    <ellipse cx="8" cy="14.3" rx=".55" ry=".65" fill="#8a3a32" stroke="#5b4636" stroke-width=".22"/>
+    <ellipse cx="5.2" cy="13.5" rx=".8" ry=".48" fill="#ff6a5a" opacity=".42"/><ellipse cx="10.8" cy="13.5" rx=".8" ry=".48" fill="#ff6a5a" opacity=".42"/>
+    <path d="M10.4 13 l.9 -.2 .1 .7 -.9 .2 Z" fill="#f6ecd2" stroke="#b39a74" stroke-width=".14"/>
+  </g>
+</g>
+</g>
 </svg>

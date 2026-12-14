@@ -1,5 +1,74 @@
-<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3.4 22 27.4"><style>@keyframes bk-mist-neoguri{0%,91%,100%{transform:translate(8px,7.6px) scale(1,1) translate(-8px,-7.6px)}95%{transform:translate(8px,7.6px) scale(1,0.1) translate(-8px,-7.6px)}}.bk-mist-neoguri{transform-box:view-box;transform-origin:0 0;animation:bk-mist-neoguri 6.699999999999999s linear infinite}</style>
-  <!-- 너구리: 머리에 댓잎을 얹은 대숲 너구리 -->
-  <ellipse cx="8" cy="23.4" rx="4.8" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
-  <path d="M11 19 Q18 21 17.6 15 Q16.6 12 14.4 13.8 Q15.6 17.4 11 16.8 Z" fill="#9a8068" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M16.8 13.6 q1 1 0.9 2.6 M15 18.8 q1.4 0 2 -1" stroke="#4a3a30" stroke-width="1" fill="none"/><path d="M5 22.6 Q4 23.6 5.4 23.6 H7.4 V21 H5.6 Z M11 22.6 Q12 23.6 10.6 23.6 H8.6 V21 H10.4 Z" fill="#4a3a30" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="8" cy="16.6" rx="4.6" ry="5.4" fill="#9a8068" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="8" cy="17.6" rx="2.8" ry="3.4" fill="#f0e0c4"/><circle cx="3.8" cy="2.8" r="1.8" fill="#9a8068" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="12.2" cy="2.8" r="1.8" fill="#9a8068" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 7 Q3 2 8 2 Q13 2 13 7 L14.6 9 L12.4 9.2 Q11 11.4 8 11.4 Q5 11.4 3.6 9.2 L1.4 9 Z" fill="#9a8068" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="5.8" cy="7" rx="2" ry="1.5" fill="#4a3a30"/><ellipse cx="10.2" cy="7" rx="2" ry="1.5" fill="#4a3a30"/><ellipse cx="8" cy="9.4" rx="2" ry="1.5" fill="#f4e8d4"/><ellipse cx="8" cy="8.6" rx="0.7" ry="0.5" fill="#2a2228"/><g class="bk-mist-neoguri"><circle cx="5.9" cy="6.9" r="0.65" fill="#fff"/><circle cx="10.1" cy="6.9" r="0.65" fill="#fff"/><circle cx="6" cy="7" r="0.4" fill="#2a2228"/><circle cx="10" cy="7" r="0.4" fill="#2a2228"/></g><path d="M7 1.6 q2 -3 5 -1.6 q-2 2.8 -5 1.6 Z" fill="#8cc66a" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3.4 22 27.4"><style>
+@keyframes ch-mist-neoguri-blink{0%,88%,100%{transform:translate(7.6px,11px) scale(1,1) translate(-7.6px,-11px)}92%{transform:translate(7.6px,11px) scale(1,.1) translate(-7.6px,-11px)}}
+@keyframes ch-mist-neoguri-tail{0%,100%{transform:translate(11px,19px) rotate(-6deg) translate(-11px,-19px)}50%{transform:translate(11px,19px) rotate(8deg) translate(-11px,-19px)}}
+@keyframes ch-mist-neoguri-belly{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.18px)}}
+@keyframes ch-mist-neoguri-leaf{0%,80%,100%{transform:translate(7.6px,5.8px) rotate(0) translate(-7.6px,-5.8px)}86%{transform:translate(7.6px,5.8px) rotate(-10deg) translate(-7.6px,-5.8px)}92%{transform:translate(7.6px,5.8px) rotate(8deg) translate(-7.6px,-5.8px)}}
+.ch-mist-neoguri-blink{transform-box:view-box;transform-origin:0 0;animation:ch-mist-neoguri-blink 4.8s linear infinite}
+.ch-mist-neoguri-tail{transform-box:view-box;transform-origin:0 0;animation:ch-mist-neoguri-tail 2.6s ease-in-out infinite}
+.ch-mist-neoguri-belly{animation:ch-mist-neoguri-belly 3s ease-in-out infinite}
+.ch-mist-neoguri-leaf{transform-box:view-box;transform-origin:0 0;animation:ch-mist-neoguri-leaf 5s ease-in-out infinite}
+</style>
+<!-- 대숲 너구리: 낮고 넓적한 서양배 몸. 눈가 검은 가면무늬, 부푼 볼털, 줄무늬 복슬 꼬리, 댓잎 한 장, 짚 목도리와 열매 주머니, 댓잎 주먹밥을 두 손에 -->
+<ellipse cx="8" cy="23.2" rx="6.6" ry=".85" fill="#3b5a2e" opacity=".22"/>
+<!-- 꼬리 -->
+<g class="ch-mist-neoguri-tail" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round">
+  <path d="M10.6 18.4 Q13 19.4 13.8 16.4 Q14.2 13.6 15.8 13 Q18.4 14 17.8 17.6 Q16.8 22 13 22.4 Q11 22.4 10.2 21 Z" fill="#a88868"/>
+  <path d="M14 15.8 Q16 16.6 17.9 15.8 Q18 16.8 17.8 17.8 Q15.6 18.6 13.6 17.6 Z M13.2 19 Q14.6 20.4 17 20.2 Q16.4 21.2 15.4 21.8 Q13.4 21.4 12.2 20 Z" fill="#54402f" stroke="none"/>
+  <path d="M14.2 13.9 Q15 12.8 15.8 13 Q17 13.4 17.6 14.6 Q16 13.8 14.2 13.9 Z" fill="#54402f" stroke="none"/>
+  <path d="M16 14.6 q1 .4 1.2 1.2 M12.4 21.6 q1.4 .4 2.6 0" stroke="#e8d4b4" stroke-width=".3" fill="none"/>
+</g>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 뒷발 -->
+  <path d="M3.4 20.6 Q2 23.4 4.4 23.4 L6.8 23.4 Q7.6 22 6.6 21 Z M11.8 20.6 Q13.2 23.4 10.8 23.4 L8.4 23.4 Q7.6 22 8.6 21 Z" fill="#54402f"/>
+  <path d="M4.2 23.3 v-.7 M5.4 23.3 v-.7 M9.8 23.3 v-.7 M11 23.3 v-.7" stroke="#8a6a52" stroke-width=".2"/>
+</g>
+<g class="ch-mist-neoguri-belly">
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 배불뚝이 몸 -->
+    <path d="M4.6 13.6 Q7.6 12.4 10.6 13.6 Q13.4 16.4 12.8 19.6 Q11.8 22.4 7.6 22.4 Q3.4 22.4 2.4 19.6 Q1.8 16.4 4.6 13.6 Z" fill="#a88868"/>
+    <path d="M11 14.4 Q13.4 17 12.8 19.6 Q12 21.6 9.8 22.1 Q12 18.6 11 14.4 Z" fill="#86694e" stroke="none"/>
+    <path d="M4.6 17.4 Q5 15 7.6 14.8 Q10.2 15 10.6 17.4 Q11.2 21 7.6 21.6 Q4 21 4.6 17.4 Z" fill="#efdfc0" stroke-width=".24"/>
+    <path d="M6 19.6 q.4 .4 .8 0 M8.4 19.8 q.4 .4 .8 0 M7.2 20.6 q.4 .4 .8 0" stroke="#c9ac82" stroke-width=".22" fill="none"/>
+    <path d="M7.3 20 q.3 -.5 .6 0" stroke="#a88258" stroke-width=".22" fill="none"/>
+    <!-- 비스듬한 끈 + 열매 주머니 -->
+    <path d="M10.8 14 Q7 17.6 3 18.6" stroke="#7a5230" stroke-width=".6" fill="none"/>
+    <path d="M1.8 18 Q.6 20.6 2.6 21 Q4.6 21 4 18.4 Z" fill="#8c9a5a"/>
+    <path d="M1.8 19 q1.2 .6 2.3 .1" stroke-width=".22" fill="none"/>
+    <g fill="#c2523f" stroke-width=".2"><circle cx="2.4" cy="18" r=".48"/><circle cx="3.3" cy="17.8" r=".48"/></g>
+  </g>
+</g>
+<!-- 머리 -->
+<g>
+  <path d="M2.6 8.6 Q1.6 4.6 3.6 5 Q5.6 5.6 6 7.4 Z M12.6 8.6 Q13.6 4.6 11.6 5 Q9.6 5.6 9.2 7.4 Z" fill="#86694e" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round"/>
+  <path d="M3 7.8 Q2.8 5.8 3.8 6 Q4.8 6.4 5 7.2 Z M12.2 7.8 Q12.4 5.8 11.4 6 Q10.4 6.4 10.2 7.2 Z" fill="#4a3628"/>
+  <path d="M7.6 6 Q11.6 6 12.8 9.4 L14.6 11 L13 11.6 L14 13 L12 13 Q10.8 15 7.6 15 Q4.4 15 3.2 13 L1.2 13 L2.2 11.6 L.6 11 L2.4 9.4 Q3.6 6 7.6 6 Z" fill="#a88868" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round"/>
+  <path d="M7.6 6.2 Q8.4 8 7.9 10.4 L7.3 10.4 Q6.8 8 7.6 6.2 Z" fill="#6e543e"/>
+  <path d="M3 10 Q4.6 8.4 6.6 10 Q7 12 5.4 12.8 Q3.4 13.2 2.4 12 Q2.4 10.8 3 10 Z M12.2 10 Q10.6 8.4 8.6 10 Q8.2 12 9.8 12.8 Q11.8 13.2 12.8 12 Q12.8 10.8 12.2 10 Z" fill="#4a3628"/>
+  <path d="M3.8 9 q1.2 -.9 2.4 -.1 M11.4 9 q-1.2 -.9 -2.4 -.1" stroke="#efdfc0" stroke-width=".5" fill="none" stroke-linecap="round"/>
+  <path d="M5 12.2 Q6.2 11 7.6 11 Q9 11 10.2 12.2 Q10.4 14.6 7.6 14.6 Q4.8 14.6 5 12.2 Z" fill="#f4e8cc" stroke="#5b4636" stroke-width=".2"/>
+  <g class="ch-mist-neoguri-blink"><circle cx="5.1" cy="11" r=".72" fill="#1e1612"/><circle cx="10.1" cy="11" r=".72" fill="#1e1612"/><circle cx="5.35" cy="10.7" r=".28" fill="#fff"/><circle cx="10.35" cy="10.7" r=".28" fill="#fff"/><circle cx="4.85" cy="11.3" r=".12" fill="#fff"/><circle cx="9.85" cy="11.3" r=".12" fill="#fff"/></g>
+  <path d="M6.9 11.9 Q7.6 11.5 8.3 11.9 Q8 12.7 7.6 12.7 Q7.2 12.7 6.9 11.9 Z" fill="#2e201a"/>
+  <path d="M7.6 12.7 v.6 M6.6 13.3 q.5 .5 1 0 q.5 .5 1 0" stroke="#5b4636" stroke-width=".22" fill="none" stroke-linecap="round"/>
+  <ellipse cx="3.8" cy="13.4" rx=".85" ry=".45" fill="#ff8a7a" opacity=".55"/><ellipse cx="11.4" cy="13.4" rx=".85" ry=".45" fill="#ff8a7a" opacity=".55"/>
+  <path d="M4.8 12.8 l-2.6 -.2 M4.9 13.4 l-2.4 .7 M10.4 12.8 l2.6 -.2 M10.3 13.4 l2.4 .7" stroke="#f4e8cc" stroke-width=".14"/>
+  <g class="ch-mist-neoguri-leaf">
+    <path d="M7.4 6.4 Q5.6 3 1.8 3.4 Q3.4 7 7.4 6.4 Z" fill="#8cc66a" stroke="#5b4636" stroke-width=".32" stroke-linejoin="round"/>
+    <path d="M7.4 6.4 Q9 2.8 13 2.2 Q11.6 6.4 7.4 6.4 Z" fill="#6fae52" stroke="#5b4636" stroke-width=".32" stroke-linejoin="round"/>
+    <path d="M7.4 6.4 L2.8 3.9 M7.4 6.4 L12 3 M5.4 5.3 l-.4 -1 M9.6 4.8 l0 -1" stroke="#4f8a3a" stroke-width=".18" fill="none"/>
+  </g>
+</g>
+<!-- 짚 목도리 -->
+<g stroke="#5b4636" stroke-width=".32" stroke-linejoin="round">
+  <path d="M4.2 14.2 Q7.6 16 11 14.2 L11.2 15.4 Q7.6 17.6 4 15.4 Z" fill="#d9b45c"/>
+  <path d="M5.2 15.2 l.4 .8 M6.6 15.7 l.2 .9 M8.4 15.8 l-.2 .9 M10 15.2 l-.4 .8" stroke="#a8843a" stroke-width=".22"/>
+  <path d="M9.4 15.8 L10.4 18 L9.6 17.8 L9.2 18.4 L8.6 16.2 Z" fill="#d9b45c"/>
+</g>
+<!-- 댓잎 주먹밥을 쥔 앞발 -->
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round">
+  <path d="M7.6 15.8 Q9.6 17.4 10 19 Q7.6 19.8 5.2 19 Q5.6 17.4 7.6 15.8 Z" fill="#fbf7ec"/>
+  <path d="M5.4 18.2 Q7.6 18.8 9.8 18.2 L10 19 Q7.6 20 5.2 19 Z" fill="#6fae52"/>
+  <ellipse cx="4.8" cy="18.4" rx="1.3" ry="1" fill="#54402f" transform="rotate(25 4.8 18.4)"/>
+  <ellipse cx="10.4" cy="18.4" rx="1.3" ry="1" fill="#54402f" transform="rotate(-25 10.4 18.4)"/>
+  <path d="M5.4 18.1 l.5 .3 M9.8 18.1 l-.5 .3" stroke="#a88868" stroke-width=".18"/>
+</g>
 </svg>

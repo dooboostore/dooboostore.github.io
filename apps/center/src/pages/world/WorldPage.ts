@@ -309,6 +309,7 @@ export default (win: Window) => {
     @query('#night') private nightEl!: SVGGElement;
     @query('.night-shade', { pick: 'all' }) private nightShadeEls!: SVGPathElement[];
     @query('.lights', { pick: 'all' }) private lightEls!: SVGPathElement[];
+    @query('#aurora') private auroraLayer!: SVGGElement;
     @query('.aurora-h', { pick: 'all' }) private auroraEls!: SVGGElement[];
     @query('#weather') private weatherEl!: HTMLElement;
     @query('#world-list') private worldListEl!: HTMLElement;
@@ -333,7 +334,7 @@ export default (win: Window) => {
       this.router = router;
       if (typeof w.requestAnimationFrame !== 'function' || typeof w.DOMParser !== 'function') return; // SSR
       this.registry = new EntityRegistry(w, this.entityDefsEl, DATA + 'entities/');
-      this.traffic = new Traffic(w, this.registry, this.trafficEl);
+      this.traffic = new Traffic(w, this.registry, this.trafficEl, this.auroraLayer);
       this.resize();
 
       // 저장된 시간·날씨 → URL 파라미터가 있으면 그게 우선 (공유 링크로 들어온 경우)
@@ -1991,7 +1992,7 @@ export default (win: Window) => {
       // 밤 지구 층(오로라·도시 불빛): 위의 개체·교통이 하나도 안 걸렸을 때만 — 출처·관측 시각을 지명 도감 모양으로
       for (const [dx, dy] of [[0, 0], [5, 0], [-5, 0], [0, 5], [0, -5]])
         for (const el of root.elementsFromPoint(x + dx, y + dy)) {
-          if (!this.nightEl.contains(el)) continue;
+          if (!this.nightEl.contains(el) && !this.auroraLayer.contains(el)) continue;
           const aurora = !!el.closest('.aurora-h');
           if (!aurora && !el.classList.contains('lights')) continue;
           const max = Math.max(0, ...(this.aurora?.hemis.map((h) => h.max) ?? []));
@@ -2042,22 +2043,6 @@ export default (win: Window) => {
     }
 
     // 도감 그림: svg 하나짜리는 그 파일, 조립형(entity.json)은 front(없으면 첫) view 의 svg
-    private dexImages = new Map<string, Promise<string | undefined>>();
-    private dexImage(id: string) {
-      let p = this.dexImages.get(id);
-      if (!p) {
-        const base = DATA + 'entities/' + id;
-        p = id.endsWith('.svg')
-          ? Promise.resolve(base)
-          : w.fetch(base + '/entity.json').then((r) => (r.ok ? r.json() : undefined)).then((j?: { svg?: string; views?: Record<string, { svg?: string }> }) => {
-              const v = j?.views ? (j.views.front?.svg ?? Object.values(j.views).find((it) => it.svg)?.svg) : j?.svg;
-              return v ? `${base}/${v}` : undefined;
-            }).catch(() => undefined);
-        this.dexImages.set(id, p);
-      }
-      return p;
-    }
-
     private async showInfo(d: Dex) {
       this.infoPick = d;
       let e: DexEntry | undefined;
@@ -2078,13 +2063,11 @@ export default (win: Window) => {
       stopVoice();
       art.innerHTML = `${e?.no ? `<span class="art-no">No. ${String(e.no).padStart(3, '0')}</span>` : ''}<span class="art-ground"></span>${e?.voice ? `<canvas class="art-wave" width="240" height="40"></canvas><button class="art-play" title="${esc(t('listen'))}">▶</button>` : ''}`;
       this.infoVoice = e?.voice;
-      const img = d.use ? await this.dexImage(d.use) : undefined;
+      // 지구본·장면과 같은 조립 결과(부품 포함)를 그대로 — 파일 하나만 <img> 로 띄우면 태풍 팔 같은 부품이 빠진다
+      const ent = d.use ? await this.registry.load(d.use).catch(() => undefined) : undefined;
       if (this.infoPick !== d) return;
-      if (img) {
-        const el = w.document.createElement('img');
-        el.src = img;
-        el.alt = title;
-        art.appendChild(el);
+      if (ent) {
+        art.insertAdjacentHTML('beforeend', `<svg class="art-pic" viewBox="0 0 ${ent.box.w} ${ent.box.h}" role="img" aria-label="${esc(title)}"><use href="#${ent.views.front ?? Object.values(ent.views)[0]}" width="${ent.box.w}" height="${ent.box.h}"/></svg>`);
       } else art.insertAdjacentHTML('beforeend', `<span class="art-emoji">${e?.emoji ?? (d.label ? '📍' : '🔎')}</span>`);
       this.infoKindEl.textContent = [e?.kind ? tKind(e.kind) : d.label ? t('placeName') : '', tr(d.place)].filter(Boolean).join(' · ');
       this.infoDescEl.textContent = tr(e?.desc) || t('noStory');
@@ -3289,9 +3272,9 @@ export default (win: Window) => {
 
     private renderNight() {
       const op = this.worldId === 'earth' && (this.nightOn || this.auroraOn) ? clamp((5 - this.k) / 2.5, 0, 1) : 0;
-      this.nightEl.style.display = op > 0 ? '' : 'none';
+      this.nightEl.style.display = this.auroraLayer.style.display = op > 0 ? '' : 'none';
       if (!op) return;
-      this.nightEl.style.opacity = String(op);
+      this.nightEl.style.opacity = this.auroraLayer.style.opacity = String(op);
       if (!this.sunAt || !this.nightGeo) {
         this.sunAt = now();
         const [sl, sb] = subsolar(Date.now());
@@ -3672,7 +3655,7 @@ export default (win: Window) => {
           @keyframes sea2 { from { transform: translateY(0.3px) rotate(-2.6deg); } to { transform: translateY(-0.8px) rotate(2.6deg); } }
           @keyframes sea3 { from { transform: translateY(0.6px) rotate(-4.5deg); } to { transform: translateY(-1.4px) rotate(4.5deg); } }
           /* 밤 지구 */
-          #night { pointer-events: none; }
+          #night, #aurora { pointer-events: none; }
           .night-shade { fill: #142055; opacity: 0.085; }
           .lights { fill: none; stroke: #ffd98a; stroke-linecap: round; opacity: 0.75; pointer-events: visibleStroke; }
           .lights-b { stroke: #fff2c4; opacity: 0.95; animation: twinkle 3.5s ease-in-out infinite alternate; }
@@ -3758,7 +3741,7 @@ export default (win: Window) => {
           .info-art { position: relative; height: 178px; margin: 2px 0 12px; border-radius: 18px; display: flex; align-items: center; justify-content: center; overflow: hidden;
             background: radial-gradient(circle at 50% 38%, #ffffffb0, transparent 62%), radial-gradient(#ffffff90 1.3px, transparent 1.5px) 0 0 / 14px 14px, var(--art, #f3ead8);
             border: 3px solid #fffaf0; box-shadow: 0 0 0 1.5px #e3d3b8, inset 0 -6px 0 #0000000d; }
-          .info-art img { position: relative; max-width: 74%; max-height: 138px; object-fit: contain; filter: drop-shadow(0 3px 0 #0000001a); }
+          .info-art .art-pic { position: relative; width: 74%; height: 138px; overflow: visible; filter: drop-shadow(0 3px 0 #0000001a); }
           .info-art .art-ground { position: absolute; bottom: 16px; left: 50%; width: 46%; height: 14px; transform: translateX(-50%); border-radius: 50%; background: #3b5a2e22; }
           .info-art .art-emoji { position: relative; font-size: 76px; line-height: 1; filter: drop-shadow(0 3px 0 #0000001a); }
           .info-art .art-play { position: absolute; right: 10px; bottom: 10px; width: 38px; height: 38px; border-radius: 50%; border: 2px solid #f0c96a; background: #fffaf0; color: #c26a2e; font-size: 15px; box-shadow: 0 2px 0 #e0b04f; cursor: pointer; }
@@ -4058,6 +4041,9 @@ export default (win: Window) => {
             <g id="night" style="display:none">
               <path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/><path class="night-shade"/>
               <path class="lights"/><path class="lights lights-b"/>
+            </g>
+            <!-- traffic.ts 가 비행기 위·우주 아래로 옮겨 끼운다 -->
+            <g id="aurora">
               <!-- 오로라: 밤쪽으로 자르지 않고 고리 전체 (낮밤 경계를 꺼도 보이므로 반쪽만 그리면 부채꼴로 끊겨 보였다) -->
               <g class="aurora-h"><path class="aurora-glow"/><path class="aurora-fringe"/><path class="aurora-core"/></g>
               <g class="aurora-h"><path class="aurora-glow"/><path class="aurora-fringe"/><path class="aurora-core"/></g>

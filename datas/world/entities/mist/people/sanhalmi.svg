@@ -1,5 +1,87 @@
-<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3.4 22 27.4"><style>@keyframes bk-mist-sanhalmi{0%,91%,100%{transform:translate(8px,7.6px) scale(1,1) translate(-8px,-7.6px)}95%{transform:translate(8px,7.6px) scale(1,0.1) translate(-8px,-7.6px)}}.bk-mist-sanhalmi{transform-box:view-box;transform-origin:0 0;animation:bk-mist-sanhalmi 4.6s linear infinite}</style>
-  <!-- 바위 할머니: 밧줄을 멘 길잡이 -->
-  <ellipse cx="8" cy="23.4" rx="4.8" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
-  <path d="M6 16.6 L5.8 22.6 L7.5 22.6 L7.8 16.6 Z M10 16.6 L10.2 22.6 L8.5 22.6 L8.2 16.6 Z" fill="#5a5a4a" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5.3 22.2 Q4.4 23.4 5.4 23.4 L7.6 23.4 L7.6 22.2 Z M10.7 22.2 Q11.6 23.4 10.6 23.4 L8.4 23.4 L8.4 22.2 Z" fill="#7a5a3f" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5.2 11.8 Q8 10.8 10.8 11.8 L11.4 18 Q8 19 4.6000000000000005 18 Z" fill="#b8704a" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 15.8 Q8 16.8 11 15.8" stroke="#3a3a3a" stroke-width="0.95" fill="none"/><path d="M5.3 12 Q3.5 13.6 4.1 16.2 L5.6 16.4 L6 13.6 Z M10.7 12 Q12.5 13.6 11.9 16.2 L10.4 16.4 L10 13.6 Z" fill="#b8704a" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="4.8" cy="16.7" r="0.68" fill="#d8a888" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="11.2" cy="16.7" r="0.68" fill="#d8a888" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="6.4" r="4.5" fill="#d8a888" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M3.3 7.6 Q2.6 1.4 8 1.3 Q13.4 1.4 12.7 7.6 Q12.2 5.4 11 4.6 Q9 6 5.4 4.8 Q4 5.6 3.3 7.6 Z" fill="#b8b8b4" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5.4 7.6 q1 0.9 2 0 M8.6 7.6 q1 0.9 2 0" stroke="#3a2e28" stroke-width="0.4" fill="none" stroke-linecap="round"/><ellipse cx="4.9" cy="8.9" rx="0.7" ry="0.4" fill="#ff8a7a" opacity="0.4"/><ellipse cx="11.1" cy="8.9" rx="0.7" ry="0.4" fill="#ff8a7a" opacity="0.4"/><path d="M7.2 9.5 Q8 10.0 8.8 9.5" stroke="#8a4438" stroke-width="0.3" fill="none" stroke-linecap="round"/><path d="M3.4 5.4 Q3 0.8 8 0.8 Q13 0.8 12.6 5.4 Q8 2.8 3.4 5.4 Z" fill="#c2523f" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 3 q3 0 2.4 3.4 q-1 -1.6 -2.6 -1.4" fill="#c2523f" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="11" cy="15" rx="3" ry="3.75" fill="none" stroke="#c9a86a" stroke-width="0.7"/><ellipse cx="11" cy="15" rx="2.1" ry="2.625" fill="none" stroke="#c9a86a" stroke-width="0.7"/><path d="M3 23 L3.4 13" stroke="#5b4636" stroke-width="1.15" stroke-linecap="round"/><path d="M3 23 L3.4 13" stroke="#8a6a48" stroke-width="0.6" stroke-linecap="round"/>
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3.4 22 27.4"><style>
+@keyframes ch-mist-sanhalmi-blink{0%,91%,100%{transform:translate(7px,9.6px) scale(1,1) translate(-7px,-9.6px)}95%{transform:translate(7px,9.6px) scale(1,.15) translate(-7px,-9.6px)}}
+@keyframes ch-mist-sanhalmi-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.14px)}}
+@keyframes ch-mist-sanhalmi-rope{0%,100%{transform:translate(12px,16px) rotate(-4deg) translate(-12px,-16px)}50%{transform:translate(12px,16px) rotate(5deg) translate(-12px,-16px)}}
+.ch-mist-sanhalmi-blink{transform-box:view-box;transform-origin:0 0;animation:ch-mist-sanhalmi-blink 5.2s linear infinite}
+.ch-mist-sanhalmi-breath{animation:ch-mist-sanhalmi-breath 4.6s ease-in-out infinite}
+.ch-mist-sanhalmi-rope{transform-box:view-box;transform-origin:0 0;animation:ch-mist-sanhalmi-rope 3.4s ease-in-out infinite}
+</style>
+<!-- 바위 할머니: 등이 굽은 벼랑길 길잡이. 은빛 쪽머리에 붉은 머릿수건, 누빈 황토 배자, 겹겹 먹빛 치마바지와 행전, 어깨를 가로지른 밧줄 타래, 옹이진 지팡이 -->
+<ellipse cx="8" cy="23.3" rx="5.8" ry=".75" fill="#3b5a2e" opacity=".22"/>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 짧고 벌어진 다리, 행전, 큰 짚신 -->
+  <path d="M5.2 19 L4.9 22.4 L7.1 22.4 L7.4 19 Z M9 19 L9.4 22.4 L11.6 22.3 L11 19 Z" fill="#b9ab8c"/>
+  <path d="M5.1 20.4 L7.3 21.6 M5 21.6 L7.2 20.4 M9.2 20.3 L11.4 21.5 M9.3 21.6 L11.2 20.4" stroke="#8a4a32" stroke-width=".25"/>
+  <path d="M4.6 22.2 Q3.2 22.6 3.8 23.4 L7.4 23.4 Q7.8 22.4 7 22.2 Z M9.3 22.2 Q8.8 23.4 9.6 23.4 L12.8 23.4 Q13.2 22.4 11.7 22.1 Z" fill="#c9a86a"/>
+  <path d="M4.6 22.9 h2.4 M9.8 22.9 h2.4" stroke="#8a6a38" stroke-width=".2"/>
+</g>
+<g class="ch-mist-sanhalmi-breath">
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 굽은 등 + 작은 등짐 -->
+    <path d="M9.6 9.6 Q13.8 9.8 14 13.8 Q14 16.6 11.6 17.4 L9.6 13 Z" fill="#8a5a42"/>
+    <path d="M11.4 10.2 Q13.4 11 13.4 14 M10.6 11.8 L13.8 13.2" fill="none" stroke-width=".22"/>
+    <!-- 통 넓은 치마바지 -->
+    <path d="M4.4 15.4 Q8.4 16 12.2 15.2 L12.8 20 Q11 20.6 9 20 L8.3 18.6 L7.4 20.2 Q5.4 20.8 3.4 20 Z" fill="#4f5a5c"/>
+    <path d="M11 15.4 L12.7 19.9 Q11.8 20.3 10.6 20.3 Z" fill="#3b4446" stroke="none"/>
+    <path d="M4.8 17 L4.2 19.8 M6.2 17.4 L5.9 20 M10.2 17.2 L10.6 19.8 M8.3 18.6 L8.2 16.4" stroke-width=".22" fill="none"/>
+    <path d="M3.7 19.3 Q5.4 20 7.5 19.5 M9 19.4 Q10.8 19.9 12.6 19.3" stroke="#a7b4a8" stroke-width=".25" stroke-dasharray=".5 .35" fill="none"/>
+    <!-- 저고리 + 누빔 배자 -->
+    <path d="M4.6 11.4 Q7.6 9.8 11 10.4 Q13 12 12.4 16 Q8.4 17.6 4.2 16.4 Z" fill="#d9c9a4"/>
+    <path d="M4.9 11.4 L6.8 10.8 L7.6 14 L8.6 10.6 L11 10.6 Q12.8 12.4 12.2 15.8 Q9 17 4.6 16.2 Z" fill="#b8704a"/>
+    <path d="M10.6 10.8 Q12.7 12.6 12.2 15.8 L10.4 16.4 Q11.4 13.4 10.6 10.8 Z" fill="#96553a" stroke="none"/>
+    <path d="M5.2 12.6 L7.2 15.8 M5 14.4 L6.2 16.2 M9 12.2 L11.6 15.4 M9 14.4 L10.4 16.2 M11 12 L9 15.8 M7 12.6 L5 15.6 M12 13.6 L10.4 16" stroke="#e8c48a" stroke-width=".13" stroke-dasharray=".3 .22" fill="none"/>
+    <path d="M6.8 10.8 L7.6 14 L8.6 10.6" stroke="#f4ead0" stroke-width=".55" fill="none"/>
+    <!-- 굵은 허리띠 + 약초 주머니 + 쇠고리 -->
+    <path d="M4.3 15.2 Q8.4 16.6 12.4 14.8 L12.4 16 Q8.4 17.8 4.2 16.4 Z" fill="#3f3a38"/>
+    <path d="M5 16.4 Q4 18.6 5.6 19 Q7 18.8 6.6 16.8 Z" fill="#8c9a5a"/><path d="M4.8 17.4 q1 .4 1.8 0" fill="none" stroke-width=".22"/>
+    <path d="M5.2 16.6 q-.3 -1 .3 -1.4 M5.7 16.6 q.5 -.9 1.2 -.9" stroke="#5f8a4a" stroke-width=".3" fill="none"/>
+    <circle cx="10.6" cy="17" r=".75" fill="none" stroke="#8d96a0" stroke-width=".35"/>
+  </g>
+  <!-- 가슴을 가로지른 밧줄 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M10.8 10.6 Q9 14.6 5 16" stroke="#5b4636" stroke-width="1.15"/><path d="M10.8 10.6 Q9 14.6 5 16" stroke="#d8b878" stroke-width=".72"/>
+    <path d="M10.8 10.6 Q9 14.6 5 16" stroke="#9a7a48" stroke-width=".72" stroke-dasharray=".16 .42" stroke-linecap="butt"/>
+  </g>
+  <!-- 오른손에 든 밧줄 타래 (화면 오른쪽) -->
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10.8 11.4 Q13.2 12.6 13 15.4 L11.6 15.8 L10.2 13.4 Z" fill="#d9c9a4"/>
+    <path d="M11.5 14.8 L13.1 14.6 L13 15.6 L11.6 16 Z" fill="#7a3f2e"/>
+  </g>
+  <g class="ch-mist-sanhalmi-rope" fill="none">
+    <g stroke="#5b4636" stroke-width=".85"><ellipse cx="12.4" cy="18.2" rx="1.9" ry="2.3"/><ellipse cx="12.7" cy="18.4" rx="1.3" ry="1.7"/><path d="M11.4 20 q-.4 1.4 .4 2.4"/></g>
+    <g stroke="#d8b878" stroke-width=".5"><ellipse cx="12.4" cy="18.2" rx="1.9" ry="2.3"/><ellipse cx="12.7" cy="18.4" rx="1.3" ry="1.7"/><path d="M11.4 20 q-.4 1.4 .4 2.4"/></g>
+  </g>
+  <ellipse cx="12.3" cy="16.2" rx=".85" ry=".75" fill="#c99270" stroke="#5b4636" stroke-width=".34"/>
+  <!-- 머리: 앞으로 숙인 낮은 위치 -->
+  <circle cx="10.6" cy="6.2" r="1.7" fill="#c9c8c2" stroke="#5b4636" stroke-width=".34"/>
+  <path d="M2.8 9 Q2.8 4.8 7 4.8 Q11.2 4.8 11.2 9 Q11.3 11.8 9.6 12.8 Q7 14 4.4 12.8 Q2.7 11.8 2.8 9 Z" fill="#d29c78" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round"/>
+  <path d="M2.9 9.4 Q2.1 9.3 2.2 10.3 Q2.4 11 3.1 10.9" fill="#d29c78" stroke="#5b4636" stroke-width=".3"/><path d="M11.1 9.4 Q11.9 9.3 11.8 10.3 Q11.6 11 10.9 10.9" fill="#d29c78" stroke="#5b4636" stroke-width=".3"/>
+  <circle cx="2.45" cy="11.1" r=".28" fill="#8cc0a8" stroke="#5b4636" stroke-width=".18"/>
+  <path d="M2.8 9.6 Q2.4 4.4 7 4.2 Q11.6 4.4 11.2 9.6 Q10.4 7 8.6 6.6 Q7.6 7.4 7 6.4 Q5.4 7.6 4 7.4 Q3.2 8.4 2.8 9.6 Z" fill="#cfcec8" stroke="#5b4636" stroke-width=".32" stroke-linejoin="round"/>
+  <path d="M3.6 6.6 Q4.6 5.4 6 5.2 M8.2 5.2 Q9.8 5.6 10.4 6.8 M3.2 8 Q3.4 7.2 4 6.8" stroke="#f2f1ee" stroke-width=".26" fill="none" stroke-linecap="round"/>
+  <path d="M2.6 6.8 Q2.4 2.8 7 2.8 Q11.6 2.8 11.4 6.8 Q7 4 2.6 6.8 Z" fill="#c2523f" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round"/>
+  <path d="M9.8 3.6 Q11.4 4.6 11.4 6.8 Q10.4 5.8 9 5.4 Z" fill="#9a3b30"/>
+  <path d="M3.8 5 q.7 -.9 1.8 -1.3" stroke="#e8806a" stroke-width=".35" fill="none" stroke-linecap="round"/>
+  <g fill="#f4d9a0"><circle cx="5.4" cy="4.4" r=".2"/><circle cx="7.2" cy="3.7" r=".2"/><circle cx="8.9" cy="4.3" r=".2"/></g>
+  <path d="M2.8 6.4 q-2 .2 -1.8 2.6 q.7 -1.2 1.9 -1.1 Z" fill="#c2523f" stroke="#5b4636" stroke-width=".3" stroke-linejoin="round"/>
+  <!-- 주름진 웃는 눈 -->
+  <path d="M4 8.5 Q5 7.9 6 8.5 M8 8.5 Q9 7.9 10 8.5" stroke="#aaa8a2" stroke-width=".45" fill="none" stroke-linecap="round"/>
+  <g class="ch-mist-sanhalmi-blink" stroke="#3a2e28" stroke-width=".4" fill="none" stroke-linecap="round"><path d="M4.3 9.8 q.8 -.8 1.6 0 M8.1 9.8 q.8 -.8 1.6 0"/></g>
+  <path d="M3.4 9.4 l.5 .35 M3.4 10.3 l.55 -.1 M10.6 9.4 l-.5 .35 M10.6 10.3 l-.55 -.1 M5.6 6.9 q1.4 -.4 2.8 0 M5.2 11 q.3 .9 1 1.2 M8.8 11 q-.3 .9 -1 1.2" stroke="#a87258" stroke-width=".17" fill="none" stroke-linecap="round"/>
+  <path d="M7 9.8 Q6.4 11 7.3 11.1" stroke="#a87258" stroke-width=".26" fill="none" stroke-linecap="round"/>
+  <ellipse cx="4.2" cy="11" rx=".75" ry=".45" fill="#e8705a" opacity=".5"/><ellipse cx="9.8" cy="11" rx=".75" ry=".45" fill="#e8705a" opacity=".5"/>
+  <path d="M5.8 11.8 Q7 12.7 8.3 11.8" stroke="#7a3830" stroke-width=".34" fill="none" stroke-linecap="round"/>
+  <!-- 지팡이 쥔 왼손 (화면 왼쪽) -->
+  <path d="M4.8 11.8 Q2.6 13 2.2 15.4 L3.6 16.2 L5.8 13.8 Z" fill="#d9c9a4" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round"/>
+  <path d="M2.3 14.8 L3.9 15.6 L3.4 16.5 L2 15.6 Z" fill="#7a3f2e" stroke="#5b4636" stroke-width=".28" stroke-linejoin="round"/>
+</g>
+<g fill="none" stroke-linecap="round">
+  <path d="M2.4 23.2 Q2 19 2.5 16.4 Q3 14 2 12.2 Q1.6 10.8 3 10.6" stroke="#5b4636" stroke-width="1.25"/>
+  <path d="M2.4 23.2 Q2 19 2.5 16.4 Q3 14 2 12.2 Q1.6 10.8 3 10.6" stroke="#8a6a48" stroke-width=".68"/>
+  <path d="M2.2 21 q.3 -.8 .1 -1.6" stroke="#b8956a" stroke-width=".22"/>
+</g>
+<circle cx="2.3" cy="19" r=".22" fill="#5b4636"/>
+<path d="M2.7 12.9 q-1.2 .8 -.9 2.2" stroke="#c2523f" stroke-width=".35" fill="none" stroke-linecap="round"/>
+<ellipse cx="2.6" cy="16.4" rx=".9" ry=".78" fill="#c99270" stroke="#5b4636" stroke-width=".34"/>
+<path d="M2 16.3 q.5 .25 1.1 0" stroke="#5b4636" stroke-width=".17" fill="none"/>
 </svg>

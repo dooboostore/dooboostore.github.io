@@ -1,5 +1,92 @@
-<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3.4 22 27.4"><style>@keyframes bk-mist-solbi{0%,91%,100%{transform:translate(8px,7.6px) scale(1,1) translate(-8px,-7.6px)}95%{transform:translate(8px,7.6px) scale(1,0.1) translate(-8px,-7.6px)}}.bk-mist-solbi{transform-box:view-box;transform-origin:0 0;animation:bk-mist-solbi 5.3s linear infinite}</style>
-  <!-- 솔비: 겨자색 어깨망토에 둥근 봇짐을 멘 단발머리 나그네 -->
-  <ellipse cx="8" cy="23.4" rx="4.8" ry="0.7" fill="#3b5a2e" opacity="0.2"/>
-  <path d="M9.6 11 Q17.6 10 16.8 17 Q16 20.4 10.6 19.4 Z" fill="#a5744c" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M11 13.4 q3 -0.6 5.4 0.6" stroke="#5b4636" stroke-width="0.4" fill="none"/><rect x="10.4" y="8.8" width="6" height="2.4" rx="1.2" fill="#8fb4c4" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M6 16.6 L5.8 22.6 L7.5 22.6 L7.8 16.6 Z M10 16.6 L10.2 22.6 L8.5 22.6 L8.2 16.6 Z" fill="#55606a" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5.3 22.2 Q4.4 23.4 5.4 23.4 L7.6 23.4 L7.6 22.2 Z M10.7 22.2 Q11.6 23.4 10.6 23.4 L8.4 23.4 L8.4 22.2 Z" fill="#7a5a3f" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5.2 11.8 Q8 10.8 10.8 11.8 L11.4 18 Q8 19 4.6000000000000005 18 Z" fill="#5f8a70" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 15.8 Q8 16.8 11 15.8" stroke="#c9a86a" stroke-width="0.95" fill="none"/><path d="M5.3 12 Q3.5 13.6 4.1 16.2 L5.6 16.4 L6 13.6 Z M10.7 12 Q12.5 13.6 11.9 16.2 L10.4 16.4 L10 13.6 Z" fill="#5f8a70" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="4.8" cy="16.7" r="0.68" fill="#f4d4b4" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="11.2" cy="16.7" r="0.68" fill="#f4d4b4" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M5.2 11.4 Q8 10 10.8 11.4 L12.8 16.2 Q8 14.6 3.2 16.2 Z" fill="#e0a83a" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="12.4" r="0.6" fill="#c2523f" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="6.4" r="4.5" fill="#f4d4b4" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M3.4 5 Q1.6 9 3.4 11.6 L5.4 10 L5 6 Z M12.6 5 Q14.4 9 12.6 11.6 L10.6 10 L11 6 Z" fill="#6a4030" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><path d="M3.3 7.6 Q2.6 1.4 8 1.3 Q13.4 1.4 12.7 7.6 Q12.2 5.4 11 4.6 Q9 6 5.4 4.8 Q4 5.6 3.3 7.6 Z" fill="#6a4030" stroke="#5b4636" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/><g class="bk-mist-solbi"><ellipse cx="6.4" cy="7.6" rx="0.5" ry="0.68" fill="#3a2e28"/><ellipse cx="9.6" cy="7.6" rx="0.5" ry="0.68" fill="#3a2e28"/><circle cx="6.5600000000000005" cy="7.359999999999999" r="0.19" fill="#fff"/><circle cx="9.76" cy="7.359999999999999" r="0.19" fill="#fff"/></g><ellipse cx="5.1" cy="8.799999999999999" rx="0.72" ry="0.4" fill="#ff8a7a" opacity="0.38"/><ellipse cx="10.9" cy="8.799999999999999" rx="0.72" ry="0.4" fill="#ff8a7a" opacity="0.38"/><path d="M7.2 9.5 Q8 10.0 8.8 9.5" stroke="#8a4438" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3.4 22 27.4"><style>
+@keyframes ch-mist-solbi-blink{0%,84%,100%{transform:translate(8px,6.5px) scale(1,1) translate(-8px,-6.5px)}87%{transform:translate(8px,6.5px) scale(1,.1) translate(-8px,-6.5px)}90%{transform:translate(8px,6.5px) scale(1,1) translate(-8px,-6.5px)}93%{transform:translate(8px,6.5px) scale(1,.1) translate(-8px,-6.5px)}}
+@keyframes ch-mist-solbi-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.16px)}}
+@keyframes ch-mist-solbi-nod{0%,60%,100%{transform:translate(8px,10.4px) rotate(0) translate(-8px,-10.4px)}78%{transform:translate(8px,10.4px) rotate(3.5deg) translate(-8px,-10.4px)}84%{transform:translate(8px,10.4px) rotate(-1deg) translate(-8px,-10.4px)}}
+@keyframes ch-mist-solbi-sway{0%,100%{transform:translate(4.2px,16px) rotate(-5deg) translate(-4.2px,-16px)}50%{transform:translate(4.2px,16px) rotate(5deg) translate(-4.2px,-16px)}}
+.ch-mist-solbi-blink{transform-box:view-box;transform-origin:0 0;animation:ch-mist-solbi-blink 6s linear infinite}
+.ch-mist-solbi-breath{animation:ch-mist-solbi-breath 3.6s ease-in-out infinite}
+.ch-mist-solbi-nod{transform-box:view-box;transform-origin:0 0;animation:ch-mist-solbi-nod 7s ease-in-out infinite}
+.ch-mist-solbi-sway{transform-box:view-box;transform-origin:0 0;animation:ch-mist-solbi-sway 2.8s ease-in-out infinite}
+</style>
+<!-- 솔비: 잠을 잃은 나그네. 흐트러진 단발, 겨자색 누빔 어깨망토, 옥색 긴 저고리, 무릎 덧댄 바지와 행전, 둥근 봇짐, 손에는 할머니의 심지 타래 -->
+<ellipse cx="8.2" cy="23.3" rx="5.4" ry=".7" fill="#3b5a2e" opacity=".2"/>
+<g class="ch-mist-solbi-breath" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 등의 둥근 봇짐 + 말아 묶은 담요 + 표주박 -->
+  <path d="M10.4 11.6 Q14.8 10.6 15.4 13.8 Q16.2 17 13.4 18 Q10.8 18.6 10 16 Z" fill="#a9734c"/>
+  <path d="M12.6 11.3 Q15 12.4 14.9 15.2 Q14.7 17.2 13.2 17.8 Q16 17 15.5 14 Q15 11.2 12.6 11.3 Z" fill="#8a5a3a" stroke="none"/>
+  <path d="M11.2 12.2 Q13 13.4 15.3 13.6 M10.8 14.8 Q12.8 15.8 15.4 15.4" stroke-width=".22" fill="none"/>
+  <g fill="#e8d9b4" stroke="none"><circle cx="12.4" cy="12.4" r=".18"/><circle cx="13.9" cy="14.5" r=".18"/><circle cx="12.6" cy="16.8" r=".18"/><circle cx="14.6" cy="16.4" r=".14"/></g>
+  <path d="M9.8 10.4 Q10 9.2 11.4 9.4 L14.6 10 Q15.8 10.6 15.2 11.8 Q14.6 12.4 13.6 12.1 L10.2 11.6 Z" fill="#7f9bb0"/>
+  <ellipse cx="14.8" cy="11" rx=".6" ry=".95" fill="#a9c0d0" transform="rotate(20 14.8 11)"/>
+  <path d="M11.6 9.6 L11.3 11.7 M13.2 9.8 L12.9 12" stroke="#c2523f" stroke-width=".36" fill="none"/>
+  <path d="M14.8 17 q.2 .8 -.1 1.2" fill="none" stroke-width=".22"/>
+  <path d="M14.4 18.2 q-.8 .3 -.6 1 q-.9 .7 -.4 1.6 q.9 1 2 0 q.6 -.9 -.3 -1.6 q.2 -.8 -.7 -1 Z" fill="#d9a95c"/>
+  <path d="M13.8 19.3 h1.1" stroke="#c2523f" stroke-width=".3"/>
+</g>
+<!-- 다리: 한 발을 살짝 내딛는 걸음 -->
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M5.9 17.6 L4.9 21.4 L6.8 21.8 L7.9 18 Z" fill="#59626f"/>
+  <path d="M8.2 17.8 L8.9 22 L10.8 21.9 L10.3 17.6 Z" fill="#4c5561"/>
+  <path d="M5.2 20.2 L4.8 22.5 L6.5 22.8 L7 20.6 Z" fill="#d8cbb0"/>
+  <path d="M8.7 20.4 L9 22.7 L10.8 22.6 L10.7 20.3 Z" fill="#cbbd9f"/>
+  <path d="M5.2 20.9 L6.9 21.7 M5.1 21.9 L6.7 21.2 M8.8 21 L10.7 21.8 M9 22.1 L10.7 21.1" stroke="#8a5a3f" stroke-width=".22"/>
+  <path d="M4.7 22.3 Q3.6 22.7 3.9 23.3 L6.4 23.4 Q7 23 6.5 22.6 Z M9 22.5 Q8.6 23.1 9 23.4 L11.6 23.3 Q11.9 22.6 10.8 22.4 Z" fill="#6b4a32"/>
+  <path d="M6 19.4 l1.1 .25 l-.2 .9 l-1.1 -.25 Z" fill="#8a6a50" stroke-width=".18"/>
+</g>
+<g class="ch-mist-solbi-breath">
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 긴 저고리 -->
+    <path d="M5.3 11.4 Q8 10.6 10.7 11.4 L11.5 16.4 L11.9 19 Q10 19.6 8.6 19 L8 18.2 L7 19.2 Q5.4 19.6 4.1 18.8 L4.6 16.4 Z" fill="#6f9a7a"/>
+    <path d="M9.9 11.6 L11.4 16.4 L11.8 18.8 Q10.8 19.2 9.8 19.1 L9.6 15 Z" fill="#55805f" stroke="none"/>
+    <path d="M4.4 18 Q6 18.8 7.2 18.3 M8.9 18.3 Q10.2 18.9 11.6 18.2" stroke="#e8d9b4" stroke-width=".28" fill="none"/>
+    <path d="M5.6 17.2 L5.2 18.7 M9.8 17 L10.3 18.8 M7.4 17.4 L7.1 18.6" stroke-width=".2" fill="none"/>
+    <!-- 허리끈·주머니·작은 약병 -->
+    <path d="M4.7 15.5 Q8 16.5 11.3 15.5 L11.5 16.6 Q8 17.6 4.5 16.6 Z" fill="#8a4f3a"/>
+    <path d="M7 16.4 L6.2 18.6 L7 18.4 L7.3 19 L7.8 16.6 Z" fill="#a4603f" stroke-width=".26"/>
+    <circle cx="7.4" cy="16.3" r=".5" fill="#c2784a"/>
+    <path d="M9.6 16.6 Q8.9 18.4 10 18.6 Q11.2 18.5 10.7 16.7 Z" fill="#b98a58"/><path d="M9.5 17.2 h1.3" stroke-width=".22"/>
+    <!-- 왼팔(화면 오른쪽): 봇짐 끈을 쥠 -->
+    <path d="M10.4 11.8 Q12.4 13 12 15.4 L10.6 15.6 L9.8 13.8 Z" fill="#6f9a7a"/>
+    <path d="M10.6 15 L12.1 14.9" stroke="#e8d9b4" stroke-width=".3"/>
+    <path d="M10.4 11 Q9.4 13 9.8 14.8" stroke="#8a5a3a" stroke-width=".7" fill="none"/>
+    <ellipse cx="10.2" cy="14.9" rx=".7" ry=".65" fill="#f2cba8"/><path d="M9.7 14.8 q.5 .2 1 -.05" stroke-width=".18" fill="none"/>
+    <!-- 오른팔(화면 왼쪽): 심지 타래를 듦 -->
+    <path d="M5.7 11.8 Q3.6 12.8 3.6 15.6 L5 15.9 L6 13.8 Z" fill="#6f9a7a"/>
+    <path d="M3.6 15.2 L5.1 15.5" stroke="#e8d9b4" stroke-width=".3"/>
+  </g>
+  <g class="ch-mist-solbi-sway" fill="none" stroke-linecap="round">
+    <g stroke="#5b4636" stroke-width=".65"><ellipse cx="4.1" cy="17.8" rx="1.1" ry="1.6"/><ellipse cx="4.5" cy="17.9" rx="1" ry="1.5" transform="rotate(14 4.5 17.9)"/><path d="M3.6 19 q-.6 1.4 .1 2.2"/></g>
+    <g stroke="#fbf3dc" stroke-width=".36"><ellipse cx="4.1" cy="17.8" rx="1.1" ry="1.6"/><ellipse cx="4.5" cy="17.9" rx="1" ry="1.5" transform="rotate(14 4.5 17.9)"/><path d="M3.6 19 q-.6 1.4 .1 2.2"/></g>
+    <path d="M3.2 17 q1.1 -.5 2.3 .1" stroke="#c2523f" stroke-width=".4"/>
+  </g>
+  <ellipse cx="4.4" cy="16.1" rx=".75" ry=".65" fill="#f2cba8" stroke="#5b4636" stroke-width=".32"/>
+  <!-- 누빔 어깨망토 -->
+  <path d="M5.4 10.4 Q8 9.6 10.6 10.4 Q12.4 11.8 12.8 14 Q11.6 13.4 10.6 14.2 Q9.4 13.2 8 14.4 Q6.6 13.2 5.4 14.2 Q4.4 13.4 3.2 14 Q3.6 11.8 5.4 10.4 Z" fill="#e3a83c" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round"/>
+  <path d="M10.4 10.6 Q12.2 11.8 12.7 13.8 Q11.6 13.4 10.6 14 Q11 12 10.4 10.6 Z" fill="#c2861f"/>
+  <path d="M4 13.2 Q5 12.8 5.6 13.4 Q6.8 12.6 8 13.6 Q9.2 12.6 10.4 13.4 Q11.2 12.8 12 13.2" stroke="#fbf0c8" stroke-width=".18" stroke-dasharray=".35 .3" fill="none"/>
+  <path d="M5.6 11 L5 13.2 M10.4 11 L11 13" stroke="#c2861f" stroke-width=".22" fill="none"/>
+  <circle cx="8" cy="11.6" r=".5" fill="#c2523f" stroke="#5b4636" stroke-width=".22"/>
+  <path d="M7.9 12 L7.4 13.2 M8.1 12 L8.7 13.1" stroke="#c2523f" stroke-width=".28" fill="none"/>
+  <g class="ch-mist-solbi-nod">
+    <!-- 뒷머리 -->
+    <path d="M3.4 6 Q3.2 1.2 8 1.1 Q12.8 1.2 12.6 6 Q12.8 9 13.6 10 Q12 10.8 10.8 9.8 L5.2 9.8 Q4 10.8 2.6 10 Q3.4 8.8 3.4 6 Z" fill="#5a3a2c" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round"/>
+    <path d="M4.2 5.8 Q4.2 3 8 3 Q11.8 3 11.8 5.8 Q11.9 8.4 10.4 9.6 Q8 11 5.6 9.6 Q4.1 8.4 4.2 5.8 Z" fill="#f2cba8" stroke="#5b4636" stroke-width=".36"/>
+    <!-- 앞머리·옆머리 -->
+    <path d="M3.8 6.6 Q3.4 1.6 8 1.6 Q12.6 1.6 12.2 6.6 L11.8 8.6 L11.2 5.8 Q9.8 5.4 9.4 3.8 Q9 5.2 7.6 5.3 Q8 4.6 7.8 4.2 Q6.6 5.6 4.9 5.8 L4.3 8.8 Z" fill="#6b4532" stroke="#5b4636" stroke-width=".32" stroke-linejoin="round"/>
+    <path d="M5 3.4 Q6.4 2.2 8.4 2.3 M9.6 2.7 Q10.8 3.2 11.3 4.4 M5.2 4.8 Q5.6 3.8 6.6 3.2" stroke="#9a6e50" stroke-width=".34" fill="none" stroke-linecap="round"/>
+    <path d="M8.2 1.6 q.2 -1.4 1.4 -1.6 q-.6 .7 -.2 1.5" fill="#6b4532" stroke="#5b4636" stroke-width=".24"/>
+    <path d="M10.6 4 l1.6 -.5" stroke="#c2523f" stroke-width=".55" stroke-linecap="round"/>
+    <!-- 졸린 눈: 반쯤 내려온 눈꺼풀과 옅은 그늘 -->
+    <path d="M5.8 7.3 q.7 .45 1.4 0 M8.8 7.3 q.7 .45 1.4 0" stroke="#b08090" stroke-width=".28" fill="none" opacity=".7"/>
+    <g class="ch-mist-solbi-blink">
+      <ellipse cx="6.5" cy="6.6" rx=".5" ry=".55" fill="#3d2b22"/><ellipse cx="9.5" cy="6.6" rx=".5" ry=".55" fill="#3d2b22"/>
+      <circle cx="6.65" cy="6.55" r=".15" fill="#fff"/><circle cx="9.65" cy="6.55" r=".15" fill="#fff"/>
+      <path d="M5.8 6.2 L7.2 6.15 M8.8 6.15 L10.2 6.2" stroke="#5b4636" stroke-width=".28" stroke-linecap="round"/>
+    </g>
+    <path d="M5.8 5.4 q.7 -.3 1.3 .1 M10.2 5.4 q-.7 -.3 -1.3 .1" stroke="#6b4532" stroke-width=".24" fill="none" stroke-linecap="round"/>
+    <path d="M8 7.2 q.3 .4 -.1 .55" stroke="#c99070" stroke-width=".22" fill="none" stroke-linecap="round"/>
+    <ellipse cx="5.4" cy="8" rx=".65" ry=".36" fill="#ff8a7a" opacity=".45"/><ellipse cx="10.6" cy="8" rx=".65" ry=".36" fill="#ff8a7a" opacity=".45"/>
+    <path d="M7.4 8.7 Q8 9.05 8.6 8.65" stroke="#8a4438" stroke-width=".3" fill="none" stroke-linecap="round"/>
+  </g>
+</g>
 </svg>

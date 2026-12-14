@@ -1,4 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 28">
-  <!-- 메아리를 흉내 내는 파랑새 -->
-  <ellipse cx="16" cy="26" rx="8" ry="1.0" fill="#3b5a2e" opacity="0.2"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.4;0 0" dur="2.6s" repeatCount="indefinite"/><path d="M8 16 L0 10 L2 20 Z" fill="#3f6a9a" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="14" cy="17" rx="8" ry="6.6" fill="#5a90b8" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="21" cy="11" r="5.4" fill="#5a90b8" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M25.6 10 l6 1.6 l-6 2.4 Z" fill="#f2b040" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M9 15 q6 -5 11 2 q-6 5 -11 -2Z" fill="#3f6a9a" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="16" cy="21" rx="4.6" ry="2.4" fill="#f4e0b8"/><path d="M20 5.8 q0 -4 4 -4.4 q-1 2 -0.6 4" fill="#e86a5a" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 23 v3 M17 23 v3" stroke="#8a5a3f" stroke-width="1"/><circle cx="22.6" cy="10.4" r="1.1" fill="#3a2e28"/><circle cx="22.950000000000003" cy="10.0" r="0.4" fill="#fff"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 28"><style>
+@keyframes ch-mist-bird-bob{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-1.2px)}}
+@keyframes ch-mist-bird-wing{0%,60%,100%{transform:translate(18px,15px) rotate(0) translate(-18px,-15px)}68%,84%{transform:translate(18px,15px) rotate(24deg) translate(-18px,-15px)}76%,92%{transform:translate(18px,15px) rotate(-4deg) translate(-18px,-15px)}}
+@keyframes ch-mist-bird-beak{0%,40%,56%,100%{transform:translate(25px,11.8px) rotate(0) translate(-25px,-11.8px)}44%,52%{transform:translate(25px,11.8px) rotate(14deg) translate(-25px,-11.8px)}48%{transform:translate(25px,11.8px) rotate(2deg) translate(-25px,-11.8px)}}
+@keyframes ch-mist-bird-note{0%,35%{opacity:0;transform:translate(0,0)}55%{opacity:1}90%,100%{opacity:0;transform:translate(1px,-4px)}}
+.ch-mist-bird-bob{animation:ch-mist-bird-bob 2.6s ease-in-out infinite}
+.ch-mist-bird-wing{transform-box:view-box;transform-origin:0 0;animation:ch-mist-bird-wing 3.4s ease-in-out infinite}
+.ch-mist-bird-beak{transform-box:view-box;transform-origin:0 0;animation:ch-mist-bird-beak 3.2s linear infinite}
+.ch-mist-bird-note{animation:ch-mist-bird-note 3.2s ease-out infinite}
+</style>
+<!-- 메아리 새: 주홍 볏, 긴 두 갈래 꼬리깃, 겹깃 날개, 메아리처럼 겹친 음표 -->
+<ellipse cx="16" cy="26.4" rx="9" ry="1" fill="#3b5a2e" opacity=".2"/>
+<g class="ch-mist-bird-bob">
+  <g stroke="#5b4636" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M9 16 Q3 14 .4 8.4 Q4 9 6 11 Q5 9 5.4 7.6 Q10 10 11 15 Z" fill="#3f6a9a"/>
+    <path d="M9 18 Q4 18.6 1 23.6 Q5 23 6.4 21.8 Q5.6 23.4 5.8 25 Q10 23 11 19.6 Z" fill="#345a86"/>
+    <path d="M2 10 Q6 11.6 9 15.4 M2.4 22.4 Q6 21 9 18.6" stroke="#9cc8e4" stroke-width=".35" fill="none"/>
+    <circle cx="2" cy="10" r=".7" fill="#e86a5a"/><circle cx="2.6" cy="22.4" r=".7" fill="#e86a5a"/>
+    <!-- 다리 -->
+    <path d="M13 22.4 v3.4 m0 0 l-1.4 .6 m1.4 -.6 l1.4 .6 M17.6 22.4 v3.4 m0 0 l-1.4 .6 m1.4 -.6 l1.4 .6" stroke="#8a5a3f" stroke-width=".8" fill="none"/>
+    <path d="M8 17 Q9 11 16 12.6 Q20 8 23 8 Q27 10 25.6 15 Q25 22 18 23.4 Q9 24 8 17 Z" fill="#5a90b8"/>
+  </g>
+  <path d="M10 20.4 Q13 23.4 18 23 Q23.6 21.8 25 17 Q21 21 16 21.4 Q12 21.8 10 20.4 Z" fill="#3f6a9a"/>
+  <path d="M24.8 13 Q25.8 19 20.4 22 Q15.6 22.6 15 19.6 Q21 19 22 13.6 Q23.6 12.4 24.8 13 Z" fill="#f4e0b8"/>
+  <path d="M19 20 q.8 .6 1.6 0 M22 17.6 q.7 .6 1.4 0 M21 19.6 q.7 .5 1.3 0" stroke="#d0a868" stroke-width=".35" fill="none"/>
+  <!-- 머리 -->
+  <circle cx="21" cy="11" r="5.6" fill="#5a90b8" stroke="#5b4636" stroke-width=".55"/>
+  <path d="M17 9 Q18 6.4 20.4 5.8" stroke="#9cc8e4" stroke-width=".7" fill="none" stroke-linecap="round"/>
+  <path d="M19.4 6 Q17 2.4 18 .8 Q20 2 20.6 4.4 Q20.6 1 23 .4 Q23.6 2.4 22.4 5.2 Q24.4 3 26 3.8 Q25.4 5.8 23.4 6.6 Z" fill="#e86a5a" stroke="#5b4636" stroke-width=".45" stroke-linejoin="round"/>
+  <path d="M19 9.6 Q22 7.4 25 9.2 Q25.6 11.6 24 12.6 Q20.6 12.4 19 9.6 Z" fill="#fbf4e0"/>
+  <ellipse cx="22.6" cy="10.4" rx="1.15" ry="1.3" fill="#3a2e28"/><circle cx="23" cy="9.9" r=".45" fill="#fff"/><circle cx="22.2" cy="11" r=".2" fill="#fff"/>
+  <ellipse cx="21.6" cy="13.2" rx="1.1" ry=".65" fill="#ff8a7a" opacity=".6"/>
+  <path d="M25.6 9.6 Q29 9.4 31.8 11.6 L25.8 12.2 Z" fill="#f2b040" stroke="#5b4636" stroke-width=".45" stroke-linejoin="round"/>
+  <g class="ch-mist-bird-beak"><path d="M25.6 12.2 L30.2 12.4 Q28 14.6 25.2 14 Z" fill="#d9902a" stroke="#5b4636" stroke-width=".45" stroke-linejoin="round"/></g>
+  <g class="ch-mist-bird-wing" stroke="#5b4636" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M18.6 14.6 Q14 12.4 9.6 14.6 Q10.6 15.8 12 16 Q10.6 16.8 9.4 18.6 Q12 19 13.6 18.4 Q12.8 19.8 12.6 21 Q19 21.6 19.6 16.6 Z" fill="#3f6a9a"/>
+    <path d="M17.6 15.6 Q15 14.6 12.6 15.2 M18 17.4 Q15.6 17 13.6 18 M18 19 Q16 19 15 20" stroke="#9cc8e4" stroke-width=".4" fill="none"/>
+    <path d="M18.6 14.8 Q16 14 14.6 14.4 Q15.4 16.6 19.2 16.8 Z" fill="#f4e0b8" stroke-width=".35"/>
+  </g>
+</g>
+<g fill="#4a7aa0" stroke="#4a7aa0" stroke-width=".4">
+  <g class="ch-mist-bird-note"><ellipse cx="29" cy="7" rx=".9" ry=".65"/><path d="M29.8 7 v-3.4 q1.4 .2 1.8 1.6" fill="none"/></g>
+  <g class="ch-mist-bird-note" style="animation-delay:.5s" opacity=".5"><ellipse cx="31.4" cy="4.4" rx=".6" ry=".45"/><path d="M31.9 4.4 v-2.4 q1 .2 1.2 1.1" fill="none"/></g>
+</g>
 </svg>
