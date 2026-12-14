@@ -1,0 +1,140 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/demon-cave.svg",
+      "at": [
+        480,
+        450
+      ],
+      "scale": 3.4,
+      "vars": {
+        "--rock": "#b08070"
+      }
+    },
+    {
+      "use": "xiyou/people/rhino-king.svg",
+      "at": [
+        480,
+        720
+      ],
+      "scale": 5.58
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        170,
+        740
+      ],
+      "scale": 4.34
+    },
+    {
+      "use": "xiyou/people/laojun.svg",
+      "at": [
+        810,
+        740
+      ],
+      "scale": 4.5
+    },
+    {
+      "use": "xiyou/people/little-demon.svg",
+      "count": 1,
+      "area": [
+        640,
+        580,
+        200,
+        50
+      ],
+      "scale": 3.72,
+      "spacing": 30,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "xiyou/structure/weapon-rack.svg",
+      "at": [
+        [
+          150,
+          540
+        ],
+        [
+          810,
+          540
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "xiyou/structure/dry-pine.svg",
+      "at": [
+        [
+          107,
+          409
+        ],
+        [
+          853,
+          409
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "금두동",
+        "en": "Jindou Cave",
+        "zh": "金兜洞"
+      },
+      "at": [
+        480,
+        770
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "💍",
+        "kind": "지명",
+        "title": {
+          "ko": "금두동",
+          "en": "Jindou Cave",
+          "zh": "金兜洞"
+        },
+        "desc": {
+          "ko": "빼앗은 무기들이 쌓여 있는 동굴이에요. 태상노군이 소를 데려가요.",
+          "en": "Snatched weapons pile up here until Laozi leads his ox home.",
+          "zh": "堆满被套走兵器的洞府，最后老君牵牛回去。"
+        }
+      }
+    }
+  ]
+}

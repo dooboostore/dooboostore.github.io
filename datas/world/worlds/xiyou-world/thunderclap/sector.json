@@ -1,0 +1,128 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/golden-temple.svg",
+      "at": [
+        480,
+        460
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/people/yellow-brows.svg",
+      "at": [
+        480,
+        710
+      ],
+      "scale": 5.58
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        200,
+        740
+      ],
+      "scale": 4.34
+    },
+    {
+      "use": "xiyou/people/wujing.svg",
+      "at": [
+        780,
+        750
+      ],
+      "scale": 4.19
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          102,
+          520
+        ],
+        [
+          858,
+          520
+        ]
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "xiyou/structure/cloud-puff.svg",
+      "at": [
+        [
+          127,
+          340
+        ],
+        [
+          830,
+          333
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/structure/pearl-lamp.svg",
+      "at": [
+        [
+          270,
+          570
+        ],
+        [
+          690,
+          570
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "금바라",
+        "en": "Golden cymbals",
+        "zh": "金铙"
+      },
+      "at": [
+        200,
+        790
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🔔",
+        "kind": "지명",
+        "title": {
+          "ko": "금바라",
+          "en": "Golden cymbals",
+          "zh": "金铙"
+        },
+        "desc": {
+          "ko": "두 짝이 맞물리면 오공도 갇혀요. 스물여덟 별자리가 와서 도와요.",
+          "en": "When the two halves close even Wukong is trapped, till the twenty-eight mansions help.",
+          "zh": "两扇一合连悟空也被扣住，靠二十八宿相助。"
+        }
+      }
+    }
+  ]
+}

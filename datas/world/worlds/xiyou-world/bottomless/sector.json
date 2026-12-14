@@ -1,0 +1,127 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/bottomless-hole.svg",
+      "at": [
+        480,
+        540
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "xiyou/structure/demon-cave.svg",
+      "at": [
+        190,
+        480
+      ],
+      "scale": 2.3,
+      "vars": {
+        "--rock": "#b098a8"
+      }
+    },
+    {
+      "use": "xiyou/people/white-mouse.svg",
+      "at": [
+        690,
+        690
+      ],
+      "scale": 5.42
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        270,
+        720
+      ],
+      "scale": 4.34
+    },
+    {
+      "use": "xiyou/structure/stone-table.svg",
+      "at": [
+        [
+          749,
+          749
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/structure/pine-rock.svg",
+      "at": [
+        [
+          470,
+          410
+        ],
+        [
+          857,
+          434
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          133,
+          636
+        ],
+        [
+          840,
+          600
+        ]
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "무저동",
+        "en": "Bottomless Cave",
+        "zh": "无底洞"
+      },
+      "at": [
+        480,
+        580
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🕳️",
+        "kind": "지명",
+        "title": {
+          "ko": "무저동",
+          "en": "Bottomless Cave",
+          "zh": "无底洞"
+        },
+        "desc": {
+          "ko": "굴속에 굴이 삼백 리. 오공은 ‘천왕 아버지’의 위패를 찾아내요.",
+          "en": "Three hundred li of burrows; inside, Wukong finds the tablet to her heavenly “father”.",
+          "zh": "洞中有洞三百里，悟空在里面发现供奉天王义父的牌位。"
+        }
+      }
+    }
+  ]
+}

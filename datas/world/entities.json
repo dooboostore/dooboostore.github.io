@@ -52740,6 +52740,611 @@
         "en": "A lamp made by hands from six vales.",
         "zh": "六谷之手合成的灯。"
       }
+    },
+    {
+      "id": "xiyou/people/black-bear.svg",
+      "name": {
+        "ko": "흑웅정",
+        "en": "Black Bear Spirit",
+        "zh": "黑熊精"
+      },
+      "emoji": "🐻",
+      "kind": "사람",
+      "desc": {
+        "ko": "흑풍산의 검은 곰 요괴. 흑영창을 들고, 삼장의 비단 가사를 탐내 가져갔어요. 나중에 관음보살의 산지기가 돼요.",
+        "en": "The black bear of Black Wind Mountain, with a black-tasselled spear, who covets Sanzang’s brocade cassock and later becomes Guanyin’s mountain guardian.",
+        "zh": "黑风山的黑熊精，使黑缨枪，贪图唐僧的锦襕袈裟，后来做了观音的守山大神。"
+      },
+      "voice": [
+        {
+          "speech": "hu-ha-ha",
+          "pitch": 80,
+          "size": 0.9,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/yellow-wind.svg",
+      "name": {
+        "ko": "황풍대왕",
+        "en": "Yellow Wind Demon",
+        "zh": "黄风大王"
+      },
+      "emoji": "🌪️",
+      "kind": "사람",
+      "desc": {
+        "ko": "황풍령의 누런 담비 요괴. 삼지창을 휘두르고, 눈을 시리게 하는 누런 바람을 불어요.",
+        "en": "A yellow marten demon of Yellow Wind Ridge who wields a trident and blows an eye-stinging yellow gale.",
+        "zh": "黄风岭的黄毛貂鼠精，使钢叉，能吹出迷眼的三昧神风。"
+      },
+      "voice": [
+        {
+          "speech": "hwiiing",
+          "pitch": 210,
+          "size": 1.1,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/yellow-robe.svg",
+      "name": {
+        "ko": "황포괴",
+        "en": "Yellow Robe Demon",
+        "zh": "黄袍怪"
+      },
+      "emoji": "👹",
+      "kind": "사람",
+      "desc": {
+        "ko": "푸른 얼굴에 붉은 머리, 누런 도포. 본래는 하늘의 별 규목랑으로, 보상국 공주와 함께 살았어요.",
+        "en": "Blue of face, red of hair, in a yellow robe: really the star Wood Wolf of Heaven, who lived with the princess of Baoxiang.",
+        "zh": "青脸红发、身穿黄袍，本是天上的奎木狼，与宝象国公主同住。"
+      },
+      "voice": [
+        {
+          "speech": "wo-ho-ho",
+          "pitch": 100,
+          "size": 1.0,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/tiger-immortal.svg",
+      "name": {
+        "ko": "호력대선",
+        "en": "Tiger-Power Immortal",
+        "zh": "虎力大仙"
+      },
+      "emoji": "🐯",
+      "kind": "사람",
+      "desc": {
+        "ko": "차지국의 국사 셋 중 맏이. 본모습은 누런 호랑이이고, 비를 부르는 내기를 벌여요.",
+        "en": "Eldest of the three state preceptors of Chechi, really a yellow tiger, who challenges the pilgrims to a rain-making contest.",
+        "zh": "车迟国三位国师之首，原形是黄虎，与师徒赌赛求雨。"
+      },
+      "voice": [
+        {
+          "speech": "eo-heum",
+          "pitch": 130,
+          "size": 1.0,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/deer-immortal.svg",
+      "name": {
+        "ko": "녹력대선",
+        "en": "Deer-Power Immortal",
+        "zh": "鹿力大仙"
+      },
+      "emoji": "🦌",
+      "kind": "사람",
+      "desc": {
+        "ko": "차지국의 둘째 국사. 본모습은 흰 사슴이에요.",
+        "en": "The second preceptor of Chechi, really a white deer.",
+        "zh": "车迟国二国师，原形是白鹿。"
+      },
+      "voice": [
+        {
+          "speech": "ho-ho",
+          "pitch": 200,
+          "size": 1.1,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/goat-immortal.svg",
+      "name": {
+        "ko": "양력대선",
+        "en": "Goat-Power Immortal",
+        "zh": "羊力大仙"
+      },
+      "emoji": "🐐",
+      "kind": "사람",
+      "desc": {
+        "ko": "차지국의 셋째 국사. 본모습은 영양이에요.",
+        "en": "The third preceptor of Chechi, really an antelope.",
+        "zh": "车迟国三国师，原形是羚羊。"
+      },
+      "voice": [
+        {
+          "speech": "me-e-e",
+          "pitch": 260,
+          "size": 1.1,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/fish-king.svg",
+      "name": {
+        "ko": "영감대왕",
+        "en": "Great King of Numinous Power",
+        "zh": "灵感大王"
+      },
+      "emoji": "🐟",
+      "kind": "사람",
+      "desc": {
+        "ko": "통천하의 금붕어 요괴. 구리 망치를 들고 강을 얼려요. 관음보살의 연못에서 빠져나온 물고기라 대바구니에 담겨 돌아가요.",
+        "en": "A goldfish demon of the Heaven-Reaching River with a copper hammer, who freezes the water; a runaway from Guanyin’s pond, taken home in her bamboo basket.",
+        "zh": "通天河的金鱼精，使九瓣铜锤，能冻住大河；原是观音莲池里逃出的金鱼，被收进竹篮带回。"
+      },
+      "voice": [
+        {
+          "speech": "bo-gle",
+          "pitch": 150,
+          "size": 1.0,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/rhino-king.svg",
+      "name": {
+        "ko": "독각시대왕",
+        "en": "Single-Horned Rhinoceros King",
+        "zh": "独角兕大王"
+      },
+      "emoji": "🦏",
+      "kind": "사람",
+      "desc": {
+        "ko": "금두산의 외뿔 푸른 소. 금강탁이라는 하얀 고리를 던지면 어떤 무기든 빨아들여요. 태상노군의 소예요.",
+        "en": "The one-horned blue ox of Mount Jindou, whose white diamond ring snatches any weapon; he is Laozi’s own ox.",
+        "zh": "金兜山独角青牛，抛出金刚琢能套走一切兵器，原是太上老君的坐骑。"
+      },
+      "voice": [
+        {
+          "speech": "mu-u-u",
+          "pitch": 65,
+          "size": 0.85,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/queen.svg",
+      "name": {
+        "ko": "서량녀국 국왕",
+        "en": "Queen of Women’s Kingdom",
+        "zh": "西梁女国国王"
+      },
+      "emoji": "👑",
+      "kind": "사람",
+      "desc": {
+        "ko": "여인들만 사는 나라의 임금. 삼장을 남편으로 맞고 싶어 하지만 끝내 배웅해요.",
+        "en": "Ruler of a land of women, who wishes to wed Sanzang but in the end sees him off.",
+        "zh": "女儿国的国王，想招唐僧为夫，终究送他西行。"
+      },
+      "voice": [
+        {
+          "speech": "a-ni",
+          "pitch": 330,
+          "size": 1.1,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/scorpion.svg",
+      "name": {
+        "ko": "전갈 요정",
+        "en": "Scorpion Demoness",
+        "zh": "蝎子精"
+      },
+      "emoji": "🦂",
+      "kind": "사람",
+      "desc": {
+        "ko": "독적산 비파동의 전갈. 삼지창과 꼬리의 독침을 써서 오공도 머리를 싸쥐어요. 묘일성관(수탉 별)이 물리쳐요.",
+        "en": "A scorpion of Pipa Cave; her fork and tail sting give even Wukong a headache, until the Rooster Star of the Pleiades subdues her.",
+        "zh": "毒敌山琵琶洞的蝎子精，使三股叉与倒马毒桩，连悟空也头疼，最后由昴日星官降伏。"
+      },
+      "voice": [
+        {
+          "speech": "sseu-sseu",
+          "pitch": 280,
+          "size": 1.0,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/six-ear.svg",
+      "name": {
+        "ko": "육이미후",
+        "en": "Six-Eared Macaque",
+        "zh": "六耳猕猴"
+      },
+      "emoji": "🙉",
+      "kind": "사람",
+      "desc": {
+        "ko": "오공과 똑같이 생긴 가짜. 귀가 여섯이라 천 리 밖 소리도 들어요. 부처만이 가려냈어요.",
+        "en": "A double of Wukong with six ears that hear a thousand miles; only the Buddha can tell them apart.",
+        "zh": "与悟空一模一样的假猴王，六只耳朵能听千里，唯有如来辨得出。"
+      },
+      "voice": [
+        {
+          "speech": "u-ki-ki",
+          "pitch": 210,
+          "size": 1.1,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/yellow-brows.svg",
+      "name": {
+        "ko": "황미대왕",
+        "en": "Yellow Brows Great King",
+        "zh": "黄眉大王"
+      },
+      "emoji": "🔔",
+      "kind": "사람",
+      "desc": {
+        "ko": "가짜 뇌음사를 차리고 부처 행세를 해요. 금바라와 하늘 자루, 낭아봉을 지녔고, 본래는 미륵불의 동자예요.",
+        "en": "He sets up a false Thunderclap Monastery and plays the Buddha, with golden cymbals, a sky-bag and a spiked club; really Maitreya’s attendant.",
+        "zh": "设下假雷音寺冒充佛祖，有金铙、后天袋子和狼牙棒，本是弥勒佛的童子。"
+      },
+      "voice": [
+        {
+          "speech": "heo-heo",
+          "pitch": 110,
+          "size": 1.0,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/centipede.svg",
+      "name": {
+        "ko": "백안마군",
+        "en": "Hundred-Eyed Demon Lord",
+        "zh": "百眼魔君"
+      },
+      "emoji": "🐛",
+      "kind": "사람",
+      "desc": {
+        "ko": "황화관의 도사로 위장한 지네 요괴. 겨드랑이의 천 개의 눈에서 금빛이 쏟아져요. 비람파보살의 수놓는 바늘에 잡혀요.",
+        "en": "A centipede posing as the abbot of Yellow Flower Temple; golden light pours from a thousand eyes under his arms until Pralamba Bodhisattva’s needle stops him.",
+        "zh": "黄花观的道士，实为蜈蚣精，两胁千眼放金光，被毗蓝婆菩萨的绣花针降伏。"
+      },
+      "voice": [
+        {
+          "speech": "chi-chi",
+          "pitch": 170,
+          "size": 1.0,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/azure-lion.svg",
+      "name": {
+        "ko": "청사자 대왕",
+        "en": "Azure Lion King",
+        "zh": "青狮大王"
+      },
+      "emoji": "🦁",
+      "kind": "사람",
+      "desc": {
+        "ko": "사타령의 맏형. 큰 칼을 들고, 한입에 십만 천병을 삼켰다는 소문이 있어요. 문수보살의 사자예요.",
+        "en": "Eldest of Lion-Camel Ridge, with a great blade, said to have swallowed a hundred thousand heavenly soldiers; Manjushri’s lion.",
+        "zh": "狮驼岭的大大王，使大刀，传说一口吞过十万天兵，原是文殊菩萨的青狮。"
+      },
+      "voice": [
+        {
+          "speech": "eo-heung",
+          "pitch": 85,
+          "size": 0.85,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/white-elephant.svg",
+      "name": {
+        "ko": "흰코끼리 대왕",
+        "en": "White Elephant King",
+        "zh": "白象大王"
+      },
+      "emoji": "🐘",
+      "kind": "사람",
+      "desc": {
+        "ko": "사타령의 둘째. 긴 코로 사람을 감아 올리고 긴 창을 써요. 보현보살의 코끼리예요.",
+        "en": "Second of Lion-Camel Ridge, who snatches foes with his trunk and fights with a long spear; Samantabhadra’s elephant.",
+        "zh": "狮驼岭的二大王，用长鼻卷人、使长枪，原是普贤菩萨的白象。"
+      },
+      "voice": [
+        {
+          "speech": "ppu-u-u",
+          "pitch": 90,
+          "size": 0.85,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/golden-peng.svg",
+      "name": {
+        "ko": "금시대붕",
+        "en": "Golden-Winged Great Peng",
+        "zh": "大鹏金翅雕"
+      },
+      "emoji": "🦅",
+      "kind": "사람",
+      "desc": {
+        "ko": "사타령의 셋째. 한 번 날개를 치면 구만 리를 가요. 방천화극을 들고, 부처만이 거둘 수 있어요.",
+        "en": "Third of Lion-Camel Ridge: one beat of his wings covers ninety thousand li; he bears a halberd, and only the Buddha can take him in.",
+        "zh": "狮驼岭的三大王，一翅九万里，使方天画戟，唯有如来能收服。"
+      },
+      "voice": [
+        {
+          "speech": "kki-a",
+          "pitch": 340,
+          "size": 1.0,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/deer-minister.svg",
+      "name": {
+        "ko": "비구국 국장",
+        "en": "Father-in-law of Biqiu",
+        "zh": "比丘国国丈"
+      },
+      "emoji": "🧙",
+      "kind": "사람",
+      "desc": {
+        "ko": "비구국 임금을 홀린 늙은 도사. 용이 감긴 지팡이를 들었고, 본모습은 남극노인의 흰 사슴이에요.",
+        "en": "An old Taoist who beguiles the king of Biqiu, with a coiled-dragon staff; really the white deer of the Old Man of the South Pole.",
+        "zh": "迷惑比丘国王的老道士，手持蟠龙拐杖，原形是南极老人的白鹿。"
+      },
+      "voice": [
+        {
+          "speech": "heul-heul",
+          "pitch": 160,
+          "size": 1.0,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/white-mouse.svg",
+      "name": {
+        "ko": "지용부인",
+        "en": "Lady of the Earth Flow (white mouse)",
+        "zh": "地涌夫人"
+      },
+      "emoji": "🐭",
+      "kind": "사람",
+      "desc": {
+        "ko": "함공산 무저동의 흰 쥐 요정. 쌍검을 쓰고, 탁탑천왕의 수양딸이기도 해요.",
+        "en": "The white mouse spirit of the Bottomless Cave, fighting with twin swords; she is also an adopted daughter of the Pagoda-Bearing Heavenly King.",
+        "zh": "陷空山无底洞的白毛老鼠精，使双股剑，还认了托塔天王做义父。"
+      },
+      "voice": [
+        {
+          "speech": "jjik-jjik",
+          "pitch": 360,
+          "size": 1.2,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/nine-lion.svg",
+      "name": {
+        "ko": "구령원성",
+        "en": "Nine-Spirit Primal Sage",
+        "zh": "九灵元圣"
+      },
+      "emoji": "🦁",
+      "kind": "사람",
+      "desc": {
+        "ko": "머리가 아홉 달린 사자. 한 입씩 벌려 여럿을 한꺼번에 물어요. 태을구고천존의 탈것이에요.",
+        "en": "A lion with nine heads, each able to seize a foe; the mount of the Heavenly Lord who saves from suffering.",
+        "zh": "九个头的狮子，张口能叼走众人，原是太乙救苦天尊的坐骑。"
+      },
+      "voice": [
+        {
+          "speech": "grrr-rrr",
+          "pitch": 70,
+          "size": 0.85,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/people/jade-rabbit.svg",
+      "name": {
+        "ko": "옥토끼 요정",
+        "en": "Jade Rabbit",
+        "zh": "玉兔精"
+      },
+      "emoji": "🐇",
+      "kind": "사람",
+      "desc": {
+        "ko": "달에서 내려와 천축국 공주로 둔갑했어요. 약방아 공이를 무기로 쓰고, 태음성군이 데려가요.",
+        "en": "Down from the moon and disguised as the princess of India, she fights with her medicine pestle until the Lady of the Moon takes her home.",
+        "zh": "从月宫下凡，假扮天竺公主，以捣药杵为兵器，最后由太阴星君带回。"
+      },
+      "voice": [
+        {
+          "speech": "kkang",
+          "pitch": 300,
+          "size": 1.2,
+          "rate": 6.5,
+          "breath": 0.07,
+          "lilt": 0.34
+        }
+      ]
+    },
+    {
+      "id": "xiyou/structure/demon-cave.svg",
+      "name": {
+        "ko": "요괴의 동굴",
+        "en": "Demon’s cave",
+        "zh": "妖洞"
+      },
+      "emoji": "🕳️",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "등불이 걸린 바위 동굴이에요.",
+        "en": "A rock cave hung with lanterns.",
+        "zh": "挂着灯笼的岩洞。"
+      }
+    },
+    {
+      "id": "xiyou/structure/king-hall.svg",
+      "name": {
+        "ko": "임금의 전각",
+        "en": "Royal hall",
+        "zh": "王宫殿宇"
+      },
+      "emoji": "🏯",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "서쪽 나라 임금이 사는 전각이에요.",
+        "en": "The hall of a western king.",
+        "zh": "西方国王的宫殿。"
+      }
+    },
+    {
+      "id": "xiyou/structure/golden-temple.svg",
+      "name": {
+        "ko": "소뇌음사",
+        "en": "Little Thunderclap Monastery",
+        "zh": "小雷音寺"
+      },
+      "emoji": "🛕",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "번쩍이지만 가짜 절이에요.",
+        "en": "Dazzling, and false.",
+        "zh": "金碧辉煌的假寺院。"
+      }
+    },
+    {
+      "id": "xiyou/structure/ridge-gate.svg",
+      "name": {
+        "ko": "사타동 문",
+        "en": "Lion-Camel gate",
+        "zh": "狮驼洞门"
+      },
+      "emoji": "⛰️",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "이빨 같은 바위가 드리운 고갯문이에요.",
+        "en": "A ridge gate hung with fang-like rocks.",
+        "zh": "垂着尖牙般岩石的山门。"
+      }
+    },
+    {
+      "id": "xiyou/structure/rain-altar.svg",
+      "name": {
+        "ko": "기우단",
+        "en": "Rain altar",
+        "zh": "祈雨坛"
+      },
+      "emoji": "🌧️",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "비를 비는 내기가 벌어진 단이에요.",
+        "en": "The altar of the rain-making contest.",
+        "zh": "赌赛求雨的法坛。"
+      }
+    },
+    {
+      "id": "xiyou/structure/river-stele.svg",
+      "name": {
+        "ko": "통천하 비석",
+        "en": "River stele",
+        "zh": "通天河石碑"
+      },
+      "emoji": "🪨",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "“통천하”라고 새긴 돌이에요. 너비가 팔백 리라 적혀 있어요.",
+        "en": "A stone naming the Heaven-Reaching River, eight hundred li wide.",
+        "zh": "刻着通天河、径过八百里的石碑。"
+      }
+    },
+    {
+      "id": "xiyou/structure/bottomless-hole.svg",
+      "name": {
+        "ko": "무저동 입구",
+        "en": "Mouth of the Bottomless Cave",
+        "zh": "无底洞口"
+      },
+      "emoji": "🕳️",
+      "kind": "랜드마크",
+      "desc": {
+        "ko": "들여다봐도 바닥이 보이지 않는 굴이에요.",
+        "en": "A shaft with no bottom to be seen.",
+        "zh": "深不见底的洞口。"
+      }
     }
   ]
 }

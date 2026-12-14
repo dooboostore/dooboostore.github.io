@@ -1,0 +1,141 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/king-hall.svg",
+      "at": [
+        480,
+        460
+      ],
+      "scale": 3.2,
+      "vars": {
+        "--roof": "#3f8a7a"
+      }
+    },
+    {
+      "use": "xiyou/people/deer-minister.svg",
+      "at": [
+        560,
+        690
+      ],
+      "scale": 5.42
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        290,
+        710
+      ],
+      "scale": 4.34
+    },
+    {
+      "use": "xiyou/people/sanzang-read.svg",
+      "at": [
+        770,
+        750
+      ],
+      "scale": 4.03
+    },
+    {
+      "use": "xiyou/structure/cake-cart.svg",
+      "at": [
+        [
+          150,
+          600
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          100,
+          470
+        ],
+        [
+          860,
+          480
+        ],
+        [
+          828,
+          633
+        ],
+        [
+          185,
+          719
+        ]
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "mist/animal/deer.svg",
+      "count": 1,
+      "area": [
+        600,
+        800,
+        200,
+        60
+      ],
+      "scale": 2.4,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "청화장",
+        "en": "Qinghua Manor",
+        "zh": "清华庄"
+      },
+      "at": [
+        770,
+        800
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🦌",
+        "kind": "지명",
+        "title": {
+          "ko": "청화장",
+          "en": "Qinghua Manor",
+          "zh": "清华庄"
+        },
+        "desc": {
+          "ko": "버드나무 언덕 너머 요괴의 집. 남극노인이 사슴을 데려가요.",
+          "en": "The demon’s lodge beyond the willow slope; the Old Man of the South Pole takes his deer home.",
+          "zh": "柳林坡下的妖府，南极老人把白鹿带走。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/demon-cave.svg",
+      "at": [
+        240,
+        480
+      ],
+      "scale": 2.7,
+      "vars": {
+        "--rock": "#6a6270"
+      }
+    },
+    {
+      "use": "xiyou/structure/demon-cave.svg",
+      "at": [
+        720,
+        480
+      ],
+      "scale": 2.7,
+      "vars": {
+        "--rock": "#d0a864",
+        "--glow": "#fff0a0"
+      }
+    },
+    {
+      "use": "xiyou/people/black-bear.svg",
+      "at": [
+        250,
+        690
+      ],
+      "scale": 5.42
+    },
+    {
+      "use": "xiyou/people/yellow-wind.svg",
+      "at": [
+        710,
+        690
+      ],
+      "scale": 5.42
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        480,
+        760
+      ],
+      "scale": 4.34
+    },
+    {
+      "use": "xiyou/structure/pine-rock.svg",
+      "at": [
+        [
+          103,
+          434
+        ],
+        [
+          480,
+          420
+        ],
+        [
+          857,
+          435
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "xiyou/structure/cloud-puff.svg",
+      "at": [
+        [
+          753,
+          744
+        ],
+        [
+          207,
+          744
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "xiyou/people/little-demon.svg",
+      "count": 1,
+      "area": [
+        380,
+        570,
+        200,
+        50
+      ],
+      "scale": 3.72,
+      "spacing": 30,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "흑풍동",
+        "en": "Black Wind Cave",
+        "zh": "黑风洞"
+      },
+      "at": [
+        250,
+        740
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🐻",
+        "kind": "지명",
+        "title": {
+          "ko": "흑풍동",
+          "en": "Black Wind Cave",
+          "zh": "黑风洞"
+        },
+        "desc": {
+          "ko": "곰 요괴가 가사 잔치를 열려던 곳이에요.",
+          "en": "Where the bear meant to hold a feast for the stolen cassock.",
+          "zh": "黑熊精要开佛衣会的地方。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "황풍령",
+        "en": "Yellow Wind Ridge",
+        "zh": "黄风岭"
+      },
+      "at": [
+        710,
+        740
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌪️",
+        "kind": "지명",
+        "title": {
+          "ko": "황풍령",
+          "en": "Yellow Wind Ridge",
+          "zh": "黄风岭"
+        },
+        "desc": {
+          "ko": "누런 바람이 부는 고개. 영길보살의 지팡이가 바람을 잠재워요.",
+          "en": "A ridge of yellow gales, stilled by Bodhisattva Lingji’s staff.",
+          "zh": "黄风肆虐的山岭，靠灵吉菩萨的飞龙宝杖平息。"
+        }
+      }
+    }
+  ]
+}

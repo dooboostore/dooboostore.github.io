@@ -1,0 +1,123 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/demon-cave.svg",
+      "at": [
+        680,
+        480
+      ],
+      "scale": 3.0,
+      "vars": {
+        "--rock": "#c89868"
+      }
+    },
+    {
+      "use": "xiyou/structure/king-hall.svg",
+      "at": [
+        240,
+        500
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "xiyou/people/yellow-robe.svg",
+      "at": [
+        650,
+        690
+      ],
+      "scale": 5.58
+    },
+    {
+      "use": "xiyou/people/horse.svg",
+      "at": [
+        220,
+        690
+      ],
+      "scale": 4.5
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        420,
+        760
+      ],
+      "scale": 4.34
+    },
+    {
+      "use": "xiyou/structure/pagoda.svg",
+      "at": [
+        880,
+        600
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/structure/pine-rock.svg",
+      "at": [
+        [
+          104,
+          425
+        ],
+        [
+          470,
+          420
+        ],
+        [
+          856,
+          426
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "파월동",
+        "en": "Moon-Waning Cave",
+        "zh": "波月洞"
+      },
+      "at": [
+        650,
+        742
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌙",
+        "kind": "지명",
+        "title": {
+          "ko": "파월동",
+          "en": "Moon-Waning Cave",
+          "zh": "波月洞"
+        },
+        "desc": {
+          "ko": "황포괴의 동굴이에요. 금빛 보탑에 이끌려 삼장이 잘못 들어가요.",
+          "en": "The Yellow Robe’s cave, which Sanzang enters, drawn by its shining pagoda.",
+          "zh": "黄袍怪的洞府，唐僧望见宝塔金光误入其中。"
+        }
+      }
+    }
+  ]
+}

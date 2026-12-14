@@ -1,0 +1,141 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/ridge-gate.svg",
+      "at": [
+        480,
+        450
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "xiyou/people/azure-lion.svg",
+      "at": [
+        200,
+        650
+      ],
+      "scale": 5.27
+    },
+    {
+      "use": "xiyou/people/white-elephant.svg",
+      "at": [
+        760,
+        650
+      ],
+      "scale": 5.27
+    },
+    {
+      "use": "xiyou/people/golden-peng.svg",
+      "at": [
+        480,
+        720
+      ],
+      "scale": 5.12
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        480,
+        880
+      ],
+      "scale": 4.03
+    },
+    {
+      "use": "xiyou/people/little-demon.svg",
+      "count": 1,
+      "area": [
+        100,
+        780,
+        180,
+        100
+      ],
+      "scale": 3.56,
+      "spacing": 30,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "xiyou/structure/dry-pine.svg",
+      "at": [
+        [
+          108,
+          400
+        ],
+        [
+          852,
+          400
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "xiyou/structure/campfire.svg",
+      "at": [
+        [
+          732,
+          764
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "사타동",
+        "en": "Lion-Camel Cave",
+        "zh": "狮驼洞"
+      },
+      "at": [
+        480,
+        470
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🦁",
+        "kind": "지명",
+        "title": {
+          "ko": "사타동",
+          "en": "Lion-Camel Cave",
+          "zh": "狮驼洞"
+        },
+        "desc": {
+          "ko": "소문만 요란한 팔백 리 고개. 끝내 부처와 문수·보현이 오세요.",
+          "en": "An eight-hundred-li ridge of terrible rumour; at last the Buddha, Manjushri and Samantabhadra come.",
+          "zh": "八百里狮驼岭，最后如来与文殊、普贤亲临。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/king-hall.svg",
+      "at": [
+        480,
+        450
+      ],
+      "scale": 3.0,
+      "vars": {
+        "--roof": "#8a5ab0"
+      }
+    },
+    {
+      "use": "xiyou/structure/rain-altar.svg",
+      "at": [
+        140,
+        530
+      ],
+      "scale": 2.1
+    },
+    {
+      "use": "xiyou/structure/rain-altar.svg",
+      "at": [
+        820,
+        530
+      ],
+      "scale": 2.1
+    },
+    {
+      "use": "xiyou/people/tiger-immortal.svg",
+      "at": [
+        250,
+        700
+      ],
+      "scale": 5.12
+    },
+    {
+      "use": "xiyou/people/deer-immortal.svg",
+      "at": [
+        480,
+        660
+      ],
+      "scale": 5.12
+    },
+    {
+      "use": "xiyou/people/goat-immortal.svg",
+      "at": [
+        710,
+        700
+      ],
+      "scale": 5.12
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        380,
+        850
+      ],
+      "scale": 4.03
+    },
+    {
+      "use": "xiyou/people/bajie-nap.svg",
+      "at": [
+        660,
+        860
+      ],
+      "scale": 3.1
+    },
+    {
+      "use": "xiyou/structure/pine-rock.svg",
+      "at": [
+        [
+          107,
+          409
+        ],
+        [
+          853,
+          409
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "삼청관",
+        "en": "Temple of the Three Pure Ones",
+        "zh": "三清观"
+      },
+      "at": [
+        140,
+        590
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌧️",
+        "kind": "지명",
+        "title": {
+          "ko": "삼청관",
+          "en": "Temple of the Three Pure Ones",
+          "zh": "三清观"
+        },
+        "desc": {
+          "ko": "밤에 오공 일행이 신상 흉내를 내며 골탕을 먹인 곳이에요.",
+          "en": "Where the pilgrims pose as the statues by night and play a prank.",
+          "zh": "夜里师兄弟扮作神像戏弄国师的地方。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/king-hall.svg",
+      "at": [
+        730,
+        450
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/structure/demon-cave.svg",
+      "at": [
+        230,
+        450
+      ],
+      "scale": 2.8,
+      "vars": {
+        "--rock": "#c8a878"
+      }
+    },
+    {
+      "use": "xiyou/people/nine-lion.svg",
+      "at": [
+        250,
+        700
+      ],
+      "scale": 5.27
+    },
+    {
+      "use": "xiyou/people/jade-rabbit.svg",
+      "at": [
+        730,
+        690
+      ],
+      "scale": 5.27
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        490,
+        750
+      ],
+      "scale": 4.34
+    },
+    {
+      "use": "xiyou/structure/pagoda.svg",
+      "at": [
+        900,
+        620
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          480,
+          430
+        ],
+        [
+          173,
+          704
+        ],
+        [
+          777,
+          717
+        ]
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "구곡반환동",
+        "en": "Nine-Bend Cave",
+        "zh": "九曲盘桓洞"
+      },
+      "at": [
+        250,
+        750
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🦁",
+        "kind": "지명",
+        "title": {
+          "ko": "구곡반환동",
+          "en": "Nine-Bend Cave",
+          "zh": "九曲盘桓洞"
+        },
+        "desc": {
+          "ko": "사자 요괴들의 할아버지가 사는 동굴이에요.",
+          "en": "Den of the grandsire of the lion demons.",
+          "zh": "群狮祖翁的洞府。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "천축국 꽃뜰",
+        "en": "Royal garden of India",
+        "zh": "天竺国御花园"
+      },
+      "at": [
+        730,
+        740
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌕",
+        "kind": "지명",
+        "title": {
+          "ko": "천축국 꽃뜰",
+          "en": "Royal garden of India",
+          "zh": "天竺国御花园"
+        },
+        "desc": {
+          "ko": "공 던지기로 신랑을 고르던 날, 옥토끼가 삼장을 노려요.",
+          "en": "On the day of the embroidered-ball toss, the rabbit sets her eyes on Sanzang.",
+          "zh": "抛绣球招亲那天，玉兔精看中了唐僧。"
+        }
+      }
+    }
+  ]
+}

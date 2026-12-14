@@ -1,0 +1,127 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/king-hall.svg",
+      "at": [
+        230,
+        480
+      ],
+      "scale": 3.0,
+      "vars": {
+        "--roof": "#d86a8a"
+      }
+    },
+    {
+      "use": "xiyou/structure/demon-cave.svg",
+      "at": [
+        740,
+        480
+      ],
+      "scale": 2.9,
+      "vars": {
+        "--rock": "#9a7aa0",
+        "--glow": "#f0b0e0"
+      }
+    },
+    {
+      "use": "xiyou/people/queen.svg",
+      "at": [
+        210,
+        690
+      ],
+      "scale": 5.12
+    },
+    {
+      "use": "xiyou/people/sanzang-read.svg",
+      "at": [
+        390,
+        730
+      ],
+      "scale": 3.88
+    },
+    {
+      "use": "xiyou/people/scorpion.svg",
+      "at": [
+        720,
+        690
+      ],
+      "scale": 5.27
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        560,
+        760
+      ],
+      "scale": 4.03
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          102,
+          516
+        ],
+        [
+          480,
+          440
+        ],
+        [
+          856,
+          533
+        ]
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "자모하",
+        "en": "Child-Mother River",
+        "zh": "子母河"
+      },
+      "at": [
+        480,
+        912
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "💧",
+        "kind": "지명",
+        "title": {
+          "ko": "자모하",
+          "en": "Child-Mother River",
+          "zh": "子母河"
+        },
+        "desc": {
+          "ko": "이 강물을 마신 삼장과 팔계가 배앓이를 해요.",
+          "en": "Sanzang and Bajie drink from this river and get a strange bellyache.",
+          "zh": "唐僧与八戒喝了这河水，腹痛不已。"
+        }
+      }
+    }
+  ]
+}

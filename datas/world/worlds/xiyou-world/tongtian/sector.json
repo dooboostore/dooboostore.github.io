@@ -1,0 +1,135 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/river-stele.svg",
+      "at": [
+        870,
+        620
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "xiyou/structure/demon-cave.svg",
+      "at": [
+        230,
+        480
+      ],
+      "scale": 2.8,
+      "vars": {
+        "--rock": "#88b0c8",
+        "--leaf": "#5aa890",
+        "--glow": "#c8f0ff"
+      }
+    },
+    {
+      "use": "xiyou/people/fish-king.svg",
+      "at": [
+        420,
+        690
+      ],
+      "scale": 5.42
+    },
+    {
+      "use": "xiyou/people/turtle.svg",
+      "at": [
+        750,
+        740
+      ],
+      "scale": 4.34
+    },
+    {
+      "use": "xiyou/people/sanzang-read.svg",
+      "at": [
+        170,
+        730
+      ],
+      "scale": 4.03
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        620,
+        610
+      ],
+      "scale": 4.19
+    },
+    {
+      "use": "xiyou/structure/coral.svg",
+      "at": [
+        [
+          107,
+          553
+        ],
+        [
+          380,
+          490
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "xiyou/structure/dry-pine.svg",
+      "at": [
+        [
+          600,
+          430
+        ],
+        [
+          857,
+          435
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "수원지제",
+        "en": "Turtle-House Water",
+        "zh": "水鼋之第"
+      },
+      "at": [
+        230,
+        560
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🫧",
+        "kind": "지명",
+        "title": {
+          "ko": "수원지제",
+          "en": "Turtle-House Water",
+          "zh": "水鼋之第"
+        },
+        "desc": {
+          "ko": "영감대왕이 차지한 물속 집. 본래 늙은 자라의 집이었어요.",
+          "en": "The water palace the demon took from an old turtle.",
+          "zh": "灵感大王强占的老鼋水府。"
+        }
+      }
+    }
+  ]
+}
