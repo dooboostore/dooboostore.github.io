@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960">
+<!-- 시날 평원: 탑의 밑동 도시 -->
+<defs><pattern id="brick" width="40" height="22" patternUnits="userSpaceOnUse"><rect width="40" height="22" fill="#d6935f"/><path d="M0 11 H40 M0 22 H40 M10 0 V11 M30 11 V22" stroke="#b9764a" stroke-width="1.6" stroke-linecap="round"/><path d="M14 3 h10" stroke="#e8ae7c" stroke-width="2" stroke-linecap="round"/></pattern>
+<pattern id="floor" width="30" height="18" patternUnits="userSpaceOnUse"><rect width="30" height="18" fill="#ebc592"/><path d="M0 9 H30 M8 0 V9 M22 9 V18" stroke="#d4a870" stroke-width="1.2" stroke-linecap="round"/></pattern>
+<pattern id="granite" width="50" height="44" patternUnits="userSpaceOnUse"><rect width="50" height="44" fill="#aaa4b2"/><circle cx="8" cy="10" r="3" fill="#97909f"/><circle cx="34" cy="28" r="4" fill="#bcb6c4"/><circle cx="24" cy="6" r="1.6" fill="#7e7886"/><circle cx="44" cy="12" r="2" fill="#97909f"/><circle cx="12" cy="34" r="2" fill="#c8c2d0"/></pattern></defs>
+<rect width="960" height="960" fill="#e9c98e"/>
+<g fill="#dfba7c"><ellipse cx="200" cy="760" rx="130" ry="60"/><ellipse cx="760" cy="780" rx="140" ry="64"/><ellipse cx="480" cy="180" rx="260" ry="90"/></g>
+<g data-zone="water" fill="none" stroke-linecap="round"><path d="M60 300 C190 380 120 520 180 640 C230 740 150 850 190 960" stroke="#fdf6e0" stroke-width="70"/><path d="M60 300 C190 380 120 520 180 640 C230 740 150 850 190 960" stroke="#7cc6ea" stroke-width="56"/></g>
+<path d="M120 400 q10 8 0 18 M150 560 q12 8 2 18 M188 760 q12 8 0 18" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g data-zone="road" fill="none" stroke="#f3dfb4" stroke-linecap="round" stroke-width="44"><path d="M480 960 C500 820 470 700 480 580 M250 660 C340 690 420 640 480 640 C560 640 640 690 760 660"/></g>
+<ellipse cx="480" cy="560" rx="190" ry="58" fill="url(#floor)" stroke="#c99a64" stroke-width="5"/>
+<g stroke="#b99452" stroke-width="3" fill="none" stroke-linecap="round"><path d="M270 800 l6 -14 l6 14 M320 840 l6 -14 l6 14 M660 830 l6 -14 l6 14 M830 560 l6 -14 l6 14 M300 420 l6 -14 l6 14"/></g>
+</svg>

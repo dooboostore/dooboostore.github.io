@@ -1,0 +1,201 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/leaf-cave.svg",
+      "at": [
+        250,
+        540
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/structure/banana-tree.svg",
+      "at": [
+        [
+          110,
+          520
+        ],
+        [
+          400,
+          500
+        ],
+        [
+          140,
+          660
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/people/iron-fan.svg",
+      "at": [
+        300,
+        610
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/people/bull-king.svg",
+      "at": [
+        620,
+        570
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "xiyou/animal/golden-eyed-beast.svg",
+      "count": 1,
+      "area": [
+        700,
+        540,
+        120,
+        60
+      ],
+      "scale": 2.2,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "use": "xiyou/people/cake-seller.svg",
+      "at": [
+        650,
+        710
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "xiyou/structure/cake-cart.svg",
+      "at": [
+        760,
+        716
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        480,
+        660
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "xiyou/people/wujing.svg",
+      "at": [
+        520,
+        840
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "xiyou/structure/bone-rock.svg",
+      "at": [
+        [
+          870,
+          540
+        ],
+        [
+          420,
+          850
+        ]
+      ],
+      "scale": 1.8,
+      "vars": {}
+    },
+    {
+      "use": "dune/nature/thornbush.svg",
+      "at": [
+        [
+          720,
+          800
+        ],
+        [
+          240,
+          810
+        ],
+        [
+          810,
+          730
+        ],
+        [
+          380,
+          830
+        ]
+      ],
+      "scale": 1.5
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "화염산",
+        "en": "Flaming Mountains",
+        "zh": "火焰山"
+      },
+      "at": [
+        480,
+        330
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🔥",
+        "kind": "지명",
+        "title": {
+          "ko": "화염산",
+          "en": "Flaming Mountains",
+          "zh": "火焰山"
+        },
+        "desc": {
+          "ko": "봄가을 없이 사시사철 뜨거운 산이에요.",
+          "en": "No spring or autumn here: hot all year round.",
+          "zh": "无春无秋，四季皆热。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "파초선",
+        "en": "The fan",
+        "zh": "芭蕉扇"
+      },
+      "at": [
+        300,
+        690
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🍃",
+        "kind": "지명",
+        "title": {
+          "ko": "파초선",
+          "en": "The fan",
+          "zh": "芭蕉扇"
+        },
+        "desc": {
+          "ko": "한 번 부치면 불이 꺼지고, 두 번이면 바람이 일고, 세 번이면 비가 와요.",
+          "en": "One wave stills the fire, two raise a wind, three bring rain.",
+          "zh": "一扇熄火，二扇生风，三扇下雨。"
+        }
+      }
+    }
+  ]
+}

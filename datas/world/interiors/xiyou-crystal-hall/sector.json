@@ -1,0 +1,237 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "xiyou/people/aoguang.svg",
+      "at": [
+        480,
+        372
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "xiyou/people/turtle.svg",
+      "at": [
+        370,
+        416
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "xiyou/people/shrimp.svg",
+      "at": [
+        [
+          300,
+          500
+        ],
+        [
+          660,
+          500
+        ]
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        560,
+        490
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/structure/weapon-rack.svg",
+      "at": [
+        170,
+        480
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "xiyou/structure/jingu-staff.svg",
+      "at": [
+        780,
+        520
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/structure/pearl-lamp.svg",
+      "at": [
+        [
+          340,
+          380
+        ],
+        [
+          624,
+          380
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "xiyou/structure/coral.svg",
+      "at": [
+        [
+          90,
+          560
+        ],
+        [
+          890,
+          560
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/animal/fish.svg",
+      "count": 2,
+      "area": [
+        90,
+        90,
+        300,
+        120
+      ],
+      "scale": 3.1,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 20,
+        "pause": [
+          1,
+          6
+        ]
+      },
+      "avoid": []
+    },
+    {
+      "use": "xiyou/animal/fish.svg",
+      "count": 2,
+      "area": [
+        560,
+        100,
+        330,
+        120
+      ],
+      "scale": 2.1,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 28,
+        "pause": [
+          1,
+          6
+        ]
+      },
+      "avoid": [],
+      "flip": true
+    },
+    {
+      "use": "xiyou/animal/fish.svg",
+      "count": 2,
+      "area": [
+        300,
+        60,
+        380,
+        90
+      ],
+      "scale": 1.5,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 32,
+        "pause": [
+          1,
+          6
+        ]
+      },
+      "avoid": [],
+      "flip": true
+    },
+    {
+      "use": "xiyou/animal/jelly.svg",
+      "count": 2,
+      "area": [
+        130,
+        200,
+        120,
+        120
+      ],
+      "scale": 2.2,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 6,
+        "pause": [
+          1,
+          6
+        ]
+      },
+      "avoid": []
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "옥좌",
+        "en": "Throne",
+        "zh": "宝座"
+      },
+      "at": [
+        480,
+        210
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🐲",
+        "kind": "지명",
+        "title": {
+          "ko": "옥좌",
+          "en": "Throne",
+          "zh": "宝座"
+        },
+        "desc": {
+          "ko": "용왕은 오공에게 무기를 하나씩 보여 주지만 모두 가볍대요.",
+          "en": "The Dragon King offers weapon after weapon, all too light for Wukong.",
+          "zh": "龙王一件件献上兵器，悟空都嫌轻。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "큰 쇠기둥",
+        "en": "The iron pillar",
+        "zh": "神铁"
+      },
+      "at": [
+        780,
+        556
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "✨",
+        "kind": "지명",
+        "title": {
+          "ko": "큰 쇠기둥",
+          "en": "The iron pillar",
+          "zh": "神铁"
+        },
+        "desc": {
+          "ko": "바다를 고르던 쇠기둥이 오공의 말에 알맞게 줄어들어요.",
+          "en": "The iron pillar once used to level the waters shrinks at his word.",
+          "zh": "定海神铁应声缩小。"
+        }
+      }
+    }
+  ]
+}

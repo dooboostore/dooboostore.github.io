@@ -1,0 +1,115 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "radiusKm": 6371,
+  "surface": [
+    "#bfe6f7",
+    "#5f8fd0"
+  ],
+  "glow": "#cfeaff",
+  "features": "features.json",
+  "styles": {
+    "earth": {
+      "fill": "#e0b77c",
+      "stroke": "#a8825a"
+    },
+    "river": {
+      "stroke": "#6fb8e0"
+    },
+    "cloud": {
+      "fill": "#ffffff"
+    },
+    "cloud-base": {
+      "stroke": "#ffffff"
+    },
+    "moon-glow": {
+      "fill": "#ffffff",
+      "opacity": 0.25
+    },
+    "moon": {
+      "fill": "#f4f2e6",
+      "stroke": "#b9b3a0"
+    },
+    "crater": {
+      "fill": "#dedac8"
+    },
+    "shine": {
+      "stroke": "#ffffff",
+      "opacity": 0.7
+    },
+    "sun-glow": {
+      "fill": "#ffe58a",
+      "opacity": 0.28
+    },
+    "sun-ray": {
+      "stroke": "#ffd45a"
+    },
+    "sun": {
+      "fill": "#ffcf55",
+      "stroke": "#e0983a"
+    },
+    "star-glow": {
+      "fill": "#fff4b0",
+      "opacity": 0.3
+    },
+    "star-edge": {
+      "stroke": "#c9963a"
+    },
+    "star": {
+      "stroke": "#ffe27a"
+    },
+    "star-core": {
+      "fill": "#fffbe0"
+    },
+    "vault": {
+      "fill": "#a8a2ae",
+      "stroke": "#6e6876"
+    },
+    "speck": {
+      "fill": "#97909f"
+    },
+    "vault-edge": {
+      "stroke": "#8a8492"
+    },
+    "tower-edge": {
+      "stroke": "#5b4636"
+    },
+    "tower": {
+      "stroke": "#d69461"
+    },
+    "shade": {
+      "stroke": "#000000",
+      "opacity": 0.1
+    },
+    "light": {
+      "stroke": "#ffffff",
+      "opacity": 0.22
+    },
+    "tier": {
+      "stroke": "#8a5a3f"
+    },
+    "ramp-edge": {
+      "stroke": "#7a5238"
+    },
+    "ramp": {
+      "stroke": "#f0cf98"
+    },
+    "window-frame": {
+      "stroke": "#8a5a3f"
+    },
+    "window": {
+      "stroke": "#6e4a3e",
+      "fill": "#6e4a3e"
+    },
+    "door-frame": {
+      "stroke": "#f0cf98",
+      "fill": "#f0cf98"
+    }
+  },
+  "spin": 0,
+  "radio": false,
+  "atmosphere": true,
+  "graticule": false
+}

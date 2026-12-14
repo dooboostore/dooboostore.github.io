@@ -4752,6 +4752,627 @@
           ]
         }
       ]
+    },
+    "human-science": {
+      "name": {
+        "ko": "인류 과학의 진화",
+        "en": "The Evolution of Human Science",
+        "zh": "人类科学的演变"
+      },
+      "icon": "🔮",
+      "desc": {
+        "ko": "테드 창의 아주 짧은 소설 「인류 과학의 진화」(2000) 속 세계예요. 지능을 키운 메타인류가 과학을 훌쩍 앞서간 시대, 사람 과학자들은 그 발견을 읽고 뜯어 보며 이해하려 애써요.",
+        "en": "The world of Ted Chiang’s very short story “The Evolution of Human Science” (2000). Enhanced metahumans have raced far ahead in science, and human scholars read and take apart their work, trying to understand it.",
+        "zh": "特德·姜的极短篇《人类科学的演变》（2000）中的世界。智力增强的超人类在科学上远远领先，人类学者阅读、拆解他们的成果，努力去理解。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 「인류 과학의 진화」 © Ted Chiang · 원작은 등장인물과 장소 묘사가 거의 없는 학술지 사설 형식이라, 마을·건물·사람·유물 모습은 지어내어 새로 그렸어요 · 요약은 우리 말로 썼어요",
+        "en": "Unofficial fan guide · The Evolution of Human Science © Ted Chiang · The original reads like a journal editorial with no characters and hardly any scenery, so the town, buildings, people and artifact are invented and newly drawn · Summaries are in our own words",
+        "zh": "非官方粉丝导览 · 《人类科学的演变》© 特德·姜 · 原作是几乎没有人物与场景描写的期刊社论体，小镇、建筑、人物与造物均为虚构并重新绘制 · 摘要为本站自述"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "📜",
+              "name": {
+                "ko": "인류 과학의 진화 (2000)",
+                "en": "The Evolution of Human Science (2000)",
+                "zh": "人类科学的演变（2000）"
+              },
+              "desc": {
+                "ko": "과학 학술지 《네이처》에 「Catching Crumbs from the Table」이라는 제목으로 처음 실렸고, 작품집 『당신 인생의 이야기』에 들어 있어요. 미래 학술지의 사설처럼 쓰였어요.",
+                "en": "First printed in the journal Nature as “Catching Crumbs from the Table”, later collected in Stories of Your Life and Others. It is written like an editorial in a future journal.",
+                "zh": "最初以《Catching Crumbs from the Table》为题刊于《自然》杂志，后收入《你一生的故事》。以未来期刊社论的形式写成。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to Know",
+            "zh": "值得了解"
+          },
+          "items": [
+            {
+              "icon": "🧠",
+              "name": {
+                "ko": "디지털 신경 전이",
+                "en": "Digital neural transfer",
+                "zh": "数字神经传输"
+              },
+              "desc": {
+                "ko": "메타인류끼리 발견을 나누는 방식이에요. 사람은 직접 받아들일 수 없어 번역된 글로 간접적으로 접해요.",
+                "en": "How metahumans share their findings. Humans cannot take it in directly and meet the results second-hand, in translation.",
+                "zh": "超人类分享发现的方式。人类无法直接接收，只能通过译文间接接触。"
+              }
+            },
+            {
+              "icon": "🧬",
+              "name": {
+                "ko": "스기모토 유전자 치료",
+                "en": "Sugimoto gene therapy",
+                "zh": "杉本基因疗法"
+              },
+              "desc": {
+                "ko": "태어나기 전 아주 이른 때에 해야 하는 치료로, 아이를 메타인류로 만들어요.",
+                "en": "A therapy that must be done very early, before birth, and makes the child a metahuman.",
+                "zh": "必须在出生前极早期进行，使孩子成为超人类。"
+              }
+            },
+            {
+              "icon": "🔍",
+              "name": {
+                "ko": "해석학",
+                "en": "Hermeneutics",
+                "zh": "解释学"
+              },
+              "desc": {
+                "ko": "새로 발견하는 대신, 메타인류의 글을 풀이하고 물건을 거꾸로 분석하고 시설을 멀리서 관측해 뜻을 알아내는 연구예요.",
+                "en": "Instead of discovering anew: interpreting metahuman writing, reverse-engineering their devices and sensing their facilities from afar.",
+                "zh": "不再做原创发现，而是解读超人类的文章、逆向分析他们的器物、远程观测他们的设施。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "인류 과학의 진화",
+            "en": "The Evolution of Human Science",
+            "zh": "人类科学的演变"
+          },
+          "list": [
+            {
+              "use": "chiang/people/editor.svg",
+              "world": "hs-earth"
+            },
+            {
+              "use": "chiang/people/scholar.svg",
+              "world": "hs-earth"
+            },
+            {
+              "use": "chiang/people/librarian.svg",
+              "world": "hs-earth"
+            },
+            {
+              "use": "chiang/people/parent.svg",
+              "world": "hs-earth"
+            },
+            {
+              "use": "chiang/people/child.svg",
+              "world": "hs-earth"
+            },
+            {
+              "use": "chiang/people/engineer.svg",
+              "world": "hs-earth"
+            },
+            {
+              "use": "chiang/people/observer.svg",
+              "world": "hs-earth"
+            }
+          ]
+        }
+      ]
+    },
+    "tower-of-babylon": {
+      "name": {
+        "ko": "바빌론의 탑",
+        "en": "Tower of Babylon",
+        "zh": "巴比伦塔"
+      },
+      "icon": "🗼",
+      "desc": {
+        "ko": "테드 창의 소설 「바빌론의 탑」(1990) 속 세계예요. 수백 년을 쌓은 벽돌 탑이 마침내 하늘 천장에 닿고, 엘람의 광부 힐라룸이 그 탑을 오릅니다.",
+        "en": "The world of Ted Chiang’s “Tower of Babylon” (1990). A brick tower built over centuries has at last reached the vault of heaven, and Hillalum, a miner from Elam, climbs it.",
+        "zh": "特德·姜《巴比伦塔》（1990）中的世界。历经数百年砌成的砖塔终于触到天穹，埃兰矿工希拉鲁姆向塔上攀登。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · 「바빌론의 탑」 © Ted Chiang · 그림은 모두 새로 그렸고, 장소 배치·일부 인물은 지어냈어요 · 지구본은 탑의 높이를 위쪽으로 펼친 그림이에요 · 결말은 말하지 않아요",
+        "en": "Unofficial fan guide · Tower of Babylon © Ted Chiang · All art is newly drawn; layouts and some people are invented · The globe lays the tower’s height out upward · The ending is not revealed",
+        "zh": "非官方粉丝导览 · 《巴比伦塔》© 特德·姜 · 图画均为重新绘制，场景布局与部分人物为虚构 · 地球仪把塔的高度向上展开 · 不透露结局"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "바빌론의 탑 (1990)",
+                "en": "Tower of Babylon (1990)",
+                "zh": "巴比伦塔（1990）"
+              },
+              "desc": {
+                "ko": "잡지 《옴니》에 실린 테드 창의 첫 발표작으로, 네뷸러상을 받았어요. 작품집 『당신 인생의 이야기』의 첫 작품이에요.",
+                "en": "Ted Chiang’s first published story, printed in Omni and winner of a Nebula Award. It opens Stories of Your Life and Others.",
+                "zh": "特德·姜的处女作，刊于《Omni》杂志并获星云奖，是《你一生的故事》的开篇。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "탑 오르는 법",
+            "en": "The Climb",
+            "zh": "登塔"
+          },
+          "items": [
+            {
+              "icon": "🧱",
+              "name": {
+                "ko": "땅에서 시날의 도시",
+                "en": "The city in Shinar",
+                "zh": "示拿之城"
+              },
+              "desc": {
+                "ko": "벽돌을 굽고 수레에 싣는 곳. 지구본 맨 아래예요.",
+                "en": "Where bricks are fired and loaded — the bottom of the globe.",
+                "zh": "烧砖装车之处——地球仪最下方。"
+              }
+            },
+            {
+              "icon": "🥬",
+              "name": {
+                "ko": "층마을",
+                "en": "The level villages",
+                "zh": "层村"
+              },
+              "desc": {
+                "ko": "탑에 눌러사는 사람들의 집과 텃밭이에요.",
+                "en": "Homes and gardens of the people who live on the tower.",
+                "zh": "住在塔上的人们的家和菜园。"
+              }
+            },
+            {
+              "icon": "⭐",
+              "name": {
+                "ko": "해와 별",
+                "en": "Sun and stars",
+                "zh": "日与星"
+              },
+              "desc": {
+                "ko": "달과 해를 지나면 별 곁에 이르러요.",
+                "en": "Past the Moon and the Sun you come among the stars.",
+                "zh": "越过月亮和太阳便来到群星之间。"
+              }
+            },
+            {
+              "icon": "⛏️",
+              "name": {
+                "ko": "하늘 천장",
+                "en": "The vault",
+                "zh": "天穹"
+              },
+              "desc": {
+                "ko": "화강암 천장을 광부와 석공이 파 올라가요.",
+                "en": "Miners and stoneworkers dig into the granite.",
+                "zh": "矿工与石匠向花岗岩中开凿。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "바빌론의 탑",
+            "en": "Tower of Babylon",
+            "zh": "巴比伦塔"
+          },
+          "list": [
+            {
+              "use": "babel/people/hillalum.svg",
+              "world": "babel-tower"
+            },
+            {
+              "use": "babel/people/nanni.svg",
+              "world": "babel-tower"
+            },
+            {
+              "use": "babel/people/lugatum.svg",
+              "world": "babel-tower"
+            },
+            {
+              "use": "babel/people/kudda.svg",
+              "world": "babel-tower"
+            },
+            {
+              "use": "babel/people/stonecutter.svg",
+              "world": "babel-tower"
+            },
+            {
+              "use": "babel/people/brickmaker.svg",
+              "world": "babel-tower"
+            },
+            {
+              "use": "babel/people/gardener.svg",
+              "world": "babel-tower"
+            },
+            {
+              "use": "babel/people/child.svg",
+              "world": "babel-tower"
+            }
+          ]
+        }
+      ]
+    },
+    "journey-west": {
+      "name": {
+        "ko": "서유기",
+        "en": "Journey to the West",
+        "zh": "西游记"
+      },
+      "icon": "🐒",
+      "desc": {
+        "ko": "16세기 중국 소설 『서유기』의 세계예요. 돌원숭이 손오공이 화과산의 왕이 되고, 용궁과 하늘을 뒤흔든 뒤 삼장법사를 따라 서쪽으로 가요.",
+        "en": "The world of the 16th-century Chinese novel Journey to the West: the stone monkey becomes king of Flower-Fruit Mountain, shakes sea and Heaven, then follows Tang Sanzang west.",
+        "zh": "16世纪中国小说《西游记》的世界：石猴在花果山称王，闹龙宫、闹天宫，之后随唐僧西行。"
+      },
+      "notice": {
+        "ko": "비공식 안내예요 · 『서유기』는 오승은의 작품으로 전해지는 고전(퍼블릭 도메인)이에요 · 영화·애니메이션·게임의 디자인이 아닌, 이 세계 그림체로 새로 그렸어요 · 장소 배치는 상상이에요",
+        "en": "Unofficial guide · Journey to the West, traditionally attributed to Wu Cheng’en, is in the public domain · All art is newly drawn, not taken from any film, anime or game · Layouts are imagined",
+        "zh": "非官方导览 · 《西游记》相传为吴承恩所作，属公有领域 · 图画为本世界画风新绘，并非任何影视、动画或游戏的设计 · 场景布局为想象"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "이야기",
+            "en": "The Story",
+            "zh": "故事"
+          },
+          "items": [
+            {
+              "icon": "📖",
+              "name": {
+                "ko": "서유기 (100회)",
+                "en": "Journey to the West (100 chapters)",
+                "zh": "西游记（一百回）"
+              },
+              "desc": {
+                "ko": "앞부분은 오공의 탄생과 소란, 뒷부분은 경전을 구하러 가는 긴 여행이에요.",
+                "en": "The early chapters tell of Wukong’s birth and uproar; the rest follows the long pilgrimage for scriptures.",
+                "zh": "前几回讲悟空出世与大闹天宫，其后是漫长的取经之路。"
+              }
+            },
+            {
+              "icon": "👹",
+              "name": {
+                "ko": "길 위의 요괴들",
+                "en": "Demons of the road",
+                "zh": "路上的妖魔"
+              },
+              "desc": {
+                "ko": "백골(27회), 금각·은각(32~35회), 홍해아(40~42회), 화염산(59~61회), 거미(72회) 순서예요. 이 세계에서는 순하게 그렸어요.",
+                "en": "White Bone (ch. 27), Golden and Silver Horn (32–35), Red Boy (40–42), the Flaming Mountains (59–61), the spiders (72), drawn here in a gentle way.",
+                "zh": "白骨（二十七回）、金角银角（三十二至三十五回）、红孩儿（四十至四十二回）、火焰山（五十九至六十一回）、蜘蛛（七十二回），这里画得温和。"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to Know",
+            "zh": "值得了解"
+          },
+          "items": [
+            {
+              "icon": "✨",
+              "name": {
+                "ko": "여의금고봉",
+                "en": "The staff",
+                "zh": "金箍棒"
+              },
+              "desc": {
+                "ko": "용궁에서 얻은 무기. 바늘만 하게 줄여 귀에 넣을 수 있어요.",
+                "en": "Got from the Dragon King; it can shrink to a needle and be tucked behind an ear.",
+                "zh": "得自龙宫，可缩成绣花针藏在耳中。"
+              }
+            },
+            {
+              "icon": "🍑",
+              "name": {
+                "ko": "반도원",
+                "en": "Peach Garden",
+                "zh": "蟠桃园"
+              },
+              "desc": {
+                "ko": "지기를 맡은 오공이 복숭아를 먹어 버려 큰 소동이 나요.",
+                "en": "Set to guard it, Wukong eats the peaches and a great uproar follows.",
+                "zh": "悟空受命看守却偷吃仙桃，引出大乱。"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "서유기",
+            "en": "Journey to the West",
+            "zh": "西游记"
+          },
+          "list": [
+            {
+              "use": "xiyou/people/wukong.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/wujing.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/horse.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/aoguang.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/turtle.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/shrimp.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/fairy.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/monkey-elder.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/monkey-peach.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/monkey-play.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/sanzang-read.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/bajie-nap.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/bone-lady.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/bone-girl.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/bone-granny.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/bone-grandpa.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/gold-horn.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/silver-horn.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/little-demon.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/laojun.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/red-boy.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/guanyin.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/iron-fan.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/bull-king.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/cake-seller.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/spider-red.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/spider-orange.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/spider-yellow.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/spider-green.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/spider-teal.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/spider-blue.svg",
+              "world": "xiyou-world"
+            },
+            {
+              "use": "xiyou/people/spider-purple.svg",
+              "world": "xiyou-world"
+            }
+          ]
+        }
+      ]
+    },
+    "mist-peaks": {
+      "name": {
+        "ko": "여섯 골의 등불 마실",
+        "en": "A Lantern for the Moon Orchard",
+        "zh": "月果园的灯"
+      },
+      "icon": "🏮",
+      "desc": {
+        "ko": "잠을 잃은 나그네 솔비가 여섯 마을을 지나며 등 하나를 완성해 가는 잔잔한 이야기예요.",
+        "en": "A quiet tale of Solbi, a sleepless traveller who completes one lantern across six places.",
+        "zh": "失眠的旅人率比走过六地、做成一盏灯的静静故事。"
+      },
+      "notice": {
+        "ko": "이 앱에서 새로 지은 이야기와 그림이에요.",
+        "en": "An original story and art made for this app.",
+        "zh": "本应用原创的故事与图画。"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "길 순서",
+            "en": "The way",
+            "zh": "路线"
+          },
+          "items": [
+            {
+              "icon": "🗺️",
+              "name": {
+                "ko": "여섯 곳",
+                "en": "Six places",
+                "zh": "六处"
+              },
+              "desc": {
+                "ko": "댓바람 골(뼈대) · 연등 강마을(종이) · 구름 차밭(기름) · 거울 소금호수(소금 결정) · 메아리 협곡(풍경) · 달 과수원 마을(불)",
+                "en": "Bamboo vale (ribs), river town (paper), tea terraces (oil), salt lake (crystal), echo gorge (chime), moon orchard (flame).",
+                "zh": "竹风谷（灯骨）· 灯河镇（纸）· 云中茶田（油）· 盐镜湖（盐晶）· 回声峡（风铃）· 月果园村（灯火）"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "등불 마실",
+            "en": "The lantern walk",
+            "zh": "灯之行"
+          },
+          "list": [
+            {
+              "use": "mist/people/solbi.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/madi.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/juksun.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/neoguri.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/hanji.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/dochi.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/deungi.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/unhyang.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/chahalmae.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/baekgyeol.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/geoul.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/ullim.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/sanhalmi.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/baenamu.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/sadari.svg",
+              "world": "mist-peaks"
+            },
+            {
+              "use": "mist/people/byeol.svg",
+              "world": "mist-peaks"
+            }
+          ]
+        }
+      ]
     }
   },
   "worlds": [
@@ -25130,6 +25751,2232 @@
             [
               46.052558,
               13.996658
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hs-earth",
+      "name": {
+        "ko": "메타인류 시대의 지구",
+        "en": "Earth in the metahuman age",
+        "zh": "超人类时代的地球"
+      },
+      "icon": "🔮",
+      "system": "human-science",
+      "source": "book",
+      "desc": {
+        "ko": "사람보다 훨씬 똑똑해진 메타인류가 과학을 이끄는 시대의 지구예요. 서고 마을과 고비 사막의 관측지를 둘러보세요.",
+        "en": "Earth in an age when far cleverer metahumans lead science. Visit the archive town and the field site in the Gobi.",
+        "zh": "远比常人聪明的超人类引领科学时代的地球。去看看书库小镇和戈壁观测地。"
+      },
+      "sectors": [
+        {
+          "id": "archive-town",
+          "name": {
+            "ko": "서고 마을",
+            "en": "Archive Town",
+            "zh": "书库小镇"
+          },
+          "desc": {
+            "ko": "편집실과 서고, 진료소가 광장을 둘러싼 조용한 마을이에요. 마을은 지어낸 곳이에요.",
+            "en": "A quiet town where the journal office, archive and clinic face a square. The town is invented.",
+            "zh": "编辑部、书库和诊所围着广场的安静小镇。小镇为虚构。"
+          },
+          "geo": {
+            "lat": 52.2,
+            "lon": 0.12
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              0.054737,
+              52.16
+            ],
+            [
+              0.185263,
+              52.24
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              0.1825,
+              52.2
+            ],
+            [
+              0.1821,
+              52.1867
+            ],
+            [
+              0.1721,
+              52.1741
+            ],
+            [
+              0.1476,
+              52.1657
+            ],
+            [
+              0.12,
+              52.1619
+            ],
+            [
+              0.0985,
+              52.1622
+            ],
+            [
+              0.0779,
+              52.1681
+            ],
+            [
+              0.0645,
+              52.1781
+            ],
+            [
+              0.0584,
+              52.1925
+            ],
+            [
+              0.0596,
+              52.2073
+            ],
+            [
+              0.0691,
+              52.2252
+            ],
+            [
+              0.0831,
+              52.2351
+            ],
+            [
+              0.0983,
+              52.2381
+            ],
+            [
+              0.132,
+              52.2371
+            ],
+            [
+              0.1612,
+              52.2312
+            ],
+            [
+              0.175,
+              52.2217
+            ],
+            [
+              0.1825,
+              52.2
+            ]
+          ]
+        },
+        {
+          "id": "gobi-site",
+          "name": {
+            "ko": "고비 관측지",
+            "en": "Gobi field site",
+            "zh": "戈壁观测地"
+          },
+          "desc": {
+            "ko": "땅속 가속기를 멀리서 살피고, 메타인류의 유물을 뜯어 보는 학자들의 야영지예요.",
+            "en": "A camp where scholars watch the buried collider from afar and take a metahuman artifact to pieces.",
+            "zh": "学者们远程观测地下对撞机、拆解超人类造物的营地。"
+          },
+          "geo": {
+            "lat": 43.0,
+            "lon": 103.5
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              103.445307,
+              42.96
+            ],
+            [
+              103.554693,
+              43.04
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              103.5519,
+              43.0
+            ],
+            [
+              103.5508,
+              42.987
+            ],
+            [
+              103.5433,
+              42.9744
+            ],
+            [
+              103.5306,
+              42.9653
+            ],
+            [
+              103.5179,
+              42.9624
+            ],
+            [
+              103.4901,
+              42.9634
+            ],
+            [
+              103.4654,
+              42.9688
+            ],
+            [
+              103.4523,
+              42.9775
+            ],
+            [
+              103.4484,
+              42.9868
+            ],
+            [
+              103.4486,
+              43.0074
+            ],
+            [
+              103.4538,
+              43.0218
+            ],
+            [
+              103.4657,
+              43.031
+            ],
+            [
+              103.4899,
+              43.0376
+            ],
+            [
+              103.5183,
+              43.0384
+            ],
+            [
+              103.5307,
+              43.0348
+            ],
+            [
+              103.5449,
+              43.0212
+            ],
+            [
+              103.5495,
+              43.0126
+            ],
+            [
+              103.5519,
+              43.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "babel-tower",
+      "name": {
+        "ko": "하늘까지 닿는 탑",
+        "en": "Tower to Heaven",
+        "zh": "通天之塔"
+      },
+      "icon": "🗼",
+      "system": "tower-of-babylon",
+      "source": "book",
+      "desc": {
+        "ko": "지구본 아래는 시날 평원, 위는 화강암 하늘 천장이에요. 탑을 따라 위로 올라가며 네 곳을 둘러보세요.",
+        "en": "Shinar lies at the bottom of this globe and the granite vault at the top. Move up the tower to visit four places.",
+        "zh": "地球仪下方是示拿平原，上方是花岗岩天穹。沿塔向上游览四处。"
+      },
+      "sectors": [
+        {
+          "id": "shinar",
+          "name": {
+            "ko": "시날의 도시",
+            "en": "City in Shinar",
+            "zh": "示拿之城"
+          },
+          "desc": {
+            "ko": "벽돌 가마와 수레가 분주한 탑 밑 도시예요.",
+            "en": "The busy city of kilns and carts at the foot of the tower.",
+            "zh": "塔脚下砖窑和车辆忙碌的城市。"
+          },
+          "geo": {
+            "lat": -38,
+            "lon": 0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -0.050761,
+              -38.04
+            ],
+            [
+              0.050761,
+              -37.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              0.0499,
+              -38.0
+            ],
+            [
+              0.0451,
+              -38.0176
+            ],
+            [
+              0.0272,
+              -38.0333
+            ],
+            [
+              0.0096,
+              -38.0385
+            ],
+            [
+              -0.0165,
+              -38.0373
+            ],
+            [
+              -0.0327,
+              -38.0318
+            ],
+            [
+              -0.0432,
+              -38.0219
+            ],
+            [
+              -0.0464,
+              -38.0072
+            ],
+            [
+              -0.0454,
+              -37.9823
+            ],
+            [
+              -0.0379,
+              -37.9701
+            ],
+            [
+              -0.0282,
+              -37.9655
+            ],
+            [
+              -0.0093,
+              -37.963
+            ],
+            [
+              0.0162,
+              -37.9634
+            ],
+            [
+              0.0275,
+              -37.9663
+            ],
+            [
+              0.0397,
+              -37.9747
+            ],
+            [
+              0.0478,
+              -37.9869
+            ],
+            [
+              0.0499,
+              -38.0
+            ]
+          ]
+        },
+        {
+          "id": "garden-level",
+          "name": {
+            "ko": "층마을 (탑 중간)",
+            "en": "Level village",
+            "zh": "层村（塔中段）"
+          },
+          "desc": {
+            "ko": "탑의 턱에 집을 짓고 채소를 기르며 사는 마을이에요.",
+            "en": "A village of homes and vegetable plots on the tower’s ledges.",
+            "zh": "在塔的平台上盖房种菜的村子。"
+          },
+          "geo": {
+            "lat": -10,
+            "lon": 0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -0.040617,
+              -10.04
+            ],
+            [
+              0.040617,
+              -9.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              0.0385,
+              -10.0
+            ],
+            [
+              0.035,
+              -10.0222
+            ],
+            [
+              0.0265,
+              -10.0323
+            ],
+            [
+              0.0127,
+              -10.036
+            ],
+            [
+              -0.0129,
+              -10.0365
+            ],
+            [
+              -0.0266,
+              -10.0324
+            ],
+            [
+              -0.0327,
+              -10.0261
+            ],
+            [
+              -0.0375,
+              -10.0129
+            ],
+            [
+              -0.0384,
+              -9.9925
+            ],
+            [
+              -0.0337,
+              -9.9786
+            ],
+            [
+              -0.022,
+              -9.9664
+            ],
+            [
+              -0.0079,
+              -9.9608
+            ],
+            [
+              0.0078,
+              -9.9611
+            ],
+            [
+              0.0217,
+              -9.9668
+            ],
+            [
+              0.0314,
+              -9.975
+            ],
+            [
+              0.0376,
+              -9.9871
+            ],
+            [
+              0.0385,
+              -10.0
+            ]
+          ]
+        },
+        {
+          "id": "star-level",
+          "name": {
+            "ko": "해와 별의 높이",
+            "en": "Among sun and stars",
+            "zh": "日星之间"
+          },
+          "desc": {
+            "ko": "해는 아래에서 비추고 별이 곁에 있는 높이예요.",
+            "en": "So high that the Sun shines from below and the stars are neighbours.",
+            "zh": "高到太阳从下方照耀、星星就在身旁。"
+          },
+          "geo": {
+            "lat": 20,
+            "lon": 0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -0.042567,
+              19.96
+            ],
+            [
+              0.042567,
+              20.04
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              0.0392,
+              20.0
+            ],
+            [
+              0.038,
+              19.9823
+            ],
+            [
+              0.0339,
+              19.9742
+            ],
+            [
+              0.0234,
+              19.9659
+            ],
+            [
+              0.0081,
+              19.9615
+            ],
+            [
+              -0.008,
+              19.9617
+            ],
+            [
+              -0.0225,
+              19.9671
+            ],
+            [
+              -0.0358,
+              19.9783
+            ],
+            [
+              -0.0415,
+              19.9923
+            ],
+            [
+              -0.0397,
+              20.013
+            ],
+            [
+              -0.0333,
+              20.0253
+            ],
+            [
+              -0.0231,
+              20.0337
+            ],
+            [
+              -0.0078,
+              20.037
+            ],
+            [
+              0.0137,
+              20.0369
+            ],
+            [
+              0.0282,
+              20.0328
+            ],
+            [
+              0.0363,
+              20.022
+            ],
+            [
+              0.0392,
+              20.0
+            ]
+          ]
+        },
+        {
+          "id": "vault",
+          "name": {
+            "ko": "하늘 천장",
+            "en": "The vault of heaven",
+            "zh": "天穹"
+          },
+          "desc": {
+            "ko": "화강암 천장 아래에서 광부들이 갱도를 파요.",
+            "en": "Miners cut a tunnel beneath the granite roof.",
+            "zh": "矿工在花岗岩天顶下开凿坑道。"
+          },
+          "geo": {
+            "lat": 53,
+            "lon": 0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -0.066466,
+              52.96
+            ],
+            [
+              0.066466,
+              53.04
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              0.0622,
+              53.0
+            ],
+            [
+              0.0551,
+              52.9786
+            ],
+            [
+              0.043,
+              52.968
+            ],
+            [
+              0.0216,
+              52.9627
+            ],
+            [
+              -0.0125,
+              52.9618
+            ],
+            [
+              -0.0298,
+              52.9637
+            ],
+            [
+              -0.0471,
+              52.9717
+            ],
+            [
+              -0.06,
+              52.9874
+            ],
+            [
+              -0.0646,
+              53.0077
+            ],
+            [
+              -0.0575,
+              53.0223
+            ],
+            [
+              -0.0419,
+              53.0312
+            ],
+            [
+              -0.0212,
+              53.0367
+            ],
+            [
+              0.0122,
+              53.0373
+            ],
+            [
+              0.0359,
+              53.0335
+            ],
+            [
+              0.054,
+              53.0263
+            ],
+            [
+              0.0613,
+              53.0182
+            ],
+            [
+              0.0622,
+              53.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xiyou-world",
+      "name": {
+        "ko": "서유기의 세상",
+        "en": "World of the Pilgrimage",
+        "zh": "西游世界"
+      },
+      "icon": "🐒",
+      "system": "journey-west",
+      "source": "book",
+      "desc": {
+        "ko": "화과산과 용궁, 하늘 복숭아밭, 서쪽 길의 요괴 이야기까지 둘러보세요.",
+        "en": "From Flower-Fruit Mountain to the Dragon Palace, the peach garden and the demons of the road west.",
+        "zh": "从花果山、龙宫、蟠桃园到西行路上的妖怪故事。"
+      },
+      "sectors": [
+        {
+          "id": "huaguo",
+          "name": {
+            "ko": "화과산",
+            "en": "Flower-Fruit Mountain",
+            "zh": "花果山"
+          },
+          "desc": {
+            "ko": "수렴동 폭포와 원숭이 마을이에요.",
+            "en": "The Water Curtain falls and the monkey village.",
+            "zh": "水帘洞瀑布与猴群村落。"
+          },
+          "geo": {
+            "lat": 4,
+            "lon": 30
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              29.959902,
+              3.96
+            ],
+            [
+              30.040098,
+              4.04
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              30.0394,
+              4.0
+            ],
+            [
+              30.0356,
+              3.9824
+            ],
+            [
+              30.0215,
+              3.9667
+            ],
+            [
+              30.0076,
+              3.9615
+            ],
+            [
+              29.987,
+              3.9627
+            ],
+            [
+              29.9742,
+              3.9682
+            ],
+            [
+              29.9659,
+              3.9781
+            ],
+            [
+              29.9633,
+              3.9928
+            ],
+            [
+              29.9653,
+              4.0223
+            ],
+            [
+              29.97,
+              4.0299
+            ],
+            [
+              29.9823,
+              4.0357
+            ],
+            [
+              30.0,
+              4.0373
+            ],
+            [
+              30.0176,
+              4.0355
+            ],
+            [
+              30.0254,
+              4.0313
+            ],
+            [
+              30.0338,
+              4.0217
+            ],
+            [
+              30.0378,
+              4.0131
+            ],
+            [
+              30.0394,
+              4.0
+            ]
+          ]
+        },
+        {
+          "id": "dragon-palace",
+          "name": {
+            "ko": "동해 용궁",
+            "en": "Dragon Palace",
+            "zh": "东海龙宫"
+          },
+          "desc": {
+            "ko": "용왕의 궁전과 여의금고봉이 있어요.",
+            "en": "The Dragon King’s palace and the great staff.",
+            "zh": "龙王宫殿与金箍棒。"
+          },
+          "geo": {
+            "lat": -30,
+            "lon": 40
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              39.953812,
+              -30.04
+            ],
+            [
+              40.046188,
+              -29.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              40.0438,
+              -30.0
+            ],
+            [
+              40.0398,
+              -30.0222
+            ],
+            [
+              40.0302,
+              -30.0323
+            ],
+            [
+              40.0145,
+              -30.036
+            ],
+            [
+              39.9853,
+              -30.0365
+            ],
+            [
+              39.9697,
+              -30.0324
+            ],
+            [
+              39.9628,
+              -30.0261
+            ],
+            [
+              39.9573,
+              -30.0129
+            ],
+            [
+              39.9563,
+              -29.9925
+            ],
+            [
+              39.9616,
+              -29.9786
+            ],
+            [
+              39.975,
+              -29.9664
+            ],
+            [
+              39.9911,
+              -29.9608
+            ],
+            [
+              40.0089,
+              -29.9611
+            ],
+            [
+              40.0247,
+              -29.9668
+            ],
+            [
+              40.0357,
+              -29.975
+            ],
+            [
+              40.0427,
+              -29.9871
+            ],
+            [
+              40.0438,
+              -30.0
+            ]
+          ]
+        },
+        {
+          "id": "peach-garden",
+          "name": {
+            "ko": "하늘 반도원",
+            "en": "Heavenly Peach Garden",
+            "zh": "蟠桃园"
+          },
+          "desc": {
+            "ko": "구름 위의 복숭아밭이에요.",
+            "en": "An orchard above the clouds.",
+            "zh": "云上的桃园。"
+          },
+          "geo": {
+            "lat": 42,
+            "lon": 0
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -0.053825,
+              41.96
+            ],
+            [
+              0.053825,
+              42.04
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              0.0495,
+              42.0
+            ],
+            [
+              0.0481,
+              41.9823
+            ],
+            [
+              0.0429,
+              41.9742
+            ],
+            [
+              0.0295,
+              41.9659
+            ],
+            [
+              0.0102,
+              41.9615
+            ],
+            [
+              -0.0102,
+              41.9617
+            ],
+            [
+              -0.0285,
+              41.9671
+            ],
+            [
+              -0.0452,
+              41.9783
+            ],
+            [
+              -0.0525,
+              41.9923
+            ],
+            [
+              -0.0502,
+              42.013
+            ],
+            [
+              -0.0421,
+              42.0253
+            ],
+            [
+              -0.0292,
+              42.0337
+            ],
+            [
+              -0.0098,
+              42.037
+            ],
+            [
+              0.0173,
+              42.0369
+            ],
+            [
+              0.0357,
+              42.0328
+            ],
+            [
+              0.0459,
+              42.022
+            ],
+            [
+              0.0495,
+              42.0
+            ]
+          ]
+        },
+        {
+          "id": "road-west",
+          "name": {
+            "ko": "서쪽 가는 길",
+            "en": "The road west",
+            "zh": "西行之路"
+          },
+          "desc": {
+            "ko": "설산 아래 황톳길을 일행이 걸어요.",
+            "en": "The pilgrims walk a dusty road under snowy peaks.",
+            "zh": "师徒走在雪山下的黄土路上。"
+          },
+          "geo": {
+            "lat": -6,
+            "lon": -30
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -30.04022,
+              -6.04
+            ],
+            [
+              -29.95978,
+              -5.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -29.9606,
+              -6.0
+            ],
+            [
+              -29.9648,
+              -6.0173
+            ],
+            [
+              -29.9782,
+              -6.0337
+            ],
+            [
+              -29.9924,
+              -6.0384
+            ],
+            [
+              -30.013,
+              -6.0372
+            ],
+            [
+              -30.026,
+              -6.032
+            ],
+            [
+              -30.0339,
+              -6.0217
+            ],
+            [
+              -30.0366,
+              -6.0072
+            ],
+            [
+              -30.0365,
+              -5.982
+            ],
+            [
+              -30.033,
+              -5.9735
+            ],
+            [
+              -30.0221,
+              -5.966
+            ],
+            [
+              -30.0074,
+              -5.963
+            ],
+            [
+              -29.9871,
+              -5.9633
+            ],
+            [
+              -29.9746,
+              -5.9688
+            ],
+            [
+              -29.9658,
+              -5.9781
+            ],
+            [
+              -29.9617,
+              -5.9867
+            ],
+            [
+              -29.9606,
+              -6.0
+            ]
+          ]
+        },
+        {
+          "id": "white-bone",
+          "name": {
+            "ko": "백호령",
+            "en": "White Tiger Ridge",
+            "zh": "白虎岭"
+          },
+          "desc": {
+            "ko": "변장 놀이를 좋아하는 백골 부인의 고개예요.",
+            "en": "The ridge of Lady White Bone and her disguises.",
+            "zh": "白骨夫人与她的三次变化。"
+          },
+          "geo": {
+            "lat": -27,
+            "lon": -10
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -10.044893,
+              -27.04
+            ],
+            [
+              -9.955107,
+              -26.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -9.9583,
+              -27.0
+            ],
+            [
+              -9.9585,
+              -27.0129
+            ],
+            [
+              -9.9643,
+              -27.0257
+            ],
+            [
+              -9.9753,
+              -27.0342
+            ],
+            [
+              -9.9914,
+              -27.0386
+            ],
+            [
+              -10.0084,
+              -27.0379
+            ],
+            [
+              -10.0276,
+              -27.0304
+            ],
+            [
+              -10.0383,
+              -27.022
+            ],
+            [
+              -10.0437,
+              -27.0077
+            ],
+            [
+              -10.0415,
+              -26.9871
+            ],
+            [
+              -10.0352,
+              -26.9746
+            ],
+            [
+              -10.0243,
+              -26.9664
+            ],
+            [
+              -10.0082,
+              -26.9631
+            ],
+            [
+              -9.9854,
+              -26.9626
+            ],
+            [
+              -9.9702,
+              -26.9672
+            ],
+            [
+              -9.9623,
+              -26.9784
+            ],
+            [
+              -9.9583,
+              -27.0
+            ]
+          ]
+        },
+        {
+          "id": "lotus-cave",
+          "name": {
+            "ko": "평정산 연화동",
+            "en": "Lotus Cave on Flat-Top Mountain",
+            "zh": "平顶山莲花洞"
+          },
+          "desc": {
+            "ko": "금각·은각 형제와 보물 호리병이 있어요.",
+            "en": "Home of the Golden and Silver Horn brothers and their gourd.",
+            "zh": "金角银角兄弟与宝葫芦。"
+          },
+          "geo": {
+            "lat": -45,
+            "lon": -26
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -26.056569,
+              -45.04
+            ],
+            [
+              -25.943431,
+              -44.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -25.9477,
+              -45.0
+            ],
+            [
+              -25.9526,
+              -45.0216
+            ],
+            [
+              -25.9634,
+              -45.032
+            ],
+            [
+              -25.9817,
+              -45.0372
+            ],
+            [
+              -26.0107,
+              -45.0384
+            ],
+            [
+              -26.0309,
+              -45.0339
+            ],
+            [
+              -26.043,
+              -45.0246
+            ],
+            [
+              -26.054,
+              -45.0075
+            ],
+            [
+              -26.0553,
+              -44.9923
+            ],
+            [
+              -26.0484,
+              -44.978
+            ],
+            [
+              -26.0305,
+              -44.9665
+            ],
+            [
+              -26.0105,
+              -44.9626
+            ],
+            [
+              -25.9896,
+              -44.9629
+            ],
+            [
+              -25.9692,
+              -44.9662
+            ],
+            [
+              -25.9537,
+              -44.9735
+            ],
+            [
+              -25.9483,
+              -44.9819
+            ],
+            [
+              -25.9477,
+              -45.0
+            ]
+          ]
+        },
+        {
+          "id": "fire-cloud",
+          "name": {
+            "ko": "호산 화운동",
+            "en": "Fire-Cloud Cave on Mount Hao",
+            "zh": "号山火云洞"
+          },
+          "desc": {
+            "ko": "꼬마 대왕 홍해아의 동굴이에요.",
+            "en": "The cave of the little king, Red Boy.",
+            "zh": "圣婴大王红孩儿的洞府。"
+          },
+          "geo": {
+            "lat": -40,
+            "lon": -46
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -46.052216,
+              -40.04
+            ],
+            [
+              -45.947784,
+              -39.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -45.9493,
+              -40.0
+            ],
+            [
+              -45.9549,
+              -40.0171
+            ],
+            [
+              -45.9633,
+              -40.0281
+            ],
+            [
+              -45.9713,
+              -40.0341
+            ],
+            [
+              -45.9901,
+              -40.0383
+            ],
+            [
+              -46.0169,
+              -40.0372
+            ],
+            [
+              -46.0338,
+              -40.032
+            ],
+            [
+              -46.0412,
+              -40.0255
+            ],
+            [
+              -46.0476,
+              -40.0072
+            ],
+            [
+              -46.049,
+              -39.9869
+            ],
+            [
+              -46.0459,
+              -39.9774
+            ],
+            [
+              -46.0336,
+              -39.9682
+            ],
+            [
+              -46.0096,
+              -39.9628
+            ],
+            [
+              -45.9833,
+              -39.9633
+            ],
+            [
+              -45.9671,
+              -39.9688
+            ],
+            [
+              -45.9551,
+              -39.9778
+            ],
+            [
+              -45.95,
+              -39.9867
+            ],
+            [
+              -45.9493,
+              -40.0
+            ]
+          ]
+        },
+        {
+          "id": "flaming",
+          "name": {
+            "ko": "화염산과 파초동",
+            "en": "The Flaming Mountains",
+            "zh": "火焰山"
+          },
+          "desc": {
+            "ko": "불타는 산, 파초선, 우마왕이 있어요.",
+            "en": "Burning mountains, the banana-leaf fan and the Bull King.",
+            "zh": "火焰山、芭蕉扇与牛魔王。"
+          },
+          "geo": {
+            "lat": -8,
+            "lon": -54
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -54.040393,
+              -8.04
+            ],
+            [
+              -53.959607,
+              -7.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -53.9606,
+              -8.0
+            ],
+            [
+              -53.9615,
+              -8.0133
+            ],
+            [
+              -53.9658,
+              -8.0218
+            ],
+            [
+              -53.9787,
+              -8.0327
+            ],
+            [
+              -53.9924,
+              -8.0381
+            ],
+            [
+              -54.0077,
+              -8.0386
+            ],
+            [
+              -54.018,
+              -8.0361
+            ],
+            [
+              -54.0292,
+              -8.029
+            ],
+            [
+              -54.0362,
+              -8.0177
+            ],
+            [
+              -54.0373,
+              -8.0
+            ],
+            [
+              -54.0342,
+              -7.9782
+            ],
+            [
+              -54.0268,
+              -7.9672
+            ],
+            [
+              -54.0182,
+              -7.9635
+            ],
+            [
+              -53.9926,
+              -7.9631
+            ],
+            [
+              -53.9743,
+              -7.9686
+            ],
+            [
+              -53.9642,
+              -7.9825
+            ],
+            [
+              -53.9606,
+              -8.0
+            ]
+          ]
+        },
+        {
+          "id": "silk-cave",
+          "name": {
+            "ko": "반사령 반사동",
+            "en": "Silk Cave on Pansi Ridge",
+            "zh": "盘丝岭盘丝洞"
+          },
+          "desc": {
+            "ko": "거미 일곱 자매의 봄날이에요.",
+            "en": "A spring day with the seven spider sisters.",
+            "zh": "七姐妹的春日。"
+          },
+          "geo": {
+            "lat": 11,
+            "lon": -18
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -18.040749,
+              10.96
+            ],
+            [
+              -17.959251,
+              11.04
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -17.9613,
+              11.0
+            ],
+            [
+              -17.9627,
+              10.9819
+            ],
+            [
+              -17.967,
+              10.9738
+            ],
+            [
+              -17.9782,
+              10.9668
+            ],
+            [
+              -18.0,
+              10.9628
+            ],
+            [
+              -18.0133,
+              10.9625
+            ],
+            [
+              -18.0266,
+              10.9678
+            ],
+            [
+              -18.0346,
+              10.9781
+            ],
+            [
+              -18.0386,
+              10.9925
+            ],
+            [
+              -18.037,
+              11.0127
+            ],
+            [
+              -18.0313,
+              11.0248
+            ],
+            [
+              -18.0227,
+              11.0346
+            ],
+            [
+              -18.0079,
+              11.039
+            ],
+            [
+              -17.987,
+              11.0365
+            ],
+            [
+              -17.971,
+              11.0284
+            ],
+            [
+              -17.9637,
+              11.0176
+            ],
+            [
+              -17.9613,
+              11.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mist-peaks",
+      "name": {
+        "ko": "여섯 골",
+        "en": "Six Vales",
+        "zh": "六谷"
+      },
+      "icon": "🏮",
+      "system": "mist-peaks",
+      "source": "book",
+      "desc": {
+        "ko": "대숲에서 달 과수원까지 이어지는 여섯 마을의 세계예요.",
+        "en": "Six places strung from a bamboo grove to a moon orchard.",
+        "zh": "从竹林到月果园的六处天地。"
+      },
+      "sectors": [
+        {
+          "id": "bamboo",
+          "name": {
+            "ko": "댓바람 골",
+            "en": "Whispering Bamboo Vale",
+            "zh": "竹风谷"
+          },
+          "desc": {
+            "ko": "바구니 장인의 대숲이에요.",
+            "en": "The basket maker’s bamboo grove.",
+            "zh": "编篮匠的竹林。"
+          },
+          "geo": {
+            "lat": -30,
+            "lon": -32
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -32.046188,
+              -30.04
+            ],
+            [
+              -31.953812,
+              -29.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -31.9558,
+              -30.0
+            ],
+            [
+              -31.9561,
+              -30.0133
+            ],
+            [
+              -31.9631,
+              -30.0259
+            ],
+            [
+              -31.9804,
+              -30.0343
+            ],
+            [
+              -32.0,
+              -30.0381
+            ],
+            [
+              -32.0152,
+              -30.0378
+            ],
+            [
+              -32.0298,
+              -30.0319
+            ],
+            [
+              -32.0393,
+              -30.0219
+            ],
+            [
+              -32.0436,
+              -30.0075
+            ],
+            [
+              -32.0427,
+              -29.9927
+            ],
+            [
+              -32.036,
+              -29.9748
+            ],
+            [
+              -32.0261,
+              -29.9649
+            ],
+            [
+              -32.0153,
+              -29.9619
+            ],
+            [
+              -31.9915,
+              -29.9629
+            ],
+            [
+              -31.9708,
+              -29.9688
+            ],
+            [
+              -31.9611,
+              -29.9783
+            ],
+            [
+              -31.9558,
+              -30.0
+            ]
+          ]
+        },
+        {
+          "id": "river",
+          "name": {
+            "ko": "연등 강마을",
+            "en": "Lantern River Town",
+            "zh": "灯河镇"
+          },
+          "desc": {
+            "ko": "종이를 뜨고 등을 켜는 마을이에요.",
+            "en": "A town of paper makers and lamps.",
+            "zh": "抄纸点灯的村镇。"
+          },
+          "geo": {
+            "lat": -24,
+            "lon": 4
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              3.956215,
+              -24.04
+            ],
+            [
+              4.043785,
+              -23.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              4.0416,
+              -24.0
+            ],
+            [
+              4.0407,
+              -24.013
+            ],
+            [
+              4.0347,
+              -24.0256
+            ],
+            [
+              4.0245,
+              -24.0347
+            ],
+            [
+              4.0144,
+              -24.0376
+            ],
+            [
+              3.9921,
+              -24.0366
+            ],
+            [
+              3.9723,
+              -24.0312
+            ],
+            [
+              3.9618,
+              -24.0225
+            ],
+            [
+              3.9587,
+              -24.0132
+            ],
+            [
+              3.9589,
+              -23.9926
+            ],
+            [
+              3.963,
+              -23.9782
+            ],
+            [
+              3.9725,
+              -23.969
+            ],
+            [
+              3.9919,
+              -23.9624
+            ],
+            [
+              4.0147,
+              -23.9616
+            ],
+            [
+              4.0246,
+              -23.9652
+            ],
+            [
+              4.0359,
+              -23.9788
+            ],
+            [
+              4.0416,
+              -24.0
+            ]
+          ]
+        },
+        {
+          "id": "tea",
+          "name": {
+            "ko": "구름 차밭",
+            "en": "Cloud Tea Terraces",
+            "zh": "云中茶田"
+          },
+          "desc": {
+            "ko": "구름이 쉬어 가는 층층 차밭이에요.",
+            "en": "Terraces where clouds rest.",
+            "zh": "云朵歇脚的层层茶田。"
+          },
+          "geo": {
+            "lat": -2,
+            "lon": 30
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              29.959976,
+              -2.04
+            ],
+            [
+              30.040024,
+              -1.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              30.0374,
+              -2.0
+            ],
+            [
+              30.0332,
+              -2.0214
+            ],
+            [
+              30.0259,
+              -2.032
+            ],
+            [
+              30.013,
+              -2.0373
+            ],
+            [
+              29.9869,
+              -2.0376
+            ],
+            [
+              29.9745,
+              -2.0315
+            ],
+            [
+              29.9674,
+              -2.021
+            ],
+            [
+              29.9624,
+              -2.0074
+            ],
+            [
+              29.9617,
+              -1.9866
+            ],
+            [
+              29.9682,
+              -1.9743
+            ],
+            [
+              29.9826,
+              -1.9647
+            ],
+            [
+              29.9926,
+              -1.9625
+            ],
+            [
+              30.0127,
+              -1.9636
+            ],
+            [
+              30.0256,
+              -1.9684
+            ],
+            [
+              30.0352,
+              -1.9774
+            ],
+            [
+              30.0378,
+              -1.9868
+            ],
+            [
+              30.0374,
+              -2.0
+            ]
+          ]
+        },
+        {
+          "id": "salt",
+          "name": {
+            "ko": "거울 소금호수",
+            "en": "Salt Mirror Lake",
+            "zh": "盐镜湖"
+          },
+          "desc": {
+            "ko": "하늘이 내려앉은 호수예요.",
+            "en": "A lake holding the sky.",
+            "zh": "盛着天空的湖。"
+          },
+          "geo": {
+            "lat": 8,
+            "lon": 2
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              1.959607,
+              7.96
+            ],
+            [
+              2.040393,
+              8.04
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              2.0391,
+              8.0
+            ],
+            [
+              2.0386,
+              7.9867
+            ],
+            [
+              2.0347,
+              7.9778
+            ],
+            [
+              2.0249,
+              7.9695
+            ],
+            [
+              2.0075,
+              7.9623
+            ],
+            [
+              1.9923,
+              7.9615
+            ],
+            [
+              1.9777,
+              7.9657
+            ],
+            [
+              1.968,
+              7.9743
+            ],
+            [
+              1.9626,
+              7.9871
+            ],
+            [
+              1.963,
+              8.0072
+            ],
+            [
+              1.9663,
+              8.0215
+            ],
+            [
+              1.9733,
+              8.0327
+            ],
+            [
+              1.9816,
+              8.0368
+            ],
+            [
+              2.0074,
+              8.0369
+            ],
+            [
+              2.0256,
+              8.0314
+            ],
+            [
+              2.0317,
+              8.0254
+            ],
+            [
+              2.0358,
+              8.0175
+            ],
+            [
+              2.0391,
+              8.0
+            ]
+          ]
+        },
+        {
+          "id": "echo",
+          "name": {
+            "ko": "메아리 협곡",
+            "en": "Echo Gorge",
+            "zh": "回声峡"
+          },
+          "desc": {
+            "ko": "종이 걸린 붉은 벼랑길이에요.",
+            "en": "A red cliff path hung with bells.",
+            "zh": "悬铃的红崖小道。"
+          },
+          "geo": {
+            "lat": 20,
+            "lon": -28
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -28.042567,
+              19.96
+            ],
+            [
+              -27.957433,
+              20.04
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -27.9594,
+              20.0
+            ],
+            [
+              -27.9606,
+              19.9871
+            ],
+            [
+              -27.9661,
+              19.9742
+            ],
+            [
+              -27.9722,
+              19.9677
+            ],
+            [
+              -27.9809,
+              19.9636
+            ],
+            [
+              -28.0076,
+              19.9637
+            ],
+            [
+              -28.0273,
+              19.9683
+            ],
+            [
+              -28.0346,
+              19.9737
+            ],
+            [
+              -28.0398,
+              19.987
+            ],
+            [
+              -28.04,
+              20.0074
+            ],
+            [
+              -28.0359,
+              20.0218
+            ],
+            [
+              -28.0265,
+              20.0308
+            ],
+            [
+              -28.008,
+              20.0381
+            ],
+            [
+              -27.9918,
+              20.0392
+            ],
+            [
+              -27.9764,
+              20.0344
+            ],
+            [
+              -27.9629,
+              20.0172
+            ],
+            [
+              -27.9594,
+              20.0
+            ]
+          ]
+        },
+        {
+          "id": "orchard",
+          "name": {
+            "ko": "달 과수원 마을",
+            "en": "Moon Orchard Village",
+            "zh": "月果园村"
+          },
+          "desc": {
+            "ko": "배꽃과 달빛의 마을이에요.",
+            "en": "A village of pear blossom and moonlight.",
+            "zh": "梨花与月光的村子。"
+          },
+          "geo": {
+            "lat": 34,
+            "lon": 14
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              13.951751,
+              33.96
+            ],
+            [
+              14.048249,
+              34.04
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              14.0446,
+              34.0
+            ],
+            [
+              14.0404,
+              33.9784
+            ],
+            [
+              14.0312,
+              33.968
+            ],
+            [
+              14.0156,
+              33.9628
+            ],
+            [
+              13.9909,
+              33.9616
+            ],
+            [
+              13.9736,
+              33.9661
+            ],
+            [
+              13.9633,
+              33.9754
+            ],
+            [
+              13.9539,
+              33.9925
+            ],
+            [
+              13.9529,
+              34.0077
+            ],
+            [
+              13.9587,
+              34.022
+            ],
+            [
+              13.974,
+              34.0335
+            ],
+            [
+              13.9911,
+              34.0374
+            ],
+            [
+              14.0088,
+              34.0371
+            ],
+            [
+              14.0263,
+              34.0338
+            ],
+            [
+              14.0395,
+              34.0265
+            ],
+            [
+              14.0441,
+              34.0181
+            ],
+            [
+              14.0446,
+              34.0
             ]
           ]
         }

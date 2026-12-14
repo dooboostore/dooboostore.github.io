@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960">
+<!-- 학술지 편집실이 있는 서고 마을 (지어낸 곳) -->
+<defs><pattern id="grass" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#b3de92"/><circle cx="17" cy="17" r="6" fill="#c1e6a2" opacity="0.6"/><path d="M3 8 l1.2 -2.4 l1.2 2.4 M13 19 l1 -2 l1 2" stroke="#86c069" stroke-width="0.7" fill="none" stroke-linecap="round"/><circle cx="8" cy="14" r="0.7" fill="#fff8d6"/></pattern>
+<pattern id="pave" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#e9e3d7"/><path d="M0 11 H22 M11 0 V11 M5.5 11 V22 M16.5 11 V22 M0 22 H22" stroke="#d6cdba" stroke-width="0.9" stroke-linecap="round"/></pattern></defs>
+<rect width="960" height="960" fill="url(#grass)"/>
+<g data-zone="road" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M480 960 C470 850 500 780 480 660 M300 520 C360 560 400 560 480 560 C560 560 620 560 680 520 M480 400 V560" stroke="#cfc4ac" stroke-width="52"/>
+<path d="M480 960 C470 850 500 780 480 660 M300 520 C360 560 400 560 480 560 C560 560 620 560 680 520 M480 400 V560" stroke="url(#pave)" stroke-width="42"/>
+<path d="M480 660 V560" stroke="url(#pave)" stroke-width="42"/></g>
+<ellipse cx="480" cy="590" rx="150" ry="88" fill="url(#pave)" stroke="#cfc4ac" stroke-width="6"/>
+<ellipse cx="480" cy="590" rx="112" ry="62" fill="none" stroke="#d6cdba" stroke-width="3"/>
+<g fill="#9fd07e" opacity="0.6"><ellipse cx="250" cy="710" rx="92" ry="54"/><ellipse cx="715" cy="710" rx="96" ry="56"/><ellipse cx="480" cy="190" rx="200" ry="56"/></g>
+<g fill="#fff4b8"><circle cx="205" cy="700" r="4"/><circle cx="292" cy="728" r="3"/><circle cx="700" cy="690" r="3.5"/><circle cx="756" cy="726" r="4"/></g>
+<g fill="#ff9ebb"><circle cx="230" cy="736" r="3.5"/><circle cx="280" cy="690" r="3"/><circle cx="668" cy="722" r="3.5"/><circle cx="740" cy="686" r="3"/></g>
+</svg>

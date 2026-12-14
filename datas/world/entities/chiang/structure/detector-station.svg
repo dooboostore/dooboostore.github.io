@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 36">
+  <!-- 관측 초소: 둥근 조립식 막사, 파형 화면, 안테나, 태양광판 -->
+  <ellipse cx="26" cy="34.6" rx="25" ry="1.2" fill="#3b5a2e" opacity="0.2"/>
+  <path d="M40 16 V3" stroke="#5b4636" stroke-width="1.1" stroke-linecap="round"/><path d="M36.6 5 H43.4 M37.6 8 H42.4" stroke="#5b4636" stroke-width="0.7" stroke-linecap="round"/><circle cx="40" cy="2.6" r="1.3" fill="#ff6a5a" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"><animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/></circle>
+  <path d="M4 34 V22 Q4 11 26 11 Q48 11 48 22 V34 Z" fill="#dfe0d6" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M4 28 H48 V34 H4 Z" fill="#000" opacity="0.08"/>
+  <path d="M13 13.4 V34 M39 13.4 V34" stroke="#b4b6aa" stroke-width="0.7"/><path d="M9 17 Q14 12.6 24 12.4" stroke="#fff" stroke-width="1.2" opacity="0.6" fill="none" stroke-linecap="round"/>
+  <rect x="16" y="18" width="14" height="9" rx="1.6" fill="#2f3c46" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M17.6 22.6 H20 L21.2 19.8 L22.8 25 L24.2 21 L25.4 22.6 H28.6" stroke="#7ee0b8" stroke-width="0.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite"/></path>
+  <path d="M32 34 V23 Q32 19.6 35.4 19.6 Q39 19.6 39 23 V34 Z" fill="#8fb0a0" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="37.4" cy="27" r="0.6" fill="#f2cf7a"/>
+  <g fill="#ffe59a" style="opacity: calc(0.35 + var(--night, 0) * 0.65)"><circle cx="8.6" cy="24" r="2"/></g><circle cx="8.6" cy="24" r="2" fill="none" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M41 26 L50 24 L51 31 L43 33 Z" fill="#4a6a9a" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M44 25.4 L46 32.4 M47.4 24.6 L48.8 31.6 M42 29.6 L50.4 27.6" stroke="#8cbfdc" stroke-width="0.4"/>
+</svg>

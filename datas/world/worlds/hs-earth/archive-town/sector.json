@@ -1,0 +1,472 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "chiang/building/journal-office.svg",
+      "at": [
+        480,
+        410
+      ],
+      "scale": 2.9
+    },
+    {
+      "use": "chiang/building/archive.svg",
+      "at": [
+        255,
+        500
+      ],
+      "scale": 2.7
+    },
+    {
+      "use": "chiang/building/clinic.svg",
+      "at": [
+        712,
+        500
+      ],
+      "scale": 2.9
+    },
+    {
+      "use": "chiang/structure/reading-table.svg",
+      "at": [
+        480,
+        615
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "chiang/structure/notice-board.svg",
+      "at": [
+        578,
+        520
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "usa/building/federal.svg",
+      "at": [
+        [
+          265,
+          330
+        ],
+        [
+          700,
+          330
+        ]
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "lesmis/structure/garden-bench.svg",
+      "at": [
+        [
+          345,
+          640
+        ],
+        [
+          640,
+          655
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "uk/structure/lamp-post.svg",
+      "at": [
+        [
+          345,
+          540
+        ],
+        [
+          615,
+          540
+        ],
+        [
+          440,
+          740
+        ],
+        [
+          524,
+          830
+        ]
+      ],
+      "scale": 1.4
+    },
+    {
+      "use": "nature/ginkgo.svg",
+      "at": [
+        [
+          170,
+          380
+        ],
+        [
+          800,
+          400
+        ],
+        [
+          130,
+          560
+        ],
+        [
+          835,
+          570
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "nature/round-tree.svg",
+      "at": [
+        [
+          360,
+          250
+        ],
+        [
+          460,
+          215
+        ],
+        [
+          560,
+          235
+        ],
+        [
+          640,
+          240
+        ],
+        [
+          300,
+          215
+        ],
+        [
+          190,
+          650
+        ],
+        [
+          775,
+          650
+        ],
+        [
+          330,
+          790
+        ],
+        [
+          640,
+          790
+        ],
+        [
+          375,
+          860
+        ],
+        [
+          600,
+          865
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "nature/flowers.svg",
+      "at": [
+        [
+          400,
+          465
+        ],
+        [
+          565,
+          465
+        ],
+        [
+          215,
+          730
+        ],
+        [
+          300,
+          745
+        ],
+        [
+          680,
+          740
+        ],
+        [
+          760,
+          745
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "korea/vehicle/bicycle.svg",
+      "at": [
+        360,
+        525
+      ],
+      "scale": 1.4
+    },
+    {
+      "use": "chiang/people/editor.svg",
+      "count": 1,
+      "area": [
+        500,
+        455,
+        80,
+        50
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "chiang/people/librarian.svg",
+      "count": 1,
+      "area": [
+        280,
+        540,
+        90,
+        60
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "chiang/people/scholar.svg",
+      "count": 1,
+      "area": [
+        385,
+        600,
+        190,
+        60
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "chiang/people/parent.svg",
+      "count": 1,
+      "area": [
+        640,
+        560,
+        110,
+        50
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "chiang/people/child.svg",
+      "count": 1,
+      "area": [
+        660,
+        590,
+        90,
+        40
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "animal/pigeon",
+      "count": 4,
+      "area": [
+        420,
+        650,
+        140,
+        50
+      ],
+      "scale": 1.4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "use": "animal/butterfly",
+      "count": 3,
+      "area": [
+        200,
+        660,
+        120,
+        80
+      ],
+      "scale": 1.4,
+      "behavior": {
+        "type": "wander",
+        "speed": 10,
+        "pause": [
+          0,
+          2
+        ]
+      },
+      "avoid": []
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "편집실",
+        "en": "Journal Office",
+        "zh": "编辑部"
+      },
+      "at": [
+        480,
+        440
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "📜",
+        "kind": "지명",
+        "title": {
+          "ko": "편집실",
+          "en": "Journal Office",
+          "zh": "编辑部"
+        },
+        "desc": {
+          "ko": "사람이 읽는 과학 학술지를 만드는 곳이에요. 마을과 건물 모습은 지어낸 것이에요.",
+          "en": "Where a science journal for human readers is put together. The town and its buildings are invented.",
+          "zh": "编印给人类阅读的科学期刊的地方。小镇与建筑为虚构。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "서고",
+        "en": "Archive",
+        "zh": "书库"
+      },
+      "at": [
+        255,
+        530
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "📚",
+        "kind": "지명",
+        "title": {
+          "ko": "서고",
+          "en": "Archive",
+          "zh": "书库"
+        },
+        "desc": {
+          "ko": "사람이 새 발견을 직접 써 보내던 시절의 논문 합본이 잠들어 있다고 상상해 본 곳이에요.",
+          "en": "An imagined store of bound volumes from the days when humans still sent in discoveries of their own.",
+          "zh": "想象中存放合订本的书库，里面是人类还能亲自投稿新发现的年代。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "진료소",
+        "en": "Clinic",
+        "zh": "诊所"
+      },
+      "at": [
+        712,
+        530
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🧬",
+        "kind": "지명",
+        "title": {
+          "ko": "진료소",
+          "en": "Clinic",
+          "zh": "诊所"
+        },
+        "desc": {
+          "ko": "태어나기 전의 아이를 메타인류로 만드는 스기모토 유전자 치료가 소설에 나와요. 대부분의 부모는 받지 않는 쪽을 골라요.",
+          "en": "The story mentions Sugimoto gene therapy, given before birth, which makes a child a metahuman. Most parents choose not to use it.",
+          "zh": "小说提到一种在出生前进行、使孩子成为超人类的“杉本基因疗法”。多数父母选择不做。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "광장",
+        "en": "Square",
+        "zh": "广场"
+      },
+      "at": [
+        480,
+        690
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🗣️",
+        "kind": "지명",
+        "title": {
+          "ko": "광장",
+          "en": "Square",
+          "zh": "广场"
+        },
+        "desc": {
+          "ko": "번역본을 펼쳐 놓고 무슨 뜻인지 함께 풀어 보는 자리예요.",
+          "en": "A place to spread out translations and puzzle over what they mean together.",
+          "zh": "摊开译本、一起琢磨其中含义的地方。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "story": {
+    "time": "sunset",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "mist/people/hanji.svg",
+      "at": [
+        370,
+        500
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "mist/people/solbi.svg",
+      "at": [
+        520,
+        520
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "mist/structure/candles.svg",
+      "at": [
+        [
+          330,
+          336
+        ],
+        [
+          640,
+          336
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "mist/structure/stone-lantern.svg",
+      "at": [
+        [
+          60,
+          580
+        ],
+        [
+          900,
+          580
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "mist/animal/frog.svg",
+      "count": 1,
+      "area": [
+        440,
+        550,
+        90,
+        20
+      ],
+      "scale": 2.0,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 6,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "종이 뜨는 통",
+        "en": "Paper vat",
+        "zh": "纸槽"
+      },
+      "at": [
+        230,
+        534
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "💧",
+        "kind": "지명",
+        "title": {
+          "ko": "종이 뜨는 통",
+          "en": "Paper vat",
+          "zh": "纸槽"
+        },
+        "desc": {
+          "ko": "풀린 닥 섬유를 뜰채로 고르게 건져 올려요.",
+          "en": "Loosened bark fibres are lifted evenly on a screen.",
+          "zh": "把化开的树皮纤维用帘子匀匀抄起。"
+        }
+      }
+    }
+  ]
+}

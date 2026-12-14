@@ -1,0 +1,348 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/water-curtain.svg",
+      "at": [
+        480,
+        420
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "xiyou/structure/pine-rock.svg",
+      "at": [
+        [
+          210,
+          390
+        ],
+        [
+          750,
+          380
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          200,
+          510
+        ],
+        [
+          262,
+          446
+        ],
+        [
+          690,
+          460
+        ],
+        [
+          775,
+          520
+        ],
+        [
+          230,
+          720
+        ],
+        [
+          720,
+          730
+        ],
+        [
+          310,
+          830
+        ],
+        [
+          655,
+          850
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "nature/round-tree.svg",
+      "at": [
+        [
+          300,
+          230
+        ],
+        [
+          390,
+          190
+        ],
+        [
+          570,
+          190
+        ],
+        [
+          660,
+          240
+        ],
+        [
+          150,
+          610
+        ],
+        [
+          820,
+          620
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "nature/flowers.svg",
+      "at": [
+        [
+          360,
+          520
+        ],
+        [
+          610,
+          530
+        ],
+        [
+          300,
+          620
+        ],
+        [
+          680,
+          680
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "count": 1,
+      "area": [
+        560,
+        540,
+        100,
+        60
+      ],
+      "scale": 1.6,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "xiyou/people/monkey-elder.svg",
+      "count": 1,
+      "area": [
+        280,
+        540,
+        90,
+        50
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 1.4,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "xiyou/people/monkey-peach.svg",
+      "count": 1,
+      "area": [
+        580,
+        680,
+        120,
+        60
+      ],
+      "scale": 1.45,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.8,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "xiyou/people/monkey-play.svg",
+      "count": 1,
+      "area": [
+        310,
+        560,
+        90,
+        40
+      ],
+      "scale": 1.45,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3.4,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "animal/butterfly",
+      "count": 4,
+      "area": [
+        560,
+        560,
+        180,
+        120
+      ],
+      "scale": 1.4,
+      "behavior": {
+        "type": "wander",
+        "speed": 10,
+        "pause": [
+          0,
+          2
+        ]
+      },
+      "avoid": []
+    },
+    {
+      "use": "mist/animal/rabbit.svg",
+      "count": 2,
+      "area": [
+        640,
+        700,
+        160,
+        100
+      ],
+      "scale": 1.6,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 6,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "use": "mist/animal/frog.svg",
+      "at": [
+        326,
+        492
+      ],
+      "scale": 1.4
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 200 C700 140 400 260 -60 180",
+        "dur": 60
+      }
+    },
+    {
+      "use": "mist/animal/deer.svg",
+      "count": 1,
+      "area": [
+        130,
+        600,
+        180,
+        80
+      ],
+      "scale": 2.0,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "폭포 못",
+        "en": "Falls pool",
+        "zh": "瀑布潭"
+      },
+      "at": [
+        480,
+        512
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "💧",
+        "kind": "지명",
+        "title": {
+          "ko": "폭포 못",
+          "en": "Falls pool",
+          "zh": "瀑布潭"
+        },
+        "desc": {
+          "ko": "폭포가 문을 가린 동굴이에요. 돌원숭이가 먼저 뛰어들어 살 곳을 찾아내고 원숭이들의 왕이 돼요.",
+          "en": "A cave hidden by a waterfall. The stone monkey is the first to leap through, finds a home and is made king.",
+          "zh": "瀑布遮住洞口的洞府。石猴第一个跳进去找到安身之处，被拜为猴王。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "돌다리",
+        "en": "Little bridge",
+        "zh": "小桥"
+      },
+      "at": [
+        560,
+        712
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌉",
+        "kind": "지명",
+        "title": {
+          "ko": "돌다리",
+          "en": "Little bridge",
+          "zh": "小桥"
+        },
+        "desc": {
+          "ko": "시냇물을 건너는 다리예요. 다리와 마을 배치는 상상이에요.",
+          "en": "A bridge over the stream; the village layout is imagined.",
+          "zh": "跨过溪水的小桥，村落布局为想象。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/loom.svg",
+      "at": [
+        180,
+        470
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "xiyou/structure/loom.svg",
+      "at": [
+        800,
+        450
+      ],
+      "scale": 2.6,
+      "flip": true
+    },
+    {
+      "use": "xiyou/structure/stone-table.svg",
+      "at": [
+        480,
+        500
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/people/spider-red.svg",
+      "at": [
+        320,
+        430
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/people/spider-orange.svg",
+      "at": [
+        300,
+        540
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/people/spider-yellow.svg",
+      "at": [
+        630,
+        540
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/people/spider-green.svg",
+      "at": [
+        640,
+        420
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/people/spider-teal.svg",
+      "at": [
+        110,
+        550
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/people/spider-blue.svg",
+      "at": [
+        860,
+        550
+      ],
+      "scale": 3.0,
+      "flip": true
+    },
+    {
+      "use": "xiyou/people/spider-purple.svg",
+      "at": [
+        480,
+        400
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/structure/pearl-lamp.svg",
+      "at": [
+        [
+          400,
+          370
+        ],
+        [
+          560,
+          370
+        ]
+      ],
+      "scale": 2.2
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "비단 방",
+        "en": "Silk room",
+        "zh": "丝房"
+      },
+      "at": [
+        480,
+        120
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🕸️",
+        "kind": "지명",
+        "title": {
+          "ko": "비단 방",
+          "en": "Silk room",
+          "zh": "丝房"
+        },
+        "desc": {
+          "ko": "소설에는 돌 탁자와 돌 걸상이 있는 동굴이라고 해요. 베틀과 비단 장식은 상상으로 더했어요.",
+          "en": "The novel mentions stone tables and stools; the looms and silk are imagined.",
+          "zh": "小说写洞中有石桌石凳；织机与丝绸为想象添笔。"
+        }
+      }
+    }
+  ]
+}

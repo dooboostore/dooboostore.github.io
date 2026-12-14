@@ -1,0 +1,280 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/pagoda.svg",
+      "at": [
+        190,
+        480
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/structure/stone-mark.svg",
+      "at": [
+        [
+          640,
+          500
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "xiyou/structure/pine-rock.svg",
+      "at": [
+        [
+          360,
+          420
+        ],
+        [
+          650,
+          420
+        ],
+        [
+          140,
+          770
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "dune/nature/thornbush.svg",
+      "at": [
+        [
+          300,
+          720
+        ],
+        [
+          560,
+          700
+        ],
+        [
+          820,
+          720
+        ],
+        [
+          150,
+          660
+        ],
+        [
+          600,
+          830
+        ],
+        [
+          400,
+          850
+        ]
+      ],
+      "scale": 1.5
+    },
+    {
+      "use": "dune/nature/rock.svg",
+      "at": [
+        [
+          420,
+          680
+        ],
+        [
+          250,
+          860
+        ],
+        [
+          800,
+          820
+        ]
+      ],
+      "scale": 1.4
+    },
+    {
+      "use": "xiyou/structure/campfire.svg",
+      "at": [
+        450,
+        724
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/people/sanzang-read.svg",
+      "at": [
+        376,
+        714
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/people/bajie-nap.svg",
+      "at": [
+        322,
+        775
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/people/wujing.svg",
+      "at": [
+        534,
+        712
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "xiyou/structure/luggage.svg",
+      "at": [
+        584,
+        730
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "xiyou/people/horse.svg",
+      "at": [
+        746,
+        640
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        [
+          540,
+          430
+        ]
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "nature/round-tree.svg",
+      "at": [
+        [
+          230,
+          700
+        ],
+        [
+          120,
+          640
+        ]
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "animal/butterfly",
+      "count": 3,
+      "area": [
+        240,
+        640,
+        300,
+        160
+      ],
+      "scale": 1.4,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 10,
+        "pause": [
+          1,
+          6
+        ]
+      },
+      "avoid": [],
+      "vars": {
+        "--wing": [
+          "#ffffff",
+          "#ffd36e",
+          "#a6dcff"
+        ]
+      }
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 230 C700 170 400 290 -60 210",
+        "dur": 60
+      }
+    },
+    {
+      "use": "mist/animal/rabbit.svg",
+      "count": 1,
+      "area": [
+        120,
+        800,
+        200,
+        80
+      ],
+      "scale": 1.5,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 6,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "설산",
+        "en": "Snowy peaks",
+        "zh": "雪山"
+      },
+      "at": [
+        520,
+        330
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🏔️",
+        "kind": "지명",
+        "title": {
+          "ko": "설산",
+          "en": "Snowy peaks",
+          "zh": "雪山"
+        },
+        "desc": {
+          "ko": "여든한 가지 어려움을 하나씩 넘어가는 긴 길이에요. 풍경은 상상이에요.",
+          "en": "A long road of eighty-one trials; the scenery is imagined.",
+          "zh": "历经九九八十一难的漫长道路，风景为想象。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "잠깐의 쉼",
+        "en": "A short rest",
+        "zh": "歇脚"
+      },
+      "at": [
+        450,
+        800
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🏕️",
+        "kind": "지명",
+        "title": {
+          "ko": "잠깐의 쉼",
+          "en": "A short rest",
+          "zh": "歇脚"
+        },
+        "desc": {
+          "ko": "삼장은 경을 읽고, 팔계는 졸고, 오정은 불을 돌보고, 오공은 바위 앞에서 길을 살펴요. 백룡마는 물가에서 목을 축여요. 지어낸 쉼의 한때예요.",
+          "en": "Sanzang reads, Bajie dozes, Wujing tends the fire, Wukong watches the road and the white horse drinks by the river. An invented moment of rest.",
+          "zh": "唐僧诵经，八戒打盹，沙僧照看篝火，悟空望路，白龙马在河边饮水。这是想象中的歇脚时光。"
+        }
+      }
+    }
+  ]
+}

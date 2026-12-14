@@ -1,0 +1,297 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "babel/structure/mud-house.svg",
+      "at": [
+        [
+          220,
+          495
+        ],
+        [
+          480,
+          495
+        ],
+        [
+          740,
+          495
+        ]
+      ],
+      "scale": 2.5
+    },
+    {
+      "use": "babel/structure/mud-house.svg",
+      "at": [
+        [
+          350,
+          488
+        ],
+        [
+          610,
+          488
+        ]
+      ],
+      "scale": 2.3,
+      "vars": {
+        "--wall": "#efd2a0",
+        "--cloth": "#3f8a86"
+      }
+    },
+    {
+      "use": "babel/structure/garden-bed.svg",
+      "at": [
+        [
+          200,
+          575
+        ],
+        [
+          285,
+          572
+        ],
+        [
+          660,
+          565
+        ],
+        [
+          750,
+          575
+        ],
+        [
+          230,
+          695
+        ],
+        [
+          320,
+          700
+        ],
+        [
+          640,
+          702
+        ],
+        [
+          730,
+          698
+        ]
+      ],
+      "scale": 2.1
+    },
+    {
+      "use": "babel/structure/brick-cart.svg",
+      "at": [
+        [
+          480,
+          665
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "babel/structure/brick-stack.svg",
+      "at": [
+        [
+          810,
+          680
+        ]
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "babel/people/gardener.svg",
+      "count": 1,
+      "area": [
+        220,
+        585,
+        170,
+        50
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/kudda.svg",
+      "count": 1,
+      "area": [
+        380,
+        560,
+        180,
+        40
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/child.svg",
+      "count": 2,
+      "area": [
+        560,
+        570,
+        150,
+        40
+      ],
+      "scale": 1.4,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/hillalum.svg",
+      "count": 1,
+      "area": [
+        280,
+        635,
+        110,
+        25
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "animal/pigeon",
+      "count": 3,
+      "area": [
+        400,
+        540,
+        160,
+        40
+      ],
+      "scale": 1.4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          1,
+          5
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "층마을",
+        "en": "Level village",
+        "zh": "层村"
+      },
+      "at": [
+        480,
+        530
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🏠",
+        "kind": "지명",
+        "title": {
+          "ko": "층마을",
+          "en": "Level village",
+          "zh": "层村"
+        },
+        "desc": {
+          "ko": "너무 높아서 오르내리기 힘든 곳에는 사람들이 눌러 살아요. 여기서 태어난 아이는 땅을 밟아 본 적이 없기도 해요.",
+          "en": "So far up that going down is a journey in itself, people simply live here; some children born here have never stood on the ground.",
+          "zh": "高到上下一趟就是远行，人们便在此定居；有些在这里出生的孩子从未踩过地面。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "발코니 텃밭",
+        "en": "Balcony gardens",
+        "zh": "露台菜园"
+      },
+      "at": [
+        270,
+        730
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🥬",
+        "kind": "지명",
+        "title": {
+          "ko": "발코니 텃밭",
+          "en": "Balcony gardens",
+          "zh": "露台菜园"
+        },
+        "desc": {
+          "ko": "탑의 턱마다 흙을 담아 채소를 길러요. 집과 밭의 배치는 상상이에요.",
+          "en": "Soil on the ledges grows vegetables. The layout of homes and plots is imagined.",
+          "zh": "塔的平台上培土种菜。房屋与菜地的布局为想象。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "수레 길",
+        "en": "Cart ramp",
+        "zh": "车道"
+      },
+      "at": [
+        760,
+        630
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🛞",
+        "kind": "지명",
+        "title": {
+          "ko": "수레 길",
+          "en": "Cart ramp",
+          "zh": "车道"
+        },
+        "desc": {
+          "ko": "수레꾼들이 구간을 나눠 벽돌을 끌어올려요.",
+          "en": "Teams of pullers haul the bricks up in relays.",
+          "zh": "拉车人分段接力把砖运上去。"
+        }
+      }
+    }
+  ]
+}

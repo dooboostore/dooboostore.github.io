@@ -1,0 +1,263 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "babel/structure/vault-tunnel.svg",
+      "at": [
+        480,
+        492
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "babel/structure/seal-stone.svg",
+      "at": [
+        [
+          290,
+          520
+        ],
+        [
+          680,
+          520
+        ]
+      ],
+      "scale": 2.3
+    },
+    {
+      "use": "babel/structure/rubble.svg",
+      "at": [
+        [
+          190,
+          560
+        ],
+        [
+          770,
+          565
+        ],
+        [
+          220,
+          640
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "babel/structure/brick-stack.svg",
+      "at": [
+        [
+          760,
+          690
+        ],
+        [
+          820,
+          650
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "babel/structure/brick-cart.svg",
+      "at": [
+        [
+          200,
+          700
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "babel/structure/mud-house.svg",
+      "at": [
+        [
+          800,
+          515
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "babel/people/hillalum.svg",
+      "count": 1,
+      "area": [
+        370,
+        550,
+        100,
+        60
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/nanni.svg",
+      "count": 1,
+      "area": [
+        500,
+        550,
+        110,
+        60
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/stonecutter.svg",
+      "count": 1,
+      "area": [
+        300,
+        625,
+        110,
+        50
+      ],
+      "scale": 1.55,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/stonecutter.svg",
+      "count": 1,
+      "area": [
+        560,
+        630,
+        120,
+        50
+      ],
+      "scale": 1.4,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 1.6,
+        "pause": [
+          2,
+          9
+        ]
+      },
+      "vars": {
+        "--hood": "#e9a07a",
+        "--stripe": "#a8473c",
+        "--skin": "#9a6440"
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "하늘 천장",
+        "en": "Vault of Heaven",
+        "zh": "天穹"
+      },
+      "at": [
+        480,
+        240
+      ],
+      "size": 15,
+      "info": {
+        "emoji": "🪨",
+        "kind": "지명",
+        "title": {
+          "ko": "하늘 천장",
+          "en": "Vault of Heaven",
+          "zh": "天穹"
+        },
+        "desc": {
+          "ko": "손을 대 보면 차갑고 단단한 화강암이에요. 탑을 쌓은 사람들은 여기를 파고 올라가려 해요.",
+          "en": "To the touch it is cold, hard granite. The builders mean to dig upward into it.",
+          "zh": "摸上去是冰冷坚硬的花岗岩。建塔的人打算向上凿进去。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "갱도",
+        "en": "Tunnel",
+        "zh": "坑道"
+      },
+      "at": [
+        480,
+        506
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "⛏️",
+        "kind": "지명",
+        "title": {
+          "ko": "갱도",
+          "en": "Tunnel",
+          "zh": "坑道"
+        },
+        "desc": {
+          "ko": "엘람의 광부와 이집트의 석공이 몇 해에 걸쳐 조심조심 파 올라가요. 그 뒤의 이야기는 책에서 만나 보세요.",
+          "en": "Miners from Elam and stoneworkers from Egypt dig upward with care over years. For what happens next, read the story.",
+          "zh": "埃兰矿工与埃及石匠经年小心向上开凿。后续请读原作。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "막음돌",
+        "en": "Sealing stone",
+        "zh": "封堵石"
+      },
+      "at": [
+        290,
+        536
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🚪",
+        "kind": "지명",
+        "title": {
+          "ko": "막음돌",
+          "en": "Sealing stone",
+          "zh": "封堵石"
+        },
+        "desc": {
+          "ko": "혹시 위에서 물이 터지면 통로를 막으려고 준비한 화강암 돌이에요.",
+          "en": "Granite held ready to shut the passage in case water bursts in from above.",
+          "zh": "备好的花岗岩，万一上方涌水就用它封住通道。"
+        }
+      }
+    }
+  ]
+}

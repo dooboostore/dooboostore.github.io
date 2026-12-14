@@ -1,0 +1,240 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/lotus-cave.svg",
+      "at": [
+        480,
+        470
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "xiyou/people/gold-horn.svg",
+      "at": [
+        380,
+        590
+      ],
+      "scale": 2.1
+    },
+    {
+      "use": "xiyou/people/silver-horn.svg",
+      "at": [
+        575,
+        600
+      ],
+      "scale": 2.1
+    },
+    {
+      "use": "xiyou/structure/gourd.svg",
+      "at": [
+        640,
+        640
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "xiyou/people/little-demon.svg",
+      "at": [
+        300,
+        700
+      ],
+      "scale": 1.8,
+      "flip": true
+    },
+    {
+      "use": "xiyou/people/laojun.svg",
+      "at": [
+        660,
+        540
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        420,
+        720
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "xiyou/people/little-demon.svg",
+      "count": 1,
+      "area": [
+        180,
+        760,
+        140,
+        80
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "xiyou/structure/stone-table.svg",
+      "at": [
+        480,
+        620
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "xiyou/structure/pine-rock.svg",
+      "at": [
+        [
+          190,
+          450
+        ],
+        [
+          780,
+          430
+        ]
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "nature/round-tree.svg",
+      "at": [
+        [
+          110,
+          640
+        ],
+        [
+          860,
+          640
+        ],
+        [
+          240,
+          800
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "mist/animal/crane.svg",
+      "count": 1,
+      "area": [
+        660,
+        860,
+        160,
+        40
+      ],
+      "scale": 1.6,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "use": "mist/animal/deer.svg",
+      "count": 1,
+      "area": [
+        130,
+        720,
+        100,
+        60
+      ],
+      "scale": 1.8,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 180 C700 120 400 240 -60 160",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "다섯 보물",
+        "en": "Five treasures",
+        "zh": "五件宝贝"
+      },
+      "at": [
+        480,
+        800
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🏺",
+        "kind": "지명",
+        "title": {
+          "ko": "다섯 보물",
+          "en": "Five treasures",
+          "zh": "五件宝贝"
+        },
+        "desc": {
+          "ko": "호리병, 옥정병, 칠성검, 파초선, 황금 밧줄이에요. 모두 태상노군의 물건이었어요.",
+          "en": "Gourd, jade vase, seven-star sword, a fan and a golden cord, all belonging to Laozi.",
+          "zh": "葫芦、净瓶、七星剑、芭蕉扇、幌金绳，原都是老君之物。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "연못",
+        "en": "Lotus pond",
+        "zh": "莲池"
+      },
+      "at": [
+        760,
+        842
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🪷",
+        "kind": "지명",
+        "title": {
+          "ko": "연못",
+          "en": "Lotus pond",
+          "zh": "莲池"
+        },
+        "desc": {
+          "ko": "연못은 상상으로 더한 풍경이에요.",
+          "en": "The pond is an added, imagined touch.",
+          "zh": "莲池为想象的景色。"
+        }
+      }
+    }
+  ]
+}

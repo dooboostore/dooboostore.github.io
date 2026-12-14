@@ -1,0 +1,226 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/bone-rock.svg",
+      "at": [
+        [
+          210,
+          470
+        ],
+        [
+          760,
+          460
+        ]
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "xiyou/structure/pine-rock.svg",
+      "at": [
+        [
+          330,
+          380
+        ],
+        [
+          640,
+          380
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "nature/round-tree.svg",
+      "at": [
+        [
+          120,
+          600
+        ],
+        [
+          850,
+          590
+        ],
+        [
+          200,
+          840
+        ],
+        [
+          780,
+          850
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "xiyou/people/bone-lady.svg",
+      "at": [
+        480,
+        480
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/people/bone-girl.svg",
+      "at": [
+        360,
+        610
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "xiyou/people/bone-granny.svg",
+      "at": [
+        600,
+        700
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "xiyou/people/bone-grandpa.svg",
+      "at": [
+        770,
+        640
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        280,
+        660
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "xiyou/structure/stone-table.svg",
+      "at": [
+        480,
+        540
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "mist/animal/rabbit.svg",
+      "count": 3,
+      "area": [
+        300,
+        760,
+        360,
+        100
+      ],
+      "scale": 1.5,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 6,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "use": "animal/butterfly",
+      "count": 4,
+      "area": [
+        200,
+        500,
+        560,
+        300
+      ],
+      "scale": 1.4,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 10,
+        "pause": [
+          1,
+          6
+        ]
+      },
+      "avoid": [],
+      "vars": {
+        "--wing": [
+          "#ffffff",
+          "#ffd36e",
+          "#a6dcff"
+        ]
+      }
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 200 C700 140 400 260 -60 180",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "세 번의 변장",
+        "en": "Three disguises",
+        "zh": "三次变化"
+      },
+      "at": [
+        480,
+        780
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🎭",
+        "kind": "지명",
+        "title": {
+          "ko": "세 번의 변장",
+          "en": "Three disguises",
+          "zh": "三次变化"
+        },
+        "desc": {
+          "ko": "아가씨, 할머니, 할아버지로 세 번 찾아와요. 오공은 번번이 알아보지만 삼장은 믿지 않고 오공을 돌려보내요.",
+          "en": "She comes as a girl, a granny and a grandpa. Wukong sees through each, but Sanzang doubts him and sends him away.",
+          "zh": "她先后扮作村姑、老妇、老翁。悟空每次识破，唐僧却不信，把他赶走。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "흰 바위",
+        "en": "White rocks",
+        "zh": "白石堆"
+      },
+      "at": [
+        760,
+        500
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🪨",
+        "kind": "지명",
+        "title": {
+          "ko": "흰 바위",
+          "en": "White rocks",
+          "zh": "白石堆"
+        },
+        "desc": {
+          "ko": "고개의 풍경은 상상이에요. 밥상 차린 모습도 순하게 바꾼 것이에요.",
+          "en": "The scenery is imagined, and the picnic is a gentle twist.",
+          "zh": "山岭景色为想象，野餐是温和的改编。"
+        }
+      }
+    }
+  ]
+}

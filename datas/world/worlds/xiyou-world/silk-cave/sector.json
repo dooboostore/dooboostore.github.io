@@ -1,0 +1,251 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/silk-cave.svg",
+      "at": [
+        480,
+        460
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "xiyou/structure/pavilion.svg",
+      "at": [
+        250,
+        610
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/structure/silk-web.svg",
+      "at": [
+        [
+          180,
+          460
+        ],
+        [
+          770,
+          450
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "xiyou/people/spider-red.svg",
+      "at": [
+        420,
+        560
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/people/spider-orange.svg",
+      "at": [
+        500,
+        590
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/people/spider-yellow.svg",
+      "at": [
+        580,
+        556
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/people/spider-green.svg",
+      "at": [
+        480,
+        650
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/people/spider-teal.svg",
+      "at": [
+        200,
+        690
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/people/spider-blue.svg",
+      "at": [
+        320,
+        730
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/people/spider-purple.svg",
+      "at": [
+        400,
+        660
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          110,
+          560
+        ],
+        [
+          870,
+          460
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          130,
+          740
+        ],
+        [
+          880,
+          720
+        ]
+      ],
+      "scale": 1.4,
+      "flip": true
+    },
+    {
+      "use": "xiyou/people/sanzang-read.svg",
+      "at": [
+        600,
+        740
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "animal/butterfly",
+      "count": 7,
+      "area": [
+        200,
+        460,
+        560,
+        340
+      ],
+      "scale": 1.4,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 10,
+        "pause": [
+          1,
+          6
+        ]
+      },
+      "avoid": [],
+      "vars": {
+        "--wing": [
+          "#ffffff",
+          "#ffd36e",
+          "#a6dcff"
+        ]
+      }
+    },
+    {
+      "use": "mist/animal/frog.svg",
+      "count": 1,
+      "area": [
+        690,
+        660,
+        100,
+        40
+      ],
+      "scale": 1.3,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 2,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 170 C700 110 400 230 -60 150",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "수놓기와 공차기",
+        "en": "Needlework and kickball",
+        "zh": "刺绣与踢球"
+      },
+      "at": [
+        480,
+        720
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🧵",
+        "kind": "지명",
+        "title": {
+          "ko": "수놓기와 공차기",
+          "en": "Needlework and kickball",
+          "zh": "刺绣与踢球"
+        },
+        "desc": {
+          "ko": "삼장이 밥을 얻으러 갔을 때, 넷은 수를 놓고 셋은 공을 차고 있었어요.",
+          "en": "When Sanzang came begging for food, four sisters were embroidering and three were kicking a ball.",
+          "zh": "唐僧化斋时，四个在做针线，三个在踢气球。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "탁구천 온천",
+        "en": "Zhuogou Spring",
+        "zh": "濯垢泉"
+      },
+      "at": [
+        770,
+        690
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "♨️",
+        "kind": "지명",
+        "title": {
+          "ko": "탁구천 온천",
+          "en": "Zhuogou Spring",
+          "zh": "濯垢泉"
+        },
+        "desc": {
+          "ko": "하늘 선녀들의 목욕터였다는 따뜻한 샘이에요.",
+          "en": "A warm spring said to have been the bathing pool of seven heavenly maidens.",
+          "zh": "原是上方七仙姑浴池的温泉。"
+        }
+      }
+    }
+  ]
+}

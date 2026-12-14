@@ -1,0 +1,143 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/stone-table.svg",
+      "at": [
+        480,
+        544
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "xiyou/structure/stone-bed.svg",
+      "at": [
+        [
+          170,
+          450
+        ],
+        [
+          800,
+          450
+        ]
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        322,
+        506
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "xiyou/people/monkey-peach.svg",
+      "at": [
+        386,
+        574
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/people/monkey-elder.svg",
+      "at": [
+        636,
+        516
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "xiyou/people/monkey-play.svg",
+      "at": [
+        214,
+        556
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "xiyou/people/monkey-play.svg",
+      "count": 2,
+      "area": [
+        640,
+        540,
+        240,
+        40
+      ],
+      "scale": 2.4,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 30,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "철다리",
+        "en": "Iron-plate bridge",
+        "zh": "铁板桥"
+      },
+      "at": [
+        480,
+        384
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🌉",
+        "kind": "지명",
+        "title": {
+          "ko": "철다리",
+          "en": "Iron-plate bridge",
+          "zh": "铁板桥"
+        },
+        "desc": {
+          "ko": "소설에는 폭포 뒤에 철판 다리가 있고, 그 너머에 돌로 된 살림살이가 있다고 해요.",
+          "en": "The novel describes an iron-plate bridge behind the falls and stone furnishings beyond.",
+          "zh": "小说写瀑布后有铁板桥，桥那边是石制家什。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "원숭이 잔치",
+        "en": "Monkey feast",
+        "zh": "猴群宴"
+      },
+      "at": [
+        480,
+        570
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🍑",
+        "kind": "지명",
+        "title": {
+          "ko": "원숭이 잔치",
+          "en": "Monkey feast",
+          "zh": "猴群宴"
+        },
+        "desc": {
+          "ko": "왕이 된 돌원숭이와 무리가 과일을 나눠 먹어요. 방의 모양은 상상이에요.",
+          "en": "The new king and his troop share fruit; the room’s shape is imagined.",
+          "zh": "新猴王与众猴分食果子，室内布局为想象。"
+        }
+      }
+    }
+  ]
+}

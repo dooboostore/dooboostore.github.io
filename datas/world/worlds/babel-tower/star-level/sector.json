@@ -1,0 +1,283 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "babel/structure/star.svg",
+      "at": [
+        [
+          180,
+          330
+        ],
+        [
+          810,
+          290
+        ],
+        [
+          790,
+          500
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "babel/structure/star.svg",
+      "at": [
+        [
+          220,
+          180
+        ],
+        [
+          730,
+          150
+        ],
+        [
+          130,
+          520
+        ],
+        [
+          850,
+          400
+        ]
+      ],
+      "scale": 1.6
+    },
+    {
+      "use": "babel/structure/mud-house.svg",
+      "at": [
+        [
+          345,
+          505
+        ],
+        [
+          615,
+          505
+        ]
+      ],
+      "scale": 2.3,
+      "vars": {
+        "--wall": "#d9c4a0",
+        "--cloth": "#6a5ab0"
+      }
+    },
+    {
+      "use": "babel/structure/star-metal.svg",
+      "at": [
+        [
+          480,
+          530
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "babel/structure/brick-cart.svg",
+      "at": [
+        [
+          760,
+          620
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "babel/structure/garden-bed.svg",
+      "at": [
+        [
+          185,
+          590
+        ],
+        [
+          265,
+          640
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "babel/structure/hanging-vine.svg",
+      "at": [
+        [
+          160,
+          765
+        ],
+        [
+          250,
+          775
+        ],
+        [
+          350,
+          768
+        ],
+        [
+          600,
+          772
+        ],
+        [
+          700,
+          765
+        ],
+        [
+          800,
+          770
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "babel/people/hillalum.svg",
+      "count": 1,
+      "area": [
+        360,
+        570,
+        150,
+        50
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/nanni.svg",
+      "count": 1,
+      "area": [
+        520,
+        570,
+        150,
+        50
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/kudda.svg",
+      "count": 1,
+      "area": [
+        430,
+        620,
+        180,
+        25
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "별 곁의 턱",
+        "en": "Ledge among the stars",
+        "zh": "星间平台"
+      },
+      "at": [
+        480,
+        690
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "⭐",
+        "kind": "지명",
+        "title": {
+          "ko": "별 곁의 턱",
+          "en": "Ledge among the stars",
+          "zh": "星间平台"
+        },
+        "desc": {
+          "ko": "해를 지나 더 오르면 별들이 곁에 있어요. 소설 속 별은 손에 닿을 듯한 빛 덩어리예요.",
+          "en": "Above the Sun the stars are close by; in this story they are lights of a size one can walk up to.",
+          "zh": "越过太阳再往上，星星就在身旁；小说中的星是可以走近的光团。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "하늘 쇠",
+        "en": "Sky metal",
+        "zh": "天铁"
+      },
+      "at": [
+        480,
+        558
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🪨",
+        "kind": "지명",
+        "title": {
+          "ko": "하늘 쇠",
+          "en": "Sky metal",
+          "zh": "天铁"
+        },
+        "desc": {
+          "ko": "떨어진 별이 식으면 귀한 쇠가 돼요. 여기 놓인 덩어리는 상상으로 그린 것이에요.",
+          "en": "A fallen star cools into a precious metal. This lump is drawn from imagination.",
+          "zh": "坠落的星星冷却后成为珍贵的金属。这块为想象绘制。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "거꾸로 자라는 풀",
+        "en": "Downward plants",
+        "zh": "向下生长的植物"
+      },
+      "at": [
+        480,
+        790
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌿",
+        "kind": "지명",
+        "title": {
+          "ko": "거꾸로 자라는 풀",
+          "en": "Downward plants",
+          "zh": "向下生长的植物"
+        },
+        "desc": {
+          "ko": "해가 아래에 있어서 식물이 빛을 찾아 옆으로, 아래로 뻗어요.",
+          "en": "With the Sun below, plants stretch sideways and down to reach the light.",
+          "zh": "太阳在下方，植物为了取光向侧面和下方生长。"
+        }
+      }
+    }
+  ]
+}

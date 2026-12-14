@@ -1,0 +1,161 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "mist/structure/salt-shed.svg",
+      "at": [
+        260,
+        430
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "mist/structure/salt-mounds.svg",
+      "at": [
+        [
+          640,
+          420
+        ],
+        [
+          170,
+          760
+        ],
+        [
+          770,
+          790
+        ]
+      ],
+      "scale": 2.3
+    },
+    {
+      "use": "mist/structure/water-wheel.svg",
+      "at": [
+        150,
+        600
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "mist/people/baekgyeol.svg",
+      "at": [
+        320,
+        440
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "mist/people/geoul.svg",
+      "count": 1,
+      "area": [
+        660,
+        430,
+        120,
+        30
+      ],
+      "scale": 1.9,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mist/people/solbi.svg",
+      "at": [
+        480,
+        774
+      ],
+      "scale": 2.1
+    },
+    {
+      "use": "mist/animal/donkey.svg",
+      "count": 1,
+      "area": [
+        780,
+        620,
+        70,
+        120
+      ],
+      "scale": 2.0,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "use": "mist/animal/crane.svg",
+      "at": [
+        [
+          235,
+          715
+        ],
+        [
+          850,
+          540
+        ]
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 200 C700 140 400 260 -60 180",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "거울 호수",
+        "en": "Mirror lake",
+        "zh": "镜湖"
+      },
+      "at": [
+        480,
+        600
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🪞",
+        "kind": "지명",
+        "title": {
+          "ko": "거울 호수",
+          "en": "Mirror lake",
+          "zh": "镜湖"
+        },
+        "desc": {
+          "ko": "물에 비친 자기 얼굴이 몹시 고단해 보여서, 솔비는 처음으로 한나절을 푹 쉬었어요. 백결은 불꽃이 흔들리지 않게 소금 결정 하나를 주었어요.",
+          "en": "Seeing how tired her reflection looked, Solbi rested half a day. Baekgyeol gave her a salt crystal to keep a flame steady.",
+          "zh": "看到水中疲惫的自己，率比歇了半日。白结送她一粒能稳住火苗的盐晶。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "radiusKm": 6371,
+  "surface": [
+    "#9fd9f0",
+    "#4f9ad0"
+  ],
+  "glow": "#cfeaff",
+  "features": "features.json",
+  "styles": {
+    "edge": {
+      "stroke": "#5b4636"
+    },
+    "shade": {
+      "stroke": "#000000",
+      "opacity": 0.12
+    },
+    "light": {
+      "stroke": "#ffffff",
+      "opacity": 0.28
+    },
+    "cloud": {
+      "fill": "#ffffff"
+    },
+    "cloud-base": {
+      "stroke": "#ffffff"
+    },
+    "trunk": {
+      "stroke": "#8a5a3f"
+    },
+    "leaf": {
+      "fill": "#6fae5a",
+      "stroke": "#4f7f3e"
+    },
+    "wall": {
+      "stroke": "#f1dcb4"
+    },
+    "roof": {
+      "stroke": "#5d6c7a"
+    },
+    "door": {
+      "stroke": "#8a4a3a"
+    },
+    "wave": {
+      "stroke": "#ffffff",
+      "opacity": 0.75
+    },
+    "shore": {
+      "fill": "#f4e3ae"
+    },
+    "land": {
+      "fill": "#b3de92"
+    },
+    "desert": {
+      "fill": "#e8cd8e"
+    },
+    "hill": {
+      "stroke": "#7fb86a"
+    },
+    "mount": {
+      "stroke": "#9a9a86"
+    },
+    "snow": {
+      "stroke": "#ffffff"
+    },
+    "fall": {
+      "stroke": "#bfeaf8"
+    },
+    "foam": {
+      "stroke": "#ffffff"
+    },
+    "peach": {
+      "fill": "#ffab96",
+      "stroke": "#d9786a"
+    },
+    "bubble": {
+      "fill": "#cdf0fa",
+      "stroke": "#ffffff",
+      "opacity": 0.55
+    },
+    "pearl": {
+      "fill": "#eefaff",
+      "stroke": "#9fd0e8"
+    },
+    "coral": {
+      "stroke": "#f08a7a"
+    },
+    "road-edge": {
+      "stroke": "#b99452"
+    },
+    "road": {
+      "stroke": "#f3dfb4"
+    },
+    "sun-glow": {
+      "fill": "#ffe58a",
+      "opacity": 0.4
+    },
+    "sun": {
+      "fill": "#ffcf55",
+      "stroke": "#e0983a"
+    },
+    "bone": {
+      "stroke": "#eeeadc"
+    },
+    "mesae": {
+      "stroke": "#6a6258"
+    },
+    "mesa": {
+      "stroke": "#a8a89c"
+    },
+    "mesatop": {
+      "stroke": "#6fae5a"
+    },
+    "cavemouth": {
+      "fill": "#4a3f48",
+      "stroke": "#ffd97a"
+    },
+    "redhill": {
+      "stroke": "#b86a52"
+    },
+    "blaze": {
+      "stroke": "#d9684a"
+    },
+    "flame": {
+      "stroke": "#ffb03a"
+    },
+    "silkbg": {
+      "fill": "#b7a8c8",
+      "stroke": "#8a7a9c"
+    },
+    "silk": {
+      "stroke": "#ffffff"
+    }
+  },
+  "spin": 0,
+  "radio": false,
+  "atmosphere": true,
+  "graticule": false
+}

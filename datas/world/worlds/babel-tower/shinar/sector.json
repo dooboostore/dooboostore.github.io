@@ -1,0 +1,343 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "babel/structure/tower.svg",
+      "at": [
+        480,
+        560
+      ],
+      "scale": 2.7
+    },
+    {
+      "use": "babel/structure/mud-house.svg",
+      "at": [
+        [
+          250,
+          455
+        ],
+        [
+          300,
+          365
+        ],
+        [
+          715,
+          455
+        ],
+        [
+          665,
+          365
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "babel/structure/mud-house.svg",
+      "at": [
+        [
+          275,
+          560
+        ],
+        [
+          760,
+          560
+        ]
+      ],
+      "scale": 2.0,
+      "vars": {
+        "--wall": "#efd2a0",
+        "--cloth": "#3f8a86"
+      }
+    },
+    {
+      "use": "babel/structure/kiln.svg",
+      "at": [
+        [
+          745,
+          740
+        ],
+        [
+          825,
+          690
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "babel/structure/brick-stack.svg",
+      "at": [
+        [
+          660,
+          745
+        ],
+        [
+          700,
+          800
+        ],
+        [
+          610,
+          790
+        ],
+        [
+          350,
+          590
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "babel/structure/brick-cart.svg",
+      "at": [
+        [
+          410,
+          720
+        ],
+        [
+          565,
+          860
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "egypt/nature/palm.svg",
+      "at": [
+        [
+          250,
+          720
+        ],
+        [
+          275,
+          790
+        ],
+        [
+          830,
+          400
+        ],
+        [
+          780,
+          330
+        ],
+        [
+          260,
+          280
+        ],
+        [
+          660,
+          270
+        ],
+        [
+          860,
+          600
+        ],
+        [
+          350,
+          870
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "babel/people/hillalum.svg",
+      "count": 1,
+      "area": [
+        520,
+        620,
+        130,
+        60
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.4,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/nanni.svg",
+      "count": 1,
+      "area": [
+        340,
+        630,
+        120,
+        60
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.2,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/lugatum.svg",
+      "count": 1,
+      "area": [
+        420,
+        740,
+        160,
+        80
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 2.6,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/brickmaker.svg",
+      "count": 1,
+      "area": [
+        620,
+        690,
+        100,
+        60
+      ],
+      "scale": 1.5,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "babel/people/child.svg",
+      "count": 1,
+      "area": [
+        300,
+        720,
+        100,
+        60
+      ],
+      "scale": 1.4,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "바빌론의 탑",
+        "en": "Tower of Babylon",
+        "zh": "巴比伦塔"
+      },
+      "at": [
+        480,
+        598
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🧱",
+        "kind": "지명",
+        "title": {
+          "ko": "바빌론의 탑",
+          "en": "Tower of Babylon",
+          "zh": "巴比伦塔"
+        },
+        "desc": {
+          "ko": "경사로가 감고 올라가는 벽돌 탑이에요. 꼭대기는 여기서 보이지 않아요. 다음 높이는 지구본에서 탑을 따라 위(북쪽)로 가면 나와요.",
+          "en": "A brick tower with ramps winding round it; its top cannot be seen from here. The higher levels lie up (north) along the tower on the globe.",
+          "zh": "坡道盘旋而上的砖塔，从这里望不到顶。更高处在地球仪上沿塔向上（北）。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "벽돌 가마",
+        "en": "Brick kilns",
+        "zh": "砖窑"
+      },
+      "at": [
+        785,
+        780
+      ],
+      "size": 13,
+      "info": {
+        "emoji": "🔥",
+        "kind": "지명",
+        "title": {
+          "ko": "벽돌 가마",
+          "en": "Brick kilns",
+          "zh": "砖窑"
+        },
+        "desc": {
+          "ko": "탑에 올릴 벽돌을 굽는 곳이에요. 벽돌은 수레에 실려 몇 달 길을 올라가요.",
+          "en": "Bricks for the tower are fired here, then carted up a road that takes months.",
+          "zh": "烧制塔砖的地方，砖块装车走上数月的路。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "유프라테스 강",
+        "en": "Euphrates",
+        "zh": "幼发拉底河"
+      },
+      "at": [
+        190,
+        690
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🏞️",
+        "kind": "지명",
+        "title": {
+          "ko": "유프라테스 강",
+          "en": "Euphrates",
+          "zh": "幼发拉底河"
+        },
+        "desc": {
+          "ko": "성 곁을 흐르는 강이에요. 강 위치는 상상으로 그렸어요.",
+          "en": "The river by the city; its course here is imagined.",
+          "zh": "城边的河流，这里的河道为想象绘制。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/heaven-gate.svg",
+      "at": [
+        480,
+        800
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          205,
+          405
+        ],
+        [
+          668,
+          520
+        ],
+        [
+          318,
+          716
+        ]
+      ],
+      "scale": 2.15
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          322,
+          372
+        ],
+        [
+          760,
+          436
+        ],
+        [
+          196,
+          628
+        ]
+      ],
+      "scale": 1.5,
+      "flip": true
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          262,
+          492
+        ],
+        [
+          622,
+          372
+        ],
+        [
+          704,
+          706
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          400,
+          300
+        ],
+        [
+          748,
+          622
+        ],
+        [
+          396,
+          668
+        ]
+      ],
+      "scale": 1.25
+    },
+    {
+      "use": "xiyou/structure/peach-tree.svg",
+      "at": [
+        [
+          548,
+          322
+        ],
+        [
+          640,
+          668
+        ]
+      ],
+      "scale": 1.95,
+      "flip": true
+    },
+    {
+      "use": "nature/flowers.svg",
+      "at": [
+        [
+          400,
+          480
+        ],
+        [
+          560,
+          480
+        ],
+        [
+          400,
+          610
+        ],
+        [
+          560,
+          610
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/structure/cloud-puff.svg",
+      "at": [
+        [
+          150,
+          330
+        ],
+        [
+          820,
+          320
+        ],
+        [
+          130,
+          740
+        ],
+        [
+          830,
+          760
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/people/fairy.svg",
+      "count": 1,
+      "area": [
+        330,
+        550,
+        120,
+        50
+      ],
+      "scale": 1.6,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 1.8,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "count": 1,
+      "area": [
+        520,
+        520,
+        120,
+        60
+      ],
+      "scale": 1.6,
+      "spacing": 12,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3.0,
+        "pause": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "use": "animal/butterfly",
+      "count": 6,
+      "area": [
+        200,
+        300,
+        560,
+        400
+      ],
+      "scale": 1.4,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 10,
+        "pause": [
+          1,
+          6
+        ]
+      },
+      "avoid": [],
+      "vars": {
+        "--wing": [
+          "#ffffff",
+          "#ffd36e",
+          "#a6dcff"
+        ]
+      }
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 160 C700 100 400 220 -60 140",
+        "dur": 60
+      }
+    },
+    {
+      "use": "mist/animal/crane.svg",
+      "count": 1,
+      "area": [
+        180,
+        560,
+        200,
+        120
+      ],
+      "scale": 1.7,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "use": "mist/animal/crane.svg",
+      "count": 1,
+      "area": [
+        620,
+        580,
+        150,
+        120
+      ],
+      "scale": 1.6,
+      "spacing": 30,
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          1,
+          6
+        ]
+      },
+      "flip": true
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "반도원",
+        "en": "Peach Garden",
+        "zh": "蟠桃园"
+      },
+      "at": [
+        480,
+        262
+      ],
+      "size": 14,
+      "info": {
+        "emoji": "🍑",
+        "kind": "지명",
+        "title": {
+          "ko": "반도원",
+          "en": "Peach Garden",
+          "zh": "蟠桃园"
+        },
+        "desc": {
+          "ko": "앞줄 나무는 3천 년, 가운데는 6천 년, 뒤쪽은 9천 년에 한 번 익는다고 해요. 모두 3천6백 그루예요.",
+          "en": "Its 3,600 trees are said to ripen every three, six or nine thousand years, row by row.",
+          "zh": "园中三千六百株桃树，分别三千、六千、九千年一熟。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "남쪽 문",
+        "en": "South gate",
+        "zh": "园门"
+      },
+      "at": [
+        480,
+        832
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "⛩️",
+        "kind": "지명",
+        "title": {
+          "ko": "남쪽 문",
+          "en": "South gate",
+          "zh": "园门"
+        },
+        "desc": {
+          "ko": "구름 위 배치와 문 모양은 상상으로 그렸어요.",
+          "en": "The layout among the clouds and the gate are imagined.",
+          "zh": "云上的布局与园门为想象。"
+        }
+      }
+    }
+  ]
+}
