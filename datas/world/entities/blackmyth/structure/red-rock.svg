@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 104"><style>
+@keyframes bm-redrock-heat{0%,100%{opacity:.0;transform:translate(0,0)}50%{opacity:.55;transform:translate(1.5px,-3px)}}
+@keyframes bm-redrock-bird{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-2px)}}
+.bm-redrock-h1{animation:bm-redrock-heat 4s ease-in-out infinite}.bm-redrock-h2{animation:bm-redrock-heat 4s ease-in-out 2s infinite}
+.bm-redrock-bird{animation:bm-redrock-bird 3s ease-in-out infinite}
+</style>
+<!-- 붉은 바위산: 둥글고 높은 산, 줄무늬 지층, 꼭대기의 작은 초록 이끼 -->
+<ellipse cx="38" cy="101" rx="36" ry="2.6" fill="#7a3a1e" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M4 101 Q6 80 12 62 Q14 40 22 26 Q26 6 40 6 Q54 6 58 26 Q64 40 64 62 Q70 80 72 101 Z" fill="#d8644a"/>
+<path d="M40 6 Q54 6 58 26 Q64 40 64 62 Q70 80 72 101 H48 Q56 70 50 40 Q48 20 40 6 Z" fill="#b84a38" stroke="none"/>
+<path d="M13 62 Q38 68 64 60 L66 70 Q38 78 11 71 Z" fill="#f08a58" stroke="none"/>
+<path d="M18 34 Q40 40 59 32 L61 42 Q40 48 16 42 Z" fill="#f4a468" stroke="none"/>
+<path d="M8 88 Q38 94 70 86 L71 96 Q38 102 6 96 Z" fill="#f08a58" stroke="none"/>
+<path d="M14 62 Q38 68 64 60 M11 71 Q38 78 66 70 M18 34 Q40 40 59 32 M16 42 Q40 48 61 42 M6 96 Q38 102 71 96" fill="none" stroke="#9a3c2a" stroke-width=".4"/>
+<path d="M24 24 Q27 10 38 9" stroke="#ffc09a" stroke-width="1.6" fill="none"/>
+<path d="M16 56 Q18 46 22 40" stroke="#ffc09a" stroke-width="1.2" fill="none" opacity=".8"/>
+<path d="M28 10 Q40 2 52 12 Q46 16 40 14 Q34 16 28 10 Z" fill="#8cc874"/><path d="M36 6 Q40 3 44 6" stroke="#c8ecaa" stroke-width=".8" fill="none"/>
+<ellipse cx="30" cy="80" rx="3.4" ry="2.4" fill="#c04c38" stroke-width=".4"/><ellipse cx="50" cy="52" rx="2.6" ry="1.8" fill="#a8402e" stroke-width=".4"/><ellipse cx="26" cy="50" rx="2" ry="1.4" fill="#c04c38" stroke-width=".4"/>
+<g class="bm-redrock-bird"><path d="M56 16 q2 -2 4 0 q2 -2 4 0" fill="none" stroke-width=".7"/></g>
+</g>
+<g fill="none" stroke="#ffe0a0" stroke-width=".8" stroke-linecap="round"><path class="bm-redrock-h1" d="M10 96 q2 -4 0 -8 q-2 -4 0 -8"/><path class="bm-redrock-h2" d="M68 92 q2 -4 0 -8 q-2 -4 0 -8"/></g>
+</svg>

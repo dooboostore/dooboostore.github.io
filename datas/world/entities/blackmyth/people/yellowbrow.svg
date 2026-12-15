@@ -1,0 +1,79 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -0.6 18 22.6"><style>
+@keyframes ch-bm-yellowbrow-blink{0%,90%,100%{transform:translate(8px,6.2px) scale(1,1) translate(-8px,-6.2px)}93%{transform:translate(8px,6.2px) scale(1,.12) translate(-8px,-6.2px)}96%{transform:translate(8px,6.2px) scale(1,1) translate(-8px,-6.2px)}}
+@keyframes ch-bm-yellowbrow-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.18px)}}
+@keyframes ch-bm-yellowbrow-fan{0%,100%{transform:translate(13.4px,12.4px) rotate(-6deg) translate(-13.4px,-12.4px)}50%{transform:translate(13.4px,12.4px) rotate(7deg) translate(-13.4px,-12.4px)}}
+@keyframes ch-bm-yellowbrow-brow{0%,70%,100%{transform:translate(0,0)}80%{transform:translate(0,-.25px)}90%{transform:translate(0,0)}}
+.ch-bm-yellowbrow-blink{transform-box:view-box;transform-origin:0 0;animation:ch-bm-yellowbrow-blink 5.4s linear infinite}
+.ch-bm-yellowbrow-breath{animation:ch-bm-yellowbrow-breath 3.2s ease-in-out infinite}
+.ch-bm-yellowbrow-fan{transform-box:view-box;transform-origin:0 0;animation:ch-bm-yellowbrow-fan 2.6s ease-in-out infinite}
+.ch-bm-yellowbrow-brow{animation:ch-bm-yellowbrow-brow 4s ease-in-out infinite}
+</style>
+<!-- 황미: 미륵 흉내를 내는 장난꾸러기. 작은 키, 굵은 금노랑 애벌레 눈썹, 너무 큰 노란 가사, 흘러내리는 베개 배 -->
+<ellipse cx="8" cy="20.8" rx="5.6" ry=".7" fill="#6b5a2a" opacity=".2"/>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M5.4 18.6 L5.2 20.4 L7.6 20.4 L7.7 18.6 Z M8.4 18.6 L8.5 20.4 L10.9 20.4 L10.7 18.6 Z" fill="#f0d9b0"/>
+  <path d="M4.4 20.2 Q4 21 5 21 L7.8 21 Q8 20.4 7.6 20.1 Z M8.2 20.1 Q8 20.4 8.2 21 L11 21 Q12 21 11.6 20.2 Z" fill="#8f5a3a"/>
+</g>
+<g class="ch-bm-yellowbrow-breath">
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 속옷 -->
+    <path d="M4.6 10.4 L11.4 10.4 L12 17.6 L4 17.6 Z" fill="#fbf1d2"/>
+    <!-- 너무 큰 노란 가사: 바닥에 끌림 -->
+    <path d="M4.4 9.6 Q1.4 11.4 1.2 15.4 Q1 19 2.6 19.2 L5.6 18.8 L6.4 12.4 Z" fill="#f2c93e"/>
+    <path d="M11.6 9.6 Q14.6 11.4 14.8 15.4 Q15 19 13.4 19.2 L10.4 18.8 L9.6 12.4 Z" fill="#f2c93e"/>
+    <path d="M4 9.4 Q8 11.6 12 9.4 L12.8 11 Q8 13.2 3.2 11 Z" fill="#e8b526"/>
+    <path d="M2.2 13.4 Q3.2 14 3 15.6 M13.8 13.4 Q12.8 14 13 15.6 M2 17 Q3 17.4 3.2 18.4 M14 17 Q13 17.4 12.8 18.4" stroke="#c18f16" stroke-width=".26" fill="none"/>
+    <!-- 베개 배 (흘러내리는 중) -->
+    <path d="M4.8 13.6 Q8 12.2 11.2 13.6 Q12.4 16 11.4 18.2 Q8 19.6 4.6 18.2 Q3.6 16 4.8 13.6 Z" fill="#fff7e6"/>
+    <path d="M5.6 14.4 Q8 13.6 10.4 14.4 M5.4 17.2 Q8 18.2 10.6 17.2" stroke="#e4cfa0" stroke-width=".26" fill="none"/>
+    <circle cx="8" cy="15.8" r=".28" fill="#d99a8a" stroke="none"/>
+    <path d="M10.8 18 L12.2 19.2 M11.2 18.3 L11.8 19.8" stroke="#e0a63a" stroke-width=".3" fill="none"/><circle cx="12.3" cy="19.3" r=".3" fill="#e0a63a"/>
+    <!-- 허리 매듭 -->
+    <path d="M4.2 13.2 Q8 14.6 11.8 13.2" stroke="#c2523f" stroke-width=".55" fill="none"/>
+  </g>
+  <!-- 왼팔: 손북 (화면 왼쪽) -->
+  <g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.6 10.4 Q1.2 11.8 1.8 13.6 L4 13.8 L5 11.4 Z" fill="#f2c93e"/>
+    <circle cx="2.6" cy="14.4" r="1.9" fill="#d94f3d"/><circle cx="2.6" cy="14.4" r="1.45" fill="#f5e2b4"/>
+    <path d="M1.5 13.6 Q2.6 12.8 3.7 13.6" stroke="#e9d19a" stroke-width=".2" fill="none"/>
+    <path d="M2 14.8 Q2.6 15.4 3.2 14.8" stroke="#d94f3d" stroke-width=".25" fill="none"/>
+    <ellipse cx="3.9" cy="13.8" rx=".7" ry=".6" fill="#f6cfa6"/>
+    <path d="M2.6 12.5 L2.6 11.7 M2.2 11.7 h.8" stroke-width=".24" fill="none"/>
+  </g>
+  <!-- 오른팔: 종이 부채 -->
+  <g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12.4 10.4 Q14.8 11.4 14.4 13.2 L12.4 13.2 L11.2 11.4 Z" fill="#f2c93e"/>
+    <g class="ch-bm-yellowbrow-fan">
+      <path d="M13.4 12.6 L13.4 14" stroke="#8f5a3a" stroke-width=".4" fill="none"/>
+      <path d="M13.4 12.6 L10.8 9.8 Q13.4 7.6 16 9.8 Z" fill="#fff4dc"/>
+      <path d="M13.4 12.6 L12.2 8.6 M13.4 12.6 L13.4 8.2 M13.4 12.6 L14.6 8.6" stroke="#e0b878" stroke-width=".2" fill="none"/>
+      <path d="M12.2 10.4 q1.2 -.9 2.4 0" stroke="#d94f3d" stroke-width=".28" fill="none"/>
+      <ellipse cx="13.4" cy="12.8" rx=".7" ry=".6" fill="#f6cfa6"/>
+    </g>
+  </g>
+  <!-- 머리 -->
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M7 9 L9 9 L9.4 10.4 L6.6 10.4 Z" fill="#f6cfa6"/>
+    <ellipse cx="8" cy="6" rx="4.1" ry="3.7" fill="#f6cfa6"/>
+    <ellipse cx="3.9" cy="6.4" rx=".6" ry=".8" fill="#eebd92"/><ellipse cx="12.1" cy="6.4" rx=".6" ry=".8" fill="#eebd92"/>
+    <!-- 작은 뾰족 모자 -->
+    <path d="M4.4 3.4 Q8 1.6 11.6 3.4 L11.2 4 Q8 2.8 4.8 4 Z" fill="#c9462f"/>
+    <path d="M5 3.4 Q5.6 1.4 8.2 -.2 Q10.4 1.4 11 3.4 Q8 2.2 5 3.4 Z" fill="#e5603f"/>
+    <circle cx="8.2" cy="-.1" r=".5" fill="#ffd45a"/>
+    <path d="M6.6 2.2 q1.6 -.7 2.8 0" stroke="#ffd45a" stroke-width=".26" fill="none"/>
+    <!-- 눈 -->
+    <g class="ch-bm-yellowbrow-blink"><path d="M5.7 6.4 Q6.5 5.6 7.3 6.4 M8.7 6.4 Q9.5 5.6 10.3 6.4" stroke="#3d2b22" stroke-width=".42" fill="none"/></g>
+    <!-- 굵은 애벌레 눈썹 -->
+    <g class="ch-bm-yellowbrow-brow">
+      <path d="M3.9 5.2 Q4.6 3.8 6.2 4.2 Q7.4 4.4 7.6 5.2 Q6.4 5 5.6 5.2 Q4.8 5.6 3.9 5.2 Z" fill="#f6c52a" stroke-width=".3"/>
+      <path d="M12.1 5.2 Q11.4 3.8 9.8 4.2 Q8.6 4.4 8.4 5.2 Q9.6 5 10.4 5.2 Q11.2 5.6 12.1 5.2 Z" fill="#f6c52a" stroke-width=".3"/>
+      <path d="M4.8 4.6 v.6 M5.7 4.4 v.7 M6.6 4.5 v.6 M11.2 4.6 v.6 M10.3 4.4 v.7 M9.4 4.5 v.6" stroke="#d69a10" stroke-width=".2" fill="none"/>
+    </g>
+    <ellipse cx="4.9" cy="7.6" rx=".8" ry=".42" fill="#ff8a7a" opacity=".5"/><ellipse cx="11.1" cy="7.6" rx=".8" ry=".42" fill="#ff8a7a" opacity=".5"/>
+    <path d="M8 6.6 q.2 .3 .5 .1" stroke-width=".2" fill="none"/>
+    <!-- 능청스러운 한쪽 올라간 웃음 -->
+    <path d="M6.5 8 Q8 8.9 9.8 7.7" stroke="#8a4a3a" stroke-width=".4" fill="none"/>
+    <path d="M9.8 7.7 l.35 -.3" stroke="#8a4a3a" stroke-width=".28" fill="none"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,76 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3.4 -0.6 22.8 25.4"><style>
+@keyframes ch-bm-maitreya-blink{0%,92%,100%{transform:translate(8px,5.6px) scale(1,1) translate(-8px,-5.6px)}95%{transform:translate(8px,5.6px) scale(1,.2) translate(-8px,-5.6px)}98%{transform:translate(8px,5.6px) scale(1,1) translate(-8px,-5.6px)}}
+@keyframes ch-bm-maitreya-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.22px)}}
+@keyframes ch-bm-maitreya-belly{0%,100%{transform:translate(0,0)}50%{transform:translate(0,.18px)}}
+@keyframes ch-bm-maitreya-sack{0%,100%{transform:translate(13px,9px) rotate(-2deg) translate(-13px,-9px)}50%{transform:translate(13px,9px) rotate(2.5deg) translate(-13px,-9px)}}
+.ch-bm-maitreya-blink{transform-box:view-box;transform-origin:0 0;animation:ch-bm-maitreya-blink 7s linear infinite}
+.ch-bm-maitreya-breath{animation:ch-bm-maitreya-breath 4.4s ease-in-out infinite}
+.ch-bm-maitreya-belly{animation:ch-bm-maitreya-belly 4.4s ease-in-out infinite}
+.ch-bm-maitreya-sack{transform-box:view-box;transform-origin:0 0;animation:ch-bm-maitreya-sack 5s ease-in-out infinite}
+</style>
+<!-- 미륵: 웃는 둥근 부처. 삭발, 긴 귓불, 큰 배, 어깨에 멘 천 자루, 염주, 주황과 크림 옷 -->
+<ellipse cx="8" cy="23.9" rx="8" ry=".9" fill="#6b4a2a" opacity=".2"/>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M4.2 21.2 Q3.8 22.6 4.6 22.8 L7.6 22.8 Q8 21.8 7.6 21.2 Z M8.4 21.2 Q8 21.8 8.4 22.8 L11.4 22.8 Q12.2 22.6 11.8 21.2 Z" fill="#f2c9a0"/>
+  <path d="M3.6 22.6 Q3 23.8 4.2 23.8 L7.8 23.8 Q8.2 22.8 7.6 22.4 Z M8.4 22.4 Q7.8 22.8 8.2 23.8 L11.8 23.8 Q13 23.8 12.4 22.6 Z" fill="#a5663c"/>
+</g>
+<g class="ch-bm-maitreya-breath">
+  <!-- 뒤의 천 자루 -->
+  <g class="ch-bm-maitreya-sack" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12 8.6 Q17.6 8 17.8 13.6 Q18 19.4 14 19.8 Q11.6 19.8 11.4 16 Z" fill="#f5e6c4"/>
+    <path d="M12.6 9 Q14 7.4 15.4 8.6 L16 9.6 Q14 10.6 12.4 10 Z" fill="#e8cf9c"/>
+    <path d="M13.6 12.4 Q15.4 12.8 16.6 12 M13.4 15.4 Q15.4 16 17 15" stroke="#d9bf88" stroke-width=".26" fill="none"/>
+    <path d="M14.4 17.6 l1 -.5 l.7 .9 l-1 .5 Z" fill="#e5603f" stroke-width=".22"/>
+  </g>
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 크림 속옷과 주황 가사 -->
+    <path d="M4.6 10 Q2.4 11.6 2.6 15.4 Q2.8 20.6 4.4 21.8 L11.6 21.8 Q13.2 20.6 13.4 15.4 Q13.6 11.6 11.4 10 Z" fill="#f9eccd"/>
+    <path d="M4.2 9.6 Q1.2 11.4 1.4 15.6 Q1.4 19.8 3.2 21.4 L5.2 21 L6.2 11.6 Z" fill="#f08a3c"/>
+    <path d="M11.8 9.6 Q14.8 11.4 14.6 15.6 Q14.6 19.8 12.8 21.4 L10.8 21 L9.8 11.6 Z" fill="#f08a3c"/>
+    <path d="M3.2 12.6 Q2.4 15.4 2.8 19 M12.8 12.6 Q13.6 15.4 13.2 19" stroke="#d26a22" stroke-width=".26" fill="none"/>
+    <!-- 어깨 걸친 가사 띠 -->
+    <path d="M4.4 9.4 Q8 12.6 11.8 9.4 L12.4 10.6 Q8 14.4 3.6 10.6 Z" fill="#e9772c"/>
+  </g>
+  <!-- 큰 배 -->
+  <g class="ch-bm-maitreya-belly" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.8 14.6 Q3.8 11.8 8 11.8 Q12.2 11.8 12.2 14.6 Q12.6 19.4 8 20.4 Q3.4 19.4 3.8 14.6 Z" fill="#fbdcb4"/>
+    <path d="M5 13 Q6.6 12.2 8.4 12.4" stroke="#fff3dc" stroke-width=".4" fill="none"/>
+    <circle cx="8" cy="16.2" r=".32" fill="#d99a7c" stroke="none"/>
+    <path d="M4.4 18.4 Q8 20.4 11.6 18.4" stroke="#e9b98c" stroke-width=".26" fill="none"/>
+  </g>
+  <!-- 염주 -->
+  <g stroke="#5b4636" stroke-width=".26">
+    <path d="M4.6 9.6 Q4.2 13 5.8 14.6 Q8 16 10.2 14.6 Q11.8 13 11.4 9.6" fill="none" stroke-width=".18"/>
+    <g fill="#8a4a2a"><circle cx="4.7" cy="10.6" r=".5"/><circle cx="4.7" cy="11.9" r=".5"/><circle cx="5.1" cy="13.1" r=".5"/><circle cx="5.9" cy="14.2" r=".5"/><circle cx="7" cy="14.9" r=".5"/><circle cx="8.2" cy="15.1" r=".5"/><circle cx="9.3" cy="14.9" r=".5"/><circle cx="10.2" cy="14.2" r=".5"/><circle cx="10.9" cy="13.1" r=".5"/><circle cx="11.3" cy="11.9" r=".5"/><circle cx="11.3" cy="10.6" r=".5"/></g>
+    <circle cx="8.2" cy="15.9" r=".7" fill="#e5603f"/>
+  </g>
+  <!-- 팔: 자루 끈과 배 위의 손 -->
+  <g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12.4 10.2 Q14.2 11 14 13 L12.2 13.4" fill="none" stroke="#c2956a" stroke-width=".4"/>
+    <path d="M2.8 11.4 Q1 13.2 2.2 15 L4 14.2 Z" fill="#f08a3c"/>
+    <ellipse cx="3.6" cy="14.8" rx=".95" ry=".8" fill="#fbd6ac"/>
+    <path d="M11.2 12.4 Q13.4 13.2 12.8 15 L11 14.6 Z" fill="#f08a3c"/>
+    <ellipse cx="11.6" cy="15.2" rx=".95" ry=".8" fill="#fbd6ac"/>
+  </g>
+  <!-- 머리 -->
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6.6 9 L9.4 9 L9.8 10.4 L6.2 10.4 Z" fill="#fbd6ac"/>
+    <!-- 긴 귓불 -->
+    <path d="M3.9 4.8 Q2.6 5 2.9 6.6 Q2.8 8.2 3.4 9.4 Q4.2 9.2 4.1 7.4 Q4.2 6 4.2 5 Z" fill="#f6c89c"/>
+    <path d="M12.1 4.8 Q13.4 5 13.1 6.6 Q13.2 8.2 12.6 9.4 Q11.8 9.2 11.9 7.4 Q11.8 6 11.8 5 Z" fill="#f6c89c"/>
+    <ellipse cx="8" cy="5.8" rx="4.5" ry="4" fill="#fbd6ac"/>
+    <!-- 삭발 반짝임과 머리 위 혹 -->
+    <path d="M5.4 3 Q8 1.8 10.6 3" stroke="#fff3dc" stroke-width=".4" fill="none"/>
+    <circle cx="8" cy="1.7" r=".5" fill="#f6c89c" stroke-width=".26"/>
+    <path d="M7.6 3.4 q.4 -.6 .8 0" stroke="#e5603f" stroke-width=".28" fill="none"/>
+    <!-- 초승달 웃는 눈 -->
+    <g class="ch-bm-maitreya-blink"><path d="M4.9 5.9 Q6 4.6 7.1 5.9 M8.9 5.9 Q10 4.6 11.1 5.9" stroke="#3d2b22" stroke-width=".46" fill="none"/></g>
+    <path d="M5 4.1 Q6 3.6 7 4 M9 4 Q10 3.6 11 4.1" stroke="#9a7a5a" stroke-width=".3" fill="none"/>
+    <ellipse cx="8" cy="6.9" rx=".7" ry=".55" fill="#f0b48c" stroke-width=".22"/>
+    <ellipse cx="4.9" cy="7.4" rx=".9" ry=".48" fill="#ff8a7a" opacity=".5"/><ellipse cx="11.1" cy="7.4" rx=".9" ry=".48" fill="#ff8a7a" opacity=".5"/>
+    <!-- 활짝 웃는 입 -->
+    <path d="M6 8 Q8 10.2 10 8 Q8 8.6 6 8 Z" fill="#c2523f" stroke-width=".3"/>
+    <path d="M6.9 8.6 Q8 9.2 9.1 8.6" stroke="#f4a09a" stroke-width=".26" fill="none"/>
+  </g>
+</g>
+</svg>

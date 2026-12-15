@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 25"><style>
+@keyframes ch-bm-hound-tail{0%,100%{transform:translate(20px,18px) rotate(-10deg) translate(-20px,-18px)}50%{transform:translate(20px,18px) rotate(16deg) translate(-20px,-18px)}}
+@keyframes ch-bm-hound-blink{0%,88%,100%{transform:translate(11px,10px) scale(1,1) translate(-11px,-10px)}92%{transform:translate(11px,10px) scale(1,.1) translate(-11px,-10px)}96%{transform:translate(11px,10px) scale(1,1) translate(-11px,-10px)}}
+@keyframes ch-bm-hound-bell{0%,100%{transform:translate(9.6px,15.4px) rotate(-8deg) translate(-9.6px,-15.4px)}50%{transform:translate(9.6px,15.4px) rotate(8deg) translate(-9.6px,-15.4px)}}
+@keyframes ch-bm-hound-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.2px)}}
+.ch-bm-hound-tail{transform-box:view-box;transform-origin:0 0;animation:ch-bm-hound-tail 2.2s ease-in-out infinite}
+.ch-bm-hound-blink{transform-box:view-box;transform-origin:0 0;animation:ch-bm-hound-blink 5.2s linear infinite}
+.ch-bm-hound-bell{transform-box:view-box;transform-origin:0 0;animation:ch-bm-hound-bell 1.8s ease-in-out infinite}
+.ch-bm-hound-breath{animation:ch-bm-hound-breath 2.8s ease-in-out infinite}
+</style>
+<!-- 효천견: 하늘의 흰 사냥개. 둥글고 폭신한 흰 개, 목에 구름 무늬 목도리와 작은 금방울 -->
+<ellipse cx="13.5" cy="23.4" rx="10" ry="1.1" fill="#3b3550" opacity=".2"/>
+<g stroke="#5b4636" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round">
+  <g class="ch-bm-hound-tail"><path d="M20.4 19 Q26.6 18.6 25.8 12.4 Q25.4 10.4 23.8 11" stroke-width="3.6" fill="none"/><path d="M20.4 19 Q26.6 18.6 25.8 12.4 Q25.4 10.4 23.8 11" stroke="#fffdf8" stroke-width="2.7" fill="none"/></g>
+  <g class="ch-bm-hound-breath">
+  <path d="M6 15 Q3.8 20 6.8 22.8 Q13.6 24.2 20.4 22.8 Q23.4 19 20 15 Q13 11.4 6 15 Z" fill="#fffdf8"/>
+  <path d="M15 13.4 Q20 14.6 21 19 Q21.2 21.6 19.4 22.6 Q22.4 20 20 16.6 Q18 14.4 15 13.4 Z" fill="#e6e6f2" stroke="none"/>
+  <path d="M7.4 23 L7.4 20.6 Q7.4 19.6 8.8 19.6 Q10.2 19.6 10.2 20.6 L10.2 23 Z M12 23 L12 20.6 Q12 19.6 13.4 19.6 Q14.8 19.6 14.8 20.6 L14.8 23 Z" fill="#fffdf8" stroke-width=".4"/>
+  <path d="M16 23 Q20 23.4 21 22 Q20.6 20.4 18 20.6 Z" fill="#fffdf8" stroke-width=".4"/>
+  <path d="M8 23 h1.6 M12.6 23 h1.6" stroke="#d6cfe0" stroke-width=".3"/>
+  </g>
+  <g>
+    <path d="M5.2 5.2 Q1.6 6 2.2 11.4 Q2.6 14 5 13 Q6.6 10.6 6.8 7 Z" fill="#f1eef8"/>
+    <path d="M17.6 5.2 Q21.2 6 20.6 11.4 Q20.2 14 17.8 13 Q16.2 10.6 16 7 Z" fill="#f1eef8"/>
+    <path d="M4 9.8 Q3.6 4.8 11.4 4.4 Q19.2 4.8 18.8 9.8 Q19 14.6 11.4 15 Q3.8 14.6 4 9.8 Z" fill="#fffdf8"/>
+    <path d="M6.6 5.4 Q10 3.6 12 4.6 Q9.4 5.2 8.6 7 Z" fill="#fff" stroke="none"/>
+    <path d="M8.2 11.2 Q11.4 8.6 14.6 11.2 Q15.6 14.4 11.4 14.8 Q7.2 14.4 8.2 11.2 Z" fill="#f4eef4" stroke="none"/>
+    <path d="M10.6 5.2 Q11.4 6.4 12.2 5.2" fill="none" stroke="#c9bfd8" stroke-width=".35"/>
+    <g class="ch-bm-hound-blink"><ellipse cx="7.8" cy="9.4" rx="1.1" ry="1.3" fill="#3d2f28" stroke="none"/><ellipse cx="15" cy="9.4" rx="1.1" ry="1.3" fill="#3d2f28" stroke="none"/><circle cx="8.2" cy="8.9" r=".38" fill="#fff" stroke="none"/><circle cx="15.4" cy="8.9" r=".38" fill="#fff" stroke="none"/><circle cx="7.5" cy="9.9" r=".18" fill="#fff" stroke="none"/><circle cx="14.7" cy="9.9" r=".18" fill="#fff" stroke="none"/></g>
+    <path d="M10.4 11 Q11.4 10.4 12.4 11 Q12 12 11.4 12 Q10.8 12 10.4 11 Z" fill="#4a3a44" stroke-width=".3"/>
+    <path d="M11.4 12 Q11.4 13 10.4 13.2 M11.4 12 Q11.4 13 12.4 13.2" stroke-width=".35" fill="none"/>
+    <ellipse cx="5.6" cy="12" rx=".95" ry=".55" fill="#ff9a9a" opacity=".5" stroke="none"/><ellipse cx="17.2" cy="12" rx=".95" ry=".55" fill="#ff9a9a" opacity=".5" stroke="none"/>
+  </g>
+  <!-- 구름 목도리 -->
+  <path d="M5.4 14.4 Q4.6 13.4 6 12.8 Q6.6 11.6 8 12.2 Q9.2 11.2 10.4 12.4 Q11.6 11.4 12.8 12.6 Q14.2 11.6 15.2 12.8 Q16.8 12.2 17.2 13.6 Q18.4 14.2 17.6 15.4 Q16.8 16.4 15.4 15.8 Q14.2 16.8 13 15.8 Q11.8 16.8 10.6 15.8 Q9.4 16.8 8.2 15.8 Q6.8 16.6 6.2 15.6 Q5.2 15.6 5.4 14.4 Z" fill="#bfe0f4"/>
+  <path d="M7 14.6 Q8 13.8 9 14.6 M11 14.8 Q12 14 13 14.8 M14.4 14.4 Q15.2 13.8 16 14.4" stroke="#fff" stroke-width=".4" fill="none"/>
+  <g class="ch-bm-hound-bell"><path d="M9.6 15.8 V16.4" stroke-width=".35"/><circle cx="9.6" cy="17.4" r="1" fill="#f6c84a" stroke-width=".4"/><path d="M8.7 17.6 H10.5" stroke-width=".25"/><circle cx="9.6" cy="18.1" r=".22" fill="#a8741a" stroke="none"/></g>
+</g>
+</svg>

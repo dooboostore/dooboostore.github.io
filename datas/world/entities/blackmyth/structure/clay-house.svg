@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -8 48 42"><style>
+@keyframes bm-clayhouse-smoke{0%{transform:translate(0,0) scale(.6);opacity:0}25%{opacity:.75}100%{transform:translate(4px,-9px) scale(1.4);opacity:0}}
+@keyframes bm-clayhouse-chili{0%,100%{transform:translate(9px,13px) rotate(-3deg) translate(-9px,-13px)}50%{transform:translate(9px,13px) rotate(3deg) translate(-9px,-13px)}}
+.bm-clayhouse-smoke{transform-box:view-box;animation:bm-clayhouse-smoke 3.6s ease-out infinite}
+.bm-clayhouse-chili{transform-box:view-box;transform-origin:0 0;animation:bm-clayhouse-chili 3s ease-in-out infinite}
+</style>
+<!-- 흙집: 둥글둥글 황토 벽돌집, 삐죽 나온 서까래, 처마에 말리는 붉은 고추와 굴뚝 연기 -->
+<ellipse cx="24" cy="32.4" rx="22" ry="2" fill="#8a5a2a" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M32 6 V-1 Q32 -2.4 33.4 -2.4 H36 Q37.4 -2.4 37.4 -1 V8 Z" fill="#c9985c"/>
+<path d="M4 31 V14 Q4 6 12 6 H36 Q44 6 44 14 V31 Q44 32.4 42.6 32.4 H5.4 Q4 32.4 4 31 Z" fill="#e4bb7e"/>
+<path d="M33 6 H36 Q44 6 44 14 V31 Q44 32.4 42.6 32.4 H33 Z" fill="#cfa064" stroke="none"/>
+<path d="M2 10 Q2 4 8 4 H40 Q46 4 46 10 Q46 12.4 43.6 12.4 H4.4 Q2 12.4 2 10 Z" fill="#d2a468"/>
+<g fill="#a0764a" stroke-width=".4"><circle cx="9" cy="12.4" r="1.2"/><circle cx="16" cy="12.4" r="1.2"/><circle cx="23" cy="12.4" r="1.2"/><circle cx="30" cy="12.4" r="1.2"/><circle cx="37" cy="12.4" r="1.2"/></g>
+<path d="M6 7 Q9 5.6 13 5.8" stroke="#f2d8a6" stroke-width=".8" fill="none"/>
+<path d="M12 32 V22 Q12 17 17 17 Q22 17 22 22 V32 Z" fill="#7a4e30"/><path d="M17 17 Q22 17 22 22 V32 H17 Z" fill="#65402a" stroke="none"/><circle cx="20" cy="25" r=".7" fill="#e8c24a" stroke="none"/>
+<rect x="28" y="18" width="10" height="9" rx="4.4" fill="#3d2f28"/><path d="M30 22.6 Q33 20.4 36 22.6" stroke="#8a6a50" stroke-width=".5" fill="none"/>
+<rect x="27" y="26.6" width="12" height="2.4" rx="1.2" fill="#c9985c"/>
+<g class="bm-clayhouse-chili"><path d="M9 12.4 V15" stroke-width=".5" fill="none"/><path d="M6.4 15 Q6.4 13.6 8 14.4 L9 14.2 Q10.6 13.6 10.6 15 Q9.6 19 8.4 19 Q7 19 6.4 15 Z" fill="#d9442f" stroke-width=".4"/><path d="M5 14 Q5 12.4 6.6 13.4" fill="none" stroke-width=".4"/></g>
+<path d="M34 3 Q34.4 5 36 4.4" stroke="#b27a48" stroke-width=".5" fill="none"/>
+<g stroke="none" fill="#f3ead8"><circle class="bm-clayhouse-smoke" cx="34.8" cy="-4" r="2"/><circle class="bm-clayhouse-smoke" style="animation-delay:1.8s" cx="34.8" cy="-4" r="1.7"/></g>
+<path d="M3 31 Q6 28.6 9 31" stroke="#c4bf70" stroke-width=".7" fill="none"/><path d="M40 31 Q42 29 44 31" stroke="#c4bf70" stroke-width=".7" fill="none"/>
+</g>
+</svg>

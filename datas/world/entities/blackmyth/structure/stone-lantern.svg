@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 34"><style>
+@keyframes bm-slant-flick{0%,100%{opacity:.75}20%{opacity:1}45%{opacity:.6}70%{opacity:.95}}
+@keyframes bm-slant-flame{0%,100%{transform:translate(10px,17px) scale(1,1) translate(-10px,-17px)}30%{transform:translate(10px,17px) scale(.9,1.12) translate(-10px,-17px)}60%{transform:translate(10px,17px) scale(1.06,.94) translate(-10px,-17px)}}
+.bm-slant-flick{animation:bm-slant-flick 1.7s ease-in-out infinite}
+.bm-slant-flame{transform-box:view-box;transform-origin:0 0;animation:bm-slant-flame 1.3s ease-in-out infinite}
+</style>
+<!-- 석등: 둥근 돌 등롱, 깜빡이는 주황 불빛 -->
+<ellipse cx="10" cy="32.4" rx="7.6" ry="1.4" fill="#2e2a44" opacity=".25"/>
+<g stroke="#5b4636" stroke-width=".7" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M3 32 Q3 29.6 5.4 29.6 H14.6 Q17 29.6 17 32 Z" fill="#a39ab4"/>
+  <path d="M7.6 29.6 V23 H12.4 V29.6 Z" fill="#8f86ab"/>
+  <path d="M3.6 23 Q3.6 21 6 21 H14 Q16.4 21 16.4 23 Z" fill="#a39ab4"/>
+  <path d="M4.6 21 V12.4 Q4.6 10.6 6.4 10.6 H13.6 Q15.4 10.6 15.4 12.4 V21 Z" fill="#8f86ab"/>
+  <path d="M11.4 10.6 H13.6 Q15.4 10.6 15.4 12.4 V21 H11.4 Z" fill="#7a7194" stroke="none"/>
+  <rect x="6.8" y="12.6" width="6.4" height="6.4" rx="3" fill="#ffb457" class="bm-slant-flick"/>
+  <path d="M10 14.2 Q12 16.6 10 18.4 Q8 16.6 10 14.2 Z" fill="#fff0b0" stroke="none" class="bm-slant-flame"/>
+  <path d="M1.6 10.8 Q3 6.4 10 4.4 Q17 6.4 18.4 10.8 Q10 12.4 1.6 10.8 Z" fill="#e89ab4"/>
+  <path d="M10 4.4 Q17 6.4 18.4 10.8 Q14 11.8 10 11.8 Q14 8 10 4.4 Z" fill="#cf7e9c" stroke="none"/>
+  <circle cx="10" cy="3.2" r="1.7" fill="#a39ab4"/>
+</g>
+</svg>

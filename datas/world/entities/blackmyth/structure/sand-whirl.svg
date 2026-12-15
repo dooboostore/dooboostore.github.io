@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 36"><style>
+@keyframes bm-sandwhirl-a{0%,100%{transform:translateX(-1.4px)}50%{transform:translateX(1.4px)}}
+@keyframes bm-sandwhirl-b{0%,100%{transform:translateX(1.4px)}50%{transform:translateX(-1.4px)}}
+@keyframes bm-sandwhirl-dot{0%{transform:translate(0,0);opacity:0}30%{opacity:1}100%{transform:translate(4px,-8px);opacity:0}}
+.bm-sandwhirl-a{animation:bm-sandwhirl-a 1.1s ease-in-out infinite}
+.bm-sandwhirl-b{animation:bm-sandwhirl-b 1.1s ease-in-out infinite}
+.bm-sandwhirl-dot{transform-box:view-box;animation:bm-sandwhirl-dot 2.4s ease-out infinite}
+</style>
+<!-- 모래 회오리: 작고 동글동글한 황토빛 회오리, 눈 두 개로 빙글빙글 신나게 -->
+<ellipse cx="14" cy="34" rx="9" ry="1.5" fill="#8a5a2a" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<g class="bm-sandwhirl-a"><rect x="9" y="28" width="10" height="5.6" rx="2.8" fill="#dcb274"/></g>
+<g class="bm-sandwhirl-b"><rect x="7.4" y="22" width="13.2" height="6.4" rx="3.2" fill="#e4bb7e"/></g>
+<g class="bm-sandwhirl-a"><rect x="5.6" y="15.6" width="16.8" height="7" rx="3.5" fill="#dcb274"/></g>
+<g class="bm-sandwhirl-b"><rect x="3.6" y="8.4" width="20.8" height="7.6" rx="3.8" fill="#e8c488"/></g>
+<g class="bm-sandwhirl-a"><rect x="1.6" y="1.6" width="24.8" height="7.6" rx="3.8" fill="#dcb274"/></g>
+<path d="M5 5 Q9 3 14 3.4" stroke="#f6e2b6" stroke-width=".8" fill="none"/>
+<g stroke="none"><circle cx="10.6" cy="12.6" r="1.1" fill="#3d2f28"/><circle cx="17.4" cy="12.6" r="1.1" fill="#3d2f28"/><circle cx="10.2" cy="12.2" r=".35" fill="#fff"/><circle cx="17" cy="12.2" r=".35" fill="#fff"/><circle cx="8.4" cy="14.4" r="1.2" fill="#f2a08a" opacity=".7"/><circle cx="19.6" cy="14.4" r="1.2" fill="#f2a08a" opacity=".7"/></g>
+<path d="M12.6 14.4 Q14 15.6 15.4 14.4" stroke-width=".5" fill="none"/>
+<g fill="#e4bb7e" stroke-width=".3"><circle class="bm-sandwhirl-dot" cx="3" cy="7" r=".8"/><circle class="bm-sandwhirl-dot" style="animation-delay:1.2s" cx="25" cy="10" r=".7"/></g>
+</g>
+</svg>

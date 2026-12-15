@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 50"><style>
+@keyframes bm-snowpine-sway{0%,100%{transform:translate(17px,46px) rotate(-1.2deg) translate(-17px,-46px)}50%{transform:translate(17px,46px) rotate(1.2deg) translate(-17px,-46px)}}
+@keyframes bm-snowpine-fall{0%{transform:translate(0,0);opacity:0}20%{opacity:1}100%{transform:translate(1px,16px);opacity:0}}
+.bm-snowpine-sway{transform-box:view-box;transform-origin:0 0;animation:bm-snowpine-sway 5s ease-in-out infinite}
+.bm-snowpine-fall{transform-box:view-box;animation:bm-snowpine-fall 3s ease-in infinite}
+</style>
+<!-- 눈 소나무: 둥글둥글 세 겹 가지 위에 하얀 눈이 폭신하게 얹힌 소나무 -->
+<ellipse cx="17" cy="47.6" rx="12" ry="1.8" fill="#7fa6c4" opacity=".28"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M14.4 47 V38 H19.6 V47 Z" fill="#8a6a50"/>
+<path d="M11 47.6 Q14 46 17 47 Q20 46 23 47.6 Q22 49 17 49 Q12 49 11 47.6 Z" fill="#f4f8fc" stroke-width=".4"/>
+<g class="bm-snowpine-sway">
+<path d="M3 40 Q3 36 8 33 Q17 28 26 33 Q31 36 31 40 Q31 42 28 42 H6 Q3 42 3 40 Z" fill="#4f8a6a"/><path d="M17 31 Q26 33 31 40 Q31 42 28 42 H17 Z" fill="#3f7458" stroke="none"/>
+<path d="M3.4 39 Q4 35.6 9 33.6 Q13 36.4 17 34 Q21 36.4 25 33.6 Q30 35.6 30.6 39 Q28 41.4 25 38.6 Q21 41.4 17 38.6 Q13 41.4 9 38.6 Q6 41.4 3.4 39 Z" fill="#fff"/>
+<path d="M6 31 Q6 27 10 24.4 Q17 19.6 24 24.4 Q28 27 28 31 Q28 33 25 33 H9 Q6 33 6 31 Z" fill="#4f8a6a"/><path d="M17 21.4 Q24 24.4 28 31 Q28 33 25 33 H17 Z" fill="#3f7458" stroke="none"/>
+<path d="M6.4 30 Q7 26.6 11 25 Q14 27.6 17 25.6 Q20 27.6 23 25 Q27 26.6 27.6 30 Q25 32.2 22.6 29.8 Q20 32.2 17 29.8 Q14 32.2 11.4 29.8 Q9 32.2 6.4 30 Z" fill="#fff"/>
+<path d="M9 23.6 Q9 20 12 17.6 Q17 12 22 17.6 Q25 20 25 23.6 Q25 25 23 25 H11 Q9 25 9 23.6 Z" fill="#4f8a6a"/><path d="M17 13 Q22 17.6 25 23.6 Q25 25 23 25 H17 Z" fill="#3f7458" stroke="none"/>
+<path d="M12 17.6 Q12 15 14 13.4 Q11 7 17 3 Q23 7 20 13.4 Q22 15 22 17.6 Q20 20 17 17.8 Q14 20 12 17.6 Z" fill="#4f8a6a"/>
+<path d="M13.4 12.6 Q12.4 7.4 17 4 Q21.6 7.4 20.6 12.6 Q19 14.4 17 12.6 Q15 14.4 13.4 12.6 Z" fill="#fff"/>
+</g>
+<g stroke="none" fill="#fff"><circle class="bm-snowpine-fall" cx="9" cy="35" r=".9"/><circle class="bm-snowpine-fall" style="animation-delay:1.5s" cx="26" cy="33" r=".8"/></g>
+</g>
+</svg>

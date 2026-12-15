@@ -1,0 +1,174 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "radiusKm": 6371,
+  "surface": [
+    "#cfe3ee",
+    "#86aac4"
+  ],
+  "glow": "#e4f0fa",
+  "features": "features.json",
+  "styles": {
+    "edge": {
+      "stroke": "#5b4636"
+    },
+    "shade": {
+      "stroke": "#000000",
+      "opacity": 0.12
+    },
+    "light": {
+      "stroke": "#ffffff",
+      "opacity": 0.3
+    },
+    "cloud": {
+      "fill": "#ffffff"
+    },
+    "cloud-base": {
+      "stroke": "#ffffff"
+    },
+    "wave": {
+      "stroke": "#ffffff",
+      "opacity": 0.75
+    },
+    "shore": {
+      "fill": "#f6efdc"
+    },
+    "plain": {
+      "fill": "#ead9c0"
+    },
+    "path": {
+      "fill": "#fffbea",
+      "stroke": "#d8b878"
+    },
+    "office": {
+      "fill": "#bfc4dc"
+    },
+    "tower": {
+      "stroke": "#8e9ac0"
+    },
+    "towerlit": {
+      "fill": "#ffd88a"
+    },
+    "lawn": {
+      "fill": "#b4d4a0"
+    },
+    "hole": {
+      "fill": "#5a4a68",
+      "stroke": "#a88a70"
+    },
+    "holering": {
+      "fill": "#8a6a58",
+      "opacity": 0.35
+    },
+    "club": {
+      "fill": "#bba6dc"
+    },
+    "neon": {
+      "fill": "#f6a8c0"
+    },
+    "moonpool": {
+      "fill": "#8c7cc0",
+      "stroke": "#d8c8f0"
+    },
+    "moonshine": {
+      "fill": "#fff2b8"
+    },
+    "parlor": {
+      "fill": "#e4b4bc"
+    },
+    "carpet": {
+      "fill": "#c27a86"
+    },
+    "carpet2": {
+      "fill": "#9a5a68"
+    },
+    "candyred": {
+      "fill": "#e8304a"
+    },
+    "candyblue": {
+      "fill": "#3f78c8"
+    },
+    "raincloud": {
+      "stroke": "#8a96b0"
+    },
+    "rain": {
+      "stroke": "#6f86c0"
+    },
+    "harbor": {
+      "fill": "#c8c0cc"
+    },
+    "lagoon": {
+      "fill": "#58a8a2",
+      "stroke": "#2f6f78"
+    },
+    "lagoon2": {
+      "fill": "#3f8a8a"
+    },
+    "rock": {
+      "fill": "#8a7a98",
+      "stroke": "#5a4a68"
+    },
+    "hull": {
+      "stroke": "#c2523f"
+    },
+    "cabin": {
+      "stroke": "#f4e8d0"
+    },
+    "mast": {
+      "stroke": "#5b4636"
+    },
+    "kitchen": {
+      "fill": "#f6e2a4"
+    },
+    "cookie": {
+      "fill": "#d8a460"
+    },
+    "garden": {
+      "fill": "#9cc890"
+    },
+    "chimney": {
+      "fill": "#c97f68",
+      "stroke": "#a86050"
+    },
+    "steam": {
+      "fill": "#ffffff",
+      "opacity": 0.85
+    },
+    "station": {
+      "fill": "#f2bca4"
+    },
+    "rail": {
+      "stroke": "#8a6a50"
+    },
+    "sleeper": {
+      "stroke": "#b89870"
+    },
+    "sunglow": {
+      "fill": "#ffd9a0",
+      "opacity": 0.5
+    },
+    "sunpool": {
+      "fill": "#ffb870",
+      "stroke": "#e8873a"
+    },
+    "spoonhandle": {
+      "stroke": "#d6dbe0"
+    },
+    "spoon": {
+      "fill": "#e8edf2",
+      "stroke": "#b8c0cc"
+    },
+    "spoonin": {
+      "fill": "#f8fbff"
+    },
+    "spoonlight": {
+      "fill": "#ffffff"
+    }
+  },
+  "spin": 0,
+  "radio": false,
+  "atmosphere": true,
+  "graticule": false
+}

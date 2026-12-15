@@ -1,0 +1,77 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -0.4 20 27.4"><style>
+@keyframes ch-bm-ywind-blink{0%,90%,100%{transform:translate(8px,6px) scale(1,1) translate(-8px,-6px)}93%{transform:translate(8px,6px) scale(1,.12) translate(-8px,-6px)}96%{transform:translate(8px,6px) scale(1,1) translate(-8px,-6px)}}
+@keyframes ch-bm-ywind-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.18px)}}
+@keyframes ch-bm-ywind-scarf{0%,100%{transform:translate(8.2px,9.4px) rotate(0deg) translate(-8.2px,-9.4px)}50%{transform:translate(8.2px,9.4px) rotate(5deg) translate(-8.2px,-9.4px)}}
+@keyframes ch-bm-ywind-tail{0%,100%{transform:translate(6px,19px) rotate(0deg) translate(-6px,-19px)}50%{transform:translate(6px,19px) rotate(-5deg) translate(-6px,-19px)}}
+@keyframes ch-bm-ywind-spin{from{transform:translate(12.6px,6.6px) rotate(0deg) translate(-12.6px,-6.6px)}to{transform:translate(12.6px,6.6px) rotate(360deg) translate(-12.6px,-6.6px)}}
+.ch-bm-ywind-blink{transform-box:view-box;transform-origin:0 0;animation:ch-bm-ywind-blink 5.2s linear infinite}
+.ch-bm-ywind-breath{animation:ch-bm-ywind-breath 3.6s ease-in-out infinite}
+.ch-bm-ywind-scarf{transform-box:view-box;transform-origin:0 0;animation:ch-bm-ywind-scarf 3s ease-in-out infinite}
+.ch-bm-ywind-tail{transform-box:view-box;transform-origin:0 0;animation:ch-bm-ywind-tail 4.4s ease-in-out infinite}
+.ch-bm-ywind-spin{transform-box:view-box;transform-origin:0 0;animation:ch-bm-ywind-spin 2.2s linear infinite}
+</style>
+<!-- 황풍 대성: 가늘고 키 큰 솜털 족제비 요괴. 이마의 둥근 바람 안경, 길게 날리는 노란 스카프, 깃털 부채와 작은 바람개비, 길고 풍성한 꼬리 -->
+<ellipse cx="7.6" cy="25.8" rx="4.6" ry=".7" fill="#7a5a2a" opacity=".22"/>
+<!-- 꼬리 -->
+<g class="ch-bm-ywind-tail"><g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M6.2 20.4 Q.4 21.6 .4 15.6 Q.2 10.4 2.6 8.6 Q3.4 10 3 12.6 Q3.4 17 7.2 18.6 Z" fill="#d6ae72"/>
+  <path d="M1.2 14 Q2.2 15.4 4 15.8 M1.6 11 Q2.2 12.2 3 12.6 M2.2 17.6 Q3.6 18.4 5 18.2" stroke="#f0d9a8" stroke-width=".3" fill="none"/>
+  <path d="M2.6 8.6 Q3 9.6 3 10.4 Q1.8 10 1.8 9 Q2.2 8.8 2.6 8.6 Z" fill="#fff4d6" stroke-width=".26"/>
+</g></g>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M6.2 21 L6 24.8 L8.2 24.8 L8.2 21.4 Z" fill="#cfa56a"/><path d="M8.6 21.4 L8.8 24.8 L11 24.8 L10.6 21 Z" fill="#c29a60"/>
+  <path d="M5.4 24.4 Q4.8 25.7 6 25.7 L8.4 25.7 Q8.6 24.8 8.2 24.4 Z M8.7 24.4 Q8.5 25.2 8.9 25.7 L11.3 25.7 Q12.3 25.2 11 24.4 Z" fill="#8a5a3f"/>
+</g>
+<g class="ch-bm-ywind-breath">
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 가는 몸통 승복 -->
+  <path d="M5.6 10 Q5 15 5.2 21.8 Q8.2 23 11.2 21.8 Q11.4 15 10.6 10 Q8.2 9 5.6 10 Z" fill="#e6c867"/>
+  <path d="M5.3 19.4 Q8.2 20.6 11.3 19.4 M5.2 21 Q8.2 22.2 11.2 21" stroke="#c4932c" stroke-width=".3" fill="none"/>
+  <path d="M7 11.4 Q8.2 14 7.6 17 M9.4 11.6 Q9.2 14 9.8 16.6" stroke="#f6e49a" stroke-width=".26" fill="none"/>
+  <path d="M5.2 15.6 Q8.2 17 11 15.6" stroke="#c2523f" stroke-width=".6" fill="none"/>
+</g>
+<!-- 왼팔(화면 왼쪽): 깃털 부채 -->
+<g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M5.8 10.6 Q3.8 12.6 3.6 15 L5 15.4 Q5.8 13.4 6.6 11.8 Z" fill="#cfa56a"/>
+  <path d="M3.4 15 Q2.2 13.6 1 10.4 Q.4 7.6 2.4 7 Q4 7.4 4.4 10 Q4.6 12.6 4.2 14.8 Z" fill="#fff4d6"/>
+  <path d="M3.8 14.6 Q2.8 10.6 2.4 7.4 M3.4 13.6 Q1.8 10.4 1.2 9 M4.2 13 Q3.8 10.4 3.6 8" stroke="#e8c26a" stroke-width=".28" fill="none"/>
+  <path d="M3.4 15 L3.8 16" stroke="#8a5a3f" stroke-width=".6"/>
+  <ellipse cx="3.8" cy="15.4" rx=".8" ry=".7" fill="#cfa56a"/>
+</g>
+<!-- 오른팔: 바람개비 -->
+<g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M10.4 10.6 Q12.6 11.6 12.8 13.6 L11.4 14 Q10.8 12.4 10 11.6 Z" fill="#cfa56a"/>
+  <path d="M12.6 14 L12.6 6.6" stroke="#8a5a3f" stroke-width=".4"/>
+  <ellipse cx="12.6" cy="14" rx=".75" ry=".7" fill="#cfa56a"/>
+  <g class="ch-bm-ywind-spin"><path d="M12.6 6.6 L12.6 4.6 Q14.2 4.6 14.6 5.6 Z" fill="#f4a24a"/><path d="M12.6 6.6 L14.6 6.6 Q14.6 8.2 13.6 8.6 Z" fill="#fff4d6"/><path d="M12.6 6.6 L12.6 8.6 Q11 8.6 10.6 7.6 Z" fill="#f4a24a"/><path d="M12.6 6.6 L10.6 6.6 Q10.6 5 11.6 4.6 Z" fill="#fff4d6"/><circle cx="12.6" cy="6.6" r=".3" fill="#c2523f" stroke="none"/></g>
+</g>
+<!-- 머리 -->
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M6.8 8.2 L9.6 8.2 L9.8 10.2 Q8.2 11 6.6 10.2 Z" fill="#cfa56a"/>
+  <circle cx="5" cy="2.6" r="1.35" fill="#cfa56a"/><circle cx="5" cy="2.7" r=".7" fill="#e8b49a"/>
+  <circle cx="11.4" cy="2.6" r="1.35" fill="#cfa56a"/><circle cx="11.4" cy="2.7" r=".7" fill="#e8b49a"/>
+  <path d="M4.6 5.6 Q4.2 2 8.2 2 Q12.2 2 11.8 5.6 Q12 8.4 9.6 9 Q8.2 9.6 6.8 9 Q4.4 8.4 4.6 5.6 Z" fill="#cfa56a"/>
+  <path d="M4.8 4.6 Q8.2 5.4 11.6 4.6 Q11.8 3 8.2 2.2 Q4.6 3 4.8 4.6 Z" fill="#b88a50" stroke="none"/>
+  <!-- 이마 바람 안경 (이마에 올림) -->
+  <path d="M4.5 3.8 Q8.2 2.6 11.9 3.8" stroke="#8a5a3f" stroke-width=".8" fill="none"/>
+  <circle cx="6.5" cy="3.5" r="1.25" fill="#9fd8e8" stroke="#8a5a3f" stroke-width=".5"/><circle cx="9.9" cy="3.5" r="1.25" fill="#9fd8e8" stroke="#8a5a3f" stroke-width=".5"/>
+  <path d="M5.9 3.1 q.4 -.4 .9 -.2 M9.3 3.1 q.4 -.4 .9 -.2" stroke="#fff" stroke-width=".3" fill="none"/>
+  <path d="M7.8 3.4 h.8" stroke="#8a5a3f" stroke-width=".4"/>
+  <!-- 주둥이와 얼굴 -->
+  <ellipse cx="8.2" cy="7.5" rx="2" ry="1.45" fill="#fff4d6"/>
+  <ellipse cx="8.2" cy="6.9" rx=".62" ry=".45" fill="#5b3a30"/>
+  <path d="M8.2 7.3 v.5 M7.2 8 Q7.7 8.5 8.2 7.9 Q8.7 8.5 9.2 8" stroke="#5b4636" stroke-width=".26" fill="none"/>
+  <path d="M6.4 7 l-1.6 -.2 M6.4 7.5 l-1.7 .3 M10 7 l1.6 -.2 M10 7.5 l1.7 .3" stroke="#8a5a3f" stroke-width=".16" fill="none"/>
+  <path d="M5.4 5.2 Q6.2 4.8 7 5.2 M9.4 5.2 Q10.2 4.8 11 5.2" stroke="#8a5a3f" stroke-width=".4" fill="none"/>
+  <g class="ch-bm-ywind-blink"><path d="M5.7 6.1 Q6.3 5.4 6.9 6.1 M9.5 6.1 Q10.1 5.4 10.7 6.1" stroke="#3d2b22" stroke-width=".42" fill="none"/></g>
+  <ellipse cx="5.4" cy="7.1" rx=".55" ry=".32" fill="#ff8a7a" opacity=".5" stroke="none"/><ellipse cx="11" cy="7.1" rx=".55" ry=".32" fill="#ff8a7a" opacity=".5" stroke="none"/>
+</g>
+</g>
+<!-- 바람에 날리는 노란 스카프 -->
+<g class="ch-bm-ywind-scarf"><g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M5.8 9.8 Q8.2 11 10.6 9.8 L10.8 10.9 Q8.2 12.2 5.8 10.9 Z" fill="#f2c230"/>
+  <path d="M10.4 9.9 Q13 8.6 14.6 9.6 Q16.4 10.8 18.4 8.8 Q18.2 11.2 16.4 12 Q14.6 12.8 13 11.6 Q11.8 11 10.6 11 Z" fill="#f6d252"/>
+  <path d="M10.8 10.6 Q13.2 9.8 14.8 10.8 Q16.2 11.6 17.6 10" stroke="#e6a81c" stroke-width=".28" fill="none"/>
+  <path d="M10.6 11 Q12.4 12.6 11.4 14.4 Q10.4 13.4 10.2 11.6 Z" fill="#f2c230"/>
+</g></g>
+</svg>

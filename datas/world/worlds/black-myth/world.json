@@ -1,0 +1,80 @@
+{
+  "story": {
+    "time": "dawn",
+    "weather": "clear"
+  },
+  "radiusKm": 6371,
+  "surface": [
+    "#bcd2ec",
+    "#7e9fd0"
+  ],
+  "glow": "#e6efff",
+  "features": "features.json",
+  "styles": {
+    "shore": {
+      "fill": "#f2e6c6"
+    },
+    "land": {
+      "fill": "#cfe0a8"
+    },
+    "pine-bed": {
+      "fill": "#a9c096"
+    },
+    "pine": {
+      "fill": "#4d6a5a"
+    },
+    "sand-bed": {
+      "fill": "#ecd08e"
+    },
+    "sand": {
+      "fill": "#d8a860"
+    },
+    "snow-bed": {
+      "fill": "#eaf2fb"
+    },
+    "snow": {
+      "fill": "#ffffff"
+    },
+    "web-bed": {
+      "fill": "#b8a8d8"
+    },
+    "web": {
+      "fill": "#efe8ff"
+    },
+    "rock-bed": {
+      "fill": "#e8a888"
+    },
+    "rock": {
+      "fill": "#c8553f"
+    },
+    "peach-bed": {
+      "fill": "#b8dca0"
+    },
+    "peach": {
+      "fill": "#f4a8c0"
+    },
+    "ridge": {
+      "stroke": "#7f8fa8",
+      "opacity": 0.7
+    },
+    "trail-bed": {
+      "stroke": "#fff4d8",
+      "opacity": 0.7
+    },
+    "trail": {
+      "fill": "#c2523f"
+    },
+    "stop-ring": {
+      "fill": "#fff8e4",
+      "stroke": "#d8b878"
+    },
+    "stop": {
+      "fill": "#f4c83a",
+      "stroke": "#c2523f"
+    }
+  },
+  "spin": 0,
+  "radio": false,
+  "atmosphere": true,
+  "graticule": false
+}

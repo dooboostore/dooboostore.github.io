@@ -1,0 +1,185 @@
+{
+  "story": {
+    "time": "sunset",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "matrix/structure/station-entrance.svg",
+      "at": [
+        230,
+        500
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "matrix/structure/subway-car.svg",
+      "at": [
+        705,
+        525
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "matrix/structure/platform-clock.svg",
+      "at": [
+        430,
+        650
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/postbox-phone.svg",
+      "at": [
+        500,
+        790
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "matrix/structure/newsstand.svg",
+      "at": [
+        147,
+        651
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/vending-machine.svg",
+      "at": [
+        815,
+        661
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/platform-bench.svg",
+      "at": [
+        [
+          690,
+          700
+        ],
+        [
+          290,
+          780
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/street-lamp.svg",
+      "at": [
+        [
+          250,
+          700
+        ],
+        [
+          370,
+          700
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "matrix/people/smith.svg",
+      "at": [
+        620,
+        785
+      ],
+      "scale": 3.5
+    },
+    {
+      "use": "matrix/people/neo.svg",
+      "at": [
+        390,
+        800
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "matrix/animal/pigeon.svg",
+      "count": 3,
+      "area": [
+        300,
+        700,
+        360,
+        60
+      ],
+      "scale": 2.0,
+      "spacing": 30,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 5,
+        "pause": [
+          1,
+          4
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "우체통 공중전화",
+        "en": "Postbox phone",
+        "zh": "邮筒电话"
+      },
+      "at": [
+        500,
+        605
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "☎️",
+        "kind": "지명",
+        "title": {
+          "ko": "우체통 공중전화",
+          "en": "Postbox phone",
+          "zh": "邮筒电话"
+        },
+        "desc": {
+          "ko": "빨간 우체통 옆구리에 수화기가 달려 있어요. 전화가 오면 몸을 떨며 울려요.",
+          "en": "A red postbox with a handset on its side that trembles when a call comes.",
+          "zh": "红色邮筒侧面挂着听筒，电话一来就抖着响起。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "역 입구",
+        "en": "Station entrance",
+        "zh": "车站入口"
+      },
+      "at": [
+        230,
+        240
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🚉",
+        "kind": "지명",
+        "title": {
+          "ko": "역 입구",
+          "en": "Station entrance",
+          "zh": "车站入口"
+        },
+        "desc": {
+          "ko": "계단 아래에서 따뜻한 빛이 올라와요.",
+          "en": "Warm light climbs up the stairs from below.",
+          "zh": "暖暖的光从台阶下面升上来。"
+        }
+      }
+    }
+  ]
+}

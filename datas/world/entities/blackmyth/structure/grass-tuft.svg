@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 22"><style>
+@keyframes bm-gt-sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.bm-gt-a{transform-box:fill-box;transform-origin:50% 100%;animation:bm-gt-sway 3.2s ease-in-out infinite}
+.bm-gt-b{transform-box:fill-box;transform-origin:50% 100%;animation:bm-gt-sway 3.2s ease-in-out -1.6s infinite}
+</style>
+<!-- 풀 무더기: 둥근 풀잎 사이에 분홍·노랑 들꽃이 핀 장식용 덤불 -->
+<ellipse cx="17" cy="20" rx="14" ry="1.6" fill="#3f6b3a" opacity=".22"/>
+<g stroke="#5b4636" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round">
+<g class="bm-gt-a"><path d="M6 20 Q2 12 4 5 Q8 11 10 20Z" fill="#7fae5a"/><path d="M12 20 Q10 9 13 2 Q17 10 16 20Z" fill="#8cc06a"/></g>
+<g class="bm-gt-b"><path d="M18 20 Q18 10 23 4 Q24 12 22 20Z" fill="#9ccf78"/><path d="M23 20 Q26 11 31 9 Q29 16 28 20Z" fill="#7fae5a"/></g>
+<path d="M2 20 Q8 15 14 20Z M20 20 Q26 16 32 20Z" fill="#6b9b45"/>
+<path d="M13 3 V10" stroke="#6b9b45" stroke-width=".5" fill="none"/>
+<g><circle cx="9" cy="12" r="1.4" fill="#f9bcc8"/><circle cx="9" cy="12" r=".5" fill="#f4c83a" stroke="none"/></g>
+<g><circle cx="24" cy="8" r="1.5" fill="#fff4b8"/><circle cx="24" cy="8" r=".5" fill="#e8788f" stroke="none"/></g>
+<g><circle cx="17" cy="14" r="1.2" fill="#f9bcc8"/><circle cx="17" cy="14" r=".4" fill="#f4c83a" stroke="none"/></g>
+</g></svg>

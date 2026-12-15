@@ -1,0 +1,79 @@
+{
+  "story": {
+    "time": "night",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "matrix/structure/sticky-wall.svg",
+      "at": [
+        160,
+        320
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "matrix/structure/desk-computer.svg",
+      "at": [
+        380,
+        478
+      ],
+      "scale": 4.0
+    },
+    {
+      "use": "matrix/structure/bed.svg",
+      "at": [
+        760,
+        480
+      ],
+      "scale": 4.0
+    },
+    {
+      "use": "matrix/structure/desk-plant.svg",
+      "at": [
+        560,
+        480
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "matrix/structure/floor-lamp.svg",
+      "at": [
+        60,
+        520
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "matrix/structure/alarm-clock.svg",
+      "at": [
+        170,
+        525
+      ],
+      "scale": 1.7
+    },
+    {
+      "use": "matrix/animal/white-rabbit.svg",
+      "at": [
+        640,
+        555
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/people/neo.svg",
+      "at": [
+        470,
+        540
+      ],
+      "scale": 3.9
+    }
+  ]
+}

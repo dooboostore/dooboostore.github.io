@@ -1,0 +1,177 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "cloudy"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "matrix/structure/cubicle-row.svg",
+      "at": [
+        345,
+        495
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/apartment.svg",
+      "at": [
+        715,
+        520
+      ],
+      "scale": 3.1
+    },
+    {
+      "use": "matrix/structure/alarm-clock.svg",
+      "at": [
+        480,
+        572
+      ],
+      "scale": 2.3
+    },
+    {
+      "use": "matrix/structure/time-clock.svg",
+      "at": [
+        120,
+        640
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/copier.svg",
+      "at": [
+        330,
+        650
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/water-cooler.svg",
+      "at": [
+        420,
+        640
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/desk-plant.svg",
+      "at": [
+        215,
+        665
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "matrix/structure/coffee-cart.svg",
+      "at": [
+        590,
+        735
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/note-tree.svg",
+      "at": [
+        808,
+        660
+      ],
+      "scale": 2.5
+    },
+    {
+      "use": "matrix/structure/round-tree.svg",
+      "at": [
+        290,
+        775
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "matrix/structure/street-lamp.svg",
+      "at": [
+        [
+          560,
+          660
+        ],
+        [
+          705,
+          650
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "matrix/people/neo.svg",
+      "at": [
+        330,
+        585
+      ],
+      "scale": 3.5
+    },
+    {
+      "use": "matrix/people/rhinehart.svg",
+      "at": [
+        180,
+        590
+      ],
+      "scale": 3.5
+    },
+    {
+      "use": "matrix/animal/black-cat.svg",
+      "count": 1,
+      "area": [
+        500,
+        650,
+        300,
+        60
+      ],
+      "scale": 2.0,
+      "spacing": 14,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "낮과 밤의 시계",
+        "en": "Clock between day and night",
+        "zh": "昼夜之间的钟"
+      },
+      "at": [
+        480,
+        470
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "⏰",
+        "kind": "지명",
+        "title": {
+          "ko": "낮과 밤의 시계",
+          "en": "Clock between day and night",
+          "zh": "昼夜之间的钟"
+        },
+        "desc": {
+          "ko": "알람시계가 서 있는 자리를 경계로 왼쪽은 흐린 낮, 오른쪽은 달 뜬 밤이에요.",
+          "en": "Left of the clock is a grey day, right of it a moonlit night.",
+          "zh": "钟的左边是阴天的白天，右边是月夜。"
+        }
+      }
+    }
+  ]
+}

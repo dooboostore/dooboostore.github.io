@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 54"><style>
+@keyframes bm-peach-sway{0%,100%{transform:translate(22px,34px) rotate(-1.2deg) translate(-22px,-34px)}50%{transform:translate(22px,34px) rotate(1.2deg) translate(-22px,-34px)}}
+@keyframes bm-peach-petal{0%{transform:translate(0,0);opacity:0}15%{opacity:.9}100%{transform:translate(-5px,14px);opacity:0}}
+.bm-peach-crown{transform-box:view-box;transform-origin:0 0;animation:bm-peach-sway 5s ease-in-out infinite}
+.bm-peach-p1{animation:bm-peach-petal 4s ease-in infinite}.bm-peach-p2{animation:bm-peach-petal 5s ease-in 1.8s infinite}
+</style>
+<!-- 복숭아나무: 굽은 줄기에 분홍 꽃구름과 복숭아 열매, 꽃잎이 한 장씩 떨어진다 -->
+<ellipse cx="22" cy="51.5" rx="13" ry="1.8" fill="#3f6b3a" opacity=".22"/>
+<g stroke="#5b4636" stroke-width=".55" stroke-linejoin="round" stroke-linecap="round">
+<path d="M18 52 Q19.5 44 19.5 37 Q21 41 23.5 37 Q24 45 26.5 52 Z" fill="#9a6e52"/>
+<path d="M21 40 Q14 36 11 30" fill="none" stroke-width="2.2" stroke="#9a6e52"/><path d="M23 39 Q30 36 33 29" fill="none" stroke-width="2.2" stroke="#9a6e52"/>
+<path d="M10 52 Q14 50 18 52 Q14 53 10 52Z M26.5 52 Q31 50 35 52 Q31 53 26.5 52Z" fill="#7fae5a" stroke="none"/>
+<g class="bm-peach-crown">
+<circle cx="12" cy="26" r="8" fill="#f9bcc8"/><circle cx="32" cy="25" r="8.5" fill="#f9bcc8"/><circle cx="22" cy="17" r="11" fill="#fbc9d3"/><circle cx="21" cy="28" r="7.5" fill="#f7b0c0"/>
+<path d="M13 17 Q15 11 20 9" stroke="#fde3ea" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+<g fill="#fff1f4" stroke="none"><circle cx="17" cy="14" r="1.5"/><circle cx="27" cy="11" r="1.4"/><circle cx="8" cy="23" r="1.3"/><circle cx="36" cy="22" r="1.4"/><circle cx="23" cy="22" r="1.2"/></g>
+<g fill="#e8788f" stroke="none"><circle cx="17" cy="14" r=".5"/><circle cx="27" cy="11" r=".5"/><circle cx="8" cy="23" r=".5"/><circle cx="36" cy="22" r=".5"/></g>
+<g><path d="M14 31 q-3 1 -3 4.4 q2.6 2.8 5.2 0 q.8 -3.2 -2.2 -4.4Z" fill="#ffb68a"/><path d="M14 31 q3 -2 5 -.4" fill="none" stroke="#6b9b45"/><path d="M13.4 32.6 q1 -.6 2 0" stroke="#ffe0c8" fill="none" stroke-width=".4"/></g>
+<g><path d="M30 31 q-3 1 -3 4.4 q2.6 2.8 5.2 0 q.8 -3.2 -2.2 -4.4Z" fill="#ffa57a"/><path d="M30 31 q3 -2 5 -.4" fill="none" stroke="#6b9b45"/><path d="M29.4 32.6 q1 -.6 2 0" stroke="#ffe0c8" fill="none" stroke-width=".4"/></g>
+</g>
+<ellipse class="bm-peach-p1" cx="15" cy="38" rx="1.1" ry=".7" fill="#fbc9d3" stroke="none"/><ellipse class="bm-peach-p2" cx="33" cy="40" rx="1.1" ry=".7" fill="#f9bcc8" stroke="none"/>
+</g></svg>

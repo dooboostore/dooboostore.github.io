@@ -1,0 +1,143 @@
+{
+  "story": {
+    "time": "dusk",
+    "weather": "cloudy"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "blackmyth/structure/mountain-temple.svg",
+      "at": [
+        480,
+        505
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/pagoda-small.svg",
+      "at": [
+        820,
+        560
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "blackmyth/structure/pine.svg",
+      "at": [
+        [
+          120,
+          500
+        ],
+        [
+          865,
+          700
+        ],
+        [
+          690,
+          850
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/stone-lantern.svg",
+      "at": [
+        [
+          360,
+          660
+        ],
+        [
+          520,
+          650
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/bonfire.svg",
+      "at": [
+        290,
+        800
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/boulder.svg",
+      "at": [
+        [
+          350,
+          915
+        ],
+        [
+          790,
+          870
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/grass-tuft.svg",
+      "at": [
+        [
+          700,
+          640
+        ],
+        [
+          250,
+          700
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "blackmyth/structure/signpost.svg",
+      "at": [
+        600,
+        900
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "blackmyth/people/keeper.svg",
+      "at": [
+        350,
+        830
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/people/black-bear.svg",
+      "at": [
+        800,
+        800
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/people/cheonmyeongin.svg",
+      "at": [
+        480,
+        880
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": []
+}

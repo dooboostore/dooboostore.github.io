@@ -1,0 +1,78 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-2.4 -.4 20.8 13.4"><style>
+@keyframes ch-bm-kp-blink{0%,88%,100%{transform:translate(8px,6.4px) scale(1,1) translate(-8px,-6.4px)}92%{transform:translate(8px,6.4px) scale(1,.35) translate(-8px,-6.4px)}96%{transform:translate(8px,6.4px) scale(1,1) translate(-8px,-6.4px)}}
+@keyframes ch-bm-kp-breath{0%,100%{transform:translate(0,0) scale(1,1)}50%{transform:translate(0,.05px) scale(1,.985)}}
+@keyframes ch-bm-kp-nod{0%,60%,100%{transform:translate(8px,10px) rotate(0deg) translate(-8px,-10px)}75%{transform:translate(8px,10px) rotate(2.5deg) translate(-8px,-10px)}}
+@keyframes ch-bm-kp-lamp{0%,100%{transform:translate(14.4px,6.6px) rotate(-5deg) translate(-14.4px,-6.6px)}50%{transform:translate(14.4px,6.6px) rotate(5deg) translate(-14.4px,-6.6px)}}
+@keyframes ch-bm-kp-glow{0%,100%{opacity:.5}50%{opacity:.9}}
+@keyframes ch-bm-kp-sprout{0%,100%{transform:translate(0,0)}50%{transform:translate(.12px,-.05px)}}
+.ch-bm-kp-blink{transform-box:view-box;transform-origin:0 0;animation:ch-bm-kp-blink 6s linear infinite}
+.ch-bm-kp-breath{transform-box:view-box;transform-origin:0 0;animation:ch-bm-kp-breath 3.8s ease-in-out infinite}
+.ch-bm-kp-nod{transform-box:view-box;transform-origin:0 0;animation:ch-bm-kp-nod 6s ease-in-out infinite}
+.ch-bm-kp-lamp{transform-box:view-box;transform-origin:0 0;animation:ch-bm-kp-lamp 3.4s ease-in-out infinite}
+.ch-bm-kp-glow{animation:ch-bm-kp-glow 2.2s ease-in-out infinite}
+.ch-bm-kp-sprout{animation:ch-bm-kp-sprout 2.6s ease-in-out infinite}
+</style>
+<!-- 지킴이: 콩 모양 통통한 이끼 낀 흙 정령. 큰 사발 모자, 흰 솜털 수염, 졸린 눈, 빗자루와 종이 등불, 절 지붕 무늬 앞치마 -->
+<ellipse cx="8" cy="12.3" rx="6.4" ry=".7" fill="#3b5a2e" opacity=".22"/>
+<!-- 빗자루 -->
+<g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M1.2 1.6 L3 11.6" stroke-width="1"/><path d="M1.2 1.6 L3 11.6" stroke="#b58a5a" stroke-width=".6"/>
+  <path d="M1.8 10.4 Q.2 11.4 .6 12.2 L4.4 12.2 Q4.8 11.2 3.6 10.4 Z" fill="#d9bb7c"/>
+  <path d="M1.2 11 l-.3 1 M2.2 10.8 l-.1 1.2 M3.2 11 l.1 1.1" stroke="#9a7a44" stroke-width=".2" fill="none"/>
+  <path d="M1.4 10.6 h2 M1.5 10.9 h1.9" stroke="#c2523f" stroke-width=".3" fill="none"/>
+</g>
+<g class="ch-bm-kp-breath">
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 짧은 발 -->
+    <ellipse cx="5.8" cy="11.9" rx="1.7" ry=".7" fill="#7a9a52"/><ellipse cx="10.4" cy="11.9" rx="1.7" ry=".7" fill="#6f8f4a"/>
+    <!-- 콩 몸통 -->
+    <path d="M3.4 8.4 Q2.6 5.6 5.4 4.8 L10.8 4.8 Q13.6 5.6 12.8 8.6 Q12.6 11.6 8.2 11.8 Q4 11.6 3.4 8.4 Z" fill="#8fb35e"/>
+    <!-- 이끼 반점 -->
+    <path d="M4 9 Q3.4 7.6 4.6 7.2 Q5.6 7.4 5.4 8.6 Q5 9.4 4 9 Z M11.4 6.6 Q12.4 6 12.6 7.2 Q12.4 8.2 11.4 7.8 Z" fill="#5f8f3a" stroke="none"/>
+    <path d="M11 10.4 q.6 -.5 1.2 0 q-.3 .7 -1.2 0 Z" fill="#5f8f3a" stroke="none"/>
+    <!-- 앞치마(절 지붕 무늬) -->
+    <path d="M5.6 7.6 L10.8 7.6 L11.2 11.6 Q8.2 12.2 5.2 11.6 Z" fill="#f2e6c4"/>
+    <path d="M5 9.2 Q8.2 7 11.4 9.2 L11 9.8 Q8.2 8 5.4 9.8 Z" fill="#c2523f" stroke-width=".26"/>
+    <path d="M5.4 9.8 Q8.2 8 11 9.8 L10.8 10.6 L5.6 10.6 Z" fill="#7a5a44" stroke-width=".2"/>
+    <path d="M6.4 10.6 v1 M8.2 10.6 v1.2 M10 10.6 v1" stroke="#7a5a44" stroke-width=".26" fill="none"/>
+    <path d="M7 8.3 Q8.2 7.5 9.4 8.3" stroke="#f2e6c4" stroke-width=".2" fill="none"/>
+    <!-- 앞치마 끈 -->
+    <path d="M5.8 7.8 Q4 6.6 4.8 5.6 M10.6 7.8 Q12.4 6.6 11.6 5.6" stroke="#a8503f" stroke-width=".3" fill="none"/>
+    <!-- 빗자루 쥔 손 -->
+    <ellipse cx="3.6" cy="7.8" rx=".9" ry=".8" fill="#8fb35e"/>
+    <path d="M3.6 7 L3.6 8.6" stroke="#b58a5a" stroke-width=".9" fill="none"/><ellipse cx="3.4" cy="7.9" rx=".85" ry=".72" fill="#8fb35e"/>
+  </g>
+  <!-- 등불 쪽 팔 -->
+  <g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12 7.2 Q13.6 6.8 13.8 5.8" fill="none" stroke-width="1.5" stroke="#5b4636"/><path d="M12 7.2 Q13.6 6.8 13.8 5.8" fill="none" stroke-width="1" stroke="#8fb35e"/>
+  </g>
+  <g class="ch-bm-kp-lamp" stroke="#5b4636" stroke-width=".32" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M14.4 5.6 L14.4 6.4" fill="none"/>
+    <circle cx="14.4" cy="8.2" r="2.4" fill="#ffd27a" class="ch-bm-kp-glow" stroke="none" opacity=".4"/>
+    <path d="M13.2 6.4 L15.6 6.4 Q16.4 8.4 15.4 9.8 L13.4 9.8 Q12.4 8.4 13.2 6.4 Z" fill="#fbe6b0"/>
+    <path d="M13 7.4 Q14.4 7.8 15.8 7.4 M12.9 8.6 Q14.4 9 15.9 8.6" stroke="#e0a850" stroke-width=".22" fill="none"/>
+    <path d="M13 6.4 h2.8 M13.4 9.8 h2" stroke="#7a4a30" stroke-width=".4" fill="none"/>
+    <circle cx="14.4" cy="8.3" r=".5" fill="#ff9a3a" stroke="none"/>
+    <path d="M14.4 9.8 v.7" stroke-width=".26"/>
+  </g>
+  <!-- 머리 부분(몸과 한덩이) -->
+  <g class="ch-bm-kp-nod" stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="4.7" cy="6.2" rx=".7" ry=".9" fill="#8fb35e"/><ellipse cx="11.3" cy="6.2" rx=".7" ry=".9" fill="#8fb35e"/>
+    <!-- 흰 솜털 수염 -->
+    <path d="M4.6 6.6 Q4 8.4 5.4 9 Q6.2 9.8 7 9.4 Q8.2 10.4 9.4 9.4 Q10.4 9.6 10.8 8.8 Q12 8.2 11.4 6.6 Q9.6 8 8.2 7.8 Q6.4 8 4.6 6.6 Z" fill="#fbfbf6"/>
+    <path d="M5.6 8.8 q.5 .5 .9 0 M7.8 9.4 q.5 .5 .9 0 M9.6 8.8 q.4 .4 .8 0" stroke="#d8d8cc" stroke-width=".2" fill="none"/>
+    <!-- 졸린 눈 -->
+    <g class="ch-bm-kp-blink"><path d="M5.8 6.2 Q6.6 6.8 7.4 6.2 M8.8 6.2 Q9.6 6.8 10.4 6.2" stroke="#3d2b22" stroke-width=".42" fill="none"/><path d="M5.8 6.2 h1.6 M8.8 6.2 h1.6" stroke="#3d2b22" stroke-width=".18" fill="none" opacity=".4"/></g>
+    <ellipse cx="8.1" cy="7" rx=".55" ry=".38" fill="#7a5a4a" stroke="none"/>
+    <ellipse cx="5.3" cy="7.2" rx=".6" ry=".32" fill="#ff9a8a" opacity=".5" stroke="none"/><ellipse cx="11" cy="7.2" rx=".6" ry=".32" fill="#ff9a8a" opacity=".5" stroke="none"/>
+    <!-- 큰 사발 모자 -->
+    <path d="M3.4 5.4 Q3.2 4.2 5.4 4.2 L10.8 4.2 Q13 4.2 12.8 5.4 Q8.1 6.2 3.4 5.4 Z" fill="#e8d8b4"/>
+    <path d="M4 4.4 Q3.6 .8 8.1 .6 Q12.6 .8 12.2 4.4 Q8.1 5 4 4.4 Z" fill="#c9895a"/>
+    <path d="M4.4 3 Q8.1 3.8 11.8 3" stroke="#a8643a" stroke-width=".26" fill="none"/>
+    <path d="M5.6 1.6 Q6.6 1 7.6 1.2" stroke="#e8b88a" stroke-width=".4" fill="none"/>
+    <path d="M3.4 5.4 Q8.1 6.2 12.8 5.4" stroke="#b8a074" stroke-width=".26" fill="none"/>
+    <!-- 모자 위 풀싹 -->
+    <g class="ch-bm-kp-sprout"><path d="M8.1 .7 Q8.1 -.2 7.5 -.1 M8.1 .7 Q8.4 -.2 9 -.1" stroke="#5f8f3a" stroke-width=".4" fill="none"/></g>
+  </g>
+</g>
+</svg>

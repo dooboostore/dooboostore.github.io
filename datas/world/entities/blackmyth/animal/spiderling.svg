@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 28"><style>
+@keyframes ch-bm-spl-swing{0%,100%{transform:translate(10px,0) rotate(-5deg) translate(-10px,0)}50%{transform:translate(10px,0) rotate(5deg) translate(-10px,0)}}
+@keyframes ch-bm-spl-blink{0%,86%,100%{transform:translate(10px,17px) scale(1,1) translate(-10px,-17px)}90%{transform:translate(10px,17px) scale(1,.1) translate(-10px,-17px)}94%{transform:translate(10px,17px) scale(1,1) translate(-10px,-17px)}}
+@keyframes ch-bm-spl-leg{0%,100%{transform:translate(10px,19px) rotate(0) translate(-10px,-19px)}50%{transform:translate(10px,19px) rotate(4deg) translate(-10px,-19px)}}
+.ch-bm-spl-swing{transform-box:view-box;transform-origin:0 0;animation:ch-bm-spl-swing 3.2s ease-in-out infinite}
+.ch-bm-spl-blink{transform-box:view-box;transform-origin:0 0;animation:ch-bm-spl-blink 4.8s linear infinite}
+.ch-bm-spl-leg{transform-box:view-box;transform-origin:0 0;animation:ch-bm-spl-leg 1.6s ease-in-out infinite}
+</style>
+<!-- 아기 거미: 은빛 실에 대롱대롱 매달린 통통한 보랏빛 아기 거미 -->
+<ellipse cx="10" cy="26.4" rx="5" ry=".8" fill="#3b3550" opacity=".18"/>
+<g stroke="#5b4636" stroke-width=".45" stroke-linejoin="round" stroke-linecap="round">
+  <g class="ch-bm-spl-swing">
+    <path d="M10 0 V11.4" stroke="#d9dff0" stroke-width=".5"/>
+    <g class="ch-bm-spl-leg">
+      <path d="M5.4 18 Q2.4 15.6 2.2 18.4 M5 20 Q1.8 20 2 22.8 M5.8 22 Q3.6 23.6 4.2 25.2 M6.6 16 Q4.6 13.6 3.4 15" stroke="#6a4a8a" stroke-width="1.5" fill="none"/>
+      <path d="M14.6 18 Q17.6 15.6 17.8 18.4 M15 20 Q18.2 20 18 22.8 M14.2 22 Q16.4 23.6 15.8 25.2 M13.4 16 Q15.4 13.6 16.6 15" stroke="#6a4a8a" stroke-width="1.5" fill="none"/>
+    </g>
+    <path d="M10 11.4 Q3.8 12 3.8 18.6 Q3.8 24.8 10 25 Q16.2 24.8 16.2 18.6 Q16.2 12 10 11.4 Z" fill="#9b78c4"/>
+    <path d="M10 11.6 Q16.2 12.4 16.2 18.6 Q16.2 24.4 11.6 24.9 Q14.6 22 14.4 17.6 Q14 13.4 10 11.6 Z" fill="#7f5aa8" stroke="none"/>
+    <path d="M10 12.6 Q12.2 13.4 12.2 15.4 Q10 14.6 7.8 15.4 Q7.8 13.4 10 12.6 Z" fill="#f4a8c8" stroke="none"/>
+    <path d="M8.4 21.4 Q10 23 11.6 21.4 Q10 22 8.4 21.4 Z" fill="#f4a8c8" stroke="none"/>
+    <path d="M6.2 15 Q7.4 14 8.6 14.4" stroke="#fff" stroke-width=".5" fill="none" opacity=".7"/>
+    <g class="ch-bm-spl-blink"><ellipse cx="7.8" cy="17.4" rx="1.5" ry="1.7" fill="#fff" stroke-width=".4"/><ellipse cx="12.2" cy="17.4" rx="1.5" ry="1.7" fill="#fff" stroke-width=".4"/><ellipse cx="7.9" cy="17.6" rx=".95" ry="1.2" fill="#3d2f28" stroke="none"/><ellipse cx="12.1" cy="17.6" rx=".95" ry="1.2" fill="#3d2f28" stroke="none"/><circle cx="8.3" cy="17" r=".36" fill="#fff" stroke="none"/><circle cx="12.5" cy="17" r=".36" fill="#fff" stroke="none"/></g>
+    <path d="M9.2 20 Q10 20.8 10.8 20" fill="none" stroke-width=".35"/>
+    <ellipse cx="5.8" cy="20" rx=".9" ry=".5" fill="#ff8a9a" opacity=".55" stroke="none"/><ellipse cx="14.2" cy="20" rx=".9" ry=".5" fill="#ff8a9a" opacity=".55" stroke="none"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 44 90"><style>
+@keyframes bm-watchtower-glow{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes bm-watchtower-flag{0%,100%{transform:translate(22px,-2px) rotate(-6deg) translate(-22px,2px)}50%{transform:translate(22px,-2px) rotate(8deg) translate(-22px,2px)}}
+.bm-watchtower-glow{animation:bm-watchtower-glow 2.6s ease-in-out infinite}
+.bm-watchtower-flag{transform-box:view-box;transform-origin:0 0;animation:bm-watchtower-flag 2.2s ease-in-out infinite}
+</style>
+<!-- 망루: 낡았지만 포근한 황토 나무 망루, 창에 등불이 깜빡이고 꼭대기에 낡은 깃발 -->
+<ellipse cx="22" cy="77" rx="19" ry="2.4" fill="#8a5a2a" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M7 77 Q7 75.6 8.6 75.6 L13 40 H17 L12.8 77 Z" fill="#b9814f"/>
+<path d="M37 77 Q37 75.6 35.4 75.6 L31 40 H27 L31.2 77 Z" fill="#a06c40"/>
+<path d="M14 66 L30 52 M30 66 L14 52" stroke-width="1.5" fill="none"/>
+<path d="M14 66 L30 52 M30 66 L14 52" stroke="#d29a62" stroke-width=".7" fill="none"/>
+<path d="M10 60 H34" stroke-width="2" fill="none"/><path d="M10 60 H34" stroke="#d29a62" stroke-width="1" fill="none"/>
+<path d="M17 76 V68 M17 72 H21 M21 76 V68 M17 70 h4 M17 74 h4" stroke-width=".5" fill="none" transform="translate(11 0)"/>
+<rect x="5" y="36" width="34" height="6" rx="3" fill="#d29a62"/><path d="M8 40 H36" stroke="#a06c40" stroke-width=".8" fill="none"/>
+<path d="M7 36 V30 M37 36 V30 M7 31 H37" stroke-width="1.4" fill="none"/><path d="M7 36 V30 M37 36 V30 M7 31 H37" stroke="#d29a62" stroke-width=".6" fill="none"/>
+<rect x="10" y="14" width="24" height="22" rx="5" fill="#e6b57a"/><path d="M26 14 H29 Q34 14 34 19 V31 Q34 36 29 36 H26 Z" fill="#c98f5a" stroke="none"/>
+<path d="M10 24 H34" stroke-width=".5" stroke="#b27a48" fill="none"/>
+<rect x="15" y="19" width="14" height="11" rx="5" fill="#3d2f28"/>
+<g class="bm-watchtower-glow"><ellipse cx="22" cy="26.4" rx="4.6" ry="3.4" fill="#ffd27a" stroke="none"/><ellipse cx="21" cy="25.4" rx="1.8" ry="1.2" fill="#fff0c0" stroke="none"/></g>
+<path d="M3 17 Q4 5 22 2 Q40 5 41 17 Q22 11 3 17 Z" fill="#c4623a"/><path d="M22 2 Q40 5 41 17 Q31 13 22 12.4 Z" fill="#a84f2e" stroke="none"/>
+<path d="M9 11 Q13 6.6 18 5.4" stroke="#eba074" stroke-width=".9" fill="none"/>
+<path d="M12 15 Q12 13.6 13.4 14 M20 13 Q20 11.8 21.4 12.2 M30 14 Q30 12.8 31.4 13.4" stroke="#e8a070" stroke-width=".5" fill="none"/>
+<path d="M22 2 V-7" stroke-width=".8" fill="none"/>
+<g class="bm-watchtower-flag"><path d="M22 -7 Q27 -9.4 32 -7 Q30 -5 32.4 -2.6 Q27 -4.6 22 -2.6 Z" fill="#e8b24a"/><circle cx="26" cy="-5.6" r=".9" fill="#c4623a" stroke="none"/></g>
+<circle cx="22" cy="-7.4" r="1" fill="#e8b24a" stroke-width=".4"/>
+<path d="M36 42 V74" stroke-width="0" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,140 @@
+{
+  "story": {
+    "time": "night",
+    "weather": "cloudy"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "blackmyth/structure/loom-house.svg",
+      "at": [
+        480,
+        530
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/big-web.svg",
+      "at": [
+        150,
+        610
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/purple-bamboo.svg",
+      "at": [
+        [
+          840,
+          520
+        ],
+        [
+          115,
+          520
+        ],
+        [
+          835,
+          745
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/silk-lantern.svg",
+      "at": [
+        [
+          310,
+          560
+        ],
+        [
+          660,
+          540
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/cocoon.svg",
+      "at": [
+        [
+          700,
+          660
+        ],
+        [
+          250,
+          760
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/grass-tuft.svg",
+      "at": [
+        [
+          830,
+          640
+        ],
+        [
+          600,
+          920
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "blackmyth/people/violet-spider.svg",
+      "at": [
+        560,
+        690
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/people/hundred-eyes.svg",
+      "at": [
+        340,
+        840
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/people/cheonmyeongin.svg",
+      "at": [
+        480,
+        900
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/animal/spiderling.svg",
+      "count": 2,
+      "area": [
+        100,
+        700,
+        300,
+        200
+      ],
+      "scale": 2.4,
+      "spacing": 20,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    }
+  ],
+  "labels": []
+}

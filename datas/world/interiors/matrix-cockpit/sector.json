@@ -1,0 +1,85 @@
+{
+  "story": {
+    "time": "dawn",
+    "weather": "fog"
+  },
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "matrix/structure/cockpit-console.svg",
+      "at": [
+        480,
+        395
+      ],
+      "scale": 4.0
+    },
+    {
+      "use": "matrix/structure/captain-chair.svg",
+      "at": [
+        [
+          320,
+          500
+        ],
+        [
+          640,
+          500
+        ]
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "matrix/structure/hammock.svg",
+      "at": [
+        110,
+        500
+      ],
+      "scale": 3.5
+    },
+    {
+      "use": "matrix/structure/crate-stack.svg",
+      "at": [
+        860,
+        515
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "matrix/structure/lantern-post.svg",
+      "at": [
+        780,
+        330
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/people/tank.svg",
+      "at": [
+        480,
+        470
+      ],
+      "scale": 3.7
+    },
+    {
+      "use": "matrix/people/mouse.svg",
+      "at": [
+        790,
+        575
+      ],
+      "scale": 3.5
+    },
+    {
+      "use": "matrix/people/morpheus.svg",
+      "at": [
+        200,
+        575
+      ],
+      "scale": 3.9
+    }
+  ]
+}

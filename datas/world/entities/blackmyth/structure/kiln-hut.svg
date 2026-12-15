@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -8 76 70"><style>
+@keyframes bm-kilnhut-smoke{0%{opacity:0;transform:translate(0,2px) scale(.6)}30%{opacity:.85}100%{opacity:0;transform:translate(4px,-16px) scale(1.6)}}
+@keyframes bm-kilnhut-fire{0%,100%{opacity:.7}50%{opacity:1}}
+.bm-kilnhut-s1{animation:bm-kilnhut-smoke 5s ease-out infinite}.bm-kilnhut-s2{animation:bm-kilnhut-smoke 5s ease-out 2.5s infinite}
+.bm-kilnhut-fire{animation:bm-kilnhut-fire 1.6s ease-in-out infinite}
+</style>
+<!-- 가마 오두막: 붉은 흙벽의 둥근 가마집, 굴뚝에서 하얀 연기, 입구의 불빛 -->
+<ellipse cx="38" cy="59" rx="35" ry="2.6" fill="#7a3a1e" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<rect x="50" y="8" width="11" height="26" rx="2" fill="#c8704c"/><rect x="48.4" y="5.6" width="14.2" height="5" rx="2" fill="#a85a3c"/>
+<g fill="#fff" stroke="none" opacity=".9"><circle class="bm-kilnhut-s1" cx="55.5" cy="2" r="3"/><circle class="bm-kilnhut-s2" cx="57" cy="1" r="2.4"/></g>
+<path d="M6 58 V36 Q6 16 38 16 Q70 16 70 36 V58 Z" fill="#e8946c"/>
+<path d="M38 16 Q70 16 70 36 V58 H52 V36 Q52 22 38 16 Z" fill="#cc7450" stroke="none"/>
+<path d="M12 32 Q18 22 30 20" stroke="#ffc8a0" stroke-width="1.4" fill="none"/>
+<path d="M8 28 Q38 18 68 28 M7 40 Q38 32 69 40 M6 52 Q38 46 70 52" fill="none" stroke="#c0643e" stroke-width=".5"/>
+<!-- 지붕 띠 -->
+<path d="M2 22 Q38 4 74 22 Q74 24 71 24 Q38 10 5 24 Q2 24 2 22 Z" fill="#a85a3c"/>
+<!-- 가마 입구 -->
+<path d="M18 58 V46 Q18 38 28 38 Q38 38 38 46 V58 Z" fill="#6a3a2c"/>
+<g class="bm-kilnhut-fire"><path d="M21 58 V48 Q21 42 28 42 Q35 42 35 48 V58 Z" fill="#ff9a3c" stroke="none"/><path d="M25 58 Q24 51 28 47 Q32 51 31 58 Z" fill="#ffe27a" stroke="none"/></g>
+<!-- 문, 장작 -->
+<path d="M46 58 V44 Q46 38 52 38 Q58 38 58 44 V58 Z" fill="#a87a50"/><path d="M52 38 Q58 38 58 44 V58 H52 Z" fill="#8c6440" stroke="none"/><circle cx="55.6" cy="50" r=".9" fill="#f6e0a8" stroke="none"/>
+<rect x="60" y="52" width="9" height="3" rx="1.5" fill="#b0805c" stroke-width=".4"/><rect x="61" y="48.6" width="9" height="3" rx="1.5" fill="#c8946a" stroke-width=".4"/>
+<ellipse cx="9" cy="54" rx="3.6" ry="3" fill="#d8a070" stroke-width=".5"/><path d="M6.4 52 Q9 50 11.6 52" fill="none" stroke-width=".4"/>
+</g>
+</svg>

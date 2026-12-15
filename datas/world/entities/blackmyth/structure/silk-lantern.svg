@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 46"><style>
+@keyframes bm-silklantern-sway{0%,100%{transform:translate(13px,10px) rotate(-4deg) translate(-13px,-10px)}50%{transform:translate(13px,10px) rotate(4deg) translate(-13px,-10px)}}
+@keyframes bm-silklantern-glow{0%,100%{opacity:.6}50%{opacity:1}}
+.bm-silklantern-sway{transform-box:view-box;transform-origin:0 0;animation:bm-silklantern-sway 4s ease-in-out infinite}
+.bm-silklantern-glow{animation:bm-silklantern-glow 2.8s ease-in-out infinite}
+</style>
+<!-- 비단 등불 걸이: 대나무 기둥에 매달린 분홍 비단 등과 은빛 술 -->
+<ellipse cx="13" cy="44" rx="9" ry="1.6" fill="#2a2148" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M5 44 V4 H9 V44 Z" fill="#9a84cc"/><path d="M7.4 4 H9 V44 H7.4 Z" fill="#7f69b4" stroke="none"/><path d="M5 22 H9 M5 36 H9" stroke-width=".5"/>
+<path d="M3 5 Q3 2 7 2 H20 Q24 2 24 5 Z" fill="#b59fd6"/>
+<path d="M9 6 H20" stroke-width=".6"/>
+<g class="bm-silklantern-sway">
+<path d="M13 6 V10" stroke-width=".5"/>
+<rect x="9.4" y="9.6" width="7.2" height="1.8" rx=".9" fill="#d8b050" stroke-width=".4"/>
+<ellipse cx="13" cy="19" rx="6.6" ry="7.6" fill="#ff9cc4"/>
+<path d="M13 11.4 Q8 19 13 26.6 Q18 19 13 11.4" fill="none" stroke="#fff" stroke-width=".4" opacity=".7"/>
+<g class="bm-silklantern-glow"><ellipse cx="13" cy="19" rx="4" ry="5.2" fill="#ffe6f0" stroke="none"/></g>
+<path d="M7.4 16 Q9 13 11 12.4" stroke="#fff" stroke-width=".7" fill="none" opacity=".8"/>
+<rect x="9.8" y="26.2" width="6.4" height="1.6" rx=".8" fill="#d8b050" stroke-width=".4"/>
+<path d="M13 28 V31 M11 28 V30.6 M15 28 V30.6" stroke="#e8f0ff" stroke-width=".6"/><circle cx="13" cy="32" r="1.1" fill="#fbe0f0" stroke-width=".4"/><circle cx="11" cy="31.4" r=".8" fill="#fbe0f0" stroke-width=".3"/><circle cx="15" cy="31.4" r=".8" fill="#fbe0f0" stroke-width=".3"/>
+</g>
+</g>
+</svg>

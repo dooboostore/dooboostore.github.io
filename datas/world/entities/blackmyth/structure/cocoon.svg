@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 28"><style>
+@keyframes bm-cocoon-glow{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes bm-cocoon-wob{0%,100%{transform:translate(13px,26px) rotate(-2deg) translate(-13px,-26px)}50%{transform:translate(13px,26px) rotate(2deg) translate(-13px,-26px)}}
+.bm-cocoon-glow{animation:bm-cocoon-glow 2.6s ease-in-out infinite}
+.bm-cocoon-wob{transform-box:view-box;transform-origin:0 0;animation:bm-cocoon-wob 3.6s ease-in-out infinite}
+</style>
+<!-- 고치: 폭신한 흰 실뭉치, 안에서 작은 불빛이 숨 쉬듯 -->
+<ellipse cx="13" cy="26" rx="10" ry="1.8" fill="#2a2148" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<g class="bm-cocoon-wob">
+<path d="M13 1 V4" stroke-width=".5"/>
+<path d="M13 3 Q23 4 23 15 Q23 25 13 25 Q3 25 3 15 Q3 4 13 3 Z" fill="#f8f4ff"/>
+<path d="M13 3 Q23 4 23 15 Q23 25 13 25 Q19 18 13 3 Z" fill="#dcd4f0" stroke="none"/>
+<g class="bm-cocoon-glow"><ellipse cx="12" cy="15" rx="4.4" ry="5.6" fill="#ffe2a8" stroke="none"/></g>
+<ellipse cx="12" cy="15" rx="2.2" ry="3" fill="#fff6dc" stroke="none"/>
+<path d="M5 10 Q13 14 22 9 M4 16 Q13 20 23 15 M6 21 Q13 24 20 21" fill="none" stroke="#c4b8e0" stroke-width=".5"/>
+<path d="M7 8 Q9 5 12 4.6" stroke="#fff" stroke-width=".9" fill="none"/>
+<path d="M22 13 Q26 14 25 18 M4 18 Q1 20 2 23" stroke="#e8f0ff" stroke-width=".5" fill="none"/>
+</g>
+</g>
+</svg>

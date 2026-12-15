@@ -1,0 +1,62 @@
+{
+  "story": {
+    "time": "dusk",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "blackmyth/structure/altar.svg",
+      "at": [
+        480,
+        450
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "blackmyth/people/keeper.svg",
+      "at": [
+        330,
+        530
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/people/cheonmyeongin.svg",
+      "at": [
+        610,
+        555
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/animal/monkey-cub.svg",
+      "count": 1,
+      "area": [
+        680,
+        480,
+        180,
+        90
+      ],
+      "scale": 2.4,
+      "spacing": 20,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    }
+  ]
+}

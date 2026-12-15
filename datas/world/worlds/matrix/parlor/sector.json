@@ -1,0 +1,140 @@
+{
+  "story": {
+    "time": "dusk",
+    "weather": "rain"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "matrix/structure/bookshelf.svg",
+      "at": [
+        150,
+        490
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/wall-mirror.svg",
+      "at": [
+        300,
+        495
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "matrix/structure/fireplace.svg",
+      "at": [
+        500,
+        490
+      ],
+      "scale": 2.5
+    },
+    {
+      "use": "matrix/structure/grandfather-clock.svg",
+      "at": [
+        690,
+        495
+      ],
+      "scale": 2.5
+    },
+    {
+      "use": "matrix/structure/umbrella-stand.svg",
+      "at": [
+        800,
+        500
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/floor-lamp.svg",
+      "at": [
+        880,
+        520
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "matrix/structure/wing-chair.svg",
+      "at": [
+        290,
+        720
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "matrix/structure/wing-chair.svg",
+      "at": [
+        690,
+        720
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "matrix/structure/choice-table.svg",
+      "at": [
+        490,
+        735
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "matrix/people/morpheus.svg",
+      "at": [
+        490,
+        625
+      ],
+      "scale": 3.8
+    },
+    {
+      "use": "matrix/people/neo.svg",
+      "at": [
+        560,
+        835
+      ],
+      "scale": 3.5
+    },
+    {
+      "use": "matrix/animal/white-rabbit.svg",
+      "at": [
+        339,
+        809
+      ],
+      "scale": 2.2
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "선택의 탁자",
+        "en": "The table of choice",
+        "zh": "选择之桌"
+      },
+      "at": [
+        490,
+        640
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "💊",
+        "kind": "지명",
+        "title": {
+          "ko": "선택의 탁자",
+          "en": "The table of choice",
+          "zh": "选择之桌"
+        },
+        "desc": {
+          "ko": "왼쪽 병에는 빨간 캡슐 사탕, 오른쪽 병에는 파란 캡슐 사탕. 사탕 하나를 고르면 이야기가 갈라져요.",
+          "en": "Red capsule candies on the left, blue on the right. Pick one and the story forks.",
+          "zh": "左边瓶里是红色胶囊糖，右边瓶里是蓝色胶囊糖。选一颗，故事就此分岔。"
+        }
+      }
+    }
+  ]
+}

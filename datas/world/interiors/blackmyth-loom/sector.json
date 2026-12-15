@@ -1,0 +1,82 @@
+{
+  "story": {
+    "time": "night",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "blackmyth/structure/loom.svg",
+      "at": [
+        440,
+        460
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/structure/cocoon.svg",
+      "at": [
+        [
+          760,
+          490
+        ],
+        [
+          850,
+          540
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/silk-lantern.svg",
+      "at": [
+        [
+          130,
+          470
+        ],
+        [
+          880,
+          440
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "blackmyth/people/violet-spider.svg",
+      "at": [
+        290,
+        550
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/animal/spiderling.svg",
+      "count": 1,
+      "area": [
+        560,
+        500,
+        200,
+        80
+      ],
+      "scale": 2.4,
+      "spacing": 20,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 3,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    }
+  ]
+}

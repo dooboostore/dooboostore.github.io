@@ -1,0 +1,90 @@
+{
+  "story": {
+    "time": "dawn",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "blackmyth/structure/stone-table.svg",
+      "at": [
+        480,
+        460
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "blackmyth/structure/cave-lamp.svg",
+      "at": [
+        [
+          200,
+          340
+        ],
+        [
+          760,
+          340
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/memory-lantern.svg",
+      "at": [
+        [
+          225,
+          520
+        ],
+        [
+          740,
+          520
+        ]
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "blackmyth/people/old-monkey.svg",
+      "at": [
+        330,
+        555
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/people/cheonmyeongin.svg",
+      "at": [
+        610,
+        565
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/animal/monkey-cub.svg",
+      "count": 2,
+      "area": [
+        650,
+        470,
+        200,
+        100
+      ],
+      "scale": 2.4,
+      "spacing": 20,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          1,
+          6
+        ]
+      }
+    }
+  ]
+}

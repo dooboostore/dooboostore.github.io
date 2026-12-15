@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 24"><style>
+@keyframes ch-bm-cub-tail{0%,100%{transform:translate(16px,19px) rotate(-8deg) translate(-16px,-19px)}50%{transform:translate(16px,19px) rotate(12deg) translate(-16px,-19px)}}
+@keyframes ch-bm-cub-blink{0%,86%,100%{transform:translate(10px,8px) scale(1,1) translate(-10px,-8px)}90%{transform:translate(10px,8px) scale(1,.1) translate(-10px,-8px)}94%{transform:translate(10px,8px) scale(1,1) translate(-10px,-8px)}}
+@keyframes ch-bm-cub-peach{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.35px)}}
+@keyframes ch-bm-cub-ear{0%,70%,100%{transform:translate(0,0) rotate(0)}76%{transform:translate(16px,7px) rotate(-10deg) translate(-16px,-7px)}84%{transform:translate(16px,7px) rotate(3deg) translate(-16px,-7px)}}
+.ch-bm-cub-tail{transform-box:view-box;transform-origin:0 0;animation:ch-bm-cub-tail 3s ease-in-out infinite}
+.ch-bm-cub-blink{transform-box:view-box;transform-origin:0 0;animation:ch-bm-cub-blink 4.6s linear infinite}
+.ch-bm-cub-peach{animation:ch-bm-cub-peach 2.6s ease-in-out infinite}
+.ch-bm-cub-ear{transform-box:view-box;transform-origin:0 0;animation:ch-bm-cub-ear 6s ease-in-out infinite}
+</style>
+<!-- 새끼 원숭이: 복숭아를 두 손으로 안고 앉은 아기 원숭이 -->
+<ellipse cx="10.5" cy="22.6" rx="7.6" ry="1" fill="#3b3550" opacity=".2"/>
+<g stroke="#5b4636" stroke-width=".5" stroke-linejoin="round" stroke-linecap="round">
+  <g class="ch-bm-cub-tail"><path d="M15.6 20.4 Q21 20.6 20.6 15.4 Q20.4 12.6 18.6 13.4" stroke-width="2.8" fill="none"/><path d="M15.6 20.4 Q21 20.6 20.6 15.4 Q20.4 12.6 18.6 13.4" stroke="#b07a4c" stroke-width="1.9" fill="none"/></g>
+  <path d="M4.6 16 Q3 20.8 5.6 22.2 Q10.4 23.2 15.4 22.2 Q18.2 20.6 16.4 16 Q10.5 13 4.6 16 Z" fill="#b07a4c"/>
+  <path d="M7 17 Q10.5 15.4 14 17 Q14.6 20.4 13 22 Q10.5 22.6 8 22 Q6.4 20.4 7 17 Z" fill="#f2d6aa" stroke="none"/>
+  <path d="M5.4 22.4 L5.4 21 Q5.4 20 6.6 20 Q7.8 20 7.8 21 L7.8 22.4 Z M13.2 22.4 L13.2 21 Q13.2 20 14.4 20 Q15.6 20 15.6 21 L15.6 22.4 Z" fill="#f2d6aa" stroke-width=".4"/>
+  <g>
+    <circle cx="3.6" cy="8.6" r="2.3" fill="#b07a4c"/><circle cx="3.7" cy="8.7" r="1.3" fill="#f4b8a8" stroke="none"/>
+    <g class="ch-bm-cub-ear"><circle cx="16.4" cy="8.6" r="2.3" fill="#b07a4c"/><circle cx="16.3" cy="8.7" r="1.3" fill="#f4b8a8" stroke="none"/></g>
+    <path d="M3.4 8.4 Q3 2.6 10 2.4 Q17 2.6 16.6 8.4 Q17 14.4 10 14.6 Q3 14.4 3.4 8.4 Z" fill="#b07a4c"/>
+    <path d="M5.6 3.8 Q7 1.6 9 2.6 Q8 3.6 7.6 5 Z M11 2.6 Q13 1.4 14.4 3.6 Q12.8 3.6 12 5 Z" fill="#8f5f38" stroke="none"/>
+    <path d="M5.4 7 Q6.4 5.2 8.6 6.4 Q10 7.4 11.4 6.4 Q13.6 5.2 14.6 7 Q15.4 11 13.4 13 Q10 14.6 6.6 13 Q4.6 11 5.4 7 Z" fill="#f6dfb8" stroke="none"/>
+    <g class="ch-bm-cub-blink"><ellipse cx="7.8" cy="8.6" rx=".95" ry="1.15" fill="#3d2f28" stroke="none"/><ellipse cx="12.2" cy="8.6" rx=".95" ry="1.15" fill="#3d2f28" stroke="none"/><circle cx="8.1" cy="8.1" r=".34" fill="#fff" stroke="none"/><circle cx="12.5" cy="8.1" r=".34" fill="#fff" stroke="none"/></g>
+    <ellipse cx="10" cy="10.6" rx=".55" ry=".35" fill="#8a5a40" stroke="none"/>
+    <path d="M8.8 11.6 Q10 12.6 11.2 11.6" fill="none" stroke-width=".35"/>
+    <ellipse cx="6.2" cy="10.6" rx=".9" ry=".5" fill="#ff8a8a" opacity=".55" stroke="none"/><ellipse cx="13.8" cy="10.6" rx=".9" ry=".5" fill="#ff8a8a" opacity=".55" stroke="none"/>
+  </g>
+  <g class="ch-bm-cub-peach">
+    <path d="M10 13.6 Q5.6 13.8 5.8 18 Q6 21 10 21 Q14 21 14.2 18 Q14.4 13.8 10 13.6 Z" fill="#ffb3b8"/>
+    <path d="M10 13.8 Q12 16 10 21 Q14 21 14.2 18 Q14.2 14.2 10 13.8 Z" fill="#f48aa0" stroke="none"/>
+    <path d="M10 13.8 Q10.4 16.6 9.8 20.8" stroke="#f48aa0" stroke-width=".35" fill="none"/>
+    <path d="M10 13.6 Q10.6 12.4 12 12.4 Q11.6 13.6 10.4 13.8 Z" fill="#8fd08a" stroke-width=".35"/>
+    <path d="M7 15.4 Q7.6 14.6 8.6 14.6" stroke="#fff" stroke-width=".5" fill="none"/>
+    <circle cx="5.6" cy="17" r="1.2" fill="#f2d6aa"/><circle cx="14.4" cy="17" r="1.2" fill="#f2d6aa"/>
+  </g>
+</g>
+</svg>

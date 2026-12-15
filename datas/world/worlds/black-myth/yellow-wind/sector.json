@@ -1,0 +1,160 @@
+{
+  "story": {
+    "time": "sunset",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "blackmyth/structure/watchtower.svg",
+      "at": [
+        190,
+        530
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/clay-house.svg",
+      "at": [
+        730,
+        540
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/rock-arch.svg",
+      "at": [
+        840,
+        480
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/dry-tree.svg",
+      "at": [
+        [
+          120,
+          700
+        ],
+        [
+          840,
+          740
+        ]
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/wind-banner.svg",
+      "at": [
+        610,
+        650
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/sand-whirl.svg",
+      "at": [
+        [
+          330,
+          740
+        ],
+        [
+          720,
+          880
+        ]
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "blackmyth/structure/banner-red.svg",
+      "at": [
+        150,
+        880
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "blackmyth/structure/grass-tuft.svg",
+      "at": [
+        [
+          400,
+          600
+        ],
+        [
+          820,
+          640
+        ]
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "blackmyth/people/yellow-wind.svg",
+      "at": [
+        650,
+        780
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/people/lingji.svg",
+      "at": [
+        290,
+        830
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/people/cheonmyeongin.svg",
+      "at": [
+        500,
+        840
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "낡은 망루",
+        "en": "Old watchtower",
+        "zh": "旧望楼"
+      },
+      "at": [
+        190,
+        250
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🏯",
+        "kind": "지명",
+        "title": {
+          "ko": "낡은 망루",
+          "en": "Old watchtower",
+          "zh": "旧望楼"
+        },
+        "desc": {
+          "ko": "바람이 길게 부는 능선의 망루예요. 노을이 가장 먼저 닿아요.",
+          "en": "A watchtower on the windy ridge, first to catch the sunset.",
+          "zh": "风长吹的山岭望楼，最先被晚霞照到。"
+        }
+      }
+    }
+  ]
+}

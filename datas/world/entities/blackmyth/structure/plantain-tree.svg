@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 76"><style>
+@keyframes bm-plantain-sway{0%,100%{transform:translate(32px,58px) rotate(-2.5deg) translate(-32px,-58px)}50%{transform:translate(32px,58px) rotate(2.5deg) translate(-32px,-58px)}}
+@keyframes bm-plantain-leaf{0%,100%{transform:rotate(0)}50%{transform:rotate(3deg)}}
+.bm-plantain-sway{transform-box:view-box;transform-origin:0 0;animation:bm-plantain-sway 5s ease-in-out infinite}
+.bm-plantain-l{transform-box:view-box;transform-origin:32px 20px;animation:bm-plantain-leaf 4s ease-in-out infinite}
+</style>
+<!-- 파초나무: 굵고 둥근 줄기에 커다란 초록 잎이 부채처럼 펼쳐진다 -->
+<ellipse cx="32" cy="73" rx="22" ry="2.4" fill="#7a3a1e" opacity=".22"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<g class="bm-plantain-sway">
+<path d="M26 74 Q24 50 28 22 H36 Q40 50 38 74 Z" fill="#a8d068"/><path d="M33 22 H36 Q40 50 38 74 H33 Z" fill="#88b84c" stroke="none"/>
+<path d="M25 62 Q32 66 39 62 M25.4 48 Q32 52 38.6 48 M26.4 34 Q32 38 37.6 34" fill="none" stroke-width=".5"/>
+<g class="bm-plantain-l">
+<path d="M30 24 Q8 22 2 36 Q4 48 18 40 Q28 36 30 24 Z" fill="#6cc468"/><path d="M30 24 Q12 28 6 38" stroke="#a8e49c" stroke-width=".7" fill="none"/>
+<path d="M34 24 Q56 22 62 36 Q60 48 46 40 Q36 36 34 24 Z" fill="#5cb85c"/><path d="M34 24 Q52 28 58 38" stroke="#a8e49c" stroke-width=".7" fill="none"/>
+<path d="M32 22 Q18 6 6 8 Q4 18 14 22 Q24 26 32 22 Z" fill="#7ad070"/><path d="M32 22 Q20 12 8 10" stroke="#b8f0a8" stroke-width=".7" fill="none"/>
+<path d="M32 22 Q46 6 58 8 Q60 18 50 22 Q40 26 32 22 Z" fill="#68c462"/><path d="M32 22 Q44 12 56 10" stroke="#b8f0a8" stroke-width=".7" fill="none"/>
+<path d="M32 22 Q22 4 32 2 Q42 4 32 22 Z" fill="#84d878"/><path d="M32 20 V6" stroke="#c4f4b4" stroke-width=".7" fill="none"/>
+<path d="M18 14 Q22 14 24 18 M46 14 Q42 14 40 18 M12 30 Q16 30 20 32 M52 30 Q48 30 44 32" fill="none" stroke="#4a9a50" stroke-width=".4"/>
+</g>
+<circle cx="32" cy="24" r="2" fill="#f8d870" stroke-width=".4"/>
+</g>
+</g>
+</svg>

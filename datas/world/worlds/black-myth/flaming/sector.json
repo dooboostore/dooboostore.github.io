@@ -1,0 +1,154 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "blackmyth/structure/red-rock.svg",
+      "at": [
+        170,
+        540
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "blackmyth/structure/flame-gate.svg",
+      "at": [
+        480,
+        510
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/kiln-hut.svg",
+      "at": [
+        750,
+        550
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "blackmyth/structure/plantain-tree.svg",
+      "at": [
+        [
+          830,
+          770
+        ],
+        [
+          690,
+          745
+        ]
+      ],
+      "scale": 2.5
+    },
+    {
+      "use": "blackmyth/structure/fire-pot.svg",
+      "at": [
+        [
+          330,
+          650
+        ],
+        [
+          610,
+          600
+        ]
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "blackmyth/structure/fan-stand.svg",
+      "at": [
+        160,
+        780
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "blackmyth/structure/banner-red.svg",
+      "at": [
+        600,
+        910
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "blackmyth/people/red-boy.svg",
+      "at": [
+        560,
+        720
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "blackmyth/people/bull-king.svg",
+      "at": [
+        390,
+        810
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "blackmyth/people/rakshasi.svg",
+      "at": [
+        270,
+        860
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "blackmyth/people/cheonmyeongin.svg",
+      "at": [
+        500,
+        900
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "불꽃 문",
+        "en": "Flame gate",
+        "zh": "火焰门"
+      },
+      "at": [
+        480,
+        360
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🔥",
+        "kind": "지명",
+        "title": {
+          "ko": "불꽃 문",
+          "en": "Flame gate",
+          "zh": "火焰门"
+        },
+        "desc": {
+          "ko": "붉은 바위 사이로 열린 따뜻한 문이에요.",
+          "en": "A warm gate opening between the red rocks.",
+          "zh": "红岩之间敞开的温暖大门。"
+        }
+      }
+    }
+  ]
+}

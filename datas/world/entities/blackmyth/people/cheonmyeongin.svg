@@ -1,0 +1,84 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -2.6 22 26.6"><style>
+@keyframes ch-bm-cmi-blink{0%,90%,100%{transform:translate(8px,6.4px) scale(1,1) translate(-8px,-6.4px)}93%{transform:translate(8px,6.4px) scale(1,.12) translate(-8px,-6.4px)}96%{transform:translate(8px,6.4px) scale(1,1) translate(-8px,-6.4px)}}
+@keyframes ch-bm-cmi-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.2px)}}
+@keyframes ch-bm-cmi-tail{0%,100%{transform:translate(2px,18px) rotate(0deg) translate(-2px,-18px)}50%{transform:translate(2px,18px) rotate(7deg) translate(-2px,-18px)}}
+@keyframes ch-bm-cmi-gourd{0%,100%{transform:translate(14.6px,2.4px) rotate(-4deg) translate(-14.6px,-2.4px)}50%{transform:translate(14.6px,2.4px) rotate(5deg) translate(-14.6px,-2.4px)}}
+@keyframes ch-bm-cmi-look{0%,40%,100%{transform:translate(0,0)}50%,60%{transform:translate(.25px,0)}}
+.ch-bm-cmi-blink{transform-box:view-box;transform-origin:0 0;animation:ch-bm-cmi-blink 5.6s linear infinite}
+.ch-bm-cmi-breath{animation:ch-bm-cmi-breath 3.6s ease-in-out infinite}
+.ch-bm-cmi-tail{transform-box:view-box;transform-origin:0 0;animation:ch-bm-cmi-tail 4.4s ease-in-out infinite}
+.ch-bm-cmi-gourd{transform-box:view-box;transform-origin:0 0;animation:ch-bm-cmi-gourd 3.2s ease-in-out infinite}
+.ch-bm-cmi-look{animation:ch-bm-cmi-look 7s ease-in-out infinite}
+</style>
+<!-- 천명인: 꿀빛 털 원숭이 소년 방랑자. 연잎 삿갓을 등에 걸고 구름 수놓은 남색 조각보 판초, 손목에 붉은 실, 대나무 지팡이에 호리병과 보따리 -->
+<ellipse cx="8.2" cy="23.3" rx="5.8" ry=".8" fill="#3b5a2e" opacity=".2"/>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 꼬리 -->
+  <g class="ch-bm-cmi-tail"><path d="M4.6 19 Q1 19.6 1 16.2 Q1 13.6 2.6 14 Q1.8 15.4 2.4 16.8 Q3 18 5 17.6 Z" fill="#e0a850"/><circle cx="2.6" cy="14" r=".9" fill="#f6dca0" stroke-width=".3"/></g>
+  <!-- 등에 걸친 연잎 삿갓 -->
+  <path d="M1.2 10.6 Q-.2 5.6 3 2.6 Q8 -.6 13 2.6 Q16.2 5.6 14.8 10.6 Q8 8.6 1.2 10.6 Z" fill="#7fb45c"/>
+  <path d="M8 9 L8 .8 M8 8.6 L2.4 5 M8 8.6 L13.6 5 M8 6.6 L4.6 2.2 M8 6.6 L11.4 2.2" stroke="#a6d27e" stroke-width=".3" fill="none"/>
+  <!-- 발과 짚신 -->
+  <path d="M5.6 18.6 L5.4 21.6 L8 21.6 L8 18.8 Z" fill="#d89a44"/><path d="M8.4 18.8 L8.4 21.6 L11 21.6 L10.8 18.6 Z" fill="#cc8e3c"/>
+  <path d="M4.6 21.4 Q4.2 23.2 5.6 23.2 L8.2 23.2 Q8.6 22 8 21.4 Z M8.4 21.4 Q8 22 8.4 23.2 L11 23.2 Q12.2 23 11.6 21.4 Z" fill="#f0dca8"/>
+  <path d="M5.2 22.4 h2.6 M8.8 22.4 h2.4" stroke="#b79a5a" stroke-width=".2" fill="none"/>
+</g>
+<g class="ch-bm-cmi-breath">
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 남색 조각보 판초 -->
+    <path d="M3.4 12.4 Q3.4 9.8 6 9.6 L10 9.6 Q12.6 9.8 12.6 12.4 L13.4 18.8 Q8 20.4 2.6 18.8 Z" fill="#33477a"/>
+    <path d="M3 15.4 L8 14.8 L8 19.5 Q5.4 19.6 2.7 18.9 Z" fill="#4b6aa8" stroke="none"/>
+    <path d="M8 14.8 L13.2 15.6 L13.4 18.8 Q10.8 19.6 8 19.5 Z" fill="#26386a" stroke="none"/>
+    <path d="M5.4 10 L8 10.6 L8 14.8 L3.4 13.6 Q3.5 10.6 5.4 10 Z" fill="#8a9fcf" stroke="none" opacity=".55"/>
+    <path d="M8 14.8 V10.2 M3.2 14.4 L13 15.2" stroke="#e9d9a8" stroke-width=".28" stroke-dasharray=".5 .35" fill="none"/>
+    <!-- 구름 수 -->
+    <path d="M4.2 17.6 q.5 -.9 1.2 -.4 q.4 -.8 1.2 -.1 q.8 -.1 .8 .6 h-3.4 Z" fill="#f7efd0" stroke-width=".2"/>
+    <path d="M9.4 12.4 q.5 -.9 1.2 -.4 q.4 -.8 1.2 -.1 q.8 -.1 .8 .6 h-3.4 Z" fill="#f7efd0" stroke-width=".2"/>
+    <path d="M9.6 18 q.4 -.7 1 -.3 q.4 -.6 1 -.1 q.7 0 .6 .5 h-2.8 Z" fill="#f2b9a0" stroke-width=".2"/>
+    <!-- 판초 목깃 -->
+    <path d="M5.4 9.8 Q8 11.8 10.6 9.8 L10.4 10.8 Q8 12.6 5.6 10.8 Z" fill="#e9d9a8" stroke-width=".3"/>
+    <!-- 지팡이 쪽 팔 (오른쪽) -->
+    <path d="M12 11 Q14.2 12 14 14.4 L12.2 14.4 L11.4 12.6 Z" fill="#33477a"/>
+    <ellipse cx="13.4" cy="14.5" rx="1" ry=".85" fill="#e0a850"/>
+    <path d="M12.6 13.8 q.9 .45 1.7 0" stroke="#d1402f" stroke-width=".5" fill="none"/>
+  </g>
+  <!-- 대나무 지팡이 -->
+  <g stroke="#5b4636" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14.6 .2 L14.6 23.2" stroke-width="1.15"/><path d="M14.6 .2 L14.6 23.2" stroke="#9cc46a" stroke-width=".7"/>
+    <path d="M14.1 6.4 h1 M14.1 13 h1 M14.1 19.2 h1" stroke="#5f8f3a" stroke-width=".32"/>
+  </g>
+  <g class="ch-bm-cmi-gourd" stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M14.6 2.4 Q16.4 3 16.4 4.4" fill="none" stroke-width=".26"/>
+    <path d="M15.4 4.2 Q14.4 4.4 14.6 5.4 Q13.6 6 14 7.2 Q14.4 8.4 15.6 8.4 Q16.8 8.4 17 7.2 Q17.4 6 16.4 5.4 Q16.6 4.4 15.4 4.2 Z" fill="#d9a23c"/>
+    <path d="M14.8 6.8 Q15.2 6 15.6 6.8" stroke="#f6dc8a" stroke-width=".28" fill="none"/>
+    <path d="M15.4 4.2 l.2 -.6" stroke-width=".3"/>
+    <path d="M14.6 3 Q11.6 3 11.6 5.4 Q11.8 7.4 14 7.4 Q14.8 5.8 14.6 3 Z" fill="#e8a0a0"/>
+    <path d="M12.2 4.2 l1.2 1.2 M12 5.8 l1.6 .8 M12.6 4 q-.8 -.6 -.4 -1 M13.6 3.2 q.8 -.9 1 -.2" stroke="#b85a5a" stroke-width=".24" fill="none"/>
+  </g>
+  <!-- 왼팔 -->
+  <g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 11.2 Q2.2 12.4 2.8 15 L4.6 15 L5.2 12.6 Z" fill="#33477a"/>
+    <ellipse cx="3.7" cy="15.2" rx=".95" ry=".8" fill="#e0a850"/>
+    <path d="M2.9 14.5 q.9 .5 1.6 0" stroke="#d1402f" stroke-width=".5" fill="none"/>
+  </g>
+  <!-- 머리 -->
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="3.4" cy="6.8" r="1.7" fill="#e0a850"/><circle cx="12.6" cy="6.8" r="1.7" fill="#e0a850"/>
+    <circle cx="3.5" cy="6.8" r="1" fill="#f3b9a0" stroke-width=".25"/><circle cx="12.5" cy="6.8" r="1" fill="#f3b9a0" stroke-width=".25"/>
+    <path d="M3.4 6.2 Q3.4 2.4 8 2.4 Q12.6 2.4 12.6 6.2 Q12.8 10.4 8 10.6 Q3.2 10.4 3.4 6.2 Z" fill="#e8b45a"/>
+    <path d="M8 9.8 Q4.6 9.8 4.8 7.6 Q5.4 5.6 8 6.4 Q10.6 5.6 11.2 7.6 Q11.4 9.8 8 9.8 Z" fill="#fbefcf" stroke-width=".3"/>
+    <!-- 이마 곱슬 -->
+    <path d="M8 2.6 Q9.4 1.2 8.4 .4 Q7.4 .2 7.6 1.1 Q8 1.5 8.5 1.1" fill="none" stroke="#c98a36" stroke-width=".5"/>
+    <path d="M8 6.4 Q6.4 5 5.2 5.8 M8 6.4 Q9.6 5 10.8 5.8" fill="none" stroke="#c98a36" stroke-width=".3"/>
+    <g class="ch-bm-cmi-look">
+    <path d="M5.4 4.9 Q6.2 4.4 7 4.8 M9 4.8 Q9.8 4.4 10.6 4.9" stroke="#7a5430" stroke-width=".4" fill="none"/>
+    <g class="ch-bm-cmi-blink"><ellipse cx="6" cy="6.4" rx=".62" ry=".78" fill="#3d2b22" stroke="none"/><ellipse cx="10" cy="6.4" rx=".62" ry=".78" fill="#3d2b22" stroke="none"/><circle cx="6.2" cy="6.1" r=".2" fill="#fff" stroke="none"/><circle cx="10.2" cy="6.1" r=".2" fill="#fff" stroke="none"/></g>
+    <ellipse cx="8" cy="7.5" rx=".7" ry=".45" fill="#7a4a3a" stroke="none"/>
+    <path d="M7 8.4 Q8 9.2 9 8.4" stroke="#7a4a3a" stroke-width=".34" fill="none"/>
+    </g>
+    <ellipse cx="4.8" cy="8" rx=".75" ry=".4" fill="#ff8a7a" opacity=".5" stroke="none"/><ellipse cx="11.2" cy="8" rx=".75" ry=".4" fill="#ff8a7a" opacity=".5" stroke="none"/>
+    <!-- 머리띠 -->
+    <path d="M3.5 4.4 Q8 2.8 12.5 4.4" fill="none" stroke="#d1402f" stroke-width=".5"/>
+  </g>
+</g>
+</svg>

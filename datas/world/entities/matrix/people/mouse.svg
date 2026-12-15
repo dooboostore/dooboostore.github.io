@@ -1,0 +1,43 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3.4 22 27.4"><style>
+@keyframes mx-mouse-blink{0%,86%,100%{transform:translate(8px,6.6px) scale(1,1) translate(-8px,-6.6px)}89%{transform:translate(8px,6.6px) scale(1,.1) translate(-8px,-6.6px)}92%{transform:translate(8px,6.6px) scale(1,1) translate(-8px,-6.6px)}}
+@keyframes mx-mouse-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.15px)}}
+@keyframes mx-mouse-look{0%,55%,100%{transform:translate(0,0)}64%,80%{transform:translate(.3px,-.1px)}}
+.mx-mouse-blink{transform-box:view-box;transform-origin:0 0;animation:mx-mouse-blink 5.6s linear infinite}
+.mx-mouse-breath{animation:mx-mouse-breath 3.4s ease-in-out infinite}
+.mx-mouse-look{animation:mx-mouse-look 7s ease-in-out infinite}
+</style>
+<!-- 마우스: 쥐 귀 털모자에 쬐그만 고글을 얹은 막내. 노란 곱슬머리가 삐져나오고, 헐렁한 줄무늬 티, 베어 문 치즈 조각을 든 볼 빵빵한 얼굴 -->
+<ellipse cx="8" cy="23.4" rx="4.6" ry=".7" fill="#3b5a2e" opacity=".2"/>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+<path d="M6.4 20.4 L6.3 22.4 L7.9 22.4 L8 20.4 Z" fill="#c8c4d0"/><path d="M8.2 20.4 L8.2 22.4 L9.8 22.4 L9.7 20.4 Z" fill="#c8c4d0"/>
+<path d="M5.2 22.2 Q4.8 23.6 6.2 23.6 L8.1 23.6 L8 22.2 Z M8.1 22.2 L8 23.6 L10 23.6 Q11.4 23.5 10.9 22.2 Z" fill="#d8503f"/><path d="M5.1 23.2 h3 M8 23.2 h3" stroke="#fff" stroke-width=".5" fill="none"/>
+</g>
+<g class="mx-mouse-breath"><g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+<path d="M4.6 13.8 Q3 14.4 3.4 20 L5.2 20 L5.4 14.8 Z" fill="#7aa86a" stroke-width=".3"/><path d="M11.4 13.8 Q13 14.4 12.6 20 L10.8 20 L10.6 14.8 Z" fill="#7aa86a" stroke-width=".3"/>
+<clipPath id="mo"><path d="M3.6 13.4 Q8 12.4 12.4 13.4 L13.2 20.6 Q8 21.6 2.8 20.6 Z"/></clipPath>
+<path d="M3.6 13.4 Q8 12.4 12.4 13.4 L13.2 20.6 Q8 21.6 2.8 20.6 Z" fill="#fbf4e8"/>
+<g clip-path="url(#mo)" stroke="none" fill="#8fd0b8"><rect x="0" y="14.4" width="16" height="1.1"/><rect x="0" y="16.4" width="16" height="1.1"/><rect x="0" y="18.4" width="16" height="1.1"/><rect x="0" y="20.4" width="16" height="1.1"/></g>
+<path d="M3.6 13.4 Q8 12.4 12.4 13.4 L13.2 20.6 Q8 21.6 2.8 20.6 Z" fill="none"/>
+<path d="M4 13.6 Q2.4 15 3 17.6 L5 17.6 L5.6 14.2 Z" fill="#fbf4e8"/><path d="M12 13.6 Q13.6 15 13 17.6 L11 17.6 L10.4 14.2 Z" fill="#fbf4e8"/>
+<path d="M6.4 13 Q8 14.2 9.6 13" stroke="#5b4636" stroke-width=".3" fill="#8fd0b8"/>
+<ellipse cx="3.9" cy="17.9" rx=".7" ry=".6" fill="#f8d8b8" stroke-width=".28"/>
+<g transform="rotate(-8 7.8 16.6)"><path d="M5.8 15.2 L10.4 14.8 Q10.8 16.4 10.2 18 L5.8 18 Z" fill="#f6d060"/><path d="M5.8 18 L10.2 18 Q10.8 16.4 10.4 14.8" stroke="#d8a838" stroke-width=".3" fill="none"/><circle cx="7.2" cy="16.4" r=".4" fill="#e8b440" stroke-width=".18"/><circle cx="8.8" cy="15.8" r=".3" fill="#e8b440" stroke-width=".18"/><circle cx="9.3" cy="17.2" r=".35" fill="#e8b440" stroke-width=".18"/><path d="M5.8 15.2 q.5 .6 0 1.2 q-.5 .6 0 1.2" fill="#fbf4e8" stroke="none"/></g>
+<ellipse cx="12.1" cy="17.8" rx=".7" ry=".6" fill="#f8d8b8" stroke-width=".28"/>
+<ellipse cx="6.6" cy="16.6" rx=".7" ry=".6" fill="#f8d8b8" stroke-width=".28"/>
+</g>
+<g class="mx-mouse-look">
+<g transform="translate(0 3.1) translate(8 6.6) scale(1.2) translate(-8 -6.6)">
+<g fill="#f2c85a" stroke-width=".3"><circle cx="3.6" cy="5.2" r="1.2"/><circle cx="3.4" cy="7.4" r="1.1"/><circle cx="12.4" cy="5.2" r="1.2"/><circle cx="12.6" cy="7.4" r="1.1"/></g>
+<path d="M4.1 5.9 Q4 3.0 8 3.0 Q12 3.0 11.9 5.9 Q12.1 8.6 10.5 9.7 Q8 11.1 5.5 9.7 Q3.9 8.6 4.1 5.9 Z" fill="#f8d8b8" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+<path d="M3.6 4.6 Q3.4 .8 8 .6 Q12.6 .8 12.4 4.6 L11.9 5.4 Q8 3.6 4.1 5.4 Z" fill="#a8a4b4" stroke-width=".32"/>
+<path d="M4.2 2.6 Q8 .9 11.8 2.6" stroke="#c8c4d4" stroke-width=".3" fill="none"/><path d="M3.8 4.4 Q8 3 12.2 4.4" stroke="#8a869a" stroke-width=".4" fill="none" stroke-dasharray=".5 .4"/>
+<circle cx="4.6" cy=".6" r="1.5" fill="#a8a4b4" stroke-width=".32"/><circle cx="4.6" cy=".6" r=".85" fill="#f4a8b8" stroke="none"/><circle cx="11.4" cy=".6" r="1.5" fill="#a8a4b4" stroke-width=".32"/><circle cx="11.4" cy=".6" r=".85" fill="#f4a8b8" stroke="none"/>
+<g fill="#cfe8f4" stroke="#b8883a" stroke-width=".45"><circle cx="6.2" cy="3.7" r="1.15"/><circle cx="9.8" cy="3.7" r="1.15"/></g><path d="M7.3 3.6 L8.7 3.6" stroke="#b8883a" stroke-width=".45"/><circle cx="5.8" cy="3.3" r=".3" fill="#fff" stroke="none"/><circle cx="9.4" cy="3.3" r=".3" fill="#fff" stroke="none"/>
+<g class="mx-mouse-blink"><ellipse cx="6.2" cy="6.6" rx=".7" ry=".85" fill="#3d2b22"/><ellipse cx="9.8" cy="6.6" rx=".7" ry=".85" fill="#3d2b22"/><circle cx="6.45" cy="6.3" r=".26" fill="#fff"/><circle cx="10.05" cy="6.3" r=".26" fill="#fff"/></g>
+<ellipse cx="4.9" cy="8.0" rx=".62" ry=".34" fill="#ff8a7a" opacity="0.6"/><ellipse cx="11.1" cy="8.0" rx=".62" ry=".34" fill="#ff8a7a" opacity="0.6"/>
+<circle cx="4.6" cy="8" r=".14" fill="#c88a68"/><circle cx="11.4" cy="8" r=".14" fill="#c88a68"/><circle cx="5" cy="8.3" r=".14" fill="#c88a68"/><circle cx="11" cy="8.3" r=".14" fill="#c88a68"/>
+<path d="M7 8.5 Q8 9.4 9 8.5" stroke="#a8473a" stroke-width=".3" fill="none" stroke-linecap="round"/><path d="M7.6 8.9 v.6 h.5 v-.5 Z" fill="#fff" stroke="#5b4636" stroke-width=".14"/>
+<path d="M7.7 7.4 q.3 .3 .6 0" stroke="#c99070" stroke-width=".22" fill="none"/>
+</g>
+</g></g>
+</svg>

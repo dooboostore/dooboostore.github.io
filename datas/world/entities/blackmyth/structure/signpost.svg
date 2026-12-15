@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 46"><style>
+@keyframes bm-sp-sway{0%,100%{transform:translate(17px,10px) rotate(-1.6deg) translate(-17px,-10px)}50%{transform:translate(17px,10px) rotate(1.6deg) translate(-17px,-10px)}}
+.bm-sp-b{transform-box:view-box;transform-origin:0 0;animation:bm-sp-sway 4s ease-in-out infinite}
+</style>
+<!-- 여정 이정표: 굵은 나무 기둥에 화살표 판 두 개가 서로 다른 쪽을 가리킨다 -->
+<ellipse cx="17" cy="43.6" rx="10" ry="1.6" fill="#3f6b3a" opacity=".22"/>
+<g stroke="#5b4636" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M14.4 44 V6 Q17 4.4 19.6 6 V44Z" fill="#9a6e52"/><path d="M17 5 Q19.6 6 19.6 6 V44 H17Z" fill="#855d44" stroke="none"/>
+<path d="M12 44 Q10 42 8 43.4 Q10 44.6 12 44Z M22 44 Q24 42 26 43.4 Q24 44.6 22 44Z" fill="#8cc06a" stroke="none"/>
+<g class="bm-sp-b">
+<path d="M4 8 H25 L31 12.6 L25 17.2 H4 Q2.4 17.2 2.4 15.6 V9.6 Q2.4 8 4 8Z" fill="#d9a074"/><path d="M4 8 H25 L31 12.6 H2.4 V9.6 Q2.4 8 4 8Z" fill="#e8bb92" stroke="none"/>
+<path d="M6 12.6 H22 M6 14.8 H18" fill="none" stroke="#a0603c" stroke-width=".45"/><circle cx="5" cy="12.6" r=".7" fill="#7a4e36" stroke="none"/>
+<path d="M30 21 H9 L3 25.6 L9 30.2 H30 Q31.6 30.2 31.6 28.6 V22.6 Q31.6 21 30 21Z" fill="#c2855a"/><path d="M30 21 H9 L3 25.6 H31.6 V22.6 Q31.6 21 30 21Z" fill="#d9a074" stroke="none"/>
+<path d="M12 25.6 H27 M16 27.8 H27" fill="none" stroke="#8a5535" stroke-width=".45"/><circle cx="29" cy="25.6" r=".7" fill="#7a4e36" stroke="none"/>
+</g>
+<path d="M17 4.6 q-3 -1 -2.6 -3 q2.4 -.4 2.8 2.4 q.8 -2.6 3 -1.8 q0 2.4 -3.2 2.4Z" fill="#9ccf78" stroke-width=".4"/>
+</g></svg>

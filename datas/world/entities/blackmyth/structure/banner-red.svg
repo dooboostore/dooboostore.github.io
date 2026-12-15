@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 52"><style>
+@keyframes bm-br-wave{0%,100%{transform:skewY(0) scaleX(1)}50%{transform:skewY(-3deg) scaleX(.94)}}
+@keyframes bm-br-tail{0%,100%{transform:rotate(0)}50%{transform:rotate(-9deg)}}
+.bm-br-cloth{transform-box:fill-box;transform-origin:left center;animation:bm-br-wave 2.6s ease-in-out infinite}
+.bm-br-tail{transform-box:fill-box;transform-origin:50% 0;animation:bm-br-tail 2.6s ease-in-out .3s infinite}
+</style>
+<!-- 붉은 천 깃발 장대: 둥근 꼭지 장대에 길쭉한 붉은 천이 바람에 살랑인다 -->
+<ellipse cx="7" cy="49.6" rx="6.4" ry="1.4" fill="#3f6b3a" opacity=".22"/>
+<g stroke="#5b4636" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M5.6 49 V4 H8.4 V49Z" fill="#9a6e52"/><path d="M7 4 H8.4 V49 H7Z" fill="#855d44" stroke="none"/>
+<circle cx="7" cy="3.4" r="2.2" fill="#f4c83a"/><circle cx="6.2" cy="2.6" r=".7" fill="#fff4b8" stroke="none"/>
+<path d="M2 49 Q7 46.6 12 49 Q7 50.6 2 49Z" fill="#b48762"/>
+<path d="M5.6 8 H8.4" stroke="#f4c83a" stroke-width="1.2"/><path d="M5.6 11 H8.4" stroke="#f4c83a" stroke-width="1.2"/>
+<g class="bm-br-cloth"><path d="M8.4 12 Q18 9.6 28 12.4 V30 Q18 27.6 8.4 30Z" fill="#e4524a"/><path d="M8.4 22 Q18 19.6 28 22.4 V30 Q18 27.6 8.4 30Z" fill="#c4413a" stroke="none"/>
+<path d="M12 16.4 Q18 15 24 16.6" fill="none" stroke="#f6a8a0" stroke-width=".8"/>
+<circle cx="18" cy="21" r="2.6" fill="#fbf3dc" stroke-width=".4"/><path d="M16.6 21 Q18 19.4 19.4 21 Q18 22.6 16.6 21Z" fill="#e4524a" stroke="none"/></g>
+<g class="bm-br-tail"><path d="M10 29.4 L10 38 L12.4 36 L14.8 38.6 L15 29Z" fill="#c4413a"/><path d="M19 28.6 L20 36 L22 34 L24 37 L25 28.4Z" fill="#e4524a"/></g>
+</g></svg>

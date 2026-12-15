@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 72"><style>
+@keyframes bm-pbamboo-sway{0%,100%{transform:translate(22px,70px) rotate(-1.6deg) translate(-22px,-70px)}50%{transform:translate(22px,70px) rotate(1.6deg) translate(-22px,-70px)}}
+@keyframes bm-pbamboo-leaf{0%,100%{opacity:.5}50%{opacity:1}}
+.bm-pbamboo-sway{transform-box:view-box;transform-origin:0 0;animation:bm-pbamboo-sway 6s ease-in-out infinite}
+.bm-pbamboo-sp{animation:bm-pbamboo-leaf 2.4s ease-in-out infinite}.bm-pbamboo-sp2{animation:bm-pbamboo-leaf 2.4s ease-in-out 1.2s infinite}
+</style>
+<!-- 보랏빛 대숲: 마디마다 둥근 보라 대나무 세 줄기와 은빛 잎 -->
+<ellipse cx="22" cy="70" rx="18" ry="2" fill="#2a2148" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<g class="bm-pbamboo-sway">
+<path d="M6 70 V14 Q6 10 9 10 Q12 10 12 14 V70 Z" fill="#a590d4"/><path d="M9 10 Q12 10 12 14 V70 H9 Z" fill="#8a74bc" stroke="none"/>
+<path d="M6 26 H12 M6 42 H12 M6 58 H12" stroke-width=".7"/>
+<path d="M12 22 Q20 16 24 18 Q20 24 12 24 Z" fill="#b4e0c4" stroke-width=".4"/><path d="M6 36 Q-1 32 -2 34 Q1 40 6 38 Z" fill="#b4e0c4" stroke-width=".4"/>
+<path d="M17 70 V6 Q17 1 21 1 Q25 1 25 6 V70 Z" fill="#b8a4e0"/><path d="M21 1 Q25 1 25 6 V70 H21 Z" fill="#9a84cc" stroke="none"/>
+<path d="M17 18 H25 M17 34 H25 M17 50 H25" stroke-width=".7"/>
+<path d="M25 12 Q33 6 37 8 Q33 14 25 14 Z" fill="#c8ecd4" stroke-width=".4"/><path d="M17 28 Q10 24 8 26 Q11 32 17 30 Z" fill="#c8ecd4" stroke-width=".4"/><path d="M25 44 Q32 40 35 42 Q31 48 25 46 Z" fill="#c8ecd4" stroke-width=".4"/>
+<path d="M30 70 V22 Q30 18 33 18 Q36 18 36 22 V70 Z" fill="#9a84cc"/><path d="M33 18 Q36 18 36 22 V70 H33 Z" fill="#7f69b4" stroke="none"/>
+<path d="M30 32 H36 M30 46 H36 M30 60 H36" stroke-width=".7"/>
+<path d="M30 26 Q23 22 21 24 Q24 30 30 28 Z" fill="#b4e0c4" stroke-width=".4"/><path d="M36 40 Q42 36 44 38 Q41 44 36 42 Z" fill="#b4e0c4" stroke-width=".4"/>
+<path d="M19 4 Q19.6 3 20.4 2.6" stroke="#fff" stroke-width=".8" fill="none" opacity=".7"/>
+</g>
+</g>
+<g fill="#fff" stroke="none"><circle class="bm-pbamboo-sp" cx="28" cy="30" r=".9"/><circle class="bm-pbamboo-sp2" cx="14" cy="48" r=".8"/><circle class="bm-pbamboo-sp" cx="38" cy="54" r=".8"/></g>
+</svg>

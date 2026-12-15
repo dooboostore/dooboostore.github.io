@@ -1,0 +1,163 @@
+{
+  "story": {
+    "time": "dawn",
+    "weather": "fog"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "matrix/structure/ship.svg",
+      "at": [
+        480,
+        600
+      ],
+      "scale": 2.1,
+      "layer": "water"
+    },
+    {
+      "use": "matrix/structure/hammock.svg",
+      "at": [
+        205,
+        610
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "matrix/structure/crate-stack.svg",
+      "at": [
+        205,
+        495
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "matrix/structure/barrel.svg",
+      "at": [
+        255,
+        675
+      ],
+      "scale": 1.9
+    },
+    {
+      "use": "matrix/structure/lantern-post.svg",
+      "at": [
+        [
+          245,
+          570
+        ],
+        [
+          715,
+          575
+        ]
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "matrix/structure/spoon-vane.svg",
+      "at": [
+        790,
+        625
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "matrix/structure/crate-stack.svg",
+      "at": [
+        745,
+        495
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "matrix/structure/rope-coil.svg",
+      "at": [
+        705,
+        672
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "matrix/structure/anchor.svg",
+      "at": [
+        820,
+        680
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "matrix/people/tank.svg",
+      "at": [
+        215,
+        690
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "matrix/people/dozer.svg",
+      "at": [
+        835,
+        505
+      ],
+      "scale": 3.3
+    },
+    {
+      "use": "matrix/people/apoc.svg",
+      "at": [
+        745,
+        720
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "matrix/people/cypher.svg",
+      "at": [
+        150,
+        550
+      ],
+      "scale": 3.3
+    },
+    {
+      "use": "matrix/people/mouse.svg",
+      "at": [
+        135,
+        665
+      ],
+      "scale": 3.1
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "숟가락 풍향계",
+        "en": "Spoon weathervane",
+        "zh": "汤匙风向标"
+      },
+      "at": [
+        775,
+        470
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🥄",
+        "kind": "지명",
+        "title": {
+          "ko": "숟가락 풍향계",
+          "en": "Spoon weathervane",
+          "zh": "汤匙风向标"
+        },
+        "desc": {
+          "ko": "바람이 불면 숟가락이 돌아서 바람 방향을 가리켜요. 숟가락은 없다고들 하지만, 여기엔 있어요.",
+          "en": "The spoon turns to point into the wind. They say there is no spoon, yet here is one.",
+          "zh": "风一吹，汤匙就转向风来的方向。人们说汤匙并不存在，可这里就有一把。"
+        }
+      }
+    }
+  ]
+}

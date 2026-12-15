@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 70"><style>
+@keyframes bm-fanstand-fan{0%,100%{transform:translate(22px,40px) rotate(-1.5deg) translate(-22px,-40px)}50%{transform:translate(22px,40px) rotate(1.5deg) translate(-22px,-40px)}}
+@keyframes bm-fanstand-glint{0%,100%{opacity:.25}50%{opacity:1}}
+.bm-fanstand-fan{transform-box:view-box;transform-origin:0 0;animation:bm-fanstand-fan 5s ease-in-out infinite}
+.bm-fanstand-g{animation:bm-fanstand-glint 2.4s ease-in-out infinite}
+</style>
+<!-- 파초선 받침대: 둥근 돌 받침에 큰 초록 파초 부채를 세워 둔 모습 -->
+<ellipse cx="22" cy="68" rx="17" ry="2" fill="#7a3a1e" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M6 68 Q6 58 12 58 H32 Q38 58 38 68 Z" fill="#d8a878"/><path d="M22 58 H32 Q38 58 38 68 H22 Z" fill="#c08c60" stroke="none"/>
+<path d="M10 62 Q22 66 34 62" fill="none" stroke="#f0c8a0" stroke-width=".5"/>
+<rect x="8" y="54" width="28" height="6" rx="3" fill="#e8c090"/>
+<path d="M19.6 56 V38 H24.4 V56 Z" fill="#b0805c"/><path d="M22 38 H24.4 V56 H22 Z" fill="#96684a" stroke="none"/>
+<path d="M19.6 46 H24.4 M19.6 51 H24.4" stroke-width=".5"/>
+<g class="bm-fanstand-fan">
+<path d="M22 40 Q-2 36 2 18 Q6 2 22 2 Q38 2 42 18 Q46 36 22 40 Z" fill="#78c870"/>
+<path d="M22 2 Q38 2 42 18 Q46 36 22 40 Z" fill="#62b45e" stroke="none"/>
+<path d="M22 40 V4 M22 38 Q10 30 6 14 M22 38 Q34 30 38 14 M22 38 Q14 28 14 8 M22 38 Q30 28 30 8" fill="none" stroke="#b4eca4" stroke-width=".6"/>
+<path d="M8 12 Q12 6 18 4" stroke="#d4fac4" stroke-width="1.2" fill="none"/>
+<circle cx="22" cy="40" r="2.6" fill="#f8d870"/><circle cx="22" cy="40" r="1" fill="#e8603c" stroke="none"/>
+<path d="M22 42 V47 M20.6 42.6 L19 46 M23.4 42.6 L25 46" stroke="#e8603c" stroke-width=".8" fill="none"/>
+</g>
+</g>
+<g fill="#fff" stroke="none"><circle class="bm-fanstand-g" cx="12" cy="14" r=".9"/><circle class="bm-fanstand-g" cx="33" cy="24" r=".8" style="animation-delay:1.2s"/></g>
+</svg>

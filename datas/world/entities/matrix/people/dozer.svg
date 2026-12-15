@@ -1,0 +1,45 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3.4 22 27.4"><style>
+@keyframes mx-dozer-blink{0%,86%,100%{transform:translate(8px,6.6px) scale(1,1) translate(-8px,-6.6px)}89%{transform:translate(8px,6.6px) scale(1,.1) translate(-8px,-6.6px)}92%{transform:translate(8px,6.6px) scale(1,1) translate(-8px,-6.6px)}}
+@keyframes mx-dozer-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.15px)}}
+@keyframes mx-dozer-look{0%,55%,100%{transform:translate(0,0)}64%,80%{transform:translate(.3px,-.1px)}}
+.mx-dozer-blink{transform-box:view-box;transform-origin:0 0;animation:mx-dozer-blink 5.6s linear infinite}
+.mx-dozer-breath{animation:mx-dozer-breath 3.4s ease-in-out infinite}
+.mx-dozer-look{animation:mx-dozer-look 7s ease-in-out infinite}
+</style>
+<!-- 도저: 땅딸막하고 듬직한 기계 담당. 납작한 짧은 머리와 턱수염, 빨간 목수건, 멜빵 작업복과 공구 벨트, 한 손엔 렌치 한 손엔 기름통 -->
+<ellipse cx="8" cy="23.3" rx="6.4" ry=".7" fill="#3b5a2e" opacity=".2"/>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+<path d="M4.4 16.8 L4.0 22 L7.9 22 L8.0 16.8 Z" fill="#4f6f98"/><path d="M8.2 16.8 L8.2 22 L12.1 22 L11.7 16.8 Z" fill="#4f6f98"/>
+<path d="M8.1 17.4 L8.1 22" stroke="#3a5478" stroke-width=".3" fill="none"/>
+<path d="M4.6 19.2 h2.6 v2 h-2.6 Z M8.9 19.2 h2.6 v2 h-2.6 Z" fill="#6f90b8" stroke-width=".25" stroke-dasharray=".7 .4"/>
+<path d="M3.4 21.6 L7.9 21.6 L8.0 23.5 L3.2 23.5 Q2.8 22.4 3.4 21.6 Z M8.2 21.6 L12.6 21.6 Q13.2 22.4 12.8 23.5 L8.1 23.5 Z" fill="#6a4a32"/>
+<path d="M3.6 22.4 h4 M8.5 22.4 h4" stroke="#a88a6a" stroke-width=".25" fill="none"/><path d="M3.3 23.1 h4.7 M8.2 23.1 h4.7" stroke="#3a2a1c" stroke-width=".35" fill="none"/>
+</g>
+<g class="mx-dozer-breath"><g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+<path d="M2.9 11.8 Q8 9.9 13.1 11.8 L13.6 17.6 Q8 18.9 2.4 17.6 Z" fill="#7a9a5a"/>
+<path d="M3.2 11.2 Q1.8 13.8 2.6 16.6 L4.8 16.6 L5.2 12 Z" fill="#7a9a5a"/><path d="M12.8 11.2 Q14.2 13.8 13.4 16.6 L11.2 16.6 L10.8 12 Z" fill="#7a9a5a"/>
+<path d="M4.6 11.4 L5.6 10.7 L5.6 17.4 L4 17.4 Z M11.4 11.4 L10.4 10.7 L10.4 17.4 L12 17.4 Z" fill="#4f6f98" stroke="none"/>
+<path d="M5.4 10.9 Q8 10.2 10.6 10.9 L11.2 17.6 Q8 18.5 4.8 17.6 Z" fill="#5f84b8"/>
+<path d="M5.4 10.9 L5.2 17.6 M10.6 10.9 L10.8 17.6" stroke="#3a5478" stroke-width=".3" fill="none"/>
+<rect x="6.2" y="13.4" width="3.6" height="2.5" rx=".4" fill="#7090c0" stroke-width=".28"/><path d="M6.4 14.2 h3.2" stroke="#3a5478" stroke-width=".22" fill="none"/><circle cx="6.4" cy="11.8" r=".4" fill="#e8c860" stroke-width=".2"/><circle cx="9.6" cy="11.8" r=".4" fill="#e8c860" stroke-width=".2"/>
+<path d="M7.4 12.6 L8.6 12.6 L8.6 13.2 L7.4 13.2 Z" fill="#c2523f" stroke-width=".2"/>
+<path d="M2.6 16.6 Q8 18.2 13.4 16.6 L13.5 18 Q8 19.6 2.5 18 Z" fill="#8a5a3f"/><rect x="7.2" y="17.2" width="1.6" height="1.5" rx=".3" fill="#e8c860" stroke-width=".25"/>
+<g transform="rotate(10 4.6 19)"><rect x="3.9" y="17.8" width=".9" height="3.2" rx=".4" fill="#b8c0c8" stroke-width=".25"/><circle cx="4.35" cy="21.2" r=".7" fill="#b8c0c8" stroke-width=".25"/></g>
+<path d="M6 10.7 Q8 12.2 10 10.7 L9.6 10.1 Q8 10.9 6.4 10.1 Z" fill="#d8503f" stroke-width=".3"/><path d="M8 11.4 L7.4 13 L8.6 13 Z" fill="#d8503f" stroke-width=".25"/>
+<ellipse cx="2.5" cy="16.9" rx=".95" ry=".8" fill="#936248" stroke-width=".3"/>
+<g transform="translate(13.6 16.8) rotate(-12)"><path d="M-.5 -.2 L-.5 -4.6" stroke="#b8c0c8" stroke-width="1" stroke-linecap="round"/><path d="M-.5 -4.6 Q-1.6 -5.8 -.6 -6.6 L-.2 -5.8 Q.2 -6.4 .6 -6 Q1 -5.2 -.1 -4.6 Z" fill="#b8c0c8" stroke-width=".25"/></g>
+<ellipse cx="13.5" cy="16.9" rx=".95" ry=".8" fill="#936248" stroke-width=".3"/>
+</g>
+<g class="mx-dozer-look">
+<path d="M3.6 6 Q3.5 2.9 8 2.9 Q12.5 2.9 12.4 6 Q12.6 9 10.6 10 Q8 11.3 5.4 10 Q3.4 9 3.6 6 Z" fill="#936248" stroke="#5b4636" stroke-width="0.36" stroke-linejoin="round"/>
+<path d="M4 4.4 Q4.2 1.6 8 1.5 Q11.8 1.6 12 4.4 L11.8 4.6 Q8 3.4 4.2 4.6 Z" fill="#2a2420" stroke-width=".32"/>
+<path d="M4.6 2.6 Q8 1.4 11.4 2.6" stroke="#5a4a40" stroke-width=".3" fill="none"/>
+<g class="mx-dozer-blink"><ellipse cx="6.2" cy="6.5" rx=".55" ry=".55" fill="#2a1e18"/><ellipse cx="9.8" cy="6.5" rx=".55" ry=".55" fill="#2a1e18"/><circle cx="6.4" cy="6.35" r=".17" fill="#fff"/><circle cx="10" cy="6.35" r=".17" fill="#fff"/></g>
+<path d="M4.9 5.4 Q6.2 4.7 7.5 5.4 M11.1 5.4 Q9.8 4.7 8.5 5.4" stroke="#2a2420" stroke-width=".6" fill="none" stroke-linecap="round"/>
+<ellipse cx="8" cy="7.6" rx=".85" ry=".65" fill="#7a4a34" stroke="#5a3424" stroke-width=".2"/>
+<ellipse cx="4.9" cy="8.1" rx=".62" ry=".34" fill="#d8604a" opacity="0.35"/><ellipse cx="11.1" cy="8.1" rx=".62" ry=".34" fill="#d8604a" opacity="0.35"/>
+<path d="M6.6 9 Q8 10 9.4 9" stroke="#5a2a20" stroke-width=".32" fill="none" stroke-linecap="round"/>
+<path d="M7.1 10 Q8 11.3 8.9 10 Q8 10.6 7.1 10 Z" fill="#2a2420" stroke-width=".2"/>
+<path d="M4.2 7.4 q-.4 .1 -.5 .5 M11.8 7.4 q.4 .1 .5 .5" stroke="#6a4430" stroke-width=".2" fill="none"/>
+</g></g>
+</svg>

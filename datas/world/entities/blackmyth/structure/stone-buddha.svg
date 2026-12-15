@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 40"><style>
+@keyframes bm-stonebuddha-breath{0%,100%{transform:translate(17px,38px) scale(1,1) translate(-17px,-38px)}50%{transform:translate(17px,38px) scale(1.012,1.02) translate(-17px,-38px)}}
+@keyframes bm-stonebuddha-snow{0%{transform:translate(0,0);opacity:0}20%{opacity:1}100%{transform:translate(2px,14px);opacity:0}}
+.bm-stonebuddha-breath{transform-box:view-box;transform-origin:0 0;animation:bm-stonebuddha-breath 4s ease-in-out infinite}
+.bm-stonebuddha-snow{transform-box:view-box;animation:bm-stonebuddha-snow 3s ease-in infinite}
+</style>
+<!-- 눈을 쓴 돌부처: 둥글고 평온한 회색 돌부처, 머리와 어깨에 눈이 소복 -->
+<ellipse cx="17" cy="38" rx="14" ry="1.8" fill="#7fa6c4" opacity=".28"/>
+<g class="bm-stonebuddha-breath" stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M2 38 Q2 35.6 6 35.6 H28 Q32 35.6 32 38 Q32 39 30 39 H4 Q2 39 2 38 Z" fill="#a8a4b0"/>
+<path d="M4 36 Q3 26 9 22 H25 Q31 26 30 36 Z" fill="#c4c0cc"/><path d="M22 22 H25 Q31 26 30 36 H22 Z" fill="#a8a4b0" stroke="none"/>
+<path d="M8 36 Q8 30 13 30 H21 Q26 30 26 36 Z" fill="#b2aebc"/>
+<path d="M12 30 Q17 33.6 22 30 Q23 33 17 34.4 Q11 33 12 30 Z" fill="#d8d4de" stroke-width=".5"/>
+<path d="M4.6 28 Q4 24.4 8 22.6 Q10 24.6 9 29 Z" fill="#c4c0cc"/><path d="M29.4 28 Q30 24.4 26 22.6 Q24 24.6 25 29 Z" fill="#a8a4b0"/>
+<circle cx="17" cy="14" r="8.6" fill="#d2ced8"/><path d="M21 6 Q26 9 25 16 Q24 21 18 22.4 Q24 17 21 6 Z" fill="#b2aebc" stroke="none"/>
+<path d="M8.6 14.6 Q6.4 15 6.6 17.6 Q7.6 19 9.4 18 Z M25.4 14.6 Q27.6 15 27.4 17.6 Q26.4 19 24.6 18 Z" fill="#d2ced8" stroke-width=".5"/>
+<path d="M12 14.6 Q13.6 16 15.2 14.6 M18.8 14.6 Q20.4 16 22 14.6" fill="none" stroke-width=".7"/>
+<ellipse cx="11.4" cy="17.4" rx="1.6" ry="1" fill="#f2a8b4" opacity=".7" stroke="none"/><ellipse cx="22.6" cy="17.4" rx="1.6" ry="1" fill="#f2a8b4" opacity=".7" stroke="none"/>
+<path d="M15.6 18.2 Q17 19.4 18.4 18.2" fill="none" stroke-width=".6"/>
+<path d="M17 11.6 V12.6" stroke-width=".4" fill="none"/>
+<circle cx="17" cy="10.8" r=".5" fill="#e8b4be" stroke="none"/>
+<path d="M8.6 10.6 Q8 3.6 17 3.2 Q26 3.6 25.4 10.6 Q21.6 6.6 17 8.4 Q12.4 6.6 8.6 10.6 Z" fill="#fff"/>
+<circle cx="17" cy="2.6" r="2.4" fill="#fff"/><circle cx="12" cy="4.4" r="1.4" fill="#fff" stroke="none"/>
+<path d="M4.4 24.6 Q6 21.4 9.4 22.4 Q10 24.8 7.4 26 Q5.4 26.6 4.4 24.6 Z" fill="#fff" stroke-width=".5"/><path d="M29.6 24.6 Q28 21.4 24.6 22.4 Q24 24.8 26.6 26 Q28.6 26.6 29.6 24.6 Z" fill="#fff" stroke-width=".5"/>
+<path d="M7 38.4 Q10 35.6 14 38.4 M22 38.6 Q26 35.8 29 38.4" stroke="#fff" stroke-width="1.6" fill="none"/>
+</g>
+<g stroke="none" fill="#fff"><circle class="bm-stonebuddha-snow" cx="7" cy="24" r=".8"/><circle class="bm-stonebuddha-snow" style="animation-delay:1.4s" cx="27" cy="22" r=".7"/></g>
+</svg>

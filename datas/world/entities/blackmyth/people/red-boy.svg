@@ -1,0 +1,84 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-3 1.6 22 22.6"><style>
+@keyframes ch-bm-redboy-blink{0%,90%,100%{transform:translate(8px,8.4px) scale(1,1) translate(-8px,-8.4px)}93%{transform:translate(8px,8.4px) scale(1,.12) translate(-8px,-8.4px)}96%{transform:translate(8px,8.4px) scale(1,1) translate(-8px,-8.4px)}}
+@keyframes ch-bm-redboy-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.18px)}}
+@keyframes ch-bm-redboy-spin{from{transform:translate(0.2px,7.6px) rotate(0deg) translate(-0.2px,-7.6px)}to{transform:translate(0.2px,7.6px) rotate(360deg) translate(-0.2px,-7.6px)}}
+@keyframes ch-bm-redboy-sway{0%,100%{transform:translate(14.4px,8.6px) rotate(-3deg) translate(-14.4px,-8.6px)}50%{transform:translate(14.4px,8.6px) rotate(3deg) translate(-14.4px,-8.6px)}}
+@keyframes ch-bm-redboy-glow{0%,100%{opacity:.35}50%{opacity:.8}}
+.ch-bm-redboy-blink{transform-box:view-box;transform-origin:0 0;animation:ch-bm-redboy-blink 5.4s linear infinite}
+.ch-bm-redboy-breath{animation:ch-bm-redboy-breath 3.2s ease-in-out infinite}
+.ch-bm-redboy-spin{transform-box:view-box;transform-origin:0 0;animation:ch-bm-redboy-spin 2.6s linear infinite}
+.ch-bm-redboy-sway{transform-box:view-box;transform-origin:0 0;animation:ch-bm-redboy-sway 3s ease-in-out infinite}
+.ch-bm-redboy-glow{animation:ch-bm-redboy-glow 2.2s ease-in-out infinite}
+</style>
+<!-- 홍해아: 작고 통통한 장난꾸러기 아이. 상투에 붉은 리본, 붉은 배두렁이, 맨발에 방울, 종이 바람개비와 붉은 등롱 한 줄 -->
+<ellipse cx="8" cy="23.3" rx="5.2" ry=".7" fill="#3b5a2e" opacity=".2"/>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 맨발과 방울 -->
+  <path d="M5.6 19.6 L5.4 22.2 Q4.2 22.4 4.4 23 Q4.8 23.5 6.2 23.5 L7.6 23.5 Q8 22.4 7.4 22.2 L7.4 19.6 Z" fill="#f2c4a0"/>
+  <path d="M8.6 19.6 L8.6 22.2 Q8 22.4 8.4 23.5 L9.8 23.5 Q11.2 23.5 11.6 23 Q11.8 22.4 10.6 22.2 L10.4 19.6 Z" fill="#f2c4a0"/>
+  <path d="M5.5 21.3 h1.9 M8.6 21.3 h1.9" stroke="#e8b43c" stroke-width=".5" fill="none"/>
+  <circle cx="6.4" cy="21.9" r=".5" fill="#f4c94a" stroke-width=".22"/><circle cx="9.6" cy="21.9" r=".5" fill="#f4c94a" stroke-width=".22"/>
+  <path d="M4.9 22.9 h.6 M6.3 22.9 h.6 M9 22.9 h.6 M10.4 22.9 h.6" stroke-width=".16" fill="none"/>
+</g>
+<g class="ch-bm-redboy-breath">
+  <!-- 바람개비 막대와 왼손(화면 왼쪽) -->
+  <g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M.2 7.6 L3 15" stroke="#b98456" stroke-width=".7"/>
+    <g class="ch-bm-redboy-spin">
+      <path d="M.2 7.6 L.2 5.2 Q1.8 5.2 2 6.6 Z" fill="#e8574a"/><path d="M.2 7.6 L2.6 7.6 Q2.6 9.2 1.2 9.4 Z" fill="#f4c94a"/>
+      <path d="M.2 7.6 L.2 10 Q-1.4 10 -1.6 8.6 Z" fill="#e8574a"/><path d="M.2 7.6 L-2.2 7.6 Q-2.2 6 -.8 5.8 Z" fill="#f4c94a"/>
+      <circle cx=".2" cy="7.6" r=".34" fill="#fff"/>
+    </g>
+  </g>
+  <!-- 등롱 막대 -->
+  <g class="ch-bm-redboy-sway">
+    <g stroke="#5b4636" stroke-width=".34" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M13 15 L14.4 8.6" stroke="#b98456" stroke-width=".7"/>
+      <path d="M14.4 8.6 L16.4 8.2" stroke="#b98456" stroke-width=".5"/>
+      <path d="M16 8.3 L16 9.6 M16.4 8.3 L16.4 9.8" stroke-width=".18" fill="none"/>
+      <g stroke-width=".3">
+        <path d="M15.2 9.4 L15.2 10.2" fill="none"/><ellipse cx="15.2" cy="11" rx=".95" ry=".85" fill="#e8574a"/><path d="M14.4 11 Q15.2 11.5 16 11" fill="none" stroke-width=".18"/>
+        <path d="M14.2 11.8 L14.2 12.4" fill="none"/><ellipse cx="14.2" cy="13.2" rx=".95" ry=".85" fill="#e8574a"/><path d="M13.4 13.2 Q14.2 13.7 15 13.2" fill="none" stroke-width=".18"/>
+        <path d="M16.8 10.2 L16.8 11.8" fill="none"/><ellipse cx="16.8" cy="12.6" rx=".95" ry=".85" fill="#e8574a"/><path d="M16 12.6 Q16.8 13.1 17.6 12.6" fill="none" stroke-width=".18"/>
+      </g>
+      <g class="ch-bm-redboy-glow" stroke="none" fill="#ffe08a"><circle cx="15.2" cy="11" r=".4"/><circle cx="14.2" cy="13.2" r=".4"/><circle cx="16.8" cy="12.6" r=".4"/></g>
+    </g>
+  </g>
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 통통한 몸통과 붉은 배두렁이 -->
+    <path d="M4.8 12.6 Q4 15.4 4.6 18 Q4.8 20.2 8 20.2 Q11.2 20.2 11.4 18 Q12 15.4 11.2 12.6 Z" fill="#f2c4a0"/>
+    <path d="M5.4 12.2 L10.6 12.2 L11.4 17 Q8 21.2 4.6 17 Z" fill="#e8574a"/>
+    <path d="M5.4 12.2 Q8 13.4 10.6 12.2" fill="none" stroke="#f4c94a" stroke-width=".4"/>
+    <path d="M5.6 12.6 L4.8 11.4 M10.4 12.6 L11.2 11.4" stroke="#e8574a" stroke-width=".4" fill="none"/>
+    <path d="M8 14.2 q-1.3 .5 -1.2 1.6 q.1 1 1.2 1 q1.1 0 1.2 -1 q.1 -1.1 -1.2 -1.6 Z" fill="#f4c94a" stroke-width=".26"/>
+    <path d="M7.4 15.6 q.6 .5 1.2 0" stroke-width=".18" fill="none"/>
+    <path d="M5.6 18 L8 20 L10.4 18" stroke="#f4c94a" stroke-width=".3" fill="none"/>
+    <!-- 통통한 팔 -->
+    <path d="M5 12.8 Q3.4 13.4 3.2 15 L4.6 15.4 L5.6 13.8 Z" fill="#f2c4a0"/>
+    <path d="M11 12.8 Q12.4 13 13 14.6 L11.6 15 L10.6 13.8 Z" fill="#f2c4a0"/>
+    <circle cx="3.1" cy="15.2" r=".9" fill="#f2c4a0"/><circle cx="13.1" cy="14.9" r=".9" fill="#f2c4a0"/>
+  </g>
+  <!-- 머리 -->
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="3.7" cy="8.6" rx=".7" ry=".9" fill="#eab48c"/><ellipse cx="12.3" cy="8.6" rx=".7" ry=".9" fill="#eab48c"/>
+    <path d="M8 4.4 Q12.8 4.4 12.8 8.6 Q12.8 12.8 8 12.8 Q3.2 12.8 3.2 8.6 Q3.2 4.4 8 4.4 Z" fill="#f2c4a0"/>
+    <!-- 머리카락과 상투 -->
+    <path d="M3.4 8 Q2.8 4.6 8 4.2 Q13.2 4.6 12.6 8 Q11.8 6.2 10.4 5.8 Q8 6.6 5.6 5.8 Q4.2 6.2 3.4 8 Z" fill="#2d2a38" stroke-width=".3"/>
+    <circle cx="8" cy="3.5" r="1.4" fill="#2d2a38"/>
+    <path d="M7 3.2 Q7.6 2.6 8.4 2.9" stroke="#59556a" stroke-width=".3" fill="none"/>
+    <!-- 붉은 리본 -->
+    <path d="M8 4.7 Q6.2 3.4 5.8 4.8 Q5.8 5.8 8 4.8 Q10.2 5.8 10.2 4.8 Q9.8 3.4 8 4.7 Z" fill="#e8574a"/>
+    <circle cx="8" cy="4.8" r=".38" fill="#f4c94a" stroke-width=".2"/>
+    <path d="M7.8 5 Q6.8 6.2 7 7 M8.2 5 Q9.2 6 9.2 6.9" stroke="#e8574a" stroke-width=".5" fill="none"/>
+    <!-- 눈썹, 눈, 볼 -->
+    <path d="M5 7.2 Q6 6.7 7 7.1 M11 7.2 Q10 6.7 9 7.1" stroke="#3d2b22" stroke-width=".4" fill="none"/>
+    <g class="ch-bm-redboy-blink"><ellipse cx="6" cy="8.6" rx=".55" ry=".7" fill="#3d2b22" stroke="none"/><ellipse cx="10" cy="8.6" rx=".55" ry=".7" fill="#3d2b22" stroke="none"/><circle cx="6.2" cy="8.3" r=".2" fill="#fff" stroke="none"/><circle cx="10.2" cy="8.3" r=".2" fill="#fff" stroke="none"/></g>
+    <ellipse cx="4.7" cy="10" rx="1" ry=".6" fill="#ff7a6a" opacity=".6" stroke="none"/><ellipse cx="11.3" cy="10" rx="1" ry=".6" fill="#ff7a6a" opacity=".6" stroke="none"/>
+    <ellipse cx="8" cy="9.5" rx=".4" ry=".3" fill="#e7a584" stroke-width=".2"/>
+    <!-- 큰 장난꾸러기 웃음 -->
+    <path d="M6.1 10.4 Q8 12.4 9.9 10.4 Q8 10.9 6.1 10.4 Z" fill="#b8443f"/>
+    <path d="M7 10.8 Q8 11.1 9 10.8" stroke="#f4a0a0" stroke-width=".3" fill="none"/>
+    <path d="M6.9 10.6 v.4 M9.1 10.6 v.4" stroke="#fff" stroke-width=".3" fill="none"/>
+  </g>
+</g>
+</svg>

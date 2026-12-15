@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -3 44 42"><style>
+@keyframes bm-icecrystal-tw{0%,100%{opacity:.15;transform:scale(.5)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes bm-icecrystal-shine{0%,100%{opacity:.5}50%{opacity:1}}
+.bm-icecrystal-tw{transform-box:fill-box;transform-origin:center;animation:bm-icecrystal-tw 2.2s ease-in-out infinite}
+.bm-icecrystal-shine{animation:bm-icecrystal-shine 3s ease-in-out infinite}
+</style>
+<!-- 얼음 결정 무리: 둥근 끝의 하늘색 얼음 기둥 다섯 개가 모여 반짝반짝 -->
+<ellipse cx="22" cy="36" rx="19" ry="2" fill="#7fa6c4" opacity=".3"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M2 36 Q4 33.6 9 34 L12 36 Z" fill="#fff"/>
+<path d="M5 35 L4 22 Q4 19.6 6.6 19 Q10 19.6 10.6 22 L11.6 35 Z" fill="#a9d8ee"/><path d="M8.6 19.4 Q10.6 20.4 10.6 22 L11.6 35 H8.2 Z" fill="#86bddc" stroke="none"/>
+<path d="M32 36 L33 18 Q33 15 36 14.4 Q39 15 39.6 18 L41 35 Z" fill="#b8e2f4"/><path d="M37.4 14.8 Q39.4 16 39.6 18 L41 35 H36.6 Z" fill="#92c8e4" stroke="none"/>
+<path d="M12 36 L11 17 Q11 12 15 10.6 L17 8 Q19 11 18 12 Q20.4 13.6 20 17 L21 36 Z" fill="#c4e8f8"/><path d="M17 8 Q19 11 18 12 Q20.4 13.6 20 17 L21 36 H16 Z" fill="#9dd0ea" stroke="none"/>
+<path d="M20 36 L18.4 8 Q18.4 1.4 23.4 .4 Q28.6 1.4 28.6 8 L30 36 Z" fill="#d4f0fc"/><path d="M26 1.2 Q28.6 2.8 28.6 8 L30 36 H24.6 Z" fill="#a8d8f0" stroke="none"/>
+<path d="M30 36 L30.6 24 Q31 20.6 33.6 20.4 L36 36 Z" fill="#a9d8ee"/>
+<path d="M21.4 6 Q21.4 3.4 23 2.6" stroke="#fff" stroke-width="1.1" fill="none"/>
+<path d="M13.4 14 Q14 12 15.6 11.4" stroke="#fff" stroke-width=".9" fill="none"/>
+<path d="M35 19 Q35.4 17 36.8 16.6" stroke="#fff" stroke-width=".8" fill="none"/>
+<g class="bm-icecrystal-shine"><path d="M22 14 V32 M15.4 20 V32" stroke="#fff" stroke-width=".5" fill="none" opacity=".7"/></g>
+<path d="M3 36.4 Q8 33.6 13 36.4 M28 36.4 Q35 33 42 36.4" stroke="#fff" stroke-width="1.8" fill="none"/>
+<g stroke="none" fill="#fff"><path class="bm-icecrystal-tw" d="M36 6 l.9 2.2 2.2 .9 -2.2 .9 -.9 2.2 -.9 -2.2 -2.2 -.9 2.2 -.9 Z"/><path class="bm-icecrystal-tw" style="animation-delay:.9s" d="M7 8 l.7 1.7 1.7 .7 -1.7 .7 -.7 1.7 -.7 -1.7 -1.7 -.7 1.7 -.7 Z"/><path class="bm-icecrystal-tw" style="animation-delay:1.6s" d="M26 -2 l.6 1.4 1.4 .6 -1.4 .6 -.6 1.4 -.6 -1.4 -1.4 -.6 1.4 -.6 Z"/></g>
+</g>
+</svg>

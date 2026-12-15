@@ -1,0 +1,72 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -2.6 18 20"><style>
+@keyframes ch-bm-wk-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.08px)}}
+@keyframes ch-bm-wk-petal{0%{opacity:0;transform:translate(0,0) rotate(0deg)}20%{opacity:.9}100%{opacity:0;transform:translate(1.4px,6px) rotate(80deg)}}
+@keyframes ch-bm-wk-ring{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes ch-bm-wk-sprout{0%,100%{transform:translate(0,0)}50%{transform:translate(.14px,0)}}
+.ch-bm-wk-breath{animation:ch-bm-wk-breath 4.8s ease-in-out infinite}
+.ch-bm-wk-petal{animation:ch-bm-wk-petal 6s ease-in infinite}
+.ch-bm-wk-petal2{animation:ch-bm-wk-petal 6s ease-in 3s infinite}
+.ch-bm-wk-ring{animation:ch-bm-wk-ring 3s ease-in-out infinite}
+.ch-bm-wk-sprout{animation:ch-bm-wk-sprout 2.8s ease-in-out infinite}
+</style>
+<!-- 손오공(돌에 잠든 모습): 둥근 바위 위에 앉은 작은 돌 원숭이. 이끼와 풀싹, 복사꽃, 얇은 금빛 고리, 금 간 줄 -->
+<ellipse cx="8" cy="16.3" rx="7.4" ry=".8" fill="#3b5a2e" opacity=".22"/>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 둥근 바위(면 분할) -->
+  <path d="M.6 15.6 Q-.2 11.6 2.4 9.8 Q8 7.4 13.6 9.8 Q16.2 11.6 15.4 15.6 Q8 17 .6 15.6 Z" fill="#a9b0b6"/>
+  <path d="M2.4 9.8 Q8 7.4 13.6 9.8 Q9 10.6 7 12.4 Q4 11.4 2.4 9.8 Z" fill="#c4cacf" stroke="none"/>
+  <path d="M7 12.4 Q10.6 11.2 13.6 9.8 Q16.2 11.6 15.4 15.6 Q11 16.2 8.4 16.2 Q9 14 7 12.4 Z" fill="#8f979e" stroke="none"/>
+  <path d="M2.4 9.8 Q4 11.4 7 12.4 Q9 14 8.4 16.2 M7 12.4 Q10.6 11.2 13.6 9.8" fill="none" stroke="#7d868d" stroke-width=".28"/>
+  <path d="M.6 15.6 Q8 17 15.4 15.6" fill="none"/>
+  <!-- 바위 이끼와 풀 -->
+  <path d="M.9 14 Q.3 12.4 1.6 11.4 Q2.8 11.8 2.6 13 Q3.4 13.8 2.6 14.8 Q1.6 15.2 .9 14 Z" fill="#7fae5a" stroke-width=".3"/>
+  <path d="M12.8 15.4 Q13.6 13.8 14.8 14.2 Q15.6 14.8 15.2 15.4 Q14 16 12.8 15.4 Z" fill="#7fae5a" stroke-width=".3"/>
+  <g class="ch-bm-wk-sprout" fill="none" stroke="#5f9a46" stroke-width=".4"><path d="M3.4 15.8 Q3.2 14.6 2.6 14.4 M3.6 15.8 Q3.8 14.4 4.6 14.2 M13.4 16 Q13.2 15 12.6 14.8 M13.6 16 Q14 14.8 14.6 14.8"/></g>
+</g>
+<g class="ch-bm-wk-breath">
+  <g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 꼬리(바위 위로 말림) -->
+    <path d="M11.4 10.2 Q15 9.8 14.6 6.8 Q14.2 5.2 13 5.8 Q13.8 6.8 13 8 Q12.4 8.8 11 8.8 Z" fill="#bcc3c8"/>
+    <!-- 앉은 몸 -->
+    <path d="M4.6 10.2 Q4 7.6 5.6 6.6 L10.4 6.6 Q12 7.6 11.4 10.2 Q8 11.2 4.6 10.2 Z" fill="#c3c9ce"/>
+    <path d="M8 6.8 L10.4 6.6 Q12 7.6 11.4 10.2 Q9.6 10.8 8 10.8 Z" fill="#a9b0b6" stroke="none"/>
+    <path d="M5.2 8.2 Q8 9.6 10.8 8.2" stroke="#8f979e" stroke-width=".26" fill="none"/>
+    <!-- 접어 앉은 발 -->
+    <ellipse cx="5.6" cy="10.4" rx="1.5" ry=".9" fill="#b2b9be"/><ellipse cx="10.4" cy="10.4" rx="1.5" ry=".9" fill="#aab1b7"/>
+    <path d="M4.8 10.6 h.5 M5.8 10.6 h.5 M9.6 10.6 h.5 M10.6 10.6 h.5" stroke="#8f979e" stroke-width=".2" fill="none"/>
+    <!-- 무릎 위 손 -->
+    <ellipse cx="6.2" cy="9" rx=".8" ry=".7" fill="#b8bfc4"/><ellipse cx="9.8" cy="9" rx=".8" ry=".7" fill="#b8bfc4"/>
+    <!-- 간 줄 -->
+    <path d="M6.4 7.4 L7 8.2 L6.6 9 L7.2 9.8" stroke="#e6b94a" stroke-width=".3" fill="none"/>
+    <path d="M10 7.2 L9.6 8 L10.2 8.8" stroke="#e6b94a" stroke-width=".26" fill="none"/>
+    <path d="M7.4 10.6 L7.8 11.4 L7.5 12.2" stroke="#e6b94a" stroke-width=".26" fill="none"/>
+    <!-- 머리 -->
+    <circle cx="3.9" cy="4.1" r="1.5" fill="#bcc3c8"/><circle cx="12.1" cy="4.1" r="1.5" fill="#bcc3c8"/>
+    <circle cx="4" cy="4.1" r=".85" fill="#d9c3bf" stroke-width=".22"/><circle cx="12" cy="4.1" r=".85" fill="#d9c3bf" stroke-width=".22"/>
+    <path d="M3.9 3.8 Q3.9 .2 8 .2 Q12.1 .2 12.1 3.8 Q12.3 7.4 8 7.6 Q3.7 7.4 3.9 3.8 Z" fill="#c8ced3"/>
+    <path d="M8 .2 Q12.1 .2 12.1 3.8 Q12.3 7.4 8 7.6 Q9.4 4 8 .2 Z" fill="#b2b9be" stroke="none"/>
+    <path d="M8 6.8 Q5.2 6.8 5.4 4.8 Q6 3.6 8 4.2 Q10 3.6 10.6 4.8 Q10.8 6.8 8 6.8 Z" fill="#dde1e4" stroke-width=".3"/>
+    <path d="M8 .3 Q9.2 -.5 8.6 -1" stroke="#8f979e" stroke-width=".4" fill="none"/>
+    <!-- 감은 눈과 미소 -->
+    <path d="M5.8 3.6 Q6.5 4.3 7.2 3.6 M8.8 3.6 Q9.5 4.3 10.2 3.6" stroke="#4a4036" stroke-width=".4" fill="none"/>
+    <path d="M5.6 2.8 Q6.4 2.4 7.2 2.8 M8.8 2.8 Q9.6 2.4 10.4 2.8" stroke="#8f979e" stroke-width=".28" fill="none"/>
+    <ellipse cx="8" cy="4.9" rx=".5" ry=".34" fill="#8a7a78" stroke="none"/>
+    <path d="M7.2 5.6 Q8 6.2 8.8 5.6" stroke="#6a5a58" stroke-width=".3" fill="none"/>
+    <ellipse cx="5.2" cy="5.3" rx=".6" ry=".3" fill="#e9a8a0" opacity=".5" stroke="none"/><ellipse cx="10.8" cy="5.3" rx=".6" ry=".3" fill="#e9a8a0" opacity=".5" stroke="none"/>
+    <path d="M4.6 2.4 L5.2 3 L4.8 3.6" stroke="#e6b94a" stroke-width=".24" fill="none"/>
+    <!-- 목 금빛 고리 -->
+    <path d="M4.8 7.2 Q8 8.6 11.2 7.2" stroke="#e6b94a" stroke-width=".6" fill="none" class="ch-bm-wk-ring"/>
+    <path d="M4.8 7.2 Q8 8.6 11.2 7.2" stroke="#fff3b0" stroke-width=".16" fill="none"/>
+    <!-- 복사꽃 -->
+    <g transform="translate(9.6 .1)" stroke-width=".26">
+      <circle cx="0" cy="-.9" r=".7" fill="#f9b4c4"/><circle cx=".85" cy="-.3" r=".7" fill="#f9b4c4"/><circle cx=".5" cy=".7" r=".7" fill="#f9b4c4"/><circle cx="-.5" cy=".7" r=".7" fill="#f9b4c4"/><circle cx="-.85" cy="-.3" r=".7" fill="#f9b4c4"/>
+      <circle cx="0" cy="0" r=".38" fill="#f7d26a" stroke="none"/>
+    </g>
+  </g>
+</g>
+<!-- 떨어지는 꽃잎 -->
+<g fill="#f9b4c4" stroke="none">
+  <path class="ch-bm-wk-petal" d="M10.4 1.4 q.5 -.3 .6 .2 q-.2 .5 -.6 .3 z"/>
+  <path class="ch-bm-wk-petal2" d="M9.2 1.6 q.5 -.3 .6 .2 q-.2 .5 -.6 .3 z"/>
+</g>
+</svg>

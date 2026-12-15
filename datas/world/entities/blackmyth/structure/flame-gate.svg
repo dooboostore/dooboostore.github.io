@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 58"><style>
+@keyframes bm-flamegate-fl{0%,100%{transform:translate(0,0) scale(1,1)}50%{transform:translate(0,-.6px) scale(1.06,1.14)}}
+.bm-flamegate-f1{transform-box:fill-box;transform-origin:50% 100%;animation:bm-flamegate-fl 1.8s ease-in-out infinite}
+.bm-flamegate-f2{transform-box:fill-box;transform-origin:50% 100%;animation:bm-flamegate-fl 1.8s ease-in-out .6s infinite}
+</style>
+<!-- 불꽃 문양 붉은 문: 둥근 붉은 기둥 두 개와 곡선 지붕, 문짝에 포근한 불꽃 무늬 -->
+<ellipse cx="28" cy="56" rx="25" ry="2" fill="#7a3a1e" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<rect x="6" y="14" width="8" height="42" rx="3" fill="#d8503c"/><rect x="42" y="14" width="8" height="42" rx="3" fill="#d8503c"/>
+<path d="M11 14 H14 V56 H11 Z M47 14 H50 V56 H47 Z" fill="#b83c30" stroke="none"/>
+<rect x="3" y="52" width="14" height="4.4" rx="2" fill="#e8a868"/><rect x="39" y="52" width="14" height="4.4" rx="2" fill="#e8a868"/>
+<path d="M12 36 V56 H44 V36 Q44 20 28 20 Q12 20 12 36 Z" fill="#f6c878"/>
+<path d="M28 20 Q44 20 44 36 V56 H30 Z" fill="#e8a858" stroke="none"/>
+<path d="M28 21 V56" stroke-width=".7"/>
+<path d="M2 16 Q4 4 28 3 Q52 4 54 16 Q54 18 50 18 H6 Q2 18 2 16 Z" fill="#e8603c"/>
+<path d="M28 3 Q52 4 54 16 Q54 18 50 18 H34 Q46 12 28 3 Z" fill="#c84a30" stroke="none"/>
+<path d="M8 14 Q12 7 28 6" stroke="#ffb090" stroke-width="1.2" fill="none"/>
+<path d="M2 16 q2 -3 4 0 M50 16 q2 -3 4 0" fill="none" stroke-width=".6"/>
+<!-- 불꽃 무늬 -->
+<path class="bm-flamegate-f1" d="M20 50 Q14 44 18 38 Q19 41 21 41 Q20 35 24 31 Q25 37 27 38 Q28 43 25 50 Z" fill="#ff9a3c"/>
+<path class="bm-flamegate-f2" d="M30 50 Q27 44 30 38 Q31 40 33 40 Q33 35 36 32 Q37 38 38 40 Q42 44 38 50 Z" fill="#ff9a3c"/>
+<path d="M21 49 Q18 45 20 42 Q22 45 24 46 Q24 48 21 49 Z M32 49 Q30 45 33 42 Q34 44 36 46 Q36 48 32 49 Z" fill="#ffe27a" stroke="none"/>
+<path d="M28 10 Q22 8 20 12 Q24 14 28 12 Q32 14 36 12 Q34 8 28 10 Z" fill="#ffd060" stroke-width=".4"/>
+<circle cx="25" cy="38" r="1" fill="#e8603c" stroke="none"/><circle cx="31" cy="38" r="1" fill="#e8603c" stroke="none"/>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -2 40 56"><style>
+@keyframes bm-windbanner-a{0%,100%{transform:translate(11px,5px) skewY(-5deg) translate(-11px,-5px)}50%{transform:translate(11px,5px) skewY(6deg) translate(-11px,-5px)}}
+@keyframes bm-windbanner-b{0%,100%{transform:translate(25px,10px) rotate(7deg) translate(-25px,-10px)}50%{transform:translate(25px,10px) rotate(-9deg) translate(-25px,-10px)}}
+.bm-windbanner-a{transform-box:view-box;transform-origin:0 0;animation:bm-windbanner-a 1.8s ease-in-out infinite}
+.bm-windbanner-b{transform-box:view-box;transform-origin:0 0;animation:bm-windbanner-b 1.8s ease-in-out infinite}
+</style>
+<!-- 깃발 장대: 돌무더기에 꽂은 장대, 바람에 펄럭이는 녹슨 주황 깃발 -->
+<ellipse cx="11" cy="51" rx="9" ry="1.7" fill="#8a5a2a" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M10 4 V46" stroke-width="2" fill="none"/><path d="M10 4 V46" stroke="#b9814f" stroke-width="1" fill="none"/>
+<path d="M2 51 Q1 45 6 44 Q9 41.4 14 44 Q20 44 20 50 Q20 52 17 52 H5 Q2 52 2 51 Z" fill="#d6b27a"/><path d="M14 44 Q20 44 20 50 Q20 52 17 52 H12 Z" fill="#bd9660" stroke="none"/>
+<path d="M5 48 Q7 46.6 8.6 47.4" stroke="#efd9a8" stroke-width=".6" fill="none"/>
+<circle cx="10" cy="3" r="2" fill="#e8b24a" stroke-width=".5"/>
+<g class="bm-windbanner-a"><path d="M11 5 Q17 2.4 24 5.6 L24 15.4 Q17 12.4 11 15.4 Z" fill="#d9692f"/><circle cx="17" cy="10" r="2.4" fill="#f6dc9a" stroke-width=".4"/><path d="M17 8.4 V11.6 M15.4 10 H18.6" stroke="#d9692f" stroke-width=".5" fill="none"/></g>
+<g class="bm-windbanner-b"><path d="M24 5.6 Q29 4.2 35 7.4 L32 10.4 L35.6 13.6 Q29 12.2 24 15.4 Z" fill="#c4572a"/><path d="M26 7.4 Q29 6.6 31.4 7.6" stroke="#eba074" stroke-width=".5" fill="none"/></g>
+</g>
+</svg>

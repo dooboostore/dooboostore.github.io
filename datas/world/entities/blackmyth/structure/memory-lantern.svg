@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 34"><style>
+@keyframes bm-ml-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.2px)}}
+@keyframes bm-ml-glow{0%,100%{opacity:.45}50%{opacity:.95}}
+.bm-ml-body{animation:bm-ml-float 4s ease-in-out infinite}.bm-ml-glow{animation:bm-ml-glow 3s ease-in-out infinite}
+</style>
+<!-- 기억 등불: 구름 모양 종이등이 둥실 떠 있고 안에서 금빛 불이 숨 쉰다 -->
+<g class="bm-ml-body" stroke="#5b4636" stroke-width=".55" stroke-linejoin="round" stroke-linecap="round">
+<circle class="bm-ml-glow" cx="15" cy="17" r="13" fill="#ffd98a" stroke="none" opacity=".35"/>
+<path d="M15 2 V5" fill="none"/><circle cx="15" cy="2" r="1" fill="#f9bcc8" stroke-width=".4"/>
+<path d="M6 22 Q1 21 2.6 15.6 Q4 11.6 8.4 12.6 Q9 7.4 15 7.6 Q21 7.4 21.6 12.6 Q26 11.6 27.4 15.6 Q29 21 24 22 Q22 26 15 25.6 Q8 26 6 22Z" fill="#fff4dc"/>
+<path d="M15 7.6 Q21 7.4 21.6 12.6 Q26 11.6 27.4 15.6 Q29 21 24 22 Q22 26 15 25.6 Q21 20 15 7.6Z" fill="#ffe3a8" stroke="none"/>
+<ellipse class="bm-ml-glow" cx="15" cy="17" rx="6" ry="5" fill="#ffc24a" stroke="none"/>
+<path d="M10 13 Q12 10.4 15 10.4 M7 18 Q6.6 15.8 8.4 15" fill="none" stroke="#fffaf0" stroke-width=".8"/>
+<circle cx="11.4" cy="18.6" r=".7" fill="#e8788f" stroke="none" opacity=".6"/><circle cx="18.6" cy="18.6" r=".7" fill="#e8788f" stroke="none" opacity=".6"/>
+<path d="M12 25.4 Q12 29 11 31 M15 25.8 V32 M18 25.4 Q18 29 19 31" fill="none" stroke="#f9bcc8" stroke-width=".9"/>
+<circle cx="11" cy="31.4" r="1" fill="#f4c83a" stroke-width=".4"/><circle cx="15" cy="32.4" r="1" fill="#f4c83a" stroke-width=".4"/><circle cx="19" cy="31.4" r="1" fill="#f4c83a" stroke-width=".4"/>
+</g></svg>

@@ -1,0 +1,163 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "matrix/structure/oracle-cottage.svg",
+      "at": [
+        420,
+        490
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "matrix/structure/spoon-vane.svg",
+      "at": [
+        665,
+        545
+      ],
+      "scale": 2.5
+    },
+    {
+      "use": "matrix/structure/kitchen-oven.svg",
+      "at": [
+        800,
+        530
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/cookie-table.svg",
+      "at": [
+        225,
+        665
+      ],
+      "scale": 3.0
+    },
+    {
+      "use": "matrix/structure/stool.svg",
+      "at": [
+        320,
+        690
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "matrix/structure/herb-planter.svg",
+      "at": [
+        145,
+        550
+      ],
+      "scale": 2.3
+    },
+    {
+      "use": "matrix/structure/bird-bath.svg",
+      "at": [
+        330,
+        790
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "matrix/structure/jump-pillars.svg",
+      "at": [
+        700,
+        705
+      ],
+      "scale": 2.3
+    },
+    {
+      "use": "matrix/structure/training-mat.svg",
+      "at": [
+        690,
+        795
+      ],
+      "scale": 2.5
+    },
+    {
+      "use": "matrix/people/oracle.svg",
+      "at": [
+        340,
+        640
+      ],
+      "scale": 3.7
+    },
+    {
+      "use": "matrix/people/spoonboy.svg",
+      "at": [
+        520,
+        775
+      ],
+      "scale": 3.5
+    },
+    {
+      "use": "matrix/people/neo.svg",
+      "at": [
+        420,
+        790
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "matrix/animal/black-cat.svg",
+      "count": 1,
+      "area": [
+        130,
+        800,
+        250,
+        70
+      ],
+      "scale": 2.0,
+      "spacing": 14,
+      "avoid": [
+        "water"
+      ],
+      "behavior": {
+        "type": "wander",
+        "speed": 4,
+        "pause": [
+          2,
+          8
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "훈련 마당",
+        "en": "Training yard",
+        "zh": "训练院子"
+      },
+      "at": [
+        700,
+        520
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🤸",
+        "kind": "지명",
+        "title": {
+          "ko": "훈련 마당",
+          "en": "Training yard",
+          "zh": "训练院子"
+        },
+        "desc": {
+          "ko": "푹신한 기둥 사이를 건너뛰는 연습을 하는 곳이에요. 넘어져도 쿠션이 받아 줘요.",
+          "en": "Where one practises hopping between soft pillars. Cushions catch every fall.",
+          "zh": "在软软的柱子之间练习跳跃的地方，摔了也有垫子接着。"
+        }
+      }
+    }
+  ]
+}

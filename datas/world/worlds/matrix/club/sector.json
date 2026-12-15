@@ -1,0 +1,190 @@
+{
+  "story": {
+    "time": "night",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "matrix/structure/club-house.svg",
+      "at": [
+        300,
+        520
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "matrix/structure/speaker-stack.svg",
+      "at": [
+        505,
+        525
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "matrix/structure/fairy-lights.svg",
+      "at": [
+        650,
+        440
+      ],
+      "scale": 3.1
+    },
+    {
+      "use": "matrix/structure/water-tank.svg",
+      "at": [
+        780,
+        480
+      ],
+      "scale": 2.4
+    },
+    {
+      "use": "matrix/structure/rooftop-vent.svg",
+      "at": [
+        828,
+        548
+      ],
+      "scale": 2.3
+    },
+    {
+      "use": "matrix/structure/bar-counter.svg",
+      "at": [
+        760,
+        640
+      ],
+      "scale": 2.5
+    },
+    {
+      "use": "matrix/structure/disco-moon.svg",
+      "at": [
+        585,
+        640
+      ],
+      "scale": 2.8
+    },
+    {
+      "use": "matrix/structure/antenna-ribbons.svg",
+      "at": [
+        110,
+        590
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/rooftop-couch.svg",
+      "at": [
+        190,
+        745
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/laundry-line.svg",
+      "at": [
+        470,
+        790
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/structure/plant-box.svg",
+      "at": [
+        730,
+        780
+      ],
+      "scale": 2.5
+    },
+    {
+      "use": "matrix/people/trinity.svg",
+      "at": [
+        420,
+        650
+      ],
+      "scale": 3.5
+    },
+    {
+      "use": "matrix/people/dj.svg",
+      "at": [
+        520,
+        610
+      ],
+      "scale": 3.5
+    },
+    {
+      "use": "matrix/people/switch.svg",
+      "at": [
+        660,
+        700
+      ],
+      "scale": 3.5
+    },
+    {
+      "use": "matrix/animal/white-rabbit.svg",
+      "at": [
+        330,
+        700
+      ],
+      "scale": 2.3
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "거울 달 공",
+        "en": "Moon mirror ball",
+        "zh": "镜面月球"
+      },
+      "at": [
+        585,
+        470
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🪩",
+        "kind": "지명",
+        "title": {
+          "ko": "거울 달 공",
+          "en": "Moon mirror ball",
+          "zh": "镜面月球"
+        },
+        "desc": {
+          "ko": "조각난 거울이 천천히 돌며 옥상에 달 부스러기를 뿌려요.",
+          "en": "Mirror shards spin slowly and sprinkle moon crumbs across the roof.",
+          "zh": "碎镜片缓缓转动，把月亮的碎屑洒满屋顶。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "옥상 클럽",
+        "en": "The club",
+        "zh": "屋顶俱乐部"
+      },
+      "at": [
+        300,
+        262
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌙",
+        "kind": "지명",
+        "title": {
+          "ko": "옥상 클럽",
+          "en": "The club",
+          "zh": "屋顶俱乐部"
+        },
+        "desc": {
+          "ko": "글씨 없는 달 간판이 흔들리는 클럽이에요. 낮엔 조용하고 밤엔 소란해요.",
+          "en": "A club with a wordless moon sign. Quiet by day, lively by night.",
+          "zh": "挂着无字月亮招牌的俱乐部，白天安静，夜晚热闹。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 -1 20 23"><style>
+@keyframes mx-rabbit-ear{0%,70%,100%{transform:translate(12px,7px) rotate(0) translate(-12px,-7px)}78%{transform:translate(12px,7px) rotate(-12deg) translate(-12px,-7px)}86%{transform:translate(12px,7px) rotate(4deg) translate(-12px,-7px)}}
+@keyframes mx-rabbit-blink{0%,88%,100%{transform:translate(10px,9.5px) scale(1,1) translate(-10px,-9.5px)}92%{transform:translate(10px,9.5px) scale(1,.1) translate(-10px,-9.5px)}96%{transform:translate(10px,9.5px) scale(1,1) translate(-10px,-9.5px)}}
+@keyframes mx-rabbit-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.2px)}}
+.mx-rabbit-ear{transform-box:view-box;transform-origin:0 0;animation:mx-rabbit-ear 5s ease-in-out infinite}.mx-rabbit-blink{transform-box:view-box;transform-origin:0 0;animation:mx-rabbit-blink 4.6s linear infinite}.mx-rabbit-breath{animation:mx-rabbit-breath 3s ease-in-out infinite}
+</style>
+<!-- 하얀 토끼 인형: 솜이 통통한 천 토끼. 한쪽 귀는 접히고, 꿰맨 자국과 단추 눈, 물방울 나비넥타이 -->
+<ellipse cx="10" cy="20.8" rx="6.6" ry=".9" fill="#3b5a2e" opacity=".2"/>
+<g stroke="#5b4636" stroke-width=".42" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="6.4" cy="20" rx="2.5" ry="1.3" fill="#fbf4ea"/><ellipse cx="13.6" cy="20" rx="2.5" ry="1.3" fill="#fbf4ea"/>
+<ellipse cx="6.4" cy="20.1" rx="1.5" ry=".7" fill="#f6b8c8" stroke="none"/><ellipse cx="13.6" cy="20.1" rx="1.5" ry=".7" fill="#f6b8c8" stroke="none"/>
+<g class="mx-rabbit-breath">
+<path d="M5 12.4 Q3.6 17 5.6 19.6 Q10 21 14.4 19.6 Q16.4 17 15 12.4 Q10 10.6 5 12.4 Z" fill="#fbf4ea"/>
+<path d="M12.6 11.6 Q15.6 14 14.4 19.2 Q13 20.4 11.6 20.4 Q14.2 16 12.6 11.6 Z" fill="#eadfce" stroke="none"/>
+<path d="M10 11.2 L10 19.8" stroke="#c8b8a0" stroke-width=".3" stroke-dasharray=".6 .5" fill="none"/>
+<path d="M6.2 14.4 q1 .8 .2 1.8" stroke="#c8b8a0" stroke-width=".28" fill="none" stroke-dasharray=".5 .4"/>
+<ellipse cx="10" cy="16.6" rx="2.6" ry="2.4" fill="#fffaf0" stroke-width=".3"/>
+<path d="M6.2 13 Q4.2 14.4 4.6 16.8 Q6.4 17 6.8 15.4 Z" fill="#fbf4ea"/><path d="M13.8 13 Q15.8 14.4 15.4 16.8 Q13.6 17 13.2 15.4 Z" fill="#fbf4ea"/>
+<g stroke-width=".26"><path d="M7.4 11.4 L10 12.6 L12.6 11.4 L12.2 13.4 L10 12.8 L7.8 13.4 Z" fill="#7aa8d8"/><circle cx="10" cy="12.4" r=".55" fill="#5a88b8"/><g fill="#fff" stroke="none"><circle cx="8.4" cy="12.3" r=".2"/><circle cx="11.6" cy="12.3" r=".2"/><circle cx="9" cy="13" r=".15"/><circle cx="11" cy="13" r=".15"/></g></g>
+<g class="mx-rabbit-ear"><path d="M12.2 7.4 Q16.6 4 15 .6 Q13 .2 12 3.4 Q11.4 5.6 11.4 7.6 Z" fill="#fbf4ea"/><path d="M12.4 6.4 Q15 4.2 14.4 1.6 Q13.4 3.2 12.6 6 Z" fill="#f6b8c8" stroke="none"/></g>
+<path d="M7.8 7.6 Q3.4 7 2.6 9.8 Q3 11.6 5.4 10.8 Q7 9.6 8.2 9 Z" fill="#fbf4ea"/><path d="M6.6 8.6 Q4.4 8.4 3.8 9.8" stroke="#f6b8c8" stroke-width=".5" fill="none"/><path d="M4.4 8.2 l.8 .8 M3.8 9.4 l.9 .5" stroke="#c8b8a0" stroke-width=".25"/>
+<path d="M4.6 10.6 Q4.2 6.4 10 6.2 Q15.8 6.4 15.4 10.6 Q15.8 13.2 10 13 Q4.2 13.2 4.6 10.6 Z" fill="#fbf4ea"/>
+<path d="M13.4 7.2 Q15.4 8.2 15.3 10.8 Q14.6 12.6 12.6 12.8 Q14.2 10.4 13.4 7.2 Z" fill="#eadfce" stroke="none"/>
+<g class="mx-rabbit-blink"><circle cx="7.6" cy="9.5" r="1" fill="#3d2b22"/><circle cx="12.4" cy="9.5" r="1" fill="#3d2b22"/><path d="M7 9.5 h1.2 M7.6 8.9 v1.2 M11.8 9.5 h1.2 M12.4 8.9 v1.2" stroke="#8a6a50" stroke-width=".2" fill="none"/><circle cx="7.9" cy="9.2" r=".25" fill="#fff" stroke="none"/><circle cx="12.7" cy="9.2" r=".25" fill="#fff" stroke="none"/></g>
+<ellipse cx="10" cy="10.8" rx=".8" ry=".55" fill="#f08aa0" stroke-width=".25"/><path d="M10 11.3 v.7 M9.1 12.2 Q10 12.8 10.9 12.2" stroke="#8a5a50" stroke-width=".3" fill="none"/>
+<ellipse cx="6.2" cy="11.2" rx=".9" ry=".5" fill="#ff8a9a" opacity=".5" stroke="none"/><ellipse cx="13.8" cy="11.2" rx=".9" ry=".5" fill="#ff8a9a" opacity=".5" stroke="none"/>
+<path d="M7.4 5.2 Q6 .4 8.8 .2 Q10.8 1 9.8 5.4 Z" fill="#fbf4ea"/><path d="M8 4.6 Q7.4 1.6 8.8 1 Q9.4 2.4 9 4.6 Z" fill="#f6b8c8" stroke="none"/><path d="M7.6 3 l1.2 .2 M7.8 2.2 l1 .3" stroke="#c8b8a0" stroke-width=".22"/>
+</g></g>
+</svg>

@@ -1,0 +1,79 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "cloudy"
+  },
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "matrix/structure/cubicle-desk.svg",
+      "at": [
+        320,
+        478
+      ],
+      "scale": 3.8
+    },
+    {
+      "use": "matrix/structure/sticky-wall.svg",
+      "at": [
+        560,
+        330
+      ],
+      "scale": 3.1
+    },
+    {
+      "use": "matrix/structure/copier.svg",
+      "at": [
+        740,
+        470
+      ],
+      "scale": 3.6
+    },
+    {
+      "use": "matrix/structure/water-cooler.svg",
+      "at": [
+        860,
+        462
+      ],
+      "scale": 3.5
+    },
+    {
+      "use": "matrix/structure/time-clock.svg",
+      "at": [
+        100,
+        460
+      ],
+      "scale": 3.4
+    },
+    {
+      "use": "matrix/structure/desk-plant.svg",
+      "at": [
+        560,
+        505
+      ],
+      "scale": 3.2
+    },
+    {
+      "use": "matrix/people/neo.svg",
+      "at": [
+        380,
+        560
+      ],
+      "scale": 3.9
+    },
+    {
+      "use": "matrix/people/rhinehart.svg",
+      "at": [
+        700,
+        560
+      ],
+      "scale": 3.9
+    }
+  ]
+}

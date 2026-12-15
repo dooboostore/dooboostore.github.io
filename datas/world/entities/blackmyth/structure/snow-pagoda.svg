@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -12 48 112"><style>
+@keyframes bm-snowpagoda-twinkle{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes bm-snowpagoda-bell{0%,100%{transform:translate(24px,50px) rotate(-8deg) translate(-24px,-50px)}50%{transform:translate(24px,50px) rotate(8deg) translate(-24px,-50px)}}
+.bm-snowpagoda-tw{transform-box:fill-box;transform-origin:center;animation:bm-snowpagoda-twinkle 2.4s ease-in-out infinite}
+.bm-snowpagoda-bell{transform-box:view-box;transform-origin:0 0;animation:bm-snowpagoda-bell 2.8s ease-in-out infinite}
+</style>
+<!-- 눈 쌓인 큰 탑: 연분홍 오층탑, 처마마다 하얀 눈 덩어리, 꼭대기에 반짝이는 얼음 구슬 -->
+<ellipse cx="24" cy="97" rx="22" ry="2.6" fill="#7fa6c4" opacity=".28"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M3 96 Q3 93 7 93 H41 Q45 93 45 96 Q45 98 42 98 H6 Q3 98 3 96 Z" fill="#f4f8fc"/>
+<rect x="9" y="82" width="30" height="12" rx="3" fill="#f2cfd8"/><path d="M30 82 H36 Q39 82 39 85 V91 Q39 94 36 94 H30 Z" fill="#e2b3c0" stroke="none"/>
+<path d="M20 94 V88 Q20 84.6 24 84.6 Q28 84.6 28 88 V94 Z" fill="#8f7e9c"/><circle cx="26.4" cy="89.6" r=".5" fill="#f6ead0" stroke="none"/>
+<path d="M2 82 Q2 79 6 79 H42 Q46 79 46 82 Q46 83.6 43 83.6 H5 Q2 83.6 2 82 Z" fill="#9fc6e0"/>
+<path d="M3 79.4 Q5 73.6 12 74.6 Q15 70.6 20 74 Q24 70 28 74 Q33 70.6 36 74.6 Q43 73.6 45 79.4 Z" fill="#fff"/>
+<rect x="11" y="64" width="26" height="12" rx="3" fill="#f2cfd8"/><path d="M29 64 H34 Q37 64 37 67 V73 Q37 76 34 76 H29 Z" fill="#e2b3c0" stroke="none"/>
+<rect x="19" y="67" width="10" height="6.4" rx="3.2" fill="#3d2f28"/><ellipse cx="24" cy="71" rx="2.4" ry="1.5" fill="#ffd9a0" stroke="none"/>
+<path d="M4 64 Q4 61 8 61 H40 Q44 61 44 64 Q44 65.6 41 65.6 H7 Q4 65.6 4 64 Z" fill="#9fc6e0"/>
+<path d="M5 61.4 Q7 56 13 57 Q16 53.4 20 56.6 Q24 52.6 28 56.6 Q32 53.4 35 57 Q41 56 43 61.4 Z" fill="#fff"/>
+<rect x="13" y="47" width="22" height="11" rx="3" fill="#f2cfd8"/><path d="M28 47 H32 Q35 47 35 50 V55 Q35 58 32 58 H28 Z" fill="#e2b3c0" stroke="none"/>
+<circle cx="24" cy="52.4" r="3" fill="#fbf3dc"/><path d="M24 50.4 V52.4 L25.6 53.2" stroke-width=".4" fill="none"/>
+<path d="M6 47 Q6 44 10 44 H38 Q42 44 42 47 Q42 48.6 39 48.6 H9 Q6 48.6 6 47 Z" fill="#9fc6e0"/>
+<path d="M7 44.4 Q9 39.4 15 40.4 Q18 36.8 22 39.6 Q26 36.4 29 40 Q33 37 36 40.6 Q41 39.4 41 44.4 Z" fill="#fff"/>
+<rect x="15" y="31" width="18" height="10" rx="3" fill="#f2cfd8"/><path d="M27 31 H30 Q33 31 33 34 V38 Q33 41 30 41 H27 Z" fill="#e2b3c0" stroke="none"/>
+<path d="M9 31 Q9 28 13 28 H35 Q39 28 39 31 Q39 32.6 36 32.6 H12 Q9 32.6 9 31 Z" fill="#9fc6e0"/>
+<path d="M10 28.4 Q12 23.6 18 24.6 Q21 21.4 24 23.4 Q28 20.6 31 24.4 Q36 23.6 38 28.4 Z" fill="#fff"/>
+<path d="M17 24 Q17 12 24 6 Q31 12 31 24 Q24 21.4 17 24 Z" fill="#f2cfd8"/><path d="M24 6 Q31 12 31 24 Q27 22.6 24 22.4 Z" fill="#e2b3c0" stroke="none"/>
+<path d="M18.4 15 Q20 9.6 24 7 Q28 9.6 29.6 15 Q24 12.4 18.4 15 Z" fill="#fff"/>
+<path d="M24 6 V-4" stroke-width=".7" fill="none"/>
+<circle cx="24" cy="-5" r="2.6" fill="#cfe9f6" stroke-width=".5"/><circle cx="23" cy="-6" r=".8" fill="#fff" stroke="none"/>
+<g class="bm-snowpagoda-bell"><path d="M10 44.6 V48" stroke-width=".4" fill="none" transform="translate(14 0)"/></g>
+<path d="M6 48.6 L6 51 M9 48.6 V52.6 M42 48.6 V51 M39 48.6 V52.6" stroke="#bfe0f2" stroke-width="1" fill="none"/>
+<path d="M3 83.6 V86 M7 83.6 V87.6 M45 83.6 V86 M41 83.6 V87.6" stroke="#bfe0f2" stroke-width="1" fill="none"/>
+<g stroke="none" fill="#fff"><path class="bm-snowpagoda-tw" d="M38 8 l1 2.4 2.4 1 -2.4 1 -1 2.4 -1 -2.4 -2.4 -1 2.4 -1 Z"/><path class="bm-snowpagoda-tw" style="animation-delay:1.2s" d="M10 20 l.8 1.8 1.8 .8 -1.8 .8 -.8 1.8 -.8 -1.8 -1.8 -.8 1.8 -.8 Z"/></g>
+</g>
+</svg>

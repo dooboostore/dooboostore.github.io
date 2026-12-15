@@ -1,0 +1,71 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "matrix/structure/kitchen-stove.svg",
+      "at": [
+        160,
+        452
+      ],
+      "scale": 4.0
+    },
+    {
+      "use": "matrix/structure/pantry-shelf.svg",
+      "at": [
+        840,
+        460
+      ],
+      "scale": 3.7
+    },
+    {
+      "use": "matrix/structure/kitchen-table.svg",
+      "at": [
+        510,
+        500
+      ],
+      "scale": 3.9
+    },
+    {
+      "use": "matrix/structure/herb-planter.svg",
+      "at": [
+        690,
+        310
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "matrix/people/oracle.svg",
+      "at": [
+        400,
+        570
+      ],
+      "scale": 4.0
+    },
+    {
+      "use": "matrix/people/spoonboy.svg",
+      "at": [
+        640,
+        570
+      ],
+      "scale": 3.8
+    },
+    {
+      "use": "matrix/animal/black-cat.svg",
+      "at": [
+        700,
+        590
+      ],
+      "scale": 2.2
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 14"><style>
+@keyframes mx-pg-peck{0%,60%,100%{transform:translate(11px,5px) rotate(0) translate(-11px,-5px)}70%{transform:translate(11px,5px) rotate(22deg) translate(-11px,-5px)}80%{transform:translate(11px,5px) rotate(0) translate(-11px,-5px)}90%{transform:translate(11px,5px) rotate(22deg) translate(-11px,-5px)}}
+@keyframes mx-pg-blink{0%,90%,100%{transform:translate(12px,4px) scale(1,1) translate(-12px,-4px)}94%{transform:translate(12px,4px) scale(1,.1) translate(-12px,-4px)}}
+.mx-pg-peck{transform-box:view-box;transform-origin:0 0;animation:mx-pg-peck 4.6s ease-in-out infinite}.mx-pg-blink{transform-box:view-box;transform-origin:0 0;animation:mx-pg-blink 5s linear infinite}
+</style>
+<!-- 비둘기: 보랏빛 녹색 목털, 주황 발, 빵 부스러기를 쪼는 역 승강장 단골 -->
+<ellipse cx="8" cy="13.1" rx="5.4" ry=".6" fill="#3b5a2e" opacity=".2"/>
+<g stroke="#5b4636" stroke-width=".4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M6.6 11.2 L6.4 12.8 M9.4 11.2 L9.6 12.8" stroke="#e8873a" stroke-width=".5"/><path d="M5.6 12.9 h1.6 M8.8 12.9 h1.6" stroke="#e8873a" stroke-width=".5"/>
+<path d="M3.8 5.6 Q-.4 6.6 .4 9.4 Q2.4 8.8 4.6 8.6 Z" fill="#8f98ac"/><path d="M.8 8.4 L3 7.6" stroke="#6a7288" stroke-width=".3"/>
+<path d="M3.6 7.6 Q3.4 11.6 8 11.6 Q12.2 11.6 12.2 7.6 Q12 4.4 8 4.6 Q3.8 4.8 3.6 7.6 Z" fill="#b4bccc"/>
+<path d="M5.4 6.6 Q8 5.6 10.4 7.4 Q9.6 10.4 6 10.2 Q4.6 8.6 5.4 6.6 Z" fill="#9aa2b8" stroke="none"/><path d="M5.6 8 Q8 8.6 10 7.6 M5.8 9.2 Q8 9.8 9.4 8.8" stroke="#8890a8" stroke-width=".3" fill="none"/>
+<g class="mx-pg-peck"><path d="M9.4 5.6 Q9.2 2.6 12 2.8 Q14.2 3 14 5.2 Q13.4 6.8 11.6 6.8 Q9.8 6.8 9.4 5.6 Z" fill="#b4bccc"/><path d="M9.6 5.2 Q11.6 6.6 13.8 5.2 Q13.4 6.8 11.6 6.8 Q9.8 6.8 9.6 5.2 Z" fill="#6aa89a" stroke="none"/><path d="M9.8 5.6 Q11 6.4 12.4 6" stroke="#a068b8" stroke-width=".4" fill="none"/>
+<path d="M14 3.8 L15.6 4.4 L14 5 Z" fill="#f6c88a" stroke-width=".3"/><g class="mx-pg-blink"><circle cx="12.4" cy="3.9" r=".6" fill="#e8873a"/><circle cx="12.5" cy="3.9" r=".3" fill="#2a1e18" stroke="none"/></g></g>
+</g></svg>

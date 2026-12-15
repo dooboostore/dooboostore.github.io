@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -3 24 48">
+<!-- 가로등: 구부러진 목에 노란 등. 밤이 되면 더 환하게 -->
+<ellipse cx="7" cy="43" rx="6" ry="1.1" fill="#3b5a2e" opacity=".2"/><g stroke="#5b4636" stroke-linejoin="round" stroke-linecap="round" stroke-width=".5"><rect x="5.6" y="14" width="2.8" height="29" rx="1" fill="#6a7a98"/><path d="M3 43 h8 v-2 h-8 Z" fill="#5a6a88"/><path d="M7 14 Q7 8 11 7" stroke="#6a7a98" stroke-width="2" fill="none"/><path d="M7 14 Q7 8 11 7" stroke="#5b4636" stroke-width=".4" fill="none"/><g><path d="M8 7 Q11 2 14 7 Z" fill="#7a6a88"/><path d="M8.6 7 L13.4 7 L12.6 11 L9.4 11 Z" fill="#ffe9a8"/></g><ellipse cx="11" cy="9.4" rx="6" ry="5" fill="#ffe08a" style="opacity: calc(0.12 + var(--night, 0) * 0.5)" stroke="none"/><rect x="9.4" y="11" width="3.2" height="1" rx=".5" fill="#7a6a88" stroke-width=".3"/></g>
+</svg>

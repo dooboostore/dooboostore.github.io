@@ -1,0 +1,82 @@
+<svg data-foot="0.5 1.0" xmlns="http://www.w3.org/2000/svg" viewBox="-1.5 0 19 23.4"><style>
+@keyframes ch-bm-bear-blink{0%,90%,100%{transform:translate(8px,6.4px) scale(1,1) translate(-8px,-6.4px)}93%{transform:translate(8px,6.4px) scale(1,.12) translate(-8px,-6.4px)}96%{transform:translate(8px,6.4px) scale(1,1) translate(-8px,-6.4px)}}
+@keyframes ch-bm-bear-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-.2px)}}
+@keyframes ch-bm-bear-steam{0%{opacity:0;transform:translate(0,.5px)}40%{opacity:.8}100%{opacity:0;transform:translate(-.3px,-1.5px)}}
+@keyframes ch-bm-bear-look{0%,60%,100%{transform:translate(0,0)}70%,85%{transform:translate(.3px,.1px)}}
+.ch-bm-bear-blink{transform-box:view-box;transform-origin:0 0;animation:ch-bm-bear-blink 5.6s linear infinite}
+.ch-bm-bear-breath{animation:ch-bm-bear-breath 4s ease-in-out infinite}
+.ch-bm-bear-steam{animation:ch-bm-bear-steam 3s ease-out infinite}
+.ch-bm-bear-steam2{animation:ch-bm-bear-steam 3s ease-out 1.4s infinite}
+.ch-bm-bear-look{animation:ch-bm-bear-look 7s ease-in-out infinite}
+</style>
+<!-- 흑곰 요괴: 아주 통통하고 둥근 큰 곰. 그을음 볼, 겨자색 누더기 승복에 불꽃 조각, 작은 검은 뚜껑 모자, 굵은 염주, 수줍은 미소, 큰 찻주전자 -->
+<ellipse cx="8" cy="22.5" rx="8" ry=".8" fill="#3b3040" opacity=".22"/>
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="4.9" cy="21.3" rx="2.3" ry="1.2" fill="#5e4f50"/><ellipse cx="11.1" cy="21.3" rx="2.3" ry="1.2" fill="#5e4f50"/>
+  <path d="M3.6 21.3 h.1 M4.9 21.5 h.1 M6.1 21.3 h.1 M9.9 21.3 h.1 M11.1 21.5 h.1 M12.3 21.3 h.1" stroke="#d8c4aa" stroke-width=".5"/>
+</g>
+<g class="ch-bm-bear-breath">
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 승복 몸통 -->
+  <path d="M2.2 14 Q1 20 5 21.4 L11 21.4 Q15 20 13.8 14 Q13 9.6 8 9.4 Q3 9.6 2.2 14 Z" fill="#d9a93a"/>
+  <path d="M3 18.6 Q8 20.4 13 18.6 L12.6 20.4 Q8 21.8 3.4 20.4 Z" fill="#c4932c" stroke-width=".3"/>
+  <path d="M4 19.6 l.5 .6 l.6 -.6 l.6 .6 l.6 -.6 M9.4 20.2 l.6 -.6 l.6 .6 l.6 -.6 l.6 .6" stroke="#8a5a3f" stroke-width=".2" fill="none"/>
+  <!-- 누더기 조각과 불꽃 무늬 -->
+  <path d="M2.8 12.2 L5 11.8 L5.4 14 L3 14.6 Z" fill="#b5832a" stroke-width=".26"/>
+  <path d="M11.4 11.6 L13.4 12.4 L13 14.6 L11 14 Z" fill="#e8c26a" stroke-width=".26"/>
+  <path d="M3.2 16.4 L5.2 16 L5.4 18 L3.4 18.2 Z" fill="#e8c26a" stroke-width=".26"/>
+  <path d="M3.4 12.8 l1.4 -.4 M3.6 17 l1.2 -.3 M11.6 12.4 l1.3 .4" stroke="#8a5a3f" stroke-width=".16" fill="none" stroke-dasharray=".35 .25"/>
+  <path d="M4.2 13.9 Q3.4 13 4.2 12.3 Q4.2 13 4.7 13.1 Q4.9 12.7 4.8 12.2 Q5.6 13 5.1 13.9 Z" fill="#e8743b" stroke-width=".18"/>
+  <path d="M12.2 13.9 Q11.6 13 12.3 12.4 Q12.3 13 12.7 13.1 Q12.9 12.8 12.8 12.4 Q13.4 13 13 13.9 Z" fill="#e8743b" stroke-width=".18"/>
+  <path d="M4.3 17.9 Q3.8 17.2 4.4 16.6 Q4.4 17.2 4.8 17.3 Q4.9 17 4.8 16.7 Q5.4 17.3 5 17.9 Z" fill="#e8743b" stroke-width=".18"/>
+  <!-- 허리끈 -->
+  <path d="M2.4 15.4 Q8 17.4 13.6 15.4" stroke="#c2523f" stroke-width=".7" fill="none"/>
+</g>
+<!-- 찻주전자 -->
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M10.3 14.8 Q12.6 14.6 12.6 16.8 Q12.6 18.2 10.8 18" fill="none" stroke-width=".7"/>
+  <path d="M5.5 15.4 Q3.8 14.6 3.2 13.6 Q3 13.2 3.5 13.3 Q4.4 14 6 14.5 Z" fill="#7a6f86"/>
+  <ellipse cx="8" cy="16.8" rx="3.7" ry="2.9" fill="#8f8aa0"/>
+  <path d="M5.4 15.4 Q8 14.4 10.4 15.6" stroke="#b9b4c8" stroke-width=".4" fill="none"/>
+  <path d="M5.6 18.6 Q8 19.6 10.4 18.6" stroke="#6c6680" stroke-width=".3" fill="none"/>
+  <path d="M5.6 14.2 Q8 12.8 10.4 14.2 Z" fill="#7a7490"/>
+  <circle cx="8" cy="13.2" r=".7" fill="#e8c26a"/>
+  <circle cx="8" cy="16.9" r="1" fill="#d9a93a" stroke-width=".26"/><path d="M7.5 16.9 q.5 -.5 1 0 q-.5 .5 -1 0" stroke="#8a5a3f" stroke-width=".16" fill="none"/>
+</g>
+<g class="ch-bm-bear-steam" fill="none" stroke="#fff" stroke-width=".36" stroke-linecap="round"><path d="M3.1 12.8 q-.5 -.6 0 -1.2 q.5 -.5 0 -1"/></g>
+<g class="ch-bm-bear-steam2" fill="none" stroke="#fff" stroke-width=".3" stroke-linecap="round"><path d="M3.9 12.6 q-.4 -.5 0 -1 q.4 -.4 0 -.8"/></g>
+<!-- 앞발 (주전자 감싸기) -->
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M2.8 12.6 Q.8 15 3.4 17.6 L5.6 16.8 Q4.4 15 5 13.4 Z" fill="#6b5a58"/>
+  <path d="M13.2 12.6 Q15.2 15 12.6 17.6 L10.4 16.8 Q11.6 15 11 13.4 Z" fill="#6b5a58"/>
+  <ellipse cx="5.2" cy="17.4" rx="1.3" ry="1.05" fill="#5e4f50"/><ellipse cx="10.8" cy="17.4" rx="1.3" ry="1.05" fill="#5e4f50"/>
+  <path d="M4.7 17.1 v.5 M5.3 17 v.6 M5.9 17.2 v.5 M10.1 17.2 v.5 M10.7 17 v.6 M11.3 17.1 v.5" stroke="#d8c4aa" stroke-width=".2" fill="none"/>
+</g>
+<!-- 염주 목걸이 -->
+<g stroke="#5b4636" stroke-width=".28">
+  <circle cx="3.9" cy="9.7" r=".75" fill="#8a5a3f"/><circle cx="4.9" cy="10.8" r=".8" fill="#a0704a"/><circle cx="6.2" cy="11.5" r=".85" fill="#8a5a3f"/><circle cx="8" cy="11.8" r=".9" fill="#a0704a"/><circle cx="9.8" cy="11.5" r=".85" fill="#8a5a3f"/><circle cx="11.1" cy="10.8" r=".8" fill="#a0704a"/><circle cx="12.1" cy="9.7" r=".75" fill="#8a5a3f"/>
+  <circle cx="8" cy="13" r=".7" fill="#e8c26a"/>
+</g>
+<!-- 머리 -->
+<g stroke="#5b4636" stroke-width=".36" stroke-linejoin="round" stroke-linecap="round">
+  <circle cx="3.3" cy="3.3" r="1.9" fill="#6b5a58"/><circle cx="3.3" cy="3.4" r="1" fill="#e2a89a"/>
+  <circle cx="12.7" cy="3.3" r="1.9" fill="#6b5a58"/><circle cx="12.7" cy="3.4" r="1" fill="#e2a89a"/>
+  <ellipse cx="8" cy="6.6" rx="6" ry="4.9" fill="#6b5a58"/>
+  <!-- 작은 검은 뚜껑 모자 -->
+  <path d="M5.4 2.2 Q5.4 .9 8 .9 Q10.6 .9 10.6 2.2 Q8 3 5.4 2.2 Z" fill="#33303a"/>
+  <path d="M6.4 1.2 Q8 .7 9.6 1.2" stroke="#6c6680" stroke-width=".26" fill="none"/>
+  <circle cx="8" cy=".7" r=".5" fill="#33303a"/>
+  <!-- 그을음 볼 -->
+  <ellipse cx="3.7" cy="7.4" rx="1.3" ry=".95" fill="#3f3a44" opacity=".75" stroke="none"/><ellipse cx="12.3" cy="7.4" rx="1.3" ry=".95" fill="#3f3a44" opacity=".75" stroke="none"/>
+  <path d="M3 7.2 h.7 M3.4 7.9 h.9 M12.3 7.2 h.7 M11.7 7.9 h.9" stroke="#8f8aa0" stroke-width=".2" fill="none"/>
+  <!-- 주둥이 -->
+  <ellipse cx="8" cy="8" rx="2.6" ry="1.9" fill="#d8c4aa"/>
+  <ellipse cx="8" cy="7" rx="1" ry=".7" fill="#3a2f33"/>
+  <path d="M8 7.7 v.6 M6.8 8.7 Q7.4 9.3 8 8.6 Q8.6 9.3 9.2 8.7" stroke="#5b4636" stroke-width=".28" fill="none"/>
+  <!-- 눈 (수줍게 내려 뜬) -->
+  <g class="ch-bm-bear-look"><g class="ch-bm-bear-blink"><ellipse cx="5.6" cy="5.9" rx=".62" ry=".72" fill="#2b2230" stroke="none"/><ellipse cx="10.4" cy="5.9" rx=".62" ry=".72" fill="#2b2230" stroke="none"/><circle cx="5.8" cy="5.7" r=".2" fill="#fff" stroke="none"/><circle cx="10.6" cy="5.7" r=".2" fill="#fff" stroke="none"/></g></g>
+  <path d="M4.6 4.8 Q5.6 4.5 6.4 5 M11.4 4.8 Q10.4 4.5 9.6 5" stroke="#3a2f33" stroke-width=".4" fill="none"/>
+  <ellipse cx="5.6" cy="8.1" rx=".6" ry=".32" fill="#ff8a7a" opacity=".5" stroke="none"/><ellipse cx="10.4" cy="8.1" rx=".6" ry=".32" fill="#ff8a7a" opacity=".5" stroke="none"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 48 46"><style>
+@keyframes bm-snowhut-smoke{0%{transform:translate(0,0) scale(.6);opacity:0}25%{opacity:.85}100%{transform:translate(-3px,-10px) scale(1.5);opacity:0}}
+@keyframes bm-snowhut-glow{0%,100%{opacity:.6}50%{opacity:1}}
+.bm-snowhut-smoke{transform-box:view-box;animation:bm-snowhut-smoke 3.8s ease-out infinite}
+.bm-snowhut-glow{animation:bm-snowhut-glow 2.4s ease-in-out infinite}
+</style>
+<!-- 눈 쌓인 오두막: 두툼한 눈 지붕, 따뜻한 창, 굴뚝에서 하얀 연기 -->
+<ellipse cx="24" cy="34.4" rx="22" ry="2" fill="#7fa6c4" opacity=".28"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M31 8 V-1 Q31 -2.4 32.4 -2.4 H35.6 Q37 -2.4 37 -1 V10 Z" fill="#b8a4a8"/>
+<path d="M30.6 -2 Q30.6 -4.4 34 -4.4 Q37.4 -4.4 37.4 -2 Z" fill="#fff"/>
+<path d="M6 33 V17 H42 V33 Q42 34.4 40.6 34.4 H7.4 Q6 34.4 6 33 Z" fill="#c8a07c"/><path d="M34 17 H42 V33 Q42 34.4 40.6 34.4 H34 Z" fill="#aa8462" stroke="none"/>
+<path d="M6 24 H42 M6 29 H42" stroke="#aa8462" stroke-width=".5" fill="none"/>
+<path d="M2 18 Q3 8 24 3 Q45 8 46 18 Q46 20 44 20 H4 Q2 20 2 18 Z" fill="#e8bdc8"/><path d="M24 3 Q45 8 46 18 Q46 20 44 20 H30 Q34 10 24 3 Z" fill="#d6a3b0" stroke="none"/>
+<path d="M2.4 17 Q3.6 8.6 24 4 Q44.4 8.6 45.6 17 Q43 20.6 40 16.8 Q37 20.6 34 17 Q31 20.8 28 17 Q25 20.8 22 17 Q19 20.8 16 17 Q13 20.8 10 16.8 Q6 20.6 2.4 17 Z" fill="#fff"/>
+<path d="M10 10.6 Q15 6.6 22 5.6" stroke="#dcecf6" stroke-width=".9" fill="none"/>
+<path d="M12 33.6 V26 Q12 21.6 16.4 21.6 Q20.8 21.6 20.8 26 V33.6 Z" fill="#7a5a48"/><path d="M16.4 21.6 Q20.8 21.6 20.8 26 V33.6 H16.4 Z" fill="#664a3a" stroke="none"/><circle cx="19" cy="28" r=".6" fill="#e8c24a" stroke="none"/>
+<rect x="26" y="22" width="10" height="8.4" rx="3.6" fill="#3d2f28"/><g class="bm-snowhut-glow"><rect x="27.4" y="23.4" width="7.2" height="5.6" rx="2.6" fill="#ffd27a" stroke="none"/></g><path d="M31 22.4 V29.4 M27.4 26.2 H34.6" stroke-width=".5" fill="none"/>
+<path d="M25 30.4 H37 Q37 32.6 35 32.6 H27 Q25 32.6 25 30.4 Z" fill="#fff" stroke-width=".4"/>
+<path d="M8 33.6 Q10 31 13 33.6 M36 34 Q39 31.6 42 34" stroke="#fff" stroke-width="1.6" fill="none"/>
+<g stroke="none" fill="#f6fafd"><circle class="bm-snowhut-smoke" cx="34" cy="-6" r="2"/><circle class="bm-snowhut-smoke" style="animation-delay:1.9s" cx="34" cy="-6" r="1.7"/></g>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 40"><style>
+@keyframes bm-ss-glow{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes bm-ss-petal{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(.6px,-.8px) rotate(8deg)}}
+.bm-ss-crack{animation:bm-ss-glow 3.6s ease-in-out infinite}.bm-ss-petal{transform-box:fill-box;transform-origin:center;animation:bm-ss-petal 4s ease-in-out infinite}
+</style>
+<!-- 봉인 바위: 이끼가 낀 큰 둥근 돌, 금빛 실금이 숨 쉬듯 반짝이고 복사꽃 한 잎이 앉아 있다 -->
+<ellipse cx="18" cy="37.4" rx="14" ry="2" fill="#3f6b3a" opacity=".22"/>
+<g stroke="#5b4636" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M3 37 Q0 20 9 10 Q16 2 24 6 Q34 10 34 24 Q35 33 32 37 Z" fill="#a7a597"/>
+<path d="M24 6 Q34 10 34 24 Q35 33 32 37 H22 Q28 22 20 5Z" fill="#8e8c80" stroke="none"/>
+<path d="M7 14 Q14 4 22 7 Q16 8 12 14 Q9 16 7 14Z" fill="#c4c2b4" stroke="none"/>
+<path d="M2 28 Q3 22 9 22 Q12 26 9 30 Q12 34 7 36 Q3 36 2 32Z" fill="#8cc06a"/>
+<path d="M14 9 Q20 5 26 9 Q22 11 19 10 Q16 12 14 9Z M24 33 Q30 28 33 33 L32 37 H24Z" fill="#9ccf78"/>
+<g fill="none" class="bm-ss-crack" stroke="#f4c83a" stroke-width=".7"><path d="M18 12 L16 18 L20 22 L17 28 L19 34"/><path d="M20 22 L25 24 L27 29"/><path d="M16 18 L11 20"/></g>
+<g fill="none" class="bm-ss-crack" stroke="#fff4b8" stroke-width=".25"><path d="M18 12 L16 18 L20 22 L17 28 L19 34"/></g>
+<g class="bm-ss-petal"><path d="M26 15.6 q-2.6 -.4 -2.4 -2.2 q2.2 -1.2 3.4 .6 q.2 1.2 -1 1.6Z" fill="#f9bcc8" stroke-width=".4"/></g>
+<circle cx="11" cy="31" r=".7" fill="#e8788f" stroke="none" opacity=".0"/>
+</g></svg>

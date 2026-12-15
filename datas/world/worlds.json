@@ -5373,22 +5373,139 @@
         }
       ]
     },
-    "mist-peaks": {
+    "black-myth": {
       "name": {
-        "ko": "여섯 골의 등불 마실",
-        "en": "A Lantern for the Moon Orchard",
-        "zh": "月果园的灯"
+        "ko": "검은 신화: 오공",
+        "en": "Black Myth: Wukong",
+        "zh": "黑神话：悟空"
       },
-      "icon": "🏮",
+      "icon": "🐒",
       "desc": {
-        "ko": "잠을 잃은 나그네 솔비가 여섯 마을을 지나며 등 하나를 완성해 가는 잔잔한 이야기예요.",
-        "en": "A quiet tale of Solbi, a sleepless traveller who completes one lantern across six places.",
-        "zh": "失眠的旅人率比走过六地、做成一盏灯的静静故事。"
+        "ko": "서유기의 긴 여행이 끝난 뒤, 돌에 잠든 오공을 깨우려 여섯 장을 걷는 원숭이 방랑자의 이야기를 소개해요.",
+        "en": "An introduction to the tale of a wandering monkey who walks six chapters to wake Wukong, asleep in stone after the long pilgrimage.",
+        "zh": "介绍一只猴子旅人走过六章、唤醒沉睡在石中的悟空的故事。"
       },
       "notice": {
-        "ko": "이 앱에서 새로 지은 이야기와 그림이에요.",
-        "en": "An original story and art made for this app.",
-        "zh": "本应用原创的故事与图画。"
+        "ko": "게임 「검은 신화: 오공」을 소개하는 글이에요. 그림은 이 앱에서 새로 그렸고 게임 속 모습과 달라요.",
+        "en": "An introduction to the game Black Myth: Wukong. The art was newly drawn for this app and differs from the game.",
+        "zh": "介绍游戏《黑神话：悟空》的文章。画面为本应用新绘，与游戏不同。"
+      },
+      "guide": [
+        {
+          "title": {
+            "ko": "장 순서",
+            "en": "The chapters",
+            "zh": "章节"
+          },
+          "items": [
+            {
+              "icon": "🗺️",
+              "name": {
+                "ko": "여섯 장",
+                "en": "Six chapters",
+                "zh": "六章"
+              },
+              "desc": {
+                "ko": "흑풍산 · 황풍령 · 새 서쪽 · 거미줄 고개 · 화염산 · 화과산",
+                "en": "Black Wind Mountain · Yellow Wind Ridge · The New West · The Webbed Ridge · Flaming Mountains · Mount Huaguo",
+                "zh": "黑风山 · 黄风岭 · 新西游 · 蛛网岭 · 火焰山 · 花果山"
+              }
+            }
+          ]
+        }
+      ],
+      "people": [
+        {
+          "book": {
+            "ko": "검은 신화: 오공",
+            "en": "Black Myth: Wukong",
+            "zh": "黑神话：悟空"
+          },
+          "list": [
+            {
+              "use": "blackmyth/people/cheonmyeongin.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/old-monkey.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/keeper.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/black-bear.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/yellow-wind.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/lingji.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/bajie.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/yellowbrow.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/maitreya.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/violet-spider.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/hundred-eyes.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/red-boy.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/bull-king.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/rakshasi.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/erlang.svg",
+              "world": "black-myth"
+            },
+            {
+              "use": "blackmyth/people/wukong-stone.svg",
+              "world": "black-myth"
+            }
+          ]
+        }
+      ]
+    },
+    "matrix": {
+      "name": {
+        "ko": "매트릭스 이야기",
+        "en": "The Matrix",
+        "zh": "黑客帝国的故事"
+      },
+      "icon": "🐇",
+      "desc": {
+        "ko": "낮엔 회사원, 밤엔 해커인 토머스가 하얀 토끼를 따라 사탕 하나를 고르고, 깨어나 배에 오르고, 오라클의 쿠키 앞에 서는 첫 이야기를 이 앱의 부드러운 그림으로 소개해요.",
+        "en": "Thomas, office worker by day and hacker by night, follows a white rabbit, picks one candy, wakes aboard a ship and stands before the Oracle's cookies — the first story, told in this app's gentle drawings.",
+        "zh": "白天是上班族、夜里是黑客的托马斯，追着白兔、挑一颗糖、醒来登船、站在神谕者的饼干前——用本应用温柔的画风介绍第一部的故事。"
+      },
+      "notice": {
+        "ko": "비공식 팬 안내예요 · The Matrix (1999) © Warner Bros. / Village Roadshow Pictures · 워쇼스키 감독 · 그림은 이 앱에서 새로 그렸고, 영화 속 인물·의상·로고·화면은 그대로 옮기지 않았어요. 싸움은 글로만 부드럽게 줄였어요",
+        "en": "Unofficial fan guide · The Matrix (1999) © Warner Bros. / Village Roadshow Pictures · Directed by the Wachowskis · All art is newly drawn for this app and does not copy the film's characters, costumes, logos or screens. Fights appear only as gentle summaries in text",
+        "zh": "非官方粉丝导览 · 黑客帝国（1999）© 华纳兄弟 / Village Roadshow Pictures · 沃卓斯基执导 · 所有图画均为本应用重新绘制，未照搬影片的人物、服装、标志与画面。打斗只以文字柔和地概括"
       },
       "guide": [
         {
@@ -5406,9 +5523,70 @@
                 "zh": "六处"
               },
               "desc": {
-                "ko": "댓바람 골(뼈대) · 연등 강마을(종이) · 구름 차밭(기름) · 거울 소금호수(소금 결정) · 메아리 협곡(풍경) · 달 과수원 마을(불)",
-                "en": "Bamboo vale (ribs), river town (paper), tea terraces (oil), salt lake (crystal), echo gorge (chime), moon orchard (flame).",
-                "zh": "竹风谷（灯骨）· 灯河镇（纸）· 云中茶田（油）· 盐镜湖（盐晶）· 回声峡（风铃）· 月果园村（灯火）"
+                "ko": "낮과 밤의 사무실 · 달 뜬 옥상 클럽 · 두 알의 사탕이 놓인 방 · 느부갓네살호 선착장 · 오라클의 쿠키 마당 · 깨어난 뒤의 지하철역",
+                "en": "Thomas by day and night · Moonlit rooftop club · Room of two candies · Nebuchadnezzar harbour · Oracle's cookie yard · Station after waking",
+                "zh": "昼夜的办公室 · 月夜屋顶俱乐部 · 两颗糖果的房间 · 尼布甲尼撒号码头 · 神谕者的饼干小院 · 醒来之后的地铁站"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "ko": "알아 두면 좋은 것",
+            "en": "Good to know",
+            "zh": "小知识"
+          },
+          "items": [
+            {
+              "icon": "🐇",
+              "name": {
+                "ko": "하얀 토끼",
+                "en": "The white rabbit",
+                "zh": "白兔"
+              },
+              "desc": {
+                "ko": "화면에 뜬 '따라가' 쪽지가 이야기의 시작이에요. 이 앱에서는 꿰맨 천 토끼 인형이 길을 안내해요.",
+                "en": "A note on a screen telling him to follow starts the story. Here a stitched cloth rabbit shows the way.",
+                "zh": "屏幕上的“跟上去”字条是故事的开端，这里由缝制的布兔子带路。"
+              }
+            },
+            {
+              "icon": "💊",
+              "name": {
+                "ko": "빨강과 파랑",
+                "en": "Red and blue",
+                "zh": "红与蓝"
+              },
+              "desc": {
+                "ko": "알약 대신 빨간 캡슐 사탕과 파란 캡슐 사탕 두 병으로 그렸어요. 하나만 집을 수 있어요.",
+                "en": "Drawn as two jars of red and blue capsule candies instead of pills. You may take only one.",
+                "zh": "画成红蓝两瓶胶囊糖，而不是药丸，只能拿一颗。"
+              }
+            },
+            {
+              "icon": "🥄",
+              "name": {
+                "ko": "숟가락",
+                "en": "The spoon",
+                "zh": "汤匙"
+              },
+              "desc": {
+                "ko": "숟가락을 구부리는 건 숟가락이 아니라 마음이라는 이야기를 스푼 보이가 들려줘요.",
+                "en": "The Spoon Boy says it is not the spoon that bends but the mind.",
+                "zh": "汤匙男孩说，弯曲的不是汤匙，而是心。"
+              }
+            },
+            {
+              "icon": "🍪",
+              "name": {
+                "ko": "쿠키",
+                "en": "The cookie",
+                "zh": "饼干"
+              },
+              "desc": {
+                "ko": "오라클은 쿠키를 건네며 말해요. 어느 쪽이든 고르는 건 네 몫이라고요.",
+                "en": "Handing over a cookie, the Oracle says the choice is yours either way.",
+                "zh": "神谕者递过饼干，说无论哪条路，选择都在你。"
               }
             }
           ]
@@ -5417,74 +5595,66 @@
       "people": [
         {
           "book": {
-            "ko": "등불 마실",
-            "en": "The lantern walk",
-            "zh": "灯之行"
+            "ko": "매트릭스",
+            "en": "The Matrix",
+            "zh": "黑客帝国"
           },
           "list": [
             {
-              "use": "mist/people/solbi.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/rhinehart.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/madi.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/neo.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/juksun.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/dj.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/neoguri.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/trinity.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/hanji.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/switch.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/dochi.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/morpheus.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/deungi.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/tank.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/unhyang.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/dozer.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/chahalmae.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/apoc.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/baekgyeol.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/mouse.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/geoul.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/cypher.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/ullim.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/oracle.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/sanhalmi.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/spoonboy.svg",
+              "world": "matrix"
             },
             {
-              "use": "mist/people/baenamu.svg",
-              "world": "mist-peaks"
-            },
-            {
-              "use": "mist/people/sadari.svg",
-              "world": "mist-peaks"
-            },
-            {
-              "use": "mist/people/byeol.svg",
-              "world": "mist-peaks"
+              "use": "matrix/people/smith.svg",
+              "world": "matrix"
             }
           ]
         }
@@ -30313,36 +30483,36 @@
       ]
     },
     {
-      "id": "mist-peaks",
+      "id": "black-myth",
       "name": {
-        "ko": "여섯 골",
-        "en": "Six Vales",
-        "zh": "六谷"
+        "ko": "검은 신화: 오공",
+        "en": "Black Myth: Wukong",
+        "zh": "黑神话：悟空"
       },
-      "icon": "🏮",
-      "system": "mist-peaks",
+      "icon": "🐒",
+      "system": "black-myth",
       "source": "book",
       "desc": {
-        "ko": "대숲에서 달 과수원까지 이어지는 여섯 마을의 세계예요.",
-        "en": "Six places strung from a bamboo grove to a moon orchard.",
-        "zh": "从竹林到月果园的六处天地。"
+        "ko": "흑풍산에서 화과산까지, 여섯 장을 잇는 여정 지도예요.",
+        "en": "A journey map linking six chapters from Black Wind Mountain to Mount Huaguo.",
+        "zh": "从黑风山到花果山、串起六章的旅途地图。"
       },
       "sectors": [
         {
-          "id": "bamboo",
+          "id": "black-wind",
           "name": {
-            "ko": "댓바람 골",
-            "en": "Whispering Bamboo Vale",
-            "zh": "竹风谷"
+            "ko": "흑풍산",
+            "en": "Black Wind Mountain",
+            "zh": "黑风山"
           },
           "desc": {
-            "ko": "바구니 장인의 대숲이에요.",
-            "en": "The basket maker’s bamboo grove.",
-            "zh": "编篮匠的竹林。"
+            "ko": "1장. 저녁 구름 아래 산속 절터에서 길이 시작돼요.",
+            "en": "Chapter 1. The road begins at a mountain temple under evening clouds.",
+            "zh": "第一章。路从傍晚云下的山中寺院开始。"
           },
           "geo": {
-            "lat": -30,
-            "lon": -32
+            "lat": -26,
+            "lon": -56
           },
           "zoom": [
             1.4,
@@ -30350,101 +30520,113 @@
           ],
           "bounds": [
             [
-              -32.046188,
-              -30.04
+              -56.044504,
+              -26.04
             ],
             [
-              -31.953812,
-              -29.96
+              -55.955496,
+              -25.96
             ]
           ],
           "local": true,
           "outline": [
             [
-              -31.9558,
-              -30.0
+              -55.9568,
+              -26.0
             ],
             [
-              -31.9561,
-              -30.0133
+              -55.9579,
+              -26.0245
             ],
             [
-              -31.9631,
-              -30.0259
+              -55.9618,
+              -26.0309
             ],
             [
-              -31.9804,
-              -30.0343
+              -55.9685,
+              -26.035
             ],
             [
-              -32.0,
-              -30.0381
+              -55.9835,
+              -26.0387
             ],
             [
-              -32.0152,
-              -30.0378
+              -56.0066,
+              -26.0373
             ],
             [
-              -32.0298,
-              -30.0319
+              -56.0315,
+              -26.0388
             ],
             [
-              -32.0393,
-              -30.0219
+              -56.0366,
+              -26.0365
             ],
             [
-              -32.0436,
-              -30.0075
+              -56.0414,
+              -26.0301
             ],
             [
-              -32.0427,
-              -29.9927
+              -56.0432,
+              -26.0126
             ],
             [
-              -32.036,
-              -29.9748
+              -56.0408,
+              -25.9942
             ],
             [
-              -32.0261,
-              -29.9649
+              -56.043,
+              -25.9749
             ],
             [
-              -32.0153,
-              -29.9619
+              -56.0393,
+              -25.9682
             ],
             [
-              -31.9915,
-              -29.9629
+              -56.0323,
+              -25.9642
             ],
             [
-              -31.9708,
-              -29.9688
+              -56.0168,
+              -25.9612
             ],
             [
-              -31.9611,
-              -29.9783
+              -55.9834,
+              -25.9612
             ],
             [
-              -31.9558,
-              -30.0
+              -55.9709,
+              -25.964
+            ],
+            [
+              -55.9638,
+              -25.9707
+            ],
+            [
+              -55.9568,
+              -25.985
+            ],
+            [
+              -55.9568,
+              -26.0
             ]
           ]
         },
         {
-          "id": "river",
+          "id": "yellow-wind",
           "name": {
-            "ko": "연등 강마을",
-            "en": "Lantern River Town",
-            "zh": "灯河镇"
+            "ko": "황풍령",
+            "en": "Yellow Wind Ridge",
+            "zh": "黄风岭"
           },
           "desc": {
-            "ko": "종이를 뜨고 등을 켜는 마을이에요.",
-            "en": "A town of paper makers and lamps.",
-            "zh": "抄纸点灯的村镇。"
+            "ko": "2장. 노을과 모래바람이 부는 쓸쓸한 능선이에요.",
+            "en": "Chapter 2. A lonely ridge of sunset and sandy wind.",
+            "zh": "第二章。晚霞与沙风的寂寥山岭。"
           },
           "geo": {
-            "lat": -24,
-            "lon": 4
+            "lat": -6,
+            "lon": -36
           },
           "zoom": [
             1.4,
@@ -30452,101 +30634,89 @@
           ],
           "bounds": [
             [
-              3.956215,
-              -24.04
+              -36.04022,
+              -6.04
             ],
             [
-              4.043785,
-              -23.96
+              -35.95978,
+              -5.96
             ]
           ],
           "local": true,
           "outline": [
             [
-              4.0416,
-              -24.0
+              -35.961,
+              -6.0
             ],
             [
-              4.0407,
-              -24.013
+              -35.961,
+              -6.0149
             ],
             [
-              4.0347,
-              -24.0256
+              -35.9637,
+              -6.0262
             ],
             [
-              4.0245,
-              -24.0347
+              -35.9672,
+              -6.0326
             ],
             [
-              4.0144,
-              -24.0376
+              -35.9731,
+              -6.0368
             ],
             [
-              3.9921,
-              -24.0366
+              -36.0253,
+              -6.0387
             ],
             [
-              3.9723,
-              -24.0312
+              -36.0359,
+              -6.0289
             ],
             [
-              3.9618,
-              -24.0225
+              -36.0388,
+              -5.9804
             ],
             [
-              3.9587,
-              -24.0132
+              -36.0331,
+              -5.9671
             ],
             [
-              3.9589,
-              -23.9926
+              -36.0255,
+              -5.9612
             ],
             [
-              3.963,
-              -23.9782
+              -35.9938,
+              -5.9614
             ],
             [
-              3.9725,
-              -23.969
+              -35.9652,
+              -5.9688
             ],
             [
-              3.9919,
-              -23.9624
+              -35.961,
+              -5.9744
             ],
             [
-              4.0147,
-              -23.9616
-            ],
-            [
-              4.0246,
-              -23.9652
-            ],
-            [
-              4.0359,
-              -23.9788
-            ],
-            [
-              4.0416,
-              -24.0
+              -35.961,
+              -6.0
             ]
           ]
         },
         {
-          "id": "tea",
+          "id": "new-west",
           "name": {
-            "ko": "구름 차밭",
-            "en": "Cloud Tea Terraces",
-            "zh": "云中茶田"
+            "ko": "새 서쪽",
+            "en": "The New West",
+            "zh": "新西游"
           },
           "desc": {
-            "ko": "구름이 쉬어 가는 층층 차밭이에요.",
-            "en": "Terraces where clouds rest.",
-            "zh": "云朵歇脚的层层茶田。"
+            "ko": "3장. 눈 내리는 낮, 얼어붙은 호수와 눈 쌓인 탑이 있어요.",
+            "en": "Chapter 3. A snowy day, a frozen lake and a snow-laden pagoda.",
+            "zh": "第三章。落雪的白天，冰湖与积雪的塔。"
           },
           "geo": {
-            "lat": -2,
-            "lon": 30
+            "lat": 18,
+            "lon": -8
           },
           "zoom": [
             1.4,
@@ -30554,101 +30724,97 @@
           ],
           "bounds": [
             [
-              29.959976,
-              -2.04
+              -8.042058,
+              17.96
             ],
             [
-              30.040024,
-              -1.96
+              -7.957942,
+              18.04
             ]
           ],
           "local": true,
           "outline": [
             [
-              30.0374,
-              -2.0
+              -7.9592,
+              18.0
             ],
             [
-              30.0332,
-              -2.0214
+              -7.9606,
+              17.9757
             ],
             [
-              30.0259,
-              -2.032
+              -7.9685,
+              17.9668
             ],
             [
-              30.013,
-              -2.0373
+              -7.9844,
+              17.9613
             ],
             [
-              29.9869,
-              -2.0376
+              -8.0255,
+              17.9626
             ],
             [
-              29.9745,
-              -2.0315
+              -8.0349,
+              17.9701
             ],
             [
-              29.9674,
-              -2.021
+              -8.0404,
+              17.9852
             ],
             [
-              29.9624,
-              -2.0074
+              -8.0403,
+              18.0279
             ],
             [
-              29.9617,
-              -1.9866
+              -8.0361,
+              18.0343
             ],
             [
-              29.9682,
-              -1.9743
+              -8.0261,
+              18.0382
             ],
             [
-              29.9826,
-              -1.9647
+              -8.0109,
+              18.0388
             ],
             [
-              29.9926,
-              -1.9625
+              -7.994,
+              18.0363
             ],
             [
-              30.0127,
-              -1.9636
+              -7.9706,
+              18.0385
             ],
             [
-              30.0256,
-              -1.9684
+              -7.9638,
+              18.0344
             ],
             [
-              30.0352,
-              -1.9774
+              -7.9604,
+              18.0273
             ],
             [
-              30.0378,
-              -1.9868
-            ],
-            [
-              30.0374,
-              -2.0
+              -7.9592,
+              18.0
             ]
           ]
         },
         {
-          "id": "salt",
+          "id": "webbed-ridge",
           "name": {
-            "ko": "거울 소금호수",
-            "en": "Salt Mirror Lake",
-            "zh": "盐镜湖"
+            "ko": "거미줄 고개",
+            "en": "The Webbed Ridge",
+            "zh": "蛛网岭"
           },
           "desc": {
-            "ko": "하늘이 내려앉은 호수예요.",
-            "en": "A lake holding the sky.",
-            "zh": "盛着天空的湖。"
+            "ko": "4장. 안개 낀 밤, 보랏빛 대숲에 은빛 실이 걸려 있어요.",
+            "en": "Chapter 4. A foggy night of violet bamboo and silver thread.",
+            "zh": "第四章。雾夜里紫竹挂满银丝。"
           },
           "geo": {
             "lat": 8,
-            "lon": 2
+            "lon": 22
           },
           "zoom": [
             1.4,
@@ -30656,104 +30822,812 @@
           ],
           "bounds": [
             [
-              1.959607,
+              21.959607,
               7.96
             ],
             [
-              2.040393,
+              22.040393,
               8.04
             ]
           ],
           "local": true,
           "outline": [
             [
-              2.0391,
+              22.0391,
               8.0
             ],
             [
-              2.0386,
-              7.9867
+              22.039,
+              7.9896
             ],
             [
-              2.0347,
-              7.9778
+              22.0352,
+              7.9746
             ],
             [
-              2.0249,
-              7.9695
+              22.0278,
+              7.962
             ],
             [
-              2.0075,
-              7.9623
+              21.9916,
+              7.9612
             ],
             [
-              1.9923,
-              7.9615
+              21.9741,
+              7.9647
             ],
             [
-              1.9777,
-              7.9657
+              21.9655,
+              7.9692
             ],
             [
-              1.968,
-              7.9743
+              21.9608,
+              7.9776
             ],
             [
-              1.9626,
-              7.9871
+              21.961,
+              8.0251
             ],
             [
-              1.963,
-              8.0072
+              21.9666,
+              8.033
             ],
             [
-              1.9663,
-              8.0215
+              21.9757,
+              8.0371
             ],
             [
-              1.9733,
-              8.0327
+              22.025,
+              8.0382
             ],
             [
-              1.9816,
-              8.0368
+              22.0333,
+              8.033
             ],
             [
-              2.0074,
-              8.0369
+              22.0386,
+              8.0248
             ],
             [
-              2.0256,
-              8.0314
-            ],
-            [
-              2.0317,
-              8.0254
-            ],
-            [
-              2.0358,
-              8.0175
-            ],
-            [
-              2.0391,
+              22.0391,
               8.0
             ]
           ]
         },
         {
-          "id": "echo",
+          "id": "flaming",
           "name": {
-            "ko": "메아리 협곡",
-            "en": "Echo Gorge",
-            "zh": "回声峡"
+            "ko": "화염산",
+            "en": "Flaming Mountains",
+            "zh": "火焰山"
           },
           "desc": {
-            "ko": "종이 걸린 붉은 벼랑길이에요.",
-            "en": "A red cliff path hung with bells.",
-            "zh": "悬铃的红崖小道。"
+            "ko": "5장. 붉은 바위가 둥글게 솟은 따뜻하고 메마른 땅이에요.",
+            "en": "Chapter 5. A warm dry land of round red rocks.",
+            "zh": "第五章。圆润红岩耸立的温暖干燥之地。"
           },
           "geo": {
-            "lat": 20,
+            "lat": -20,
+            "lon": 38
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              37.957433,
+              -20.04
+            ],
+            [
+              38.042567,
+              -19.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              38.0401,
+              -20.0
+            ],
+            [
+              38.039,
+              -20.0078
+            ],
+            [
+              38.041,
+              -20.028
+            ],
+            [
+              38.035,
+              -20.0365
+            ],
+            [
+              38.0268,
+              -20.0388
+            ],
+            [
+              37.9712,
+              -20.0372
+            ],
+            [
+              37.9635,
+              -20.0309
+            ],
+            [
+              37.959,
+              -20.0148
+            ],
+            [
+              37.9596,
+              -19.9781
+            ],
+            [
+              37.9663,
+              -19.9683
+            ],
+            [
+              37.9866,
+              -19.9612
+            ],
+            [
+              38.0291,
+              -19.9624
+            ],
+            [
+              38.0358,
+              -19.9664
+            ],
+            [
+              38.0394,
+              -19.9731
+            ],
+            [
+              38.0413,
+              -19.9874
+            ],
+            [
+              38.0401,
+              -20.0
+            ]
+          ]
+        },
+        {
+          "id": "huaguo",
+          "name": {
+            "ko": "화과산",
+            "en": "Mount Huaguo",
+            "zh": "花果山"
+          },
+          "desc": {
+            "ko": "6장. 새벽안개 속 복숭아 숲과 수렴동 폭포, 이야기가 끝나는 고향이에요.",
+            "en": "Chapter 6. Peach groves and the Water Curtain in dawn mist, where the tale ends.",
+            "zh": "第六章。晨雾中的桃林与水帘洞，故事落幕的故乡。"
+          },
+          "geo": {
+            "lat": -42,
+            "lon": 10
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              9.946175,
+              -42.04
+            ],
+            [
+              10.053825,
+              -41.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              10.0506,
+              -42.0
+            ],
+            [
+              10.0523,
+              -42.0254
+            ],
+            [
+              10.0447,
+              -42.0332
+            ],
+            [
+              10.0361,
+              -42.037
+            ],
+            [
+              9.9769,
+              -42.0385
+            ],
+            [
+              9.9566,
+              -42.0322
+            ],
+            [
+              9.9477,
+              -42.0252
+            ],
+            [
+              9.9493,
+              -41.9855
+            ],
+            [
+              9.9572,
+              -41.9682
+            ],
+            [
+              9.9664,
+              -41.9615
+            ],
+            [
+              10.0301,
+              -41.9612
+            ],
+            [
+              10.039,
+              -41.9642
+            ],
+            [
+              10.0462,
+              -41.9691
+            ],
+            [
+              10.0502,
+              -41.9758
+            ],
+            [
+              10.0506,
+              -42.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matrix",
+      "name": {
+        "ko": "매트릭스",
+        "en": "The Matrix",
+        "zh": "黑客帝国"
+      },
+      "icon": "🐇",
+      "system": "matrix",
+      "source": "film",
+      "desc": {
+        "ko": "하얀 토끼를 따라가 사탕 하나를 고르고, 깨어나 배를 타고, 오라클의 쿠키를 먹는 여섯 곳의 이야기 세계예요.",
+        "en": "Six places in a tale of following a white rabbit, choosing a candy, waking aboard a ship, and eating the Oracle's cookie.",
+        "zh": "追着白兔、挑一颗糖、醒来登船、品尝神谕者饼干的六处故事天地。"
+      },
+      "sectors": [
+        {
+          "id": "office",
+          "name": {
+            "ko": "토머스의 낮과 밤",
+            "en": "Thomas by Day and by Night",
+            "zh": "托马斯的白天与夜晚"
+          },
+          "desc": {
+            "ko": "낮에는 칸막이 사무실, 밤에는 불 하나 켠 자취방. 한 사람의 하루가 반으로 나뉘는 거리예요.",
+            "en": "Cubicles by day, one lit window by night. A street where one person's day splits in two.",
+            "zh": "白天是格子间，夜晚是亮着一盏灯的小屋。一个人的一天被分成两半的街道。"
+          },
+          "geo": {
+            "lat": -30,
+            "lon": -26
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -26.046188,
+              -30.04
+            ],
+            [
+              -25.953812,
+              -29.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -25.9603,
+              -30.0
+            ],
+            [
+              -25.9636,
+              -30.0128
+            ],
+            [
+              -25.9735,
+              -30.0224
+            ],
+            [
+              -25.9856,
+              -30.0295
+            ],
+            [
+              -26.0,
+              -30.0343
+            ],
+            [
+              -26.0159,
+              -30.0326
+            ],
+            [
+              -26.0292,
+              -30.0247
+            ],
+            [
+              -26.0373,
+              -30.0131
+            ],
+            [
+              -26.0379,
+              -30.0
+            ],
+            [
+              -26.0339,
+              -29.9881
+            ],
+            [
+              -26.0276,
+              -29.9766
+            ],
+            [
+              -26.0155,
+              -29.9683
+            ],
+            [
+              -26.0,
+              -29.9661
+            ],
+            [
+              -25.9846,
+              -29.9685
+            ],
+            [
+              -25.9714,
+              -29.9758
+            ],
+            [
+              -25.9636,
+              -29.9872
+            ],
+            [
+              -25.9603,
+              -30.0
+            ]
+          ]
+        },
+        {
+          "id": "club",
+          "name": {
+            "ko": "달 뜬 옥상 클럽",
+            "en": "Moonlit Rooftop Club",
+            "zh": "月夜屋顶俱乐部"
+          },
+          "desc": {
+            "ko": "연보라 클럽과 옥상 데크. 하얀 토끼를 따라온 누군가가 처음 마주치는 밤이에요.",
+            "en": "A lavender club and its rooftop deck, where someone who followed a white rabbit first meets a stranger.",
+            "zh": "淡紫色的俱乐部和屋顶平台，追着白兔而来的人在这里与陌生人初次相遇。"
+          },
+          "geo": {
+            "lat": -12,
+            "lon": -4
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              -4.040894,
+              -12.04
+            ],
+            [
+              -3.959106,
+              -11.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              -3.9668,
+              -12.0
+            ],
+            [
+              -3.9697,
+              -12.012
+            ],
+            [
+              -3.975,
+              -12.0239
+            ],
+            [
+              -3.9857,
+              -12.033
+            ],
+            [
+              -4.0,
+              -12.0348
+            ],
+            [
+              -4.0135,
+              -12.0312
+            ],
+            [
+              -4.0244,
+              -12.0233
+            ],
+            [
+              -4.0309,
+              -12.0122
+            ],
+            [
+              -4.0341,
+              -12.0
+            ],
+            [
+              -4.0328,
+              -11.987
+            ],
+            [
+              -4.0247,
+              -11.9764
+            ],
+            [
+              -4.0133,
+              -11.9694
+            ],
+            [
+              -4.0,
+              -11.9654
+            ],
+            [
+              -3.9861,
+              -11.9678
+            ],
+            [
+              -3.9751,
+              -11.9761
+            ],
+            [
+              -3.9681,
+              -11.9873
+            ],
+            [
+              -3.9668,
+              -12.0
+            ]
+          ]
+        },
+        {
+          "id": "parlor",
+          "name": {
+            "ko": "두 알의 사탕이 놓인 방",
+            "en": "The Room of Two Candies",
+            "zh": "两颗糖果的房间"
+          },
+          "desc": {
+            "ko": "비 오는 저녁, 낡은 응접실. 탁자 위 유리병 두 개 중 하나를 고르는 방이에요.",
+            "en": "A worn parlour on a rainy evening, with two glass jars on the table and one to choose.",
+            "zh": "雨夜里旧旧的客厅。桌上有两只玻璃瓶，只能挑一只。"
+          },
+          "geo": {
+            "lat": -4,
+            "lon": 20
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              19.959902,
+              -4.04
+            ],
+            [
+              20.040098,
+              -3.96
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              20.0349,
+              -4.0
+            ],
+            [
+              20.0334,
+              -4.0135
+            ],
+            [
+              20.0253,
+              -4.0247
+            ],
+            [
+              20.0135,
+              -4.0318
+            ],
+            [
+              20.0,
+              -4.0325
+            ],
+            [
+              19.9877,
+              -4.029
+            ],
+            [
+              19.9761,
+              -4.0233
+            ],
+            [
+              19.9678,
+              -4.013
+            ],
+            [
+              19.9658,
+              -4.0
+            ],
+            [
+              19.968,
+              -3.9871
+            ],
+            [
+              19.975,
+              -3.9756
+            ],
+            [
+              19.9867,
+              -3.9686
+            ],
+            [
+              20.0,
+              -3.9661
+            ],
+            [
+              20.0131,
+              -3.9691
+            ],
+            [
+              20.0228,
+              -3.9777
+            ],
+            [
+              20.0299,
+              -3.9879
+            ],
+            [
+              20.0349,
+              -4.0
+            ]
+          ]
+        },
+        {
+          "id": "harbor",
+          "name": {
+            "ko": "느부갓네살호 선착장",
+            "en": "Nebuchadnezzar Harbor",
+            "zh": "尼布甲尼撒号码头"
+          },
+          "desc": {
+            "ko": "산 속 동굴 선착장에 청록 목선 한 척. 새벽안개 속에서 대원들이 하루를 시작해요.",
+            "en": "A teal wooden ship in a cave harbour, where the crew begin their day in dawn mist.",
+            "zh": "山洞码头里停着一艘青绿色木船，船员们在晨雾中开始新的一天。"
+          },
+          "geo": {
+            "lat": 16,
+            "lon": 32
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              31.958388,
+              15.96
+            ],
+            [
+              32.041612,
+              16.04
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              32.0368,
+              16.0
+            ],
+            [
+              32.0341,
+              15.9867
+            ],
+            [
+              32.025,
+              15.9765
+            ],
+            [
+              32.0136,
+              15.9691
+            ],
+            [
+              32.0,
+              15.9659
+            ],
+            [
+              31.9867,
+              15.9697
+            ],
+            [
+              31.976,
+              15.9775
+            ],
+            [
+              31.9678,
+              15.9874
+            ],
+            [
+              31.9642,
+              16.0
+            ],
+            [
+              31.9659,
+              16.0133
+            ],
+            [
+              31.9731,
+              16.0253
+            ],
+            [
+              31.9861,
+              16.0316
+            ],
+            [
+              32.0,
+              16.0315
+            ],
+            [
+              32.0129,
+              16.0293
+            ],
+            [
+              32.0248,
+              16.0233
+            ],
+            [
+              32.033,
+              16.0128
+            ],
+            [
+              32.0368,
+              16.0
+            ]
+          ]
+        },
+        {
+          "id": "kitchen",
+          "name": {
+            "ko": "오라클의 쿠키 마당",
+            "en": "The Oracle's Cookie Yard",
+            "zh": "神谕者的饼干小院"
+          },
+          "desc": {
+            "ko": "쿠키 굽는 냄새가 나는 작은 집과 마당. 점프 연습 기둥과 푹신한 매트가 한쪽에 놓여 있어요.",
+            "en": "A small cottage smelling of baking cookies, with jump pillars and soft mats in the yard.",
+            "zh": "飘着饼干香的小屋和院子，一旁摆着跳跃练习柱和软垫。"
+          },
+          "geo": {
+            "lat": 30,
+            "lon": 8
+          },
+          "zoom": [
+            1.4,
+            400
+          ],
+          "bounds": [
+            [
+              7.953812,
+              29.96
+            ],
+            [
+              8.046188,
+              30.04
+            ]
+          ],
+          "local": true,
+          "outline": [
+            [
+              8.0405,
+              30.0
+            ],
+            [
+              8.0377,
+              29.9868
+            ],
+            [
+              8.029,
+              29.9754
+            ],
+            [
+              8.0155,
+              29.9683
+            ],
+            [
+              8.0,
+              29.9681
+            ],
+            [
+              7.986,
+              29.9715
+            ],
+            [
+              7.9724,
+              29.9767
+            ],
+            [
+              7.9623,
+              29.9868
+            ],
+            [
+              7.959,
+              30.0
+            ],
+            [
+              7.962,
+              30.0133
+            ],
+            [
+              7.9719,
+              30.0238
+            ],
+            [
+              7.9854,
+              30.0298
+            ],
+            [
+              8.0,
+              30.0331
+            ],
+            [
+              8.0152,
+              30.031
+            ],
+            [
+              8.0271,
+              30.023
+            ],
+            [
+              8.0358,
+              30.0126
+            ],
+            [
+              8.0405,
+              30.0
+            ]
+          ]
+        },
+        {
+          "id": "station",
+          "name": {
+            "ko": "깨어난 뒤의 지하철역",
+            "en": "The Station After Waking",
+            "zh": "醒来之后的地铁站"
+          },
+          "desc": {
+            "ko": "노을이 드는 지하철역. 우체통 모양 공중전화가 울리고, 눈뜬 사람이 하늘을 올려다봐요.",
+            "en": "A sunset station where a postbox-shaped phone rings and one who has opened their eyes looks up at the sky.",
+            "zh": "落日余晖里的地铁站，邮筒形的公用电话响起，睁开眼的人抬头望向天空。"
+          },
+          "geo": {
+            "lat": 22,
             "lon": -28
           },
           "zoom": [
@@ -30762,185 +31636,83 @@
           ],
           "bounds": [
             [
-              -28.042567,
-              19.96
+              -28.043141,
+              21.96
             ],
             [
-              -27.957433,
-              20.04
+              -27.956859,
+              22.04
             ]
           ],
           "local": true,
           "outline": [
             [
-              -27.9594,
-              20.0
+              -27.9646,
+              22.0
             ],
             [
-              -27.9606,
-              19.9871
+              -27.966,
+              21.9872
             ],
             [
-              -27.9661,
-              19.9742
+              -27.9733,
+              21.9758
             ],
             [
-              -27.9722,
-              19.9677
+              -27.9859,
+              21.9692
             ],
             [
-              -27.9809,
-              19.9636
+              -28.0,
+              21.9664
             ],
             [
-              -28.0076,
-              19.9637
+              -28.0147,
+              21.9677
             ],
             [
-              -28.0273,
-              19.9683
+              -28.0267,
+              21.9758
             ],
             [
-              -28.0346,
-              19.9737
+              -28.0335,
+              21.9874
             ],
             [
-              -28.0398,
-              19.987
+              -28.0357,
+              22.0
             ],
             [
-              -28.04,
-              20.0074
+              -28.0323,
+              22.0121
             ],
             [
-              -28.0359,
-              20.0218
+              -28.0253,
+              22.023
             ],
             [
-              -28.0265,
-              20.0308
+              -28.0149,
+              22.0325
             ],
             [
-              -28.008,
-              20.0381
+              -28.0,
+              22.0359
             ],
             [
-              -27.9918,
-              20.0392
+              -27.9857,
+              22.0314
             ],
             [
-              -27.9764,
-              20.0344
+              -27.9743,
+              22.0233
             ],
             [
-              -27.9629,
-              20.0172
+              -27.9669,
+              22.0124
             ],
             [
-              -27.9594,
-              20.0
-            ]
-          ]
-        },
-        {
-          "id": "orchard",
-          "name": {
-            "ko": "달 과수원 마을",
-            "en": "Moon Orchard Village",
-            "zh": "月果园村"
-          },
-          "desc": {
-            "ko": "배꽃과 달빛의 마을이에요.",
-            "en": "A village of pear blossom and moonlight.",
-            "zh": "梨花与月光的村子。"
-          },
-          "geo": {
-            "lat": 34,
-            "lon": 14
-          },
-          "zoom": [
-            1.4,
-            400
-          ],
-          "bounds": [
-            [
-              13.951751,
-              33.96
-            ],
-            [
-              14.048249,
-              34.04
-            ]
-          ],
-          "local": true,
-          "outline": [
-            [
-              14.0446,
-              34.0
-            ],
-            [
-              14.0404,
-              33.9784
-            ],
-            [
-              14.0312,
-              33.968
-            ],
-            [
-              14.0156,
-              33.9628
-            ],
-            [
-              13.9909,
-              33.9616
-            ],
-            [
-              13.9736,
-              33.9661
-            ],
-            [
-              13.9633,
-              33.9754
-            ],
-            [
-              13.9539,
-              33.9925
-            ],
-            [
-              13.9529,
-              34.0077
-            ],
-            [
-              13.9587,
-              34.022
-            ],
-            [
-              13.974,
-              34.0335
-            ],
-            [
-              13.9911,
-              34.0374
-            ],
-            [
-              14.0088,
-              34.0371
-            ],
-            [
-              14.0263,
-              34.0338
-            ],
-            [
-              14.0395,
-              34.0265
-            ],
-            [
-              14.0441,
-              34.0181
-            ],
-            [
-              14.0446,
-              34.0
+              -27.9646,
+              22.0
             ]
           ]
         }

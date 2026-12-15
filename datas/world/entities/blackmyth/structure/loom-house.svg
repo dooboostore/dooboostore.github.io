@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 80"><style>
+@keyframes bm-loomhouse-glow{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes bm-loomhouse-sway{0%,100%{transform:translate(78px,38px) rotate(-5deg) translate(-78px,-38px)}50%{transform:translate(78px,38px) rotate(5deg) translate(-78px,-38px)}}
+@keyframes bm-loomhouse-twinkle{0%,100%{opacity:.2}50%{opacity:1}}
+.bm-loomhouse-glow{animation:bm-loomhouse-glow 3s ease-in-out infinite}
+.bm-loomhouse-sway{transform-box:view-box;transform-origin:0 0;animation:bm-loomhouse-sway 4s ease-in-out infinite}
+.bm-loomhouse-tw{animation:bm-loomhouse-twinkle 2.4s ease-in-out infinite}.bm-loomhouse-tw2{animation:bm-loomhouse-twinkle 2.4s ease-in-out 1.2s infinite}
+</style>
+<!-- 베 짜는 집: 보랏빛 벽에 둥근 지붕, 분홍 등불, 은실 장식. 문을 열면 안으로 들어갈 수 있다 -->
+<ellipse cx="50" cy="77" rx="46" ry="2.8" fill="#2a2148" opacity=".25"/>
+<g stroke="#5b4636" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round">
+<rect x="12" y="38" width="76" height="38" rx="3" fill="#cdb8e8"/>
+<path d="M12 38 H88 V76 H78 V42 H12 Z" fill="#b59fd6" stroke="none"/>
+<path d="M6 40 Q6 12 50 8 Q94 12 94 40 Q94 44 90 44 H10 Q6 44 6 40 Z" fill="#8a6cc0"/>
+<path d="M50 8 Q94 12 94 40 Q94 44 90 44 H66 Q84 30 50 8 Z" fill="#7458a8" stroke="none"/>
+<path d="M14 36 Q20 20 50 14" stroke="#c8b0ee" stroke-width="1.4" fill="none"/>
+<path d="M12 44 q4 4 8 0 q4 4 8 0 q4 4 8 0 q4 4 8 0 q4 4 8 0 q4 4 8 0 q4 4 8 0 q4 4 8 0 q4 4 8 0 q4 4 8 0" fill="#e8dcf8" stroke-width=".5"/>
+<circle cx="50" cy="8" r="3" fill="#f6c8e0"/>
+<!-- 둥근 창 + 베틀 실루엣 -->
+<circle cx="28" cy="58" r="8" fill="#ffe3ef"/><circle cx="28" cy="58" r="8" fill="none"/>
+<g class="bm-loomhouse-glow"><circle cx="28" cy="58" r="6.4" fill="#ffc4dc" stroke="none"/></g>
+<path d="M22 58 H34 M28 52 V64" stroke="#a87aa0" stroke-width=".6"/><path d="M23.4 54 L32.6 62 M32.6 54 L23.4 62" stroke="#fff" stroke-width=".4" opacity=".8"/>
+<!-- 문 -->
+<path d="M45 76 V60 Q45 52 52 52 Q59 52 59 60 V76 Z" fill="#9a6a8e"/><path d="M52 52 Q59 52 59 60 V76 H52 Z" fill="#855a7a" stroke="none"/>
+<circle cx="56" cy="66" r="1" fill="#f6e0a8" stroke="none"/><path d="M47.6 60 Q52 55 56.4 60" stroke="#e8c4dc" stroke-width=".6" fill="none"/>
+<!-- 오른쪽 창 -->
+<rect x="66" y="52" width="14" height="14" rx="3" fill="#ffe3ef"/><g class="bm-loomhouse-glow"><rect x="67.6" y="53.6" width="10.8" height="10.8" rx="2.4" fill="#ffc4dc" stroke="none"/></g><path d="M73 52 V66 M66 59 H80" stroke="#a87aa0" stroke-width=".5"/>
+<!-- 분홍 등불 -->
+<path d="M78 38 V42" stroke-width=".5"/>
+<g class="bm-loomhouse-sway"><path d="M78 42 V44" stroke-width=".5"/><ellipse cx="78" cy="48" rx="3.6" ry="4.2" fill="#ff9cc4"/><ellipse cx="78" cy="48" rx="1.8" ry="2.6" fill="#ffe0ee" stroke="none"/><path d="M78 52 V55" stroke="#f6c8e0" stroke-width=".6"/><circle cx="78" cy="56" r=".8" fill="#f6c8e0" stroke="none"/></g>
+<path d="M22 44 V47" stroke-width=".5"/><ellipse cx="22" cy="50" rx="2.6" ry="3" fill="#ff9cc4" stroke-width=".5"/>
+</g>
+<g fill="#fff" stroke="none"><circle class="bm-loomhouse-tw" cx="90" cy="62" r="1"/><circle class="bm-loomhouse-tw2" cx="93" cy="66" r=".8"/><circle class="bm-loomhouse-tw" cx="10" cy="30" r=".9"/></g>
+</svg>
