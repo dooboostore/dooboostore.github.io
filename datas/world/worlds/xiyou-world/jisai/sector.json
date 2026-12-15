@@ -1,0 +1,152 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/pagoda.svg",
+      "at": [
+        220,
+        540
+      ],
+      "scale": 4.0
+    },
+    {
+      "use": "xiyou/structure/relic.svg",
+      "at": [
+        400,
+        520
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/people/nine-head.svg",
+      "at": [
+        690,
+        690
+      ],
+      "scale": 4.96
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        450,
+        730
+      ],
+      "scale": 4.19
+    },
+    {
+      "use": "xiyou/people/sanzang-read.svg",
+      "at": [
+        170,
+        730
+      ],
+      "scale": 3.72
+    },
+    {
+      "use": "xiyou/structure/coral.svg",
+      "at": [
+        [
+          820,
+          520
+        ],
+        [
+          600,
+          500
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "xiyou/structure/pine-rock.svg",
+      "at": [
+        [
+          104,
+          425
+        ],
+        [
+          520,
+          420
+        ],
+        [
+          856,
+          427
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "금광사 보탑",
+        "en": "Golden Light pagoda",
+        "zh": "金光寺宝塔"
+      },
+      "at": [
+        220,
+        575
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🛕",
+        "kind": "지명",
+        "title": {
+          "ko": "금광사 보탑",
+          "en": "Golden Light pagoda",
+          "zh": "金光寺宝塔"
+        },
+        "desc": {
+          "ko": "밤낮 빛나던 탑이 피비가 내린 뒤 빛을 잃어요. 삼장은 탑을 쓸며 올라가 까닭을 알아내요.",
+          "en": "The pagoda that shone day and night goes dark after a rain of blood. Sanzang climbs it, sweeping floor by floor, to learn why.",
+          "zh": "宝塔昼夜放光，下了血雨之后失了光彩。三藏扫塔查明缘由。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "벽파담",
+        "en": "Green Wave Pool",
+        "zh": "碧波潭"
+      },
+      "at": [
+        690,
+        745
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌊",
+        "kind": "지명",
+        "title": {
+          "ko": "벽파담",
+          "en": "Green Wave Pool",
+          "zh": "碧波潭"
+        },
+        "desc": {
+          "ko": "만성용왕의 못. 사위 구두 부마의 머리 하나를 이랑신의 사냥개가 물어뜯어요.",
+          "en": "The pool of the Wansheng dragon king. Erlang’s hound bites off one of his son-in-law’s nine heads.",
+          "zh": "万圣龙王的水潭。二郎神的细犬咬下了九头驸马的一个头。"
+        }
+      }
+    }
+  ]
+}

@@ -11,132 +11,272 @@
   "glow": "#cfeaff",
   "features": "features.json",
   "styles": {
-    "edge": {
-      "stroke": "#5b4636"
-    },
-    "shade": {
-      "stroke": "#000000",
-      "opacity": 0.12
-    },
-    "light": {
-      "stroke": "#ffffff",
-      "opacity": 0.28
-    },
-    "cloud": {
-      "fill": "#ffffff"
-    },
-    "cloud-base": {
-      "stroke": "#ffffff"
-    },
-    "trunk": {
-      "stroke": "#8a5a3f"
-    },
-    "leaf": {
-      "fill": "#6fae5a",
-      "stroke": "#4f7f3e"
-    },
-    "wall": {
-      "stroke": "#f1dcb4"
-    },
-    "roof": {
-      "stroke": "#5d6c7a"
-    },
-    "door": {
-      "stroke": "#8a4a3a"
-    },
     "wave": {
       "stroke": "#ffffff",
-      "opacity": 0.75
+      "opacity": 0.6
     },
-    "shore": {
-      "fill": "#f4e3ae"
-    },
-    "land": {
-      "fill": "#b3de92"
-    },
-    "desert": {
-      "fill": "#e8cd8e"
-    },
-    "hill": {
-      "stroke": "#7fb86a"
-    },
-    "mount": {
-      "stroke": "#9a9a86"
-    },
-    "snow": {
-      "stroke": "#ffffff"
-    },
-    "fall": {
-      "stroke": "#bfeaf8"
-    },
-    "foam": {
-      "stroke": "#ffffff"
-    },
-    "peach": {
-      "fill": "#ffab96",
-      "stroke": "#d9786a"
-    },
-    "bubble": {
-      "fill": "#cdf0fa",
-      "stroke": "#ffffff",
-      "opacity": 0.55
-    },
-    "pearl": {
-      "fill": "#eefaff",
-      "stroke": "#9fd0e8"
-    },
-    "coral": {
-      "stroke": "#f08a7a"
-    },
-    "road-edge": {
-      "stroke": "#b99452"
-    },
-    "road": {
-      "stroke": "#f3dfb4"
-    },
-    "sun-glow": {
-      "fill": "#ffe58a",
-      "opacity": 0.4
-    },
-    "sun": {
-      "fill": "#ffcf55",
-      "stroke": "#e0983a"
-    },
-    "bone": {
-      "stroke": "#eeeadc"
-    },
-    "mesae": {
-      "stroke": "#6a6258"
-    },
-    "mesa": {
-      "stroke": "#a8a89c"
-    },
-    "mesatop": {
-      "stroke": "#6fae5a"
-    },
-    "cavemouth": {
-      "fill": "#4a3f48",
-      "stroke": "#ffd97a"
-    },
-    "redhill": {
-      "stroke": "#b86a52"
-    },
-    "blaze": {
-      "stroke": "#d9684a"
-    },
-    "flame": {
-      "stroke": "#ffb03a"
-    },
-    "silkbg": {
-      "fill": "#b7a8c8",
-      "stroke": "#8a7a9c"
-    },
-    "silk": {
-      "stroke": "#ffffff"
+    "area": {
+      "fill": "#ffffff",
+      "opacity": 0
     }
   },
   "spin": 0,
   "radio": false,
   "atmosphere": true,
-  "graticule": false
+  "graticule": false,
+  "countries": "lands.json",
+  "land": [
+    "#b3de92",
+    "#7cc0e2",
+    "#5b4636",
+    "#f4e3ae",
+    "#cfe69a",
+    "#a2d284",
+    "#8fb89a",
+    "#9fd486",
+    "#c8cfb8",
+    "#ecd49a",
+    "#a8d890",
+    "#b8cf8a",
+    "#e0b07a",
+    "#9cbf96",
+    "#e6dc9a",
+    "#dceef2",
+    "#d8b488",
+    "#d6e69a",
+    "#e8a672",
+    "#e8dc88",
+    "#cbc0dc",
+    "#d2b094",
+    "#c2e298",
+    "#bfcca4",
+    "#d0e890",
+    "#eee4a8",
+    "#7cc6ea",
+    "#8fc072",
+    "#a8b898",
+    "#8a9c7c",
+    "#ffffff",
+    "#98b488",
+    "#80a06a",
+    "#3d4a66",
+    "#8fd2ee",
+    "#a8844a",
+    "#f6e4b6",
+    "#d8bc84",
+    "#c89058",
+    "#8a5a32",
+    "#c2523f",
+    "#849678",
+    "#9cbc84",
+    "#8a5a3f",
+    "#6fae5a",
+    "#d8f0b8",
+    "#7fbe64",
+    "#c8906a",
+    "#a87452",
+    "#4f9a63",
+    "#f4dea0",
+    "#5fa85a",
+    "#8fc46a",
+    "#b0a890",
+    "#a8c060",
+    "#8fce70",
+    "#b8c8d8",
+    "#98aac0",
+    "#3f8a6a",
+    "#a9704a",
+    "#fff6dc",
+    "#f2d890",
+    "#8fae78",
+    "#76955f",
+    "#a8c48e",
+    "#8aa872",
+    "#e4f6ff",
+    "#8fd0f0",
+    "#ffd97a",
+    "#4a3a46",
+    "#d8d0c0",
+    "#fff",
+    "#ffab96",
+    "#d9963f",
+    "#fbe0c0",
+    "#3f8cc4",
+    "#3478ae",
+    "#e8d8a8",
+    "#cfc8b8",
+    "#f8e0d0",
+    "#c2402f",
+    "#3f9a80",
+    "#f2c14a",
+    "#eefaff",
+    "#f08a7a",
+    "#cdf0fa",
+    "#f4a040",
+    "#d8ecfa",
+    "#f2f6ff",
+    "#f6e3bb",
+    "#e8b030",
+    "#d8c4a0",
+    "#8a3a2a",
+    "#5d6c7a",
+    "#e0533f",
+    "#a9b59a",
+    "#8d9a80",
+    "#b8c2a6",
+    "#96a286",
+    "#c6cfb4",
+    "#a2ad92",
+    "#9cb08a",
+    "#ffe58a",
+    "#a8483a",
+    "#7d748e",
+    "#635a74",
+    "#d8b868",
+    "#c09a48",
+    "#6a6270",
+    "#524a5a",
+    "#3a3040",
+    "#4e4048",
+    "#d9b495",
+    "#3f7a5a",
+    "#9cc48a",
+    "#7faa70",
+    "#4a6a8a",
+    "#4f7f3e",
+    "#ffd9b8",
+    "#f0ece0",
+    "#d8d2e2",
+    "#c8c2b4",
+    "#fbf8ee",
+    "#8a8496",
+    "#f8c0cc",
+    "#f08aa0",
+    "#d8a860",
+    "#e4daf4",
+    "#ffc4d4",
+    "#d0a868",
+    "#b88c50",
+    "#8a4a3a",
+    "#e0a83a",
+    "#a9773f",
+    "#b8a890",
+    "#9c8a74",
+    "#f29ab0",
+    "#ffc0d0",
+    "#ffd8e2",
+    "#ff9a78",
+    "#c89a30",
+    "#d8e8b0",
+    "#4aa0a0",
+    "#e8e2d0",
+    "#28405a",
+    "#7a9a4a",
+    "#6fb85a",
+    "#7a9a6a",
+    "#b87860",
+    "#9a5e4a",
+    "#c8856a",
+    "#a86850",
+    "#ffb050",
+    "#ff9a3a",
+    "#ffd45a",
+    "#4a5878",
+    "#c89a5a",
+    "#6a4a30",
+    "#5c8a72",
+    "#fff6c0",
+    "#d8dca0",
+    "#38604c",
+    "#f4fbff",
+    "#e0dacb",
+    "#c89455",
+    "#5a9ad8",
+    "#dfe8f4",
+    "#6fb8e8",
+    "#8ac87a",
+    "#5f8a4a",
+    "#9cc46a",
+    "#a89070",
+    "#8a745a",
+    "#c09a78",
+    "#a07c5c",
+    "#f8ecd0",
+    "#7f98b0",
+    "#c8d4e0",
+    "#b098b8",
+    "#94799c",
+    "#f0b0e0",
+    "#b8385a",
+    "#5a2a5a",
+    "#d86a8a",
+    "#d8855a",
+    "#d8654a",
+    "#b84e3a",
+    "#7fb95a",
+    "#3f7038",
+    "#5ab8c0",
+    "#d8a030",
+    "#4a78b0",
+    "#fff2b0",
+    "#e8a840",
+    "#fff0a0",
+    "#fff8d0",
+    "#fff0c0",
+    "#ffe08a",
+    "#fff6d0",
+    "#b88870",
+    "#9a6e58",
+    "#ffc070",
+    "#8a3a5a",
+    "#c23f37",
+    "#9a5ab8",
+    "#e8603a",
+    "#c8c8d4",
+    "#a898b8",
+    "#8c7a9c",
+    "#8f7fa8",
+    "#c2405a",
+    "#a87c6a",
+    "#8c6252",
+    "#3f8aa0",
+    "#7fc0d0",
+    "#8a2018",
+    "#2a3a50",
+    "#7a2028",
+    "#fffaf0",
+    "#3f8a7a",
+    "#f2a83a",
+    "#f4efe4",
+    "#e8b84a",
+    "#98a888",
+    "#7e8e6e",
+    "#c8bc9c",
+    "#8a7a8a",
+    "#5a4a62",
+    "#2a2038",
+    "#f8f6f2",
+    "#b8305a",
+    "#f2b4c0",
+    "#f0dc88",
+    "#fdfbfa",
+    "#c8305a",
+    "#e8c068",
+    "#c8702a",
+    "#f0c868",
+    "#fdeac0",
+    "#8a4a2a",
+    "#b0b8a0",
+    "#929c84",
+    "#c8c4a0",
+    "#aaa680",
+    "#f4ead0",
+    "#b3de92",
+    "#b3de92",
+    "#b3de92",
+    "#b3de92",
+    "#b3de92",
+    "#b3de92"
+  ],
+  "border": "none"
 }

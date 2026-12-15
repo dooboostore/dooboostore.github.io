@@ -1,0 +1,145 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/king-hall.svg",
+      "at": [
+        210,
+        470
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--roof": "#4a6a8a"
+      }
+    },
+    {
+      "use": "xiyou/structure/ginseng-tree.svg",
+      "at": [
+        650,
+        540
+      ],
+      "scale": 3.1
+    },
+    {
+      "use": "xiyou/people/zhenyuan.svg",
+      "at": [
+        300,
+        690
+      ],
+      "scale": 5.58
+    },
+    {
+      "use": "xiyou/people/qingfeng.svg",
+      "at": [
+        520,
+        660
+      ],
+      "scale": 4.5
+    },
+    {
+      "use": "xiyou/people/mingyue.svg",
+      "at": [
+        800,
+        680
+      ],
+      "scale": 4.5
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        470,
+        840
+      ],
+      "scale": 4.03
+    },
+    {
+      "use": "xiyou/people/sanzang-read.svg",
+      "at": [
+        200,
+        800
+      ],
+      "scale": 3.72
+    },
+    {
+      "use": "xiyou/structure/pine-rock.svg",
+      "at": [
+        [
+          104,
+          426
+        ],
+        [
+          440,
+          410
+        ],
+        [
+          856,
+          426
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "xiyou/structure/cloud-puff.svg",
+      "at": [
+        [
+          140,
+          310
+        ],
+        [
+          818,
+          306
+        ]
+      ],
+      "scale": 1.8
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "인삼원",
+        "en": "Ginseng-fruit garden",
+        "zh": "人参园"
+      },
+      "at": [
+        650,
+        575
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🌳",
+        "kind": "지명",
+        "title": {
+          "ko": "인삼원",
+          "en": "Ginseng-fruit garden",
+          "zh": "人参园"
+        },
+        "desc": {
+          "ko": "삼천 년에 꽃이 피고 삼천 년에 열매가 열려 삼천 년 뒤에야 익어요. 오공이 쓰러뜨린 나무를 관음보살의 감로수가 되살려요.",
+          "en": "It flowers once in three thousand years, fruits in three thousand more and ripens in three thousand after that. Wukong topples it, and Guanyin’s sweet dew brings it back.",
+          "zh": "三千年一开花，三千年一结果，再三千年才熟。悟空推倒了树，观音用甘露救活。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/people/tuolong.svg",
+      "at": [
+        300,
+        690
+      ],
+      "scale": 5.12
+    },
+    {
+      "use": "xiyou/structure/black-boat.svg",
+      "at": [
+        560,
+        860
+      ],
+      "scale": 3.2,
+      "layer": "water"
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        690,
+        700
+      ],
+      "scale": 4.34
+    },
+    {
+      "use": "xiyou/people/wujing.svg",
+      "at": [
+        840,
+        720
+      ],
+      "scale": 4.19
+    },
+    {
+      "use": "xiyou/people/sanzang-read.svg",
+      "at": [
+        170,
+        560
+      ],
+      "scale": 3.56
+    },
+    {
+      "use": "xiyou/structure/demon-cave.svg",
+      "at": [
+        730,
+        480
+      ],
+      "scale": 2.6,
+      "vars": {
+        "--rock": "#5a6478",
+        "--glow": "#a0d8ff"
+      }
+    },
+    {
+      "use": "xiyou/structure/river-stele.svg",
+      "at": [
+        470,
+        540
+      ],
+      "scale": 2.2
+    },
+    {
+      "use": "xiyou/structure/dry-pine.svg",
+      "at": [
+        [
+          104,
+          425
+        ],
+        [
+          420,
+          410
+        ],
+        [
+          856,
+          426
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "형양욕 물관아",
+        "en": "Water mansion of Hengyang Valley",
+        "zh": "衡阳峪黑水神府"
+      },
+      "at": [
+        730,
+        515
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🐊",
+        "kind": "지명",
+        "title": {
+          "ko": "형양욕 물관아",
+          "en": "Water mansion of Hengyang Valley",
+          "zh": "衡阳峪黑水神府"
+        },
+        "desc": {
+          "ko": "작은 타룡이 강신의 집을 빼앗아 차린 물속 저택이에요. 서해의 마앙 태자가 와서 붙잡아 가요.",
+          "en": "The mansion under the water that the young alligator-dragon took from the river god, until Prince Mo’ang of the Western Sea arrives to seize him.",
+          "zh": "小鼍龙强占河神的水府，后来西海摩昂太子前来把他拿走。"
+        }
+      }
+    }
+  ]
+}

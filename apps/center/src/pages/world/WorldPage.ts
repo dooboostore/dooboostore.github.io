@@ -2902,6 +2902,8 @@ export default (win: Window) => {
         const fromUnitPx = from && fromInfo ? (from.k * this.boundsPx(from.s.bounds!)[0]) / fromInfo.sw : undefined;
         if (to.personH) k = toPx((curPx ?? (fromUnitPx && fromInfo!.personH ? fromUnitPx * fromInfo!.personH : this.W * PERSON_PX) * closer) / to.personH);
         else if (fromUnitPx) k = toPx(fromUnitPx);
+        // 사람을 크게 그린 장면은 사람 크기에 맞추면 장면이 점처럼 작아진다 → 장면이 화면 짧은 변의 80% 보다 작게는 내려앉지 않는다
+        if (k !== undefined) k = Math.max(k, (Math.min(this.W, this.H) * 0.8) / this.boundsPx(s.bounds)[0]);
       }
       if (s) this.flyTo(s, k);
       if (moved && this.flight) this.flight.dur = Math.min(this.flight.dur, 1800); // 세계를 건너왔으면 내려앉기는 짧게

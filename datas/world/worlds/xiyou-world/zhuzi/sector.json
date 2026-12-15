@@ -1,0 +1,155 @@
+{
+  "story": {
+    "time": "day",
+    "weather": "clear"
+  },
+  "local": {
+    "size": [
+      960,
+      960
+    ],
+    "ground": "ground.svg",
+    "boundary": "boundary.json"
+  },
+  "placements": [
+    {
+      "use": "xiyou/structure/king-hall.svg",
+      "at": [
+        220,
+        480
+      ],
+      "scale": 2.8,
+      "vars": {
+        "--roof": "#8a3a5a"
+      }
+    },
+    {
+      "use": "xiyou/structure/demon-cave.svg",
+      "at": [
+        730,
+        480
+      ],
+      "scale": 2.9,
+      "vars": {
+        "--rock": "#b08878",
+        "--glow": "#ffc070"
+      }
+    },
+    {
+      "use": "xiyou/people/sai-taisui.svg",
+      "at": [
+        720,
+        700
+      ],
+      "scale": 4.81
+    },
+    {
+      "use": "xiyou/people/jinsheng.svg",
+      "at": [
+        520,
+        660
+      ],
+      "scale": 4.96
+    },
+    {
+      "use": "xiyou/people/wukong.svg",
+      "at": [
+        320,
+        760
+      ],
+      "scale": 4.19
+    },
+    {
+      "use": "xiyou/structure/campfire.svg",
+      "at": [
+        [
+          787,
+          704
+        ]
+      ],
+      "scale": 2.0
+    },
+    {
+      "use": "xiyou/structure/pine-rock.svg",
+      "at": [
+        [
+          105,
+          418
+        ],
+        [
+          480,
+          410
+        ],
+        [
+          856,
+          427
+        ]
+      ],
+      "scale": 2.6
+    },
+    {
+      "use": "animal/birds.svg",
+      "count": 1,
+      "z": 50,
+      "behavior": {
+        "type": "route",
+        "path": "M1020 190 C700 130 400 250 -60 170",
+        "dur": 60
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "회동관",
+        "en": "Hall of Meetings",
+        "zh": "会同馆"
+      },
+      "at": [
+        220,
+        520
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "💊",
+        "kind": "지명",
+        "title": {
+          "ko": "회동관",
+          "en": "Hall of Meetings",
+          "zh": "会同馆"
+        },
+        "desc": {
+          "ko": "오공이 실을 매어 맥을 짚고 임금의 병을 고쳐요.",
+          "en": "Wukong takes the king’s pulse along silk threads and cures him.",
+          "zh": "悟空悬丝诊脉，治好了国王的病。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "해치동",
+        "en": "Xiezhi Cave",
+        "zh": "獬豸洞"
+      },
+      "at": [
+        730,
+        750
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🔔",
+        "kind": "지명",
+        "title": {
+          "ko": "해치동",
+          "en": "Xiezhi Cave",
+          "zh": "獬豸洞"
+        },
+        "desc": {
+          "ko": "연기·불·모래를 뿜는 자금령 세 개의 주인. 관음보살이 타던 금모후라 데려가요.",
+          "en": "Home of the owner of three purple-gold bells that spout fire, smoke and sand: Guanyin’s own golden hou, whom she takes back.",
+          "zh": "三个紫金铃能放火、放烟、放沙。妖王原是观音的坐骑金毛犼，被菩萨收回。"
+        }
+      }
+    }
+  ]
+}
