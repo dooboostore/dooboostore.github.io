@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes ecs_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.2px)}}
+    @keyframes ecs_a{0%,100%{transform:rotate(0)}50%{transform:rotate(-9deg)}}
+    @keyframes ecs_a2{0%,100%{transform:rotate(0)}50%{transform:rotate(9deg)}}
+    @keyframes ecs_m{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-4px);opacity:0}}
+    .ecs-b{animation:ecs_b 4s ease-in-out infinite}
+    .ecs-a{transform-box:fill-box;transform-origin:100% 100%;animation:ecs_a 4s ease-in-out infinite}
+    .ecs-a2{transform-box:fill-box;transform-origin:0 100%;animation:ecs_a2 4s ease-in-out infinite}
+    .ecs-m{animation:ecs_m 3s ease-out infinite}.ecs-m2{animation-delay:1s}.ecs-m3{animation-delay:2s}
+  </style>
+  <!-- 안개나무 조각가 (옆모습, 왼쪽을 봄) -->
+  <ellipse cx="6" cy="17.45" rx="3.6" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g class="ecs-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.6 15.4 L3.9 17.2 H6 L6 15.4 Z M6.2 15.4 L6 17.2 H7.6 L7.4 15.4 Z" fill="#6b5040"/>
+    <path d="M4.2 10.4 C3.8 12.6 3.8 14.6 4 15.8 H8.2 C8.4 14.6 8.2 12.4 7.8 10.4 Q6 9.6 4.2 10.4 Z" fill="#f2e6cc"/>
+    <path d="M5 10.2 C4.8 12.8 4.8 14.8 5 16 H8.4 C8.8 14.4 8.6 12 8 10.4 Q6.6 9.8 5 10.2 Z" fill="#6f8f4e"/>
+    <path d="M6.8 14 Q7.8 14 7.8 15.2 Q6.8 15.6 6.4 14.8 Z" fill="#b88a5a"/>
+    <rect x="5.2" y="9.4" width="1.2" height="1.3" rx="0.4" fill="#e8c4a2"/>
+    <circle cx="6" cy="5.8" r="4.4" fill="#e8c4a2"/>
+    <path d="M1.9 4.6 C2.2 2.2 4 1.2 6 1.2 C9 1.2 10.8 3.2 10.4 6.6 C10.2 8.4 9 9.4 7.6 9.2 C8.4 7 7.8 5.4 6.6 4.4 C5 4.8 3 4.8 1.9 4.6 Z" fill="#7a4a2e"/>
+    <path d="M9.6 7 C10.6 8.6 10.6 10.6 9.8 12.4" fill="none" stroke="#7a4a2e" stroke-width="1.1"/>
+    <g class="ecs-a"><path d="M6 11.2 C4.6 11.4 3.2 10.8 2.4 9.6" fill="none" stroke-width="1.5"/><path d="M6 11.2 C4.6 11.4 3.2 10.8 2.4 9.6" fill="none" stroke="#f2e6cc" stroke-width="0.8"/><circle cx="2.2" cy="9.3" r="0.5" fill="#e8c4a2" stroke-width="0.28"/></g>
+  </g>
+  <path d="M9.9 8.4 l0.6 0 M10 9.8 l0.6 0.1 M9.8 11.2 l0.5 0.2" stroke="#5b4636" stroke-width="0.22"/>
+  <path d="M7.6 2 Q9 1 9.8 2.2 Q8.8 2.8 7.6 2 Z" fill="#8cbf6a" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M2.7 6.6 Q3.3 7.1 3.9 6.6" stroke="#3d2b22" stroke-width="0.35" fill="none" stroke-linecap="round"/>
+  <path d="M2.3 8.3 Q2.8 8.6 3.3 8.3" stroke="#a0564a" stroke-width="0.3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="4.4" cy="7.7" rx="0.6" ry="0.32" fill="#ff9e9e" opacity="0.45"/>
+  <g fill="#d8ffb0"><circle cx="2" cy="8.6" r="0.35" class="ecs-m"/><circle cx="1.4" cy="9" r="0.25" class="ecs-m ecs-m2"/></g>
+  </g>
+</svg>

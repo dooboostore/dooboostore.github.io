@@ -12,7 +12,7 @@
     {"use": "nature/round-tree.svg", "count": 14, "area": [560, 160, 300, 160], "scale": 1.2, "spacing": 36, "avoid": ["water", "road"]},
     {"use": "dune/ecaz/fogwood.svg", "count": 4, "area": [700, 650, 220, 120], "scale": 1.6, "spacing": 60, "avoid": ["water", "road"]},
     {"use": "nature/flowers.svg", "count": 22, "area": [300, 320, 280, 220], "scale": 0.7, "spacing": 16},
-    {"use": "dune/ecaz/sculptor.svg", "count": 5, "area": [320, 340, 240, 180], "scale": 0.9, "spacing": 40, "behavior": {"type": "wander", "speed": 1.8, "pause": [2, 9]}},
+    {"use": "dune/ecaz/sculptor", "count": 5, "area": [320, 340, 240, 180], "scale": 0.9, "spacing": 40, "behavior": {"type": "wander", "speed": 1.8, "pause": [2, 9]}},
     {"use": "people/walker", "count": 8, "area": [300, 320, 300, 240], "scale": 0.72, "spacing": 12, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#e8c4a2", "#d9a88a", "#f2d6c0", "#c98a6a"], "--hair": ["#7a4a2e", "#2a2421", "#a86a3a"], "--shirt": ["#6f8f4e", "#a8c47a", "#b88a5a", "#e8dcc0"], "--pants": ["#5f4a3a", "#4a5a3a"]}},
     {"use": "people/walker", "count": 4, "area": [700, 700, 160, 120], "scale": 0.72, "spacing": 12, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--skin": ["#e8c4a2", "#d9a88a", "#f2d6c0", "#c98a6a"], "--hair": ["#7a4a2e", "#2a2421", "#a86a3a"], "--shirt": ["#6f8f4e", "#a8c47a", "#b88a5a", "#e8dcc0"], "--pants": ["#5f4a3a", "#4a5a3a"]}},
     {"use": "animal/butterfly", "count": 14, "area": [100, 120, 760, 720], "spacing": 30, "vars": {"--wing": ["#ffffff", "#d8ffb0", "#a6dcff", "#ffd36e"]}},

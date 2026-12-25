@@ -248,7 +248,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
 
   const entities = await Promise.all(sector.placements.map((p) => reg.load(p.use)));
   // 모든 배치 개체: 현재 발 위치(pos)와 크기 — 화면 밖·너무 작게 보이는 것은 숨기고(컬링·LOD), 보이는 것만 깊이 정렬한다
-  type Item = { el: SVGGElement; key: string; use: string; moving: boolean; pos: () => XY; w: number; h: number; foot: XY; z: number; minPx: number; inWorld: boolean; shown: boolean; lodKey?: string; img?: SVGImageElement; walks?: boolean; dice?: boolean };
+  type Item = { el: SVGGElement; key: string; use: string; moving: boolean; pos: () => XY; w: number; h: number; foot: XY; z: number; minPx: number; inWorld: boolean; shown: boolean; lodKey?: string; img?: SVGImageElement; walks?: boolean; flies?: boolean; dice?: boolean };
   const items: Item[] = [];
   const issues: string[] = [];
   const flying: { el: SVGGElement; z: number }[] = [];
@@ -316,7 +316,7 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
       const layerEl = p.layer === 'water' ? waterL : undefined;
       const sc = p.scale ?? 1;
       const add = (pos: () => XY) => {
-        items.push({ el: inst, key: `${pi}.${i}`, use: p.use, moving: !!behavior, pos, w: e.box.w * sc, h: e.box.h * sc, foot: e.foot, z, minPx: behavior ? 8 : 3, inWorld: !layerEl, shown: true, walks: !!behavior && e.walks, dice: e.dice });
+        items.push({ el: inst, key: `${pi}.${i}`, use: p.use, moving: !!behavior, pos, w: e.box.w * sc, h: e.box.h * sc, foot: e.foot, z, minPx: behavior ? 8 : 3, inWorld: !layerEl, shown: true, walks: !!behavior && e.walks, flies: !!behavior && z > 0, dice: e.dice });
         (layerEl ?? worldL).appendChild(inst);
       };
 
@@ -443,7 +443,8 @@ export async function mountScene(w: Win, reg: EntityRegistry, dir: string, idPre
       if (!u) continue;
       const onPx = it.h * px;
       // 걸음 애니메이션이 있는 움직이는 개체는 다리가 보일 만한 크기(14px~)면 벡터로 둔다 — 구우면 한 장면에서 다리가 멈춘다
-      const want = it.shown && onPx < LOD_PX && !(it.walks && onPx >= 14);
+      // 떠서 움직이는 것(나비·새)은 작아도 굽지 않는다 — 구우면 날갯짓이 멈춘다
+      const want = it.shown && onPx < LOD_PX && !it.flies && !(it.walks && onPx >= 14);
       let key: string | undefined;
       let style = '';
       let hPx = 0;

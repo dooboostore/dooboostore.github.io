@@ -8,7 +8,7 @@
     {"use": "dune/ecaz/fogwood.svg", "at": [[580, 120], [320, 130], [810, 170]], "scale": 1.8},
     {"use": "nature/round-tree.svg", "count": 10, "area": [40, 60, 900, 180], "scale": 1.2, "spacing": 50, "avoid": ["road"]},
     {"use": "dune/ecaz/log-raft.svg", "count": 3, "scale": 1.7, "layer": "water", "behavior": {"type": "route", "path": "M60 550 C200 530 320 505 460 520 C580 545 660 575 760 565 C840 555 900 535 920 530", "dur": 120}},
-    {"use": "dune/ecaz/sculptor.svg", "count": 1, "area": [520, 60, 160, 160], "scale": 0.9, "spacing": 10, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
+    {"use": "dune/ecaz/sculptor", "count": 1, "area": [520, 60, 160, 160], "scale": 0.9, "spacing": 10, "behavior": {"type": "wander", "speed": 1.2, "pause": [2, 9]}},
     {"use": "people/walker", "count": 6, "area": [300, 330, 300, 100], "scale": 0.72, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--shirt": ["#6f8f4e", "#a8c47a", "#b88a5a"], "--pants": ["#5f4a3a", "#4a5a3a"]}},
     {"use": "people/walker", "count": 3, "area": [60, 200, 260, 160], "scale": 0.72, "spacing": 14, "behavior": {"type": "wander", "speed": 3.5, "pause": [2, 9]}, "vars": {"--shirt": ["#6f8f4e", "#e8dcc0"], "--pants": ["#5f4a3a"]}},
     {"use": "animal/birds.svg", "count": 2, "z": 40, "behavior": {"type": "route", "path": "M-60 200 C300 160 700 260 1020 180", "dur": 75}}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18"><style>
+    @keyframes ecs_b{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.2px)}}
+    @keyframes ecs_a{0%,100%{transform:rotate(0)}50%{transform:rotate(-9deg)}}
+    @keyframes ecs_a2{0%,100%{transform:rotate(0)}50%{transform:rotate(9deg)}}
+    @keyframes ecs_m{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-4px);opacity:0}}
+    .ecs-b{animation:ecs_b 4s ease-in-out infinite}
+    .ecs-a{transform-box:fill-box;transform-origin:100% 100%;animation:ecs_a 4s ease-in-out infinite}
+    .ecs-a2{transform-box:fill-box;transform-origin:0 100%;animation:ecs_a2 4s ease-in-out infinite}
+    .ecs-m{animation:ecs_m 3s ease-out infinite}.ecs-m2{animation-delay:1s}.ecs-m3{animation-delay:2s}
+  </style>
+  <!-- 안개나무 조각가 (뒷모습) -->
+  <ellipse cx="6" cy="17.45" rx="3.6" ry="0.55" fill="#3b5a2e" opacity="0.2"/>
+  <g class="ecs-b">
+  <g stroke="#5b4636" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4.4 15.4 L4.3 17.2 H5.8 L5.8 15.4 Z M6.2 15.4 L6.2 17.2 H7.7 L7.6 15.4 Z" fill="#6b5040"/>
+    <g class="ecs-a"><path d="M3.6 11 C2.6 10.6 1.8 9.6 1.6 8.4" fill="none" stroke-width="1.5"/><path d="M3.6 11 C2.6 10.6 1.8 9.6 1.6 8.4" fill="none" stroke="#f2e6cc" stroke-width="0.8"/><circle cx="1.5" cy="8" r="0.5" fill="#e8c4a2" stroke-width="0.28"/></g>
+    <g class="ecs-a2"><path d="M8.4 11 C9.4 10.6 10.2 9.6 10.4 8.4" fill="none" stroke-width="1.5"/><path d="M8.4 11 C9.4 10.6 10.2 9.6 10.4 8.4" fill="none" stroke="#f2e6cc" stroke-width="0.8"/><circle cx="10.5" cy="8" r="0.5" fill="#e8c4a2" stroke-width="0.28"/></g>
+    <path d="M3.4 10.4 C3 12.6 3 14.6 3.4 16 H8.6 C9 14.6 9 12.6 8.6 10.4 Q6 9.6 3.4 10.4 Z" fill="#6f8f4e"/>
+    <circle cx="6" cy="5.8" r="4.4" fill="#7a4a2e"/>
+    <path d="M6 8 C6.6 9.6 5.6 11 6.2 13" fill="none" stroke="#7a4a2e" stroke-width="1.3"/>
+  </g>
+  <path d="M5.7 9.4 l0.8 0.2 M5.6 10.8 l0.8 0.2 M5.7 12.2 l0.8 0.1" stroke="#5b4636" stroke-width="0.22"/>
+  <path d="M4 2.2 Q2.6 1.2 2 2.4 Q3 3 4 2.2 Z" fill="#8cbf6a" stroke="#5b4636" stroke-width="0.2"/>
+  <path d="M2.8 3 Q4 1.8 5.6 1.7" stroke="#fff" stroke-opacity="0.3" stroke-width="0.45" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

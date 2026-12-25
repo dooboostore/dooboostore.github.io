@@ -2,10 +2,10 @@
   "local": {"size": [960, 930], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
     {"use": "jordan/landmark/rock-bridge.svg", "at": [808, 756], "scale": 1.6},
-    {"use": "jordan/structure/bedouin-tent.svg", "at": [[700, 640], [330, 830], [560, 300], [420, 700]], "scale": 1.4},
+    {"use": "jordan/structure/bedouin-tent.svg", "at": [[760, 668], [330, 830], [560, 300], [420, 700]], "scale": 1.4},
     {"use": "saudi/structure/dallah-stand.svg", "at": [[740, 650], [600, 310]], "scale": 0.9},
     {"use": "egypt/animal/camel", "count": 8, "area": [420, 620, 360, 220], "scale": 1.0, "spacing": 30},
-    {"use": "jordan/vehicle/pickup.svg", "count": 2, "scale": 1.3, "spacing": 60, "behavior": {"type": "route", "path": "M527 0 L527 121 C520 240 480 360 464 495 C560 560 640 640 808 756", "dur": 80}},
+    {"use": "jordan/vehicle/pickup.svg", "count": 2, "scale": 1.3, "spacing": 60, "behavior": {"type": "route", "path": "M527 0 L527 121 C520 240 480 360 464 495 C455 590 455 660 500 690 C590 740 710 690 808 756", "dur": 80}},
     {"use": "jordan/vehicle/pickup.svg", "count": 1, "scale": 1.3, "behavior": {"type": "route", "path": "M464 495 C452 600 420 700 472 825", "dur": 50}},
     {"use": "saudi/people/thobe", "count": 5, "area": [420, 560, 120, 260], "scale": 0.9, "spacing": 10},
     {"use": "usa/people/tourist", "count": 8, "area": [430, 250, 110, 560], "scale": 0.9, "spacing": 10},
