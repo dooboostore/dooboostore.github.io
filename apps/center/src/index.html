@@ -5,6 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base href="/">
 
+    <!-- Google Analytics (GA4): 배포 주소에서만 집계. 앱 안 이동은 GA4 향상된 측정이 history 변경으로 잡는다 -->
+    <script>
+        if (location.hostname === 'dooboostore.github.io') {
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            gtag('js', new Date());
+            gtag('config', 'G-61N36W5KE8');
+            const s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-61N36W5KE8';
+            document.head.appendChild(s);
+        }
+    </script>
+
     <title>@dooboostore Center</title>
     <meta name="description" content="다양한 미니 앱들을 한 곳에서 만나보세요.">
     <meta property="og:type" content="website">
