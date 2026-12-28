@@ -28,7 +28,7 @@ jobs:
       - name: Install pnpm
         uses: pnpm/action-setup@v3
         with:
-          version: 8
+          version: 9 # must read lockfileVersion 9.0, else every dependency floats to latest
 
       - name: Setup Node
         uses: actions/setup-node@v4
