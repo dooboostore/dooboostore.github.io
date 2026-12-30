@@ -1,6 +1,7 @@
 {
   "local": {"size": [960, 999], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/landmark/new-amsterdam-theatre.svg", "at": [466,373], "scale": 1.1},
     {"use": "usa/landmark/empire-state.svg", "at": [470, 390], "scale": 0.85},
     {"use": "usa/landmark/one-world-trade.svg", "at": [436, 466], "scale": 0.8},
     {"use": "usa/landmark/statue-of-liberty.svg", "at": [375, 515], "scale": 0.9, "layer": "water"},

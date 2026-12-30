@@ -104,6 +104,7 @@ export default (w: Window) => {
     @onConnectedBodyShadow
     render(): string {
       return `
+        <style>@media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */</style>
         <form>
         <div id="sim-indicators" style="display:flex;gap:8px;flex-wrap:wrap;padding:8px 14px 10px;background:#fff;border-top:1px solid #f1f5f9">
           <div style="flex:1;min-width:200px;border:1px solid #fde68a;background:#fffdf5;border-radius:10px;padding:8px 10px">

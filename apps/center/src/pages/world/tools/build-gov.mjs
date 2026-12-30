@@ -74,7 +74,7 @@ function head(look, view) {
     if (age === 'senior') face += stroke(side ? 'M2.4 9 q0.3 0.5 0.8 0.6' : 'M3.7 8.8 q0.2 0.6 0.7 0.8 M8.3 8.8 q-0.2 0.6 -0.7 0.8', '#c08a70', 0.2);
     const mx = side ? 2.6 : 6;
     if (facial === 'beard') face += P(side ? 'M1.6 8 Q3 9 4.6 8.2 Q6.4 8 7 7.4 Q7.2 11 4 11 Q1.8 10.6 1.6 8 Z' : 'M1.9 7.8 Q3.6 9 6 8.6 Q8.4 9 10.1 7.8 Q10 11.2 6 11.4 Q2 11.2 1.9 7.8 Z', look.facialColor ?? hc, ' stroke-width="0.3"');
-    if (facial === 'stubble') face += E(mx, 9.3, side ? 1.3 : 2.4, 1, hc, ' opacity="0.25"' + NONE);
+    if (facial === 'stubble') face += E(side ? mx + 0.5 : mx, 9.3, side ? 1.3 : 2.4, 1, hc, ' opacity="0.25"' + NONE);
     if (facial === 'goatee') face += P(`M${mx - 0.9} 9.4 Q${mx} 10 ${mx + 0.9} 9.4 L${mx} 11 Z`, look.facialColor ?? hc, ' stroke-width="0.25"');
     face += look.mouth === 'grin' ? P(`M${mx - 0.9} 8.75 Q${mx} 10.1 ${mx + 0.9} 8.75 Z`, '#ffffff', ` stroke="#8a4f3f" stroke-width="0.25"`)
       : stroke(`M${mx - 0.6} 9 Q${mx} ${{ flat: 9, pursed: 8.8 }[look.mouth] ?? 9.45} ${mx + 0.6} 9`, '#8a4f3f', 0.35);
@@ -132,9 +132,11 @@ function body(look, view, gesture) {
   const front = view === 'front';
   const w = build === 'slim' ? 0.88 : build === 'broad' ? 1.14 : 1;
   const long = ['thawb', 'robe', 'dress'].includes(outfit);
+  const sporty = outfit === 'jersey';
   const shoes = E(side ? 4.9 : 4.6, 16.9, 1.3, 0.8, '#3a3533') + E(side ? 6.9 : 7.4, 16.9, 1.3, 0.8, '#3a3533');
   let s = shoes;
   if (outfit === 'skirtsuit') s += P('M4.4 15.6 L4.4 16.6 L5.4 16.6 L5.4 15.6 Z M6.6 15.6 L6.6 16.6 L7.6 16.6 L7.6 15.6 Z', skin) + P('M3.7 15.8 L4 13.4 L8 13.4 L8.3 15.8 Z', suit);
+  else if (sporty) s += P('M4.6 14.4 L4.6 16.6 L5.5 16.6 L5.5 14.4 Z M6.5 14.4 L6.5 16.6 L7.4 16.6 L7.4 14.4 Z', skin) + P('M4.6 15.7 L5.5 15.7 L5.5 16.6 L4.6 16.6 Z M6.5 15.7 L7.4 15.7 L7.4 16.6 L6.5 16.6 Z', look.socks ?? shirt, ' stroke-width="0.25"') + P('M3.7 15.2 L3.9 13.4 L8.1 13.4 L8.3 15.2 L6.3 15.2 L6 14.4 L5.7 15.2 Z', look.pants ?? shirt);
   else if (!long) s += P('M3.6 16.4 L4 13.6 L8 13.6 L8.4 16.4 Z', outfit === 'military' || outfit === 'maosuit' ? suit : look.pants ?? suit) + stroke('M6 14.2 L6 16.3', LINE, 0.3);
   const armC = suit;
   // 팔은 몸통 뒤에 (제스처가 있으면 앞모습에서는 몸통 위에 따로 그린다)
@@ -153,6 +155,12 @@ function body(look, view, gesture) {
       if (tie) deco += P('M6 10.7 L5.6 12.2 L6 13.3 L6.4 12.2 Z', tie, ' stroke-width="0.2"');
       deco += stroke('M4.7 10.4 L4.3 11.5 L5.1 11.7 L5.8 13 M7.3 10.4 L7.7 11.5 L6.9 11.7 L6.2 13', LINE, 0.22) + E(6, 13.6, 0.18, 0.18, '#d9d2c5', NONE);
       if (look.pocket) deco += P('M7.3 12.3 L8.1 12.3 L7.95 11.8 L7.65 12.05 L7.45 11.75 Z', look.pocket, ' stroke-width="0.15"');
+    } else if (outfit === 'jersey') {
+      deco += stroke('M4.9 10.4 Q6 11.5 7.1 10.4', shirt, 0.45) + (look.number != null ? `<text x="6" y="13.3" font-size="2.3" font-weight="700" text-anchor="middle" font-family="sans-serif" stroke="none" fill="${shirt}">${look.number}</text>` : '');
+    } else if (outfit === 'tshirt') {
+      deco += stroke('M4.9 10.4 Q6 11.3 7.1 10.4', LINE, 0.25);
+    } else if (outfit === 'stage') {
+      deco += P('M4.9 10.3 L6 13.4 L7.1 10.3 Z', shirt, ' stroke-width="0.2"') + [[4.1, 11.4], [7.9, 11.8], [4.5, 13], [7.4, 13.3], [3.9, 12.4], [8.2, 10.9]].map(([x, y]) => E(x, y, 0.17, 0.17, '#fff6c2', NONE)).join('');
     } else if (outfit === 'military') {
       deco += E(3.9, 10.9, 0.9, 0.45, '#f2c641') + E(8.1, 10.9, 0.9, 0.45, '#f2c641');
       deco += [['4.1', '#d6453d'], ['4.7', '#4f6fb0'], ['5.3', '#f2c641']].map(([x, c]) => `<rect x="${x}" y="11.7" width="0.5" height="0.7" fill="${c}"/>`).join('');
@@ -161,7 +169,8 @@ function body(look, view, gesture) {
       deco += stroke('M5.2 10.4 Q6 10.9 6.8 10.4 M6 10.9 L6 ' + (outfit === 'nehru' ? '13.9' : '13.8'), LINE, 0.3) + [11.4, 12.3, 13.2].map((y) => E(6.35, y, 0.22, 0.22, '#d9d2c5', NONE)).join('');
     } else if (outfit === 'thawb') deco += stroke('M5.2 10.5 Q6 11 6.8 10.5 M6 11 L6 13', LINE, 0.3);
     else deco += stroke('M4.6 10.6 Q6 12.2 7.4 10.6', '#f2c641', 0.4) + stroke('M3.6 14.2 Q6 14.8 8.4 14.2', LINE, 0.3);
-  } else if (view === 'back') deco += stroke(long ? 'M6 12 L6 16.4' : 'M6 11.2 L6 13.9', LINE, 0.25) + stroke('M4.8 10.6 Q6 11 7.2 10.6', LINE, 0.3);
+  } else if (view === 'back' && sporty && look.number != null) deco += `<text x="6" y="13" font-size="2.6" font-weight="700" text-anchor="middle" font-family="sans-serif" stroke="none" fill="${shirt}">${look.number}</text>`;
+  else if (view === 'back') deco += stroke(long ? 'M6 12 L6 16.4' : 'M6 11.2 L6 13.9', LINE, 0.25) + stroke('M4.8 10.6 Q6 11 7.2 10.6', LINE, 0.3);
   if (front) {
     const c = look.pinColor ?? '#f2c641';
     deco += {
@@ -172,8 +181,10 @@ function body(look, view, gesture) {
     }[look.pin] ?? '';
   }
   const scale = w === 1 ? '' : ` transform="translate(${(6 * (1 - w)).toFixed(2)} 0) scale(${w} 1)"`;
-  const arms = front && gesture ? gestureArms(gesture, armC, skin, restL, restR) : '';
-  return `<g${scale}>` + G(s) + G(deco) + arms + '</g>';
+  // 'custom' = 그 사람만의 시그니처 동작: look.custom 에 손으로 그린 팔·소품·애니메이션 (클래스는 인물 id 로 시작)
+  const arms = front && gesture === 'custom' && look.custom ? look.custom : front && gesture && gesture !== 'dance' ? gestureArms(gesture, armC, skin, restL, restR) : '';
+  // [몸통, 제스처 팔] 로 나눠 돌려준다: 손이 얼굴에 닿는 동작은 팔만 머리 위에 그려야 옷 장식이 안 가려진다
+  return [`<g${scale}>` + G(s) + G(deco) + '</g>', arms && `<g${scale}>${arms}</g>`];
 }
 
 // 제스처: 평소 자세(gsr)와 특유의 동작(gsa)을 번갈아 보인다. 클래스 정의는 모든 인물이 같아야 한다 (한 문서에 섞여 들어감)
@@ -199,6 +210,10 @@ function gestureArms(kind, suit, skin, restL, restR) {
     clasp: [arm('M3.6 11.2 Q2.8 13.8 5.4 13.9', 5.6, 13.9), R('M8.4 11.2 Q9.2 13.8 6.6 13.9', 6.4, 13.9)],
     armscrossed: [arm('M3.7 11.2 Q2.4 13.4 7.8 12.3', 8, 12.2), R('M8.3 11.2 Q9.6 14 4.2 13', 4, 13)],
     heart: [arm('M3.7 11.2 Q1.8 13 5 12', 5.3, 11.9), R('M8.3 11.2 Q10.2 13 7 12', 6.7, 11.9, P('M6 12.9 C3.8 11.4 4.6 9.8 6 10.8 C7.4 9.8 8.2 11.4 6 12.9 Z', '#e8565f', ` stroke="${LINE}" stroke-width="0.25"`))],
+    sing: [null, R('M8.3 11.4 Q10.4 12.2 8 10.6', 7.8, 10.4, `<path d="M7.7 10.3 L6.9 9.5" stroke="${LINE}" stroke-width="0.8" stroke-linecap="round"/>` + E(6.7, 9.3, 0.6, 0.6, '#3a3533', ` stroke="#c9ced6" stroke-width="0.2"`))],
+    trophy: [null, R('M8.3 11.2 Q11.2 11 11 9', 11, 8.6, P('M9.6 5.6 L11.8 5.6 Q11.7 7.6 10.7 7.8 Q9.7 7.6 9.6 5.6 Z M10.1 8.2 L11.3 8.2 L11.1 7.7 L10.3 7.7 Z', '#f2c641', ` stroke="${LINE}" stroke-width="0.25"`)), 'gsp'],
+    kick: [null, null],
+    dance: [null, null],
     bow: [null, null],
     nod: [null, null],
   }[kind] ?? [null, null];
@@ -212,15 +227,26 @@ const person = (look, view, gesture) => {
   const over = look.overlay?.[view] ? `<g stroke-linejoin="round" stroke-linecap="round">${look.overlay[view]}</g>` : '';
   const g = view === 'front' ? gesture : undefined;
   let top = h.head + headwear(look, view) + over;
-  let torso = body(look, view, g);
+  let [torso, gestureArm] = body(look, view, g);
+  if (g === 'kick') torso += '<style>.gs-ball{animation:gs-ball 1.1s ease-in-out infinite alternate}@keyframes gs-ball{from{transform:translateY(0)}to{transform:translateY(-4.5px)}}</style><g class="gs-ball">' + `<circle cx="10.2" cy="15.8" r="1.3" fill="#fff" stroke="${LINE}" stroke-width="0.35"/><path d="M10.2 15.2 l0.55 0.4 -0.2 0.65 h-0.7 l-0.2 -0.65 Z" fill="#3a3533"/>` + '</g>';
+  if (g === 'dance') {
+    // 춤: 온몸이 박자에 맞춰 통통 뛰며 좌우로, 두 팔을 번갈아 든다
+    const arm = (d, x, y, cls) => `<g class="${cls}">${stroke(d, LINE, 1.95)}${stroke(d, look.suit ?? '#3f4a5a', 1.2)}${E(x, y, 0.75, 0.75, look.skin, ` stroke="${LINE}" stroke-width="0.3"`)}</g>`;
+    const css = '<style>.gs-dance{animation:gs-dance 1.2s ease-in-out infinite;transform-box:view-box;transform-origin:6px 17px}@keyframes gs-dance{0%,100%{transform:rotate(-6deg)}25%{transform:translateY(-1px)}50%{transform:rotate(6deg)}75%{transform:translateY(-1px)}}.gs-l{animation:gs-on 1.2s steps(1) infinite}.gs-r{animation:gs-on 1.2s steps(1) -0.6s infinite}.gs-dl{animation:gs-on 1.2s steps(1) -0.6s infinite}.gs-dr{animation:gs-on 1.2s steps(1) infinite}@keyframes gs-on{0%,50%{opacity:1}51%,100%{opacity:0}}</style>';
+    const [bare] = body(look, view, 'dance');
+    const arms = arm('M3.7 11.2 Q0.9 10.6 0.8 8.2', 0.8, 7.8, 'gs-l') + arm('M3.7 11.2 Q2 13.2 1.6 14', 1.5, 14.2, 'gs-dl') + arm('M8.3 11.2 Q11.1 10.6 11.2 8.2', 11.2, 7.8, 'gs-r') + arm('M8.3 11.2 Q10 13.2 10.4 14', 10.5, 14.2, 'gs-dr');
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">${css}<g class="gs-dance">${h.under}${bare}${top}${arms}</g></svg>\n`;
+  }
   if (g === 'bow' || g === 'nod') {
     const move = `<style>.gs-${g}{animation:gs-${g} 6s ease-in-out infinite}@keyframes gs-${g}{0%,60%,100%{transform:none}${g === 'bow' ? '72%,86%{transform:translateY(1.7px)}' : '66%,78%{transform:translateY(0.7px)}72%{transform:none}'}}</style>`;
     top = `${move}<g class="gs-${g}">${top}</g>`;
   }
   // 손이 얼굴에 닿는 동작은 머리 위에 그려야 보인다
-  const handsOverHead = ['wave', 'fist', 'salute', 'victory', 'adjustglasses'].includes(g);
-  const all = handsOverHead ? h.under + top + torso : h.under + torso + top;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">${g ? GESTURE_CSS : ''}${all}</svg>\n`;
+  const handsOverHead = ['wave', 'fist', 'salute', 'victory', 'adjustglasses', 'sing', 'trophy', 'custom'].includes(g);
+  const all = h.under + torso + (handsOverHead || look.head === 'ghutra' ? top + gestureArm : gestureArm + top);
+  // 온몸 동작(점프·회전): look.bodyClass 를 주면 인물 전체를 그 클래스로 감싼다. 애니메이션은 look.custom 의 <style> 에 (선택자는 그 클래스만)
+  const whole = g === 'custom' && look.bodyClass ? `<g class="${look.bodyClass}">${all}</g>` : all;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 18">${g ? GESTURE_CSS : ''}${whole}</svg>\n`;
 };
 
 const ENTITY = JSON.stringify({
@@ -229,7 +255,10 @@ const ENTITY = JSON.stringify({
   parts: [{ use: 'parts/shadow.svg', at: [6, 17.6], scale: 0.75, under: true }],
 }, null, 2) + '\n';
 
-const ICON = { head: '👑', pm: '🎖️', minister: '💼', staff: '📋' };
+const ICON = { head: '👑', pm: '🎖️', minister: '💼', staff: '📋', music: '🎤', sports: '🏅', actor: '🎬' };
+// gov = 정부 청사, stars = 공연장·경기장 (파일 형식은 같다)
+const KINDS = { gov: { prefix: 'gov-', emoji: '🏛️' }, stars: { prefix: 'star-', emoji: '🎪' } };
+const sources = () => Object.keys(KINDS).filter((k) => existsSync(`${D}/${k}`)).flatMap((k) => readdirSync(`${D}/${k}`).filter((f) => f.endsWith('.json')).map((f) => ({ kind: k, name: f.slice(0, -5) })));
 const LANG = ['ko', 'en', 'zh'];
 
 /** entities.json 은 손으로 정리된 큰 파일이라 통째로 다시 쓰지 않고 필요한 줄만 끼워 넣는다 */
@@ -274,21 +303,33 @@ function place(gov) {
 }
 
 /** 실내: 수장은 가운데 서 있고, 나머지는 자기 자리 근처를 걸어 다닌다 */
-function interior(gov) {
-  const dir = `${D}/interiors/gov-${gov.country}`;
+function interior(gov, kind) {
+  const dir = `${D}/${gov.residence.interior ? 'interiors/' + gov.residence.interior : 'interiors/gov-' + gov.country}`;
   const lead = gov.officials.filter((o) => o.tier === 'head' || o.tier === 'pm').slice(0, 4); // 더 많으면 이름표가 겹친다
   const rest = gov.officials.filter((o) => !lead.includes(o));
-  const use = (o) => `${gov.country}/people/gov-${o.id}`;
+  const use = (o) => `${gov.country}/people/${KINDS[kind].prefix}${o.id}`;
   const placements = [];
   const labels = [];
-  lead.forEach((o, i) => {
+  if (kind === 'stars') {
+    // 무대: 모두 제자리에서 앞을 보고 공연, 발밑에 이름표
+    const per = Math.min(7, Math.ceil(gov.officials.length / 3));
+    gov.officials.forEach((o, i) => {
+      const row = Math.floor(i / per);
+      const inRow = Math.min(per, gov.officials.length - row * per);
+      const x = Math.round(480 + ((i % per) - (inRow - 1) / 2) * (per > 6 ? 122 : 140));
+      const y = 300 + row * Math.min(120, 240 / Math.max(1, Math.ceil(gov.officials.length / per) - 1));
+      placements.push({ use: use(o), at: [x, Math.round(y)], scale: 4.2 });
+      labels.push({ text: o.name, at: [x, Math.round(y) + 20], size: 11, info: { emoji: ICON[o.tier] ?? '⭐', kind: '지명', title: o.name, desc: o.desc } });
+    });
+  }
+  if (kind === 'gov') lead.forEach((o, i) => {
     const x = Math.round(480 + (i - (lead.length - 1) / 2) * Math.min(150, 700 / Math.max(1, lead.length - 1)));
     placements.push({ use: use(o), at: [x, 300], scale: 4.6 });
     labels.push({ text: o.role, at: [x, 322], size: 12, info: { emoji: ICON[o.tier], kind: '지명', title: o.name, desc: o.desc } });
   });
   const cols = Math.min(6, Math.ceil(rest.length / 2)) || 1;
   const rows = Math.ceil(rest.length / cols);
-  rest.forEach((o, i) => {
+  if (kind === 'gov') rest.forEach((o, i) => {
     const row = Math.floor(i / cols);
     const inRow = Math.min(cols, rest.length - row * cols);
     const x = Math.round(480 + ((i % cols) - (inRow - 1) / 2) * 138);
@@ -316,6 +357,11 @@ function intro() {
     list: g.officials.filter((o) => o.tier === 'head' || o.tier === 'pm').slice(0, 4)
       .map((o) => ({ use: `${g.country}/people/gov-${o.id}`, world: 'earth' })).filter((p) => dex.has(p.use)),
   }));
+  for (const { kind, name } of sources().filter((s) => s.kind === 'stars')) {
+    const g = read(`${D}/${kind}/${name}.json`);
+    const list = g.officials.map((o) => ({ use: `${g.country}/people/star-${o.id}`, world: 'earth' })).filter((p) => dex.has(p.use));
+    if (list.length) people.push({ book: g.group, list });
+  }
   // worlds.json 은 큰 파일이라 solar 묶음 부분만 갈아 끼운다
   const start = text.indexOf('{', text.indexOf('"solar":'));
   let end = start;
@@ -333,18 +379,18 @@ function intro() {
 }
 
 const only = process.argv.slice(2);
-const countries = only.length ? only : readdirSync(`${D}/gov`).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5));
-for (const c of countries) {
-  const gov = read(`${D}/gov/${c}.json`);
+for (const { kind, name: c } of sources().filter((s) => !only.length || only.includes(s.name))) {
+  const gov = read(`${D}/${kind}/${c}.json`);
+  const room = gov.residence.interior ?? `gov-${c}`;
   const r = gov.residence;
   const problems = [];
   if (!existsSync(`${D}/entities/${r.id}`)) problems.push('관저 그림');
-  if (!existsSync(`${D}/interiors/gov-${c}/ground.svg`)) problems.push('실내 바닥');
+  if (!existsSync(`${D}/interiors/${room}/ground.svg`)) problems.push('실내 바닥');
   for (const o of gov.officials) for (const k of ['name', 'role', 'desc']) if (LANG.some((l) => !o[k]?.[l])) problems.push(`${o.id}.${k}`);
   if (problems.length) { console.warn(`(건너뜀) ${c}: ${problems.join(', ')}`); continue; }
-  const entries = [{ id: r.id, enter: `interiors/gov-${c}`, name: r.name, emoji: '🏛️', kind: '랜드마크', desc: r.desc }];
+  const entries = [{ id: r.id, enter: `interiors/${room}`, name: r.name, emoji: KINDS[kind].emoji, kind: '랜드마크', desc: r.desc }];
   for (const o of gov.officials) {
-    const id = `${c}/people/gov-${o.id}`;
+    const id = `${gov.country}/people/${KINDS[kind].prefix}${o.id}`;
     put(`${D}/entities/${id}/entity.json`, ENTITY);
     for (const v of ['front', 'left', 'back']) put(`${D}/entities/${id}/${v}.svg`, person(o.look, v, o.signature?.gesture));
     const name = Object.fromEntries(LANG.map((l) => [l, `${o.name[l]} (${o.role[l]})`]));
@@ -353,7 +399,7 @@ for (const c of countries) {
     entries.push({ id, name, emoji: ICON[o.tier] ?? '💼', kind: '사람', desc });
   }
   index(entries);
-  interior(gov);
+  interior(gov, kind);
   place(gov);
   console.log(`✓ ${c}: ${gov.officials.length}명`);
 }

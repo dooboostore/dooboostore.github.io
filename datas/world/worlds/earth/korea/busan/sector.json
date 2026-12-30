@@ -1,6 +1,7 @@
 {
   "local": {"size": [960, 1064], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "korea/landmark/busan-cinema-center.svg", "at": [485,360], "scale": 1.1},
     {"use": "korea/landmark/busan-tower.svg", "at": [362, 458], "scale": 0.9},
     {"use": "korea/structure/lighthouse.svg", "at": [[558, 366], [435, 530]], "scale": 0.65},
     {"use": "korea/structure/lighthouse.svg", "at": [486, 502], "scale": 0.6, "layer": "water"},

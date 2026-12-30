@@ -2678,10 +2678,12 @@ export default (win: Window) => {
             if (h === 1) other ??= { world: wm.id, sector: s.id, name: tr(s.name) };
           }
         for (const it of await this.interiors())
-          if (!sysId || worlds.some((wm) => wm.id === it.world)) {
+          // 건물로 들어가는 실내는 world 가 없다(하늘을 도는 것만 있음) — 건너뛰지 않고, 그 사람이 사는 세계로 간다
+          if (!sysId || !it.world || worlds.some((wm) => wm.id === it.world)) {
             const h = await has(`${DATA}${it.path}/sector.json`);
-            if (h === 2) return { world: it.world ?? this.worldId, inside: it, name: tr(it.name) };
-            if (h === 1) other ??= { world: it.world ?? this.worldId, inside: it, name: tr(it.name) };
+            const world = it.world ?? lived ?? this.worldId;
+            if (h === 2) return { world, inside: it, name: tr(it.name) };
+            if (h === 1) other ??= { world, inside: it, name: tr(it.name) };
           }
         return other;
       })();
@@ -2780,7 +2782,7 @@ export default (win: Window) => {
       const mw = this.meetWant;
       if (!mw?.ready || !mw.ms) return;
       const isHim = (u?: string) => !!u && mw.ms!.has(u);
-      if (now() - mw.at > 20000) return void (this.meetWant = undefined); // 손으로 움직여 비행이 끊겼다
+      if (now() - mw.at > 60000) return void (this.meetWant = undefined); // 손으로 움직여 비행이 끊겼다
       // 이름은 찾은 그 모습 기준: 인물(characters.json)이면 사람 이름(장 발장), 아니면 그 개체 이름
       const dexAll = await this.loadDex();
       const chars = await this.loadChars();
@@ -2792,12 +2794,13 @@ export default (win: Window) => {
       if (mw.home.inside) {
         const top = this.inside[this.inside.length - 1];
         if (top?.path !== mw.home.inside.path || !top.scene) return;
-        this.meetWant = undefined;
         const el = [...top.scene.el.querySelectorAll('.inst')].find((it) => isHim(top.scene!.pick(it)?.use));
         const p = el && top.scene.pick(el);
-        const lb = label(p?.use);
-        if (p) this.insideFollowStart(p);
-        if (el) this.pointAt({ el, name: lb.name });
+        if (!p) return; // 실내 그림이 아직 다 안 올라왔다 — 다음 틱에 다시 (안 나타나면 위의 시간 제한이 끝낸다)
+        this.meetWant = undefined;
+        const lb = label(p.use);
+        this.insideFollowStart(p);
+        this.pointAt({ el, name: lb.name });
         return this.toast(`🎥 ${lb.emoji} ${t('chaseNow', lb.name)}`);
       }
       const sid = mw.home.sector!;
@@ -3778,6 +3781,7 @@ export default (win: Window) => {
           .shelf-tabs { display: flex; gap: 6px; flex-wrap: wrap; flex: 1 1 auto; }
           .shelf-tabs .chip.on, .book-tabs .chip.on { background: #ffe7a8; border-color: #f0c96a; }
           .shelf-tabs .n { opacity: 0.6; font-size: 12px; }
+          @media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */
           #shelf-q { flex: 0 1 260px; min-width: 160px; height: 38px; box-sizing: border-box; border-radius: 19px; border: 2px solid #e3cfae; background: #fffaf0; padding: 0 14px; font: inherit; font-size: 14px; color: #4a3a2e; }
           /* 선반: 표지 높이(214) + 줄 간격(28)마다 나무 판이 깔린다 */
           .shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 28px 14px; padding: 4px 8px 18px;

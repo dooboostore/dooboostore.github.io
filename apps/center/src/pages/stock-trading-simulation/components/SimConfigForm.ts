@@ -77,6 +77,7 @@ export default (w: Window) => {
     render(): string {
       return `
         <style>
+          @media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */
           .config-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
           @media(max-width:900px){ .config-grid{grid-template-columns:1fr 1fr} }
           @media(max-width:600px){ .config-grid{grid-template-columns:1fr} }

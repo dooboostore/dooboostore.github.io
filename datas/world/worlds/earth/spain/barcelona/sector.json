@@ -1,6 +1,7 @@
 {
   "local": {"size": [960, 1098], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "spain/landmark/montjuic-olympic-stadium.svg", "at": [558,739], "scale": 1.1},
     {"use": "vehicle/boat.svg", "at": [[703, 652.6], [703, 662.6], [703, 672.6]], "scale": 0.26, "layer": "water"},
     {"use": "spain/landmark/sagrada-familia.svg", "at": [655, 474], "scale": 0.6},
     {"use": "spain/landmark/guell-lizard.svg", "at": [543, 414], "scale": 0.55},

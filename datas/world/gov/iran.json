@@ -62,7 +62,7 @@
     "glasses": "rimless",
     "facial": "beard",
     "outfit": "robe",
-    "suit": "#3a3a40",
+    "suit": "#4a2f28",
     "shirt": "#ffffff",
     "tie": null,
     "head": "turban",
@@ -71,11 +71,17 @@
     "brows": "thick",
     "eyes": "normal",
     "mouth": "flat",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#77716a",
+    "overlay": {
+     "front": "<path d=\"M4.6 10.4 L7.4 10.4 L7.9 16.4 L4.1 16.4 Z\" fill=\"#8b938c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M5.2 10.4 L6 12.4 L6.8 10.4 Z\" fill=\"#ffffff\" stroke=\"none\"/>",
+     "left": "",
+     "back": ""
+    }
    },
    "source": "https://www.aljazeera.com/news/2026/3/9/irans-authorities-showcase-continuity-as-they-back-new-leader-during-war",
    "signature": {
-    "gesture": "handonheart",
+    "gesture": "wave",
     "trait": {
      "ko": "검은 터번은 예언자 가문 후손(사이이드)을 뜻하는 차림이에요.",
      "en": "His black turban marks him as a sayyid, a descendant of the Prophet.",
@@ -106,13 +112,13 @@
     "age": "senior",
     "build": "normal",
     "skin": "#dfae85",
-    "hair": "short",
-    "hairColor": "#d5d2cc",
-    "glasses": "rimless",
-    "facial": "beard",
+    "hair": "slick",
+    "hairColor": "#b3a797",
+    "glasses": "none",
+    "facial": "mustache",
     "outfit": "suit",
     "suit": "#3d4250",
-    "shirt": "#ffffff",
+    "shirt": "#cfdcef",
     "tie": null,
     "head": "none",
     "headColor": "#000000",
@@ -122,8 +128,11 @@
     "mouth": "smile",
     "pin": "none",
     "overlay": {
-     "front": "<g stroke=\"#5b4636\" stroke-width=\"0.3\"><rect x=\"1.4\" y=\"12.6\" width=\"2\" height=\"2.6\" rx=\"0.2\" fill=\"#2f6a4a\" transform=\"rotate(-8 2.4 13.9)\"/></g>"
-    }
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#d8d4cc\" fill-opacity=\"0.85\" stroke=\"none\"/><path d=\"M4.7 10.6 L6 13.4 L7.3 10.6 L7.4 13.9 L4.6 13.9 Z\" fill=\"#2f4038\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><g stroke=\"#5b4636\" stroke-width=\"0.3\"><rect x=\"1.4\" y=\"12.6\" width=\"2\" height=\"2.6\" rx=\"0.2\" fill=\"#2f6a4a\" transform=\"rotate(-8 2.4 13.9)\"/></g>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#d8d4cc\" fill-opacity=\"0.85\" stroke=\"none\"/>",
+     "back": ""
+    },
+    "facialColor": "#d8d4cc"
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
@@ -158,13 +167,13 @@
     "age": "senior",
     "build": "slim",
     "skin": "#dfae85",
-    "hair": "balding",
-    "hairColor": "#c9c5be",
+    "hair": "slick",
+    "hairColor": "#eeece8",
     "glasses": "rimless",
-    "facial": "stubble",
+    "facial": "mustache",
     "outfit": "suit",
-    "suit": "#3a3f4a",
-    "shirt": "#ffffff",
+    "suit": "#1d1d22",
+    "shirt": "#17171b",
     "tie": null,
     "head": "none",
     "headColor": "#000000",
@@ -172,7 +181,13 @@
     "brows": "thin",
     "eyes": "hooded",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#e6e3de",
+    "overlay": {
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#e6e3de\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#e6e3de\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "back": ""
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
@@ -207,13 +222,13 @@
     "age": "senior",
     "build": "normal",
     "skin": "#dfae85",
-    "hair": "short",
+    "hair": "slick",
     "hairColor": "#9c978f",
-    "glasses": "rimless",
-    "facial": "beard",
+    "glasses": "none",
+    "facial": "mustache",
     "outfit": "suit",
     "suit": "#2b303a",
-    "shirt": "#ffffff",
+    "shirt": "#17171b",
     "tie": null,
     "head": "none",
     "headColor": "#000000",
@@ -221,7 +236,13 @@
     "brows": "flat",
     "eyes": "hooded",
     "mouth": "pursed",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#cfcbc4",
+    "overlay": {
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#cfcbc4\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#cfcbc4\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "back": ""
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
@@ -256,22 +277,28 @@
     "age": "middle",
     "build": "normal",
     "skin": "#dfae85",
-    "hair": "short",
-    "hairColor": "#4a4540",
-    "glasses": "none",
-    "facial": "beard",
+    "hair": "slick",
+    "hairColor": "#cfccc6",
+    "glasses": "square",
+    "facial": "mustache",
     "outfit": "military",
-    "suit": "#56603f",
-    "shirt": "#d8d4c0",
+    "suit": "#b3ab8c",
+    "shirt": "#b3ab8c",
     "tie": null,
-    "head": "cap",
+    "head": "none",
     "headColor": "#56603f",
     "face": "square",
     "brows": "thick",
     "eyes": "narrow",
     "mouth": "flat",
     "pin": "badge",
-    "pinColor": "#d9b04c"
+    "pinColor": "#d9b04c",
+    "facialColor": "#cfccc6",
+    "overlay": {
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#cfccc6\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#cfccc6\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "back": ""
+    }
    },
    "source": "https://aljazeera.com/news/2026/10/18/who-is-mehrdad-akhlagh-irans-new-tech-focused-defence-minister",
    "signature": {
@@ -307,9 +334,9 @@
     "build": "normal",
     "skin": "#dfae85",
     "hair": "short",
-    "hairColor": "#2e2a27",
-    "glasses": "rimless",
-    "facial": "stubble",
+    "hairColor": "#c4c1bc",
+    "glasses": "none",
+    "facial": "mustache",
     "outfit": "suit",
     "suit": "#343a46",
     "shirt": "#ffffff",
@@ -320,7 +347,13 @@
     "brows": "thick",
     "eyes": "normal",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#6d655e",
+    "overlay": {
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#a39c94\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#a39c94\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "back": ""
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
@@ -356,9 +389,9 @@
     "build": "broad",
     "skin": "#dfae85",
     "hair": "short",
-    "hairColor": "#8d8881",
-    "glasses": "none",
-    "facial": "stubble",
+    "hairColor": "#eeece8",
+    "glasses": "rimless",
+    "facial": "mustache",
     "outfit": "suit",
     "suit": "#3a3f4a",
     "shirt": "#ffffff",
@@ -369,7 +402,13 @@
     "brows": "thick",
     "eyes": "narrow",
     "mouth": "flat",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#e2dfda",
+    "overlay": {
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#e2dfda\" fill-opacity=\"1\" stroke=\"none\"/><path d=\"M4.8 11.6 L6 13 L7.2 11.6 L7.4 13.9 L4.6 13.9 Z\" fill=\"#1f2a3a\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#e2dfda\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "back": ""
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
@@ -404,10 +443,10 @@
     "age": "middle",
     "build": "normal",
     "skin": "#dfae85",
-    "hair": "short",
-    "hairColor": "#4a443e",
+    "hair": "balding",
+    "hairColor": "#c4c0ba",
     "glasses": "none",
-    "facial": "beard",
+    "facial": "mustache",
     "outfit": "suit",
     "suit": "#2f3440",
     "shirt": "#ffffff",
@@ -418,7 +457,13 @@
     "brows": "flat",
     "eyes": "normal",
     "mouth": "flat",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#b8b3ac",
+    "overlay": {
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#c4c0ba\" fill-opacity=\"0.8\" stroke=\"none\"/>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#c4c0ba\" fill-opacity=\"0.8\" stroke=\"none\"/>",
+     "back": ""
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
@@ -454,9 +499,9 @@
     "build": "normal",
     "skin": "#dfae85",
     "hair": "sidepart",
-    "hairColor": "#55504a",
-    "glasses": "rimless",
-    "facial": "stubble",
+    "hairColor": "#a39e97",
+    "glasses": "none",
+    "facial": "mustache",
     "outfit": "suit",
     "suit": "#40444f",
     "shirt": "#ffffff",
@@ -467,7 +512,13 @@
     "brows": "arched",
     "eyes": "normal",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#8f8880",
+    "overlay": {
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#a39e97\" fill-opacity=\"0.7\" stroke=\"none\"/>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#a39e97\" fill-opacity=\"0.7\" stroke=\"none\"/>",
+     "back": ""
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
@@ -502,10 +553,10 @@
     "age": "senior",
     "build": "normal",
     "skin": "#dfae85",
-    "hair": "balding",
-    "hairColor": "#bdb8b0",
-    "glasses": "rimless",
-    "facial": "stubble",
+    "hair": "curly",
+    "hairColor": "#8f8a84",
+    "glasses": "square",
+    "facial": "mustache",
     "outfit": "suit",
     "suit": "#343c4c",
     "shirt": "#ffffff",
@@ -516,7 +567,13 @@
     "brows": "thin",
     "eyes": "normal",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#dcd9d4",
+    "overlay": {
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#b8b3ac\" fill-opacity=\"0.7\" stroke=\"none\"/>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#b8b3ac\" fill-opacity=\"0.7\" stroke=\"none\"/>",
+     "back": ""
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
@@ -604,21 +661,24 @@
     "hairColor": "#2e2a27",
     "glasses": "none",
     "facial": "none",
-    "outfit": "skirtsuit",
-    "suit": "#3f5a4a",
+    "outfit": "dress",
+    "suit": "#1d1b20",
     "shirt": "#ffffff",
     "tie": null,
     "head": "hijab",
-    "headColor": "#2f4238",
+    "headColor": "#1d1b20",
     "face": "oval",
     "brows": "arched",
     "eyes": "big",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M4.6 10.6 Q6 12.2 7.4 10.6\" fill=\"none\" stroke=\"#1d1b20\" stroke-width=\"0.65\" stroke-linecap=\"round\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
-    "gesture": "openhands",
+    "gesture": "clasp",
     "trait": {
      "ko": "",
      "en": "",
@@ -651,23 +711,26 @@
     "skin": "#dfae85",
     "hair": "short",
     "hairColor": "#2e2a27",
-    "glasses": "rimless",
+    "glasses": "none",
     "facial": "none",
-    "outfit": "skirtsuit",
-    "suit": "#2e3240",
+    "outfit": "dress",
+    "suit": "#1d1b20",
     "shirt": "#ffffff",
     "tie": null,
     "head": "hijab",
-    "headColor": "#22252f",
+    "headColor": "#1d1b20",
     "face": "oval",
     "brows": "thin",
     "eyes": "normal",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M4.6 10.6 Q6 12.2 7.4 10.6\" fill=\"none\" stroke=\"#1d1b20\" stroke-width=\"0.65\" stroke-linecap=\"round\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
-    "gesture": "point",
+    "gesture": "wave",
     "trait": {
      "ko": "",
      "en": "",
@@ -698,10 +761,10 @@
     "age": "middle",
     "build": "normal",
     "skin": "#dfae85",
-    "hair": "short",
-    "hairColor": "#3f3933",
+    "hair": "balding",
+    "hairColor": "#4a433d",
     "glasses": "none",
-    "facial": "beard",
+    "facial": "mustache",
     "outfit": "suit",
     "suit": "#454a52",
     "shirt": "#ffffff",
@@ -712,7 +775,13 @@
     "brows": "thick",
     "eyes": "normal",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#a8a29a",
+    "overlay": {
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#a8a29a\" fill-opacity=\"0.7\" stroke=\"none\"/>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#a8a29a\" fill-opacity=\"0.7\" stroke=\"none\"/>",
+     "back": ""
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
@@ -747,13 +816,13 @@
     "age": "senior",
     "build": "normal",
     "skin": "#dfae85",
-    "hair": "short",
+    "hair": "curly",
     "hairColor": "#b5b0a8",
-    "glasses": "rimless",
+    "glasses": "none",
     "facial": "beard",
     "outfit": "suit",
-    "suit": "#3a3540",
-    "shirt": "#ffffff",
+    "suit": "#4a6590",
+    "shirt": "#dbe6f4",
     "tie": null,
     "head": "none",
     "headColor": "#000000",
@@ -761,7 +830,8 @@
     "brows": "arched",
     "eyes": "hooded",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#e6e3de"
    },
    "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
    "signature": {
@@ -798,23 +868,26 @@
     "skin": "#dfae85",
     "hair": "short",
     "hairColor": "#3a2f28",
-    "glasses": "none",
+    "glasses": "square",
     "facial": "none",
-    "outfit": "skirtsuit",
-    "suit": "#4a3f5a",
+    "outfit": "dress",
+    "suit": "#1d1b20",
     "shirt": "#ffffff",
     "tie": null,
     "head": "hijab",
-    "headColor": "#3b3048",
+    "headColor": "#1d1b20",
     "face": "round",
     "brows": "arched",
     "eyes": "big",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M4.6 10.6 Q6 12.2 7.4 10.6\" fill=\"none\" stroke=\"#1d1b20\" stroke-width=\"0.65\" stroke-linecap=\"round\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Fatemeh_Mohajerani",
    "signature": {
-    "gesture": "speak",
+    "gesture": "wave",
     "trait": {
      "ko": "",
      "en": "",
@@ -845,13 +918,13 @@
     "age": "senior",
     "build": "normal",
     "skin": "#dfae85",
-    "hair": "balding",
-    "hairColor": "#c4bfb7",
-    "glasses": "rimless",
+    "hair": "slick",
+    "hairColor": "#8f8a84",
+    "glasses": "none",
     "facial": "beard",
-    "outfit": "suit",
-    "suit": "#2f3440",
-    "shirt": "#ffffff",
+    "outfit": "military",
+    "suit": "#2f4a38",
+    "shirt": "#c9ccb8",
     "tie": null,
     "head": "none",
     "headColor": "#000000",
@@ -894,22 +967,28 @@
     "age": "senior",
     "build": "normal",
     "skin": "#dfae85",
-    "hair": "short",
+    "hair": "bald",
     "hairColor": "#a8a39b",
     "glasses": "none",
-    "facial": "beard",
+    "facial": "mustache",
     "outfit": "military",
-    "suit": "#56603f",
+    "suit": "#9a9c8e",
     "shirt": "#d8d4c0",
     "tie": null,
-    "head": "cap",
+    "head": "none",
     "headColor": "#56603f",
     "face": "square",
     "brows": "thick",
     "eyes": "normal",
     "mouth": "flat",
     "pin": "ribbon",
-    "pinColor": "#d6453d"
+    "pinColor": "#d6453d",
+    "facialColor": "#e6e3de",
+    "overlay": {
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#e6e3de\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#e6e3de\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "back": ""
+    }
    },
    "source": "https://www.aa.com.tr/en/middle-east/iran-appoints-abdollahi-armed-forces-chief-vahidi-irgc-commander/4023476",
    "signature": {
@@ -944,13 +1023,13 @@
     "age": "senior",
     "build": "normal",
     "skin": "#dfae85",
-    "hair": "short",
+    "hair": "slick",
     "hairColor": "#b8b3ab",
-    "glasses": "none",
-    "facial": "beard",
+    "glasses": "rimless",
+    "facial": "mustache",
     "outfit": "suit",
     "suit": "#333845",
-    "shirt": "#ffffff",
+    "shirt": "#b8cdea",
     "tie": null,
     "head": "none",
     "headColor": "#000000",
@@ -960,8 +1039,11 @@
     "mouth": "flat",
     "pin": "none",
     "overlay": {
-     "front": "<g stroke=\"#5b4636\" stroke-width=\"0.2\" fill=\"#d9b04c\"><path d=\"M6.7 11.5Q7.6 10.9 8.4 11.3Q7.8 11.5 7.7 11.8Q7.3 11.6 6.7 11.5Z\"/><circle cx=\"7.6\" cy=\"11.5\" r=\"0.25\"/></g>"
-    }
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#cfcbc4\" fill-opacity=\"1\" stroke=\"none\"/><g stroke=\"#5b4636\" stroke-width=\"0.2\" fill=\"#d9b04c\"><path d=\"M6.7 11.5Q7.6 10.9 8.4 11.3Q7.8 11.5 7.7 11.8Q7.3 11.6 6.7 11.5Z\"/><circle cx=\"7.6\" cy=\"11.5\" r=\"0.25\"/></g>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#cfcbc4\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "back": ""
+    },
+    "facialColor": "#cfcbc4"
    },
    "source": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly",
    "signature": {
@@ -998,10 +1080,10 @@
     "skin": "#dfae85",
     "hair": "short",
     "hairColor": "#d0ccc4",
-    "glasses": "rimless",
+    "glasses": "none",
     "facial": "beard",
     "outfit": "robe",
-    "suit": "#6b5a48",
+    "suit": "#1f1d22",
     "shirt": "#ffffff",
     "tie": null,
     "head": "turban",
@@ -1010,7 +1092,12 @@
     "brows": "thin",
     "eyes": "narrow",
     "mouth": "flat",
-    "pin": "none"
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M4.6 10.4 L7.4 10.4 L7.9 16.4 L4.1 16.4 Z\" fill=\"#8a93a0\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M5.2 10.4 L6 12 L6.8 10.4 Z\" fill=\"#ffffff\" stroke=\"none\"/>",
+     "left": "",
+     "back": ""
+    }
    },
    "source": "https://www.aljazeera.com/amp/news/2026/7/6/iran-reappoints-a-familiar-face-to-powerful-post-during-khamenei-funeral",
    "signature": {

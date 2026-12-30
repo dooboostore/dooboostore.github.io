@@ -1,0 +1,993 @@
+{
+ "country": "uk",
+ "cc": "GB",
+ "asOf": "2026-12-30",
+ "group": {
+  "ko": "🎤 세계 팝스타",
+  "en": "🎤 World pop stars",
+  "zh": "🎤 世界流行歌星"
+ },
+ "residence": {
+  "id": "uk/landmark/wembley-stadium.svg",
+  "interior": "show-world-pop",
+  "name": {
+   "ko": "웸블리 스타디움",
+   "en": "Wembley Stadium",
+   "zh": "温布利球场"
+  },
+  "desc": {
+   "ko": "커다란 하얀 아치로 유명한 런던의 경기장이에요. 축구 경기와 대형 콘서트가 열려요. 오늘은 세계 팝스타들이 모인 상상의 콘서트!",
+   "en": "A London stadium famous for its giant white arch, home to football matches and huge concerts. Today it hosts an imaginary all-star pop concert!",
+   "zh": "以巨大白色拱门闻名的伦敦球场，举办足球比赛和大型演唱会。今天这里上演一场想象中的全明星演唱会！"
+  },
+  "city": {
+   "id": "uk/london",
+   "name": {
+    "ko": "런던",
+    "en": "London",
+    "zh": "伦敦"
+   },
+   "desc": {
+    "ko": "영국의 수도예요.",
+    "en": "The capital of the United Kingdom.",
+    "zh": "英国首都。"
+   },
+   "lat": 51.5074,
+   "lon": -0.1278
+  },
+  "lat": 51.556,
+  "lon": -0.2796
+ },
+ "officials": [
+  {
+   "id": "taylor-swift",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "테일러 스위프트",
+    "en": "Taylor Swift",
+    "zh": "泰勒·斯威夫特"
+   },
+   "desc": {
+    "ko": "컨트리 음악으로 시작해 세계적인 팝스타가 된 미국의 싱어송라이터예요.",
+    "en": "An American singer-songwriter who started in country music and became a global pop star.",
+    "zh": "从乡村音乐起步、成为全球流行巨星的美国创作歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "slim",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "female",
+    "age": "young",
+    "skin": "#f8d8c0",
+    "hairColor": "#d9b36c",
+    "outfit": "stage",
+    "suit": "#c4458a",
+    "shirt": "#f4c0da",
+    "pants": "#f8d8c0",
+    "overlay": {
+     "front": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 9.5 0.2 11.5 0.8 13 L2.6 12.6 C2 10.5 1.4 8 1.9 6 C2.8 4.2 4.6 3.4 6 2.4 C7.4 3.4 9.2 4.2 10.1 6 C10.6 8 10 10.5 9.4 12.6 L11.2 13 C11.8 11.5 11.3 9.5 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#d9b36c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.6 5.9 C1.8 2.8 3.6 2 6 2 C8.4 2 10.2 2.8 10.4 5.9 Q9.4 5.2 8.4 5.5 Q7.6 4.8 6.6 5.3 Q5.6 4.7 4.6 5.3 Q3.6 4.8 2.8 5.6 Z\" fill=\"#d9b36c\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M1.4 7 q0.8 1 0 2 q-0.8 1 0 2 M10.6 7 q-0.8 1 0 2 q0.8 1 0 2\" fill=\"none\" stroke=\"#f6dca0\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#f6dca0\" stroke-width=\"0.45\"/><path d=\"M5.2 9 Q6 9.6 6.8 9\" fill=\"none\" stroke=\"#d11f3a\" stroke-width=\"0.6\"/><circle cx=\"4.6\" cy=\"11.3\" r=\"0.2\" fill=\"#ffffff\"/><circle cx=\"7.2\" cy=\"11\" r=\"0.2\" fill=\"#ffffff\"/><circle cx=\"5.8\" cy=\"12.4\" r=\"0.2\" fill=\"#ffffff\"/><circle cx=\"4.2\" cy=\"13.2\" r=\"0.2\" fill=\"#ffffff\"/><circle cx=\"7.6\" cy=\"13\" r=\"0.2\" fill=\"#ffffff\"/><circle cx=\"6.6\" cy=\"13.7\" r=\"0.2\" fill=\"#ffffff\"/><circle cx=\"5\" cy=\"13.8\" r=\"0.2\" fill=\"#ffffff\"/><path d=\"M3.6 15 L5.5 15 L5.5 17.3 Q4 18 3.4 17 Z\" fill=\"#e9b7d2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.5 15 L8.4 15 L8.6 17 Q8 18 6.5 17.3 Z\" fill=\"#e9b7d2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 10 0.3 12 1 13.4 Q3.5 14.2 6 13.4 Q8.5 14.2 11 13.4 C11.7 12 11.3 10 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#d9b36c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 3.5 q1 2 0 4 q-1 2 0 4 M6 2.5 q1 2 0 4 q-1 2.5 0 5 M9 3.5 q1 2 0 4 q-1 2 0 4\" fill=\"none\" stroke=\"#f6dca0\" stroke-width=\"0.3\"/><path d=\"M3.6 15 L5.5 15 L5.5 17.3 Q4 18 3.4 17 Z\" fill=\"#e9b7d2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.5 15 L8.4 15 L8.6 17 Q8 18 6.5 17.3 Z\" fill=\"#e9b7d2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M6 0.8 C3 0.9 1.3 3 1.5 5 C2.6 4.2 4.2 3.8 5.4 3.6 C6.6 5 6.4 9 5.8 13 L10.4 13.2 C11.8 11 11.2 9 11.4 6 C11.4 2.6 9.4 0.8 6 0.8 Z\" fill=\"#d9b36c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M7 4 q1 2 0 4 q-1 2 0 4 M9.4 4 q1 2 0 4 q-1 2 0 4\" fill=\"none\" stroke=\"#f6dca0\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>.sig-taylor-swift-root{transform-box:view-box;transform-origin:6px 17px;animation:sig-taylor-swift-root 2.4s ease-in-out infinite}@keyframes sig-taylor-swift-root{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}</style><style>.sig-taylor-swift-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(206.02deg);animation:sig-taylor-swift-lu 2.4s ease-in-out infinite}@keyframes sig-taylor-swift-lu{0%{transform:rotate(206.02deg)}30%{transform:rotate(86.27deg)}82%{transform:rotate(86.27deg)}100%{transform:rotate(206.02deg)}}.sig-taylor-swift-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.9px) rotate(-102.45deg);animation:sig-taylor-swift-lf 2.4s ease-in-out infinite}@keyframes sig-taylor-swift-lf{0%{transform:translateX(-0.9px) rotate(-102.45deg)}30%{transform:translateX(-0.9px) rotate(-122.99deg)}82%{transform:translateX(-0.9px) rotate(-122.99deg)}100%{transform:translateX(-0.9px) rotate(-102.45deg)}}.sig-taylor-swift-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.63);animation:sig-taylor-swift-ls 2.4s ease-in-out infinite}@keyframes sig-taylor-swift-ls{0%{transform:scaleX(0.63)}30%{transform:scaleX(0.63)}82%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-taylor-swift-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.63);animation:sig-taylor-swift-lt 2.4s ease-in-out infinite}@keyframes sig-taylor-swift-lt{0%{transform:scaleX(0.63)}30%{transform:scaleX(0.63)}82%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-taylor-swift-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.9px);animation:sig-taylor-swift-lh 2.4s ease-in-out infinite}@keyframes sig-taylor-swift-lh{0%{transform:translateX(-0.9px)}30%{transform:translateX(-0.9px)}82%{transform:translateX(-0.9px)}100%{transform:translateX(-0.9px)}}.sig-taylor-swift-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(-26.02deg);animation:sig-taylor-swift-ru 2.4s ease-in-out infinite}@keyframes sig-taylor-swift-ru{0%{transform:rotate(-26.02deg)}30%{transform:rotate(93.73deg)}82%{transform:rotate(93.73deg)}100%{transform:rotate(-26.02deg)}}.sig-taylor-swift-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.9px) rotate(102.45deg);animation:sig-taylor-swift-rf 2.4s ease-in-out infinite}@keyframes sig-taylor-swift-rf{0%{transform:translateX(-0.9px) rotate(102.45deg)}30%{transform:translateX(-0.9px) rotate(122.99deg)}82%{transform:translateX(-0.9px) rotate(122.99deg)}100%{transform:translateX(-0.9px) rotate(102.45deg)}}.sig-taylor-swift-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.63);animation:sig-taylor-swift-rs 2.4s ease-in-out infinite}@keyframes sig-taylor-swift-rs{0%{transform:scaleX(0.63)}30%{transform:scaleX(0.63)}82%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-taylor-swift-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.63);animation:sig-taylor-swift-rt 2.4s ease-in-out infinite}@keyframes sig-taylor-swift-rt{0%{transform:scaleX(0.63)}30%{transform:scaleX(0.63)}82%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-taylor-swift-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.9px);animation:sig-taylor-swift-rh 2.4s ease-in-out infinite}@keyframes sig-taylor-swift-rh{0%{transform:translateX(-0.9px)}30%{transform:translateX(-0.9px)}82%{transform:translateX(-0.9px)}100%{transform:translateX(-0.9px)}}.sig-taylor-swift-heart{opacity:0;animation:sig-taylor-swift-heart 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes sig-taylor-swift-heart{0%,22%{opacity:0;transform:scale(.4)}34%{opacity:1;transform:scale(1.3)}46%{opacity:1;transform:scale(1)}58%{opacity:1;transform:scale(1.35)}72%{opacity:1;transform:scale(1)}84%,100%{opacity:0}}</style><g class=\"sig-taylor-swift-lu\"><path class=\"sig-taylor-swift-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-taylor-swift-lf\"><path class=\"sig-taylor-swift-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-taylor-swift-lu\"><path class=\"sig-taylor-swift-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#c4458a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-taylor-swift-lf\"><path class=\"sig-taylor-swift-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#c4458a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-taylor-swift-lh\"><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#f8d8c0\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-taylor-swift-ru\"><path class=\"sig-taylor-swift-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-taylor-swift-rf\"><path class=\"sig-taylor-swift-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-taylor-swift-ru\"><path class=\"sig-taylor-swift-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#c4458a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-taylor-swift-rf\"><path class=\"sig-taylor-swift-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#c4458a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-taylor-swift-rh\"><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#f8d8c0\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-taylor-swift-heart\"><path transform=\"translate(6 11.8) scale(1)\" d=\"M0 1.1 C-2.2 -0.4 -1.4 -2 0 -1 C1.4 -2 2.2 -0.4 0 1.1 Z\" fill=\"#e8565f\" stroke=\"#5b4636\" stroke-width=\"0.25\"/></g>",
+    "bodyClass": "sig-taylor-swift-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "두 손으로 하트를 만들어 팬들에게 보내요.",
+     "en": "She sends fans her signature hand heart.",
+     "zh": "用双手比心送给歌迷。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Taylor_Swift"
+  },
+  {
+   "id": "beyonce",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "비욘세",
+    "en": "Beyoncé",
+    "zh": "碧昂丝"
+   },
+   "desc": {
+    "ko": "힘 있는 노래와 화려한 무대로 유명한 미국의 가수예요.",
+    "en": "An American singer famous for powerful vocals and spectacular stage shows.",
+    "zh": "以强劲唱功和华丽舞台著称的美国歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "normal",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "female",
+    "age": "middle",
+    "skin": "#c68e62",
+    "hairColor": "#b9813f",
+    "outfit": "stage",
+    "suit": "#23263a",
+    "shirt": "#c9ced6",
+    "pants": "#c68e62",
+    "overlay": {
+     "front": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 9.5 0.2 11.5 0.8 13 L2.6 12.6 C2 10.5 1.4 8 1.9 6 C2.8 4.2 4.6 3.4 6 2.4 C7.4 3.4 9.2 4.2 10.1 6 C10.6 8 10 10.5 9.4 12.6 L11.2 13 C11.8 11.5 11.3 9.5 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#b9813f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.4 7 q0.8 1 0 2 q-0.8 1 0 2 M10.6 7 q-0.8 1 0 2 q0.8 1 0 2\" fill=\"none\" stroke=\"#f0cd7e\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#f0cd7e\" stroke-width=\"0.45\"/><path d=\"M1 5 Q-0.3 7.5 0.8 9 Q-0.4 11 0.9 12.8 L1.8 9 Z\" fill=\"#b9813f\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><g transform=\"translate(12 0) scale(-1 1)\"><path d=\"M1 5 Q-0.3 7.5 0.8 9 Q-0.4 11 0.9 12.8 L1.8 9 Z\" fill=\"#b9813f\" stroke=\"#5b4636\" stroke-width=\"0.2\"/></g><path d=\"M4.6 10.6 Q6 12.6 7.4 10.6\" fill=\"none\" stroke=\"#e8e8ee\" stroke-width=\"0.28\"/><path d=\"M4.2 11.4 L5 13.9 M7.8 11.4 L7 13.9\" fill=\"none\" stroke=\"#c9ced6\" stroke-width=\"0.25\"/><circle cx=\"6\" cy=\"12.2\" r=\"0.2\" fill=\"#e8e8ee\"/><circle cx=\"6\" cy=\"13\" r=\"0.2\" fill=\"#e8e8ee\"/><circle cx=\"5.2\" cy=\"12.6\" r=\"0.2\" fill=\"#e8e8ee\"/><circle cx=\"6.8\" cy=\"12.6\" r=\"0.2\" fill=\"#e8e8ee\"/><path d=\"M3.6 14.8 L5.5 14.8 L5.5 17.3 Q4 18 3.4 17 Z\" fill=\"#23263a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.5 14.8 L8.4 14.8 L8.6 17 Q8 18 6.5 17.3 Z\" fill=\"#23263a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 10 0.3 12 1 13.4 Q3.5 14.2 6 13.4 Q8.5 14.2 11 13.4 C11.7 12 11.3 10 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#b9813f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 3.5 q1 2 0 4 q-1 2 0 4 M6 2.5 q1 2 0 4 q-1 2.5 0 5 M9 3.5 q1 2 0 4 q-1 2 0 4\" fill=\"none\" stroke=\"#f0cd7e\" stroke-width=\"0.3\"/><path d=\"M3.6 14.8 L5.5 14.8 L5.5 17.3 Q4 18 3.4 17 Z\" fill=\"#23263a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.5 14.8 L8.4 14.8 L8.6 17 Q8 18 6.5 17.3 Z\" fill=\"#23263a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M6 0.8 C3 0.9 1.3 3 1.5 5 C2.6 4.2 4.2 3.8 5.4 3.6 C6.6 5 6.4 9 5.8 13 L10.4 13.2 C11.8 11 11.2 9 11.4 6 C11.4 2.6 9.4 0.8 6 0.8 Z\" fill=\"#b9813f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M7 4 q1 2 0 4 q-1 2 0 4 M9.4 4 q1 2 0 4 q-1 2 0 4\" fill=\"none\" stroke=\"#f0cd7e\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>.sig-beyonce-root{transform-box:view-box;transform-origin:6px 17px;animation:sig-beyonce-root 0.8s ease-in-out infinite}@keyframes sig-beyonce-root{0%,100%{transform:rotate(-4deg)}25%,75%{transform:translateY(-.7px)}50%{transform:rotate(4deg)}}</style><style>.sig-beyonce-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(164.43deg);animation:sig-beyonce-lu 1.6s ease-in-out infinite}@keyframes sig-beyonce-lu{0%{transform:rotate(164.43deg)}20%{transform:rotate(164.43deg)}40%{transform:rotate(164.43deg)}60%{transform:rotate(164.43deg)}80%{transform:rotate(164.43deg)}100%{transform:rotate(164.43deg)}}.sig-beyonce-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.9px) rotate(-95.74deg);animation:sig-beyonce-lf 1.6s ease-in-out infinite}@keyframes sig-beyonce-lf{0%{transform:translateX(-0.9px) rotate(-95.74deg)}20%{transform:translateX(-0.9px) rotate(-95.74deg)}40%{transform:translateX(-0.9px) rotate(-95.74deg)}60%{transform:translateX(-0.9px) rotate(-95.74deg)}80%{transform:translateX(-0.9px) rotate(-95.74deg)}100%{transform:translateX(-0.9px) rotate(-95.74deg)}}.sig-beyonce-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.63);animation:sig-beyonce-ls 1.6s ease-in-out infinite}@keyframes sig-beyonce-ls{0%{transform:scaleX(0.63)}20%{transform:scaleX(0.63)}40%{transform:scaleX(0.63)}60%{transform:scaleX(0.63)}80%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-beyonce-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.63);animation:sig-beyonce-lt 1.6s ease-in-out infinite}@keyframes sig-beyonce-lt{0%{transform:scaleX(0.63)}20%{transform:scaleX(0.63)}40%{transform:scaleX(0.63)}60%{transform:scaleX(0.63)}80%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-beyonce-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.9px);animation:sig-beyonce-lh 1.6s ease-in-out infinite}@keyframes sig-beyonce-lh{0%{transform:translateX(-0.9px)}20%{transform:translateX(-0.9px)}40%{transform:translateX(-0.9px)}60%{transform:translateX(-0.9px)}80%{transform:translateX(-0.9px)}100%{transform:translateX(-0.9px)}}.sig-beyonce-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(-11.12deg);animation:sig-beyonce-ru 1.6s ease-in-out infinite}@keyframes sig-beyonce-ru{0%{transform:rotate(-11.12deg)}20%{transform:rotate(-32.77deg)}40%{transform:rotate(-7.44deg)}60%{transform:rotate(-32.77deg)}80%{transform:rotate(3.09deg)}100%{transform:rotate(-11.12deg)}}.sig-beyonce-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(0px) rotate(-65.76deg);animation:sig-beyonce-rf 1.6s ease-in-out infinite}@keyframes sig-beyonce-rf{0%{transform:translateX(0px) rotate(-65.76deg)}20%{transform:translateX(0px) rotate(-40.73deg)}40%{transform:translateX(0px) rotate(-65.1deg)}60%{transform:translateX(0px) rotate(-40.73deg)}80%{transform:translateX(-0.32px) rotate(-69.83deg)}100%{transform:translateX(0px) rotate(-65.76deg)}}.sig-beyonce-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(1);animation:sig-beyonce-rs 1.6s ease-in-out infinite}@keyframes sig-beyonce-rs{0%{transform:scaleX(1)}20%{transform:scaleX(1)}40%{transform:scaleX(1)}60%{transform:scaleX(1)}80%{transform:scaleX(0.87)}100%{transform:scaleX(1)}}.sig-beyonce-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(1);animation:sig-beyonce-rt 1.6s ease-in-out infinite}@keyframes sig-beyonce-rt{0%{transform:scaleX(1)}20%{transform:scaleX(1)}40%{transform:scaleX(1)}60%{transform:scaleX(1)}80%{transform:scaleX(0.87)}100%{transform:scaleX(1)}}.sig-beyonce-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(0px);animation:sig-beyonce-rh 1.6s ease-in-out infinite}@keyframes sig-beyonce-rh{0%{transform:translateX(0px)}20%{transform:translateX(0px)}40%{transform:translateX(0px)}60%{transform:translateX(0px)}80%{transform:translateX(-0.32px)}100%{transform:translateX(0px)}}.sig-beyonce-rp{transform-box:view-box;transform-origin:13.1px 11.2px;transform:rotate(16.87deg);animation:sig-beyonce-rp 1.6s ease-in-out infinite}@keyframes sig-beyonce-rp{0%{transform:rotate(16.87deg)}20%{transform:rotate(-46.51deg)}40%{transform:rotate(22.54deg)}60%{transform:rotate(-51.51deg)}80%{transform:rotate(-3.26deg)}100%{transform:rotate(16.87deg)}}.sig-beyonce-ring{opacity:0;animation:sig-beyonce-ring 0.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes sig-beyonce-ring{0%,100%{opacity:0}50%{opacity:1}}</style><g class=\"sig-beyonce-lu\"><path class=\"sig-beyonce-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-beyonce-lf\"><path class=\"sig-beyonce-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-beyonce-lu\"><path class=\"sig-beyonce-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#23263a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-beyonce-lf\"><path class=\"sig-beyonce-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#23263a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-beyonce-lh\"><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#c68e62\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-beyonce-ru\"><path class=\"sig-beyonce-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-beyonce-rf\"><path class=\"sig-beyonce-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-beyonce-ru\"><path class=\"sig-beyonce-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#23263a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-beyonce-rf\"><path class=\"sig-beyonce-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#23263a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-beyonce-rh\"><g class=\"sig-beyonce-rv\"><g class=\"sig-beyonce-rp\"><g transform=\"translate(13.1 11.2)\"><path d=\"M0 0 H1.3 M.2 -.45 H1.1\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 0 H1.3 M.2 -.45 H1.1\" fill=\"none\" stroke=\"#c68e62\" stroke-width=\"0.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"1\" cy=\"0\" r=\".22\" fill=\"#ffd83a\"/></g></g></g><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#c68e62\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-beyonce-ring\"><path d=\"M11 3.4999999999999996 l.3 .8 .8 .3 -.8 .3 -.3 .8 -.3 -.8 -.8 -.3 .8 -.3 Z\" fill=\"#ffd83a\"/></g>",
+    "bodyClass": "sig-beyonce-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "\"싱글 레이디스\"처럼 한 손을 뒤집으며 반지 손가락을 뽐내요.",
+     "en": "She flips her hand, showing off the ring finger, as in \"Single Ladies\".",
+     "zh": "像《Single Ladies》那样翻转手掌秀无名指。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Beyoncé"
+  },
+  {
+   "id": "ed-sheeran",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "에드 시런",
+    "en": "Ed Sheeran",
+    "zh": "艾德·希兰"
+   },
+   "desc": {
+    "ko": "기타 하나와 루프 페달로 대형 공연장을 채우는 영국의 싱어송라이터예요.",
+    "en": "A British singer-songwriter who fills stadiums with a guitar and a loop pedal.",
+    "zh": "凭一把吉他和循环踏板撑起体育场演出的英国创作歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "normal",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "stubble",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "male",
+    "age": "middle",
+    "skin": "#f9d3bd",
+    "hairColor": "#d9712c",
+    "outfit": "tshirt",
+    "suit": "#3b4a63",
+    "shirt": "#ffffff",
+    "pants": "#4a5668",
+    "overlay": {
+     "front": "<path d=\"M1.3 6.8 C0.6 3.6 2 1.8 3.4 1.8 L3 0.6 L4.8 1.3 L5.6 0 L6.8 1.1 L8.6 0.4 L8.6 1.8 C10.4 2.2 11.4 4 10.7 6.8 Q10.2 4.8 8.8 4.2 L8.2 5 L7.2 4 L6 4.9 L5.2 3.9 L3.8 4.8 L3.4 4 Q1.8 4.8 1.3 6.8 Z\" fill=\"#d9712c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#f6a256\" stroke-width=\"0.45\"/><path d=\"M7.2 13.2 L11 10.2\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.9\"/><path d=\"M7.2 13.2 L11 10.2\" fill=\"none\" stroke=\"#8a5a32\" stroke-width=\"0.55\"/><circle cx=\"5.2\" cy=\"14.2\" r=\"1.75\" fill=\"#d99a52\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"6.7\" cy=\"13.2\" r=\"1.25\" fill=\"#d99a52\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"5.7\" cy=\"13.9\" r=\"0.55\" fill=\"#4a2f1d\"/><path d=\"M4.4 14.8 L10.6 10.4\" fill=\"none\" stroke=\"#fff5dd\" stroke-width=\"0.15\"/><path d=\"M3.6 10.6 L8.2 13\" fill=\"none\" stroke=\"#6b3f24\" stroke-width=\"0.45\"/>",
+     "back": "<path d=\"M1.2 7 C1 2.6 3.2 0.9 6 0.9 C8.8 0.9 11 2.6 10.8 7 Q10.4 9.4 8.6 9.4 Q6 10 3.4 9.4 Q1.6 9.4 1.2 7 Z\" fill=\"#d9712c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#f6a256\" stroke-width=\"0.45\"/><path d=\"M3.6 10.6 L8.4 13.6\" fill=\"none\" stroke=\"#6b3f24\" stroke-width=\"0.6\"/>",
+     "left": "<path d=\"M1.6 4.2 C2 1.8 4 0.8 6.4 0.9 C9.6 1 11.4 3 11.1 6.4 Q10.8 9 9 9.2 Q7.8 9 7.8 7.4 Q7.2 5.2 5.8 4.6 Q4 4.4 1.6 4.2 Z\" fill=\"#d9712c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2 4 L3 0.8 L4.6 2 L5.8 0.2 L7 1.4 Z\" fill=\"#d9712c\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#f6a256\" stroke-width=\"0.45\"/><circle cx=\"5.6\" cy=\"14\" r=\"1.6\" fill=\"#d99a52\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M4.4 13 L1.2 11.6\" fill=\"none\" stroke=\"#8a5a32\" stroke-width=\"0.55\"/>"
+    },
+    "custom": "<style>.sig-ed-sheeran-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(88.05deg);animation:sig-ed-sheeran-lu 0.9s ease-in-out infinite}@keyframes sig-ed-sheeran-lu{0%{transform:rotate(88.05deg)}50%{transform:rotate(89.48deg)}100%{transform:rotate(88.05deg)}}.sig-ed-sheeran-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.88px) rotate(-69.83deg);animation:sig-ed-sheeran-lf 0.9s ease-in-out infinite}@keyframes sig-ed-sheeran-lf{0%{transform:translateX(-0.88px) rotate(-69.83deg)}50%{transform:translateX(0px) rotate(-59.48deg)}100%{transform:translateX(-0.88px) rotate(-69.83deg)}}.sig-ed-sheeran-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.64);animation:sig-ed-sheeran-ls 0.9s ease-in-out infinite}@keyframes sig-ed-sheeran-ls{0%{transform:scaleX(0.64)}50%{transform:scaleX(1)}100%{transform:scaleX(0.64)}}.sig-ed-sheeran-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.64);animation:sig-ed-sheeran-lt 0.9s ease-in-out infinite}@keyframes sig-ed-sheeran-lt{0%{transform:scaleX(0.64)}50%{transform:scaleX(1)}100%{transform:scaleX(0.64)}}.sig-ed-sheeran-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.88px);animation:sig-ed-sheeran-lh 0.9s ease-in-out infinite}@keyframes sig-ed-sheeran-lh{0%{transform:translateX(-0.88px)}50%{transform:translateX(0px)}100%{transform:translateX(-0.88px)}}.sig-ed-sheeran-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(55.48deg);animation:sig-ed-sheeran-ru 0.9s ease-in-out infinite}@keyframes sig-ed-sheeran-ru{0%{transform:rotate(55.48deg)}50%{transform:rotate(55.48deg)}100%{transform:rotate(55.48deg)}}.sig-ed-sheeran-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.9px) rotate(-110.96deg);animation:sig-ed-sheeran-rf 0.9s ease-in-out infinite}@keyframes sig-ed-sheeran-rf{0%{transform:translateX(-0.9px) rotate(-110.96deg)}50%{transform:translateX(-0.9px) rotate(-110.96deg)}100%{transform:translateX(-0.9px) rotate(-110.96deg)}}.sig-ed-sheeran-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.63);animation:sig-ed-sheeran-rs 0.9s ease-in-out infinite}@keyframes sig-ed-sheeran-rs{0%{transform:scaleX(0.63)}50%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-ed-sheeran-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.63);animation:sig-ed-sheeran-rt 0.9s ease-in-out infinite}@keyframes sig-ed-sheeran-rt{0%{transform:scaleX(0.63)}50%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-ed-sheeran-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.9px);animation:sig-ed-sheeran-rh 0.9s ease-in-out infinite}@keyframes sig-ed-sheeran-rh{0%{transform:translateX(-0.9px)}50%{transform:translateX(-0.9px)}100%{transform:translateX(-0.9px)}}.sig-ed-sheeran-note{opacity:0;animation:sig-ed-sheeran-note 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes sig-ed-sheeran-note{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(-3px)}}</style><g class=\"sig-ed-sheeran-lu\"><path class=\"sig-ed-sheeran-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-ed-sheeran-lf\"><path class=\"sig-ed-sheeran-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-ed-sheeran-lu\"><path class=\"sig-ed-sheeran-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#3b4a63\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-ed-sheeran-lf\"><path class=\"sig-ed-sheeran-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#3b4a63\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-ed-sheeran-lh\"><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#f9d3bd\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-ed-sheeran-ru\"><path class=\"sig-ed-sheeran-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-ed-sheeran-rf\"><path class=\"sig-ed-sheeran-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-ed-sheeran-ru\"><path class=\"sig-ed-sheeran-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#3b4a63\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-ed-sheeran-rf\"><path class=\"sig-ed-sheeran-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#3b4a63\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-ed-sheeran-rh\"><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#f9d3bd\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-ed-sheeran-note\"><text x=\"11.1\" y=\"8\" font-size=\"2.2\" text-anchor=\"middle\" fill=\"#2f6fd0\">♪</text></g>"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "기타를 신나게 치며 혼자서 무대를 채워요.",
+     "en": "He strums his guitar and fills the stage on his own.",
+     "zh": "抱着吉他扫弦，一人撑起整个舞台。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Ed_Sheeran"
+  },
+  {
+   "id": "adele",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "아델",
+    "en": "Adele",
+    "zh": "阿黛尔"
+   },
+   "desc": {
+    "ko": "깊고 풍부한 목소리의 발라드로 사랑받는 영국의 가수예요.",
+    "en": "A British singer loved for ballads sung in a deep, rich voice.",
+    "zh": "以深厚嗓音演唱抒情歌而受喜爱的英国歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "broad",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "female",
+    "age": "middle",
+    "skin": "#f8d6c0",
+    "hairColor": "#b9864a",
+    "outfit": "dress",
+    "suit": "#1f2233",
+    "shirt": "#1f2233",
+    "overlay": {
+     "front": "<path d=\"M6 0.6 C2 0.6 0.4 3.4 0.7 7 C0.9 9 -0.2 10.6 0.4 11.6 Q1.8 13 3.4 11.6 C2 10.4 1.6 8 2 6.2 Q4.8 5.4 7.6 2.8 Q9.4 4 10 6.2 C10.4 8 10 10.4 8.6 11.6 Q10.2 13 11.6 11.6 C12.2 10.6 11.1 9 11.3 7 C11.6 3.4 10 0.6 6 0.6 Z\" fill=\"#b9864a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#e8c07e\" stroke-width=\"0.45\"/><path d=\"M3.2 6.6 L4.9 6.7 M3.2 6.6 L2.7 6.1 M8.8 6.6 L7.1 6.7 M8.8 6.6 L9.3 6.1\" fill=\"none\" stroke=\"#2a1c16\" stroke-width=\"0.3\"/><circle cx=\"4.4\" cy=\"11.6\" r=\"0.2\" fill=\"#aab4ff\"/><circle cx=\"7.4\" cy=\"11.3\" r=\"0.2\" fill=\"#aab4ff\"/><circle cx=\"5.6\" cy=\"12.8\" r=\"0.2\" fill=\"#aab4ff\"/><circle cx=\"3.8\" cy=\"14\" r=\"0.2\" fill=\"#aab4ff\"/><circle cx=\"8\" cy=\"13.8\" r=\"0.2\" fill=\"#aab4ff\"/><circle cx=\"6.6\" cy=\"14.8\" r=\"0.2\" fill=\"#aab4ff\"/><circle cx=\"4.8\" cy=\"15.6\" r=\"0.2\" fill=\"#aab4ff\"/><circle cx=\"7.6\" cy=\"15.8\" r=\"0.2\" fill=\"#aab4ff\"/><circle cx=\"1.6\" cy=\"8.6\" r=\"0.35\" fill=\"#f2c641\"/><circle cx=\"10.4\" cy=\"8.6\" r=\"0.35\" fill=\"#f2c641\"/>",
+     "back": "<path d=\"M6 0.6 C2 0.6 0.4 3.4 0.7 7 C0.9 9 -0.2 10.6 0.4 11.6 Q3 13.2 6 11.8 Q9 13.2 11.6 11.6 C12.2 10.6 11.1 9 11.3 7 C11.6 3.4 10 0.6 6 0.6 Z\" fill=\"#b9864a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#e8c07e\" stroke-width=\"0.45\"/>",
+     "left": "<path d=\"M6 0.7 C3 0.8 1.3 3 1.5 5.4 C2.8 5 4.4 4.2 5.4 3.2 C6.8 5 6.6 8 5.4 11.4 Q7.6 13 10.8 11.8 C12.2 10.4 11.2 9 11.4 6 C11.4 2.6 9.4 0.7 6 0.7 Z\" fill=\"#b9864a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#e8c07e\" stroke-width=\"0.45\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "sing",
+    "trait": {
+     "ko": "볼륨 있게 말린 머리, 길게 뺀 아이라인, 반짝이는 검은 드레스예요.",
+     "en": "Voluminous curled hair, winged eyeliner and a sparkling black dress.",
+     "zh": "蓬松卷发、上挑眼线和闪亮黑裙。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Adele"
+  },
+  {
+   "id": "billie-eilish",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "빌리 아일리시",
+    "en": "Billie Eilish",
+    "zh": "比莉·艾利什"
+   },
+   "desc": {
+    "ko": "속삭이는 듯한 독특한 음색으로 유명한 미국의 싱어송라이터예요.",
+    "en": "An American singer-songwriter known for a distinctive, whispery voice.",
+    "zh": "以独特的气声唱腔闻名的美国创作歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "broad",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "arched",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "gender": "female",
+    "age": "young",
+    "skin": "#f9dcc8",
+    "hairColor": "#241c1d",
+    "outfit": "tshirt",
+    "suit": "#4f56b8",
+    "shirt": "#6d74d0",
+    "pants": "#2b2b36",
+    "overlay": {
+     "front": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 9.5 0.2 11.5 0.8 13 L2.6 12.6 C2 10.5 1.4 8 1.9 6 C2.8 4.2 4.6 3.4 6 2.4 C7.4 3.4 9.2 4.2 10.1 6 C10.6 8 10 10.5 9.4 12.6 L11.2 13 C11.8 11.5 11.3 9.5 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#241c1d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#5a4a4e\" stroke-width=\"0.45\"/><path d=\"M1.2 4.6 C1.2 1.4 3.4 0.3 6 0.3 C8.6 0.3 10.8 1.4 10.8 4.6 Q6 3.4 1.2 4.6 Z\" fill=\"#8f9a5a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.3 4.4 Q6 3.2 10.7 4.4\" fill=\"none\" stroke=\"#6f7a42\" stroke-width=\"0.7\"/><circle cx=\"6\" cy=\"2\" r=\"0.7\" fill=\"#e8e4c8\"/><path d=\"M2.6 10.6 Q6 9.8 9.4 10.6 L10 14.6 L2 14.6 Z\" fill=\"#4f56b8\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M4.6 10.4 L6 11.6 L7.4 10.4\" fill=\"#6d74d0\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><path d=\"M4.6 10.6 Q6 12.6 7.4 10.6\" fill=\"none\" stroke=\"#d9dde4\" stroke-width=\"0.28\"/><path d=\"M4.6 10.6 Q6 14 7.4 10.6\" fill=\"none\" stroke=\"#d9dde4\" stroke-width=\"0.28\"/><path d=\"M5.6 12.2 h0.8 v1.3 h-0.8 Z\" fill=\"#c9e0d0\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M2.3 13.4 L4 12.4 M9.7 13.4 L8 12.4\" fill=\"none\" stroke=\"#c23b4a\" stroke-width=\"0.4\"/>",
+     "back": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 10 0.3 12 1 13.4 Q3.5 14.2 6 13.4 Q8.5 14.2 11 13.4 C11.7 12 11.3 10 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#241c1d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#5a4a4e\" stroke-width=\"0.45\"/><path d=\"M1.2 4.8 C1.2 1.4 3.4 0.3 6 0.3 C8.6 0.3 10.8 1.4 10.8 4.8 Z\" fill=\"#8f9a5a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 4.6 Q6 6.6 9.2 4.6 Z\" fill=\"#6f7a42\" stroke=\"#5b4636\" stroke-width=\"0.25\"/>",
+     "left": "<path d=\"M6 0.8 C3 0.9 1.3 3 1.5 5 C2.6 4.2 4.2 3.8 5.4 3.6 C6.6 5 6.4 9 5.8 13 L10.4 13.2 C11.8 11 11.2 9 11.4 6 C11.4 2.6 9.4 0.8 6 0.8 Z\" fill=\"#241c1d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#5a4a4e\" stroke-width=\"0.45\"/><path d=\"M1.6 4 C2 1.4 4 0.3 6.4 0.3 C9 0.3 11 1.8 11 4.4 Q6 3 1.6 4 Z\" fill=\"#8f9a5a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M10.6 3.6 Q12.2 4 11.8 5 L10.6 4.6 Z\" fill=\"#6f7a42\" stroke=\"#5b4636\" stroke-width=\"0.25\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "dance",
+    "trait": {
+     "ko": "거꾸로 쓴 모자, 헐렁한 큰 옷, 목걸이를 하고 무대를 방방 뛰어요.",
+     "en": "Backwards cap, oversized clothes and necklaces, bouncing around the stage.",
+     "zh": "反戴帽子、超大号衣服配项链，满台蹦跳。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Billie_Eilish"
+  },
+  {
+   "id": "ariana-grande",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "아리아나 그란데",
+    "en": "Ariana Grande",
+    "zh": "爱莉安娜·格兰德"
+   },
+   "desc": {
+    "ko": "넓은 음역과 휘슬 창법으로 유명한 미국의 가수이자 배우예요.",
+    "en": "An American singer and actor known for a wide vocal range and whistle notes.",
+    "zh": "以宽广音域和海豚音著称的美国歌手兼演员。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "slim",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "female",
+    "age": "young",
+    "skin": "#f3cbab",
+    "hairColor": "#6b3f2a",
+    "outfit": "dress",
+    "suit": "#f4eef4",
+    "shirt": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M6.4 1.2 C8 -0.6 11.6 -0.2 11.8 3 C12 6 11 9 12 13.4 C9.6 12 10 8 10.2 5 C10 2.6 8.4 1.6 6.4 1.2 Z\" fill=\"#6b3f2a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M9 1.2 Q11.4 2.4 11 6\" fill=\"none\" stroke=\"#a8714c\" stroke-width=\"0.3\"/><path d=\"M6.8 1.3 L8.2 2\" fill=\"none\" stroke=\"#f4a6c0\" stroke-width=\"0.7\"/><path d=\"M1.2 6.6 C0.8 2.6 3 1 6 1 C9 1 11.2 2.6 10.8 6.6 Q10 3.8 7.8 3.2 Q6.6 3 6 2.6 Q5.4 3 4.2 3.2 Q2 3.8 1.2 6.6 Z\" fill=\"#6b3f2a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#a8714c\" stroke-width=\"0.45\"/><path d=\"M4 6.5 L3 6 M8 6.5 L9 6\" fill=\"none\" stroke=\"#2a1c16\" stroke-width=\"0.3\"/><path d=\"M4.4 10.5 L4.6 11.6 M7.6 10.5 L7.4 11.6\" fill=\"none\" stroke=\"#d9dde4\" stroke-width=\"0.25\"/><path d=\"M4 12 h4 M3.6 13.4 h4.8 M5 11.6 v4.6 M7 11.6 v4.6\" fill=\"none\" stroke=\"#cfc6d6\" stroke-width=\"0.15\"/>",
+     "back": "<path d=\"M1.2 7 C1 2.6 3.2 0.9 6 0.9 C8.8 0.9 11 2.6 10.8 7 Q10.4 9.4 8.6 9.4 Q6 10 3.4 9.4 Q1.6 9.4 1.2 7 Z\" fill=\"#6b3f2a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M4.8 1.4 C6 0.4 7.6 0.8 7.6 2.6 C8.6 6 6.6 10 7.6 14 C4.6 13 4 8 4.6 4.4 Z\" fill=\"#6b3f2a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M5 2 L7.2 2\" fill=\"none\" stroke=\"#f4a6c0\" stroke-width=\"0.7\"/><path d=\"M6 3.5 Q7 7 6 11\" fill=\"none\" stroke=\"#a8714c\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M1.6 4.2 C2 1.8 4 0.8 6.4 0.9 C9.6 1 11.4 3 11.1 6.4 Q10.8 9 9 9.2 Q7.8 9 7.8 7.4 Q7.2 5.2 5.8 4.6 Q4 4.4 1.6 4.2 Z\" fill=\"#6b3f2a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8 1 C10.6 -0.4 12 1.6 11.8 4.6 C11.6 8 10.6 10 12 13.6 C9 12.4 9.4 8 10 5.4 C10.2 3.2 9.4 2 8 1 Z\" fill=\"#6b3f2a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8 1.2 L9.2 2.6\" fill=\"none\" stroke=\"#f4a6c0\" stroke-width=\"0.7\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#a8714c\" stroke-width=\"0.45\"/>"
+    },
+    "custom": "<style>.sig-ariana-grande-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(-65.91deg);animation:sig-ariana-grande-lu 2.8s ease-in-out infinite}@keyframes sig-ariana-grande-lu{0%{transform:rotate(-65.91deg)}25%{transform:rotate(-69.43deg)}42%{transform:rotate(-69.43deg)}55%{transform:rotate(-69.43deg)}72%{transform:rotate(-69.43deg)}100%{transform:rotate(-65.91deg)}}.sig-ariana-grande-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.9px) rotate(96.76deg);animation:sig-ariana-grande-lf 2.8s ease-in-out infinite}@keyframes sig-ariana-grande-lf{0%{transform:translateX(-0.9px) rotate(96.76deg)}25%{transform:translateX(-0.9px) rotate(93.18deg)}42%{transform:translateX(-0.9px) rotate(93.18deg)}55%{transform:translateX(-0.9px) rotate(93.18deg)}72%{transform:translateX(-0.9px) rotate(93.18deg)}100%{transform:translateX(-0.9px) rotate(96.76deg)}}.sig-ariana-grande-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.63);animation:sig-ariana-grande-ls 2.8s ease-in-out infinite}@keyframes sig-ariana-grande-ls{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}42%{transform:scaleX(0.63)}55%{transform:scaleX(0.63)}72%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-ariana-grande-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.63);animation:sig-ariana-grande-lt 2.8s ease-in-out infinite}@keyframes sig-ariana-grande-lt{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}42%{transform:scaleX(0.63)}55%{transform:scaleX(0.63)}72%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-ariana-grande-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.9px);animation:sig-ariana-grande-lh 2.8s ease-in-out infinite}@keyframes sig-ariana-grande-lh{0%{transform:translateX(-0.9px)}25%{transform:translateX(-0.9px)}42%{transform:translateX(-0.9px)}55%{transform:translateX(-0.9px)}72%{transform:translateX(-0.9px)}100%{transform:translateX(-0.9px)}}.sig-ariana-grande-lp{transform-box:view-box;transform-origin:8.5px 11.2px;transform:rotate(-30.86deg);animation:sig-ariana-grande-lp 2.8s ease-in-out infinite}@keyframes sig-ariana-grande-lp{0%{transform:rotate(-30.86deg)}25%{transform:rotate(-23.76deg)}42%{transform:rotate(-23.76deg)}55%{transform:rotate(-23.76deg)}72%{transform:rotate(-23.76deg)}100%{transform:rotate(-30.86deg)}}.sig-ariana-grande-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(11.9deg);animation:sig-ariana-grande-ru 2.8s ease-in-out infinite}@keyframes sig-ariana-grande-ru{0%{transform:rotate(11.9deg)}25%{transform:rotate(-20.57deg)}42%{transform:rotate(11.93deg)}55%{transform:rotate(-31.16deg)}72%{transform:rotate(24.61deg)}100%{transform:rotate(11.9deg)}}.sig-ariana-grande-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.9px) rotate(84.52deg);animation:sig-ariana-grande-rf 2.8s ease-in-out infinite}@keyframes sig-ariana-grande-rf{0%{transform:translateX(-0.9px) rotate(84.52deg)}25%{transform:translateX(0px) rotate(-58.55deg)}42%{transform:translateX(-0.21px) rotate(-69.83deg)}55%{transform:translateX(0px) rotate(-48.12deg)}72%{transform:translateX(-0.35px) rotate(-69.83deg)}100%{transform:translateX(-0.9px) rotate(84.52deg)}}.sig-ariana-grande-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.63);animation:sig-ariana-grande-rs 2.8s ease-in-out infinite}@keyframes sig-ariana-grande-rs{0%{transform:scaleX(0.63)}25%{transform:scaleX(1)}42%{transform:scaleX(0.91)}55%{transform:scaleX(1)}72%{transform:scaleX(0.85)}100%{transform:scaleX(0.63)}}.sig-ariana-grande-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.63);animation:sig-ariana-grande-rt 2.8s ease-in-out infinite}@keyframes sig-ariana-grande-rt{0%{transform:scaleX(0.63)}25%{transform:scaleX(1)}42%{transform:scaleX(0.91)}55%{transform:scaleX(1)}72%{transform:scaleX(0.85)}100%{transform:scaleX(0.63)}}.sig-ariana-grande-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.9px);animation:sig-ariana-grande-rh 2.8s ease-in-out infinite}@keyframes sig-ariana-grande-rh{0%{transform:translateX(-0.9px)}25%{transform:translateX(0px)}42%{transform:translateX(-0.21px)}55%{transform:translateX(0px)}72%{transform:translateX(-0.35px)}100%{transform:translateX(-0.9px)}}.sig-ariana-grande-note{opacity:0;animation:sig-ariana-grande-note 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes sig-ariana-grande-note{0%,40%{opacity:0;transform:translateY(0)}55%{opacity:1}90%,100%{opacity:0;transform:translateY(-2.5px)}}</style><g class=\"sig-ariana-grande-lu\"><path class=\"sig-ariana-grande-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-ariana-grande-lf\"><path class=\"sig-ariana-grande-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-ariana-grande-lu\"><path class=\"sig-ariana-grande-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#f4eef4\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-ariana-grande-lf\"><path class=\"sig-ariana-grande-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#f4eef4\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-ariana-grande-lh\"><g class=\"sig-ariana-grande-lv\"><g class=\"sig-ariana-grande-lp\"><g transform=\"translate(8.5 11.2)\"><path d=\"M0 0 L.3 -.9\" stroke=\"#3a3533\" stroke-width=\".6\"/><circle cx=\"0.35\" cy=\"-1.2\" r=\"0.55\" fill=\"#e58bb0\" stroke=\"#5b4636\" stroke-width=\"0.25\"/></g></g></g><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#f3cbab\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-ariana-grande-ru\"><path class=\"sig-ariana-grande-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-ariana-grande-rf\"><path class=\"sig-ariana-grande-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-ariana-grande-ru\"><path class=\"sig-ariana-grande-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#f4eef4\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-ariana-grande-rf\"><path class=\"sig-ariana-grande-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#f4eef4\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-ariana-grande-rh\"><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#f3cbab\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-ariana-grande-note\"><text x=\"1.3\" y=\"6\" font-size=\"2.4\" text-anchor=\"middle\" fill=\"#c0408a\">♬</text></g>"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "마이크를 들고 긴 포니테일을 찰랑 넘겨요.",
+     "en": "Mic in hand, she flips her high ponytail.",
+     "zh": "手握麦克风，甩一甩高马尾。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Ariana_Grande"
+  },
+  {
+   "id": "bruno-mars",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "브루노 마스",
+    "en": "Bruno Mars",
+    "zh": "布鲁诺·马尔斯"
+   },
+   "desc": {
+    "ko": "펑크와 팝을 신나게 섞는 노래와 춤으로 사랑받는 미국의 가수예요.",
+    "en": "An American singer and performer loved for his lively blend of funk, pop and dance.",
+    "zh": "以活力四射的放克流行与舞步受喜爱的美国歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "normal",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "goatee",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "grin",
+    "gender": "male",
+    "age": "middle",
+    "skin": "#c99470",
+    "hairColor": "#1d1614",
+    "outfit": "jersey",
+    "suit": "#2c3270",
+    "shirt": "#ffffff",
+    "pants": "#1d1f30",
+    "overlay": {
+     "front": "<circle cx=\"1.8\" cy=\"5.4\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"1.7\" cy=\"6.8\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"10.2\" cy=\"5.4\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"10.3\" cy=\"6.8\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M2 4.2 C1.8 0.8 3.8 -0.2 6 -0.2 C8.2 -0.2 10.2 0.8 10 4.2 Z\" fill=\"#23264f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1 4.4 Q6 2.8 11 4.4 Q9 5.2 6 4.8 Q3 5.2 1 4.4 Z\" fill=\"#171938\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"6\" cy=\"2\" r=\"1\" fill=\"#d6453d\" stroke=\"#f2c641\" stroke-width=\"0.3\"/><path d=\"M4.2 10.6 V14 M5.1 10.5 V14 M6.9 10.5 V14 M7.8 10.6 V14\" fill=\"none\" stroke=\"#8f9be0\" stroke-width=\"0.15\"/><path d=\"M4.9 11.9 h2.2 v1.9 h-2.2 Z\" fill=\"#2c3270\" stroke=\"none\" stroke-width=\"0\"/><text x=\"6\" y=\"13.5\" font-size=\"1.9\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"bold\">24</text><path d=\"M4.6 10.6 Q6 12.6 7.4 10.6\" fill=\"none\" stroke=\"#f2c641\" stroke-width=\"0.28\"/><path d=\"M4.6 10.6 Q6 11.8 7.4 10.6\" fill=\"none\" stroke=\"#f2c641\" stroke-width=\"0.28\"/>",
+     "back": "<path d=\"M1.2 7 C1 2.6 3.2 0.9 6 0.9 C8.8 0.9 11 2.6 10.8 7 Q10.4 9.4 8.6 9.4 Q6 10 3.4 9.4 Q1.6 9.4 1.2 7 Z\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"2.4\" cy=\"8.4\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"4.2\" cy=\"9\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"6\" cy=\"9.2\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"7.8\" cy=\"9\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"9.6\" cy=\"8.4\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M2 4.2 C1.8 0.8 3.8 -0.2 6 -0.2 C8.2 -0.2 10.2 0.8 10 4.2 Z\" fill=\"#23264f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1 4.4 Q6 2.8 11 4.4 Q9 5.2 6 4.8 Q3 5.2 1 4.4 Z\" fill=\"#171938\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"6\" cy=\"2\" r=\"1\" fill=\"#d6453d\" stroke=\"#f2c641\" stroke-width=\"0.3\"/><path d=\"M4.2 10.6 V14 M5.1 10.5 V14 M6.9 10.5 V14 M7.8 10.6 V14\" fill=\"none\" stroke=\"#8f9be0\" stroke-width=\"0.15\"/><text x=\"6\" y=\"13.2\" font-size=\"2.2\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"bold\">24</text>",
+     "left": "<path d=\"M1.6 4.2 C2 1.8 4 0.8 6.4 0.9 C9.6 1 11.4 3 11.1 6.4 Q10.8 9 9 9.2 Q7.8 9 7.8 7.4 Q7.2 5.2 5.8 4.6 Q4 4.4 1.6 4.2 Z\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"8.6\" cy=\"7.6\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"10\" cy=\"7\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"10.4\" cy=\"5.4\" r=\"0.9\" fill=\"#1d1614\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M2.4 3.8 C2.6 0.8 4.4 -0.2 6.4 -0.2 C9 -0.2 10.8 1.4 10.6 4.2 Z\" fill=\"#23264f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M0.2 4.6 Q2.4 3 6 3.8 L4.6 4.4 Q2 4.4 0.2 4.6 Z\" fill=\"#171938\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>.sig-bruno-mars-root{transform-box:view-box;transform-origin:6px 17px;animation:sig-bruno-mars-root 1s ease-in-out infinite}@keyframes sig-bruno-mars-root{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}</style><style>.sig-bruno-mars-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(206.02deg);animation:sig-bruno-mars-lu 2s ease-in-out infinite}@keyframes sig-bruno-mars-lu{0%{transform:rotate(206.02deg)}18%{transform:rotate(149.54deg)}30%{transform:rotate(149.54deg)}42%{transform:rotate(149.54deg)}62%{transform:rotate(167.56deg)}75%{transform:rotate(145.28deg)}88%{transform:rotate(173.97deg)}100%{transform:rotate(206.02deg)}}.sig-bruno-mars-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.9px) rotate(-102.45deg);animation:sig-bruno-mars-lf 2s ease-in-out infinite}@keyframes sig-bruno-mars-lf{0%{transform:translateX(-0.9px) rotate(-102.45deg)}18%{transform:translateX(-0.79px) rotate(-69.83deg)}30%{transform:translateX(-0.79px) rotate(-69.83deg)}42%{transform:translateX(-0.79px) rotate(-69.83deg)}62%{transform:translateX(-0.49px) rotate(69.83deg)}75%{transform:translateX(-0.9px) rotate(79.37deg)}88%{transform:translateX(-0.38px) rotate(69.83deg)}100%{transform:translateX(-0.9px) rotate(-102.45deg)}}.sig-bruno-mars-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.63);animation:sig-bruno-mars-ls 2s ease-in-out infinite}@keyframes sig-bruno-mars-ls{0%{transform:scaleX(0.63)}18%{transform:scaleX(0.67)}30%{transform:scaleX(0.67)}42%{transform:scaleX(0.67)}62%{transform:scaleX(0.8)}75%{transform:scaleX(0.63)}88%{transform:scaleX(0.84)}100%{transform:scaleX(0.63)}}.sig-bruno-mars-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.63);animation:sig-bruno-mars-lt 2s ease-in-out infinite}@keyframes sig-bruno-mars-lt{0%{transform:scaleX(0.63)}18%{transform:scaleX(0.67)}30%{transform:scaleX(0.67)}42%{transform:scaleX(0.67)}62%{transform:scaleX(0.8)}75%{transform:scaleX(0.63)}88%{transform:scaleX(0.84)}100%{transform:scaleX(0.63)}}.sig-bruno-mars-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.9px);animation:sig-bruno-mars-lh 2s ease-in-out infinite}@keyframes sig-bruno-mars-lh{0%{transform:translateX(-0.9px)}18%{transform:translateX(-0.79px)}30%{transform:translateX(-0.79px)}42%{transform:translateX(-0.79px)}62%{transform:translateX(-0.49px)}75%{transform:translateX(-0.9px)}88%{transform:translateX(-0.38px)}100%{transform:translateX(-0.9px)}}.sig-bruno-mars-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(-26.02deg);animation:sig-bruno-mars-ru 2s ease-in-out infinite}@keyframes sig-bruno-mars-ru{0%{transform:rotate(-26.02deg)}18%{transform:rotate(145.08deg)}30%{transform:rotate(163.68deg)}42%{transform:rotate(145.08deg)}62%{transform:rotate(12.44deg)}75%{transform:rotate(34.72deg)}88%{transform:rotate(6.03deg)}100%{transform:rotate(-26.02deg)}}.sig-bruno-mars-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.9px) rotate(102.45deg);animation:sig-bruno-mars-rf 2s ease-in-out infinite}@keyframes sig-bruno-mars-rf{0%{transform:translateX(-0.9px) rotate(102.45deg)}18%{transform:translateX(-0.14px) rotate(69.83deg)}30%{transform:translateX(0px) rotate(13.32deg)}42%{transform:translateX(-0.27px) rotate(69.83deg)}62%{transform:translateX(-0.49px) rotate(290.17deg)}75%{transform:translateX(-0.9px) rotate(280.63deg)}88%{transform:translateX(-0.38px) rotate(290.17deg)}100%{transform:translateX(-0.9px) rotate(462.45deg)}}.sig-bruno-mars-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.63);animation:sig-bruno-mars-rs 2s ease-in-out infinite}@keyframes sig-bruno-mars-rs{0%{transform:scaleX(0.63)}18%{transform:scaleX(0.94)}30%{transform:scaleX(1)}42%{transform:scaleX(0.89)}62%{transform:scaleX(0.8)}75%{transform:scaleX(0.63)}88%{transform:scaleX(0.84)}100%{transform:scaleX(0.63)}}.sig-bruno-mars-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.63);animation:sig-bruno-mars-rt 2s ease-in-out infinite}@keyframes sig-bruno-mars-rt{0%{transform:scaleX(0.63)}18%{transform:scaleX(0.94)}30%{transform:scaleX(1)}42%{transform:scaleX(0.89)}62%{transform:scaleX(0.8)}75%{transform:scaleX(0.63)}88%{transform:scaleX(0.84)}100%{transform:scaleX(0.63)}}.sig-bruno-mars-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.9px);animation:sig-bruno-mars-rh 2s ease-in-out infinite}@keyframes sig-bruno-mars-rh{0%{transform:translateX(-0.9px)}18%{transform:translateX(-0.14px)}30%{transform:translateX(0px)}42%{transform:translateX(-0.27px)}62%{transform:translateX(-0.49px)}75%{transform:translateX(-0.9px)}88%{transform:translateX(-0.38px)}100%{transform:translateX(-0.9px)}}.sig-bruno-mars-snap{opacity:0;animation:sig-bruno-mars-snap 1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes sig-bruno-mars-snap{0%,45%{opacity:0;transform:scale(.4)}65%{opacity:1;transform:scale(1.1)}100%{opacity:0}}</style><g class=\"sig-bruno-mars-lu\"><path class=\"sig-bruno-mars-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-bruno-mars-lf\"><path class=\"sig-bruno-mars-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-bruno-mars-lu\"><path class=\"sig-bruno-mars-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#2c3270\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-bruno-mars-lf\"><path class=\"sig-bruno-mars-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#2c3270\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-bruno-mars-lh\"><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#c99470\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-bruno-mars-ru\"><path class=\"sig-bruno-mars-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-bruno-mars-rf\"><path class=\"sig-bruno-mars-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-bruno-mars-ru\"><path class=\"sig-bruno-mars-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#2c3270\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-bruno-mars-rf\"><path class=\"sig-bruno-mars-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#2c3270\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-bruno-mars-rh\"><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#c99470\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-bruno-mars-snap\"><path d=\"M0.9 6.300000000000001 l.3 .8 .8 .3 -.8 .3 -.3 .8 -.3 -.8 -.8 -.3 .8 -.3 Z\" fill=\"#ffd83a\"/><path d=\"M11.1 6.300000000000001 l.3 .8 .8 .3 -.8 .3 -.3 .8 -.3 -.8 -.8 -.3 .8 -.3 Z\" fill=\"#ffd83a\"/></g>",
+    "bodyClass": "sig-bruno-mars-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "어깨를 툭툭 털고 손가락을 튕기며 펑키하게 춤춰요.",
+     "en": "He brushes his shoulder and snaps his fingers, funk style.",
+     "zh": "掸掸肩、打响指，跳起放克舞步。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Bruno_Mars"
+  },
+  {
+   "id": "lady-gaga",
+   "role": {
+    "ko": "가수·배우",
+    "en": "Singer and actor",
+    "zh": "歌手、演员"
+   },
+   "name": {
+    "ko": "레이디 가가",
+    "en": "Lady Gaga",
+    "zh": "Lady Gaga"
+   },
+   "desc": {
+    "ko": "파격적인 무대 의상과 뛰어난 가창력으로 유명한 미국의 가수이자 배우예요.",
+    "en": "An American singer and actor famous for daring stage costumes and strong vocals.",
+    "zh": "以大胆舞台造型和出色唱功闻名的美国歌手兼演员。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "slim",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "female",
+    "age": "middle",
+    "skin": "#f7d8c4",
+    "hairColor": "#eee6d2",
+    "outfit": "dress",
+    "suit": "#1d2340",
+    "shirt": "#1d2340",
+    "overlay": {
+     "front": "<path d=\"M1.2 6.6 C0.8 2.6 3 1.2 6 1.2 C9 1.2 11.2 2.6 10.8 6.6 Q10 4 8 3.4 Q6 4.4 3.4 4.2 Q1.8 4.8 1.2 6.6 Z\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"1.8\" cy=\"2.6\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M1.4 2.2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"3\" cy=\"2.8000000000000003\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M2.6 2.2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"4.2\" cy=\"2.6\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M3.8000000000000003 2.2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"5.3999999999999995\" cy=\"2.8000000000000003\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M4.999999999999999 2.2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"6.6\" cy=\"2.6\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M6.199999999999999 2.2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"7.8\" cy=\"2.8000000000000003\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M7.3999999999999995 2.2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"9\" cy=\"2.6\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M8.6 2.2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"10.200000000000001\" cy=\"2.8000000000000003\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M9.8 2.2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><path d=\"M2 1.9 L10 1.9\" fill=\"none\" stroke=\"#2a2421\" stroke-width=\"0.3\"/><path d=\"M5.2 9 Q6 9.6 6.8 9\" fill=\"none\" stroke=\"#c01f45\" stroke-width=\"0.55\"/><path d=\"M6.6 12 Q7.4 11 8.6 11.2 Q9.4 10.2 9.8 11 Q9 11.4 9.2 12.2 L7.8 12.6 L7.4 13.4 L7.2 12.6 Z\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M2.9 15.4 Q6 14 9.1 15.4 L9.6 17 L2.4 17 Z\" fill=\"#c4243a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": "<path d=\"M1.2 7 C1 2.6 3.2 0.9 6 0.9 C8.8 0.9 11 2.6 10.8 7 Q10.4 9.4 8.6 9.4 Q6 10 3.4 9.4 Q1.6 9.4 1.2 7 Z\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"1.8\" cy=\"2.8\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M1.4 2.4 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"3\" cy=\"3\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M2.6 2.4 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"4.2\" cy=\"2.8\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M3.8000000000000003 2.4 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"5.3999999999999995\" cy=\"3\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M4.999999999999999 2.4 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"6.6\" cy=\"2.8\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M6.199999999999999 2.4 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"7.8\" cy=\"3\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M7.3999999999999995 2.4 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"9\" cy=\"2.8\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M8.6 2.4 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"10.200000000000001\" cy=\"3\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M9.8 2.4 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"6\" cy=\"6.6\" r=\"2\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M4.6 6.6 Q6 5 7.4 6.6 Q6 8.4 4.8 7\" fill=\"none\" stroke=\"#cfc4a6\" stroke-width=\"0.3\"/><path d=\"M2.9 15.4 Q6 14 9.1 15.4 L9.6 17 L2.4 17 Z\" fill=\"#c4243a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M1.6 4.2 C2 1.8 4 0.8 6.4 0.9 C9.6 1 11.4 3 11.1 6.4 Q10.8 9 9 9.2 Q7.8 9 7.8 7.4 Q7.2 5.2 5.8 4.6 Q4 4.4 1.6 4.2 Z\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"2.4\" cy=\"2.4\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M2 2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"3.5999999999999996\" cy=\"2.6\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M3.1999999999999997 2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"4.8\" cy=\"2.4\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M4.3999999999999995 2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"6\" cy=\"2.6\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M5.6 2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"7.199999999999999\" cy=\"2.4\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M6.799999999999999 2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"8.4\" cy=\"2.6\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M8 2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"9.6\" cy=\"2.4\" r=\"0.75\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M9.2 2 l0.45 0.5 l0.35 -0.5\" fill=\"none\" stroke=\"#b9a878\" stroke-width=\"0.25\"/><circle cx=\"9.8\" cy=\"6.6\" r=\"1.7\" fill=\"#eee6d2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>.sig-lady-gaga-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(-174.31deg);animation:sig-lady-gaga-lu 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-lu{0%{transform:rotate(-174.31deg)}35%{transform:rotate(-143.9deg)}65%{transform:rotate(-190.86deg)}100%{transform:rotate(-174.31deg)}}.sig-lady-gaga-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.71px) rotate(69.83deg);animation:sig-lady-gaga-lf 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-lf{0%{transform:translateX(-0.71px) rotate(69.83deg)}35%{transform:translateX(0px) rotate(47.65deg)}65%{transform:translateX(-0.9px) rotate(92.17deg)}100%{transform:translateX(-0.71px) rotate(69.83deg)}}.sig-lady-gaga-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.7);animation:sig-lady-gaga-ls 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-ls{0%{transform:scaleX(0.7)}35%{transform:scaleX(1)}65%{transform:scaleX(0.63)}100%{transform:scaleX(0.7)}}.sig-lady-gaga-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.7);animation:sig-lady-gaga-lt 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-lt{0%{transform:scaleX(0.7)}35%{transform:scaleX(1)}65%{transform:scaleX(0.63)}100%{transform:scaleX(0.7)}}.sig-lady-gaga-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.71px);animation:sig-lady-gaga-lh 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-lh{0%{transform:translateX(-0.71px)}35%{transform:translateX(0px)}65%{transform:translateX(-0.9px)}100%{transform:translateX(-0.71px)}}.sig-lady-gaga-lp{transform-box:view-box;transform-origin:8.5px 11.2px;transform:rotate(104.48deg);animation:sig-lady-gaga-lp 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-lp{0%{transform:rotate(104.48deg)}35%{transform:rotate(96.24deg)}65%{transform:rotate(98.7deg)}100%{transform:rotate(104.48deg)}}.sig-lady-gaga-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(-5.69deg);animation:sig-lady-gaga-ru 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-ru{0%{transform:rotate(-5.69deg)}35%{transform:rotate(-36.1deg)}65%{transform:rotate(10.86deg)}100%{transform:rotate(-5.69deg)}}.sig-lady-gaga-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.71px) rotate(-69.83deg);animation:sig-lady-gaga-rf 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-rf{0%{transform:translateX(-0.71px) rotate(-69.83deg)}35%{transform:translateX(0px) rotate(-47.65deg)}65%{transform:translateX(-0.9px) rotate(-92.17deg)}100%{transform:translateX(-0.71px) rotate(-69.83deg)}}.sig-lady-gaga-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.7);animation:sig-lady-gaga-rs 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-rs{0%{transform:scaleX(0.7)}35%{transform:scaleX(1)}65%{transform:scaleX(0.63)}100%{transform:scaleX(0.7)}}.sig-lady-gaga-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.7);animation:sig-lady-gaga-rt 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-rt{0%{transform:scaleX(0.7)}35%{transform:scaleX(1)}65%{transform:scaleX(0.63)}100%{transform:scaleX(0.7)}}.sig-lady-gaga-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.71px);animation:sig-lady-gaga-rh 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-rh{0%{transform:translateX(-0.71px)}35%{transform:translateX(0px)}65%{transform:translateX(-0.9px)}100%{transform:translateX(-0.71px)}}.sig-lady-gaga-rp{transform-box:view-box;transform-origin:13.1px 11.2px;transform:rotate(75.52deg);animation:sig-lady-gaga-rp 1.4s ease-in-out infinite}@keyframes sig-lady-gaga-rp{0%{transform:rotate(75.52deg)}35%{transform:rotate(83.76deg)}65%{transform:rotate(81.3deg)}100%{transform:rotate(75.52deg)}}</style><g class=\"sig-lady-gaga-lu\"><path class=\"sig-lady-gaga-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-lady-gaga-lf\"><path class=\"sig-lady-gaga-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-lady-gaga-lu\"><path class=\"sig-lady-gaga-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#1d2340\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-lady-gaga-lf\"><path class=\"sig-lady-gaga-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#1d2340\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-lady-gaga-lh\"><g class=\"sig-lady-gaga-lv\"><g class=\"sig-lady-gaga-lp\"><g transform=\"translate(8.5 11.2)\"><path d=\"M-.2 -.2 l-.4 -1 M-.5 0 l-.9 -.7 M-.6 .3 l-1 -.1\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-.2 -.2 l-.4 -1 M-.5 0 l-.9 -.7 M-.6 .3 l-1 -.1\" fill=\"none\" stroke=\"#f7d8c4\" stroke-width=\"0.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g></g><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#f7d8c4\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-lady-gaga-ru\"><path class=\"sig-lady-gaga-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-lady-gaga-rf\"><path class=\"sig-lady-gaga-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-lady-gaga-ru\"><path class=\"sig-lady-gaga-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#1d2340\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-lady-gaga-rf\"><path class=\"sig-lady-gaga-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#1d2340\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-lady-gaga-rh\"><g class=\"sig-lady-gaga-rv\"><g class=\"sig-lady-gaga-rp\"><g transform=\"translate(13.1 11.2)\"><path d=\"M.2 -.2 l.4 -1 M.5 0 l.9 -.7 M.6 .3 l1 -.1\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M.2 -.2 l.4 -1 M.5 0 l.9 -.7 M.6 .3 l1 -.1\" fill=\"none\" stroke=\"#f7d8c4\" stroke-width=\"0.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g></g><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#f7d8c4\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g>"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "\"리틀 몬스터\" 팬들과 함께 발톱 손 \"Paws Up\"을 해요.",
+     "en": "She throws the \"paws up\" monster claws with her Little Monsters.",
+     "zh": "和“小怪兽”歌迷一起做“爪子举起”手势。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Lady_Gaga"
+  },
+  {
+   "id": "the-weeknd",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "더 위켄드",
+    "en": "The Weeknd",
+    "zh": "盆栽哥（威肯）"
+   },
+   "desc": {
+    "ko": "몽환적인 R&B와 팝으로 세계적인 인기를 얻은 캐나다의 가수예요.",
+    "en": "A Canadian singer who won worldwide fame with dreamy R&B and pop.",
+    "zh": "以迷幻R&B与流行乐走红全球的加拿大歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "normal",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "beard",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "gender": "male",
+    "age": "middle",
+    "skin": "#9c6644",
+    "hairColor": "#2a1a14",
+    "outfit": "suit",
+    "suit": "#1c1a1e",
+    "shirt": "#141216",
+    "tie": null,
+    "overlay": {
+     "front": "<path d=\"M1.6 4.6 C1.6 0.2 10.4 0.2 10.4 4.6 Z\" fill=\"#2a1a14\" stroke=\"none\"/><circle cx=\"1.6\" cy=\"5\" r=\"1.15\" fill=\"#2a1a14\"/><circle cx=\"1.5\" cy=\"3.4\" r=\"1.15\" fill=\"#2a1a14\"/><circle cx=\"2.4\" cy=\"2\" r=\"1.15\" fill=\"#2a1a14\"/><circle cx=\"3.8\" cy=\"1\" r=\"1.15\" fill=\"#2a1a14\"/><circle cx=\"5.4\" cy=\"0.6\" r=\"1.15\" fill=\"#2a1a14\"/><circle cx=\"7\" cy=\"0.7\" r=\"1.15\" fill=\"#2a1a14\"/><circle cx=\"8.5\" cy=\"1.1\" r=\"1.15\" fill=\"#2a1a14\"/><circle cx=\"9.8\" cy=\"2.1\" r=\"1.15\" fill=\"#2a1a14\"/><circle cx=\"10.5\" cy=\"3.5\" r=\"1.15\" fill=\"#2a1a14\"/><circle cx=\"10.4\" cy=\"5\" r=\"1.15\" fill=\"#2a1a14\"/><path d=\"M1.4 5.4 C1 0.4 11 0.4 10.6 5.4 Q9 3.6 6 3.8 Q3 3.6 1.4 5.4 Z\" fill=\"#2a1a14\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M2.6 6.1 H5.4 Q5.4 8 4 8 Q2.6 8 2.6 6.1 Z\" fill=\"#1b1b22\" stroke=\"#caa04a\" stroke-width=\"0.3\"/><path d=\"M6.6 6.1 H9.4 Q9.4 8 8 8 Q6.6 8 6.6 6.1 Z\" fill=\"#1b1b22\" stroke=\"#caa04a\" stroke-width=\"0.3\"/><path d=\"M5.4 6.3 H6.6 M2.6 6.3 L1.4 6 M9.4 6.3 L10.6 6\" fill=\"none\" stroke=\"#caa04a\" stroke-width=\"0.3\"/><path d=\"M3.2 6.6 L4 7.4\" fill=\"none\" stroke=\"#ffffff66\" stroke-width=\"0.25\"/>",
+     "back": "<path d=\"M1.2 7 C1 2.6 3.2 0.9 6 0.9 C8.8 0.9 11 2.6 10.8 7 Q10.4 9.4 8.6 9.4 Q6 10 3.4 9.4 Q1.6 9.4 1.2 7 Z\" fill=\"#2a1a14\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"1.6\" cy=\"5\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"1.5\" cy=\"3.4\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"2.4\" cy=\"2\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"3.8\" cy=\"1\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"5.4\" cy=\"0.6\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"7\" cy=\"0.7\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"8.5\" cy=\"1.1\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"9.8\" cy=\"2.1\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"10.5\" cy=\"3.5\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"10.4\" cy=\"5\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"2\" cy=\"6.8\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"3.4\" cy=\"8\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"5\" cy=\"8.6\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"7\" cy=\"8.6\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"8.6\" cy=\"8\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"10\" cy=\"6.8\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"4\" cy=\"4\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"6\" cy=\"3.4\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"8\" cy=\"4\" r=\"1.4\" fill=\"#2a1a14\"/><circle cx=\"6\" cy=\"6\" r=\"1.4\" fill=\"#2a1a14\"/>",
+     "left": "<circle cx=\"2.6\" cy=\"2.6\" r=\"1.3\" fill=\"#2a1a14\"/><circle cx=\"4\" cy=\"1.2\" r=\"1.3\" fill=\"#2a1a14\"/><circle cx=\"5.8\" cy=\"0.7\" r=\"1.3\" fill=\"#2a1a14\"/><circle cx=\"7.6\" cy=\"0.9\" r=\"1.3\" fill=\"#2a1a14\"/><circle cx=\"9.2\" cy=\"1.8\" r=\"1.3\" fill=\"#2a1a14\"/><circle cx=\"10.4\" cy=\"3.4\" r=\"1.3\" fill=\"#2a1a14\"/><circle cx=\"10.6\" cy=\"5.2\" r=\"1.3\" fill=\"#2a1a14\"/><circle cx=\"9.8\" cy=\"6.8\" r=\"1.3\" fill=\"#2a1a14\"/><circle cx=\"8.4\" cy=\"4\" r=\"1.3\" fill=\"#2a1a14\"/><circle cx=\"6.4\" cy=\"2.8\" r=\"1.3\" fill=\"#2a1a14\"/><circle cx=\"4.4\" cy=\"2.8\" r=\"1.3\" fill=\"#2a1a14\"/><path d=\"M1.8 6.1 H4.4 Q4.4 8 3 8 Q1.8 8 1.8 6.1 Z\" fill=\"#1b1b22\" stroke=\"#caa04a\" stroke-width=\"0.3\"/><path d=\"M4.4 6.4 L6.6 6.8\" fill=\"none\" stroke=\"#caa04a\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>.sig-the-weeknd-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(-210.34deg);animation:sig-the-weeknd-lu 3s ease-in-out infinite}@keyframes sig-the-weeknd-lu{0%{transform:rotate(-210.34deg)}25%{transform:rotate(-184.26deg)}50%{transform:rotate(-191.9deg)}75%{transform:rotate(-190.95deg)}100%{transform:rotate(-210.34deg)}}.sig-the-weeknd-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.87px) rotate(69.83deg);animation:sig-the-weeknd-lf 3s ease-in-out infinite}@keyframes sig-the-weeknd-lf{0%{transform:translateX(-0.87px) rotate(69.83deg)}25%{transform:translateX(-0.49px) rotate(69.83deg)}50%{transform:translateX(-0.9px) rotate(-84.52deg)}75%{transform:translateX(-0.6px) rotate(69.83deg)}100%{transform:translateX(-0.87px) rotate(69.83deg)}}.sig-the-weeknd-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.64);animation:sig-the-weeknd-ls 3s ease-in-out infinite}@keyframes sig-the-weeknd-ls{0%{transform:scaleX(0.64)}25%{transform:scaleX(0.8)}50%{transform:scaleX(0.63)}75%{transform:scaleX(0.75)}100%{transform:scaleX(0.64)}}.sig-the-weeknd-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.64);animation:sig-the-weeknd-lt 3s ease-in-out infinite}@keyframes sig-the-weeknd-lt{0%{transform:scaleX(0.64)}25%{transform:scaleX(0.8)}50%{transform:scaleX(0.63)}75%{transform:scaleX(0.75)}100%{transform:scaleX(0.64)}}.sig-the-weeknd-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.87px);animation:sig-the-weeknd-lh 3s ease-in-out infinite}@keyframes sig-the-weeknd-lh{0%{transform:translateX(-0.87px)}25%{transform:translateX(-0.49px)}50%{transform:translateX(-0.9px)}75%{transform:translateX(-0.6px)}100%{transform:translateX(-0.87px)}}.sig-the-weeknd-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(88.1deg);animation:sig-the-weeknd-ru 3s ease-in-out infinite}@keyframes sig-the-weeknd-ru{0%{transform:rotate(88.1deg)}25%{transform:rotate(27.41deg)}50%{transform:rotate(-4.26deg)}75%{transform:rotate(145.08deg)}100%{transform:rotate(88.1deg)}}.sig-the-weeknd-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.9px) rotate(151.91deg);animation:sig-the-weeknd-rf 3s ease-in-out infinite}@keyframes sig-the-weeknd-rf{0%{transform:translateX(-0.9px) rotate(151.91deg)}25%{transform:translateX(-0.9px) rotate(249.04deg)}50%{transform:translateX(-0.28px) rotate(290.17deg)}75%{transform:translateX(-0.75px) rotate(69.83deg)}100%{transform:translateX(-0.9px) rotate(151.91deg)}}.sig-the-weeknd-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.63);animation:sig-the-weeknd-rs 3s ease-in-out infinite}@keyframes sig-the-weeknd-rs{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.88)}75%{transform:scaleX(0.69)}100%{transform:scaleX(0.63)}}.sig-the-weeknd-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.63);animation:sig-the-weeknd-rt 3s ease-in-out infinite}@keyframes sig-the-weeknd-rt{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.88)}75%{transform:scaleX(0.69)}100%{transform:scaleX(0.63)}}.sig-the-weeknd-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.9px);animation:sig-the-weeknd-rh 3s ease-in-out infinite}@keyframes sig-the-weeknd-rh{0%{transform:translateX(-0.9px)}25%{transform:translateX(-0.9px)}50%{transform:translateX(-0.28px)}75%{transform:translateX(-0.75px)}100%{transform:translateX(-0.9px)}}.sig-the-weeknd-rp{transform-box:view-box;transform-origin:13.1px 11.2px;transform:rotate(-240.01deg);animation:sig-the-weeknd-rp 3s ease-in-out infinite}@keyframes sig-the-weeknd-rp{0%{transform:rotate(-240.01deg)}25%{transform:rotate(-276.45deg)}50%{transform:rotate(-285.91deg)}75%{transform:rotate(-214.92deg)}100%{transform:rotate(-240.01deg)}}.sig-the-weeknd-rec{opacity:0;animation:sig-the-weeknd-rec 1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes sig-the-weeknd-rec{0%,100%{opacity:0}50%{opacity:1}}</style><g class=\"sig-the-weeknd-lu\"><path class=\"sig-the-weeknd-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-the-weeknd-lf\"><path class=\"sig-the-weeknd-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-the-weeknd-lu\"><path class=\"sig-the-weeknd-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#1c1a1e\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-the-weeknd-lf\"><path class=\"sig-the-weeknd-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#1c1a1e\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-the-weeknd-lh\"><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#9c6644\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-the-weeknd-ru\"><path class=\"sig-the-weeknd-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-the-weeknd-rf\"><path class=\"sig-the-weeknd-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-the-weeknd-ru\"><path class=\"sig-the-weeknd-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#1c1a1e\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-the-weeknd-rf\"><path class=\"sig-the-weeknd-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#1c1a1e\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-the-weeknd-rh\"><g class=\"sig-the-weeknd-rv\"><g class=\"sig-the-weeknd-rp\"><g transform=\"translate(13.1 11.2)\"><path d=\"M-1 -1.5 H1 V-.1 H-1 Z\" fill=\"#2a2d33\" stroke=\"#5b4636\" stroke-width=\"0.25\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-.8\" r=\".45\" fill=\"#6fc3ee\"/></g></g></g><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#9c6644\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-the-weeknd-rec\"><circle cx=\"11\" cy=\"1.6\" r=\".45\" fill=\"#e5342f\"/></g>"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "슈퍼볼 무대처럼 카메라를 들고 빙글빙글 비춰요.",
+     "en": "He swings a handheld camera around, as in his Super Bowl show.",
+     "zh": "像超级碗表演那样手持镜头四处晃动。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/The_Weeknd"
+  },
+  {
+   "id": "harry-styles",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "해리 스타일스",
+    "en": "Harry Styles",
+    "zh": "哈里·斯泰尔斯"
+   },
+   "desc": {
+    "ko": "밴드 원 디렉션 출신으로 솔로로도 큰 사랑을 받는 영국의 가수예요.",
+    "en": "A British singer who rose with One Direction and became a popular solo artist.",
+    "zh": "从单向组合出道、单飞后同样走红的英国歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "normal",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "stubble",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "grin",
+    "gender": "male",
+    "age": "young",
+    "skin": "#f3caa8",
+    "hairColor": "#6a4530",
+    "outfit": "stage",
+    "suit": "#f3caa8",
+    "shirt": "#f3caa8",
+    "pants": "#2b2630",
+    "overlay": {
+     "front": "<path d=\"M1.3 7 C0.4 4 1.6 1.8 3.6 1.4 C4.6 -0.2 8 -0.4 9.4 1.2 C11.2 2 11.8 4.4 10.7 7 Q10.6 4.6 9 3.8 Q8.6 2.4 6.8 2.6 Q4.4 2.8 3.6 4.4 Q2 5 1.3 7 Z\" fill=\"#6a4530\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.4 2.6 Q5.4 0.6 8.4 1.6\" fill=\"none\" stroke=\"#a9775a\" stroke-width=\"0.4\"/><path d=\"M7.6 2.4 Q9.2 3 9 4.8\" fill=\"none\" stroke=\"#6a4530\" stroke-width=\"0.5\"/><path d=\"M4.8 11.2 q0.6 -0.5 1.2 0.1 q0.6 -0.6 1.2 -0.1\" fill=\"none\" stroke=\"#4a6a78\" stroke-width=\"0.25\"/><path d=\"M5.2 11.9 q0.8 0.5 1.6 0\" fill=\"none\" stroke=\"#4a6a78\" stroke-width=\"0.25\"/><path d=\"M4 12.4 H8 L8.6 14.4 H3.4 Z\" fill=\"#2b2630\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><path d=\"M4.3 12.6 L4 10.6 M7.7 12.6 L8 10.6\" fill=\"none\" stroke=\"#2b2630\" stroke-width=\"0.7\"/><path d=\"M4 11.649999999999999 c-0.9 -0.6 -0.5 -1.3 0 -0.8 c0.5 -0.5 0.9 0.2 0 0.8 Z\" fill=\"#f06a94\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M8 11.649999999999999 c-0.9 -0.6 -0.5 -1.3 0 -0.8 c0.5 -0.5 0.9 0.2 0 0.8 Z\" fill=\"#f06a94\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M4.6 13.45 c-0.9 -0.6 -0.5 -1.3 0 -0.8 c0.5 -0.5 0.9 0.2 0 0.8 Z\" fill=\"#f06a94\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M6 13.85 c-0.9 -0.6 -0.5 -1.3 0 -0.8 c0.5 -0.5 0.9 0.2 0 0.8 Z\" fill=\"#f06a94\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M7.4 13.45 c-0.9 -0.6 -0.5 -1.3 0 -0.8 c0.5 -0.5 0.9 0.2 0 0.8 Z\" fill=\"#f06a94\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M4.6 15.45 c-0.9 -0.6 -0.5 -1.3 0 -0.8 c0.5 -0.5 0.9 0.2 0 0.8 Z\" fill=\"#f06a94\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M7.4 15.45 c-0.9 -0.6 -0.5 -1.3 0 -0.8 c0.5 -0.5 0.9 0.2 0 0.8 Z\" fill=\"#f06a94\" stroke=\"none\" stroke-width=\"0\"/>",
+     "back": "<path d=\"M1.2 7 C1 2.6 3.2 0.9 6 0.9 C8.8 0.9 11 2.6 10.8 7 Q10.4 9.4 8.6 9.4 Q6 10 3.4 9.4 Q1.6 9.4 1.2 7 Z\" fill=\"#6a4530\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 3 q2 -1.6 6 0 M3.4 6 q1.4 1.6 2.6 0 q1.2 1.6 2.6 0\" fill=\"none\" stroke=\"#a9775a\" stroke-width=\"0.3\"/><path d=\"M4.3 10.6 L7.8 13 M7.7 10.6 L4.2 13\" fill=\"none\" stroke=\"#2b2630\" stroke-width=\"0.7\"/>",
+     "left": "<path d=\"M1.6 4.2 C2 1.8 4 0.8 6.4 0.9 C9.6 1 11.4 3 11.1 6.4 Q10.8 9 9 9.2 Q7.8 9 7.8 7.4 Q7.2 5.2 5.8 4.6 Q4 4.4 1.6 4.2 Z\" fill=\"#6a4530\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.6 4.4 C1 2 3 0.2 5 0.6 C7 -0.2 9 0.6 9 2 Q5 1.8 1.6 4.4 Z\" fill=\"#6a4530\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.4 Q5 0.8 8 1.4\" fill=\"none\" stroke=\"#a9775a\" stroke-width=\"0.4\"/><path d=\"M4.6 12.4 H8 L8.2 14.4 H4.2 Z\" fill=\"#2b2630\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><path d=\"M6.2 12.6 L5.6 10.6\" fill=\"none\" stroke=\"#2b2630\" stroke-width=\"0.7\"/><path d=\"M5.4 13.45 c-0.9 -0.6 -0.5 -1.3 0 -0.8 c0.5 -0.5 0.9 0.2 0 0.8 Z\" fill=\"#f06a94\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M7 14.049999999999999 c-0.9 -0.6 -0.5 -1.3 0 -0.8 c0.5 -0.5 0.9 0.2 0 0.8 Z\" fill=\"#f06a94\" stroke=\"none\" stroke-width=\"0\"/>"
+    },
+    "custom": "<style>.sig-harry-styles-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(149.54deg);animation:sig-harry-styles-lu 2.6s ease-in-out infinite}@keyframes sig-harry-styles-lu{0%{transform:rotate(149.54deg)}25%{transform:rotate(149.54deg)}42%{transform:rotate(149.54deg)}60%{transform:rotate(149.32deg)}82%{transform:rotate(149.32deg)}100%{transform:rotate(149.54deg)}}.sig-harry-styles-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.79px) rotate(-69.83deg);animation:sig-harry-styles-lf 2.6s ease-in-out infinite}@keyframes sig-harry-styles-lf{0%{transform:translateX(-0.79px) rotate(-69.83deg)}25%{transform:translateX(-0.79px) rotate(-69.83deg)}42%{transform:translateX(-0.79px) rotate(-69.83deg)}60%{transform:translateX(-0.75px) rotate(69.83deg)}82%{transform:translateX(-0.75px) rotate(69.83deg)}100%{transform:translateX(-0.79px) rotate(-69.83deg)}}.sig-harry-styles-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.67);animation:sig-harry-styles-ls 2.6s ease-in-out infinite}@keyframes sig-harry-styles-ls{0%{transform:scaleX(0.67)}25%{transform:scaleX(0.67)}42%{transform:scaleX(0.67)}60%{transform:scaleX(0.69)}82%{transform:scaleX(0.69)}100%{transform:scaleX(0.67)}}.sig-harry-styles-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.67);animation:sig-harry-styles-lt 2.6s ease-in-out infinite}@keyframes sig-harry-styles-lt{0%{transform:scaleX(0.67)}25%{transform:scaleX(0.67)}42%{transform:scaleX(0.67)}60%{transform:scaleX(0.69)}82%{transform:scaleX(0.69)}100%{transform:scaleX(0.67)}}.sig-harry-styles-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.79px);animation:sig-harry-styles-lh 2.6s ease-in-out infinite}@keyframes sig-harry-styles-lh{0%{transform:translateX(-0.79px)}25%{transform:translateX(-0.79px)}42%{transform:translateX(-0.79px)}60%{transform:translateX(-0.75px)}82%{transform:translateX(-0.75px)}100%{transform:translateX(-0.79px)}}.sig-harry-styles-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(30.46deg);animation:sig-harry-styles-ru 2.6s ease-in-out infinite}@keyframes sig-harry-styles-ru{0%{transform:rotate(30.46deg)}25%{transform:rotate(-106.23deg)}42%{transform:rotate(-106.23deg)}60%{transform:rotate(0.59deg)}82%{transform:rotate(0.59deg)}100%{transform:rotate(30.46deg)}}.sig-harry-styles-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.79px) rotate(69.83deg);animation:sig-harry-styles-rf 2.6s ease-in-out infinite}@keyframes sig-harry-styles-rf{0%{transform:translateX(-0.79px) rotate(69.83deg)}25%{transform:translateX(-0.9px) rotate(277.02deg)}42%{transform:translateX(-0.9px) rotate(277.02deg)}60%{transform:translateX(0px) rotate(291.44deg)}82%{transform:translateX(0px) rotate(291.44deg)}100%{transform:translateX(-0.79px) rotate(429.83deg)}}.sig-harry-styles-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.67);animation:sig-harry-styles-rs 2.6s ease-in-out infinite}@keyframes sig-harry-styles-rs{0%{transform:scaleX(0.67)}25%{transform:scaleX(0.63)}42%{transform:scaleX(0.63)}60%{transform:scaleX(1)}82%{transform:scaleX(1)}100%{transform:scaleX(0.67)}}.sig-harry-styles-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.67);animation:sig-harry-styles-rt 2.6s ease-in-out infinite}@keyframes sig-harry-styles-rt{0%{transform:scaleX(0.67)}25%{transform:scaleX(0.63)}42%{transform:scaleX(0.63)}60%{transform:scaleX(1)}82%{transform:scaleX(1)}100%{transform:scaleX(0.67)}}.sig-harry-styles-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.79px);animation:sig-harry-styles-rh 2.6s ease-in-out infinite}@keyframes sig-harry-styles-rh{0%{transform:translateX(-0.79px)}25%{transform:translateX(-0.9px)}42%{transform:translateX(-0.9px)}60%{transform:translateX(0px)}82%{transform:translateX(0px)}100%{transform:translateX(-0.79px)}}.sig-harry-styles-kiss{opacity:0;animation:sig-harry-styles-kiss 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes sig-harry-styles-kiss{0%,44%{opacity:0;transform:translate(0,0) scale(.4)}52%{opacity:1;transform:translate(1.4px,0) scale(.8)}86%{opacity:1;transform:translate(3.6px,-3px) scale(1.1)}92%,100%{opacity:0;transform:translate(3.6px,-3px)}}</style><g class=\"sig-harry-styles-lu\"><path class=\"sig-harry-styles-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-harry-styles-lf\"><path class=\"sig-harry-styles-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-harry-styles-lu\"><path class=\"sig-harry-styles-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#f3caa8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-harry-styles-lf\"><path class=\"sig-harry-styles-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#f3caa8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-harry-styles-lh\"><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#f3caa8\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-harry-styles-ru\"><path class=\"sig-harry-styles-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-harry-styles-rf\"><path class=\"sig-harry-styles-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-harry-styles-ru\"><path class=\"sig-harry-styles-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#f3caa8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-harry-styles-rf\"><path class=\"sig-harry-styles-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#f3caa8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-harry-styles-rh\"><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#f3caa8\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-harry-styles-kiss\"><path transform=\"translate(7.6 9.8) scale(0.8)\" d=\"M0 1.1 C-2.2 -0.4 -1.4 -2 0 -1 C1.4 -2 2.2 -0.4 0 1.1 Z\" fill=\"#e8565f\" stroke=\"#5b4636\" stroke-width=\"0.25\"/></g>"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "객석을 향해 손키스를 날려요.",
+     "en": "He blows kisses to the crowd.",
+     "zh": "向观众席送上飞吻。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Harry_Styles"
+  },
+  {
+   "id": "dua-lipa",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "두아 리파",
+    "en": "Dua Lipa",
+    "zh": "杜阿·利帕"
+   },
+   "desc": {
+    "ko": "경쾌한 댄스 팝으로 사랑받는 영국의 가수예요.",
+    "en": "A British singer loved for upbeat dance pop.",
+    "zh": "以轻快舞曲流行乐受喜爱的英国歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "slim",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "female",
+    "age": "young",
+    "skin": "#d9a57e",
+    "hairColor": "#1b1413",
+    "outfit": "stage",
+    "suit": "#17151b",
+    "shirt": "#e8e8ee",
+    "pants": "#d9a57e",
+    "overlay": {
+     "front": "<path d=\"M1.3 6.4 C1 2.4 3.2 1 6 1 C8.8 1 11 2.4 10.7 6.4 Q10 3.4 6 2.8 Q2 3.4 1.3 6.4 Z\" fill=\"#1b1413\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#554044\" stroke-width=\"0.45\"/><path d=\"M6 1 V2.8\" fill=\"none\" stroke=\"#8a6a60\" stroke-width=\"0.2\"/><path d=\"M1.4 6 Q0.6 9 1.6 11.6 M10.6 6 Q11.4 9 10.4 11.6\" fill=\"none\" stroke=\"#1b1413\" stroke-width=\"0.8\"/><path d=\"M4.7 10.7 Q6 11.3 7.3 10.7\" fill=\"none\" stroke=\"#e8e8ee\" stroke-width=\"0.4\"/><circle cx=\"5\" cy=\"10.9\" r=\"0.18\" fill=\"#3a3533\"/><circle cx=\"6\" cy=\"11.1\" r=\"0.18\" fill=\"#3a3533\"/><circle cx=\"7\" cy=\"10.9\" r=\"0.18\" fill=\"#3a3533\"/><path d=\"M3.6 14.6 L5.5 14.6 L5.5 17.3 Q4 18 3.4 17 Z\" fill=\"#17151b\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.5 14.6 L8.4 14.6 L8.6 17 Q8 18 6.5 17.3 Z\" fill=\"#17151b\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": "<path d=\"M1.2 7 C1 2.6 3.2 0.9 6 0.9 C8.8 0.9 11 2.6 10.8 7 Q10.4 9.4 8.6 9.4 Q6 10 3.4 9.4 Q1.6 9.4 1.2 7 Z\" fill=\"#1b1413\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"6\" cy=\"8\" r=\"2\" fill=\"#1b1413\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#554044\" stroke-width=\"0.45\"/><path d=\"M3.6 14.6 L5.5 14.6 L5.5 17.3 Q4 18 3.4 17 Z\" fill=\"#17151b\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.5 14.6 L8.4 14.6 L8.6 17 Q8 18 6.5 17.3 Z\" fill=\"#17151b\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M1.6 4.2 C2 1.8 4 0.8 6.4 0.9 C9.6 1 11.4 3 11.1 6.4 Q10.8 9 9 9.2 Q7.8 9 7.8 7.4 Q7.2 5.2 5.8 4.6 Q4 4.4 1.6 4.2 Z\" fill=\"#1b1413\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"9.8\" cy=\"8\" r=\"1.8\" fill=\"#1b1413\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#554044\" stroke-width=\"0.45\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "dance",
+    "trait": {
+     "ko": "뒤로 매끈하게 넘긴 검은 머리에 또렷한 눈썹, 신나는 디스코 춤이에요.",
+     "en": "Sleek pulled-back black hair, bold brows and disco dance moves.",
+     "zh": "向后梳得油亮的黑发、浓眉与迪斯科舞步。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Dua_Lipa"
+  },
+  {
+   "id": "justin-bieber",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "저스틴 비버",
+    "en": "Justin Bieber",
+    "zh": "贾斯汀·比伯"
+   },
+   "desc": {
+    "ko": "10대에 데뷔해 세계적인 스타가 된 캐나다의 팝 가수예요.",
+    "en": "A Canadian pop singer who debuted as a teenager and became a global star.",
+    "zh": "少年时出道、成为全球明星的加拿大流行歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "normal",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "mustache",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "male",
+    "age": "young",
+    "skin": "#f2c9a6",
+    "hairColor": "#cfa968",
+    "facialColor": "#a9844e",
+    "outfit": "tshirt",
+    "suit": "#3f6148",
+    "shirt": "#f4efe4",
+    "pants": "#6a5a46",
+    "overlay": {
+     "front": "<path d=\"M1.4 6 C1.2 2.4 3.4 1 6 1 C8.6 1 10.8 2.4 10.6 6 Q9.8 3.8 8.4 3.4 Q6 4.4 3.2 3.8 Q2 4.4 1.4 6 Z\" fill=\"#cfa968\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 3 L4 1.8 M5 3.4 L6 1.8 M7 3.4 L8 2\" fill=\"none\" stroke=\"#f0d49a\" stroke-width=\"0.3\"/><path d=\"M1.4 7 Q0.6 9 2 10.4 Q4 11.6 5 10.2\" fill=\"none\" stroke=\"#2a2421\" stroke-width=\"0.25\"/><circle cx=\"1.4\" cy=\"7.2\" r=\"0.55\" fill=\"#2a2421\"/><circle cx=\"5\" cy=\"10\" r=\"0.35\" fill=\"#2a2421\"/><path d=\"M3.6 11.2 L8.4 11.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.5\"/><path d=\"M3.5 12.2 L8.5 12.2\" fill=\"none\" stroke=\"#c8423c\" stroke-width=\"0.5\"/><path d=\"M7.4 10.4 L4.2 14\" fill=\"none\" stroke=\"#6b3f24\" stroke-width=\"0.35\"/><circle cx=\"6.6\" cy=\"13.8\" r=\"1.4\" fill=\"#c8402f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"8\" cy=\"12.8\" r=\"1\" fill=\"#c8402f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"7\" cy=\"13.6\" r=\"0.45\" fill=\"#3a1d16\"/><path d=\"M7.6 12.8 L10.8 10.2\" fill=\"none\" stroke=\"#6b3f24\" stroke-width=\"0.55\"/>",
+     "back": "<path d=\"M1.2 7 C1 2.6 3.2 0.9 6 0.9 C8.8 0.9 11 2.6 10.8 7 Q10.4 9.4 8.6 9.4 Q6 10 3.4 9.4 Q1.6 9.4 1.2 7 Z\" fill=\"#cfa968\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#f0d49a\" stroke-width=\"0.45\"/><path d=\"M3.6 11.2 L8.4 11.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.5\"/><path d=\"M3.5 12.2 L8.5 12.2\" fill=\"none\" stroke=\"#c8423c\" stroke-width=\"0.5\"/>",
+     "left": "<path d=\"M1.6 4.2 C2 1.8 4 0.8 6.4 0.9 C9.6 1 11.4 3 11.1 6.4 Q10.8 9 9 9.2 Q7.8 9 7.8 7.4 Q7.2 5.2 5.8 4.6 Q4 4.4 1.6 4.2 Z\" fill=\"#cfa968\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#f0d49a\" stroke-width=\"0.45\"/><path d=\"M6.8 7 Q5 10.6 2.8 9.6\" fill=\"none\" stroke=\"#2a2421\" stroke-width=\"0.25\"/><circle cx=\"2.8\" cy=\"9.6\" r=\"0.35\" fill=\"#2a2421\"/><circle cx=\"6.8\" cy=\"7\" r=\"0.55\" fill=\"#2a2421\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "heart",
+    "trait": {
+     "ko": "짧은 금발, 헤드셋 마이크, 헐렁한 셔츠에 빨간 기타를 메고 팬에게 하트를 보내요.",
+     "en": "Short blond hair, headset mic, a baggy shirt and a red guitar, sending hearts to fans.",
+     "zh": "金色短发、头戴式麦克风、宽松衬衫和红色吉他，向粉丝比心。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Justin_Bieber"
+  },
+  {
+   "id": "rihanna",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "리한나",
+    "en": "Rihanna",
+    "zh": "蕾哈娜"
+   },
+   "desc": {
+    "ko": "바베이도스 출신의 세계적인 가수이자 사업가예요.",
+    "en": "A world-famous singer and entrepreneur from Barbados.",
+    "zh": "来自巴巴多斯的世界知名歌手兼企业家。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "normal",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "female",
+    "age": "middle",
+    "skin": "#b87a52",
+    "hairColor": "#1a1112",
+    "outfit": "dress",
+    "suit": "#f2a7b8",
+    "shirt": "#f6c2cf",
+    "overlay": {
+     "front": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 9.5 0.2 11.5 0.8 13 L2.6 12.6 C2 10.5 1.4 8 1.9 6 C2.8 4.2 4.6 3.4 6 2.4 C7.4 3.4 9.2 4.2 10.1 6 C10.6 8 10 10.5 9.4 12.6 L11.2 13 C11.8 11.5 11.3 9.5 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#1a1112\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6 2.4 Q8.4 1.6 10.2 4.4 Q8 3 6 2.4 Z\" fill=\"#1a1112\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M1.4 7 q0.8 1 0 2 q-0.8 1 0 2 M10.6 7 q-0.8 1 0 2 q0.8 1 0 2\" fill=\"none\" stroke=\"#5a3a3a\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#5a3a3a\" stroke-width=\"0.45\"/><path d=\"M5.2 9 Q6 9.65 6.8 9\" fill=\"none\" stroke=\"#c4243a\" stroke-width=\"0.6\"/><circle cx=\"2\" cy=\"9.6\" r=\"0.9\" fill=\"none\" stroke=\"#f2c641\" stroke-width=\"0.3\"/><circle cx=\"10\" cy=\"9.6\" r=\"0.9\" fill=\"none\" stroke=\"#f2c641\" stroke-width=\"0.3\"/><path d=\"M4.4 10.4 L4.6 11.4 M7.6 10.4 L7.4 11.4\" fill=\"none\" stroke=\"#f2a7b8\" stroke-width=\"0.4\"/><path d=\"M3.6 11.6 q1.2 1 2.4 0 q1.2 1 2.4 0\" fill=\"none\" stroke=\"#d9829a\" stroke-width=\"0.4\"/>",
+     "back": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 10 0.3 12 1 13.4 Q3.5 14.2 6 13.4 Q8.5 14.2 11 13.4 C11.7 12 11.3 10 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#1a1112\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 3.5 q1 2 0 4 q-1 2 0 4 M6 2.5 q1 2 0 4 q-1 2.5 0 5 M9 3.5 q1 2 0 4 q-1 2 0 4\" fill=\"none\" stroke=\"#5a3a3a\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M6 0.8 C3 0.9 1.3 3 1.5 5 C2.6 4.2 4.2 3.8 5.4 3.6 C6.6 5 6.4 9 5.8 13 L10.4 13.2 C11.8 11 11.2 9 11.4 6 C11.4 2.6 9.4 0.8 6 0.8 Z\" fill=\"#1a1112\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M7 4 q1 2 0 4 q-1 2 0 4 M9.4 4 q1 2 0 4 q-1 2 0 4\" fill=\"none\" stroke=\"#5a3a3a\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>.sig-rihanna-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(161.18deg);animation:sig-rihanna-lu 2.8s ease-in-out infinite}@keyframes sig-rihanna-lu{0%{transform:rotate(161.18deg)}25%{transform:rotate(161.18deg)}50%{transform:rotate(161.18deg)}75%{transform:rotate(161.18deg)}100%{transform:rotate(161.18deg)}}.sig-rihanna-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.9px) rotate(-99.85deg);animation:sig-rihanna-lf 2.8s ease-in-out infinite}@keyframes sig-rihanna-lf{0%{transform:translateX(-0.9px) rotate(-99.85deg)}25%{transform:translateX(-0.9px) rotate(-99.85deg)}50%{transform:translateX(-0.9px) rotate(-99.85deg)}75%{transform:translateX(-0.9px) rotate(-99.85deg)}100%{transform:translateX(-0.9px) rotate(-99.85deg)}}.sig-rihanna-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.63);animation:sig-rihanna-ls 2.8s ease-in-out infinite}@keyframes sig-rihanna-ls{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.63)}75%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-rihanna-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.63);animation:sig-rihanna-lt 2.8s ease-in-out infinite}@keyframes sig-rihanna-lt{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.63)}75%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-rihanna-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.9px);animation:sig-rihanna-lh 2.8s ease-in-out infinite}@keyframes sig-rihanna-lh{0%{transform:translateX(-0.9px)}25%{transform:translateX(-0.9px)}50%{transform:translateX(-0.9px)}75%{transform:translateX(-0.9px)}100%{transform:translateX(-0.9px)}}.sig-rihanna-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(-11.53deg);animation:sig-rihanna-ru 2.8s ease-in-out infinite}@keyframes sig-rihanna-ru{0%{transform:rotate(-11.53deg)}25%{transform:rotate(-11.53deg)}50%{transform:rotate(-11.53deg)}75%{transform:rotate(-11.53deg)}100%{transform:rotate(-11.53deg)}}.sig-rihanna-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.9px) rotate(100.37deg);animation:sig-rihanna-rf 2.8s ease-in-out infinite}@keyframes sig-rihanna-rf{0%{transform:translateX(-0.9px) rotate(100.37deg)}25%{transform:translateX(-0.9px) rotate(100.37deg)}50%{transform:translateX(-0.9px) rotate(100.37deg)}75%{transform:translateX(-0.9px) rotate(100.37deg)}100%{transform:translateX(-0.9px) rotate(100.37deg)}}.sig-rihanna-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.63);animation:sig-rihanna-rs 2.8s ease-in-out infinite}@keyframes sig-rihanna-rs{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.63)}75%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-rihanna-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.63);animation:sig-rihanna-rt 2.8s ease-in-out infinite}@keyframes sig-rihanna-rt{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.63)}75%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-rihanna-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.9px);animation:sig-rihanna-rh 2.8s ease-in-out infinite}@keyframes sig-rihanna-rh{0%{transform:translateX(-0.9px)}25%{transform:translateX(-0.9px)}50%{transform:translateX(-0.9px)}75%{transform:translateX(-0.9px)}100%{transform:translateX(-0.9px)}}.sig-rihanna-rp{transform-box:view-box;transform-origin:13.1px 11.2px;transform:rotate(-178.84deg);animation:sig-rihanna-rp 2.8s ease-in-out infinite}@keyframes sig-rihanna-rp{0%{transform:rotate(-178.84deg)}25%{transform:rotate(-187.84deg)}50%{transform:rotate(-178.84deg)}75%{transform:rotate(-171.84deg)}100%{transform:rotate(-178.84deg)}}.sig-rihanna-rain{opacity:0;animation:sig-rihanna-rain 0.9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes sig-rihanna-rain{0%{opacity:0;transform:translateY(-1px)}40%{opacity:1}100%{opacity:0;transform:translateY(2px)}}</style><g class=\"sig-rihanna-lu\"><path class=\"sig-rihanna-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-rihanna-lf\"><path class=\"sig-rihanna-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-rihanna-lu\"><path class=\"sig-rihanna-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#f2a7b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-rihanna-lf\"><path class=\"sig-rihanna-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#f2a7b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-rihanna-lh\"><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#b87a52\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-rihanna-ru\"><path class=\"sig-rihanna-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-rihanna-rf\"><path class=\"sig-rihanna-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-rihanna-ru\"><path class=\"sig-rihanna-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#f2a7b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-rihanna-rf\"><path class=\"sig-rihanna-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#f2a7b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-rihanna-rh\"><g class=\"sig-rihanna-rv\"><g class=\"sig-rihanna-rp\"><g transform=\"translate(13.1 11.2)\"><path d=\"M0 0 H9\" stroke=\"#3a3533\" stroke-width=\".3\"/><path d=\"M8 -2.4 Q11.6 -1.8 11.2 0 Q11.6 1.8 8 2.4 Q8.7 1.8 8.2 1.2 Q8.9 .6 8.4 0 Q8.9 -.6 8.2 -1.2 Q8.7 -1.8 8 -2.4 Z\" fill=\"#7d5bb5\" stroke=\"#5b4636\" stroke-width=\".3\"/></g></g></g><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#b87a52\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-rihanna-rain\"><path d=\"M.8 4 v1.2 M1.6 9 v1.2 M11.4 8 v1.2 M.6 13 v1.2\" stroke=\"#4aa8dd\" stroke-width=\".3\" stroke-linecap=\"round\"/></g>"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "\"Umbrella\"처럼 우산을 들고 빙글 흔들어요.",
+     "en": "She sways an umbrella, as in \"Umbrella\".",
+     "zh": "像《Umbrella》那样撑伞摇摆。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Rihanna"
+  },
+  {
+   "id": "elton-john",
+   "role": {
+    "ko": "가수·피아니스트",
+    "en": "Singer and pianist",
+    "zh": "歌手、钢琴家"
+   },
+   "name": {
+    "ko": "엘튼 존",
+    "en": "Elton John",
+    "zh": "艾尔顿·约翰"
+   },
+   "desc": {
+    "ko": "피아노를 치며 노래하는 영국의 전설적인 음악가로, 기사 작위를 받았어요.",
+    "en": "A legendary British singer-pianist who has been knighted.",
+    "zh": "边弹钢琴边演唱的英国传奇音乐人，获封爵士。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "broad",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "gender": "male",
+    "age": "senior",
+    "skin": "#f4ccb0",
+    "hairColor": "#b07a48",
+    "outfit": "stage",
+    "suit": "#3f4fb8",
+    "shirt": "#f2c641",
+    "pants": "#2b3270",
+    "overlay": {
+     "front": "<path d=\"M1.2 7.6 C0.4 3 2.8 1 6 1 C9.2 1 11.6 3 10.8 7.6 L10.2 7.6 Q10.2 4.6 8.8 3.6 Q6 4.6 3 3.8 Q1.8 5 1.8 7.6 Z\" fill=\"#b07a48\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#b98a62\" stroke-width=\"0.45\"/><path d=\"M2.7 5.7 h3 v2.6 h-3 Z\" fill=\"#c9a0f044\" stroke=\"#33259a\" stroke-width=\"0.6\"/><path d=\"M6.3 5.7 h3 v2.6 h-3 Z\" fill=\"#c9a0f044\" stroke=\"#33259a\" stroke-width=\"0.6\"/><path d=\"M5.7 6.4 h0.6 M2.7 6.4 L1.4 6.2 M9.3 6.4 L10.6 6.2\" fill=\"none\" stroke=\"#33259a\" stroke-width=\"0.5\"/><path d=\"M4.6 10.3 L6 13.4 L7.4 10.3 Z\" fill=\"#fff5dd\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4.5 10.4 L5.8 13.6 M7.5 10.4 L6.2 13.6\" fill=\"none\" stroke=\"#f2c641\" stroke-width=\"0.6\"/><circle cx=\"3.8\" cy=\"11.6\" r=\"0.25\" fill=\"#fff5a8\"/><circle cx=\"8.2\" cy=\"11.6\" r=\"0.25\" fill=\"#fff5a8\"/><circle cx=\"3.6\" cy=\"13\" r=\"0.25\" fill=\"#fff5a8\"/><circle cx=\"8.4\" cy=\"13\" r=\"0.25\" fill=\"#fff5a8\"/><circle cx=\"4.8\" cy=\"13.6\" r=\"0.25\" fill=\"#fff5a8\"/><circle cx=\"7.2\" cy=\"13.6\" r=\"0.25\" fill=\"#fff5a8\"/>",
+     "back": "<path d=\"M1.2 7 C1 2.6 3.2 0.9 6 0.9 C8.8 0.9 11 2.6 10.8 7 Q10.4 9.4 8.6 9.4 Q6 10 3.4 9.4 Q1.6 9.4 1.2 7 Z\" fill=\"#b07a48\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#b98a62\" stroke-width=\"0.45\"/><circle cx=\"4\" cy=\"11.4\" r=\"0.3\" fill=\"#fff5a8\"/><circle cx=\"6\" cy=\"12\" r=\"0.3\" fill=\"#fff5a8\"/><circle cx=\"8\" cy=\"11.4\" r=\"0.3\" fill=\"#fff5a8\"/><circle cx=\"5\" cy=\"13.2\" r=\"0.3\" fill=\"#fff5a8\"/><circle cx=\"7\" cy=\"13.2\" r=\"0.3\" fill=\"#fff5a8\"/>",
+     "left": "<path d=\"M1.6 4.2 C2 1.8 4 0.8 6.4 0.9 C9.6 1 11.4 3 11.1 6.4 Q10.8 9 9 9.2 Q7.8 9 7.8 7.4 Q7.2 5.2 5.8 4.6 Q4 4.4 1.6 4.2 Z\" fill=\"#b07a48\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#b98a62\" stroke-width=\"0.45\"/><path d=\"M1.8 5.7 h2.8 v2.6 h-2.8 Z\" fill=\"#c9a0f044\" stroke=\"#33259a\" stroke-width=\"0.6\"/><path d=\"M4.6 6.4 L6.6 6.8\" fill=\"none\" stroke=\"#33259a\" stroke-width=\"0.5\"/>"
+    },
+    "custom": "<style>.sig-elton-john-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(140.02deg);animation:sig-elton-john-lu 1.2s ease-in-out infinite}@keyframes sig-elton-john-lu{0%{transform:rotate(140.02deg)}25%{transform:rotate(107.97deg)}50%{transform:rotate(159.2deg)}75%{transform:rotate(142.9deg)}100%{transform:rotate(140.02deg)}}.sig-elton-john-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.9px) rotate(-84.52deg);animation:sig-elton-john-lf 1.2s ease-in-out infinite}@keyframes sig-elton-john-lf{0%{transform:translateX(-0.9px) rotate(-84.52deg)}25%{transform:translateX(-0.9px) rotate(-132.67deg)}50%{transform:translateX(-0.78px) rotate(-69.83deg)}75%{transform:translateX(-0.9px) rotate(-146.91deg)}100%{transform:translateX(-0.9px) rotate(-84.52deg)}}.sig-elton-john-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.63);animation:sig-elton-john-ls 1.2s ease-in-out infinite}@keyframes sig-elton-john-ls{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.68)}75%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-elton-john-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.63);animation:sig-elton-john-lt 1.2s ease-in-out infinite}@keyframes sig-elton-john-lt{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.68)}75%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-elton-john-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.9px);animation:sig-elton-john-lh 1.2s ease-in-out infinite}@keyframes sig-elton-john-lh{0%{transform:translateX(-0.9px)}25%{transform:translateX(-0.9px)}50%{transform:translateX(-0.78px)}75%{transform:translateX(-0.9px)}100%{transform:translateX(-0.9px)}}.sig-elton-john-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(-4.01deg);animation:sig-elton-john-ru 1.2s ease-in-out infinite}@keyframes sig-elton-john-ru{0%{transform:rotate(-4.01deg)}25%{transform:rotate(67.96deg)}50%{transform:rotate(-26.02deg)}75%{transform:rotate(44.63deg)}100%{transform:rotate(-4.01deg)}}.sig-elton-john-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.9px) rotate(146.91deg);animation:sig-elton-john-rf 1.2s ease-in-out infinite}@keyframes sig-elton-john-rf{0%{transform:translateX(-0.9px) rotate(146.91deg)}25%{transform:translateX(-0.9px) rotate(79.37deg)}50%{transform:translateX(-0.9px) rotate(102.45deg)}75%{transform:translateX(-0.9px) rotate(85.54deg)}100%{transform:translateX(-0.9px) rotate(146.91deg)}}.sig-elton-john-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.63);animation:sig-elton-john-rs 1.2s ease-in-out infinite}@keyframes sig-elton-john-rs{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.63)}75%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-elton-john-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.63);animation:sig-elton-john-rt 1.2s ease-in-out infinite}@keyframes sig-elton-john-rt{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.63)}75%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-elton-john-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.9px);animation:sig-elton-john-rh 1.2s ease-in-out infinite}@keyframes sig-elton-john-rh{0%{transform:translateX(-0.9px)}25%{transform:translateX(-0.9px)}50%{transform:translateX(-0.9px)}75%{transform:translateX(-0.9px)}100%{transform:translateX(-0.9px)}}</style><g class=\"sig-elton-john-lu\"><path class=\"sig-elton-john-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-elton-john-lf\"><path class=\"sig-elton-john-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-elton-john-lu\"><path class=\"sig-elton-john-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#3f4fb8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-elton-john-lf\"><path class=\"sig-elton-john-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#3f4fb8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-elton-john-lh\"><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#f4ccb0\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-elton-john-ru\"><path class=\"sig-elton-john-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-elton-john-rf\"><path class=\"sig-elton-john-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-elton-john-ru\"><path class=\"sig-elton-john-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#3f4fb8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-elton-john-rf\"><path class=\"sig-elton-john-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#3f4fb8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-elton-john-rh\"><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#f4ccb0\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><path d=\"M1 14 H11 V15.8 H1 Z\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.25\" stroke-linejoin=\"round\"/><path d=\"M2.2 14 v1.8 M3.4 14 v1.8 M4.6 14 v1.8 M5.8 14 v1.8 M7 14 v1.8 M8.2 14 v1.8 M9.4 14 v1.8\" stroke=\"#5b4636\" stroke-width=\".15\"/><path d=\"M2.2 14 v1 M3.4 14 v1 M5.8 14 v1 M7 14 v1 M8.2 14 v1 M10 14 v1\" stroke=\"#22232b\" stroke-width=\".55\"/><path d=\"M1.6 15.8 V17.6 M10.4 15.8 V17.6\" stroke=\"#22232b\" stroke-width=\".5\"/>"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "피아노 건반을 신나게 두드리며 노래해요.",
+     "en": "He pounds the piano keys as he sings.",
+     "zh": "边弹钢琴边高歌。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Elton_John"
+  },
+  {
+   "id": "paul-mccartney",
+   "role": {
+    "ko": "가수·작곡가 (비틀스)",
+    "en": "Singer-songwriter (The Beatles)",
+    "zh": "创作歌手（披头士）"
+   },
+   "name": {
+    "ko": "폴 매카트니",
+    "en": "Paul McCartney",
+    "zh": "保罗·麦卡特尼"
+   },
+   "desc": {
+    "ko": "비틀스의 멤버로 음악사를 바꾼 영국의 음악가로, 지금도 공연해요.",
+    "en": "A British musician who changed music history with the Beatles and still tours.",
+    "zh": "作为披头士成员改变音乐史、至今仍在巡演的英国音乐人。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "normal",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "male",
+    "age": "senior",
+    "skin": "#f1c8ac",
+    "hairColor": "#b9b2aa",
+    "outfit": "suit",
+    "suit": "#2c3650",
+    "shirt": "#5d7399",
+    "tie": null,
+    "overlay": {
+     "front": "<path d=\"M1.2 8.6 C0.2 3.4 2.6 0.8 6 0.8 C9.4 0.8 11.8 3.4 10.8 8.6 L9.8 8.4 Q10.4 6 9.2 4.6 Q6.6 5.2 4.8 3 Q3.6 4.6 2.2 5.2 Q1.8 6.6 2.2 8.4 Z\" fill=\"#b9b2aa\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M4.8 2.6 Q7 4.4 9 4\" fill=\"none\" stroke=\"#e6e1da\" stroke-width=\"0.35\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#e6e1da\" stroke-width=\"0.45\"/><path d=\"M4 13 q-1.4 0 -1.2 1.2 q-0.8 1.4 0.8 1.8 q1.8 0.4 1.8 -1 q0.8 -0.4 0.4 -1.4 q-0.6 -1 -1.8 -0.6 Z\" fill=\"#9a5526\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M4.6 13.6 L9.6 11.4\" fill=\"none\" stroke=\"#4a2c18\" stroke-width=\"0.55\"/><path d=\"M3.8 10.8 L4.4 13\" fill=\"none\" stroke=\"#2a2421\" stroke-width=\"0.4\"/>",
+     "back": "<path d=\"M1.2 8.8 C0.4 3 2.8 0.8 6 0.8 C9.2 0.8 11.6 3 10.8 8.8 Q8.4 10.2 6 9.4 Q3.6 10.2 1.2 8.8 Z\" fill=\"#b9b2aa\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#e6e1da\" stroke-width=\"0.45\"/><path d=\"M3.8 10.8 L8 14\" fill=\"none\" stroke=\"#2a2421\" stroke-width=\"0.5\"/>",
+     "left": "<path d=\"M1.6 4.6 C2 1.8 4 0.8 6.4 0.9 C9.6 1 11.6 3.4 11 7 Q10.8 9.6 8.6 9.6 Q8 7 7.6 6 Q5.8 6 5.4 4.2 Q3.6 5 1.6 4.6 Z\" fill=\"#b9b2aa\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#e6e1da\" stroke-width=\"0.45\"/>"
+    },
+    "custom": "<style>.sig-paul-mccartney-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(131.23deg);animation:sig-paul-mccartney-lu 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-lu{0%{transform:rotate(131.23deg)}40%{transform:rotate(178.77deg)}60%{transform:rotate(158.58deg)}80%{transform:rotate(175.74deg)}100%{transform:rotate(131.23deg)}}.sig-paul-mccartney-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.9px) rotate(77.81deg);animation:sig-paul-mccartney-lf 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-lf{0%{transform:translateX(-0.9px) rotate(77.81deg)}40%{transform:translateX(-0.42px) rotate(69.83deg)}60%{transform:translateX(-0.83px) rotate(69.83deg)}80%{transform:translateX(-0.49px) rotate(69.83deg)}100%{transform:translateX(-0.9px) rotate(77.81deg)}}.sig-paul-mccartney-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.63);animation:sig-paul-mccartney-ls 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-ls{0%{transform:scaleX(0.63)}40%{transform:scaleX(0.82)}60%{transform:scaleX(0.65)}80%{transform:scaleX(0.8)}100%{transform:scaleX(0.63)}}.sig-paul-mccartney-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.63);animation:sig-paul-mccartney-lt 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-lt{0%{transform:scaleX(0.63)}40%{transform:scaleX(0.82)}60%{transform:scaleX(0.65)}80%{transform:scaleX(0.8)}100%{transform:scaleX(0.63)}}.sig-paul-mccartney-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.9px);animation:sig-paul-mccartney-lh 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-lh{0%{transform:translateX(-0.9px)}40%{transform:translateX(-0.42px)}60%{transform:translateX(-0.83px)}80%{transform:translateX(-0.49px)}100%{transform:translateX(-0.9px)}}.sig-paul-mccartney-lp{transform-box:view-box;transform-origin:8.5px 11.2px;transform:rotate(-209.04deg);animation:sig-paul-mccartney-lp 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-lp{0%{transform:rotate(-209.04deg)}40%{transform:rotate(-248.61deg)}60%{transform:rotate(-228.41deg)}80%{transform:rotate(-245.57deg)}100%{transform:rotate(-209.04deg)}}.sig-paul-mccartney-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(48.77deg);animation:sig-paul-mccartney-ru 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-ru{0%{transform:rotate(48.77deg)}40%{transform:rotate(1.23deg)}60%{transform:rotate(21.42deg)}80%{transform:rotate(4.26deg)}100%{transform:rotate(48.77deg)}}.sig-paul-mccartney-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.9px) rotate(-77.81deg);animation:sig-paul-mccartney-rf 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-rf{0%{transform:translateX(-0.9px) rotate(-77.81deg)}40%{transform:translateX(-0.42px) rotate(-69.83deg)}60%{transform:translateX(-0.83px) rotate(-69.83deg)}80%{transform:translateX(-0.49px) rotate(-69.83deg)}100%{transform:translateX(-0.9px) rotate(-77.81deg)}}.sig-paul-mccartney-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.63);animation:sig-paul-mccartney-rs 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-rs{0%{transform:scaleX(0.63)}40%{transform:scaleX(0.82)}60%{transform:scaleX(0.65)}80%{transform:scaleX(0.8)}100%{transform:scaleX(0.63)}}.sig-paul-mccartney-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.63);animation:sig-paul-mccartney-rt 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-rt{0%{transform:scaleX(0.63)}40%{transform:scaleX(0.82)}60%{transform:scaleX(0.65)}80%{transform:scaleX(0.8)}100%{transform:scaleX(0.63)}}.sig-paul-mccartney-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.9px);animation:sig-paul-mccartney-rh 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-rh{0%{transform:translateX(-0.9px)}40%{transform:translateX(-0.42px)}60%{transform:translateX(-0.83px)}80%{transform:translateX(-0.49px)}100%{transform:translateX(-0.9px)}}.sig-paul-mccartney-rp{transform-box:view-box;transform-origin:13.1px 11.2px;transform:rotate(29.04deg);animation:sig-paul-mccartney-rp 1.6s ease-in-out infinite}@keyframes sig-paul-mccartney-rp{0%{transform:rotate(29.04deg)}40%{transform:rotate(68.61deg)}60%{transform:rotate(48.41deg)}80%{transform:rotate(65.57deg)}100%{transform:rotate(29.04deg)}}</style><g class=\"sig-paul-mccartney-lu\"><path class=\"sig-paul-mccartney-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-paul-mccartney-lf\"><path class=\"sig-paul-mccartney-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-paul-mccartney-lu\"><path class=\"sig-paul-mccartney-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#2c3650\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-paul-mccartney-lf\"><path class=\"sig-paul-mccartney-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#2c3650\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-paul-mccartney-lh\"><g class=\"sig-paul-mccartney-lv\"><g class=\"sig-paul-mccartney-lp\"><g transform=\"translate(8.5 11.2)\"><path d=\"M0 -.4 V-1.5\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 -.4 V-1.5\" fill=\"none\" stroke=\"#f1c8ac\" stroke-width=\"0.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g></g><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#f1c8ac\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-paul-mccartney-ru\"><path class=\"sig-paul-mccartney-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-paul-mccartney-rf\"><path class=\"sig-paul-mccartney-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-paul-mccartney-ru\"><path class=\"sig-paul-mccartney-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#2c3650\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-paul-mccartney-rf\"><path class=\"sig-paul-mccartney-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#2c3650\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-paul-mccartney-rh\"><g class=\"sig-paul-mccartney-rv\"><g class=\"sig-paul-mccartney-rp\"><g transform=\"translate(13.1 11.2)\"><path d=\"M0 -.4 V-1.5\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 -.4 V-1.5\" fill=\"none\" stroke=\"#f1c8ac\" stroke-width=\"0.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g></g><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#f1c8ac\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g>"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "\"좋아!\" 하고 양손 엄지를 척 들어요.",
+     "en": "He flashes his trademark double thumbs-up.",
+     "zh": "竖起招牌的双手大拇指。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Paul_McCartney"
+  },
+  {
+   "id": "shakira",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "샤키라",
+    "en": "Shakira",
+    "zh": "夏奇拉"
+   },
+   "desc": {
+    "ko": "라틴 음악을 세계에 널리 알린 콜롬비아의 가수예요.",
+    "en": "A Colombian singer who helped take Latin music worldwide.",
+    "zh": "让拉丁音乐风靡全球的哥伦比亚歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "slim",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "female",
+    "age": "middle",
+    "skin": "#dca477",
+    "hairColor": "#c4813d",
+    "outfit": "stage",
+    "suit": "#a9262f",
+    "shirt": "#f2c641",
+    "pants": "#3a2030",
+    "overlay": {
+     "front": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 9.5 0.2 11.5 0.8 13 L2.6 12.6 C2 10.5 1.4 8 1.9 6 C2.8 4.2 4.6 3.4 6 2.4 C7.4 3.4 9.2 4.2 10.1 6 C10.6 8 10 10.5 9.4 12.6 L11.2 13 C11.8 11.5 11.3 9.5 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#c4813d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.4 7 q0.8 1 0 2 q-0.8 1 0 2 M10.6 7 q-0.8 1 0 2 q0.8 1 0 2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.45\"/><circle cx=\"1\" cy=\"7\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M0.5 7 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"0.8\" cy=\"9\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M0.30000000000000004 9 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"1.2\" cy=\"11\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M0.7 11 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"1\" cy=\"12.8\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M0.5 12.8 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"11\" cy=\"7\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M10.5 7 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"11.2\" cy=\"9\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M10.7 9 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"10.8\" cy=\"11\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M10.3 11 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"11\" cy=\"12.8\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M10.5 12.8 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><path d=\"M6 2.4 V1\" fill=\"none\" stroke=\"#7a4a22\" stroke-width=\"0.3\"/><path d=\"M3.8 11 L4.6 13.4 M8.2 11 L7.4 13.4\" fill=\"none\" stroke=\"#f2c641\" stroke-width=\"0.3\"/><path d=\"M3.3 13.6 Q6 14.8 8.7 13.6 L8.4 14.8 Q6 16 3.6 14.8 Z\" fill=\"#d9a532\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><circle cx=\"4\" cy=\"15.2\" r=\"0.25\" fill=\"#f2c641\"/><circle cx=\"4.8\" cy=\"15.6\" r=\"0.25\" fill=\"#f2c641\"/><circle cx=\"5.6\" cy=\"15.8\" r=\"0.25\" fill=\"#f2c641\"/><circle cx=\"6.4\" cy=\"15.8\" r=\"0.25\" fill=\"#f2c641\"/><circle cx=\"7.2\" cy=\"15.6\" r=\"0.25\" fill=\"#f2c641\"/><circle cx=\"8\" cy=\"15.2\" r=\"0.25\" fill=\"#f2c641\"/>",
+     "back": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 10 0.3 12 1 13.4 Q3.5 14.2 6 13.4 Q8.5 14.2 11 13.4 C11.7 12 11.3 10 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#c4813d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 3.5 q1 2 0 4 q-1 2 0 4 M6 2.5 q1 2 0 4 q-1 2.5 0 5 M9 3.5 q1 2 0 4 q-1 2 0 4\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.3\"/><circle cx=\"1\" cy=\"10\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M0.5 10 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"1.4\" cy=\"12.8\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M0.8999999999999999 12.8 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"3.4\" cy=\"13.4\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M2.9 13.4 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"6\" cy=\"13.4\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M5.5 13.4 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"8.6\" cy=\"13.4\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M8.1 13.4 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"10.6\" cy=\"12.8\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M10.1 12.8 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"11\" cy=\"10\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M10.5 10 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><path d=\"M3.3 13.6 Q6 14.8 8.7 13.6 L8.4 14.8 Q6 16 3.6 14.8 Z\" fill=\"#d9a532\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><circle cx=\"4\" cy=\"15.2\" r=\"0.25\" fill=\"#f2c641\"/><circle cx=\"4.8\" cy=\"15.6\" r=\"0.25\" fill=\"#f2c641\"/><circle cx=\"5.6\" cy=\"15.8\" r=\"0.25\" fill=\"#f2c641\"/><circle cx=\"6.4\" cy=\"15.8\" r=\"0.25\" fill=\"#f2c641\"/><circle cx=\"7.2\" cy=\"15.6\" r=\"0.25\" fill=\"#f2c641\"/><circle cx=\"8\" cy=\"15.2\" r=\"0.25\" fill=\"#f2c641\"/>",
+     "left": "<path d=\"M6 0.8 C3 0.9 1.3 3 1.5 5 C2.6 4.2 4.2 3.8 5.4 3.6 C6.6 5 6.4 9 5.8 13 L10.4 13.2 C11.8 11 11.2 9 11.4 6 C11.4 2.6 9.4 0.8 6 0.8 Z\" fill=\"#c4813d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M7 4 q1 2 0 4 q-1 2 0 4 M9.4 4 q1 2 0 4 q-1 2 0 4\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.3\"/><circle cx=\"10.8\" cy=\"8\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M10.3 8 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"11\" cy=\"10\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M10.5 10 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"10.4\" cy=\"12.6\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M9.9 12.6 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"8.4\" cy=\"13.2\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M7.9 13.2 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/><circle cx=\"6.4\" cy=\"12.8\" r=\"0.95\" fill=\"#c4813d\"/><path d=\"M5.9 12.8 q0.5 -0.7 1 0 q-0.3 0.6 -0.7 0.2\" fill=\"none\" stroke=\"#f4c579\" stroke-width=\"0.22\"/>"
+    },
+    "custom": "<style>.sig-shakira-root{transform-box:view-box;transform-origin:6px 17px;animation:sig-shakira-root 0.7s ease-in-out infinite}@keyframes sig-shakira-root{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}</style><style>.sig-shakira-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(-139.19deg);animation:sig-shakira-lu 1.4s ease-in-out infinite}@keyframes sig-shakira-lu{0%{transform:rotate(-139.19deg)}50%{transform:rotate(-198.41deg)}100%{transform:rotate(-139.19deg)}}.sig-shakira-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(0px) rotate(27.59deg);animation:sig-shakira-lf 1.4s ease-in-out infinite}@keyframes sig-shakira-lf{0%{transform:translateX(0px) rotate(27.59deg)}50%{transform:translateX(-0.68px) rotate(69.83deg)}100%{transform:translateX(0px) rotate(27.59deg)}}.sig-shakira-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(1);animation:sig-shakira-ls 1.4s ease-in-out infinite}@keyframes sig-shakira-ls{0%{transform:scaleX(1)}50%{transform:scaleX(0.72)}100%{transform:scaleX(1)}}.sig-shakira-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(1);animation:sig-shakira-lt 1.4s ease-in-out infinite}@keyframes sig-shakira-lt{0%{transform:scaleX(1)}50%{transform:scaleX(0.72)}100%{transform:scaleX(1)}}.sig-shakira-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(0px);animation:sig-shakira-lh 1.4s ease-in-out infinite}@keyframes sig-shakira-lh{0%{transform:translateX(0px)}50%{transform:translateX(-0.68px)}100%{transform:translateX(0px)}}.sig-shakira-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(18.41deg);animation:sig-shakira-ru 1.4s ease-in-out infinite}@keyframes sig-shakira-ru{0%{transform:rotate(18.41deg)}50%{transform:rotate(-40.81deg)}100%{transform:rotate(18.41deg)}}.sig-shakira-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.68px) rotate(-69.83deg);animation:sig-shakira-rf 1.4s ease-in-out infinite}@keyframes sig-shakira-rf{0%{transform:translateX(-0.68px) rotate(-69.83deg)}50%{transform:translateX(0px) rotate(-27.59deg)}100%{transform:translateX(-0.68px) rotate(-69.83deg)}}.sig-shakira-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.72);animation:sig-shakira-rs 1.4s ease-in-out infinite}@keyframes sig-shakira-rs{0%{transform:scaleX(0.72)}50%{transform:scaleX(1)}100%{transform:scaleX(0.72)}}.sig-shakira-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.72);animation:sig-shakira-rt 1.4s ease-in-out infinite}@keyframes sig-shakira-rt{0%{transform:scaleX(0.72)}50%{transform:scaleX(1)}100%{transform:scaleX(0.72)}}.sig-shakira-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.68px);animation:sig-shakira-rh 1.4s ease-in-out infinite}@keyframes sig-shakira-rh{0%{transform:translateX(-0.68px)}50%{transform:translateX(0px)}100%{transform:translateX(-0.68px)}}.sig-shakira-hips{opacity:1;animation:sig-shakira-hips 0.7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes sig-shakira-hips{0%,100%{transform:translateX(-.6px) rotate(-7deg)}50%{transform:translateX(.6px) rotate(7deg)}}</style><g class=\"sig-shakira-lu\"><path class=\"sig-shakira-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-shakira-lf\"><path class=\"sig-shakira-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-shakira-lu\"><path class=\"sig-shakira-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#a9262f\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-shakira-lf\"><path class=\"sig-shakira-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#a9262f\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-shakira-lh\"><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#dca477\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-shakira-ru\"><path class=\"sig-shakira-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-shakira-rf\"><path class=\"sig-shakira-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-shakira-ru\"><path class=\"sig-shakira-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#a9262f\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-shakira-rf\"><path class=\"sig-shakira-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#a9262f\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-shakira-rh\"><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#dca477\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-shakira-hips\"><path d=\"M3.3 13.6 Q6 14.8 8.7 13.6 L8.4 14.8 Q6 16 3.6 14.8 Z\" fill=\"#d9a532\" stroke=\"#5b4636\" stroke-width=\"0.25\" stroke-linejoin=\"round\"/><circle cx=\"4\" cy=\"15.3\" r=\"0.28\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><circle cx=\"4.8\" cy=\"15.7\" r=\"0.28\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><circle cx=\"5.6\" cy=\"15.9\" r=\"0.28\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><circle cx=\"6.4\" cy=\"15.9\" r=\"0.28\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><circle cx=\"7.2\" cy=\"15.7\" r=\"0.28\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><circle cx=\"8\" cy=\"15.3\" r=\"0.28\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.25\"/></g>",
+    "bodyClass": "sig-shakira-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "두 팔을 물결치듯 올리고 골반을 흔드는 춤을 춰요.",
+     "en": "Arms waving overhead, she does her famous hip-shaking belly dance.",
+     "zh": "双臂如波浪起伏，跳起著名的扭胯舞。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Shakira"
+  },
+  {
+   "id": "bad-bunny",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "배드 버니",
+    "en": "Bad Bunny",
+    "zh": "坏痞兔"
+   },
+   "desc": {
+    "ko": "스페인어 노래로 세계 음악 차트를 휩쓴 푸에르토리코의 가수예요.",
+    "en": "A Puerto Rican artist who topped global charts singing in Spanish.",
+    "zh": "以西班牙语歌曲席卷全球榜单的波多黎各歌手。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "normal",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "stubble",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "gender": "male",
+    "age": "young",
+    "skin": "#c68e66",
+    "hairColor": "#171210",
+    "outfit": "suit",
+    "suit": "#8f1f2c",
+    "shirt": "#1c1a1e",
+    "tie": null,
+    "overlay": {
+     "front": "<path d=\"M1.4 5.8 C1.2 2.4 3.4 1.1 6 1.1 C8.8 1.1 10.8 2.4 10.6 5.8 L9.8 4.2 Q6 3.4 2.2 4.2 Z\" fill=\"#171210\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8000000000000003 6.2 Q4.2 5.8 5.6 6.2 Q5.5 8.4 4.2 8.4 Q2.9000000000000004 8.4 2.8000000000000003 6.2 Z\" fill=\"#6a6fa8cc\" stroke=\"#d9b54a\" stroke-width=\"0.3\"/><path d=\"M6.4 6.2 Q7.8 5.8 9.2 6.2 Q9.1 8.4 7.8 8.4 Q6.5 8.4 6.4 6.2 Z\" fill=\"#6a6fa8cc\" stroke=\"#d9b54a\" stroke-width=\"0.3\"/><path d=\"M5.6 6.2 H6.4\" fill=\"none\" stroke=\"#d9b54a\" stroke-width=\"0.3\"/><circle cx=\"6\" cy=\"8.3\" r=\"0.35\" fill=\"none\" stroke=\"#d9dde4\" stroke-width=\"0.2\"/><path d=\"M4.6 10.6 Q6 12.6 7.4 10.6\" fill=\"none\" stroke=\"#d9dde4\" stroke-width=\"0.28\"/><path d=\"M4.6 10.6 Q6 13.8 7.4 10.6\" fill=\"none\" stroke=\"#d9dde4\" stroke-width=\"0.28\"/><circle cx=\"1.4\" cy=\"8.2\" r=\"0.3\" fill=\"#ffffff\"/><circle cx=\"10.6\" cy=\"8.2\" r=\"0.3\" fill=\"#ffffff\"/><circle cx=\"3.8\" cy=\"12\" r=\"0.35\" fill=\"#2a1014\"/><circle cx=\"8.2\" cy=\"12\" r=\"0.35\" fill=\"#2a1014\"/><circle cx=\"4\" cy=\"13.4\" r=\"0.35\" fill=\"#2a1014\"/><circle cx=\"8\" cy=\"13.4\" r=\"0.35\" fill=\"#2a1014\"/>",
+     "back": "<path d=\"M1.4 6.4 C1.2 2.4 3.4 1.1 6 1.1 C8.8 1.1 10.8 2.4 10.6 6.4 Q10 8.4 6 8.6 Q2 8.4 1.4 6.4 Z\" fill=\"#171210\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M2 3.8 C3 1.6 4.6 1.1 6.4 1.1 C9.4 1.2 11 3.2 10.8 6 Q10.4 8 8.8 8.2 Q8 5.4 6 4.4 Q4 3.6 2 3.8 Z\" fill=\"#171210\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.6 6.2 Q3 5.8 4.4 6.2 Q4.3 8.4 3 8.4 Q1.7 8.4 1.6 6.2 Z\" fill=\"#6a6fa8cc\" stroke=\"#d9b54a\" stroke-width=\"0.3\"/><path d=\"M4.4 6.4 L6.6 6.8\" fill=\"none\" stroke=\"#d9b54a\" stroke-width=\"0.3\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "dance",
+    "trait": {
+     "ko": "짧게 깎은 머리, 커다란 조종사 선글라스, 코 고리와 사슬 목걸이예요.",
+     "en": "Cropped hair, big aviator sunglasses, a nose ring and chain necklaces.",
+     "zh": "寸头、大号飞行员墨镜、鼻环和链条项链。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Bad_Bunny"
+  },
+  {
+   "id": "sabrina-carpenter",
+   "role": {
+    "ko": "가수",
+    "en": "Singer",
+    "zh": "歌手"
+   },
+   "name": {
+    "ko": "사브리나 카펜터",
+    "en": "Sabrina Carpenter",
+    "zh": "萨布丽娜·卡彭特"
+   },
+   "desc": {
+    "ko": "재치 있는 팝 음악으로 큰 인기를 얻은 미국의 가수이자 배우예요.",
+    "en": "An American singer and actor popular for witty pop songs.",
+    "zh": "以俏皮流行曲走红的美国歌手兼演员。"
+   },
+   "tier": "music",
+   "look": {
+    "build": "slim",
+    "hair": "bald",
+    "glasses": "none",
+    "facial": "none",
+    "head": "none",
+    "headColor": "#333333",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "gender": "female",
+    "age": "young",
+    "skin": "#f8d5bc",
+    "hairColor": "#efd28a",
+    "outfit": "skirtsuit",
+    "suit": "#a9cdee",
+    "shirt": "#a9cdee",
+    "tie": null,
+    "overlay": {
+     "front": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 9.5 0.2 11.5 0.8 13 L2.6 12.6 C2 10.5 1.4 8 1.9 6 C2.8 4.2 4.6 3.4 6 2.4 C7.4 3.4 9.2 4.2 10.1 6 C10.6 8 10 10.5 9.4 12.6 L11.2 13 C11.8 11.5 11.3 9.5 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#efd28a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.6 6.4 C1.6 2.8 3.6 1.8 6 1.8 C8.4 1.8 10.4 2.8 10.4 6.4 Q9.6 5 8.8 4.8 L8.2 5.3 L7.4 4.4 Q6.4 4 6 3.2 Q5.6 4 4.6 4.4 L3.8 5.3 L3.2 4.8 Q2.4 5 1.6 6.4 Z\" fill=\"#efd28a\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M1.4 7 q0.8 1 0 2 q-0.8 1 0 2 M10.6 7 q-0.8 1 0 2 q0.8 1 0 2\" fill=\"none\" stroke=\"#fff0c0\" stroke-width=\"0.3\"/><path d=\"M2.8 3 Q4.2 1.6 6.4 1.6\" fill=\"none\" stroke=\"#fff0c0\" stroke-width=\"0.45\"/><circle cx=\"3.1\" cy=\"8.4\" r=\"0.6\" fill=\"#ff8fa8\"/><circle cx=\"8.9\" cy=\"8.4\" r=\"0.6\" fill=\"#ff8fa8\"/><path d=\"M4.6 10.4 L6 11.6 L7.4 10.4\" fill=\"none\" stroke=\"#e8f4ff\" stroke-width=\"0.3\"/><circle cx=\"4.4\" cy=\"11.4\" r=\"0.22\" fill=\"#ffffff\"/><circle cx=\"7.4\" cy=\"11.6\" r=\"0.22\" fill=\"#ffffff\"/><circle cx=\"5.4\" cy=\"12.4\" r=\"0.22\" fill=\"#ffffff\"/><circle cx=\"6.8\" cy=\"12.8\" r=\"0.22\" fill=\"#ffffff\"/><circle cx=\"4.2\" cy=\"13.6\" r=\"0.22\" fill=\"#ffffff\"/><circle cx=\"8\" cy=\"13.6\" r=\"0.22\" fill=\"#ffffff\"/><circle cx=\"5.6\" cy=\"14.4\" r=\"0.22\" fill=\"#ffffff\"/><circle cx=\"3.8\" cy=\"15.4\" r=\"0.22\" fill=\"#ffffff\"/><circle cx=\"7\" cy=\"15.2\" r=\"0.22\" fill=\"#ffffff\"/><circle cx=\"8.4\" cy=\"15.6\" r=\"0.22\" fill=\"#ffffff\"/><circle cx=\"5\" cy=\"16\" r=\"0.22\" fill=\"#ffffff\"/><path d=\"M3.6 15.2 L5.5 15.2 L5.5 17.3 Q4 18 3.4 17 Z\" fill=\"#e8f4ff\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.5 15.2 L8.4 15.2 L8.6 17 Q8 18 6.5 17.3 Z\" fill=\"#e8f4ff\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": "<path d=\"M6 0.7 C2 0.7 0.5 3.5 0.6 7 C0.7 10 0.3 12 1 13.4 Q3.5 14.2 6 13.4 Q8.5 14.2 11 13.4 C11.7 12 11.3 10 11.4 7 C11.5 3.5 10 0.7 6 0.7 Z\" fill=\"#efd28a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 3.5 q1 2 0 4 q-1 2 0 4 M6 2.5 q1 2 0 4 q-1 2.5 0 5 M9 3.5 q1 2 0 4 q-1 2 0 4\" fill=\"none\" stroke=\"#fff0c0\" stroke-width=\"0.3\"/><path d=\"M3.6 15.2 L5.5 15.2 L5.5 17.3 Q4 18 3.4 17 Z\" fill=\"#e8f4ff\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.5 15.2 L8.4 15.2 L8.6 17 Q8 18 6.5 17.3 Z\" fill=\"#e8f4ff\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M6 0.8 C3 0.9 1.3 3 1.5 5 C2.6 4.2 4.2 3.8 5.4 3.6 C6.6 5 6.4 9 5.8 13 L10.4 13.2 C11.8 11 11.2 9 11.4 6 C11.4 2.6 9.4 0.8 6 0.8 Z\" fill=\"#efd28a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M7 4 q1 2 0 4 q-1 2 0 4 M9.4 4 q1 2 0 4 q-1 2 0 4\" fill=\"none\" stroke=\"#fff0c0\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>.sig-sabrina-carpenter-lu{transform-box:view-box;transform-origin:3.7px 11.2px;transform:rotate(161.18deg);animation:sig-sabrina-carpenter-lu 2.4s ease-in-out infinite}@keyframes sig-sabrina-carpenter-lu{0%{transform:rotate(161.18deg)}25%{transform:rotate(161.18deg)}50%{transform:rotate(161.18deg)}75%{transform:rotate(161.18deg)}100%{transform:rotate(161.18deg)}}.sig-sabrina-carpenter-lf{transform-box:view-box;transform-origin:6.1px 11.2px;transform:translateX(-0.9px) rotate(-99.85deg);animation:sig-sabrina-carpenter-lf 2.4s ease-in-out infinite}@keyframes sig-sabrina-carpenter-lf{0%{transform:translateX(-0.9px) rotate(-99.85deg)}25%{transform:translateX(-0.9px) rotate(-99.85deg)}50%{transform:translateX(-0.9px) rotate(-99.85deg)}75%{transform:translateX(-0.9px) rotate(-99.85deg)}100%{transform:translateX(-0.9px) rotate(-99.85deg)}}.sig-sabrina-carpenter-ls{transform-box:view-box;transform-origin:3.7px 11.2px;transform:scaleX(0.63);animation:sig-sabrina-carpenter-ls 2.4s ease-in-out infinite}@keyframes sig-sabrina-carpenter-ls{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.63)}75%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-sabrina-carpenter-lt{transform-box:view-box;transform-origin:6.1px 11.2px;transform:scaleX(0.63);animation:sig-sabrina-carpenter-lt 2.4s ease-in-out infinite}@keyframes sig-sabrina-carpenter-lt{0%{transform:scaleX(0.63)}25%{transform:scaleX(0.63)}50%{transform:scaleX(0.63)}75%{transform:scaleX(0.63)}100%{transform:scaleX(0.63)}}.sig-sabrina-carpenter-lh{transform-box:view-box;transform-origin:8.5px 11.2px;transform:translateX(-0.9px);animation:sig-sabrina-carpenter-lh 2.4s ease-in-out infinite}@keyframes sig-sabrina-carpenter-lh{0%{transform:translateX(-0.9px)}25%{transform:translateX(-0.9px)}50%{transform:translateX(-0.9px)}75%{transform:translateX(-0.9px)}100%{transform:translateX(-0.9px)}}.sig-sabrina-carpenter-ru{transform-box:view-box;transform-origin:8.3px 11.2px;transform:rotate(-0.84deg);animation:sig-sabrina-carpenter-ru 2.4s ease-in-out infinite}@keyframes sig-sabrina-carpenter-ru{0%{transform:rotate(-0.84deg)}25%{transform:rotate(-11.12deg)}50%{transform:rotate(3.59deg)}75%{transform:rotate(-6.96deg)}100%{transform:rotate(-0.84deg)}}.sig-sabrina-carpenter-rf{transform-box:view-box;transform-origin:10.7px 11.2px;transform:translateX(-0.52px) rotate(-69.83deg);animation:sig-sabrina-carpenter-rf 2.4s ease-in-out infinite}@keyframes sig-sabrina-carpenter-rf{0%{transform:translateX(-0.52px) rotate(-69.83deg)}25%{transform:translateX(0px) rotate(-65.76deg)}50%{transform:translateX(-0.76px) rotate(-69.83deg)}75%{transform:translateX(-0.03px) rotate(-69.83deg)}100%{transform:translateX(-0.52px) rotate(-69.83deg)}}.sig-sabrina-carpenter-rs{transform-box:view-box;transform-origin:8.3px 11.2px;transform:scaleX(0.78);animation:sig-sabrina-carpenter-rs 2.4s ease-in-out infinite}@keyframes sig-sabrina-carpenter-rs{0%{transform:scaleX(0.78)}25%{transform:scaleX(1)}50%{transform:scaleX(0.68)}75%{transform:scaleX(0.99)}100%{transform:scaleX(0.78)}}.sig-sabrina-carpenter-rt{transform-box:view-box;transform-origin:10.7px 11.2px;transform:scaleX(0.78);animation:sig-sabrina-carpenter-rt 2.4s ease-in-out infinite}@keyframes sig-sabrina-carpenter-rt{0%{transform:scaleX(0.78)}25%{transform:scaleX(1)}50%{transform:scaleX(0.68)}75%{transform:scaleX(0.99)}100%{transform:scaleX(0.78)}}.sig-sabrina-carpenter-rh{transform-box:view-box;transform-origin:13.1px 11.2px;transform:translateX(-0.52px);animation:sig-sabrina-carpenter-rh 2.4s ease-in-out infinite}@keyframes sig-sabrina-carpenter-rh{0%{transform:translateX(-0.52px)}25%{transform:translateX(0px)}50%{transform:translateX(-0.76px)}75%{transform:translateX(-0.03px)}100%{transform:translateX(-0.52px)}}.sig-sabrina-carpenter-rp{transform-box:view-box;transform-origin:13.1px 11.2px;transform:rotate(70.67deg);animation:sig-sabrina-carpenter-rp 2.4s ease-in-out infinite}@keyframes sig-sabrina-carpenter-rp{0%{transform:rotate(70.67deg)}25%{transform:rotate(76.87deg)}50%{transform:rotate(66.24deg)}75%{transform:rotate(76.79deg)}100%{transform:rotate(70.67deg)}}.sig-sabrina-carpenter-heart{opacity:0;animation:sig-sabrina-carpenter-heart 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes sig-sabrina-carpenter-heart{0%{opacity:0;transform:translateY(0)}35%{opacity:1}100%{opacity:0;transform:translateY(-3px)}}</style><g class=\"sig-sabrina-carpenter-lu\"><path class=\"sig-sabrina-carpenter-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-sabrina-carpenter-lf\"><path class=\"sig-sabrina-carpenter-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-sabrina-carpenter-lu\"><path class=\"sig-sabrina-carpenter-ls\" d=\"M3.7 11.2 h2.4\" fill=\"none\" stroke=\"#a9cdee\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-sabrina-carpenter-lf\"><path class=\"sig-sabrina-carpenter-lt\" d=\"M6.1 11.2 h2.4\" fill=\"none\" stroke=\"#a9cdee\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-sabrina-carpenter-lh\"><circle cx=\"8.5\" cy=\"11.2\" r=\"0.75\" fill=\"#f8d5bc\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-sabrina-carpenter-ru\"><path class=\"sig-sabrina-carpenter-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><g class=\"sig-sabrina-carpenter-rf\"><path class=\"sig-sabrina-carpenter-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/></g></g><g class=\"sig-sabrina-carpenter-ru\"><path class=\"sig-sabrina-carpenter-rs\" d=\"M8.3 11.2 h2.4\" fill=\"none\" stroke=\"#a9cdee\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-sabrina-carpenter-rf\"><path class=\"sig-sabrina-carpenter-rt\" d=\"M10.7 11.2 h2.4\" fill=\"none\" stroke=\"#a9cdee\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-sabrina-carpenter-rh\"><g class=\"sig-sabrina-carpenter-rv\"><g class=\"sig-sabrina-carpenter-rp\"><g transform=\"translate(13.1 11.2)\"><g fill=\"none\" stroke=\"#ff6fa5\" stroke-width=\".55\"><circle cx=\"0\" cy=\"-1.5\" r=\".75\"/><circle cx=\"0\" cy=\"-3.2\" r=\".75\"/></g></g></g></g><circle cx=\"13.1\" cy=\"11.2\" r=\"0.75\" fill=\"#f8d5bc\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g><g class=\"sig-sabrina-carpenter-heart\"><path transform=\"translate(1.3 8) scale(0.8)\" d=\"M0 1.1 C-2.2 -0.4 -1.4 -2 0 -1 C1.4 -2 2.2 -0.4 0 1.1 Z\" fill=\"#e8565f\" stroke=\"#5b4636\" stroke-width=\"0.25\"/></g>"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "분홍 솜털 수갑을 빙빙 돌리며 \"체포\" 퍼포먼스를 해요.",
+     "en": "She twirls fuzzy pink handcuffs in her tour \"arrest\" bit.",
+     "zh": "甩动粉色毛绒手铐，上演巡演里的“逮捕”桥段。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Sabrina_Carpenter"
+  }
+ ]
+}

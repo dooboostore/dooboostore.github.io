@@ -143,6 +143,7 @@ export default (w: Window) => {
           :host { display:block; }
           .rl-intro { font-size:13px; line-height:1.7; color:#334155; background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:12px 14px; margin-bottom:14px; }
           .rl-intro b { color:#22314e; }
+          @media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */
           .rl-search { width:100%; padding:9px 12px; border-radius:8px; border:1.5px solid #e2e8f0; font-size:13px; margin:8px 0 4px; }
           .rl-search:focus { outline:none; border-color:#22314e; }
           .rl-top { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:6px; }

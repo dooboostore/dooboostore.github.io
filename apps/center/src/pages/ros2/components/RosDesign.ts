@@ -3241,6 +3241,7 @@ export default (w: Window) => {
           .rd-flow.on { position:sticky; top:0; z-index:5; border-color:#3b82c4; background:#fff; box-shadow:0 4px 14px rgba(34,49,78,0.18); }
           .rd-flow-row { display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; }
           .rd-flow-h { font-size:12.5px; color:#22314e; }
+          @media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */
           .rd-flow-sel { flex:1 1 220px; min-width:0; max-width:360px; padding:5px 8px; border-radius:8px; border:1.5px solid #cbd5e1; background:#fff; color:#1e293b; font:inherit; font-size:12.5px; }
           .rd-flow-btns { display:inline-flex; align-items:center; gap:6px; flex-wrap:wrap; }
           .rd-flow button { padding:5px 12px; border-radius:14px; border:1.5px solid #3b82c4; background:#eff6ff; color:#1e3a8a; font:inherit; font-size:12.5px; font-weight:800; cursor:pointer; }

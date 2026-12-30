@@ -1,0 +1,978 @@
+{
+  "country": "korea",
+  "cc": "KR",
+  "asOf": "2026-12-30",
+  "group": {
+    "ko": "🎤 K-팝",
+    "en": "🎤 K-pop",
+    "zh": "🎤 K-pop"
+  },
+  "residence": {
+    "id": "korea/landmark/kspo-dome.svg",
+    "interior": "show-kpop",
+    "name": {
+      "ko": "KSPO돔 (올림픽체조경기장)",
+      "en": "KSPO Dome",
+      "zh": "KSPO穹顶体育馆"
+    },
+    "desc": {
+      "ko": "서울 올림픽공원에 있는 둥근 지붕의 공연장이에요. 원래 1988년 서울 올림픽의 체조 경기장이었고, 지금은 K-팝 콘서트가 자주 열려요.",
+      "en": "A domed arena in Seoul Olympic Park. Built for gymnastics at the 1988 Olympics, it now often hosts K-pop concerts.",
+      "zh": "位于首尔奥林匹克公园的圆顶场馆。原为1988年奥运会体操馆，如今常举办K-pop演唱会。"
+    },
+    "city": {
+      "id": "korea/seoul",
+      "name": {
+        "ko": "서울",
+        "en": "Seoul",
+        "zh": "首尔"
+      },
+      "desc": {
+        "ko": "한강이 흐르는 대한민국의 수도예요.",
+        "en": "The capital of South Korea, on the Han River.",
+        "zh": "韩国首都，汉江流经市区。"
+      },
+      "lat": 37.5665,
+      "lon": 126.978
+    },
+    "lat": 37.5192,
+    "lon": 127.1274
+  },
+  "officials": [
+    {
+      "id": "psy",
+      "role": {
+        "ko": "가수",
+        "en": "Singer",
+        "zh": "歌手"
+      },
+      "name": {
+        "ko": "싸이",
+        "en": "PSY",
+        "zh": "PSY"
+      },
+      "desc": {
+        "ko": "2012년 ‘강남스타일’로 전 세계를 들썩이게 한 가수예요. 신나는 공연으로 유명해요.",
+        "en": "The singer who got the whole world moving with Gangnam Style in 2012, famous for high-energy concerts.",
+        "zh": "2012年凭《江南Style》风靡全球的歌手，演唱会以热烈著称。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "male",
+        "age": "middle",
+        "build": "broad",
+        "skin": "#eec39d",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "face": "square",
+        "mouth": "grin",
+        "outfit": "suit",
+        "suit": "#17171b",
+        "shirt": "#ffffff",
+        "tie": null,
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.6 3.4 1.6 1.4 3.6 0.9 Q4.8 -0.4 7.4 0 Q10 0.4 10.2 2 C11.2 3.4 11.2 5 10.9 7 L10.1 5.4 C9.8 3.6 8.8 3 7.6 3.4 Q6 2.8 4.4 3.4 C3.4 3 2.2 3.6 1.9 5.4 Z\" fill=\"#171312\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.6 Q4.2 0.8 6.4 0.6 M5.4 2.8 Q6.4 1.2 8.6 1.2 M7.6 3 Q8.4 2 9.6 2.4\" fill=\"none\" stroke=\"#7a706a\" stroke-width=\"0.25\"/><path d=\"M2.7 6.1 L5.5 6.1 Q5.5 8.2 4.1 8.2 Q2.7 8.2 2.7 6.1 Z M6.5 6.1 L9.3 6.1 Q9.3 8.2 7.9 8.2 Q6.5 8.2 6.5 6.1 Z\" fill=\"#2a2a30\" stroke=\"#141416\" stroke-width=\"0.3\"/><path d=\"M5.5 6.4 L6.5 6.4 M2.7 6.3 L1.3 6.7 M9.3 6.3 L10.7 6.7\" fill=\"none\" stroke=\"#141416\" stroke-width=\"0.35\"/><path d=\"M3.1 6.6 l0.8 0 M6.9 6.6 l0.8 0\" fill=\"none\" stroke=\"#ffffffaa\" stroke-width=\"0.25\"/><path d=\"M6 10.9 L4.8 10.3 L4.8 11.5 Z M6 10.9 L7.2 10.3 L7.2 11.5 Z\" fill=\"#141416\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"6\" cy=\"10.9\" r=\"0.28\" fill=\"#141416\" stroke=\"none\" stroke-width=\"0\"/>",
+          "left": "<path d=\"M1.7 4 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.2 6.4 Q11.1 8.2 9.4 8.6 Q7.8 8.2 7.6 7.6 Q8 6 6.6 5.9 Q6 4.4 4.6 4.6 Q3 4.4 1.7 4 Z\" fill=\"#171312\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.4 Q5.6 1.2 8 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M1.8 6.1 L4.6 6.1 Q4.6 8.2 3.2 8.2 Q1.8 8.2 1.8 6.1 Z\" fill=\"#2a2a30\" stroke=\"#141416\" stroke-width=\"0.3\"/><path d=\"M4.6 6.4 L6.6 6.9\" fill=\"none\" stroke=\"#141416\" stroke-width=\"0.35\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q10.8 8.6 9 8.6 Q6 9.6 3 8.6 Q1.2 8.6 1.1 6.6 Z\" fill=\"#171312\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>"
+        },
+        "bodyClass": "sig-psy-root",
+        "custom": "<style>.sig-psy-root{animation:sig-psy-root 1.6s ease-in-out infinite;transform-box:view-box;transform-origin:6px 17px}@keyframes sig-psy-root{0%,25%,50%,75%,100%{transform:translateY(0)}12%,62%{transform:translate(-.5px,-.8px) rotate(-3deg)}37%,87%{transform:translate(.5px,-.8px) rotate(3deg)}}.sig-psy-reins{animation:sig-psy-reins 2s ease-in-out infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-psy-reins{0%,25%,50%,75%,100%{transform:translateY(0)}12%,37%,62%,87%{transform:translateY(-1.1px)}}.sig-psy-bounce{animation:sig-psy-bounce 0.8s ease-in-out infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-psy-bounce{0%,50%,100%{transform:translateY(0)}25%,75%{transform:translateY(-0.9px)}}.sig-psy-lasso{animation:sig-psy-lasso 0.5s ease-in-out infinite;transform-box:view-box;transform-origin:8.3px 11.2px}@keyframes sig-psy-lasso{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}.sig-psy-a{animation:sig-psy-a 4s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-psy-a{0%,55%{opacity:1}55.1%,100%{opacity:0}}.sig-psy-b{animation:sig-psy-b 4s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-psy-b{0%,55%{opacity:0}55.1%,100%{opacity:1}}</style><g class=\"sig-psy-a\"><g class=\"sig-psy-reins\"><path d=\"M3.7 11.2 Q3 13.8 6.4 12.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 Q3 13.8 6.4 12.6\" fill=\"none\" stroke=\"#17171b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6.6\" cy=\"12.5\" r=\"0.75\" fill=\"#eec39d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8.3 11.2 Q9 14.2 5.6 13.2\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.2 Q9 14.2 5.6 13.2\" fill=\"none\" stroke=\"#17171b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"5.4\" cy=\"13.1\" r=\"0.75\" fill=\"#eec39d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-psy-b\" opacity=\"0\"><g class=\"sig-psy-bounce\"><path d=\"M3.7 11.2 Q3 13.8 6.4 12.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 Q3 13.8 6.4 12.6\" fill=\"none\" stroke=\"#17171b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6.6\" cy=\"12.5\" r=\"0.75\" fill=\"#eec39d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g><g class=\"sig-psy-lasso\"><path d=\"M8.3 11.2 Q11.4 10.4 10.8 6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.2 Q11.4 10.4 10.8 6\" fill=\"none\" stroke=\"#17171b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"10.8\" cy=\"5.4\" r=\"0.75\" fill=\"#eec39d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><ellipse cx=\"9.6\" cy=\"3\" rx=\"2.2\" ry=\"0.9\" fill=\"none\" stroke=\"#f2c641\" stroke-width=\"0.35\"/><path d=\"M10.8 5.2 L11 3.4\" fill=\"none\" stroke=\"#f2c641\" stroke-width=\"0.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g>"
+      },
+      "signature": {
+        "gesture": "custom",
+        "trait": {
+          "ko": "통통 튀는 말춤으로 무대를 달궈요.",
+          "en": "Heats up the stage with the bouncy horse dance.",
+          "zh": "用欢快的骑马舞点燃舞台。"
+        }
+      }
+    },
+    {
+      "id": "g-dragon",
+      "role": {
+        "ko": "가수 (빅뱅)",
+        "en": "Singer (BIGBANG)",
+        "zh": "歌手（BIGBANG）"
+      },
+      "name": {
+        "ko": "지드래곤",
+        "en": "G-Dragon",
+        "zh": "权志龙"
+      },
+      "desc": {
+        "ko": "그룹 빅뱅의 리더이자 곡을 직접 만드는 가수예요. 개성 있는 패션으로도 유명해요.",
+        "en": "Leader of BIGBANG who writes and produces music, also famous for a one-of-a-kind fashion sense.",
+        "zh": "BIGBANG队长，亲自创作音乐的歌手，也以独特的时尚感著称。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "male",
+        "age": "middle",
+        "build": "slim",
+        "skin": "#f6d2b2",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "narrow",
+        "mouth": "pursed",
+        "outfit": "suit",
+        "suit": "#111114",
+        "shirt": "#ffffff",
+        "tie": null,
+        "pants": "#111114",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 L10.1 5.6 C9.6 3.8 8 2.8 6.2 2.8 Q3.6 3 2.6 4.4 L1.7 6.2 Z\" fill=\"#1b1716\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.7 Q4.4 1.4 6.4 1.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M3.4 3 Q4.6 1.2 8.6 1.2 M4 3.6 Q6 2 9.4 2.4\" fill=\"none\" stroke=\"#9fb3a8\" stroke-width=\"0.45\"/><circle cx=\"1.3\" cy=\"8.2\" r=\"0.35\" fill=\"none\" stroke=\"#e8edf2\" stroke-width=\"0.25\"/><circle cx=\"10.7\" cy=\"8.2\" r=\"0.35\" fill=\"none\" stroke=\"#e8edf2\" stroke-width=\"0.25\"/><path d=\"M6 10.9 L4.8 10.3 L4.8 11.5 Z M6 10.9 L7.2 10.3 L7.2 11.5 Z\" fill=\"#141416\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"6\" cy=\"10.9\" r=\"0.28\" fill=\"#141416\" stroke=\"none\" stroke-width=\"0\"/><ellipse cx=\"8.1\" cy=\"11.1\" rx=\"0.22\" ry=\"0.55\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\" transform=\"rotate(0 8.1 11.7)\"/><ellipse cx=\"8.1\" cy=\"11.1\" rx=\"0.22\" ry=\"0.55\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\" transform=\"rotate(45 8.1 11.7)\"/><ellipse cx=\"8.1\" cy=\"11.1\" rx=\"0.22\" ry=\"0.55\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\" transform=\"rotate(90 8.1 11.7)\"/><ellipse cx=\"8.1\" cy=\"11.1\" rx=\"0.22\" ry=\"0.55\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\" transform=\"rotate(135 8.1 11.7)\"/><ellipse cx=\"8.1\" cy=\"11.1\" rx=\"0.22\" ry=\"0.55\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\" transform=\"rotate(180 8.1 11.7)\"/><ellipse cx=\"8.1\" cy=\"11.1\" rx=\"0.22\" ry=\"0.55\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\" transform=\"rotate(225 8.1 11.7)\"/><ellipse cx=\"8.1\" cy=\"11.1\" rx=\"0.22\" ry=\"0.55\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\" transform=\"rotate(270 8.1 11.7)\"/><ellipse cx=\"8.1\" cy=\"11.1\" rx=\"0.22\" ry=\"0.55\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\" transform=\"rotate(315 8.1 11.7)\"/><circle cx=\"8.1\" cy=\"11.7\" r=\"0.3\" fill=\"#f2c641\" stroke=\"none\" stroke-width=\"0\"/>",
+          "left": "<path d=\"M1.7 4.2 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.2 6.4 Q11.1 8.4 9.4 8.8 Q7.8 8.4 7.6 7.6 Q8 6 6.6 5.9 Q6 4.4 4.6 4.6 Q3 4.6000000000000005 1.7 4.2 Z\" fill=\"#1b1716\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.4 Q5.6 1.2 8 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M3.4 3 Q6 1 10 2.6\" fill=\"none\" stroke=\"#9fb3a8\" stroke-width=\"0.45\"/><circle cx=\"6.9\" cy=\"8.399999999999999\" r=\"0.4\" fill=\"none\" stroke=\"#e8edf2\" stroke-width=\"0.25\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q10.8 8.8 9 8.8 Q6 9.8 3 8.8 Q1.2 8.8 1.1 6.6 Z\" fill=\"#1b1716\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M3.4 3 Q6 1.4 9 2.4\" fill=\"none\" stroke=\"#9fb3a8\" stroke-width=\"0.45\"/>"
+        }
+      },
+      "signature": {
+        "gesture": "dance",
+        "trait": {
+          "ko": "자유롭고 개성 넘치는 몸짓으로 춤춰요.",
+          "en": "Dances with free, one-of-a-kind moves.",
+          "zh": "舞姿自由又有个性。"
+        }
+      }
+    },
+    {
+      "id": "iu",
+      "role": {
+        "ko": "가수·배우",
+        "en": "Singer and actor",
+        "zh": "歌手、演员"
+      },
+      "name": {
+        "ko": "아이유",
+        "en": "IU",
+        "zh": "IU"
+      },
+      "desc": {
+        "ko": "노래를 직접 만들고 부르며 연기도 하는 가수예요. 맑은 목소리로 사랑받아요.",
+        "en": "A singer-songwriter and actor loved for a clear, sweet voice.",
+        "zh": "创作、演唱兼演戏的歌手，以清澈嗓音受人喜爱。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "female",
+        "age": "young",
+        "build": "slim",
+        "skin": "#f6d2b2",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "big",
+        "outfit": "dress",
+        "suit": "#fbe3df",
+        "shirt": "#fbe3df",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 L10.1 8 Q10 5.6 9.2 5 L8.4 5.5 L7.8 4.6 L7 5.3 L6.3 4.5 L5.4 5.3 L4.6 4.6 L3.8 5.5 L2.8 5 Q2 5.6 1.9 8 Z\" fill=\"#2a1c18\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.7 Q4.4 1.4 6.4 1.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M2 5.6 Q1.2 8 2.2 10.4 M10 5.6 Q10.8 8 9.8 10.4\" fill=\"none\" stroke=\"#2a1c18\" stroke-width=\"0.3\"/><path d=\"M4.6 10.6 Q6 12.2 7.4 10.6\" fill=\"none\" stroke=\"#fbe3df\" stroke-width=\"0.6\"/><circle cx=\"1.3\" cy=\"8.3\" r=\"0.35\" fill=\"none\" stroke=\"#e8edf2\" stroke-width=\"0.25\"/><circle cx=\"10.7\" cy=\"8.3\" r=\"0.35\" fill=\"none\" stroke=\"#e8edf2\" stroke-width=\"0.25\"/><path d=\"M4.8 10.5 Q6 12 7.2 10.5\" fill=\"none\" stroke=\"#d9dde6\" stroke-width=\"0.2\"/><circle cx=\"6\" cy=\"11.3\" r=\"0.25\" fill=\"#fff\" stroke=\"#8d97a3\" stroke-width=\"0.12\"/>",
+          "left": "<path d=\"M1.7 5.4 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.2 6.4 Q11.1 8.6 9.4 9 Q7.8 8.6 7.6 7.6 Q8 6 6.6 5.9 Q6 4.4 4.6 4.6 Q3 5.800000000000001 1.7 5.4 Z\" fill=\"#2a1c18\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.4 Q5.6 1.2 8 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><circle cx=\"10.4\" cy=\"8.6\" r=\"1.8\" fill=\"#2a1c18\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"6.9\" cy=\"8.5\" r=\"0.4\" fill=\"none\" stroke=\"#e8edf2\" stroke-width=\"0.25\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q10.8 9 9 9 Q6 10 3 9 Q1.2 9 1.1 6.6 Z\" fill=\"#2a1c18\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><circle cx=\"6\" cy=\"9.6\" r=\"2\" fill=\"#2a1c18\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M4.8 9 Q6 8.2 7.2 9\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>"
+        },
+        "custom": "<style>.sig-iu-l{animation:sig-iu-l 3s ease-in-out infinite;transform-box:view-box;transform-origin:3.7px 11.2px}@keyframes sig-iu-l{0%,8%{transform:rotate(-70deg)}22%,32%{transform:rotate(-38deg)}45%,55%{transform:rotate(-12deg)}68%,88%{transform:rotate(22deg)}74%{transform:rotate(16deg)}100%{transform:rotate(-70deg)}}.sig-iu-n1{animation:sig-iu-n1 3s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-iu-n1{0%,22%{opacity:0}22.1%,95%{opacity:1}95.1%,100%{opacity:0}}.sig-iu-n2{animation:sig-iu-n2 3s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-iu-n2{0%,45%{opacity:0}45.1%,95%{opacity:1}95.1%,100%{opacity:0}}.sig-iu-n3{animation:sig-iu-n3 3s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-iu-n3{0%,68%{opacity:0}68.1%,95%{opacity:1}95.1%,100%{opacity:0}}</style><path d=\"M8.3 11.4 Q10.6 12.4 7.9 10.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.4 Q10.6 12.4 7.9 10.8\" fill=\"none\" stroke=\"#fbe3df\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"7.7\" cy=\"10.5\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M7.6 10.4 L7 9.9\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M7.6 10.4 L7 9.9\" fill=\"none\" stroke=\"#3a3533\" stroke-width=\"0.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6.8\" cy=\"9.7\" r=\"0.55\" fill=\"#3a3533\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><g class=\"sig-iu-l\"><path d=\"M3.7 11.2 Q1.4 11.6 1.2 9.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 Q1.4 11.6 1.2 9.4\" fill=\"none\" stroke=\"#fbe3df\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"1.2\" cy=\"9\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g><g class=\"sig-iu-n1\" opacity=\"0\"><ellipse cx=\"10.6\" cy=\"9\" rx=\"0.45\" ry=\"0.35\" fill=\"#7b5ea7\"/><path d=\"M11 9 l0 -1.3 l0.6 0.4\" fill=\"none\" stroke=\"#7b5ea7\" stroke-width=\"0.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"sig-iu-n2\" opacity=\"0\"><ellipse cx=\"10.9\" cy=\"6.4\" rx=\"0.45\" ry=\"0.35\" fill=\"#7b5ea7\"/><path d=\"M11.3 6.4 l0 -1.3 l0.6 0.4\" fill=\"none\" stroke=\"#7b5ea7\" stroke-width=\"0.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"sig-iu-n3\" opacity=\"0\"><ellipse cx=\"10.6\" cy=\"3\" rx=\"0.45\" ry=\"0.35\" fill=\"#7b5ea7\"/><path d=\"M11 3 l0 -1.3 l0.6 0.4\" fill=\"none\" stroke=\"#7b5ea7\" stroke-width=\"0.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>"
+      },
+      "signature": {
+        "gesture": "custom",
+        "trait": {
+          "ko": "마이크를 잡고 손을 한 단씩 올리며 ‘3단 고음’을 뽐내요.",
+          "en": "Takes the mic and raises a hand step by step through the famous three-step high note.",
+          "zh": "手握麦克风，一手逐级抬高，展现著名的“三段高音”。"
+        }
+      }
+    },
+    {
+      "id": "cho-yong-pil",
+      "role": {
+        "ko": "가수",
+        "en": "Singer",
+        "zh": "歌手"
+      },
+      "name": {
+        "ko": "조용필",
+        "en": "Cho Yong-pil",
+        "zh": "赵容弼"
+      },
+      "desc": {
+        "ko": "오랜 세월 사랑받아 ‘가왕’이라 불리는 가수예요. ‘돌아와요 부산항에’ 같은 노래로 유명해요.",
+        "en": "A beloved veteran known as the King of Singers, famous for songs such as Come Back to Busan Port.",
+        "zh": "长年受爱戴、被称为“歌王”的歌手，代表作有《回到釜山港》。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "male",
+        "age": "senior",
+        "build": "normal",
+        "skin": "#ecc09a",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "mouth": "grin",
+        "outfit": "suit",
+        "suit": "#b9bec6",
+        "shirt": "#c9b6e4",
+        "tie": null,
+        "pants": "#35384a",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 L10.6 7.6 L9.8 7 Q10 4.8 8.8 4.2 Q7.4 5.6 5.4 4.8 Q3.6 5.6 2.6 4.8 Q1.8 5.8 2.2 7 L1.4 7.8 Z\" fill=\"#4a3026\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.7 Q4.4 1.4 6.4 1.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M2.6 2.6 Q5 0.8 8 1.6 M7 1.8 Q9.4 2.4 10 4.6 M4 2.4 Q3 3.2 2.4 4.4\" fill=\"none\" stroke=\"#8a6248\" stroke-width=\"0.3\"/><path d=\"M2.7 6.1 L5.5 6.1 Q5.5 8.2 4.1 8.2 Q2.7 8.2 2.7 6.1 Z M6.5 6.1 L9.3 6.1 Q9.3 8.2 7.9 8.2 Q6.5 8.2 6.5 6.1 Z\" fill=\"#8a5a50cc\" stroke=\"#c9a24a\" stroke-width=\"0.3\"/><path d=\"M5.5 6.4 L6.5 6.4 M2.7 6.3 L1.3 6.7 M9.3 6.3 L10.7 6.7\" fill=\"none\" stroke=\"#c9a24a\" stroke-width=\"0.35\"/><path d=\"M3.1 6.6 l0.8 0 M6.9 6.6 l0.8 0\" fill=\"none\" stroke=\"#ffffffaa\" stroke-width=\"0.25\"/>",
+          "left": "<path d=\"M1.7 5 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.2 6.4 Q11.1 9.4 9.4 9.8 Q7.8 9.4 7.6 7.6 Q8 6 6.6 5.9 Q6 4.4 4.6 4.6 Q3 5.4 1.7 5 Z\" fill=\"#4a3026\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.4 Q5.6 1.2 8 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M1.8 6.1 L4.6 6.1 Q4.6 8.2 3.2 8.2 Q1.8 8.2 1.8 6.1 Z\" fill=\"#8a5a50cc\" stroke=\"#c9a24a\" stroke-width=\"0.3\"/><path d=\"M4.6 6.4 L6.6 6.9\" fill=\"none\" stroke=\"#c9a24a\" stroke-width=\"0.35\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q10.8 9.8 9 9.8 Q6 10.8 3 9.8 Q1.2 9.8 1.1 6.6 Z\" fill=\"#4a3026\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>"
+        }
+      },
+      "signature": {
+        "gesture": "openhands",
+        "trait": {
+          "ko": "두 팔을 활짝 벌려 관객을 맞이해요.",
+          "en": "Opens both arms wide to embrace the audience.",
+          "zh": "张开双臂拥抱观众。"
+        }
+      }
+    },
+    {
+      "id": "lim-young-woong",
+      "role": {
+        "ko": "가수",
+        "en": "Singer",
+        "zh": "歌手"
+      },
+      "name": {
+        "ko": "임영웅",
+        "en": "Lim Young-woong",
+        "zh": "林英雄"
+      },
+      "desc": {
+        "ko": "트로트와 발라드를 따뜻하게 부르는 가수예요. 2020년 ‘미스터트롯’에서 우승했어요.",
+        "en": "A singer of warm trot and ballads who won the TV contest Mr. Trot in 2020.",
+        "zh": "用温暖嗓音演唱韩国演歌与抒情歌的歌手，2020年获《Mr. Trot》冠军。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "male",
+        "age": "young",
+        "build": "slim",
+        "skin": "#f6d2b2",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "mouth": "grin",
+        "outfit": "stage",
+        "suit": "#1b1b22",
+        "shirt": "#3a3a44",
+        "pants": "#17171b",
+        "overlay": {
+          "front": "<path d=\"M1.3 7.6 Q0 6.8 1 5.4 Q0 3.8 1.8 3 Q1.8 1 3.8 1.2 Q4.8 -0.2 6.4 0.7 Q8 -0.2 9 1.3 Q11 1.2 10.6 3.2 Q12.2 4.2 11 5.6 Q12 7 10.7 7.6 Q10.6 5.8 9.4 5.2 Q8.6 6.4 7.4 5 Q6.6 6.2 5.4 4.9 Q4.4 6.3 3.4 5 Q2.4 6 2 5.6 Z\" fill=\"#1e1917\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.2 3.4 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M4 2 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M6.6 2 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M8.6 3 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M5 3.8 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7\" fill=\"none\" stroke=\"#75655a\" stroke-width=\"0.22\"/><path d=\"M3.7 11.6 h0.6 M4 11.299999999999999 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M7.7 12.4 h0.6 M8 12.1 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M4.3 13.4 h0.6 M4.6 13.1 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M7.3 11 h0.6 M7.6 10.7 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/>",
+          "left": "<path d=\"M1.8 5.4 Q0.8 3.8 2.8 3 Q2.8 1 4.8 1.2 Q6 -0.2 7.6 0.8 Q9.6 0.2 10 2 Q12 2.6 11.2 4.4 Q12.4 6 10.9 7 Q11.6 8.8 9.8 9 Q9 10 7.8 8.8 Q8.2 6.4 6.6 6 Q5.6 4.4 4.4 5 Q3 6 1.8 5.4 Z\" fill=\"#1e1917\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.4 3 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M5.6 2.2 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M8 3 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M8.8 5.4 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M9 7.4 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7\" fill=\"none\" stroke=\"#75655a\" stroke-width=\"0.22\"/>",
+          "back": "<path d=\"M1.3 7.6 Q0 6.8 1 5.4 Q0 3.8 1.8 3 Q1.8 1 3.8 1.2 Q4.8 -0.2 6.4 0.7 Q8 -0.2 9 1.3 Q11 1.2 10.6 3.2 Q12.2 4.2 11 5.6 Q12 7 10.7 7.6 Q11 9.4 9 9.4 Q8 10.6 6.6 9.8 Q5 10.8 3.8 9.6 Q1.6 10 1.3 7.6 Z\" fill=\"#1e1917\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.2 3.4 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M4 2 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M6.6 2 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M8.6 3 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M4.4 4.4 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M7 4.6 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M2.6 6 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M5.6 6.4 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M8.6 6.2 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M4 8.2 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7 M7 8.2 q0.5 -0.9 1.2 -0.2 q0.2 0.6 -0.4 0.7\" fill=\"none\" stroke=\"#75655a\" stroke-width=\"0.22\"/><path d=\"M4.1000000000000005 11.6 h0.6 M4.4 11.299999999999999 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M7.1000000000000005 12.8 h0.6 M7.4 12.5 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M5.7 11 h0.6 M6 10.7 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/>"
+        }
+      },
+      "signature": {
+        "gesture": "sing",
+        "trait": {
+          "ko": "마이크를 잡고 진심을 담아 노래해요.",
+          "en": "Sings from the heart with the mic in hand.",
+          "zh": "手握麦克风深情演唱。"
+        }
+      }
+    },
+    {
+      "id": "jung-kook",
+      "role": {
+        "ko": "가수 (BTS)",
+        "en": "Singer (BTS)",
+        "zh": "歌手（BTS）"
+      },
+      "name": {
+        "ko": "정국",
+        "en": "Jung Kook",
+        "zh": "柾国"
+      },
+      "desc": {
+        "ko": "BTS의 막내로 노래, 춤 모두 잘해 ‘황금 막내’라고 불려요.",
+        "en": "The youngest of BTS, nicknamed the Golden Maknae for being great at both singing and dancing.",
+        "zh": "BTS的忙内，唱跳俱佳，被称为“黄金忙内”。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "male",
+        "age": "young",
+        "build": "normal",
+        "skin": "#f6d2b2",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "big",
+        "outfit": "suit",
+        "suit": "#3b1c25",
+        "shirt": "#1d2238",
+        "tie": null,
+        "pants": "#17171b",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 L10.2 7 Q10 5.4 9 5 L8.6 6 Q7.8 5 7 3.4 Q6.4 5.6 5 6.2 L5.2 5 Q4 6 2.8 6.2 L2.8 5.4 L1.8 7 Z\" fill=\"#191514\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.7 Q4.4 1.4 6.4 1.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><circle cx=\"1.3\" cy=\"8.2\" r=\"0.35\" fill=\"none\" stroke=\"#dfe4ea\" stroke-width=\"0.25\"/><circle cx=\"10.7\" cy=\"8.2\" r=\"0.35\" fill=\"none\" stroke=\"#dfe4ea\" stroke-width=\"0.25\"/><circle cx=\"1.2\" cy=\"9\" r=\"0.25\" fill=\"none\" stroke=\"#dfe4ea\" stroke-width=\"0.2\"/><circle cx=\"5.4\" cy=\"9.35\" r=\"0.2\" fill=\"#c9ced6\" stroke=\"#5b4636\" stroke-width=\"0.08\"/>",
+          "left": "<path d=\"M1.7 6 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.2 6.4 Q11.1 9 9.4 9.4 Q7.8 9 7.6 7.6 Q8 6 6.6 5.9 Q6 4.4 4.6 4.6 Q3 6.4 1.7 6 Z\" fill=\"#191514\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.4 Q5.6 1.2 8 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><circle cx=\"6.9\" cy=\"8.399999999999999\" r=\"0.4\" fill=\"none\" stroke=\"#dfe4ea\" stroke-width=\"0.25\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q10.8 9.4 9 9.4 Q6 10.4 3 9.4 Q1.2 9.4 1.1 6.6 Z\" fill=\"#191514\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>"
+        }
+      },
+      "signature": {
+        "gesture": "dance",
+        "trait": {
+          "ko": "힘 있고 매끄러운 춤을 뽐내요.",
+          "en": "Shows off powerful, smooth choreography.",
+          "zh": "展现有力又流畅的舞蹈。"
+        }
+      }
+    },
+    {
+      "id": "v",
+      "role": {
+        "ko": "가수 (BTS)",
+        "en": "Singer (BTS)",
+        "zh": "歌手（BTS）"
+      },
+      "name": {
+        "ko": "뷔",
+        "en": "V",
+        "zh": "V"
+      },
+      "desc": {
+        "ko": "BTS에서 깊고 낮은 목소리를 들려주는 멤버예요. 연기에도 도전했어요.",
+        "en": "The BTS member with a deep, rich voice who has also tried acting.",
+        "zh": "BTS中嗓音低沉醇厚的成员，也尝试过演戏。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "male",
+        "age": "young",
+        "build": "normal",
+        "skin": "#eec5a0",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "brows": "thick",
+        "outfit": "tshirt",
+        "suit": "#dfe7e6",
+        "shirt": "#dfe7e6",
+        "pants": "#2b2d36",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 L10.2 7 Q10 5 8.8 4.6 Q9 6 7.8 6.2 Q8 4.6 6.6 3 Q5.6 5.4 3.6 5.2 Q4.2 6 2.6 6.4 L1.8 7 Z\" fill=\"#211a18\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.7 Q4.4 1.4 6.4 1.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M4 11 L4 13.9 M5 11.2 L5 13.9 M7 11.2 L7 13.9 M8 11 L8 13.9 M3.4 12 L8.6 12 M3.3 13.2 L8.7 13.2\" fill=\"none\" stroke=\"#8fa3a8\" stroke-width=\"0.15\"/><path d=\"M4.6 10.2 L6 11.3 L5 11.9 Z M7.4 10.2 L6 11.3 L7 11.9 Z\" fill=\"#f3f7f6\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M5.5 11.2 L6.4 11.2 L6.6 13.8 L6 14.5 L5.4 13.8 Z\" fill=\"#17171b\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M2.2 3.2 q.7 -.9 1.2 0 t1.200 0 M7 2.2 q.7 -.9 1.200 0 t1.200 0 M1.8 4.8 q.5 .6 0 1.200 M10.200 4.2 q-.5 .7 0 1.400\" fill=\"none\" stroke=\"#6a5a52\" stroke-width=\"0.28\" stroke-linecap=\"round\"/>",
+          "left": "<path d=\"M1.7 5.6 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.2 6.4 Q11.1 8.799999999999999 9.4 9.2 Q7.8 8.799999999999999 7.6 7.6 Q8 6 6.6 5.9 Q6 4.4 4.6 4.6 Q3 6 1.7 5.6 Z\" fill=\"#211a18\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.4 Q5.6 1.2 8 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M4 2.200 q.7 -.9 1.200 0 t1.200 0 M8 4 q.7 -.9 1.200 0 t1.200 0 M8.200 6.500 q.7 -.9 1.200 0 t1.200 0\" fill=\"none\" stroke=\"#6a5a52\" stroke-width=\"0.28\" stroke-linecap=\"round\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q10.8 9.2 9 9.2 Q6 10.2 3 9.2 Q1.2 9.2 1.1 6.6 Z\" fill=\"#211a18\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M2.500 4 q.7 -.9 1.200 0 t1.200 0 M6.500 3.500 q.7 -.9 1.200 0 t1.200 0 M3.500 7 q.7 -.9 1.200 0 t1.200 0 M7 6.800 q.7 -.9 1.200 0 t1.200 0\" fill=\"none\" stroke=\"#6a5a52\" stroke-width=\"0.28\" stroke-linecap=\"round\"/>"
+        }
+      },
+      "signature": {
+        "gesture": "heart",
+        "trait": {
+          "ko": "팬에게 ‘보라해’ 하며 하트를 보내요.",
+          "en": "Sends a heart to fans with his phrase \"borahae\" (I purple you).",
+          "zh": "对粉丝比心，说出他创造的“我紫你”。"
+        }
+      }
+    },
+    {
+      "id": "jimin",
+      "role": {
+        "ko": "가수 (BTS)",
+        "en": "Singer (BTS)",
+        "zh": "歌手（BTS）"
+      },
+      "name": {
+        "ko": "지민",
+        "en": "Jimin",
+        "zh": "智旻"
+      },
+      "desc": {
+        "ko": "BTS의 멤버로 현대무용을 배운 부드러운 춤선과 맑은 고음이 돋보여요.",
+        "en": "A BTS member with a modern-dance background, known for graceful moves and clear high notes.",
+        "zh": "BTS成员，学过现代舞，舞姿柔美、高音清亮。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "male",
+        "age": "young",
+        "build": "slim",
+        "skin": "#f6d2b2",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "narrow",
+        "mouth": "smile",
+        "outfit": "tshirt",
+        "suit": "#1a1a20",
+        "shirt": "#ffffff",
+        "pants": "#17171b",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 L10.6 8.6 Q9.8 8 9.6 6.4 Q9.4 5.4 8.4 5.8 Q7 6.2 6.2 3.6 Q5.4 5.8 3.8 6 Q2.6 5.6 2.4 6.6 Q2.2 8 1.4 8.6 Z\" fill=\"#15120f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.7 Q4.4 1.4 6.4 1.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M4.6 10.3 Q6 10.9 7.4 10.3 L6.5 13.9 L5.5 13.9 Z\" fill=\"#ffffff\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4.6 10.5 Q6 12.4 7.4 10.5\" fill=\"none\" stroke=\"#d9dde6\" stroke-width=\"0.18\"/>",
+          "left": "<path d=\"M1.7 5.8 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.2 6.4 Q11.1 9.6 9.4 10 Q7.8 9.6 7.6 7.6 Q8 6 6.6 5.9 Q6 4.4 4.6 4.6 Q3 6.2 1.7 5.8 Z\" fill=\"#15120f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.4 Q5.6 1.2 8 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q10.8 10 9 10 Q6 11 3 10 Q1.2 10 1.1 6.6 Z\" fill=\"#15120f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>"
+        }
+      },
+      "signature": {
+        "gesture": "dance",
+        "trait": {
+          "ko": "나긋나긋 유연하게 춤춰요.",
+          "en": "Dances with fluid, flowing grace.",
+          "zh": "舞姿轻盈柔软。"
+        }
+      }
+    },
+    {
+      "id": "jin",
+      "role": {
+        "ko": "가수 (BTS)",
+        "en": "Singer (BTS)",
+        "zh": "歌手（BTS）"
+      },
+      "name": {
+        "ko": "진",
+        "en": "Jin",
+        "zh": "金硕珍"
+      },
+      "desc": {
+        "ko": "BTS의 맏형이에요. 밝은 유머와 시원한 노래로 ‘월드와이드 핸섬’이라는 별명이 있어요.",
+        "en": "The eldest of BTS, nicknamed Worldwide Handsome, known for playful humour and soaring vocals.",
+        "zh": "BTS的大哥，以幽默和嘹亮歌声闻名，昵称“全球帅哥”。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "male",
+        "age": "middle",
+        "build": "broad",
+        "skin": "#f6d2b2",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "big",
+        "mouth": "smile",
+        "outfit": "suit",
+        "suit": "#232a3d",
+        "shirt": "#20222a",
+        "tie": null,
+        "pants": "#17171b",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 L10.2 7.4 Q10 5.4 9 5.2 Q7.6 6 6.6 4.4 Q5.8 5.8 4 5.8 Q2.6 5.4 2.2 6 Q1.8 6.6 1.8 7.4 Z\" fill=\"#2b1e19\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.7 Q4.4 1.4 6.4 1.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>",
+          "left": "<path d=\"M1.7 5.6 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.2 6.4 Q11.1 9 9.4 9.4 Q7.8 9 7.6 7.6 Q8 6 6.6 5.9 Q6 4.4 4.6 4.6 Q3 6 1.7 5.6 Z\" fill=\"#2b1e19\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.4 Q5.6 1.2 8 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q10.8 9.4 9 9.4 Q6 10.4 3 9.4 Q1.2 9.4 1.1 6.6 Z\" fill=\"#2b1e19\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>"
+        },
+        "custom": "<style>.sig-jin-k{animation:sig-jin-k 2.4s ease-in-out infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-jin-k{0%,100%{transform:translateY(0)}25%{transform:translateY(-0.3px)}}.sig-jin-t{animation:sig-jin-t 2.4s ease-in-out infinite;transform-box:view-box;transform-origin:8.3px 11.2px}@keyframes sig-jin-t{40%{transform:rotate(-50deg)}55%{transform:rotate(12deg)}65%,85%{transform:rotate(0deg)}100%{transform:rotate(30deg)}}.sig-jin-h{animation:sig-jin-h 2.4s ease-in-out infinite;transform-box:view-box;transform-origin:7px 9px}@keyframes sig-jin-h{0%,40%{opacity:0;transform:translate(0,0) scale(.6)}55%{opacity:1;transform:translate(1.6px,-1px) scale(1)}90%{opacity:1;transform:translate(3.2px,-5px) scale(1.5)}100%{opacity:0;transform:translate(3.4px,-6px) scale(1.6)}}.sig-jin-a{animation:sig-jin-a 2.4s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-jin-a{0%,42%{opacity:1}42.1%,100%{opacity:0}}.sig-jin-b{animation:sig-jin-b 2.4s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-jin-b{0%,42%{opacity:0}42.1%,100%{opacity:1}}</style><path d=\"M3.7 11.2 Q2.7 12.4 2.6 13.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 Q2.7 12.4 2.6 13.8\" fill=\"none\" stroke=\"#232a3d\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"2.55\" cy=\"14\" r=\"0.6\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><g class=\"sig-jin-a\"><g class=\"sig-jin-k\"><path d=\"M8.3 11.4 Q10.8 11.8 7.2 10\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.4 Q10.8 11.8 7.2 10\" fill=\"none\" stroke=\"#232a3d\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6.8\" cy=\"9.6\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-jin-b\" opacity=\"0\"><g class=\"sig-jin-t\"><path d=\"M8.3 11.2 Q10 12 11 9.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.2 Q10 12 11 9.6\" fill=\"none\" stroke=\"#232a3d\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"11.1\" cy=\"9.1\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-jin-h\" opacity=\"0\"><path d=\"M7 10 C5.4 8.8 6 7.6 7 8.4 C8 7.6 8.6 8.8 7 10 Z\" fill=\"#e8565f\" stroke=\"#5b4636\" stroke-width=\"0.2\"/></g>"
+      },
+      "signature": {
+        "gesture": "custom",
+        "trait": {
+          "ko": "손키스를 날려 팬들에게 하트를 보내요.",
+          "en": "Blows his trademark flying kiss to the fans.",
+          "zh": "向粉丝送出招牌飞吻。"
+        }
+      }
+    },
+    {
+      "id": "rm",
+      "role": {
+        "ko": "래퍼 (BTS 리더)",
+        "en": "Rapper (BTS leader)",
+        "zh": "说唱歌手（BTS队长）"
+      },
+      "name": {
+        "ko": "알엠",
+        "en": "RM",
+        "zh": "RM"
+      },
+      "desc": {
+        "ko": "BTS의 리더이자 래퍼예요. 유창한 영어로 유엔 총회장에서 연설한 적이 있어요.",
+        "en": "The leader and rapper of BTS, who has spoken in fluent English at the United Nations.",
+        "zh": "BTS队长兼说唱担当，曾用流利英语在联合国发表演讲。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "male",
+        "age": "middle",
+        "build": "broad",
+        "skin": "#e8b890",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "narrow",
+        "mouth": "smile",
+        "outfit": "suit",
+        "suit": "#1d1f26",
+        "shirt": "#f4f4f4",
+        "tie": null,
+        "pants": "#17171b",
+        "overlay": {
+          "front": "<path d=\"M1.4 6 C1.2 2.4 3.4 1.1 6 1.1 C8.6 1.1 10.8 2.4 10.6 6 L9.8 5 Q9.4 3.6 8 3.6 Q6 3.2 4 3.6 Q2.6 3.6 2.2 5 Z\" fill=\"#2a2422\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.4 l0.2 0.2 M4.6 1.8 l0.2 0.2 M6.2 1.7 l0.2 0.2 M7.8 2 l0.2 0.2 M5.4 2.6 l0.2 0.2 M7 2.8 l0.2 0.2\" fill=\"none\" stroke=\"#7a706a\" stroke-width=\"0.25\"/><path d=\"M4.3 10.4 L5.2 10.4 L5.8 14 L4.2 14 Z M7.7 10.4 L6.8 10.4 L6.2 14 L7.8 14 Z\" fill=\"#5b7397\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M5.6 10.7 L6.4 10.7 L6.6 13 L6 13.7 L5.4 13 Z\" fill=\"#a9adb3\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M3.3 8.6 q0.25 0.35 0 0.7 M8.7 8.6 q-0.25 0.35 0 0.7\" fill=\"none\" stroke=\"#b9765c\" stroke-width=\"0.22\"/>",
+          "left": "<path d=\"M2.2 3.8 C3.4 1 8.4 0.6 10.2 3 Q11.4 5 10.8 7.4 Q9.6 9 8.4 8 Q7.8 6 6.8 6 Q6 3.8 2.2 3.8 Z\" fill=\"#2a2422\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+          "back": "<path d=\"M1.4 6.4 C1 2.6 3.4 1.1 6 1.1 C8.6 1.1 11 2.6 10.6 6.4 Q10.2 8.8 6 9 Q1.8 8.8 1.4 6.4 Z\" fill=\"#2a2422\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>"
+        }
+      },
+      "signature": {
+        "gesture": "speak",
+        "trait": {
+          "ko": "손짓하며 또박또박 이야기를 들려줘요.",
+          "en": "Talks to the crowd with expressive hand gestures.",
+          "zh": "配合手势清晰地向观众讲话。"
+        }
+      }
+    },
+    {
+      "id": "suga",
+      "role": {
+        "ko": "래퍼·프로듀서 (BTS)",
+        "en": "Rapper and producer (BTS)",
+        "zh": "说唱歌手、制作人（BTS）"
+      },
+      "name": {
+        "ko": "슈가",
+        "en": "SUGA",
+        "zh": "SUGA"
+      },
+      "desc": {
+        "ko": "BTS의 래퍼이자 곡을 만드는 프로듀서예요.",
+        "en": "A rapper in BTS who also writes and produces music.",
+        "zh": "BTS的说唱担当，同时担任音乐制作人。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "male",
+        "age": "middle",
+        "build": "slim",
+        "skin": "#fadcc4",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "narrow",
+        "mouth": "flat",
+        "outfit": "suit",
+        "suit": "#d61f7a",
+        "shirt": "#c2186c",
+        "tie": null,
+        "pants": "#17171b",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 L11 9.6 Q9.8 9 9.8 6.8 Q9.4 4.8 7.8 4 Q6.8 3.4 6.6 2.6 Q6 5 3.8 5.6 Q2.4 6.2 2.2 7.6 Q2.2 9 1 9.6 Z\" fill=\"#17120f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.7 Q4.4 1.4 6.4 1.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M6.6 2.4 Q4.8 4.6 2.4 6 M7 2.2 Q9.4 3.6 10.2 6.4\" fill=\"none\" stroke=\"#5a4c44\" stroke-width=\"0.25\"/><circle cx=\"4.6\" cy=\"10.7\" r=\"0.28\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\"/><circle cx=\"5\" cy=\"11.3\" r=\"0.28\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\"/><circle cx=\"5.5\" cy=\"11.7\" r=\"0.28\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\"/><circle cx=\"6\" cy=\"11.85\" r=\"0.28\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\"/><circle cx=\"6.5\" cy=\"11.7\" r=\"0.28\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\"/><circle cx=\"7\" cy=\"11.3\" r=\"0.28\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\"/><circle cx=\"7.4\" cy=\"10.7\" r=\"0.28\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.1\"/>",
+          "left": "<path d=\"M1.7 5.4 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.2 6.4 Q11.1 10 9.4 10.4 Q7.8 10 7.6 7.6 Q8 6 6.6 5.9 Q6 4.4 4.6 4.6 Q3 5.800000000000001 1.7 5.4 Z\" fill=\"#17120f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.4 Q5.6 1.2 8 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q10.8 10.4 9 10.4 Q6 11.4 3 10.4 Q1.2 10.4 1.1 6.6 Z\" fill=\"#17120f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>"
+        },
+        "bodyClass": "sig-suga-root",
+        "custom": "<style>.sig-suga-root{animation:sig-suga-root 3.2s ease-in-out infinite;transform-box:view-box;transform-origin:6px 17px}@keyframes sig-suga-root{0%,40%,100%{transform:none}52%{transform:translateY(.4px)}66%,76%{transform:translateY(-1px)}90%{transform:none}}.sig-suga-p{animation:sig-suga-p 0.55s ease-in-out infinite;transform-box:view-box;transform-origin:8.3px 11.2px}@keyframes sig-suga-p{0%,100%{transform:rotate(-22deg)}50%{transform:rotate(6deg)}}.sig-suga-db{animation:sig-suga-db 0.55s ease-in-out infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-suga-db{0%,100%{transform:translateY(-.6px)}50%{transform:translateY(1.8px)}}.sig-suga-s{animation:sig-suga-s 3.2s ease-in-out infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-suga-s{40%{transform:translateY(2.2px)}52%{transform:translateY(2.6px)}64%,80%{transform:translateY(-.6px)}100%{transform:translateY(1px)}}.sig-suga-fb{animation:sig-suga-fb 3.2s ease-in-out infinite;transform-box:view-box;transform-origin:10.6px 6.6px}@keyframes sig-suga-fb{40%{transform:translate(0,2.2px)}52%{transform:translate(0,2.6px)}64%{transform:translate(0,-.8px)}82%{transform:translate(-2.8px,-5.2px) rotate(-200deg)}100%{transform:translate(-7px,-4px) rotate(-420deg)}}.sig-suga-a{animation:sig-suga-a 3.2s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-suga-a{0%,40%{opacity:1}40.1%,100%{opacity:0}}.sig-suga-b{animation:sig-suga-b 3.2s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-suga-b{0%,40%{opacity:0}40.1%,100%{opacity:1}}</style><g class=\"sig-suga-a\"><path d=\"M3.7 11.2 Q2.7 12.4 2.6 13.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 Q2.7 12.4 2.6 13.8\" fill=\"none\" stroke=\"#d61f7a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"2.55\" cy=\"14\" r=\"0.6\" fill=\"#fadcc4\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><g class=\"sig-suga-p\"><path d=\"M8.3 11.2 Q10.4 12 10.6 12.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.2 Q10.4 12 10.6 12.6\" fill=\"none\" stroke=\"#d61f7a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"10.7\" cy=\"12.8\" r=\"0.75\" fill=\"#fadcc4\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g><g class=\"sig-suga-db\"><circle cx=\"10.8\" cy=\"14.4\" r=\"1.1\" fill=\"#e07b2a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M9.700000000000001 14.4 h2.2 M10.8 13.3 v2.2\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g class=\"sig-suga-b\" opacity=\"0\"><g class=\"sig-suga-s\"><path d=\"M3.7 11.2 Q6 13.4 9.4 9.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 Q6 13.4 9.4 9.6\" fill=\"none\" stroke=\"#d61f7a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"9.4\" cy=\"9.2\" r=\"0.75\" fill=\"#fadcc4\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8.3 11.2 Q11.6 10.8 11 8.2\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.2 Q11.6 10.8 11 8.2\" fill=\"none\" stroke=\"#d61f7a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"10.9\" cy=\"7.9\" r=\"0.75\" fill=\"#fadcc4\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g><g class=\"sig-suga-fb\"><circle cx=\"10.6\" cy=\"6.6\" r=\"1.1\" fill=\"#e07b2a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M9.5 6.6 h2.2 M10.6 5.5 v2.2\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g>"
+      },
+      "signature": {
+        "gesture": "custom",
+        "trait": {
+          "ko": "이름의 뿌리인 농구처럼 공을 튀기다가 슛을 던져요.",
+          "en": "Dribbles and shoots, a nod to the basketball position behind his stage name.",
+          "zh": "运球投篮，呼应艺名来源的篮球。"
+        }
+      }
+    },
+    {
+      "id": "j-hope",
+      "role": {
+        "ko": "래퍼·댄서 (BTS)",
+        "en": "Rapper and dancer (BTS)",
+        "zh": "说唱歌手、舞者（BTS）"
+      },
+      "name": {
+        "ko": "제이홉",
+        "en": "j-hope",
+        "zh": "j-hope"
+      },
+      "desc": {
+        "ko": "BTS의 춤 담당이자 래퍼예요. 밝은 에너지로 팀의 분위기를 살려요.",
+        "en": "A rapper and lead dancer of BTS who brings sunny energy to the group.",
+        "zh": "BTS的主舞兼说唱担当，用阳光般的活力带动气氛。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "male",
+        "age": "middle",
+        "build": "slim",
+        "skin": "#f6d2b2",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "mouth": "grin",
+        "outfit": "suit",
+        "suit": "#8a6144",
+        "shirt": "#e9d9c0",
+        "tie": null,
+        "pants": "#2b2622",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 L11.2 9.8 L9.8 8.8 Q10 6.4 9.2 5.4 L8.4 6.2 L7.8 4.6 L6.8 5.8 L5.8 4.2 L5 5.8 L4 4.8 L3 6 Q2 6.4 2.2 8.8 L0.8 9.8 Z\" fill=\"#6a4330\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.7 Q4.4 1.4 6.4 1.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M5 2.4 Q3.4 3 2.6 5 M6 2.2 Q6.8 3.4 6.4 4.4 M7 2.2 Q9.2 2.8 9.8 5 M3.4 1.8 Q2 2.8 1.6 4.6\" fill=\"none\" stroke=\"#a9765a\" stroke-width=\"0.35\"/><path d=\"M4.6 10.5 Q6 12.4 7.4 10.5\" fill=\"none\" stroke=\"#e0b95a\" stroke-width=\"0.25\"/><path d=\"M3.8 11.6 l0.6 0.6 M4.2 13 l0.6 0.4 M7.6 12 l0.6 -0.4 M7.4 13.4 l0.6 0.3 M3.6 12.6 l0.5 0\" fill=\"none\" stroke=\"#e8c9a0\" stroke-width=\"0.2\"/>",
+          "left": "<path d=\"M1.7 5.4 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.2 6.4 Q11.1 10.2 9.4 10.6 Q7.8 10.2 7.6 7.6 Q8 6 6.6 5.9 Q6 4.4 4.6 4.6 Q3 5.800000000000001 1.7 5.4 Z\" fill=\"#6a4330\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.4 Q5.6 1.2 8 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M4 2 Q6 3 7 5 M7 1.6 Q9.6 3 9.4 6 M10 5 Q11 7 10.2 9\" fill=\"none\" stroke=\"#a9765a\" stroke-width=\"0.35\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q10.8 10.6 9 10.6 Q6 11.6 3 10.6 Q1.2 10.6 1.1 6.6 Z\" fill=\"#6a4330\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M3 4 Q2 7 2.6 9.4 M6 2 Q5 6 6 9.6 M9 4 Q10 7 9.4 9.4\" fill=\"none\" stroke=\"#a9765a\" stroke-width=\"0.35\"/>"
+        },
+        "bodyClass": "sig-j-hope-root",
+        "custom": "<style>.sig-j-hope-root{animation:sig-j-hope-root 1.6s ease-in-out infinite;transform-box:view-box;transform-origin:6px 17px}@keyframes sig-j-hope-root{0%,50%,100%{transform:none}25%{transform:translateY(-.7px) rotate(-4deg)}75%{transform:translateY(-.7px) rotate(4deg)}}.sig-j-hope-l{animation:sig-j-hope-l 1.6s ease-in-out infinite;transform-box:view-box;transform-origin:3.7px 11.2px}@keyframes sig-j-hope-l{0%,100%{transform:rotate(-12deg)}25%,75%{transform:rotate(48deg)}50%{transform:rotate(-12deg)}}.sig-j-hope-r{animation:sig-j-hope-r 1.6s ease-in-out infinite;transform-box:view-box;transform-origin:8.3px 11.2px}@keyframes sig-j-hope-r{0%,100%{transform:rotate(12deg)}25%,75%{transform:rotate(-48deg)}50%{transform:rotate(12deg)}}.sig-j-hope-bob{animation:sig-j-hope-bob 1.6s ease-in-out infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-j-hope-bob{0%,50%,100%{transform:translateY(0)}25%,75%{transform:translateY(-.8px)}}</style><g class=\"sig-j-hope-bob\"><g class=\"sig-j-hope-l\"><path d=\"M3.7 11.2 L1 12.6 L3.4 12.9\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 L1 12.6 L3.4 12.9\" fill=\"none\" stroke=\"#8a6144\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"3.7\" cy=\"12.9\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g><g class=\"sig-j-hope-r\"><path d=\"M8.3 11.2 L11 12.6 L8.6 12.9\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.2 L11 12.6 L8.6 12.9\" fill=\"none\" stroke=\"#8a6144\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8.3\" cy=\"12.9\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g>"
+      },
+      "signature": {
+        "gesture": "custom",
+        "trait": {
+          "ko": "'치킨 누들 수프'처럼 팔을 닭 날개같이 파닥이며 춤춰요.",
+          "en": "Flaps his arms like wings in the Chicken Noodle Soup dance.",
+          "zh": "像《Chicken Noodle Soup》舞蹈那样扇动手臂。"
+        }
+      }
+    },
+    {
+      "id": "jennie",
+      "role": {
+        "ko": "가수 (블랙핑크)",
+        "en": "Singer (BLACKPINK)",
+        "zh": "歌手（BLACKPINK）"
+      },
+      "name": {
+        "ko": "제니",
+        "en": "Jennie",
+        "zh": "Jennie"
+      },
+      "desc": {
+        "ko": "블랙핑크에서 랩과 노래를 맡아요. 세련된 패션으로도 주목받아요.",
+        "en": "Raps and sings in BLACKPINK and is also known as a style icon.",
+        "zh": "BLACKPINK中兼任说唱与演唱，也是时尚偶像。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "female",
+        "age": "young",
+        "build": "slim",
+        "skin": "#f6d0ae",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "narrow",
+        "mouth": "smile",
+        "outfit": "dress",
+        "suit": "#151518",
+        "shirt": "#151518",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 Q12.2 8.6 11 9.8 Q12.4 11.2 11.2 12.2 Q12 13.4 10.4 14.2 Q9 13 9.6 11.4 Q9 9.8 9.9 8.4 L9.9 8.4 Q10 5 7.6 3.6 Q6.8 3 6.2 2 Q5.4 4.4 3.4 5.2 Q2.2 6 2.1 7 L2.1 8.4 Q3 9.8 2.4 11.4 Q3 13 1.6 14.2 Q0 13.4 0.8 12.2 Q-0.4 11.2 1 9.8 Q-0.2 8.6 1.1 7 Z\" fill=\"#161112\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 2.9 Q4.2 1.4 5.8 1.4 M1.3 9 Q1 10.6 1.6 12\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M4.6 10.3 Q6 10.1 7.4 10.3 L6 13.4 Z\" fill=\"#f6d0ae\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4.4 10.4 L6 13.8 L7.6 10.4\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.5\"/><circle cx=\"6\" cy=\"13.6\" r=\"0.4\" fill=\"#e0b95a\" stroke=\"#5b4636\" stroke-width=\"0.15\"/>",
+          "left": "<path d=\"M1.8 5.2 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.3 7 Q13 9 11.4 10.4 Q12.8 12 10.8 14.2 L6.6 13.799999999999999 Q7.6 10 7.4 7.6 Q7 5 4.6 4.4 Q3.2 5.6000000000000005 1.8 5.2 Z\" fill=\"#161112\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8 2 Q10.4 3.6 10.4 7\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><circle cx=\"6.9\" cy=\"8.799999999999999\" r=\"0.4\" fill=\"none\" stroke=\"#e0b95a\" stroke-width=\"0.25\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q12.4 8.6 11 10 Q12.4 11.6 10.8 14.2 Q8.4 15.399999999999999 6 14.2 Q3.6 15.399999999999999 1.2 14.2 Q-0.4 11.6 1 10 Q-0.4 8.6 1.1 6.6 Z\" fill=\"#161112\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8 M4 7 Q3.4 10 4 12.4 M8 7 Q8.6 10 8 12.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>"
+        },
+        "custom": "<style>.sig-jennie-r{animation:sig-jennie-r 2s ease-in-out infinite;transform-box:view-box;transform-origin:8.3px 11.2px}@keyframes sig-jennie-r{0%,30%,100%{transform:rotate(0deg)}10%{transform:rotate(14deg)}20%{transform:rotate(-28deg)}}.sig-jennie-l{animation:sig-jennie-l 2s ease-in-out infinite;transform-box:view-box;transform-origin:3.7px 11.2px}@keyframes sig-jennie-l{0%,50%,80%,100%{transform:rotate(0deg)}60%{transform:rotate(-14deg)}70%{transform:rotate(28deg)}}.sig-jennie-p1{animation:sig-jennie-p1 2s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-jennie-p1{0%,18%{opacity:0}18.1%,32%{opacity:1}32.1%,100%{opacity:0}}.sig-jennie-p2{animation:sig-jennie-p2 2s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-jennie-p2{0%,68%{opacity:0}68.1%,82%{opacity:1}82.1%,100%{opacity:0}}</style><g class=\"sig-jennie-r\"><path d=\"M8.3 11.4 Q10 12.8 10.6 11\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.4 Q10 12.8 10.6 11\" fill=\"none\" stroke=\"#151518\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"10.6\" cy=\"10.6\" r=\"0.75\" fill=\"#f6d0ae\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M10.8 10.2 l0.8 -0.9\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10.8 10.2 l0.8 -0.9\" fill=\"none\" stroke=\"#f6d0ae\" stroke-width=\"0.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10.8 9.899999999999999 l0 -0.9\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10.8 9.899999999999999 l0 -0.9\" fill=\"none\" stroke=\"#f6d0ae\" stroke-width=\"0.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"sig-jennie-l\"><path d=\"M3.7 11.4 Q2 12.8 1.4 11\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.4 Q2 12.8 1.4 11\" fill=\"none\" stroke=\"#151518\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"1.4\" cy=\"10.6\" r=\"0.75\" fill=\"#f6d0ae\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.2 10.2 l-0.7 -0.9\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M1.2 10.2 l-0.7 -0.9\" fill=\"none\" stroke=\"#f6d0ae\" stroke-width=\"0.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M1.2 9.899999999999999 l0 -0.9\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M1.2 9.899999999999999 l0 -0.9\" fill=\"none\" stroke=\"#f6d0ae\" stroke-width=\"0.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"sig-jennie-p1\" opacity=\"0\"><path d=\"M11.2 7.699999999999999 v-.7 M11.899999999999999 8.1 l.5 -.5 M10.5 8.1 l-.5 -.5\" fill=\"none\" stroke=\"#e8a317\" stroke-width=\"0.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"sig-jennie-p2\" opacity=\"0\"><path d=\"M1 7.699999999999999 v-.7 M1.7 8.1 l.5 -.5 M0.30000000000000004 8.1 l-.5 -.5\" fill=\"none\" stroke=\"#e8a317\" stroke-width=\"0.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>"
+      },
+      "signature": {
+        "gesture": "custom",
+        "trait": {
+          "ko": "'뚜두뚜두'의 손가락 총 춤을 춰요.",
+          "en": "Does the finger-gun moves of DDU-DU DDU-DU.",
+          "zh": "跳《DDU-DU DDU-DU》的手指枪舞。"
+        }
+      }
+    },
+    {
+      "id": "lisa",
+      "role": {
+        "ko": "가수 (블랙핑크)",
+        "en": "Singer (BLACKPINK)",
+        "zh": "歌手（BLACKPINK）"
+      },
+      "name": {
+        "ko": "리사",
+        "en": "Lisa",
+        "zh": "Lisa"
+      },
+      "desc": {
+        "ko": "태국에서 온 블랙핑크의 멤버로 춤과 랩이 뛰어나요.",
+        "en": "The BLACKPINK member from Thailand, a standout dancer and rapper.",
+        "zh": "来自泰国的BLACKPINK成员，舞蹈与说唱出众。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "female",
+        "age": "young",
+        "build": "slim",
+        "skin": "#f0c29c",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "big",
+        "outfit": "dress",
+        "suit": "#131317",
+        "shirt": "#131317",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 C11.8 9 11.8 11.6 11 13.4 L9.3 13.1 Q10.2 10.4 9.9 8.4 L9.9 8.4 L9.7 5.2 Q6 4.7 2.3 5.2 L2.1 7 L2.1 8.4 Q1.8 10.4 2.7 13.1 L1 13.4 C0.2 11.6 0.2 9 1.1 7 Z\" fill=\"#15100f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 2.9 Q4.2 1.4 5.8 1.4 M1.3 9 Q1 10.6 1.6 12\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M4 3.4 L3.8 4.9 M6 3 L6 4.7 M8 3.4 L8.2 4.9\" fill=\"none\" stroke=\"#5a4c48\" stroke-width=\"0.2\"/><path d=\"M4.6 10.6 Q6 12.2 7.4 10.6\" fill=\"none\" stroke=\"#e8edf2\" stroke-width=\"0.5\"/>",
+          "left": "<path d=\"M1.8 5 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.3 7 Q11.8 10 11 13.4 L6.6 13 Q7.6 10 7.4 7.6 Q7 5 4.6 4.4 Q3.2 5.4 1.8 5 Z\" fill=\"#15100f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8 2 Q10.4 3.6 10.4 7\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><circle cx=\"6.9\" cy=\"8.799999999999999\" r=\"0.4\" fill=\"none\" stroke=\"#e8edf2\" stroke-width=\"0.25\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 C11.6 9.4 11.4 12 10.8 13.4 Q6 14.4 1.2 13.4 C0.6 12 0.4 9.4 1.1 6.6 Z\" fill=\"#15100f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8 M4 7 Q3.4 10 4 12.4 M8 7 Q8.6 10 8 12.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>"
+        },
+        "custom": "<style>.sig-lisa-r{animation:sig-lisa-r 1.2s ease-in-out infinite;transform-box:view-box;transform-origin:8.3px 11.2px}@keyframes sig-lisa-r{0%,100%{transform:rotate(0deg)}45%{transform:rotate(-55deg)}60%{transform:rotate(-45deg)}}.sig-lisa-f0{animation:sig-lisa-f0 2.4s linear infinite;transform-box:view-box;transform-origin:6.9px 11.9px}@keyframes sig-lisa-f0{0%,15%{opacity:0;transform:translate(0,0) rotate(0)}22%{opacity:1;transform:translate(1.5px,-1px) rotate(20deg)}55%{opacity:1;transform:translate(4px,-4px) rotate(150deg)}100%{opacity:0;transform:translate(4.6px,3px) rotate(300deg)}}.sig-lisa-f1{animation:sig-lisa-f1 2.4s linear infinite;transform-box:view-box;transform-origin:6.9px 11.9px}@keyframes sig-lisa-f1{0%,37%{opacity:0;transform:translate(0,0) rotate(0)}44%{opacity:1;transform:translate(1.5px,-1px) rotate(20deg)}77%{opacity:1;transform:translate(4px,-2.4px) rotate(210deg)}100%{opacity:0;transform:translate(4.6px,3px) rotate(300deg)}}.sig-lisa-f2{animation:sig-lisa-f2 2.4s linear infinite;transform-box:view-box;transform-origin:6.9px 11.9px}@keyframes sig-lisa-f2{0%,59%{opacity:0;transform:translate(0,0) rotate(0)}66%{opacity:1;transform:translate(1.5px,-1px) rotate(20deg)}99%{opacity:1;transform:translate(4px,-0.7999999999999998px) rotate(270deg)}100%{opacity:0;transform:translate(4.6px,3px) rotate(300deg)}}</style><path d=\"M3.7 11.2 Q3 13.8 5.4 12.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 Q3 13.8 5.4 12.8\" fill=\"none\" stroke=\"#131317\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"5.6\" cy=\"12.7\" r=\"0.75\" fill=\"#f0c29c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><rect x=\"4.9\" y=\"11.7\" width=\"1.8\" height=\"1\" rx=\"0.1\" fill=\"#8fd19a\" stroke=\"#2f6b3c\" stroke-width=\"0.18\"/><circle cx=\"5.800000000000001\" cy=\"12.2\" r=\"0.25\" fill=\"#d8f0db\" stroke=\"#2f6b3c\" stroke-width=\"0.1\"/><rect x=\"5.1\" y=\"11.4\" width=\"1.8\" height=\"1\" rx=\"0.1\" fill=\"#8fd19a\" stroke=\"#2f6b3c\" stroke-width=\"0.18\"/><circle cx=\"6\" cy=\"11.9\" r=\"0.25\" fill=\"#d8f0db\" stroke=\"#2f6b3c\" stroke-width=\"0.1\"/><g class=\"sig-lisa-r\"><path d=\"M8.3 11.2 Q9.4 13.6 7.4 12.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.2 Q9.4 13.6 7.4 12.4\" fill=\"none\" stroke=\"#131317\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"7.2\" cy=\"12.2\" r=\"0.75\" fill=\"#f0c29c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g><g transform=\"translate(0 0)\"><g class=\"sig-lisa-f0\" opacity=\"0\"><rect x=\"6\" y=\"11.4\" width=\"1.8\" height=\"1\" rx=\"0.1\" fill=\"#8fd19a\" stroke=\"#2f6b3c\" stroke-width=\"0.18\"/><circle cx=\"6.9\" cy=\"11.9\" r=\"0.25\" fill=\"#d8f0db\" stroke=\"#2f6b3c\" stroke-width=\"0.1\"/></g></g><g transform=\"translate(0 -0.2)\"><g class=\"sig-lisa-f1\" opacity=\"0\"><rect x=\"6\" y=\"11.4\" width=\"1.8\" height=\"1\" rx=\"0.1\" fill=\"#8fd19a\" stroke=\"#2f6b3c\" stroke-width=\"0.18\"/><circle cx=\"6.9\" cy=\"11.9\" r=\"0.25\" fill=\"#d8f0db\" stroke=\"#2f6b3c\" stroke-width=\"0.1\"/></g></g><g transform=\"translate(0 -0.4)\"><g class=\"sig-lisa-f2\" opacity=\"0\"><rect x=\"6\" y=\"11.4\" width=\"1.8\" height=\"1\" rx=\"0.1\" fill=\"#8fd19a\" stroke=\"#2f6b3c\" stroke-width=\"0.18\"/><circle cx=\"6.9\" cy=\"11.9\" r=\"0.25\" fill=\"#d8f0db\" stroke=\"#2f6b3c\" stroke-width=\"0.1\"/></g></g>"
+      },
+      "signature": {
+        "gesture": "custom",
+        "trait": {
+          "ko": "솔로곡 'MONEY'처럼 지폐를 휙휙 날려요.",
+          "en": "Flicks bills into the air, as in her solo song MONEY.",
+          "zh": "像个人单曲《MONEY》那样撒钞票。"
+        }
+      }
+    },
+    {
+      "id": "rose",
+      "role": {
+        "ko": "가수 (블랙핑크)",
+        "en": "Singer (BLACKPINK)",
+        "zh": "歌手（BLACKPINK）"
+      },
+      "name": {
+        "ko": "로제",
+        "en": "Rosé",
+        "zh": "Rosé"
+      },
+      "desc": {
+        "ko": "블랙핑크의 멤버로 호주에서 자랐어요. 개성 있는 목소리와 기타 연주로 사랑받고, ‘APT.’가 큰 인기를 끌었어요.",
+        "en": "A BLACKPINK member raised in Australia, loved for a distinctive voice and guitar, with the worldwide hit APT.",
+        "zh": "在澳大利亚长大的BLACKPINK成员，嗓音独特、会弹吉他，《APT.》风靡全球。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "female",
+        "age": "young",
+        "build": "slim",
+        "skin": "#fbdcc6",
+        "hair": "bald",
+        "hairColor": "#9a7b4e",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "big",
+        "outfit": "dress",
+        "suit": "#4a4548",
+        "shirt": "#4a4548",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 Q12.2 8.6 11 9.8 Q12.4 11.2 11.2 12.2 Q12 13.4 10.4 14 Q9 13 9.6 11.4 Q9 9.8 9.9 8.4 L9.9 8.4 Q10 5 7.8 3.8 Q6.8 3 6.2 1.8 Q5.6 4 3.8 5 Q2.4 6 2.1 7 L2.1 8.4 Q3 9.8 2.4 11.4 Q3 13 1.6 14 Q0 13.4 0.8 12.2 Q-0.4 11.2 1 9.8 Q-0.2 8.6 1.1 7 Z\" fill=\"#efd29a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 2.9 Q4.2 1.4 5.8 1.4 M1.3 9 Q1 10.6 1.6 12\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M5.6 1.6 Q3 2.4 2 4.8 M6.8 1.6 Q9.4 2.4 10.2 4.8\" fill=\"none\" stroke=\"#c9a262\" stroke-width=\"0.6\"/><path d=\"M6.2 0.8 L6.2 2.2\" fill=\"none\" stroke=\"#a98550\" stroke-width=\"0.3\"/><path d=\"M4.6 10.6 Q6 12.2 7.4 10.6\" fill=\"none\" stroke=\"#4a4548\" stroke-width=\"0.6\"/><path d=\"M4 10.6 Q6 9.8 8 10.6 L8.2 11.8 Q6 12.4 3.8 11.8 Z\" fill=\"#fbdcc6\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+          "left": "<path d=\"M1.8 5.2 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.3 7 Q13 9 11.4 10.4 Q12.8 12 10.8 14 L6.6 13.6 Q7.6 10 7.4 7.6 Q7 5 4.6 4.4 Q3.2 5.6000000000000005 1.8 5.2 Z\" fill=\"#efd29a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8 2 Q10.4 3.6 10.4 7\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M4 2 Q7 1.6 10.4 5\" fill=\"none\" stroke=\"#c9a262\" stroke-width=\"0.6\"/><circle cx=\"6.9\" cy=\"8.799999999999999\" r=\"0.4\" fill=\"none\" stroke=\"#e0b95a\" stroke-width=\"0.25\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q12.4 8.6 11 10 Q12.4 11.6 10.8 14 Q8.4 15.2 6 14 Q3.6 15.2 1.2 14 Q-0.4 11.6 1 10 Q-0.4 8.6 1.1 6.6 Z\" fill=\"#efd29a\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8 M4 7 Q3.4 10 4 12.4 M8 7 Q8.6 10 8 12.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M2 4.4 Q4 6 6 5.6 Q8 6 10 4.4\" fill=\"none\" stroke=\"#c9a262\" stroke-width=\"0.7\"/><circle cx=\"6\" cy=\"5.6\" r=\"0.6\" fill=\"#c9a262\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>"
+        },
+        "custom": "<style>.sig-rose-l{animation:sig-rose-l 1.2s ease-in-out infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-rose-l{0%,100%{transform:translateY(-.9px)}50%{transform:translateY(.9px)}}.sig-rose-r{animation:sig-rose-r 1.2s ease-in-out infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-rose-r{0%,100%{transform:translateY(.9px)}50%{transform:translateY(-.9px)}}</style><g class=\"sig-rose-l\"><path d=\"M3.7 11.2 Q2.6 13.6 5.4 12.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 Q2.6 13.6 5.4 12.6\" fill=\"none\" stroke=\"#4a4548\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6\" cy=\"12.4\" r=\"0.85\" fill=\"#fbdcc6\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M5.55 12.25 h.9\" fill=\"none\" stroke=\"#c08a70\" stroke-width=\"0.18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"sig-rose-r\"><path d=\"M8.3 11.2 Q9.4 13.6 6.6 12.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.2 Q9.4 13.6 6.6 12.8\" fill=\"none\" stroke=\"#4a4548\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6\" cy=\"12.6\" r=\"0.85\" fill=\"#fbdcc6\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M5.55 12.45 h.9\" fill=\"none\" stroke=\"#c08a70\" stroke-width=\"0.18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>"
+      },
+      "signature": {
+        "gesture": "custom",
+        "trait": {
+          "ko": "'APT.' 게임처럼 두 주먹을 번갈아 포개요.",
+          "en": "Stacks her fists in turn, like the game behind her hit APT.",
+          "zh": "像热门曲《APT.》的游戏那样双拳交替叠放。"
+        }
+      }
+    },
+    {
+      "id": "jisoo",
+      "role": {
+        "ko": "가수·배우 (블랙핑크)",
+        "en": "Singer and actor (BLACKPINK)",
+        "zh": "歌手、演员（BLACKPINK）"
+      },
+      "name": {
+        "ko": "지수",
+        "en": "Jisoo",
+        "zh": "智秀"
+      },
+      "desc": {
+        "ko": "블랙핑크의 맏언니로 노래와 연기를 함께 해요.",
+        "en": "The eldest member of BLACKPINK, who both sings and acts.",
+        "zh": "BLACKPINK的大姐，唱歌、演戏两不误。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "female",
+        "age": "young",
+        "build": "slim",
+        "skin": "#f6d2b2",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "big",
+        "mouth": "smile",
+        "outfit": "dress",
+        "suit": "#17151b",
+        "shirt": "#17151b",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 C11.8 9 11.8 11.6 11 14.4 L9.3 14.1 Q10.2 10.4 9.9 8.4 L9.9 8.4 Q10 4.8 8 3.4 Q7.4 2.8 7.4 2 Q6 4.6 3.4 5 Q2.2 5.8 2.1 7 L2.1 8.4 Q1.8 10.4 2.7 14.1 L1 14.4 C0.2 11.6 0.2 9 1.1 7 Z\" fill=\"#120e10\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 2.9 Q4.2 1.4 5.8 1.4 M1.3 9 Q1 10.6 1.6 12\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M4.6 10.6 Q6 12.2 7.4 10.6\" fill=\"none\" stroke=\"#17151b\" stroke-width=\"0.6\"/><path d=\"M4.7 10.3 L7.3 10.3 L7.1 11.4 L4.9 11.4 Z\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M2.9 15.4 Q3.6 14.9 4.4 15.6 Q5.2 15 6 15.7 Q6.8 15 7.6 15.6 Q8.4 14.9 9.1 15.4 Q9.4 16.8 8.2 16.6 Q7 17.2 6 16.7 Q5 17.2 3.8 16.6 Q2.6 16.8 2.9 15.4 Z\" fill=\"#ffffff\" stroke=\"#5b4636\" stroke-width=\"0.25\"/>",
+          "left": "<path d=\"M1.8 5.2 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.3 7 Q11.8 10 11 14.4 L6.6 14 Q7.6 10 7.4 7.6 Q7 5 4.6 4.4 Q3.2 5.6000000000000005 1.8 5.2 Z\" fill=\"#120e10\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8 2 Q10.4 3.6 10.4 7\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><circle cx=\"6.9\" cy=\"8.7\" r=\"0.4\" fill=\"none\" stroke=\"#e8edf2\" stroke-width=\"0.25\"/><path d=\"M2.9 15.4 Q3.6 14.9 4.4 15.6 Q5.2 15 6 15.7 Q6.8 15 7.6 15.6 Q8.4 14.9 9.1 15.4 Q9.4 16.8 8.2 16.6 Q7 17.2 6 16.7 Q5 17.2 3.8 16.6 Q2.6 16.8 2.9 15.4 Z\" fill=\"#ffffff\" stroke=\"#5b4636\" stroke-width=\"0.25\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 C11.6 9.4 11.4 12 10.8 14.4 Q6 15.4 1.2 14.4 C0.6 12 0.4 9.4 1.1 6.6 Z\" fill=\"#120e10\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8 M4 7 Q3.4 10 4 12.4 M8 7 Q8.6 10 8 12.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M4.6 4 Q6 3.4 7.4 4 L7 5 L5 5 Z\" fill=\"#2b2428\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M2.9 15.4 Q3.6 14.9 4.4 15.6 Q5.2 15 6 15.7 Q6.8 15 7.6 15.6 Q8.4 14.9 9.1 15.4 Q9.4 16.8 8.2 16.6 Q7 17.2 6 16.7 Q5 17.2 3.8 16.6 Q2.6 16.8 2.9 15.4 Z\" fill=\"#ffffff\" stroke=\"#5b4636\" stroke-width=\"0.25\"/>"
+        },
+        "custom": "<style>.sig-jisoo-f{animation:sig-jisoo-f 2.8s ease-in-out infinite;transform-box:view-box;transform-origin:6px 11.2px}@keyframes sig-jisoo-f{0%,15%{transform:scale(.25)}45%,75%{transform:scale(1.25)}60%{transform:scale(1.25) rotate(8deg)}100%{transform:scale(.25)}}.sig-jisoo-sway{animation:sig-jisoo-sway 2.8s ease-in-out infinite;transform-box:view-box;transform-origin:6px 14px}@keyframes sig-jisoo-sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}</style><g class=\"sig-jisoo-sway\"><path d=\"M3.7 11.2 Q2.4 14 5 11.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 Q2.4 14 5 11.8\" fill=\"none\" stroke=\"#17151b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"5.1\" cy=\"11.5\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8.3 11.2 Q9.6 14 7 11.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.2 Q9.6 14 7 11.8\" fill=\"none\" stroke=\"#17151b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6.9\" cy=\"11.5\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><g class=\"sig-jisoo-f\"><ellipse cx=\"6\" cy=\"10.2\" rx=\"0.5\" ry=\"0.95\" fill=\"#f06a8a\" stroke=\"#5b4636\" stroke-width=\"0.18\" transform=\"rotate(-100 6 11.1)\"/><ellipse cx=\"6\" cy=\"10.2\" rx=\"0.5\" ry=\"0.95\" fill=\"#f06a8a\" stroke=\"#5b4636\" stroke-width=\"0.18\" transform=\"rotate(-50 6 11.1)\"/><ellipse cx=\"6\" cy=\"10.2\" rx=\"0.5\" ry=\"0.95\" fill=\"#f06a8a\" stroke=\"#5b4636\" stroke-width=\"0.18\" transform=\"rotate(0 6 11.1)\"/><ellipse cx=\"6\" cy=\"10.2\" rx=\"0.5\" ry=\"0.95\" fill=\"#f06a8a\" stroke=\"#5b4636\" stroke-width=\"0.18\" transform=\"rotate(50 6 11.1)\"/><ellipse cx=\"6\" cy=\"10.2\" rx=\"0.5\" ry=\"0.95\" fill=\"#f06a8a\" stroke=\"#5b4636\" stroke-width=\"0.18\" transform=\"rotate(100 6 11.1)\"/><circle cx=\"6\" cy=\"11\" r=\"0.4\" fill=\"#f7d24a\" stroke=\"#5b4636\" stroke-width=\"0.2\"/></g></g>"
+      },
+      "signature": {
+        "gesture": "custom",
+        "trait": {
+          "ko": "솔로곡 '꽃'처럼 턱 아래에서 손으로 꽃을 피워요.",
+          "en": "Makes a flower bloom under her chin, as in her solo song FLOWER.",
+          "zh": "像个人单曲《FLOWER》那样在下巴下让花绽放。"
+        }
+      }
+    },
+    {
+      "id": "karina",
+      "role": {
+        "ko": "가수 (에스파)",
+        "en": "Singer (aespa)",
+        "zh": "歌手（aespa）"
+      },
+      "name": {
+        "ko": "카리나",
+        "en": "Karina",
+        "zh": "Karina"
+      },
+      "desc": {
+        "ko": "그룹 에스파의 리더예요. 노래와 춤, 랩을 두루 잘해요.",
+        "en": "Leader of the group aespa, skilled at singing, dancing and rap.",
+        "zh": "组合aespa的队长，唱、跳、说唱样样出色。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "female",
+        "age": "young",
+        "build": "slim",
+        "skin": "#f6d2b2",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "big",
+        "mouth": "smile",
+        "outfit": "stage",
+        "suit": "#ece0cf",
+        "shirt": "#f6d2b2",
+        "pants": "#f6d2b2",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 L10.1 7.4 Q10 4.6 8 3.4 Q7 2.8 6.4 1.8 Q5.6 3.6 3.8 4.4 Q2.2 5.4 1.9 7.4 Z\" fill=\"#1c1514\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3 2.7 Q4.4 1.4 6.4 1.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M2.6 3.6 Q1 7 2.4 11.4 M9.4 3.6 Q11 7 9.6 11.4\" fill=\"none\" stroke=\"#1c1514\" stroke-width=\"0.45\"/><path d=\"M8 1.6 Q9.4 -0.8 11 0.8 Q12 2.6 10.2 3.2 Z\" fill=\"#1c1514\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"1.3\" cy=\"8.3\" r=\"0.35\" fill=\"none\" stroke=\"#c9ced6\" stroke-width=\"0.25\"/><circle cx=\"10.7\" cy=\"8.3\" r=\"0.35\" fill=\"none\" stroke=\"#c9ced6\" stroke-width=\"0.25\"/><path d=\"M4.9 10.2 Q6 11.6 7.1 10.2 Z\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M3.6 13.3 L8.4 13.3 L9.2 15.2 Q6 15.9 2.8 15.2 Z\" fill=\"#2a2c36\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.9 15 L5.4 15 L5.5 16.8 Q4.4 17.6 3.6 17 Z M6.6 15 L8.1 15 L8.4 17 Q7.6 17.6 6.5 16.8 Z\" fill=\"#f4f4f6\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+          "left": "<path d=\"M1.7 4.8 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.2 6.4 Q11.1 8.6 9.4 9 Q7.8 8.6 7.6 7.6 Q8 6 6.6 5.9 Q6 4.4 4.6 4.6 Q3 5.2 1.7 4.8 Z\" fill=\"#1c1514\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 2.4 Q5.6 1.2 8 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M4 2.6 Q1.4 6 3 11\" fill=\"none\" stroke=\"#1c1514\" stroke-width=\"0.45\"/><path d=\"M9 2 Q11.6 0.6 12 3 Q11.6 5 10.2 4 Z\" fill=\"#1c1514\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"6.9\" cy=\"8.5\" r=\"0.4\" fill=\"none\" stroke=\"#c9ced6\" stroke-width=\"0.25\"/><path d=\"M3.9 15 L5.4 15 L5.5 16.8 Q4.4 17.6 3.6 17 Z M6.6 15 L8.1 15 L8.4 17 Q7.6 17.6 6.5 16.8 Z\" fill=\"#f4f4f6\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q10.8 9 9 9 Q6 10 3 9 Q1.2 9 1.1 6.6 Z\" fill=\"#1c1514\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><circle cx=\"6\" cy=\"3.4\" r=\"2\" fill=\"#1c1514\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M4.8 2.8 Q6 2 7.2 2.8\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M3.6 13.3 L8.4 13.3 L9.2 15.2 Q6 15.9 2.8 15.2 Z\" fill=\"#2a2c36\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.9 15 L5.4 15 L5.5 16.8 Q4.4 17.6 3.6 17 Z M6.6 15 L8.1 15 L8.4 17 Q7.6 17.6 6.5 16.8 Z\" fill=\"#f4f4f6\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>"
+        },
+        "custom": "<style>.sig-karina-x{animation:sig-karina-x 0.8s ease-in-out infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-karina-x{0%,100%{transform:translateX(-.7px)}50%{transform:translateX(.7px)}}.sig-karina-a{animation:sig-karina-a 1.6s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-karina-a{0%,50%{opacity:1}50.1%,100%{opacity:0}}.sig-karina-y{animation:sig-karina-y 0.8s ease-in-out infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-karina-y{0%,100%{transform:translateX(-.7px)}50%{transform:translateX(.7px)}}.sig-karina-b{animation:sig-karina-b 1.6s step-end infinite;transform-box:view-box;transform-origin:6px 12px}@keyframes sig-karina-b{0%,50%{opacity:0}50.1%,100%{opacity:1}}</style><g class=\"sig-karina-a\"><g class=\"sig-karina-x\"><path d=\"M3.7 11.2 L1.2 10.9 L5.8 10.9\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 L1.2 10.9 L5.8 10.9\" fill=\"none\" stroke=\"#ece0cf\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6.3\" cy=\"10.9\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8.3 11.2 L10.6 13.6 L5.8 13.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.2 L10.6 13.6 L5.8 13.6\" fill=\"none\" stroke=\"#ece0cf\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"5.3\" cy=\"13.6\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-karina-b\" opacity=\"0\"><g class=\"sig-karina-y\"><path d=\"M8.3 11.2 L10.8 10.9 L6.2 10.9\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.2 L10.8 10.9 L6.2 10.9\" fill=\"none\" stroke=\"#ece0cf\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"5.7\" cy=\"10.9\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.7 11.2 L1.4 13.6 L6.2 13.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.2 L1.4 13.6 L6.2 13.6\" fill=\"none\" stroke=\"#ece0cf\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6.7\" cy=\"13.6\" r=\"0.75\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g>"
+      },
+      "signature": {
+        "gesture": "custom",
+        "trait": {
+          "ko": "'Next Level'의 ㄷ자 춤을 춰요.",
+          "en": "Does the angular ㄷ-shaped arm dance from Next Level.",
+          "zh": "跳《Next Level》的“ㄷ”字手臂舞。"
+        }
+      }
+    },
+    {
+      "id": "jang-won-young",
+      "role": {
+        "ko": "가수 (아이브)",
+        "en": "Singer (IVE)",
+        "zh": "歌手（IVE）"
+      },
+      "name": {
+        "ko": "장원영",
+        "en": "Jang Won-young",
+        "zh": "张员瑛"
+      },
+      "desc": {
+        "ko": "그룹 아이브의 멤버예요. 긍정적인 생각을 뜻하는 ‘원영적 사고’라는 말도 생겼어요.",
+        "en": "A member of IVE whose sunny outlook inspired the phrase \"Wonyoung-style thinking\".",
+        "zh": "组合IVE成员，她的乐观心态催生了“员瑛式思考”一词。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "female",
+        "age": "young",
+        "build": "slim",
+        "skin": "#f6d2b2",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "big",
+        "mouth": "smile",
+        "outfit": "dress",
+        "suit": "#17151b",
+        "shirt": "#17151b",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 C11.8 9 11.8 11.6 11 15 L9.3 14.7 Q10.2 10.4 9.9 8.4 L9.9 8.4 Q10.2 4.4 7.6 3.4 Q6.4 2.8 6 1.6 Q5.6 2.8 4.4 3.4 Q1.8 4.4 2.1 7 L2.1 8.4 Q1.8 10.4 2.7 14.7 L1 15 C0.2 11.6 0.2 9 1.1 7 Z\" fill=\"#4a2a22\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 2.9 Q4.2 1.4 5.8 1.4 M1.3 9 Q1 10.6 1.6 12\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M2.2 4 Q3.4 2 5.6 1.4 M9.8 4 Q8.6 2 6.4 1.4\" fill=\"none\" stroke=\"#8a5a45\" stroke-width=\"0.25\"/><path d=\"M4.1 10.6 Q6 9.9 7.9 10.6 L8 11.9 Q6 12.5 4 11.9 Z\" fill=\"#f6d2b2\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4.6 10.5 Q6 12.4 7.4 10.5\" fill=\"none\" stroke=\"#e8c56a\" stroke-width=\"0.3\"/><circle cx=\"5\" cy=\"11.2\" r=\"0.35\" fill=\"#c4213f\" stroke=\"#e8c56a\" stroke-width=\"0.15\"/><circle cx=\"6\" cy=\"11.55\" r=\"0.35\" fill=\"#c4213f\" stroke=\"#e8c56a\" stroke-width=\"0.15\"/><circle cx=\"7\" cy=\"11.2\" r=\"0.35\" fill=\"#c4213f\" stroke=\"#e8c56a\" stroke-width=\"0.15\"/><circle cx=\"1.3\" cy=\"8.5\" r=\"0.3\" fill=\"#c4213f\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"1.3\" cy=\"9.3\" r=\"0.4\" fill=\"#c4213f\" stroke=\"#e8c56a\" stroke-width=\"0.15\"/><circle cx=\"10.7\" cy=\"8.5\" r=\"0.3\" fill=\"#c4213f\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"10.7\" cy=\"9.3\" r=\"0.4\" fill=\"#c4213f\" stroke=\"#e8c56a\" stroke-width=\"0.15\"/>",
+          "left": "<path d=\"M1.8 4.6 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.3 7 Q11.8 10 11 15 L6.6 14.6 Q7.6 10 7.4 7.6 Q7 5 4.6 4.4 Q3.2 5 1.8 4.6 Z\" fill=\"#4a2a22\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8 2 Q10.4 3.6 10.4 7\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><circle cx=\"6.9\" cy=\"8.8\" r=\"0.4\" fill=\"#c4213f\" stroke=\"#e8c56a\" stroke-width=\"0.15\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 C11.6 9.4 11.4 12 10.8 15 Q6 16 1.2 15 C0.6 12 0.4 9.4 1.1 6.6 Z\" fill=\"#4a2a22\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8 M4 7 Q3.4 10 4 12.4 M8 7 Q8.6 10 8 12.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/>"
+        }
+      },
+      "signature": {
+        "gesture": "victory",
+        "trait": {
+          "ko": "상큼하게 브이를 그려요.",
+          "en": "Flashes a bright V sign.",
+          "zh": "俏皮地比出V字手势。"
+        }
+      }
+    },
+    {
+      "id": "taeyeon",
+      "role": {
+        "ko": "가수 (소녀시대)",
+        "en": "Singer (Girls’ Generation)",
+        "zh": "歌手（少女时代）"
+      },
+      "name": {
+        "ko": "태연",
+        "en": "Taeyeon",
+        "zh": "泰妍"
+      },
+      "desc": {
+        "ko": "소녀시대의 리더이자 솔로 가수예요. 맑고 힘 있는 가창력으로 유명해요.",
+        "en": "Leader of Girls’ Generation and a solo artist, famous for a clear, powerful voice.",
+        "zh": "少女时代队长兼solo歌手，以清亮有力的唱功闻名。"
+      },
+      "tier": "music",
+      "look": {
+        "gender": "female",
+        "age": "middle",
+        "build": "slim",
+        "skin": "#fbdcc6",
+        "hair": "bald",
+        "hairColor": "#1d1917",
+        "glasses": "none",
+        "facial": "none",
+        "head": "none",
+        "eyes": "big",
+        "outfit": "dress",
+        "suit": "#cfd3de",
+        "shirt": "#cfd3de",
+        "overlay": {
+          "front": "<path d=\"M1.1 7 C0.4 2.6 2.8 0.5 6 0.5 C9.2 0.5 11.6 2.6 10.9 7 Q12.2 8.6 11 9.8 Q12.4 11.2 11.2 12.2 Q12 13.4 10.4 13.6 Q9 13 9.6 11.4 Q9 9.8 9.9 8.4 L9.9 8.4 Q10 4.8 8 3.6 Q7 3 6.6 2 Q5.6 4.4 3.6 4.8 Q1.8 5.8 2.1 7 L2.1 8.4 Q3 9.8 2.4 11.4 Q3 13 1.6 13.6 Q0 13.4 0.8 12.2 Q-0.4 11.2 1 9.8 Q-0.2 8.6 1.1 7 Z\" fill=\"#110d10\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.8 2.9 Q4.2 1.4 5.8 1.4 M1.3 9 Q1 10.6 1.6 12\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M3.9 10.6 Q6 9.9 8.1 10.6 L8.4 11.8 Q7.2 11.2 6 12 Q4.8 11.2 3.6 11.8 Z\" fill=\"#fbdcc6\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M3.6 11.8 Q4.8 11.2 6 12 Q7.2 11.2 8.4 11.8 L8.9 16.4 L3.1 16.4 Z\" fill=\"#cfd3de\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M4.1000000000000005 13 h0.6 M4.4 12.7 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M5.7 14 h0.6 M6 13.7 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M7.3 12.8 h0.6 M7.6 12.5 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M4.7 15.4 h0.6 M5 15.1 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M6.7 15.2 h0.6 M7 14.899999999999999 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M5.9 12.6 h0.6 M6.2 12.299999999999999 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><circle cx=\"1.3\" cy=\"9\" r=\"0.35\" fill=\"none\" stroke=\"#fff6e0\" stroke-width=\"0.25\"/><circle cx=\"10.7\" cy=\"9\" r=\"0.35\" fill=\"none\" stroke=\"#fff6e0\" stroke-width=\"0.25\"/>",
+          "left": "<path d=\"M1.8 5.2 C1.6 1.8 4 0.5 6.4 0.6 C9.8 0.7 11.6 3 11.3 7 Q13 9 11.4 10.4 Q12.8 12 10.8 13.6 L6.6 13.2 Q7.6 10 7.4 7.6 Q7 5 4.6 4.4 Q3.2 5.6000000000000005 1.8 5.2 Z\" fill=\"#110d10\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8 2 Q10.4 3.6 10.4 7\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><circle cx=\"6.9\" cy=\"9.2\" r=\"0.4\" fill=\"none\" stroke=\"#fff6e0\" stroke-width=\"0.25\"/><path d=\"M4.7 13 h0.6 M5 12.7 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M6.3 14.4 h0.6 M6.6 14.1 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/>",
+          "back": "<path d=\"M1.1 6.6 C0.5 2.6 2.8 0.6 6 0.6 C9.2 0.6 11.5 2.6 10.9 6.6 Q12.4 8.6 11 10 Q12.4 11.6 10.8 13.6 Q8.4 14.799999999999999 6 13.6 Q3.6 14.799999999999999 1.2 13.6 Q-0.4 11.6 1 10 Q-0.4 8.6 1.1 6.6 Z\" fill=\"#110d10\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.2 2.6 Q5 1.4 7.6 1.8 M4 7 Q3.4 10 4 12.4 M8 7 Q8.6 10 8 12.4\" fill=\"none\" stroke=\"#ffffff55\" stroke-width=\"0.35\"/><path d=\"M4.1000000000000005 13 h0.6 M4.4 12.7 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M7.1000000000000005 14 h0.6 M7.4 13.7 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/><path d=\"M5.7 15.4 h0.6 M6 15.1 v0.6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.16\"/>"
+        }
+      },
+      "signature": {
+        "gesture": "sing",
+        "trait": {
+          "ko": "마이크를 잡고 시원한 고음을 들려줘요.",
+          "en": "Holds the mic and delivers soaring notes.",
+          "zh": "手握麦克风献上高亢嗓音。"
+        }
+      }
+    }
+  ]
+}

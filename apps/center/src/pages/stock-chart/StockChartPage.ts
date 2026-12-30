@@ -466,6 +466,7 @@ export default (w: Window) => {
             padding:10px 14px; font-size:14px; font-weight:700; }
           .card-body { padding:12px 14px; }
           .search-row { display:flex; gap:8px; }
+          @media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */
           #stock-search { flex:1; padding:10px 12px; font-size:14px; border-radius:10px;
             border:1.5px solid #e2e8f0; background:#f8fafc; color:#0f172a; }
           #stock-search-btn { padding:10px 18px; border-radius:10px; border:none; cursor:pointer;

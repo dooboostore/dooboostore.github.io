@@ -60,9 +60,9 @@
     "hair": "short",
     "hairColor": "#3a302a",
     "glasses": "none",
-    "facial": "goatee",
+    "facial": "none",
     "outfit": "robe",
-    "suit": "#5a3a22",
+    "suit": "#6b4426",
     "shirt": "#f7f5ef",
     "tie": null,
     "head": "ghutra",
@@ -73,7 +73,9 @@
     "mouth": "smile",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M4.9 10.4L4.3 16.5M7.1 10.4L7.7 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.35\"/>"
+     "front": "<path d=\"M5.1 11.3 L6.9 11.3 L7.5 16.5 L4.5 16.5 Z\" fill=\"#232a40\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M5 11.2 L4.4 16.5 M7 11.2 L7.6 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/><path d=\"M4.8 9.75 Q6 9.4 7.2 9.75 Q7 10.8 6 10.9 Q5 10.8 4.8 9.75 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M4.9 8.65 Q5.4 8.05 6 8.4 Q6.6 8.05 7.1 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>",
+     "left": "<path d=\"M4.6 11.4 L4.4 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/><path d=\"M2.5 9.7 Q3.4 9.45 4.6 9.8 Q4.2 10.7 3.3 10.7 Q2.6 10.5 2.5 9.7 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M1.6 8.65 Q2 8.05 2.6 8.4 Q3.1 8.05 3.7 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
     }
    },
    "source": "https://sabq.org/en/article/king-salman-directs-that-hail-international-airport-be-named-after-prince-muqrin",
@@ -114,7 +116,7 @@
     "glasses": "none",
     "facial": "beard",
     "outfit": "robe",
-    "suit": "#2a2320",
+    "suit": "#1f1b1a",
     "shirt": "#f7f5ef",
     "tie": null,
     "head": "ghutra",
@@ -125,12 +127,17 @@
     "mouth": "grin",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M4.9 10.4L4.3 16.5M7.1 10.4L7.7 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.35\"/>"
-    }
+     "front": "<path d=\"M5 11.2 L4.4 16.5 M7 11.2 L7.6 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "left": "<path d=\"M4.6 11.4 L4.4 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
+    },
+    "facialColor": "#241e1b",
+    "bodyClass": "sig-mohammed-bin-salman-root",
+    "custom": "<style>.sig-mohammed-bin-salman-r{transform-box:view-box;transform-origin:8.3px 11.2px;animation:sig-mohammed-bin-salman-r 3.2s ease-in-out infinite}@keyframes sig-mohammed-bin-salman-r{0%,100%{transform:rotate(-70deg)}10%{transform:rotate(-78deg)}32%{transform:rotate(7deg)}40%,48%{transform:rotate(0deg)}54%{transform:rotate(4deg)}60%,80%{transform:rotate(0deg)}}.sig-mohammed-bin-salman-root{transform-box:view-box;transform-origin:6px 17px;animation:sig-mohammed-bin-salman-root 3.2s ease-in-out infinite}@keyframes sig-mohammed-bin-salman-root{0%,35%,90%,100%{transform:none}55%,75%{transform:translateY(0.3px) rotate(-3deg)}}</style><path d=\"M3.7 11.2 Q2.6 12.4 2.6 13.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><path d=\"M3.7 11.2 Q2.6 12.4 2.6 13.8\" fill=\"none\" stroke=\"#1f1b1a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"2.6\" cy=\"14\" r=\"0.75\" fill=\"#d3a179\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><g class=\"sig-mohammed-bin-salman-r\"><path d=\"M8.3 11.2 Q10.2 14 6.6 12.7\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><path d=\"M8.3 11.2 Q10.2 14 6.6 12.7\" fill=\"none\" stroke=\"#1f1b1a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"6.4\" cy=\"12.6\" r=\"0.75\" fill=\"#d3a179\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g>"
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
-    "gesture": "handonheart",
+    "gesture": "custom",
     "trait": {
      "ko": "가슴에 손을 얹는 감사 인사가 화제가 되어 이모지로도 만들어졌어요.",
      "en": "His hand-on-heart gesture of thanks went viral and was even turned into an emoji.",
@@ -164,9 +171,9 @@
     "hair": "short",
     "hairColor": "#2b2420",
     "glasses": "none",
-    "facial": "stubble",
-    "outfit": "robe",
-    "suit": "#5a4432",
+    "facial": "none",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
     "shirt": "#f7f5ef",
     "tie": null,
     "head": "ghutra",
@@ -174,10 +181,12 @@
     "face": "long",
     "brows": "thick",
     "eyes": "normal",
-    "mouth": "smile",
+    "mouth": "grin",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M4.9 10.4L4.3 16.5M7.1 10.4L7.7 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.35\"/>"
+     "front": "<path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/><path d=\"M2.4 7.8 Q3 10.7 6 10.9 Q9 10.7 9.6 7.8 Q8.6 9.8 6 9.9 Q3.4 9.8 2.4 7.8 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M4.9 9.7 Q6 9.45 7.1 9.7 Q6.9 10.7 6 10.8 Q5.1 10.7 4.9 9.7 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M4.9 8.65 Q5.4 8.05 6 8.4 Q6.6 8.05 7.1 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>",
+     "left": "<path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/><path d=\"M2.3 9.6 Q3.4 10.8 5 10.4 Q6.6 9.6 6.6 7.8 Q5.8 9.3 4.4 9.6 Q3.4 9.9 2.3 9.6 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M1.6 8.65 Q2 8.05 2.6 8.4 Q3.1 8.05 3.7 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
     }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
@@ -215,23 +224,29 @@
     "skin": "#d3a179",
     "hair": "short",
     "hairColor": "#2b2420",
-    "glasses": "rimless",
-    "facial": "goatee",
-    "outfit": "thawb",
-    "suit": "#f7f5ef",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "robe",
+    "suit": "#1f1b1a",
     "shirt": "#ffffff",
     "tie": null,
     "head": "ghutra",
-    "headColor": "#f5f3ee",
+    "headColor": "#c8323c",
     "face": "long",
     "brows": "arched",
     "eyes": "hooded",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#241e1b",
+    "overlay": {
+     "front": "<path d=\"M5.1 11.3 L6.9 11.3 L7.5 16.5 L4.5 16.5 Z\" fill=\"#f7f5ef\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M5 11.2 L4.4 16.5 M7 11.2 L7.6 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "left": "<path d=\"M4.6 11.4 L4.4 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
-    "gesture": "speak",
+    "gesture": "wave",
     "trait": {
      "ko": "",
      "en": "",
@@ -265,9 +280,9 @@
     "hair": "short",
     "hairColor": "#2b2420",
     "glasses": "none",
-    "facial": "goatee",
+    "facial": "none",
     "outfit": "robe",
-    "suit": "#3a2c22",
+    "suit": "#6a3b2a",
     "shirt": "#f7f5ef",
     "tie": null,
     "head": "ghutra",
@@ -278,7 +293,9 @@
     "mouth": "smile",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M4.9 10.4L4.3 16.5M7.1 10.4L7.7 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.35\"/>"
+     "front": "<path d=\"M5 11.2 L4.4 16.5 M7 11.2 L7.6 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/><path d=\"M2.4 7.8 Q3 10.7 6 10.9 Q9 10.7 9.6 7.8 Q8.6 9.8 6 9.9 Q3.4 9.8 2.4 7.8 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M4.9 9.7 Q6 9.45 7.1 9.7 Q6.9 10.7 6 10.8 Q5.1 10.7 4.9 9.7 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M4.9 8.65 Q5.4 8.05 6 8.4 Q6.6 8.05 7.1 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>",
+     "left": "<path d=\"M4.6 11.4 L4.4 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/><path d=\"M2.3 9.6 Q3.4 10.8 5 10.4 Q6.6 9.6 6.6 7.8 Q5.8 9.3 4.4 9.6 Q3.4 9.9 2.3 9.6 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M1.6 8.65 Q2 8.05 2.6 8.4 Q3.1 8.05 3.7 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
     }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
@@ -316,8 +333,8 @@
     "skin": "#d3a179",
     "hair": "short",
     "hairColor": "#2b2420",
-    "glasses": "none",
-    "facial": "goatee",
+    "glasses": "rimless",
+    "facial": "none",
     "outfit": "thawb",
     "suit": "#f7f5ef",
     "shirt": "#ffffff",
@@ -328,7 +345,12 @@
     "brows": "thick",
     "eyes": "normal",
     "mouth": "flat",
-    "pin": "none"
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/><path d=\"M2.4 7.8 Q3 10.7 6 10.9 Q9 10.7 9.6 7.8 Q8.6 9.8 6 9.9 Q3.4 9.8 2.4 7.8 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M4.9 9.7 Q6 9.45 7.1 9.7 Q6.9 10.7 6 10.8 Q5.1 10.7 4.9 9.7 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M4.9 8.65 Q5.4 8.05 6 8.4 Q6.6 8.05 7.1 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>",
+     "left": "<path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/><path d=\"M2.3 9.6 Q3.4 10.8 5 10.4 Q6.6 9.6 6.6 7.8 Q5.8 9.3 4.4 9.6 Q3.4 9.9 2.3 9.6 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M1.6 8.65 Q2 8.05 2.6 8.4 Q3.1 8.05 3.7 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
@@ -365,10 +387,10 @@
     "skin": "#d3a179",
     "hair": "short",
     "hairColor": "#2b2420",
-    "glasses": "rimless",
-    "facial": "goatee",
-    "outfit": "thawb",
-    "suit": "#f7f5ef",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "robe",
+    "suit": "#6b4426",
     "shirt": "#ffffff",
     "tie": null,
     "head": "ghutra",
@@ -377,11 +399,17 @@
     "brows": "arched",
     "eyes": "normal",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#241e1b",
+    "overlay": {
+     "front": "<path d=\"M5.1 11.3 L6.9 11.3 L7.5 16.5 L4.5 16.5 Z\" fill=\"#f7f5ef\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M5 11.2 L4.4 16.5 M7 11.2 L7.6 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "left": "<path d=\"M4.6 11.4 L4.4 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
-    "gesture": "openhands",
+    "gesture": "wave",
     "trait": {
      "ko": "",
      "en": "",
@@ -412,7 +440,7 @@
     "age": "middle",
     "build": "normal",
     "skin": "#d3a179",
-    "hair": "short",
+    "hair": "bald",
     "hairColor": "#2b2420",
     "glasses": "none",
     "facial": "beard",
@@ -420,13 +448,19 @@
     "suit": "#f7f5ef",
     "shirt": "#ffffff",
     "tie": null,
-    "head": "ghutra",
+    "head": "none",
     "headColor": "#c8323c",
     "face": "oval",
     "brows": "flat",
     "eyes": "normal",
-    "mouth": "flat",
-    "pin": "none"
+    "mouth": "smile",
+    "pin": "none",
+    "facialColor": "#241e1b",
+    "overlay": {
+     "front": "<path d=\"M0.7 12.2 C0 3 2.2 0.7 6 0.7 C9.8 0.7 12 3 11.3 12.2 L9.5 11.4 C10.6 7 9.6 3.6 6 3.6 C2.4 3.6 1.4 7 2.5 11.4 Z\" fill=\"#f7f5ef\" stroke=\"#5b4636\" stroke-width=\"0.35\"/>",
+     "left": "<path d=\"M1.9 4.4 C2.6 1.4 4.4 0.7 6.4 0.7 C10.4 0.9 12 4 11.3 12.2 L8 11.8 Q8.6 6 6 4.2 Q4 3.8 1.9 4.4 Z\" fill=\"#f7f5ef\" stroke=\"#5b4636\" stroke-width=\"0.35\"/>",
+     "back": "<path d=\"M0.7 12.4 C0 3 2.2 0.7 6 0.7 C9.8 0.7 12 3 11.3 12.4 Q6 13.8 0.7 12.4 Z\" fill=\"#f7f5ef\" stroke=\"#5b4636\" stroke-width=\"0.35\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
@@ -464,9 +498,9 @@
     "hair": "short",
     "hairColor": "#2b2420",
     "glasses": "rimless",
-    "facial": "goatee",
-    "outfit": "thawb",
-    "suit": "#f7f5ef",
+    "facial": "mustache",
+    "outfit": "robe",
+    "suit": "#b5662c",
     "shirt": "#ffffff",
     "tie": null,
     "head": "ghutra",
@@ -475,11 +509,17 @@
     "brows": "thick",
     "eyes": "big",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#4a4440",
+    "overlay": {
+     "front": "<path d=\"M5.1 11.3 L6.9 11.3 L7.5 16.5 L4.5 16.5 Z\" fill=\"#f7f5ef\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M5 11.2 L4.4 16.5 M7 11.2 L7.6 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "left": "<path d=\"M4.6 11.4 L4.4 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
-    "gesture": "speak",
+    "gesture": "wave",
     "trait": {
      "ko": "",
      "en": "",
@@ -513,22 +553,26 @@
     "hair": "short",
     "hairColor": "#2b2420",
     "glasses": "none",
-    "facial": "stubble",
-    "outfit": "thawb",
-    "suit": "#f7f5ef",
+    "facial": "none",
+    "outfit": "robe",
+    "suit": "#1f1b1a",
     "shirt": "#ffffff",
     "tie": null,
     "head": "ghutra",
-    "headColor": "#c8323c",
+    "headColor": "#f5f3ee",
     "face": "long",
     "brows": "thin",
     "eyes": "normal",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M5.1 11.3 L6.9 11.3 L7.5 16.5 L4.5 16.5 Z\" fill=\"#f7f5ef\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M5 11.2 L4.4 16.5 M7 11.2 L7.6 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M2.4 7.8 Q3 10.7 6 10.9 Q9 10.7 9.6 7.8 Q8.6 9.8 6 9.9 Q3.4 9.8 2.4 7.8 Z\" fill=\"#6e6660\" stroke=\"none\"/><path d=\"M4.9 9.7 Q6 9.45 7.1 9.7 Q6.9 10.7 6 10.8 Q5.1 10.7 4.9 9.7 Z\" fill=\"#6e6660\" stroke=\"none\"/><path d=\"M4.9 8.65 Q5.4 8.05 6 8.4 Q6.6 8.05 7.1 8.65\" fill=\"none\" stroke=\"#6e6660\" stroke-width=\"0.5\"/>",
+     "left": "<path d=\"M4.6 11.4 L4.4 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M2.3 9.6 Q3.4 10.8 5 10.4 Q6.6 9.6 6.6 7.8 Q5.8 9.3 4.4 9.6 Q3.4 9.9 2.3 9.6 Z\" fill=\"#6e6660\" stroke=\"none\"/><path d=\"M1.6 8.65 Q2 8.05 2.6 8.4 Q3.1 8.05 3.7 8.65\" fill=\"none\" stroke=\"#6e6660\" stroke-width=\"0.5\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
-    "gesture": "openhands",
+    "gesture": "wave",
     "trait": {
      "ko": "",
      "en": "",
@@ -562,25 +606,27 @@
     "hair": "short",
     "hairColor": "#2b2420",
     "glasses": "rimless",
-    "facial": "goatee",
+    "facial": "mustache",
     "outfit": "robe",
-    "suit": "#5a4432",
+    "suit": "#8a5a2a",
     "shirt": "#f7f5ef",
     "tie": null,
     "head": "ghutra",
-    "headColor": "#c8323c",
+    "headColor": "#f5f3ee",
     "face": "round",
     "brows": "thick",
     "eyes": "hooded",
     "mouth": "grin",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M4.9 10.4L4.3 16.5M7.1 10.4L7.7 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.35\"/>"
-    }
+     "front": "<path d=\"M5.1 11.3 L6.9 11.3 L7.5 16.5 L4.5 16.5 Z\" fill=\"#e9dcb8\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M5 11.2 L4.4 16.5 M7 11.2 L7.6 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/>",
+     "left": "<path d=\"M4.6 11.4 L4.4 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/>"
+    },
+    "facialColor": "#4a4440"
    },
    "source": "https://english.alarabiya.net/News/saudi-arabia/2026/07/11/king-salman-appoints-new-ministers-reshuffles-cabinet",
    "signature": {
-    "gesture": "openhands",
+    "gesture": "wave",
     "trait": {
      "ko": "",
      "en": "",
@@ -614,22 +660,27 @@
     "hair": "short",
     "hairColor": "#2b2420",
     "glasses": "none",
-    "facial": "stubble",
-    "outfit": "thawb",
-    "suit": "#f7f5ef",
+    "facial": "beard",
+    "outfit": "robe",
+    "suit": "#efe0b4",
     "shirt": "#ffffff",
     "tie": null,
     "head": "ghutra",
-    "headColor": "#c8323c",
+    "headColor": "#f5f3ee",
     "face": "long",
     "brows": "arched",
     "eyes": "big",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#6e6862",
+    "overlay": {
+     "front": "<path d=\"M5.1 11.3 L6.9 11.3 L7.5 16.5 L4.5 16.5 Z\" fill=\"#232a40\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M5 11.2 L4.4 16.5 M7 11.2 L7.6 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/>",
+     "left": "<path d=\"M4.6 11.4 L4.4 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
-    "gesture": "thumbsup",
+    "gesture": "wave",
     "trait": {
      "ko": "",
      "en": "",
@@ -662,8 +713,8 @@
     "skin": "#d3a179",
     "hair": "short",
     "hairColor": "#2b2420",
-    "glasses": "rimless",
-    "facial": "mustache",
+    "glasses": "none",
+    "facial": "stubble",
     "outfit": "thawb",
     "suit": "#f7f5ef",
     "shirt": "#ffffff",
@@ -674,7 +725,12 @@
     "brows": "flat",
     "eyes": "hooded",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "left": "<path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
@@ -712,18 +768,22 @@
     "hair": "short",
     "hairColor": "#2b2420",
     "glasses": "none",
-    "facial": "beard",
+    "facial": "none",
     "outfit": "thawb",
     "suit": "#f7f5ef",
     "shirt": "#ffffff",
     "tie": null,
     "head": "ghutra",
-    "headColor": "#c8323c",
+    "headColor": "#f5f3ee",
     "face": "square",
     "brows": "thick",
     "eyes": "normal",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M2.4 7.8 Q3 10.7 6 10.9 Q9 10.7 9.6 7.8 Q8.6 9.8 6 9.9 Q3.4 9.8 2.4 7.8 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M4.9 9.7 Q6 9.45 7.1 9.7 Q6.9 10.7 6 10.8 Q5.1 10.7 4.9 9.7 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M4.9 8.65 Q5.4 8.05 6 8.4 Q6.6 8.05 7.1 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>",
+     "left": "<path d=\"M2.3 9.6 Q3.4 10.8 5 10.4 Q6.6 9.6 6.6 7.8 Q5.8 9.3 4.4 9.6 Q3.4 9.9 2.3 9.6 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M1.6 8.65 Q2 8.05 2.6 8.4 Q3.1 8.05 3.7 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
@@ -761,7 +821,7 @@
     "hair": "short",
     "hairColor": "#2b2420",
     "glasses": "none",
-    "facial": "goatee",
+    "facial": "mustache",
     "outfit": "thawb",
     "suit": "#f7f5ef",
     "shirt": "#ffffff",
@@ -771,12 +831,18 @@
     "face": "oval",
     "brows": "flat",
     "eyes": "normal",
-    "mouth": "smile",
-    "pin": "none"
+    "mouth": "grin",
+    "pin": "none",
+    "facialColor": "#241e1b",
+    "overlay": {
+     "front": "<path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "left": "<path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
-    "gesture": "point",
+    "gesture": "handonheart",
     "trait": {
      "ko": "",
      "en": "",
@@ -810,18 +876,23 @@
     "hair": "short",
     "hairColor": "#2b2420",
     "glasses": "none",
-    "facial": "goatee",
-    "outfit": "thawb",
-    "suit": "#f7f5ef",
+    "facial": "none",
+    "outfit": "robe",
+    "suit": "#3a2a22",
     "shirt": "#ffffff",
     "tie": null,
     "head": "ghutra",
-    "headColor": "#f5f3ee",
+    "headColor": "#c8323c",
     "face": "oval",
     "brows": "arched",
     "eyes": "big",
-    "mouth": "smile",
-    "pin": "none"
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M5 11.2 L4.4 16.5 M7 11.2 L7.6 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/><path d=\"M2.4 7.8 Q3 10.7 6 10.9 Q9 10.7 9.6 7.8 Q8.6 9.8 6 9.9 Q3.4 9.8 2.4 7.8 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M4.9 9.7 Q6 9.45 7.1 9.7 Q6.9 10.7 6 10.8 Q5.1 10.7 4.9 9.7 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M4.9 8.65 Q5.4 8.05 6 8.4 Q6.6 8.05 7.1 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>",
+     "left": "<path d=\"M4.6 11.4 L4.4 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/><path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/><path d=\"M2.3 9.6 Q3.4 10.8 5 10.4 Q6.6 9.6 6.6 7.8 Q5.8 9.3 4.4 9.6 Q3.4 9.9 2.3 9.6 Z\" fill=\"#241e1b\" stroke=\"none\"/><path d=\"M1.6 8.65 Q2 8.05 2.6 8.4 Q3.1 8.05 3.7 8.65\" fill=\"none\" stroke=\"#241e1b\" stroke-width=\"0.5\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
@@ -858,8 +929,8 @@
     "skin": "#d3a179",
     "hair": "short",
     "hairColor": "#2b2420",
-    "glasses": "round",
-    "facial": "goatee",
+    "glasses": "none",
+    "facial": "stubble",
     "outfit": "thawb",
     "suit": "#f7f5ef",
     "shirt": "#ffffff",
@@ -870,11 +941,16 @@
     "brows": "thick",
     "eyes": "normal",
     "mouth": "flat",
-    "pin": "none"
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M1.2 5 L0.9 11.4 M1.9 4.4 L1.7 11 M10.8 5 L11.1 11.4 M10.1 4.4 L10.3 11 M3 1.7 Q6 0.6 9 1.7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "left": "<path d=\"M9.2 5 L9.4 11.4 M10.2 4.6 L10.4 11.8 M4 1.7 Q7 0.8 10 2.2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>",
+     "back": "<path d=\"M2 5 L1.8 12 M3.6 4.8 L3.5 12.4 M5.2 4.6 L5.2 12.6 M6.8 4.6 L6.8 12.6 M8.4 4.8 L8.5 12.4 M10 5 L10.2 12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"0.22\" stroke-opacity=\"0.75\" stroke-dasharray=\"0.3 0.45\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
-    "gesture": "speak",
+    "gesture": "clasp",
     "trait": {
      "ko": "",
      "en": "",
@@ -907,19 +983,20 @@
     "skin": "#d3a179",
     "hair": "short",
     "hairColor": "#2b2420",
-    "glasses": "rimless",
-    "facial": "goatee",
+    "glasses": "none",
+    "facial": "beard",
     "outfit": "thawb",
     "suit": "#f7f5ef",
     "shirt": "#ffffff",
     "tie": null,
     "head": "ghutra",
-    "headColor": "#c8323c",
+    "headColor": "#f5f3ee",
     "face": "long",
     "brows": "thin",
     "eyes": "hooded",
-    "mouth": "smile",
-    "pin": "none"
+    "mouth": "grin",
+    "pin": "none",
+    "facialColor": "#3a302a"
    },
    "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
    "signature": {
@@ -958,8 +1035,8 @@
     "hairColor": "#2b2420",
     "glasses": "rimless",
     "facial": "mustache",
-    "outfit": "thawb",
-    "suit": "#f7f5ef",
+    "outfit": "robe",
+    "suit": "#1f1b1a",
     "shirt": "#ffffff",
     "tie": null,
     "head": "ghutra",
@@ -968,7 +1045,12 @@
     "brows": "flat",
     "eyes": "hooded",
     "mouth": "flat",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#241e1b",
+    "overlay": {
+     "front": "<path d=\"M5 11.2 L4.4 16.5 M7 11.2 L7.6 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/>",
+     "left": "<path d=\"M4.6 11.4 L4.4 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.4\"/>"
+    }
    },
    "source": "https://en.wikipedia.org/wiki/Musaad_bin_Mohammed_Al_Aiban",
    "signature": {
@@ -1004,21 +1086,27 @@
     "build": "normal",
     "skin": "#d3a179",
     "hair": "short",
-    "hairColor": "#77716a",
-    "glasses": "none",
-    "facial": "mustache",
+    "hairColor": "#6e6862",
+    "glasses": "rimless",
+    "facial": "none",
     "outfit": "military",
-    "suit": "#6b6a48",
-    "shirt": "#d8d4c0",
+    "suit": "#b59c72",
+    "shirt": "#8a6f4a",
     "tie": null,
-    "head": "cap",
+    "head": "none",
     "headColor": "#4a5a3a",
     "face": "square",
     "brows": "thick",
     "eyes": "narrow",
     "mouth": "flat",
     "pin": "ribbon",
-    "pinColor": "#3f8a4a"
+    "pinColor": "#3f8a4a",
+    "pants": "#a8906a",
+    "overlay": {
+     "front": "<path d=\"M1.7 4.6 C0.8 1.6 3.4 -0.2 7 0.2 C10 0.5 10.8 2.2 10.2 4 Q6 2.6 1.7 4.6 Z\" fill=\"#2c3a6e\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><circle cx=\"8.4\" cy=\"2\" r=\"0.65\" fill=\"#c9ced6\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M2.4 7.8 Q3 10.7 6 10.9 Q9 10.7 9.6 7.8 Q8.6 9.8 6 9.9 Q3.4 9.8 2.4 7.8 Z\" fill=\"#5a504a\" stroke=\"none\"/><path d=\"M4.9 9.7 Q6 9.45 7.1 9.7 Q6.9 10.7 6 10.8 Q5.1 10.7 4.9 9.7 Z\" fill=\"#5a504a\" stroke=\"none\"/><path d=\"M4.9 8.65 Q5.4 8.05 6 8.4 Q6.6 8.05 7.1 8.65\" fill=\"none\" stroke=\"#5a504a\" stroke-width=\"0.5\"/><circle cx=\"4.1\" cy=\"12.9\" r=\"0.3\" fill=\"#d8c6a0\"/><circle cx=\"7.7\" cy=\"11.9\" r=\"0.3\" fill=\"#7d6440\"/><circle cx=\"5\" cy=\"13.6\" r=\"0.3\" fill=\"#d8c6a0\"/><circle cx=\"7\" cy=\"13.3\" r=\"0.3\" fill=\"#7d6440\"/><circle cx=\"4.4\" cy=\"15\" r=\"0.3\" fill=\"#d8c6a0\"/><circle cx=\"7.4\" cy=\"15.6\" r=\"0.3\" fill=\"#7d6440\"/><circle cx=\"4.9\" cy=\"11.5\" r=\"0.3\" fill=\"#d8c6a0\"/>",
+     "left": "<path d=\"M1.8 4.2 C1.4 1.4 4 -0.1 7.4 0.3 C10.6 0.8 11.4 3 10.6 4.6 Q6 2.8 1.8 4.2 Z\" fill=\"#2c3a6e\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M2.3 9.6 Q3.4 10.8 5 10.4 Q6.6 9.6 6.6 7.8 Q5.8 9.3 4.4 9.6 Q3.4 9.9 2.3 9.6 Z\" fill=\"#5a504a\" stroke=\"none\"/><path d=\"M1.6 8.65 Q2 8.05 2.6 8.4 Q3.1 8.05 3.7 8.65\" fill=\"none\" stroke=\"#5a504a\" stroke-width=\"0.5\"/>",
+     "back": "<path d=\"M1.6 4.8 C0.8 1.6 3.4 -0.2 6 0 C9.6 0.2 11.2 2 10.4 4.8 Q6 3.6 1.6 4.8 Z\" fill=\"#2c3a6e\" stroke=\"#5b4636\" stroke-width=\"0.35\"/>"
+    }
    },
    "source": "https://english.aawsat.com/node/5342012",
    "signature": {

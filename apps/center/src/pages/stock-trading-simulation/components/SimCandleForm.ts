@@ -85,6 +85,7 @@ export default (w: Window) => {
       const curCount = String(this.numAttr('count', 300));
       const tfs: [string, string][] = [['min:1', '1분'], ['min:3', '3분'], ['min:5', '5분'], ['min:15', '15분'], ['min:30', '30분'], ['min:60', '60분'], ['day:1', '일봉'], ['week:1', '주봉'], ['month:1', '월봉']];
       return `
+        <style>@media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */</style>
         <form onsubmit="return false">
         <div style="display:flex;gap:8px;align-items:end;flex-wrap:wrap;padding:8px 14px;background:#fffbeb;border-top:1px solid #fef3c7">
           <div class="config-field" style="flex:1;min-width:90px"><label style="font-size:11px;font-weight:700;color:#64748b">캔들 수</label><select name="count" style="width:100%;height:32px;padding:0 8px;border-radius:8px;border:1px solid #e2e8f0;font-size:12px;outline:none;background:#fff;box-sizing:border-box">${['300', '200', '100'].map(v => `<option value="${v}"${v === curCount ? ' selected' : ''}>${v}</option>`).join('')}</select></div>

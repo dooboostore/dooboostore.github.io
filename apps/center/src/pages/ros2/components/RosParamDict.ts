@@ -204,6 +204,7 @@ export default (w: Window) => {
           pre { margin:0; padding:9px 12px; border-radius:8px; overflow-x:auto; font-size:12px; line-height:1.55; background:#f8fafc; border:1px solid #e2e8f0; }
           pre code { background:none; padding:0; }
           .pd-tools { position:sticky; top:0; z-index:2; display:flex; gap:8px; align-items:center; padding:8px 0; background:#fff; }
+          @media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */
           .pd-search { flex:1; min-width:0; padding:8px 12px; border:1.5px solid #bae6fd; border-radius:18px; font-size:13px; font-family:inherit; outline:none; }
           .pd-search:focus { border-color:#3b82c4; box-shadow:0 0 0 3px rgba(59,130,196,0.15); }
           .pd-count { font-size:12px; color:#64748b; white-space:nowrap; }

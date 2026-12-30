@@ -57,7 +57,7 @@
     "build": "broad",
     "skin": "#eec295",
     "hair": "slick",
-    "hairColor": "#1d1a19",
+    "hairColor": "#2a2626",
     "glasses": "none",
     "facial": "none",
     "outfit": "suit",
@@ -71,10 +71,14 @@
     "eyes": "narrow",
     "mouth": "smile",
     "pin": "flag",
-    "pinColor": "#c8262c"
+    "pinColor": "#c8262c",
+    "custom": "<style>.sig-xi-jinping-h{animation:sig-xi-jinping-h 3.6s ease-in-out infinite;transform-box:view-box;transform-origin:10.3px 12px}@keyframes sig-xi-jinping-h{0%,100%{transform:rotate(-3deg)}8%{transform:rotate(-6deg)}35%{transform:rotate(12deg)}65%{transform:rotate(-12deg)}90%{transform:rotate(1deg)}}</style><path d=\"M3.7 11.2 Q2.6 12.6 2.6 14\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><path d=\"M3.7 11.2 Q2.6 12.6 2.6 14\" fill=\"none\" stroke=\"#1f2433\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"2.55\" cy=\"14\" r=\"0.75\" fill=\"#eec295\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8.3 11.2 Q9.4 13 10.3 12\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><path d=\"M8.3 11.2 Q9.4 13 10.3 12\" fill=\"none\" stroke=\"#1f2433\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-xi-jinping-h\"><path d=\"M10.3 12 L10.6 8.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><path d=\"M10.8 12 L11.1 8.6\" fill=\"none\" stroke=\"#1f2433\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"10.65\" cy=\"8.2\" r=\"0.75\" fill=\"#eec295\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g>",
+    "overlay": {
+     "front": "<path d=\"M3.4 2.6 Q5.6 1.4 8.6 1.9\" fill=\"none\" stroke=\"#8a8480\" stroke-width=\"0.18\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
-    "gesture": "wave",
+    "gesture": "custom",
     "trait": {
      "ko": "천천히 손을 흔드는 인사와 뒤로 넘긴 검은 머리, 짙은 색 점퍼 차림이 익숙해요.",
      "en": "Familiar for a slow wave, swept-back dark hair and dark jackets on inspection tours.",
@@ -112,7 +116,7 @@
     "outfit": "suit",
     "suit": "#1f2433",
     "shirt": "#ffffff",
-    "tie": "#8a2030",
+    "tie": "#5a74c0",
     "head": "none",
     "headColor": "#333333",
     "face": "oval",
@@ -120,7 +124,11 @@
     "eyes": "normal",
     "mouth": "smile",
     "pin": "flag",
-    "pinColor": "#c8262c"
+    "pinColor": "#c8262c",
+    "overlay": {
+     "front": "<path d=\"M3 2.8 Q4.6 1.6 6.8 1.7 M8.4 2.4 Q9.6 3.2 10 4.4\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M4.6 2 Q7.4 1.6 9.4 3.4 M8.6 5.6 Q10 6.4 10.2 7.6\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "clasp",
@@ -161,7 +169,7 @@
     "outfit": "suit",
     "suit": "#1f2433",
     "shirt": "#ffffff",
-    "tie": "#8a2030",
+    "tie": "#1c2444",
     "head": "none",
     "headColor": "#333333",
     "face": "square",
@@ -209,16 +217,20 @@
     "facial": "none",
     "outfit": "suit",
     "suit": "#1f2433",
-    "shirt": "#ffffff",
-    "tie": "#8a2030",
+    "shirt": "#dfeafa",
+    "tie": "#3f66a8",
     "head": "none",
     "headColor": "#333333",
     "face": "oval",
     "brows": "flat",
-    "eyes": "normal",
+    "eyes": "narrow",
     "mouth": "grin",
     "pin": "flag",
-    "pinColor": "#c8262c"
+    "pinColor": "#c8262c",
+    "overlay": {
+     "front": "<path d=\"M3 2.8 Q4.6 1.6 6.8 1.7 M8.4 2.4 Q9.6 3.2 10 4.4\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M4.6 2 Q7.4 1.6 9.4 3.4 M8.6 5.6 Q10 6.4 10.2 7.6\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "clasp",
@@ -253,7 +265,7 @@
     "build": "normal",
     "skin": "#eec295",
     "hair": "short",
-    "hairColor": "#5a5450",
+    "hairColor": "#4f4a47",
     "glasses": "none",
     "facial": "none",
     "outfit": "suit",
@@ -267,7 +279,11 @@
     "eyes": "narrow",
     "mouth": "flat",
     "pin": "flag",
-    "pinColor": "#c8262c"
+    "pinColor": "#c8262c",
+    "overlay": {
+     "front": "<path d=\"M3 2.8 Q4.6 1.6 6.8 1.7 M8.4 2.4 Q9.6 3.2 10 4.4\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M4.6 2 Q7.4 1.6 9.4 3.4 M8.6 5.6 Q10 6.4 10.2 7.6\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "speak",
@@ -308,15 +324,19 @@
     "outfit": "suit",
     "suit": "#1f2433",
     "shirt": "#ffffff",
-    "tie": "#8a2030",
+    "tie": "#1d4fa8",
     "head": "none",
     "headColor": "#333333",
     "face": "long",
-    "brows": "arched",
+    "brows": "flat",
     "eyes": "normal",
-    "mouth": "smile",
+    "mouth": "flat",
     "pin": "flag",
-    "pinColor": "#c8262c"
+    "pinColor": "#c8262c",
+    "overlay": {
+     "front": "<path d=\"M3.5 5.6 Q4.2 5.3 4.9 5.6 M7.1 5.6 Q7.8 5.3 8.5 5.6\" fill=\"none\" stroke=\"#2a2422\" stroke-width=\"0.5\" stroke-linecap=\"round\"/><path d=\"M3 2.8 Q4.6 1.6 6.8 1.7 M8.4 2.4 Q9.6 3.2 10 4.4\" fill=\"none\" stroke=\"#c4c0bc\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M2.4 5.6 Q3.1 5.3 3.8 5.6\" fill=\"none\" stroke=\"#2a2422\" stroke-width=\"0.5\" stroke-linecap=\"round\"/><path d=\"M4.6 2 Q7.4 1.6 9.4 3.4 M8.6 5.6 Q10 6.4 10.2 7.6\" fill=\"none\" stroke=\"#c4c0bc\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "speak",
@@ -352,20 +372,24 @@
     "skin": "#eec295",
     "hair": "short",
     "hairColor": "#1d1a19",
-    "glasses": "square",
+    "glasses": "none",
     "facial": "none",
-    "outfit": "military",
-    "suit": "#1f2740",
-    "shirt": "#ffffff",
-    "tie": null,
+    "outfit": "suit",
+    "suit": "#1b2140",
+    "shirt": "#efeaf4",
+    "tie": "#14162a",
     "head": "none",
     "headColor": "#333333",
     "face": "square",
     "brows": "flat",
     "eyes": "narrow",
     "mouth": "smile",
-    "pin": "flag",
-    "pinColor": "#c8262c"
+    "pin": "none",
+    "pinColor": "#c8262c",
+    "overlay": {
+     "front": "<rect x=\"7\" y=\"11.6\" width=\"0.42\" height=\"0.25\" fill=\"#d6453d\" stroke=\"none\"/><rect x=\"7.45\" y=\"11.6\" width=\"0.42\" height=\"0.25\" fill=\"#4f9ad0\" stroke=\"none\"/><rect x=\"7.9\" y=\"11.6\" width=\"0.42\" height=\"0.25\" fill=\"#f2c641\" stroke=\"none\"/><rect x=\"7\" y=\"11.879999999999999\" width=\"0.42\" height=\"0.25\" fill=\"#e8ecf2\" stroke=\"none\"/><rect x=\"7.45\" y=\"11.879999999999999\" width=\"0.42\" height=\"0.25\" fill=\"#4a9a5a\" stroke=\"none\"/><rect x=\"7.9\" y=\"11.879999999999999\" width=\"0.42\" height=\"0.25\" fill=\"#d6453d\" stroke=\"none\"/><rect x=\"7\" y=\"12.16\" width=\"0.42\" height=\"0.25\" fill=\"#4f9ad0\" stroke=\"none\"/><rect x=\"7.45\" y=\"12.16\" width=\"0.42\" height=\"0.25\" fill=\"#f2c641\" stroke=\"none\"/><rect x=\"7.9\" y=\"12.16\" width=\"0.42\" height=\"0.25\" fill=\"#e8ecf2\" stroke=\"none\"/><rect x=\"3.9\" y=\"12.3\" width=\"1.1\" height=\"0.4\" fill=\"#e8ecf2\" stroke=\"#5b4636\" stroke-width=\"0.12\"/><rect x=\"2.85\" y=\"6.15\" width=\"2.7\" height=\"1.8\" rx=\"0.55\" fill=\"#dff1ff\" fill-opacity=\"0.2\" stroke=\"#2a2628\" stroke-width=\"0.2\"/><rect x=\"6.449999999999999\" y=\"6.15\" width=\"2.7\" height=\"1.8\" rx=\"0.55\" fill=\"#dff1ff\" fill-opacity=\"0.2\" stroke=\"#2a2628\" stroke-width=\"0.2\"/><path d=\"M5.45 6.8 Q6 6.5 6.55 6.8\" fill=\"none\" stroke=\"#2a2628\" stroke-width=\"0.2\" stroke-linecap=\"round\"/><path d=\"M2.85 6.15 L5.55 6.15 M6.45 6.15 L9.15 6.15\" fill=\"none\" stroke=\"#1d1a19\" stroke-width=\"0.26\" stroke-linecap=\"round\"/>",
+     "left": "<rect x=\"1.75\" y=\"6.15\" width=\"2.7\" height=\"1.8\" rx=\"0.55\" fill=\"#dff1ff\" fill-opacity=\"0.2\" stroke=\"#2a2628\" stroke-width=\"0.2\"/><path d=\"M4.4 6.8 L6.6 7\" fill=\"none\" stroke=\"#2a2628\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "salute",
@@ -401,18 +425,18 @@
     "skin": "#eec295",
     "hair": "short",
     "hairColor": "#2a2624",
-    "glasses": "square",
+    "glasses": "rimless",
     "facial": "none",
     "outfit": "suit",
     "suit": "#1f2433",
     "shirt": "#ffffff",
-    "tie": "#8a2030",
+    "tie": "#6a6a78",
     "head": "none",
     "headColor": "#333333",
     "face": "oval",
     "brows": "flat",
     "eyes": "normal",
-    "mouth": "flat",
+    "mouth": "grin",
     "pin": "flag",
     "pinColor": "#c8262c"
    },
@@ -449,13 +473,13 @@
     "build": "normal",
     "skin": "#eec295",
     "hair": "sidepart",
-    "hairColor": "#23201f",
+    "hairColor": "#2a201c",
     "glasses": "none",
     "facial": "none",
     "outfit": "suit",
     "suit": "#1f2433",
     "shirt": "#ffffff",
-    "tie": "#8a2030",
+    "tie": "#1c3a6e",
     "head": "none",
     "headColor": "#333333",
     "face": "square",
@@ -497,13 +521,13 @@
     "gender": "female",
     "build": "slim",
     "skin": "#eec295",
-    "hair": "short",
+    "hair": "bun",
     "hairColor": "#1d1a19",
     "glasses": "none",
     "facial": "none",
     "outfit": "skirtsuit",
     "suit": "#3a4060",
-    "shirt": "#ffffff",
+    "shirt": "#1d1a1f",
     "tie": null,
     "head": "none",
     "headColor": "#333333",
@@ -553,7 +577,7 @@
     "outfit": "suit",
     "suit": "#1f2433",
     "shirt": "#ffffff",
-    "tie": "#8a2030",
+    "tie": "#9a6c96",
     "head": "none",
     "headColor": "#333333",
     "face": "round",
@@ -561,7 +585,11 @@
     "eyes": "normal",
     "mouth": "grin",
     "pin": "flag",
-    "pinColor": "#c8262c"
+    "pinColor": "#c8262c",
+    "overlay": {
+     "front": "<path d=\"M3 2.8 Q4.6 1.6 6.8 1.7 M8.4 2.4 Q9.6 3.2 10 4.4\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M4.6 2 Q7.4 1.6 9.4 3.4 M8.6 5.6 Q10 6.4 10.2 7.6\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "openhands",
@@ -602,10 +630,10 @@
     "outfit": "suit",
     "suit": "#1f2433",
     "shirt": "#ffffff",
-    "tie": "#8a2030",
+    "tie": "#1e62b4",
     "head": "none",
     "headColor": "#333333",
-    "face": "oval",
+    "face": "square",
     "brows": "flat",
     "eyes": "normal",
     "mouth": "smile",
@@ -651,7 +679,7 @@
     "outfit": "suit",
     "suit": "#1f2433",
     "shirt": "#ffffff",
-    "tie": "#8a2030",
+    "tie": "#2a46a0",
     "head": "none",
     "headColor": "#333333",
     "face": "round",
@@ -659,7 +687,11 @@
     "eyes": "normal",
     "mouth": "grin",
     "pin": "flag",
-    "pinColor": "#c8262c"
+    "pinColor": "#c8262c",
+    "overlay": {
+     "front": "<path d=\"M3 2.8 Q4.6 1.6 6.8 1.7 M8.4 2.4 Q9.6 3.2 10 4.4\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M4.6 2 Q7.4 1.6 9.4 3.4 M8.6 5.6 Q10 6.4 10.2 7.6\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "adjustglasses",
@@ -708,7 +740,11 @@
     "eyes": "normal",
     "mouth": "smile",
     "pin": "flag",
-    "pinColor": "#c8262c"
+    "pinColor": "#c8262c",
+    "overlay": {
+     "front": "<path d=\"M3 2.8 Q4.6 1.6 6.8 1.7 M8.4 2.4 Q9.6 3.2 10 4.4\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M4.6 2 Q7.4 1.6 9.4 3.4 M8.6 5.6 Q10 6.4 10.2 7.6\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "openhands",
@@ -749,7 +785,7 @@
     "outfit": "suit",
     "suit": "#1f2433",
     "shirt": "#ffffff",
-    "tie": "#3a6a4a",
+    "tie": "#22468c",
     "head": "none",
     "headColor": "#333333",
     "face": "long",
@@ -757,7 +793,11 @@
     "eyes": "normal",
     "mouth": "smile",
     "pin": "flag",
-    "pinColor": "#c8262c"
+    "pinColor": "#c8262c",
+    "overlay": {
+     "front": "<path d=\"M3 2.8 Q4.6 1.6 6.8 1.7 M8.4 2.4 Q9.6 3.2 10 4.4\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M4.6 2 Q7.4 1.6 9.4 3.4 M8.6 5.6 Q10 6.4 10.2 7.6\" fill=\"none\" stroke=\"#b0aca8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "speak",
@@ -793,7 +833,7 @@
     "skin": "#eec295",
     "hair": "short",
     "hairColor": "#1d1a19",
-    "glasses": "round",
+    "glasses": "rimless",
     "facial": "none",
     "outfit": "skirtsuit",
     "suit": "#5a2a4a",
@@ -806,7 +846,10 @@
     "eyes": "normal",
     "mouth": "smile",
     "pin": "flag",
-    "pinColor": "#c8262c"
+    "pinColor": "#c8262c",
+    "overlay": {
+     "front": "<circle cx=\"7.8\" cy=\"12.2\" r=\"0.4\" fill=\"#e4e8ee\" stroke=\"#5b4636\" stroke-width=\"0.15\"/>"
+    }
    },
    "signature": {
     "gesture": "nod",

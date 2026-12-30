@@ -63,7 +63,7 @@
     "facial": "none",
     "outfit": "suit",
     "suit": "#1f2a44",
-    "shirt": "#ffffff",
+    "shirt": "#cfdcef",
     "tie": "#b04050",
     "head": "none",
     "headColor": "#ffffff",
@@ -112,7 +112,7 @@
     "build": "slim",
     "skin": "#f6d3b3",
     "hair": "sidepart",
-    "hairColor": "#6d6660",
+    "hairColor": "#7d7066",
     "glasses": "none",
     "facial": "none",
     "outfit": "suit",
@@ -127,8 +127,8 @@
     "mouth": "grin",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#6d6660\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.55 6.6 Q1.5 5.4 2.2 4.5 M10.45 6.6 Q10.5 5.4 9.8 4.5\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/><g stroke=\"#5b4636\" stroke-width=\"0.25\"><ellipse cx=\"11\" cy=\"16.4\" rx=\"0.9\" ry=\"0.75\" fill=\"#c08a52\"/><circle cx=\"10.6\" cy=\"15.2\" r=\"0.75\" fill=\"#c08a52\"/><path d=\"M10 14.8 l-0.2 1 l0.6 -0.4 Z M11.2 14.6 l0.5 0.9 l-0.7 -0.2 Z\" fill=\"#7a5234\"/></g><circle cx=\"10.4\" cy=\"15.1\" r=\"0.13\" fill=\"#2b2320\"/><circle cx=\"10.9\" cy=\"15.1\" r=\"0.13\" fill=\"#2b2320\"/>",
-     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#6d6660\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.4 5.8 Q7.2 6.6 7.2 8\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/>",
+     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#7d7066\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.55 6.6 Q1.5 5.4 2.2 4.5 M10.45 6.6 Q10.5 5.4 9.8 4.5\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/><g stroke=\"#5b4636\" stroke-width=\"0.25\"><ellipse cx=\"11\" cy=\"16.4\" rx=\"0.9\" ry=\"0.75\" fill=\"#c08a52\"/><circle cx=\"10.6\" cy=\"15.2\" r=\"0.75\" fill=\"#c08a52\"/><path d=\"M10 14.8 l-0.2 1 l0.6 -0.4 Z M11.2 14.6 l0.5 0.9 l-0.7 -0.2 Z\" fill=\"#7a5234\"/></g><circle cx=\"10.4\" cy=\"15.1\" r=\"0.13\" fill=\"#2b2320\"/><circle cx=\"10.9\" cy=\"15.1\" r=\"0.13\" fill=\"#2b2320\"/>",
+     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#7d7066\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.4 5.8 Q7.2 6.6 7.2 8\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/>",
      "back": ""
     }
    },
@@ -165,8 +165,8 @@
     "age": "senior",
     "build": "normal",
     "skin": "#f6d3b3",
-    "hair": "bald",
-    "hairColor": "#6d6660",
+    "hair": "balding",
+    "hairColor": "#a9a49d",
     "glasses": "rimless",
     "facial": "none",
     "outfit": "suit",
@@ -181,8 +181,8 @@
     "mouth": "smile",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M1.55 6.6 Q1.5 5.4 2.2 4.5 M10.45 6.6 Q10.5 5.4 9.8 4.5\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/>",
-     "left": "<path d=\"M6.4 5.8 Q7.2 6.6 7.2 8\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/>",
+     "front": "",
+     "left": "",
      "back": ""
     }
    },
@@ -218,7 +218,7 @@
     "gender": "male",
     "age": "middle",
     "skin": "#f6d3b3",
-    "hair": "slick",
+    "hair": "bald",
     "hairColor": "#2b2320",
     "glasses": "none",
     "facial": "stubble",
@@ -234,9 +234,9 @@
     "mouth": "flat",
     "pin": "none",
     "overlay": {
-     "front": "<g fill=\"#b9c6e8\"><circle cx=\"5.9\" cy=\"11.4\" r=\"0.13\"/><circle cx=\"6.1\" cy=\"12\" r=\"0.13\"/><circle cx=\"5.9\" cy=\"12.6\" r=\"0.13\"/></g>",
-     "left": "",
-     "back": ""
+     "front": "<g fill=\"#b9c6e8\"><circle cx=\"5.9\" cy=\"11.4\" r=\"0.13\"/><circle cx=\"6.1\" cy=\"12\" r=\"0.13\"/><circle cx=\"5.9\" cy=\"12.6\" r=\"0.13\"/></g><path d=\"M1.3 7.4 Q0.5 3 3.2 1.8 Q4.6 1 5.6 2.4 Q6 1.4 6.8 2.2 Q7.6 1 9 1.8 Q11.5 3 10.7 7.4 Q10 5.4 9.6 4.2 Q8.4 3 7.6 3.2 Q6 3.6 4.4 3.2 Q3.4 3 2.4 4.2 Q2 5.4 1.3 7.4 Z\" fill=\"#2b2320\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M2.4 3.4 Q4 0.8 7.4 1.4 Q11.2 2.4 10.8 7 Q10.4 9 8.6 9.2 Q8.6 6.6 6.8 6 Q6.4 3.4 2.4 3.4 Z\" fill=\"#2b2320\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": "<path d=\"M1.2 7 C0.8 3 3 1.2 6 1.2 C9 1.2 11.2 3 10.8 7 Q10.4 9.6 6 9.8 Q1.6 9.6 1.2 7 Z\" fill=\"#2b2320\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>"
     }
    },
    "signature": {
@@ -275,11 +275,11 @@
     "hair": "balding",
     "hairColor": "#6d6660",
     "glasses": "none",
-    "facial": "stubble",
+    "facial": "none",
     "outfit": "suit",
     "suit": "#5a5e68",
     "shirt": "#ffffff",
-    "tie": "#3a3f5a",
+    "tie": "#6b6680",
     "head": "none",
     "headColor": "#ffffff",
     "face": "long",
@@ -434,9 +434,9 @@
     "age": "middle",
     "skin": "#f6d3b3",
     "hair": "slick",
-    "hairColor": "#4a3326",
+    "hairColor": "#2f2823",
     "glasses": "none",
-    "facial": "stubble",
+    "facial": "none",
     "outfit": "suit",
     "suit": "#24386a",
     "shirt": "#cfe0f2",
@@ -449,8 +449,8 @@
     "mouth": "pursed",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#4a3326\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
-     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#4a3326\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#2f2823\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.7 6.4 Q1.7 5.2 2.4 4.4 M10.3 6.4 Q10.3 5.2 9.6 4.4\" fill=\"none\" stroke=\"#a9a49d\" stroke-width=\"0.4\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#2f2823\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.6 5.8 Q7.3 6.6 7.3 7.8\" fill=\"none\" stroke=\"#a9a49d\" stroke-width=\"0.4\" stroke-linecap=\"round\"/>",
      "back": ""
     }
    },
@@ -488,9 +488,9 @@
     "build": "normal",
     "skin": "#f6d3b3",
     "hair": "short",
-    "hairColor": "#6d6660",
+    "hairColor": "#4a413b",
     "glasses": "none",
-    "facial": "none",
+    "facial": "stubble",
     "outfit": "suit",
     "suit": "#1c2a50",
     "shirt": "#ffffff",
@@ -503,8 +503,8 @@
     "mouth": "grin",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#6d6660\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.55 6.6 Q1.5 5.4 2.2 4.5 M10.45 6.6 Q10.5 5.4 9.8 4.5\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/>",
-     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#6d6660\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.4 5.8 Q7.2 6.6 7.2 8\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/>",
+     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#4a413b\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.55 6.6 Q1.5 5.4 2.2 4.5 M10.45 6.6 Q10.5 5.4 9.8 4.5\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#4a413b\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.4 5.8 Q7.2 6.6 7.2 8\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/>",
      "back": ""
     }
    },
@@ -541,9 +541,9 @@
     "age": "senior",
     "build": "normal",
     "skin": "#f6d3b3",
-    "hair": "balding",
-    "hairColor": "#cfccc6",
-    "glasses": "none",
+    "hair": "slick",
+    "hairColor": "#c4c0ba",
+    "glasses": "rimless",
     "facial": "none",
     "outfit": "suit",
     "suit": "#1b2444",
@@ -643,9 +643,9 @@
     "gender": "male",
     "age": "senior",
     "build": "normal",
-    "skin": "#d9a57c",
+    "skin": "#eabd97",
     "hair": "short",
-    "hairColor": "#6d6660",
+    "hairColor": "#76695c",
     "glasses": "none",
     "facial": "none",
     "outfit": "suit",
@@ -660,8 +660,8 @@
     "mouth": "flat",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M1.55 6.6 Q1.5 5.4 2.2 4.5 M10.45 6.6 Q10.5 5.4 9.8 4.5\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/><path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#6d6660\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
-     "left": "<path d=\"M6.4 5.8 Q7.2 6.6 7.2 8\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/><path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#6d6660\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "front": "<path d=\"M1.55 6.6 Q1.5 5.4 2.2 4.5 M10.45 6.6 Q10.5 5.4 9.8 4.5\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/><path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#76695c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M6.4 5.8 Q7.2 6.6 7.2 8\" fill=\"none\" stroke=\"#d8d5d0\" stroke-width=\"0.55\" stroke-linecap=\"round\"/><path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#76695c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
      "back": ""
     }
    },
@@ -701,7 +701,7 @@
     "hair": "balding",
     "hairColor": "#e6e3de",
     "glasses": "none",
-    "facial": "stubble",
+    "facial": "mustache",
     "outfit": "suit",
     "suit": "#2a4a80",
     "shirt": "#ffffff",
@@ -712,7 +712,13 @@
     "brows": "flat",
     "eyes": "hooded",
     "mouth": "flat",
-    "pin": "none"
+    "pin": "none",
+    "facialColor": "#d8d5cf",
+    "overlay": {
+     "front": "<path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#d8d5cf\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "left": "<path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#d8d5cf\" fill-opacity=\"1\" stroke=\"none\"/>",
+     "back": ""
+    }
    },
    "signature": {
     "gesture": "nod",
@@ -747,9 +753,9 @@
     "age": "senior",
     "build": "normal",
     "skin": "#f6d3b3",
-    "hair": "bun",
-    "hairColor": "#b8652f",
-    "glasses": "round",
+    "hair": "bob",
+    "hairColor": "#8a4a2c",
+    "glasses": "rimless",
     "facial": "none",
     "outfit": "dress",
     "suit": "#8a847a",
@@ -763,7 +769,7 @@
     "mouth": "flat",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M5.75 11.3 l0.55 0.35 M5.7 11.95 l0.6 0.4 M5.8 12.6 l0.4 0.28\" stroke=\"#6d675e\" stroke-width=\"0.14\"/>",
+     "front": "<path d=\"M4.6 10.6 Q6 12.2 7.4 10.6\" fill=\"none\" stroke=\"#8c857b\" stroke-width=\"0.65\" stroke-linecap=\"round\"/><path d=\"M4.2 11 L5.8 11.4 L5.8 14.6 L4 14.6 Z M6.2 11.4 L7.8 11 L8 14.6 L6.2 14.6 Z\" fill=\"#d9dadc\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4.2 11.7H5.7M4.1 12.4H5.7M4.1 13.1H5.7M4.1 13.8H5.7M6.3 11.7H7.8M6.3 12.4H7.9M6.3 13.1H7.9M6.3 13.8H7.9\" fill=\"none\" stroke=\"#6d6e74\" stroke-width=\"0.18\" stroke-linecap=\"round\"/>",
      "left": "",
      "back": ""
     }
@@ -857,7 +863,7 @@
     "hair": "short",
     "hairColor": "#2b2320",
     "glasses": "none",
-    "facial": "stubble",
+    "facial": "none",
     "outfit": "suit",
     "suit": "#1f2848",
     "shirt": "#ffffff",
@@ -905,9 +911,9 @@
     "hair": "short",
     "hairColor": "#2b2320",
     "glasses": "none",
-    "facial": "beard",
-    "outfit": "suit",
-    "suit": "#22283a",
+    "facial": "mustache",
+    "outfit": "tshirt",
+    "suit": "#eef2f8",
     "shirt": "#e8f0fa",
     "tie": null,
     "head": "none",
@@ -918,10 +924,12 @@
     "mouth": "flat",
     "pin": "none",
     "overlay": {
-     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#2b2320\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
-     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#2b2320\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#2b2320\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path fill-rule=\"evenodd\" d=\"M2.1 8 Q2.5 11 6 11.2 Q9.5 11 9.9 8 Q9.2 9.1 7.8 9 Q7.3 8.3 6 8.3 Q4.7 8.3 4.2 9 Q2.8 9.1 2.1 8 Z M4.9 8.9 Q4.9 10.1 6 10.1 Q7.1 10.1 7.1 8.9 Q6 8.6 4.9 8.9 Z\" fill=\"#2b2320\" fill-opacity=\"1\" stroke=\"none\"/><path d=\"M5 10.4 L6 11.6 L7 10.4 M6 11.6 V13.6\" fill=\"none\" stroke=\"#aab4c4\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#2b2320\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path fill-rule=\"evenodd\" d=\"M1.6 8.3 Q1.8 10.9 4.4 10.9 Q6.5 10.5 6.9 8 Q5.5 9.1 4.2 9 Q3 8.2 1.6 8.3 Z M1.9 9 Q2 10 2.8 10 Q3.5 9.9 3.5 9 Z\" fill=\"#2b2320\" fill-opacity=\"1\" stroke=\"none\"/>",
      "back": ""
-    }
+    },
+    "facialColor": "#2b2320",
+    "pants": "#2b2f3a"
    },
    "signature": {
     "gesture": "speak",

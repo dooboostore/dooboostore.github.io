@@ -1,0 +1,943 @@
+{
+ "country": "usa",
+ "cc": "US",
+ "asOf": "2026-12-30",
+ "group": {
+  "ko": "🎬 세계 영화배우",
+  "en": "🎬 World Movie Stars",
+  "zh": "🎬 世界电影明星"
+ },
+ "residence": {
+  "id": "usa/landmark/new-amsterdam-theatre.svg",
+  "interior": "show-hollywood",
+  "name": {
+   "ko": "뉴 암스테르담 극장 (브로드웨이)",
+   "en": "New Amsterdam Theatre (Broadway)",
+   "zh": "新阿姆斯特丹剧院（百老汇）"
+  },
+  "desc": {
+   "ko": "타임스 스퀘어 옆 42번가에 있는, 1903년에 문을 연 브로드웨이 극장이에요. 반짝이는 간판 아래에서 영화 스타들의 특별 시사회 쇼가 열려요.",
+   "en": "A Broadway theatre on 42nd Street by Times Square, opened in 1903. Under its bright marquee the movie stars hold a premiere show.",
+   "zh": "位于时代广场旁42街、1903年启用的百老汇剧院。闪亮的招牌下，电影明星们正在举行首映秀。"
+  },
+  "city": {
+   "id": "usa/new-york",
+   "name": {
+    "ko": "뉴욕",
+    "en": "New York",
+    "zh": "纽约"
+   },
+   "desc": {
+    "ko": "브로드웨이와 타임스 스퀘어가 있는 미국 최대 도시예요.",
+    "en": "The largest US city, home of Broadway and Times Square.",
+    "zh": "美国最大的城市，百老汇和时代广场所在地。"
+   },
+   "lat": 40.7128,
+   "lon": -74.006
+  },
+  "lat": 40.7563,
+  "lon": -73.9884
+ },
+ "officials": [
+  {
+   "id": "tom-hanks",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "톰 행크스",
+    "en": "Tom Hanks",
+    "zh": "汤姆·汉克斯"
+   },
+   "desc": {
+    "ko": "미국의 배우이자 영화 제작자예요. 〈포레스트 검프〉와 〈캐스트 어웨이〉 등으로 사랑받고 있어요.",
+    "en": "American actor and filmmaker, loved for films such as Forrest Gump and Cast Away.",
+    "zh": "美国演员和电影人，因《阿甘正传》《荒岛余生》等作品广受喜爱。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#eab995",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#333a46",
+    "shirt": "#24463a",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.3 6.8 C0.8 2.8 3.2 1 6 1 C8.8 1 11.2 2.8 10.7 6.8 Q10.1 4.6 9 3.4 Q8 2.8 7.2 3.4 Q6 2.7 4.8 3.4 Q4 2.8 3 3.4 Q1.9 4.6 1.3 6.8 Z\" fill=\"#a39d94\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M3.4 2.3 q1 -.7 2 0 M6.4 2 q1.1 -.6 2.2 .2\" fill=\"none\" stroke=\"#ffffffaa\" stroke-width=\"0.3\"/><path d=\"M4.4 4.1 Q6 3.7 7.6 4.1\" fill=\"none\" stroke=\"#c08a70\" stroke-width=\"0.18\"/><path d=\"M4.3 10.1 Q6 11 7.7 10.1 L7.6 11.1 Q6 11.9 4.4 11.1 Z\" fill=\"#24463a\" stroke=\"#5b4636\" stroke-width=\"0.25\"/>",
+     "left": "<path d=\"M1.7 4 C1.6 1.5 4 0.9 6.4 0.9 C9.6 0.9 11.4 2.6 11.1 6 Q11.1 8 10 8.4 Q8.2 8.8 7.7 7.4 Q8 6 6.4 5.8 Q6 4.2 5 3.8 Q3.4 4.4 1.7 4 Z\" fill=\"#a39d94\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M4.3 10.1 Q6 11 7.7 10.1 L7.6 11.1 Q6 11.9 4.4 11.1 Z\" fill=\"#24463a\" stroke=\"#5b4636\" stroke-width=\"0.25\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 8.6 9 8.6 Q6 9.6 3 8.6 Q1.3 8.6 1.1 7 Z\" fill=\"#a39d94\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M3.4 3 q2.6 -1.4 5.2 0\" fill=\"none\" stroke=\"#ffffff88\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>@keyframes sig-tom-hanks-Lu{0%{rotate:144.61deg}25%{rotate:107.7deg}50%{rotate:77.65deg}75%{rotate:107.7deg}100%{rotate:144.61deg}}.sig-tom-hanks-Lu{animation:sig-tom-hanks-Lu 2.4s ease-in-out infinite}@keyframes sig-tom-hanks-Le{0%{rotate:-81.16deg}25%{rotate:-98.92deg}50%{rotate:-82.36deg}75%{rotate:-98.92deg}100%{rotate:-81.16deg}}.sig-tom-hanks-Le{animation:sig-tom-hanks-Le 2.4s ease-in-out infinite}@keyframes sig-tom-hanks-Ru{0%{rotate:-77.65deg}25%{rotate:-107.7deg}50%{rotate:-144.61deg}75%{rotate:-107.7deg}100%{rotate:-77.65deg}}.sig-tom-hanks-Ru{animation:sig-tom-hanks-Ru 2.4s ease-in-out infinite}@keyframes sig-tom-hanks-Re{0%{rotate:82.36deg}25%{rotate:98.92deg}50%{rotate:81.16deg}75%{rotate:98.92deg}100%{rotate:82.36deg}}.sig-tom-hanks-Re{animation:sig-tom-hanks-Re 2.4s ease-in-out infinite}@keyframes sig-tom-hanks-p0{0%{translate:1.2px 3px;rotate:-10deg;scale:1;opacity:1}50%{translate:1px 1.8px;rotate:10deg;scale:1;opacity:0.2}100%{translate:1.2px 3px;rotate:-10deg;scale:1;opacity:1}}.sig-tom-hanks-p0{animation:sig-tom-hanks-p0 2.4s ease-in-out infinite}@keyframes sig-tom-hanks-p1{0%{translate:10.8px 2px;rotate:10deg;scale:1;opacity:0.2}50%{translate:11px 3px;rotate:-10deg;scale:1;opacity:1}100%{translate:10.8px 2px;rotate:10deg;scale:1;opacity:0.2}}.sig-tom-hanks-p1{animation:sig-tom-hanks-p1 2.4s ease-in-out infinite}@keyframes sig-tom-hanks-body{0%{translate:-1.96px 0.46px;rotate:-4deg;scale:1 1}12%{translate:-0.4px -1px;rotate:0deg;scale:1 1}25%{translate:0px 0px;rotate:0deg;scale:1 1}37%{translate:0.4px -1px;rotate:0deg;scale:1 1}50%{translate:1.99px -0.38px;rotate:4deg;scale:1 1}62%{translate:0.4px -1px;rotate:0deg;scale:1 1}75%{translate:0px 0px;rotate:0deg;scale:1 1}87%{translate:-0.4px -1px;rotate:0deg;scale:1 1}100%{translate:-1.96px 0.46px;rotate:-4deg;scale:1 1}}.sig-tom-hanks-root{transform-box:view-box;transform-origin:0px 0px;animation:sig-tom-hanks-body 2.4s ease-in-out infinite}</style><g><path d=\"M0.3 16.9 H11.7 V18 H0.3 Z\" fill=\"#ffffff\" stroke=\"#5b4636\" stroke-width=\"0.2\" stroke-linejoin=\"round\"/><path d=\"M1.7 16.9 V18\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.1 16.9 V18\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4.5 16.9 V18\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5.9 16.9 V18\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M7.3 16.9 V18\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.7 16.9 V18\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10.1 16.9 V18\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1.35\" y=\"16.9\" width=\"0.7\" height=\"0.65\" fill=\"#2a2421\"/><rect x=\"2.75\" y=\"16.9\" width=\"0.7\" height=\"0.65\" fill=\"#2a2421\"/><rect x=\"5.550000000000001\" y=\"16.9\" width=\"0.7\" height=\"0.65\" fill=\"#2a2421\"/><rect x=\"6.95\" y=\"16.9\" width=\"0.7\" height=\"0.65\" fill=\"#2a2421\"/><rect x=\"8.35\" y=\"16.9\" width=\"0.7\" height=\"0.65\" fill=\"#2a2421\"/><g class=\"sig-tom-hanks-Lu\" style=\"transform-origin:3.7px 11.3px;rotate:144.61deg\"><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#333a46\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-tom-hanks-Le\" style=\"transform-origin:3.7px 13.200000000000001px;rotate:-81.16deg\"><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#333a46\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"3.7\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#eab995\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-tom-hanks-Ru\" style=\"transform-origin:8.3px 11.3px;rotate:-77.65deg\"><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#333a46\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-tom-hanks-Re\" style=\"transform-origin:8.3px 13.200000000000001px;rotate:82.36deg\"><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#333a46\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8.3\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#eab995\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-tom-hanks-p0\" style=\"translate:1.2px 3px;rotate:-10deg;scale:1;opacity:1\"><text x=\"0\" y=\"0\" font-size=\"2\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#4f6fb0\" stroke=\"#fff\" stroke-width=\"0.18\" paint-order=\"stroke\">♪</text></g><g class=\"sig-tom-hanks-p1\" style=\"translate:10.8px 2px;rotate:10deg;scale:1;opacity:0.2\"><text x=\"0\" y=\"0\" font-size=\"2\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#d6453d\" stroke=\"#fff\" stroke-width=\"0.18\" paint-order=\"stroke\">♫</text></g></g>",
+    "bodyClass": "sig-tom-hanks-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "영화 〈빅〉의 바닥 피아노처럼 건반 위에서 신나게 뛰어요.",
+     "en": "Hops across piano keys like the floor-piano dance in Big.",
+     "zh": "像电影《飞进未来》里那样在地板钢琴上跳舞。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Tom_Hanks"
+  },
+  {
+   "id": "meryl-streep",
+   "role": {
+    "ko": "배우",
+    "en": "Actress",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "메릴 스트립",
+    "en": "Meryl Streep",
+    "zh": "梅丽尔·斯特里普"
+   },
+   "desc": {
+    "ko": "폭넓은 연기로 손꼽히는 미국 배우예요. 아카데미상을 세 번 받았어요.",
+    "en": "American actress famous for her range, with three Academy Awards.",
+    "zh": "以戏路宽广著称的美国演员，三次获得奥斯卡奖。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f2cbb0",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#d5332f",
+    "shirt": "#d5332f",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.3 7.4 C0.6 3 2.8 0.8 6 0.8 C9.4 0.8 11.4 3 10.7 7.4 Q10.2 4.8 9 3.8 Q7 3.4 5.6 2.4 Q4.4 3.8 2.6 4.2 Q1.7 5.4 1.3 7.4 Z\" fill=\"#d9c59a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M5.6 2.4 Q8 1.6 9.8 4 M5 2.2 Q3 2.4 2 4.4\" fill=\"none\" stroke=\"#fff2cc\" stroke-width=\"0.3\"/><path d=\"M2.8000000000000003 6.3 L2.6 5.7 Q4.2 5.9 5.6 6.3 Q5.5 8.2 4.2 8.2 Q2.9000000000000004 8.1 2.8000000000000003 6.3 Z\" fill=\"#dff1ff\" stroke=\"#5b4636\" stroke-width=\"0\" fill-opacity=\"0.2\"/><path d=\"M2.6 5.7 Q4.2 5.9 5.6 6.3 Q5.5 8.2 4.2 8.2 Q2.9000000000000004 8.1 2.8000000000000003 6.3 Z\" fill=\"none\" stroke=\"#1f1b1a\" stroke-width=\"0.35\"/><path d=\"M6.4 6.3 L6.199999999999999 5.7 Q7.8 5.9 9.2 6.3 Q9.1 8.2 7.8 8.2 Q6.5 8.1 6.4 6.3 Z\" fill=\"#dff1ff\" stroke=\"#5b4636\" stroke-width=\"0\" fill-opacity=\"0.2\"/><path d=\"M6.199999999999999 5.7 Q7.8 5.9 9.2 6.3 Q9.1 8.2 7.8 8.2 Q6.5 8.1 6.4 6.3 Z\" fill=\"none\" stroke=\"#1f1b1a\" stroke-width=\"0.35\"/><path d=\"M5.6 6.4 Q6 6.1 6.4 6.4\" fill=\"none\" stroke=\"#1f1b1a\" stroke-width=\"0.3\"/><circle cx=\"1.3\" cy=\"8\" r=\"0.4\" fill=\"#f7f3e8\" stroke=\"#5b4636\" stroke-width=\"0.15\"/><circle cx=\"10.7\" cy=\"8\" r=\"0.4\" fill=\"#f7f3e8\" stroke=\"#5b4636\" stroke-width=\"0.15\"/><path d=\"M3.4 10.8 L4.9 10.3 L5.6 12 L4.1 12.2 Z\" fill=\"#e0453f\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><path d=\"M8.6 10.8 L7.1 10.3 L6.4 12 L7.9 12.2 Z\" fill=\"#e0453f\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><path d=\"M4.5 10.6 Q6 12.6 7.5 10.6\" fill=\"none\" stroke=\"#e6b73c\" stroke-width=\"0.45\"/><path d=\"M4.2 10.8 Q6 14 7.8 10.8\" fill=\"none\" stroke=\"#e6b73c\" stroke-width=\"0.4\"/>",
+     "left": "<path d=\"M10 6.4 Q12.2 7 11.4 8.8 Q10.4 10 9.2 8.8 Z\" fill=\"#d9c59a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M1.7 4 C1.6 1.2999999999999998 4 0.7 6.4 0.7 C9.6 0.7 11.4 2.6 11.1 6 Q11.1 8 10 8.4 Q8.2 8.8 7.7 7.4 Q8 6 6.4 5.8 Q6 4.2 5 3.8 Q3.4 4.4 1.7 4 Z\" fill=\"#d9c59a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M1.7000000000000002 6.3 L1.5 5.7 Q3.1 5.9 4.5 6.3 Q4.4 8.2 3.1 8.2 Q1.8 8.1 1.7000000000000002 6.3 Z\" fill=\"#dff1ff\" stroke=\"#5b4636\" stroke-width=\"0\" fill-opacity=\"0.2\"/><path d=\"M1.5 5.7 Q3.1 5.9 4.5 6.3 Q4.4 8.2 3.1 8.2 Q1.8 8.1 1.7000000000000002 6.3 Z\" fill=\"none\" stroke=\"#1f1b1a\" stroke-width=\"0.35\"/><path d=\"M4.5 6.4 L6.8 7\" fill=\"none\" stroke=\"#1f1b1a\" stroke-width=\"0.35\"/><path d=\"M4.5 10.6 Q6 12.6 7.5 10.6\" fill=\"none\" stroke=\"#e6b73c\" stroke-width=\"0.45\"/><path d=\"M4.2 10.8 Q6 14 7.8 10.8\" fill=\"none\" stroke=\"#e6b73c\" stroke-width=\"0.4\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 8.4 9 8.4 Q6 9.4 3 8.4 Q1.3 8.4 1.1 7 Z\" fill=\"#d9c59a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M3.8 6.6 Q6 5.4 8.2 6.6 Q8.8 8.8 6 9 Q3.2 8.8 3.8 6.6 Z\" fill=\"#d9c59a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M4.6 7.6 Q6 6.6 7.6 7.8\" fill=\"none\" stroke=\"#a98f5e\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>@keyframes sig-meryl-streep-Lu{0%{rotate:53.08deg}16%{rotate:55.34deg}30%{rotate:81.22deg}42%{rotate:81.22deg}54%{rotate:81.22deg}80%{rotate:81.22deg}100%{rotate:53.08deg}}.sig-meryl-streep-Lu{animation:sig-meryl-streep-Lu 2.6s ease-in-out infinite}@keyframes sig-meryl-streep-Le{0%{rotate:-75.32deg}16%{rotate:-97deg}30%{rotate:-98.92deg}42%{rotate:-98.92deg}54%{rotate:-98.92deg}80%{rotate:-98.92deg}100%{rotate:-75.32deg}}.sig-meryl-streep-Le{animation:sig-meryl-streep-Le 2.6s ease-in-out infinite}@keyframes sig-meryl-streep-Ru{0%{rotate:-59.68deg}16%{rotate:-238.51deg}30%{rotate:-156.33deg}42%{rotate:-176.32deg}54%{rotate:-151.41deg}80%{rotate:-153.57deg}100%{rotate:-59.68deg}}.sig-meryl-streep-Ru{animation:sig-meryl-streep-Ru 2.6s ease-in-out infinite}@keyframes sig-meryl-streep-Re{0%{rotate:88.51deg}16%{rotate:153.89deg}30%{rotate:77.96deg}42%{rotate:135.77deg}54%{rotate:65.34deg}80%{rotate:74.01deg}100%{rotate:88.51deg}}.sig-meryl-streep-Re{animation:sig-meryl-streep-Re 2.6s ease-in-out infinite}@keyframes sig-meryl-streep-p0{0%{translate:2px 2.6px;rotate:0deg;scale:1;opacity:0}26%{translate:2px 2.6px;rotate:0deg;scale:0.3;opacity:0}32%{translate:2px 2.4px;rotate:-10deg;scale:1.3;opacity:1}42%{translate:2px 2.4px;rotate:-6deg;scale:1;opacity:1}54%{translate:2px 2.2px;rotate:-12deg;scale:1.3;opacity:1}80%{translate:2px 2px;rotate:-8deg;scale:1;opacity:1}92%{translate:2px 1.4px;rotate:0deg;scale:1;opacity:0}100%{translate:2px 2.6px;rotate:0deg;scale:1;opacity:0}}.sig-meryl-streep-p0{animation:sig-meryl-streep-p0 2.6s ease-in-out infinite}@keyframes sig-meryl-streep-body{0%{translate:0px 0px;rotate:0deg;scale:1 1}16%{translate:-0.97px 0.85px;rotate:-3deg;scale:1.02 0.97}30%{translate:1.19px -1.08px;rotate:4deg;scale:1 1}42%{translate:0.3px -0.1px;rotate:1deg;scale:1 1}54%{translate:1.5px -1.06px;rotate:5deg;scale:1 1}80%{translate:0.89px -0.29px;rotate:3deg;scale:1 1}100%{translate:0px 0px;rotate:0deg;scale:1 1}}.sig-meryl-streep-root{transform-box:view-box;transform-origin:0px 0px;animation:sig-meryl-streep-body 2.6s ease-in-out infinite}</style><g><g class=\"sig-meryl-streep-Lu\" style=\"transform-origin:3.7px 11.3px;rotate:81.22deg\"><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#d5332f\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-meryl-streep-Le\" style=\"transform-origin:3.7px 13.200000000000001px;rotate:-98.92deg\"><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#d5332f\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"3.7\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#f2cbb0\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-meryl-streep-Ru\" style=\"transform-origin:8.3px 11.3px;rotate:-176.32deg\"><path d=\"M8.3 11.3 V13.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.3 V13.4\" fill=\"none\" stroke=\"#d5332f\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-meryl-streep-Re\" style=\"transform-origin:8.3px 13.4px;rotate:135.77deg\"><path d=\"M8.3 13.4 V15.5\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 13.4 V15.5\" fill=\"none\" stroke=\"#d5332f\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 15.9 L8.3 17\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 15.9 L8.3 17\" fill=\"none\" stroke=\"#f2cbb0\" stroke-width=\"0.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8.3\" cy=\"15.5\" r=\"0.75\" fill=\"#f2cbb0\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-meryl-streep-p0\" style=\"translate:2px 2.4px;rotate:-6deg;scale:1;opacity:1\"><text x=\"0\" y=\"0\" font-size=\"2\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#d6453d\" stroke=\"#fff\" stroke-width=\"0.18\" paint-order=\"stroke\">Yes!</text></g></g>",
+    "bodyClass": "sig-meryl-streep-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "시상식에서 “Yes!” 하고 손가락으로 가리키던 모습이에요.",
+     "en": "Does her much-shared \"Yes!\" point from an awards night.",
+     "zh": "颁奖礼上喊着“Yes!”伸手指认的经典动作。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Meryl_Streep"
+  },
+  {
+   "id": "tom-cruise",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "톰 크루즈",
+    "en": "Tom Cruise",
+    "zh": "汤姆·克鲁斯"
+   },
+   "desc": {
+    "ko": "〈탑건〉과 〈미션 임파서블〉 시리즈의 미국 배우예요. 위험한 액션을 직접 하는 것으로 유명해요.",
+    "en": "American star of Top Gun and Mission: Impossible, known for doing his own stunts.",
+    "zh": "《壮志凌云》和《碟中谍》系列的美国演员，以亲自完成特技闻名。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e2a882",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1f3d52",
+    "shirt": "#cfe0f2",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1 8.4 C0 3 2.6 0.4 6.2 0.4 C9.8 0.4 12 3 11 8.4 L10.2 7.8 Q10.4 5 9 3.6 Q7.6 2.6 6.8 2.4 Q5 4.6 2.4 4.8 Q1.6 6 1.8 7.8 Z\" fill=\"#4a3022\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M6.8 2.4 Q4.6 1.6 2.6 3.6 M7 1.4 Q9.6 1.8 10.4 4.4\" fill=\"none\" stroke=\"#8a6248\" stroke-width=\"0.3\"/><path d=\"M4.7 8.7 Q6 8.9 7.3 8.7 Q6.9 10.1 6 10.1 Q5.1 10.1 4.7 8.7 Z\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "left": "<path d=\"M1.8 4 C2 1.6 4 0.6 6.4 0.6 C10 0.6 11.6 3 11.3 7 Q11.2 10 11.8 8.8 Q9.4 9.8 7 9 Q8.2 10 7.6 7 Q7.4 5 5.6 4 Q4 4.4 1.8 4 Z\" fill=\"#4a3022\" stroke=\"#5b4636\" stroke-width=\"0.35\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 9.6 9 9.6 Q6 10.6 3 9.6 Q1.3 9.6 1.1 7 Z\" fill=\"#4a3022\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M3 3.4 Q6 1.4 9 3.4 M4 7 v1.8 M8 7 v1.8\" fill=\"none\" stroke=\"#8a6248\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>@keyframes sig-tom-cruise-Lu{0%{rotate:2.68deg}25%{rotate:86.35deg}50%{rotate:59.78deg}75%{rotate:86.35deg}100%{rotate:2.68deg}}.sig-tom-cruise-Lu{animation:sig-tom-cruise-Lu 1.2s ease-in-out infinite}@keyframes sig-tom-cruise-Le{0%{rotate:-162.75deg}25%{rotate:-106.9deg}50%{rotate:-45.1deg}75%{rotate:-106.9deg}100%{rotate:-162.75deg}}.sig-tom-cruise-Le{animation:sig-tom-cruise-Le 1.2s ease-in-out infinite}@keyframes sig-tom-cruise-Ru{0%{rotate:-59.78deg}25%{rotate:-86.35deg}50%{rotate:-2.68deg}75%{rotate:-86.35deg}100%{rotate:-59.78deg}}.sig-tom-cruise-Ru{animation:sig-tom-cruise-Ru 1.2s ease-in-out infinite}@keyframes sig-tom-cruise-Re{0%{rotate:45.1deg}25%{rotate:106.9deg}50%{rotate:162.75deg}75%{rotate:106.9deg}100%{rotate:45.1deg}}.sig-tom-cruise-Re{animation:sig-tom-cruise-Re 1.2s ease-in-out infinite}@keyframes sig-tom-cruise-p0{0%{translate:0.3px 0px;rotate:0deg;scale:1;opacity:1}50%{translate:-0.3px 0px;rotate:0deg;scale:1;opacity:0.3}100%{translate:0.3px 0px;rotate:0deg;scale:1;opacity:1}}.sig-tom-cruise-p0{animation:sig-tom-cruise-p0 1.2s ease-in-out infinite}@keyframes sig-tom-cruise-body{0%{translate:0.9px -0.46px;rotate:3deg;scale:1 1}25%{translate:0.9px -1.36px;rotate:3deg;scale:1 1}50%{translate:0.9px -0.46px;rotate:3deg;scale:1 1}75%{translate:0.9px -1.36px;rotate:3deg;scale:1 1}100%{translate:0.9px -0.46px;rotate:3deg;scale:1 1}}.sig-tom-cruise-root{transform-box:view-box;transform-origin:0px 0px;animation:sig-tom-cruise-body 1.2s ease-in-out infinite}@keyframes sig-tom-cruise-kl{0%,100%{translate:0 -1.3px}25%{translate:0 -0.4px}50%,75%{translate:0 0}}@keyframes sig-tom-cruise-kr{0%,25%,100%{translate:0 0}50%{translate:0 -1.3px}75%{translate:0 -0.4px}}.sig-tom-cruise-legL{animation:sig-tom-cruise-kl 1.2s ease-in-out infinite;translate:0 -1.3px}.sig-tom-cruise-legR{animation:sig-tom-cruise-kr 1.2s ease-in-out infinite}</style><g><path d=\"M3.2 14.2 H8.8 L8.6 16.4 H3.4 Z\" fill=\"#dfe8d8\" stroke=\"none\" opacity=\"0\"/><g class=\"sig-tom-cruise-legL\"><path d=\"M4.9 15 V16.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4.9 15 V16.6\" fill=\"none\" stroke=\"#1f3d52\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"4.9\" cy=\"16.9\" rx=\"1.1\" ry=\"0.7\" fill=\"#3a3533\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g><g class=\"sig-tom-cruise-legR\"><path d=\"M7.1 15 V16.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M7.1 15 V16.6\" fill=\"none\" stroke=\"#1f3d52\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"7.1\" cy=\"16.9\" rx=\"1.1\" ry=\"0.7\" fill=\"#3a3533\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g><g class=\"sig-tom-cruise-Lu\" style=\"transform-origin:3.7px 11.3px;rotate:2.68deg\"><path d=\"M3.7 11.3 V13\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.3 V13\" fill=\"none\" stroke=\"#1f3d52\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-tom-cruise-Le\" style=\"transform-origin:3.7px 13px;rotate:-162.75deg\"><path d=\"M3.7 13 V14.7\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 13 V14.7\" fill=\"none\" stroke=\"#1f3d52\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"3.7\" cy=\"14.7\" r=\"0.75\" fill=\"#e2a882\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-tom-cruise-Ru\" style=\"transform-origin:8.3px 11.3px;rotate:-59.78deg\"><path d=\"M8.3 11.3 V13\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.3 V13\" fill=\"none\" stroke=\"#1f3d52\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-tom-cruise-Re\" style=\"transform-origin:8.3px 13px;rotate:45.1deg\"><path d=\"M8.3 13 V14.7\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 13 V14.7\" fill=\"none\" stroke=\"#1f3d52\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8.3\" cy=\"14.7\" r=\"0.75\" fill=\"#e2a882\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-tom-cruise-p0\" style=\"translate:0.3px 0px;rotate:0deg;scale:1;opacity:1\"><path d=\"M0.3 11 H1.8 M0 13 H1.4 M0.4 15 H2\" fill=\"none\" stroke=\"#8a97a8\" stroke-width=\"0.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g>",
+    "bodyClass": "sig-tom-cruise-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "영화에서처럼 온 힘을 다해 전력 질주해요.",
+     "en": "Sprints flat out, just as in his action films.",
+     "zh": "像动作片里那样全力冲刺。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Tom_Cruise"
+  },
+  {
+   "id": "leonardo-dicaprio",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "레오나르도 디카프리오",
+    "en": "Leonardo DiCaprio",
+    "zh": "莱昂纳多·迪卡普里奥"
+   },
+   "desc": {
+    "ko": "〈타이타닉〉으로 세계적 스타가 된 미국 배우예요. 〈레버넌트〉로 아카데미 남우주연상을 받았어요.",
+    "en": "American actor who became a global star with Titanic and won an Oscar for The Revenant.",
+    "zh": "凭《泰坦尼克号》成为全球明星的美国演员，以《荒野猎人》获奥斯卡影帝。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#e5b08c",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#5a4a3c",
+    "shirt": "#3b3631",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.3 6.8 C0.6 2.2 3 0.3 6.2 0.4 C9.4 0.4 11.4 2.4 10.7 6.8 Q10.2 4.2 9 3.4 Q7.4 3 6 3.6 Q4.4 2.8 3 3.6 Q1.8 4.6 1.3 6.8 Z\" fill=\"#8a6238\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M4.4 3 Q5 1.2 8 1.2 M6.4 3.2 Q7.4 2 9.6 2.6 M3.2 3.2 Q3.4 2 4.6 1.4\" fill=\"none\" stroke=\"#c49a62\" stroke-width=\"0.3\"/><path d=\"M4.7 8.7 Q6 8.1 7.3 8.7\" fill=\"none\" stroke=\"#7a5230\" stroke-width=\"0.4\"/><path d=\"M4.8 9.8 Q6 9.5 7.2 9.8 Q7 11 6 11 Q5 11 4.8 9.8 Z\" fill=\"#8a6238\" stroke=\"#5b4636\" stroke-width=\"0.15\" fill-opacity=\"0.75\"/>",
+     "left": "<path d=\"M1.7 4 C1.6 0.8999999999999999 4 0.3 6.4 0.3 C9.6 0.3 11.4 2.6 11.1 6 Q11.1 8 10 8.4 Q8.2 8.8 7.7 7.4 Q8 6 6.4 5.8 Q6 4.2 5 3.8 Q3.4 4.4 1.7 4 Z\" fill=\"#8a6238\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M3 2.8 Q6 0.8 10 3\" fill=\"none\" stroke=\"#c49a62\" stroke-width=\"0.3\"/><path d=\"M1.8 8.8 Q3 8.4 4 9 Q4 10.8 2.6 10.6 Z\" fill=\"#8a6238\" stroke=\"#5b4636\" stroke-width=\"0.2\" fill-opacity=\"0.6\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 8.6 9 8.6 Q6 9.6 3 8.6 Q1.3 8.6 1.1 7 Z\" fill=\"#8a6238\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M4 2 Q4.6 4 4.4 6.6 M6 1.6 V6.8 M8 2 Q7.4 4 7.6 6.6\" fill=\"none\" stroke=\"#c49a62\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>@keyframes sig-leonardo-dicaprio-Lu{0%{rotate:53.08deg}16%{rotate:53.08deg}34%{rotate:53.08deg}46%{rotate:53.08deg}82%{rotate:53.08deg}100%{rotate:53.08deg}}.sig-leonardo-dicaprio-Lu{animation:sig-leonardo-dicaprio-Lu 3.8s ease-in-out infinite}@keyframes sig-leonardo-dicaprio-Le{0%{rotate:-75.32deg}16%{rotate:-75.32deg}34%{rotate:-75.32deg}46%{rotate:-75.32deg}82%{rotate:-75.32deg}100%{rotate:-75.32deg}}.sig-leonardo-dicaprio-Le{animation:sig-leonardo-dicaprio-Le 3.8s ease-in-out infinite}@keyframes sig-leonardo-dicaprio-Ru{0%{rotate:-96.95deg}16%{rotate:-72.99deg}34%{rotate:-155.09deg}46%{rotate:-157.8deg}82%{rotate:-153.66deg}100%{rotate:-96.95deg}}.sig-leonardo-dicaprio-Ru{animation:sig-leonardo-dicaprio-Ru 3.8s ease-in-out infinite}@keyframes sig-leonardo-dicaprio-Re{0%{rotate:121.38deg}16%{rotate:125.96deg}34%{rotate:65.8deg}46%{rotate:88.1deg}82%{rotate:75.89deg}100%{rotate:121.38deg}}.sig-leonardo-dicaprio-Re{animation:sig-leonardo-dicaprio-Re 3.8s ease-in-out infinite}@keyframes sig-leonardo-dicaprio-p0{0%{translate:9.4px 12.8px;rotate:0deg;scale:1;opacity:1}16%{translate:8.6px 13px;rotate:-8deg;scale:1;opacity:1}34%{translate:10.6px 9.6px;rotate:14deg;scale:1;opacity:1}46%{translate:10.4px 10.2px;rotate:4deg;scale:1;opacity:1}82%{translate:10.6px 10px;rotate:10deg;scale:1;opacity:1}100%{translate:9.4px 12.8px;rotate:0deg;scale:1;opacity:1}}.sig-leonardo-dicaprio-p0{animation:sig-leonardo-dicaprio-p0 3.8s ease-in-out infinite}@keyframes sig-leonardo-dicaprio-p1{0%{translate:11px 5px;rotate:0deg;scale:1;opacity:0}30%{translate:11px 5px;rotate:0deg;scale:1;opacity:0}40%{translate:11px 5px;rotate:45deg;scale:1.3;opacity:1}56%{translate:11px 4.6px;rotate:90deg;scale:1;opacity:0.3}68%{translate:11.2px 4px;rotate:135deg;scale:1;opacity:1}84%{translate:11px 4px;rotate:180deg;scale:1;opacity:0}100%{translate:11px 5px;rotate:0deg;scale:1;opacity:0}}.sig-leonardo-dicaprio-p1{animation:sig-leonardo-dicaprio-p1 3.8s ease-in-out infinite}@keyframes sig-leonardo-dicaprio-body{0%{translate:0px 0px;rotate:0deg;scale:1 1}16%{translate:-0.12px 0.44px;rotate:0deg;scale:1.02 0.98}34%{translate:1.19px -0.68px;rotate:4deg;scale:1 1}46%{translate:0.59px -0.2px;rotate:2deg;scale:1 1}82%{translate:0.89px -0.29px;rotate:3deg;scale:1 1}100%{translate:0px 0px;rotate:0deg;scale:1 1}}.sig-leonardo-dicaprio-root{transform-box:view-box;transform-origin:0px 0px;animation:sig-leonardo-dicaprio-body 3.8s ease-in-out infinite}</style><g><g class=\"sig-leonardo-dicaprio-Lu\" style=\"transform-origin:3.7px 11.3px;rotate:53.08deg\"><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5a4a3c\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-leonardo-dicaprio-Le\" style=\"transform-origin:3.7px 13.200000000000001px;rotate:-75.32deg\"><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5a4a3c\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"3.7\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#e5b08c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-leonardo-dicaprio-Ru\" style=\"transform-origin:8.3px 11.3px;rotate:-157.8deg\"><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5a4a3c\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-leonardo-dicaprio-Re\" style=\"transform-origin:8.3px 13.200000000000001px;rotate:88.1deg\"><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5a4a3c\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8.3\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#e5b08c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-leonardo-dicaprio-p0\" style=\"translate:10.4px 10.2px;rotate:4deg;scale:1;opacity:1\"><path d=\"M-0.8 -2.8 H0.8 Q0.8 -1 0 -0.9 Q-0.8 -1 -0.8 -2.8 Z\" fill=\"#ffe9a0\" stroke=\"#5b4636\" stroke-width=\"0.25\" stroke-linejoin=\"round\"/><path d=\"M0 -0.9 V0.5 M-0.6 0.6 H0.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"sig-leonardo-dicaprio-p1\" style=\"translate:11px 5px;rotate:45deg;scale:1.3;opacity:1\"><path d=\"M0 -0.8 L0.2 -0.2 L0.8 0 L0.2 0.2 L0 0.8 L-0.2 0.2 L-0.8 0 L-0.2 -0.2 Z\" fill=\"#ffe25a\" stroke=\"#5b4636\" stroke-width=\"0.15\" stroke-linejoin=\"round\"/></g></g>",
+    "bodyClass": "sig-leonardo-dicaprio-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "〈위대한 개츠비〉의 건배 장면처럼 잔을 들어 올려요.",
+     "en": "Raises his glass in the famous Great Gatsby toast.",
+     "zh": "像《了不起的盖茨比》里那样举杯致意。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio"
+  },
+  {
+   "id": "brad-pitt",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "브래드 피트",
+    "en": "Brad Pitt",
+    "zh": "布拉德·皮特"
+   },
+   "desc": {
+    "ko": "미국의 배우이자 제작자예요. 〈원스 어폰 어 타임 인… 할리우드〉로 아카데미 남우조연상을 받았어요.",
+    "en": "American actor and producer, Oscar winner for Once Upon a Time in Hollywood.",
+    "zh": "美国演员兼制片人，凭《好莱坞往事》获奥斯卡最佳男配角。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dea581",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#23222a",
+    "shirt": "#141316",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.2 6.8 Q0.6 3.8 2 2.6 L2 1.4 L3.4 1.8 L4 0.2 L5.4 1.1 L6.8 -0.1 L7.6 1.2 L9.4 0.7 L9.3 2.1 L10.8 2.8 Q11.5 4.4 10.8 6.8 Q10.2 4.6 9.2 3.8 L8 4.6 L7.4 3.4 L5.8 4.4 L5.4 3.3 L3.6 4.4 L3.4 3.6 Q2 4.6 1.2 6.8 Z\" fill=\"#a8875a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M3.4 2.6 L4.4 1.4 M5.8 2.6 L6.8 1.2 M8 2.8 L9 1.8\" fill=\"none\" stroke=\"#ecd7a4\" stroke-width=\"0.4\"/><ellipse cx=\"6\" cy=\"9.5\" rx=\"2.6\" ry=\"1.1\" fill=\"#8a6c48\" opacity=\"0.28\"/>",
+     "left": "<path d=\"M1.6 4.4 L2 2.2 L3.4 2.2 L4 0.6 L5.6 1.2 L7.2 0.2 L8.2 1.4 L10 1.4 L10 2.8 Q11.6 4 11 7 Q10.8 8.6 9.8 9 L7.8 8 Q8 6 6.4 5.8 Q6 4.2 5 4 Z\" fill=\"#a8875a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M3.6 2.6 L5 1.6 M6.4 2.4 L8 1.4\" fill=\"none\" stroke=\"#ecd7a4\" stroke-width=\"0.4\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 8.8 9 8.8 Q6 9.8 3 8.8 Q1.3 8.8 1.1 7 Z\" fill=\"#a8875a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M2.2 2.8 L3 1 L4.6 1.4 L6 0 L7.4 1.3 L9.2 1 L9.8 2.8 Q6 1.6 2.2 2.8 Z\" fill=\"#a8875a\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><path d=\"M4 4 L4.6 2.4 M6.6 4.4 L7 2.6\" fill=\"none\" stroke=\"#ecd7a4\" stroke-width=\"0.4\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "레드카펫에서 여유롭게 손을 흔들어요.",
+     "en": "Gives a relaxed red-carpet wave.",
+     "zh": "在红毯上悠闲地挥手。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Brad_Pitt"
+  },
+  {
+   "id": "denzel-washington",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "덴젤 워싱턴",
+    "en": "Denzel Washington",
+    "zh": "丹泽尔·华盛顿"
+   },
+   "desc": {
+    "ko": "영화와 연극 무대를 오가는 미국 배우예요. 아카데미상을 두 번, 토니상도 받았어요.",
+    "en": "American actor of screen and stage, with two Oscars and a Tony Award.",
+    "zh": "活跃于银幕和舞台的美国演员，两获奥斯卡奖，也获得过托尼奖。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#8a5436",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#23252e",
+    "shirt": "#ffffff",
+    "tie": "#232a4d",
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.4 6.2 C1 2.6 3.2 1 6 1 C8.8 1 11 2.6 10.6 6.2 Q10 4 8.8 3.2 Q6 2.6 3.2 3.2 Q2 4 1.4 6.2 Z\" fill=\"#d8d4cf\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"3.4\" cy=\"2.2\" r=\"0.14\" fill=\"#8f8982\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"5\" cy=\"1.7\" r=\"0.14\" fill=\"#8f8982\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"6.8\" cy=\"1.8\" r=\"0.14\" fill=\"#8f8982\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"8.4\" cy=\"2.3\" r=\"0.14\" fill=\"#8f8982\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M4.9 8.6 Q6 8.1 7.1 8.6\" fill=\"none\" stroke=\"#6d6660\" stroke-width=\"0.35\"/>",
+     "left": "<path d=\"M1.7 4 C1.6 1.6 4 1 6.4 1 C9.6 1 11.4 2.6 11.1 6 Q11.1 8 10 8.2 Q8.2 8.6 7.7 7.199999999999999 Q8 6 6.4 5.8 Q6 4.2 5 3.8 Q3.4 4.4 1.7 4 Z\" fill=\"#d8d4cf\" stroke=\"#5b4636\" stroke-width=\"0.35\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 8.2 9 8.2 Q6 9.2 3 8.2 Q1.3 8.2 1.1 7 Z\" fill=\"#d8d4cf\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><circle cx=\"4\" cy=\"3\" r=\"0.15\" fill=\"#8f8982\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"7\" cy=\"2.6\" r=\"0.15\" fill=\"#8f8982\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"6\" cy=\"5\" r=\"0.15\" fill=\"#8f8982\" stroke=\"none\" stroke-width=\"0\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "힘 있는 손짓을 곁들여 연설하듯 말해요.",
+     "en": "Speaks with strong, expressive hands.",
+     "zh": "配合有力的手势，像演讲一样说话。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Denzel_Washington"
+  },
+  {
+   "id": "morgan-freeman",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "모건 프리먼",
+    "en": "Morgan Freeman",
+    "zh": "摩根·弗里曼"
+   },
+   "desc": {
+    "ko": "깊고 따뜻한 목소리의 미국 배우예요. 〈밀리언 달러 베이비〉로 아카데미상을 받았어요.",
+    "en": "American actor with a deep, warm voice; Oscar winner for Million Dollar Baby.",
+    "zh": "嗓音低沉温暖的美国演员，凭《百万美元宝贝》获奥斯卡奖。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#80503a",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#5b6070",
+    "shirt": "#cfe0f5",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.5 7.6 Q0.6 5 1.9 3.6 Q1.9 5.6 2.4 6.8 Z\" fill=\"#d9d6d1\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M10.5 7.6 Q11.4 5 10.1 3.6 Q10.1 5.6 9.6 6.8 Z\" fill=\"#d9d6d1\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"3.4\" cy=\"7.9\" r=\"0.15\" fill=\"#4a2c1e\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"4\" cy=\"8.2\" r=\"0.13\" fill=\"#4a2c1e\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"8.6\" cy=\"7.9\" r=\"0.15\" fill=\"#4a2c1e\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"8\" cy=\"8.3\" r=\"0.13\" fill=\"#4a2c1e\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M4 3.4 Q6 3 8 3.4\" fill=\"none\" stroke=\"#6e4630\" stroke-width=\"0.2\"/><circle cx=\"1.2\" cy=\"8.1\" r=\"0.36\" fill=\"none\" stroke=\"#e6b73c\" stroke-width=\"0.25\"/><circle cx=\"10.8\" cy=\"8.1\" r=\"0.36\" fill=\"none\" stroke=\"#e6b73c\" stroke-width=\"0.25\"/><path d=\"M2 8 Q3 9 4.6 8.4 Q6 7.9 7.4 8.4 Q9 9 10 8 Q10.2 11.2 6 11.5 Q1.8 11.2 2 8 Z\" fill=\"#d9d6d1\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M5 9.3 Q6 9.8 7 9.3\" fill=\"none\" stroke=\"#8a4f3f\" stroke-width=\"0.35\"/><path d=\"M4.7 8.7 Q6 8.2 7.3 8.7\" fill=\"none\" stroke=\"#bdb8b1\" stroke-width=\"0.4\"/>",
+     "left": "<path d=\"M6 5.6 Q9.4 4 11 5.6 Q11 8.6 8.6 9 Q8 6.4 6 5.6 Z\" fill=\"#d9d6d1\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.6 8 Q3 9 4.6 8.4 Q6.4 8 7.4 7.4 Q7.4 11.2 4 11.3 Q1.6 11 1.6 8 Z\" fill=\"#d9d6d1\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"6.9\" cy=\"8.1\" r=\"0.36\" fill=\"none\" stroke=\"#e6b73c\" stroke-width=\"0.25\"/>",
+     "back": "<path d=\"M1.3 5.6 Q1.6 9.8 6 10 Q10.4 9.8 10.7 5.6 Q9 7.4 6 7.4 Q3 7.4 1.3 5.6 Z\" fill=\"#d9d6d1\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"1.2\" cy=\"8.1\" r=\"0.36\" fill=\"none\" stroke=\"#e6b73c\" stroke-width=\"0.25\"/><circle cx=\"10.8\" cy=\"8.1\" r=\"0.36\" fill=\"none\" stroke=\"#e6b73c\" stroke-width=\"0.25\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "내레이션을 들려주듯 차분하게 이야기해요.",
+     "en": "Tells a story calmly, like one of his narrations.",
+     "zh": "像做旁白一样娓娓道来。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Morgan_Freeman"
+  },
+  {
+   "id": "scarlett-johansson",
+   "role": {
+    "ko": "배우",
+    "en": "Actress",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "스칼릿 조핸슨",
+    "en": "Scarlett Johansson",
+    "zh": "斯嘉丽·约翰逊"
+   },
+   "desc": {
+    "ko": "〈어벤져스〉 시리즈와 〈결혼 이야기〉의 미국 배우예요. 가수와 감독으로도 활동해요.",
+    "en": "American actress of the Avengers films and Marriage Story, also a singer and director.",
+    "zh": "出演《复仇者联盟》系列和《婚姻故事》的美国演员，也从事歌唱和导演。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#efc3a4",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#4a4f68",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.4 6.4 C0.8 2.4 3.4 0.7 6.4 0.8 C9.8 0.9 11.5 3.2 11 7 Q10.8 9 11.4 11 Q11.6 13 10 13.4 Q8.8 12 9.6 10 Q10.2 6 8.8 3.8 Q7 3.2 4 2.4 Q2.6 3.6 1.4 6.4 Z\" fill=\"#d9b26a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M1.4 6.4 Q0.9 8.6 1.8 10.4 Q1 9.8 0.9 8 Z\" fill=\"#d9b26a\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4 2.4 Q8 1.8 10 5 Q10.8 8 10.4 12\" fill=\"none\" stroke=\"#f4dc9c\" stroke-width=\"0.3\"/><circle cx=\"1.3\" cy=\"8.2\" r=\"0.3\" fill=\"#eef6ff\" stroke=\"#5b4636\" stroke-width=\"0.15\"/><path d=\"M5 8.9 Q5.5 8.6 6 8.85 Q6.5 8.6 7 8.9 Q6 9.9 5 8.9 Z\" fill=\"#c0333c\" stroke=\"#5b4636\" stroke-width=\"0.1\"/><path d=\"M4.6 10.2 L6 10.9 L5 11.8 Z\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M7.4 10.2 L6 10.9 L7 11.8 Z\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "left": "<path d=\"M1.8 4 C2 1.6 4 0.6 6.4 0.6 C10 0.6 11.6 3 11.3 7 Q11.2 10 11.8 12.200000000000001 Q9.4 13.200000000000001 7 12.4 Q8.2 10 7.6 7 Q7.4 5 5.6 4 Q4 4.4 1.8 4 Z\" fill=\"#d9b26a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M5 2 Q10 3 10 11\" fill=\"none\" stroke=\"#f4dc9c\" stroke-width=\"0.3\"/><circle cx=\"6.9\" cy=\"8.3\" r=\"0.3\" fill=\"#eef6ff\" stroke=\"#5b4636\" stroke-width=\"0.15\"/>",
+     "back": "<path d=\"M0.9 7 C0.5 2.6 3 0.6 6 0.6 C9 0.6 11.5 2.6 11.1 7 Q11 10 11.6 12.4 Q9 13.6 6 13 Q3 13.6 0.4 12.4 Q1 10 0.9 7 Z\" fill=\"#d9b26a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M4.4 1.8 Q3 6 3.4 12 M7 2 Q9 6 8.6 12\" fill=\"none\" stroke=\"#f4dc9c\" stroke-width=\"0.3\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "armscrossed",
+    "trait": {
+     "ko": "팔짱을 낀 당당한 액션 영웅 포즈를 해요.",
+     "en": "Strikes a confident arms-crossed action-hero pose.",
+     "zh": "摆出双臂交叉的自信动作英雄姿势。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Scarlett_Johansson"
+  },
+  {
+   "id": "robert-downey-jr",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "로버트 다우니 주니어",
+    "en": "Robert Downey Jr.",
+    "zh": "小罗伯特·唐尼"
+   },
+   "desc": {
+    "ko": "〈아이언맨〉으로 유명한 미국 배우예요. 〈오펜하이머〉로 아카데미 남우조연상을 받았어요.",
+    "en": "American actor famous for Iron Man; Oscar winner for Oppenheimer.",
+    "zh": "因《钢铁侠》闻名的美国演员，凭《奥本海默》获奥斯卡最佳男配角。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e0a680",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#4c4f52",
+    "shirt": "#1c1b20",
+    "tie": "#6e1f2a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.3 6.4 C0.8 3.4 1.8 1.4 3.6 1 Q4.6 -0.4 7 0 Q10 0 10.4 2 Q11.4 3.6 10.7 6.4 Q10.2 4.2 9 3.4 Q7 3.8 5.4 3 Q4 3 3 3.6 Q1.8 4.6 1.3 6.4 Z\" fill=\"#4f3524\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M4 2.4 Q5.4 0.6 8.6 1 M5.6 2.8 Q7.6 1.6 9.8 2.6\" fill=\"none\" stroke=\"#8a684c\" stroke-width=\"0.3\"/><path d=\"M2.6999999999999997 6.2 L5.5 6.2 L5.25 7.9 L2.9499999999999997 7.9 Z\" fill=\"#e8433f\" stroke=\"#5b4636\" stroke-width=\"0\" fill-opacity=\"0.5\"/><path d=\"M2.6999999999999997 6.2 L5.5 6.2\" fill=\"none\" stroke=\"#8d97a3\" stroke-width=\"0.3\"/><path d=\"M6.5 6.2 L9.3 6.2 L9.05 7.9 L6.75 7.9 Z\" fill=\"#e8433f\" stroke=\"#5b4636\" stroke-width=\"0\" fill-opacity=\"0.5\"/><path d=\"M6.5 6.2 L9.3 6.2\" fill=\"none\" stroke=\"#8d97a3\" stroke-width=\"0.3\"/><path d=\"M5.5 6.4 H6.5\" fill=\"none\" stroke=\"#8d97a3\" stroke-width=\"0.3\"/><path d=\"M4.4 8.7 Q5.2 8.1 6 8.35 Q6.8 8.1 7.6 8.7 Q6 8.4 4.4 8.7 Z\" fill=\"#6d5a4c\" stroke=\"#5b4636\" stroke-width=\"0.15\"/><path d=\"M3.4 9 Q3.8 10.2 5 10.4 M8.6 9 Q8.2 10.2 7 10.4\" fill=\"none\" stroke=\"#8d8079\" stroke-width=\"0.45\"/><path d=\"M4.9 9.9 Q6 9.6 7.1 9.9 L6.4 11.1 L5.6 11.1 Z\" fill=\"#8d8079\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "left": "<path d=\"M1.7 4 C1.6 0.6 4 0 6.4 0 C9.6 0 11.4 2.6 11.1 6 Q11.1 8 10 8.4 Q8.2 8.8 7.7 7.4 Q8 6 6.4 5.8 Q6 4.2 5 3.8 Q3.4 4.4 1.7 4 Z\" fill=\"#4f3524\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M1.4 1.8 Q3 -0.2 6 0.4 L4 3.2 Z\" fill=\"#4f3524\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M1.7000000000000002 6.2 L4.5 6.2 L4.25 7.9 L1.9500000000000002 7.9 Z\" fill=\"#e8433f\" stroke=\"#5b4636\" stroke-width=\"0\" fill-opacity=\"0.5\"/><path d=\"M1.7000000000000002 6.2 L4.5 6.2\" fill=\"none\" stroke=\"#8d97a3\" stroke-width=\"0.3\"/><path d=\"M4.4 6.3 L6.8 7\" fill=\"none\" stroke=\"#8d97a3\" stroke-width=\"0.3\"/><path d=\"M2 9.8 Q3 9.4 4 9.9 L3 11 Z\" fill=\"#8d8079\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 8.6 9 8.6 Q6 9.6 3 8.6 Q1.3 8.6 1.1 7 Z\" fill=\"#4f3524\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M4 3 Q5 1.4 7 1.4 M4 5 Q6 3.4 8.4 4\" fill=\"none\" stroke=\"#8a684c\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>@keyframes sig-robert-downey-jr-Lu{0%{rotate:53.08deg}16%{rotate:31.63deg}34%{rotate:151.72deg}44%{rotate:162.81deg}56%{rotate:149.79deg}82%{rotate:155.09deg}100%{rotate:53.08deg}}.sig-robert-downey-jr-Lu{animation:sig-robert-downey-jr-Lu 2.8s ease-in-out infinite}@keyframes sig-robert-downey-jr-Le{0%{rotate:-75.32deg}16%{rotate:-125.18deg}34%{rotate:-60.91deg}44%{rotate:-108.74deg}56%{rotate:-45.84deg}82%{rotate:-65.8deg}100%{rotate:-75.32deg}}.sig-robert-downey-jr-Le{animation:sig-robert-downey-jr-Le 2.8s ease-in-out infinite}@keyframes sig-robert-downey-jr-Ru{0%{rotate:-53.08deg}16%{rotate:-31.63deg}34%{rotate:-151.72deg}44%{rotate:-162.81deg}56%{rotate:-149.79deg}82%{rotate:-155.09deg}100%{rotate:-53.08deg}}.sig-robert-downey-jr-Ru{animation:sig-robert-downey-jr-Ru 2.8s ease-in-out infinite}@keyframes sig-robert-downey-jr-Re{0%{rotate:75.32deg}16%{rotate:125.18deg}34%{rotate:60.91deg}44%{rotate:108.74deg}56%{rotate:45.84deg}82%{rotate:65.8deg}100%{rotate:75.32deg}}.sig-robert-downey-jr-Re{animation:sig-robert-downey-jr-Re 2.8s ease-in-out infinite}@keyframes sig-robert-downey-jr-p0{0%{translate:1.2px 3px;rotate:0deg;scale:1;opacity:0}36%{translate:1.2px 3px;rotate:0deg;scale:1;opacity:0}44%{translate:1.2px 3px;rotate:45deg;scale:1.4;opacity:1}60%{translate:1.2px 3px;rotate:90deg;scale:1;opacity:0}100%{translate:1.2px 3px;rotate:0deg;scale:1;opacity:0}}.sig-robert-downey-jr-p0{animation:sig-robert-downey-jr-p0 2.8s ease-in-out infinite}@keyframes sig-robert-downey-jr-p1{0%{translate:10.8px 2.4px;rotate:0deg;scale:1;opacity:0}50%{translate:10.8px 2.4px;rotate:0deg;scale:1;opacity:0}60%{translate:10.8px 2.4px;rotate:45deg;scale:1.4;opacity:1}76%{translate:10.8px 2.4px;rotate:90deg;scale:1;opacity:0}100%{translate:10.8px 2.4px;rotate:0deg;scale:1;opacity:0}}.sig-robert-downey-jr-p1{animation:sig-robert-downey-jr-p1 2.8s ease-in-out infinite}@keyframes sig-robert-downey-jr-body{0%{translate:0px 0px;rotate:0deg;scale:1 1}16%{translate:-0.18px 0.68px;rotate:0deg;scale:1.03 0.96}34%{translate:-1.45px -0.21px;rotate:-5deg;scale:1 1}44%{translate:0.89px -0.29px;rotate:3deg;scale:1 1}56%{translate:1.8px -1.03px;rotate:6deg;scale:1 1}82%{translate:1.19px -0.38px;rotate:4deg;scale:1 1}100%{translate:0px 0px;rotate:0deg;scale:1 1}}.sig-robert-downey-jr-root{transform-box:view-box;transform-origin:0px 0px;animation:sig-robert-downey-jr-body 2.8s ease-in-out infinite}</style><g><g class=\"sig-robert-downey-jr-Lu\" style=\"transform-origin:3.7px 11.3px;rotate:162.81deg\"><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#4c4f52\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-robert-downey-jr-Le\" style=\"transform-origin:3.7px 13.200000000000001px;rotate:-108.74deg\"><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#4c4f52\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.52 15.5 L3.25 16.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.52 15.5 L3.25 16.6\" fill=\"none\" stroke=\"#e0a680\" stroke-width=\"0.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.88 15.5 L4.15 16.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.88 15.5 L4.15 16.6\" fill=\"none\" stroke=\"#e0a680\" stroke-width=\"0.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"3.7\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#e0a680\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-robert-downey-jr-Ru\" style=\"transform-origin:8.3px 11.3px;rotate:-162.81deg\"><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#4c4f52\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-robert-downey-jr-Re\" style=\"transform-origin:8.3px 13.200000000000001px;rotate:108.74deg\"><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#4c4f52\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.12 15.5 L7.85 16.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.12 15.5 L7.85 16.6\" fill=\"none\" stroke=\"#e0a680\" stroke-width=\"0.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.48 15.5 L8.75 16.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.48 15.5 L8.75 16.6\" fill=\"none\" stroke=\"#e0a680\" stroke-width=\"0.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8.3\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#e0a680\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-robert-downey-jr-p0\" style=\"translate:1.2px 3px;rotate:45deg;scale:1.4;opacity:1\"><path d=\"M0 -0.8 L0.2 -0.2 L0.8 0 L0.2 0.2 L0 0.8 L-0.2 0.2 L-0.8 0 L-0.2 -0.2 Z\" fill=\"#8fd0ff\" stroke=\"#5b4636\" stroke-width=\"0.15\" stroke-linejoin=\"round\"/></g><g class=\"sig-robert-downey-jr-p1\" style=\"translate:10.8px 2.4px;rotate:0deg;scale:1;opacity:0\"><path d=\"M0 -0.8 L0.2 -0.2 L0.8 0 L0.2 0.2 L0 0.8 L-0.2 0.2 L-0.8 0 L-0.2 -0.2 Z\" fill=\"#8fd0ff\" stroke=\"#5b4636\" stroke-width=\"0.15\" stroke-linejoin=\"round\"/></g></g>",
+    "bodyClass": "sig-robert-downey-jr-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "색안경을 쓰고 장난스럽게 브이를 해요.",
+     "en": "Flashes his playful peace sign behind tinted glasses.",
+     "zh": "戴着有色眼镜俏皮地比V手势。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Robert_Downey_Jr."
+  },
+  {
+   "id": "dwayne-johnson",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "드웨인 존슨",
+    "en": "Dwayne Johnson",
+    "zh": "道恩·强森"
+   },
+   "desc": {
+    "ko": "프로레슬러 \"더 록\"으로 시작한 미국 배우예요. 액션과 코미디 영화에서 활약해요.",
+    "en": "American actor who started as wrestler \"The Rock\", a star of action and comedy films.",
+    "zh": "以摔跤手\"巨石\"起步的美国演员，活跃于动作片和喜剧片。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#b9774f",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#c3c7d0",
+    "shirt": "#efe6d2",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M3.4 2.8 Q4.6 1.6 6.2 1.8 Q4.8 2.4 4 3.6 Z\" fill=\"#ffffff\" stroke=\"none\" opacity=\"0.55\"/><path d=\"M4.6 8.7 Q6 9 7.4 8.7 Q7 10.2 6 10.2 Q5 10.2 4.6 8.7 Z\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.22\"/><path d=\"M7.3 12.3 L7.5 11.5 L7.9 11.9 L8.3 11.4 L8.4 12.3 Z\" fill=\"#a9d4f0\" stroke=\"#5b4636\" stroke-width=\"0.15\"/><path d=\"M5.2 10.6 Q6 12.6 6.8 10.6\" fill=\"none\" stroke=\"#e6b73c\" stroke-width=\"0.2\"/>",
+     "left": "<path d=\"M3.4 2.8 Q4.6 1.6 6.2 1.8 Q4.8 2.4 4 3.6 Z\" fill=\"#ffffff\" stroke=\"none\" opacity=\"0.55\"/><path d=\"M2.3 5.1 Q3 4.2 4 4.8\" fill=\"none\" stroke=\"#2c1d15\" stroke-width=\"0.45\"/>",
+     "back": "<path d=\"M3.4 3 Q4.8 1.6 6.6 1.9 Q5 2.6 4.2 4 Z\" fill=\"#ffffff\" stroke=\"none\" opacity=\"0.5\"/><path d=\"M3.6 9.2 Q6 10 8.4 9.2\" fill=\"none\" stroke=\"#8a5236\" stroke-width=\"0.25\"/>"
+    },
+    "custom": "<style>@keyframes sig-dwayne-johnson-Lu{0%{rotate:65.28deg}14%{rotate:118.66deg}30%{rotate:-43.63deg}84%{rotate:-43.63deg}100%{rotate:65.28deg}}.sig-dwayne-johnson-Lu{animation:sig-dwayne-johnson-Lu 3.4s ease-in-out infinite}@keyframes sig-dwayne-johnson-Le{0%{rotate:-89.02deg}14%{rotate:-102.69deg}30%{rotate:-40.76deg}84%{rotate:-40.76deg}100%{rotate:-89.02deg}}.sig-dwayne-johnson-Le{animation:sig-dwayne-johnson-Le 3.4s ease-in-out infinite}@keyframes sig-dwayne-johnson-Ru{0%{rotate:-65.28deg}14%{rotate:-118.66deg}30%{rotate:46.46deg}84%{rotate:46.46deg}100%{rotate:-65.28deg}}.sig-dwayne-johnson-Ru{animation:sig-dwayne-johnson-Ru 3.4s ease-in-out infinite}@keyframes sig-dwayne-johnson-Re{0%{rotate:89.02deg}14%{rotate:102.69deg}30%{rotate:28.65deg}84%{rotate:28.65deg}100%{rotate:89.02deg}}.sig-dwayne-johnson-Re{animation:sig-dwayne-johnson-Re 3.4s ease-in-out infinite}@keyframes sig-dwayne-johnson-p0{0%{translate:7.9px 5.7px;rotate:0deg;scale:1;opacity:1}34%{translate:7.9px 5.7px;rotate:0deg;scale:1;opacity:1}42%{translate:7.9px 4.4px;rotate:-6deg;scale:1;opacity:1}48%{translate:7.9px 4.8px;rotate:-6deg;scale:1;opacity:1}54%{translate:7.9px 4.3px;rotate:-8deg;scale:1;opacity:1}82%{translate:7.9px 4.3px;rotate:-8deg;scale:1;opacity:1}90%{translate:7.9px 5.7px;rotate:0deg;scale:1;opacity:1}100%{translate:7.9px 5.7px;rotate:0deg;scale:1;opacity:1}}.sig-dwayne-johnson-p0{animation:sig-dwayne-johnson-p0 3.4s ease-in-out infinite}@keyframes sig-dwayne-johnson-body{0%{translate:0px 0px;rotate:0deg;scale:1 1}30%{translate:-0.24px 0.34px;rotate:0deg;scale:1.04 0.98}54%{translate:-1.16px 0.46px;rotate:-4deg;scale:1 1}82%{translate:-1.16px 0.46px;rotate:-4deg;scale:1 1}100%{translate:0px 0px;rotate:0deg;scale:1 1}}.sig-dwayne-johnson-root{transform-box:view-box;transform-origin:0px 0px;animation:sig-dwayne-johnson-body 3.4s ease-in-out infinite}</style><g><path d=\"M6.8 4.9 H8.9 V6.1 H6.8 Z\" fill=\"#b9774f\"/><g class=\"sig-dwayne-johnson-Lu\" style=\"transform-origin:3.7px 11.3px;rotate:-43.63deg\"><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#c3c7d0\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-dwayne-johnson-Le\" style=\"transform-origin:3.7px 13.200000000000001px;rotate:-40.76deg\"><path d=\"M3.7 13.200000000000001 V15.5\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 13.200000000000001 V15.5\" fill=\"none\" stroke=\"#c3c7d0\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"3.7\" cy=\"15.5\" r=\"0.75\" fill=\"#b9774f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-dwayne-johnson-Ru\" style=\"transform-origin:8.3px 11.3px;rotate:46.46deg\"><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#c3c7d0\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-dwayne-johnson-Re\" style=\"transform-origin:8.3px 13.200000000000001px;rotate:28.65deg\"><path d=\"M8.3 13.200000000000001 V15.5\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 13.200000000000001 V15.5\" fill=\"none\" stroke=\"#c3c7d0\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8.3\" cy=\"15.5\" r=\"0.75\" fill=\"#b9774f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-dwayne-johnson-p0\" style=\"translate:7.9px 4.3px;rotate:-8deg;scale:1;opacity:1\"><path d=\"M-1 0.4 Q0 -0.6 1.1 0.1\" fill=\"none\" stroke=\"#2c1d15\" stroke-width=\"0.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-0.6 -0.9 Q0.2 -1.5 0.9 -1.1\" fill=\"none\" stroke=\"#8a5236\" stroke-width=\"0.18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g>",
+    "bodyClass": "sig-dwayne-johnson-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "한쪽 눈썹을 치켜올리고 굵은 팔로 팔짱을 껴요.",
+     "en": "Raises one eyebrow, the famous People's Eyebrow, and folds his big arms.",
+     "zh": "挑起一边眉毛（招牌挑眉），抱起粗壮的双臂。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Dwayne_Johnson"
+  },
+  {
+   "id": "keanu-reeves",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "키아누 리브스",
+    "en": "Keanu Reeves",
+    "zh": "基努·里维斯"
+   },
+   "desc": {
+    "ko": "〈매트릭스〉와 〈존 윅〉의 캐나다 배우예요. 밴드에서 베이스도 연주해요.",
+    "en": "Canadian star of The Matrix and John Wick, who also plays bass in a band.",
+    "zh": "《黑客帝国》《疾速追杀》的加拿大演员，也在乐队弹贝斯。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e8bc9b",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1d1c20",
+    "shirt": "#111014",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M6 0.6 C2.6 0.6 0.6 3 0.8 7 Q1 10 0.2 12 Q1.8 13 2.8 11.8 Q1.8 8 2.6 5.6 Q4.6 4.4 6 2 Q7.4 4.4 9.4 5.6 Q10.2 8 9.2 11.8 Q10.2 13 11.8 12 Q11 10 11.2 7 C11.4 3 9.4 0.6 6 0.6 Z\" fill=\"#2b211c\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M6 2 V0.8\" fill=\"none\" stroke=\"#d9a983\" stroke-width=\"0.25\"/><path d=\"M2.6 3.4 Q1.6 6 1.8 10 M9.4 3.4 Q10.4 6 10.2 10\" fill=\"none\" stroke=\"#6b574a\" stroke-width=\"0.3\"/><path d=\"M2 7.8 Q3.4 9 4.8 8.4 Q6 8.1 7.2 8.4 Q8.6 9 10 7.8 Q10.4 11.4 6 12.2 Q1.6 11.4 2 7.8 Z\" fill=\"#4a413b\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M3.6 10 l.5 1 M5 10.4 l.2 1.1 M7 10.4 l-.2 1.1 M8.4 10 l-.5 1\" fill=\"none\" stroke=\"#b9b2aa\" stroke-width=\"0.25\"/><path d=\"M4.6 8.8 Q6 8.2 7.4 8.8\" fill=\"none\" stroke=\"#6b625b\" stroke-width=\"0.55\"/><path d=\"M5.2 9.5 H6.8\" fill=\"none\" stroke=\"#a0645a\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M1.6 8 Q3 9 4.8 8.4 Q6.4 8 7.4 7.4 Q7.6 11.6 4 12 Q1.4 11.4 1.6 8 Z\" fill=\"#4a413b\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.8 4 C2 1.6 4 0.6 6.4 0.6 C10 0.6 11.6 3 11.3 7 Q11.2 10 11.8 11.4 Q9.4 12.4 7 11.6 Q8.2 10 7.6 7 Q7.4 5 5.6 4 Q4 4.4 1.8 4 Z\" fill=\"#2b211c\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M5 2 Q9 3.4 9.4 10\" fill=\"none\" stroke=\"#6b574a\" stroke-width=\"0.3\"/>",
+     "back": "<path d=\"M0.9 7 C0.5 2.6 3 0.6 6 0.6 C9 0.6 11.5 2.6 11.1 7 Q11 10 11.6 11.200000000000001 Q9 12.4 6 11.8 Q3 12.4 0.4 11.200000000000001 Q1 10 0.9 7 Z\" fill=\"#2b211c\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M6 1 Q5 6 4.6 11 M7 1.4 Q9 6 8.6 11\" fill=\"none\" stroke=\"#6b574a\" stroke-width=\"0.3\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "bow",
+    "trait": {
+     "ko": "정중하게 고개 숙여 인사해요.",
+     "en": "Bows politely to say hello.",
+     "zh": "彬彬有礼地鞠躬问好。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Keanu_Reeves"
+  },
+  {
+   "id": "zendaya",
+   "role": {
+    "ko": "배우",
+    "en": "Actress",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "젠데이아",
+    "en": "Zendaya",
+    "zh": "赞达亚"
+   },
+   "desc": {
+    "ko": "미국의 배우이자 가수예요. 〈듄〉과 〈위대한 쇼맨〉 등에 출연했고 에미상을 두 번 받았어요.",
+    "en": "American actress and singer of Dune and The Greatest Showman, with two Emmy Awards.",
+    "zh": "美国演员兼歌手，出演《沙丘》《马戏之王》等，两获艾美奖。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "female",
+    "age": "young",
+    "build": "slim",
+    "skin": "#b57a55",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#efe4cf",
+    "shirt": "#efe4cf",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.3 7 C0.4 2.4 3 0.2 6 0.3 C9.4 0.2 11.8 2.6 10.8 7 Q10.4 4.6 9 3.8 Q7.4 3.6 6.2 2.6 Q5 3.8 3.2 4 Q1.8 5 1.3 7 Z\" fill=\"#2a1a14\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M2.4 3 q1 -1.4 2.4 -1 q1 .8 2 -.4 q1.6 -.6 2.8 .8\" fill=\"none\" stroke=\"#6a4636\" stroke-width=\"0.3\"/><path d=\"M2.2 4.4 q-1.4 1.6 -.4 3 q1 1.400 -.2 3\" fill=\"none\" stroke=\"#2a1a14\" stroke-width=\"0.45\"/><path d=\"M10 4.4 q1.2 1.8 .2 3.200 q-.8 1.400 .6 2.800\" fill=\"none\" stroke=\"#2a1a14\" stroke-width=\"0.45\"/><path d=\"M3.6 11.4 Q3.8 10.2 6 10.2 Q8.2 10.2 8.4 11.4 Q7.2 12.2 6 11.6 Q4.8 12.2 3.6 11.4 Z\" fill=\"#b57a55\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M1.2 7.8 V9.6\" fill=\"none\" stroke=\"#dfe8f2\" stroke-width=\"0.3\"/><circle cx=\"1.2\" cy=\"9.9\" r=\"0.45\" fill=\"#f4f9ff\" stroke=\"#8d97a3\" stroke-width=\"0.15\"/><path d=\"M10.8 7.8 V9.6\" fill=\"none\" stroke=\"#dfe8f2\" stroke-width=\"0.3\"/><circle cx=\"10.8\" cy=\"9.9\" r=\"0.45\" fill=\"#f4f9ff\" stroke=\"#8d97a3\" stroke-width=\"0.15\"/>",
+     "left": "<path d=\"M9.6 4 Q12.6 5 11.8 8.4 Q11 10.6 9.4 9.4 Z\" fill=\"#2a1a14\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M1.7 4 C1.6 1 4 0.4 6.4 0.4 C9.6 0.4 11.4 2.6 11.1 6 Q11.1 8 10 8.6 Q8.2 9 7.7 7.6 Q8 6 6.4 5.8 Q6 4.2 5 3.8 Q3.4 4.4 1.7 4 Z\" fill=\"#2a1a14\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M3 4.4 q-1 1.800 0 3 q.8 1.200 0 2.400\" fill=\"none\" stroke=\"#2a1a14\" stroke-width=\"0.45\"/><path d=\"M6.9 7.8 V9.6\" fill=\"none\" stroke=\"#dfe8f2\" stroke-width=\"0.3\"/><circle cx=\"6.9\" cy=\"9.9\" r=\"0.45\" fill=\"#f4f9ff\" stroke=\"#8d97a3\" stroke-width=\"0.15\"/><path d=\"M3.6 11.4 Q3.8 10.2 6 10.2 Q8.2 10.2 8.4 11.4 Q7.2 12.2 6 11.6 Q4.8 12.2 3.6 11.4 Z\" fill=\"#b57a55\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 8.6 9 8.6 Q6 9.6 3 8.6 Q1.3 8.6 1.1 7 Z\" fill=\"#2a1a14\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M3 6 Q6 4.4 9 6 Q9.8 9.4 7 10.4 Q6 11.8 5 10.4 Q2.2 9.400 3 6 Z\" fill=\"#2a1a14\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M4 7 q2 -1.200 3.600 .4 q-.8 1.800 -2.600 1.400\" fill=\"none\" stroke=\"#6a4636\" stroke-width=\"0.3\"/><path d=\"M3.6 11.4 Q3.8 10.2 6 10.2 Q8.2 10.2 8.4 11.4 Q7.2 12.2 6 11.6 Q4.8 12.2 3.6 11.4 Z\" fill=\"#b57a55\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "dance",
+    "trait": {
+     "ko": "어릴 때부터 갈고닦은 춤 솜씨를 뽐내요.",
+     "en": "Shows off the dance skills she has trained since childhood.",
+     "zh": "展示从小练就的舞蹈功底。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Zendaya"
+  },
+  {
+   "id": "timothee-chalamet",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "티모테 샬라메",
+    "en": "Timothée Chalamet",
+    "zh": "提莫西·查拉梅"
+   },
+   "desc": {
+    "ko": "〈듄〉과 〈웡카〉의 미국·프랑스 배우예요.",
+    "en": "American-French actor of Dune and Wonka.",
+    "zh": "出演《沙丘》《旺卡》的美法双国籍演员。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "slim",
+    "skin": "#eabfa0",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#26262c",
+    "shirt": "#26262c",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.2 7 Q0 5.6 1 4.2 Q0.4 2 2.600 1.800 Q3 -0.2 5 0.5 Q6.4 -0.8 8 0.4 Q10.4 0 10.200 2 Q12 3 11 5 Q11.800 6.200 10.800 7.200 Q10.400 5.200 9.600 4.400 Q9 5.400 8 4.400 Q7.600 5.600 6.400 4.800 Q5.600 6 4.800 4.600 Q4 5.400 3.400 4.200 Q2 4.800 1.200 7 Z\" fill=\"#33221a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M2.400 3.400 q.8 -1.400 1.800 -.2 M5 2.400 q1.200 -1.400 2.200 0 M8 2.800 q1 -1 1.800 .4 M4.400 3.800 q.8 -.8 1.400 .2\" fill=\"none\" stroke=\"#7a5640\" stroke-width=\"0.3\"/><path d=\"M4.9 8.6 Q5.4 8.25 5.85 8.45 M6.15 8.45 Q6.6 8.25 7.1 8.6\" fill=\"none\" stroke=\"#5a4030\" stroke-width=\"0.25\"/><path d=\"M3.6 10.2 Q6 11.6 8.4 10.2 L8.6 11.8 Q7.4 12.6 6.6 12.4 L7 14 L5.4 13.8 L5.2 12.5 Q4 12.4 3.4 11.6 Z\" fill=\"#f2eee6\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><circle cx=\"4.4\" cy=\"11.4\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"6\" cy=\"12\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"7.6\" cy=\"11.5\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"6.2\" cy=\"13.2\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/>",
+     "left": "<path d=\"M1.200 5 Q0.4 3 2.400 2.400 Q2.600 0.2 5 0.8 Q7 -0.6 8.600 1 Q11.200 1 11 3.400 Q12.200 5.400 10.800 7 Q11 9 9.400 9.200 Q7.800 9 7.800 7.400 Q8 6 6.400 5.800 Q5.800 4 4.600 4.800 Q3.600 3.600 2.400 4.800 Z\" fill=\"#33221a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M3.600 2.600 q1 -1.200 2 0 M7 2.400 q1.200 -1 2 .4\" fill=\"none\" stroke=\"#7a5640\" stroke-width=\"0.3\"/><path d=\"M3.6 10.2 Q6 11.6 8.4 10.2 L8.6 11.8 Q7.4 12.6 6.6 12.4 L7 14 L5.4 13.8 L5.2 12.5 Q4 12.4 3.4 11.6 Z\" fill=\"#f2eee6\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><circle cx=\"4.4\" cy=\"11.4\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"6\" cy=\"12\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"7.6\" cy=\"11.5\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"6.2\" cy=\"13.2\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 9.2 9 9.2 Q6 10.2 3 9.2 Q1.3 9.2 1.1 7 Z\" fill=\"#33221a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M1.400 4 Q0.8 1.600 3.200 1.800 Q4 -0.4 6 0.6 Q8 -0.6 9 1.600 Q11.400 1.600 10.600 4 Q6 1 1.400 4 Z\" fill=\"#33221a\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><path d=\"M3 4 q1 -1 2 0 M6.500 3 q1 -1 2 0 M4.500 6.500 q1 -1 2 0 M7.600 6.400 q1 -1 2 0 M2.400 7 q1 -1 2 0\" fill=\"none\" stroke=\"#7a5640\" stroke-width=\"0.3\"/><path d=\"M3.6 10.2 Q6 11.6 8.4 10.2 L8.6 11.8 Q7.4 12.6 6.6 12.4 L7 14 L5.4 13.8 L5.2 12.5 Q4 12.4 3.4 11.6 Z\" fill=\"#f2eee6\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><circle cx=\"4.4\" cy=\"11.4\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"6\" cy=\"12\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"7.6\" cy=\"11.5\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"6.2\" cy=\"13.2\" r=\"0.22\" fill=\"#3a3533\" stroke=\"none\" stroke-width=\"0\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "가슴에 손을 얹고 팬들에게 인사해요.",
+     "en": "Puts a hand on his heart to greet fans.",
+     "zh": "手放胸口向影迷致意。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
+  },
+  {
+   "id": "margot-robbie",
+   "role": {
+    "ko": "배우",
+    "en": "Actress",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "마고 로비",
+    "en": "Margot Robbie",
+    "zh": "玛格特·罗比"
+   },
+   "desc": {
+    "ko": "〈바비〉의 주인공을 맡은 호주 배우이자 제작자예요.",
+    "en": "Australian actress and producer who starred in Barbie.",
+    "zh": "主演《芭比》的澳大利亚演员兼制片人。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "female",
+    "age": "young",
+    "build": "slim",
+    "skin": "#efc6a4",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#7d1d2b",
+    "shirt": "#7d1d2b",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M3.6 11.4 Q3.8 10.2 6 10.2 Q8.2 10.2 8.4 11.4 Q7.2 12.3 6 11.8 Q4.8 12.3 3.6 11.4 Z\" fill=\"#efc6a4\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M6 0.7 C2.6 0.7 0.8 3 1 7 Q1.200 10 0.4 12.800 Q2 14 3.200 12.600 Q2 9 2.400 6.200 Q4.600 5 6 2 Q7.400 5 9.600 6.200 Q10 9 8.800 12.600 Q10 14 11.600 12.800 Q10.800 10 11 7 C11.200 3 9.400 0.7 6 0.7 Z\" fill=\"#dba85c\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M6 2 V0.9\" fill=\"none\" stroke=\"#8a6030\" stroke-width=\"0.25\"/><path d=\"M3 3 Q1.600 6 2 11.500 M9 3 Q10.400 6 10 11.500\" fill=\"none\" stroke=\"#f6dc9e\" stroke-width=\"0.3\"/><path d=\"M4.500 8.700 Q6 9 7.500 8.700 Q7 10.200 6 10.200 Q5 10.200 4.500 8.700 Z\" fill=\"#fff\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><path d=\"M4.6 10.5 Q6 11.3 7.4 10.5\" fill=\"none\" stroke=\"#6e1420\" stroke-width=\"0.55\"/><circle cx=\"6\" cy=\"11.5\" r=\"0.55\" fill=\"#c97f3a\" stroke=\"#8a5a20\" stroke-width=\"0.2\"/>",
+     "left": "<path d=\"M1.8 4 C2 1.6 4 0.6 6.4 0.6 C10 0.6 11.6 3 11.3 7 Q11.2 10 11.8 12.4 Q9.4 13.4 7 12.6 Q8.2 10 7.6 7 Q7.4 5 5.6 4 Q4 4.4 1.8 4 Z\" fill=\"#dba85c\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M5 2 Q10 3 10 11.500\" fill=\"none\" stroke=\"#f6dc9e\" stroke-width=\"0.3\"/><path d=\"M4.6 10.5 Q6 11.3 7.4 10.5\" fill=\"none\" stroke=\"#6e1420\" stroke-width=\"0.55\"/><circle cx=\"6\" cy=\"11.5\" r=\"0.55\" fill=\"#c97f3a\" stroke=\"#8a5a20\" stroke-width=\"0.2\"/>",
+     "back": "<path d=\"M0.9 7 C0.5 2.6 3 0.6 6 0.6 C9 0.6 11.5 2.6 11.1 7 Q11 10 11.6 12.700000000000001 Q9 13.9 6 13.3 Q3 13.9 0.4 12.700000000000001 Q1 10 0.9 7 Z\" fill=\"#dba85c\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M6 1 Q5 6 4.600 12.500 M7.200 1.400 Q9.200 6 9 12\" fill=\"none\" stroke=\"#f6dc9e\" stroke-width=\"0.3\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "heart",
+    "trait": {
+     "ko": "환하게 웃으며 손하트를 보내요.",
+     "en": "Sends a heart with a bright smile.",
+     "zh": "笑容灿烂地比心。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Margot_Robbie"
+  },
+  {
+   "id": "hugh-jackman",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "휴 잭맨",
+    "en": "Hugh Jackman",
+    "zh": "休·杰克曼"
+   },
+   "desc": {
+    "ko": "〈엑스맨〉의 울버린이자 뮤지컬 스타인 호주 배우예요. 브로드웨이 무대로 토니상을 받았어요.",
+    "en": "Australian actor, X-Men's Wolverine and a Tony-winning Broadway performer.",
+    "zh": "澳大利亚演员，《X战警》的金刚狼，也是获托尼奖的百老汇明星。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#d99f79",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#b8753a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.300 6.600 C0.6 2.800 2.400 0.8 4.400 1 Q5.600 -0.4 8 0.4 Q11.400 1.400 10.700 6.600 Q10.200 4.200 9 3.200 Q7.600 4 6 3.200 Q4.200 3.800 3 3.200 Q1.800 4.400 1.300 6.600 Z\" fill=\"#453022\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M4 2.800 Q4.600 1 6.400 1 M6.400 2.800 Q7.400 1.200 9.200 1.800\" fill=\"none\" stroke=\"#8a6a50\" stroke-width=\"0.3\"/><path d=\"M1.700 4.400 Q1.500 5.400 1.600 6.200 M10.300 4.400 Q10.500 5.400 10.400 6.200\" fill=\"none\" stroke=\"#b8b0a8\" stroke-width=\"0.35\"/><ellipse cx=\"6\" cy=\"9.6\" rx=\"2.6\" ry=\"1.1\" fill=\"#6d5a4c\" opacity=\"0.2\"/>",
+     "left": "<path d=\"M1.7 4 C1.6 1 4 0.4 6.4 0.4 C9.6 0.4 11.4 2.6 11.1 6 Q11.1 8 10 8.4 Q8.2 8.8 7.7 7.4 Q8 6 6.4 5.8 Q6 4.2 5 3.8 Q3.4 4.4 1.7 4 Z\" fill=\"#453022\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M6 5.400 L6.200 6.400\" fill=\"none\" stroke=\"#b8b0a8\" stroke-width=\"0.55\"/><path d=\"M3 2.400 Q6 0.8 9.400 2.600\" fill=\"none\" stroke=\"#8a6a50\" stroke-width=\"0.3\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 8.6 9 8.6 Q6 9.6 3 8.6 Q1.3 8.6 1.1 7 Z\" fill=\"#453022\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M2 6 L2.200 8 M10 6 L9.800 8\" fill=\"none\" stroke=\"#b8b0a8\" stroke-width=\"0.55\"/><path d=\"M4.400 2 Q6 1 8 2.200\" fill=\"none\" stroke=\"#8a6a50\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>@keyframes sig-hugh-jackman-Lu{0%{rotate:53.08deg}16%{rotate:31.69deg}32%{rotate:-58.9deg}52%{rotate:-58.9deg}64%{rotate:93.07deg}86%{rotate:98.93deg}100%{rotate:53.08deg}}.sig-hugh-jackman-Lu{animation:sig-hugh-jackman-Lu 3.2s ease-in-out infinite}@keyframes sig-hugh-jackman-Le{0%{rotate:-75.32deg}16%{rotate:-119.18deg}32%{rotate:-21.45deg}52%{rotate:-21.45deg}64%{rotate:-74.58deg}86%{rotate:-79.79deg}100%{rotate:-75.32deg}}.sig-hugh-jackman-Le{animation:sig-hugh-jackman-Le 3.2s ease-in-out infinite}@keyframes sig-hugh-jackman-Ru{0%{rotate:-53.08deg}16%{rotate:-31.69deg}32%{rotate:58.9deg}52%{rotate:58.9deg}64%{rotate:-93.07deg}86%{rotate:-98.93deg}100%{rotate:-53.08deg}}.sig-hugh-jackman-Ru{animation:sig-hugh-jackman-Ru 3.2s ease-in-out infinite}@keyframes sig-hugh-jackman-Re{0%{rotate:75.32deg}16%{rotate:119.18deg}32%{rotate:21.45deg}52%{rotate:21.45deg}64%{rotate:74.58deg}86%{rotate:79.79deg}100%{rotate:75.32deg}}.sig-hugh-jackman-Re{animation:sig-hugh-jackman-Re 3.2s ease-in-out infinite}@keyframes sig-hugh-jackman-p0{0%{translate:2.9px 14.2px;rotate:180deg;scale:1;opacity:1}16%{translate:7.2px 13px;rotate:0deg;scale:1;opacity:1}32%{translate:7.2px 12.4px;rotate:-32deg;scale:1;opacity:1}52%{translate:7.2px 12.4px;rotate:-32deg;scale:1;opacity:1}64%{translate:1.2px 13px;rotate:25deg;scale:1;opacity:1}86%{translate:1.2px 12.8px;rotate:25deg;scale:1;opacity:1}100%{translate:2.9px 14.2px;rotate:180deg;scale:1;opacity:1}}.sig-hugh-jackman-p0{animation:sig-hugh-jackman-p0 3.2s ease-in-out infinite}@keyframes sig-hugh-jackman-p1{0%{translate:9.1px 14.2px;rotate:180deg;scale:1;opacity:1}16%{translate:4.8px 13px;rotate:0deg;scale:1;opacity:1}32%{translate:4.8px 12.4px;rotate:32deg;scale:1;opacity:1}52%{translate:4.8px 12.4px;rotate:32deg;scale:1;opacity:1}64%{translate:10.8px 13px;rotate:-25deg;scale:1;opacity:1}86%{translate:10.8px 12.8px;rotate:-25deg;scale:1;opacity:1}100%{translate:9.1px 14.2px;rotate:180deg;scale:1;opacity:1}}.sig-hugh-jackman-p1{animation:sig-hugh-jackman-p1 3.2s ease-in-out infinite}@keyframes sig-hugh-jackman-p2{0%{translate:6px 17.4px;rotate:0deg;scale:1;opacity:0}24%{translate:6px 17.4px;rotate:0deg;scale:0.3;opacity:0}32%{translate:6px 17.4px;rotate:-5deg;scale:1.3;opacity:1}52%{translate:6px 17.4px;rotate:0deg;scale:1;opacity:1}60%{translate:6px 17.4px;rotate:0deg;scale:1;opacity:0}100%{translate:6px 17.4px;rotate:0deg;scale:1;opacity:0}}.sig-hugh-jackman-p2{animation:sig-hugh-jackman-p2 3.2s ease-in-out infinite}@keyframes sig-hugh-jackman-body{0%{translate:0px 0px;rotate:0deg;scale:1 1}16%{translate:-0.12px 0.34px;rotate:0deg;scale:1.02 0.98}32%{translate:0px 0.88px;rotate:0deg;scale:1 0.96}52%{translate:0px 0.88px;rotate:0deg;scale:1 0.96}64%{translate:-0.3px -0.6px;rotate:0deg;scale:1.05 1}86%{translate:-0.18px 0px;rotate:0deg;scale:1.03 1}100%{translate:0px 0px;rotate:0deg;scale:1 1}}.sig-hugh-jackman-root{transform-box:view-box;transform-origin:0px 0px;animation:sig-hugh-jackman-body 3.2s ease-in-out infinite}</style><g><g class=\"sig-hugh-jackman-Lu\" style=\"transform-origin:3.7px 11.3px;rotate:-58.9deg\"><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#b8753a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-hugh-jackman-Le\" style=\"transform-origin:3.7px 13.200000000000001px;rotate:-21.45deg\"><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#b8753a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"3.7\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#d99f79\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-hugh-jackman-Ru\" style=\"transform-origin:8.3px 11.3px;rotate:58.9deg\"><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#b8753a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-hugh-jackman-Re\" style=\"transform-origin:8.3px 13.200000000000001px;rotate:21.45deg\"><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#b8753a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8.3\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#d99f79\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-hugh-jackman-p0\" style=\"translate:7.2px 12.4px;rotate:-32deg;scale:1;opacity:1\"><path d=\"M-0.5 0 L-0.8 -3.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-0.5 0 L-0.8 -3.3\" fill=\"none\" stroke=\"#e8eef4\" stroke-width=\"0.22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 0 L0 -3.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 0 L0 -3.3\" fill=\"none\" stroke=\"#e8eef4\" stroke-width=\"0.22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0.5 0 L0.8 -3.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0.5 0 L0.8 -3.3\" fill=\"none\" stroke=\"#e8eef4\" stroke-width=\"0.22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"sig-hugh-jackman-p1\" style=\"translate:4.8px 12.4px;rotate:32deg;scale:1;opacity:1\"><path d=\"M-0.5 0 L-0.8 -3.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-0.5 0 L-0.8 -3.3\" fill=\"none\" stroke=\"#e8eef4\" stroke-width=\"0.22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 0 L0 -3.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 0 L0 -3.3\" fill=\"none\" stroke=\"#e8eef4\" stroke-width=\"0.22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0.5 0 L0.8 -3.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0.5 0 L0.8 -3.3\" fill=\"none\" stroke=\"#e8eef4\" stroke-width=\"0.22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"sig-hugh-jackman-p2\" style=\"translate:6px 17.4px;rotate:0deg;scale:1;opacity:1\"><text x=\"0\" y=\"0\" font-size=\"1.6\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#ffe25a\" stroke=\"#5b4636\" stroke-width=\"0.18\" paint-order=\"stroke\">SNIKT!</text></g></g>",
+    "bodyClass": "sig-hugh-jackman-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "울버린처럼 팔을 교차해 발톱을 꺼내요.",
+     "en": "Crosses his arms and pops Wolverine’s claws.",
+     "zh": "像金刚狼一样交叉双臂亮出利爪。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Hugh_Jackman"
+  },
+  {
+   "id": "emma-stone",
+   "role": {
+    "ko": "배우",
+    "en": "Actress",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "엠마 스톤",
+    "en": "Emma Stone",
+    "zh": "艾玛·斯通"
+   },
+   "desc": {
+    "ko": "〈라라랜드〉와 〈가여운 것들〉로 아카데미 여우주연상을 받은 미국 배우예요.",
+    "en": "American actress with Oscars for La La Land and Poor Things.",
+    "zh": "凭《爱乐之城》《可怜的东西》两获奥斯卡影后的美国演员。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "female",
+    "age": "young",
+    "build": "slim",
+    "skin": "#f3cdb2",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#cdbfe0",
+    "shirt": "#cdbfe0",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M3.600 11.600 Q3.800 10.200 6 10.200 Q8.200 10.200 8.400 11.600 Q6 12.400 3.600 11.600 Z\" fill=\"#f3cdb2\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4.600 10.400 L4.800 12 M7.400 10.400 L7.200 12\" fill=\"none\" stroke=\"#e9e4f4\" stroke-width=\"0.35\"/><circle cx=\"4.4\" cy=\"12.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"7.4\" cy=\"12.3\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"5.4\" cy=\"13.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"6.8\" cy=\"14.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"4.2\" cy=\"15.2\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"7.9\" cy=\"15.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"5.6\" cy=\"16\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M1.400 9 Q0 8 1 6.400 Q0.4 2 4 1 Q6 0.2 8.400 1 Q11.800 2.400 11 6.400 Q12 8.200 10.400 9.200 Q10.800 7.400 9.800 6.200 Q10 4.400 8.600 3.800 Q6.600 3.400 5.200 2.400 Q4.400 4 2.600 4.800 Q2 6 2.400 7.200 Q1.400 8 1.400 9 Z\" fill=\"#a2512a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M5.200 2.400 Q8 1.400 10 4 M4.400 2 Q2 2.800 1.800 5.600\" fill=\"none\" stroke=\"#d98a55\" stroke-width=\"0.3\"/><circle cx=\"1.4\" cy=\"8.8\" r=\"0.26\" fill=\"#f6e7b0\" stroke=\"#5b4636\" stroke-width=\"0.12\"/><circle cx=\"10.6\" cy=\"8.8\" r=\"0.26\" fill=\"#f6e7b0\" stroke=\"#5b4636\" stroke-width=\"0.12\"/>",
+     "left": "<path d=\"M1.7 4 C1.6 1.2 4 0.6 6.4 0.6 C9.6 0.6 11.4 2.6 11.1 6 Q11.1 8 10 9.2 Q8.2 9.6 7.7 8.2 Q8 6 6.4 5.8 Q6 4.2 5 3.8 Q3.4 4.4 1.7 4 Z\" fill=\"#a2512a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M9 8 Q11 8.400 11.600 7.600 Q11.400 10 9.200 9.400 Z\" fill=\"#a2512a\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4 2 Q9 1.800 10 6 Q9 7.600 10.200 8.600\" fill=\"none\" stroke=\"#d98a55\" stroke-width=\"0.3\"/><path d=\"M3.600 11.600 Q3.800 10.200 6 10.200 Q8.200 10.200 8.400 11.600 Q6 12.400 3.600 11.600 Z\" fill=\"#f3cdb2\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4.600 10.400 L4.800 12 M7.400 10.400 L7.200 12\" fill=\"none\" stroke=\"#e9e4f4\" stroke-width=\"0.35\"/><circle cx=\"4.4\" cy=\"12.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"7.4\" cy=\"12.3\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"5.4\" cy=\"13.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"6.8\" cy=\"14.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"4.2\" cy=\"15.2\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"7.9\" cy=\"15.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"5.6\" cy=\"16\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 9.4 9 9.4 Q6 10.4 3 9.4 Q1.3 9.4 1.1 7 Z\" fill=\"#a2512a\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M3 4 Q5 2 8 3 M2.400 7.800 q1 1 2 0 q1 1 2 0 q1 1 2 0\" fill=\"none\" stroke=\"#d98a55\" stroke-width=\"0.3\"/><path d=\"M3.600 11.600 Q3.800 10.200 6 10.200 Q8.200 10.200 8.400 11.600 Q6 12.400 3.600 11.600 Z\" fill=\"#f3cdb2\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4.600 10.400 L4.800 12 M7.400 10.400 L7.200 12\" fill=\"none\" stroke=\"#e9e4f4\" stroke-width=\"0.35\"/><circle cx=\"4.4\" cy=\"12.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"7.4\" cy=\"12.3\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"5.4\" cy=\"13.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"6.8\" cy=\"14.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"4.2\" cy=\"15.2\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"7.9\" cy=\"15.6\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"5.6\" cy=\"16\" r=\"0.2\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"0\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "dance",
+    "trait": {
+     "ko": "〈라라랜드〉처럼 사뿐사뿐 춤춰요.",
+     "en": "Dances lightly, just like in La La Land.",
+     "zh": "像《爱乐之城》里那样轻盈起舞。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Emma_Stone"
+  },
+  {
+   "id": "jackie-chan",
+   "role": {
+    "ko": "배우",
+    "en": "Actor",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "성룡",
+    "en": "Jackie Chan",
+    "zh": "成龙"
+   },
+   "desc": {
+    "ko": "재치 있는 액션으로 유명한 홍콩 배우이자 감독이에요. 2016년 아카데미 공로상을 받았어요.",
+    "en": "Hong Kong actor and filmmaker famed for comic action; received an honorary Oscar in 2016.",
+    "zh": "以喜剧动作闻名的香港演员和导演，2016年获奥斯卡荣誉奖。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#e3ad84",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "maosuit",
+    "suit": "#1c1a1c",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M1.200 7.600 C0.4 2.800 2.800 0.6 6 0.7 C9.600 0.6 11.600 3 10.800 7.600 L10 6.800 Q10.200 4.600 8.800 3.400 Q7.800 2.800 7.200 2.400 Q5.400 4.400 2.600 4.400 Q1.800 5.400 2 6.800 Z\" fill=\"#1f1a18\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M7.200 2.400 Q4.600 2 3 3.600 M7.600 1.600 Q9.600 2.200 10.200 4.200\" fill=\"none\" stroke=\"#5a504a\" stroke-width=\"0.3\"/><path d=\"M5 9.900 Q6 10.500 7 9.900 L7.200 10.800 L6 11.300 L4.800 10.800 Z\" fill=\"#1c1a1c\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M5.200 11.600 H6.800 M5.200 12.600 H6.800 M5.200 13.500 H6.800\" fill=\"none\" stroke=\"#8a8078\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M1.7 4 C1.6 1.2 4 0.6 6.4 0.6 C9.6 0.6 11.4 2.6 11.1 6 Q11.1 8 10 8.8 Q8.2 9.200000000000001 7.7 7.800000000000001 Q8 6 6.4 5.8 Q6 4.2 5 3.8 Q3.4 4.4 1.7 4 Z\" fill=\"#1f1a18\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M4 2.200 Q7 1 10 3.600\" fill=\"none\" stroke=\"#5a504a\" stroke-width=\"0.3\"/><path d=\"M5 9.900 Q6 10.500 7 9.900 L7.200 10.800 L6 11.300 L4.800 10.800 Z\" fill=\"#1c1a1c\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M5.200 11.600 H6.800 M5.200 12.600 H6.800 M5.200 13.500 H6.800\" fill=\"none\" stroke=\"#8a8078\" stroke-width=\"0.3\"/>",
+     "back": "<path d=\"M1.1 7 C0.8 2.6 3 0.8 6 0.8 C9 0.8 11.2 2.6 10.9 7 Q10.7 9 9 9 Q6 10 3 9 Q1.3 9 1.1 7 Z\" fill=\"#1f1a18\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M6 1 Q8 3 8 7\" fill=\"none\" stroke=\"#5a504a\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>@keyframes sig-jackie-chan-Lu{0%{rotate:0.71deg}16%{rotate:148.12deg}28%{rotate:149.79deg}40%{rotate:106.48deg}48%{rotate:5.44deg}56%{rotate:106.48deg}70%{rotate:-2.51deg}90%{rotate:-2.51deg}100%{rotate:0.71deg}}.sig-jackie-chan-Lu{animation:sig-jackie-chan-Lu 3.8s ease-in-out infinite}@keyframes sig-jackie-chan-Le{0%{rotate:-115.6deg}16%{rotate:-61.55deg}28%{rotate:-45.84deg}40%{rotate:-91.9deg}48%{rotate:-134.27deg}56%{rotate:-91.9deg}70%{rotate:-119.18deg}90%{rotate:-119.18deg}100%{rotate:-115.6deg}}.sig-jackie-chan-Le{animation:sig-jackie-chan-Le 3.8s ease-in-out infinite}@keyframes sig-jackie-chan-Ru{0%{rotate:-0.71deg}16%{rotate:-148.12deg}28%{rotate:-149.79deg}40%{rotate:-5.44deg}48%{rotate:-106.48deg}56%{rotate:-5.44deg}70%{rotate:2.51deg}90%{rotate:2.51deg}100%{rotate:-0.71deg}}.sig-jackie-chan-Ru{animation:sig-jackie-chan-Ru 3.8s ease-in-out infinite}@keyframes sig-jackie-chan-Re{0%{rotate:115.6deg}16%{rotate:61.55deg}28%{rotate:45.84deg}40%{rotate:134.27deg}48%{rotate:91.9deg}56%{rotate:134.27deg}70%{rotate:119.18deg}90%{rotate:119.18deg}100%{rotate:115.6deg}}.sig-jackie-chan-Re{animation:sig-jackie-chan-Re 3.8s ease-in-out infinite}@keyframes sig-jackie-chan-body{0%{translate:0px 0px;rotate:0deg;scale:1 1}16%{translate:-2.01px 0.16px;rotate:-7deg;scale:1 1}28%{translate:-2.29px 0.1px;rotate:-8deg;scale:1 1}40%{translate:0.94px 0.37px;rotate:5deg;scale:1.03 0.95}48%{translate:-1.26px 1.44px;rotate:-5deg;scale:1.03 0.95}56%{translate:0.94px 0.37px;rotate:5deg;scale:1.03 0.95}70%{translate:0px 0px;rotate:0deg;scale:1 1}80%{translate:-0.12px 0.98px;rotate:0deg;scale:1.02 0.96}90%{translate:0px 0px;rotate:0deg;scale:1 1}100%{translate:0px 0px;rotate:0deg;scale:1 1}}.sig-jackie-chan-root{transform-box:view-box;transform-origin:0px 0px;animation:sig-jackie-chan-body 3.8s ease-in-out infinite}</style><g><g class=\"sig-jackie-chan-Lu\" style=\"transform-origin:3.7px 11.3px;rotate:106.48deg\"><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#1c1a1c\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-jackie-chan-Le\" style=\"transform-origin:3.7px 13.200000000000001px;rotate:-91.9deg\"><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#1c1a1c\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"3.7\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#e3ad84\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-jackie-chan-Ru\" style=\"transform-origin:8.3px 11.3px;rotate:-5.44deg\"><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#1c1a1c\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-jackie-chan-Re\" style=\"transform-origin:8.3px 13.200000000000001px;rotate:134.27deg\"><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#1c1a1c\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8.3\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#e3ad84\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g>",
+    "bodyClass": "sig-jackie-chan-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "학 자세에서 지르기를 하고 두 손을 모아 인사해요.",
+     "en": "Strikes a crane stance, punches, then gives a kung fu salute.",
+     "zh": "摆鹤形、出拳，再抱拳行礼。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jackie_Chan"
+  },
+  {
+   "id": "michelle-yeoh",
+   "role": {
+    "ko": "배우",
+    "en": "Actress",
+    "zh": "演员"
+   },
+   "name": {
+    "ko": "양자경",
+    "en": "Michelle Yeoh",
+    "zh": "杨紫琼"
+   },
+   "desc": {
+    "ko": "말레이시아 출신 배우예요. 〈에브리씽 에브리웨어 올 앳 원스〉로 아시아인 최초 아카데미 여우주연상을 받았어요.",
+    "en": "Malaysian actress, the first Asian to win the Best Actress Oscar, for Everything Everywhere All at Once.",
+    "zh": "马来西亚演员，凭《瞬息全宇宙》成为首位亚裔奥斯卡影后。"
+   },
+   "tier": "actor",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#eec19c",
+    "hair": "bald",
+    "hairColor": "#4a3628",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#cfe6d8",
+    "shirt": "#cfe6d8",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "overlay": {
+     "front": "<path d=\"M3.600 11.500 Q3.800 10.200 6 10.200 Q8.200 10.200 8.400 11.500 Q6 12.200 3.600 11.500 Z\" fill=\"#eec19c\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M1.400 6.800 C0.8 2.600 3 0.7 6 0.7 C9.600 0.7 11.600 3 11 7 L11.400 13.800 Q10 14.600 8.400 13.800 Q9.800 10 9.400 6 Q8.400 3.600 4.800 2.200 Q4 4 2.200 5 Z\" fill=\"#171212\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M5 2.200 Q9.600 2.600 10.200 7 L10.400 13\" fill=\"none\" stroke=\"#54453f\" stroke-width=\"0.3\"/><path d=\"M1.3 7.800 V9.200\" fill=\"none\" stroke=\"#dfe8f2\" stroke-width=\"0.25\"/><circle cx=\"1.3\" cy=\"9.5\" r=\"0.35\" fill=\"#f4f9ff\" stroke=\"#8d97a3\" stroke-width=\"0.12\"/><path d=\"M10.2 7.800 V9.200\" fill=\"none\" stroke=\"#dfe8f2\" stroke-width=\"0.25\"/><circle cx=\"10.2\" cy=\"9.5\" r=\"0.35\" fill=\"#f4f9ff\" stroke=\"#8d97a3\" stroke-width=\"0.12\"/><path d=\"M4.500 10.500 Q6 11.500 7.500 10.500\" fill=\"none\" stroke=\"#e8eef4\" stroke-width=\"0.9\"/><path d=\"M4.500 10.500 Q6 11.500 7.500 10.500\" fill=\"none\" stroke=\"#9aa7b5\" stroke-width=\"0.2\"/>",
+     "left": "<path d=\"M1.8 4 C2 1.6 4 0.6 6.4 0.6 C10 0.6 11.6 3 11.3 7 Q11.2 10 11.8 13.200000000000001 Q9.4 14.200000000000001 7 13.4 Q8.2 10 7.6 7 Q7.4 5 5.6 4 Q4 4.4 1.8 4 Z\" fill=\"#171212\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M5 2 Q10 2.600 10 13\" fill=\"none\" stroke=\"#54453f\" stroke-width=\"0.3\"/><path d=\"M6.7 7.800 V9.200\" fill=\"none\" stroke=\"#dfe8f2\" stroke-width=\"0.25\"/><circle cx=\"6.7\" cy=\"9.5\" r=\"0.35\" fill=\"#f4f9ff\" stroke=\"#8d97a3\" stroke-width=\"0.12\"/><path d=\"M4.500 10.500 Q6 11.500 7.500 10.500\" fill=\"none\" stroke=\"#e8eef4\" stroke-width=\"0.9\"/><path d=\"M4.500 10.500 Q6 11.500 7.500 10.500\" fill=\"none\" stroke=\"#9aa7b5\" stroke-width=\"0.2\"/><path d=\"M3.600 11.500 Q3.800 10.200 6 10.200 Q8.200 10.200 8.400 11.500 Q6 12.200 3.600 11.500 Z\" fill=\"#eec19c\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "back": "<path d=\"M0.9 7 C0.5 2.6 3 0.6 6 0.6 C9 0.6 11.5 2.6 11.1 7 Q11 10 11.6 13.200000000000001 Q9 14.4 6 13.8 Q3 14.4 0.4 13.200000000000001 Q1 10 0.9 7 Z\" fill=\"#171212\" stroke=\"#5b4636\" stroke-width=\"0.35\"/><path d=\"M4.400 1.600 Q3.400 7 3.600 13 M7.400 1.600 Q8.600 7 8.400 13\" fill=\"none\" stroke=\"#54453f\" stroke-width=\"0.3\"/>"
+    },
+    "custom": "<style>@keyframes sig-michelle-yeoh-Lu{0%{rotate:51.11deg}18%{rotate:-40.97deg}36%{rotate:151.72deg}52%{rotate:154.68deg}68%{rotate:95.44deg}84%{rotate:89.19deg}100%{rotate:51.11deg}}.sig-michelle-yeoh-Lu{animation:sig-michelle-yeoh-Lu 3.6s ease-in-out infinite}@keyframes sig-michelle-yeoh-Le{0%{rotate:-97.64deg}18%{rotate:-78.5deg}36%{rotate:-60.91deg}52%{rotate:-71.26deg}68%{rotate:-134.27deg}84%{rotate:-128.35deg}100%{rotate:-97.64deg}}.sig-michelle-yeoh-Le{animation:sig-michelle-yeoh-Le 3.6s ease-in-out infinite}@keyframes sig-michelle-yeoh-Ru{0%{rotate:-51.11deg}18%{rotate:-104.66deg}36%{rotate:-152.88deg}52%{rotate:-132.19deg}68%{rotate:40.97deg}84%{rotate:-148.17deg}100%{rotate:-51.11deg}}.sig-michelle-yeoh-Ru{animation:sig-michelle-yeoh-Ru 3.6s ease-in-out infinite}@keyframes sig-michelle-yeoh-Re{0%{rotate:97.64deg}18%{rotate:84.28deg}36%{rotate:133.39deg}52%{rotate:80.43deg}68%{rotate:78.5deg}84%{rotate:55.59deg}100%{rotate:97.64deg}}.sig-michelle-yeoh-Re{animation:sig-michelle-yeoh-Re 3.6s ease-in-out infinite}@keyframes sig-michelle-yeoh-body{0%{translate:0px 0px;rotate:0deg;scale:1 1}18%{translate:0.96px 0.33px;rotate:4deg;scale:1 0.97}36%{translate:-1.22px 0.92px;rotate:-5deg;scale:1 0.98}52%{translate:-0.68px 0.34px;rotate:-3deg;scale:1 1}68%{translate:1.25px 0.25px;rotate:5deg;scale:1 0.97}84%{translate:-1.16px 0.06px;rotate:-4deg;scale:1 1}100%{translate:0px 0px;rotate:0deg;scale:1 1}}.sig-michelle-yeoh-root{transform-box:view-box;transform-origin:0px 0px;animation:sig-michelle-yeoh-body 3.6s ease-in-out infinite}</style><g><g class=\"sig-michelle-yeoh-Lu\" style=\"transform-origin:3.7px 11.3px;rotate:151.72deg\"><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#cfe6d8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-michelle-yeoh-Le\" style=\"transform-origin:3.7px 13.200000000000001px;rotate:-60.91deg\"><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.7 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#cfe6d8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"3.7\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#eec19c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g><g class=\"sig-michelle-yeoh-Ru\" style=\"transform-origin:8.3px 11.3px;rotate:-152.88deg\"><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 11.3 V13.200000000000001\" fill=\"none\" stroke=\"#cfe6d8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sig-michelle-yeoh-Re\" style=\"transform-origin:8.3px 13.200000000000001px;rotate:133.39deg\"><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 13.200000000000001 V15.100000000000001\" fill=\"none\" stroke=\"#cfe6d8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8.3\" cy=\"15.100000000000001\" r=\"0.75\" fill=\"#eec19c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g></g></g>",
+    "bodyClass": "sig-michelle-yeoh-root"
+   },
+   "signature": {
+    "gesture": "custom",
+    "trait": {
+     "ko": "무술 영화처럼 두 손을 펼쳐 자세를 잡아요.",
+     "en": "Opens her hands in a martial-arts film stance.",
+     "zh": "像武侠片一样展开双手摆出架势。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Michelle_Yeoh"
+  }
+ ]
+}

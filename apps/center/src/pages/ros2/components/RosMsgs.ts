@@ -187,6 +187,7 @@ export default (w: Window) => {
           .rm-intro b { color:#22314e; }
           .rm-intro ul { margin:6px 0 0; padding-left:18px; }
           .rm-tools { position:sticky; top:0; z-index:2; display:flex; gap:8px; align-items:center; padding:8px 0; background:#fff; }
+          @media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */
           .rm-search { flex:1; min-width:0; padding:8px 12px; border:1.5px solid #bae6fd; border-radius:18px; font-size:13px; font-family:inherit; outline:none; }
           .rm-search:focus { border-color:#3b82c4; box-shadow:0 0 0 3px rgba(59,130,196,0.15); }
           .rm-count { font-size:12px; color:#64748b; white-space:nowrap; }

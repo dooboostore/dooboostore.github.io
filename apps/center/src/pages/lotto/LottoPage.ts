@@ -154,6 +154,7 @@ export default (w: Window) => {
       // {{ @aa@. }}
       return `
         .controls { margin-bottom: 20px; display: flex; gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap; }
+          @media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */
         select, button, input[type="number"] { padding: 8px 12px; border-radius: 6px; border: 1px solid #ddd; font-size: 14px; outline: none; }
         input[type="number"] { width: 110px; text-align: center; }
         button { background: #1976d2; color: white; border: none; cursor: pointer; font-weight: bold; }

@@ -68,12 +68,13 @@
     "headColor": "#333333",
     "face": "oval",
     "brows": "flat",
-    "eyes": "normal",
+    "eyes": "narrow",
     "mouth": "smile",
-    "pin": "none"
+    "pin": "none",
+    "custom": "<style>.sig-emperor-naruhito-h{animation:sig-emperor-naruhito-h 3.2s ease-in-out infinite;transform-box:view-box;transform-origin:10.6px 12.4px}@keyframes sig-emperor-naruhito-h{0%,100%{transform:rotate(0deg)}15%{transform:rotate(-4deg)}30%{transform:rotate(12deg)}50%{transform:rotate(-12deg)}70%{transform:rotate(10deg)}85%{transform:rotate(-3deg)}}</style><path d=\"M3.7 11.2 Q2.6 12.6 2.6 14\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><path d=\"M3.7 11.2 Q2.6 12.6 2.6 14\" fill=\"none\" stroke=\"#20263a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"2.55\" cy=\"14\" r=\"0.75\" fill=\"#efc59d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M8.3 11.2 Q9.8 13.2 10.6 12.4\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><path d=\"M8.3 11.2 Q9.8 13.2 10.6 12.4\" fill=\"none\" stroke=\"#20263a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><g class=\"sig-emperor-naruhito-h\"><path d=\"M10.6 12.4 L11 10.2\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><path d=\"M10.6 12.4 L11 10.2\" fill=\"none\" stroke=\"#20263a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"11.05\" cy=\"9.6\" r=\"0.75\" fill=\"#efc59d\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g>"
    },
    "signature": {
-    "gesture": "wave",
+    "gesture": "custom",
     "trait": {
      "ko": "부드럽게 손을 흔들어 인사하며, 비올라 연주를 즐기는 것으로 잘 알려져 있어요.",
      "en": "Known for a gentle wave and for playing the viola.",
@@ -115,17 +116,19 @@
     "head": "none",
     "headColor": "#333333",
     "face": "oval",
-    "brows": "arched",
-    "eyes": "big",
+    "brows": "thin",
+    "eyes": "normal",
     "mouth": "grin",
     "pin": "none",
     "overlay": {
-     "front": "<g fill=\"#fbf7f0\" stroke=\"#5b4636\" stroke-width=\"0.1\"><circle cx=\"4.75\" cy=\"10.75\" r=\"0.27\"/><circle cx=\"5.1\" cy=\"11.15\" r=\"0.27\"/><circle cx=\"5.55\" cy=\"11.4\" r=\"0.27\"/><circle cx=\"6\" cy=\"11.5\" r=\"0.27\"/><circle cx=\"6.45\" cy=\"11.4\" r=\"0.27\"/><circle cx=\"6.9\" cy=\"11.15\" r=\"0.27\"/><circle cx=\"7.25\" cy=\"10.75\" r=\"0.27\"/></g><path d=\"M8.9 14.1 Q9.6 12.9 10.3 14.1\" fill=\"none\" stroke=\"#1f1b1a\" stroke-width=\"0.3\"/><path d=\"M8.4 14 L10.9 14 L11.1 16.4 L8.2 16.4 Z\" fill=\"#23201f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "front": "<g fill=\"#fbf7f0\" stroke=\"#5b4636\" stroke-width=\"0.1\"><circle cx=\"4.75\" cy=\"10.75\" r=\"0.27\"/><circle cx=\"5.1\" cy=\"11.15\" r=\"0.27\"/><circle cx=\"5.55\" cy=\"11.4\" r=\"0.27\"/><circle cx=\"6\" cy=\"11.5\" r=\"0.27\"/><circle cx=\"6.45\" cy=\"11.4\" r=\"0.27\"/><circle cx=\"6.9\" cy=\"11.15\" r=\"0.27\"/><circle cx=\"7.25\" cy=\"10.75\" r=\"0.27\"/></g><path d=\"M8.9 14.1 Q9.6 12.9 10.3 14.1\" fill=\"none\" stroke=\"#1f1b1a\" stroke-width=\"0.3\"/><path d=\"M8.4 14 L10.9 14 L11.1 16.4 L8.2 16.4 Z\" fill=\"#23201f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M1.3 7.2 Q0.4 1 6 1 Q11.6 1 10.7 7.2 L10.6 9 Q9.4 8.6 9.7 6.4 Q9.6 4.8 9 4 Q8.4 5.2 8 5 L7.6 4 Q7 5.4 6.4 5.1 L6.2 4 Q5.4 5.3 4.6 5.2 L4.8 4.1 Q3.6 5.2 2.6 5.4 Q2.1 7 2.6 9 Q1.6 9 1.3 7.2 Z\" fill=\"#2a2422\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
      "left": "<path d=\"M5.4 14 L7.9 14 L8.1 16.4 L5.2 16.4 Z\" fill=\"#23201f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>"
-    }
+    },
+    "custom": "<style>.sig-sanae-takaichi-l{animation:sig-sanae-takaichi-l .6s ease-in-out infinite;transform-box:view-box;transform-origin:3.4px 12.6px}.sig-sanae-takaichi-r{animation:sig-sanae-takaichi-r .6s ease-in-out -.3s infinite;transform-box:view-box;transform-origin:8.6px 12.6px}@keyframes sig-sanae-takaichi-l{0%,100%{transform:rotate(-32deg)}55%{transform:rotate(16deg)}}@keyframes sig-sanae-takaichi-r{0%,100%{transform:rotate(32deg)}55%{transform:rotate(-16deg)}}.sig-sanae-takaichi-c{animation:sig-sanae-takaichi-c 1.2s ease-out infinite;transform-box:view-box;transform-origin:1.4px 12.6px}@keyframes sig-sanae-takaichi-c{0%{transform:rotate(-10deg)}20%{transform:rotate(8deg)}40%{transform:rotate(-5deg)}60%{transform:rotate(3deg)}100%{transform:rotate(0)}}.sig-sanae-takaichi-root{animation:sig-sanae-takaichi-bang 1.2s ease-in-out infinite}@keyframes sig-sanae-takaichi-bang{0%,50%,100%{transform:none}25%,75%{transform:translateY(0.45px)}}</style><path d=\"M1.4 12.8 L1.4 16.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.25\" stroke-linecap=\"round\"/><g class=\"sig-sanae-takaichi-c\"><ellipse cx=\"1.4\" cy=\"12.6\" rx=\"1.4\" ry=\"0.35\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.25\"/></g><path d=\"M4.6 15.6 L4 17 M7.4 15.6 L8 17\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linecap=\"round\"/><path d=\"M3.7 14.2 L3.7 15.6 Q6 16.5 8.3 15.6 L8.3 14.2 Z\" fill=\"#c8262c\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><ellipse cx=\"6\" cy=\"14.2\" rx=\"2.3\" ry=\"0.6\" fill=\"#f4f0ea\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><g class=\"sig-sanae-takaichi-l\"><path d=\"M3.4 12.6 L5.6 13.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.55\" stroke-linecap=\"round\"/><path d=\"M3.4 12.6 L5.6 13.8\" fill=\"none\" stroke=\"#e8c48a\" stroke-width=\"0.25\" stroke-linecap=\"round\"/><path d=\"M3.7 11.2 Q2.2 13.2 3.4 12.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><path d=\"M3.7 11.2 Q2.2 13.2 3.4 12.6\" fill=\"none\" stroke=\"#2457a8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"3.4\" cy=\"12.6\" r=\"0.75\" fill=\"#f4d0ac\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g><g class=\"sig-sanae-takaichi-r\"><path d=\"M8.6 12.6 L6.4 13.8\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"0.55\" stroke-linecap=\"round\"/><path d=\"M8.6 12.6 L6.4 13.8\" fill=\"none\" stroke=\"#e8c48a\" stroke-width=\"0.25\" stroke-linecap=\"round\"/><path d=\"M8.3 11.2 Q9.8 13.2 8.6 12.6\" fill=\"none\" stroke=\"#5b4636\" stroke-width=\"1.95\" stroke-linecap=\"round\"/><path d=\"M8.3 11.2 Q9.8 13.2 8.6 12.6\" fill=\"none\" stroke=\"#2457a8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"8.6\" cy=\"12.6\" r=\"0.75\" fill=\"#f4d0ac\" stroke=\"#5b4636\" stroke-width=\"0.3\"/></g>",
+    "bodyClass": "sig-sanae-takaichi-root"
    },
    "signature": {
-    "gesture": "fist",
+    "gesture": "custom",
     "trait": {
      "ko": "큰 진주 목걸이와 파란 정장, \"사나에 백\"이라 불리는 검은 토트백, 드럼 연주가 트레이드마크예요.",
      "en": "Her trademarks are pearls, blue suits, a black tote nicknamed the \"Sanae bag\" and playing the drums.",
@@ -217,10 +220,13 @@
     "headColor": "#333333",
     "face": "square",
     "brows": "flat",
-    "eyes": "hooded",
+    "eyes": "narrow",
     "mouth": "grin",
     "pin": "badge",
-    "pinColor": "#7a5ab0"
+    "pinColor": "#7a5ab0",
+    "overlay": {
+     "front": "<path d=\"M2 4.4 Q2.2 0.8 6.4 0.8 Q10.4 1 10.3 4.2 Q8.6 2.4 7 2.8 Q4.4 3 2 4.4 Z\" fill=\"#55504c\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><path d=\"M3.4 2.4 Q5.6 1.3 8.6 1.8\" fill=\"none\" stroke=\"#a39d97\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "clasp",
@@ -271,7 +277,9 @@
     "pin": "brooch",
     "pinColor": "#f2c641",
     "overlay": {
-     "front": "<path d=\"M1.6 7.6 q-1.2 1 0 2 q-1.3 1 0.1 2 q-0.9 1.1 0.6 1.8 M10.4 7.6 q1.2 1 0 2 q1.3 1 -0.1 2 q0.9 1.1 -0.6 1.8\" fill=\"none\" stroke=\"#3a2a22\" stroke-width=\"0.9\"/>"
+     "front": "<circle cx=\"1.3\" cy=\"6\" r=\"0.9\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"0.9\" cy=\"7.5\" r=\"0.9\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"1.3\" cy=\"9\" r=\"1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"1\" cy=\"10.4\" r=\"0.8\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"10.7\" cy=\"6\" r=\"0.9\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"11.1\" cy=\"7.5\" r=\"0.9\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"10.7\" cy=\"9\" r=\"1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"11\" cy=\"10.4\" r=\"0.8\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><path d=\"M1.6 5.6 Q1.6 1.6 6 1.5 Q10.4 1.6 10.4 5.6 Q9 4.2 8.4 5 L8 3.8 Q7.2 5.2 6.4 5 L6.2 3.8 Q5 5.4 4 5.2 L4.2 4 Q3 5.2 1.6 5.6 Z\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.22\"/>",
+     "left": "<circle cx=\"8.2\" cy=\"9\" r=\"1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"9.6\" cy=\"8.4\" r=\"1.1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"10.8\" cy=\"7\" r=\"1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"9\" cy=\"10.4\" r=\"0.9\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"10.4\" cy=\"9.8\" r=\"0.9\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/>",
+     "back": "<circle cx=\"2\" cy=\"7\" r=\"1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"1.8\" cy=\"9\" r=\"1.1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"3.2\" cy=\"10.4\" r=\"1.1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"5\" cy=\"10.8\" r=\"1.1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"7\" cy=\"10.8\" r=\"1.1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"8.8\" cy=\"10.4\" r=\"1.1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"10.2\" cy=\"9\" r=\"1.1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"10\" cy=\"7\" r=\"1\" fill=\"#2f201a\" stroke=\"#5b4636\" stroke-width=\"0.18\"/>"
     }
    },
    "signature": {
@@ -323,7 +331,7 @@
     "pin": "badge",
     "pinColor": "#7a5ab0",
     "overlay": {
-     "front": "<path d=\"M5.8 11.4 L6.2 11.15 M5.65 12.2 L6.35 11.75 M5.85 12.85 L6.3 12.55\" stroke=\"#ffffff\" stroke-width=\"0.2\"/>"
+     "front": "<path d=\"M5.8 11.4 L6.2 11.15 M5.65 12.2 L6.35 11.75 M5.85 12.85 L6.3 12.55\" stroke=\"#ffffff\" stroke-width=\"0.2\"/><path d=\"M2.4 3.6 Q2.4 1 4.4 1.2 Q5.6 0 7.2 0.9 Q9.6 0.8 9.8 3.4 Q8.2 2 6.8 2.8 Q5 1.8 2.4 3.6 Z\" fill=\"#231e1c\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><path d=\"M4.4 2 Q5.4 1.1 6.6 1.3 M7.4 1.8 Q8.6 1.7 9.2 2.6\" fill=\"none\" stroke=\"#6a615c\" stroke-width=\"0.18\" stroke-linecap=\"round\"/>"
     }
    },
    "signature": {
@@ -358,7 +366,7 @@
     "gender": "male",
     "build": "normal",
     "skin": "#efc59d",
-    "hair": "short",
+    "hair": "slick",
     "hairColor": "#2b2624",
     "glasses": "none",
     "facial": "none",
@@ -368,7 +376,7 @@
     "tie": "#b83a44",
     "head": "none",
     "headColor": "#333333",
-    "face": "round",
+    "face": "square",
     "brows": "flat",
     "eyes": "normal",
     "mouth": "smile",
@@ -422,7 +430,10 @@
     "eyes": "normal",
     "mouth": "smile",
     "pin": "badge",
-    "pinColor": "#7a5ab0"
+    "pinColor": "#7a5ab0",
+    "overlay": {
+     "front": "<path d=\"M2 4.6 Q1.8 1 5 0.9 Q10 0.4 10.4 4.6 Q8.4 1.8 4.6 2.8 Q3 3.2 2 4.6 Z\" fill=\"#3a3533\" stroke=\"#5b4636\" stroke-width=\"0.25\"/><path d=\"M4 2 Q6.6 0.9 9 2.4\" fill=\"none\" stroke=\"#7a706a\" stroke-width=\"0.18\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "nod",
@@ -456,13 +467,13 @@
     "gender": "female",
     "build": "normal",
     "skin": "#f3cba6",
-    "hair": "bob",
-    "hairColor": "#2f2826",
-    "glasses": "rimless",
+    "hair": "short",
+    "hairColor": "#4a2f24",
+    "glasses": "none",
     "facial": "none",
     "outfit": "skirtsuit",
-    "suit": "#5a5f7a",
-    "shirt": "#ffffff",
+    "suit": "#b9cde6",
+    "shirt": "#f4f6fb",
     "tie": null,
     "head": "none",
     "headColor": "#333333",
@@ -470,8 +481,13 @@
     "brows": "thin",
     "eyes": "normal",
     "mouth": "smile",
-    "pin": "brooch",
-    "pinColor": "#e8c46a"
+    "pin": "badge",
+    "pinColor": "#c9a13b",
+    "overlay": {
+     "front": "<circle cx=\"1.3\" cy=\"5.6\" r=\"0.85\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"1.1\" cy=\"7.1\" r=\"0.9\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"1.5\" cy=\"8.5\" r=\"0.8\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"10.7\" cy=\"5.6\" r=\"0.85\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"10.9\" cy=\"7.1\" r=\"0.9\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"10.5\" cy=\"8.5\" r=\"0.8\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><path d=\"M4.8 10.8 Q6 12.6 7.2 10.8\" fill=\"none\" stroke=\"#d9b04a\" stroke-width=\"0.12\" stroke-linecap=\"round\"/>",
+     "left": "<circle cx=\"8.6\" cy=\"8.2\" r=\"0.9\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"10\" cy=\"7.6\" r=\"0.9\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"10.6\" cy=\"6.2\" r=\"0.8\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/>",
+     "back": "<circle cx=\"2.2\" cy=\"8.4\" r=\"0.9\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"3.6\" cy=\"9.4\" r=\"0.9\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"5.2\" cy=\"9.8\" r=\"0.9\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"6.8\" cy=\"9.8\" r=\"0.9\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"8.4\" cy=\"9.4\" r=\"0.9\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/><circle cx=\"9.8\" cy=\"8.4\" r=\"0.9\" fill=\"#4a2f24\" stroke=\"#5b4636\" stroke-width=\"0.18\"/>"
+    }
    },
    "signature": {
     "gesture": "bow",
@@ -520,7 +536,10 @@
     "eyes": "normal",
     "mouth": "smile",
     "pin": "badge",
-    "pinColor": "#7a5ab0"
+    "pinColor": "#7a5ab0",
+    "overlay": {
+     "front": "<path d=\"M2.9 6.15 L5.5 6.15 M6.5 6.15 L9.1 6.15\" fill=\"none\" stroke=\"#3a3533\" stroke-width=\"0.25\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "clasp",
@@ -765,10 +784,13 @@
     "eyes": "normal",
     "mouth": "flat",
     "pin": "badge",
-    "pinColor": "#7a5ab0"
+    "pinColor": "#7a5ab0",
+    "overlay": {
+     "front": "<path d=\"M1.5 6 Q1 0.8 6 0.9 Q11 0.8 10.5 6 Q10 4.2 9.2 4.4 Q7.6 3 6.4 4.4 Q4 4.8 2.4 4.4 Q1.8 4.8 1.5 6 Z\" fill=\"#2e2420\" stroke=\"#5b4636\" stroke-width=\"0.25\"/>"
+    }
    },
    "signature": {
-    "gesture": "adjustglasses",
+    "gesture": "speak",
     "trait": {
      "ko": "",
      "en": "",
@@ -899,8 +921,8 @@
     "build": "slim",
     "skin": "#efc59d",
     "hair": "sidepart",
-    "hairColor": "#5a5550",
-    "glasses": "rimless",
+    "hairColor": "#2b2624",
+    "glasses": "none",
     "facial": "none",
     "outfit": "suit",
     "suit": "#232a3b",
@@ -995,21 +1017,24 @@
     "build": "broad",
     "skin": "#e6b88e",
     "hair": "short",
-    "hairColor": "#8a8480",
+    "hairColor": "#77726e",
     "glasses": "none",
     "facial": "none",
-    "outfit": "military",
-    "suit": "#1f2440",
-    "shirt": "#e8ecf2",
-    "tie": null,
+    "outfit": "suit",
+    "suit": "#171c33",
+    "shirt": "#cfdcf0",
+    "tie": "#15151f",
     "head": "none",
     "headColor": "#2a3450",
     "face": "square",
     "brows": "flat",
     "eyes": "narrow",
     "mouth": "smile",
-    "pin": "ribbon",
-    "pinColor": "#d6453d"
+    "pin": "none",
+    "pinColor": "#d6453d",
+    "overlay": {
+     "front": "<rect x=\"7\" y=\"11.6\" width=\"0.42\" height=\"0.25\" fill=\"#d6453d\" stroke=\"none\"/><rect x=\"7.45\" y=\"11.6\" width=\"0.42\" height=\"0.25\" fill=\"#4f9ad0\" stroke=\"none\"/><rect x=\"7.9\" y=\"11.6\" width=\"0.42\" height=\"0.25\" fill=\"#f2c641\" stroke=\"none\"/><rect x=\"7\" y=\"11.879999999999999\" width=\"0.42\" height=\"0.25\" fill=\"#e8ecf2\" stroke=\"none\"/><rect x=\"7.45\" y=\"11.879999999999999\" width=\"0.42\" height=\"0.25\" fill=\"#4a9a5a\" stroke=\"none\"/><rect x=\"7.9\" y=\"11.879999999999999\" width=\"0.42\" height=\"0.25\" fill=\"#d6453d\" stroke=\"none\"/><rect x=\"7\" y=\"12.16\" width=\"0.42\" height=\"0.25\" fill=\"#4f9ad0\" stroke=\"none\"/><rect x=\"7.45\" y=\"12.16\" width=\"0.42\" height=\"0.25\" fill=\"#f2c641\" stroke=\"none\"/><rect x=\"7.9\" y=\"12.16\" width=\"0.42\" height=\"0.25\" fill=\"#e8ecf2\" stroke=\"none\"/><rect x=\"3.9\" y=\"12.3\" width=\"1.1\" height=\"0.4\" fill=\"#e8ecf2\" stroke=\"#5b4636\" stroke-width=\"0.12\"/><circle cx=\"3.6\" cy=\"10.8\" r=\"0.22\" fill=\"#e8ecf2\" stroke=\"none\"/><circle cx=\"4.3\" cy=\"10.8\" r=\"0.22\" fill=\"#e8ecf2\" stroke=\"none\"/><circle cx=\"7.7\" cy=\"10.8\" r=\"0.22\" fill=\"#e8ecf2\" stroke=\"none\"/><circle cx=\"8.4\" cy=\"10.8\" r=\"0.22\" fill=\"#e8ecf2\" stroke=\"none\"/><path d=\"M2.8 3.2 Q4.6 1.5 7.4 1.7\" fill=\"none\" stroke=\"#c4beb8\" stroke-width=\"0.2\" stroke-linecap=\"round\"/>"
+    }
    },
    "signature": {
     "gesture": "salute",

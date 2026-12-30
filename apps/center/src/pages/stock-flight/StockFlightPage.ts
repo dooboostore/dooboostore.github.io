@@ -316,6 +316,7 @@ export default (w: Window) => {
               font-size: 11px;
             }
 
+          @media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */
            .stock-select {
              padding: 6px 10px;
              font-size: 12px;

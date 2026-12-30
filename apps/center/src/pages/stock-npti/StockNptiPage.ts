@@ -665,6 +665,7 @@ export default (w: Window) => {
           .card-header{background:var(--accent);color:white;padding:8px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border-radius:12px 12px 0 0}
           .card-title{font-size:15px;font-weight:700}
           .search-wrap{display:flex;gap:6px;align-items:center;position:relative;min-width:0;flex:1}
+          @media (hover: none) and (pointer: coarse) { input, select, textarea { font-size: 16px !important; } } /* iOS 포커스 자동 확대 방지 */
           .search-icon{font-size:12px;opacity:.6;color:#c7d2fe}
           .search-wrap input{flex:1;min-width:0;height:30px;padding:0 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.4);outline:none;font-size:12px;background:#fff;box-sizing:border-box}
           .search-wrap input:focus{border-color:#fff;box-shadow:0 0 0 2px rgba(255,255,255,0.25)}
