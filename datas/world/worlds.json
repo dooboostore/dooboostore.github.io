@@ -11,7 +11,640 @@
         "ko": "우리가 사는 태양계예요. 지구와 달, 태양과 여덟 행성, 명왕성까지 실제 모습 그대로 둘러볼 수 있어요.",
         "en": "Our own Solar System — Earth and the Moon, the Sun, the planets and Pluto, just as they really are.",
         "zh": "我们生活的太阳系。地球和月球、太阳、各大行星以及冥王星，都按真实模样呈现。"
-      }
+      },
+      "people": [
+        {
+          "book": {
+            "ko": "🇰🇷 대한민국",
+            "en": "🇰🇷 South Korea",
+            "zh": "🇰🇷 韩国"
+          },
+          "list": [
+            {
+              "use": "korea/people/gov-lee-jae-myung",
+              "world": "earth"
+            },
+            {
+              "use": "korea/people/gov-han-seong-sook",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇬🇷 그리스",
+            "en": "🇬🇷 Greece",
+            "zh": "🇬🇷 希腊"
+          },
+          "list": [
+            {
+              "use": "greece/people/gov-konstantinos-tasoulas",
+              "world": "earth"
+            },
+            {
+              "use": "greece/people/gov-kyriakos-mitsotakis",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇿🇦 남아프리카",
+            "en": "🇿🇦 South Africa",
+            "zh": "🇿🇦 南非"
+          },
+          "list": [
+            {
+              "use": "south-africa/people/gov-cyril-ramaphosa",
+              "world": "earth"
+            },
+            {
+              "use": "south-africa/people/gov-paul-mashatile",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇳🇱 네덜란드",
+            "en": "🇳🇱 Netherlands",
+            "zh": "🇳🇱 荷兰"
+          },
+          "list": [
+            {
+              "use": "netherlands/people/gov-willem-alexander",
+              "world": "earth"
+            },
+            {
+              "use": "netherlands/people/gov-rob-jetten",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇳🇿 뉴질랜드",
+            "en": "🇳🇿 New Zealand",
+            "zh": "🇳🇿 新西兰"
+          },
+          "list": [
+            {
+              "use": "new-zealand/people/gov-christopher-luxon",
+              "world": "earth"
+            },
+            {
+              "use": "new-zealand/people/gov-cindy-kiro",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇹🇼 대만",
+            "en": "🇹🇼 Taiwan",
+            "zh": "🇹🇼 台湾"
+          },
+          "list": [
+            {
+              "use": "taiwan/people/gov-lai-ching-te",
+              "world": "earth"
+            },
+            {
+              "use": "taiwan/people/gov-hsiao-bi-khim",
+              "world": "earth"
+            },
+            {
+              "use": "taiwan/people/gov-cho-jung-tai",
+              "world": "earth"
+            },
+            {
+              "use": "taiwan/people/gov-cheng-li-chiun",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇩🇪 독일",
+            "en": "🇩🇪 Germany",
+            "zh": "🇩🇪 德国"
+          },
+          "list": [
+            {
+              "use": "germany/people/gov-frank-walter-steinmeier",
+              "world": "earth"
+            },
+            {
+              "use": "germany/people/gov-friedrich-merz",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇷🇺 러시아",
+            "en": "🇷🇺 Russia",
+            "zh": "🇷🇺 俄罗斯"
+          },
+          "list": [
+            {
+              "use": "russia/people/gov-vladimir-putin",
+              "world": "earth"
+            },
+            {
+              "use": "russia/people/gov-mikhail-mishustin",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇲🇽 멕시코",
+            "en": "🇲🇽 Mexico",
+            "zh": "🇲🇽 墨西哥"
+          },
+          "list": [
+            {
+              "use": "mexico/people/gov-claudia-sheinbaum",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇲🇦 모로코",
+            "en": "🇲🇦 Morocco",
+            "zh": "🇲🇦 摩洛哥"
+          },
+          "list": [
+            {
+              "use": "morocco/people/gov-mohammed-vi",
+              "world": "earth"
+            },
+            {
+              "use": "morocco/people/gov-fatima-ezzahra-el-mansouri",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇺🇸 미국",
+            "en": "🇺🇸 United States",
+            "zh": "🇺🇸 美国"
+          },
+          "list": [
+            {
+              "use": "usa/people/gov-donald-trump",
+              "world": "earth"
+            },
+            {
+              "use": "usa/people/gov-jd-vance",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇻🇳 베트남",
+            "en": "🇻🇳 Vietnam",
+            "zh": "🇻🇳 越南"
+          },
+          "list": [
+            {
+              "use": "vietnam/people/gov-to-lam",
+              "world": "earth"
+            },
+            {
+              "use": "vietnam/people/gov-vo-thi-anh-xuan",
+              "world": "earth"
+            },
+            {
+              "use": "vietnam/people/gov-le-minh-hung",
+              "world": "earth"
+            },
+            {
+              "use": "vietnam/people/gov-pham-gia-tuc",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇰🇵 북한",
+            "en": "🇰🇵 North Korea",
+            "zh": "🇰🇵 朝鲜"
+          },
+          "list": [
+            {
+              "use": "northkorea/people/gov-kim-jong-un",
+              "world": "earth"
+            },
+            {
+              "use": "northkorea/people/gov-pak-thae-song",
+              "world": "earth"
+            },
+            {
+              "use": "northkorea/people/gov-kim-tok-hun",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇧🇷 브라질",
+            "en": "🇧🇷 Brazil",
+            "zh": "🇧🇷 巴西"
+          },
+          "list": [
+            {
+              "use": "brazil/people/gov-luiz-inacio-lula-da-silva",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇸🇦 사우디아라비아",
+            "en": "🇸🇦 Saudi Arabia",
+            "zh": "🇸🇦 沙特阿拉伯"
+          },
+          "list": [
+            {
+              "use": "saudi/people/gov-king-salman",
+              "world": "earth"
+            },
+            {
+              "use": "saudi/people/gov-mohammed-bin-salman",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇨🇭 스위스",
+            "en": "🇨🇭 Switzerland",
+            "zh": "🇨🇭 瑞士"
+          },
+          "list": [
+            {
+              "use": "switzerland/people/gov-guy-parmelin",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇪🇸 스페인",
+            "en": "🇪🇸 Spain",
+            "zh": "🇪🇸 西班牙"
+          },
+          "list": [
+            {
+              "use": "spain/people/gov-felipe-vi",
+              "world": "earth"
+            },
+            {
+              "use": "spain/people/gov-pedro-sanchez",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇦🇪 아랍에미리트",
+            "en": "🇦🇪 United Arab Emirates",
+            "zh": "🇦🇪 阿拉伯联合酋长国"
+          },
+          "list": [
+            {
+              "use": "uae/people/gov-mohamed-bin-zayed",
+              "world": "earth"
+            },
+            {
+              "use": "uae/people/gov-mohammed-bin-rashid",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇮🇸 아이슬란드",
+            "en": "🇮🇸 Iceland",
+            "zh": "🇮🇸 冰岛"
+          },
+          "list": [
+            {
+              "use": "iceland/people/gov-halla-tomasdottir",
+              "world": "earth"
+            },
+            {
+              "use": "iceland/people/gov-kristrun-frostadottir",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇬🇧 영국",
+            "en": "🇬🇧 United Kingdom",
+            "zh": "🇬🇧 英国"
+          },
+          "list": [
+            {
+              "use": "uk/people/gov-charles-iii",
+              "world": "earth"
+            },
+            {
+              "use": "uk/people/gov-andy-burnham",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇦🇺 오스트레일리아",
+            "en": "🇦🇺 Australia",
+            "zh": "🇦🇺 澳大利亚"
+          },
+          "list": [
+            {
+              "use": "australia/people/gov-anthony-albanese",
+              "world": "earth"
+            },
+            {
+              "use": "australia/people/gov-sam-mostyn",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇯🇴 요르단",
+            "en": "🇯🇴 Jordan",
+            "zh": "🇯🇴 约旦"
+          },
+          "list": [
+            {
+              "use": "jordan/people/gov-king-abdullah-ii",
+              "world": "earth"
+            },
+            {
+              "use": "jordan/people/gov-jafar-hassan",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇮🇷 이란",
+            "en": "🇮🇷 Iran",
+            "zh": "🇮🇷 伊朗"
+          },
+          "list": [
+            {
+              "use": "iran/people/gov-mojtaba-khamenei",
+              "world": "earth"
+            },
+            {
+              "use": "iran/people/gov-masoud-pezeshkian",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇪🇬 이집트",
+            "en": "🇪🇬 Egypt",
+            "zh": "🇪🇬 埃及"
+          },
+          "list": [
+            {
+              "use": "egypt/people/gov-abdel-fattah-el-sisi",
+              "world": "earth"
+            },
+            {
+              "use": "egypt/people/gov-mostafa-madbouly",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇮🇹 이탈리아",
+            "en": "🇮🇹 Italy",
+            "zh": "🇮🇹 意大利"
+          },
+          "list": [
+            {
+              "use": "italy/people/gov-sergio-mattarella",
+              "world": "earth"
+            },
+            {
+              "use": "italy/people/gov-giorgia-meloni",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇮🇳 인도",
+            "en": "🇮🇳 India",
+            "zh": "🇮🇳 印度"
+          },
+          "list": [
+            {
+              "use": "india/people/gov-droupadi-murmu",
+              "world": "earth"
+            },
+            {
+              "use": "india/people/gov-c-p-radhakrishnan",
+              "world": "earth"
+            },
+            {
+              "use": "india/people/gov-narendra-modi",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇯🇵 일본",
+            "en": "🇯🇵 Japan",
+            "zh": "🇯🇵 日本"
+          },
+          "list": [
+            {
+              "use": "japan/people/gov-emperor-naruhito",
+              "world": "earth"
+            },
+            {
+              "use": "japan/people/gov-sanae-takaichi",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇨🇳 중국",
+            "en": "🇨🇳 China",
+            "zh": "🇨🇳 中国"
+          },
+          "list": [
+            {
+              "use": "china/people/gov-xi-jinping",
+              "world": "earth"
+            },
+            {
+              "use": "china/people/gov-li-qiang",
+              "world": "earth"
+            },
+            {
+              "use": "china/people/gov-ding-xuexiang",
+              "world": "earth"
+            },
+            {
+              "use": "china/people/gov-he-lifeng",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇰🇭 캄보디아",
+            "en": "🇰🇭 Cambodia",
+            "zh": "🇰🇭 柬埔寨"
+          },
+          "list": [
+            {
+              "use": "cambodia/people/gov-norodom-sihamoni",
+              "world": "earth"
+            },
+            {
+              "use": "cambodia/people/gov-hun-sen",
+              "world": "earth"
+            },
+            {
+              "use": "cambodia/people/gov-hun-manet",
+              "world": "earth"
+            },
+            {
+              "use": "cambodia/people/gov-vongsey-vissoth",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇨🇦 캐나다",
+            "en": "🇨🇦 Canada",
+            "zh": "🇨🇦 加拿大"
+          },
+          "list": [
+            {
+              "use": "canada/people/gov-mark-carney",
+              "world": "earth"
+            },
+            {
+              "use": "canada/people/gov-louise-arbour",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇰🇪 케냐",
+            "en": "🇰🇪 Kenya",
+            "zh": "🇰🇪 肯尼亚"
+          },
+          "list": [
+            {
+              "use": "kenya/people/gov-william-ruto",
+              "world": "earth"
+            },
+            {
+              "use": "kenya/people/gov-kithure-kindiki",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇹🇭 태국",
+            "en": "🇹🇭 Thailand",
+            "zh": "🇹🇭 泰国"
+          },
+          "list": [
+            {
+              "use": "thailand/people/gov-maha-vajiralongkorn",
+              "world": "earth"
+            },
+            {
+              "use": "thailand/people/gov-anutin-charnvirakul",
+              "world": "earth"
+            },
+            {
+              "use": "thailand/people/gov-phipat-ratchakitprakarn",
+              "world": "earth"
+            },
+            {
+              "use": "thailand/people/gov-ekniti-nitithanprapas",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇹🇷 튀르키예",
+            "en": "🇹🇷 Türkiye",
+            "zh": "🇹🇷 土耳其"
+          },
+          "list": [
+            {
+              "use": "turkey/people/gov-recep-tayyip-erdogan",
+              "world": "earth"
+            },
+            {
+              "use": "turkey/people/gov-cevdet-yilmaz",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇵🇪 페루",
+            "en": "🇵🇪 Peru",
+            "zh": "🇵🇪 秘鲁"
+          },
+          "list": [
+            {
+              "use": "peru/people/gov-keiko-fujimori",
+              "world": "earth"
+            },
+            {
+              "use": "peru/people/gov-luis-galarreta",
+              "world": "earth"
+            }
+          ]
+        },
+        {
+          "book": {
+            "ko": "🇫🇷 프랑스",
+            "en": "🇫🇷 France",
+            "zh": "🇫🇷 法国"
+          },
+          "list": [
+            {
+              "use": "france/people/gov-emmanuel-macron",
+              "world": "earth"
+            },
+            {
+              "use": "france/people/gov-sebastien-lecornu",
+              "world": "earth"
+            }
+          ]
+        }
+      ]
     },
     "dune": {
       "name": {

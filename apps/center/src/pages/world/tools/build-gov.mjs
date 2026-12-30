@@ -300,6 +300,38 @@ function interior(gov) {
   put(`${dir}/sector.json`, JSON.stringify({ local: { size: [960, 600], ground: 'ground.svg' }, placements, labels }, null, 2) + '\n');
 }
 
+/** 태양계 책의 '인물' 칸: 나라별 대통령·총리 (한국 먼저, 나머지는 가나다) */
+function intro() {
+  const govs = readdirSync(`${D}/gov`).map((f) => read(`${D}/gov/${f}`));
+  const file = `${D}/worlds.json`;
+  let text = readFileSync(file, 'utf8');
+  const index = JSON.parse(text);
+  const sectors = index.worlds.find((w) => w.id === 'earth').sectors;
+  const dex = new Map(read(`${D}/entities.json`).entities.map((e) => [e.id, e]));
+  const flag = (cc) => String.fromCodePoint(...[...cc].map((c) => 0x1f1a5 + c.charCodeAt(0)));
+  const region = Object.fromEntries(LANG.map((l) => [l, new Intl.DisplayNames([l], { type: 'region' })]));
+  govs.sort((a, b) => (b.cc === 'KR') - (a.cc === 'KR') || region.ko.of(a.cc).localeCompare(region.ko.of(b.cc), 'ko'));
+  const people = govs.filter((g) => sectors.some((s) => s.id === g.residence.city.id)).map((g) => ({
+    book: Object.fromEntries(LANG.map((l) => [l, `${flag(g.cc)} ${region[l].of(g.cc)}`])),
+    list: g.officials.filter((o) => o.tier === 'head' || o.tier === 'pm').slice(0, 4)
+      .map((o) => ({ use: `${g.country}/people/gov-${o.id}`, world: 'earth' })).filter((p) => dex.has(p.use)),
+  }));
+  // worlds.json 은 큰 파일이라 solar 묶음 부분만 갈아 끼운다
+  const start = text.indexOf('{', text.indexOf('"solar":'));
+  let end = start;
+  for (let depth = 0, str = false; end < text.length; end++) {
+    const c = text[end];
+    if (str) { if (c === '\\') end++; else if (c === '"') str = false; }
+    else if (c === '"') str = true;
+    else if (c === '{') depth++;
+    else if (c === '}' && --depth === 0) break;
+  }
+  const solar = { ...index.systems.solar, people };
+  text = text.slice(0, start) + JSON.stringify(solar, null, 2).replace(/\n/g, '\n    ') + text.slice(end + 1);
+  JSON.parse(text);
+  writeFileSync(file, text);
+}
+
 const only = process.argv.slice(2);
 const countries = only.length ? only : readdirSync(`${D}/gov`).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5));
 for (const c of countries) {
@@ -325,3 +357,4 @@ for (const c of countries) {
   place(gov);
   console.log(`✓ ${c}: ${gov.officials.length}명`);
 }
+intro();
