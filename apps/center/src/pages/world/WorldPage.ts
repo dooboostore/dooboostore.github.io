@@ -2411,8 +2411,9 @@ export default (win: Window) => {
     private showInside(from?: LL) {
       const r = this.wrapEl.getBoundingClientRect();
       const [fx, fy] = from ?? [r.width / 2, r.height / 2];
-      this.insideEl.style.setProperty('--mx', `${fx - r.left}px`);
-      this.insideEl.style.setProperty('--my', `${fy - r.top}px`);
+      // 원의 중심은 화면 안으로: 건물이 화면 밖 멀리 있으면 원(150%)이 화면까지 닿지 않아, 실내가 열리고도 안 보였다
+      this.insideEl.style.setProperty('--mx', `${clamp(fx - r.left, 0, r.width)}px`);
+      this.insideEl.style.setProperty('--my', `${clamp(fy - r.top, 0, r.height)}px`);
       this.insideEl.classList.add('show');
       this.mountInside();
       this.writeInsideUrl();
