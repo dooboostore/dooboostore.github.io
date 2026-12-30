@@ -1,0 +1,1020 @@
+{
+ "country": "korea",
+ "cc": "KR",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "korea/landmark/cheong-wa-dae.svg",
+  "interior": "gov-korea",
+  "name": {
+   "ko": "청와대",
+   "en": "Cheong Wa Dae (Blue House)",
+   "zh": "青瓦台"
+  },
+  "desc": {
+   "ko": "푸른 기와지붕으로 유명한 대통령 집무 공간이에요. 북악산 자락에 자리하고 있고, 2025년 말 대통령 집무실이 다시 이곳으로 돌아왔어요.",
+   "en": "The presidential office famous for its blue tiled roof, at the foot of Mount Bugak. The president's office returned here in late 2025.",
+   "zh": "以青色琉璃瓦屋顶闻名的总统办公地，位于北岳山脚下。2025年底总统办公室迁回这里。"
+  },
+  "city": {
+   "id": "korea/seoul",
+   "name": {
+    "ko": "서울",
+    "en": "Seoul",
+    "zh": "首尔"
+   },
+   "desc": {
+    "ko": "한강이 흐르는 대한민국의 수도예요.",
+    "en": "The capital of South Korea, on the Han River.",
+    "zh": "韩国首都，汉江流经市区。"
+   },
+   "lat": 37.5665,
+   "lon": 126.978
+  },
+  "lat": 37.5866,
+  "lon": 126.9748
+ },
+ "officials": [
+  {
+   "id": "lee-jae-myung",
+   "role": {
+    "ko": "대통령",
+    "en": "President",
+    "zh": "总统"
+   },
+   "name": {
+    "ko": "이재명",
+    "en": "Lee Jae-myung",
+    "zh": "李在明"
+   },
+   "desc": {
+    "ko": "국가원수이자 행정부 수반으로 국정을 이끕니다. 2025년 6월부터 재임 중입니다.",
+    "en": "Head of state and government, leading the administration. In office since June 2025.",
+    "zh": "作为国家元首和政府首脑领导国政。2025年6月就任。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#f0c8a0",
+    "hair": "sidepart",
+    "hairColor": "#1f1b1a",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#25324a",
+    "shirt": "#ffffff",
+    "tie": "#2f5aa8",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#f2c641",
+    "overlay": {
+     "front": "<path d=\"M6 10.7 L5.55 12.2 L6 13.35 L6.45 12.2 Z\" fill=\"#2f5aa8\" stroke=\"#5b4636\" stroke-width=\"0.15\"/><path d=\"M5.8 11.45 L6.2 11.2 M5.62 12.3 L6.38 11.85 M5.85 12.95 L6.3 12.65\" stroke=\"#d6453d\" stroke-width=\"0.26\"/><path d=\"M5.72 11.85 L6.3 11.5 M5.75 12.65 L6.35 12.28\" stroke=\"#ffffff\" stroke-width=\"0.15\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "파랑·빨강·하양이 사선으로 섞인 \"통합 넥타이\"를 중요한 자리에 자주 맵니다.",
+     "en": "He often wears his blue, red and white striped \"unity tie\" on important occasions.",
+     "zh": "重要场合常系蓝、红、白斜纹的“团结领带”。"
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "han-seong-sook",
+   "role": {
+    "ko": "국무총리",
+    "en": "Prime Minister",
+    "zh": "国务总理"
+   },
+   "name": {
+    "ko": "한성숙",
+    "en": "Han Seong-sook",
+    "zh": "韩圣淑"
+   },
+   "desc": {
+    "ko": "대통령을 보좌하며 각 부처 업무를 총괄 조정합니다. 2026년 7월부터 맡고 있습니다.",
+    "en": "Assists the president and coordinates the ministries. In the post since July 2026.",
+    "zh": "辅佐总统，统筹协调各部门工作。2026年7月上任。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "female",
+    "build": "slim",
+    "skin": "#f3cfa9",
+    "hair": "bob",
+    "hairColor": "#1f1b1a",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#33405e",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "bow",
+    "trait": {
+     "ko": "네이비·블랙 같은 차분한 색의 재킷과 바지 정장을 즐겨 입습니다.",
+     "en": "Favours neat jacket-and-trouser suits in calm colours such as navy and black.",
+     "zh": "偏爱藏青、黑色等沉稳色调的裤装套装。"
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "lee-hyung-il",
+   "role": {
+    "ko": "경제부총리 겸 재정경제부 장관",
+    "en": "Deputy PM and Minister of Economy and Finance",
+    "zh": "经济副总理兼财政经济部长官"
+   },
+   "name": {
+    "ko": "이형일",
+    "en": "Lee Hyung-il",
+    "zh": "李亨日"
+   },
+   "desc": {
+    "ko": "나라 살림과 경제정책을 책임집니다. 2026년 9월부터 맡고 있습니다.",
+    "en": "Runs economic and fiscal policy. In the post since September 2026.",
+    "zh": "负责经济和财政政策。2026年9月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "sidepart",
+    "hairColor": "#2b2624",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2c3242",
+    "shirt": "#ffffff",
+    "tie": "#1f2a4a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "bae-kyung-hoon",
+   "role": {
+    "ko": "과학기술부총리 겸 과학기술정보통신부 장관",
+    "en": "Deputy PM and Minister of Science and ICT",
+    "zh": "科技副总理兼科学技术信息通信部长官"
+   },
+   "name": {
+    "ko": "배경훈",
+    "en": "Bae Kyung-hoon",
+    "zh": "裴庆勋"
+   },
+   "desc": {
+    "ko": "과학기술과 인공지능, 통신 정책을 맡습니다. 2025년 10월부터 맡고 있습니다.",
+    "en": "Oversees science, AI and communications policy. In the post since October 2025.",
+    "zh": "主管科技、人工智能和通信政策。2025年10月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#f0c8a0",
+    "hair": "short",
+    "hairColor": "#23201f",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1f2a44",
+    "shirt": "#ffffff",
+    "tie": "#3f7fbf",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "im-ung-soon",
+   "role": {
+    "ko": "외교부 장관",
+    "en": "Minister of Foreign Affairs",
+    "zh": "外交部长官"
+   },
+   "name": {
+    "ko": "임웅순",
+    "en": "Im Ung-soon",
+    "zh": "任雄淳"
+   },
+   "desc": {
+    "ko": "외교 정책과 재외국민 보호를 담당합니다. 2026년 12월에 취임했습니다.",
+    "en": "Handles diplomacy and protection of citizens abroad. Took office in December 2026.",
+    "zh": "负责外交政策和海外公民保护。2026年12月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#efc59d",
+    "hair": "short",
+    "hairColor": "#23201f",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232a3b",
+    "shirt": "#ffffff",
+    "tie": "#2f5aa8",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "hong-ihk-pyo",
+   "role": {
+    "ko": "통일부 장관",
+    "en": "Minister of Unification",
+    "zh": "统一部长官"
+   },
+   "name": {
+    "ko": "홍익표",
+    "en": "Hong Ihk-pyo",
+    "zh": "洪翼杓"
+   },
+   "desc": {
+    "ko": "남북 관계와 통일 정책을 맡습니다. 2026년 12월에 취임했습니다.",
+    "en": "Handles inter-Korean relations and unification policy. Took office in December 2026.",
+    "zh": "主管南北关系和统一政策。2026年12月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#f0c8a0",
+    "hair": "short",
+    "hairColor": "#2b2624",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#34415e",
+    "shirt": "#ffffff",
+    "tie": "#1f2a4a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#4f9a6a"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "lee-yong-chul",
+   "role": {
+    "ko": "법무부 장관",
+    "en": "Minister of Justice",
+    "zh": "法务部长官"
+   },
+   "name": {
+    "ko": "이용철",
+    "en": "Lee Yong-chul",
+    "zh": "李鎔喆"
+   },
+   "desc": {
+    "ko": "법 집행과 검찰, 교정 행정을 관장합니다. 2026년 11월부터 맡고 있습니다.",
+    "en": "Oversees legal affairs, prosecution and corrections. In the post since November 2026.",
+    "zh": "管理法务、检察和矫正事务。2026年11月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "sidepart",
+    "hairColor": "#55504c",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2b2b33",
+    "shirt": "#ffffff",
+    "tie": "#6a3a6a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "kang-shin-chul",
+   "role": {
+    "ko": "국방부 장관",
+    "en": "Minister of National Defense",
+    "zh": "国防部长官"
+   },
+   "name": {
+    "ko": "강신철",
+    "en": "Kang Shin-chul",
+    "zh": "姜信喆"
+   },
+   "desc": {
+    "ko": "국군을 관할하고 국방 정책을 이끕니다. 2026년 9월부터 맡고 있습니다.",
+    "en": "Leads defence policy and oversees the armed forces. In the post since September 2026.",
+    "zh": "管辖国军，领导国防政策。2026年9月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#e9bd94",
+    "hair": "short",
+    "hairColor": "#7a746e",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1f2a3a",
+    "shirt": "#ffffff",
+    "tie": "#7a2e2e",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#2f5aa8"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "han-jun-ho",
+   "role": {
+    "ko": "행정안전부 장관",
+    "en": "Minister of the Interior and Safety",
+    "zh": "行政安全部长官"
+   },
+   "name": {
+    "ko": "한준호",
+    "en": "Han Jun-ho",
+    "zh": "韩俊镐"
+   },
+   "desc": {
+    "ko": "지방행정과 재난 안전을 담당합니다. 2026년 12월부터 맡고 있습니다.",
+    "en": "Covers local government and disaster safety. In the post since December 2026.",
+    "zh": "负责地方行政和灾害安全。2026年12月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#f0c8a0",
+    "hair": "sidepart",
+    "hairColor": "#1f1c1b",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#26344f",
+    "shirt": "#ffffff",
+    "tie": "#3f6fb0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "fist",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "kang-yu-jung",
+   "role": {
+    "ko": "문화체육관광부 장관",
+    "en": "Minister of Culture, Sports and Tourism",
+    "zh": "文化体育观光部长官"
+   },
+   "name": {
+    "ko": "강유정",
+    "en": "Kang Yu-jung",
+    "zh": "姜由桢"
+   },
+   "desc": {
+    "ko": "문화, 체육, 관광 정책을 맡습니다. 2026년 12월부터 맡고 있습니다.",
+    "en": "Handles culture, sports and tourism. In the post since December 2026.",
+    "zh": "主管文化、体育和旅游。2026年12月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "build": "slim",
+    "skin": "#f5d3b0",
+    "hair": "bob",
+    "hairColor": "#2a2220",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#7a4a5e",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#e8c46a"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "song-mi-ryung",
+   "role": {
+    "ko": "농림축산식품부 장관",
+    "en": "Minister of Agriculture, Food and Rural Affairs",
+    "zh": "农林畜产食品部长官"
+   },
+   "name": {
+    "ko": "송미령",
+    "en": "Song Mi-ryung",
+    "zh": "宋美玲"
+   },
+   "desc": {
+    "ko": "농업과 식량, 농촌 정책을 책임집니다. 2023년 말부터 이어서 맡고 있습니다.",
+    "en": "Responsible for farming, food and rural policy. Serving since late 2023.",
+    "zh": "负责农业、粮食和农村政策。2023年底起任职至今。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "build": "normal",
+    "skin": "#f3cfa9",
+    "hair": "short",
+    "hairColor": "#2b2422",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#8a9098",
+    "shirt": "#23232a",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#7ab85a"
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://news.nate.com/view/20261229n03657"
+  },
+  {
+   "id": "kim-jung-kwan",
+   "role": {
+    "ko": "산업통상부 장관",
+    "en": "Minister of Trade and Industry",
+    "zh": "产业通商部长官"
+   },
+   "name": {
+    "ko": "김정관",
+    "en": "Kim Jung-kwan",
+    "zh": "金正官"
+   },
+   "desc": {
+    "ko": "산업 육성과 무역·통상 협상을 담당합니다. 2025년 7월부터 산업·통상을 맡아 왔습니다.",
+    "en": "Handles industrial policy and trade talks. Has led industry and trade since July 2025.",
+    "zh": "负责产业政策和贸易谈判。自2025年7月起主管产业与通商。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "sidepart",
+    "hairColor": "#2b2624",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#222b40",
+    "shirt": "#ffffff",
+    "tie": "#b0803a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "jeong-eun-kyeong",
+   "role": {
+    "ko": "보건복지부 장관",
+    "en": "Minister of Health and Welfare",
+    "zh": "保健福祉部长官"
+   },
+   "name": {
+    "ko": "정은경",
+    "en": "Jeong Eun-kyeong",
+    "zh": "郑银敬"
+   },
+   "desc": {
+    "ko": "의료와 방역, 복지 정책을 맡습니다. 2025년 7월부터 맡고 있습니다.",
+    "en": "Handles health care, disease control and welfare. In the post since July 2025.",
+    "zh": "主管医疗、防疫和福利。2025年7月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "build": "slim",
+    "skin": "#f3cfa9",
+    "hair": "short",
+    "hairColor": "#2f2826",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#4a4450",
+    "shirt": "#23232a",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "단정한 짧은 머리와 안경 차림으로 차분하게 설명하는 모습이 잘 알려져 있습니다.",
+     "en": "Well known for short hair, glasses and calm, careful briefings.",
+     "zh": "以短发配眼镜、沉稳细致的说明而广为人知。"
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "kim-sung-hwan",
+   "role": {
+    "ko": "기후에너지환경부 장관",
+    "en": "Minister of Climate, Energy and Environment",
+    "zh": "气候能源环境部长官"
+   },
+   "name": {
+    "ko": "김성환",
+    "en": "Kim Sung-hwan",
+    "zh": "金星焕"
+   },
+   "desc": {
+    "ko": "기후위기 대응과 에너지, 환경을 담당합니다. 2025년 10월부터 맡고 있습니다.",
+    "en": "Covers climate, energy and the environment. In the post since October 2025.",
+    "zh": "负责气候、能源和环境。2025年10月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "short",
+    "hairColor": "#6a6561",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f4a44",
+    "shirt": "#ffffff",
+    "tie": "#4f9a6a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#4f9a6a"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "hong-ji-seon",
+   "role": {
+    "ko": "국토교통부 장관",
+    "en": "Minister of Land, Infrastructure and Transport",
+    "zh": "国土交通部长官"
+   },
+   "name": {
+    "ko": "홍지선",
+    "en": "Hong Ji-seon",
+    "zh": "洪智善"
+   },
+   "desc": {
+    "ko": "주택, 도로, 철도, 항공 정책을 맡습니다. 2026년 9월부터 맡고 있습니다.",
+    "en": "Handles housing, roads, rail and aviation. In the post since September 2026.",
+    "zh": "主管住房、公路、铁路和航空。2026年9月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#f0c8a0",
+    "hair": "curly",
+    "hairColor": "#4a4644",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#33405a",
+    "shirt": "#ffffff",
+    "tie": "#5a7aa0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "kang-kum-sil",
+   "role": {
+    "ko": "국가정보원장",
+    "en": "Director of the National Intelligence Service",
+    "zh": "国家情报院院长"
+   },
+   "name": {
+    "ko": "강금실",
+    "en": "Kang Kum-sil",
+    "zh": "康锦实"
+   },
+   "desc": {
+    "ko": "국가 안보 정보를 수집하고 분석합니다. 2026년 12월에 임명장을 받았습니다.",
+    "en": "Collects and analyses national security intelligence. Received the appointment in December 2026.",
+    "zh": "搜集和分析国家安全情报。2026年12月受任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "female",
+    "build": "slim",
+    "skin": "#f3cfa9",
+    "hair": "short",
+    "hairColor": "#2b2422",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#2d2f3a",
+    "shirt": "#f4f0ea",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#c9a0d8"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://news.nate.com/view/20261228n12619"
+  },
+  {
+   "id": "wi-sung-lac",
+   "role": {
+    "ko": "국가안보실장",
+    "en": "National Security Adviser",
+    "zh": "国家安保室长"
+   },
+   "name": {
+    "ko": "위성락",
+    "en": "Wi Sung-lac",
+    "zh": "魏圣洛"
+   },
+   "desc": {
+    "ko": "대통령의 외교·안보 정책을 보좌합니다. 2025년 6월부터 맡고 있습니다.",
+    "en": "Advises the president on diplomacy and security. In the post since June 2025.",
+    "zh": "在外交安保政策上辅佐总统。2025年6月上任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "slim",
+    "skin": "#efc59d",
+    "hair": "slick",
+    "hairColor": "#3a3634",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232c42",
+    "shirt": "#ffffff",
+    "tie": "#3a5a8a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "adjustglasses",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%AC%EB%AA%85_%EC%A0%95%EB%B6%80%EC%9D%98_%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90"
+  },
+  {
+   "id": "lim-kwang-hyun",
+   "role": {
+    "ko": "대통령비서실장",
+    "en": "Presidential Chief of Staff",
+    "zh": "总统秘书室长"
+   },
+   "name": {
+    "ko": "임광현",
+    "en": "Lim Kwang-hyun",
+    "zh": "林光铉"
+   },
+   "desc": {
+    "ko": "대통령비서실을 이끌며 국정을 보좌합니다. 2026년 10월부터 맡고 있습니다.",
+    "en": "Runs the presidential office. In the post since October 2026.",
+    "zh": "领导总统秘书室，辅佐国政。2026年10月上任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#f0c8a0",
+    "hair": "sidepart",
+    "hairColor": "#2b2624",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a2f3e",
+    "shirt": "#ffffff",
+    "tie": "#4a6a9a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EB%8C%80%ED%86%B5%EB%A0%B9%EB%B9%84%EC%84%9C%EC%8B%A4%EC%9E%A5"
+  },
+  {
+   "id": "kim-seong-wan",
+   "role": {
+    "ko": "청와대 대변인",
+    "en": "Presidential Spokesperson",
+    "zh": "青瓦台发言人"
+   },
+   "name": {
+    "ko": "김성완",
+    "en": "Kim Seong-wan",
+    "zh": "金成完"
+   },
+   "desc": {
+    "ko": "대통령실의 입장을 국민과 언론에 알립니다. 2026년 12월 현재 브리핑을 맡고 있습니다.",
+    "en": "Explains the presidential office's position to the public and press. Giving the briefings as of December 2026.",
+    "zh": "向公众和媒体说明总统府立场。截至2026年12月负责发布会。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#f0c8a0",
+    "hair": "short",
+    "hairColor": "#2b2624",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#3a4256",
+    "shirt": "#ffffff",
+    "tie": "#6a8ab0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.president.go.kr/briefings"
+  },
+  {
+   "id": "kim-gyu-ha",
+   "role": {
+    "ko": "합동참모의장",
+    "en": "Chairman of the Joint Chiefs of Staff",
+    "zh": "联合参谋本部议长"
+   },
+   "name": {
+    "ko": "김규하",
+    "en": "Kim Gyu-ha",
+    "zh": "金圭夏"
+   },
+   "desc": {
+    "ko": "육·해·공군의 작전을 지휘하는 최고 군령권자입니다. 2026년 12월 22일 취임했습니다.",
+    "en": "Top officer commanding joint military operations. Took office on 22 December 2026.",
+    "zh": "指挥三军联合作战的最高军官。2026年12月22日就任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#e6b88e",
+    "hair": "buzz",
+    "hairColor": "#2b2624",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#4d5a3c",
+    "shirt": "#e8e4d0",
+    "tie": null,
+    "head": "cap",
+    "headColor": "#3f4a32",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "ribbon",
+    "pinColor": "#d6453d"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.newspim.com/news/view/20261222001039"
+  }
+ ]
+}

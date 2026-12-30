@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "korea/people/gov-lee-jae-myung",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "korea/people/gov-han-seong-sook",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "korea/people/gov-lee-hyung-il",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-bae-kyung-hoon",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-im-ung-soon",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-hong-ihk-pyo",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-lee-yong-chul",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-kang-shin-chul",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-han-jun-ho",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-kang-yu-jung",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-song-mi-ryung",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-kim-jung-kwan",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-jeong-eun-kyeong",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-kim-sung-hwan",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-hong-ji-seon",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-kang-kum-sil",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-wi-sung-lac",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-lim-kwang-hyun",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-kim-seong-wan",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "korea/people/gov-kim-gyu-ha",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "이재명",
+          "en": "Lee Jae-myung",
+          "zh": "李在明"
+        },
+        "desc": {
+          "ko": "국가원수이자 행정부 수반으로 국정을 이끕니다. 2025년 6월부터 재임 중입니다.",
+          "en": "Head of state and government, leading the administration. In office since June 2025.",
+          "zh": "作为国家元首和政府首脑领导国政。2025年6月就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국무총리",
+        "en": "Prime Minister",
+        "zh": "国务总理"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "한성숙",
+          "en": "Han Seong-sook",
+          "zh": "韩圣淑"
+        },
+        "desc": {
+          "ko": "대통령을 보좌하며 각 부처 업무를 총괄 조정합니다. 2026년 7월부터 맡고 있습니다.",
+          "en": "Assists the president and coordinates the ministries. In the post since July 2026.",
+          "zh": "辅佐总统，统筹协调各部门工作。2026年7月上任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "산수화",
+        "en": "Landscape mural",
+        "zh": "山水画"
+      },
+      "at": [
+        480,
+        90
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏔️",
+        "kind": "지명",
+        "title": {
+          "ko": "산수화",
+          "en": "Landscape mural",
+          "zh": "山水画"
+        },
+        "desc": {
+          "ko": "해와 달, 산과 물을 그린 큰 그림이에요.",
+          "en": "A large painting of sun, moon, mountains and water.",
+          "zh": "描绘日月山水的大幅画作。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "태극기",
+        "en": "Taegukgi",
+        "zh": "太极旗"
+      },
+      "at": [
+        216,
+        60
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇰🇷",
+        "kind": "지명",
+        "title": {
+          "ko": "태극기",
+          "en": "Taegukgi",
+          "zh": "太极旗"
+        },
+        "desc": {
+          "ko": "대한민국의 국기예요. 가운데 태극과 네 괘가 있어요.",
+          "en": "The flag of Korea, with the taegeuk and four trigrams.",
+          "zh": "韩国国旗，中间是太极，四角是卦象。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "봉황 문장",
+        "en": "Phoenix emblem",
+        "zh": "凤凰徽章"
+      },
+      "at": [
+        480,
+        16
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🦅",
+        "kind": "지명",
+        "title": {
+          "ko": "봉황 문장",
+          "en": "Phoenix emblem",
+          "zh": "凤凰徽章"
+        },
+        "desc": {
+          "ko": "봉황은 대통령을 상징하는 문양이에요.",
+          "en": "The phoenix is the symbol of the presidency.",
+          "zh": "凤凰是总统的象征纹样。"
+        }
+      }
+    }
+  ]
+}

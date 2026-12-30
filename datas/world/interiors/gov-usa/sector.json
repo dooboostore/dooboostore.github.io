@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "usa/people/gov-donald-trump",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "usa/people/gov-jd-vance",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "usa/people/gov-marco-rubio",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-pete-hegseth",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-scott-bessent",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-todd-blanche",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-doug-burgum",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-brooke-rollins",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-howard-lutnick",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-keith-sonderling",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-robert-f-kennedy-jr",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-sean-duffy",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-chris-wright",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-linda-mcmahon",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-markwayne-mullin",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-john-ratcliffe",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-jay-clayton",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-lee-zeldin",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-stephen-miller",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "usa/people/gov-dan-caine",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "도널드 트럼프",
+          "en": "Donald Trump",
+          "zh": "唐纳德·特朗普"
+        },
+        "desc": {
+          "ko": "국가원수이자 행정부 수반이며 군 통수권자예요. 2025년 1월 두 번째 임기를 시작했어요.",
+          "en": "Head of state and government and commander in chief. Began a second term in January 2025.",
+          "zh": "国家元首、政府首脑兼三军统帅。2025年1月开始第二个任期。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "부통령",
+        "en": "Vice President",
+        "zh": "副总统"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "J.D. 밴스",
+          "en": "JD Vance",
+          "zh": "J.D.万斯"
+        },
+        "desc": {
+          "ko": "대통령을 보좌하고 상원 의장을 겸해요. 2025년 1월부터 재임 중이에요.",
+          "en": "Assists the president and presides over the Senate. In office since January 2025.",
+          "zh": "辅佐总统并兼任参议院议长。2025年1月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "결단의 책상",
+        "en": "Resolute Desk",
+        "zh": "坚毅桌"
+      },
+      "at": [
+        480,
+        160
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🪵",
+        "kind": "지명",
+        "title": {
+          "ko": "결단의 책상",
+          "en": "Resolute Desk",
+          "zh": "坚毅桌"
+        },
+        "desc": {
+          "ko": "난파선 목재로 만든 책상으로, 영국 빅토리아 여왕이 선물했어요.",
+          "en": "Made from the timbers of a ship and given by Queen Victoria.",
+          "zh": "用船木制成、由维多利亚女王赠送的书桌。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "성조기",
+        "en": "Stars and Stripes",
+        "zh": "星条旗"
+      },
+      "at": [
+        180,
+        60
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇺🇸",
+        "kind": "지명",
+        "title": {
+          "ko": "성조기",
+          "en": "Stars and Stripes",
+          "zh": "星条旗"
+        },
+        "desc": {
+          "ko": "미국의 국기예요.",
+          "en": "The flag of the United States.",
+          "zh": "美国国旗。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "독수리 문장 카펫",
+        "en": "Eagle seal rug",
+        "zh": "鹰徽地毯"
+      },
+      "at": [
+        480,
+        405
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🦅",
+        "kind": "지명",
+        "title": {
+          "ko": "독수리 문장 카펫",
+          "en": "Eagle seal rug",
+          "zh": "鹰徽地毯"
+        },
+        "desc": {
+          "ko": "대통령 문장의 흰머리수리를 수놓은 카펫이에요.",
+          "en": "A rug bearing the bald eagle of the presidential seal.",
+          "zh": "织有总统徽章白头鹰的地毯。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+ "country": "usa",
+ "cc": "US",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "usa/landmark/white-house.svg",
+  "interior": "gov-usa",
+  "name": {
+   "ko": "백악관",
+   "en": "The White House",
+   "zh": "白宫"
+  },
+  "desc": {
+   "ko": "미국 대통령이 살며 일하는 하얀 저택이에요. 타원형 집무실 \"오벌 오피스\"가 유명해요.",
+   "en": "The white mansion where the US president lives and works, famous for the Oval Office.",
+   "zh": "美国总统居住和办公的白色宅邸，以椭圆形办公室闻名。"
+  },
+  "city": {
+   "id": "usa/washington",
+   "name": {
+    "ko": "워싱턴 D.C.",
+    "en": "Washington, D.C.",
+    "zh": "华盛顿特区"
+   },
+   "desc": {
+    "ko": "포토맥 강가에 자리한 미국의 수도예요.",
+    "en": "The capital of the United States, on the Potomac River.",
+    "zh": "波托马克河畔的美国首都。"
+   },
+   "lat": 38.9072,
+   "lon": -77.0369
+  },
+  "lat": 38.8977,
+  "lon": -77.0365
+ },
+ "officials": [
+  {
+   "id": "donald-trump",
+   "role": {
+    "ko": "대통령",
+    "en": "President",
+    "zh": "总统"
+   },
+   "name": {
+    "ko": "도널드 트럼프",
+    "en": "Donald Trump",
+    "zh": "唐纳德·特朗普"
+   },
+   "desc": {
+    "ko": "국가원수이자 행정부 수반이며 군 통수권자예요. 2025년 1월 두 번째 임기를 시작했어요.",
+    "en": "Head of state and government and commander in chief. Began a second term in January 2025.",
+    "zh": "国家元首、政府首脑兼三军统帅。2025年1月开始第二个任期。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#f0bd94",
+    "hair": "slick",
+    "hairColor": "#efd27a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1f2a44",
+    "shirt": "#ffffff",
+    "tie": "#c8262c",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "arched",
+    "eyes": "narrow",
+    "mouth": "pursed",
+    "pin": "flag",
+    "pinColor": "#3c5aa6",
+    "overlay": {
+     "front": "<path d=\"M1.3 5.6 C1 1.6 4.4 0.4 7.4 1 C10 1.4 11.4 3.4 10.8 6 C10.2 4.2 9.4 3.6 8 3.6 C5.6 4.4 3.2 4.2 1.9 3.6 C1.5 4.2 1.4 4.8 1.3 5.6 Z\" fill=\"#f2d883\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M2.4 3 Q5 1.4 9.4 2.4 M3 3.8 Q5.6 2.6 8.6 3\" fill=\"none\" stroke=\"#d9b65a\" stroke-width=\"0.25\"/><path d=\"M6 10.7 L5.5 14 L6 14.9 L6.5 14 Z\" fill=\"#c8262c\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "left": "<path d=\"M1.2 4.6 C1.6 1 6 0 8.8 1.2 C10.4 2 11 3.6 10.9 5 C9 3.6 6.4 3.4 4.6 4 C3.2 4.4 2 4.2 1.2 4.6 Z\" fill=\"#f2d883\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "fist",
+    "trait": {
+     "ko": "길게 내려 매는 빨간 넥타이, 주먹을 들어 올리는 동작, \"YMCA\" 춤이 트레이드마크예요.",
+     "en": "His trademarks are a long red tie, a raised fist and the \"YMCA\" dance.",
+     "zh": "标志是长长的红领带、高举的拳头和“YMCA”舞步。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "jd-vance",
+   "role": {
+    "ko": "부통령",
+    "en": "Vice President",
+    "zh": "副总统"
+   },
+   "name": {
+    "ko": "J.D. 밴스",
+    "en": "JD Vance",
+    "zh": "J.D.万斯"
+   },
+   "desc": {
+    "ko": "대통령을 보좌하고 상원 의장을 겸해요. 2025년 1월부터 재임 중이에요.",
+    "en": "Assists the president and presides over the Senate. In office since January 2025.",
+    "zh": "辅佐总统并兼任参议院议长。2025年1月起任职。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#f2c6a0",
+    "hair": "sidepart",
+    "hairColor": "#4a3426",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#1f2a44",
+    "shirt": "#ffffff",
+    "tie": "#a02a30",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "짙게 기른 수염과 엄지척이 눈에 띄어요.",
+     "en": "Recognisable for his full beard and a thumbs-up.",
+     "zh": "浓密的胡须和竖大拇指是他的特征。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "marco-rubio",
+   "role": {
+    "ko": "국무장관 겸 국가안보보좌관",
+    "en": "Secretary of State and National Security Adviser",
+    "zh": "国务卿兼国家安全顾问"
+   },
+   "name": {
+    "ko": "마코 루비오",
+    "en": "Marco Rubio",
+    "zh": "马可·鲁比奥"
+   },
+   "desc": {
+    "ko": "외교를 이끌고 국가안보 정책도 함께 조율해요. 2025년 1월 국무장관에 취임했어요.",
+    "en": "Leads diplomacy and also coordinates national security policy. Secretary of State since January 2025.",
+    "zh": "主持外交并统筹国家安全政策。2025年1月就任国务卿。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#eab98c",
+    "hair": "sidepart",
+    "hairColor": "#2e2019",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#222b45",
+    "shirt": "#ffffff",
+    "tie": "#2a4a8a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_cabinet_of_Donald_Trump"
+  },
+  {
+   "id": "pete-hegseth",
+   "role": {
+    "ko": "국방장관",
+    "en": "Secretary of Defense",
+    "zh": "国防部长"
+   },
+   "name": {
+    "ko": "피트 헤그세스",
+    "en": "Pete Hegseth",
+    "zh": "皮特·赫格塞思"
+   },
+   "desc": {
+    "ko": "미군과 국방부를 이끌어요. 2025년 1월부터 재임 중이에요.",
+    "en": "Leads the armed forces and the Pentagon. In office since January 2025.",
+    "zh": "领导美军和国防部。2025年1月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#e9b78c",
+    "hair": "slick",
+    "hairColor": "#5a4e46",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#26304a",
+    "shirt": "#ffffff",
+    "tie": "#1f3050",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#3c5aa6",
+    "overlay": {
+     "front": "<path d=\"M7.25 12.5 L8.3 12.5 L8.2 11.85 L7.9 12.15 L7.7 11.8 L7.45 12.15 Z\" fill=\"#d6453d\" stroke=\"#5b4636\" stroke-width=\"0.12\"/><path d=\"M7.3 12.3 L8.25 12.3\" stroke=\"#ffffff\" stroke-width=\"0.14\"/><rect x=\"7.35\" y=\"11.95\" width=\"0.3\" height=\"0.3\" fill=\"#3c5aa6\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "성조기 무늬 손수건을 가슴 주머니에 꽂는 차림으로 잘 알려져 있어요.",
+     "en": "Known for wearing an American-flag pocket square.",
+     "zh": "以胸袋插星条旗图案口袋巾的装扮为人熟知。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "scott-bessent",
+   "role": {
+    "ko": "재무장관",
+    "en": "Secretary of the Treasury",
+    "zh": "财政部长"
+   },
+   "name": {
+    "ko": "스콧 베선트",
+    "en": "Scott Bessent",
+    "zh": "斯科特·贝森特"
+   },
+   "desc": {
+    "ko": "나라의 재정과 경제정책을 맡아요. 2025년 1월부터 재임 중이에요.",
+    "en": "Manages federal finances and economic policy. In office since January 2025.",
+    "zh": "管理联邦财政和经济政策。2025年1月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "slim",
+    "skin": "#f1c8a4",
+    "hair": "sidepart",
+    "hairColor": "#a8a29a",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a3045",
+    "shirt": "#ffffff",
+    "tie": "#3a5a34",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "todd-blanche",
+   "role": {
+    "ko": "법무장관",
+    "en": "Attorney General",
+    "zh": "司法部长"
+   },
+   "name": {
+    "ko": "토드 블랜치",
+    "en": "Todd Blanche",
+    "zh": "托德·布兰奇"
+   },
+   "desc": {
+    "ko": "연방의 법 집행을 총괄해요. 2026년 8월 상원 인준을 받았어요.",
+    "en": "Heads federal law enforcement. Confirmed by the Senate in August 2026.",
+    "zh": "主管联邦执法。2026年8月获参议院确认。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#f0c4a0",
+    "hair": "short",
+    "hairColor": "#4a3a2e",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232a3c",
+    "shirt": "#ffffff",
+    "tie": "#b04a6a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.npr.org/2026/08/08/g-s1-137631/senate-confirms-todd-blanche-attorney-general"
+  },
+  {
+   "id": "doug-burgum",
+   "role": {
+    "ko": "내무장관",
+    "en": "Secretary of the Interior",
+    "zh": "内政部长"
+   },
+   "name": {
+    "ko": "더그 버검",
+    "en": "Doug Burgum",
+    "zh": "道格·伯格姆"
+   },
+   "desc": {
+    "ko": "국립공원과 공유지, 천연자원을 관리해요. 2025년 2월부터 재임 중이에요.",
+    "en": "Looks after national parks, public lands and resources. In office since February 2025.",
+    "zh": "管理国家公园、公有土地和自然资源。2025年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc4a0",
+    "hair": "slick",
+    "hairColor": "#857a70",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4a",
+    "shirt": "#dfe8f5",
+    "tie": "#c0303a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "brooke-rollins",
+   "role": {
+    "ko": "농무장관",
+    "en": "Secretary of Agriculture",
+    "zh": "农业部长"
+   },
+   "name": {
+    "ko": "브룩 롤린스",
+    "en": "Brooke Rollins",
+    "zh": "布鲁克·罗林斯"
+   },
+   "desc": {
+    "ko": "농업과 식품, 산림 정책을 맡아요. 2025년 2월부터 재임 중이에요.",
+    "en": "Handles farming, food and forestry. In office since February 2025.",
+    "zh": "主管农业、食品和林业。2025年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "build": "slim",
+    "skin": "#f5cdab",
+    "hair": "long",
+    "hairColor": "#4a2e1e",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#7a4a34",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "grin",
+    "pin": "brooch",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "howard-lutnick",
+   "role": {
+    "ko": "상무장관",
+    "en": "Secretary of Commerce",
+    "zh": "商务部长"
+   },
+   "name": {
+    "ko": "하워드 러트닉",
+    "en": "Howard Lutnick",
+    "zh": "霍华德·卢特尼克"
+   },
+   "desc": {
+    "ko": "무역과 산업, 통상 정책을 맡아요. 2025년 2월부터 재임 중이에요.",
+    "en": "Handles commerce, industry and trade. In office since February 2025.",
+    "zh": "主管商业、产业和贸易。2025年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#efc4a0",
+    "hair": "balding",
+    "hairColor": "#9a948c",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#232a40",
+    "shirt": "#ffffff",
+    "tie": "#8a8a9a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#3c5aa6",
+    "facialColor": "#a8a29a"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "keith-sonderling",
+   "role": {
+    "ko": "노동장관",
+    "en": "Secretary of Labor",
+    "zh": "劳工部长"
+   },
+   "name": {
+    "ko": "키스 손덜링",
+    "en": "Keith Sonderling",
+    "zh": "基思·桑德林"
+   },
+   "desc": {
+    "ko": "일자리와 노동 환경을 담당해요. 2026년 10월 정식 취임했어요.",
+    "en": "Covers jobs and workplaces. Took office formally in October 2026.",
+    "zh": "负责就业和劳动环境。2026年10月正式就任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#f0c4a0",
+    "hair": "short",
+    "hairColor": "#1f1a18",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#28324a",
+    "shirt": "#ffffff",
+    "tie": "#8ab0e0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Political_appointments_of_the_second_Trump_administration"
+  },
+  {
+   "id": "robert-f-kennedy-jr",
+   "role": {
+    "ko": "보건복지장관",
+    "en": "Secretary of Health and Human Services",
+    "zh": "卫生与公众服务部长"
+   },
+   "name": {
+    "ko": "로버트 F. 케네디 주니어",
+    "en": "Robert F. Kennedy Jr.",
+    "zh": "小罗伯特·肯尼迪"
+   },
+   "desc": {
+    "ko": "보건과 의료, 복지를 맡아요. 2025년 2월부터 재임 중이에요.",
+    "en": "Oversees health and human services. In office since February 2025.",
+    "zh": "主管卫生和公共服务。2025年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#dca273",
+    "hair": "slick",
+    "hairColor": "#9a948c",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a2e3a",
+    "shirt": "#ffffff",
+    "tie": "#223a5a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M6 10.7 L5.75 12.9 L6 13.4 L6.25 12.9 Z\" fill=\"#223a5a\" stroke=\"#5b4636\" stroke-width=\"0.15\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "폭이 좁은 넥타이를 즐겨 매고, 야외 운동을 좋아하는 것으로 알려져 있어요.",
+     "en": "Often wears skinny ties and is known as an outdoor enthusiast.",
+     "zh": "常系细领带，以热爱户外运动著称。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "sean-duffy",
+   "role": {
+    "ko": "교통장관",
+    "en": "Secretary of Transportation",
+    "zh": "交通部长"
+   },
+   "name": {
+    "ko": "숀 더피",
+    "en": "Sean Duffy",
+    "zh": "肖恩·达菲"
+   },
+   "desc": {
+    "ko": "도로, 철도, 항공 정책을 맡아요. 2025년 1월부터 재임 중이에요.",
+    "en": "Handles roads, rail and aviation. In office since January 2025.",
+    "zh": "主管公路、铁路和航空。2025年1月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#f0c09c",
+    "hair": "short",
+    "hairColor": "#4a3e36",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#243250",
+    "shirt": "#ffffff",
+    "tie": "#c0303a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "chris-wright",
+   "role": {
+    "ko": "에너지장관",
+    "en": "Secretary of Energy",
+    "zh": "能源部长"
+   },
+   "name": {
+    "ko": "크리스 라이트",
+    "en": "Chris Wright",
+    "zh": "克里斯·赖特"
+   },
+   "desc": {
+    "ko": "에너지와 국립연구소, 원자력 관련 업무를 맡아요. 2025년 2월부터 재임 중이에요.",
+    "en": "Covers energy, national labs and nuclear matters. In office since February 2025.",
+    "zh": "负责能源、国家实验室和核事务。2025年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "slim",
+    "skin": "#efc4a0",
+    "hair": "short",
+    "hairColor": "#a8a29a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#343c52",
+    "shirt": "#dfe8f5",
+    "tie": "#a8303a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "linda-mcmahon",
+   "role": {
+    "ko": "교육장관",
+    "en": "Secretary of Education",
+    "zh": "教育部长"
+   },
+   "name": {
+    "ko": "린다 맥마흔",
+    "en": "Linda McMahon",
+    "zh": "琳达·麦克马洪"
+   },
+   "desc": {
+    "ko": "교육 정책을 담당해요. 2025년 3월부터 재임 중이에요.",
+    "en": "Responsible for education policy. In office since March 2025.",
+    "zh": "负责教育政策。2025年3月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "build": "slim",
+    "skin": "#f3c9a8",
+    "hair": "short",
+    "hairColor": "#c8925a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#c8262c",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none",
+    "pinColor": "#f4f1ea"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "markwayne-mullin",
+   "role": {
+    "ko": "국토안보장관",
+    "en": "Secretary of Homeland Security",
+    "zh": "国土安全部长"
+   },
+   "name": {
+    "ko": "마크웨인 멀린",
+    "en": "Markwayne Mullin",
+    "zh": "马克韦恩·穆林"
+   },
+   "desc": {
+    "ko": "국경과 재난, 국내 안보를 맡아요. 2026년 3월부터 재임 중이에요.",
+    "en": "Covers borders, disasters and domestic security. In office since March 2026.",
+    "zh": "负责边境、灾害和国内安全。2026年3月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#e6b085",
+    "hair": "short",
+    "hairColor": "#4a3426",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#222a3a",
+    "shirt": "#ffffff",
+    "tie": "#b06a7a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#3c5aa6",
+    "facialColor": "#8a6a52"
+   },
+   "signature": {
+    "gesture": "fist",
+    "trait": {
+     "ko": "운동선수(종합격투기) 출신다운 다부진 체격이에요.",
+     "en": "Has the sturdy build of a former mixed martial arts fighter.",
+     "zh": "有着前综合格斗选手的结实体格。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "john-ratcliffe",
+   "role": {
+    "ko": "중앙정보국(CIA) 국장",
+    "en": "Director of the CIA",
+    "zh": "中央情报局局长"
+   },
+   "name": {
+    "ko": "존 랫클리프",
+    "en": "John Ratcliffe",
+    "zh": "约翰·拉特克利夫"
+   },
+   "desc": {
+    "ko": "해외 정보를 수집하고 분석하는 CIA를 이끌어요. 2025년 1월부터 재임 중이에요.",
+    "en": "Leads foreign intelligence collection and analysis. In office since January 2025.",
+    "zh": "领导对外情报搜集与分析。2025年1月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#f0c4a0",
+    "hair": "sidepart",
+    "hairColor": "#6a625a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a2e3c",
+    "shirt": "#ffffff",
+    "tie": "#2f6ac0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "jay-clayton",
+   "role": {
+    "ko": "국가정보국장",
+    "en": "Director of National Intelligence",
+    "zh": "国家情报总监"
+   },
+   "name": {
+    "ko": "제이 클레이튼",
+    "en": "Jay Clayton",
+    "zh": "杰伊·克莱顿"
+   },
+   "desc": {
+    "ko": "여러 정보기관을 총괄 조정해요. 2026년 8월에 취임했어요.",
+    "en": "Coordinates the intelligence agencies. Sworn in August 2026.",
+    "zh": "统筹各情报机构。2026年8月就任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc4a0",
+    "hair": "sidepart",
+    "hairColor": "#6a5240",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232c44",
+    "shirt": "#ffffff",
+    "tie": "#3a7a8a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "lee-zeldin",
+   "role": {
+    "ko": "환경보호청장",
+    "en": "EPA Administrator",
+    "zh": "环境保护署署长"
+   },
+   "name": {
+    "ko": "리 젤딘",
+    "en": "Lee Zeldin",
+    "zh": "李·泽尔丁"
+   },
+   "desc": {
+    "ko": "공기와 물 등 환경 보호를 담당해요. 2025년 1월부터 재임 중이에요.",
+    "en": "Responsible for protecting air, water and the environment. In office since January 2025.",
+    "zh": "负责保护空气、水和环境。2025年1月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc09c",
+    "hair": "balding",
+    "hairColor": "#4a3a2a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#28344a",
+    "shirt": "#ffffff",
+    "tie": "#e06a50",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States"
+  },
+  {
+   "id": "stephen-miller",
+   "role": {
+    "ko": "백악관 비서실장",
+    "en": "White House Chief of Staff",
+    "zh": "白宫办公厅主任"
+   },
+   "name": {
+    "ko": "스티븐 밀러",
+    "en": "Stephen Miller",
+    "zh": "斯蒂芬·米勒"
+   },
+   "desc": {
+    "ko": "백악관 참모진을 이끌며 대통령 일정을 총괄해요. 2026년 11월에 취임했어요.",
+    "en": "Runs the White House staff. Took over in November 2026.",
+    "zh": "领导白宫工作班子。2026年11月上任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "slim",
+    "skin": "#efc4a0",
+    "hair": "bald",
+    "hairColor": "#3a2e26",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#20242e",
+    "shirt": "#ffffff",
+    "tie": "#6a6a72",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "arched",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#3c5aa6"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.cnbc.com/2026/11/06/trump-stephen-miller-wiles-chief-of-staff.html"
+  },
+  {
+   "id": "dan-caine",
+   "role": {
+    "ko": "합참의장",
+    "en": "Chairman of the Joint Chiefs of Staff",
+    "zh": "参谋长联席会议主席"
+   },
+   "name": {
+    "ko": "댄 케인",
+    "en": "Dan Caine",
+    "zh": "丹·凯恩"
+   },
+   "desc": {
+    "ko": "대통령의 최고 군사 고문이에요. 2025년 4월부터 재임 중이에요.",
+    "en": "The president's principal military adviser. In office since April 2025.",
+    "zh": "总统的首席军事顾问。2025年4月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#eebd96",
+    "hair": "buzz",
+    "hairColor": "#9a948c",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#243050",
+    "shirt": "#dfe6f2",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "ribbon",
+    "pinColor": "#3c5aa6",
+    "overlay": {
+     "front": "<path d=\"M3.9 11.5 L5.2 11.5 M3.6 11.75 L4.55 11.5 L5.5 11.75\" fill=\"none\" stroke=\"#dfe3ea\" stroke-width=\"0.3\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "전투기 조종사 출신의 공군 장군이에요.",
+     "en": "An Air Force general and former fighter pilot.",
+     "zh": "战斗机飞行员出身的空军将领。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Dan_Caine"
+  }
+ ]
+}

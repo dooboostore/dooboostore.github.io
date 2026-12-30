@@ -1,0 +1,986 @@
+{
+ "country": "netherlands",
+ "cc": "NL",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "netherlands/landmark/catshuis.svg",
+  "interior": "gov-netherlands",
+  "name": {
+   "ko": "카츠하위스",
+   "en": "Catshuis",
+   "zh": "卡茨府"
+  },
+  "desc": {
+   "ko": "헤이그의 푸른 정원 속에 있는 네덜란드 총리 공식 관저입니다. 중요한 회의와 손님맞이가 이곳에서 열려요.",
+   "en": "The official residence of the Dutch Prime Minister, set in green parkland in The Hague and used for important meetings and receptions.",
+   "zh": "位于海牙绿地中的荷兰首相官邸，重要会议和接待常在此举行。"
+  },
+  "city": {
+   "id": "netherlands/the-hague",
+   "name": {
+    "ko": "헤이그",
+    "en": "The Hague",
+    "zh": "海牙"
+   },
+   "desc": {
+    "ko": "정부와 의회, 국제재판소가 있는 네덜란드의 행정 중심 도시입니다. 수도는 암스테르담이에요.",
+    "en": "The Netherlands’ seat of government and home to international courts, though Amsterdam is the capital.",
+    "zh": "荷兰政府和议会所在地，也是国际法院所在城市；首都则是阿姆斯特丹。"
+   },
+   "lat": 52.0705,
+   "lon": 4.3007
+  },
+  "lat": 52.0907,
+  "lon": 4.2831
+ },
+ "officials": [
+  {
+   "id": "willem-alexander",
+   "role": {
+    "ko": "국왕",
+    "en": "King",
+    "zh": "国王"
+   },
+   "name": {
+    "ko": "빌럼알렉산더르",
+    "en": "Willem-Alexander",
+    "zh": "威廉-亚历山大"
+   },
+   "desc": {
+    "ko": "국가 원수로서 나라를 대표하고 총리 임명 등 헌법상 역할을 맡습니다. 2013년 4월부터 이 자리에 있습니다.",
+    "en": "As head of state, the monarch represents the country and performs constitutional duties such as appointing the government. In this post since April 2013.",
+    "zh": "作为国家元首代表国家，并履行任命政府等宪法职责。2013年4月起任现职。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#fadcc4",
+    "hair": "short",
+    "hairColor": "#e6e3de",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#1f2a44",
+    "shirt": "#dbe8f7",
+    "tie": "#c0504a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<g fill=\"#f4c9c4\"><circle cx=\"5.9\" cy=\"11.4\" r=\"0.13\"/><circle cx=\"6.1\" cy=\"12\" r=\"0.13\"/><circle cx=\"5.9\" cy=\"12.6\" r=\"0.13\"/></g><path d=\"M7.2 11.7 L7.5 11.3 L7.8 11.7 L8.1 11.3 L8.3 11.9 L7.2 11.9 Z\" fill=\"#ffffff\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "희끗한 수염과 활짝 웃는 얼굴이 친근합니다.",
+     "en": "A greying beard and a broad, friendly smile.",
+     "zh": "花白胡须与爽朗笑容。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Willem-Alexander"
+  },
+  {
+   "id": "rob-jetten",
+   "role": {
+    "ko": "총리",
+    "en": "Prime Minister",
+    "zh": "首相"
+   },
+   "name": {
+    "ko": "로프 예턴",
+    "en": "Rob Jetten",
+    "zh": "罗布·耶滕"
+   },
+   "desc": {
+    "ko": "정부를 이끌고 내각 회의를 주재합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Leads the government and chairs cabinet meetings. In this post since February 2026.",
+    "zh": "领导政府并主持内阁会议。2026年2月起任现职。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "slim",
+    "skin": "#f6d3b3",
+    "hair": "sidepart",
+    "hairColor": "#2b2320",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1c2845",
+    "shirt": "#ffffff",
+    "tie": "#223a70",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#2b2320\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><g fill=\"#b9c6e8\"><circle cx=\"5.9\" cy=\"11.4\" r=\"0.13\"/><circle cx=\"6.1\" cy=\"12\" r=\"0.13\"/><circle cx=\"5.9\" cy=\"12.6\" r=\"0.13\"/></g>",
+     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#2b2320\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "라식 수술 뒤 안경 없이 활짝 웃는 모습이 익숙합니다.",
+     "en": "After laser eye surgery he is usually seen without glasses, smiling widely.",
+     "zh": "做过激光手术后，他通常不戴眼镜、笑容灿烂。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "dilan-yesilgoz",
+   "role": {
+    "ko": "부총리·국방장관",
+    "en": "Deputy PM and Defence Minister",
+    "zh": "副首相兼国防大臣"
+   },
+   "name": {
+    "ko": "딜란 예실괴즈",
+    "en": "Dilan Yeşilgöz",
+    "zh": "迪兰·耶希尔格兹"
+   },
+   "desc": {
+    "ko": "국방 정책과 군을 담당합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Oversees defence policy and the armed forces. In this post since February 2026.",
+    "zh": "负责国防政策和军队事务。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#eec19b",
+    "hair": "long",
+    "hairColor": "#4a3326",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#6e1f38",
+    "shirt": "#222226",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "flat",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M1.4 6 Q0.2 7.6 1.2 9 Q0.2 10.4 1.6 12 Q2.8 11 2.2 9.8 Q3 8.6 2 7.6 Z M10.6 6 Q11.8 7.6 10.8 9 Q11.8 10.4 10.4 12 Q9.2 11 9.8 9.8 Q9 8.6 10 7.6 Z\" fill=\"#4a3326\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><circle cx=\"1.35\" cy=\"8.2\" r=\"0.34\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"10.65\" cy=\"8.2\" r=\"0.34\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4.9 10.5 Q6 12.2 7.1 10.5\" fill=\"none\" stroke=\"#e0b23a\" stroke-width=\"0.2\"/><circle cx=\"6\" cy=\"11.5\" r=\"0.32\" fill=\"#e0b23a\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "left": "<circle cx=\"6.9\" cy=\"8.5\" r=\"0.34\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "자주색 재킷과 금빛 귀걸이 차림입니다.",
+     "en": "A burgundy jacket with gold earrings.",
+     "zh": "酒红色西装配金色耳环。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "bart-van-den-brink",
+   "role": {
+    "ko": "부총리·망명·이민장관",
+    "en": "Deputy PM, Asylum and Migration",
+    "zh": "副首相兼庇护与移民大臣"
+   },
+   "name": {
+    "ko": "바르트 판덴브링크",
+    "en": "Bart van den Brink",
+    "zh": "巴特·范登布林克"
+   },
+   "desc": {
+    "ko": "총리를 도와 내각의 정책을 조정합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Supports the prime minister and coordinates cabinet policy. In this post since February 2026.",
+    "zh": "协助总理并协调内阁政策。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#f6d3b3",
+    "hair": "bald",
+    "hairColor": "#6d6660",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#2a4a80",
+    "shirt": "#ffffff",
+    "tie": "#22335c",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M5.75 11.3 l0.55 0.35 M5.7 11.95 l0.6 0.4 M5.8 12.6 l0.4 0.28\" stroke=\"#d9dde4\" stroke-width=\"0.14\"/>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "민머리와 희끗한 짧은 수염이 특징입니다.",
+     "en": "A shaved head and short salt-and-pepper beard.",
+     "zh": "光头配花白短须。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "tom-berendsen",
+   "role": {
+    "ko": "외교장관",
+    "en": "Foreign Minister",
+    "zh": "外交大臣"
+   },
+   "name": {
+    "ko": "톰 베렌드센",
+    "en": "Tom Berendsen",
+    "zh": "汤姆·贝伦德森"
+   },
+   "desc": {
+    "ko": "외교 정책과 국제 관계를 담당합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Handles foreign policy and international relations. In this post since February 2026.",
+    "zh": "负责外交政策和国际关系。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#f6d3b3",
+    "hair": "short",
+    "hairColor": "#6d6660",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#8b8f99",
+    "shirt": "#ffffff",
+    "tie": "#1f2a4a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#6d6660\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#6d6660\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "david-van-weel",
+   "role": {
+    "ko": "법무·안보장관",
+    "en": "Minister of Justice and Security",
+    "zh": "司法与安全大臣"
+   },
+   "name": {
+    "ko": "다비트 판베일",
+    "en": "David van Weel",
+    "zh": "大卫·范韦尔"
+   },
+   "desc": {
+    "ko": "법 제도와 사법 행정을 담당합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Responsible for the legal system and justice administration. In this post since February 2026.",
+    "zh": "负责法律制度与司法行政。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#f4c3a8",
+    "hair": "short",
+    "hairColor": "#b8652f",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#24406e",
+    "shirt": "#dbe8f7",
+    "tie": "#1f2f55",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#b8652f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#b8652f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "pieter-heerma",
+   "role": {
+    "ko": "내무·왕국관계장관",
+    "en": "Minister of the Interior and Kingdom Relations",
+    "zh": "内政与王国关系大臣"
+   },
+   "name": {
+    "ko": "피터르 헤이르마",
+    "en": "Pieter Heerma",
+    "zh": "彼得·海尔马"
+   },
+   "desc": {
+    "ko": "내무 행정과 지방 업무를 담당합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Looks after internal affairs and public administration. In this post since February 2026.",
+    "zh": "负责内政与公共行政。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#f6d3b3",
+    "hair": "slick",
+    "hairColor": "#7a5234",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1a1f2e",
+    "shirt": "#ffffff",
+    "tie": "#c8202e",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "bow",
+    "trait": {
+     "ko": "키가 2m에 가까워 \"크고 친절한 거인\"이라는 별명이 있습니다.",
+     "en": "At about 2 metres tall he is nicknamed the big friendly giant.",
+     "zh": "身高约两米，被称为“友善的巨人”。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "rianne-letschert",
+   "role": {
+    "ko": "교육·문화·과학장관",
+    "en": "Minister of Education, Culture and Science",
+    "zh": "教育、文化与科学大臣"
+   },
+   "name": {
+    "ko": "리아너 레체르트",
+    "en": "Rianne Letschert",
+    "zh": "里安妮·莱彻特"
+   },
+   "desc": {
+    "ko": "학교 교육과 청소년 정책을 담당합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Responsible for schools and education policy. In this post since February 2026.",
+    "zh": "负责学校教育政策。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "skin": "#f6d3b3",
+    "hair": "long",
+    "hairColor": "#cfccc6",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#222833",
+    "shirt": "#16181f",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<circle cx=\"1.35\" cy=\"8.3\" r=\"0.55\" fill=\"none\" stroke=\"#e0b23a\" stroke-width=\"0.25\"/><circle cx=\"10.65\" cy=\"8.3\" r=\"0.55\" fill=\"none\" stroke=\"#e0b23a\" stroke-width=\"0.25\"/>",
+     "left": "<circle cx=\"6.9\" cy=\"8.6\" r=\"0.55\" fill=\"none\" stroke=\"#e0b23a\" stroke-width=\"0.25\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "은금빛 머리와 큼직한 고리 귀걸이가 눈에 띕니다.",
+     "en": "Ash-blonde hair and large hoop-style earrings.",
+     "zh": "浅金灰色头发和大圆环耳环。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "eelco-heinen",
+   "role": {
+    "ko": "재무장관",
+    "en": "Finance Minister",
+    "zh": "财政大臣"
+   },
+   "name": {
+    "ko": "에일코 헤이넌",
+    "en": "Eelco Heinen",
+    "zh": "埃尔科·海宁"
+   },
+   "desc": {
+    "ko": "예산과 조세, 재정 정책을 담당합니다. 2024년 7월부터 이 자리에 있습니다.",
+    "en": "Manages the budget, taxation and fiscal policy. In this post since July 2024.",
+    "zh": "负责预算、税收和财政政策。2024年7月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "normal",
+    "skin": "#f6d3b3",
+    "hair": "slick",
+    "hairColor": "#4a3326",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#1b2338",
+    "shirt": "#ffffff",
+    "tie": "#151a2a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "vincent-karremans",
+   "role": {
+    "ko": "인프라·수자원장관",
+    "en": "Minister of Infrastructure and Water Management",
+    "zh": "基础设施与水利大臣"
+   },
+   "name": {
+    "ko": "핀센트 카레만스",
+    "en": "Vincent Karremans",
+    "zh": "文森特·卡雷曼斯"
+   },
+   "desc": {
+    "ko": "도로·철도·항공 등 교통과 기반시설을 담당합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Responsible for transport and infrastructure. In this post since February 2026.",
+    "zh": "负责交通与基础设施。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "normal",
+    "skin": "#f6d3b3",
+    "hair": "sidepart",
+    "hairColor": "#7a5234",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1c2440",
+    "shirt": "#ffffff",
+    "tie": "#2a3a66",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#7a5234\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#7a5234\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "heleen-herbert",
+   "role": {
+    "ko": "경제·기후정책장관",
+    "en": "Minister of Economic Affairs and Climate Policy",
+    "zh": "经济事务与气候政策大臣"
+   },
+   "name": {
+    "ko": "헤일런 헤르버르트",
+    "en": "Heleen Herbert",
+    "zh": "海伦·赫伯特"
+   },
+   "desc": {
+    "ko": "경제와 산업, 통상 정책을 담당합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Handles economic, industrial and trade policy. In this post since February 2026.",
+    "zh": "负责经济、产业与贸易政策。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#eec19b",
+    "hair": "curly",
+    "hairColor": "#6d6660",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#f2ecdd",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<g fill=\"#6d6660\" stroke=\"#5b4636\" stroke-width=\"0.25\"><circle cx=\"1.4\" cy=\"7\" r=\"1\"/><circle cx=\"1.2\" cy=\"8.7\" r=\"0.95\"/><circle cx=\"1.8\" cy=\"10.2\" r=\"0.85\"/><circle cx=\"10.6\" cy=\"7\" r=\"1\"/><circle cx=\"10.8\" cy=\"8.7\" r=\"0.95\"/><circle cx=\"10.2\" cy=\"10.2\" r=\"0.85\"/></g><g stroke=\"none\"><circle cx=\"4\" cy=\"11.6\" r=\"0.35\" fill=\"#d4548a\"/><circle cx=\"8\" cy=\"12.2\" r=\"0.35\" fill=\"#4f8fc0\"/><circle cx=\"4.3\" cy=\"13.2\" r=\"0.3\" fill=\"#e0a030\"/><circle cx=\"7.6\" cy=\"13.4\" r=\"0.3\" fill=\"#6fa85a\"/></g>",
+     "left": "",
+     "back": "<g fill=\"#6d6660\" stroke=\"#5b4636\" stroke-width=\"0.2\"><circle cx=\"2.4\" cy=\"9.6\" r=\"1.1\"/><circle cx=\"4.2\" cy=\"10.4\" r=\"1.2\"/><circle cx=\"6\" cy=\"10.7\" r=\"1.2\"/><circle cx=\"7.8\" cy=\"10.4\" r=\"1.2\"/><circle cx=\"9.6\" cy=\"9.6\" r=\"1.1\"/></g>"
+    }
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "곱슬머리와 둥근 안경, 꽃무늬 수놓인 재킷이 화사합니다.",
+     "en": "Curly hair, round glasses and a floral embroidered jacket.",
+     "zh": "卷发、圆框眼镜和绣花外套十分亮眼。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "sophie-hermans",
+   "role": {
+    "ko": "보건·복지·체육장관",
+    "en": "Minister of Health, Welfare and Sport",
+    "zh": "卫生、福利与体育大臣"
+   },
+   "name": {
+    "ko": "소피 헤르만스",
+    "en": "Sophie Hermans",
+    "zh": "索菲·赫尔曼斯"
+   },
+   "desc": {
+    "ko": "국민 건강과 의료 정책을 담당합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Responsible for public health and healthcare. In this post since February 2026.",
+    "zh": "负责公共卫生与医疗政策。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#f6d3b3",
+    "hair": "curly",
+    "hairColor": "#b8652f",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#fbf8f2",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<g fill=\"#b8652f\" stroke=\"#5b4636\" stroke-width=\"0.25\"><circle cx=\"1.4\" cy=\"7\" r=\"1\"/><circle cx=\"1.2\" cy=\"8.7\" r=\"0.95\"/><circle cx=\"1.8\" cy=\"10.2\" r=\"0.85\"/><circle cx=\"10.6\" cy=\"7\" r=\"1\"/><circle cx=\"10.8\" cy=\"8.7\" r=\"0.95\"/><circle cx=\"10.2\" cy=\"10.2\" r=\"0.85\"/></g>",
+     "left": "",
+     "back": "<g fill=\"#b8652f\" stroke=\"#5b4636\" stroke-width=\"0.2\"><circle cx=\"2.4\" cy=\"9.6\" r=\"1.1\"/><circle cx=\"4.2\" cy=\"10.4\" r=\"1.2\"/><circle cx=\"6\" cy=\"10.7\" r=\"1.2\"/><circle cx=\"7.8\" cy=\"10.4\" r=\"1.2\"/><circle cx=\"9.6\" cy=\"9.6\" r=\"1.1\"/></g>"
+    }
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "풍성한 적갈색 곱슬머리와 흰 블라우스가 상징입니다.",
+     "en": "Voluminous auburn curls and a white blouse.",
+     "zh": "浓密的赤褐色卷发与白衬衫。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "hans-vijlbrief",
+   "role": {
+    "ko": "사회·고용장관",
+    "en": "Minister of Social Affairs and Employment",
+    "zh": "社会事务与就业大臣"
+   },
+   "name": {
+    "ko": "한스 페일브리프",
+    "en": "Hans Vijlbrief",
+    "zh": "汉斯·菲尔布里夫"
+   },
+   "desc": {
+    "ko": "일자리와 노동, 사회보장 정책을 담당합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Handles jobs, labour and social security. In this post since February 2026.",
+    "zh": "负责就业、劳动与社会保障。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#f4c3a8",
+    "hair": "balding",
+    "hairColor": "#6d6660",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#23262f",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "넥타이 없이 셔츠 깃을 연 편안한 차림입니다.",
+     "en": "A relaxed open-collar look without a tie.",
+     "zh": "不打领带的敞领造型。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "jaimi-van-essen",
+   "role": {
+    "ko": "농업·어업·식량안보·자연장관",
+    "en": "Minister of Agriculture, Fisheries, Food Security and Nature",
+    "zh": "农业、渔业、粮食安全与自然大臣"
+   },
+   "name": {
+    "ko": "야이미 판에선",
+    "en": "Jaimi van Essen",
+    "zh": "亚伊米·范埃森"
+   },
+   "desc": {
+    "ko": "농업과 식량, 농어촌 정책을 담당합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Responsible for agriculture, food and rural affairs. In this post since February 2026.",
+    "zh": "负责农业、粮食与农村事务。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "slim",
+    "skin": "#f6d3b3",
+    "hair": "slick",
+    "hairColor": "#7a5234",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1b2338",
+    "shirt": "#ffffff",
+    "tie": "#9fb8a8",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#7a5234\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#7a5234\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "얇은 금속테 안경과 매끈하게 넘긴 머리가 눈에 띕니다.",
+     "en": "Thin metal glasses and neatly swept-back hair.",
+     "zh": "细金属框眼镜与整齐后梳的头发。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "willemijn-aerdts",
+   "role": {
+    "ko": "디지털 담당 국무차관",
+    "en": "State Secretary for the Digital Economy",
+    "zh": "数字经济国务秘书"
+   },
+   "name": {
+    "ko": "빌레메인 아르츠",
+    "en": "Willemijn Aerdts",
+    "zh": "威勒麦因·阿尔茨"
+   },
+   "desc": {
+    "ko": "디지털 경제와 디지털 주권 정책을 맡습니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Handles the digital economy and digital sovereignty. In this post since February 2026.",
+    "zh": "负责数字经济与数字主权政策。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#fadcc4",
+    "hair": "long",
+    "hairColor": "#b8652f",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#5f7360",
+    "shirt": null,
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M1.4 6 Q0.2 7.6 1.2 9 Q0.2 10.4 1.6 12 Q2.8 11 2.2 9.8 Q3 8.6 2 7.6 Z M10.6 6 Q11.8 7.6 10.8 9 Q11.8 10.4 10.4 12 Q9.2 11 9.8 9.8 Q9 8.6 10 7.6 Z\" fill=\"#b8652f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "긴 붉은빛 금발과 환한 웃음이 인상적입니다.",
+     "en": "Long strawberry-blonde hair and a bright smile.",
+     "zh": "长长的红金色头发与灿烂笑容。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "stientje-van-veldhoven",
+   "role": {
+    "ko": "기후정책·녹색성장장관",
+    "en": "Minister for Climate Policy and Green Growth",
+    "zh": "气候政策与绿色增长大臣"
+   },
+   "name": {
+    "ko": "스틴처 판펠트호번",
+    "en": "Stientje van Veldhoven",
+    "zh": "斯廷彻·范费尔德霍芬"
+   },
+   "desc": {
+    "ko": "환경과 기후, 에너지 전환 정책을 담당합니다. 2026년 2월부터 이 자리에 있습니다.",
+    "en": "Handles environment, climate and energy policy. In this post since February 2026.",
+    "zh": "负责环境、气候与能源政策。2026年2月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#fadcc4",
+    "hair": "bob",
+    "hairColor": "#dcbc80",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#6b2b3a",
+    "shirt": "#8a3a4a",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<circle cx=\"1.35\" cy=\"8.2\" r=\"0.34\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"10.65\" cy=\"8.2\" r=\"0.34\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "left": "<circle cx=\"6.9\" cy=\"8.5\" r=\"0.34\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "어깨 길이의 금발 단발과 자주색 옷차림입니다.",
+     "en": "A shoulder-length blonde bob and a wine-coloured outfit.",
+     "zh": "齐肩金色短发配酒红色衣装。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  },
+  {
+   "id": "thom-van-campen",
+   "role": {
+    "ko": "하원의장",
+    "en": "Speaker of the House",
+    "zh": "议长"
+   },
+   "name": {
+    "ko": "톰 판캄펀",
+    "en": "Thom van Campen",
+    "zh": "汤姆·范坎彭"
+   },
+   "desc": {
+    "ko": "의회 회의를 진행하고 의회를 대표합니다. 2025년 11월부터 이 자리에 있습니다.",
+    "en": "Chairs parliamentary sittings and represents parliament. In this post since November 2025.",
+    "zh": "主持议会会议并代表议会。2025年11月起任现职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "slim",
+    "skin": "#f6d3b3",
+    "hair": "curly",
+    "hairColor": "#4a3326",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2b2f36",
+    "shirt": "#ffffff",
+    "tie": "#1c1f2a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "풍성한 갈색 곱슬머리의 젊은 의장입니다.",
+     "en": "A young Speaker with a full head of brown curls.",
+     "zh": "顶着一头浓密棕色卷发的年轻议长。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Thom_van_Campen"
+  },
+  {
+   "id": "onno-eichelsheim",
+   "role": {
+    "ko": "합참의장",
+    "en": "Chief of Defence",
+    "zh": "国防参谋长"
+   },
+   "name": {
+    "ko": "오노 에이헐스헤임",
+    "en": "Onno Eichelsheim",
+    "zh": "翁诺·艾谢尔斯海姆"
+   },
+   "desc": {
+    "ko": "군의 최고 지휘관으로 국방 작전을 총괄합니다. 2021년 4월부터 이 자리에 있습니다.",
+    "en": "The most senior military officer, in charge of defence operations. In this post since April 2021.",
+    "zh": "最高军事指挥官，统筹国防行动。2021年4月起任现职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#f6d3b3",
+    "hair": "balding",
+    "hairColor": "#cfccc6",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#27365c",
+    "shirt": "#cfe0f2",
+    "tie": "#141a30",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "ribbon",
+    "pinColor": "#d6453d",
+    "overlay": {
+     "front": "<path d=\"M3.6 11.1 Q4.4 10.9 4.8 11.2 Q5.2 10.9 6 11.1 Q5.2 11.5 4.8 11.4 Q4.4 11.5 3.6 11.1 Z\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><g stroke=\"#5b4636\" stroke-width=\"0.2\"><path d=\"M3.8 11.5 h2 v0.45 h-2 Z\" fill=\"#d6453d\"/><path d=\"M3.8 12 h2 v0.45 h-2 Z\" fill=\"#4f9a5e\"/><path d=\"M3.8 12.5 h2 v0.45 h-2 Z\" fill=\"#f2c641\"/></g>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "공군 제복의 조종 휘장과 약장이 눈에 띕니다.",
+     "en": "Aviator wings and ribbons on an air force uniform.",
+     "zh": "空军制服上的飞行徽章与勋表。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Onno_Eichelsheim"
+  }
+ ]
+}

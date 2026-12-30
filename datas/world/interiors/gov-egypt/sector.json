@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "egypt/people/gov-abdel-fattah-el-sisi",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "egypt/people/gov-mostafa-madbouly",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "egypt/people/gov-hussein-issa",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-badr-abdelatty",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-ashraf-salem-zaher",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-ahmed-kouchouk",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-mahmoud-tawfik",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-mahmoud-helmy-el-sherif",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-mohamed-abdel-latif",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-abdelaziz-konsowa",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-khaled-abdel-ghaffar",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-khaled-hashem",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-raafat-hendy",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-manal-awad",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-hassan-raddad",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-kamel-al-wazir",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-alaa-farouk",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-hassan-rashad",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-ahmed-fathy-khalifa",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "egypt/people/gov-mohamed-el-shennawy",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "압델 파타 엘시시",
+          "en": "Abdel Fattah el-Sisi",
+          "zh": "阿卜杜勒-法塔赫·塞西"
+        },
+        "desc": {
+          "ko": "국가원수로서 국정 전반을 이끌고 군 통수권을 맡아요. 2014년 6월부터 이 직책을 맡고 있어요.",
+          "en": "As head of state, leads national affairs and commands the armed forces. In office since June 2014.",
+          "zh": "作为国家元首统领国政并统帅军队。自2014年6月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "总理"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "모스타파 마드불리",
+          "en": "Mostafa Madbouly",
+          "zh": "穆斯塔法·马德布利"
+        },
+        "desc": {
+          "ko": "내각을 이끌고 정부 정책을 총괄해요. 2018년 6월부터 이 직책을 맡고 있어요.",
+          "en": "Heads the cabinet and coordinates government policy. In office since June 2018.",
+          "zh": "领导内阁并统筹政府政策。自2018年6月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국기",
+        "en": "National flag",
+        "zh": "国旗"
+      },
+      "at": [
+        385,
+        130
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🚩",
+        "kind": "지명",
+        "title": {
+          "ko": "국기",
+          "en": "National flag",
+          "zh": "国旗"
+        },
+        "desc": {
+          "ko": "빨강·하양·검정 띠 가운데에 살라딘의 독수리가 있어요.",
+          "en": "Red, white and black bands with the Eagle of Saladin.",
+          "zh": "红白黑三色带中央是萨拉丁之鹰。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "살라딘의 독수리",
+        "en": "Eagle of Saladin",
+        "zh": "萨拉丁之鹰"
+      },
+      "at": [
+        480,
+        92
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🦅",
+        "kind": "지명",
+        "title": {
+          "ko": "살라딘의 독수리",
+          "en": "Eagle of Saladin",
+          "zh": "萨拉丁之鹰"
+        },
+        "desc": {
+          "ko": "이집트의 국장이에요.",
+          "en": "The national emblem of Egypt.",
+          "zh": "埃及国徽。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "샹들리에",
+        "en": "Chandelier",
+        "zh": "枝形吊灯"
+      },
+      "at": [
+        180,
+        45
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "💡",
+        "kind": "지명",
+        "title": {
+          "ko": "샹들리에",
+          "en": "Chandelier",
+          "zh": "枝形吊灯"
+        },
+        "desc": {
+          "ko": "궁전 천장을 밝히는 커다란 조명이에요.",
+          "en": "A grand light over the palace hall.",
+          "zh": "照亮宫殿大厅的大吊灯。"
+        }
+      }
+    }
+  ]
+}

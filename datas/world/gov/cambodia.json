@@ -1,0 +1,1058 @@
+{
+ "country": "cambodia",
+ "cc": "KH",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "cambodia/landmark/peace-palace.svg",
+  "interior": "gov-cambodia",
+  "name": {
+   "ko": "평화궁",
+   "en": "Peace Palace",
+   "zh": "和平大廈"
+  },
+  "desc": {
+   "ko": "프놈펜에서 총리가 일하고 손님을 맞는 정부 청사예요. 겹겹이 솟은 크메르 전통 지붕이 눈에 띄어요.",
+   "en": "The Phnom Penh government building where the prime minister works and receives guests, topped with tiered Khmer roofs.",
+   "zh": "首相辦公與接待賓客的金邊政府建築，屋頂為層疊的高棉傳統樣式。"
+  },
+  "city": {
+   "id": "cambodia/phnom-penh",
+   "name": {
+    "ko": "프놈펜",
+    "en": "Phnom Penh",
+    "zh": "金邊"
+   },
+   "desc": {
+    "ko": "메콩강과 톤레삽강이 만나는 캄보디아의 수도예요.",
+    "en": "Cambodia’s capital where the Mekong and Tonle Sap rivers meet.",
+    "zh": "柬埔寨首都，湄公河與洞里薩河交匯處。"
+   },
+   "lat": 11.5564,
+   "lon": 104.9282
+  },
+  "lat": 11.5636,
+  "lon": 104.9262
+ },
+ "officials": [
+  {
+   "id": "norodom-sihamoni",
+   "role": {
+    "ko": "국왕",
+    "en": "King",
+    "zh": "國王"
+   },
+   "name": {
+    "ko": "노로돔 시하모니",
+    "en": "King Norodom Sihamoni",
+    "zh": "諾羅敦·西哈莫尼"
+   },
+   "desc": {
+    "ko": "국왕은 국가원수이자 국가 통합의 상징이에요. 2004년에 즉위했어요.",
+    "en": "The King is head of state and symbol of national unity. He has reigned since 2004.",
+    "zh": "國王是國家元首與民族團結象徵，2004年即位。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#dba57b",
+    "hair": "bald",
+    "hairColor": "#3a3330",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a2f45",
+    "shirt": "#ffffff",
+    "tie": "#c9a227",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#c9a227"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "젊은 시절 프라하에서 고전무용을 배우고 프랑스에서 발레를 가르친 무용가예요.",
+     "en": "A trained dancer who studied classical dance in Prague and later taught ballet in France.",
+     "zh": "年輕時在布拉格習古典舞，後在法國教授芭蕾。"
+    }
+   }
+  },
+  {
+   "id": "hun-sen",
+   "role": {
+    "ko": "상원의장",
+    "en": "President of the Senate",
+    "zh": "參議院主席"
+   },
+   "name": {
+    "ko": "훈 센",
+    "en": "Hun Sen",
+    "zh": "洪森"
+   },
+   "desc": {
+    "ko": "상원을 이끌고 국왕이 부재할 때 국가원수를 대행해요. 2024년 4월부터 상원의장이에요.",
+    "en": "Leads the Senate and acts as head of state when the King is away. Senate President since April 2024.",
+    "zh": "主持參議院，國王離境時代行元首職權。2024年4月起任參議院主席。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#c98d62",
+    "hair": "sidepart",
+    "hairColor": "#3d3835",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1f2a44",
+    "shirt": "#ffffff",
+    "tie": "#a8262c",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#032ea1",
+    "overlay": {
+     "front": "<circle cx=\"9.45\" cy=\"13.4\" r=\"0.55\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"9.45\" cy=\"13.4\" r=\"0.25\" fill=\"#ffffff\"/>",
+     "left": "<circle cx=\"6.2\" cy=\"13.5\" r=\"0.55\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"6.2\" cy=\"13.5\" r=\"0.25\" fill=\"#ffffff\"/>",
+     "back": ""
+    }
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "손목시계를 좋아하는 것으로 알려져 있어요.",
+     "en": "Known for his fondness for wristwatches.",
+     "zh": "以喜愛手錶聞名。"
+    }
+   }
+  },
+  {
+   "id": "khuon-sudary",
+   "role": {
+    "ko": "국회의장",
+    "en": "President of the National Assembly",
+    "zh": "國會主席"
+   },
+   "name": {
+    "ko": "쿠온 수다리",
+    "en": "Khuon Sudary",
+    "zh": "昆索達麗"
+   },
+   "desc": {
+    "ko": "국회를 이끌며 법안 심의를 주재해요. 여성 최초의 캄보디아 국회의장이에요.",
+    "en": "Leads the National Assembly. The first woman to hold the post.",
+    "zh": "主持國會審議，是首位女性國會主席。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#d9a277",
+    "hair": "bob",
+    "hairColor": "#2b211e",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#7a2f5a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#f2c641"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "hun-manet",
+   "role": {
+    "ko": "총리",
+    "en": "Prime Minister",
+    "zh": "首相"
+   },
+   "name": {
+    "ko": "훈 마넷",
+    "en": "Hun Manet",
+    "zh": "洪瑪奈"
+   },
+   "desc": {
+    "ko": "정부를 이끌어요. 2023년 8월부터 총리예요.",
+    "en": "Heads the government. Prime minister since August 2023.",
+    "zh": "領導政府。2023年8月起任首相。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d9a277",
+    "hair": "sidepart",
+    "hairColor": "#15110f",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1d2b4f",
+    "shirt": "#ffffff",
+    "tie": "#2b4f9e",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "vongsey-vissoth",
+   "role": {
+    "ko": "상임 부총리",
+    "en": "Permanent Deputy Prime Minister",
+    "zh": "常務副首相"
+   },
+   "name": {
+    "ko": "웡세이 위솟",
+    "en": "Vongsey Vissoth",
+    "zh": "翁賽·維索"
+   },
+   "desc": {
+    "ko": "총리실 업무를 총괄해요. 2023년 8월 훈 마넷 내각 출범과 함께 일하고 있어요.",
+    "en": "Runs the Office of the Council of Ministers. Has served in the Hun Manet government formed in August 2023.",
+    "zh": "主掌首相府事務，自2023年8月洪瑪奈內閣成立起任職。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#cf9468",
+    "hair": "sidepart",
+    "hairColor": "#1d1a18",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2b2f3a",
+    "shirt": "#ffffff",
+    "tie": "#7a2e3b",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "aun-pornmoniroth",
+   "role": {
+    "ko": "부총리 겸 경제재정장관",
+    "en": "Deputy PM and Minister of Economy and Finance",
+    "zh": "副首相兼經濟財政部長"
+   },
+   "name": {
+    "ko": "아운 뽄모니로앗",
+    "en": "Aun Pornmoniroth",
+    "zh": "翁潘莫尼勒"
+   },
+   "desc": {
+    "ko": "나라 살림과 경제 정책을 맡아요. 2013년부터 재정장관이에요.",
+    "en": "Runs public finance and the economy. Finance minister since 2013.",
+    "zh": "掌管財政與經濟。2013年起任財政部長。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#d49a70",
+    "hair": "balding",
+    "hairColor": "#5a5451",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#27313f",
+    "shirt": "#ffffff",
+    "tie": "#b0892c",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thin",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "adjustglasses",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "sar-sokha",
+   "role": {
+    "ko": "부총리 겸 내무장관",
+    "en": "Deputy PM and Minister of Interior",
+    "zh": "副首相兼內政部長"
+   },
+   "name": {
+    "ko": "사 소카",
+    "en": "Sar Sokha",
+    "zh": "蘇速卡"
+   },
+   "desc": {
+    "ko": "치안과 지방행정을 맡아요. 2023년 8월 훈 마넷 내각 출범과 함께 일하고 있어요.",
+    "en": "Handles police and local administration. Has served in the Hun Manet government formed in August 2023.",
+    "zh": "掌管治安與地方行政，自2023年8月洪瑪奈內閣成立起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#d9a277",
+    "hair": "short",
+    "hairColor": "#1b1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#23262f",
+    "shirt": "#ffffff",
+    "tie": "#44557a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "prak-sokhonn",
+   "role": {
+    "ko": "부총리 겸 외교장관",
+    "en": "Deputy PM and Minister of Foreign Affairs",
+    "zh": "副首相兼外交部長"
+   },
+   "name": {
+    "ko": "쁘락 소콘",
+    "en": "Prak Sokhonn",
+    "zh": "布拉索昆"
+   },
+   "desc": {
+    "ko": "외교와 국제협력을 맡아요. 2024년 11월 외교장관에 다시 취임했어요.",
+    "en": "Leads diplomacy and international cooperation. Returned as foreign minister in November 2024.",
+    "zh": "主管外交與國際合作。2024年11月再任外長。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#d49a70",
+    "hair": "sidepart",
+    "hairColor": "#8d8884",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#202a44",
+    "shirt": "#ffffff",
+    "tie": "#8c2f39",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "arched",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "tea-seiha",
+   "role": {
+    "ko": "부총리 겸 국방장관",
+    "en": "Deputy PM and Minister of National Defence",
+    "zh": "副首相兼國防部長"
+   },
+   "name": {
+    "ko": "띠어 세이하",
+    "en": "Tea Seiha",
+    "zh": "迪賽哈"
+   },
+   "desc": {
+    "ko": "국방과 군을 책임져요. 2023년 8월 훈 마넷 내각 출범과 함께 일하고 있어요.",
+    "en": "In charge of defence. Has served in the Hun Manet government formed in August 2023.",
+    "zh": "掌管國防，自2023年8月洪瑪奈內閣成立起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#c98d62",
+    "hair": "buzz",
+    "hairColor": "#1b1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#4f6b3a",
+    "shirt": "#f4f0e0",
+    "tie": "#2b2b2b",
+    "head": "cap",
+    "headColor": "#4f6b3a",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "ribbon",
+    "pinColor": "#032ea1",
+    "overlay": {
+     "front": "<path d=\"M3.3 10.9 l1.3 -0.4 M7.4 10.5 l1.3 0.4\" stroke=\"#e00025\" stroke-width=\"0.55\"/><path d=\"M3.6 10.82 h0.05 M4.3 10.62 h0.05 M7.7 10.62 h0.05 M8.4 10.82 h0.05\" stroke=\"#f2c641\" stroke-width=\"0.35\" stroke-linecap=\"round\"/><rect x=\"4\" y=\"11.5\" width=\"1.6\" height=\"1.1\" fill=\"#032ea1\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4 12.05 h1.6\" stroke=\"#e00025\" stroke-width=\"0.35\"/>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "hang-chuon-naron",
+   "role": {
+    "ko": "부총리 겸 교육청소년체육장관",
+    "en": "Deputy PM and Minister of Education, Youth and Sport",
+    "zh": "副首相兼教育青年體育部長"
+   },
+   "name": {
+    "ko": "항 추온 나론",
+    "en": "Hang Chuon Naron",
+    "zh": "韓春那洛"
+   },
+   "desc": {
+    "ko": "학교와 청소년, 체육을 맡아요. 경제학 박사 출신이에요.",
+    "en": "Oversees schools, youth and sport. Holds a doctorate in economics.",
+    "zh": "掌管教育、青年與體育。經濟學博士。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dba57b",
+    "hair": "sidepart",
+    "hairColor": "#4a4441",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#343c52",
+    "shirt": "#ffffff",
+    "tie": "#2e7d5b",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "koeut-rith",
+   "role": {
+    "ko": "부총리 겸 법무장관",
+    "en": "Deputy PM and Minister of Justice",
+    "zh": "副首相兼司法部長"
+   },
+   "name": {
+    "ko": "꺼읏 릿",
+    "en": "Koeut Rith",
+    "zh": "格烈"
+   },
+   "desc": {
+    "ko": "사법 행정과 법률 정비를 맡아요. 2020년부터 법무장관이에요.",
+    "en": "Runs justice administration and law reform. Justice minister since 2020.",
+    "zh": "掌管司法行政與修法。2020年起任司法部長。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d9a277",
+    "hair": "sidepart",
+    "hairColor": "#1b1716",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#262a33",
+    "shirt": "#ffffff",
+    "tie": "#6a4a9c",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "chheang-ra",
+   "role": {
+    "ko": "보건장관",
+    "en": "Minister of Health",
+    "zh": "衛生部長"
+   },
+   "name": {
+    "ko": "치응 라",
+    "en": "Chheang Ra",
+    "zh": "鄭拉"
+   },
+   "desc": {
+    "ko": "의료와 보건을 책임져요. 2023년 8월 훈 마넷 내각 출범과 함께 일하고 있어요.",
+    "en": "Responsible for health. Has served in the Hun Manet government formed in August 2023.",
+    "zh": "掌管醫療衛生，自2023年8月洪瑪奈內閣成立起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#d49a70",
+    "hair": "short",
+    "hairColor": "#6a6461",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2b3a55",
+    "shirt": "#ffffff",
+    "tie": "#2e7d6b",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "cham-nimul",
+   "role": {
+    "ko": "상업장관",
+    "en": "Minister of Commerce",
+    "zh": "商業部長"
+   },
+   "name": {
+    "ko": "참 니물",
+    "en": "Cham Nimul",
+    "zh": "占尼莫"
+   },
+   "desc": {
+    "ko": "무역과 상업 정책을 맡아요. 2023년 8월 훈 마넷 내각 출범과 함께 일하고 있어요.",
+    "en": "Handles trade and commerce. Has served in the Hun Manet government formed in August 2023.",
+    "zh": "掌管貿易與商業，自2023年8月洪瑪奈內閣成立起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#e3b28a",
+    "hair": "long",
+    "hairColor": "#241b18",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#b8456a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#f2c641"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "dith-tina",
+   "role": {
+    "ko": "농림수산장관",
+    "en": "Minister of Agriculture, Forestry and Fisheries",
+    "zh": "農林漁業部長"
+   },
+   "name": {
+    "ko": "디트 띠나",
+    "en": "Dith Tina",
+    "zh": "狄提納"
+   },
+   "desc": {
+    "ko": "농업, 산림, 수산을 맡아요. 2022년 10월부터 재임 중이에요.",
+    "en": "Covers farming, forestry and fisheries. In office since October 2022.",
+    "zh": "掌管農林漁業。2022年10月起就任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#c98d62",
+    "hair": "short",
+    "hairColor": "#15110f",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#34463a",
+    "shirt": "#ffffff",
+    "tie": "#6f9a4a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "fist",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "eang-sophalleth",
+   "role": {
+    "ko": "환경장관",
+    "en": "Minister of Environment",
+    "zh": "環境部長"
+   },
+   "name": {
+    "ko": "이응 소팔렛",
+    "en": "Eang Sophalleth",
+    "zh": "英索法烈"
+   },
+   "desc": {
+    "ko": "산림 보호와 환경을 맡아요. 2023년 8월 훈 마넷 내각 출범과 함께 일하고 있어요.",
+    "en": "Protects the environment and forests. Has served in the Hun Manet government formed in August 2023.",
+    "zh": "掌管環保與森林保護，自2023年8月洪瑪奈內閣成立起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#d9a277",
+    "hair": "sidepart",
+    "hairColor": "#15110f",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f4a3d",
+    "shirt": "#ffffff",
+    "tie": "#5d8a4a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "heng-sour",
+   "role": {
+    "ko": "노동직업훈련장관",
+    "en": "Minister of Labour and Vocational Training",
+    "zh": "勞工與職業培訓部長"
+   },
+   "name": {
+    "ko": "헹 수어",
+    "en": "Heng Sour",
+    "zh": "興蘇爾"
+   },
+   "desc": {
+    "ko": "일자리와 직업 훈련을 맡아요. 2023년 8월 훈 마넷 내각 출범과 함께 일하고 있어요.",
+    "en": "Handles jobs and vocational training. Has served in the Hun Manet government formed in August 2023.",
+    "zh": "掌管就業與職業培訓，自2023年8月洪瑪奈內閣成立起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "slim",
+    "skin": "#d9a277",
+    "hair": "slick",
+    "hairColor": "#15110f",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#31384a",
+    "shirt": "#ffffff",
+    "tie": "#c0392b",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "neth-pheaktra",
+   "role": {
+    "ko": "공보장관",
+    "en": "Minister of Information",
+    "zh": "新聞部長"
+   },
+   "name": {
+    "ko": "넷 피악뜨라",
+    "en": "Neth Pheaktra",
+    "zh": "涅帕達"
+   },
+   "desc": {
+    "ko": "방송과 언론 정책을 맡아요. 2023년 8월 훈 마넷 내각 출범과 함께 일하고 있어요.",
+    "en": "Oversees media and public information. Has served in the Hun Manet government formed in August 2023.",
+    "zh": "掌管媒體與新聞政策，自2023年8月洪瑪奈內閣成立起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dba57b",
+    "hair": "sidepart",
+    "hairColor": "#1b1716",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#3a4a63",
+    "shirt": "#ffffff",
+    "tie": "#2b7bb0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "phoeurng-sackona",
+   "role": {
+    "ko": "문화예술장관",
+    "en": "Minister of Culture and Fine Arts",
+    "zh": "文化藝術部長"
+   },
+   "name": {
+    "ko": "퍼응 사꼬나",
+    "en": "Phoeurng Sackona",
+    "zh": "彭莎哥娜"
+   },
+   "desc": {
+    "ko": "문화유산과 예술을 맡아요. 2013년부터 문화장관이에요.",
+    "en": "Looks after heritage and the arts. Culture minister since 2013.",
+    "zh": "掌管文化遺產與藝術。2013年起任文化部長。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#d9a277",
+    "hair": "bun",
+    "hairColor": "#3a2f2b",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#c9a227",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#e00025",
+    "overlay": {
+     "front": "<path d=\"M3.9 10.6 L5 10.3 L8.6 14 L7.2 14 Z\" fill=\"#f4dfa0\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M5.4 10.4 Q9 11 8.6 14.4 L7.4 14 Z\" fill=\"#f4dfa0\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "back": "<path d=\"M4 10.5 L6 10.3 L7 15 L5.4 15 Z\" fill=\"#f4dfa0\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+    }
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "vong-pisen",
+   "role": {
+    "ko": "왕립군 총사령관",
+    "en": "Commander-in-Chief of the Royal Cambodian Armed Forces",
+    "zh": "皇家軍隊總司令"
+   },
+   "name": {
+    "ko": "웡 삐산",
+    "en": "Vong Pisen",
+    "zh": "翁比塞"
+   },
+   "desc": {
+    "ko": "육해공군과 헌병대를 지휘해요. 2018년부터 총사령관이에요.",
+    "en": "Commands the army, navy, air force and gendarmerie. In post since 2018.",
+    "zh": "指揮陸海空軍與憲兵。2018年起任總司令。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#c98d62",
+    "hair": "buzz",
+    "hairColor": "#55504d",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#4f5a3a",
+    "shirt": "#f4f0e0",
+    "tie": "#2b2b2b",
+    "head": "cap",
+    "headColor": "#4f5a3a",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "ribbon",
+    "pinColor": "#e00025",
+    "overlay": {
+     "front": "<path d=\"M3.3 10.9 l1.3 -0.4 M7.4 10.5 l1.3 0.4\" stroke=\"#e00025\" stroke-width=\"0.55\"/><path d=\"M3.6 10.82 h0.05 M4.3 10.62 h0.05 M7.7 10.62 h0.05 M8.4 10.82 h0.05\" stroke=\"#f2c641\" stroke-width=\"0.35\" stroke-linecap=\"round\"/><rect x=\"4\" y=\"11.5\" width=\"1.6\" height=\"1.1\" fill=\"#032ea1\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4 12.05 h1.6\" stroke=\"#e00025\" stroke-width=\"0.35\"/>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Vong_Pisen",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "pen-bona",
+   "role": {
+    "ko": "정부 대변인",
+    "en": "Royal Government Spokesperson",
+    "zh": "政府發言人"
+   },
+   "name": {
+    "ko": "뺀 보나",
+    "en": "Pen Bona",
+    "zh": "賓波納"
+   },
+   "desc": {
+    "ko": "정부의 입장을 기자들에게 설명해요. 왕립정부 대변인을 맡고 있어요.",
+    "en": "Explains government positions to the press as Royal Government Spokesperson.",
+    "zh": "擔任王國政府發言人，向媒體說明政府立場。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d9a277",
+    "hair": "sidepart",
+    "hairColor": "#15110f",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#33415c",
+    "shirt": "#ffffff",
+    "tie": "#44557a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#032ea1"
+   },
+   "source": "https://pressocm.gov.kh",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  }
+ ]
+}

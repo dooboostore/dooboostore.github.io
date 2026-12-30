@@ -1,0 +1,486 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "mexico/people/gov-claudia-sheinbaum",
+      "at": [
+        480,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "mexico/people/gov-rosa-icela-rodriguez",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-roberto-velasco",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-ricardo-trevilla",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-raymundo-morales",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-omar-garcia-harfuch",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-edgar-amador",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-mario-delgado",
+      "count": 1,
+      "area": [
+        95,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-david-kershenobich",
+      "count": 1,
+      "area": [
+        233,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-marcelo-ebrard",
+      "count": 1,
+      "area": [
+        371,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-rosaura-ruiz",
+      "count": 1,
+      "area": [
+        509,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-alicia-barcena",
+      "count": 1,
+      "area": [
+        647,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-luz-elena-gonzalez",
+      "count": 1,
+      "area": [
+        785,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-marath-bolanos",
+      "count": 1,
+      "area": [
+        95,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-jesus-esteva",
+      "count": 1,
+      "area": [
+        233,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-columba-lopez",
+      "count": 1,
+      "area": [
+        371,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-claudia-curiel",
+      "count": 1,
+      "area": [
+        509,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-lazaro-cardenas-batel",
+      "count": 1,
+      "area": [
+        647,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-francisco-almazan",
+      "count": 1,
+      "area": [
+        785,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "mexico/people/gov-josefina-rodriguez",
+      "count": 1,
+      "area": [
+        440,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        480,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "클라우디아 셰인바움",
+          "en": "Claudia Sheinbaum",
+          "zh": "克劳迪娅·辛鲍姆"
+        },
+        "desc": {
+          "ko": "국가원수로서 국정 전반을 이끌고 군 통수권을 맡아요. 2024년 10월 취임한 멕시코 첫 여성 대통령이에요.",
+          "en": "As head of state, leads national affairs and commands the armed forces. Took office in October 2024 as Mexico's first woman president.",
+          "zh": "作为国家元首统领国政并统帅军队。2024年10月就任，是墨西哥首位女总统。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국기",
+        "en": "National flag",
+        "zh": "国旗"
+      },
+      "at": [
+        385,
+        130
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🚩",
+        "kind": "지명",
+        "title": {
+          "ko": "국기",
+          "en": "National flag",
+          "zh": "国旗"
+        },
+        "desc": {
+          "ko": "초록·하양·빨강 가운데 독수리 국장이 있어요.",
+          "en": "Green, white and red with the eagle emblem.",
+          "zh": "绿白红三色配雄鹰国徽。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "독수리 국장",
+        "en": "Eagle emblem",
+        "zh": "雄鹰国徽"
+      },
+      "at": [
+        480,
+        92
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🦅",
+        "kind": "지명",
+        "title": {
+          "ko": "독수리 국장",
+          "en": "Eagle emblem",
+          "zh": "雄鹰国徽"
+        },
+        "desc": {
+          "ko": "선인장 위에서 뱀을 문 독수리는 아즈텍 건국 전설에서 왔어요.",
+          "en": "An eagle on a cactus holding a snake, from the Aztec founding legend.",
+          "zh": "仙人掌上叼蛇的雄鹰源自阿兹特克建城传说。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "벽화",
+        "en": "Mural",
+        "zh": "壁画"
+      },
+      "at": [
+        235,
+        95
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🎨",
+        "kind": "지명",
+        "title": {
+          "ko": "벽화",
+          "en": "Mural",
+          "zh": "壁画"
+        },
+        "desc": {
+          "ko": "국립궁전은 디에고 리베라의 역사 벽화로 유명해요.",
+          "en": "The National Palace is famous for Diego Rivera's history murals.",
+          "zh": "国家宫以迭戈·里维拉的历史壁画闻名。"
+        }
+      }
+    }
+  ]
+}

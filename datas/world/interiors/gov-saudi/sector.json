@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "saudi/people/gov-king-salman",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "saudi/people/gov-mohammed-bin-salman",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "saudi/people/gov-khalid-bin-salman",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-faisal-bin-farhan",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-abdulaziz-bin-saud",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-abdullah-bin-bandar",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-mohammed-al-jadaan",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-walid-al-samaani",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-yousef-al-benyan",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-fahad-al-jalajel",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-abdulaziz-bin-salman",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-abdullah-al-swaha",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-abdulrahman-al-fadhli",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-ahmed-al-rajhi",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-saleh-al-jasser",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-badr-bin-abdullah",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-salman-al-dosari",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-tawfiq-al-rabiah",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-musaed-al-aiban",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "saudi/people/gov-fayyadh-al-ruwaili",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "국왕",
+        "en": "King",
+        "zh": "国王"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "살만 빈 압둘아지즈",
+          "en": "Salman bin Abdulaziz",
+          "zh": "萨勒曼·本·阿卜杜勒阿齐兹"
+        },
+        "desc": {
+          "ko": "사우디아라비아의 국가원수이자 두 성지의 수호자예요. 2015년에 즉위했어요.",
+          "en": "Head of state and Custodian of the Two Holy Mosques. He acceded in 2015.",
+          "zh": "国家元首兼两圣地监护人。2015年即位。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "왕세자 겸 총리",
+        "en": "Crown Prince and Prime Minister",
+        "zh": "王储兼首相"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "무함마드 빈 살만",
+          "en": "Mohammed bin Salman",
+          "zh": "穆罕默德·本·萨勒曼"
+        },
+        "desc": {
+          "ko": "왕위 계승자이자 내각을 이끄는 총리예요. 2022년부터 맡고 있어요.",
+          "en": "Heir to the throne who leads the government. In post since 2022.",
+          "zh": "王位继承人并领导内阁。2022年起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국장",
+        "en": "National emblem",
+        "zh": "国徽"
+      },
+      "at": [
+        480,
+        96
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌴",
+        "kind": "지명",
+        "title": {
+          "ko": "국장",
+          "en": "National emblem",
+          "zh": "国徽"
+        },
+        "desc": {
+          "ko": "야자수 아래에 두 자루의 검이 교차해 있어요.",
+          "en": "A palm tree above two crossed swords.",
+          "zh": "棕榈树下两把交叉的弯刀。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국기",
+        "en": "Saudi flag",
+        "zh": "沙特国旗"
+      },
+      "at": [
+        330,
+        70
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇸🇦",
+        "kind": "지명",
+        "title": {
+          "ko": "국기",
+          "en": "Saudi flag",
+          "zh": "沙特国旗"
+        },
+        "desc": {
+          "ko": "초록 바탕에 신앙고백 글귀와 검이 그려져 있어요. 여기서는 모양만 표현했어요.",
+          "en": "Green with the declaration of faith and a sword, shown here only in simplified form.",
+          "zh": "绿底上有清真言与剑，此处仅作简化表现。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "대추야자",
+        "en": "Date palm",
+        "zh": "椰枣树"
+      },
+      "at": [
+        150,
+        130
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌴",
+        "kind": "지명",
+        "title": {
+          "ko": "대추야자",
+          "en": "Date palm",
+          "zh": "椰枣树"
+        },
+        "desc": {
+          "ko": "대추야자는 번영을 상징해요.",
+          "en": "The date palm symbolises prosperity.",
+          "zh": "椰枣树象征繁荣。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1025 @@
+{
+ "country": "japan",
+ "cc": "JP",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "japan/landmark/kantei.svg",
+  "interior": "gov-japan",
+  "name": {
+   "ko": "총리대신 관저",
+   "en": "Prime Minister's Office (Kantei)",
+   "zh": "首相官邸"
+  },
+  "desc": {
+   "ko": "도쿄 나가타초에 있는 총리의 집무 건물이에요. 유리벽과 납작하게 펼친 지붕의 현대식 건물로 2002년에 문을 열었어요.",
+   "en": "The prime minister's office in Nagatacho, a modern glass building with a broad flat roof, opened in 2002.",
+   "zh": "位于东京永田町的首相办公楼，玻璃幕墙配宽大平顶的现代建筑，2002年启用。"
+  },
+  "city": {
+   "id": "japan/tokyo",
+   "name": {
+    "ko": "도쿄",
+    "en": "Tokyo",
+    "zh": "东京"
+   },
+   "desc": {
+    "ko": "일본의 수도예요.",
+    "en": "The capital of Japan.",
+    "zh": "日本首都。"
+   },
+   "lat": 35.6762,
+   "lon": 139.6503
+  },
+  "lat": 35.6732,
+  "lon": 139.7436
+ },
+ "officials": [
+  {
+   "id": "emperor-naruhito",
+   "role": {
+    "ko": "천황",
+    "en": "Emperor",
+    "zh": "天皇"
+   },
+   "name": {
+    "ko": "나루히토 천황",
+    "en": "Emperor Naruhito",
+    "zh": "德仁天皇"
+   },
+   "desc": {
+    "ko": "일본 국민 통합의 상징으로 의례와 친선 활동을 해요. 2019년 5월에 즉위했어요.",
+    "en": "Symbol of the state and unity of the people; ceremonial duties. Enthroned in May 2019.",
+    "zh": "日本国及国民统合的象征，从事礼仪和亲善活动。2019年5月即位。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "build": "slim",
+    "skin": "#efc59d",
+    "hair": "sidepart",
+    "hairColor": "#6a6460",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#20263a",
+    "shirt": "#ffffff",
+    "tie": "#8a6a8a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "부드럽게 손을 흔들어 인사하며, 비올라 연주를 즐기는 것으로 잘 알려져 있어요.",
+     "en": "Known for a gentle wave and for playing the viola.",
+     "zh": "以温和的挥手致意和演奏中提琴而广为人知。"
+    }
+   },
+   "source": "https://www.nikkei.com/article/DGXZQOUD034RZ0T00C25A7000000/"
+  },
+  {
+   "id": "sanae-takaichi",
+   "role": {
+    "ko": "내각총리대신",
+    "en": "Prime Minister",
+    "zh": "内阁总理大臣"
+   },
+   "name": {
+    "ko": "다카이치 사나에",
+    "en": "Sanae Takaichi",
+    "zh": "高市早苗"
+   },
+   "desc": {
+    "ko": "내각을 이끄는 정부 수반이에요. 일본의 첫 여성 총리예요.",
+    "en": "Head of government leading the cabinet; Japan's first woman prime minister.",
+    "zh": "领导内阁的政府首脑，日本首位女首相。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "female",
+    "build": "slim",
+    "skin": "#f4d0ac",
+    "hair": "short",
+    "hairColor": "#2a2422",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#2457a8",
+    "shirt": "#1d1b1e",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<g fill=\"#fbf7f0\" stroke=\"#5b4636\" stroke-width=\"0.1\"><circle cx=\"4.75\" cy=\"10.75\" r=\"0.27\"/><circle cx=\"5.1\" cy=\"11.15\" r=\"0.27\"/><circle cx=\"5.55\" cy=\"11.4\" r=\"0.27\"/><circle cx=\"6\" cy=\"11.5\" r=\"0.27\"/><circle cx=\"6.45\" cy=\"11.4\" r=\"0.27\"/><circle cx=\"6.9\" cy=\"11.15\" r=\"0.27\"/><circle cx=\"7.25\" cy=\"10.75\" r=\"0.27\"/></g><path d=\"M8.9 14.1 Q9.6 12.9 10.3 14.1\" fill=\"none\" stroke=\"#1f1b1a\" stroke-width=\"0.3\"/><path d=\"M8.4 14 L10.9 14 L11.1 16.4 L8.2 16.4 Z\" fill=\"#23201f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "left": "<path d=\"M5.4 14 L7.9 14 L8.1 16.4 L5.2 16.4 Z\" fill=\"#23201f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "fist",
+    "trait": {
+     "ko": "큰 진주 목걸이와 파란 정장, \"사나에 백\"이라 불리는 검은 토트백, 드럼 연주가 트레이드마크예요.",
+     "en": "Her trademarks are pearls, blue suits, a black tote nicknamed the \"Sanae bag\" and playing the drums.",
+     "zh": "珍珠项链、蓝色套装、被称为“早苗包”的黑色手提包和打鼓是她的标志。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Sanae_Takaichi"
+  },
+  {
+   "id": "minoru-kihara",
+   "role": {
+    "ko": "내각관방장관(정부 대변인)",
+    "en": "Chief Cabinet Secretary (government spokesperson)",
+    "zh": "内阁官房长官（政府发言人）"
+   },
+   "name": {
+    "ko": "기하라 미노루",
+    "en": "Minoru Kihara",
+    "zh": "木原稔"
+   },
+   "desc": {
+    "ko": "내각의 살림을 조율하고 정부 대변인 역할을 해요. 2025년 10월부터 맡고 있어요.",
+    "en": "Coordinates the cabinet and speaks for the government. In the post since October 2025.",
+    "zh": "协调内阁事务并担任政府发言人。2025年10月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "sidepart",
+    "hairColor": "#1f1b1a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#222b40",
+    "shirt": "#ffffff",
+    "tie": "#4a6a9a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#7a5ab0"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "toshimitsu-motegi",
+   "role": {
+    "ko": "외무대신",
+    "en": "Minister for Foreign Affairs",
+    "zh": "外务大臣"
+   },
+   "name": {
+    "ko": "모테기 도시미쓰",
+    "en": "Toshimitsu Motegi",
+    "zh": "茂木敏充"
+   },
+   "desc": {
+    "ko": "일본의 외교를 책임져요. 2025년 10월부터 맡고 있어요.",
+    "en": "Responsible for diplomacy. In the post since October 2025.",
+    "zh": "负责日本外交。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#e9bd94",
+    "hair": "slick",
+    "hairColor": "#55504c",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a3045",
+    "shirt": "#ffffff",
+    "tie": "#2f8ae0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "grin",
+    "pin": "badge",
+    "pinColor": "#7a5ab0"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "satsuki-katayama",
+   "role": {
+    "ko": "재무대신",
+    "en": "Minister of Finance",
+    "zh": "财务大臣"
+   },
+   "name": {
+    "ko": "가타야마 사쓰키",
+    "en": "Satsuki Katayama",
+    "zh": "片山皋月"
+   },
+   "desc": {
+    "ko": "나라의 재정을 맡아요. 일본의 첫 여성 재무대신이에요.",
+    "en": "Manages public finances; the first woman to hold the post.",
+    "zh": "掌管国家财政，首位女财务大臣。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "build": "normal",
+    "skin": "#f3cba6",
+    "hair": "long",
+    "hairColor": "#2f201a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#efc0c4",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#f2c641",
+    "overlay": {
+     "front": "<path d=\"M1.6 7.6 q-1.2 1 0 2 q-1.3 1 0.1 2 q-0.9 1.1 0.6 1.8 M10.4 7.6 q1.2 1 0 2 q1.3 1 -0.1 2 q0.9 1.1 -0.6 1.8\" fill=\"none\" stroke=\"#3a2a22\" stroke-width=\"0.9\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "풍성하게 말아 올린 긴 컬 머리가 트레이드마크예요.",
+     "en": "Her long, voluminous curls are her trademark.",
+     "zh": "蓬松的长卷发是她的标志。"
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "shinjiro-koizumi",
+   "role": {
+    "ko": "방위대신",
+    "en": "Minister of Defense",
+    "zh": "防卫大臣"
+   },
+   "name": {
+    "ko": "고이즈미 신지로",
+    "en": "Shinjiro Koizumi",
+    "zh": "小泉进次郎"
+   },
+   "desc": {
+    "ko": "자위대와 방위 정책을 맡아요. 2025년 10월부터 맡고 있어요.",
+    "en": "Oversees the Self-Defense Forces and defence policy. In the post since October 2025.",
+    "zh": "负责自卫队和防卫政策。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "slim",
+    "skin": "#e8b98e",
+    "hair": "short",
+    "hairColor": "#241f1d",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1f2a44",
+    "shirt": "#ffffff",
+    "tie": "#2f62b0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#7a5ab0",
+    "overlay": {
+     "front": "<path d=\"M5.8 11.4 L6.2 11.15 M5.65 12.2 L6.35 11.75 M5.85 12.85 L6.3 12.55\" stroke=\"#ffffff\" stroke-width=\"0.2\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "깔끔하게 가른 머리와 파란색 사선 넥타이가 트레이드마크예요.",
+     "en": "Neatly parted hair and blue striped ties are his trademarks.",
+     "zh": "整齐的分头和蓝色斜纹领带是他的标志。"
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "hisayuki-fujii",
+   "role": {
+    "ko": "총무대신",
+    "en": "Minister for Internal Affairs and Communications",
+    "zh": "总务大臣"
+   },
+   "name": {
+    "ko": "후지이 히사유키",
+    "en": "Hisayuki Fujii",
+    "zh": "藤井比早之"
+   },
+   "desc": {
+    "ko": "지방행정과 선거, 통신을 맡아요. 2026년 9월에 취임했어요.",
+    "en": "Covers local government, elections and communications. Appointed September 2026.",
+    "zh": "负责地方行政、选举和通信。2026年9月就任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "short",
+    "hairColor": "#2b2624",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#28344a",
+    "shirt": "#ffffff",
+    "tie": "#b83a44",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#7a5ab0"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "takashi-yamashita",
+   "role": {
+    "ko": "법무대신",
+    "en": "Minister of Justice",
+    "zh": "法务大臣"
+   },
+   "name": {
+    "ko": "야마시타 다카시",
+    "en": "Takashi Yamashita",
+    "zh": "山下贵司"
+   },
+   "desc": {
+    "ko": "법무 행정을 담당해요. 2026년 9월에 다시 입각했어요.",
+    "en": "Heads justice affairs. Returned to cabinet in September 2026.",
+    "zh": "主管法务行政。2026年9月再度入阁。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "short",
+    "hairColor": "#3a3532",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#4a4a52",
+    "shirt": "#ffffff",
+    "tie": "#2a4a8a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#7a5ab0"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "emiko-takashina",
+   "role": {
+    "ko": "문부과학대신",
+    "en": "Minister of Education, Culture, Sports, Science and Technology",
+    "zh": "文部科学大臣"
+   },
+   "name": {
+    "ko": "다카시나 에미코",
+    "en": "Emiko Takashina",
+    "zh": "高阶惠美子"
+   },
+   "desc": {
+    "ko": "교육, 문화, 스포츠, 과학을 맡아요. 2026년 12월에 취임했어요.",
+    "en": "Covers education, culture, sport and science. Appointed December 2026.",
+    "zh": "负责教育、文化、体育和科学。2026年12月就任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "build": "normal",
+    "skin": "#f3cba6",
+    "hair": "bob",
+    "hairColor": "#2f2826",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#5a5f7a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#e8c46a"
+   },
+   "signature": {
+    "gesture": "bow",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://news.infoseek.co.jp/article/yomiuri_20261228_gyt1t00426"
+  },
+  {
+   "id": "kenichiro-ueno",
+   "role": {
+    "ko": "후생노동대신",
+    "en": "Minister of Health, Labour and Welfare",
+    "zh": "厚生劳动大臣"
+   },
+   "name": {
+    "ko": "우에노 겐이치로",
+    "en": "Kenichiro Ueno",
+    "zh": "上野贤一郎"
+   },
+   "desc": {
+    "ko": "보건, 복지, 고용을 맡아요. 2025년 10월부터 맡고 있어요.",
+    "en": "Handles health, welfare and labour. In the post since October 2025.",
+    "zh": "负责卫生、福利和劳动。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "sidepart",
+    "hairColor": "#1f1b1a",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232c42",
+    "shirt": "#ffffff",
+    "tie": "#3a9a6a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#7a5ab0"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "arata-takebe",
+   "role": {
+    "ko": "농림수산대신",
+    "en": "Minister of Agriculture, Forestry and Fisheries",
+    "zh": "农林水产大臣"
+   },
+   "name": {
+    "ko": "다케베 아라타",
+    "en": "Arata Takebe",
+    "zh": "武部新"
+   },
+   "desc": {
+    "ko": "농업, 산림, 수산을 맡아요. 2026년 10월에 취임했어요.",
+    "en": "Covers farming, forestry and fisheries. Appointed October 2026.",
+    "zh": "负责农业、林业和水产。2026年10月就任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#e9bd94",
+    "hair": "curly",
+    "hairColor": "#1f1b1a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232a3c",
+    "shirt": "#ffffff",
+    "tie": "#2f5ac0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#7a5ab0"
+   },
+   "signature": {
+    "gesture": "fist",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "ryosei-akazawa",
+   "role": {
+    "ko": "경제산업대신",
+    "en": "Minister of Economy, Trade and Industry",
+    "zh": "经济产业大臣"
+   },
+   "name": {
+    "ko": "아카자와 료세이",
+    "en": "Ryosei Akazawa",
+    "zh": "赤泽亮正"
+   },
+   "desc": {
+    "ko": "산업과 무역, 에너지를 맡아요. 2025년 10월부터 맡고 있어요.",
+    "en": "Covers industry, trade and energy. In the post since October 2025.",
+    "zh": "负责产业、贸易和能源。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "sidepart",
+    "hairColor": "#2b2624",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a3045",
+    "shirt": "#ffffff",
+    "tie": "#b8303a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "hooded",
+    "mouth": "grin",
+    "pin": "badge",
+    "pinColor": "#7a5ab0"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "tatsunori-ibayashi",
+   "role": {
+    "ko": "국토교통대신",
+    "en": "Minister of Land, Infrastructure, Transport and Tourism",
+    "zh": "国土交通大臣"
+   },
+   "name": {
+    "ko": "이바야시 다쓰노리",
+    "en": "Tatsunori Ibayashi",
+    "zh": "井林辰宪"
+   },
+   "desc": {
+    "ko": "국토, 교통, 관광을 맡아요. 2026년 9월에 처음 입각했어요.",
+    "en": "Covers land, transport and tourism. First joined the cabinet in September 2026.",
+    "zh": "负责国土、交通和旅游。2026年9月首次入阁。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "short",
+    "hairColor": "#2b2624",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#25365a",
+    "shirt": "#ffffff",
+    "tie": "#23305a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "badge",
+    "pinColor": "#7a5ab0"
+   },
+   "signature": {
+    "gesture": "bow",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "hiroyoshi-sasagawa",
+   "role": {
+    "ko": "환경대신",
+    "en": "Minister of the Environment",
+    "zh": "环境大臣"
+   },
+   "name": {
+    "ko": "사사가와 히로요시",
+    "en": "Hiroyoshi Sasagawa",
+    "zh": "笹川博义"
+   },
+   "desc": {
+    "ko": "환경 보호와 원자력 방재를 맡아요. 2026년 9월에 취임했어요.",
+    "en": "Covers the environment and nuclear disaster preparedness. Appointed September 2026.",
+    "zh": "负责环境保护和核防灾。2026年9月就任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#e9bd94",
+    "hair": "short",
+    "hairColor": "#23201f",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232a3c",
+    "shirt": "#ffffff",
+    "tie": "#8ab8e0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#4f9a6a"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "toshiharu-furukawa",
+   "role": {
+    "ko": "디지털대신",
+    "en": "Minister for Digital Transformation",
+    "zh": "数字大臣"
+   },
+   "name": {
+    "ko": "후루카와 도시하루",
+    "en": "Toshiharu Furukawa",
+    "zh": "古川俊治"
+   },
+   "desc": {
+    "ko": "행정의 디지털 전환을 맡아요. 2026년 9월에 처음 입각했어요.",
+    "en": "Leads digital government. First joined the cabinet in September 2026.",
+    "zh": "负责行政数字化。2026年9月首次入阁。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "slim",
+    "skin": "#efc59d",
+    "hair": "short",
+    "hairColor": "#2f2420",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232c42",
+    "shirt": "#ffffff",
+    "tie": "#3a6ab0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#7a5ab0"
+   },
+   "signature": {
+    "gesture": "adjustglasses",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "yasuhiro-hanashi",
+   "role": {
+    "ko": "국가공안위원장",
+    "en": "Chair of the National Public Safety Commission",
+    "zh": "国家公安委员长"
+   },
+   "name": {
+    "ko": "하나시 야스히로",
+    "en": "Yasuhiro Hanashi",
+    "zh": "叶梨康弘"
+   },
+   "desc": {
+    "ko": "경찰 행정과 치안을 감독해요. 2026년 9월에 취임했어요.",
+    "en": "Supervises police administration and public safety. Appointed September 2026.",
+    "zh": "监督警察行政和治安。2026年9月就任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "sidepart",
+    "hairColor": "#2b2624",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#26263a",
+    "shirt": "#ffffff",
+    "tie": "#3a4a7a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#7a5ab0",
+    "pocket": "#ffffff"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "kimi-onoda",
+   "role": {
+    "ko": "경제안보담당대신",
+    "en": "Minister for Economic Security",
+    "zh": "经济安全保障担当大臣"
+   },
+   "name": {
+    "ko": "오노다 기미",
+    "en": "Kimi Onoda",
+    "zh": "小野田纪美"
+   },
+   "desc": {
+    "ko": "첨단기술과 공급망 등 경제안보를 맡아요. 2025년 10월부터 맡고 있어요.",
+    "en": "Handles economic security such as technology and supply chains. In the post since October 2025.",
+    "zh": "负责技术和供应链等经济安全。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "build": "slim",
+    "skin": "#f4d0ac",
+    "hair": "bun",
+    "hairColor": "#1f1a19",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a3450",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "grin",
+    "pin": "badge",
+    "pinColor": "#7a5ab0"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://hatibunme.com/takaichi-cabinet-members-2026/"
+  },
+  {
+   "id": "keiichi-ichikawa",
+   "role": {
+    "ko": "국가안전보장국장",
+    "en": "Secretary General of the National Security Secretariat",
+    "zh": "国家安全保障局长"
+   },
+   "name": {
+    "ko": "이치카와 게이이치",
+    "en": "Keiichi Ichikawa",
+    "zh": "市川惠一"
+   },
+   "desc": {
+    "ko": "총리의 외교·안보 정책을 보좌해요. 2025년 10월부터 맡고 있어요.",
+    "en": "Advises on diplomacy and security. In the post since October 2025.",
+    "zh": "在外交安保政策上辅佐首相。2025年10月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "slim",
+    "skin": "#efc59d",
+    "hair": "sidepart",
+    "hairColor": "#5a5550",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232a3b",
+    "shirt": "#ffffff",
+    "tie": "#4a6a9a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.cas.go.jp/jp/gaiyou/kanbu/index.html"
+  },
+  {
+   "id": "kazuya-hara",
+   "role": {
+    "ko": "국가정보국장",
+    "en": "Director of the National Intelligence Bureau",
+    "zh": "国家情报局长"
+   },
+   "name": {
+    "ko": "하라 가즈야",
+    "en": "Kazuya Hara",
+    "zh": "原和也"
+   },
+   "desc": {
+    "ko": "정부의 정보 업무를 총괄해요. 2026년에 신설된 국가정보국을 이끌어요.",
+    "en": "Coordinates government intelligence, heading the bureau created in 2026.",
+    "zh": "统管政府情报工作，领导2026年新设的国家情报局。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#efc59d",
+    "hair": "sidepart",
+    "hairColor": "#8a8480",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#55565e",
+    "shirt": "#ffffff",
+    "tie": "#5a2a30",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "adjustglasses",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.cas.go.jp/jp/gaiyou/kanbu/index.html"
+  },
+  {
+   "id": "hiroaki-uchikura",
+   "role": {
+    "ko": "통합막료장",
+    "en": "Chief of Staff, Joint Staff",
+    "zh": "统合幕僚长"
+   },
+   "name": {
+    "ko": "우치쿠라 히로아키",
+    "en": "Hiroaki Uchikura",
+    "zh": "内仓浩昭"
+   },
+   "desc": {
+    "ko": "자위대의 최고위 제복 지휘관이에요. 2025년 8월부터 맡고 있어요.",
+    "en": "Top uniformed officer of the Self-Defense Forces. In the post since August 2025.",
+    "zh": "自卫队最高军职军官。2025年8月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#e6b88e",
+    "hair": "short",
+    "hairColor": "#8a8480",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#1f2440",
+    "shirt": "#e8ecf2",
+    "tie": null,
+    "head": "none",
+    "headColor": "#2a3450",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "ribbon",
+    "pinColor": "#d6453d"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.mod.go.jp/js/about/message/kaiken.html"
+  }
+ ]
+}

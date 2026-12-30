@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "peru/people/gov-keiko-fujimori",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "peru/people/gov-luis-galarreta",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "peru/people/gov-miguel-torres",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-carlos-espa",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-rafael-belaunde-llosa",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-elmer-cuba",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-cesar-astudillo",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-ernesto-alvarez",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-jose-antonio-chang",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-luis-dyer",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-juan-carlos-requejo",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-rogers-valencia",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-juan-sheput",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-jose-tangherlini",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-marco-vinelli",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-alberto-beingolea",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-vladimiro-huaroc",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-martha-moyano",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-luis-carranza-micalay",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "peru/people/gov-cesar-briceno-valdivia",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "게이코 후지모리",
+          "en": "Keiko Fujimori",
+          "zh": "藤森庆子"
+        },
+        "desc": {
+          "ko": "나라를 대표하고 정부를 이끄는 자리예요. 2026년 7월부터 이 일을 맡고 있어요.",
+          "en": "Heads the state and leads the government. In this post since July 2026.",
+          "zh": "代表国家并领导政府。自2026年7月起担任此职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국무총리(제1부통령)",
+        "en": "Prime Minister (First Vice President)",
+        "zh": "部长会议主席（第一副总统）"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "루이스 갈라레타",
+          "en": "Luis Galarreta",
+          "zh": "路易斯·加拉雷塔"
+        },
+        "desc": {
+          "ko": "내각을 이끌며 정부의 살림을 책임져요. 2026년 7월부터 이 일을 맡고 있어요.",
+          "en": "Leads the cabinet and runs the government. In this post since July 2026.",
+          "zh": "领导内阁，主持政府工作。自2026年7月起担任此职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "황금 홀",
+        "en": "Golden Hall",
+        "zh": "黄金厅"
+      },
+      "at": [
+        285,
+        100
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "✨",
+        "kind": "지명",
+        "title": {
+          "ko": "황금 홀",
+          "en": "Golden Hall",
+          "zh": "黄金厅"
+        },
+        "desc": {
+          "ko": "장관 취임 선서 같은 공식 행사가 열리는 화려한 방이에요.",
+          "en": "An ornate hall used for official ceremonies such as ministers’ swearing-in.",
+          "zh": "举行部长宣誓等官方仪式的华丽大厅。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "페루 국장",
+        "en": "Coat of arms of Peru",
+        "zh": "秘鲁国徽"
+      },
+      "at": [
+        480,
+        140
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🛡️",
+        "kind": "지명",
+        "title": {
+          "ko": "페루 국장",
+          "en": "Coat of arms of Peru",
+          "zh": "秘鲁国徽"
+        },
+        "desc": {
+          "ko": "비쿠냐, 키나 나무, 풍요의 뿔이 나라의 자연 부를 뜻해요.",
+          "en": "The vicuña, cinchona tree and cornucopia stand for the country’s natural wealth.",
+          "zh": "小羊驼、金鸡纳树和丰饶角象征国家的自然财富。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "페루 국기",
+        "en": "Peruvian flag",
+        "zh": "秘鲁国旗"
+      },
+      "at": [
+        80,
+        70
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇵🇪",
+        "kind": "지명",
+        "title": {
+          "ko": "페루 국기",
+          "en": "Peruvian flag",
+          "zh": "秘鲁国旗"
+        },
+        "desc": {
+          "ko": "빨강, 하양, 빨강 세로 줄무늬예요.",
+          "en": "Vertical red, white and red bands.",
+          "zh": "红白红竖条旗。"
+        }
+      }
+    }
+  ]
+}

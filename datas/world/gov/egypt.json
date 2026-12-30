@@ -1,0 +1,1001 @@
+{
+ "country": "egypt",
+ "cc": "EG",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "egypt/landmark/ittihadiya-palace.svg",
+  "interior": "gov-egypt",
+  "name": {
+   "ko": "이티하디야 궁전",
+   "en": "Al-Ittihadiya Palace",
+   "zh": "联盟宫"
+  },
+  "desc": {
+   "ko": "카이로 헬리오폴리스에 있는 대통령궁이에요. 1910년 호텔로 문을 연 건물로 커다란 돔과 아치가 아름다워요.",
+   "en": "The presidential palace in Heliopolis, Cairo. It opened in 1910 as a grand hotel and is known for its great dome and arches.",
+   "zh": "位于开罗赫利奥波利斯的总统府。1910年作为大饭店开业，以大穹顶和拱券闻名。"
+  },
+  "city": {
+   "id": "egypt/cairo",
+   "name": {
+    "ko": "카이로",
+    "en": "Cairo",
+    "zh": "开罗"
+   },
+   "desc": {
+    "ko": "나일강가의 이집트 수도예요.",
+    "en": "Egypt's capital on the Nile.",
+    "zh": "尼罗河畔的埃及首都。"
+   },
+   "lat": 30.0444,
+   "lon": 31.2357
+  },
+  "lat": 30.0917,
+  "lon": 31.3228
+ },
+ "officials": [
+  {
+   "id": "abdel-fattah-el-sisi",
+   "role": {
+    "ko": "대통령",
+    "en": "President",
+    "zh": "总统"
+   },
+   "name": {
+    "ko": "압델 파타 엘시시",
+    "en": "Abdel Fattah el-Sisi",
+    "zh": "阿卜杜勒-法塔赫·塞西"
+   },
+   "desc": {
+    "ko": "국가원수로서 국정 전반을 이끌고 군 통수권을 맡아요. 2014년 6월부터 이 직책을 맡고 있어요.",
+    "en": "As head of state, leads national affairs and commands the armed forces. In office since June 2014.",
+    "zh": "作为国家元首统领国政并统帅军队。自2014年6月起任职。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c98f63",
+    "hair": "balding",
+    "hairColor": "#8d8883",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#23283a",
+    "shirt": "#ffffff",
+    "tie": "#7a2432",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Egypt"
+  },
+  {
+   "id": "mostafa-madbouly",
+   "role": {
+    "ko": "총리",
+    "en": "Prime Minister",
+    "zh": "总理"
+   },
+   "name": {
+    "ko": "모스타파 마드불리",
+    "en": "Mostafa Madbouly",
+    "zh": "穆斯塔法·马德布利"
+   },
+   "desc": {
+    "ko": "내각을 이끌고 정부 정책을 총괄해요. 2018년 6월부터 이 직책을 맡고 있어요.",
+    "en": "Heads the cabinet and coordinates government policy. In office since June 2018.",
+    "zh": "领导内阁并统筹政府政策。自2018年6月起任职。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c9925f",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2b3550",
+    "shirt": "#ffffff",
+    "tie": "#35588c",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "hussein-issa",
+   "role": {
+    "ko": "경제담당 부총리",
+    "en": "Deputy Prime Minister for Economic Affairs",
+    "zh": "经济事务副总理"
+   },
+   "name": {
+    "ko": "후세인 이사",
+    "en": "Hussein Issa",
+    "zh": "侯赛因·伊萨"
+   },
+   "desc": {
+    "ko": "경제 부처들의 정책을 한데 모아 조정해요. 2026년 2월부터 이 직책을 맡고 있어요.",
+    "en": "Coordinates policy across the economic ministries. In office since February 2026.",
+    "zh": "统筹协调各经济部门政策。自2026年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c8935f",
+    "hair": "balding",
+    "hairColor": "#8d8883",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#444a66",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "badr-abdelatty",
+   "role": {
+    "ko": "외교장관",
+    "en": "Foreign Minister",
+    "zh": "外交部长"
+   },
+   "name": {
+    "ko": "바드르 압델라티",
+    "en": "Badr Abdelatty",
+    "zh": "巴德尔·阿卜杜勒阿提"
+   },
+   "desc": {
+    "ko": "다른 나라와의 외교와 해외 국민 보호를 맡아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Handles diplomacy and looks after citizens abroad. In office since July 2024.",
+    "zh": "负责外交并保护海外公民。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#cd9a6a",
+    "hair": "sidepart",
+    "hairColor": "#8d8883",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#2e5d8a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "ashraf-salem-zaher",
+   "role": {
+    "ko": "국방장관",
+    "en": "Defence Minister",
+    "zh": "国防部长"
+   },
+   "name": {
+    "ko": "아슈라프 살렘 자헤르",
+    "en": "Ashraf Salem Zaher",
+    "zh": "阿什拉夫·萨利姆·扎希尔"
+   },
+   "desc": {
+    "ko": "군과 국방 정책을 책임져요. 2026년 2월부터 이 직책을 맡고 있어요.",
+    "en": "Is responsible for the military and defence policy. In office since February 2026.",
+    "zh": "负责军队与国防政策。自2026年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#c08a5c",
+    "hair": "buzz",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#8a7a4e",
+    "shirt": "#d9d3b8",
+    "tie": "#3a3a2a",
+    "head": "cap",
+    "headColor": "#8a7a4e",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d9b23a"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "ahmed-kouchouk",
+   "role": {
+    "ko": "재무장관",
+    "en": "Finance Minister",
+    "zh": "财政部长"
+   },
+   "name": {
+    "ko": "아흐메드 쿠추크",
+    "en": "Ahmed Kouchouk",
+    "zh": "艾哈迈德·库丘克"
+   },
+   "desc": {
+    "ko": "나라의 예산과 세금을 관리해요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Manages the national budget and taxes. In office since July 2024.",
+    "zh": "管理国家预算和税收。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#d3a172",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#2f4f7f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "mahmoud-tawfik",
+   "role": {
+    "ko": "내무장관",
+    "en": "Interior Minister",
+    "zh": "内政部长"
+   },
+   "name": {
+    "ko": "마흐무드 타우피크",
+    "en": "Mahmoud Tawfik",
+    "zh": "马哈茂德·陶菲克"
+   },
+   "desc": {
+    "ko": "치안과 지방 행정을 맡아요. 2018년 6월부터 이 직책을 맡고 있어요.",
+    "en": "Oversees internal security and local administration. In office since June 2018.",
+    "zh": "主管内部安全和地方行政。自2018年6月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c8925e",
+    "hair": "sidepart",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#20252f",
+    "shirt": "#ffffff",
+    "tie": "#333a55",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "mahmoud-helmy-el-sherif",
+   "role": {
+    "ko": "법무장관",
+    "en": "Justice Minister",
+    "zh": "司法部长"
+   },
+   "name": {
+    "ko": "마흐무드 힐미 엘셰리프",
+    "en": "Mahmoud Helmy El-Sherif",
+    "zh": "马哈茂德·希勒米·谢里夫"
+   },
+   "desc": {
+    "ko": "법 제도와 사법 행정을 맡아요. 2026년 2월부터 이 직책을 맡고 있어요.",
+    "en": "Looks after the legal system and justice administration. In office since February 2026.",
+    "zh": "负责法律制度和司法行政。自2026年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c6915f",
+    "hair": "balding",
+    "hairColor": "#d8d4cf",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "mohamed-abdel-latif",
+   "role": {
+    "ko": "교육장관",
+    "en": "Education Minister",
+    "zh": "教育部长"
+   },
+   "name": {
+    "ko": "모하메드 압델라티프",
+    "en": "Mohamed Abdel Latif",
+    "zh": "穆罕默德·阿卜杜勒拉提夫"
+   },
+   "desc": {
+    "ko": "학교 교육 정책을 맡아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Runs school education policy. In office since July 2024.",
+    "zh": "主管学校教育政策。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#d0a070",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#7b2d40",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "abdelaziz-konsowa",
+   "role": {
+    "ko": "고등교육장관·문화장관 직무대행",
+    "en": "Higher Education Minister and Acting Culture Minister",
+    "zh": "高等教育部长兼代理文化部长"
+   },
+   "name": {
+    "ko": "압델아지즈 콘소와",
+    "en": "Abdelaziz Konsowa",
+    "zh": "阿卜杜勒阿齐兹·孔苏瓦"
+   },
+   "desc": {
+    "ko": "대학과 과학연구를 맡고 문화부도 임시로 이끌어요. 2026년 2월부터 재직했고 7월부터 문화장관 직무대행도 해요.",
+    "en": "Runs universities and research, and temporarily leads culture. Minister since February 2026 and acting culture minister since July.",
+    "zh": "主管高校与科研，并暂代文化部工作。2026年2月起任职，7月起兼代文化部长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c99563",
+    "hair": "balding",
+    "hairColor": "#8d8883",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "khaled-abdel-ghaffar",
+   "role": {
+    "ko": "보건장관",
+    "en": "Health Minister",
+    "zh": "卫生部长"
+   },
+   "name": {
+    "ko": "칼리드 압델가파르",
+    "en": "Khaled Abdel Ghaffar",
+    "zh": "哈立德·阿卜杜勒加法尔"
+   },
+   "desc": {
+    "ko": "병원과 국민 건강 정책을 맡아요. 2022년 8월부터 이 직책을 맡고 있어요.",
+    "en": "Manages hospitals and public health policy. In office since August 2022.",
+    "zh": "主管医院和公共卫生政策。自2022年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#d2a070",
+    "hair": "balding",
+    "hairColor": "#4a3a30",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#1f6f73",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "khaled-hashem",
+   "role": {
+    "ko": "산업·통상장관",
+    "en": "Industry and Trade Minister",
+    "zh": "工业与贸易部长"
+   },
+   "name": {
+    "ko": "칼리드 하셈",
+    "en": "Khaled Hashem",
+    "zh": "哈立德·哈希姆"
+   },
+   "desc": {
+    "ko": "산업 발전과 무역을 맡아요. 2026년 2월부터 이 직책을 맡고 있어요.",
+    "en": "Promotes industry and trade. In office since February 2026.",
+    "zh": "负责发展工业和贸易。自2026年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#cc9a69",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "raafat-hendy",
+   "role": {
+    "ko": "정보통신장관",
+    "en": "Minister of ICT",
+    "zh": "信息通信部长"
+   },
+   "name": {
+    "ko": "라아파트 힌디",
+    "en": "Raafat Hendy",
+    "zh": "拉法特·欣迪"
+   },
+   "desc": {
+    "ko": "통신과 디지털 정책을 맡아요. 2026년 2월부터 이 직책을 맡고 있어요.",
+    "en": "Handles communications and digital policy. In office since February 2026.",
+    "zh": "主管通信和数字政策。自2026年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#c99360",
+    "hair": "sidepart",
+    "hairColor": "#4a3a30",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#2e6da4",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "manal-awad",
+   "role": {
+    "ko": "지방개발·환경장관",
+    "en": "Minister of Local Development and Environment",
+    "zh": "地方发展与环境部长"
+   },
+   "name": {
+    "ko": "마날 아와드",
+    "en": "Manal Awad",
+    "zh": "马纳勒·阿瓦德"
+   },
+   "desc": {
+    "ko": "지방 발전과 환경 보호를 함께 맡아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Covers local development and environmental protection. In office since July 2024.",
+    "zh": "兼管地方发展和环境保护。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "skin": "#d6a678",
+    "hair": "bob",
+    "hairColor": "#5a3d28",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#2f7d63",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#e6c34a"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "hassan-raddad",
+   "role": {
+    "ko": "노동장관",
+    "en": "Labour Minister",
+    "zh": "劳动部长"
+   },
+   "name": {
+    "ko": "하산 라다드",
+    "en": "Hassan Raddad",
+    "zh": "哈桑·拉达德"
+   },
+   "desc": {
+    "ko": "일자리와 노동자의 권리를 살펴요. 2026년 2월부터 이 직책을 맡고 있어요.",
+    "en": "Looks after jobs and workers' rights. In office since February 2026.",
+    "zh": "关注就业和劳动者权益。自2026年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#bd8759",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "kamel-al-wazir",
+   "role": {
+    "ko": "교통장관",
+    "en": "Transport Minister",
+    "zh": "交通部长"
+   },
+   "name": {
+    "ko": "카멜 알와지르",
+    "en": "Kamel Al-Wazir",
+    "zh": "卡迈勒·瓦齐尔"
+   },
+   "desc": {
+    "ko": "도로·철도·항만을 맡아요. 2019년 3월부터 이 직책을 맡고 있어요.",
+    "en": "Manages roads, railways and ports. In office since March 2019.",
+    "zh": "管理公路、铁路和港口。自2019年3月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#b98256",
+    "hair": "balding",
+    "hairColor": "#8d8883",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#3a4152",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "alaa-farouk",
+   "role": {
+    "ko": "농업장관",
+    "en": "Agriculture Minister",
+    "zh": "农业部长"
+   },
+   "name": {
+    "ko": "알라아 파루크",
+    "en": "Alaa Farouk",
+    "zh": "阿拉·法鲁克"
+   },
+   "desc": {
+    "ko": "농업과 식량을 맡아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Handles farming and food supply. In office since July 2024.",
+    "zh": "主管农业和粮食。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#c4905f",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#2e7d4f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Second_Madbouly_Cabinet"
+  },
+  {
+   "id": "hassan-rashad",
+   "role": {
+    "ko": "정보기관장",
+    "en": "Intelligence Chief",
+    "zh": "情报机构负责人"
+   },
+   "name": {
+    "ko": "하산 라샤드",
+    "en": "Hassan Rashad",
+    "zh": "哈桑·拉沙德"
+   },
+   "desc": {
+    "ko": "국가 안보에 필요한 정보를 모으고 분석해요. 2024년 10월부터 이 직책을 맡고 있어요.",
+    "en": "Gathers and analyses intelligence for national security. In office since October 2024.",
+    "zh": "为国家安全收集和分析情报。自2024年10月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c08a5c",
+    "hair": "short",
+    "hairColor": "#8d8883",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2430",
+    "shirt": "#ffffff",
+    "tie": "#232a40",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://english.aawsat.com/node/5071897"
+  },
+  {
+   "id": "ahmed-fathy-khalifa",
+   "role": {
+    "ko": "군 참모총장",
+    "en": "Chief of Staff of the Armed Forces",
+    "zh": "武装部队总参谋长"
+   },
+   "name": {
+    "ko": "아흐메드 파트히 칼리파",
+    "en": "Ahmed Fathy Khalifa",
+    "zh": "艾哈迈德·法特希·哈利法"
+   },
+   "desc": {
+    "ko": "군의 작전과 훈련을 지휘해요. 2026년 2월부터 이 직책을 맡고 있어요.",
+    "en": "Directs military operations and training. In office since February 2026.",
+    "zh": "指挥军队作战与训练。自2026年2月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#bb8457",
+    "hair": "buzz",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "military",
+    "suit": "#8a7a4e",
+    "shirt": "#d9d3b8",
+    "tie": "#3a3a2a",
+    "head": "cap",
+    "headColor": "#8a7a4e",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d9b23a"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://au.news.yahoo.com/egypts-sisi-names-ex-defence-140545714.html"
+  },
+  {
+   "id": "mohamed-el-shennawy",
+   "role": {
+    "ko": "대통령실 대변인",
+    "en": "Presidential Spokesperson",
+    "zh": "总统府发言人"
+   },
+   "name": {
+    "ko": "모하메드 엘셰나위",
+    "en": "Mohamed El-Shennawy",
+    "zh": "穆罕默德·申纳维"
+   },
+   "desc": {
+    "ko": "대통령의 일정과 입장을 알려요. 2026년 12월 현재 이 직책을 맡고 있어요.",
+    "en": "Announces the president's activities and positions. Holds the post as of December 2026.",
+    "zh": "发布总统的活动和立场。截至2026年12月在任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#d0a070",
+    "hair": "sidepart",
+    "hairColor": "#4a3a30",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#6a3d7a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.presidency.eg"
+  }
+ ]
+}

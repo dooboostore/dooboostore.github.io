@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "japan/people/gov-emperor-naruhito",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "japan/people/gov-sanae-takaichi",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "japan/people/gov-minoru-kihara",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-toshimitsu-motegi",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-satsuki-katayama",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-shinjiro-koizumi",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-hisayuki-fujii",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-takashi-yamashita",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-emiko-takashina",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-kenichiro-ueno",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-arata-takebe",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-ryosei-akazawa",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-tatsunori-ibayashi",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-hiroyoshi-sasagawa",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-toshiharu-furukawa",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-yasuhiro-hanashi",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-kimi-onoda",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-keiichi-ichikawa",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-kazuya-hara",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "japan/people/gov-hiroaki-uchikura",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "천황",
+        "en": "Emperor",
+        "zh": "天皇"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "나루히토 천황",
+          "en": "Emperor Naruhito",
+          "zh": "德仁天皇"
+        },
+        "desc": {
+          "ko": "일본 국민 통합의 상징으로 의례와 친선 활동을 해요. 2019년 5월에 즉위했어요.",
+          "en": "Symbol of the state and unity of the people; ceremonial duties. Enthroned in May 2019.",
+          "zh": "日本国及国民统合的象征，从事礼仪和亲善活动。2019年5月即位。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "내각총리대신",
+        "en": "Prime Minister",
+        "zh": "内阁总理大臣"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "다카이치 사나에",
+          "en": "Sanae Takaichi",
+          "zh": "高市早苗"
+        },
+        "desc": {
+          "ko": "내각을 이끄는 정부 수반이에요. 일본의 첫 여성 총리예요.",
+          "en": "Head of government leading the cabinet; Japan's first woman prime minister.",
+          "zh": "领导内阁的政府首脑，日本首位女首相。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "금병풍",
+        "en": "Golden folding screen",
+        "zh": "金屏风"
+      },
+      "at": [
+        480,
+        100
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌲",
+        "kind": "지명",
+        "title": {
+          "ko": "금병풍",
+          "en": "Golden folding screen",
+          "zh": "金屏风"
+        },
+        "desc": {
+          "ko": "소나무를 그린 금빛 병풍이에요. 기념사진의 배경으로 자주 쓰여요.",
+          "en": "A golden screen with a pine, a favourite photo backdrop.",
+          "zh": "绘有松树的金色屏风，常作合影背景。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "일장기",
+        "en": "Flag of Japan",
+        "zh": "日本国旗"
+      },
+      "at": [
+        186,
+        62
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇯🇵",
+        "kind": "지명",
+        "title": {
+          "ko": "일장기",
+          "en": "Flag of Japan",
+          "zh": "日本国旗"
+        },
+        "desc": {
+          "ko": "흰 바탕에 붉은 해를 그린 \"히노마루\"예요.",
+          "en": "The Hinomaru, a red sun on white.",
+          "zh": "白底红日的“日章旗”。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "오동 문장",
+        "en": "Paulownia crest",
+        "zh": "桐纹"
+      },
+      "at": [
+        480,
+        16
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌸",
+        "kind": "지명",
+        "title": {
+          "ko": "오동 문장",
+          "en": "Paulownia crest",
+          "zh": "桐纹"
+        },
+        "desc": {
+          "ko": "일본 정부를 상징하는 문양이에요.",
+          "en": "The emblem of the Japanese government.",
+          "zh": "日本政府的象征纹章。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "australia/people/gov-anthony-albanese",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "australia/people/gov-sam-mostyn",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "australia/people/gov-richard-marles",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-penny-wong",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-jim-chalmers",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-katy-gallagher",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-tony-burke",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-michelle-rowland",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-jason-clare",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-mark-butler",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-tim-ayres",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-murray-watt",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-amanda-rishworth",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-catherine-king",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-julie-collins",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-don-farrell",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-anika-wells",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-mike-burgess",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-kathy-klugman",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "australia/people/gov-mark-hammond",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "总理"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "앤서니 앨버니지",
+          "en": "Anthony Albanese",
+          "zh": "安东尼·阿尔巴尼斯"
+        },
+        "desc": {
+          "ko": "내각을 이끌며 정부의 살림을 책임져요. 2022년 5월부터 이 일을 맡고 있어요.",
+          "en": "Leads the cabinet and runs the government. In this post since May 2022.",
+          "zh": "领导内阁，主持政府工作。自2022年5月起担任此职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총독",
+        "en": "Governor-General",
+        "zh": "总督"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "샘 모스틴",
+          "en": "Sam Mostyn",
+          "zh": "萨姆·莫斯廷"
+        },
+        "desc": {
+          "ko": "국왕을 대신해 법률에 서명하고 장관 임명 등 의례적 국가원수 역할을 해요. 2024년 7월부터 이 일을 맡고 있어요.",
+          "en": "Represents the King, signing laws and performing head of state duties. In this post since July 2024.",
+          "zh": "代表国王签署法律并履行元首礼仪职责。自2024年7月起担任此职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "호주 국장",
+        "en": "Coat of arms",
+        "zh": "澳大利亚国徽"
+      },
+      "at": [
+        480,
+        140
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🦘",
+        "kind": "지명",
+        "title": {
+          "ko": "호주 국장",
+          "en": "Coat of arms",
+          "zh": "澳大利亚国徽"
+        },
+        "desc": {
+          "ko": "캥거루와 에뮤가 방패를 받치고 있어요.",
+          "en": "A kangaroo and an emu support the shield.",
+          "zh": "袋鼠和鸸鹋护卫着盾牌。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "원주민 점 그림",
+        "en": "Indigenous-style dot painting",
+        "zh": "原住民风格点画"
+      },
+      "at": [
+        250,
+        90
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🎨",
+        "kind": "지명",
+        "title": {
+          "ko": "원주민 점 그림",
+          "en": "Indigenous-style dot painting",
+          "zh": "原住民风格点画"
+        },
+        "desc": {
+          "ko": "국회의사당에는 호주 원주민 예술 작품이 많이 전시돼 있어요.",
+          "en": "Parliament House displays many Aboriginal and Torres Strait Islander artworks.",
+          "zh": "国会大厦展出许多原住民艺术作品。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "호주 국기",
+        "en": "Australian flag",
+        "zh": "澳大利亚国旗"
+      },
+      "at": [
+        90,
+        70
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇦🇺",
+        "kind": "지명",
+        "title": {
+          "ko": "호주 국기",
+          "en": "Australian flag",
+          "zh": "澳大利亚国旗"
+        },
+        "desc": {
+          "ko": "남십자성과 연방의 별이 그려져 있어요.",
+          "en": "It shows the Southern Cross and the Commonwealth Star.",
+          "zh": "旗上有南十字星和联邦之星。"
+        }
+      }
+    }
+  ]
+}

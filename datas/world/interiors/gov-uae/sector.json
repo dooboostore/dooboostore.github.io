@@ -1,0 +1,475 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "uae/people/gov-mohamed-bin-zayed",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "uae/people/gov-mohammed-bin-rashid",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "uae/people/gov-mansour-bin-zayed",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-saif-bin-zayed",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-hamdan-bin-mohammed",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-maktoum-bin-mohammed",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-abdullah-bin-zayed",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-tahnoun-bin-zayed",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-ahmed-al-sayegh",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-abdulla-al-marri",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-abdullah-al-nuaimi",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-suhail-al-mazrouei",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-sarah-al-amiri",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-sultan-al-jaber",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-amna-al-dahak",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-abdulrahman-al-awar",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-omar-al-olama",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-salem-al-qassimi",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-mohammed-al-gergawi",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uae/people/gov-thani-al-zeyoudi",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "무함마드 빈 자이드 알나하얀",
+          "en": "Mohamed bin Zayed Al Nahyan",
+          "zh": "穆罕默德·本·扎耶德·阿勒纳哈扬"
+        },
+        "desc": {
+          "ko": "연방의 국가원수이자 아부다비 통치자예요. 2022년부터 대통령이에요.",
+          "en": "Head of state of the federation and Ruler of Abu Dhabi. President since 2022.",
+          "zh": "联邦国家元首兼阿布扎比酋长。2022年起任总统。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "부통령 겸 총리",
+        "en": "Vice President and Prime Minister",
+        "zh": "副总统兼总理"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "무함마드 빈 라시드 알막툼",
+          "en": "Mohammed bin Rashid Al Maktoum",
+          "zh": "穆罕默德·本·拉希德·阿勒马克图姆"
+        },
+        "desc": {
+          "ko": "연방 내각을 이끌고 두바이를 통치해요. 2006년부터 총리예요.",
+          "en": "Leads the federal cabinet and rules Dubai. Prime Minister since 2006.",
+          "zh": "领导联邦内阁并统治迪拜。2006年起任总理。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국기",
+        "en": "UAE flag",
+        "zh": "阿联酋国旗"
+      },
+      "at": [
+        310,
+        70
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇦🇪",
+        "kind": "지명",
+        "title": {
+          "ko": "국기",
+          "en": "UAE flag",
+          "zh": "阿联酋国旗"
+        },
+        "desc": {
+          "ko": "빨강, 초록, 하양, 검정 네 가지 색이에요.",
+          "en": "Four colours: red, green, white and black.",
+          "zh": "红、绿、白、黑四色。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "별무늬 천장 장식",
+        "en": "Star patterns",
+        "zh": "星纹装饰"
+      },
+      "at": [
+        480,
+        86
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "✨",
+        "kind": "지명",
+        "title": {
+          "ko": "별무늬 천장 장식",
+          "en": "Star patterns",
+          "zh": "星纹装饰"
+        },
+        "desc": {
+          "ko": "카스르 알와탄은 섬세한 아랍 별무늬로 유명해요.",
+          "en": "Qasr Al Watan is known for its intricate Arabian geometry.",
+          "zh": "国家宫以精美的阿拉伯几何纹样著称。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "thailand/people/gov-maha-vajiralongkorn",
+      "at": [
+        255,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "thailand/people/gov-anutin-charnvirakul",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "thailand/people/gov-phipat-ratchakitprakarn",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "thailand/people/gov-ekniti-nitithanprapas",
+      "at": [
+        705,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "thailand/people/gov-sihasak-phuangketkeow",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-suphajee-suthumpun",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-yodchanan-wongsawat",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-pakorn-nilprapunt",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-adul-boonthamcharoen",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-rutthaphon-naowarat",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-prasert-jantararuangtong",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-pattana-promphat",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-varawut-silpa-archa",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-suchart-chomklin",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-julapun-amornvivat",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-suriya-juangroongruangkit",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-sabida-thaiseth",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-chaichanok-chidchob",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-ekaphop-pianpiset",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "thailand/people/gov-ukrit-boontanon",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "국왕",
+        "en": "King",
+        "zh": "國王"
+      },
+      "at": [
+        255,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "마하 와치랄롱꼰 (라마 10세)",
+          "en": "King Maha Vajiralongkorn (Rama X)",
+          "zh": "瑪哈·哇集拉隆功 (拉瑪十世)"
+        },
+        "desc": {
+          "ko": "국왕은 국가원수이자 군 통수권자예요. 2016년에 즉위했어요.",
+          "en": "The King is head of state and head of the armed forces. He has reigned since 2016.",
+          "zh": "國王是國家元首與三軍統帥，2016年即位。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리 겸 내무장관",
+        "en": "Prime Minister and Minister of Interior",
+        "zh": "總理兼內政部長"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "아누틴 찬위라꾼",
+          "en": "Anutin Charnvirakul",
+          "zh": "阿努廷·查恩威拉軍"
+        },
+        "desc": {
+          "ko": "정부와 내무부를 이끌어요. 2026년 3월 총선 뒤 다시 총리가 됐어요.",
+          "en": "Heads the government and the Interior Ministry. Returned as prime minister in March 2026.",
+          "zh": "領導政府並主掌內政部。2026年3月大選後再任總理。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "부총리 겸 교통장관",
+        "en": "Deputy PM and Minister of Transport",
+        "zh": "副總理兼交通部長"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "피팟 랏차낏쁘라깐",
+          "en": "Phipat Ratchakitprakarn",
+          "zh": "披帕·叻察吉巴干"
+        },
+        "desc": {
+          "ko": "도로, 철도, 항공 정책을 맡아요. 2026년 3월부터 재임 중이에요.",
+          "en": "Looks after road, rail and air transport. In office since March 2026.",
+          "zh": "掌管公路、鐵路與航空。2026年3月起就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "부총리 겸 재무장관",
+        "en": "Deputy PM and Minister of Finance",
+        "zh": "副總理兼財政部長"
+      },
+      "at": [
+        705,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "에까니띠 니띠탄쁘라팟",
+          "en": "Ekniti Nitithanprapas",
+          "zh": "艾卡尼提·尼提坦巴帕"
+        },
+        "desc": {
+          "ko": "나라 살림과 경제 정책을 맡아요. 2026년 3월부터 재임 중이에요.",
+          "en": "Runs public finance and economic policy. In office since March 2026.",
+          "zh": "掌管財政與經濟政策。2026年3月起就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "태국 국기",
+        "en": "Thai national flag",
+        "zh": "泰國國旗"
+      },
+      "at": [
+        325,
+        62
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🚩",
+        "kind": "지명",
+        "title": {
+          "ko": "태국 국기",
+          "en": "Thai national flag",
+          "zh": "泰國國旗"
+        },
+        "desc": {
+          "ko": "빨강, 하양, 파랑 띠로 이루어진 ‘뜨라이롱’이에요.",
+          "en": "The \"Trairanga\": red, white and blue stripes.",
+          "zh": "紅白藍條紋的「三色旗」。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "금빛 장식 문장",
+        "en": "Golden ornament",
+        "zh": "金色紋飾"
+      },
+      "at": [
+        480,
+        66
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "✨",
+        "kind": "지명",
+        "title": {
+          "ko": "금빛 장식 문장",
+          "en": "Golden ornament",
+          "zh": "金色紋飾"
+        },
+        "desc": {
+          "ko": "태국식 금박 장식은 왕실과 국가의 품격을 나타내요.",
+          "en": "Thai gilded motifs express royal and state dignity.",
+          "zh": "泰式鎏金紋飾象徵王室與國家的莊嚴。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "뾰족 아치",
+        "en": "Pointed arches",
+        "zh": "尖拱"
+      },
+      "at": [
+        140,
+        100
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏛️",
+        "kind": "지명",
+        "title": {
+          "ko": "뾰족 아치",
+          "en": "Pointed arches",
+          "zh": "尖拱"
+        },
+        "desc": {
+          "ko": "본관 타이쿠파의 베네치아 고딕 아치를 닮았어요.",
+          "en": "Echoing the Venetian Gothic arches of the Thai Khu Fa building.",
+          "zh": "呼應主樓的威尼斯哥德式拱窗。"
+        }
+      }
+    }
+  ]
+}

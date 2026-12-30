@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "iran/people/gov-mojtaba-khamenei",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "iran/people/gov-masoud-pezeshkian",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "iran/people/gov-mohammad-reza-aref",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-abbas-araghchi",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-mehrdad-akhlaghi",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-ali-madanizadeh",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-eskandar-momeni",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-amin-hossein-rahimi",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-alireza-kazemi",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-mohammad-reza-zafarghandi",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-sattar-hashemi",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-shina-ansari",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-farzaneh-sadegh",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-gholamreza-nouri-ghezeljeh",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-abbas-salehi",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-fatemeh-mohajerani",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-mohsen-rezaei",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-ali-abdollahi",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-mohammad-bagher-ghalibaf",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iran/people/gov-gholam-hossein-mohseni-ejei",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "최고지도자",
+        "en": "Supreme Leader",
+        "zh": "最高领袖"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "모즈타바 하메네이",
+          "en": "Mojtaba Khamenei",
+          "zh": "穆杰塔巴·哈梅内伊"
+        },
+        "desc": {
+          "ko": "헌법상 최고 권력자로 군 통수권을 가져요. 2026년 3월 전문가회의에서 선출됐어요.",
+          "en": "The highest authority under the constitution and commander-in-chief. Chosen by the Assembly of Experts in March 2026.",
+          "zh": "宪法规定的最高权力者兼武装力量总司令。2026年3月由专家会议推选。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "마수드 페제시키안",
+          "en": "Masoud Pezeshkian",
+          "zh": "马苏德·佩泽希齐扬"
+        },
+        "desc": {
+          "ko": "행정부를 이끄는 선출직 수반이에요. 심장외과 의사 출신으로 2024년 7월에 취임했어요.",
+          "en": "The elected head of government. A heart surgeon by training, in office since July 2024.",
+          "zh": "民选政府首脑。原为心脏外科医生，2024年7月就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국기",
+        "en": "Iranian flag",
+        "zh": "伊朗国旗"
+      },
+      "at": [
+        330,
+        70
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇮🇷",
+        "kind": "지명",
+        "title": {
+          "ko": "국기",
+          "en": "Iranian flag",
+          "zh": "伊朗国旗"
+        },
+        "desc": {
+          "ko": "초록, 하양, 빨강 가로줄 가운데에 국장이 있어요.",
+          "en": "Green, white and red stripes with the national emblem.",
+          "zh": "绿白红三色中央为国徽。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "페르시아 카펫",
+        "en": "Persian carpet",
+        "zh": "波斯地毯"
+      },
+      "at": [
+        480,
+        397
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🧶",
+        "kind": "지명",
+        "title": {
+          "ko": "페르시아 카펫",
+          "en": "Persian carpet",
+          "zh": "波斯地毯"
+        },
+        "desc": {
+          "ko": "손으로 짠 페르시아 카펫은 세계적으로 유명해요.",
+          "en": "Hand-knotted Persian carpets are famous worldwide.",
+          "zh": "波斯手工地毯举世闻名。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "청록 타일",
+        "en": "Turquoise tilework",
+        "zh": "绿松石瓷砖"
+      },
+      "at": [
+        70,
+        100
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🔷",
+        "kind": "지명",
+        "title": {
+          "ko": "청록 타일",
+          "en": "Turquoise tilework",
+          "zh": "绿松石瓷砖"
+        },
+        "desc": {
+          "ko": "청록색 타일은 페르시아 건축의 상징이에요.",
+          "en": "Turquoise tiles are a hallmark of Persian architecture.",
+          "zh": "绿松石色瓷砖是波斯建筑的标志。"
+        }
+      }
+    }
+  ]
+}

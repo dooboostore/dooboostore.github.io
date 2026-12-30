@@ -1,0 +1,516 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "india/people/gov-droupadi-murmu",
+      "at": [
+        330,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "india/people/gov-c-p-radhakrishnan",
+      "at": [
+        480,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "india/people/gov-narendra-modi",
+      "at": [
+        630,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "india/people/gov-rajnath-singh",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-amit-shah",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-s-jaishankar",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-nirmala-sitharaman",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-j-p-nadda",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-pralhad-joshi",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-arjun-ram-meghwal",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-piyush-goyal",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-ashwini-vaishnaw",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-nitin-gadkari",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-shivraj-singh-chouhan",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-bhupender-yadav",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-gajendra-singh-shekhawat",
+      "count": 1,
+      "area": [
+        164,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-ajit-doval",
+      "count": 1,
+      "area": [
+        302,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-n-s-raja-subramani",
+      "count": 1,
+      "area": [
+        440,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-randhir-jaiswal",
+      "count": 1,
+      "area": [
+        578,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "india/people/gov-mahesh-dixit",
+      "count": 1,
+      "area": [
+        716,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "總統"
+      },
+      "at": [
+        330,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "드라우파디 무르무",
+          "en": "Droupadi Murmu",
+          "zh": "德勞帕迪·穆爾穆"
+        },
+        "desc": {
+          "ko": "대통령은 국가원수이자 군 통수권자예요. 2022년 7월 취임했어요.",
+          "en": "The President is head of state and supreme commander. In office since July 2022.",
+          "zh": "總統是國家元首與三軍統帥，2022年7月就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "부통령",
+        "en": "Vice President",
+        "zh": "副總統"
+      },
+      "at": [
+        480,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "C. P. 라다크리슈난",
+          "en": "C. P. Radhakrishnan",
+          "zh": "拉達克里希南"
+        },
+        "desc": {
+          "ko": "부통령은 상원(라지야 사바) 의장을 겸해요. 2025년 9월 취임했어요.",
+          "en": "The Vice President also chairs the Rajya Sabha. In office since September 2025.",
+          "zh": "副總統兼任聯邦院議長，2025年9月就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "總理"
+      },
+      "at": [
+        630,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "나렌드라 모디",
+          "en": "Narendra Modi",
+          "zh": "納倫德拉·莫迪"
+        },
+        "desc": {
+          "ko": "총리는 정부를 이끌고 국정을 책임져요. 2014년부터 재임 중이에요.",
+          "en": "The Prime Minister leads the government. In office since 2014.",
+          "zh": "總理領導政府，2014年起在任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "아쇼카 사자 기둥머리",
+        "en": "Lion Capital of Ashoka",
+        "zh": "阿育王獅柱"
+      },
+      "at": [
+        480,
+        82
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🦁",
+        "kind": "지명",
+        "title": {
+          "ko": "아쇼카 사자 기둥머리",
+          "en": "Lion Capital of Ashoka",
+          "zh": "阿育王獅柱"
+        },
+        "desc": {
+          "ko": "인도의 국가 상징이에요. 네 마리 사자가 사방을 바라봐요.",
+          "en": "India’s national emblem, with lions facing the four directions.",
+          "zh": "印度國徽，獅子面向四方。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "삼색기",
+        "en": "Tricolour (Tiranga)",
+        "zh": "三色旗"
+      },
+      "at": [
+        279,
+        62
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🚩",
+        "kind": "지명",
+        "title": {
+          "ko": "삼색기",
+          "en": "Tricolour (Tiranga)",
+          "zh": "三色旗"
+        },
+        "desc": {
+          "ko": "주황, 하양, 초록에 파란 차크라가 그려진 국기예요.",
+          "en": "Saffron, white and green with a navy chakra.",
+          "zh": "橙白綠三色，中央為藍色法輪。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "아쇼카 차크라",
+        "en": "Ashoka Chakra",
+        "zh": "阿育王法輪"
+      },
+      "at": [
+        480,
+        405
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "☸️",
+        "kind": "지명",
+        "title": {
+          "ko": "아쇼카 차크라",
+          "en": "Ashoka Chakra",
+          "zh": "阿育王法輪"
+        },
+        "desc": {
+          "ko": "24개의 바큇살을 가진 바퀴 문양이에요.",
+          "en": "A wheel with 24 spokes.",
+          "zh": "有24根輻條的法輪。"
+        }
+      }
+    }
+  ]
+}

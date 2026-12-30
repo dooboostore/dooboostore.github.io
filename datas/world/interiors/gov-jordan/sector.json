@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "jordan/people/gov-king-abdullah-ii",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "jordan/people/gov-jafar-hassan",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "jordan/people/gov-crown-prince-hussein",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-ayman-safadi",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-walid-al-masri",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-mazen-al-faraya",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-abdelhakim-al-shibli",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-bassam-al-talhouni",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-azmi-mahafzah",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-ibrahim-al-bdour",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-yarub-al-qudah",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-sami-smeirat",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-ayman-suleiman",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-nidal-katamine",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-saeb-khreisat",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-mustafa-al-rawashdeh",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-mohammad-momani",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-ahmad-husni",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-majdi-al-harasis",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "jordan/people/gov-ibrahim-al-tarawneh",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "국왕",
+        "en": "King",
+        "zh": "国王"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "압둘라 2세",
+          "en": "Abdullah II",
+          "zh": "阿卜杜拉二世"
+        },
+        "desc": {
+          "ko": "국가원수이자 군 최고사령관으로 국정에 큰 권한을 가져요. 1999년에 즉위했어요.",
+          "en": "Head of state and supreme commander with broad executive powers. King since 1999.",
+          "zh": "国家元首兼最高统帅，拥有广泛行政权力。1999年即位。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리 겸 국방장관",
+        "en": "Prime Minister and Minister of Defence",
+        "zh": "首相兼国防大臣"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "자파르 하산",
+          "en": "Jafar Hassan",
+          "zh": "贾法尔·哈桑"
+        },
+        "desc": {
+          "ko": "내각을 이끌며 국방장관도 겸해요. 2024년 9월부터 총리예요.",
+          "en": "Heads the government and also holds defence. Prime Minister since September 2024.",
+          "zh": "领导内阁并兼任国防大臣。2024年9月起任首相。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국기",
+        "en": "Jordanian flag",
+        "zh": "约旦国旗"
+      },
+      "at": [
+        320,
+        70
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇯🇴",
+        "kind": "지명",
+        "title": {
+          "ko": "국기",
+          "en": "Jordanian flag",
+          "zh": "约旦国旗"
+        },
+        "desc": {
+          "ko": "빨간 삼각형 속 일곱 뿔 별이 특징이에요.",
+          "en": "A seven-pointed star sits in the red triangle.",
+          "zh": "红色三角形中有一颗七角星。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "왕관 문장",
+        "en": "Royal crown",
+        "zh": "王冠纹章"
+      },
+      "at": [
+        480,
+        96
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "왕관 문장",
+          "en": "Royal crown",
+          "zh": "王冠纹章"
+        },
+        "desc": {
+          "ko": "하심 왕실을 상징하는 왕관이에요.",
+          "en": "A crown standing for the Hashemite monarchy.",
+          "zh": "象征哈希姆王室的王冠。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "전통 직조 카펫",
+        "en": "Woven rug",
+        "zh": "传统织毯"
+      },
+      "at": [
+        480,
+        399
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🧶",
+        "kind": "지명",
+        "title": {
+          "ko": "전통 직조 카펫",
+          "en": "Woven rug",
+          "zh": "传统织毯"
+        },
+        "desc": {
+          "ko": "마름모 무늬는 베두인 직조 전통을 떠올리게 해요.",
+          "en": "Diamond patterns recall Bedouin weaving traditions.",
+          "zh": "菱形纹样让人想起贝都因编织传统。"
+        }
+      }
+    }
+  ]
+}

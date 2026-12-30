@@ -1,0 +1,622 @@
+{
+ "country": "switzerland",
+ "cc": "CH",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "switzerland/landmark/federal-palace.svg",
+  "interior": "gov-switzerland",
+  "name": {
+   "ko": "연방궁",
+   "en": "Federal Palace",
+   "zh": "联邦大厦"
+  },
+  "desc": {
+   "ko": "초록색 돔이 돋보이는 스위스 연방 의회와 정부의 청사입니다. 일곱 명의 연방평의원이 여기서 함께 나라를 이끌어요.",
+   "en": "The green-domed home of the Swiss parliament and government, where seven Federal Councillors lead the country together.",
+   "zh": "拥有绿色穹顶的瑞士议会与政府大厦，七名联邦委员在此共同治国。"
+  },
+  "city": {
+   "id": "switzerland/bern",
+   "name": {
+    "ko": "베른",
+    "en": "Bern",
+    "zh": "伯尔尼"
+   },
+   "desc": {
+    "ko": "아레강이 감싸 흐르는 스위스의 연방 도시입니다. 중세 구시가지와 시계탑으로 유명해요.",
+    "en": "Switzerland’s federal city, wrapped by the River Aare, famous for its medieval old town and clock tower.",
+    "zh": "阿勒河环绕的瑞士联邦城市，以中世纪老城和钟楼闻名。"
+   },
+   "lat": 46.948,
+   "lon": 7.4474
+  },
+  "lat": 46.9466,
+  "lon": 7.4442
+ },
+ "officials": [
+  {
+   "id": "guy-parmelin",
+   "role": {
+    "ko": "연방 대통령",
+    "en": "President of the Confederation",
+    "zh": "联邦主席"
+   },
+   "name": {
+    "ko": "기 파르믈랭",
+    "en": "Guy Parmelin",
+    "zh": "居伊·帕尔默兰"
+   },
+   "desc": {
+    "ko": "1년 임기로 연방평의회를 주재하고 나라를 대표합니다. 2016년부터 연방평의원이며 2026년 연방 대통령을 맡았고, 2026년 말에 물러납니다. 경제·교육·연구부를 담당합니다.",
+    "en": "Chairs the Federal Council for a one-year term and represents the country. A Federal Councillor since 2016 and President for 2026, he steps down at the end of 2026; he heads Economic Affairs, Education and Research.",
+    "zh": "任期一年，主持联邦委员会并代表国家。2016年起任联邦委员，2026年任联邦主席，年底卸任；兼管经济、教育与研究部。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#f6d3b3",
+    "hair": "balding",
+    "hairColor": "#cfccc6",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1a2038",
+    "shirt": "#ffffff",
+    "tie": "#2b2f55",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "badge",
+    "pinColor": "#d52b1e",
+    "overlay": {
+     "front": "<g fill=\"#9aa4c8\"><circle cx=\"5.9\" cy=\"11.4\" r=\"0.13\"/><circle cx=\"6.1\" cy=\"12\" r=\"0.13\"/><circle cx=\"5.9\" cy=\"12.6\" r=\"0.13\"/></g>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "안경 너머의 푸근한 웃음이 트레이드마크입니다.",
+     "en": "A warm, hearty smile behind his glasses.",
+     "zh": "眼镜后和蔼的笑容。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Swiss_Federal_Council"
+  },
+  {
+   "id": "ignazio-cassis",
+   "role": {
+    "ko": "부통령·외교장관",
+    "en": "Vice President and Foreign Minister",
+    "zh": "联邦副主席兼外交部长"
+   },
+   "name": {
+    "ko": "이냐치오 카시스",
+    "en": "Ignazio Cassis",
+    "zh": "伊尼亚齐奥·卡西斯"
+   },
+   "desc": {
+    "ko": "외교 정책과 국제 관계를 담당합니다. 2017년 11월부터 이 자리에 있습니다.",
+    "en": "Handles foreign policy and international relations. In this post since November 2017.",
+    "zh": "负责外交政策和国际关系。2017年11月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#eec19b",
+    "hair": "buzz",
+    "hairColor": "#6d6660",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#4a4e58",
+    "shirt": "#ffffff",
+    "tie": "#8a6a55",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#d52b1e",
+    "overlay": {
+     "front": "<path d=\"M5.75 11.3 l0.55 0.35 M5.7 11.95 l0.6 0.4 M5.8 12.6 l0.4 0.28\" stroke=\"#cfd6e8\" stroke-width=\"0.14\"/>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "옷깃의 스위스 국기 배지와 줄무늬 넥타이가 눈에 띕니다.",
+     "en": "A small Swiss flag lapel pin and a striped tie.",
+     "zh": "翻领上的瑞士国旗徽章与条纹领带。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Swiss_Federal_Council"
+  },
+  {
+   "id": "karin-keller-sutter",
+   "role": {
+    "ko": "재무장관",
+    "en": "Finance Minister",
+    "zh": "财政大臣"
+   },
+   "name": {
+    "ko": "카린 켈러주터",
+    "en": "Karin Keller-Sutter",
+    "zh": "卡琳·凯勒-祖特尔"
+   },
+   "desc": {
+    "ko": "예산과 조세, 재정 정책을 담당합니다. 2019년 1월부터 이 자리에 있습니다.",
+    "en": "Manages the budget, taxation and fiscal policy. In this post since January 2019.",
+    "zh": "负责预算、税收和财政政策。2019年1月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#fadcc4",
+    "hair": "short",
+    "hairColor": "#dcbc80",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#232f7a",
+    "shirt": "#1d1d24",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<circle cx=\"1.35\" cy=\"8.2\" r=\"0.34\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><circle cx=\"10.65\" cy=\"8.2\" r=\"0.34\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.2\"/><path d=\"M4.9 10.5 Q6 12.2 7.1 10.5\" fill=\"none\" stroke=\"#e0b23a\" stroke-width=\"0.2\"/><circle cx=\"6\" cy=\"11.5\" r=\"0.32\" fill=\"#e0b23a\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "left": "<circle cx=\"6.9\" cy=\"8.5\" r=\"0.34\" fill=\"#f2c641\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "단정한 짧은 금발과 남색 벨벳 재킷이 잘 알려져 있습니다.",
+     "en": "A neat short blonde cut and a blue corduroy jacket.",
+     "zh": "利落的金色短发与宝蓝色外套。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Swiss_Federal_Council"
+  },
+  {
+   "id": "albert-rosti",
+   "role": {
+    "ko": "환경·교통·에너지·통신장관",
+    "en": "Environment, Transport, Energy and Communications Minister",
+    "zh": "环境、交通、能源与通信部长"
+   },
+   "name": {
+    "ko": "알베르트 뢰스티",
+    "en": "Albert Rösti",
+    "zh": "阿尔贝特·勒斯蒂"
+   },
+   "desc": {
+    "ko": "환경과 기후, 에너지 전환 정책을 담당합니다. 2023년 1월부터 이 자리에 있습니다.",
+    "en": "Handles environment, climate and energy policy. In this post since January 2023.",
+    "zh": "负责环境、气候与能源政策。2023年1月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#fadcc4",
+    "hair": "short",
+    "hairColor": "#7a5234",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1a2038",
+    "shirt": "#ffffff",
+    "tie": "#2f4a8a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M3 3 Q3.2 0.4 6.2 0.5 Q9 0.2 8.6 2 Q7 1.6 5.6 2.6 Q4.4 3.4 3 3 Z\" fill=\"#4a3326\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><g fill=\"#ffffff\"><circle cx=\"5.9\" cy=\"11.4\" r=\"0.13\"/><circle cx=\"6.1\" cy=\"12\" r=\"0.13\"/><circle cx=\"5.9\" cy=\"12.6\" r=\"0.13\"/></g>",
+     "left": "<path d=\"M2 3.6 Q1.6 0.6 4.8 0.6 Q7 0.4 7.4 1.6 Q4.6 1.6 2 3.6 Z\" fill=\"#4a3326\" stroke=\"#5b4636\" stroke-width=\"0.3\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "얇은 금속테 안경과 파란 넥타이 차림입니다.",
+     "en": "Thin metal-framed glasses and a blue tie.",
+     "zh": "细金属框眼镜与蓝色领带。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Swiss_Federal_Council"
+  },
+  {
+   "id": "elisabeth-baume-schneider",
+   "role": {
+    "ko": "내무·보건장관",
+    "en": "Home Affairs Minister",
+    "zh": "内政部长"
+   },
+   "name": {
+    "ko": "엘리자베트 봄슈나이더",
+    "en": "Élisabeth Baume-Schneider",
+    "zh": "伊丽莎白·博姆-施奈德"
+   },
+   "desc": {
+    "ko": "국민 건강과 의료 정책을 담당합니다. 2023년 1월부터 이 자리에 있습니다.",
+    "en": "Responsible for public health and healthcare. In this post since January 2023.",
+    "zh": "负责公共卫生与医疗政策。2023年1月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#fadcc4",
+    "hair": "bob",
+    "hairColor": "#cfccc6",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#3d2236",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M4.9 10.5 Q6 12.2 7.1 10.5\" fill=\"none\" stroke=\"#e0b23a\" stroke-width=\"0.2\"/><circle cx=\"6\" cy=\"11.5\" r=\"0.32\" fill=\"#e0b23a\" stroke=\"#5b4636\" stroke-width=\"0.2\"/>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "빛나는 은발 단발과 둥근 안경이 트레이드마크입니다.",
+     "en": "A shining silver bob and round glasses.",
+     "zh": "银色短发与圆框眼镜。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Swiss_Federal_Council"
+  },
+  {
+   "id": "beat-jans",
+   "role": {
+    "ko": "법무·경찰장관",
+    "en": "Justice and Police Minister",
+    "zh": "司法与警察部长"
+   },
+   "name": {
+    "ko": "베아트 얀스",
+    "en": "Beat Jans",
+    "zh": "贝亚特·扬斯"
+   },
+   "desc": {
+    "ko": "법 제도와 사법 행정을 담당합니다. 2024년 1월부터 이 자리에 있습니다.",
+    "en": "Responsible for the legal system and justice administration. In this post since January 2024.",
+    "zh": "负责法律制度与司法行政。2024年1月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#eec19b",
+    "hair": "short",
+    "hairColor": "#cfccc6",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1f2f55",
+    "shirt": "#ffffff",
+    "tie": "#18213d",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "은빛 짧은 머리와 환한 웃음이 돋보입니다.",
+     "en": "Short silver hair and a bright smile.",
+     "zh": "银色短发与明朗笑容。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Swiss_Federal_Council"
+  },
+  {
+   "id": "martin-pfister",
+   "role": {
+    "ko": "국방·민방위·체육장관",
+    "en": "Defence, Civil Protection and Sport Minister",
+    "zh": "国防、民防与体育部长"
+   },
+   "name": {
+    "ko": "마르틴 피스터",
+    "en": "Martin Pfister",
+    "zh": "马丁·普菲斯特"
+   },
+   "desc": {
+    "ko": "국방 정책과 군을 담당합니다. 2025년 4월부터 이 자리에 있습니다.",
+    "en": "Oversees defence policy and the armed forces. In this post since April 2025.",
+    "zh": "负责国防政策和军队事务。2025年4月起任现职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f4c3a8",
+    "hair": "bald",
+    "hairColor": "#9a9590",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1a2038",
+    "shirt": "#ffffff",
+    "tie": "#4a5a8a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<g fill=\"none\" stroke=\"#1d1a18\" stroke-width=\"0.4\"><rect x=\"2.6\" y=\"5.7\" width=\"3.1\" height=\"2.6\" rx=\"0.7\"/><rect x=\"6.3\" y=\"5.7\" width=\"3.1\" height=\"2.6\" rx=\"0.7\"/></g><g fill=\"#cdd5ea\"><circle cx=\"5.9\" cy=\"11.4\" r=\"0.13\"/><circle cx=\"6.1\" cy=\"12\" r=\"0.13\"/><circle cx=\"5.9\" cy=\"12.6\" r=\"0.13\"/></g>",
+     "left": "<rect x=\"1.6\" y=\"5.7\" width=\"3.1\" height=\"2.6\" rx=\"0.7\" fill=\"none\" stroke=\"#1d1a18\" stroke-width=\"0.4\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "검은 뿔테 안경과 민머리가 특징입니다.",
+     "en": "Black-framed glasses and a bald head.",
+     "zh": "黑框眼镜与光头。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Swiss_Federal_Council"
+  },
+  {
+   "id": "viktor-rossi",
+   "role": {
+    "ko": "연방 총리실장",
+    "en": "Federal Chancellor",
+    "zh": "联邦秘书长"
+   },
+   "name": {
+    "ko": "빅토어 로시",
+    "en": "Viktor Rossi",
+    "zh": "维克托·罗西"
+   },
+   "desc": {
+    "ko": "연방평의회의 참모 조직을 이끕니다. 2024년 1월부터 이 자리에 있습니다.",
+    "en": "Heads the staff office that supports the Federal Council. In this post since January 2024.",
+    "zh": "领导为联邦委员会服务的办公机构。2024年1月起任现职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#fadcc4",
+    "hair": "bald",
+    "hairColor": "#9a9590",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232a40",
+    "shirt": "#ffffff",
+    "tie": "#222228",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M5.75 11.3 l0.55 0.35 M5.7 11.95 l0.6 0.4 M5.8 12.6 l0.4 0.28\" stroke=\"#e8e8ee\" stroke-width=\"0.14\"/><path d=\"M8.8 13.3 h1.9 v2.4 h-1.9 Z\" fill=\"#3f6b4f\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M9.2 13.8 h1.1\" stroke=\"#f2e2b0\" stroke-width=\"0.2\"/><path d=\"M10.9 13.2 L11.3 15.2\" stroke=\"#2b2320\" stroke-width=\"0.25\"/>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "꾸준히 일기를 쓰고, 이탈리아 가수 루초 달라의 팬입니다.",
+     "en": "Keeps a diary faithfully and is a fan of the Italian singer Lucio Dalla.",
+     "zh": "坚持写日记，是意大利歌手卢乔·达拉的歌迷。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Swiss_Federal_Council"
+  },
+  {
+   "id": "alexandre-fasel",
+   "role": {
+    "ko": "외교 국무차관",
+    "en": "State Secretary for Foreign Affairs",
+    "zh": "外交国务秘书"
+   },
+   "name": {
+    "ko": "알렉상드르 파젤",
+    "en": "Alexandre Fasel",
+    "zh": "亚历山大·法塞尔"
+   },
+   "desc": {
+    "ko": "외교부 실무를 총괄하고 협상을 이끕니다. 2023년 6월부터 이 자리에 있습니다.",
+    "en": "Runs the foreign ministry’s daily work and leads negotiations. In this post since June 2023.",
+    "zh": "统筹外交部日常工作并主持谈判。2023年6月起任现职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f6d3b3",
+    "hair": "balding",
+    "hairColor": "#cfccc6",
+    "glasses": "round",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#5a4a32",
+    "shirt": "#f4f1ea",
+    "tie": "#7a5a30",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.eda.admin.ch"
+  },
+  {
+   "id": "helene-budliger-artieda",
+   "role": {
+    "ko": "경제사무국장",
+    "en": "Director of the State Secretariat for Economic Affairs",
+    "zh": "经济事务国务秘书处负责人"
+   },
+   "name": {
+    "ko": "헬레네 부틀리거 아르티에다",
+    "en": "Helene Budliger Artieda",
+    "zh": "海伦·布德利格·阿尔铁达"
+   },
+   "desc": {
+    "ko": "경제와 무역 정책 실무를 총괄합니다. 2022년 8월부터 이 자리에 있습니다.",
+    "en": "Runs economic and trade policy work. In this post since August 2022.",
+    "zh": "统筹经济与贸易政策事务。2022年8月起任现职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "skin": "#fadcc4",
+    "hair": "long",
+    "hairColor": "#dcbc80",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#6e2430",
+    "shirt": null,
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<g fill=\"#c2457a\" stroke=\"#5b4636\" stroke-width=\"0.12\"><circle cx=\"4.9\" cy=\"10.9\" r=\"0.28\"/><circle cx=\"5\" cy=\"11.6\" r=\"0.28\"/><circle cx=\"5.3\" cy=\"12.3\" r=\"0.28\"/><circle cx=\"5.7\" cy=\"12.9\" r=\"0.28\"/><circle cx=\"6.3\" cy=\"12.9\" r=\"0.28\"/><circle cx=\"6.7\" cy=\"12.3\" r=\"0.28\"/><circle cx=\"7\" cy=\"11.6\" r=\"0.28\"/><circle cx=\"7.1\" cy=\"10.9\" r=\"0.28\"/></g>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "긴 금발에 긴 구슬 목걸이를 한 모습입니다.",
+     "en": "Long blonde hair and a long beaded necklace.",
+     "zh": "金色长发配长串珠项链。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Helene_Budliger_Artieda"
+  },
+  {
+   "id": "martin-schlegel",
+   "role": {
+    "ko": "스위스 국립은행 총재",
+    "en": "Chairman of the Swiss National Bank",
+    "zh": "瑞士国家银行行长"
+   },
+   "name": {
+    "ko": "마르틴 슐레겔",
+    "en": "Martin Schlegel",
+    "zh": "马丁·施莱格尔"
+   },
+   "desc": {
+    "ko": "통화 정책과 금융 안정을 책임집니다. 2024년 10월부터 이 자리에 있습니다.",
+    "en": "Responsible for monetary policy and financial stability. In this post since October 2024.",
+    "zh": "负责货币政策与金融稳定。2024年10月起任现职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#fadcc4",
+    "hair": "sidepart",
+    "hairColor": "#4a3326",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1c2030",
+    "shirt": "#ffffff",
+    "tie": "#1f3a78",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none",
+    "overlay": {
+     "front": "<g fill=\"none\" stroke=\"#1d1a18\" stroke-width=\"0.4\"><rect x=\"2.6\" y=\"5.7\" width=\"3.1\" height=\"2.6\" rx=\"0.7\"/><rect x=\"6.3\" y=\"5.7\" width=\"3.1\" height=\"2.6\" rx=\"0.7\"/></g>",
+     "left": "<rect x=\"1.6\" y=\"5.7\" width=\"3.1\" height=\"2.6\" rx=\"0.7\" fill=\"none\" stroke=\"#1d1a18\" stroke-width=\"0.4\"/>",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "검은 뿔테 안경과 차분한 표정이 특징입니다.",
+     "en": "Dark-framed glasses and a calm expression.",
+     "zh": "深色框眼镜与沉稳的神情。"
+    }
+   },
+   "source": "https://www.snb.ch"
+  }
+ ]
+}

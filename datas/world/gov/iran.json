@@ -1,0 +1,1026 @@
+{
+ "country": "iran",
+ "cc": "IR",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "iran/landmark/presidential-office.svg",
+  "interior": "gov-iran",
+  "name": {
+   "ko": "대통령 청사 (파스퇴르 거리)",
+   "en": "Presidential Office (Pasteur Street)",
+   "zh": "总统府（巴斯德大街）"
+  },
+  "desc": {
+   "ko": "테헤란 중심부 파스퇴르 거리에 있는 대통령 집무 구역이에요. 지도 속 그림은 페르시아식 아치와 청록 타일로 꾸민 모습이에요.",
+   "en": "The president’s office district on Pasteur Street in central Tehran. It is drawn here with Persian arches and turquoise tilework.",
+   "zh": "位于德黑兰市中心巴斯德大街的总统办公区。图中以波斯拱门和绿松石色瓷砖呈现。"
+  },
+  "city": {
+   "id": "iran/tehran",
+   "name": {
+    "ko": "테헤란",
+    "en": "Tehran",
+    "zh": "德黑兰"
+   },
+   "desc": {
+    "ko": "이란의 수도예요. 알보르즈 산맥 아래에 자리해요.",
+    "en": "Capital of Iran, lying below the Alborz mountains.",
+    "zh": "伊朗首都，位于厄尔布尔士山脚下。"
+   },
+   "lat": 35.6892,
+   "lon": 51.389
+  },
+  "lat": 35.6925,
+  "lon": 51.4005
+ },
+ "officials": [
+  {
+   "id": "mojtaba-khamenei",
+   "role": {
+    "ko": "최고지도자",
+    "en": "Supreme Leader",
+    "zh": "最高领袖"
+   },
+   "name": {
+    "ko": "모즈타바 하메네이",
+    "en": "Mojtaba Khamenei",
+    "zh": "穆杰塔巴·哈梅内伊"
+   },
+   "desc": {
+    "ko": "헌법상 최고 권력자로 군 통수권을 가져요. 2026년 3월 전문가회의에서 선출됐어요.",
+    "en": "The highest authority under the constitution and commander-in-chief. Chosen by the Assembly of Experts in March 2026.",
+    "zh": "宪法规定的最高权力者兼武装力量总司令。2026年3月由专家会议推选。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#5a5550",
+    "glasses": "rimless",
+    "facial": "beard",
+    "outfit": "robe",
+    "suit": "#3a3a40",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "turban",
+    "headColor": "#1d1d22",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://www.aljazeera.com/news/2026/3/9/irans-authorities-showcase-continuity-as-they-back-new-leader-during-war",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "검은 터번은 예언자 가문 후손(사이이드)을 뜻하는 차림이에요.",
+     "en": "His black turban marks him as a sayyid, a descendant of the Prophet.",
+     "zh": "黑色缠头表明其为圣裔（赛义德）。"
+    }
+   }
+  },
+  {
+   "id": "masoud-pezeshkian",
+   "role": {
+    "ko": "대통령",
+    "en": "President",
+    "zh": "总统"
+   },
+   "name": {
+    "ko": "마수드 페제시키안",
+    "en": "Masoud Pezeshkian",
+    "zh": "马苏德·佩泽希齐扬"
+   },
+   "desc": {
+    "ko": "행정부를 이끄는 선출직 수반이에요. 심장외과 의사 출신으로 2024년 7월에 취임했어요.",
+    "en": "The elected head of government. A heart surgeon by training, in office since July 2024.",
+    "zh": "民选政府首脑。原为心脏外科医生，2024年7月就任。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#d5d2cc",
+    "glasses": "rimless",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#3d4250",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<g stroke=\"#5b4636\" stroke-width=\"0.3\"><rect x=\"1.4\" y=\"12.6\" width=\"2\" height=\"2.6\" rx=\"0.2\" fill=\"#2f6a4a\" transform=\"rotate(-8 2.4 13.9)\"/></g>"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "연설에서 이슬람 고전 『나흐줄 발라가』를 자주 인용하고, 넥타이를 매지 않아요.",
+     "en": "Often quotes the classic Nahj al-Balagha in speeches and wears no tie.",
+     "zh": "演讲常引用经典《辞章之道》，且不系领带。"
+    }
+   }
+  },
+  {
+   "id": "mohammad-reza-aref",
+   "role": {
+    "ko": "제1부통령",
+    "en": "First Vice President",
+    "zh": "第一副总统"
+   },
+   "name": {
+    "ko": "모하마드 레자 아레프",
+    "en": "Mohammad Reza Aref",
+    "zh": "穆罕默德·礼萨·阿雷夫"
+   },
+   "desc": {
+    "ko": "대통령을 돕고 부처 업무를 조정해요. 2024년 7월부터 맡고 있어요.",
+    "en": "Supports the president and coordinates ministries. In post since July 2024.",
+    "zh": "协助总统并协调各部工作。2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#dfae85",
+    "hair": "balding",
+    "hairColor": "#c9c5be",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#3a3f4a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abbas-araghchi",
+   "role": {
+    "ko": "외무장관",
+    "en": "Minister of Foreign Affairs",
+    "zh": "外交部长"
+   },
+   "name": {
+    "ko": "압바스 아라그치",
+    "en": "Abbas Araghchi",
+    "zh": "阿巴斯·阿拉格齐"
+   },
+   "desc": {
+    "ko": "외교 협상과 해외 공관을 책임져요. 2024년 8월부터 맡고 있어요.",
+    "en": "Leads diplomacy and negotiations. In office since August 2024.",
+    "zh": "负责外交与谈判。2024年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#9c978f",
+    "glasses": "rimless",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#2b303a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "pursed",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mehrdad-akhlaghi",
+   "role": {
+    "ko": "국방장관",
+    "en": "Minister of Defence and Armed Forces Logistics",
+    "zh": "国防和武装部队后勤部长"
+   },
+   "name": {
+    "ko": "메흐다드 아흘라기",
+    "en": "Mehrdad Akhlaghi",
+    "zh": "梅赫尔达德·阿赫拉吉"
+   },
+   "desc": {
+    "ko": "국방 산업과 군수를 맡아요. 2026년 10월 의회 승인을 받았어요.",
+    "en": "Oversees defence industry and logistics. Approved by parliament in October 2026.",
+    "zh": "主管国防工业与后勤。2026年10月获议会批准。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#4a4540",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "military",
+    "suit": "#56603f",
+    "shirt": "#d8d4c0",
+    "tie": null,
+    "head": "cap",
+    "headColor": "#56603f",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d9b04c"
+   },
+   "source": "https://aljazeera.com/news/2026/10/18/who-is-mehrdad-akhlagh-irans-new-tech-focused-defence-minister",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ali-madanizadeh",
+   "role": {
+    "ko": "경제재무장관",
+    "en": "Minister of Economic Affairs and Finance",
+    "zh": "经济和财政部长"
+   },
+   "name": {
+    "ko": "알리 마다니자데",
+    "en": "Ali Madanizadeh",
+    "zh": "阿里·马达尼扎德"
+   },
+   "desc": {
+    "ko": "경제와 재정 정책을 담당해요. 2025년 6월부터 맡고 있어요.",
+    "en": "Handles economic and fiscal policy. In office since June 2025.",
+    "zh": "负责经济与财政政策。2025年6月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#2e2a27",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#343a46",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "eskandar-momeni",
+   "role": {
+    "ko": "내무장관",
+    "en": "Minister of Interior",
+    "zh": "内政部长"
+   },
+   "name": {
+    "ko": "에스칸다르 모메니",
+    "en": "Eskandar Momeni",
+    "zh": "埃斯坎达尔·莫梅尼"
+   },
+   "desc": {
+    "ko": "치안과 지방 행정, 선거 관리를 맡아요. 2024년 8월부터 맡고 있어요.",
+    "en": "Oversees internal security, local government and elections. In office since August 2024.",
+    "zh": "主管内部治安、地方行政与选举。2024年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#8d8881",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#3a3f4a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "amin-hossein-rahimi",
+   "role": {
+    "ko": "법무장관",
+    "en": "Minister of Justice",
+    "zh": "司法部长"
+   },
+   "name": {
+    "ko": "아민 호세인 라히미",
+    "en": "Amin Hossein Rahimi",
+    "zh": "阿明·侯赛因·拉希米"
+   },
+   "desc": {
+    "ko": "정부와 사법부를 잇는 일을 해요. 2021년부터 맡고 있어요.",
+    "en": "Liaises between the government and the judiciary. In the post since 2021.",
+    "zh": "负责政府与司法机构的联络。2021年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#4a443e",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#2f3440",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "alireza-kazemi",
+   "role": {
+    "ko": "교육장관",
+    "en": "Minister of Education",
+    "zh": "教育部长"
+   },
+   "name": {
+    "ko": "알리레자 카제미",
+    "en": "Alireza Kazemi",
+    "zh": "阿里礼萨·卡泽米"
+   },
+   "desc": {
+    "ko": "학교 교육을 책임져요. 2024년 8월부터 맡고 있어요.",
+    "en": "Responsible for schools. In office since August 2024.",
+    "zh": "负责学校教育。2024年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "sidepart",
+    "hairColor": "#55504a",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#40444f",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mohammad-reza-zafarghandi",
+   "role": {
+    "ko": "보건의학교육장관",
+    "en": "Minister of Health and Medical Education",
+    "zh": "卫生和医学教育部长"
+   },
+   "name": {
+    "ko": "모하마드 레자 자파르간디",
+    "en": "Mohammad-Reza Zafarghandi",
+    "zh": "穆罕默德-礼萨·扎法尔甘迪"
+   },
+   "desc": {
+    "ko": "의료와 의학 교육을 맡는 의사 출신 장관이에요. 2024년 8월부터 맡고 있어요.",
+    "en": "A surgeon who runs health care and medical education. In office since August 2024.",
+    "zh": "外科医生出身，主管医疗与医学教育。2024年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "balding",
+    "hairColor": "#bdb8b0",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#343c4c",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "sattar-hashemi",
+   "role": {
+    "ko": "정보통신기술장관",
+    "en": "Minister of ICT",
+    "zh": "信息和通信技术部长"
+   },
+   "name": {
+    "ko": "사타르 하셰미",
+    "en": "Sattar Hashemi",
+    "zh": "萨塔尔·哈希米"
+   },
+   "desc": {
+    "ko": "통신망과 디지털 기술을 맡아요. 2024년 8월부터 맡고 있어요.",
+    "en": "Runs communications networks and digital technology. In office since August 2024.",
+    "zh": "主管通信网络与数字技术。2024年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#2e2a27",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2f3849",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "shina-ansari",
+   "role": {
+    "ko": "환경담당 부통령",
+    "en": "Vice President for Environmental Protection",
+    "zh": "环境保护事务副总统"
+   },
+   "name": {
+    "ko": "시나 안사리",
+    "en": "Shina Ansari",
+    "zh": "希娜·安萨里"
+   },
+   "desc": {
+    "ko": "환경보호청을 이끌며 자연과 대기를 지켜요. 2024년 8월부터 맡고 있어요.",
+    "en": "Leads the environment department, protecting nature and air quality. In post since August 2024.",
+    "zh": "领导环保部门，保护自然与空气质量。2024年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#2e2a27",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#3f5a4a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "hijab",
+    "headColor": "#2f4238",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "farzaneh-sadegh",
+   "role": {
+    "ko": "도로도시개발장관",
+    "en": "Minister of Roads and Urban Development",
+    "zh": "道路与城市发展部长"
+   },
+   "name": {
+    "ko": "파르자네 사데그",
+    "en": "Farzaneh Sadegh",
+    "zh": "法尔扎内·萨迪格"
+   },
+   "desc": {
+    "ko": "교통망과 주택, 도시 계획을 맡는 건축가 출신 장관이에요. 2024년 8월부터 맡고 있어요.",
+    "en": "An architect who handles transport, housing and urban planning. In office since August 2024.",
+    "zh": "建筑师出身，主管交通、住房与城市规划。2024年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#2e2a27",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#2e3240",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "hijab",
+    "headColor": "#22252f",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "gholamreza-nouri-ghezeljeh",
+   "role": {
+    "ko": "농업장관",
+    "en": "Minister of Agriculture Jihad",
+    "zh": "农业圣战部长"
+   },
+   "name": {
+    "ko": "골람레자 누리 게젤제",
+    "en": "Gholamreza Nouri Ghezeljeh",
+    "zh": "古拉姆礼萨·努里·盖泽尔杰"
+   },
+   "desc": {
+    "ko": "농업과 식량 공급을 담당해요. 2024년 8월부터 맡고 있어요.",
+    "en": "Responsible for farming and food supply. In office since August 2024.",
+    "zh": "负责农业与粮食供应。2024年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#3f3933",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#454a52",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abbas-salehi",
+   "role": {
+    "ko": "문화이슬람지도장관",
+    "en": "Minister of Culture and Islamic Guidance",
+    "zh": "文化和伊斯兰指导部长"
+   },
+   "name": {
+    "ko": "압바스 살레히",
+    "en": "Abbas Salehi",
+    "zh": "阿巴斯·萨利希"
+   },
+   "desc": {
+    "ko": "문화와 언론, 출판을 맡아요. 2024년 8월부터 맡고 있어요.",
+    "en": "Oversees culture, media and publishing. In office since August 2024.",
+    "zh": "主管文化、媒体与出版。2024年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#b5b0a8",
+    "glasses": "rimless",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#3a3540",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "long",
+    "brows": "arched",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "fatemeh-mohajerani",
+   "role": {
+    "ko": "정부 대변인",
+    "en": "Government Spokesperson",
+    "zh": "政府发言人"
+   },
+   "name": {
+    "ko": "파테메 모하제라니",
+    "en": "Fatemeh Mohajerani",
+    "zh": "法蒂玛·穆哈杰拉尼"
+   },
+   "desc": {
+    "ko": "정부 정책을 국민과 언론에 설명해요. 2024년 8월 첫 여성 대변인이 되었어요.",
+    "en": "Explains government policy to the public and press. Became the first woman in the role in August 2024.",
+    "zh": "向公众和媒体说明政府政策。2024年8月成为首位女性发言人。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#3a2f28",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#4a3f5a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "hijab",
+    "headColor": "#3b3048",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Fatemeh_Mohajerani",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mohsen-rezaei",
+   "role": {
+    "ko": "최고국가안보회의 사무총장",
+    "en": "Secretary of the Supreme National Security Council",
+    "zh": "最高国家安全委员会秘书"
+   },
+   "name": {
+    "ko": "모흐센 레자이",
+    "en": "Mohsen Rezaei",
+    "zh": "穆赫辛·雷扎伊"
+   },
+   "desc": {
+    "ko": "안보 정책을 조율해요. 2026년 8월에 임명됐어요.",
+    "en": "Coordinates national security policy. Appointed in August 2026.",
+    "zh": "协调国家安全政策。2026年8月上任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "balding",
+    "hairColor": "#c4bfb7",
+    "glasses": "rimless",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#2f3440",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://www.iranintl.com/en/202608092970",
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ali-abdollahi",
+   "role": {
+    "ko": "군 총참모장",
+    "en": "Chief of the Armed Forces General Staff",
+    "zh": "武装部队总参谋长"
+   },
+   "name": {
+    "ko": "알리 압돌라히",
+    "en": "Ali Abdollahi",
+    "zh": "阿里·阿卜杜拉希"
+   },
+   "desc": {
+    "ko": "정규군과 혁명수비대를 아우르는 참모 조직을 이끌어요. 2026년 8월에 임명됐어요.",
+    "en": "Heads the joint staff over the army and Revolutionary Guards. Appointed in August 2026.",
+    "zh": "领导统管正规军与革命卫队的总参谋部。2026年8月上任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#a8a39b",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "military",
+    "suit": "#56603f",
+    "shirt": "#d8d4c0",
+    "tie": null,
+    "head": "cap",
+    "headColor": "#56603f",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "ribbon",
+    "pinColor": "#d6453d"
+   },
+   "source": "https://www.aa.com.tr/en/middle-east/iran-appoints-abdollahi-armed-forces-chief-vahidi-irgc-commander/4023476",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mohammad-bagher-ghalibaf",
+   "role": {
+    "ko": "의회 의장",
+    "en": "Speaker of Parliament",
+    "zh": "议会议长"
+   },
+   "name": {
+    "ko": "모하마드 바게르 갈리바프",
+    "en": "Mohammad Bagher Ghalibaf",
+    "zh": "穆罕默德-巴吉尔·卡利巴夫"
+   },
+   "desc": {
+    "ko": "의회를 이끌고 법안을 처리해요. 2020년부터 의장이에요.",
+    "en": "Leads parliament and its lawmaking. Speaker since 2020.",
+    "zh": "主持议会立法工作。2020年起任议长。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#b8b3ab",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#333845",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none",
+    "overlay": {
+     "front": "<g stroke=\"#5b4636\" stroke-width=\"0.2\" fill=\"#d9b04c\"><path d=\"M6.7 11.5Q7.6 10.9 8.4 11.3Q7.8 11.5 7.7 11.8Q7.3 11.6 6.7 11.5Z\"/><circle cx=\"7.6\" cy=\"11.5\" r=\"0.25\"/></g>"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Islamic_Consultative_Assembly",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "조종사 자격을 가진 정치인으로 알려져 있어요.",
+     "en": "Known as a qualified airline pilot.",
+     "zh": "以持有飞行员资格而知名。"
+    }
+   }
+  },
+  {
+   "id": "gholam-hossein-mohseni-ejei",
+   "role": {
+    "ko": "사법부 수장",
+    "en": "Chief Justice (Head of the Judiciary)",
+    "zh": "司法总监"
+   },
+   "name": {
+    "ko": "골람호세인 모흐세니 에제이",
+    "en": "Gholam-Hossein Mohseni-Ejei",
+    "zh": "古拉姆-侯赛因·穆赫辛尼-埃杰伊"
+   },
+   "desc": {
+    "ko": "법원과 사법 제도를 총괄해요. 2021년에 맡았고 2026년 7월 연임했어요.",
+    "en": "Heads the courts and justice system. In post since 2021 and reappointed in July 2026.",
+    "zh": "掌管法院与司法体系。2021年上任，2026年7月连任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#dfae85",
+    "hair": "short",
+    "hairColor": "#d0ccc4",
+    "glasses": "rimless",
+    "facial": "beard",
+    "outfit": "robe",
+    "suit": "#6b5a48",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "turban",
+    "headColor": "#f4f1ea",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://www.aljazeera.com/amp/news/2026/7/6/iran-reappoints-a-familiar-face-to-powerful-post-during-khamenei-funeral",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  }
+ ]
+}

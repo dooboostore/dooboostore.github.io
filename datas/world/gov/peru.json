@@ -1,0 +1,1030 @@
+{
+ "country": "peru",
+ "cc": "PE",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "peru/landmark/government-palace.svg",
+  "interior": "gov-peru",
+  "name": {
+   "ko": "페루 대통령궁",
+   "en": "Government Palace of Peru",
+   "zh": "秘鲁政府宫"
+  },
+  "desc": {
+   "ko": "리마 마요르 광장에 있는 대통령 집무 공간이에요. \"피사로의 집\"이라고도 불리고, 붉은 제복 근위대의 교대식이 유명해요.",
+   "en": "The seat of Peru’s President on Lima’s Plaza Mayor, also called the House of Pizarro. Its red-uniformed guard change is well known.",
+   "zh": "位于利马武器广场的总统府，又称“皮萨罗之家”，红色制服卫队的换岗仪式很有名。"
+  },
+  "city": {
+   "id": "peru/lima",
+   "name": {
+    "ko": "리마",
+    "en": "Lima",
+    "zh": "利马"
+   },
+   "desc": {
+    "ko": "태평양을 바라보는 페루의 수도예요. 역사 지구는 유네스코 세계유산이에요.",
+    "en": "Peru’s capital on the Pacific coast. Its historic centre is a UNESCO World Heritage Site.",
+    "zh": "秘鲁首都，濒临太平洋，历史城区是联合国教科文组织世界遗产。"
+   },
+   "lat": -12.0464,
+   "lon": -77.0428
+  },
+  "lat": -12.0453,
+  "lon": -77.03
+ },
+ "officials": [
+  {
+   "id": "keiko-fujimori",
+   "role": {
+    "ko": "대통령",
+    "en": "President",
+    "zh": "总统"
+   },
+   "name": {
+    "ko": "게이코 후지모리",
+    "en": "Keiko Fujimori",
+    "zh": "藤森庆子"
+   },
+   "desc": {
+    "ko": "나라를 대표하고 정부를 이끄는 자리예요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Heads the state and leads the government. In this post since July 2026.",
+    "zh": "代表国家并领导政府。自2026年7月起担任此职。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e8b98f",
+    "hair": "long",
+    "hairColor": "#1d1512",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#f4f1ea",
+    "shirt": "#f57c00",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "narrow",
+    "mouth": "grin",
+    "pin": "ribbon",
+    "pinColor": "#f57c00",
+    "overlay": {
+     "front": "<path d=\"M4 10.4 Q6 11.4 8 10.4 L7.2 11.6 L7.6 13.4 L6.4 12 L6 12 L4.8 11.6 Z\" fill=\"#f57c00\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\"/>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "정당의 상징색인 주황색이 트레이드마크예요.",
+     "en": "Orange, her party’s colour, is her trademark.",
+     "zh": "其政党的代表色橙色是她的标志。"
+    }
+   },
+   "source": "https://www.infobae.com/peru/2026/07/05/oficializan-proclamacion-de-keiko-fujimori-como-presidenta-electa-del-peru/"
+  },
+  {
+   "id": "luis-galarreta",
+   "role": {
+    "ko": "국무총리(제1부통령)",
+    "en": "Prime Minister (First Vice President)",
+    "zh": "部长会议主席（第一副总统）"
+   },
+   "name": {
+    "ko": "루이스 갈라레타",
+    "en": "Luis Galarreta",
+    "zh": "路易斯·加拉雷塔"
+   },
+   "desc": {
+    "ko": "내각을 이끌며 정부의 살림을 책임져요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Leads the cabinet and runs the government. In this post since July 2026.",
+    "zh": "领导内阁，主持政府工作。自2026年7月起担任此职。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dda67c",
+    "hair": "short",
+    "hairColor": "#3a3330",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#222b3f",
+    "shirt": "#ffffff",
+    "tie": "#f57c00",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#d91023"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "miguel-torres",
+   "role": {
+    "ko": "제2부통령",
+    "en": "Second Vice President",
+    "zh": "第二副总统"
+   },
+   "name": {
+    "ko": "미겔 토레스",
+    "en": "Miguel Torres",
+    "zh": "米格尔·托雷斯"
+   },
+   "desc": {
+    "ko": "대통령을 돕고 필요할 때 그 직무를 대신해요. 2026년 7월부터 상원 의장도 함께 맡고 있어요.",
+    "en": "Supports the President and stands in when needed. Also presiding over the Senate since July 2026.",
+    "zh": "协助总统并在需要时代行职务。自2026年7月起同时担任参议院议长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e2ab86",
+    "hair": "short",
+    "hairColor": "#2b221c",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a3045",
+    "shirt": "#ffffff",
+    "tie": "#9b1c31",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Miki_Torres"
+  },
+  {
+   "id": "carlos-espa",
+   "role": {
+    "ko": "외교장관",
+    "en": "Foreign Minister",
+    "zh": "外交部长"
+   },
+   "name": {
+    "ko": "카를로스 에스파",
+    "en": "Carlos Espá",
+    "zh": "卡洛斯·埃斯帕"
+   },
+   "desc": {
+    "ko": "다른 나라와의 외교를 책임져요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Looks after relations with other countries. In this post since July 2026.",
+    "zh": "负责对外关系。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#e6b18c",
+    "hair": "short",
+    "hairColor": "#9a948e",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#30374a",
+    "shirt": "#ffffff",
+    "tie": "#7a1f2b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "rafael-belaunde-llosa",
+   "role": {
+    "ko": "국방장관",
+    "en": "Defence Minister",
+    "zh": "国防部长"
+   },
+   "name": {
+    "ko": "라파엘 벨라운데 요사",
+    "en": "Rafael Belaúnde Llosa",
+    "zh": "拉斐尔·贝朗德·略萨"
+   },
+   "desc": {
+    "ko": "군대와 국방 정책을 책임져요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Oversees the armed forces and defence policy. In this post since July 2026.",
+    "zh": "主管军队与国防政策。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#eab894",
+    "hair": "sidepart",
+    "hairColor": "#5a4636",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#273049",
+    "shirt": "#ffffff",
+    "tie": "#35508a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#d91023"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "elmer-cuba",
+   "role": {
+    "ko": "재무장관",
+    "en": "Finance Minister",
+    "zh": "财政部长"
+   },
+   "name": {
+    "ko": "엘메르 쿠바",
+    "en": "Elmer Cuba",
+    "zh": "埃尔梅尔·库瓦"
+   },
+   "desc": {
+    "ko": "나라의 예산과 경제 정책을 맡아요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Manages the budget and economic policy. In this post since July 2026.",
+    "zh": "负责预算与经济政策。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dda67c",
+    "hair": "balding",
+    "hairColor": "#8f8a84",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#343a46",
+    "shirt": "#e8f0f8",
+    "tie": "#274c77",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "thin",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "cesar-astudillo",
+   "role": {
+    "ko": "내무장관",
+    "en": "Interior Minister",
+    "zh": "内政部长"
+   },
+   "name": {
+    "ko": "세사르 아스투디요",
+    "en": "César Astudillo",
+    "zh": "塞萨尔·阿斯图迪略"
+   },
+   "desc": {
+    "ko": "치안과 국내 행정을 맡아요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Handles public order and home affairs. In this post since July 2026.",
+    "zh": "负责治安与内政。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#cf9a72",
+    "hair": "buzz",
+    "hairColor": "#b0b0b0",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1f2633",
+    "shirt": "#ffffff",
+    "tie": "#5b1d24",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#d91023"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "ernesto-alvarez",
+   "role": {
+    "ko": "법무장관",
+    "en": "Justice Minister",
+    "zh": "司法部长"
+   },
+   "name": {
+    "ko": "에르네스토 알바레스",
+    "en": "Ernesto Álvarez",
+    "zh": "埃内斯托·阿尔瓦雷斯"
+   },
+   "desc": {
+    "ko": "법 제도와 사법 행정을 맡아요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Looks after the law and the justice system. In this post since July 2026.",
+    "zh": "主管法律与司法事务。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#dda67c",
+    "hair": "short",
+    "hairColor": "#7d7873",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a2d36",
+    "shirt": "#ffffff",
+    "tie": "#6b2d3f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "jose-antonio-chang",
+   "role": {
+    "ko": "교육장관",
+    "en": "Education Minister",
+    "zh": "教育部长"
+   },
+   "name": {
+    "ko": "호세 안토니오 창",
+    "en": "José Antonio Chang",
+    "zh": "何塞·安东尼奥·张"
+   },
+   "desc": {
+    "ko": "학교와 교육 정책을 책임져요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Looks after schools and education policy. In this post since July 2026.",
+    "zh": "负责学校与教育政策。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#e8bd92",
+    "hair": "sidepart",
+    "hairColor": "#5f5a56",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#28324a",
+    "shirt": "#ffffff",
+    "tie": "#2f7d6d",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "luis-dyer",
+   "role": {
+    "ko": "보건장관",
+    "en": "Health Minister",
+    "zh": "卫生部长"
+   },
+   "name": {
+    "ko": "루이스 다이어",
+    "en": "Luis Dyer",
+    "zh": "路易斯·戴尔"
+   },
+   "desc": {
+    "ko": "국민의 건강과 의료를 책임져요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Looks after public health and health care. In this post since July 2026.",
+    "zh": "负责公共卫生与医疗。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#e2ab86",
+    "hair": "short",
+    "hairColor": "#c8c8c8",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#3a4256",
+    "shirt": "#ffffff",
+    "tie": "#2e8b8b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#2e8b8b"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "juan-carlos-requejo",
+   "role": {
+    "ko": "산업장관",
+    "en": "Industry Minister",
+    "zh": "工业部长"
+   },
+   "name": {
+    "ko": "후안 카를로스 레케호",
+    "en": "Juan Carlos Requejo",
+    "zh": "胡安·卡洛斯·雷克霍"
+   },
+   "desc": {
+    "ko": "산업과 기업이 잘 자라도록 도와요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Helps industry and business grow. In this post since July 2026.",
+    "zh": "促进工业与企业发展。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d9a077",
+    "hair": "short",
+    "hairColor": "#2b221c",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#313b52",
+    "shirt": "#ffffff",
+    "tie": "#51689a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "rogers-valencia",
+   "role": {
+    "ko": "통상장관",
+    "en": "Trade Minister",
+    "zh": "贸易部长"
+   },
+   "name": {
+    "ko": "로헤르스 발렌시아",
+    "en": "Rogers Valencia",
+    "zh": "罗杰斯·巴伦西亚"
+   },
+   "desc": {
+    "ko": "수출과 무역 협상을 맡아요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Handles exports and trade talks. In this post since July 2026.",
+    "zh": "负责出口与贸易谈判。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#cf9a72",
+    "hair": "short",
+    "hairColor": "#2b221c",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2d3b55",
+    "shirt": "#ffffff",
+    "tie": "#c0392b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "juan-sheput",
+   "role": {
+    "ko": "노동장관",
+    "en": "Labour Minister",
+    "zh": "劳工部长"
+   },
+   "name": {
+    "ko": "후안 셰푸트",
+    "en": "Juan Sheput",
+    "zh": "胡安·舍普特"
+   },
+   "desc": {
+    "ko": "일자리와 노동자의 권리를 맡아요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Looks after jobs and workers’ rights. In this post since July 2026.",
+    "zh": "负责就业与劳动者权益。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#e2ab86",
+    "hair": "sidepart",
+    "hairColor": "#8f8a84",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#384152",
+    "shirt": "#ffffff",
+    "tie": "#9b1c31",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "jose-tangherlini",
+   "role": {
+    "ko": "교통장관",
+    "en": "Transport Minister",
+    "zh": "交通部长"
+   },
+   "name": {
+    "ko": "호세 탕헤를리니",
+    "en": "José Tangherlini",
+    "zh": "何塞·坦盖利尼"
+   },
+   "desc": {
+    "ko": "도로와 철도, 항공 같은 교통을 맡아요. 2026년 9월부터 이 일을 맡고 있어요.",
+    "en": "Looks after roads, rail, ports and aviation. In this post since September 2026.",
+    "zh": "主管公路、铁路、港口与航空。自2026年9月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e6b18c",
+    "hair": "short",
+    "hairColor": "#4a3a2c",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2b3550",
+    "shirt": "#e8f0f8",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "marco-vinelli",
+   "role": {
+    "ko": "농업장관",
+    "en": "Agriculture Minister",
+    "zh": "农业部长"
+   },
+   "name": {
+    "ko": "마르코 비넬리",
+    "en": "Marco Vinelli",
+    "zh": "马尔科·维内利"
+   },
+   "desc": {
+    "ko": "농업과 먹거리를 책임져요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Looks after farming and food. In this post since July 2026.",
+    "zh": "负责农业与粮食。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#e2ab86",
+    "hair": "short",
+    "hairColor": "#2b221c",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#3f4a3f",
+    "shirt": "#f4f1e6",
+    "tie": "#4c7a3f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "alberto-beingolea",
+   "role": {
+    "ko": "문화장관",
+    "en": "Culture Minister",
+    "zh": "文化部长"
+   },
+   "name": {
+    "ko": "알베르토 베인골레아",
+    "en": "Alberto Beingolea",
+    "zh": "阿尔韦托·贝因戈莱亚"
+   },
+   "desc": {
+    "ko": "문화와 예술, 문화유산을 가꿔요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Cares for culture, the arts and heritage. In this post since July 2026.",
+    "zh": "负责文化艺术与文化遗产。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#dda67c",
+    "hair": "short",
+    "hairColor": "#4a4440",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#30343c",
+    "shirt": "#ffffff",
+    "tie": "#6b2d3f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "방송 해설가로도 알려져 있어요.",
+     "en": "Also known as a broadcast commentator.",
+     "zh": "他也以广播电视评论员而闻名。"
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "vladimiro-huaroc",
+   "role": {
+    "ko": "환경장관",
+    "en": "Environment Minister",
+    "zh": "环境部长"
+   },
+   "name": {
+    "ko": "블라디미로 우아로크",
+    "en": "Vladimiro Huaroc",
+    "zh": "弗拉基米罗·瓦罗克"
+   },
+   "desc": {
+    "ko": "자연 보호와 기후 문제를 다뤄요. 2026년 7월부터 이 일을 맡고 있어요.",
+    "en": "Protects nature and works on climate issues. In this post since July 2026.",
+    "zh": "负责自然保护与气候事务。自2026年7月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#b9825a",
+    "hair": "short",
+    "hairColor": "#8f8a84",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#3f5a45",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "martha-moyano",
+   "role": {
+    "ko": "개발·사회통합장관",
+    "en": "Minister of Development and Social Inclusion",
+    "zh": "发展与社会包容部长"
+   },
+   "name": {
+    "ko": "마르타 모야노",
+    "en": "Martha Moyano",
+    "zh": "玛尔塔·莫亚诺"
+   },
+   "desc": {
+    "ko": "복지와 취약계층 지원을 맡아요. 2026년 12월부터 이 일을 맡고 있어요.",
+    "en": "Looks after welfare and support for people in need. In this post since December 2026.",
+    "zh": "负责福利与弱势群体扶助。自2026年12月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#8a5a3b",
+    "hair": "bob",
+    "hairColor": "#1d1512",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#e06a1f",
+    "shirt": "#fff1e0",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "grin",
+    "pin": "ribbon",
+    "pinColor": "#f57c00"
+   },
+   "signature": {
+    "gesture": "heart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://es.wikipedia.org/wiki/Anexo:Gabinete_de_Keiko_Fujimori"
+  },
+  {
+   "id": "luis-carranza-micalay",
+   "role": {
+    "ko": "정보기관장",
+    "en": "Intelligence Chief",
+    "zh": "情报机构负责人"
+   },
+   "name": {
+    "ko": "루이스 카란사 미칼라이",
+    "en": "Luis Alberto Carranza Micalay",
+    "zh": "路易斯·卡兰萨·米卡莱"
+   },
+   "desc": {
+    "ko": "나라의 안전을 위해 정보를 모으고 분석해요. 2026년 8월부터 이 일을 맡고 있어요.",
+    "en": "Gathers and analyses intelligence to keep the country safe. In this post since August 2026.",
+    "zh": "为国家安全搜集并分析情报。自2026年8月起担任此职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#cf9a72",
+    "hair": "buzz",
+    "hairColor": "#9a948e",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#22262f",
+    "shirt": "#ffffff",
+    "tie": "#3a3f4f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "armscrossed",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.radionacional.gob.pe/noticias/politica/gobierno-designa-a-luis-alberto-carranza-micalay-como-nuevo-director-de-la-dini-0"
+  },
+  {
+   "id": "cesar-briceno-valdivia",
+   "role": {
+    "ko": "합동참모사령관",
+    "en": "Chief of the Joint Command of the Armed Forces",
+    "zh": "武装部队联合司令部司令"
+   },
+   "name": {
+    "ko": "세사르 브리세뇨 발디비아",
+    "en": "César Briceño Valdivia",
+    "zh": "塞萨尔·布里塞尼奥·巴尔迪维亚"
+   },
+   "desc": {
+    "ko": "군 최고 지휘관으로서 정부에 군사 조언을 해요. 2026년 1월부터 이 일을 맡고 있어요.",
+    "en": "The top military officer and the government’s military adviser. In this post since January 2026.",
+    "zh": "最高军事长官，向政府提供军事建议。自2026年1月起担任此职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#cf9a72",
+    "hair": "buzz",
+    "hairColor": "#7d7873",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#4f5b3a",
+    "shirt": "#e8e4d0",
+    "tie": "#2f3a24",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.gob.pe/institucion/ccffaa/noticias/1328275-cesar-briceno-valdivia-asume-la-jefatura-del-comando-conjunto-con-foco-en-unidad-operativa-legalidad-y-estabilidad-institucional"
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "italy/people/gov-sergio-mattarella",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "italy/people/gov-giorgia-meloni",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "italy/people/gov-antonio-tajani",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-matteo-salvini",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-giancarlo-giorgetti",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-guido-crosetto",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-matteo-piantedosi",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-carlo-nordio",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-giuseppe-valditara",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-orazio-schillaci",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-adolfo-urso",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-anna-maria-bernini",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-gilberto-pichetto-fratin",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-marina-calderone",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-francesco-lollobrigida",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-alessandro-giuli",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-alfredo-mantovano",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-gaetano-caputi",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-luciano-portolano",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "italy/people/gov-vittorio-rizzi",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President of the Republic",
+        "zh": "共和国总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "세르조 마타렐라",
+          "en": "Sergio Mattarella",
+          "zh": "塞尔焦·马塔雷拉"
+        },
+        "desc": {
+          "ko": "나라를 대표하는 국가원수예요. 2015년 2월부터 이 자리를 맡고 있어요.",
+          "en": "The head of state, who represents the country. In this post since February 2015.",
+          "zh": "代表国家的国家元首。2015年2月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리",
+        "en": "President of the Council of Ministers",
+        "zh": "部长会议主席（总理）"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "조르자 멜로니",
+          "en": "Giorgia Meloni",
+          "zh": "焦尔吉娅·梅洛尼"
+        },
+        "desc": {
+          "ko": "정부를 이끌고 각 부처의 일을 조율해요. 2022년 10월부터 이 자리를 맡고 있어요.",
+          "en": "Leads the government and coordinates the ministries. In this post since October 2022.",
+          "zh": "领导政府并协调各部工作。2022年10月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "작은 종",
+        "en": "Small bell",
+        "zh": "小铃"
+      },
+      "at": [
+        480,
+        196
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🔔",
+        "kind": "지명",
+        "title": {
+          "ko": "작은 종",
+          "en": "Small bell",
+          "zh": "小铃"
+        },
+        "desc": {
+          "ko": "총리가 국무회의를 시작할 때 울리는 종이에요. 총리가 바뀔 때 다음 총리에게 건네줘요.",
+          "en": "The Prime Minister rings it at cabinet meetings and hands it to the successor.",
+          "zh": "总理主持部长会议时摇的铃，卸任时交给继任者。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "태피스트리",
+        "en": "Tapestry",
+        "zh": "挂毯"
+      },
+      "at": [
+        204,
+        90
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🧵",
+        "kind": "지명",
+        "title": {
+          "ko": "태피스트리",
+          "en": "Tapestry",
+          "zh": "挂毯"
+        },
+        "desc": {
+          "ko": "벽을 장식한 커다란 직물 그림이에요.",
+          "en": "A large woven picture on the wall.",
+          "zh": "装饰墙面的大型织毯画。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "공화국 문장",
+        "en": "Emblem of the Republic",
+        "zh": "共和国国徽"
+      },
+      "at": [
+        480,
+        96
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "⭐",
+        "kind": "지명",
+        "title": {
+          "ko": "공화국 문장",
+          "en": "Emblem of the Republic",
+          "zh": "共和国国徽"
+        },
+        "desc": {
+          "ko": "별을 중심으로 한 이탈리아의 상징이에요.",
+          "en": "Italy's emblem, built around a star.",
+          "zh": "以五角星为中心的意大利国徽。"
+        }
+      }
+    }
+  ]
+}

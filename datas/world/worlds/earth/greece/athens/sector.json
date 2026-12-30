@@ -1,6 +1,7 @@
 {
   "local": {"size": [960, 974], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "greece/landmark/maximos-mansion.svg", "at": [576,565], "scale": 1.0},
     {"use": "greece/landmark/parthenon.svg", "at": [444, 574], "scale": 0.82},
     {"use": "greece/building/plaka-house.svg", "count": 7, "area": [506, 566, 24, 46], "scale": 0.55, "spacing": 13, "avoid": ["water", "road"], "vars": {"--wall": ["#fbf6ec", "#fbf6ec", "#f7e7c4", "#f6d9c0", "#fdf3d8"], "--shutter": ["#3f7fb8", "#3f9a80", "#5d8fd6", "#8a5a3f"]}},
     {"use": "greece/building/plaka-house.svg", "count": 4, "area": [470, 552, 36, 6], "scale": 0.45, "spacing": 10, "avoid": ["water", "road"], "vars": {"--wall": ["#fbf6ec", "#fbf6ec", "#f7e7c4", "#f6d9c0", "#fdf3d8"], "--shutter": ["#3f7fb8", "#3f9a80", "#5d8fd6", "#8a5a3f"]}},

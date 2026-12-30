@@ -1,6 +1,7 @@
 {
   "local": {"size": [960, 789], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "korea/landmark/cheong-wa-dae.svg", "at": [480,262], "scale": 1.0},
     {"use": "nature/pine.svg", "at": [[518, 129], [600, 95], [470, 300], [505, 302], [440, 720], [565, 660], [765, 378]], "scale": 1.2},
     {"use": "nature/round-tree.svg", "count": 24, "area": [446, 40, 180, 140], "vars": {"--leaf": ["#7cc36a", "#8fcf72", "#6db85e", "#f0a45a", "#e9785a", "#f4c84f"]}},
     {"use": "nature/round-tree.svg", "count": 9, "area": [570, 40, 110, 60], "vars": {"--leaf": ["#7cc36a", "#8fcf72", "#6db85e", "#f0a45a", "#e9785a", "#f4c84f"]}},

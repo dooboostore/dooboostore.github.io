@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "france/people/gov-emmanuel-macron",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "france/people/gov-sebastien-lecornu",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "france/people/gov-jean-noel-barrot",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-catherine-vautrin",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-roland-lescure",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-david-amiel",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-laurent-nunez",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-gerald-darmanin",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-edouard-geffray",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-stephanie-rist",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-philippe-baptiste",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-monique-barbut",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-jean-pierre-farandou",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-philippe-tabarot",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-annie-genevard",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-catherine-pegard",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-maud-bregeon",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-pierre-andre-imbert",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-fabien-mandon",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "france/people/gov-nicolas-lerner",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "에마뉘엘 마크롱",
+          "en": "Emmanuel Macron",
+          "zh": "埃马纽埃尔·马克龙"
+        },
+        "desc": {
+          "ko": "나라를 대표하는 국가원수예요. 2017년 5월부터 이 자리를 맡고 있어요.",
+          "en": "The head of state, who represents the country. In this post since May 2017.",
+          "zh": "代表国家的国家元首。2017年5月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "总理"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "세바스티앵 르코르뉘",
+          "en": "Sébastien Lecornu",
+          "zh": "塞巴斯蒂安·勒科尔尼"
+        },
+        "desc": {
+          "ko": "정부를 이끌고 각 부처의 일을 조율해요. 2025년 9월부터 이 자리를 맡고 있어요.",
+          "en": "Leads the government and coordinates the ministries. In this post since September 2025.",
+          "zh": "领导政府并协调各部工作。2025年9月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "벽시계",
+        "en": "Clock",
+        "zh": "座钟"
+      },
+      "at": [
+        480,
+        140
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🕰️",
+        "kind": "지명",
+        "title": {
+          "ko": "벽시계",
+          "en": "Clock",
+          "zh": "座钟"
+        },
+        "desc": {
+          "ko": "회의 시간을 알려 주는 금빛 시계예요.",
+          "en": "A gilded clock that keeps meetings on time.",
+          "zh": "提示会议时间的鎏金座钟。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "큰 거울",
+        "en": "Grand mirror",
+        "zh": "大镜子"
+      },
+      "at": [
+        480,
+        60
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🪞",
+        "kind": "지명",
+        "title": {
+          "ko": "큰 거울",
+          "en": "Grand mirror",
+          "zh": "大镜子"
+        },
+        "desc": {
+          "ko": "방을 더 넓고 환하게 보이게 해요.",
+          "en": "It makes the salon look larger and brighter.",
+          "zh": "让房间显得更宽敞明亮。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "풍경화",
+        "en": "Landscape painting",
+        "zh": "风景画"
+      },
+      "at": [
+        265,
+        80
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🖼️",
+        "kind": "지명",
+        "title": {
+          "ko": "풍경화",
+          "en": "Landscape painting",
+          "zh": "风景画"
+        },
+        "desc": {
+          "ko": "살롱 벽을 장식한 풍경화예요.",
+          "en": "A landscape decorating the salon wall.",
+          "zh": "装点沙龙墙面的风景画。"
+        }
+      }
+    }
+  ]
+}

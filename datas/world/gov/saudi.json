@@ -1,0 +1,1034 @@
+{
+ "country": "saudi",
+ "cc": "SA",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "saudi/landmark/al-yamamah-palace.svg",
+  "interior": "gov-saudi",
+  "name": {
+   "ko": "알야마마 궁전",
+   "en": "Al-Yamamah Palace",
+   "zh": "叶麦麦王宫"
+  },
+  "desc": {
+   "ko": "리야드에 있는 국왕의 집무궁이에요. 왕실 집무실이 있고 각료회의가 열리기도 해요. 모래빛 벽과 세모 무늬 창이 나지드 건축을 떠올리게 해요.",
+   "en": "The King’s working palace in Riyadh, home to the royal court and a venue for cabinet meetings. Its sand-coloured walls and triangular details recall Najdi architecture.",
+   "zh": "位于利雅得的国王办公宫殿，王室办公厅所在地，内阁会议也在此举行。沙色墙面与三角纹饰让人想起内志建筑。"
+  },
+  "city": {
+   "id": "saudi/riyadh",
+   "name": {
+    "ko": "리야드",
+    "en": "Riyadh",
+    "zh": "利雅得"
+   },
+   "desc": {
+    "ko": "사우디아라비아의 수도이자 가장 큰 도시예요. 아라비아 고원에 있어요.",
+    "en": "Capital and largest city of Saudi Arabia, on the central Arabian plateau.",
+    "zh": "沙特阿拉伯首都及最大城市，位于阿拉伯高原中部。"
+   },
+   "lat": 24.7136,
+   "lon": 46.6753
+  },
+  "lat": 24.6408,
+  "lon": 46.5946
+ },
+ "officials": [
+  {
+   "id": "king-salman",
+   "role": {
+    "ko": "국왕",
+    "en": "King",
+    "zh": "国王"
+   },
+   "name": {
+    "ko": "살만 빈 압둘아지즈",
+    "en": "Salman bin Abdulaziz",
+    "zh": "萨勒曼·本·阿卜杜勒阿齐兹"
+   },
+   "desc": {
+    "ko": "사우디아라비아의 국가원수이자 두 성지의 수호자예요. 2015년에 즉위했어요.",
+    "en": "Head of state and Custodian of the Two Holy Mosques. He acceded in 2015.",
+    "zh": "国家元首兼两圣地监护人。2015年即位。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#3a302a",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "robe",
+    "suit": "#5a3a22",
+    "shirt": "#f7f5ef",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M4.9 10.4L4.3 16.5M7.1 10.4L7.7 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.35\"/>"
+    }
+   },
+   "source": "https://sabq.org/en/article/king-salman-directs-that-hail-international-airport-be-named-after-prince-muqrin",
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "금빛 테두리를 두른 전통 망토 비슈트 차림이 잘 알려져 있어요.",
+     "en": "Usually seen in a traditional bisht cloak with gold trim.",
+     "zh": "常穿镶金边的传统比什特斗篷。"
+    }
+   }
+  },
+  {
+   "id": "mohammed-bin-salman",
+   "role": {
+    "ko": "왕세자 겸 총리",
+    "en": "Crown Prince and Prime Minister",
+    "zh": "王储兼首相"
+   },
+   "name": {
+    "ko": "무함마드 빈 살만",
+    "en": "Mohammed bin Salman",
+    "zh": "穆罕默德·本·萨勒曼"
+   },
+   "desc": {
+    "ko": "왕위 계승자이자 내각을 이끄는 총리예요. 2022년부터 맡고 있어요.",
+    "en": "Heir to the throne who leads the government. In post since 2022.",
+    "zh": "王位继承人并领导内阁。2022年起任职。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "robe",
+    "suit": "#2a2320",
+    "shirt": "#f7f5ef",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M4.9 10.4L4.3 16.5M7.1 10.4L7.7 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.35\"/>"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "가슴에 손을 얹는 감사 인사가 화제가 되어 이모지로도 만들어졌어요.",
+     "en": "His hand-on-heart gesture of thanks went viral and was even turned into an emoji.",
+     "zh": "他手抚胸口致谢的动作广为流传，还被做成了表情符号。"
+    }
+   }
+  },
+  {
+   "id": "khalid-bin-salman",
+   "role": {
+    "ko": "국방장관",
+    "en": "Minister of Defense",
+    "zh": "国防大臣"
+   },
+   "name": {
+    "ko": "칼리드 빈 살만",
+    "en": "Khalid bin Salman",
+    "zh": "哈立德·本·萨勒曼"
+   },
+   "desc": {
+    "ko": "군과 국방 정책을 책임져요. 2022년부터 맡고 있어요.",
+    "en": "Responsible for the armed forces and defence policy. In post since 2022.",
+    "zh": "主管军队与国防政策。2022年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "robe",
+    "suit": "#5a4432",
+    "shirt": "#f7f5ef",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "long",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M4.9 10.4L4.3 16.5M7.1 10.4L7.7 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.35\"/>"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "faisal-bin-farhan",
+   "role": {
+    "ko": "외무장관",
+    "en": "Minister of Foreign Affairs",
+    "zh": "外交大臣"
+   },
+   "name": {
+    "ko": "파이살 빈 파르한",
+    "en": "Faisal bin Farhan",
+    "zh": "费萨尔·本·法尔汉"
+   },
+   "desc": {
+    "ko": "외교를 이끌어요. 2019년부터 맡고 있어요.",
+    "en": "Leads diplomacy. In post since 2019.",
+    "zh": "主管外交。2019年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "rimless",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f5f3ee",
+    "face": "long",
+    "brows": "arched",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abdulaziz-bin-saud",
+   "role": {
+    "ko": "내무장관",
+    "en": "Minister of Interior",
+    "zh": "内政大臣"
+   },
+   "name": {
+    "ko": "압둘아지즈 빈 사우드",
+    "en": "Abdulaziz bin Saud",
+    "zh": "阿卜杜勒阿齐兹·本·沙特"
+   },
+   "desc": {
+    "ko": "치안과 국경을 담당해요. 2017년부터 맡고 있어요.",
+    "en": "Oversees public security and borders. In post since 2017.",
+    "zh": "主管公共安全与边境。2017年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "robe",
+    "suit": "#3a2c22",
+    "shirt": "#f7f5ef",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M4.9 10.4L4.3 16.5M7.1 10.4L7.7 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.35\"/>"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abdullah-bin-bandar",
+   "role": {
+    "ko": "국가방위부 장관",
+    "en": "Minister of National Guard",
+    "zh": "国民卫队大臣"
+   },
+   "name": {
+    "ko": "압둘라 빈 반다르",
+    "en": "Abdullah bin Bandar",
+    "zh": "阿卜杜拉·本·班达尔"
+   },
+   "desc": {
+    "ko": "왕국의 국가방위대를 이끌어요. 2018년부터 맡고 있어요.",
+    "en": "Leads the National Guard. In post since 2018.",
+    "zh": "领导国民卫队。2018年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mohammed-al-jadaan",
+   "role": {
+    "ko": "재무장관",
+    "en": "Minister of Finance",
+    "zh": "财政大臣"
+   },
+   "name": {
+    "ko": "무함마드 알자드안",
+    "en": "Mohammed Al-Jadaan",
+    "zh": "穆罕默德·杰德安"
+   },
+   "desc": {
+    "ko": "예산과 재정을 맡아요. 2016년부터 맡고 있어요.",
+    "en": "Manages the budget and public finances. In post since 2016.",
+    "zh": "主管预算与财政。2016年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "rimless",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "walid-al-samaani",
+   "role": {
+    "ko": "법무장관",
+    "en": "Minister of Justice",
+    "zh": "司法大臣"
+   },
+   "name": {
+    "ko": "왈리드 알삼아니",
+    "en": "Walid Al-Samaani",
+    "zh": "瓦利德·萨玛尼"
+   },
+   "desc": {
+    "ko": "법원과 사법 행정을 담당해요. 2015년부터 맡고 있어요.",
+    "en": "Handles the courts and justice administration. In post since 2015.",
+    "zh": "主管法院与司法行政。2015年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "yousef-al-benyan",
+   "role": {
+    "ko": "교육장관",
+    "en": "Minister of Education",
+    "zh": "教育大臣"
+   },
+   "name": {
+    "ko": "유수프 알벤얀",
+    "en": "Yousef Al-Benyan",
+    "zh": "优素福·本扬"
+   },
+   "desc": {
+    "ko": "학교와 대학 교육을 책임져요. 2022년부터 맡고 있어요.",
+    "en": "Responsible for schools and universities. In post since 2022.",
+    "zh": "主管中小学与大学教育。2022年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "rimless",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "fahad-al-jalajel",
+   "role": {
+    "ko": "보건장관",
+    "en": "Minister of Health",
+    "zh": "卫生大臣"
+   },
+   "name": {
+    "ko": "파하드 알잘라질",
+    "en": "Fahad Al-Jalajel",
+    "zh": "法赫德·贾拉杰勒"
+   },
+   "desc": {
+    "ko": "보건 의료 체계를 맡아요. 2021년부터 맡고 있어요.",
+    "en": "Runs the health system. In post since 2021.",
+    "zh": "主管医疗卫生体系。2021年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abdulaziz-bin-salman",
+   "role": {
+    "ko": "에너지·산업광물장관",
+    "en": "Minister of Energy, Industry and Mineral Resources",
+    "zh": "能源、工业和矿产资源大臣"
+   },
+   "name": {
+    "ko": "압둘아지즈 빈 살만",
+    "en": "Abdulaziz bin Salman",
+    "zh": "阿卜杜勒阿齐兹·本·萨勒曼"
+   },
+   "desc": {
+    "ko": "석유와 에너지, 산업을 총괄해요. 2026년 7월 산업 분야도 맡았어요. 2019년부터 맡고 있어요.",
+    "en": "Oversees oil, energy and industry; industry was added in July 2026. In post since 2019.",
+    "zh": "主管石油、能源与工业，2026年7月兼管工业。2019年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "rimless",
+    "facial": "goatee",
+    "outfit": "robe",
+    "suit": "#5a4432",
+    "shirt": "#f7f5ef",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "hooded",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M4.9 10.4L4.3 16.5M7.1 10.4L7.7 16.5\" fill=\"none\" stroke=\"#e2bc4f\" stroke-width=\"0.35\"/>"
+    }
+   },
+   "source": "https://english.alarabiya.net/News/saudi-arabia/2026/07/11/king-salman-appoints-new-ministers-reshuffles-cabinet",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abdullah-al-swaha",
+   "role": {
+    "ko": "통신정보기술장관",
+    "en": "Minister of Communications and IT",
+    "zh": "通信和信息技术大臣"
+   },
+   "name": {
+    "ko": "압둘라 알스와하",
+    "en": "Abdullah Al-Swaha",
+    "zh": "阿卜杜拉·斯瓦哈"
+   },
+   "desc": {
+    "ko": "디지털 경제와 통신, 기술 혁신을 이끌어요. 2017년부터 맡고 있어요.",
+    "en": "Drives the digital economy, telecoms and tech. In post since 2017.",
+    "zh": "推动数字经济、通信与科技创新。2017年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "long",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abdulrahman-al-fadhli",
+   "role": {
+    "ko": "환경수자원농업장관",
+    "en": "Minister of Environment, Water and Agriculture",
+    "zh": "环境、水利和农业大臣"
+   },
+   "name": {
+    "ko": "압둘라흐만 알파들리",
+    "en": "Abdulrahman Al-Fadhli",
+    "zh": "阿卜杜拉赫曼·法德利"
+   },
+   "desc": {
+    "ko": "환경과 물, 농업을 담당해요. 2016년부터 맡고 있어요.",
+    "en": "Looks after environment, water and farming. In post since 2016.",
+    "zh": "主管环境、水资源与农业。2016年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ahmed-al-rajhi",
+   "role": {
+    "ko": "인적자원사회개발장관",
+    "en": "Minister of Human Resources and Social Development",
+    "zh": "人力资源和社会发展大臣"
+   },
+   "name": {
+    "ko": "아흐마드 알라지히",
+    "en": "Ahmed Al-Rajhi",
+    "zh": "艾哈迈德·拉吉希"
+   },
+   "desc": {
+    "ko": "고용과 사회 복지를 맡아요. 2018년부터 맡고 있어요.",
+    "en": "Covers employment and social welfare. In post since 2018.",
+    "zh": "主管就业与社会福利。2018年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "saleh-al-jasser",
+   "role": {
+    "ko": "교통물류장관",
+    "en": "Minister of Transport and Logistic Services",
+    "zh": "交通和物流服务大臣"
+   },
+   "name": {
+    "ko": "살레 알자세르",
+    "en": "Saleh Al-Jasser",
+    "zh": "萨利赫·贾西尔"
+   },
+   "desc": {
+    "ko": "항공과 항만, 도로, 철도를 책임져요. 2019년부터 맡고 있어요.",
+    "en": "Responsible for aviation, ports, roads and rail. In post since 2019.",
+    "zh": "主管航空、港口、公路与铁路。2019年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "badr-bin-abdullah",
+   "role": {
+    "ko": "문화장관",
+    "en": "Minister of Culture",
+    "zh": "文化大臣"
+   },
+   "name": {
+    "ko": "바드르 빈 압둘라",
+    "en": "Badr bin Abdullah",
+    "zh": "巴德尔·本·阿卜杜拉"
+   },
+   "desc": {
+    "ko": "문화유산과 예술을 지원해요. 2018년부터 맡고 있어요.",
+    "en": "Supports heritage and the arts. In post since 2018.",
+    "zh": "支持文化遗产与艺术。2018年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f5f3ee",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "salman-al-dosari",
+   "role": {
+    "ko": "미디어장관",
+    "en": "Minister of Media",
+    "zh": "新闻大臣"
+   },
+   "name": {
+    "ko": "살만 알도사리",
+    "en": "Salman Al-Dosari",
+    "zh": "萨勒曼·多萨里"
+   },
+   "desc": {
+    "ko": "방송과 언론, 공보를 담당해요. 2023년부터 맡고 있어요.",
+    "en": "Handles broadcasting, press and government communication. In post since 2023.",
+    "zh": "主管广电、新闻与政府传播。2023年起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "round",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "tawfiq-al-rabiah",
+   "role": {
+    "ko": "하지·움라장관",
+    "en": "Minister of Hajj and Umrah",
+    "zh": "朝觐和副朝大臣"
+   },
+   "name": {
+    "ko": "타우피크 알라비아",
+    "en": "Tawfiq Al-Rabiah",
+    "zh": "陶菲格·拉比阿"
+   },
+   "desc": {
+    "ko": "성지순례객을 맞이하는 일을 책임져요. 2021년부터 맡고 있어요.",
+    "en": "Looks after pilgrims performing Hajj and Umrah. In post since 2021.",
+    "zh": "负责接待朝觐者。2021年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "rimless",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#c8323c",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "musaed-al-aiban",
+   "role": {
+    "ko": "국가안보보좌관·국무장관",
+    "en": "National Security Adviser and Minister of State",
+    "zh": "国家安全顾问兼国务大臣"
+   },
+   "name": {
+    "ko": "무사이드 알아이반",
+    "en": "Musaed Al-Aiban",
+    "zh": "穆萨义德·艾班"
+   },
+   "desc": {
+    "ko": "국가안보 현안을 조언하고 사이버보안청 이사회를 이끌어요. 2018년부터 안보보좌관이에요.",
+    "en": "Advises on national security and chairs the cybersecurity authority. Security adviser since 2018.",
+    "zh": "就国家安全提供建议并主持网络安全局。2018年起任安全顾问。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#2b2420",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "thawb",
+    "suit": "#f7f5ef",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f5f3ee",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Musaad_bin_Mohammed_Al_Aiban",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "fayyadh-al-ruwaili",
+   "role": {
+    "ko": "총참모장",
+    "en": "Chief of the General Staff",
+    "zh": "总参谋长"
+   },
+   "name": {
+    "ko": "파이야드 알루와일리",
+    "en": "Fayyadh Al-Ruwaili",
+    "zh": "法耶兹·鲁韦利"
+   },
+   "desc": {
+    "ko": "군의 작전과 훈련을 지휘해요. 2018년부터 맡고 있고 2026년 11월 합동군사령관도 겸해요.",
+    "en": "Directs military operations and training. In post since 2018, also commanding the Joint Forces since November 2026.",
+    "zh": "指挥军事行动与训练。2018年起任职，2026年11月起兼任联合部队司令。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#d3a179",
+    "hair": "short",
+    "hairColor": "#77716a",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "military",
+    "suit": "#6b6a48",
+    "shirt": "#d8d4c0",
+    "tie": null,
+    "head": "cap",
+    "headColor": "#4a5a3a",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "ribbon",
+    "pinColor": "#3f8a4a"
+   },
+   "source": "https://english.aawsat.com/node/5342012",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  }
+ ]
+}

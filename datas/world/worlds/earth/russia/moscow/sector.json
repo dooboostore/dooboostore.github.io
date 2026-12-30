@@ -1,6 +1,7 @@
 {
   "local": {"size": [960, 738], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "russia/landmark/senate-palace.svg", "at": [504,375], "scale": 1.0},
     {"use": "russia/landmark/st-basils.svg", "at": [528, 390], "scale": 0.65},
     {"use": "russia/landmark/spasskaya-tower.svg", "at": [508, 378], "scale": 0.55},
     {"use": "russia/building/moscow-house.svg", "count": 12, "area": [320, 395, 90, 60], "scale": 0.5, "spacing": 12, "vars": {"--wall": ["#f2d6a2", "#e9c9c9", "#c9dbe9", "#f4ead6", "#d8e6c4"]}},

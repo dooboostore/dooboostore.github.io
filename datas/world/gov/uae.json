@@ -1,0 +1,1024 @@
+{
+ "country": "uae",
+ "cc": "AE",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "uae/landmark/qasr-al-watan.svg",
+  "interior": "gov-uae",
+  "name": {
+   "ko": "카스르 알와탄 (대통령궁)",
+   "en": "Qasr Al Watan (Presidential Palace)",
+   "zh": "国家宫（总统府）"
+  },
+  "desc": {
+   "ko": "아부다비의 대통령궁이에요. 새하얀 화강암 벽과 커다란 돔이 빛나요. 안에는 별무늬로 가득한 대회당과 도서관이 있어요.",
+   "en": "The presidential palace in Abu Dhabi, gleaming with white stone and a great dome. Inside are a star-patterned Great Hall and a library.",
+   "zh": "阿布扎比的总统府，白色石墙与巨大穹顶熠熠生辉。内有饰满星纹的大厅和图书馆。"
+  },
+  "city": {
+   "id": "uae/abu-dhabi",
+   "name": {
+    "ko": "아부다비",
+    "en": "Abu Dhabi",
+    "zh": "阿布扎比"
+   },
+   "desc": {
+    "ko": "아랍에미리트의 수도예요. 페르시아만의 섬과 해안에 펼쳐져 있어요.",
+    "en": "Capital of the United Arab Emirates, spread over islands and shore on the Gulf.",
+    "zh": "阿联酋首都，分布于波斯湾的岛屿与海岸。"
+   },
+   "lat": 24.4539,
+   "lon": 54.3773
+  },
+  "lat": 24.4627,
+  "lon": 54.3057
+ },
+ "officials": [
+  {
+   "id": "mohamed-bin-zayed",
+   "role": {
+    "ko": "대통령",
+    "en": "President",
+    "zh": "总统"
+   },
+   "name": {
+    "ko": "무함마드 빈 자이드 알나하얀",
+    "en": "Mohamed bin Zayed Al Nahyan",
+    "zh": "穆罕默德·本·扎耶德·阿勒纳哈扬"
+   },
+   "desc": {
+    "ko": "연방의 국가원수이자 아부다비 통치자예요. 2022년부터 대통령이에요.",
+    "en": "Head of state of the federation and Ruler of Abu Dhabi. President since 2022.",
+    "zh": "联邦国家元首兼阿布扎比酋长。2022年起任总统。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#3a322c",
+    "glasses": "rimless",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://www.khaleejtimes.com/uae/uae-president-shakes-hands-greets-residents-abu-dhabi-mushrif-mall-videos-august-11-2026",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "시민들과 직접 악수하고 인사 나누는 모습이 자주 보도돼요.",
+     "en": "Often reported stopping to shake hands and chat with residents.",
+     "zh": "常被报道与民众握手交谈。"
+    }
+   }
+  },
+  {
+   "id": "mohammed-bin-rashid",
+   "role": {
+    "ko": "부통령 겸 총리",
+    "en": "Vice President and Prime Minister",
+    "zh": "副总统兼总理"
+   },
+   "name": {
+    "ko": "무함마드 빈 라시드 알막툼",
+    "en": "Mohammed bin Rashid Al Maktoum",
+    "zh": "穆罕默德·本·拉希德·阿勒马克图姆"
+   },
+   "desc": {
+    "ko": "연방 내각을 이끌고 두바이를 통치해요. 2006년부터 총리예요.",
+    "en": "Leads the federal cabinet and rules Dubai. Prime Minister since 2006.",
+    "zh": "领导联邦内阁并统治迪拜。2006年起任总理。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#5a4e46",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "victory",
+    "trait": {
+     "ko": "세 손가락을 펴는 \"승리·성공·사랑\" 인사를 만든 것으로 유명해요.",
+     "en": "Famous for his three-finger salute meaning win, victory and love.",
+     "zh": "以寓意“胜利、成功、爱”的三指手势而闻名。"
+    }
+   }
+  },
+  {
+   "id": "mansour-bin-zayed",
+   "role": {
+    "ko": "부통령 겸 대통령궁 장관",
+    "en": "Vice President and Chairman of the Presidential Court",
+    "zh": "副总统兼总统事务部长"
+   },
+   "name": {
+    "ko": "만수르 빈 자이드",
+    "en": "Mansour bin Zayed Al Nahyan",
+    "zh": "曼苏尔·本·扎耶德"
+   },
+   "desc": {
+    "ko": "부총리를 겸하며 대통령궁 업무를 총괄해요. 2023년부터 부통령이에요.",
+    "en": "Also a deputy prime minister, he runs the Presidential Court. Vice President since 2023.",
+    "zh": "兼任副总理，主管总统办公厅。2023年起任副总统。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "saif-bin-zayed",
+   "role": {
+    "ko": "부총리 겸 내무장관",
+    "en": "Deputy Prime Minister and Minister of Interior",
+    "zh": "副总理兼内政部长"
+   },
+   "name": {
+    "ko": "사이프 빈 자이드",
+    "en": "Saif bin Zayed Al Nahyan",
+    "zh": "赛义夫·本·扎耶德"
+   },
+   "desc": {
+    "ko": "치안과 시민 안전을 책임져요. 2004년부터 내무장관이에요.",
+    "en": "Responsible for policing and public safety. Interior minister since 2004.",
+    "zh": "负责治安与公共安全。2004年起任内政部长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "hamdan-bin-mohammed",
+   "role": {
+    "ko": "부총리 겸 국방장관",
+    "en": "Deputy Prime Minister and Minister of Defence",
+    "zh": "副总理兼国防部长"
+   },
+   "name": {
+    "ko": "함단 빈 무함마드",
+    "en": "Hamdan bin Mohammed Al Maktoum",
+    "zh": "哈姆丹·本·穆罕默德"
+   },
+   "desc": {
+    "ko": "국방을 맡고 두바이 왕세자이기도 해요. 2024년부터 국방장관이에요.",
+    "en": "Heads defence and is Crown Prince of Dubai. Defence minister since 2024.",
+    "zh": "主管国防，同时是迪拜王储。2024年起任国防部长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "long",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<g stroke=\"#5b4636\" stroke-width=\"0.3\"><rect x=\"1.3\" y=\"12.8\" width=\"2.4\" height=\"1.7\" rx=\"0.3\" fill=\"#2f2f36\"/><circle cx=\"2.5\" cy=\"13.65\" r=\"0.55\" fill=\"#9fd6ff\"/><rect x=\"2.8\" y=\"12.4\" width=\"0.7\" height=\"0.4\" fill=\"#2f2f36\"/></g>"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "victory",
+    "trait": {
+     "ko": "\"파자\"라는 필명으로 시를 쓰고 승마와 사진을 즐기는 것으로 알려졌어요.",
+     "en": "Writes poetry as “Fazza” and is known for his love of horses and photography.",
+     "zh": "以“法扎”为笔名写诗，并以热爱骑马与摄影著称。"
+    }
+   }
+  },
+  {
+   "id": "maktoum-bin-mohammed",
+   "role": {
+    "ko": "부총리 겸 재무장관",
+    "en": "Deputy Prime Minister and Minister of Finance",
+    "zh": "副总理兼财政部长"
+   },
+   "name": {
+    "ko": "막툼 빈 무함마드",
+    "en": "Maktoum bin Mohammed Al Maktoum",
+    "zh": "马克图姆·本·穆罕默德"
+   },
+   "desc": {
+    "ko": "연방 재정과 예산을 담당해요. 2021년부터 재무장관이에요.",
+    "en": "Looks after federal finances and the budget. Finance minister since 2021.",
+    "zh": "主管联邦财政与预算。2021年起任财政部长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abdullah-bin-zayed",
+   "role": {
+    "ko": "부총리 겸 외무장관",
+    "en": "Deputy Prime Minister and Minister of Foreign Affairs",
+    "zh": "副总理兼外交部长"
+   },
+   "name": {
+    "ko": "압둘라 빈 자이드",
+    "en": "Abdullah bin Zayed Al Nahyan",
+    "zh": "阿卜杜拉·本·扎耶德"
+   },
+   "desc": {
+    "ko": "외교를 이끌어요. 2006년부터 외무장관이에요.",
+    "en": "Leads foreign policy. Foreign minister since 2006.",
+    "zh": "主管外交。2006年起任外交部长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "rimless",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "tahnoun-bin-zayed",
+   "role": {
+    "ko": "국가안보보좌관",
+    "en": "National Security Advisor",
+    "zh": "国家安全顾问"
+   },
+   "name": {
+    "ko": "타흐눈 빈 자이드",
+    "en": "Tahnoun bin Zayed Al Nahyan",
+    "zh": "塔赫农·本·扎耶德"
+   },
+   "desc": {
+    "ko": "국가 안보를 조언해요. 2016년부터 맡고 있고 아부다비 부통치자이기도 해요.",
+    "en": "Advises on national security, in post since 2016; also Deputy Ruler of Abu Dhabi.",
+    "zh": "就国家安全提供建议，2016年起任职，同时是阿布扎比副酋长。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "square",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Tahnoun_bin_Zayed_Al_Nahyan_(national_security_advisor)",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ahmed-al-sayegh",
+   "role": {
+    "ko": "보건예방장관",
+    "en": "Minister of Health and Prevention",
+    "zh": "卫生和预防部长"
+   },
+   "name": {
+    "ko": "아흐마드 알사예그",
+    "en": "Ahmed Al Sayegh",
+    "zh": "艾哈迈德·赛义格"
+   },
+   "desc": {
+    "ko": "국민 건강과 질병 예방을 맡아요. 2025년 9월에 임명됐어요.",
+    "en": "Runs public health and disease prevention. Appointed in September 2025.",
+    "zh": "主管公共卫生与疾病预防。2025年9月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#4a423c",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abdulla-al-marri",
+   "role": {
+    "ko": "경제관광장관",
+    "en": "Minister of Economy and Tourism",
+    "zh": "经济和旅游部长"
+   },
+   "name": {
+    "ko": "압둘라 빈 투크 알마리",
+    "en": "Abdulla bin Touq Al Marri",
+    "zh": "阿卜杜拉·本·图克·马里"
+   },
+   "desc": {
+    "ko": "경제 정책과 관광을 담당해요. 2020년부터 경제를 맡고 있어요.",
+    "en": "Handles economic policy and tourism; in charge of the economy since 2020.",
+    "zh": "主管经济政策与旅游，2020年起负责经济事务。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abdullah-al-nuaimi",
+   "role": {
+    "ko": "법무장관",
+    "en": "Minister of Justice",
+    "zh": "司法部长"
+   },
+   "name": {
+    "ko": "압둘라 알누아이미",
+    "en": "Abdullah Al Nuaimi",
+    "zh": "阿卜杜拉·努艾米"
+   },
+   "desc": {
+    "ko": "법원과 사법 행정을 맡아요.",
+    "en": "Oversees the courts and justice administration.",
+    "zh": "主管法院与司法行政。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "suhail-al-mazrouei",
+   "role": {
+    "ko": "에너지인프라장관",
+    "en": "Minister of Energy and Infrastructure",
+    "zh": "能源和基础设施部长"
+   },
+   "name": {
+    "ko": "수하일 알마즈루이",
+    "en": "Suhail Al Mazrouei",
+    "zh": "苏海勒·马兹鲁伊"
+   },
+   "desc": {
+    "ko": "에너지와 도로, 주택 같은 기반시설을 책임져요.",
+    "en": "Responsible for energy, roads and other infrastructure.",
+    "zh": "负责能源、道路等基础设施。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "sarah-al-amiri",
+   "role": {
+    "ko": "교육장관",
+    "en": "Minister of Education",
+    "zh": "教育部长"
+   },
+   "name": {
+    "ko": "사라 알아미리",
+    "en": "Sarah Al Amiri",
+    "zh": "萨拉·阿米里"
+   },
+   "desc": {
+    "ko": "학교 교육을 맡아요. 아랍에미리트 화성 탐사 사업의 과학 책임자로도 활동했어요.",
+    "en": "Leads education. She was also the science lead of the Emirates Mars Mission.",
+    "zh": "主管教育。她曾担任阿联酋火星探测任务的科学负责人。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#dcab85",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#2a3a55",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "hijab",
+    "headColor": "#1d1e24",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<g stroke=\"#5b4636\" stroke-width=\"0.3\"><rect x=\"1.4\" y=\"12.7\" width=\"1.9\" height=\"2.5\" rx=\"0.2\" fill=\"#c0522f\"/></g>"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "아랍 최초의 화성 탐사선 \"아말\" 계획의 얼굴로 알려졌어요.",
+     "en": "Known as a face of Hope, the first Arab mission to Mars.",
+     "zh": "以阿拉伯首个火星探测器“希望号”任务的代表人物而闻名。"
+    }
+   }
+  },
+  {
+   "id": "sultan-al-jaber",
+   "role": {
+    "ko": "산업첨단기술장관",
+    "en": "Minister of Industry and Advanced Technology",
+    "zh": "工业和先进技术部长"
+   },
+   "name": {
+    "ko": "술탄 알자베르",
+    "en": "Sultan Ahmed Al Jaber",
+    "zh": "苏丹·贾比尔"
+   },
+   "desc": {
+    "ko": "산업과 첨단 기술을 담당해요. COP28 의장을 지냈어요.",
+    "en": "Covers industry and advanced technology. He presided over COP28.",
+    "zh": "主管工业与先进技术，曾任COP28主席。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "rimless",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "amna-al-dahak",
+   "role": {
+    "ko": "기후변화환경장관",
+    "en": "Minister of Climate Change and Environment",
+    "zh": "气候变化和环境部长"
+   },
+   "name": {
+    "ko": "아므나 알다하크",
+    "en": "Amna Al Dahak Al Shamsi",
+    "zh": "阿姆娜·达哈克·沙姆西"
+   },
+   "desc": {
+    "ko": "기후 대응과 환경 보호, 식량 안보를 맡아요.",
+    "en": "Handles climate action, the environment and food security.",
+    "zh": "主管气候行动、环境与粮食安全。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "young",
+    "build": "slim",
+    "skin": "#dcab85",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#2f4a3c",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "hijab",
+    "headColor": "#1d1e24",
+    "face": "round",
+    "brows": "thin",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abdulrahman-al-awar",
+   "role": {
+    "ko": "인적자원·에미리트화장관",
+    "en": "Minister of Human Resources and Emiratisation",
+    "zh": "人力资源和本土化部长"
+   },
+   "name": {
+    "ko": "압둘라흐만 알아와르",
+    "en": "Abdulrahman Al Awar",
+    "zh": "阿卜杜拉赫曼·阿瓦尔"
+   },
+   "desc": {
+    "ko": "노동 시장과 자국민 고용을 담당해요.",
+    "en": "Oversees the labour market and jobs for citizens.",
+    "zh": "主管劳动力市场与本国公民就业。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "omar-al-olama",
+   "role": {
+    "ko": "인공지능·디지털경제 국무장관",
+    "en": "Minister of State for AI, Digital Economy and Remote Work",
+    "zh": "人工智能、数字经济和远程办公国务部长"
+   },
+   "name": {
+    "ko": "오마르 알올라마",
+    "en": "Omar Al Olama",
+    "zh": "欧麦尔·奥拉马"
+   },
+   "desc": {
+    "ko": "인공지능과 디지털 경제를 이끌어요. 2017년 세계 첫 AI 장관으로 임명됐어요.",
+    "en": "Leads AI and the digital economy. In 2017 he became the world’s first AI minister.",
+    "zh": "推动人工智能与数字经济。2017年成为全球首位人工智能部长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "slim",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "long",
+    "brows": "thick",
+    "eyes": "big",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "salem-al-qassimi",
+   "role": {
+    "ko": "문화장관",
+    "en": "Minister of Culture",
+    "zh": "文化部长"
+   },
+   "name": {
+    "ko": "살렘 알카시미",
+    "en": "Salem bin Khalid Al Qassimi",
+    "zh": "萨利姆·本·哈立德·卡西米"
+   },
+   "desc": {
+    "ko": "문화와 예술, 문화유산을 지원해요.",
+    "en": "Supports culture, the arts and heritage.",
+    "zh": "支持文化、艺术与遗产保护。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mohammed-al-gergawi",
+   "role": {
+    "ko": "내각담당장관",
+    "en": "Minister of Cabinet Affairs",
+    "zh": "内阁事务部长"
+   },
+   "name": {
+    "ko": "무함마드 알게르가위",
+    "en": "Mohammed Al Gergawi",
+    "zh": "穆罕默德·盖尔加维"
+   },
+   "desc": {
+    "ko": "내각 업무를 조정하고 정부 혁신을 이끌어요.",
+    "en": "Coordinates cabinet business and government innovation.",
+    "zh": "协调内阁事务并推动政府创新。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#5a524a",
+    "glasses": "rimless",
+    "facial": "goatee",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "thani-al-zeyoudi",
+   "role": {
+    "ko": "대외무역장관",
+    "en": "Minister of Foreign Trade",
+    "zh": "对外贸易部长"
+   },
+   "name": {
+    "ko": "타니 알제유디",
+    "en": "Thani Al Zeyoudi",
+    "zh": "萨尼·泽尤迪"
+   },
+   "desc": {
+    "ko": "무역 협정과 수출을 담당해요. 2025년 신설된 부처를 맡았어요.",
+    "en": "Handles trade agreements and exports, heading the ministry created in 2025.",
+    "zh": "负责贸易协定与出口，执掌2025年新设的部门。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#cf9b72",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "thawb",
+    "suit": "#fbfaf5",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "ghutra",
+    "headColor": "#f8f7f2",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates",
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,985 @@
+{
+ "country": "new-zealand",
+ "cc": "NZ",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "new-zealand/landmark/beehive.svg",
+  "interior": "gov-new-zealand",
+  "name": {
+   "ko": "비하이브(행정동)",
+   "en": "The Beehive",
+   "zh": "蜂巢大楼"
+  },
+  "desc": {
+   "ko": "벌집 모양의 둥근 행정동이에요. 꼭대기 층 근처에 총리 집무실과 각료회의실이 있고, 옆에는 의회 건물이 있어요.",
+   "en": "The round, beehive-shaped Executive Wing of Parliament, with the Prime Minister’s office and cabinet room on its upper floors.",
+   "zh": "形似蜂巢的圆形行政大楼，高层设有总理办公室和内阁会议室，旁边是议会大厦。"
+  },
+  "city": {
+   "id": "new-zealand/wellington",
+   "name": {
+    "ko": "웰링턴",
+    "en": "Wellington",
+    "zh": "惠灵顿"
+   },
+   "desc": {
+    "ko": "뉴질랜드의 수도예요. 바람이 많이 부는 항구 도시로 유명해요.",
+    "en": "New Zealand’s capital, a harbour city famous for its wind.",
+    "zh": "新西兰首都，以大风著称的港口城市。"
+   },
+   "lat": -41.2865,
+   "lon": 174.7762
+  },
+  "lat": -41.2784,
+  "lon": 174.7767
+ },
+ "officials": [
+  {
+   "id": "christopher-luxon",
+   "role": {
+    "ko": "총리",
+    "en": "Prime Minister",
+    "zh": "总理"
+   },
+   "name": {
+    "ko": "크리스토퍼 럭슨",
+    "en": "Christopher Luxon",
+    "zh": "克里斯托弗·拉克森"
+   },
+   "desc": {
+    "ko": "내각을 이끌며 정부의 살림을 책임져요. 2023년 11월부터 총리를 맡고 있고, 2026년 12월부터 재무장관 직무대행도 겸해요.",
+    "en": "Leads the cabinet and runs the government. Prime Minister (also acting Finance Minister since December 2026) since November 2023.",
+    "zh": "领导内阁，主持政府工作。自2023年11月起担任总理（2026年12月起兼任代理财长）。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "bald",
+    "hairColor": "#9a948e",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232c45",
+    "shirt": "#ffffff",
+    "tie": "#2f5aa8",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#1b2f6b"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.beehive.govt.nz/sites/default/files/2026-04/Ministerial%20List%20-%202%20April%202026%20(1).pdf"
+  },
+  {
+   "id": "cindy-kiro",
+   "role": {
+    "ko": "총독",
+    "en": "Governor-General",
+    "zh": "总督"
+   },
+   "name": {
+    "ko": "신디 키로",
+    "en": "Cindy Kiro",
+    "zh": "辛迪·基罗"
+   },
+   "desc": {
+    "ko": "국왕을 대신해 법률에 서명하고 장관 임명 등 의례적 국가원수 역할을 해요. 2021년 10월부터 이 일을 맡고 있어요.",
+    "en": "Represents the King, signing laws and performing head of state duties. In this post since October 2021.",
+    "zh": "代表国王签署法律并履行元首礼仪职责。自2021年10月起担任此职。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#c9926a",
+    "hair": "bob",
+    "hairColor": "#3a3330",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#5a2f5e",
+    "shirt": "#f4efe8",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#3fa08a"
+   },
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.1news.co.nz/2025/09/12/governor-generals-term-extended-due-to-potential-election-clash/"
+  },
+  {
+   "id": "david-seymour",
+   "role": {
+    "ko": "부총리",
+    "en": "Deputy Prime Minister",
+    "zh": "副总理"
+   },
+   "name": {
+    "ko": "데이비드 시모어",
+    "en": "David Seymour",
+    "zh": "大卫·西摩"
+   },
+   "desc": {
+    "ko": "총리를 돕고 총리가 없을 때 대신해요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Assists the Prime Minister and deputises when needed. In this post since May 2025.",
+    "zh": "协助总理并在需要时代理。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#4a3428",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2d3b63",
+    "shirt": "#ffffff",
+    "tie": "#e8c22f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "TV 댄스 경연 프로그램에 출연한 춤으로도 화제가 됐어요.",
+     "en": "He drew attention for dancing on the TV show Dancing with the Stars NZ.",
+     "zh": "他曾参加电视舞蹈节目而引起关注。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/David_Seymour"
+  },
+  {
+   "id": "winston-peters",
+   "role": {
+    "ko": "외교장관",
+    "en": "Foreign Minister",
+    "zh": "外交部长"
+   },
+   "name": {
+    "ko": "윈스턴 피터스",
+    "en": "Winston Peters",
+    "zh": "温斯顿·彼得斯"
+   },
+   "desc": {
+    "ko": "다른 나라와의 외교를 책임져요. 2023년 11월부터 이 일을 맡고 있어요.",
+    "en": "Looks after relations with other countries. In this post since November 2023.",
+    "zh": "负责对外关系。自2023年11月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#d9a077",
+    "hair": "slick",
+    "hairColor": "#d0d0d0",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232a3f",
+    "shirt": "#ffffff",
+    "tie": "#9b1c31",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "arched",
+    "eyes": "narrow",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<g stroke=\"#c9d0de\" stroke-width=\"0.12\" opacity=\"0.8\"><path d=\"M4.2 11 V13.9 M5 10.6 V13.9 M7 10.6 V13.9 M7.8 11 V13.9\" fill=\"none\"/></g>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "더블브레스트 줄무늬 정장이 트레이드마크예요.",
+     "en": "The double-breasted pinstripe suit is his trademark.",
+     "zh": "双排扣细条纹西装是他的标志。"
+    }
+   },
+   "source": "https://theconversation.com/winston-peters-at-80-the-populists-populist-clocks-up-50-years-of-political-comebacks-253322"
+  },
+  {
+   "id": "todd-mcclay",
+   "role": {
+    "ko": "국방장관 대행(통상·농업 겸임)",
+    "en": "Acting Minister of Defence; Trade and Agriculture",
+    "zh": "代理国防部长（兼贸易与农业部长）"
+   },
+   "name": {
+    "ko": "토드 매클레이",
+    "en": "Todd McClay",
+    "zh": "托德·麦克莱"
+   },
+   "desc": {
+    "ko": "군대와 국방 정책을 책임져요. 2026년 12월부터 국방장관 직무대행을 맡고 있어요.",
+    "en": "Oversees the armed forces and defence policy. Acting in this post (caretaker government) since December 2026.",
+    "zh": "主管军队与国防政策。自2026年12月起在看守政府中代理此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#6b5a4e",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#273049",
+    "shirt": "#ffffff",
+    "tie": "#4c7a3f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://thespinoff.co.nz/politics/07-12-2026/luxon-appoints-luxon-as-caretaker-finance-minister-among-other-appointments"
+  },
+  {
+   "id": "mark-mitchell",
+   "role": {
+    "ko": "경찰장관(법무 대행)",
+    "en": "Minister of Police; Acting Minister of Justice",
+    "zh": "警察部长（代理司法部长）"
+   },
+   "name": {
+    "ko": "마크 미첼",
+    "en": "Mark Mitchell",
+    "zh": "马克·米切尔"
+   },
+   "desc": {
+    "ko": "치안과 국내 행정을 맡아요. 2023년 11월부터 이 일을 맡고 있어요.",
+    "en": "Handles public order and home affairs. In this post since November 2023.",
+    "zh": "负责治安与内政。自2023年11月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#e8b48e",
+    "hair": "short",
+    "hairColor": "#8f8a84",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#30374a",
+    "shirt": "#e8f0f8",
+    "tie": "#1f3a6b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "armscrossed",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://thespinoff.co.nz/politics/07-12-2026/luxon-appoints-luxon-as-caretaker-finance-minister-among-other-appointments"
+  },
+  {
+   "id": "simeon-brown",
+   "role": {
+    "ko": "보건장관(법무총장 대행)",
+    "en": "Minister of Health; Acting Attorney-General",
+    "zh": "卫生部长（代理总检察长）"
+   },
+   "name": {
+    "ko": "시미언 브라운",
+    "en": "Simeon Brown",
+    "zh": "西米恩·布朗"
+   },
+   "desc": {
+    "ko": "국민의 건강과 의료를 책임져요. 2025년 1월부터 이 일을 맡고 있어요.",
+    "en": "Looks after public health and health care. In this post since January 2025.",
+    "zh": "负责公共卫生与医疗。自2025年1月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "slim",
+    "skin": "#eeba98",
+    "hair": "sidepart",
+    "hairColor": "#6b4a32",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a3045",
+    "shirt": "#ffffff",
+    "tie": "#2e8b8b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://thespinoff.co.nz/politics/07-12-2026/luxon-appoints-luxon-as-caretaker-finance-minister-among-other-appointments"
+  },
+  {
+   "id": "erica-stanford",
+   "role": {
+    "ko": "교육장관",
+    "en": "Education Minister",
+    "zh": "教育部长"
+   },
+   "name": {
+    "ko": "에리카 스탠퍼드",
+    "en": "Erica Stanford",
+    "zh": "埃丽卡·斯坦福"
+   },
+   "desc": {
+    "ko": "학교와 교육 정책을 책임져요. 2023년 11월부터 이 일을 맡고 있어요.",
+    "en": "Looks after schools and education policy. In this post since November 2023.",
+    "zh": "负责学校与教育政策。自2023年11月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#efc2a0",
+    "hair": "long",
+    "hairColor": "#c9a060",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#2a2f3a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "grin",
+    "pin": "none",
+    "overlay": {
+     "front": "<g stroke=\"#c9d0de\" stroke-width=\"0.12\" opacity=\"0.8\"><path d=\"M4.2 11 V13.9 M5 10.6 V13.9 M7 10.6 V13.9 M7.8 11 V13.9\" fill=\"none\"/></g>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "자신의 줄무늬 정장이 윈스턴 피터스에게 보내는 오마주라고 농담한 적이 있어요.",
+     "en": "She once joked that her pinstripe suit was an homage to Winston Peters.",
+     "zh": "她曾打趣说自己的条纹西装是向彼得斯致敬。"
+    }
+   },
+   "source": "https://www.stuff.co.nz/politics/361066685/nz-election-formation-government-negotiations-live-blogct-snap-election-looms"
+  },
+  {
+   "id": "louise-upston",
+   "role": {
+    "ko": "사회개발장관(경제성장 대행)",
+    "en": "Minister for Social Development; Acting Minister for Economic Growth",
+    "zh": "社会发展部长（代理经济增长部长）"
+   },
+   "name": {
+    "ko": "루이즈 업스턴",
+    "en": "Louise Upston",
+    "zh": "路易丝·厄普斯顿"
+   },
+   "desc": {
+    "ko": "복지와 취약계층 지원을 맡아요. 2023년 11월부터 이 일을 맡고 있어요.",
+    "en": "Looks after welfare and support for people in need. In this post since November 2023.",
+    "zh": "负责福利与弱势群体扶助。自2023年11月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "bob",
+    "hairColor": "#b98a52",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#b23a48",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.beehive.govt.nz/sites/default/files/2026-04/Ministerial%20List%20-%202%20April%202026%20(1).pdf"
+  },
+  {
+   "id": "simon-watts",
+   "role": {
+    "ko": "기후변화장관",
+    "en": "Minister of Climate Change",
+    "zh": "气候变化部长"
+   },
+   "name": {
+    "ko": "사이먼 와츠",
+    "en": "Simon Watts",
+    "zh": "西蒙·沃茨"
+   },
+   "desc": {
+    "ko": "자연 보호와 기후 문제를 다뤄요. 2023년 11월부터 이 일을 맡고 있어요.",
+    "en": "Protects nature and works on climate issues. In this post since November 2023.",
+    "zh": "负责自然保护与气候事务。自2023年11月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#4a3428",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#3f5a45",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "ribbon",
+    "pinColor": "#2e8b57"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.beehive.govt.nz/sites/default/files/2026-04/Ministerial%20List%20-%202%20April%202026%20(1).pdf"
+  },
+  {
+   "id": "tama-potaka",
+   "role": {
+    "ko": "자연보전·마오리개발장관",
+    "en": "Minister of Conservation and Māori Development",
+    "zh": "自然保护与毛利发展部长"
+   },
+   "name": {
+    "ko": "타마 포타카",
+    "en": "Tama Potaka",
+    "zh": "塔马·波塔卡"
+   },
+   "desc": {
+    "ko": "자연 보호와 기후 문제를 다뤄요. 2023년 11월부터 이 일을 맡고 있어요.",
+    "en": "Protects nature and works on climate issues. In this post since November 2023.",
+    "zh": "负责自然保护与气候事务。自2023年11月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#b9825a",
+    "hair": "short",
+    "hairColor": "#1d1512",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#343a46",
+    "shirt": "#ffffff",
+    "tie": "#2f7d6d",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "brooch",
+    "pinColor": "#3fa08a"
+   },
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.beehive.govt.nz/sites/default/files/2026-04/Ministerial%20List%20-%202%20April%202026%20(1).pdf"
+  },
+  {
+   "id": "penny-simmonds",
+   "role": {
+    "ko": "과학·고등교육장관",
+    "en": "Minister of Science, Innovation and Technology and Tertiary Education",
+    "zh": "科学创新与高等教育部长"
+   },
+   "name": {
+    "ko": "페니 시먼즈",
+    "en": "Penny Simmonds",
+    "zh": "彭妮·西蒙兹"
+   },
+   "desc": {
+    "ko": "연구와 과학기술 발전을 맡아요. 2026년 4월부터 이 일을 맡고 있어요.",
+    "en": "Supports research, science and technology. In this post since April 2026.",
+    "zh": "推动科研与科技发展。自2026年4月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#b0b0b0",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#2f4a8a",
+    "shirt": "#f4efe8",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.beehive.govt.nz/sites/default/files/2026-04/Ministerial%20List%20-%202%20April%202026%20(1).pdf"
+  },
+  {
+   "id": "james-meager",
+   "role": {
+    "ko": "교통장관 대행",
+    "en": "Acting Minister of Transport",
+    "zh": "代理交通部长"
+   },
+   "name": {
+    "ko": "제임스 미거",
+    "en": "James Meager",
+    "zh": "詹姆斯·米格"
+   },
+   "desc": {
+    "ko": "도로와 철도, 항공 같은 교통을 맡아요. 2026년 12월부터 교통장관 직무대행을 맡고 있어요.",
+    "en": "Looks after roads, rail, ports and aviation. Acting in this post (caretaker government) since December 2026.",
+    "zh": "主管公路、铁路、港口与航空。自2026年12月起在看守政府中代理此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "normal",
+    "skin": "#e2ab86",
+    "hair": "short",
+    "hairColor": "#2b221c",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2b3550",
+    "shirt": "#e8f0f8",
+    "tie": "#35508a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://thespinoff.co.nz/politics/07-12-2026/luxon-appoints-luxon-as-caretaker-finance-minister-among-other-appointments"
+  },
+  {
+   "id": "cameron-brewer",
+   "role": {
+    "ko": "상무·중소기업장관",
+    "en": "Minister of Commerce and Small Business",
+    "zh": "商务与小企业部长"
+   },
+   "name": {
+    "ko": "캐머런 브루어",
+    "en": "Cameron Brewer",
+    "zh": "卡梅伦·布鲁尔"
+   },
+   "desc": {
+    "ko": "산업과 기업이 잘 자라도록 도와요. 2026년 4월부터 이 일을 맡고 있어요.",
+    "en": "Helps industry and business grow. In this post since April 2026.",
+    "zh": "促进工业与企业发展。自2026年4月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "sidepart",
+    "hairColor": "#7a5a3a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#384152",
+    "shirt": "#ffffff",
+    "tie": "#c0392b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.beehive.govt.nz/sites/default/files/2026-04/Ministerial%20List%20-%202%20April%202026%20(1).pdf"
+  },
+  {
+   "id": "matt-doocey",
+   "role": {
+    "ko": "문화장관 대행(정신건강장관)",
+    "en": "Acting Minister for Arts, Culture and Heritage; Mental Health",
+    "zh": "代理艺术文化部长（兼心理健康部长）"
+   },
+   "name": {
+    "ko": "맷 두시",
+    "en": "Matt Doocey",
+    "zh": "马特·杜西"
+   },
+   "desc": {
+    "ko": "문화와 예술, 문화유산을 가꿔요. 2026년 12월부터 문화장관 직무대행을 맡고 있어요.",
+    "en": "Cares for culture, the arts and heritage. Acting in this post (caretaker government) since December 2026.",
+    "zh": "负责文化艺术与文化遗产。自2026年12月起在看守政府中代理此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#9a6a3a",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#2d3b55",
+    "shirt": "#ffffff",
+    "tie": "#5a3b5a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "heart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://thespinoff.co.nz/politics/07-12-2026/luxon-appoints-luxon-as-caretaker-finance-minister-among-other-appointments"
+  },
+  {
+   "id": "shane-jones",
+   "role": {
+    "ko": "지역개발·자원장관",
+    "en": "Minister for Regional Development and Resources",
+    "zh": "地区发展与资源部长"
+   },
+   "name": {
+    "ko": "셰인 존스",
+    "en": "Shane Jones",
+    "zh": "谢恩·琼斯"
+   },
+   "desc": {
+    "ko": "산업과 기업이 잘 자라도록 도와요. 2023년 11월부터 이 일을 맡고 있어요.",
+    "en": "Helps industry and business grow. In this post since November 2023.",
+    "zh": "促进工业与企业发展。自2023年11月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#c9926a",
+    "hair": "short",
+    "hairColor": "#8f8a84",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#22262f",
+    "shirt": "#ffffff",
+    "tie": "#9b1c31",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "화려한 말솜씨로 알려져 있어요.",
+     "en": "Known for colourful speeches.",
+     "zh": "以辞藻丰富的演讲闻名。"
+    }
+   },
+   "source": "https://www.beehive.govt.nz/sites/default/files/2026-04/Ministerial%20List%20-%202%20April%202026%20(1).pdf"
+  },
+  {
+   "id": "nicole-mckee",
+   "role": {
+    "ko": "법원장관",
+    "en": "Minister for Courts",
+    "zh": "法院事务部长"
+   },
+   "name": {
+    "ko": "니콜 맥키",
+    "en": "Nicole McKee",
+    "zh": "妮可·麦基"
+   },
+   "desc": {
+    "ko": "법 제도와 사법 행정을 맡아요. 2023년 11월부터 이 일을 맡고 있어요.",
+    "en": "Looks after the law and the justice system. In this post since November 2023.",
+    "zh": "主管法律与司法事务。自2023年11月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#c9926a",
+    "hair": "long",
+    "hairColor": "#2b221c",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#e8c22f",
+    "shirt": "#222222",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.beehive.govt.nz/sites/default/files/2026-04/Ministerial%20List%20-%202%20April%202026%20(1).pdf"
+  },
+  {
+   "id": "andrew-hampton",
+   "role": {
+    "ko": "보안정보국(NZSIS) 국장",
+    "en": "Director-General of Security (NZSIS)",
+    "zh": "安全情报局局长"
+   },
+   "name": {
+    "ko": "앤드루 햄프턴",
+    "en": "Andrew Hampton",
+    "zh": "安德鲁·汉普顿"
+   },
+   "desc": {
+    "ko": "나라의 안전을 위해 정보를 모으고 분석해요. 2023년 4월부터 이 일을 맡고 있어요.",
+    "en": "Gathers and analyses intelligence to keep the country safe. In this post since April 2023.",
+    "zh": "为国家安全搜集并分析情报。自2023年4月起担任此职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#eeba98",
+    "hair": "balding",
+    "hairColor": "#8f8a84",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#30343c",
+    "shirt": "#ffffff",
+    "tie": "#3a3f4f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.nzsis.govt.nz/about-us/our-director-general"
+  },
+  {
+   "id": "mathew-williams",
+   "role": {
+    "ko": "국방군총사령관 대행",
+    "en": "Acting Chief of Defence Force",
+    "zh": "代理国防军司令"
+   },
+   "name": {
+    "ko": "매슈 윌리엄스",
+    "en": "Mathew Williams",
+    "zh": "马修·威廉姆斯"
+   },
+   "desc": {
+    "ko": "군 최고 지휘관으로서 정부에 군사 조언을 해요. 2026년 10월부터 직무대행을 맡고 있어요.",
+    "en": "The top military officer and the government’s military adviser. Acting in this post since October 2026.",
+    "zh": "最高军事长官，向政府提供军事建议。自2026年10月起代理此职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#7d7873",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#1c2540",
+    "shirt": "#ffffff",
+    "tie": "#111111",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Chief_of_Defence_Force_(New_Zealand)"
+  }
+ ]
+}

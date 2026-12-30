@@ -1,0 +1,1031 @@
+{
+ "country": "canada",
+ "cc": "CA",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "canada/landmark/west-block.svg",
+  "interior": "gov-canada",
+  "name": {
+   "ko": "웨스트 블록(국회의사당 언덕)",
+   "en": "West Block, Parliament Hill",
+   "zh": "国会山西座"
+  },
+  "desc": {
+   "ko": "오타와 국회의사당 언덕의 고딕 양식 건물이에요. 중앙관을 보수하는 동안 총리 집무실과 각료회의실, 임시 하원 회의장이 이곳에 있어요.",
+   "en": "A Gothic Revival building on Parliament Hill in Ottawa. During the Centre Block renovation it houses a Prime Minister’s office, the cabinet room and the temporary House of Commons.",
+   "zh": "渥太华国会山上的哥特复兴式建筑。中央大楼翻修期间，总理办公室、内阁会议室和临时下议院设于此。"
+  },
+  "city": {
+   "id": "canada/ottawa",
+   "name": {
+    "ko": "오타와",
+    "en": "Ottawa",
+    "zh": "渥太华"
+   },
+   "desc": {
+    "ko": "캐나다의 수도예요. 리도 운하는 겨울이면 긴 스케이트장이 돼요.",
+    "en": "Canada’s capital. In winter the Rideau Canal becomes a long skating rink.",
+    "zh": "加拿大首都，冬季里多运河会变成长长的溜冰场。"
+   },
+   "lat": 45.4215,
+   "lon": -75.6972
+  },
+  "lat": 45.424,
+  "lon": -75.7011
+ },
+ "officials": [
+  {
+   "id": "mark-carney",
+   "role": {
+    "ko": "총리",
+    "en": "Prime Minister",
+    "zh": "总理"
+   },
+   "name": {
+    "ko": "마크 카니",
+    "en": "Mark Carney",
+    "zh": "马克·卡尼"
+   },
+   "desc": {
+    "ko": "내각을 이끌며 정부의 살림을 책임져요. 2025년 3월부터 이 일을 맡고 있어요.",
+    "en": "Leads the cabinet and runs the government. In this post since March 2025.",
+    "zh": "领导内阁，主持政府工作。自2025年3月起担任此职。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eab894",
+    "hair": "sidepart",
+    "hairColor": "#9a948e",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232c45",
+    "shirt": "#ffffff",
+    "tie": "#d52b1e",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#d52b1e",
+    "overlay": {
+     "front": "<g stroke=\"#5b4636\" stroke-width=\"0.25\"><path d=\"M9.6 13.2 L11.2 16.4 L12 16.3 L11.9 17 L10.7 17.1 L9 13.5 Z\" fill=\"#c98e4a\"/><ellipse cx=\"11\" cy=\"17.3\" rx=\"0.8\" ry=\"0.35\" fill=\"#222\"/></g>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "fist",
+    "trait": {
+     "ko": "하버드 시절 아이스하키 골키퍼 출신이에요.",
+     "en": "He was a backup ice hockey goaltender at Harvard.",
+     "zh": "他在哈佛时曾是冰球替补守门员。"
+    }
+   },
+   "source": "https://www.bostonglobe.com/2025/03/24/nation/mark-carney-canada-prime-minister-hockey-tariffs-trump/"
+  },
+  {
+   "id": "louise-arbour",
+   "role": {
+    "ko": "총독",
+    "en": "Governor-General",
+    "zh": "总督"
+   },
+   "name": {
+    "ko": "루이즈 아버",
+    "en": "Louise Arbour",
+    "zh": "路易丝·阿尔布尔"
+   },
+   "desc": {
+    "ko": "국왕을 대신해 법률에 서명하고 장관 임명 등 의례적 국가원수 역할을 해요. 2026년 6월부터 이 일을 맡고 있어요.",
+    "en": "Represents the King, signing laws and performing head of state duties. In this post since June 2026.",
+    "zh": "代表国王签署法律并履行元首礼仪职责。自2026年6月起担任此职。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#eeba98",
+    "hair": "bob",
+    "hairColor": "#d8d8d8",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#5a2f5e",
+    "shirt": "#f4efe8",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "유엔 인권최고대표를 지낸 법률가예요.",
+     "en": "A jurist who served as UN High Commissioner for Human Rights.",
+     "zh": "曾任联合国人权事务高级专员的法学家。"
+    }
+   },
+   "source": "https://www.gg.ca/en/media/news/2026/louise-arbour-governor-general"
+  },
+  {
+   "id": "dominic-leblanc",
+   "role": {
+    "ko": "대미통상·정부간관계장관",
+    "en": "Minister of Canada-US Trade and Intergovernmental Affairs",
+    "zh": "对美贸易及政府间事务部长"
+   },
+   "name": {
+    "ko": "도미닉 르블랑",
+    "en": "Dominic LeBlanc",
+    "zh": "多米尼克·勒布朗"
+   },
+   "desc": {
+    "ko": "수출과 무역 협상을 맡아요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Handles exports and trade talks. In this post since May 2025.",
+    "zh": "负责出口与贸易谈判。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#6b5a4e",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a3145",
+    "shirt": "#ffffff",
+    "tie": "#274c77",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "anita-anand",
+   "role": {
+    "ko": "외교장관",
+    "en": "Foreign Minister",
+    "zh": "外交部长"
+   },
+   "name": {
+    "ko": "아니타 아난드",
+    "en": "Anita Anand",
+    "zh": "阿妮塔·阿南德"
+   },
+   "desc": {
+    "ko": "다른 나라와의 외교를 책임져요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Looks after relations with other countries. In this post since May 2025.",
+    "zh": "负责对外关系。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#b07a54",
+    "hair": "long",
+    "hairColor": "#1d1512",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#c8102e",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#d52b1e"
+   },
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "david-mcguinty",
+   "role": {
+    "ko": "국방장관",
+    "en": "Defence Minister",
+    "zh": "国防部长"
+   },
+   "name": {
+    "ko": "데이비드 맥귄티",
+    "en": "David McGuinty",
+    "zh": "大卫·麦坚迪"
+   },
+   "desc": {
+    "ko": "군대와 국방 정책을 책임져요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Oversees the armed forces and defence policy. In this post since May 2025.",
+    "zh": "主管军队与国防政策。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#c8c8c8",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#273049",
+    "shirt": "#ffffff",
+    "tie": "#9b1c31",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#d52b1e"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "francois-philippe-champagne",
+   "role": {
+    "ko": "재무장관",
+    "en": "Finance Minister",
+    "zh": "财政部长"
+   },
+   "name": {
+    "ko": "프랑수아필리프 샹파뉴",
+    "en": "François-Philippe Champagne",
+    "zh": "弗朗索瓦-菲利普·尚帕涅"
+   },
+   "desc": {
+    "ko": "나라의 예산과 경제 정책을 맡아요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Manages the budget and economic policy. In this post since May 2025.",
+    "zh": "负责预算与经济政策。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#eab894",
+    "hair": "bald",
+    "hairColor": "#6b5a4e",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2d3b63",
+    "shirt": "#ffffff",
+    "tie": "#35508a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "big",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "큰 손짓과 활기찬 말투로 알려져 있어요.",
+     "en": "Known for an energetic, animated speaking style.",
+     "zh": "以充满活力的演讲风格著称。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "gary-anandasangaree",
+   "role": {
+    "ko": "공공안전장관",
+    "en": "Minister of Public Safety",
+    "zh": "公共安全部长"
+   },
+   "name": {
+    "ko": "게리 아난다상가리",
+    "en": "Gary Anandasangaree",
+    "zh": "加里·阿南达桑加里"
+   },
+   "desc": {
+    "ko": "치안과 국내 행정을 맡아요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Handles public order and home affairs. In this post since May 2025.",
+    "zh": "负责治安与内政。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#9a6a48",
+    "hair": "short",
+    "hairColor": "#1d1512",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#222b3f",
+    "shirt": "#ffffff",
+    "tie": "#5a2d3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "sean-fraser",
+   "role": {
+    "ko": "법무장관",
+    "en": "Justice Minister",
+    "zh": "司法部长"
+   },
+   "name": {
+    "ko": "숀 프레이저",
+    "en": "Sean Fraser",
+    "zh": "肖恩·弗雷泽"
+   },
+   "desc": {
+    "ko": "법 제도와 사법 행정을 맡아요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Looks after the law and the justice system. In this post since May 2025.",
+    "zh": "主管法律与司法事务。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#7a4a2a",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#30374a",
+    "shirt": "#e8f0f8",
+    "tie": "#2f5aa8",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "marjorie-michel",
+   "role": {
+    "ko": "보건장관",
+    "en": "Health Minister",
+    "zh": "卫生部长"
+   },
+   "name": {
+    "ko": "마저리 미셸",
+    "en": "Marjorie Michel",
+    "zh": "马乔里·米歇尔"
+   },
+   "desc": {
+    "ko": "국민의 건강과 의료를 책임져요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Looks after public health and health care. In this post since May 2025.",
+    "zh": "负责公共卫生与医疗。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#6f4530",
+    "hair": "short",
+    "hairColor": "#1d1512",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#2e7d80",
+    "shirt": "#f4efe8",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "melanie-joly",
+   "role": {
+    "ko": "산업장관",
+    "en": "Industry Minister",
+    "zh": "工业部长"
+   },
+   "name": {
+    "ko": "멜라니 졸리",
+    "en": "Mélanie Joly",
+    "zh": "梅拉妮·乔利"
+   },
+   "desc": {
+    "ko": "산업과 기업이 잘 자라도록 도와요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Helps industry and business grow. In this post since May 2025.",
+    "zh": "促进工业与企业发展。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#efc2a0",
+    "hair": "long",
+    "hairColor": "#5a3d28",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#2f4a8a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "grin",
+    "pin": "flag",
+    "pinColor": "#d52b1e"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "evan-solomon",
+   "role": {
+    "ko": "인공지능·디지털혁신장관",
+    "en": "Minister of Artificial Intelligence and Digital Innovation",
+    "zh": "人工智能与数字创新部长"
+   },
+   "name": {
+    "ko": "에번 솔로몬",
+    "en": "Evan Solomon",
+    "zh": "埃文·所罗门"
+   },
+   "desc": {
+    "ko": "연구와 과학기술 발전을 맡아요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Supports research, science and technology. In this post since May 2025.",
+    "zh": "推动科研与科技发展。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eab894",
+    "hair": "short",
+    "hairColor": "#5a5450",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#3a4256",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "방송 진행자 출신이에요.",
+     "en": "A former broadcast journalist.",
+     "zh": "他曾是广播电视记者。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "julie-dabrusin",
+   "role": {
+    "ko": "환경장관",
+    "en": "Environment Minister",
+    "zh": "环境部长"
+   },
+   "name": {
+    "ko": "줄리 다브루신",
+    "en": "Julie Dabrusin",
+    "zh": "朱莉·达布鲁辛"
+   },
+   "desc": {
+    "ko": "자연 보호와 기후 문제를 다뤄요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Protects nature and works on climate issues. In this post since May 2025.",
+    "zh": "负责自然保护与气候事务。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "curly",
+    "hairColor": "#4a3428",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#3f6b4f",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "ribbon",
+    "pinColor": "#2e8b57"
+   },
+   "signature": {
+    "gesture": "heart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "patty-hajdu",
+   "role": {
+    "ko": "고용·가족장관",
+    "en": "Minister of Jobs and Families",
+    "zh": "就业与家庭部长"
+   },
+   "name": {
+    "ko": "패티 하이두",
+    "en": "Patty Hajdu",
+    "zh": "帕蒂·海杜"
+   },
+   "desc": {
+    "ko": "일자리와 노동자의 권리를 맡아요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Looks after jobs and workers’ rights. In this post since May 2025.",
+    "zh": "负责就业与劳动者权益。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#eeba98",
+    "hair": "bob",
+    "hairColor": "#6b4a32",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#7a2e3a",
+    "shirt": "#f4efe8",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "steven-mackinnon",
+   "role": {
+    "ko": "교통장관",
+    "en": "Transport Minister",
+    "zh": "交通部长"
+   },
+   "name": {
+    "ko": "스티븐 매키넌",
+    "en": "Steven MacKinnon",
+    "zh": "史蒂文·麦金农"
+   },
+   "desc": {
+    "ko": "도로와 철도, 항공 같은 교통을 맡아요. 2025년 9월부터 이 일을 맡고 있어요.",
+    "en": "Looks after roads, rail, ports and aviation. In this post since September 2025.",
+    "zh": "主管公路、铁路、港口与航空。自2025年9月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#b0b0b0",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2b3550",
+    "shirt": "#ffffff",
+    "tie": "#c0392b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "heath-macdonald",
+   "role": {
+    "ko": "농업장관",
+    "en": "Agriculture Minister",
+    "zh": "农业部长"
+   },
+   "name": {
+    "ko": "히스 맥도널드",
+    "en": "Heath MacDonald",
+    "zh": "希思·麦克唐纳"
+   },
+   "desc": {
+    "ko": "농업과 먹거리를 책임져요. 2025년 5월부터 이 일을 맡고 있어요.",
+    "en": "Looks after farming and food. In this post since May 2025.",
+    "zh": "负责农业与粮食。自2025年5月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#6b5a4e",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#384152",
+    "shirt": "#ffffff",
+    "tie": "#4c7a3f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "marc-miller",
+   "role": {
+    "ko": "캐나다 정체성·문화장관",
+    "en": "Minister of Canadian Identity and Culture",
+    "zh": "加拿大身份认同与文化部长"
+   },
+   "name": {
+    "ko": "마크 밀러",
+    "en": "Marc Miller",
+    "zh": "马克·米勒"
+   },
+   "desc": {
+    "ko": "문화와 예술, 문화유산을 가꿔요. 2025년 12월부터 이 일을 맡고 있어요.",
+    "en": "Cares for culture, the arts and heritage. In this post since December 2025.",
+    "zh": "负责文化艺术与文化遗产。自2025年12月起担任此职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eab894",
+    "hair": "short",
+    "hairColor": "#4a3a2c",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#343a46",
+    "shirt": "#ffffff",
+    "tie": "#5a3b5a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Canada"
+  },
+  {
+   "id": "daniel-rogers",
+   "role": {
+    "ko": "보안정보청(CSIS) 청장",
+    "en": "Director of CSIS",
+    "zh": "安全情报局局长"
+   },
+   "name": {
+    "ko": "대니얼 로저스",
+    "en": "Daniel Rogers",
+    "zh": "丹尼尔·罗杰斯"
+   },
+   "desc": {
+    "ko": "나라의 안전을 위해 정보를 모으고 분석해요. 2024년 10월부터 이 일을 맡고 있어요.",
+    "en": "Gathers and analyses intelligence to keep the country safe. In this post since October 2024.",
+    "zh": "为国家安全搜集并分析情报。自2024年10月起担任此职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#eab894",
+    "hair": "short",
+    "hairColor": "#5a4636",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#22262f",
+    "shirt": "#ffffff",
+    "tie": "#3a3f4f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.canada.ca/en/security-intelligence-service/news/2026/12/csis-director-to-present-his-annual-update-on-threats-to-the-security-of-canada.html"
+  },
+  {
+   "id": "david-morrison",
+   "role": {
+    "ko": "국가안보보좌관",
+    "en": "National Security Adviser",
+    "zh": "国家安全顾问"
+   },
+   "name": {
+    "ko": "데이비드 모리슨",
+    "en": "David Morrison",
+    "zh": "大卫·莫里森"
+   },
+   "desc": {
+    "ko": "지도자에게 안보와 외교를 조언해요. 2026년 3월부터 이 일을 맡고 있어요.",
+    "en": "Advises the leader on security and foreign affairs. In this post since March 2026.",
+    "zh": "就安全与外交向领导人提供建议。自2026年3月起担任此职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#eab894",
+    "hair": "sidepart",
+    "hairColor": "#b8b8b8",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#30343c",
+    "shirt": "#ffffff",
+    "tie": "#274c77",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/National_Security_Advisor_(Canada)"
+  },
+  {
+   "id": "marc-andre-blanchard",
+   "role": {
+    "ko": "비서실장",
+    "en": "Chief of Staff",
+    "zh": "幕僚长"
+   },
+   "name": {
+    "ko": "마르크앙드레 블랑샤르",
+    "en": "Marc-André Blanchard",
+    "zh": "马克-安德烈·布朗夏尔"
+   },
+   "desc": {
+    "ko": "지도자의 일정과 정책 조율을 총괄해요. 2025년 7월부터 이 일을 맡고 있어요.",
+    "en": "Coordinates the leader’s office and priorities. In this post since July 2025.",
+    "zh": "统筹领导人办公室与政策协调。自2025年7月起担任此职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#eab894",
+    "hair": "short",
+    "hairColor": "#9a948e",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a2f3a",
+    "shirt": "#ffffff",
+    "tie": "#6b2d3f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.cbc.ca/news/politics/carney-chief-of-staff-1.7549390"
+  },
+  {
+   "id": "jennie-carignan",
+   "role": {
+    "ko": "합참의장",
+    "en": "Chief of the Defence Staff",
+    "zh": "国防参谋长"
+   },
+   "name": {
+    "ko": "제니 카리냥",
+    "en": "Jennie Carignan",
+    "zh": "珍妮·卡里尼昂"
+   },
+   "desc": {
+    "ko": "군 최고 지휘관으로서 정부에 군사 조언을 해요. 2024년 7월부터 이 일을 맡고 있어요.",
+    "en": "The top military officer and the government’s military adviser. In this post since July 2024.",
+    "zh": "最高军事长官，向政府提供军事建议。自2024年7月起担任此职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eeba98",
+    "hair": "short",
+    "hairColor": "#3a2a1e",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#2f4034",
+    "shirt": "#e8e4d0",
+    "tie": "#222a1c",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "캐나다군을 이끈 첫 여성 총참모장이에요.",
+     "en": "The first woman to lead the Canadian Armed Forces.",
+     "zh": "加拿大武装部队首位女性最高指挥官。"
+    }
+   },
+   "source": "https://www.canada.ca/en/department-national-defence/news/2024/07/general-jennie-carignan-assumes-command-as-chief-of-the-defence-staff.html"
+  }
+ ]
+}

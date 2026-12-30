@@ -1,0 +1,40 @@
+{
+  "local": {"size":[960,725],"ground":"ground.svg","boundary":"boundary.json"},
+  "placements": [
+    {"use":"uae/landmark/qasr-al-watan.svg","at":[480,362],"scale":1.2},
+    {"use":"uae/landmark/emirates-palace.svg","at":[548,372],"scale":0.9},
+    {"use":"uae/building/etihad-towers.svg","at":[596,406],"scale":0.8},
+    {"use":"uae/landmark/qasr-al-hosn.svg","at":[775,240],"scale":0.8},
+    {"use":"uae/landmark/founders-memorial.svg","at":[556,298],"scale":0.7},
+    {"use":"uae/landmark/heritage-flagpole.svg","at":[644,232],"scale":0.75},
+    {"use":"uae/building/marina-mall.svg","at":[592,266],"scale":0.6},
+    {"use":"uae/building/world-trade-center.svg","at":[792,196],"scale":0.7},
+    {"use":"saudi/building/najdi-house.svg","at":[[853,232],[894,233],[861,256],[725,262],[874,274],[832,275],[731,286],[882,296],[840,298],[893,319],[852,320],[682,343],[723,343],[691,363],[734,365],[751,372],[796,373],[865,381],[905,382],[822,384],[681,385],[724,385],[764,393],[895,403],[852,406],[732,416],[773,417],[820,425],[863,425],[905,426],[675,442],[852,446],[892,450]],"scale":0.4},
+    {"use":"building/apartment.svg","at":[[834,231],[872,232],[840,256],[884,256],[852,277],[895,278],[713,286],[864,299],[833,320],[875,321],[703,342],[744,343],[756,365],[711,366],[773,371],[732,374],[883,381],[745,384],[845,384],[704,385],[742,393],[784,394],[831,404],[916,404],[871,405],[754,418],[795,418],[844,427],[887,428],[656,442],[871,446],[917,447],[830,450]],"scale":0.45},
+    {"use":"saudi/nature/date-palm.svg","at":[[778,257],[769,257],[794,261],[758,266],[778,266],[774,303],[755,303],[718,312],[770,313],[777,320],[745,323],[758,331],[776,333],[714,345],[754,346],[731,351],[700,352],[764,353],[580,355],[776,356],[709,357],[728,360],[627,372],[618,376],[498,380],[479,382],[490,385]],"scale":0.45},
+    {"use":"structure/street-lamp.svg","at":[[616,380],[640,382]],"scale":0.8},
+    {"use":"egypt/animal/camel","at":[[640,238],[651,234]],"scale":0.5},
+    {"use":"vehicle/sailboat.svg","at":[[520,420],[430,300],[700,180],[600,210]],"scale":0.6},
+    {"use":"vehicle/boat.svg","at":[[560,200]],"scale":0.6},
+    {"use":"usa/vehicle/car.svg","count":2,"scale":0.4,"spacing":10,"behavior":{"type":"route","path":"M498 380L640 390","dur":40}},
+    {"use":"people/walker","count":2,"area":[505,368,50,8],"vars":{"--shirt":["#ffffff","#f7f4ec","#ffffff","#2f2f38"],"--pants":["#ffffff","#f1efe8","#2f2f38"],"--hair":["#3d302a","#2a2421","#6b4a35"],"--skin":["#d9a57c","#c99470","#eac3a2"]}},
+    {"use":"people/walker","count":2,"area":[760,244,40,14],"vars":{"--shirt":["#ffffff","#f7f4ec","#ffffff","#2f2f38"],"--pants":["#ffffff","#f1efe8","#2f2f38"],"--hair":["#3d302a","#2a2421","#6b4a35"],"--skin":["#d9a57c","#c99470","#eac3a2"]}},
+    {"use":"people/walker","count":2,"area":[700,330,70,40],"vars":{"--shirt":["#ffffff","#f7f4ec","#ffffff","#2f2f38"],"--pants":["#ffffff","#f1efe8","#2f2f38"],"--hair":["#3d302a","#2a2421","#6b4a35"],"--skin":["#d9a57c","#c99470","#eac3a2"]}},
+    {"use":"people/walker","count":2,"area":[680,360,60,30],"vars":{"--shirt":["#ffffff","#f7f4ec","#ffffff","#2f2f38"],"--pants":["#ffffff","#f1efe8","#2f2f38"],"--hair":["#3d302a","#2a2421","#6b4a35"],"--skin":["#d9a57c","#c99470","#eac3a2"]}},
+    {"use":"people/walker","count":2,"area":[830,330,60,40],"vars":{"--shirt":["#ffffff","#f7f4ec","#ffffff","#2f2f38"],"--pants":["#ffffff","#f1efe8","#2f2f38"],"--hair":["#3d302a","#2a2421","#6b4a35"],"--skin":["#d9a57c","#c99470","#eac3a2"]}}
+  ],
+  "labels": [
+    {"text":{"ko":"카스르 알와탄 (대통령궁)","en":"Qasr Al Watan (Presidential Palace)","zh":"国家宫（总统府）"},"at":[480,320],"size":9,"info":{"emoji":"🏛️","kind":"지명","title":{"ko":"카스르 알와탄 (대통령궁)","en":"Qasr Al Watan (Presidential Palace)","zh":"国家宫（总统府）"},"desc":{"ko":"아부다비의 대통령궁이에요. 새하얀 화강암 벽과 커다란 돔이 빛나요. 안에는 별무늬로 가득한 대회당과 도서관이 있어요.","en":"The presidential palace in Abu Dhabi, gleaming with white stone and a great dome. Inside are a star-patterned Great Hall and a library.","zh":"阿布扎比的总统府，白色石墙与巨大穹顶熠熠生辉。内有饰满星纹的大厅和图书馆。"}}},
+    {"text":{"ko":"에미리트 팰리스","en":"Emirates Palace","zh":"阿联酋宫殿酒店"},"at":[548,339],"size":7,"info":{"emoji":"🏨","kind":"명소","title":{"ko":"에미리트 팰리스","en":"Emirates Palace","zh":"阿联酋宫殿酒店"},"desc":{"ko":"해변에 1km 가까이 늘어선 분홍빛 사암색 호텔이에요. 크고 작은 돔이 100개가 넘고 금가루 커피로 유명해요.","en":"A sandstone-pink palace hotel stretching along the beach with over a hundred domes, known for gold-flecked coffee.","zh":"沿海滩绵延的粉砂岩色宫殿酒店，拥有百余座穹顶，以金箔咖啡闻名。"}}},
+    {"text":{"ko":"에티하드 타워","en":"Etihad Towers","zh":"阿提哈德塔"},"at":[596,357],"size":7,"info":{"emoji":"🏙️","kind":"명소","title":{"ko":"에티하드 타워","en":"Etihad Towers","zh":"阿提哈德塔"},"desc":{"ko":"돛처럼 휘어진 유리 고층 빌딩 다섯 채예요. 가장 높은 건물은 300m가 넘고 전망대가 있어요.","en":"Five sail-like curved glass towers, the tallest over 300 m, with an observation deck.","zh":"五座帆形玻璃高楼，最高超过300米，设有观景台。"}}},
+    {"text":{"ko":"카스르 알 호슨","en":"Qasr Al Hosn","zh":"侯赛因堡"},"at":[775,210],"size":7,"info":{"emoji":"🏰","kind":"명소","title":{"ko":"카스르 알 호슨","en":"Qasr Al Hosn","zh":"侯赛因堡"},"desc":{"ko":"1760년대 망루에서 시작된 아부다비에서 가장 오래된 석조 건물이에요. 통치자의 요새이자 집이었고 지금은 박물관이에요.","en":"Abu Dhabi's oldest stone building, begun as a 1760s watchtower; once the rulers' fort and home, now a museum.","zh":"阿布扎比最古老的石建筑，始于1760年代的瞭望塔，曾是统治者的堡垒与居所，现为博物馆。"}}},
+    {"text":{"ko":"건국자 기념관","en":"The Founder's Memorial","zh":"建国者纪念馆"},"at":[556,267],"size":7,"info":{"emoji":"✨","kind":"명소","title":{"ko":"건국자 기념관","en":"The Founder's Memorial","zh":"建国者纪念馆"},"desc":{"ko":"셰이크 자이드를 기리는 곳이에요. 30m 정육면체 안에 1천여 개의 별 조각이 매달려, 보는 방향에 따라 얼굴이 나타나요.","en":"A tribute to Sheikh Zayed: inside a 30 m cube, more than 1,300 suspended shapes form a portrait seen from certain angles.","zh":"纪念扎耶德的场所：30米立方体内悬挂一千三百多个几何体，从特定角度可见其肖像。"}}},
+    {"text":{"ko":"헤리티지 빌리지와 대형 국기","en":"Heritage Village & Flagpole","zh":"传统村与巨型国旗"},"at":[644,189],"size":7,"info":{"emoji":"🇦🇪","kind":"명소","title":{"ko":"헤리티지 빌리지와 대형 국기","en":"Heritage Village & Flagpole","zh":"传统村与巨型国旗"},"desc":{"ko":"옛 오아시스 마을을 재현한 곳이에요. 야자잎 집과 낙타가 있고, 123m 깃대의 커다란 국기가 펄럭여요.","en":"A recreated oasis village with palm-frond huts and camels beside a 123 m flagpole flying a giant flag.","zh":"复原的绿洲村落，有棕榈叶屋与骆驼，旁边是123米高的巨型国旗。"}}},
+    {"text":{"ko":"마리나 몰","en":"Marina Mall","zh":"码头购物中心"},"at":[592,244],"size":7,"info":{"emoji":"🛍️","kind":"명소","title":{"ko":"마리나 몰","en":"Marina Mall","zh":"码头购物中心"},"desc":{"ko":"방파제에 자리한 쇼핑몰이에요. 텐트 모양의 하얀 지붕과 100m 전망 타워가 있어요.","en":"A breakwater shopping mall with white tent roofs and a 100 m viewing tower.","zh":"位于防波堤上的购物中心，白色帐篷顶与百米观景塔醒目。"}}},
+    {"text":{"ko":"월드 트레이드 센터와 수크","en":"World Trade Center & Souk","zh":"世贸中心与集市"},"at":[792,154],"size":7,"info":{"emoji":"🛒","kind":"명소","title":{"ko":"월드 트레이드 센터와 수크","en":"World Trade Center & Souk","zh":"世贸中心与集市"},"desc":{"ko":"옛 중앙 시장 자리에 지은 둥근 타원형 고층 두 채와 나무 격자 지붕의 현대식 수크(시장)예요.","en":"Two oval towers and a modern wooden-latticed souk on the site of the old central market.","zh":"建于旧中央市场原址的两座椭圆高楼与木格栅顶的现代集市。"}}},
+    {"text":{"ko":"코르니시","en":"Corniche","zh":"滨海大道"},"at":[668,300],"size":8,"info":{"emoji":"🏖️","kind":"해변","title":{"ko":"코르니시","en":"Corniche","zh":"滨海大道"},"desc":{"ko":"바다를 따라 8km 이어지는 산책로와 해변이에요.","en":"An 8 km waterfront promenade and beach.","zh":"沿海绵延八公里的步道与海滩。"}}},
+    {"text":{"ko":"알 바틴","en":"Al Bateen","zh":"巴廷区"},"at":[640,385],"size":7,"info":{"emoji":"⛵","kind":"동네","title":{"ko":"알 바틴","en":"Al Bateen","zh":"巴廷区"},"desc":{"ko":"전통 배 다우를 만들던 조선소가 있는 오래된 해안 동네예요.","en":"An old coastal district with a dhow-building yard.","zh":"设有传统帆船船坞的老海滨街区。"}}},
+    {"text":{"ko":"루루섬","en":"Lulu Island","zh":"卢卢岛"},"at":[716,150],"size":7,"info":{"emoji":"🏝️","kind":"섬","title":{"ko":"루루섬","en":"Lulu Island","zh":"卢卢岛"},"desc":{"ko":"코르니시 앞에 만든 모래섬이에요.","en":"A man-made sand island facing the Corniche.","zh":"滨海大道对面的人工沙岛。"}}},
+    {"text":{"ko":"아라비아만","en":"Arabian Gulf","zh":"阿拉伯湾"},"at":[380,280],"size":8,"info":{"emoji":"🌊","kind":"바다","title":{"ko":"아라비아만","en":"Arabian Gulf","zh":"阿拉伯湾"},"desc":{"ko":"따뜻하고 얕은 바다예요. 옛날에는 진주를 캐며 살았어요.","en":"A warm, shallow sea where people once dived for pearls.","zh":"温暖的浅海，昔日人们在此潜水采珠。"}}}
+  ]
+}

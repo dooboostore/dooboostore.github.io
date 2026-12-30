@@ -1,0 +1,486 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "brazil/people/gov-luiz-inacio-lula-da-silva",
+      "at": [
+        480,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "brazil/people/gov-geraldo-alckmin",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-mauro-vieira",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-jose-mucio",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-dario-durigan",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-miriam-belchior",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-wellington-cesar-lima-e-silva",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-leonardo-barchini",
+      "count": 1,
+      "area": [
+        95,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-alexandre-padilha",
+      "count": 1,
+      "area": [
+        233,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-marcio-elias-rosa",
+      "count": 1,
+      "area": [
+        371,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-luciana-santos",
+      "count": 1,
+      "area": [
+        509,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-joao-paulo-capobianco",
+      "count": 1,
+      "area": [
+        647,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-luiz-marinho",
+      "count": 1,
+      "area": [
+        785,
+        423,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-george-santoro",
+      "count": 1,
+      "area": [
+        95,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-andre-de-paula",
+      "count": 1,
+      "area": [
+        233,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-margareth-menezes",
+      "count": 1,
+      "area": [
+        371,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-luiz-fernando-correa",
+      "count": 1,
+      "area": [
+        509,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-celso-amorim",
+      "count": 1,
+      "area": [
+        647,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-sidonio-palmeira",
+      "count": 1,
+      "area": [
+        785,
+        479,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "brazil/people/gov-renato-rodrigues-de-aguiar-freire",
+      "count": 1,
+      "area": [
+        440,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        480,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "루이스 이나시우 룰라 다시우바",
+          "en": "Luiz Inácio Lula da Silva",
+          "zh": "路易斯·伊纳西奥·卢拉·达席尔瓦"
+        },
+        "desc": {
+          "ko": "나라를 대표하고 정부를 이끄는 자리예요. 2023년 1월부터 이 일을 맡고 있어요.",
+          "en": "Heads the state and leads the government. In this post since January 2023.",
+          "zh": "代表国家并领导政府。自2023年1月起担任此职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "브라질 국기",
+        "en": "Brazilian flag",
+        "zh": "巴西国旗"
+      },
+      "at": [
+        110,
+        70
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇧🇷",
+        "kind": "지명",
+        "title": {
+          "ko": "브라질 국기",
+          "en": "Brazilian flag",
+          "zh": "巴西国旗"
+        },
+        "desc": {
+          "ko": "초록과 노랑 바탕에 별이 뜬 하늘이 그려져 있어요.",
+          "en": "Green and yellow with a starry blue sky in the middle.",
+          "zh": "绿黄底色，中央是繁星蓝天。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "니에메예르의 곡선",
+        "en": "Niemeyer’s curves",
+        "zh": "尼迈耶的曲线"
+      },
+      "at": [
+        680,
+        100
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏛️",
+        "kind": "지명",
+        "title": {
+          "ko": "니에메예르의 곡선",
+          "en": "Niemeyer’s curves",
+          "zh": "尼迈耶的曲线"
+        },
+        "desc": {
+          "ko": "창밖의 흰 곡선 기둥은 브라질리아 건축의 상징이에요.",
+          "en": "The white curves outside are a symbol of Brasília’s architecture.",
+          "zh": "窗外的白色曲线是巴西利亚建筑的象征。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "의회 쌍둥이 탑",
+        "en": "Congress twin towers",
+        "zh": "国会双塔"
+      },
+      "at": [
+        268,
+        100
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏢",
+        "kind": "지명",
+        "title": {
+          "ko": "의회 쌍둥이 탑",
+          "en": "Congress twin towers",
+          "zh": "国会双塔"
+        },
+        "desc": {
+          "ko": "대통령궁 가까이에 있는 국회의사당의 두 탑이에요.",
+          "en": "The two towers of the National Congress, close to the palace.",
+          "zh": "总统府附近国会大厦的双塔。"
+        }
+      }
+    }
+  ]
+}

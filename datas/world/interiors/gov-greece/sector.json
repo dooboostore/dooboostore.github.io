@@ -1,0 +1,463 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "greece/people/gov-konstantinos-tasoulas",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "greece/people/gov-kyriakos-mitsotakis",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "greece/people/gov-kostis-hatzidakis",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-kyriakos-pierrakakis",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-giorgos-gerapetritis",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-nikos-dendias",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-sofia-zacharaki",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-adonis-georgiadis",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-stavros-papastavrou",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-takis-theodorikakos",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-niki-kerameus",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-michalis-chrisochoidis",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-giorgos-floridis",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-lina-mendoni",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-margaritis-schinas",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-dimitris-papastergiou",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-pavlos-marinakis",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "greece/people/gov-dimitrios-choupis",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "콘스탄티노스 타술라스",
+          "en": "Konstantinos Tasoulas",
+          "zh": "康斯坦丁诺斯·塔苏拉斯"
+        },
+        "desc": {
+          "ko": "국가 원수로서 나라를 대표하며 헌법상 역할을 맡습니다. 2025년 3월부터 이 자리에 있습니다.",
+          "en": "The head of state represents the nation and carries out constitutional duties. In this post since March 2025.",
+          "zh": "国家元首代表国家并履行宪法职责。2025年3月起任现职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "首相"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "키리아코스 미초타키스",
+          "en": "Kyriakos Mitsotakis",
+          "zh": "基里亚科斯·米佐塔基斯"
+        },
+        "desc": {
+          "ko": "정부를 이끌고 내각 회의를 주재합니다. 2019년 7월부터 이 자리에 있습니다.",
+          "en": "Leads the government and chairs cabinet meetings. In this post since July 2019.",
+          "zh": "领导政府并主持内阁会议。2019年7月起任现职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "아크로폴리스 전망",
+        "en": "View of the Acropolis",
+        "zh": "卫城景色"
+      },
+      "at": [
+        480,
+        100
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏛️",
+        "kind": "지명",
+        "title": {
+          "ko": "아크로폴리스 전망",
+          "en": "View of the Acropolis",
+          "zh": "卫城景色"
+        },
+        "desc": {
+          "ko": "창밖 언덕 위의 파르테논은 아테네의 상징입니다(상상 풍경).",
+          "en": "The Parthenon on its hill symbolises Athens (an idealised view).",
+          "zh": "山上的帕特农神庙是雅典象征（示意景观）。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "고전 흉상",
+        "en": "Classical bust",
+        "zh": "古典胸像"
+      },
+      "at": [
+        110,
+        95
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🗿",
+        "kind": "지명",
+        "title": {
+          "ko": "고전 흉상",
+          "en": "Classical bust",
+          "zh": "古典胸像"
+        },
+        "desc": {
+          "ko": "고대 그리스의 철학과 민주주의를 떠올리게 합니다.",
+          "en": "A reminder of ancient Greek philosophy and democracy.",
+          "zh": "令人想起古希腊的哲学与民主。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "메안더 무늬",
+        "en": "Meander pattern",
+        "zh": "回纹图案"
+      },
+      "at": [
+        480,
+        290
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌀",
+        "kind": "지명",
+        "title": {
+          "ko": "메안더 무늬",
+          "en": "Meander pattern",
+          "zh": "回纹图案"
+        },
+        "desc": {
+          "ko": "끊임없이 이어지는 그리스 전통 문양입니다.",
+          "en": "The traditional Greek key, a line that runs on without end.",
+          "zh": "连绵不断的希腊传统纹样。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "taiwan/people/gov-lai-ching-te",
+      "at": [
+        255,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "taiwan/people/gov-hsiao-bi-khim",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "taiwan/people/gov-cho-jung-tai",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "taiwan/people/gov-cheng-li-chiun",
+      "at": [
+        705,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "taiwan/people/gov-lin-chia-lung",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-koo-li-hsiung",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-chuang-tsui-yun",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-liu-shyh-fang",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-cheng-ming-chien",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-cheng-ying-yao",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-shih-chung-liang",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-kung-ming-hsin",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-wu-cheng-wen",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-peng-chi-ming",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-hung-sun-han",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-chen-shih-kai",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-chen-junne-jih",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-li-yuan",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-joseph-wu",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "taiwan/people/gov-mei-chia-shu",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "총통",
+        "en": "President",
+        "zh": "總統"
+      },
+      "at": [
+        255,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "라이칭더",
+          "en": "Lai Ching-te",
+          "zh": "賴清德"
+        },
+        "desc": {
+          "ko": "총통은 국가원수이자 군 통수권자예요. 라이칭더 총통은 2024년 5월부터 재임 중이에요.",
+          "en": "The president is head of state and commander-in-chief. Lai Ching-te has been in office since May 2024.",
+          "zh": "總統是國家元首與三軍統帥。賴清德自2024年5月起就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "부총통",
+        "en": "Vice President",
+        "zh": "副總統"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "샤오메이친",
+          "en": "Hsiao Bi-khim",
+          "zh": "蕭美琴"
+        },
+        "desc": {
+          "ko": "부총통은 총통을 보좌하고 유고 시 직무를 이어받아요. 2024년 5월부터 재임 중이에요.",
+          "en": "The vice president assists the president and succeeds if needed. In office since May 2024.",
+          "zh": "副總統襄助總統，必要時繼任。2024年5月起就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "행정원장 (총리)",
+        "en": "Premier",
+        "zh": "行政院院長"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "줘룽타이",
+          "en": "Cho Jung-tai",
+          "zh": "卓榮泰"
+        },
+        "desc": {
+          "ko": "행정원장은 내각을 이끌며 국정을 총괄해요. 2024년 5월부터 재임 중이에요.",
+          "en": "The premier leads the cabinet and runs the government. In office since May 2024.",
+          "zh": "行政院院長領導內閣、綜理政務。2024年5月起就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "행정원 부원장",
+        "en": "Vice Premier",
+        "zh": "行政院副院長"
+      },
+      "at": [
+        705,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "정리쥔",
+          "en": "Cheng Li-chiun",
+          "zh": "鄭麗君"
+        },
+        "desc": {
+          "ko": "부원장은 행정원장을 도와 부처 간 업무를 조정해요. 2024년 5월부터 재임 중이에요.",
+          "en": "The vice premier helps the premier and coordinates ministries. In office since May 2024.",
+          "zh": "副院長襄助院長、協調各部會。2024年5月起就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "청천백일 문장",
+        "en": "Blue Sky White Sun emblem",
+        "zh": "青天白日徽"
+      },
+      "at": [
+        480,
+        44
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "☀️",
+        "kind": "지명",
+        "title": {
+          "ko": "청천백일 문장",
+          "en": "Blue Sky White Sun emblem",
+          "zh": "青天白日徽"
+        },
+        "desc": {
+          "ko": "푸른 바탕에 흰 태양과 열두 갈래 빛살이 그려진 문장이에요.",
+          "en": "A white sun with twelve rays on a blue field.",
+          "zh": "藍底白日，十二道光芒。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "쑨원 초상",
+        "en": "Portrait of Sun Yat-sen",
+        "zh": "國父孫中山像"
+      },
+      "at": [
+        480,
+        128
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🖼️",
+        "kind": "지명",
+        "title": {
+          "ko": "쑨원 초상",
+          "en": "Portrait of Sun Yat-sen",
+          "zh": "國父孫中山像"
+        },
+        "desc": {
+          "ko": "중화민국을 세운 쑨원의 초상이 벽 가운데 걸려 있어요.",
+          "en": "A portrait of Sun Yat-sen, founder of the Republic of China.",
+          "zh": "中華民國創建者孫中山的肖像。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국기",
+        "en": "National flag",
+        "zh": "國旗"
+      },
+      "at": [
+        369,
+        62
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🚩",
+        "kind": "지명",
+        "title": {
+          "ko": "국기",
+          "en": "National flag",
+          "zh": "國旗"
+        },
+        "desc": {
+          "ko": "청천백일만지홍기라고 불러요.",
+          "en": "Known as the \"Blue Sky, White Sun, and a Wholly Red Earth\" flag.",
+          "zh": "青天白日滿地紅旗。"
+        }
+      }
+    }
+  ]
+}

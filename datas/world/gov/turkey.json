@@ -1,0 +1,1039 @@
+{
+ "country": "turkey",
+ "cc": "TR",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "turkey/landmark/presidential-complex.svg",
+  "interior": "gov-turkey",
+  "name": {
+   "ko": "대통령 청사 (퀼리예)",
+   "en": "Presidential Complex (Külliye)",
+   "zh": "土耳其总统府"
+  },
+  "desc": {
+   "ko": "앙카라 베슈테페 언덕에 있는 대통령 청사예요. 셀주크와 오스만 양식을 살린 넓은 처마와 긴 기둥이 눈에 띄어요. 도서관과 회의장도 함께 있어요.",
+   "en": "The presidential campus on the Beştepe hill in Ankara. Its wide eaves and tall columns draw on Seljuk and Ottoman styles, and it also holds a library and conference halls.",
+   "zh": "位于安卡拉贝什泰佩山丘上的总统府。宽阔的屋檐与高柱融合塞尔柱和奥斯曼风格，园区内还有图书馆和会议厅。"
+  },
+  "city": {
+   "id": "turkey/ankara",
+   "name": {
+    "ko": "앙카라",
+    "en": "Ankara",
+    "zh": "安卡拉"
+   },
+   "desc": {
+    "ko": "튀르키예의 수도예요. 아나톨리아 고원에 있고 국회와 정부 부처가 모여 있어요.",
+    "en": "Capital of Türkiye on the Anatolian plateau, home to parliament and the ministries.",
+    "zh": "土耳其首都，位于安纳托利亚高原，议会与各部委所在地。"
+   },
+   "lat": 39.9334,
+   "lon": 32.8597
+  },
+  "lat": 39.9308,
+  "lon": 32.799
+ },
+ "officials": [
+  {
+   "id": "recep-tayyip-erdogan",
+   "role": {
+    "ko": "대통령",
+    "en": "President",
+    "zh": "总统"
+   },
+   "name": {
+    "ko": "레제프 타이이프 에르도안",
+    "en": "Recep Tayyip Erdoğan",
+    "zh": "雷杰普·塔伊普·埃尔多安"
+   },
+   "desc": {
+    "ko": "국가원수이자 행정부 수반으로 내각을 이끌어요. 2014년부터 대통령이에요.",
+    "en": "Head of state and of government who leads the cabinet. President since 2014.",
+    "zh": "国家元首兼政府首脑，领导内阁。2014年起任总统。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "sidepart",
+    "hairColor": "#9a9a9a",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#4a5568",
+    "shirt": "#ffffff",
+    "tie": "#7a1f2b",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "long",
+    "brows": "thick",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#d9262e",
+    "overlay": {
+     "front": "<g stroke=\"#c9b27a\" stroke-width=\"0.14\" fill=\"none\"><path d=\"M3.9 11.6H5.1M3.6 12.6H5.4M3.5 13.5H8.5M6.9 11.6H8.1M6.6 12.6H8.4M4.2 11V14M5 11.8V14M7 11.8V14M7.8 11V14\"/></g>",
+     "left": "<g stroke=\"#c9b27a\" stroke-width=\"0.14\" fill=\"none\"><path d=\"M4.4 11.4H8M4.3 12.4H8.1M4.2 13.4H8.2M5 10.8V14M6.2 10.4V11M7.4 10.8V14\"/></g>",
+     "back": "<g stroke=\"#c9b27a\" stroke-width=\"0.14\" fill=\"none\"><path d=\"M4.4 11.4H8M4.3 12.4H8.1M4.2 13.4H8.2M5 10.8V14M6.2 10.4V11M7.4 10.8V14\"/></g>"
+    }
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "체크무늬 재킷은 그의 대표적인 옷차림으로 자주 소개돼요.",
+     "en": "Checked (plaid) jackets are widely described as his signature look.",
+     "zh": "格纹西装外套常被称为他的标志性装扮。"
+    }
+   }
+  },
+  {
+   "id": "cevdet-yilmaz",
+   "role": {
+    "ko": "부통령",
+    "en": "Vice President",
+    "zh": "副总统"
+   },
+   "name": {
+    "ko": "제브데트 이을마즈",
+    "en": "Cevdet Yılmaz",
+    "zh": "杰夫代特·耶尔马兹"
+   },
+   "desc": {
+    "ko": "대통령을 보좌하고 경제 정책 조정을 도와요. 2023년 6월부터 부통령이에요.",
+    "en": "Assists the president and helps coordinate economic policy. Vice President since June 2023.",
+    "zh": "协助总统并参与经济政策协调。2023年6月起任副总统。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#3a3430",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2b3450",
+    "shirt": "#ffffff",
+    "tie": "#2f4f8f",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#d9262e"
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "hakan-fidan",
+   "role": {
+    "ko": "외무장관",
+    "en": "Minister of Foreign Affairs",
+    "zh": "外交部长"
+   },
+   "name": {
+    "ko": "하칸 피단",
+    "en": "Hakan Fidan",
+    "zh": "哈坎·菲丹"
+   },
+   "desc": {
+    "ko": "외교 정책과 해외 공관을 맡아요. 정보기관장을 거쳐 2023년부터 외무장관이에요.",
+    "en": "Runs foreign policy and diplomatic missions. Foreign minister since 2023, after heading intelligence.",
+    "zh": "负责外交政策和驻外使团。曾任情报机构负责人，2023年起任外长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#55504a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232a35",
+    "shirt": "#ffffff",
+    "tie": "#3a5a8a",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "yasar-guler",
+   "role": {
+    "ko": "국방장관",
+    "en": "Minister of National Defence",
+    "zh": "国防部长"
+   },
+   "name": {
+    "ko": "야샤르 귈레르",
+    "en": "Yaşar Güler",
+    "zh": "亚沙尔·居莱尔"
+   },
+   "desc": {
+    "ko": "국방 정책과 군 행정을 책임져요. 총참모장을 지낸 뒤 2023년부터 장관이에요.",
+    "en": "Responsible for defence policy and military administration. Minister since 2023, previously chief of general staff.",
+    "zh": "负责国防政策与军事行政。曾任总参谋长，2023年起任部长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#c8c8c8",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a2f3a",
+    "shirt": "#ffffff",
+    "tie": "#6d2230",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#d9262e"
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mehmet-simsek",
+   "role": {
+    "ko": "재무장관",
+    "en": "Minister of Treasury and Finance",
+    "zh": "国库和财政部长"
+   },
+   "name": {
+    "ko": "메흐메트 심셰크",
+    "en": "Mehmet Şimşek",
+    "zh": "穆罕默德·希姆谢克"
+   },
+   "desc": {
+    "ko": "나라 살림과 세금, 물가 안정 대책을 맡아요. 2023년에 다시 재무장관이 되었어요.",
+    "en": "Handles the budget, taxes and disinflation. Returned as finance minister in 2023.",
+    "zh": "负责预算、税收与抑制通胀。2023年重新出任财长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#6b645c",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1f2a3a",
+    "shirt": "#ffffff",
+    "tie": "#3f6fb0",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://www.dailysabah.com/business/economy/simsek-optimistic-about-inflation-vows-expanded-financing-better-pensions/amp",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mustafa-ciftci",
+   "role": {
+    "ko": "내무장관",
+    "en": "Minister of Interior",
+    "zh": "内政部长"
+   },
+   "name": {
+    "ko": "무스타파 치프치",
+    "en": "Mustafa Çiftçi",
+    "zh": "穆斯塔法·奇夫特奇"
+   },
+   "desc": {
+    "ko": "치안과 지방 행정을 맡아요. 에르주룸 주지사를 거쳐 2026년 2월에 임명됐어요.",
+    "en": "Oversees public order and local administration. Appointed in February 2026 after serving as governor of Erzurum.",
+    "zh": "主管治安与地方行政。曾任埃尔祖鲁姆省长，2026年2月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#2e2a27",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2a2e38",
+    "shirt": "#ffffff",
+    "tie": "#7a2430",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#d9262e"
+   },
+   "source": "https://www.al-monitor.com/originals/2026/02/turkeys-erdogan-appoints-new-justice-and-interior-ministers",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "akin-gurlek",
+   "role": {
+    "ko": "법무장관",
+    "en": "Minister of Justice",
+    "zh": "司法部长"
+   },
+   "name": {
+    "ko": "아큰 귀를레크",
+    "en": "Akın Gürlek",
+    "zh": "阿肯·居尔莱克"
+   },
+   "desc": {
+    "ko": "법원 행정과 법 제도를 담당해요. 이스탄불 검찰총장을 거쳐 2026년 2월에 임명됐어요.",
+    "en": "Handles justice administration and legal policy. Appointed in February 2026, formerly Istanbul chief prosecutor.",
+    "zh": "负责司法行政与法律政策。曾任伊斯坦布尔首席检察官，2026年2月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#2a2522",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e222c",
+    "shirt": "#ffffff",
+    "tie": "#5a2a6a",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d9b04c"
+   },
+   "source": "https://www.trtworld.com/article/042f83ed9f15",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "yusuf-tekin",
+   "role": {
+    "ko": "교육장관",
+    "en": "Minister of National Education",
+    "zh": "国民教育部长"
+   },
+   "name": {
+    "ko": "유수프 테킨",
+    "en": "Yusuf Tekin",
+    "zh": "优素福·泰金"
+   },
+   "desc": {
+    "ko": "학교 교육과 교육과정을 책임져요. 2023년부터 교육장관이에요.",
+    "en": "Responsible for schools and curricula. In office since 2023.",
+    "zh": "负责学校教育与课程。2023年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#4a433d",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2d3345",
+    "shirt": "#ffffff",
+    "tie": "#2f6f6a",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "kemal-memisoglu",
+   "role": {
+    "ko": "보건장관",
+    "en": "Minister of Health",
+    "zh": "卫生部长"
+   },
+   "name": {
+    "ko": "케말 메미쇼을루",
+    "en": "Kemal Memişoğlu",
+    "zh": "凯末尔·梅米绍卢"
+   },
+   "desc": {
+    "ko": "병원과 공공 보건을 맡아요. 의사 출신으로 2024년에 임명됐어요.",
+    "en": "Runs hospitals and public health. A physician, appointed in 2024.",
+    "zh": "主管医院与公共卫生。医生出身，2024年上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "balding",
+    "hairColor": "#77716a",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2a3550",
+    "shirt": "#ffffff",
+    "tie": "#2f7fb0",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mehmet-fatih-kacir",
+   "role": {
+    "ko": "산업기술장관",
+    "en": "Minister of Industry and Technology",
+    "zh": "工业与技术部长"
+   },
+   "name": {
+    "ko": "메흐메트 파티흐 카즈르",
+    "en": "Mehmet Fatih Kacır",
+    "zh": "穆罕默德·法提赫·卡吉尔"
+   },
+   "desc": {
+    "ko": "산업 육성과 과학기술 정책을 맡아요. 2023년부터 장관이에요.",
+    "en": "Leads industrial and technology policy. Minister since 2023.",
+    "zh": "负责产业与科技政策。2023年起任部长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "slim",
+    "skin": "#e3b08c",
+    "hair": "sidepart",
+    "hairColor": "#2b2622",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#243048",
+    "shirt": "#ffffff",
+    "tie": "#2f5aa8",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#d9262e"
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "murat-kurum",
+   "role": {
+    "ko": "환경도시기후변화장관",
+    "en": "Minister of Environment, Urbanization and Climate Change",
+    "zh": "环境、城市化与气候变化部长"
+   },
+   "name": {
+    "ko": "무라트 쿠룸",
+    "en": "Murat Kurum",
+    "zh": "穆拉特·库鲁姆"
+   },
+   "desc": {
+    "ko": "환경 보호와 도시 정비, 기후 대응을 맡아요. 2024년에 다시 장관이 되었어요.",
+    "en": "Covers environment, urban renewal and climate action. Returned to the post in 2024.",
+    "zh": "负责环保、城市改造与气候行动。2024年再次出任该职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "sidepart",
+    "hairColor": "#35302b",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#26324a",
+    "shirt": "#ffffff",
+    "tie": "#2f8a5a",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#d9262e"
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "vedat-isikhan",
+   "role": {
+    "ko": "노동사회보장장관",
+    "en": "Minister of Labour and Social Security",
+    "zh": "劳动与社会保障部长"
+   },
+   "name": {
+    "ko": "베다트 으시칸",
+    "en": "Vedat Işıkhan",
+    "zh": "韦达特·伊希克汉"
+   },
+   "desc": {
+    "ko": "일자리와 연금, 사회보험을 담당해요. 2023년부터 장관이에요.",
+    "en": "Handles jobs, pensions and social insurance. In office since 2023.",
+    "zh": "负责就业、养老金与社会保险。2023年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#57514b",
+    "glasses": "round",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#2b2f3b",
+    "shirt": "#ffffff",
+    "tie": "#8a5a2a",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abdulkadir-uraloglu",
+   "role": {
+    "ko": "교통인프라장관",
+    "en": "Minister of Transport and Infrastructure",
+    "zh": "交通与基础设施部长"
+   },
+   "name": {
+    "ko": "압둘카디르 우랄로을루",
+    "en": "Abdulkadir Uraloğlu",
+    "zh": "阿卜杜勒卡迪尔·乌拉尔奥卢"
+   },
+   "desc": {
+    "ko": "도로와 철도, 항공, 통신망을 맡아요. 2023년부터 장관이에요.",
+    "en": "Responsible for roads, rail, aviation and communications networks. Minister since 2023.",
+    "zh": "负责公路、铁路、航空与通信网络。2023年起任部长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#e3b08c",
+    "hair": "balding",
+    "hairColor": "#8a847c",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#232b3d",
+    "shirt": "#ffffff",
+    "tie": "#2f4f8f",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#d9262e"
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ibrahim-yumakli",
+   "role": {
+    "ko": "농림장관",
+    "en": "Minister of Agriculture and Forestry",
+    "zh": "农业与林业部长"
+   },
+   "name": {
+    "ko": "이브라힘 유마클르",
+    "en": "İbrahim Yumaklı",
+    "zh": "易卜拉欣·尤马克勒"
+   },
+   "desc": {
+    "ko": "농업과 산림, 물 관리를 책임져요. 2023년부터 장관이에요.",
+    "en": "In charge of farming, forests and water. Minister since 2023.",
+    "zh": "主管农业、林业与水资源。2023年起任部长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#46403a",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2e3a34",
+    "shirt": "#ffffff",
+    "tie": "#5a7a2f",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#3f8a4a"
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mehmet-nuri-ersoy",
+   "role": {
+    "ko": "문화관광장관",
+    "en": "Minister of Culture and Tourism",
+    "zh": "文化和旅游部长"
+   },
+   "name": {
+    "ko": "메흐메트 누리 에르소이",
+    "en": "Mehmet Nuri Ersoy",
+    "zh": "穆罕默德·努里·埃尔索伊"
+   },
+   "desc": {
+    "ko": "문화유산과 관광 산업을 맡아요. 2018년부터 장관이에요.",
+    "en": "Looks after cultural heritage and tourism. Minister since 2018.",
+    "zh": "负责文化遗产与旅游业。2018年起任部长。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#a8a29a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#28324a",
+    "shirt": "#ffffff",
+    "tie": "#a0522d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://turkishelections.com/turkish-governments.html",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ibrahim-kalin",
+   "role": {
+    "ko": "국가정보국(MIT) 국장",
+    "en": "Director of National Intelligence (MİT)",
+    "zh": "国家情报组织(MIT)局长"
+   },
+   "name": {
+    "ko": "이브라힘 칼른",
+    "en": "İbrahim Kalın",
+    "zh": "易卜拉欣·卡伦"
+   },
+   "desc": {
+    "ko": "나라의 정보 활동을 총괄해요. 대통령 대변인을 거쳐 2023년부터 국장이에요.",
+    "en": "Heads national intelligence. Director since 2023, previously presidential spokesperson.",
+    "zh": "掌管国家情报工作。曾任总统发言人，2023年起任局长。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#77716a",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#1d2230",
+    "shirt": "#ffffff",
+    "tie": "#40506a",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "pursed",
+    "pin": "none",
+    "overlay": {
+     "front": "<g stroke=\"#5b4636\" stroke-width=\"0.3\"><path d=\"M10.2 9.6L9.2 13.2\" stroke=\"#8a5a2b\" stroke-width=\"0.6\"/><ellipse cx=\"9\" cy=\"14.4\" rx=\"1.2\" ry=\"1.6\" fill=\"#c8894a\" transform=\"rotate(14 9 14.4)\"/><circle cx=\"9\" cy=\"14.2\" r=\"0.3\" fill=\"#5b4636\"/></g>",
+     "back": "<g stroke=\"#5b4636\" stroke-width=\"0.3\"><path d=\"M10.2 9.6L9.2 13.2\" stroke=\"#8a5a2b\" stroke-width=\"0.6\"/><ellipse cx=\"9\" cy=\"14.4\" rx=\"1.2\" ry=\"1.6\" fill=\"#c8894a\" transform=\"rotate(14 9 14.4)\"/><circle cx=\"9\" cy=\"14.2\" r=\"0.3\" fill=\"#5b4636\"/></g>"
+    }
+   },
+   "source": "https://www.mit.gov.tr/en/baskan.html",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "튀르키예 전통 현악기 바을라마를 연주하며 노래하는 것으로 알려졌어요.",
+     "en": "Known for playing the bağlama, a traditional Turkish lute, and singing folk songs.",
+     "zh": "以弹奏土耳其传统弹拨乐器巴格拉玛并演唱民歌而闻名。"
+    }
+   }
+  },
+  {
+   "id": "akif-cagatay-kilic",
+   "role": {
+    "ko": "외교안보 수석보좌관",
+    "en": "Chief Adviser on Foreign Policy and Security",
+    "zh": "外交与安全首席顾问"
+   },
+   "name": {
+    "ko": "아키프 차아타이 클르츠",
+    "en": "Akif Çağatay Kılıç",
+    "zh": "阿基夫·恰阿泰·克勒奇"
+   },
+   "desc": {
+    "ko": "대통령에게 외교와 안보를 조언해요. 청년체육장관을 지냈어요.",
+    "en": "Advises the president on foreign policy and security. He previously served as youth and sports minister.",
+    "zh": "就外交与安全向总统提供建议。曾任青年与体育部长。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "sidepart",
+    "hairColor": "#4a423a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#26304a",
+    "shirt": "#ffffff",
+    "tie": "#33608a",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Akif_%C3%87a%C4%9Fatay_K%C4%B1l%C4%B1%C3%A7",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "burhanettin-duran",
+   "role": {
+    "ko": "대통령실 공보국장",
+    "en": "Presidential Communications Director",
+    "zh": "总统府通讯局长"
+   },
+   "name": {
+    "ko": "부르하네틴 두란",
+    "en": "Burhanettin Duran",
+    "zh": "布尔哈内丁·杜兰"
+   },
+   "desc": {
+    "ko": "대통령실의 공보와 대외 홍보를 맡아요. 2025년부터 국장이에요.",
+    "en": "Leads presidential communications and public outreach. In the post since 2025.",
+    "zh": "负责总统府的新闻与对外宣传。2025年起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#8a847c",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2a3042",
+    "shirt": "#ffffff",
+    "tie": "#8a2a3a",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#d9262e"
+   },
+   "source": "https://www.dailysabah.com/politics/turkiye-us-reach-key-stage-on-f-35s-s-400s-and-sanctions-duran-says/news",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "selcuk-bayraktaroglu",
+   "role": {
+    "ko": "총참모장",
+    "en": "Chief of the General Staff",
+    "zh": "总参谋长"
+   },
+   "name": {
+    "ko": "셀추크 바이락타롤루",
+    "en": "Selçuk Bayraktaroğlu",
+    "zh": "塞尔丘克·巴伊拉克塔尔奥卢"
+   },
+   "desc": {
+    "ko": "튀르키예군을 지휘하는 최고 현역 장성이에요. 2025년 8월부터 맡고 있어요.",
+    "en": "The top serving officer commanding the armed forces. In post since August 2025.",
+    "zh": "指挥武装部队的最高现役军官。2025年8月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#bdbab4",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#3f4a34",
+    "shirt": "#d8d4c0",
+    "tie": "#2a3022",
+    "head": "cap",
+    "headColor": "#3f4a34",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "ribbon",
+    "pinColor": "#d6453d"
+   },
+   "source": "https://www.hurriyetdailynews.com/erdogan-chairs-2026s-last-security-board-meeting-229880",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "numan-kurtulmus",
+   "role": {
+    "ko": "국회의장",
+    "en": "Speaker of the Grand National Assembly",
+    "zh": "大国民议会议长"
+   },
+   "name": {
+    "ko": "누만 쿠르툴무쉬",
+    "en": "Numan Kurtulmuş",
+    "zh": "努曼·库尔图尔穆什"
+   },
+   "desc": {
+    "ko": "의회 회의를 이끌고 국회를 대표해요. 2023년부터 의장이에요.",
+    "en": "Chairs parliament and represents it. Speaker since 2023.",
+    "zh": "主持议会并代表议会。2023年起任议长。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#e3b08c",
+    "hair": "short",
+    "hairColor": "#cfcac2",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#222a3c",
+    "shirt": "#ffffff",
+    "tie": "#6a1f2a",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#d9262e"
+   },
+   "source": "https://www.tbmm.gov.tr/baskan/haberler",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  }
+ ]
+}

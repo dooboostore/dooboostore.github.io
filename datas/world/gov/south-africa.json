@@ -1,0 +1,1004 @@
+{
+ "country": "south-africa",
+ "cc": "ZA",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "south-africa/landmark/union-buildings.svg",
+  "interior": "gov-south-africa",
+  "name": {
+   "ko": "유니언 빌딩",
+   "en": "Union Buildings",
+   "zh": "联合大厦"
+  },
+  "desc": {
+   "ko": "프리토리아 언덕 위의 사암 건물로 대통령 집무실이 있어요. 반원형 회랑과 쌍둥이 탑이 상징이에요.",
+   "en": "A sandstone landmark on a Pretoria hill housing the President's office, with a curved colonnade and twin towers.",
+   "zh": "比勒陀利亚山丘上的砂岩建筑，总统办公室所在地，以弧形柱廊和双塔闻名。"
+  },
+  "city": {
+   "id": "south-africa/pretoria",
+   "name": {
+    "ko": "프리토리아",
+    "en": "Pretoria",
+    "zh": "比勒陀利亚"
+   },
+   "desc": {
+    "ko": "보라색 자카란다 꽃으로 유명한 남아공의 행정 수도예요.",
+    "en": "South Africa's administrative capital, famous for purple jacarandas.",
+    "zh": "以紫色蓝花楹闻名的南非行政首都。"
+   },
+   "lat": -25.7479,
+   "lon": 28.2293
+  },
+  "lat": -25.7402,
+  "lon": 28.2119
+ },
+ "officials": [
+  {
+   "id": "cyril-ramaphosa",
+   "role": {
+    "ko": "대통령",
+    "en": "President",
+    "zh": "总统"
+   },
+   "name": {
+    "ko": "시릴 라마포사",
+    "en": "Cyril Ramaphosa",
+    "zh": "西里尔·拉马福萨"
+   },
+   "desc": {
+    "ko": "국가원수로서 국정 전반을 이끌고 군 통수권을 맡아요. 2018년 2월부터 이 직책을 맡고 있어요.",
+    "en": "As head of state, leads national affairs and commands the armed forces. In office since February 2018.",
+    "zh": "作为国家元首统领国政并统帅军队。自2018年2月起任职。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#8a5a3a",
+    "hair": "balding",
+    "hairColor": "#8d8883",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#2e6b4f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "flag",
+    "overlay": {
+     "front": "<path d=\"M9.6 14.2L11.8 7.6\" stroke=\"#8a6a3a\" stroke-width=\"0.35\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M11.8 7.6Q12 11 10.6 12.6\" stroke=\"#9fb8c8\" stroke-width=\"0.15\" fill=\"none\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "앙콜레 소를 키우고 플라이 낚시를 즐기는 것으로 잘 알려져 있어요.",
+     "en": "Well known for breeding Ankole cattle and for fly fishing.",
+     "zh": "以饲养安科莱牛和爱好飞钓著称。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "paul-mashatile",
+   "role": {
+    "ko": "부통령",
+    "en": "Deputy President",
+    "zh": "副总统"
+   },
+   "name": {
+    "ko": "폴 마샤틸레",
+    "en": "Paul Mashatile",
+    "zh": "保罗·马沙蒂莱"
+   },
+   "desc": {
+    "ko": "대통령을 보좌하고 필요할 때 직무를 대신해요. 2023년 3월부터 이 직책을 맡고 있어요.",
+    "en": "Assists the President and stands in when needed. In office since March 2023.",
+    "zh": "协助总统并在需要时代行职务。自2023年3月起任职。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#70462d",
+    "hair": "bald",
+    "hairColor": "#2a2320",
+    "glasses": "rimless",
+    "facial": "goatee",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#2f6b3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "fist",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "ronald-lamola",
+   "role": {
+    "ko": "외교장관",
+    "en": "Foreign Minister",
+    "zh": "外交部长"
+   },
+   "name": {
+    "ko": "로널드 라몰라",
+    "en": "Ronald Lamola",
+    "zh": "罗纳德·拉莫拉"
+   },
+   "desc": {
+    "ko": "다른 나라와의 외교와 해외 국민 보호를 맡아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Handles diplomacy and looks after citizens abroad. In office since July 2024.",
+    "zh": "负责外交并保护海外公民。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "skin": "#6b412a",
+    "hair": "short",
+    "hairColor": "#2a2320",
+    "glasses": "square",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#35588c",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "angie-motshekga",
+   "role": {
+    "ko": "국방장관",
+    "en": "Defence Minister",
+    "zh": "国防部长"
+   },
+   "name": {
+    "ko": "앤지 모체카",
+    "en": "Angie Motshekga",
+    "zh": "安吉·莫采卡"
+   },
+   "desc": {
+    "ko": "군과 국방 정책을 책임져요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Is responsible for the military and defence policy. In office since July 2024.",
+    "zh": "负责军队与国防政策。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "skin": "#75492f",
+    "hair": "short",
+    "hairColor": "#2a2320",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#7a2f4f",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#e6c34a"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "enoch-godongwana",
+   "role": {
+    "ko": "재무장관",
+    "en": "Finance Minister",
+    "zh": "财政部长"
+   },
+   "name": {
+    "ko": "이넉 고동과나",
+    "en": "Enoch Godongwana",
+    "zh": "伊诺克·戈东瓜纳"
+   },
+   "desc": {
+    "ko": "나라의 예산과 세금을 관리해요. 2021년 8월부터 이 직책을 맡고 있어요.",
+    "en": "Manages the national budget and taxes. In office since August 2021.",
+    "zh": "管理国家预算和税收。自2021年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#6a3f29",
+    "hair": "bald",
+    "hairColor": "#8d8883",
+    "glasses": "square",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "leon-schreiber",
+   "role": {
+    "ko": "내무장관(이민·신분증)",
+    "en": "Minister of Home Affairs",
+    "zh": "内政部长"
+   },
+   "name": {
+    "ko": "리언 슈라이버",
+    "en": "Leon Schreiber",
+    "zh": "利昂·施赖伯"
+   },
+   "desc": {
+    "ko": "신분증·여권·이민 업무를 맡아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Handles identity documents, passports and immigration. In office since July 2024.",
+    "zh": "负责身份证件、护照和移民事务。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "skin": "#f0c3a0",
+    "hair": "sidepart",
+    "hairColor": "#5a3d28",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#1f4e96",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "mmamoloko-kubayi",
+   "role": {
+    "ko": "법무장관",
+    "en": "Justice Minister",
+    "zh": "司法部长"
+   },
+   "name": {
+    "ko": "맘몰로코 쿠바이",
+    "en": "Mmamoloko Kubayi",
+    "zh": "马莫洛科·库巴伊"
+   },
+   "desc": {
+    "ko": "법 제도와 사법 행정을 맡아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Looks after the legal system and justice administration. In office since July 2024.",
+    "zh": "负责法律制度和司法行政。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "skin": "#8a5a3a",
+    "hair": "bob",
+    "hairColor": "#2a2320",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#3d3560",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "firoz-cachalia",
+   "role": {
+    "ko": "경찰장관 직무대행",
+    "en": "Acting Minister of Police",
+    "zh": "代理警察部长"
+   },
+   "name": {
+    "ko": "피로즈 카찰리아",
+    "en": "Firoz Cachalia",
+    "zh": "菲罗兹·卡查利亚"
+   },
+   "desc": {
+    "ko": "경찰 행정과 범죄 대응을 총괄해요. 2025년 8월부터 이 직책을 맡고 있어요.",
+    "en": "Oversees the police service and crime response. In office since August 2025.",
+    "zh": "主管警务和打击犯罪。自2025年8月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#b98256",
+    "hair": "balding",
+    "hairColor": "#d8d4cf",
+    "glasses": "round",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none",
+    "facialColor": "#d8d4cf"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "법학 교수 출신의 경찰장관 직무대행이에요.",
+     "en": "A law professor now serving as acting police minister.",
+     "zh": "法学教授出身的代理警察部长。"
+    }
+   },
+   "source": "https://www.sanews.gov.za/index.php/node/76377"
+  },
+  {
+   "id": "siviwe-gwarube",
+   "role": {
+    "ko": "교육장관",
+    "en": "Education Minister",
+    "zh": "教育部长"
+   },
+   "name": {
+    "ko": "시비웨 과루베",
+    "en": "Siviwe Gwarube",
+    "zh": "西维韦·瓜鲁贝"
+   },
+   "desc": {
+    "ko": "학교 교육 정책을 맡아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Runs school education policy. In office since July 2024.",
+    "zh": "主管学校教育政策。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "young",
+    "skin": "#7b4b30",
+    "hair": "long",
+    "hairColor": "#2a2320",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#1f4e96",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "aaron-motsoaledi",
+   "role": {
+    "ko": "보건장관",
+    "en": "Health Minister",
+    "zh": "卫生部长"
+   },
+   "name": {
+    "ko": "애런 모초알레디",
+    "en": "Aaron Motsoaledi",
+    "zh": "阿伦·莫措阿莱迪"
+   },
+   "desc": {
+    "ko": "병원과 국민 건강 정책을 맡아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Manages hospitals and public health policy. In office since July 2024.",
+    "zh": "主管医院和公共卫生政策。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#70462d",
+    "hair": "balding",
+    "hairColor": "#8d8883",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "의사 출신 보건장관이에요.",
+     "en": "A medical doctor who leads the health portfolio.",
+     "zh": "医生出身的卫生部长。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "parks-tau",
+   "role": {
+    "ko": "산업·통상장관",
+    "en": "Industry and Trade Minister",
+    "zh": "工业与贸易部长"
+   },
+   "name": {
+    "ko": "파크스 타우",
+    "en": "Parks Tau",
+    "zh": "帕克斯·陶"
+   },
+   "desc": {
+    "ko": "산업 발전과 무역을 맡아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Promotes industry and trade. In office since July 2024.",
+    "zh": "负责发展工业和贸易。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#75492f",
+    "hair": "bald",
+    "hairColor": "#2a2320",
+    "glasses": "rimless",
+    "facial": "goatee",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "blade-nzimande",
+   "role": {
+    "ko": "과학기술장관",
+    "en": "Science and Technology Minister",
+    "zh": "科技部长"
+   },
+   "name": {
+    "ko": "블레이드 은지만데",
+    "en": "Blade Nzimande",
+    "zh": "布莱德·恩齐曼德"
+   },
+   "desc": {
+    "ko": "과학 연구와 기술 혁신을 지원해요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Supports scientific research and innovation. In office since July 2024.",
+    "zh": "支持科研和技术创新。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#5e3823",
+    "hair": "bald",
+    "hairColor": "#8d8883",
+    "glasses": "square",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#c0262c",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "fist",
+    "trait": {
+     "ko": "남아공 공산당을 오래 이끈 인물로 붉은색과 함께 떠올려져요.",
+     "en": "A long-time South African Communist Party leader, associated with red.",
+     "zh": "长期领导南非共产党，常与红色联系在一起。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "david-maynier",
+   "role": {
+    "ko": "환경장관",
+    "en": "Environment Minister",
+    "zh": "环境部长"
+   },
+   "name": {
+    "ko": "데이비드 메이니어",
+    "en": "David Maynier",
+    "zh": "大卫·梅尼尔"
+   },
+   "desc": {
+    "ko": "숲과 물, 기후 문제를 돌봐요. 2026년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Looks after forests, nature and climate. In office since July 2026.",
+    "zh": "照看森林、自然和气候事务。自2026年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#edbd98",
+    "hair": "short",
+    "hairColor": "#5a3d28",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#2f7d4f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "nomakhosazana-meth",
+   "role": {
+    "ko": "노동장관",
+    "en": "Labour Minister",
+    "zh": "劳动部长"
+   },
+   "name": {
+    "ko": "노마코사자나 메트",
+    "en": "Nomakhosazana Meth",
+    "zh": "诺马科萨扎纳·梅特"
+   },
+   "desc": {
+    "ko": "일자리와 노동자의 권리를 살펴요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Looks after jobs and workers' rights. In office since July 2024.",
+    "zh": "关注就业和劳动者权益。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "skin": "#7a4e31",
+    "hair": "curly",
+    "hairColor": "#2a2320",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#b0485f",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "barbara-creecy",
+   "role": {
+    "ko": "교통장관",
+    "en": "Transport Minister",
+    "zh": "交通部长"
+   },
+   "name": {
+    "ko": "바버라 크리시",
+    "en": "Barbara Creecy",
+    "zh": "芭芭拉·克里西"
+   },
+   "desc": {
+    "ko": "도로·철도·항만을 맡아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Manages roads, railways and ports. In office since July 2024.",
+    "zh": "管理公路、铁路和港口。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "skin": "#eec2a2",
+    "hair": "bob",
+    "hairColor": "#8d8883",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#2d6e6a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "willie-aucamp",
+   "role": {
+    "ko": "농업장관",
+    "en": "Agriculture Minister",
+    "zh": "农业部长"
+   },
+   "name": {
+    "ko": "윌리 아우캠프",
+    "en": "Willie Aucamp",
+    "zh": "威利·奥坎普"
+   },
+   "desc": {
+    "ko": "농업과 식량을 맡아요. 2026년 6월부터 이 직책을 맡고 있어요.",
+    "en": "Handles farming and food supply. In office since June 2026.",
+    "zh": "主管农业和粮食。自2026年6月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#e8b48e",
+    "hair": "short",
+    "hairColor": "#5a3d28",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#1f4e96",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "gayton-mckenzie",
+   "role": {
+    "ko": "체육·예술·문화장관",
+    "en": "Minister of Sport, Arts and Culture",
+    "zh": "体育艺术与文化部长"
+   },
+   "name": {
+    "ko": "게이턴 매켄지",
+    "en": "Gayton McKenzie",
+    "zh": "盖顿·麦肯齐"
+   },
+   "desc": {
+    "ko": "스포츠와 예술, 문화를 북돋아요. 2024년 7월부터 이 직책을 맡고 있어요.",
+    "en": "Promotes sport, the arts and culture. In office since July 2024.",
+    "zh": "推动体育、艺术和文化。自2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#b9845c",
+    "hair": "buzz",
+    "hairColor": "#2a2320",
+    "glasses": "none",
+    "facial": "goatee",
+    "outfit": "suit",
+    "suit": "#245a3a",
+    "shirt": "#ffffff",
+    "tie": "#e0c040",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "khumbudzo-ntshavheni",
+   "role": {
+    "ko": "대통령실 장관(국가안보 담당)",
+    "en": "Minister in the Presidency (State Security)",
+    "zh": "总统府部长（主管国家安全）"
+   },
+   "name": {
+    "ko": "쿰부조 은차베니",
+    "en": "Khumbudzo Ntshavheni",
+    "zh": "昆布佐·恩察维尼"
+   },
+   "desc": {
+    "ko": "대통령실 업무와 국가 안보 정보를 총괄해요. 2023년 3월부터 이 직책을 맡고 있어요.",
+    "en": "Coordinates the Presidency and state security. In office since March 2023.",
+    "zh": "统筹总统府事务和国家安全。自2023年3月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "skin": "#70462d",
+    "hair": "long",
+    "hairColor": "#2a2320",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#232a3a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_South_Africa"
+  },
+  {
+   "id": "rudzani-maphwanya",
+   "role": {
+    "ko": "국방총사령관",
+    "en": "Chief of Defence Forces",
+    "zh": "国防军总司令"
+   },
+   "name": {
+    "ko": "루자니 마프와냐",
+    "en": "Rudzani Maphwanya",
+    "zh": "鲁扎尼·马夫瓦尼亚"
+   },
+   "desc": {
+    "ko": "전군을 지휘하는 최고위 현역 군인이에요. 2021년 6월부터 이 직책을 맡고 있어요.",
+    "en": "Is the top serving officer commanding all forces. In office since June 2021.",
+    "zh": "指挥全军的最高级现役军官。自2021年6月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#6a3f29",
+    "hair": "bald",
+    "hairColor": "#8d8883",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#7d7450",
+    "shirt": "#d9d3b8",
+    "tie": "#3a3a2a",
+    "head": "cap",
+    "headColor": "#7d7450",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d9b23a"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.ewn.co.za/2026/12/10/sandf-chief-accused-of-shielding-murder-suspects-as-hawks-investigators-pulled-from-case"
+  },
+  {
+   "id": "vincent-magwenya",
+   "role": {
+    "ko": "대통령실 대변인",
+    "en": "Presidential Spokesperson",
+    "zh": "总统府发言人"
+   },
+   "name": {
+    "ko": "빈센트 마궤냐",
+    "en": "Vincent Magwenya",
+    "zh": "文森特·马圭尼亚"
+   },
+   "desc": {
+    "ko": "대통령의 일정과 입장을 알려요. 2022년부터 대변인을 맡았고 2027년 1월 말까지 일한 뒤 대통령 특별보좌관이 돼요.",
+    "en": "Announces the president's activities and positions. Spokesperson since 2022; serves until 31 January 2027 before becoming a special adviser.",
+    "zh": "发布总统的活动和立场。2022年起任发言人，任至2027年1月31日后转任总统特别顾问。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#7b4b30",
+    "hair": "bald",
+    "hairColor": "#2a2320",
+    "glasses": "round",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.thepresidency.gov.za"
+  }
+ ]
+}

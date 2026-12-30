@@ -1,0 +1,1033 @@
+{
+ "country": "jordan",
+ "cc": "JO",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "jordan/landmark/al-husseiniya-palace.svg",
+  "interior": "gov-jordan",
+  "name": {
+   "ko": "알후세이니야 궁전",
+   "en": "Al Husseiniya Palace",
+   "zh": "侯赛尼亚王宫"
+  },
+  "desc": {
+   "ko": "암만에 있는 국왕의 집무 궁전이에요. 새 장관들이 여기서 국왕 앞에 선서하곤 해요. 밝은 돌벽과 아치 회랑이 단정해요.",
+   "en": "The King’s working palace in Amman, where new ministers often take their oath. Pale stone walls and arcades give it a calm, orderly look.",
+   "zh": "位于安曼的国王办公王宫，新任大臣常在此向国王宣誓。浅色石墙与拱廊显得庄重整洁。"
+  },
+  "city": {
+   "id": "jordan/amman",
+   "name": {
+    "ko": "암만",
+    "en": "Amman",
+    "zh": "安曼"
+   },
+   "desc": {
+    "ko": "요르단의 수도예요. 여러 언덕 위에 하얀 돌집이 펼쳐져 있어요.",
+    "en": "Capital of Jordan, a city of pale stone houses spread over hills.",
+    "zh": "约旦首都，浅色石屋遍布群山之间。"
+   },
+   "lat": 31.9539,
+   "lon": 35.9106
+  },
+  "lat": 31.9868,
+  "lon": 35.8325
+ },
+ "officials": [
+  {
+   "id": "king-abdullah-ii",
+   "role": {
+    "ko": "국왕",
+    "en": "King",
+    "zh": "国王"
+   },
+   "name": {
+    "ko": "압둘라 2세",
+    "en": "Abdullah II",
+    "zh": "阿卜杜拉二世"
+   },
+   "desc": {
+    "ko": "국가원수이자 군 최고사령관으로 국정에 큰 권한을 가져요. 1999년에 즉위했어요.",
+    "en": "Head of state and supreme commander with broad executive powers. King since 1999.",
+    "zh": "国家元首兼最高统帅，拥有广泛行政权力。1999年即位。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#bcb8b2",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#1f2a44",
+    "shirt": "#ffffff",
+    "tie": "#7a1f2b",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#ce1126",
+    "overlay": {
+     "front": "<g stroke=\"#5b4636\" stroke-width=\"0.3\"><circle cx=\"2.4\" cy=\"13.7\" r=\"1.15\" fill=\"#d6453d\"/><path d=\"M1.5 13.7H3.3\" stroke=\"#2f2f36\" stroke-width=\"0.5\"/></g>"
+    }
+   },
+   "source": "https://petra.gov.jo/wp-contart/x/index.php/en/news/jordan-celebrates-kings-birthday-leader-of-noble-character-patron-of-national-journey",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "랠리 운전과 스카이다이빙, 스쿠버다이빙을 즐겨 온 것으로 알려져 있어요.",
+     "en": "Known for a love of rally driving, skydiving and scuba diving.",
+     "zh": "以热爱拉力赛车、跳伞和潜水而闻名。"
+    }
+   }
+  },
+  {
+   "id": "jafar-hassan",
+   "role": {
+    "ko": "총리 겸 국방장관",
+    "en": "Prime Minister and Minister of Defence",
+    "zh": "首相兼国防大臣"
+   },
+   "name": {
+    "ko": "자파르 하산",
+    "en": "Jafar Hassan",
+    "zh": "贾法尔·哈桑"
+   },
+   "desc": {
+    "ko": "내각을 이끌며 국방장관도 겸해요. 2024년 9월부터 총리예요.",
+    "en": "Heads the government and also holds defence. Prime Minister since September 2024.",
+    "zh": "领导内阁并兼任国防大臣。2024年9月起任首相。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "sidepart",
+    "hairColor": "#4a423a",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#ce1126"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "crown-prince-hussein",
+   "role": {
+    "ko": "왕세자",
+    "en": "Crown Prince",
+    "zh": "王储"
+   },
+   "name": {
+    "ko": "후세인 빈 압둘라",
+    "en": "Hussein bin Abdullah II",
+    "zh": "侯赛因·本·阿卜杜拉二世"
+   },
+   "desc": {
+    "ko": "왕위 계승자로 국왕을 돕고 청년 활동에 힘써요. 2009년에 왕세자가 되었어요.",
+    "en": "Heir to the throne who supports the King and champions youth. Named Crown Prince in 2009.",
+    "zh": "王位继承人，协助国王并关注青年事务。2009年被立为王储。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "slim",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#241f1c",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#222a3c",
+    "shirt": "#ffffff",
+    "tie": "#2f4f8f",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#ce1126"
+   },
+   "source": "https://rhc.jo/en/news/royal-decree-approves-reshuffle-of-pm-hassans-cabinet-3",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ayman-safadi",
+   "role": {
+    "ko": "부총리 겸 외무장관",
+    "en": "Deputy Prime Minister and Minister of Foreign Affairs",
+    "zh": "副首相兼外交大臣"
+   },
+   "name": {
+    "ko": "아이만 사파디",
+    "en": "Ayman Safadi",
+    "zh": "艾曼·萨法迪"
+   },
+   "desc": {
+    "ko": "외교와 해외 거주 국민 업무를 맡아요. 2017년부터 외무장관이에요.",
+    "en": "Leads diplomacy and expatriate affairs. Foreign minister since 2017.",
+    "zh": "主管外交与侨民事务。2017年起任外交大臣。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "balding",
+    "hairColor": "#77716a",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "walid-al-masri",
+   "role": {
+    "ko": "부총리 겸 지방행정장관",
+    "en": "Deputy Prime Minister and Minister of Local Administration",
+    "zh": "副首相兼地方行政大臣"
+   },
+   "name": {
+    "ko": "왈리드 알마스리",
+    "en": "Walid Al-Masri",
+    "zh": "瓦利德·马斯里"
+   },
+   "desc": {
+    "ko": "지방 자치단체와 생활 서비스를 담당해요. 2026년 8월 부총리가 되었어요.",
+    "en": "Oversees municipalities and local services. Made deputy premier in August 2026.",
+    "zh": "主管市政与地方服务。2026年8月出任副首相。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#8a847c",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#ce1126"
+   },
+   "source": "https://www.jordannews.jo/Section-109/News/Royal-Decree-Approves-Cabinet-Reshuffle-Under-Prime-Minister-Hassan-54095",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mazen-al-faraya",
+   "role": {
+    "ko": "내무장관",
+    "en": "Minister of Interior",
+    "zh": "内政大臣"
+   },
+   "name": {
+    "ko": "마젠 알파라야",
+    "en": "Mazen Al-Faraya",
+    "zh": "马赞·法拉亚"
+   },
+   "desc": {
+    "ko": "치안과 국경, 지방 행정을 책임져요. 2021년부터 내무장관이에요.",
+    "en": "Responsible for public security and borders. Interior minister since 2021.",
+    "zh": "负责公共安全与边境。2021年起任内政大臣。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "buzz",
+    "hairColor": "#2e2a27",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#ce1126"
+   },
+   "source": "https://petra.gov.jo/en/news/interior-minister-joins-global-public-security-forum-in-china",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "abdelhakim-al-shibli",
+   "role": {
+    "ko": "재무장관",
+    "en": "Minister of Finance",
+    "zh": "财政大臣"
+   },
+   "name": {
+    "ko": "압델하킴 알시블리",
+    "en": "Abdelhakim Al-Shibli",
+    "zh": "阿卜杜勒哈基姆·希卜利"
+   },
+   "desc": {
+    "ko": "예산과 세금, 국가 부채를 관리해요. 2024년부터 재무장관이에요.",
+    "en": "Manages the budget, taxes and public debt. Finance minister since 2024.",
+    "zh": "管理预算、税收与公共债务。2024年起任财政大臣。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#3a322c",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://mof.gov.ae/en/news/mohamed-bin-hadi-al-hussaini-discusses-financial-cooperation-with-jordans-minister-of-finance/",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "bassam-al-talhouni",
+   "role": {
+    "ko": "법무장관",
+    "en": "Minister of Justice",
+    "zh": "司法大臣"
+   },
+   "name": {
+    "ko": "바삼 알탈후니",
+    "en": "Bassam Al-Talhouni",
+    "zh": "巴萨姆·塔勒胡尼"
+   },
+   "desc": {
+    "ko": "법원 행정과 법률 정비를 맡아요.",
+    "en": "Handles justice administration and legal reform.",
+    "zh": "主管司法行政与法律改革。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "balding",
+    "hairColor": "#9a948c",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "azmi-mahafzah",
+   "role": {
+    "ko": "교육·고등교육장관",
+    "en": "Minister of Education and Higher Education",
+    "zh": "教育和高等教育大臣"
+   },
+   "name": {
+    "ko": "아즈미 마하프자",
+    "en": "Azmi Mahafzah",
+    "zh": "阿兹米·马哈夫扎"
+   },
+   "desc": {
+    "ko": "학교와 대학 교육을 함께 맡아요. 2026년 8월 통합 부처를 이끌게 됐어요.",
+    "en": "Runs schools and universities, heading the merged ministry since August 2026.",
+    "zh": "主管中小学与大学教育，2026年8月起执掌合并后的部门。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#d0ccc4",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://www.jordannews.jo/Section-109/News/Royal-Decree-Approves-Cabinet-Reshuffle-Under-Prime-Minister-Hassan-54095",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ibrahim-al-bdour",
+   "role": {
+    "ko": "보건장관",
+    "en": "Minister of Health",
+    "zh": "卫生大臣"
+   },
+   "name": {
+    "ko": "이브라힘 알부두르",
+    "en": "Ibrahim Al-Bdour",
+    "zh": "易卜拉欣·布杜尔"
+   },
+   "desc": {
+    "ko": "병원과 공공 보건을 담당하는 의사 출신 장관이에요. 2025년 8월에 임명됐어요.",
+    "en": "A doctor who runs health care; appointed in August 2025.",
+    "zh": "医生出身，主管医疗卫生，2025年8月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#2e2a27",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://www.arabnews.com/node/2610878/middle-east",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "yarub-al-qudah",
+   "role": {
+    "ko": "산업무역공급장관",
+    "en": "Minister of Industry, Trade and Supply",
+    "zh": "工业、贸易和供应大臣"
+   },
+   "name": {
+    "ko": "야룹 알쿠다",
+    "en": "Yarub Al-Qudah",
+    "zh": "亚鲁布·古达"
+   },
+   "desc": {
+    "ko": "산업과 무역, 생필품 공급을 책임져요.",
+    "en": "Covers industry, trade and essential supplies.",
+    "zh": "主管工业、贸易与物资供应。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "sidepart",
+    "hairColor": "#3a322c",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#ce1126"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "sami-smeirat",
+   "role": {
+    "ko": "디지털경제기업가정신장관",
+    "en": "Minister of Digital Economy and Entrepreneurship",
+    "zh": "数字经济和创业大臣"
+   },
+   "name": {
+    "ko": "사미 스메이랏",
+    "en": "Sami Smeirat",
+    "zh": "萨米·斯梅拉特"
+   },
+   "desc": {
+    "ko": "디지털 정부와 창업 생태계를 키워요.",
+    "en": "Grows digital government and the start-up scene.",
+    "zh": "推动数字政府与创业生态。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#57514b",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ayman-suleiman",
+   "role": {
+    "ko": "환경장관",
+    "en": "Minister of Environment",
+    "zh": "环境大臣"
+   },
+   "name": {
+    "ko": "아이만 술레이만",
+    "en": "Ayman Suleiman",
+    "zh": "艾曼·苏莱曼"
+   },
+   "desc": {
+    "ko": "자연 보호와 오염 관리를 맡아요. 2025년 8월에 임명됐어요.",
+    "en": "Looks after nature protection and pollution control; appointed in August 2025.",
+    "zh": "负责自然保护与污染治理，2025年8月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#3a322c",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#3f8a4a"
+   },
+   "source": "https://www.arabnews.com/node/2610878/middle-east",
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "nidal-katamine",
+   "role": {
+    "ko": "교통·노동장관",
+    "en": "Minister of Transport and Minister of Labour",
+    "zh": "交通大臣兼劳工大臣"
+   },
+   "name": {
+    "ko": "니달 카타민",
+    "en": "Nidal Katamine",
+    "zh": "尼达尔·卡塔明"
+   },
+   "desc": {
+    "ko": "교통망과 일자리 정책을 함께 맡아요. 2026년 7월 노동장관도 겸하게 됐어요.",
+    "en": "Handles transport and jobs; labour was added in July 2026.",
+    "zh": "主管交通与就业，2026年7月兼任劳工大臣。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#8a847c",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "flag",
+    "pinColor": "#ce1126"
+   },
+   "source": "https://jordantimes.com/news/local/royal-decree-approves-reshuffle-of-pm-hassans-cabinet-1291580",
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "saeb-khreisat",
+   "role": {
+    "ko": "농업장관",
+    "en": "Minister of Agriculture",
+    "zh": "农业大臣"
+   },
+   "name": {
+    "ko": "사에브 흐레이사트",
+    "en": "Saeb Khreisat",
+    "zh": "萨伊布·赫雷萨特"
+   },
+   "desc": {
+    "ko": "농업과 식량 안보를 담당해요. 2025년 8월에 임명됐어요.",
+    "en": "Responsible for farming and food security; appointed in August 2025.",
+    "zh": "主管农业与粮食安全，2025年8月上任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#46403a",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#3a4438",
+    "shirt": "#ffffff",
+    "tie": "#5a7a2f",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#3f8a4a"
+   },
+   "source": "https://www.arabnews.com/node/2610878/middle-east",
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mustafa-al-rawashdeh",
+   "role": {
+    "ko": "문화장관",
+    "en": "Minister of Culture",
+    "zh": "文化大臣"
+   },
+   "name": {
+    "ko": "무스타파 알라와시데",
+    "en": "Mustafa Al-Rawashdeh",
+    "zh": "穆斯塔法·拉瓦什德"
+   },
+   "desc": {
+    "ko": "문화유산과 예술 축제를 지원해요.",
+    "en": "Supports heritage and arts festivals.",
+    "zh": "支持文化遗产与艺术节庆。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#77716a",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://almamlakatv.com/ar/news/وزير-الثقافة-يرعى-مهرجان-الرمثا-للشعر-العربي",
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mohammad-momani",
+   "role": {
+    "ko": "정부공보장관 (대변인)",
+    "en": "Minister of Government Communication (Spokesperson)",
+    "zh": "政府传播大臣（发言人）"
+   },
+   "name": {
+    "ko": "무함마드 알모마니",
+    "en": "Mohammad Momani",
+    "zh": "穆罕默德·莫马尼"
+   },
+   "desc": {
+    "ko": "정부의 입장을 국민과 언론에 전해요.",
+    "en": "Speaks for the government to the public and press.",
+    "zh": "代表政府向公众和媒体发声。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#2e2a27",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2a2e38",
+    "shirt": "#ffffff",
+    "tie": "#3a5a8a",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#ce1126"
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_Jordan",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ahmad-husni",
+   "role": {
+    "ko": "종합정보국장",
+    "en": "Director of the General Intelligence Department",
+    "zh": "情报总局局长"
+   },
+   "name": {
+    "ko": "아흐마드 후스니",
+    "en": "Ahmad Husni",
+    "zh": "艾哈迈德·胡斯尼"
+   },
+   "desc": {
+    "ko": "국가 정보와 안보 업무를 총괄해요.",
+    "en": "Heads national intelligence and security work.",
+    "zh": "掌管国家情报与安全工作。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "buzz",
+    "hairColor": "#4a443e",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#1d2230",
+    "shirt": "#ffffff",
+    "tie": "#40506a",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "pursed",
+    "pin": "none"
+   },
+   "source": "https://jordantimes.com/news/local/maj-gen-ahmad-husni-appointed-head-intelligence-department",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "majdi-al-harasis",
+   "role": {
+    "ko": "합동참모의장",
+    "en": "Chairman of the Joint Chiefs of Staff",
+    "zh": "参谋长联席会议主席"
+   },
+   "name": {
+    "ko": "마즈디 알하라시스",
+    "en": "Majdi Al-Harasis",
+    "zh": "马吉迪·哈拉西斯"
+   },
+   "desc": {
+    "ko": "요르단군을 지휘해요. 2026년 9월에 임명됐어요.",
+    "en": "Commands the Jordanian Armed Forces. Appointed in September 2026.",
+    "zh": "指挥约旦武装部队。2026年9月上任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#2e2a27",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "military",
+    "suit": "#4f5a3a",
+    "shirt": "#d8d4c0",
+    "tie": null,
+    "head": "cap",
+    "headColor": "#b02a30",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "ribbon",
+    "pinColor": "#ce1126"
+   },
+   "source": "https://www.defaiya.com/news/Regional%20News/Jordan/2026/09/03/jordanian-king-appoints-major-general-majdi-al-harasis-as-chairman-of-joint-chiefs-of-staff",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ibrahim-al-tarawneh",
+   "role": {
+    "ko": "하원의장",
+    "en": "Speaker of the House of Representatives",
+    "zh": "众议院议长"
+   },
+   "name": {
+    "ko": "이브라힘 알타라우네",
+    "en": "Ibrahim Al-Tarawneh",
+    "zh": "易卜拉欣·塔拉瓦纳"
+   },
+   "desc": {
+    "ko": "하원 회의를 이끌고 의회를 대표해요. 2026년 11월에 선출됐어요.",
+    "en": "Chairs the elected lower house. Chosen in November 2026.",
+    "zh": "主持民选众议院。2026年11月当选。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#dba77e",
+    "hair": "short",
+    "hairColor": "#3f3933",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#25304a",
+    "shirt": "#ffffff",
+    "tie": "#8a1f2d",
+    "head": "none",
+    "headColor": "#000000",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#ce1126"
+   },
+   "source": "https://almamlakatv.com/ar/news/إبراهيم-الطراونة-رئيسا-لمجلس-النواب-العشرين-في-دورته-الثالثة",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  }
+ ]
+}

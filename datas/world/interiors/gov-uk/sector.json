@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "uk/people/gov-charles-iii",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "uk/people/gov-andy-burnham",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "uk/people/gov-louise-haigh",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-john-healey",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-ed-miliband",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-wes-streeting",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-shabana-mahmood",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-alex-norris",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-yvette-cooper",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-lucy-powell",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-pat-mcfadden",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-jonathan-reynolds",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-angela-rayner",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-heidi-alexander",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-lisa-nandy",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-angela-eagle",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-jonathan-powell",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-james-purnell",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-richard-knighton",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "uk/people/gov-blaise-metreweli",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "국왕",
+        "en": "King",
+        "zh": "国王"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "찰스 3세",
+          "en": "King Charles III",
+          "zh": "查尔斯三世"
+        },
+        "desc": {
+          "ko": "나라를 대표하는 국가원수예요. 2022년 9월부터 이 자리를 맡고 있어요.",
+          "en": "The head of state, who represents the country. In this post since September 2022.",
+          "zh": "代表国家的国家元首。2022年9月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "首相"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "앤디 버넘",
+          "en": "Andy Burnham",
+          "zh": "安迪·伯纳姆"
+        },
+        "desc": {
+          "ko": "정부를 이끌고 각 부처의 일을 조율해요. 2026년 7월부터 이 자리를 맡고 있어요.",
+          "en": "Leads the government and coordinates the ministries. In this post since July 2026.",
+          "zh": "领导政府并协调各部工作。2026年7月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "월폴 초상화",
+        "en": "Portrait of Walpole",
+        "zh": "沃波尔肖像"
+      },
+      "at": [
+        480,
+        40
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🖼️",
+        "kind": "지명",
+        "title": {
+          "ko": "월폴 초상화",
+          "en": "Portrait of Walpole",
+          "zh": "沃波尔肖像"
+        },
+        "desc": {
+          "ko": "영국 초대 총리 로버트 월폴의 초상이 벽난로 위에 걸려 있어요.",
+          "en": "A portrait of Robert Walpole, regarded as the first Prime Minister, hangs over the fireplace.",
+          "zh": "壁炉上方挂着被视为首任首相的罗伯特·沃波尔的肖像。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "내각 탁자",
+        "en": "Cabinet table",
+        "zh": "内阁会议桌"
+      },
+      "at": [
+        480,
+        204
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🪑",
+        "kind": "지명",
+        "title": {
+          "ko": "내각 탁자",
+          "en": "Cabinet table",
+          "zh": "内阁会议桌"
+        },
+        "desc": {
+          "ko": "장관들이 둘러앉아 회의하는 긴 탁자예요.",
+          "en": "The long table where ministers meet.",
+          "zh": "大臣们开会用的长桌。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "붉은 상자",
+        "en": "Red box",
+        "zh": "红色公文箱"
+      },
+      "at": [
+        44,
+        510
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🧰",
+        "kind": "지명",
+        "title": {
+          "ko": "붉은 상자",
+          "en": "Red box",
+          "zh": "红色公文箱"
+        },
+        "desc": {
+          "ko": "장관들이 서류를 담는 붉은 상자예요.",
+          "en": "Ministers carry their papers in red boxes.",
+          "zh": "大臣们用红色公文箱装文件。"
+        }
+      }
+    }
+  ]
+}

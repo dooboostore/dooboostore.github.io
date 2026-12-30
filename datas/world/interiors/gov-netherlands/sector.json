@@ -1,0 +1,463 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "netherlands/people/gov-willem-alexander",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "netherlands/people/gov-rob-jetten",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "netherlands/people/gov-dilan-yesilgoz",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-bart-van-den-brink",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-tom-berendsen",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-david-van-weel",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-pieter-heerma",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-rianne-letschert",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-eelco-heinen",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-vincent-karremans",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-heleen-herbert",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-sophie-hermans",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-hans-vijlbrief",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-jaimi-van-essen",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-willemijn-aerdts",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-stientje-van-veldhoven",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-thom-van-campen",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "netherlands/people/gov-onno-eichelsheim",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "국왕",
+        "en": "King",
+        "zh": "国王"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "빌럼알렉산더르",
+          "en": "Willem-Alexander",
+          "zh": "威廉-亚历山大"
+        },
+        "desc": {
+          "ko": "국가 원수로서 나라를 대표하고 총리 임명 등 헌법상 역할을 맡습니다. 2013년 4월부터 이 자리에 있습니다.",
+          "en": "As head of state, the monarch represents the country and performs constitutional duties such as appointing the government. In this post since April 2013.",
+          "zh": "作为国家元首代表国家，并履行任命政府等宪法职责。2013年4月起任现职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "首相"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "로프 예턴",
+          "en": "Rob Jetten",
+          "zh": "罗布·耶滕"
+        },
+        "desc": {
+          "ko": "정부를 이끌고 내각 회의를 주재합니다. 2026년 2월부터 이 자리에 있습니다.",
+          "en": "Leads the government and chairs cabinet meetings. In this post since February 2026.",
+          "zh": "领导政府并主持内阁会议。2026年2月起任现职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "델프트 도자기",
+        "en": "Delft Blue pottery",
+        "zh": "代尔夫特蓝陶"
+      },
+      "at": [
+        333,
+        120
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏺",
+        "kind": "지명",
+        "title": {
+          "ko": "델프트 도자기",
+          "en": "Delft Blue pottery",
+          "zh": "代尔夫特蓝陶"
+        },
+        "desc": {
+          "ko": "네덜란드를 대표하는 푸른 그림 도자기입니다.",
+          "en": "The blue-and-white pottery the Netherlands is famous for.",
+          "zh": "荷兰著名的青花陶器。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "풍차 그림",
+        "en": "Windmill painting",
+        "zh": "风车画"
+      },
+      "at": [
+        480,
+        100
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌷",
+        "kind": "지명",
+        "title": {
+          "ko": "풍차 그림",
+          "en": "Windmill painting",
+          "zh": "风车画"
+        },
+        "desc": {
+          "ko": "물을 다스려 땅을 만든 네덜란드의 상징입니다.",
+          "en": "A symbol of how the Dutch managed water to reclaim land.",
+          "zh": "象征荷兰治水造地的历史。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "튤립",
+        "en": "Tulips",
+        "zh": "郁金香"
+      },
+      "at": [
+        40,
+        500
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌷",
+        "kind": "지명",
+        "title": {
+          "ko": "튤립",
+          "en": "Tulips",
+          "zh": "郁金香"
+        },
+        "desc": {
+          "ko": "봄이면 온 나라를 물들이는 꽃입니다.",
+          "en": "The flower that colours the country every spring.",
+          "zh": "每到春天装点全国的花。"
+        }
+      }
+    }
+  ]
+}

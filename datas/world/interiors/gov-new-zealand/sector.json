@@ -1,0 +1,482 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "new-zealand/people/gov-christopher-luxon",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "new-zealand/people/gov-cindy-kiro",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "new-zealand/people/gov-david-seymour",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-winston-peters",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-todd-mcclay",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-mark-mitchell",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-simeon-brown",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-erica-stanford",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-louise-upston",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-simon-watts",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-tama-potaka",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-penny-simmonds",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-james-meager",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-cameron-brewer",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-matt-doocey",
+      "count": 1,
+      "area": [
+        164,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-shane-jones",
+      "count": 1,
+      "area": [
+        302,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-nicole-mckee",
+      "count": 1,
+      "area": [
+        440,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-andrew-hampton",
+      "count": 1,
+      "area": [
+        578,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "new-zealand/people/gov-mathew-williams",
+      "count": 1,
+      "area": [
+        716,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "总理"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "크리스토퍼 럭슨",
+          "en": "Christopher Luxon",
+          "zh": "克里斯托弗·拉克森"
+        },
+        "desc": {
+          "ko": "내각을 이끌며 정부의 살림을 책임져요. 2023년 11월부터 총리를 맡고 있고, 2026년 12월부터 재무장관 직무대행도 겸해요.",
+          "en": "Leads the cabinet and runs the government. Prime Minister (also acting Finance Minister since December 2026) since November 2023.",
+          "zh": "领导内阁，主持政府工作。自2023年11月起担任总理（2026年12月起兼任代理财长）。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총독",
+        "en": "Governor-General",
+        "zh": "总督"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "신디 키로",
+          "en": "Cindy Kiro",
+          "zh": "辛迪·基罗"
+        },
+        "desc": {
+          "ko": "국왕을 대신해 법률에 서명하고 장관 임명 등 의례적 국가원수 역할을 해요. 2021년 10월부터 이 일을 맡고 있어요.",
+          "en": "Represents the King, signing laws and performing head of state duties. In this post since October 2021.",
+          "zh": "代表国王签署法律并履行元首礼仪职责。自2021年10月起担任此职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "은고사리",
+        "en": "Silver fern",
+        "zh": "银蕨"
+      },
+      "at": [
+        480,
+        130
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌿",
+        "kind": "지명",
+        "title": {
+          "ko": "은고사리",
+          "en": "Silver fern",
+          "zh": "银蕨"
+        },
+        "desc": {
+          "ko": "뉴질랜드를 상징하는 식물 문양이에요.",
+          "en": "A much-loved national symbol of New Zealand.",
+          "zh": "新西兰广受喜爱的国家象征。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "코루 무늬",
+        "en": "Koru pattern",
+        "zh": "科鲁纹"
+      },
+      "at": [
+        480,
+        410
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌀",
+        "kind": "지명",
+        "title": {
+          "ko": "코루 무늬",
+          "en": "Koru pattern",
+          "zh": "科鲁纹"
+        },
+        "desc": {
+          "ko": "돌돌 말린 고사리 새순을 본뜬 마오리 문양으로, 새 생명과 성장을 뜻해요.",
+          "en": "A Māori design based on an unfurling fern frond, standing for new life and growth.",
+          "zh": "毛利纹样，取自舒展的蕨芽，象征新生与成长。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "뉴질랜드 국기",
+        "en": "New Zealand flag",
+        "zh": "新西兰国旗"
+      },
+      "at": [
+        90,
+        70
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇳🇿",
+        "kind": "지명",
+        "title": {
+          "ko": "뉴질랜드 국기",
+          "en": "New Zealand flag",
+          "zh": "新西兰国旗"
+        },
+        "desc": {
+          "ko": "유니언잭과 남십자성의 붉은 별 네 개가 있어요.",
+          "en": "The Union Flag and four red stars of the Southern Cross.",
+          "zh": "旗上有米字旗和南十字星的四颗红星。"
+        }
+      }
+    }
+  ]
+}

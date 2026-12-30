@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "turkey/people/gov-recep-tayyip-erdogan",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "turkey/people/gov-cevdet-yilmaz",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "turkey/people/gov-hakan-fidan",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-yasar-guler",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-mehmet-simsek",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-mustafa-ciftci",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-akin-gurlek",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-yusuf-tekin",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-kemal-memisoglu",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-mehmet-fatih-kacir",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-murat-kurum",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-vedat-isikhan",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-abdulkadir-uraloglu",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-ibrahim-yumakli",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-mehmet-nuri-ersoy",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-ibrahim-kalin",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-akif-cagatay-kilic",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-burhanettin-duran",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-selcuk-bayraktaroglu",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "turkey/people/gov-numan-kurtulmus",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "레제프 타이이프 에르도안",
+          "en": "Recep Tayyip Erdoğan",
+          "zh": "雷杰普·塔伊普·埃尔多安"
+        },
+        "desc": {
+          "ko": "국가원수이자 행정부 수반으로 내각을 이끌어요. 2014년부터 대통령이에요.",
+          "en": "Head of state and of government who leads the cabinet. President since 2014.",
+          "zh": "国家元首兼政府首脑，领导内阁。2014年起任总统。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "부통령",
+        "en": "Vice President",
+        "zh": "副总统"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "제브데트 이을마즈",
+          "en": "Cevdet Yılmaz",
+          "zh": "杰夫代特·耶尔马兹"
+        },
+        "desc": {
+          "ko": "대통령을 보좌하고 경제 정책 조정을 도와요. 2023년 6월부터 부통령이에요.",
+          "en": "Assists the president and helps coordinate economic policy. Vice President since June 2023.",
+          "zh": "协助总统并参与经济政策协调。2023年6月起任副总统。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국기",
+        "en": "Turkish flag",
+        "zh": "土耳其国旗"
+      },
+      "at": [
+        343,
+        70
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇹🇷",
+        "kind": "지명",
+        "title": {
+          "ko": "국기",
+          "en": "Turkish flag",
+          "zh": "土耳其国旗"
+        },
+        "desc": {
+          "ko": "붉은 바탕에 흰 초승달과 별이 있어요.",
+          "en": "A white crescent and star on red.",
+          "zh": "红底白色新月与星。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "대통령 문장",
+        "en": "Presidential emblem",
+        "zh": "总统徽"
+      },
+      "at": [
+        480,
+        86
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "⭐",
+        "kind": "지명",
+        "title": {
+          "ko": "대통령 문장",
+          "en": "Presidential emblem",
+          "zh": "总统徽"
+        },
+        "desc": {
+          "ko": "가운데 태양 둘레의 별은 역사 속 튀르크 국가들을 상징해요.",
+          "en": "A sun ringed by stars that stand for historic Turkic states.",
+          "zh": "太阳周围的星代表历史上的突厥国家。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "셀주크 별무늬",
+        "en": "Seljuk star tiles",
+        "zh": "塞尔柱星纹"
+      },
+      "at": [
+        120,
+        100
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🔷",
+        "kind": "지명",
+        "title": {
+          "ko": "셀주크 별무늬",
+          "en": "Seljuk star tiles",
+          "zh": "塞尔柱星纹"
+        },
+        "desc": {
+          "ko": "청사 곳곳에 전통 문양을 살렸어요.",
+          "en": "Traditional geometric patterns used across the complex.",
+          "zh": "园区多处运用传统几何纹样。"
+        }
+      }
+    }
+  ]
+}

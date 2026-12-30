@@ -99,6 +99,22 @@ CITIES = {
     'jordan/wadi-rum': {'name': '와디럼', 'queries': ['Wadi Rum Protected Area'], 'roads': 'primary|secondary', 'min_water_km2': 1, 'palette': 'desert'},
     'uae/liwa': {'name': '리와 오아시스', 'queries': ['Liwa, Al Dhafra'], 'roads': 'primary|secondary', 'min_water_km2': 1, 'palette': 'desert'},
     'india/agra': {'name': '아그라', 'queries': ['Agra, India'], 'roads': 'motorway|trunk|primary', 'min_water_km2': 0.01, 'clip': (77.98, 27.14, 78.08, 27.22), 'palette': 'desert'},  # 시 전체는 넓어 타지마할·아그라 요새·야무나강 둘레만
+    'australia/canberra': {'name': "캔버라", 'queries': ['Australian Capital Territory, Australia'], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'brazil/brasilia': {'name': "브라질리아", 'queries': ["Brasília"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'cambodia/phnom-penh': {'name': "프놈펜", 'queries': ["Phnom Penh"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'canada/ottawa': {'name': "오타와", 'queries': ["Ottawa"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'india/delhi': {'name': "뉴델리", 'queries': ["New Delhi"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'jordan/amman': {'name': "암만", 'queries': ["Amman"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005, 'palette': 'desert'},  # 정부 청사 지역 (--bbox)
+    'kenya/nairobi': {'name': "나이로비", 'queries': ["Nairobi"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'morocco/rabat': {'name': "라바트", 'queries': ["Rabat"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'netherlands/the-hague': {'name': "헤이그", 'queries': ["The Hague"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'new-zealand/wellington': {'name': "웰링턴", 'queries': ["Wellington"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'peru/lima': {'name': "리마", 'queries': ["Lima"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005, 'palette': 'desert'},  # 정부 청사 지역 (--bbox)
+    'south-africa/pretoria': {'name': "프리토리아", 'queries': ['City of Tshwane, South Africa'], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'spain/madrid': {'name': "마드리드", 'queries': ["Madrid"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'switzerland/bern': {'name': "베른", 'queries': ["Bern"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'turkey/ankara': {'name': "앙카라", 'queries': ["Ankara"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005},  # 정부 청사 지역 (--bbox)
+    'uae/abu-dhabi': {'name': "아부다비", 'queries': ["Abu Dhabi"], 'roads': 'motorway|trunk|primary|secondary', 'min_water_km2': 0.005, 'palette': 'desert'},  # 정부 청사 지역 (--bbox)
 }
 
 # 장면 경계 다듬기 (2026-12-08): 사각형(bbox·clip)으로 딱 잘린 경계가 인위적이라
@@ -117,6 +133,7 @@ FIT = {
     'kenya/masai-mara': ('rect',), 'cambodia/angkor': ('rect',), 'new-zealand/queenstown': ('rect',), 'south-africa/cape-town': ('rect',), 'usa/yellowstone': ('rect',),
     'egypt/cairo': ('old',), 'india/agra': ('old',), 'saudi/riyadh': ('old',), 'arctic/ny-alesund': ('old',), 'usa/honolulu': ('old',),
     'jordan/wadi-rum': ('rect',), 'uae/liwa': ('rect',),
+    'australia/canberra': ('rect',), 'brazil/brasilia': ('rect',), 'cambodia/phnom-penh': ('rect',), 'canada/ottawa': ('rect',), 'india/delhi': ('rect',), 'jordan/amman': ('rect',), 'kenya/nairobi': ('rect',), 'morocco/rabat': ('rect',), 'netherlands/the-hague': ('rect',), 'new-zealand/wellington': ('rect',), 'peru/lima': ('rect',), 'south-africa/pretoria': ('rect',), 'spain/madrid': ('rect',), 'switzerland/bern': ('rect',), 'turkey/ankara': ('rect',), 'uae/abu-dhabi': ('rect',),
     'iceland/reykjavik': ('coast', ['Reykjavik, Iceland'], 1.0, ['Seltjarnarnes, Iceland', 'Kópavogur, Iceland', 'Mosfellsbær, Iceland', 'Garðabær, Iceland']),
 }
 

@@ -1,0 +1,531 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "china/people/gov-xi-jinping",
+      "at": [
+        255,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "china/people/gov-li-qiang",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "china/people/gov-ding-xuexiang",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "china/people/gov-he-lifeng",
+      "at": [
+        705,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "china/people/gov-han-zheng",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-wang-yi",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-dong-jun",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-lan-foan",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-wang-xiaohong",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-he-rong",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-huai-jinpeng",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-lei-haichao",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-yin-hejun",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-wang-wentao",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-huang-runqiu",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-wang-xiaoping",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-zhang-zhu",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-sun-yeli",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-chen-yixin",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "china/people/gov-cai-qi",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "국가주석",
+        "en": "President",
+        "zh": "国家主席"
+      },
+      "at": [
+        255,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "시진핑",
+          "en": "Xi Jinping",
+          "zh": "习近平"
+        },
+        "desc": {
+          "ko": "국가원수이자 당 총서기, 중앙군사위 주석이에요. 2013년부터 국가주석을 맡고 있어요.",
+          "en": "Head of state, party General Secretary and chair of the Central Military Commission. President since 2013.",
+          "zh": "国家元首、党的总书记、中央军委主席。2013年起任国家主席。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국무원 총리",
+        "en": "Premier",
+        "zh": "国务院总理"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "리창",
+          "en": "Li Qiang",
+          "zh": "李强"
+        },
+        "desc": {
+          "ko": "국무원을 이끄는 정부 수반이에요. 2023년 3월부터 맡고 있어요.",
+          "en": "Head of government, leading the State Council. In the post since March 2023.",
+          "zh": "领导国务院的政府首脑。2023年3月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "상무부총리",
+        "en": "Executive Vice Premier",
+        "zh": "国务院常务副总理"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "딩쉐샹",
+          "en": "Ding Xuexiang",
+          "zh": "丁薛祥"
+        },
+        "desc": {
+          "ko": "총리를 도와 국무원 일상 업무를 총괄해요. 2023년 3월부터 맡고 있어요.",
+          "en": "Assists the premier and runs day-to-day State Council work. In the post since March 2023.",
+          "zh": "协助总理负责国务院日常工作。2023年3月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국무원 부총리(경제·금융)",
+        "en": "Vice Premier (economy and finance)",
+        "zh": "国务院副总理"
+      },
+      "at": [
+        705,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "허리펑",
+          "en": "He Lifeng",
+          "zh": "何立峰"
+        },
+        "desc": {
+          "ko": "경제와 금융, 대외 경제협상을 맡아요. 2023년 3월부터 맡고 있어요.",
+          "en": "Oversees the economy, finance and economic talks. In the post since March 2023.",
+          "zh": "分管经济、金融和对外经贸磋商。2023年3月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "산수화",
+        "en": "Landscape painting",
+        "zh": "山水画"
+      },
+      "at": [
+        480,
+        90
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "⛰️",
+        "kind": "지명",
+        "title": {
+          "ko": "산수화",
+          "en": "Landscape painting",
+          "zh": "山水画"
+        },
+        "desc": {
+          "ko": "산과 물을 크게 그린 접견실의 배경 그림이에요.",
+          "en": "A large landscape that backs the reception room.",
+          "zh": "接见厅的大幅山水背景画。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "오성홍기",
+        "en": "Five-star Red Flag",
+        "zh": "五星红旗"
+      },
+      "at": [
+        140,
+        90
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇨🇳",
+        "kind": "지명",
+        "title": {
+          "ko": "오성홍기",
+          "en": "Five-star Red Flag",
+          "zh": "五星红旗"
+        },
+        "desc": {
+          "ko": "중국의 국기예요.",
+          "en": "The national flag of China.",
+          "zh": "中国国旗。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "연꽃 카펫",
+        "en": "Lotus carpet",
+        "zh": "莲花地毯"
+      },
+      "at": [
+        480,
+        405
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🪷",
+        "kind": "지명",
+        "title": {
+          "ko": "연꽃 카펫",
+          "en": "Lotus carpet",
+          "zh": "莲花地毯"
+        },
+        "desc": {
+          "ko": "연꽃은 동아시아에서 맑음을 상징해요.",
+          "en": "The lotus stands for purity in East Asia.",
+          "zh": "莲花在东亚象征高洁。"
+        }
+      }
+    }
+  ]
+}

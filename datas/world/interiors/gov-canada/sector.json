@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "canada/people/gov-mark-carney",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "canada/people/gov-louise-arbour",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "canada/people/gov-dominic-leblanc",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-anita-anand",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-david-mcguinty",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-francois-philippe-champagne",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-gary-anandasangaree",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-sean-fraser",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-marjorie-michel",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-melanie-joly",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-evan-solomon",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-julie-dabrusin",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-patty-hajdu",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-steven-mackinnon",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-heath-macdonald",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-marc-miller",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-daniel-rogers",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-david-morrison",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-marc-andre-blanchard",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "canada/people/gov-jennie-carignan",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "总理"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "마크 카니",
+          "en": "Mark Carney",
+          "zh": "马克·卡尼"
+        },
+        "desc": {
+          "ko": "내각을 이끌며 정부의 살림을 책임져요. 2025년 3월부터 이 일을 맡고 있어요.",
+          "en": "Leads the cabinet and runs the government. In this post since March 2025.",
+          "zh": "领导内阁，主持政府工作。自2025年3月起担任此职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총독",
+        "en": "Governor-General",
+        "zh": "总督"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "루이즈 아버",
+          "en": "Louise Arbour",
+          "zh": "路易丝·阿尔布尔"
+        },
+        "desc": {
+          "ko": "국왕을 대신해 법률에 서명하고 장관 임명 등 의례적 국가원수 역할을 해요. 2026년 6월부터 이 일을 맡고 있어요.",
+          "en": "Represents the King, signing laws and performing head of state duties. In this post since June 2026.",
+          "zh": "代表国王签署法律并履行元首礼仪职责。自2026年6月起担任此职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "단풍잎 국기",
+        "en": "Maple Leaf flag",
+        "zh": "枫叶旗"
+      },
+      "at": [
+        80,
+        70
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🇨🇦",
+        "kind": "지명",
+        "title": {
+          "ko": "단풍잎 국기",
+          "en": "Maple Leaf flag",
+          "zh": "枫叶旗"
+        },
+        "desc": {
+          "ko": "1965년부터 쓰는 캐나다의 국기예요.",
+          "en": "Canada’s national flag since 1965.",
+          "zh": "自1965年起使用的加拿大国旗。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "고딕 아치창",
+        "en": "Gothic arched windows",
+        "zh": "哥特式拱窗"
+      },
+      "at": [
+        720,
+        90
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🪟",
+        "kind": "지명",
+        "title": {
+          "ko": "고딕 아치창",
+          "en": "Gothic arched windows",
+          "zh": "哥特式拱窗"
+        },
+        "desc": {
+          "ko": "국회의사당 언덕 건물의 특징인 고딕 양식이에요.",
+          "en": "The Gothic Revival style typical of Parliament Hill.",
+          "zh": "国会山建筑典型的哥特复兴风格。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "원탁 회의 자리",
+        "en": "Cabinet table",
+        "zh": "内阁会议桌"
+      },
+      "at": [
+        480,
+        405
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🍁",
+        "kind": "지명",
+        "title": {
+          "ko": "원탁 회의 자리",
+          "en": "Cabinet table",
+          "zh": "内阁会议桌"
+        },
+        "desc": {
+          "ko": "장관들이 모여 나랏일을 의논하는 자리예요.",
+          "en": "Where ministers meet to discuss government business.",
+          "zh": "部长们商议国事的地方。"
+        }
+      }
+    }
+  ]
+}

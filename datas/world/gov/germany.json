@@ -1,0 +1,1044 @@
+{
+ "country": "germany",
+ "cc": "DE",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "germany/landmark/federal-chancellery.svg",
+  "interior": "gov-germany",
+  "name": {
+   "ko": "연방총리청",
+   "en": "Federal Chancellery",
+   "zh": "联邦总理府"
+  },
+  "desc": {
+   "ko": "커다란 반원 창과 흰 외벽이 눈에 띄는 총리의 집무 건물이에요. 내각 회의도 여기서 열려요.",
+   "en": "The Chancellor's office building, with white walls and a huge half-round window. The Cabinet meets here.",
+   "zh": "总理办公大楼，白色外墙和巨大的半圆形窗户十分醒目，内阁会议也在这里召开。"
+  },
+  "city": {
+   "id": "germany/berlin",
+   "name": {
+    "ko": "베를린",
+    "en": "Berlin",
+    "zh": "柏林"
+   },
+   "desc": {
+    "ko": "독일의 수도예요.",
+    "en": "The capital of Germany.",
+    "zh": "德国首都。"
+   },
+   "lat": 52.52,
+   "lon": 13.405
+  },
+  "lat": 52.5201,
+  "lon": 13.3694
+ },
+ "officials": [
+  {
+   "id": "frank-walter-steinmeier",
+   "role": {
+    "ko": "연방대통령",
+    "en": "Federal President",
+    "zh": "联邦总统"
+   },
+   "name": {
+    "ko": "프랑크발터 슈타인마이어",
+    "en": "Frank-Walter Steinmeier",
+    "zh": "弗兰克-瓦尔特·施泰因迈尔"
+   },
+   "desc": {
+    "ko": "나라를 대표하는 국가원수예요. 2017년 3월부터 이 자리를 맡고 있어요.",
+    "en": "The head of state, who represents the country. In this post since March 2017.",
+    "zh": "代表国家的国家元首。2017年3月起任职。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#f0eee9",
+    "glasses": "rimless",
+    "facial": "none",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2b3048",
+    "shirt": "#ffffff",
+    "tie": "#4a5a8a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Frank-Walter_Steinmeier"
+  },
+  {
+   "id": "friedrich-merz",
+   "role": {
+    "ko": "연방총리",
+    "en": "Federal Chancellor",
+    "zh": "联邦总理"
+   },
+   "name": {
+    "ko": "프리드리히 메르츠",
+    "en": "Friedrich Merz",
+    "zh": "弗里德里希·默茨"
+   },
+   "desc": {
+    "ko": "정부를 이끌고 각 부처의 일을 조율해요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Leads the government and coordinates the ministries. In this post since May 2025.",
+    "zh": "领导政府并协调各部工作。2025年5月起任职。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "balding",
+    "hairColor": "#a8a29a",
+    "glasses": "rimless",
+    "facial": "none",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "flag",
+    "pinColor": "#2a2a2a",
+    "overlay": {
+     "front": "<g stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M7.1 11.6 L8.1 11.45 L8.5 10.9 L8.7 11.4 L9 11.5 L8.6 11.75 L8.2 12.3 L8 11.8 Z\" fill=\"#c7d2e0\"/></g>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "조종사 면허가 있어 직접 비행기를 몰 수 있어요.",
+     "en": "Holds a pilot licence and can fly a plane.",
+     "zh": "持有飞行员执照，会开飞机。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Friedrich_Merz"
+  },
+  {
+   "id": "lars-klingbeil",
+   "role": {
+    "ko": "부총리 겸 재무장관",
+    "en": "Vice Chancellor and Federal Minister of Finance",
+    "zh": "副总理兼联邦财政部长"
+   },
+   "name": {
+    "ko": "라르스 클링바일",
+    "en": "Lars Klingbeil",
+    "zh": "拉尔斯·克林拜尔"
+   },
+   "desc": {
+    "ko": "정부 수반을 도와 여러 부처의 일을 함께 조율해요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Supports the head of government and coordinates several ministries. In this post since May 2025.",
+    "zh": "协助政府首脑，协调多个部门。2025年5月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#5a4332",
+    "glasses": "none",
+    "facial": "stubble",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "johann-wadephul",
+   "role": {
+    "ko": "외무장관",
+    "en": "Federal Foreign Minister",
+    "zh": "联邦外交部长"
+   },
+   "name": {
+    "ko": "요한 바데풀",
+    "en": "Johann Wadephul",
+    "zh": "约翰·瓦德富尔"
+   },
+   "desc": {
+    "ko": "다른 나라와의 외교를 책임져요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Is in charge of diplomacy with other countries. In this post since May 2025.",
+    "zh": "负责与各国的外交事务。2025年5月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#a8a29a",
+    "glasses": "rimless",
+    "facial": "none",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "boris-pistorius",
+   "role": {
+    "ko": "국방장관",
+    "en": "Federal Minister of Defence",
+    "zh": "联邦国防部长"
+   },
+   "name": {
+    "ko": "보리스 피스토리우스",
+    "en": "Boris Pistorius",
+    "zh": "鲍里斯·皮斯托里乌斯"
+   },
+   "desc": {
+    "ko": "군대와 나라의 방위를 책임져요. 2023년 1월부터 이 자리를 맡고 있어요.",
+    "en": "Is responsible for the armed forces and national defence. In this post since January 2023.",
+    "zh": "负责军队与国防。2023年1月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#8a847c",
+    "glasses": "none",
+    "facial": "none",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "fist",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "alexander-dobrindt",
+   "role": {
+    "ko": "내무장관",
+    "en": "Federal Minister of the Interior",
+    "zh": "联邦内政部长"
+   },
+   "name": {
+    "ko": "알렉산더 도브린트",
+    "en": "Alexander Dobrindt",
+    "zh": "亚历山大·多布林特"
+   },
+   "desc": {
+    "ko": "치안과 국내 행정을 담당해요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Handles policing, public safety and home affairs. In this post since May 2025.",
+    "zh": "负责治安与内政。2025年5月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "sidepart",
+    "hairColor": "#6f5f50",
+    "glasses": "round",
+    "facial": "none",
+    "face": "long",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "adjustglasses",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "stefanie-hubig",
+   "role": {
+    "ko": "법무·소비자보호장관",
+    "en": "Federal Minister of Justice and Consumer Protection",
+    "zh": "联邦司法与消费者保护部长"
+   },
+   "name": {
+    "ko": "슈테파니 후비히",
+    "en": "Stefanie Hubig",
+    "zh": "斯特凡妮·胡比希"
+   },
+   "desc": {
+    "ko": "법과 사법 행정을 담당해요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Oversees the law and the justice system. In this post since May 2025.",
+    "zh": "主管法律与司法行政。2025年5月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "bob",
+    "hairColor": "#7a5a3a",
+    "glasses": "none",
+    "facial": "none",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "skirtsuit",
+    "suit": "#2f4f8a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "karin-prien",
+   "role": {
+    "ko": "교육·가족장관",
+    "en": "Federal Minister of Education and Family Affairs",
+    "zh": "联邦教育与家庭部长"
+   },
+   "name": {
+    "ko": "카린 프린",
+    "en": "Karin Prien",
+    "zh": "卡琳·普林"
+   },
+   "desc": {
+    "ko": "학교와 교육 정책을 맡아요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Is in charge of schools and education policy. In this post since May 2025.",
+    "zh": "主管学校与教育政策。2025年5月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "bob",
+    "hairColor": "#4a3a30",
+    "glasses": "square",
+    "facial": "none",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "skirtsuit",
+    "suit": "#7a3450",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "carsten-linnemann",
+   "role": {
+    "ko": "보건장관",
+    "en": "Federal Minister of Health",
+    "zh": "联邦卫生部长"
+   },
+   "name": {
+    "ko": "카르스텐 린네만",
+    "en": "Carsten Linnemann",
+    "zh": "卡斯滕·林内曼"
+   },
+   "desc": {
+    "ko": "국민의 건강과 의료 제도를 책임져요. 2026년 7월부터 이 자리를 맡고 있어요.",
+    "en": "Is responsible for public health and health care. In this post since July 2026.",
+    "zh": "负责国民健康与医疗体系。2026年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "sidepart",
+    "hairColor": "#6b4a32",
+    "glasses": "none",
+    "facial": "none",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "big",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "katherina-reiche",
+   "role": {
+    "ko": "경제·에너지장관",
+    "en": "Federal Minister for Economic Affairs and Energy",
+    "zh": "联邦经济与能源部长"
+   },
+   "name": {
+    "ko": "카테리나 라이헤",
+    "en": "Katherina Reiche",
+    "zh": "卡特琳娜·赖歇"
+   },
+   "desc": {
+    "ko": "산업과 무역, 기업 활동을 지원해요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Supports industry, trade and business. In this post since May 2025.",
+    "zh": "扶持产业、贸易和企业发展。2025年5月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "long",
+    "hairColor": "#c9a26a",
+    "glasses": "none",
+    "facial": "none",
+    "face": "long",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "skirtsuit",
+    "suit": "#27355a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "dorothee-baer",
+   "role": {
+    "ko": "연구·기술·우주장관",
+    "en": "Federal Minister of Research, Technology and Space",
+    "zh": "联邦研究、技术与航天部长"
+   },
+   "name": {
+    "ko": "도로테 베어",
+    "en": "Dorothee Bär",
+    "zh": "多萝特·贝尔"
+   },
+   "desc": {
+    "ko": "과학 연구와 디지털 기술 정책을 맡아요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Handles science, research and digital technology. In this post since May 2025.",
+    "zh": "主管科研与数字技术政策。2025年5月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "long",
+    "hairColor": "#4b3426",
+    "glasses": "none",
+    "facial": "none",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "grin",
+    "outfit": "skirtsuit",
+    "suit": "#b03a5a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "carsten-schneider",
+   "role": {
+    "ko": "환경·기후장관",
+    "en": "Federal Minister for the Environment and Climate Action",
+    "zh": "联邦环境与气候部长"
+   },
+   "name": {
+    "ko": "카르스텐 슈나이더",
+    "en": "Carsten Schneider",
+    "zh": "卡斯滕·施奈德"
+   },
+   "desc": {
+    "ko": "환경과 기후 문제를 다뤄요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Deals with the environment and climate. In this post since May 2025.",
+    "zh": "处理环境与气候事务。2025年5月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#8a7b6a",
+    "glasses": "none",
+    "facial": "stubble",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "alexander-schweitzer",
+   "role": {
+    "ko": "노동·사회장관",
+    "en": "Federal Minister of Labour and Social Affairs",
+    "zh": "联邦劳动与社会事务部长"
+   },
+   "name": {
+    "ko": "알렉산더 슈바이처",
+    "en": "Alexander Schweitzer",
+    "zh": "亚历山大·施魏策尔"
+   },
+   "desc": {
+    "ko": "일자리와 노동, 복지를 담당해요. 2026년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Looks after jobs, workers and welfare. In this post since October 2026.",
+    "zh": "负责就业、劳动与社会保障。2026年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#6b5a4a",
+    "glasses": "square",
+    "facial": "stubble",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "steffen-bilger",
+   "role": {
+    "ko": "교통장관",
+    "en": "Federal Minister of Transport",
+    "zh": "联邦交通部长"
+   },
+   "name": {
+    "ko": "슈테펜 빌거",
+    "en": "Steffen Bilger",
+    "zh": "施特芬·比尔格"
+   },
+   "desc": {
+    "ko": "도로, 철도, 항공 같은 교통을 책임져요. 2026년 7월부터 이 자리를 맡고 있어요.",
+    "en": "Is responsible for roads, railways and aviation. In this post since July 2026.",
+    "zh": "负责公路、铁路和航空等交通。2026年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#6b4a32",
+    "glasses": "none",
+    "facial": "none",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "alois-rainer",
+   "role": {
+    "ko": "농업·식품장관",
+    "en": "Federal Minister of Agriculture and Food",
+    "zh": "联邦农业与食品部长"
+   },
+   "name": {
+    "ko": "알로이스 라이너",
+    "en": "Alois Rainer",
+    "zh": "阿洛伊斯·赖纳"
+   },
+   "desc": {
+    "ko": "농업과 식량 정책을 맡아요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Is in charge of farming and food policy. In this post since May 2025.",
+    "zh": "主管农业与粮食政策。2025年5月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#8d867d",
+    "glasses": "rimless",
+    "facial": "none",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#3f6b3f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "karsten-wildberger",
+   "role": {
+    "ko": "디지털·정부현대화장관",
+    "en": "Federal Minister for Digital Transformation and Government Modernisation",
+    "zh": "联邦数字化与政府现代化部长"
+   },
+   "name": {
+    "ko": "카르스텐 빌트베르거",
+    "en": "Karsten Wildberger",
+    "zh": "卡斯滕·维尔德贝格"
+   },
+   "desc": {
+    "ko": "과학 연구와 디지털 기술 정책을 맡아요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Handles science, research and digital technology. In this post since May 2025.",
+    "zh": "主管科研与数字技术政策。2025年5月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#8a847c",
+    "glasses": "square",
+    "facial": "none",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "nina-warken",
+   "role": {
+    "ko": "총리청장(특임장관)",
+    "en": "Head of the Federal Chancellery",
+    "zh": "联邦总理府部长"
+   },
+   "name": {
+    "ko": "니나 바르켄",
+    "en": "Nina Warken",
+    "zh": "尼娜·瓦肯"
+   },
+   "desc": {
+    "ko": "수반의 집무실을 총괄하고 일정과 업무를 챙겨요. 2026년 7월부터 이 자리를 맡고 있어요.",
+    "en": "Runs the leader's office and keeps its work on track. In this post since July 2026.",
+    "zh": "总管领导人办公室的日常运作。2026年7月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "long",
+    "hairColor": "#a87c48",
+    "glasses": "none",
+    "facial": "none",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "skirtsuit",
+    "suit": "#3a3550",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet"
+  },
+  {
+   "id": "stefan-kornelius",
+   "role": {
+    "ko": "정부 대변인",
+    "en": "Federal Government Spokesperson",
+    "zh": "联邦政府发言人"
+   },
+   "name": {
+    "ko": "슈테판 코르넬리우스",
+    "en": "Stefan Kornelius",
+    "zh": "斯特凡·科内利乌斯"
+   },
+   "desc": {
+    "ko": "정부의 입장을 언론과 국민에게 알려요. 2025년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Explains the government's position to the press and public. In this post since May 2025.",
+    "zh": "向媒体和民众说明政府立场。2025年5月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#b4aea6",
+    "glasses": "round",
+    "facial": "none",
+    "face": "long",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "flat",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bundesregierung.de/breg-en"
+  },
+  {
+   "id": "carsten-breuer",
+   "role": {
+    "ko": "연방군 총감",
+    "en": "Inspector General of the Bundeswehr",
+    "zh": "联邦国防军总监"
+   },
+   "name": {
+    "ko": "카르스텐 브로이어",
+    "en": "Carsten Breuer",
+    "zh": "卡斯滕·布罗伊尔"
+   },
+   "desc": {
+    "ko": "군 최고위 장교로서 전군을 이끌고 군사 조언을 해요. 2023년 3월부터 이 자리를 맡고 있어요.",
+    "en": "The most senior officer, leading the forces and giving military advice. In this post since March 2023.",
+    "zh": "最高级别军官，统率全军并提供军事建议。2023年3月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#b4aea6",
+    "glasses": "none",
+    "facial": "none",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "outfit": "military",
+    "suit": "#5a6468",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641",
+    "pants": "#5a6468"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Carsten_Breuer"
+  },
+  {
+   "id": "martin-jaeger",
+   "role": {
+    "ko": "연방정보국(BND) 원장",
+    "en": "President of the Federal Intelligence Service (BND)",
+    "zh": "联邦情报局（BND）局长"
+   },
+   "name": {
+    "ko": "마르틴 예거",
+    "en": "Martin Jäger",
+    "zh": "马丁·耶格尔"
+   },
+   "desc": {
+    "ko": "정보를 수집하고 분석하는 기관을 이끌어요. 2025년 9월부터 이 자리를 맡고 있어요.",
+    "en": "Leads an agency that gathers and analyses intelligence. In this post since September 2025.",
+    "zh": "领导情报收集与分析机构。2025年9月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#8d867d",
+    "glasses": "rimless",
+    "facial": "none",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.bnd.bund.de/EN/About-BND/leadership/Leadership_node.html"
+  }
+ ]
+}

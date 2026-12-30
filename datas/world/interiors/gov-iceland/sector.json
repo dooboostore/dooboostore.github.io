@@ -1,0 +1,406 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "iceland/people/gov-halla-tomasdottir",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "iceland/people/gov-kristrun-frostadottir",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "iceland/people/gov-thorgerdur-katrin-gunnarsdottir",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-dadi-mar-kristofersson",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-thorbjorg-sigridur-gunnlaugsdottir",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-alma-moller",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-inga-saeland",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-ragnar-thor-ingolfsson",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-eyjolfur-armannsson",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-johann-pall-johannsson",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-logi-einarsson",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-hanna-katrin-fridriksson",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-thorunn-sveinbjarnardottir",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-georg-larusson",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "iceland/people/gov-asgeir-jonsson",
+      "count": 1,
+      "area": [
+        440,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "할라 토마스도티르",
+          "en": "Halla Tómasdóttir",
+          "zh": "哈拉·托马斯多蒂尔"
+        },
+        "desc": {
+          "ko": "국가 원수로서 나라를 대표하며 헌법상 역할을 맡습니다. 2024년 8월부터 이 자리에 있습니다.",
+          "en": "The head of state represents the nation and carries out constitutional duties. In this post since August 2024.",
+          "zh": "国家元首代表国家并履行宪法职责。2024年8月起任现职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "首相"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "크리스트룬 프로스타도티르",
+          "en": "Kristrún Frostadóttir",
+          "zh": "克里斯特伦·弗罗斯塔多蒂尔"
+        },
+        "desc": {
+          "ko": "정부를 이끌고 내각 회의를 주재합니다. 2024년 12월부터 이 자리에 있습니다.",
+          "en": "Leads the government and chairs cabinet meetings. In this post since December 2024.",
+          "zh": "领导政府并主持内阁会议。2024年12月起任现职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "내각 회의실",
+        "en": "Cabinet room",
+        "zh": "内阁会议室"
+      },
+      "at": [
+        480,
+        215
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏛️",
+        "kind": "지명",
+        "title": {
+          "ko": "내각 회의실",
+          "en": "Cabinet room",
+          "zh": "内阁会议室"
+        },
+        "desc": {
+          "ko": "총리와 장관들이 모여 정책을 논의합니다(상상 구성).",
+          "en": "Where the Prime Minister and ministers discuss policy (illustrative layout).",
+          "zh": "总理与部长们在此商议政策（示意布置）。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "화산과 간헐천 그림",
+        "en": "Volcano and geyser painting",
+        "zh": "火山与间歇泉画"
+      },
+      "at": [
+        480,
+        90
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌋",
+        "kind": "지명",
+        "title": {
+          "ko": "화산과 간헐천 그림",
+          "en": "Volcano and geyser painting",
+          "zh": "火山与间歇泉画"
+        },
+        "desc": {
+          "ko": "불과 얼음의 나라를 보여 주는 풍경입니다.",
+          "en": "A landscape of the land of fire and ice.",
+          "zh": "展现“冰与火之国”的风景。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "오로라",
+        "en": "Northern lights",
+        "zh": "极光"
+      },
+      "at": [
+        110,
+        100
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌌",
+        "kind": "지명",
+        "title": {
+          "ko": "오로라",
+          "en": "Northern lights",
+          "zh": "极光"
+        },
+        "desc": {
+          "ko": "겨울 밤하늘에 춤추는 초록빛 오로라입니다.",
+          "en": "Green aurora dancing in the winter night sky.",
+          "zh": "冬夜天空中舞动的绿色极光。"
+        }
+      }
+    }
+  ]
+}

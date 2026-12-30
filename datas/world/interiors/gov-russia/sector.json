@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "russia/people/gov-vladimir-putin",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "russia/people/gov-mikhail-mishustin",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "russia/people/gov-denis-manturov",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-tatyana-golikova",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-sergey-lavrov",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-andrey-belousov",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-anton-siluanov",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-vladimir-kolokoltsev",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-konstantin-chuychenko",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-mikhail-murashko",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-sergey-kravtsov",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-anton-alikhanov",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-maksut-shadayev",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-olga-lyubimova",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-sergey-naryshkin",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-alexander-bortnikov",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-sergey-shoigu",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-anton-vaino",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-dmitry-peskov",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "russia/people/gov-valery-gerasimov",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "블라디미르 푸틴",
+          "en": "Vladimir Putin",
+          "zh": "弗拉基米尔·普京"
+        },
+        "desc": {
+          "ko": "나라를 대표하는 국가원수예요. 2012년 5월부터 이 자리를 맡고 있어요.",
+          "en": "The head of state, who represents the country. In this post since May 2012.",
+          "zh": "代表国家的国家元首。2012年5月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "总理"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "미하일 미슈스틴",
+          "en": "Mikhail Mishustin",
+          "zh": "米哈伊尔·米舒斯京"
+        },
+        "desc": {
+          "ko": "정부를 이끌고 각 부처의 일을 조율해요. 2020년 1월부터 이 자리를 맡고 있어요.",
+          "en": "Leads the government and coordinates the ministries. In this post since January 2020.",
+          "zh": "领导政府并协调各部工作。2020年1月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "쌍두 독수리 문장",
+        "en": "Double-headed eagle",
+        "zh": "双头鹰国徽"
+      },
+      "at": [
+        480,
+        150
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🦅",
+        "kind": "지명",
+        "title": {
+          "ko": "쌍두 독수리 문장",
+          "en": "Double-headed eagle",
+          "zh": "双头鹰国徽"
+        },
+        "desc": {
+          "ko": "러시아의 국가 문장이에요.",
+          "en": "The state emblem of Russia.",
+          "zh": "俄罗斯国徽。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "흰 회의 탁자",
+        "en": "White meeting table",
+        "zh": "白色会议桌"
+      },
+      "at": [
+        60,
+        440
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🪑",
+        "kind": "지명",
+        "title": {
+          "ko": "흰 회의 탁자",
+          "en": "White meeting table",
+          "zh": "白色会议桌"
+        },
+        "desc": {
+          "ko": "마주 앉아 보고를 받는 탁자예요.",
+          "en": "A table for face-to-face briefings.",
+          "zh": "用于当面听取汇报的桌子。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "집무 책상",
+        "en": "Work desk",
+        "zh": "办公桌"
+      },
+      "at": [
+        916,
+        396
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "☎️",
+        "kind": "지명",
+        "title": {
+          "ko": "집무 책상",
+          "en": "Work desk",
+          "zh": "办公桌"
+        },
+        "desc": {
+          "ko": "전화기와 서류가 놓인 책상이에요.",
+          "en": "A desk with telephones and papers.",
+          "zh": "摆着电话和文件的办公桌。"
+        }
+      }
+    }
+  ]
+}

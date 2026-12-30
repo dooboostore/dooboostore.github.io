@@ -1,0 +1,512 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "vietnam/people/gov-to-lam",
+      "at": [
+        255,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "vietnam/people/gov-vo-thi-anh-xuan",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "vietnam/people/gov-le-minh-hung",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "vietnam/people/gov-pham-gia-tuc",
+      "at": [
+        705,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "vietnam/people/gov-tran-thanh-man",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-phan-van-giang",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-luong-tam-quang",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-le-hoai-trung",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-nguyen-tien-hai",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-hoang-thanh-tung",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-ngo-van-tuan",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-le-manh-hung",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-trinh-viet-hung",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-vu-hai-quan",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-hoang-minh-son",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-dao-hong-lan",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-lam-thi-phuong-thanh",
+      "count": 1,
+      "area": [
+        302,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-pham-thu-hang",
+      "count": 1,
+      "area": [
+        440,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "vietnam/people/gov-nguyen-tan-cuong",
+      "count": 1,
+      "area": [
+        578,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "공산당 서기장 겸 국가주석",
+        "en": "General Secretary and State President",
+        "zh": "越共中央總書記兼國家主席"
+      },
+      "at": [
+        255,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "또 럼",
+          "en": "To Lam",
+          "zh": "蘇林"
+        },
+        "desc": {
+          "ko": "당과 국가를 대표하는 최고 지도자예요. 2024년부터 서기장을 맡았고 2026년 4월 국가주석에 선출됐어요.",
+          "en": "The top leader of party and state. General Secretary since 2024 and elected State President in April 2026.",
+          "zh": "黨和國家最高領導人。2024年起任總書記，2026年4月當選國家主席。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국가부주석",
+        "en": "Vice President",
+        "zh": "國家副主席"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "보 티 아인 쑤언",
+          "en": "Vo Thi Anh Xuan",
+          "zh": "武氏映春"
+        },
+        "desc": {
+          "ko": "국가주석을 보좌해요. 2026년 4월 부주석에 다시 선출됐어요.",
+          "en": "Assists the State President. Re-elected in April 2026.",
+          "zh": "襄助國家主席。2026年4月再度當選。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "政府總理"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "레 민 흥",
+          "en": "Le Minh Hung",
+          "zh": "黎明興"
+        },
+        "desc": {
+          "ko": "정부를 이끌고 국정을 운영해요. 2026년 4월 취임했어요.",
+          "en": "Heads the government. Took office in April 2026.",
+          "zh": "領導政府、主持國政。2026年4月就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "상임 부총리",
+        "en": "Permanent Deputy Prime Minister",
+        "zh": "政府常務副總理"
+      },
+      "at": [
+        705,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "팜 자 뚝",
+          "en": "Pham Gia Tuc",
+          "zh": "范嘉足"
+        },
+        "desc": {
+          "ko": "총리를 도와 정부 업무를 총괄 조정해요. 2026년 4월부터 재임 중이에요.",
+          "en": "Coordinates government work alongside the Prime Minister. In office since April 2026.",
+          "zh": "協助總理統籌政府工作。2026年4月起就任。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "금빛 별",
+        "en": "Golden star",
+        "zh": "金星"
+      },
+      "at": [
+        480,
+        44
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "⭐",
+        "kind": "지명",
+        "title": {
+          "ko": "금빛 별",
+          "en": "Golden star",
+          "zh": "金星"
+        },
+        "desc": {
+          "ko": "국기의 노란 다섯 꼭지 별이에요.",
+          "en": "The five-pointed yellow star of the national flag.",
+          "zh": "國旗上的黃色五角星。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "호찌민 흉상",
+        "en": "Bust of Ho Chi Minh",
+        "zh": "胡志明半身像"
+      },
+      "at": [
+        480,
+        120
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🗿",
+        "kind": "지명",
+        "title": {
+          "ko": "호찌민 흉상",
+          "en": "Bust of Ho Chi Minh",
+          "zh": "胡志明半身像"
+        },
+        "desc": {
+          "ko": "국가 행사장에는 호찌민 주석의 흉상이 놓여요.",
+          "en": "A bust of President Ho Chi Minh is placed in state halls.",
+          "zh": "國事廳堂常設胡志明主席半身像。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "연꽃 카펫",
+        "en": "Lotus carpet",
+        "zh": "蓮花地毯"
+      },
+      "at": [
+        480,
+        420
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🪷",
+        "kind": "지명",
+        "title": {
+          "ko": "연꽃 카펫",
+          "en": "Lotus carpet",
+          "zh": "蓮花地毯"
+        },
+        "desc": {
+          "ko": "연꽃은 베트남을 대표하는 꽃이에요.",
+          "en": "The lotus is a much-loved symbol of Vietnam.",
+          "zh": "蓮花是越南的代表花卉。"
+        }
+      }
+    }
+  ]
+}

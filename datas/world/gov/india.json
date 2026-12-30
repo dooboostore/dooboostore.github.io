@@ -1,0 +1,1049 @@
+{
+ "country": "india",
+ "cc": "IN",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "india/landmark/seva-teerth.svg",
+  "interior": "gov-india",
+  "name": {
+   "ko": "세바 티르트 (총리 집무단지)",
+   "en": "Seva Teerth (Prime Minister’s Office)",
+   "zh": "總理辦公園區「Seva Teerth」"
+  },
+  "desc": {
+   "ko": "2026년 2월 문을 연 총리실 새 청사예요. 총리실과 내각 사무국, 국가안보 사무국이 한곳에 모였어요.",
+   "en": "The new Prime Minister’s Office complex, opened in February 2026, bringing together the PMO, Cabinet Secretariat and National Security Council Secretariat.",
+   "zh": "2026年2月啟用的總理府新園區，集中總理辦公室、內閣秘書處與國安會秘書處。"
+  },
+  "city": {
+   "id": "india/delhi",
+   "name": {
+    "ko": "뉴델리",
+    "en": "New Delhi",
+    "zh": "新德里"
+   },
+   "desc": {
+    "ko": "넓은 대로와 역사 유적이 어우러진 인도의 수도예요.",
+    "en": "India’s capital of broad boulevards and historic monuments.",
+    "zh": "印度首都，寬闊大道與歷史古蹟並陳。"
+   },
+   "lat": 28.6139,
+   "lon": 77.209
+  },
+  "lat": 28.6118,
+  "lon": 77.1975
+ },
+ "officials": [
+  {
+   "id": "droupadi-murmu",
+   "role": {
+    "ko": "대통령",
+    "en": "President",
+    "zh": "總統"
+   },
+   "name": {
+    "ko": "드라우파디 무르무",
+    "en": "Droupadi Murmu",
+    "zh": "德勞帕迪·穆爾穆"
+   },
+   "desc": {
+    "ko": "대통령은 국가원수이자 군 통수권자예요. 2022년 7월 취임했어요.",
+    "en": "The President is head of state and supreme commander. In office since July 2022.",
+    "zh": "總統是國家元首與三軍統帥，2022年7月就任。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#b9825a",
+    "hair": "bun",
+    "hairColor": "#c9c5c0",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#f1e6cf",
+    "shirt": "#c9a227",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M3.6 10.8 L5 10.2 L8.8 13 L8.6 14.4 Z\" fill=\"#f7efd9\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4.9 10.3 L8.8 13\" stroke=\"#a8262c\" stroke-width=\"0.35\" fill=\"none\"/>",
+     "left": "<path d=\"M5.4 10.3 Q9 11 9 15 L7.4 14 Z\" fill=\"#f7efd9\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "back": "<path d=\"M4 10.5 L6 10.2 L7.2 16 L5.4 16 Z\" fill=\"#f7efd9\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+    }
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "손으로 짠 인도 전통 사리를 즐겨 입고, 두 손을 모아 ‘나마스테’로 인사해요.",
+     "en": "Favours handwoven saris and greets with folded hands.",
+     "zh": "常穿手織紗麗，雙手合十致意。"
+    }
+   }
+  },
+  {
+   "id": "c-p-radhakrishnan",
+   "role": {
+    "ko": "부통령",
+    "en": "Vice President",
+    "zh": "副總統"
+   },
+   "name": {
+    "ko": "C. P. 라다크리슈난",
+    "en": "C. P. Radhakrishnan",
+    "zh": "拉達克里希南"
+   },
+   "desc": {
+    "ko": "부통령은 상원(라지야 사바) 의장을 겸해요. 2025년 9월 취임했어요.",
+    "en": "The Vice President also chairs the Rajya Sabha. In office since September 2025.",
+    "zh": "副總統兼任聯邦院議長，2025年9月就任。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#a8704a",
+    "hair": "balding",
+    "hairColor": "#e8e4de",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "nehru",
+    "suit": "#2b2f3a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "narendra-modi",
+   "role": {
+    "ko": "총리",
+    "en": "Prime Minister",
+    "zh": "總理"
+   },
+   "name": {
+    "ko": "나렌드라 모디",
+    "en": "Narendra Modi",
+    "zh": "納倫德拉·莫迪"
+   },
+   "desc": {
+    "ko": "총리는 정부를 이끌고 국정을 책임져요. 2014년부터 재임 중이에요.",
+    "en": "The Prime Minister leads the government. In office since 2014.",
+    "zh": "總理領導政府，2014年起在任。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#c48a5e",
+    "hair": "short",
+    "hairColor": "#f1efec",
+    "glasses": "rimless",
+    "facial": "beard",
+    "outfit": "nehru",
+    "suit": "#c96f3a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#f2c641",
+    "overlay": {
+     "front": "<path d=\"M3.4 11.2 L5.2 10.3 L6 11 L6.8 10.3 L8.6 11.2 L8.7 14 L3.3 14 Z\" fill=\"#3f5a7a\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6 11 V13.9\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M7.6 11.6 l0.6 0.1 -0.2 0.7 -0.5 -0.2 Z\" fill=\"#ff9933\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "left": "<path d=\"M4.4 11 Q6.2 10 8 11 L8.2 14 L4.1 14 Z\" fill=\"#3f5a7a\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "back": "<path d=\"M3.4 11.2 Q6 10 8.6 11.2 L8.7 14 L3.3 14 Z\" fill=\"#3f5a7a\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Seva_Teerth",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "반소매 쿠르타와 ‘모디 재킷’이라 불리는 조끼, 두 손 모은 나마스테 인사가 트레이드마크예요.",
+     "en": "His trademarks are the half-sleeve \"Modi kurta\", the \"Modi jacket\" waistcoat and a folded-hands namaste.",
+     "zh": "招牌是短袖「莫迪庫爾塔」、「莫迪背心」與合十問候。"
+    }
+   }
+  },
+  {
+   "id": "rajnath-singh",
+   "role": {
+    "ko": "국방장관",
+    "en": "Minister of Defence",
+    "zh": "國防部長"
+   },
+   "name": {
+    "ko": "라즈나트 싱",
+    "en": "Rajnath Singh",
+    "zh": "拉傑納特·辛格"
+   },
+   "desc": {
+    "ko": "국방과 군을 책임져요. 2019년부터 국방장관이에요.",
+    "en": "In charge of defence. Defence minister since 2019.",
+    "zh": "掌管國防，2019年起任國防部長。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#b9825a",
+    "hair": "balding",
+    "hairColor": "#e9e6e1",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "nehru",
+    "suit": "#e8dcc4",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M6 4.6 v1.1\" stroke=\"#d6453d\" stroke-width=\"0.45\" stroke-linecap=\"round\"/>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "amit-shah",
+   "role": {
+    "ko": "내무장관 겸 협동조합장관",
+    "en": "Minister of Home Affairs and Cooperation",
+    "zh": "內政與合作部長"
+   },
+   "name": {
+    "ko": "아미트 샤",
+    "en": "Amit Shah",
+    "zh": "阿米特·沙阿"
+   },
+   "desc": {
+    "ko": "치안, 국내 안보, 협동조합을 맡아요. 2019년부터 내무장관이에요.",
+    "en": "Handles internal security and cooperatives. Home minister since 2019.",
+    "zh": "掌管內部安全與合作事業，2019年起任內政部長。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#c48a5e",
+    "hair": "bald",
+    "hairColor": "#d8d4cf",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "outfit": "nehru",
+    "suit": "#f0ead8",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "s-jaishankar",
+   "role": {
+    "ko": "외무장관",
+    "en": "Minister of External Affairs",
+    "zh": "外交部長"
+   },
+   "name": {
+    "ko": "S. 자이샨카르",
+    "en": "S. Jaishankar",
+    "zh": "蘇傑生"
+   },
+   "desc": {
+    "ko": "인도 외교를 이끌어요. 직업 외교관 출신으로 2019년부터 장관이에요.",
+    "en": "Leads diplomacy. A former career diplomat, minister since 2019.",
+    "zh": "主持外交。職業外交官出身，2019年起任部長。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#b9825a",
+    "hair": "sidepart",
+    "hairColor": "#cfccc8",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#232a40",
+    "shirt": "#ffffff",
+    "tie": "#8c2f39",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#ff9933"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "nirmala-sitharaman",
+   "role": {
+    "ko": "재무장관 겸 기업장관",
+    "en": "Minister of Finance and Corporate Affairs",
+    "zh": "財政與公司事務部長"
+   },
+   "name": {
+    "ko": "니르말라 시타라만",
+    "en": "Nirmala Sitharaman",
+    "zh": "尼爾馬拉·希塔拉曼"
+   },
+   "desc": {
+    "ko": "나라 살림과 예산을 맡아요. 2019년부터 재무장관이에요.",
+    "en": "Presents the Union Budget. Finance minister since 2019.",
+    "zh": "負責聯邦預算，2019年起任財政部長。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#b9825a",
+    "hair": "short",
+    "hairColor": "#b9b4ae",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "dress",
+    "suit": "#2f6f6a",
+    "shirt": "#f2c641",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M3.6 10.8 L5 10.2 L8.8 13 L8.6 14.4 Z\" fill=\"#1f8a7a\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4.9 10.3 L8.8 13\" stroke=\"#f2c641\" stroke-width=\"0.35\" fill=\"none\"/><g transform=\"translate(9.3 13.6)\"><rect x=\"-1.4\" y=\"-1.2\" width=\"2.6\" height=\"2.4\" rx=\"0.3\" fill=\"#c0262c\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-0.1\" cy=\"0\" r=\"0.5\" fill=\"#f2c641\"/></g>",
+     "left": "<path d=\"M5.4 10.3 Q9 11 9 15 L7.4 14 Z\" fill=\"#1f8a7a\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(5.4 13.8)\"><rect x=\"-1.4\" y=\"-1\" width=\"2\" height=\"2.2\" rx=\"0.3\" fill=\"#c0262c\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+     "back": "<path d=\"M4 10.5 L6 10.2 L7.2 16 L5.4 16 Z\" fill=\"#1f8a7a\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+    }
+   },
+   "source": "https://www.finmin.gov.in",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "예산 발표 날이면 손으로 짠 사리를 입고, 서류가방 대신 붉은 천의 ‘바히 카타’ 장부를 들어요.",
+     "en": "On Budget day she wears a handloom sari and carries a red \"bahi-khata\" ledger pouch instead of a briefcase.",
+     "zh": "預算日穿手織紗麗，以紅色「bahi-khata」帳本袋取代公事包。"
+    }
+   }
+  },
+  {
+   "id": "j-p-nadda",
+   "role": {
+    "ko": "보건가족복지장관",
+    "en": "Minister of Health and Family Welfare",
+    "zh": "衛生與家庭福利部長"
+   },
+   "name": {
+    "ko": "J. P. 나다",
+    "en": "J. P. Nadda",
+    "zh": "納達"
+   },
+   "desc": {
+    "ko": "의료와 보건을 책임져요. 2024년 6월부터 모디 3기 내각에서 일하고 있어요.",
+    "en": "Responsible for health and family welfare. Serving in this role since June 2024.",
+    "zh": "掌管衛生與家庭福利，2024年6月起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#c48a5e",
+    "hair": "sidepart",
+    "hairColor": "#8a8581",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "nehru",
+    "suit": "#5a4a3a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "pralhad-joshi",
+   "role": {
+    "ko": "교육장관",
+    "en": "Minister of Education",
+    "zh": "教育部長"
+   },
+   "name": {
+    "ko": "프랄하드 조시",
+    "en": "Pralhad Joshi",
+    "zh": "普拉爾哈德·喬希"
+   },
+   "desc": {
+    "ko": "학교와 대학 교육을 맡아요. 2026년 7월부터 교육 부문을 담당해요.",
+    "en": "Oversees schools and universities. In charge of education since July 2026.",
+    "zh": "掌管學校與高等教育，2026年7月起接掌。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#b9825a",
+    "hair": "sidepart",
+    "hairColor": "#4a4441",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "nehru",
+    "suit": "#33415c",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Pralhad_Joshi",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "arjun-ram-meghwal",
+   "role": {
+    "ko": "법무장관",
+    "en": "Minister of Law and Justice",
+    "zh": "法律與司法部長"
+   },
+   "name": {
+    "ko": "아르준 람 메그왈",
+    "en": "Arjun Ram Meghwal",
+    "zh": "阿瓊·拉姆·梅格瓦爾"
+   },
+   "desc": {
+    "ko": "법률과 사법 행정을 맡아요. 2023년부터 법무를 담당해요.",
+    "en": "Handles law and justice. In charge of the law ministry since 2023.",
+    "zh": "掌管法律與司法，2023年起主持法律部。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#a8704a",
+    "hair": "balding",
+    "hairColor": "#6a6461",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "nehru",
+    "suit": "#2f3a4a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "piyush-goyal",
+   "role": {
+    "ko": "상공장관",
+    "en": "Minister of Commerce and Industry",
+    "zh": "工商部長"
+   },
+   "name": {
+    "ko": "피유시 고얄",
+    "en": "Piyush Goyal",
+    "zh": "皮尤什·戈亞爾"
+   },
+   "desc": {
+    "ko": "무역과 산업을 맡아요. 2026년 12월 EU와의 자유무역협정 서명을 알렸어요.",
+    "en": "Handles trade and industry; announced the India-EU trade agreement signed in December 2026.",
+    "zh": "掌管貿易與產業，2026年12月宣布與歐盟簽署自貿協定。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#c48a5e",
+    "hair": "sidepart",
+    "hairColor": "#3a3533",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "nehru",
+    "suit": "#1f2a44",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#ff9933"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ashwini-vaishnaw",
+   "role": {
+    "ko": "철도·정보방송·전자IT장관",
+    "en": "Minister of Railways, I&B, Electronics and IT",
+    "zh": "鐵道、資訊廣播與電子資訊部長"
+   },
+   "name": {
+    "ko": "아슈위니 바이슈나우",
+    "en": "Ashwini Vaishnaw",
+    "zh": "阿什維尼·瓦伊什瑙"
+   },
+   "desc": {
+    "ko": "철도, 방송, IT를 맡아요. 2024년 6월부터 모디 3기 내각에서 일하고 있어요.",
+    "en": "Runs railways, broadcasting and tech. Serving in this role since June 2024.",
+    "zh": "掌管鐵路、廣播與科技，2024年6月起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#c48a5e",
+    "hair": "sidepart",
+    "hairColor": "#3f3a37",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#27313f",
+    "shirt": "#ffffff",
+    "tie": "#2b7bb0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#ff9933"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "nitin-gadkari",
+   "role": {
+    "ko": "도로교통고속도로장관",
+    "en": "Minister of Road Transport and Highways",
+    "zh": "公路運輸與高速公路部長"
+   },
+   "name": {
+    "ko": "니틴 가드카리",
+    "en": "Nitin Gadkari",
+    "zh": "尼廷·加德卡里"
+   },
+   "desc": {
+    "ko": "고속도로와 도로 교통을 맡아요. 2014년부터 이 분야 장관이에요.",
+    "en": "Builds highways and runs road transport, a post held since 2014.",
+    "zh": "主管公路建設與道路運輸，2014年起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "broad",
+    "skin": "#c48a5e",
+    "hair": "sidepart",
+    "hairColor": "#9a9591",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "nehru",
+    "suit": "#6a5a48",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "shivraj-singh-chouhan",
+   "role": {
+    "ko": "농업농민복지·농촌개발장관",
+    "en": "Minister of Agriculture and Rural Development",
+    "zh": "農業與農村發展部長"
+   },
+   "name": {
+    "ko": "시브라지 싱 초한",
+    "en": "Shivraj Singh Chouhan",
+    "zh": "希夫拉吉·辛格·喬漢"
+   },
+   "desc": {
+    "ko": "농업과 농촌 발전을 맡아요. 2024년 6월부터 모디 3기 내각에서 일하고 있어요.",
+    "en": "Looks after farming and rural development. Serving in this role since June 2024.",
+    "zh": "掌管農業與農村發展，2024年6月起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#b9825a",
+    "hair": "balding",
+    "hairColor": "#9a9591",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "nehru",
+    "suit": "#f0ead8",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "grin",
+    "pin": "none"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "bhupender-yadav",
+   "role": {
+    "ko": "환경산림기후변화장관",
+    "en": "Minister of Environment, Forest and Climate Change",
+    "zh": "環境、森林與氣候變遷部長"
+   },
+   "name": {
+    "ko": "부펜데르 야다브",
+    "en": "Bhupender Yadav",
+    "zh": "布彭德·亞達夫"
+   },
+   "desc": {
+    "ko": "숲과 환경, 기후 대응을 맡아요. 2024년 6월부터 모디 3기 내각에서 일하고 있어요.",
+    "en": "Protects forests and leads climate policy. Serving in this role since June 2024.",
+    "zh": "掌管森林保護與氣候政策，2024年6月起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#c48a5e",
+    "hair": "short",
+    "hairColor": "#4a4441",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "nehru",
+    "suit": "#3f4f3a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "gajendra-singh-shekhawat",
+   "role": {
+    "ko": "문화관광장관",
+    "en": "Minister of Culture and Tourism",
+    "zh": "文化與旅遊部長"
+   },
+   "name": {
+    "ko": "가젠드라 싱 셰카왓",
+    "en": "Gajendra Singh Shekhawat",
+    "zh": "加金德拉·辛格·謝卡瓦特"
+   },
+   "desc": {
+    "ko": "문화유산과 관광을 맡아요. 2024년 6월부터 모디 3기 내각에서 일하고 있어요.",
+    "en": "Promotes heritage and tourism. Serving in this role since June 2024.",
+    "zh": "推廣文化遺產與觀光，2024年6月起任職。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "broad",
+    "skin": "#b9825a",
+    "hair": "sidepart",
+    "hairColor": "#1f1a18",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "nehru",
+    "suit": "#5a2f3a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "namaste",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "ajit-doval",
+   "role": {
+    "ko": "국가안보보좌관",
+    "en": "National Security Adviser",
+    "zh": "國家安全顧問"
+   },
+   "name": {
+    "ko": "아지트 도발",
+    "en": "Ajit Doval",
+    "zh": "阿吉特·多瓦爾"
+   },
+   "desc": {
+    "ko": "총리의 안보 정책을 보좌해요. 2014년부터 이 자리를 맡고 있어요.",
+    "en": "Advises the Prime Minister on security, a post held since 2014.",
+    "zh": "襄助總理處理安全政策，2014年起任職。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#c48a5e",
+    "hair": "balding",
+    "hairColor": "#d8d4cf",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#2b2f3a",
+    "shirt": "#ffffff",
+    "tie": "#44557a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "n-s-raja-subramani",
+   "role": {
+    "ko": "합동참모의장",
+    "en": "Chief of Defence Staff",
+    "zh": "國防參謀長"
+   },
+   "name": {
+    "ko": "N. S. 라자 수브라마니",
+    "en": "General N. S. Raja Subramani",
+    "zh": "蘇布拉馬尼上將"
+   },
+   "desc": {
+    "ko": "육해공군의 통합을 이끄는 최고위 군인이에요. 2026년 5월 취임했어요.",
+    "en": "The senior officer integrating the three services. In post since May 2026.",
+    "zh": "推動三軍整合的最高軍官，2026年5月就任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#a8704a",
+    "hair": "short",
+    "hairColor": "#8a8581",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "military",
+    "suit": "#4f5a3a",
+    "shirt": "#f4f0e0",
+    "tie": "#2b2b2b",
+    "head": "cap",
+    "headColor": "#4f5a3a",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "ribbon",
+    "pinColor": "#ff9933",
+    "overlay": {
+     "front": "<path d=\"M3.3 10.9 l1.3 -0.4 M7.4 10.5 l1.3 0.4\" stroke=\"#c0262c\" stroke-width=\"0.55\"/><path d=\"M3.6 10.82 h0.05 M4.3 10.62 h0.05 M7.7 10.62 h0.05 M8.4 10.82 h0.05\" stroke=\"#f2c641\" stroke-width=\"0.35\" stroke-linecap=\"round\"/><rect x=\"4\" y=\"11.5\" width=\"1.6\" height=\"1.1\" fill=\"#ff9933\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4 12.05 h1.6\" stroke=\"#138808\" stroke-width=\"0.35\"/>",
+     "left": "",
+     "back": ""
+    }
+   },
+   "source": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "randhir-jaiswal",
+   "role": {
+    "ko": "외교부 공식 대변인",
+    "en": "MEA Official Spokesperson",
+    "zh": "外交部發言人"
+   },
+   "name": {
+    "ko": "란디르 자이스왈",
+    "en": "Randhir Jaiswal",
+    "zh": "蘭迪爾·賈伊斯瓦爾"
+   },
+   "desc": {
+    "ko": "정례 브리핑에서 인도의 외교 입장을 설명해요.",
+    "en": "Explains India’s foreign-policy positions at regular briefings.",
+    "zh": "在例行記者會說明印度外交立場。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#b9825a",
+    "hair": "sidepart",
+    "hairColor": "#1f1a18",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#31384a",
+    "shirt": "#ffffff",
+    "tie": "#3f6aa8",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "flag",
+    "pinColor": "#ff9933"
+   },
+   "source": "https://www.mea.gov.in",
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  },
+  {
+   "id": "mahesh-dixit",
+   "role": {
+    "ko": "정보국(IB) 국장",
+    "en": "Director of the Intelligence Bureau",
+    "zh": "情報局局長"
+   },
+   "name": {
+    "ko": "마헤시 딕싯",
+    "en": "Mahesh Dixit",
+    "zh": "馬赫什·迪克西特"
+   },
+   "desc": {
+    "ko": "국내 정보 업무를 총괄해요. 2026년 7월부터 국장이에요.",
+    "en": "Leads domestic intelligence. Director since July 2026.",
+    "zh": "主管國內情報，2026年7月起任局長。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#b9825a",
+    "hair": "short",
+    "hairColor": "#3a3533",
+    "glasses": "rimless",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#2a2f3a",
+    "shirt": "#ffffff",
+    "tie": "#5a3a6a",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "source": "https://en.wikipedia.org/wiki/Intelligence_Bureau_(India)",
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   }
+  }
+ ]
+}

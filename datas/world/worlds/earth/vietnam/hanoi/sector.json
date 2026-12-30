@@ -1,6 +1,7 @@
 {
   "local": {"size": [960, 1029], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "vietnam/landmark/presidential-palace.svg", "at": [86,244], "scale": 1.0},
     {"use": "vietnam/landmark/one-pillar-pagoda.svg", "at": [86.4, 362.7], "scale": 0.75},
     {"use": "taiwan/building/shophouse.svg", "count": 16, "area": [440, 300, 120, 150], "scale": 0.5, "spacing": 12, "avoid": ["water", "road"]},
     {"use": "thailand/building/shophouse.svg", "count": 12, "area": [440, 300, 120, 150], "scale": 0.5, "spacing": 12, "avoid": ["water", "road"]},

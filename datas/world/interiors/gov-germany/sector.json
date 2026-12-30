@@ -1,0 +1,501 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "germany/people/gov-frank-walter-steinmeier",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "germany/people/gov-friedrich-merz",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "germany/people/gov-lars-klingbeil",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-johann-wadephul",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-boris-pistorius",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-alexander-dobrindt",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-stefanie-hubig",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-karin-prien",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-carsten-linnemann",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-katherina-reiche",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-dorothee-baer",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-carsten-schneider",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-alexander-schweitzer",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-steffen-bilger",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-alois-rainer",
+      "count": 1,
+      "area": [
+        95,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-karsten-wildberger",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-nina-warken",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-stefan-kornelius",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-carsten-breuer",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "germany/people/gov-martin-jaeger",
+      "count": 1,
+      "area": [
+        785,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "연방대통령",
+        "en": "Federal President",
+        "zh": "联邦总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "프랑크발터 슈타인마이어",
+          "en": "Frank-Walter Steinmeier",
+          "zh": "弗兰克-瓦尔特·施泰因迈尔"
+        },
+        "desc": {
+          "ko": "나라를 대표하는 국가원수예요. 2017년 3월부터 이 자리를 맡고 있어요.",
+          "en": "The head of state, who represents the country. In this post since March 2017.",
+          "zh": "代表国家的国家元首。2017年3月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "연방총리",
+        "en": "Federal Chancellor",
+        "zh": "联邦总理"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "프리드리히 메르츠",
+          "en": "Friedrich Merz",
+          "zh": "弗里德里希·默茨"
+        },
+        "desc": {
+          "ko": "정부를 이끌고 각 부처의 일을 조율해요. 2025년 5월부터 이 자리를 맡고 있어요.",
+          "en": "Leads the government and coordinates the ministries. In this post since May 2025.",
+          "zh": "领导政府并协调各部工作。2025年5月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "연방 독수리",
+        "en": "Federal eagle",
+        "zh": "联邦之鹰"
+      },
+      "at": [
+        480,
+        74
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🦅",
+        "kind": "지명",
+        "title": {
+          "ko": "연방 독수리",
+          "en": "Federal eagle",
+          "zh": "联邦之鹰"
+        },
+        "desc": {
+          "ko": "독일 연방의 상징이에요.",
+          "en": "The emblem of the Federal Republic.",
+          "zh": "德意志联邦的国徽。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "내각 시계",
+        "en": "Cabinet clock",
+        "zh": "内阁座钟"
+      },
+      "at": [
+        480,
+        200
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🕰️",
+        "kind": "지명",
+        "title": {
+          "ko": "내각 시계",
+          "en": "Cabinet clock",
+          "zh": "内阁座钟"
+        },
+        "desc": {
+          "ko": "회의 탁자에서 시간을 알려 주는 시계예요.",
+          "en": "A clock on the table keeps the meeting on time.",
+          "zh": "会议桌上提示时间的座钟。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "큰 창",
+        "en": "Large windows",
+        "zh": "大窗"
+      },
+      "at": [
+        90,
+        96
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🌳",
+        "kind": "지명",
+        "title": {
+          "ko": "큰 창",
+          "en": "Large windows",
+          "zh": "大窗"
+        },
+        "desc": {
+          "ko": "창밖으로 푸른 공원 티어가르텐이 보여요.",
+          "en": "Outside lies the green Tiergarten park.",
+          "zh": "窗外是绿意盎然的蒂尔加滕公园。"
+        }
+      }
+    }
+  ]
+}

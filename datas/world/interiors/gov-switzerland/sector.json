@@ -1,0 +1,315 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "switzerland/people/gov-guy-parmelin",
+      "at": [
+        480,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "switzerland/people/gov-ignazio-cassis",
+      "count": 1,
+      "area": [
+        164,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "switzerland/people/gov-karin-keller-sutter",
+      "count": 1,
+      "area": [
+        302,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "switzerland/people/gov-albert-rosti",
+      "count": 1,
+      "area": [
+        440,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "switzerland/people/gov-elisabeth-baume-schneider",
+      "count": 1,
+      "area": [
+        578,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "switzerland/people/gov-beat-jans",
+      "count": 1,
+      "area": [
+        716,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "switzerland/people/gov-martin-pfister",
+      "count": 1,
+      "area": [
+        164,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "switzerland/people/gov-viktor-rossi",
+      "count": 1,
+      "area": [
+        302,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "switzerland/people/gov-alexandre-fasel",
+      "count": 1,
+      "area": [
+        440,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "switzerland/people/gov-helene-budliger-artieda",
+      "count": 1,
+      "area": [
+        578,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "switzerland/people/gov-martin-schlegel",
+      "count": 1,
+      "area": [
+        716,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "연방 대통령",
+        "en": "President of the Confederation",
+        "zh": "联邦主席"
+      },
+      "at": [
+        480,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "기 파르믈랭",
+          "en": "Guy Parmelin",
+          "zh": "居伊·帕尔默兰"
+        },
+        "desc": {
+          "ko": "1년 임기로 연방평의회를 주재하고 나라를 대표합니다. 2016년부터 연방평의원이며 2026년 연방 대통령을 맡았고, 2026년 말에 물러납니다. 경제·교육·연구부를 담당합니다.",
+          "en": "Chairs the Federal Council for a one-year term and represents the country. A Federal Councillor since 2016 and President for 2026, he steps down at the end of 2026; he heads Economic Affairs, Education and Research.",
+          "zh": "任期一年，主持联邦委员会并代表国家。2016年起任联邦委员，2026年任联邦主席，年底卸任；兼管经济、教育与研究部。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "연방평의회 회의실",
+        "en": "Federal Council chamber",
+        "zh": "联邦委员会会议厅"
+      },
+      "at": [
+        480,
+        215
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏛️",
+        "kind": "지명",
+        "title": {
+          "ko": "연방평의회 회의실",
+          "en": "Federal Council chamber",
+          "zh": "联邦委员会会议厅"
+        },
+        "desc": {
+          "ko": "일곱 명의 평의원이 함께 결정하는 합의제 정부의 회의실입니다.",
+          "en": "Where the seven councillors decide together as a collegial government.",
+          "zh": "七名委员以合议制共同决策的地方。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "알프스 그림",
+        "en": "Alpine painting",
+        "zh": "阿尔卑斯山画"
+      },
+      "at": [
+        480,
+        100
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🏔️",
+        "kind": "지명",
+        "title": {
+          "ko": "알프스 그림",
+          "en": "Alpine painting",
+          "zh": "阿尔卑斯山画"
+        },
+        "desc": {
+          "ko": "스위스를 상징하는 알프스 산맥을 그렸습니다.",
+          "en": "The Alps, a symbol of Switzerland.",
+          "zh": "瑞士的象征阿尔卑斯山。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "벽시계",
+        "en": "Wall clock",
+        "zh": "挂钟"
+      },
+      "at": [
+        896,
+        105
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🕰️",
+        "kind": "지명",
+        "title": {
+          "ko": "벽시계",
+          "en": "Wall clock",
+          "zh": "挂钟"
+        },
+        "desc": {
+          "ko": "정확한 시계로 유명한 나라답게 시간이 딱 맞습니다.",
+          "en": "Keeping precise time, as befits a nation of watchmakers.",
+          "zh": "不愧是钟表之国，走时精准。"
+        }
+      }
+    }
+  ]
+}

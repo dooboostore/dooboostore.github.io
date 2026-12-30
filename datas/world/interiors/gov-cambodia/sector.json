@@ -1,0 +1,531 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "cambodia/people/gov-norodom-sihamoni",
+      "at": [
+        255,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "cambodia/people/gov-hun-sen",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "cambodia/people/gov-hun-manet",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "cambodia/people/gov-vongsey-vissoth",
+      "at": [
+        705,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "cambodia/people/gov-khuon-sudary",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-aun-pornmoniroth",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-sar-sokha",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-prak-sokhonn",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-tea-seiha",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-hang-chuon-naron",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-koeut-rith",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-chheang-ra",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-cham-nimul",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-dith-tina",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-eang-sophalleth",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-heng-sour",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-neth-pheaktra",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-phoeurng-sackona",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-vong-pisen",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "cambodia/people/gov-pen-bona",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "국왕",
+        "en": "King",
+        "zh": "國王"
+      },
+      "at": [
+        255,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "노로돔 시하모니",
+          "en": "King Norodom Sihamoni",
+          "zh": "諾羅敦·西哈莫尼"
+        },
+        "desc": {
+          "ko": "국왕은 국가원수이자 국가 통합의 상징이에요. 2004년에 즉위했어요.",
+          "en": "The King is head of state and symbol of national unity. He has reigned since 2004.",
+          "zh": "國王是國家元首與民族團結象徵，2004年即位。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "상원의장",
+        "en": "President of the Senate",
+        "zh": "參議院主席"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "훈 센",
+          "en": "Hun Sen",
+          "zh": "洪森"
+        },
+        "desc": {
+          "ko": "상원을 이끌고 국왕이 부재할 때 국가원수를 대행해요. 2024년 4월부터 상원의장이에요.",
+          "en": "Leads the Senate and acts as head of state when the King is away. Senate President since April 2024.",
+          "zh": "主持參議院，國王離境時代行元首職權。2024年4月起任參議院主席。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "총리",
+        "en": "Prime Minister",
+        "zh": "首相"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "훈 마넷",
+          "en": "Hun Manet",
+          "zh": "洪瑪奈"
+        },
+        "desc": {
+          "ko": "정부를 이끌어요. 2023년 8월부터 총리예요.",
+          "en": "Heads the government. Prime minister since August 2023.",
+          "zh": "領導政府。2023年8月起任首相。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "상임 부총리",
+        "en": "Permanent Deputy Prime Minister",
+        "zh": "常務副首相"
+      },
+      "at": [
+        705,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "웡세이 위솟",
+          "en": "Vongsey Vissoth",
+          "zh": "翁賽·維索"
+        },
+        "desc": {
+          "ko": "총리실 업무를 총괄해요. 2023년 8월 훈 마넷 내각 출범과 함께 일하고 있어요.",
+          "en": "Runs the Office of the Council of Ministers. Has served in the Hun Manet government formed in August 2023.",
+          "zh": "主掌首相府事務，自2023年8月洪瑪奈內閣成立起任職。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "앙코르와트 부조",
+        "en": "Angkor Wat relief",
+        "zh": "吳哥窟浮雕"
+      },
+      "at": [
+        480,
+        90
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🛕",
+        "kind": "지명",
+        "title": {
+          "ko": "앙코르와트 부조",
+          "en": "Angkor Wat relief",
+          "zh": "吳哥窟浮雕"
+        },
+        "desc": {
+          "ko": "캄보디아 국기에도 그려진 앙코르와트예요.",
+          "en": "Angkor Wat, which also appears on the national flag.",
+          "zh": "國旗上也有的吳哥窟。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "캄보디아 국기",
+        "en": "Cambodian flag",
+        "zh": "柬埔寨國旗"
+      },
+      "at": [
+        293,
+        62
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🚩",
+        "kind": "지명",
+        "title": {
+          "ko": "캄보디아 국기",
+          "en": "Cambodian flag",
+          "zh": "柬埔寨國旗"
+        },
+        "desc": {
+          "ko": "파랑과 빨강 바탕 가운데 하얀 앙코르와트가 있어요.",
+          "en": "A white Angkor Wat on red between blue stripes.",
+          "zh": "藍紅底色中央是白色吳哥窟。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "연꽃 무늬 카펫",
+        "en": "Lotus carpet",
+        "zh": "蓮花地毯"
+      },
+      "at": [
+        480,
+        420
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🪷",
+        "kind": "지명",
+        "title": {
+          "ko": "연꽃 무늬 카펫",
+          "en": "Lotus carpet",
+          "zh": "蓮花地毯"
+        },
+        "desc": {
+          "ko": "크메르 장식에는 연꽃 무늬가 자주 쓰여요.",
+          "en": "Lotus motifs are common in Khmer ornament.",
+          "zh": "蓮花是高棉裝飾常見紋樣。"
+        }
+      }
+    }
+  ]
+}

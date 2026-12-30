@@ -1,0 +1,1009 @@
+{
+ "country": "morocco",
+ "cc": "MA",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "morocco/landmark/royal-palace-rabat.svg",
+  "interior": "gov-morocco",
+  "name": {
+   "ko": "라바트 왕궁 (다르 알마크젠)",
+   "en": "Royal Palace of Rabat (Dar al-Makhzen)",
+   "zh": "拉巴特王宫"
+  },
+  "desc": {
+   "ko": "초록 기와지붕과 화려한 타일 문이 있는 모로코의 왕궁이에요. 새 정부 임명식도 이곳에서 열려요.",
+   "en": "Morocco's royal palace, with green tiled roofs and ornate tiled gates. New governments are appointed here.",
+   "zh": "摩洛哥王宫，绿瓦屋顶和彩色瓷砖大门十分华美，新政府任命仪式在此举行。"
+  },
+  "city": {
+   "id": "morocco/rabat",
+   "name": {
+    "ko": "라바트",
+    "en": "Rabat",
+    "zh": "拉巴特"
+   },
+   "desc": {
+    "ko": "대서양을 마주한 모로코의 수도예요.",
+    "en": "Morocco's capital on the Atlantic.",
+    "zh": "濒临大西洋的摩洛哥首都。"
+   },
+   "lat": 34.0209,
+   "lon": -6.8416
+  },
+  "lat": 34.0083,
+  "lon": -6.835
+ },
+ "officials": [
+  {
+   "id": "mohammed-vi",
+   "role": {
+    "ko": "국왕",
+    "en": "King",
+    "zh": "国王"
+   },
+   "name": {
+    "ko": "모하메드 6세",
+    "en": "Mohammed VI",
+    "zh": "穆罕默德六世"
+   },
+   "desc": {
+    "ko": "국가원수이자 군 최고사령관으로 중요한 국정 방향을 정해요. 1999년부터 이 직책을 맡고 있어요.",
+    "en": "As head of state and supreme commander, sets the major directions of the nation. In office since 1999.",
+    "zh": "作为国家元首和最高统帅决定国家大政方向。自1999年起任职。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c99468",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#27304a",
+    "shirt": "#ffffff",
+    "tie": "#7a1f2b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d9b23a",
+    "overlay": {
+     "front": "<path d=\"M3.2 6.5H5.3L5 7.7H3.6Z\" fill=\"#2b2b33\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6.7 6.5H8.8L8.4 7.7H7Z\" fill=\"#2b2b33\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M5.3 6.7H6.7\" stroke=\"#5b4636\" stroke-width=\"0.25\" fill=\"none\"/>",
+     "left": "<path d=\"M2.2 6.5H4.2L3.9 7.7H2.5Z\" fill=\"#2b2b33\" stroke=\"#5b4636\" stroke-width=\"0.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "선글라스와 화려한 색감의 젤라바 같은 개성 있는 옷차림으로 알려져 있어요.",
+     "en": "Known for sunglasses and boldly coloured djellabas and outfits.",
+     "zh": "以墨镜和色彩鲜明的传统长袍等个性穿着著称。"
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "fatima-ezzahra-el-mansouri",
+   "role": {
+    "ko": "총리",
+    "en": "Prime Minister",
+    "zh": "总理"
+   },
+   "name": {
+    "ko": "파티마 에자흐라 엘만수리",
+    "en": "Fatima Ezzahra El Mansouri",
+    "zh": "法蒂玛·扎赫拉·曼苏里"
+   },
+   "desc": {
+    "ko": "내각을 이끌고 정부 정책을 총괄해요. 2026년 10월 취임한 모로코 첫 여성 총리예요.",
+    "en": "Heads the cabinet and coordinates government policy. Took office in October 2026 as Morocco's first woman head of government.",
+    "zh": "领导内阁并统筹政府政策。2026年10月就任，是摩洛哥首位女政府首脑。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "skin": "#d9ab7e",
+    "hair": "long",
+    "hairColor": "#5a3d28",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#7a2f4f",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "brooch",
+    "pinColor": "#e6c34a"
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "nasser-bourita",
+   "role": {
+    "ko": "외교장관",
+    "en": "Foreign Minister",
+    "zh": "外交部长"
+   },
+   "name": {
+    "ko": "나세르 부리타",
+    "en": "Nasser Bourita",
+    "zh": "纳赛尔·布里达"
+   },
+   "desc": {
+    "ko": "다른 나라와의 외교와 해외 국민 보호를 맡아요. 2017년부터 이 직책을 맡고 있어요.",
+    "en": "Handles diplomacy and looks after citizens abroad. In office since 2017.",
+    "zh": "负责外交并保护海外公民。自2017年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#cf9c6d",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#284b7a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "abdelouafi-laftit",
+   "role": {
+    "ko": "내무장관",
+    "en": "Interior Minister",
+    "zh": "内政部长"
+   },
+   "name": {
+    "ko": "압델와피 라프티트",
+    "en": "Abdelouafi Laftit",
+    "zh": "阿卜杜勒瓦菲·拉夫提特"
+   },
+   "desc": {
+    "ko": "치안과 지방 행정을 맡아요. 2017년부터 이 직책을 맡고 있어요.",
+    "en": "Oversees internal security and local administration. In office since 2017.",
+    "zh": "主管内部安全和地方行政。自2017年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c9966a",
+    "hair": "balding",
+    "hairColor": "#8d8883",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "abdeltif-loudyi",
+   "role": {
+    "ko": "국방장관",
+    "en": "Defence Minister",
+    "zh": "国防部长"
+   },
+   "name": {
+    "ko": "압델티프 루디이",
+    "en": "Abdeltif Loudyi",
+    "zh": "阿卜杜勒提夫·卢迪伊"
+   },
+   "desc": {
+    "ko": "군과 국방 정책을 책임져요. 2010년부터 국방 행정을 맡아온 장관급 인사예요.",
+    "en": "Is responsible for the military and defence policy. Has run defence administration since 2010.",
+    "zh": "负责军队与国防政策。自2010年起主管国防行政事务。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c8946a",
+    "hair": "balding",
+    "hairColor": "#d8d4cf",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "fouzi-lekjaa",
+   "role": {
+    "ko": "재무장관",
+    "en": "Finance Minister",
+    "zh": "财政部长"
+   },
+   "name": {
+    "ko": "푸지 레크자",
+    "en": "Fouzi Lekjaa",
+    "zh": "法齐·勒克贾"
+   },
+   "desc": {
+    "ko": "나라의 예산과 세금을 관리해요. 2026년 10월부터 이 직책을 맡고 있어요.",
+    "en": "Manages the national budget and taxes. In office since October 2026.",
+    "zh": "管理国家预算和税收。自2026年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#c08a60",
+    "hair": "buzz",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none",
+    "overlay": {
+     "front": "<circle cx=\"10.2\" cy=\"13.8\" r=\"1.5\" fill=\"#ffffff\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M10.2 13.2L10.8 13.6L10.55 14.3H9.85L9.6 13.6Z\" fill=\"#2a2a2a\" stroke=\"#5b4636\" stroke-width=\"0.15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "왕립모로코축구협회 회장도 맡고 있는 축구 행정가예요.",
+     "en": "Also president of the Royal Moroccan Football Federation.",
+     "zh": "同时担任摩洛哥皇家足球协会主席。"
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "abdellatif-ouahbi",
+   "role": {
+    "ko": "법무장관",
+    "en": "Justice Minister",
+    "zh": "司法部长"
+   },
+   "name": {
+    "ko": "압델라티프 와흐비",
+    "en": "Abdellatif Ouahbi",
+    "zh": "阿卜杜勒拉提夫·瓦赫比"
+   },
+   "desc": {
+    "ko": "법 제도와 사법 행정을 맡아요. 2021년부터 이 직책을 맡고 있어요.",
+    "en": "Looks after the legal system and justice administration. In office since 2021.",
+    "zh": "负责法律制度和司法行政。自2021年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#cc996b",
+    "hair": "short",
+    "hairColor": "#8d8883",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "youns-bjijou",
+   "role": {
+    "ko": "보건장관",
+    "en": "Health Minister",
+    "zh": "卫生部长"
+   },
+   "name": {
+    "ko": "유네스 비지주",
+    "en": "Youns Bjijou",
+    "zh": "尤尼斯·比吉朱"
+   },
+   "desc": {
+    "ko": "병원과 국민 건강 정책을 맡아요. 2026년 10월부터 이 직책을 맡고 있어요.",
+    "en": "Manages hospitals and public health policy. In office since October 2026.",
+    "zh": "主管医院和公共卫生政策。自2026年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#d1a073",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#1f6f73",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "nabil-benabdallah",
+   "role": {
+    "ko": "교육장관",
+    "en": "Education Minister",
+    "zh": "教育部长"
+   },
+   "name": {
+    "ko": "나빌 베나브달라",
+    "en": "Nabil Benabdallah",
+    "zh": "纳比勒·本阿卜杜拉"
+   },
+   "desc": {
+    "ko": "학교 교육 정책을 맡아요. 2026년 10월부터 이 직책을 맡고 있어요.",
+    "en": "Runs school education policy. In office since October 2026.",
+    "zh": "主管学校教育政策。自2026年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#d6a87c",
+    "hair": "balding",
+    "hairColor": "#d8d4cf",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "ryad-mezzour",
+   "role": {
+    "ko": "산업·통상장관",
+    "en": "Industry and Trade Minister",
+    "zh": "工业与贸易部长"
+   },
+   "name": {
+    "ko": "리야드 메주르",
+    "en": "Ryad Mezzour",
+    "zh": "里亚德·梅祖尔"
+   },
+   "desc": {
+    "ko": "산업 발전과 무역을 맡아요. 2021년부터 이 직책을 맡고 있어요.",
+    "en": "Promotes industry and trade. In office since 2021.",
+    "zh": "负责发展工业和贸易。自2021年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#d3a478",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "ahmed-rahhou",
+   "role": {
+    "ko": "인공지능·디지털전환장관",
+    "en": "Minister of AI and Digital Transformation",
+    "zh": "人工智能与数字化转型部长"
+   },
+   "name": {
+    "ko": "아흐메드 라후",
+    "en": "Ahmed Rahhou",
+    "zh": "艾哈迈德·拉胡"
+   },
+   "desc": {
+    "ko": "인공지능과 행정의 디지털화를 추진해요. 2026년 10월부터 이 직책을 맡고 있어요.",
+    "en": "Drives AI and digital government. In office since October 2026.",
+    "zh": "推动人工智能和数字政府。自2026年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c8976c",
+    "hair": "balding",
+    "hairColor": "#8d8883",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "charafat-afailal",
+   "role": {
+    "ko": "에너지·광물·지속가능발전장관",
+    "en": "Minister of Energy, Mines and Sustainable Development",
+    "zh": "能源矿产与可持续发展部长"
+   },
+   "name": {
+    "ko": "샤라파트 아필랄",
+    "en": "Charafat Afailal",
+    "zh": "沙拉法特·阿菲拉勒"
+   },
+   "desc": {
+    "ko": "에너지와 광물, 지속가능한 발전을 맡아요. 2026년 10월부터 이 직책을 맡고 있어요.",
+    "en": "Handles energy, mining and sustainability. In office since October 2026.",
+    "zh": "主管能源、矿业和可持续发展。自2026年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "skin": "#d5a57a",
+    "hair": "bob",
+    "hairColor": "#4a3a30",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#2d6e6a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "abderrahim-chahid",
+   "role": {
+    "ko": "노동장관",
+    "en": "Labour Minister",
+    "zh": "劳动部长"
+   },
+   "name": {
+    "ko": "압데라힘 샤히드",
+    "en": "Abderrahim Chahid",
+    "zh": "阿卜杜拉希姆·沙希德"
+   },
+   "desc": {
+    "ko": "일자리와 노동자의 권리를 살펴요. 2026년 10월부터 이 직책을 맡고 있어요.",
+    "en": "Looks after jobs and workers' rights. In office since October 2026.",
+    "zh": "关注就业和劳动者权益。自2026年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#c4916a",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "abdessamad-kayouh",
+   "role": {
+    "ko": "교통장관",
+    "en": "Transport Minister",
+    "zh": "交通部长"
+   },
+   "name": {
+    "ko": "압데사마드 카유흐",
+    "en": "Abdessamad Kayouh",
+    "zh": "阿卜杜萨马德·卡尤赫"
+   },
+   "desc": {
+    "ko": "도로·철도·항만을 맡아요. 2024년 10월부터 이 직책을 맡고 있어요.",
+    "en": "Manages roads, railways and ports. In office since October 2024.",
+    "zh": "管理公路、铁路和港口。自2024年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#c6926a",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "stubble",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "khalid-hatimy",
+   "role": {
+    "ko": "농업장관",
+    "en": "Agriculture Minister",
+    "zh": "农业部长"
+   },
+   "name": {
+    "ko": "칼리드 하티미",
+    "en": "Khalid Hatimy",
+    "zh": "哈立德·哈提米"
+   },
+   "desc": {
+    "ko": "농업과 식량을 맡아요. 2026년 10월부터 이 직책을 맡고 있어요.",
+    "en": "Handles farming and food supply. In office since October 2026.",
+    "zh": "主管农业和粮食。自2026年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#c99569",
+    "hair": "sidepart",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#2e7d4f",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "mohamed-mehdi-bensaid",
+   "role": {
+    "ko": "문화장관",
+    "en": "Culture Minister",
+    "zh": "文化部长"
+   },
+   "name": {
+    "ko": "모하메드 메흐디 벤사이드",
+    "en": "Mohamed Mehdi Bensaid",
+    "zh": "穆罕默德·迈赫迪·本赛义德"
+   },
+   "desc": {
+    "ko": "문화유산과 예술, 청년 활동을 지원해요. 2021년부터 이 직책을 맡고 있어요.",
+    "en": "Supports heritage, the arts and culture. In office since 2021.",
+    "zh": "支持文化遗产和艺术。自2021年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "skin": "#d3a276",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "beard",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#35588c",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "samir-belfkih",
+   "role": {
+    "ko": "국토·주택장관 겸 정부 대변인",
+    "en": "Minister of Territorial Planning and Housing, Government Spokesperson",
+    "zh": "国土住房部长兼政府发言人"
+   },
+   "name": {
+    "ko": "사미르 벨프키흐",
+    "en": "Samir Belfkih",
+    "zh": "萨米尔·贝尔弗基赫"
+   },
+   "desc": {
+    "ko": "도시와 주택 정책을 맡고 정부 입장을 알려요. 2026년 10월부터 이 직책을 맡고 있어요.",
+    "en": "Handles housing and speaks for the government. In office since October 2026.",
+    "zh": "主管住房并代表政府发言。自2026年10月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "skin": "#cf9e72",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#2f3a4f",
+    "shirt": "#ffffff",
+    "tie": "#8a2f3b",
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "najwa-koukouss",
+   "role": {
+    "ko": "가족·사회발전·평등장관",
+    "en": "Minister of Family, Social Development and Equality",
+    "zh": "家庭、社会发展与平等部长"
+   },
+   "name": {
+    "ko": "나즈와 쿠쿠스",
+    "en": "Najwa Koukouss",
+    "zh": "纳杰瓦·库库斯"
+   },
+   "desc": {
+    "ko": "가족 지원과 평등 정책을 맡아요. 2026년 10월부터 이 직책을 맡고 있어요.",
+    "en": "Supports families and equality. In office since October 2026.",
+    "zh": "负责家庭扶助和平等政策。自2026年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "skin": "#d8aa80",
+    "hair": "long",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#8b4a72",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "none"
+   },
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "ahmed-toufiq",
+   "role": {
+    "ko": "종교기금·이슬람업무장관",
+    "en": "Minister of Endowments and Islamic Affairs",
+    "zh": "宗教基金与伊斯兰事务部长"
+   },
+   "name": {
+    "ko": "아흐메드 투피크",
+    "en": "Ahmed Toufiq",
+    "zh": "艾哈迈德·陶菲克"
+   },
+   "desc": {
+    "ko": "모스크와 종교 기금을 관리해요. 2002년부터 이 직책을 맡고 있어요.",
+    "en": "Manages mosques and religious endowments. In office since 2002.",
+    "zh": "管理清真寺和宗教基金。自2002年起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c59168",
+    "hair": "bald",
+    "hairColor": "#d8d4cf",
+    "glasses": "round",
+    "facial": "beard",
+    "outfit": "thawb",
+    "suit": "#f4f0e6",
+    "shirt": "#f4f0e6",
+    "tie": null,
+    "head": "fez",
+    "headColor": "#b3252f",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "none",
+    "facialColor": "#d8d4cf"
+   },
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.maroc.ma/en/news/hm-king-chairs-new-government-appointment-ceremony"
+  },
+  {
+   "id": "mohammed-berrid",
+   "role": {
+    "ko": "왕립군 감찰총장",
+    "en": "Inspector General of the Royal Armed Forces",
+    "zh": "皇家武装部队总监"
+   },
+   "name": {
+    "ko": "모하메드 베리드",
+    "en": "Mohammed Berrid",
+    "zh": "穆罕默德·贝里德"
+   },
+   "desc": {
+    "ko": "왕립군의 최고위 지휘관 중 한 명이에요. 2023년부터 이 직책을 맡고 있어요.",
+    "en": "Is among the most senior commanders of the royal army. In office since 2023.",
+    "zh": "是皇家军队最高级指挥官之一。自2023年起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "skin": "#c08c62",
+    "hair": "short",
+    "hairColor": "#8d8883",
+    "glasses": "none",
+    "facial": "mustache",
+    "outfit": "military",
+    "suit": "#7d7a58",
+    "shirt": "#d9d3b8",
+    "tie": "#3a3a2a",
+    "head": "cap",
+    "headColor": "#7d7a58",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d9b23a"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.moroccoworldnews.com/2023/04/355115/mohammed-berrid-named-inspector-general-of-moroccos-armed-forces"
+  }
+ ]
+}

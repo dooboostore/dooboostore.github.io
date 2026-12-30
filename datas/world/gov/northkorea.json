@@ -1,0 +1,1026 @@
+{
+ "country": "northkorea",
+ "cc": "KP",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "northkorea/landmark/party-central-office.svg",
+  "interior": "gov-northkorea",
+  "name": {
+   "ko": "조선노동당 중앙위원회 본부청사",
+   "en": "Central Committee Office Building of the Workers' Party",
+   "zh": "朝鲜劳动党中央委员会办公大楼"
+  },
+  "desc": {
+   "ko": "평양 중심부에 있는 최고지도자의 집무 청사예요. 넓은 돌 광장 뒤로 좌우 대칭의 장중한 건물이 서 있어요.",
+   "en": "The supreme leader's office complex in central Pyongyang, a solemn symmetrical building.",
+   "zh": "位于平壤市中心的最高领导人办公大楼，左右对称、庄重肃穆。"
+  },
+  "city": {
+   "id": "northkorea/pyongyang",
+   "name": {
+    "ko": "평양",
+    "en": "Pyongyang",
+    "zh": "平壤"
+   },
+   "desc": {
+    "ko": "대동강이 흐르는 북한의 수도예요.",
+    "en": "The capital of North Korea, on the Taedong River.",
+    "zh": "朝鲜首都，大同江流经市区。"
+   },
+   "lat": 39.0392,
+   "lon": 125.7625
+  },
+  "lat": 39.0392,
+  "lon": 125.737
+ },
+ "officials": [
+  {
+   "id": "kim-jong-un",
+   "role": {
+    "ko": "국무위원장(당 총비서)",
+    "en": "President of the State Affairs Commission",
+    "zh": "国务委员长"
+   },
+   "name": {
+    "ko": "김정은",
+    "en": "Kim Jong Un",
+    "zh": "金正恩"
+   },
+   "desc": {
+    "ko": "국가와 당, 군을 이끄는 최고지도자예요. 2026년 3월 국무위원장에 다시 추대됐어요.",
+    "en": "Supreme leader of the state, party and armed forces. Re-elected to the post in March 2026.",
+    "zh": "国家、党和军队的最高领导人。2026年3月再次当选。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#ecbf93",
+    "hair": "buzz",
+    "hairColor": "#4a4240",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "maosuit",
+    "suit": "#20222a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "none",
+    "overlay": {
+     "front": "<path d=\"M1.9 4.6 C1.4 1.6 3.2 0.5 6 0.5 C8.8 0.5 10.6 1.6 10.1 4.6 C9.4 3 8.2 2.6 6.4 3.2 C5 3.7 3.2 3.2 1.9 4.6 Z\" fill=\"#1a1716\" stroke=\"#5b4636\" stroke-width=\"0.3\"/><path d=\"M6.4 3.2 Q5.6 1.6 4 1.3\" fill=\"none\" stroke=\"#5b5250\" stroke-width=\"0.25\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "wave",
+    "trait": {
+     "ko": "옆을 짧게 치고 위를 뒤로 넘긴 머리, 인민복과 검은 가죽 코트, 환하게 웃으며 손 흔드는 모습이 트레이드마크예요.",
+     "en": "Trademarks: short-sided swept-back hair, a Mao-style suit or black leather coat, and a broad smiling wave.",
+     "zh": "标志是两侧剃短的后梳发型、中山装或黑色皮大衣，以及笑着挥手。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/15th_State_Affairs_Commission"
+  },
+  {
+   "id": "pak-thae-song",
+   "role": {
+    "ko": "내각 총리",
+    "en": "Premier",
+    "zh": "内阁总理"
+   },
+   "name": {
+    "ko": "박태성",
+    "en": "Pak Thae Song",
+    "zh": "朴泰成"
+   },
+   "desc": {
+    "ko": "내각을 이끌며 경제 분야를 총괄해요. 2026년 3월 총리에 재임명됐어요.",
+    "en": "Heads the cabinet and manages the economy. Reappointed in March 2026.",
+    "zh": "领导内阁，主管经济。2026年3月连任。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#ecbf93",
+    "hair": "sidepart",
+    "hairColor": "#1a1716",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": "#3a3040",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "kim-tok-hun",
+   "role": {
+    "ko": "내각 제1부총리",
+    "en": "First Vice Premier",
+    "zh": "内阁第一副总理"
+   },
+   "name": {
+    "ko": "김덕훈",
+    "en": "Kim Tok Hun",
+    "zh": "金德训"
+   },
+   "desc": {
+    "ko": "총리를 도와 경제 사업을 맡아요. 2026년 3월에 임명됐어요.",
+    "en": "Assists the premier on economic work. Appointed in March 2026.",
+    "zh": "协助总理主管经济工作。2026年3月获任命。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#ecbf93",
+    "hair": "sidepart",
+    "hairColor": "#1a1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#dfe6f8",
+    "tie": "#3a5aa0",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "choe-son-hui",
+   "role": {
+    "ko": "외무상",
+    "en": "Minister of Foreign Affairs",
+    "zh": "外务相"
+   },
+   "name": {
+    "ko": "최선희",
+    "en": "Choe Son Hui",
+    "zh": "崔善姬"
+   },
+   "desc": {
+    "ko": "북한의 외교를 담당해요. 2022년 6월부터 맡고 있어요.",
+    "en": "Handles the country's diplomacy. In the post since June 2022.",
+    "zh": "负责外交事务。2022年6月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "build": "normal",
+    "skin": "#ecbf93",
+    "hair": "bob",
+    "hairColor": "#3a2420",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#1e2029",
+    "shirt": "#6a646a",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "narrow",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#d6253a",
+    "overlay": {
+     "front": "<path d=\"M1.5 6 q-0.9 1 0 2 q-0.9 1 0.2 1.9 M10.5 6 q0.9 1 0 2 q0.9 1 -0.2 1.9\" fill=\"none\" stroke=\"#3a2420\" stroke-width=\"0.8\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "어깨까지 오는 웨이브 머리와 검은 재킷 차림이 익숙해요.",
+     "en": "Familiar with wavy shoulder-length hair and a black jacket.",
+     "zh": "常见形象是齐肩卷发和黑色外套。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "no-kwang-chol",
+   "role": {
+    "ko": "국방상",
+    "en": "Minister of National Defence",
+    "zh": "国防相"
+   },
+   "name": {
+    "ko": "노광철",
+    "en": "No Kwang Chol",
+    "zh": "努光铁"
+   },
+   "desc": {
+    "ko": "군의 행정과 대외 군사 업무를 맡아요. 2026년 현재 재임 중이에요.",
+    "en": "Handles military administration and defence relations. In office as of 2026.",
+    "zh": "主管军事行政和对外军事事务。2026年在任。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#ecbf93",
+    "hair": "short",
+    "hairColor": "#4a4440",
+    "glasses": "rimless",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#5a6440",
+    "shirt": "#e8e4d0",
+    "tie": null,
+    "head": "cap",
+    "headColor": "#4a5434",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1432580"
+  },
+  {
+   "id": "ri-myong-guk",
+   "role": {
+    "ko": "재정상",
+    "en": "Minister of Finance",
+    "zh": "财政相"
+   },
+   "name": {
+    "ko": "리명국",
+    "en": "Ri Myong Guk",
+    "zh": "李明国"
+   },
+   "desc": {
+    "ko": "국가 예산과 재정을 맡아요. 2024년 7월부터 맡고 있어요.",
+    "en": "Manages the state budget. In the post since July 2024.",
+    "zh": "管理国家预算和财政。2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#ecbf93",
+    "hair": "sidepart",
+    "hairColor": "#1a1716",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": "#3a3040",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "pang-tu-sop",
+   "role": {
+    "ko": "사회안전상",
+    "en": "Minister of Public Security",
+    "zh": "社会安全相"
+   },
+   "name": {
+    "ko": "방두섭",
+    "en": "Pang Tu Sop",
+    "zh": "方头燮"
+   },
+   "desc": {
+    "ko": "치안과 사회 질서를 담당해요. 2024년 7월부터 맡고 있어요.",
+    "en": "Responsible for public security. In the post since July 2024.",
+    "zh": "负责社会治安。2024年7月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#ecbf93",
+    "hair": "short",
+    "hairColor": "#1a1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#5a6440",
+    "shirt": "#e8e4d0",
+    "tie": null,
+    "head": "cap",
+    "headColor": "#4a5434",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "ri-chang-dae",
+   "role": {
+    "ko": "국가정보국장",
+    "en": "Director of the State Intelligence Bureau",
+    "zh": "国家情报局长"
+   },
+   "name": {
+    "ko": "리창대",
+    "en": "Ri Chang Dae",
+    "zh": "李昌大"
+   },
+   "desc": {
+    "ko": "국가 정보와 보안 업무를 맡아요. 2026년 현재 국무위원으로 활동해요.",
+    "en": "Heads intelligence and state security. A State Affairs Commission member as of 2026.",
+    "zh": "主管情报和国家安全。2026年任国务委员。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#ecbf93",
+    "hair": "slick",
+    "hairColor": "#1a1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": "#3a3040",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "pursed",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://asaninst.org/data/file/s1_1/222742fa858281cd85cc5db0e71d3150_XSvsMVTp_a0f9b921bcec31fe84f5921f67d17dc8bc22dc41.pdf"
+  },
+  {
+   "id": "rim-kwang-il",
+   "role": {
+    "ko": "조선인민군 총참모장",
+    "en": "Chief of the General Staff",
+    "zh": "朝鲜人民军总参谋长"
+   },
+   "name": {
+    "ko": "림광일",
+    "en": "Rim Kwang Il",
+    "zh": "林光日"
+   },
+   "desc": {
+    "ko": "군의 작전을 총괄해요. 2026년 12월 전원회의에서 이 자리에 다시 올랐어요.",
+    "en": "Directs military operations. Returned to the post at the December 2026 plenum.",
+    "zh": "总管军事作战。2026年12月全会上再度出任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#ecbf93",
+    "hair": "buzz",
+    "hairColor": "#1a1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#5a6440",
+    "shirt": "#e8e4d0",
+    "tie": null,
+    "head": "cap",
+    "headColor": "#4a5434",
+    "face": "square",
+    "brows": "arched",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://view.asiae.co.kr/article/2026122218500157918"
+  },
+  {
+   "id": "jong-kyong-thaek",
+   "role": {
+    "ko": "조선인민군 총정치국장",
+    "en": "Director of the General Political Bureau",
+    "zh": "人民军总政治局长"
+   },
+   "name": {
+    "ko": "정경택",
+    "en": "Jong Kyong Thaek",
+    "zh": "郑京择"
+   },
+   "desc": {
+    "ko": "군의 당 정치사업을 책임져요. 2026년 12월에 임명됐어요.",
+    "en": "Leads party political work in the army. Appointed in December 2026.",
+    "zh": "负责军队的党政治工作。2026年12月获任命。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#ecbf93",
+    "hair": "short",
+    "hairColor": "#4a4440",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#5a6440",
+    "shirt": "#e8e4d0",
+    "tie": null,
+    "head": "cap",
+    "headColor": "#4a5434",
+    "face": "long",
+    "brows": "thick",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://view.asiae.co.kr/article/2026122218500157918"
+  },
+  {
+   "id": "kim-yo-jong",
+   "role": {
+    "ko": "당 총무부장",
+    "en": "Director of the Party General Affairs Department",
+    "zh": "党总务部长"
+   },
+   "name": {
+    "ko": "김여정",
+    "en": "Kim Yo Jong",
+    "zh": "金与正"
+   },
+   "desc": {
+    "ko": "당의 주요 실무를 총괄하는 부서를 이끌어요. 2026년 2월 이 직책에 올랐어요.",
+    "en": "Leads the party department that manages key affairs. Took the post in February 2026.",
+    "zh": "领导党内重要事务部门。2026年2月出任。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "female",
+    "build": "slim",
+    "skin": "#ecbf93",
+    "hair": "ponytail",
+    "hairColor": "#1a1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "skirtsuit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#d6253a",
+    "overlay": {
+     "front": "<path d=\"M2 4.2 Q6 1.8 10 4.2\" fill=\"none\" stroke=\"#2a2a35\" stroke-width=\"0.65\"/>"
+    }
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "단순한 차림에 머리띠를 즐겨 착용하는 것으로 알려져 있어요.",
+     "en": "Known for simple clothes and a headband.",
+     "zh": "以衣着简洁、常戴发带而知名。"
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Kim_Yo_Jong"
+  },
+  {
+   "id": "pak-jong-chon",
+   "role": {
+    "ko": "당 정치국 상무위원",
+    "en": "Member of the Politburo Presidium",
+    "zh": "党政治局常委"
+   },
+   "name": {
+    "ko": "박정천",
+    "en": "Pak Jong Chon",
+    "zh": "朴正天"
+   },
+   "desc": {
+    "ko": "당 최고 의사결정 기구의 구성원이에요. 2026년 12월에 다시 선출됐어요.",
+    "en": "Sits on the party's top decision-making body. Returned to it in December 2026.",
+    "zh": "党最高决策机构成员。2026年12月再次当选。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#ecbf93",
+    "hair": "short",
+    "hairColor": "#1a1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "military",
+    "suit": "#5a6440",
+    "shirt": "#e8e4d0",
+    "tie": null,
+    "head": "cap",
+    "headColor": "#4a5434",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://view.asiae.co.kr/article/2026122218500157918"
+  },
+  {
+   "id": "pak-jong-gun",
+   "role": {
+    "ko": "부총리 겸 국가계획위원장",
+    "en": "Vice Premier and Chair of the State Planning Commission",
+    "zh": "副总理兼国家计划委员长"
+   },
+   "name": {
+    "ko": "박정근",
+    "en": "Pak Jong Gun",
+    "zh": "朴正根"
+   },
+   "desc": {
+    "ko": "경제 계획을 세우고 조정해요. 2021년 1월부터 맡고 있어요.",
+    "en": "Draws up and coordinates economic plans. In the post since January 2021.",
+    "zh": "制定和协调经济计划。2021年1月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#ecbf93",
+    "hair": "sidepart",
+    "hairColor": "#1a1716",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": "#3a3040",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "ri-chol-man",
+   "role": {
+    "ko": "부총리 겸 농업위원장",
+    "en": "Vice Premier and Chair of the Agricultural Commission",
+    "zh": "副总理兼农业委员长"
+   },
+   "name": {
+    "ko": "리철만",
+    "en": "Ri Chol Man",
+    "zh": "李哲万"
+   },
+   "desc": {
+    "ko": "농업 생산을 책임져요. 2023년 12월부터 맡고 있어요.",
+    "en": "Responsible for farm production. In the post since December 2023.",
+    "zh": "负责农业生产。2023年12月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#ecbf93",
+    "hair": "short",
+    "hairColor": "#1a1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": "#3a3040",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "kim-chol-nam",
+   "role": {
+    "ko": "교육상",
+    "en": "Minister of Education",
+    "zh": "教育相"
+   },
+   "name": {
+    "ko": "김철남",
+    "en": "Kim Chol Nam",
+    "zh": "金哲男"
+   },
+   "desc": {
+    "ko": "학교 교육을 담당해요. 2026년 3월에 임명됐어요.",
+    "en": "Responsible for schooling. Appointed in March 2026.",
+    "zh": "主管学校教育。2026年3月获任命。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#ecbf93",
+    "hair": "sidepart",
+    "hairColor": "#1a1716",
+    "glasses": "round",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": "#3a3040",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "big",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "kim-tu-won",
+   "role": {
+    "ko": "보건상",
+    "en": "Minister of Public Health",
+    "zh": "保健相"
+   },
+   "name": {
+    "ko": "김두원",
+    "en": "Kim Tu Won",
+    "zh": "金斗元"
+   },
+   "desc": {
+    "ko": "의료와 보건을 담당해요. 2026년 3월에 임명됐어요.",
+    "en": "Responsible for health care. Appointed in March 2026.",
+    "zh": "主管医疗卫生。2026年3月获任命。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#ecbf93",
+    "hair": "short",
+    "hairColor": "#1a1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": "#3a3040",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "round",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "hyon-un-chol",
+   "role": {
+    "ko": "문화상",
+    "en": "Minister of Culture",
+    "zh": "文化相"
+   },
+   "name": {
+    "ko": "현운철",
+    "en": "Hyon Un Chol",
+    "zh": "玄云哲"
+   },
+   "desc": {
+    "ko": "문화와 예술 정책을 담당해요. 2026년 3월에 임명됐어요.",
+    "en": "Responsible for culture and the arts. Appointed in March 2026.",
+    "zh": "主管文化艺术。2026年3月获任命。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#ecbf93",
+    "hair": "slick",
+    "hairColor": "#1a1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": "#3a3040",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "kim-kwang-nam",
+   "role": {
+    "ko": "금속공업상",
+    "en": "Minister of Metallurgical Industry",
+    "zh": "金属工业相"
+   },
+   "name": {
+    "ko": "김광남",
+    "en": "Kim Kwang Nam",
+    "zh": "金光男"
+   },
+   "desc": {
+    "ko": "제철과 금속 산업을 맡아요. 2026년 3월에 임명됐어요.",
+    "en": "Covers steel and metals. Appointed in March 2026.",
+    "zh": "主管钢铁和金属工业。2026年3月获任命。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "broad",
+    "skin": "#ecbf93",
+    "hair": "buzz",
+    "hairColor": "#1a1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": "#3a3040",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "fist",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "kim-yu-il",
+   "role": {
+    "ko": "전력공업상",
+    "en": "Minister of Electric Power Industry",
+    "zh": "电力工业相"
+   },
+   "name": {
+    "ko": "김유일",
+    "en": "Kim Yu Il",
+    "zh": "金有日"
+   },
+   "desc": {
+    "ko": "전기 생산과 공급을 맡아요. 2021년 1월부터 맡고 있어요.",
+    "en": "Covers power generation and supply. In the post since January 2021.",
+    "zh": "主管电力生产和供应。2021年1月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#ecbf93",
+    "hair": "balding",
+    "hairColor": "#55504c",
+    "glasses": "square",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": "#3a3040",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "hooded",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  },
+  {
+   "id": "kim-ha-gyu",
+   "role": {
+    "ko": "철도상",
+    "en": "Minister of Railways",
+    "zh": "铁道相"
+   },
+   "name": {
+    "ko": "김하규",
+    "en": "Kim Ha Gyu",
+    "zh": "金河奎"
+   },
+   "desc": {
+    "ko": "철도 운영을 담당해요. 2026년 3월에 임명됐어요.",
+    "en": "Runs the railways. Appointed in March 2026.",
+    "zh": "主管铁路运输。2026年3月获任命。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "build": "normal",
+    "skin": "#ecbf93",
+    "hair": "short",
+    "hairColor": "#1a1716",
+    "glasses": "none",
+    "facial": "none",
+    "outfit": "suit",
+    "suit": "#1e2029",
+    "shirt": "#ffffff",
+    "tie": "#3a3040",
+    "head": "none",
+    "headColor": "#333333",
+    "face": "square",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "pin": "badge",
+    "pinColor": "#d6253a"
+   },
+   "signature": {
+    "gesture": "point",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://en.wikipedia.org/wiki/Cabinet_of_North_Korea"
+  }
+ ]
+}

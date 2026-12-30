@@ -1,0 +1,1039 @@
+{
+ "country": "france",
+ "cc": "FR",
+ "asOf": "2026-12-30",
+ "residence": {
+  "id": "france/landmark/elysee-palace.svg",
+  "interior": "gov-france",
+  "name": {
+   "ko": "엘리제궁",
+   "en": "Élysée Palace",
+   "zh": "爱丽舍宫"
+  },
+  "desc": {
+   "ko": "프랑스 대통령이 일하는 우아한 18세기 저택이에요. 안뜰 앞 문에 삼색기가 펄럭여요.",
+   "en": "An elegant 18th-century mansion where the French President works. The tricolour flies above its courtyard.",
+   "zh": "法国总统办公的18世纪典雅宅邸，三色旗在庭院上方飘扬。"
+  },
+  "city": {
+   "id": "france/paris",
+   "name": {
+    "ko": "파리",
+    "en": "Paris",
+    "zh": "巴黎"
+   },
+   "desc": {
+    "ko": "프랑스의 수도예요.",
+    "en": "The capital of France.",
+    "zh": "法国首都。"
+   },
+   "lat": 48.8566,
+   "lon": 2.3522
+  },
+  "lat": 48.8704,
+  "lon": 2.3167
+ },
+ "officials": [
+  {
+   "id": "emmanuel-macron",
+   "role": {
+    "ko": "대통령",
+    "en": "President",
+    "zh": "总统"
+   },
+   "name": {
+    "ko": "에마뉘엘 마크롱",
+    "en": "Emmanuel Macron",
+    "zh": "埃马纽埃尔·马克龙"
+   },
+   "desc": {
+    "ko": "나라를 대표하는 국가원수예요. 2017년 5월부터 이 자리를 맡고 있어요.",
+    "en": "The head of state, who represents the country. In this post since May 2017.",
+    "zh": "代表国家的国家元首。2017年5月起任职。"
+   },
+   "tier": "head",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "sidepart",
+    "hairColor": "#6b5238",
+    "glasses": "none",
+    "facial": "none",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#1d2745",
+    "shirt": "#ffffff",
+    "tie": "#1d2745",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "flag",
+    "pinColor": "#2f4fa8"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "sebastien-lecornu",
+   "role": {
+    "ko": "총리",
+    "en": "Prime Minister",
+    "zh": "总理"
+   },
+   "name": {
+    "ko": "세바스티앵 르코르뉘",
+    "en": "Sébastien Lecornu",
+    "zh": "塞巴斯蒂安·勒科尔尼"
+   },
+   "desc": {
+    "ko": "정부를 이끌고 각 부처의 일을 조율해요. 2025년 9월부터 이 자리를 맡고 있어요.",
+    "en": "Leads the government and coordinates the ministries. In this post since September 2025.",
+    "zh": "领导政府并协调各部工作。2025年9月起任职。"
+   },
+   "tier": "pm",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "broad",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "stubble",
+    "face": "round",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "jean-noel-barrot",
+   "role": {
+    "ko": "유럽·외무장관",
+    "en": "Minister for Europe and Foreign Affairs",
+    "zh": "欧洲与外交部长"
+   },
+   "name": {
+    "ko": "장노엘 바로",
+    "en": "Jean-Noël Barrot",
+    "zh": "让-诺埃尔·巴罗"
+   },
+   "desc": {
+    "ko": "다른 나라와의 외교를 책임져요. 2024년 9월부터 이 자리를 맡고 있어요.",
+    "en": "Is in charge of diplomacy with other countries. In this post since September 2024.",
+    "zh": "负责与各国的外交事务。2024年9月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "sidepart",
+    "hairColor": "#5a4332",
+    "glasses": "none",
+    "facial": "none",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "catherine-vautrin",
+   "role": {
+    "ko": "국방·보훈장관",
+    "en": "Minister of the Armed Forces and Veterans",
+    "zh": "军队与退伍军人部长"
+   },
+   "name": {
+    "ko": "카트린 보트랭",
+    "en": "Catherine Vautrin",
+    "zh": "卡特琳·沃特兰"
+   },
+   "desc": {
+    "ko": "군대와 나라의 방위를 책임져요. 2025년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Is responsible for the armed forces and national defence. In this post since October 2025.",
+    "zh": "负责军队与国防。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "bob",
+    "hairColor": "#a07a4a",
+    "glasses": "none",
+    "facial": "none",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "skirtsuit",
+    "suit": "#27355a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "roland-lescure",
+   "role": {
+    "ko": "경제재정장관",
+    "en": "Minister of Economics and Finance",
+    "zh": "经济与财政部长"
+   },
+   "name": {
+    "ko": "롤랑 레스퀴르",
+    "en": "Roland Lescure",
+    "zh": "罗兰·莱斯屈尔"
+   },
+   "desc": {
+    "ko": "나라의 살림살이, 예산과 세금을 맡아요. 2025년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Looks after the budget, taxes and public money. In this post since October 2025.",
+    "zh": "掌管预算、税收和国家财政。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#9a948c",
+    "glasses": "round",
+    "facial": "stubble",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "david-amiel",
+   "role": {
+    "ko": "공공행동·회계장관",
+    "en": "Minister of Public Action and Accounts",
+    "zh": "公共行动与公共账户部长"
+   },
+   "name": {
+    "ko": "다비드 아미엘",
+    "en": "David Amiel",
+    "zh": "大卫·阿米尔"
+   },
+   "desc": {
+    "ko": "나라의 살림살이, 예산과 세금을 맡아요. 2026년 2월부터 이 자리를 맡고 있어요.",
+    "en": "Looks after the budget, taxes and public money. In this post since February 2026.",
+    "zh": "掌管预算、税收和国家财政。2026年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "young",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#3b2f26",
+    "glasses": "round",
+    "facial": "none",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "adjustglasses",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "laurent-nunez",
+   "role": {
+    "ko": "내무장관",
+    "en": "Minister of the Interior",
+    "zh": "内政部长"
+   },
+   "name": {
+    "ko": "로랑 뉘녜스",
+    "en": "Laurent Nuñez",
+    "zh": "洛朗·努涅斯"
+   },
+   "desc": {
+    "ko": "치안과 국내 행정을 담당해요. 2025년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Handles policing, public safety and home affairs. In this post since October 2025.",
+    "zh": "负责治安与内政。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#eebc9b",
+    "hair": "short",
+    "hairColor": "#8a847c",
+    "glasses": "none",
+    "facial": "none",
+    "face": "oval",
+    "brows": "thick",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "gerald-darmanin",
+   "role": {
+    "ko": "법무장관",
+    "en": "Minister of Justice",
+    "zh": "司法部长"
+   },
+   "name": {
+    "ko": "제랄드 다르마냉",
+    "en": "Gérald Darmanin",
+    "zh": "热拉尔德·达尔马南"
+   },
+   "desc": {
+    "ko": "법과 사법 행정을 담당해요. 2025년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Oversees the law and the justice system. In this post since October 2025.",
+    "zh": "主管法律与司法行政。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#2f2620",
+    "glasses": "none",
+    "facial": "stubble",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "flat",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "edouard-geffray",
+   "role": {
+    "ko": "국가교육장관",
+    "en": "Minister of National Education",
+    "zh": "国民教育部长"
+   },
+   "name": {
+    "ko": "에두아르 제프레",
+    "en": "Édouard Geffray",
+    "zh": "爱德华·热弗雷"
+   },
+   "desc": {
+    "ko": "학교와 교육 정책을 맡아요. 2025년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Is in charge of schools and education policy. In this post since October 2025.",
+    "zh": "主管学校与教育政策。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#5a4a3c",
+    "glasses": "rimless",
+    "facial": "none",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "stephanie-rist",
+   "role": {
+    "ko": "보건·가족장관",
+    "en": "Minister of Health and Families",
+    "zh": "卫生与家庭部长"
+   },
+   "name": {
+    "ko": "스테파니 리스트",
+    "en": "Stéphanie Rist",
+    "zh": "斯特凡妮·里斯特"
+   },
+   "desc": {
+    "ko": "국민의 건강과 의료 제도를 책임져요. 2025년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Is responsible for public health and health care. In this post since October 2025.",
+    "zh": "负责国民健康与医疗体系。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "long",
+    "hairColor": "#6b4a32",
+    "glasses": "none",
+    "facial": "none",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "skirtsuit",
+    "suit": "#2f6b6b",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "handonheart",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "philippe-baptiste",
+   "role": {
+    "ko": "고등교육·연구·우주장관",
+    "en": "Minister of Higher Education, Research and Space",
+    "zh": "高等教育、研究与航天部长"
+   },
+   "name": {
+    "ko": "필리프 바티스트",
+    "en": "Philippe Baptiste",
+    "zh": "菲利普·巴蒂斯特"
+   },
+   "desc": {
+    "ko": "과학 연구와 디지털 기술 정책을 맡아요. 2025년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Handles science, research and digital technology. In this post since October 2025.",
+    "zh": "主管科研与数字技术政策。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#6f675e",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "monique-barbut",
+   "role": {
+    "ko": "생태전환장관",
+    "en": "Minister of Ecological Transition",
+    "zh": "生态转型部长"
+   },
+   "name": {
+    "ko": "모니크 바르뷔",
+    "en": "Monique Barbut",
+    "zh": "莫妮克·巴尔比"
+   },
+   "desc": {
+    "ko": "환경과 기후 문제를 다뤄요. 2025년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Deals with the environment and climate. In this post since October 2025.",
+    "zh": "处理环境与气候事务。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#c9c4ba",
+    "glasses": "round",
+    "facial": "none",
+    "face": "round",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "skirtsuit",
+    "suit": "#3f6b3f",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "openhands",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "jean-pierre-farandou",
+   "role": {
+    "ko": "노동·연대장관",
+    "en": "Minister of Labour and Solidarity",
+    "zh": "劳动与团结部长"
+   },
+   "name": {
+    "ko": "장피에르 파랑두",
+    "en": "Jean-Pierre Farandou",
+    "zh": "让-皮埃尔·法朗杜"
+   },
+   "desc": {
+    "ko": "일자리와 노동, 복지를 담당해요. 2025년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Looks after jobs, workers and welfare. In this post since October 2025.",
+    "zh": "负责就业、劳动与社会保障。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#d5d1ca",
+    "glasses": "rimless",
+    "facial": "none",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "philippe-tabarot",
+   "role": {
+    "ko": "교통장관",
+    "en": "Minister of Transport",
+    "zh": "交通部长"
+   },
+   "name": {
+    "ko": "필리프 타바로",
+    "en": "Philippe Tabarot",
+    "zh": "菲利普·塔巴罗"
+   },
+   "desc": {
+    "ko": "도로, 철도, 항공 같은 교통을 책임져요. 2025년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Is responsible for roads, railways and aviation. In this post since October 2025.",
+    "zh": "负责公路、铁路和航空等交通。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#eebc9b",
+    "hair": "short",
+    "hairColor": "#4a3a30",
+    "glasses": "none",
+    "facial": "stubble",
+    "face": "square",
+    "brows": "thick",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "thumbsup",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "annie-genevard",
+   "role": {
+    "ko": "농업·식량주권장관",
+    "en": "Minister of Agriculture and Food Sovereignty",
+    "zh": "农业与粮食主权部长"
+   },
+   "name": {
+    "ko": "아니 주느바르",
+    "en": "Annie Genevard",
+    "zh": "安妮·热纳瓦尔"
+   },
+   "desc": {
+    "ko": "농업과 식량 정책을 맡아요. 2025년 10월부터 이 자리를 맡고 있어요.",
+    "en": "Is in charge of farming and food policy. In this post since October 2025.",
+    "zh": "主管农业与粮食政策。2025年10月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#b08a5a",
+    "glasses": "square",
+    "facial": "none",
+    "face": "oval",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "skirtsuit",
+    "suit": "#2f4f8a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "catherine-pegard",
+   "role": {
+    "ko": "문화장관",
+    "en": "Minister of Culture",
+    "zh": "文化部长"
+   },
+   "name": {
+    "ko": "카트린 페가르",
+    "en": "Catherine Pégard",
+    "zh": "卡特琳·佩加尔"
+   },
+   "desc": {
+    "ko": "문화와 예술, 문화유산을 돌봐요. 2026년 2월부터 이 자리를 맡고 있어요.",
+    "en": "Cares for culture, the arts and heritage. In this post since February 2026.",
+    "zh": "守护文化、艺术与文化遗产。2026年2月起任职。"
+   },
+   "tier": "minister",
+   "look": {
+    "gender": "female",
+    "age": "senior",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "bob",
+    "hairColor": "#8a6a4a",
+    "glasses": "none",
+    "facial": "none",
+    "face": "long",
+    "brows": "thin",
+    "eyes": "normal",
+    "mouth": "smile",
+    "outfit": "skirtsuit",
+    "suit": "#2b2b33",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "maud-bregeon",
+   "role": {
+    "ko": "정부 대변인",
+    "en": "Government Spokesperson",
+    "zh": "政府发言人"
+   },
+   "name": {
+    "ko": "모드 브레종",
+    "en": "Maud Bregeon",
+    "zh": "莫德·布雷容"
+   },
+   "desc": {
+    "ko": "정부의 입장을 언론과 국민에게 알려요. 지금은 출산 휴가 중이라 대행이 업무를 맡고 있어요.",
+    "en": "Explains the government's position to the press and public. Currently on maternity leave, with a colleague covering the role.",
+    "zh": "向媒体和民众说明政府立场。目前休产假，由同事代行发言人职务。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "female",
+    "age": "young",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "long",
+    "hairColor": "#8a5a32",
+    "glasses": "none",
+    "facial": "none",
+    "face": "oval",
+    "brows": "arched",
+    "eyes": "big",
+    "mouth": "smile",
+    "outfit": "skirtsuit",
+    "suit": "#4a3a6a",
+    "shirt": "#ffffff",
+    "tie": null,
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "speak",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II"
+  },
+  {
+   "id": "pierre-andre-imbert",
+   "role": {
+    "ko": "엘리제궁 사무총장",
+    "en": "Secretary-General of the Élysée",
+    "zh": "爱丽舍宫秘书长"
+   },
+   "name": {
+    "ko": "피에르앙드레 앵베르",
+    "en": "Pierre-André Imbert",
+    "zh": "皮埃尔-安德烈·安贝尔"
+   },
+   "desc": {
+    "ko": "수반의 집무실을 총괄하고 일정과 업무를 챙겨요. 2026년 5월부터 이 자리를 맡고 있어요.",
+    "en": "Runs the leader's office and keeps its work on track. In this post since May 2026.",
+    "zh": "总管领导人办公室的日常运作。2026年5月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#5a5048",
+    "glasses": "rimless",
+    "facial": "none",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "nod",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.leclubdesjuristes.com/en-bref/elysee-pierre-andre-imbert-nomme-secretaire-general-15669/"
+  },
+  {
+   "id": "fabien-mandon",
+   "role": {
+    "ko": "합참의장",
+    "en": "Chief of the Defence Staff",
+    "zh": "三军总参谋长"
+   },
+   "name": {
+    "ko": "파비앵 망동",
+    "en": "Fabien Mandon",
+    "zh": "法比安·芒东"
+   },
+   "desc": {
+    "ko": "군 최고위 장교로서 전군을 이끌고 군사 조언을 해요. 2025년 9월부터 이 자리를 맡고 있어요.",
+    "en": "The most senior officer, leading the forces and giving military advice. In this post since September 2025.",
+    "zh": "最高级别军官，统率全军并提供军事建议。2025年9月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "slim",
+    "skin": "#f6d3bd",
+    "hair": "buzz",
+    "hairColor": "#7d766d",
+    "glasses": "none",
+    "facial": "none",
+    "face": "long",
+    "brows": "flat",
+    "eyes": "normal",
+    "mouth": "flat",
+    "outfit": "military",
+    "suit": "#2f3f66",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641",
+    "pants": "#2f3f66"
+   },
+   "signature": {
+    "gesture": "salute",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.defense.gouv.fr/ema/chef-detat-major-armees/biographie-du-chef-detat-major-armees-0"
+  },
+  {
+   "id": "nicolas-lerner",
+   "role": {
+    "ko": "대외안보총국(DGSE) 국장",
+    "en": "Director of the DGSE",
+    "zh": "对外安全总局（DGSE）局长"
+   },
+   "name": {
+    "ko": "니콜라 레르네",
+    "en": "Nicolas Lerner",
+    "zh": "尼古拉·勒尔内"
+   },
+   "desc": {
+    "ko": "정보를 수집하고 분석하는 기관을 이끌어요. 2024년 1월부터 이 자리를 맡고 있어요.",
+    "en": "Leads an agency that gathers and analyses intelligence. In this post since January 2024.",
+    "zh": "领导情报收集与分析机构。2024年1月起任职。"
+   },
+   "tier": "staff",
+   "look": {
+    "gender": "male",
+    "age": "middle",
+    "build": "normal",
+    "skin": "#f6d3bd",
+    "hair": "short",
+    "hairColor": "#3b2f26",
+    "glasses": "rimless",
+    "facial": "stubble",
+    "face": "oval",
+    "brows": "flat",
+    "eyes": "narrow",
+    "mouth": "flat",
+    "outfit": "suit",
+    "suit": "#2f3a55",
+    "shirt": "#ffffff",
+    "tie": "#7a2f3a",
+    "head": "none",
+    "headColor": "#ffffff",
+    "pin": "none",
+    "pinColor": "#f2c641"
+   },
+   "signature": {
+    "gesture": "clasp",
+    "trait": {
+     "ko": "",
+     "en": "",
+     "zh": ""
+    }
+   },
+   "source": "https://www.franceinfo.fr/"
+  }
+ ]
+}

@@ -1,0 +1,463 @@
+{
+  "local": {
+    "size": [
+      960,
+      600
+    ],
+    "ground": "ground.svg"
+  },
+  "placements": [
+    {
+      "use": "kenya/people/gov-william-ruto",
+      "at": [
+        405,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "kenya/people/gov-kithure-kindiki",
+      "at": [
+        555,
+        300
+      ],
+      "scale": 4.6
+    },
+    {
+      "use": "kenya/people/gov-musalia-mudavadi",
+      "count": 1,
+      "area": [
+        95,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-soipan-tuya",
+      "count": 1,
+      "area": [
+        233,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-kipchumba-murkomen",
+      "count": 1,
+      "area": [
+        371,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-john-mbadi",
+      "count": 1,
+      "area": [
+        509,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-dorcas-oduor",
+      "count": 1,
+      "area": [
+        647,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-julius-ogamba",
+      "count": 1,
+      "area": [
+        785,
+        366,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-aden-duale",
+      "count": 1,
+      "area": [
+        95,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-lee-kinyanjui",
+      "count": 1,
+      "area": [
+        233,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-william-kabogo",
+      "count": 1,
+      "area": [
+        371,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-deborah-barasa",
+      "count": 1,
+      "area": [
+        509,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-alfred-mutua",
+      "count": 1,
+      "area": [
+        647,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-davis-chirchir",
+      "count": 1,
+      "area": [
+        785,
+        451,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-mutahi-kagwe",
+      "count": 1,
+      "area": [
+        233,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-hanna-cheptumo",
+      "count": 1,
+      "area": [
+        371,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-charles-kahariri",
+      "count": 1,
+      "area": [
+        509,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "use": "kenya/people/gov-felix-koskei",
+      "count": 1,
+      "area": [
+        647,
+        536,
+        80,
+        30
+      ],
+      "scale": 4,
+      "behavior": {
+        "type": "wander",
+        "speed": 8,
+        "pause": [
+          3,
+          9
+        ]
+      }
+    }
+  ],
+  "labels": [
+    {
+      "text": {
+        "ko": "대통령",
+        "en": "President",
+        "zh": "总统"
+      },
+      "at": [
+        405,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "👑",
+        "kind": "지명",
+        "title": {
+          "ko": "윌리엄 루토",
+          "en": "William Ruto",
+          "zh": "威廉·鲁托"
+        },
+        "desc": {
+          "ko": "국가원수로서 국정 전반을 이끌고 군 통수권을 맡아요. 2022년 9월부터 이 직책을 맡고 있어요.",
+          "en": "As head of state, leads national affairs and commands the armed forces. In office since September 2022.",
+          "zh": "作为国家元首统领国政并统帅军队。自2022年9月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "부통령",
+        "en": "Deputy President",
+        "zh": "副总统"
+      },
+      "at": [
+        555,
+        322
+      ],
+      "size": 12,
+      "info": {
+        "emoji": "🎖️",
+        "kind": "지명",
+        "title": {
+          "ko": "키투레 킨디키",
+          "en": "Kithure Kindiki",
+          "zh": "基图雷·金迪基"
+        },
+        "desc": {
+          "ko": "대통령을 보좌하고 필요할 때 직무를 대신해요. 2024년 11월부터 이 직책을 맡고 있어요.",
+          "en": "Assists the President and stands in when needed. In office since November 2024.",
+          "zh": "协助总统并在需要时代行职务。自2024年11月起任职。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "국기",
+        "en": "National flag",
+        "zh": "国旗"
+      },
+      "at": [
+        385,
+        130
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🚩",
+        "kind": "지명",
+        "title": {
+          "ko": "국기",
+          "en": "National flag",
+          "zh": "国旗"
+        },
+        "desc": {
+          "ko": "검정·빨강·초록에 마사이 방패와 창이 있어요.",
+          "en": "Black, red and green with a Maasai shield and spears.",
+          "zh": "黑红绿三色配马赛盾和长矛。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "케냐 국장",
+        "en": "Coat of arms",
+        "zh": "肯尼亚国徽"
+      },
+      "at": [
+        480,
+        90
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🛡️",
+        "kind": "지명",
+        "title": {
+          "ko": "케냐 국장",
+          "en": "Coat of arms",
+          "zh": "肯尼亚国徽"
+        },
+        "desc": {
+          "ko": "방패와 창, 수탉이 담긴 국장으로 함께 힘을 모으자는 뜻이 있어요.",
+          "en": "Shield, spears and rooster; the motto Harambee means pulling together.",
+          "zh": "盾、矛和公鸡组成的国徽，格言意为同心协力。"
+        }
+      }
+    },
+    {
+      "text": {
+        "ko": "초록 회의 의자",
+        "en": "Cabinet chairs",
+        "zh": "内阁座椅"
+      },
+      "at": [
+        35,
+        370
+      ],
+      "size": 11,
+      "info": {
+        "emoji": "🪑",
+        "kind": "지명",
+        "title": {
+          "ko": "초록 회의 의자",
+          "en": "Cabinet chairs",
+          "zh": "内阁座椅"
+        },
+        "desc": {
+          "ko": "내각 장관들이 앉는 자리예요.",
+          "en": "Where cabinet secretaries sit.",
+          "zh": "内阁部长们的座位。"
+        }
+      }
+    }
+  ]
+}
