@@ -269,7 +269,12 @@ function index(entries) {
   for (const e of entries) {
     const old = have.get(e.id);
     if (!old) add.push(e);
-    else if (e.enter && !old.enter) text = text.replace(`"id": "${e.id}",`, () => `"id": "${e.id}",\n      "enter": "${e.enter}",`);
+    else if (e.desc && JSON.stringify(e.desc) !== JSON.stringify(old.desc)) {
+      // 사람 설명은 gov/stars JSON 이 원본 — 고치면 도감에도 따라간다
+      const i = text.indexOf(`"id": "${e.id}",`);
+      const desc = JSON.stringify(e.desc, null, 2).replace(/\n/g, '\n      ');
+      text = text.slice(0, i) + text.slice(i).replace(/"desc": \{(?:\s*"\w+": "(?:[^"\\]|\\.)*",?)*\s*\}/, () => `"desc": ${desc}`);
+    } else if (e.enter && !old.enter) text = text.replace(`"id": "${e.id}",`, () => `"id": "${e.id}",\n      "enter": "${e.enter}",`);
   }
   if (add.length) {
     const at = text.lastIndexOf('\n  ]');

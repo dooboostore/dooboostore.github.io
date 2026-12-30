@@ -333,6 +333,11 @@ export default (win: Window) => {
     async onInit(router: Router) {
       this.router = router;
       if (typeof w.requestAnimationFrame !== 'function' || typeof w.DOMParser !== 'function') return; // SSR
+      // 휴대폰 브라우저는 위·아래 막대를 문서 바탕색으로 칠한다 (흰 띠로 보였다) → 월드에 있는 동안만 우주색
+      w.document.documentElement.style.background = w.document.body.style.background = '#1d2444';
+      let theme = w.document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+      if (!theme) w.document.head.append((theme = Object.assign(w.document.createElement('meta'), { name: 'theme-color' })));
+      theme.content = '#1d2444';
       this.registry = new EntityRegistry(w, this.entityDefsEl, DATA + 'entities/');
       this.traffic = new Traffic(w, this.registry, this.trafficEl, this.auroraLayer);
       this.resize();
@@ -502,6 +507,8 @@ export default (win: Window) => {
 
     @onDisconnected
     onGone() {
+      w.document.documentElement.style.background = w.document.body.style.background = '';
+      w.document.querySelector('meta[name="theme-color"]')?.remove();
       w.clearTimeout(this.placeTimer);
       w.clearTimeout(this.radioTimer);
       w.clearTimeout(this.toastTimer);
@@ -1095,7 +1102,7 @@ export default (win: Window) => {
       //   person:<개체>@<세계>/<지역> 또는 @interiors/<실내> 로 '그 장면의 그 인물' 을 콕 집을 수 있다 (글 속 맥락: "아키달리아 기지의 와트니")
       if (kind === 'person') {
         const [use, at] = target.split('@');
-        void (at ? this.homeAt(at) : this.findHome(use)).then(async (home) => (home ? this.meet(use, home) : this.showInfo({ use: [...(await this.members(use))][0], moving: false })));
+        this.goPerson(use, at);
         return;
       }
       this.onSheetClose();
@@ -2670,21 +2677,22 @@ export default (win: Window) => {
         const sysId = Object.keys(this.systems).find((id) => this.systems[id].people?.some((b) => b.list.some((it) => ms.has(it.use))));
         const lived = sysId ? this.systems[sysId].people!.flatMap((b) => b.list).find((it) => ms.has(it.use))?.world : undefined;
         const worlds = this.worlds.filter((it) => it.id === lived).concat(sysId ? this.worlds.filter((it) => it.system === sysId && it.id !== lived) : []);
+        // 파일을 하나씩 받으면 휴대폰에선 버튼이 30초 뒤에야 떴다 — 한꺼번에 받고, 고르는 순서만 지킨다
         let other: Home | undefined;
-        for (const wm of worlds)
-          for (const s of wm.sectors.filter((it) => it.local)) {
-            const h = await has(`${DATA}worlds/${wm.id}/${s.id}/sector.json`);
-            if (h === 2) return { world: wm.id, sector: s.id, name: tr(s.name) };
-            if (h === 1) other ??= { world: wm.id, sector: s.id, name: tr(s.name) };
-          }
-        for (const it of await this.interiors())
-          // 건물로 들어가는 실내는 world 가 없다(하늘을 도는 것만 있음) — 건너뛰지 않고, 그 사람이 사는 세계로 간다
-          if (!sysId || !it.world || worlds.some((wm) => wm.id === it.world)) {
-            const h = await has(`${DATA}${it.path}/sector.json`);
-            const world = it.world ?? lived ?? this.worldId;
-            if (h === 2) return { world, inside: it, name: tr(it.name) };
-            if (h === 1) other ??= { world, inside: it, name: tr(it.name) };
-          }
+        const places = worlds.flatMap((wm) => wm.sectors.filter((it) => it.local).map((s) => ({ wm, s })));
+        const hits = await Promise.all(places.map(({ wm, s }) => has(`${DATA}worlds/${wm.id}/${s.id}/sector.json`)));
+        for (const [i, { wm, s }] of places.entries()) {
+          if (hits[i] === 2) return { world: wm.id, sector: s.id, name: tr(s.name) };
+          if (hits[i] === 1) other ??= { world: wm.id, sector: s.id, name: tr(s.name) };
+        }
+        // 건물로 들어가는 실내는 world 가 없다(하늘을 도는 것만 있음) — 건너뛰지 않고, 그 사람이 사는 세계로 간다
+        const rooms = (await this.interiors()).filter((it) => !sysId || !it.world || worlds.some((wm) => wm.id === it.world));
+        const found = await Promise.all(rooms.map((it) => has(`${DATA}${it.path}/sector.json`)));
+        for (const [i, it] of rooms.entries()) {
+          const home = { world: it.world ?? lived ?? this.worldId, inside: it, name: tr(it.name) };
+          if (found[i] === 2) return home;
+          if (found[i] === 1) other ??= home;
+        }
         return other;
       })();
       this.homes.set(use, p);
@@ -2866,18 +2874,80 @@ export default (win: Window) => {
       );
     }
 
+    private searchKind: 'all' | 'place' | 'person' = 'all';
+    private people?: { id: string; name: Text; label: string; worlds: Set<string>; famous: boolean }[];
+    private peopleP?: Promise<void>;
+    // 어느 세계에 누가 사는지: 지역·실내의 sector.json 을 한 번 훑는다. 실내의 세계는 그리로 들어가는 건물이 선 곳
+    private loadPeople() {
+      return (this.peopleP ??= (async () => {
+        const dex = await this.loadDex();
+        const sector = async (url: string): Promise<SectorJson | undefined> => w.fetch(url).then((r) => (r.ok ? r.json() : undefined)).catch(() => undefined);
+        const lives = new Map<string, Set<string>>(), roomWorld = new Map<string, string>();
+        const add = (j: SectorJson | undefined, wid: string, at?: string) => j?.placements.forEach((p) => {
+          const set = (lives.get(p.use) ?? new Set<string>()).add(wid);
+          lives.set(p.use, at ? set.add(at) : set);
+          const enter = dex.get(p.use)?.enter;
+          if (enter) roomWorld.set(enter, wid);
+        });
+        const places = this.worlds.flatMap((wm) => wm.sectors.filter((x) => x.local).map((x) => ({ wid: wm.id, at: `${wm.id}/${x.id}`, url: `${DATA}worlds/${wm.id}/${x.id}/sector.json` })));
+        (await Promise.all(places.map((x) => sector(x.url)))).forEach((j, i) => add(j, places[i].wid, places[i].at));
+        const rooms = await this.interiors();
+        (await Promise.all(rooms.map((r) => sector(`${DATA}${r.path}/sector.json`)))).forEach((j, i) => {
+          const wid = rooms[i].world ?? roomWorld.get(rooms[i].path);
+          if (wid) add(j, wid);
+        });
+        const famous = new Set(Object.values(this.systems).flatMap((x) => x.people ?? []).flatMap((b) => b.list.map((p) => p.use)));
+        this.people = [...lives].flatMap(([id, worlds]) => {
+          const e = dex.get(id);
+          return e?.kind === '사람' && e.name ? [{ id, name: e.name, label: allText(e.name).toLowerCase(), worlds, famous: famous.has(id) }] : [];
+        }).sort((a, b) => +b.famous - +a.famous);
+      })());
+    }
+
     private renderSearch() {
-      const list = this.regions(this.searchInputEl.value);
-      this.searchListEl.innerHTML = list.length
-        ? list
-            .map(({ wm, s }) => {
-              // 섬·해안 지역은 국가 폴리곤 밖이라 위치로 못 찾는다 → sector.country 를 먼저 본다
-              const flag = flagOf(s.country ?? this.isoOf.get(s.id));
-              const here = wm.id === this.worldId && this.sceneOpacity(s.id) > 0.5;
-              return `<button class="st region${here ? ' on' : ''}" data-world="${wm.id}" data-sector="${esc(s.id)}"><span class="st-name">${flag || wm.icon} ${esc(tr(s.name))}</span><span class="st-km">${wm.icon} ${esc(tr(wm.name))}</span></button>`;
-            })
-            .join('')
-        : `<div class="st-empty">${esc(t('noRegion', this.searchInputEl.value))}</div>`;
+      const value = this.searchInputEl.value, q = value.trim().toLowerCase(), kind = this.searchKind;
+      this.searchEl.querySelectorAll<HTMLElement>('[data-search-kind]').forEach((b) => b.classList.toggle('on', b.dataset.searchKind === kind));
+      if (kind !== 'place' && !this.people) void this.loadPeople().then(() => this.searchEl.classList.contains('show') && this.renderSearch());
+      const places = kind === 'person' ? [] : this.regions(value);
+      const people = kind === 'place' ? [] : (this.people ?? []).filter((p) => !q || p.label.includes(q));
+      // 지금 보는 세계의 지역·인물 먼저, 그다음 나머지
+      const placeRow = ({ wm, s }: (typeof places)[number]) => {
+        // 섬·해안 지역은 국가 폴리곤 밖이라 위치로 못 찾는다 → sector.country 를 먼저 본다
+        const flag = flagOf(s.country ?? this.isoOf.get(s.id));
+        const here = wm.id === this.worldId && this.sceneOpacity(s.id) > 0.5;
+        return `<button class="st region${here ? ' on' : ''}" data-world="${wm.id}" data-sector="${esc(s.id)}"><span class="st-name">${flag || wm.icon} ${esc(tr(s.name))}</span><span class="st-km">${wm.icon} ${esc(tr(wm.name))}</span></button>`;
+      };
+      const personRow = (p: NonNullable<typeof this.people>[number]) =>
+        `<button class="st" data-find="${esc(p.id)}"><span class="st-name"><img src="${DATA}entities/${esc(p.id)}${p.id.endsWith('.svg') ? '' : '/front.svg'}" alt="" loading="lazy" width="20" height="30" style="vertical-align:middle;margin-right:6px">${esc(tr(p.name))}</span><span class="st-km">👤</span></button>`;
+      const inHere = (p: { worlds: Set<string> }) => p.worlds.has(this.worldId);
+      // shortcut: 인물은 1500명이 넘어 앞의 100명만 그린다 — 나머지는 이름으로 찾기
+      const cap = kind === 'person' ? 100 : 30;
+      // 화면에 보이는 지역에 사는 사람이 맨 앞
+      const shown = [...this.mounted.keys()].filter((id) => this.sceneOpacity(id) > 0.5).map((id) => `${this.worldId}/${id}`);
+      const onScreen = (p: { worlds: Set<string> }) => +shown.some((at) => p.worlds.has(at));
+      const near = people.filter(inHere).sort((a, b) => onScreen(b) - onScreen(a)), far = q || !near.length ? people.filter((p) => !inHere(p)) : [];
+      // 전체: 인물이 지역 수십 곳 아래에 묻히지 않게, 지금 세계의 인물 몇 명 → 지금 세계의 지역 → 나머지
+      const html = near.slice(0, kind === 'person' ? cap : 8).map(personRow).join('') +
+        places.filter((r) => r.wm.id === this.worldId).map(placeRow).join('') +
+        (kind === 'person' ? '' : near.slice(8, cap).map(personRow).join('')) +
+        places.filter((r) => r.wm.id !== this.worldId).map(placeRow).join('') +
+        far.slice(0, cap).map(personRow).join('');
+      this.searchListEl.innerHTML = html || `<div class="st-empty">${esc(kind !== 'place' && !this.people ? '…' : t('noRegion', value))}</div>`;
+    }
+    @eventDelegate('[data-search-kind]', 'click')
+    onSearchKind(e: MouseEvent) {
+      this.searchKind = (e.target as Element).closest<HTMLElement>('[data-search-kind]')!.dataset.searchKind as 'all' | 'place' | 'person';
+      this.renderSearch();
+    }
+    @eventDelegate('[data-find]', 'click')
+    onFindPerson(e: MouseEvent) {
+      const use = (e.target as Element).closest<HTMLElement>('[data-find]')!.dataset.find!;
+      this.onSheetClose();
+      this.goPerson(use);
+    }
+    // 그 사람이 있는 장면으로 날아가 따라간다 (사는 곳이 없으면 도감)
+    private goPerson(use: string, at?: string) {
+      void (at ? this.homeAt(at) : this.findHome(use)).then(async (home) => (home ? this.meet(use, home) : this.showInfo({ use: [...(await this.members(use))][0], moving: false })));
     }
 
     // 지역으로 갈 때 줌의 기준은 '사람 키가 화면에서 몇 px' — 어느 지역이든 사람이 같은 크기로 보인다 (난쟁이 지역·거인 지역 없음).
@@ -3964,6 +4034,7 @@ export default (win: Window) => {
             /* 시트가 열려 있으면 아래 버튼은 시트 위에 떠 있고(장소 이름표는 숨김), 글은 버튼 밑에 깔리지 않게 끝에 여백 */
             .wrap:has(.sheet.show) .hud, .wrap:has(.sheet.show) .fabs { z-index: 12; }
             .wrap:has(.sheet.show) #place { display: none; }
+            .wrap:has(#search.show) .hud, .wrap:has(#search.show) .fabs { display: none; }
             .sheet > .sheet-body { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
             .book-open { grid-template-columns: minmax(0, 1fr); }
             .shelf { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
@@ -4108,6 +4179,7 @@ export default (win: Window) => {
           <div id="search" class="sheet panel">
             <div class="sheet-head"><span data-t="regions"></span><button class="sheet-close" data-t-title="close">✕</button></div>
             <div class="search-row"><input id="search-input" type="search" data-t-placeholder="searchPh" autocomplete="off" enterkeyhint="search"><button id="btn-search-random" data-t-title="searchRandom">🎲</button></div>
+            <div class="chips"><button class="chip" data-search-kind="all" data-t="searchAll"></button><button class="chip" data-search-kind="place" data-t="searchPlace"></button><button class="chip" data-search-kind="person" data-t="searchPerson"></button></div>
             <div id="search-list" class="sheet-body"></div>
           </div>
           <div id="worlds" class="sheet panel">
