@@ -1,6 +1,7 @@
 {
   "local": {"size": [960, 647], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "uk/people/star-bad-bunny","count":1,"area":[816,295,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "mexico/landmark/national-palace.svg", "at": [874,303], "scale": 1.0},
     {"use": "mexico/landmark/cathedral.svg", "at": [860.5, 290], "scale": 0.6},
     {"use": "mexico/landmark/bellas-artes.svg", "at": [807.4, 282.3], "scale": 0.55},

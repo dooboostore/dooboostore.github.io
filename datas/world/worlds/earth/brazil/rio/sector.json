@@ -1,6 +1,8 @@
 {
   "local": {"size": [960, 1027], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "spain/people/star-neymar","count":1,"area":[316,768,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-usain-bolt","count":1,"area":[338,768,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "brazil/landmark/christ-redeemer.svg", "at": [18, 438], "scale": 0.8},
     {"use": "brazil/landmark/sugarloaf.svg", "at": [781, 383], "scale": 1},
     {"use": "brazil/building/colorful-house.svg", "count": 16, "area": [280, 500, 320, 250], "scale": 0.5, "spacing": 14, "vars": {"--wall": ["#f2b8a2", "#f6d38a", "#a8d5e8", "#c6e0a8", "#e9a6a1", "#f4ead6", "#c6b2e3"]}},

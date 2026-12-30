@@ -1,6 +1,12 @@
 {
   "local": {"size": [960, 825], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-robert-downey-jr","count":1,"area":[404,448,28,14],"scale":0.5,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-lee-jung-hoo","count":1,"area":[553,443,28,14],"scale":0.5,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-pak-se-ri","count":1,"area":[564,484,28,14],"scale":0.5,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-billie-eilish","count":1,"area":[375,569,28,14],"scale":0.5,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-lebron-james","count":1,"area":[469,617,28,14],"scale":0.5,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-stephen-curry","count":1,"area":[434,618,28,14],"scale":0.5,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "korea/vehicle/ferry.svg", "count": 1, "scale": 0.26, "layer": "water", "vars": {"--hull": "#3e6b8a"}, "behavior": {"type": "route", "path": "M600 436 Q584 414 560 404 Q586 422 600 436", "dur": 90}},
     {"use": "vehicle/boat.svg", "count": 2, "scale": 0.3, "layer": "water", "spacing": 20, "behavior": {"type": "route", "path": "M470 428 Q530 412 600 424 Q540 431 470 428", "dur": 110}},
     {"use": "vehicle/boat.svg", "count": 1, "scale": 0.3, "layer": "water", "behavior": {"type": "route", "path": "M356 440 Q384 418 440 412 Q396 432 356 440", "dur": 80}},

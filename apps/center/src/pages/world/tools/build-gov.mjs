@@ -307,6 +307,44 @@ function place(gov) {
   writeFileSync(file, text);
 }
 
+/** spot 이 있는 스타는 그 도시 지도에 내보낸다: near(랜드마크 이름 일부 또는 "x,y") 근처, 없으면 원래 사람들이 걷는 길 */
+function scatter(all) {
+  const earth = read(`${D}/worlds.json`).worlds.find((w) => w.id === 'earth').sectors;
+  for (const s of earth) {
+    const file = `${D}/worlds/earth/${s.id}/sector.json`;
+    if (!existsSync(file)) continue;
+    const before = readFileSync(file, 'utf8');
+    let text = before.replace(/\n\s*\{"use": "[^"]*\/people\/star-[^\n]*\},?(?=\n)/g, '').replace(/,(\s*\n\s*\])/g, '$1');
+    const here = all.filter((o) => o.spot.city === s.id);
+    if (here.length) {
+      const json = JSON.parse(text);
+      const walkers = json.placements.filter((p) => p.area && p.use.includes('/people/'));
+      let paths = [...new Map(walkers.map((p) => [String(p.area), p.area])).values()];
+      // 걷는 사람이 없는 지도는 랜드마크 발치를 길로 쓴다
+      if (!paths.length) paths = json.placements.filter((p) => p.use.includes('/landmark/') && typeof p.at?.[0] === 'number').map((p) => [p.at[0] - 30, p.at[1] + 24, 60, 16]);
+      if (!paths.length) throw new Error(`${s.id}: 사람을 세울 곳 없음`);
+      const scale = walkers[0]?.scale ?? 1;
+      const lines = here.map((o, i) => {
+        const { near } = o.spot;
+        let at = near?.match(/^\d+,\d+$/) ? near.split(',').map(Number) : undefined;
+        if (near && !at) {
+          const mark = json.placements.find((p) => p.use.includes(near) && typeof p.at?.[0] === 'number');
+          if (!mark) throw new Error(`${o.id}: ${s.id} 에 ${near} 없음`);
+          at = [mark.at[0] + 14, mark.at[1] + 26];
+        }
+        if (!at) {
+          const [x, y, w, h] = paths[(i * 3 + 1) % paths.length];
+          at = [x + Math.round(w * (((i * 37) % 100) / 100)), y + Math.round(h / 2)];
+        }
+        return `    ${JSON.stringify({ use: o.use, count: 1, area: [at[0] - 14, at[1] - 7, 28, 14], scale, behavior: { type: 'wander', speed: 5, pause: [4, 12] } })}`.replace('{"use":', '{"use": ');
+      });
+      text = text.replace(/"placements"\s*:\s*\[/, (m) => `${m}\n${lines.join(',\n')}${json.placements.length ? ',' : ''}`);
+    }
+    JSON.parse(text);
+    if (text !== before) writeFileSync(file, text);
+  }
+}
+
 /** 실내: 수장은 가운데 서 있고, 나머지는 자기 자리 근처를 걸어 다닌다 */
 function interior(gov, kind) {
   const dir = `${D}/${gov.residence.interior ? 'interiors/' + gov.residence.interior : 'interiors/gov-' + gov.country}`;
@@ -316,30 +354,30 @@ function interior(gov, kind) {
   const placements = [];
   const labels = [];
   if (kind === 'stars') {
-    // 무대: 모두 제자리에서 앞을 보고 공연, 발밑에 이름표
-    const per = Math.min(7, Math.ceil(gov.officials.length / 3));
-    gov.officials.forEach((o, i) => {
-      const row = Math.floor(i / per);
-      const inRow = Math.min(per, gov.officials.length - row * per);
-      const x = Math.round(480 + ((i % per) - (inRow - 1) / 2) * (per > 6 ? 122 : 140));
-      const y = 300 + row * Math.min(120, 240 / Math.max(1, Math.ceil(gov.officials.length / per) - 1));
-      placements.push({ use: use(o), at: [x, Math.round(y)], scale: 4.2 });
-      labels.push({ text: o.name, at: [x, Math.round(y) + 20], size: 11, info: { emoji: ICON[o.tier] ?? '⭐', kind: '지명', title: o.name, desc: o.desc } });
+    // 무대: spot(바깥 도시)이 없는 사람만 여기서 앞을 보고 공연, 발밑에 이름표
+    const here = gov.officials.filter((o) => !o.spot);
+    here.forEach((o, i) => {
+      const x = Math.round(480 + (i - (here.length - 1) / 2) * 230);
+      const y = 350 + (i % 2) * 70;
+      placements.push({ use: use(o), at: [x, y], scale: 4.2 });
+      labels.push({ text: o.name, at: [x, y + 20], size: 11, info: { emoji: ICON[o.tier] ?? '⭐', kind: '지명', title: o.name, desc: o.desc } });
     });
   }
   if (kind === 'gov') lead.forEach((o, i) => {
     const x = Math.round(480 + (i - (lead.length - 1) / 2) * Math.min(150, 700 / Math.max(1, lead.length - 1)));
-    placements.push({ use: use(o), at: [x, 300], scale: 4.6 });
-    labels.push({ text: o.role, at: [x, 322], size: 12, info: { emoji: ICON[o.tier], kind: '지명', title: o.name, desc: o.desc } });
+    const y = 300 + [26, -18, 4, -30][i % 4]; // 일렬 차렷이 되지 않게
+    placements.push({ use: use(o), at: [x, y], scale: 4.6 });
+    labels.push({ text: o.role, at: [x, y + 22], size: 12, info: { emoji: ICON[o.tier], kind: '지명', title: o.name, desc: o.desc } });
   });
   const cols = Math.min(6, Math.ceil(rest.length / 2)) || 1;
   const rows = Math.ceil(rest.length / cols);
   if (kind === 'gov') rest.forEach((o, i) => {
     const row = Math.floor(i / cols);
     const inRow = Math.min(cols, rest.length - row * cols);
-    const x = Math.round(480 + ((i % cols) - (inRow - 1) / 2) * 138);
-    const y = Math.round(rows > 1 ? 390 + row * (170 / (rows - 1)) : 450);
-    placements.push({ use: use(o), count: 1, area: [x - 40, y - 24, 80, 30], scale: 4, behavior: { type: 'wander', speed: 8, pause: [3, 9] } });
+    // 줄·칸을 흩뜨린다 (i 로 정해 다시 만들어도 같은 자리)
+    const x = Math.round(480 + ((i % cols) - (inRow - 1) / 2) * 138 + ((i * 53) % 71) - 35 + (row % 2) * 40);
+    const y = Math.round((rows > 1 ? 390 + row * (170 / (rows - 1)) : 450) + ((i * 37) % 61) - 30);
+    placements.push({ use: use(o), count: 1, area: [x - 70, y - 30, 140, 50], scale: 4, behavior: { type: 'wander', speed: 8, pause: [3, 9] } });
   });
   const extra = existsSync(`${dir}/labels.json`) ? read(`${dir}/labels.json`) : [];
   for (const l of extra) labels.push({ text: l.text, at: l.at, size: 11, info: { emoji: l.emoji || '🏛️', kind: '지명', title: l.text, desc: l.desc } });
@@ -408,4 +446,8 @@ for (const { kind, name: c } of sources().filter((s) => !only.length || only.inc
   place(gov);
   console.log(`✓ ${c}: ${gov.officials.length}명`);
 }
+scatter(sources().flatMap(({ kind, name }) => {
+  const g = read(`${D}/${kind}/${name}.json`);
+  return g.officials.filter((o) => o.spot).map((o) => ({ ...o, use: `${g.country}/people/${KINDS[kind].prefix}${o.id}` }));
+}));
 intro();

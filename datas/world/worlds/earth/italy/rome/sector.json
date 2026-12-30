@@ -1,6 +1,12 @@
 {
   "local": {"size": [960, 1044], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-leonardo-dicaprio","count":1,"area":[504,555,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "usa/people/star-zendaya","count":1,"area":[438,599,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-song-hye-kyo","count":1,"area":[566,684,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-woo-sang-hyeok","count":1,"area":[249,528,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-lady-gaga","count":1,"area":[514,555,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-jannik-sinner","count":1,"area":[233,530,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "italy/landmark/palazzo-chigi.svg", "at": [488,554], "scale": 1.0},
     {"use": "italy/landmark/st-peters.svg", "at": [187, 527], "scale": 0.72},
     {"use": "france/structure/obelisk.svg", "at": [231, 539], "scale": 0.5},

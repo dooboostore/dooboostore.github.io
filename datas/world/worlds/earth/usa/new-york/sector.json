@@ -1,6 +1,14 @@
 {
   "local": {"size": [960, 999], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-scarlett-johansson","count":1,"area":[472,303,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "usa/people/star-timothee-chalamet","count":1,"area":[485,328,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-rm","count":1,"area":[494,298,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-rose","count":1,"area":[474,383,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-lee-byung-hun","count":1,"area":[460,378,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-lee-jung-jae","count":1,"area":[494,333,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-ariana-grande","count":1,"area":[483,328,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-lionel-messi","count":1,"area":[470,409,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "usa/landmark/new-amsterdam-theatre.svg", "at": [466,373], "scale": 1.1},
     {"use": "usa/landmark/empire-state.svg", "at": [470, 390], "scale": 0.85},
     {"use": "usa/landmark/one-world-trade.svg", "at": [436, 466], "scale": 0.8},

@@ -1,6 +1,9 @@
 {
   "local": {"size": [960, 1138], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "korea/people/star-lee-sang-hwa","count":1,"area":[574.1,469.3,28,14],"scale":0.6,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-the-weeknd","count":1,"area":[419.4,419.3,28,14],"scale":0.6,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-justin-bieber","count":1,"area":[626.1,469.3,28,14],"scale":0.6,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "canada/landmark/totem-pole.svg", "at": [[612.1, 471.3], [624.1, 477.3], [636.1, 473.3], [600.1, 477.3], [648.1, 479.3]], "scale": 0.55},
     {"use": "korea/structure/lighthouse.svg", "at": [656.1, 489.3], "scale": 0.6},
     {"use": "canada/nature/douglas-fir.svg", "count": 70, "area": [316.4, 301.3, 316.30000000000007, 250.99999999999994], "scale": 0.55, "spacing": 10, "avoid": ["water", "road"]},

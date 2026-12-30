@@ -1,6 +1,7 @@
 {
   "local": {"size": [960, 661], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "korea/people/star-kim-min-jae","count":1,"area":[422,373,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "germany/landmark/federal-chancellery.svg", "at": [399,335], "scale": 1.0},
     {"use": "germany/landmark/brandenburg-gate.svg", "at": [461.3, 379.7], "scale": 0.55},
     {"use": "germany/landmark/reichstag.svg", "at": [446.7, 337.9], "scale": 0.5},

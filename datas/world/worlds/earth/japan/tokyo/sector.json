@@ -1,6 +1,13 @@
 {
   "local": {"size": [960, 1113], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-keanu-reeves","count":1,"area":[574,347,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-jin","count":1,"area":[500,549,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-karina","count":1,"area":[366,541,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-jang-won-young","count":1,"area":[165,548,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-kim-tae-ri","count":1,"area":[488,506,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-an-se-young","count":1,"area":[688,394,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-shohei-ohtani","count":1,"area":[348,415,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "japan/landmark/kantei.svg", "at": [487,484], "scale": 1.0},
     {"use": "japan/landmark/skytree.svg", "at": [662, 392], "scale": 0.75},
     {"use": "japan/landmark/pagoda.svg", "at": [608, 334], "scale": 0.75},

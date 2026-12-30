@@ -1,6 +1,12 @@
 {
   "local": {"size": [960, 739], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-tom-cruise","count":1,"area":[494,373,28,14],"scale":0.55,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-ed-sheeran","count":1,"area":[556,383,28,14],"scale":0.55,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-adele","count":1,"area":[456,381,28,14],"scale":0.55,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-paul-mccartney","count":1,"area":[416,339,28,14],"scale":0.55,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-erling-haaland","count":1,"area":[558,383,28,14],"scale":0.55,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-lewis-hamilton","count":1,"area":[404,369,28,14],"scale":0.55,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "uk/landmark/wembley-stadium.svg", "at": [275,255], "scale": 1.1},
     {"use": "uk/landmark/10-downing-street.svg", "at": [449,352], "scale": 1.0},
     {"use": "uk/landmark/parliament", "at": [426, 362], "scale": 0.5},

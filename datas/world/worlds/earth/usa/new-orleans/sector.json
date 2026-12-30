@@ -1,6 +1,8 @@
 {
   "local": {"size": [960, 886], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-emma-stone","count":1,"area":[218,474,28,14],"scale":0.5,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-beyonce","count":1,"area":[240,474,28,14],"scale":0.5,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "usa/landmark/nola-cathedral.svg", "at": [221.5, 451.4], "scale": 0.58},
     {"use": "usa/building/french-quarter.svg", "at": [[214.2, 499.9], [202.8, 490.6], [191.4, 481.2], [222.0, 487.9], [210.6, 478.6], [199.2, 469.3], [207.4, 456.6], [215.1, 444.7], [245.6, 451.4], [234.2, 442.1], [222.8, 432.8], [253.8, 438.7], [242.4, 429.4], [231.0, 420.1], [261.5, 426.8], [250.1, 417.4], [238.7, 408.1]], "scale": 0.36, "vars": {"--wall": ["#a8d0c4", "#e8c8a0", "#f2c48a", "#c9a2b4", "#f4e3a0", "#e9a6a1", "#b8d4e8"], "--shutter": ["#3e6b5a", "#3e6b8a", "#6b3e4a", "#4a5a3e"]}},
     {"use": "usa/building/french-quarter.svg", "count": 9, "area": [300, 350, 170, 48], "scale": 0.34, "spacing": 18, "avoid": ["water", "road"], "vars": {"--wall": ["#f2c48a", "#a8d0c4", "#e9a6a1", "#c9e0a8", "#c9a2b4"], "--shutter": ["#3e6b5a", "#3e6b8a"]}},

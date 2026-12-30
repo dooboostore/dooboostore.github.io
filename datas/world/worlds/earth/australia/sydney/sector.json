@@ -1,6 +1,10 @@
 {
   "local": {"size": [960, 1348], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-margot-robbie","count":1,"area":[511.9,343.2,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "usa/people/star-hugh-jackman","count":1,"area":[570.1,266.7,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-sabrina-carpenter","count":1,"area":[545.9,343.2,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-novak-djokovic","count":1,"area":[556.1,266.7,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "australia/landmark/opera-house.svg", "at": [613, 218.6], "scale": 0.7, "layer": "water"},
     {"use": "australia/landmark/harbour-bridge.svg", "at": [561, 159], "scale": 0.9, "layer": "water"},
     {"use": "australia/building/terrace-house.svg", "count": 14, "area": [610, 388.3, 91.7, 168.1], "scale": 0.5, "spacing": 9.2, "vars": {"--wall": ["#e9d7b8", "#f2b8a2", "#c6e0a8", "#a8d5e8", "#f4ead6"]}},

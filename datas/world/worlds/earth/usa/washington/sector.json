@@ -1,6 +1,8 @@
 {
   "local": {"size": [960, 1195], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-morgan-freeman","count":1,"area":[366,641,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-serena-williams","count":1,"area":[416,572,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "usa/landmark/capitol.svg", "at": [500.6, 627.9], "scale": 0.9},
     {"use": "usa/landmark/washington-monument.svg", "at": [390, 624], "scale": 0.8},
     {"use": "usa/landmark/lincoln-memorial.svg", "at": [337, 613], "scale": 0.75},

@@ -1,6 +1,8 @@
 {
   "local": {"size": [960, 1112], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-jackie-chan","count":1,"area":[292,433,28,14],"scale":0.6,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-faker","count":1,"area":[378,179,28,14],"scale":0.6,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "china/landmark/zhongnanhai.svg", "at": [171,518], "scale": 1.0},
     {"use": "china/building/siheyuan.svg", "at": [[383.5, 132], [406.5, 132], [383.5, 154], [406.5, 154], [383.5, 176], [406.5, 176], [383.5, 198], [406.5, 198], [383.5, 220], [406.5, 220], [383.5, 242], [406.5, 242]], "scale": 0.36},
     {"use": "nature/ginkgo.svg", "at": [[200.1, 57], [379.5, 237], [186.3, 357], [462.3, 357], [641.7, 317], [683.1, 457], [227.7, 837], [144.9, 657], [172.5, 777], [669.3, 897]], "scale": 0.42},

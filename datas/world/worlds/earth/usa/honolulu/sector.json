@@ -1,6 +1,8 @@
 {
   "local": {"size": [960, 652], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-dwayne-johnson","count":1,"area":[459,525,28,14],"scale":0.46,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-bruno-mars","count":1,"area":[381,454,28,14],"scale":0.46,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "usa/vehicle/outrigger-canoe.svg", "count": 2, "scale": 0.42, "layer": "water", "spacing": 20, "vars": {"--hull": ["#b9714a", "#c2523f"]}, "behavior": {"type": "route", "path": "M262 430 C292 446 318 470 336 500 C316 470 292 446 262 430", "dur": 70}},
     {"use": "usa/vehicle/outrigger-canoe.svg", "count": 1, "scale": 0.42, "layer": "water", "vars": {"--hull": "#3e6b5a"}, "behavior": {"type": "route", "path": "M330 520 C350 540 372 552 400 560 C374 548 352 536 330 520", "dur": 60}},
     {"use": "vehicle/boat.svg", "count": 1, "scale": 0.36, "layer": "water", "behavior": {"type": "route", "path": "M140 440 C200 500 300 560 420 590 C300 570 200 520 140 440", "dur": 140}},

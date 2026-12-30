@@ -1,6 +1,11 @@
 {
   "local": {"size": [960, 542], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "korea/people/star-g-dragon","count":1,"area":[290,464,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-hyun-bin","count":1,"area":[438,95,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-park-seo-joon","count":1,"area":[103,247,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-son-ye-jin","count":1,"area":[224,188,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-hwang-sun-woo","count":1,"area":[445,103,28,14],"scale":0.8,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "korea/landmark/hallasan.svg", "at": [452, 297], "scale": 1.35},
     {"use": "korea/landmark/seongsan-ilchulbong.svg", "at": [870, 150], "scale": 0.7},
     {"use": "korea/structure/dolhareubang.svg", "at": [[454, 107], [487, 445], [318, 445], [614, 62]], "scale": 0.85},

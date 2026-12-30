@@ -1,6 +1,8 @@
 {
   "local": {"size": [960, 1098], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "uk/people/star-shakira","count":1,"area":[612,474,28,14],"scale":0.46,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-rafael-nadal","count":1,"area":[657,617,28,14],"scale":0.46,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "spain/landmark/montjuic-olympic-stadium.svg", "at": [558,739], "scale": 1.1},
     {"use": "vehicle/boat.svg", "at": [[703, 652.6], [703, 662.6], [703, 672.6]], "scale": 0.26, "layer": "water"},
     {"use": "spain/landmark/sagrada-familia.svg", "at": [655, 474], "scale": 0.6},

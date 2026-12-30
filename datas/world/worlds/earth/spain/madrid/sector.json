@@ -1,6 +1,8 @@
 {
   "local": {"size":[960,867],"ground":"ground.svg","boundary":"boundary.json"},
   "placements": [
+    {"use": "spain/people/star-kylian-mbappe","count":1,"area":[772,389,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-carlos-alcaraz","count":1,"area":[726,709,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use":"spain/landmark/moncloa-palace.svg","at":[480,434],"scale":1.2},
     {"use":"spain/landmark/royal-palace.svg","at":[614,640],"scale":0.75},
     {"use":"spain/landmark/puerta-de-alcala.svg","at":[790,620],"scale":0.65},

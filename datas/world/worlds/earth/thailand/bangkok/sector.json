@@ -1,6 +1,7 @@
 {
   "local": {"size": [960, 654], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "korea/people/star-lisa","count":1,"area":[362,169,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "thailand/landmark/government-house.svg", "at": [560,160], "scale": 1.0},
     {"use": "thailand/landmark/grand-palace.svg", "at": [357.1, 283.1], "scale": 0.6},
     {"use": "thailand/landmark/wat-arun.svg", "at": [300, 350], "scale": 0.6},

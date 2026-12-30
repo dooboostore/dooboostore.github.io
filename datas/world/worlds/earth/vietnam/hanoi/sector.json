@@ -1,6 +1,7 @@
 {
   "local": {"size": [960, 1029], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "korea/people/star-lee-min-ho","count":1,"area":[476,548,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "vietnam/landmark/presidential-palace.svg", "at": [86,244], "scale": 1.0},
     {"use": "vietnam/landmark/one-pillar-pagoda.svg", "at": [86.4, 362.7], "scale": 0.75},
     {"use": "taiwan/building/shophouse.svg", "count": 16, "area": [440, 300, 120, 150], "scale": 0.5, "spacing": 12, "avoid": ["water", "road"]},

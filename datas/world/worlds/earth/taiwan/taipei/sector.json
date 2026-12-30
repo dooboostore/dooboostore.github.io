@@ -1,6 +1,8 @@
 {
   "local": {"size": [960, 1269], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-michelle-yeoh","count":1,"area":[281,628,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-taeyeon","count":1,"area":[228,828,28,14],"scale":0.7,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "taiwan/landmark/presidential-office.svg", "at": [265,852], "scale": 1.0},
     {"use": "taiwan/landmark/taipei-101.svg", "at": [493, 882], "scale": 0.8},
     {"use": "taiwan/landmark/cks-memorial.svg", "at": [308, 882], "scale": 0.6},

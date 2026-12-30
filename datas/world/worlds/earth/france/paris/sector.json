@@ -1,6 +1,16 @@
 {
   "local": {"size": [960, 516], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "usa/people/star-brad-pitt","count":1,"area":[234,215,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-j-hope","count":1,"area":[440,265,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-jennie","count":1,"area":[288,200,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-jisoo","count":1,"area":[296,287,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-lee-kang-in","count":1,"area":[248,215,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-oh-sang-uk","count":1,"area":[483,276,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-kim-ye-ji","count":1,"area":[429,123,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-kim-woo-jin","count":1,"area":[79,264,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "uk/people/star-rihanna","count":1,"area":[412,149,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "spain/people/star-simone-biles","count":1,"area":[467,276,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "france/landmark/elysee-palace.svg", "at": [368,194], "scale": 1.0},
     {"use": "france/nature/platane.svg", "at": [[306.5, 178.6], [302.1, 188.6], [314.4, 182], [310, 192.1], [322.3, 185.4], [317.9, 195.5], [330.1, 188.8], [325.8, 198.9], [338, 192.2], [333.7, 202.3], [345.9, 195.7], [341.5, 205.7], [353.8, 199.1], [349.4, 209.2], [361.7, 202.5], [357.3, 212.6], [369.6, 205.9], [365.2, 216], [377.5, 209.3]], "scale": 0.55, "vars": {"--leaf": ["#e9a94a", "#f0c05a", "#e07b45", "#d9b54a", "#b9cf6a"]}},
     {"use": "france/landmark/eiffel-tower.svg", "at": [296, 268], "scale": 0.95},

@@ -1,6 +1,15 @@
 {
   "local": {"size": [960, 1064], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "korea/people/star-lim-young-woong","count":1,"area":[446,379,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-jung-kook","count":1,"area":[409,526,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-jimin","count":1,"area":[362,477,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-hwang-jung-min","count":1,"area":[485,379,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-park-bo-gum","count":1,"area":[413,526,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-kim-hye-soo","count":1,"area":[485,379,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-ryu-hyun-jin","count":1,"area":[452,379,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-shin-yu-bin","count":1,"area":[418,526,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-park-tae-hwan","count":1,"area":[375,438,28,14],"scale":0.85,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "korea/landmark/busan-cinema-center.svg", "at": [485,360], "scale": 1.1},
     {"use": "korea/landmark/busan-tower.svg", "at": [362, 458], "scale": 0.9},
     {"use": "korea/structure/lighthouse.svg", "at": [[558, 366], [435, 530]], "scale": 0.65},

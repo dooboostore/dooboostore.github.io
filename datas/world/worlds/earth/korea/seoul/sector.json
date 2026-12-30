@@ -1,6 +1,17 @@
 {
   "local": {"size": [960, 789], "ground": "ground.svg", "boundary": "boundary.json"},
   "placements": [
+    {"use": "korea/people/star-psy","count":1,"area":[605,633,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-v","count":1,"area":[352,433,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-suga","count":1,"area":[737,548,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-choi-min-sik","count":1,"area":[460,443,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-ma-dong-seok","count":1,"area":[352,393,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-gong-yoo","count":1,"area":[407,468,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-jeon-do-yeon","count":1,"area":[490,133,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-jun-ji-hyun","count":1,"area":[820,528,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-son-heung-min","count":1,"area":[306,390,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-kim-yuna","count":1,"area":[480,281,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
+    {"use": "korea/people/star-kim-yeon-koung","count":1,"area":[508,433,28,14],"scale":1,"behavior":{"type":"wander","speed":5,"pause":[4,12]}},
     {"use": "korea/landmark/seoul-world-cup-stadium.svg", "at": [306,371], "scale": 1.1},
     {"use": "korea/landmark/kspo-dome.svg", "at": [820,509], "scale": 1.1},
     {"use": "korea/landmark/cheong-wa-dae.svg", "at": [480,262], "scale": 1.0},
